@@ -1,4 +1,64 @@
 {
+ "ara-2016-hl-q11-a-line": {
+  "src": "/exam-figures/arabic/ara-2016-hl-q11-a-line.png",
+  "md5": "364593f33b2fb3828e24c5fb04d39737",
+  "alt": "The printed line of 2016 HL Q11(a), exactly as the examination set it: \"(أ) يا منير، أين الدراجة؟\". The paper underlines \"منير\".",
+  "attribution": "SEC Leaving Certificate Arabic 2016 Higher Level examination paper — © State Examinations Commission"
+ },
+ "ara-2016-hl-q11-b-line": {
+  "src": "/exam-figures/arabic/ara-2016-hl-q11-b-line.png",
+  "md5": "f6ee0f05ead9b78c390be59de98c6f9b",
+  "alt": "The printed line of 2016 HL Q11(b), exactly as the examination set it: \"(ب) لن تنصرف الطالبات قبل الفرصة.\". The paper underlines \"تنصرف\".",
+  "attribution": "SEC Leaving Certificate Arabic 2016 Higher Level examination paper — © State Examinations Commission"
+ },
+ "ara-2016-hl-q11-c-line": {
+  "src": "/exam-figures/arabic/ara-2016-hl-q11-c-line.png",
+  "md5": "fb1b137eade0528ad1bdd35b6807c657",
+  "alt": "The printed line of 2016 HL Q11(c), exactly as the examination set it: \"(ج) يتعلم الأساتذة أساليب جديدة في التدريس كل سنة.\". The paper underlines \"جديدة\".",
+  "attribution": "SEC Leaving Certificate Arabic 2016 Higher Level examination paper — © State Examinations Commission"
+ },
+ "ara-2016-hl-q11-d-line": {
+  "src": "/exam-figures/arabic/ara-2016-hl-q11-d-line.png",
+  "md5": "59428511fe44da939ccb201c713b09d5",
+  "alt": "The printed line of 2016 HL Q11(d), exactly as the examination set it: \"(د) عد إلى منزلك قبل صلاة الظهر.\". The paper underlines \"عد\".",
+  "attribution": "SEC Leaving Certificate Arabic 2016 Higher Level examination paper — © State Examinations Commission"
+ },
+ "ara-2016-hl-q11-e-line": {
+  "src": "/exam-figures/arabic/ara-2016-hl-q11-e-line.png",
+  "md5": "d4976a0d57c80ac4656d72a5ab029b48",
+  "alt": "The printed line of 2016 HL Q11(e), exactly as the examination set it: \"(ه) عالج الطبيب المريضات.\". The paper underlines \"المريضات\".",
+  "attribution": "SEC Leaving Certificate Arabic 2016 Higher Level examination paper — © State Examinations Commission"
+ },
+ "ara-2016-ol-q12-a-line": {
+  "src": "/exam-figures/arabic/ara-2016-ol-q12-a-line.png",
+  "md5": "e9144ec33b60cc2666f4271a6acf87e4",
+  "alt": "The printed line of 2016 OL Q12(a), exactly as the examination set it: \"(أ) لا تضحك من غير سبب.\". The paper underlines \"سبب\".",
+  "attribution": "SEC Leaving Certificate Arabic 2016 Ordinary Level examination paper — © State Examinations Commission"
+ },
+ "ara-2016-ol-q12-b-line": {
+  "src": "/exam-figures/arabic/ara-2016-ol-q12-b-line.png",
+  "md5": "c8e404309a2e07da2c99c7f4e1808b6c",
+  "alt": "The printed line of 2016 OL Q12(b), exactly as the examination set it: \"(ب) كانت السماء غائمة.\". The paper underlines \"غائمة\".",
+  "attribution": "SEC Leaving Certificate Arabic 2016 Ordinary Level examination paper — © State Examinations Commission"
+ },
+ "ara-2016-ol-q12-c-line": {
+  "src": "/exam-figures/arabic/ara-2016-ol-q12-c-line.png",
+  "md5": "22b4ea838f14577093bf1bb713fa854a",
+  "alt": "The printed line of 2016 OL Q12(c), exactly as the examination set it: \"(ج) تقرأ زينب كتابا مفيدا.\". The paper underlines \"مفيدا\".",
+  "attribution": "SEC Leaving Certificate Arabic 2016 Ordinary Level examination paper — © State Examinations Commission"
+ },
+ "ara-2016-ol-q12-d-line": {
+  "src": "/exam-figures/arabic/ara-2016-ol-q12-d-line.png",
+  "md5": "269a1e9e525bce9d68fb7f0e082f0da0",
+  "alt": "The printed line of 2016 OL Q12(d), exactly as the examination set it: \"(د) شُرب الحليب بارداً.\". The paper underlines \"الحليب\".",
+  "attribution": "SEC Leaving Certificate Arabic 2016 Ordinary Level examination paper — © State Examinations Commission"
+ },
+ "ara-2016-ol-q12-e-line": {
+  "src": "/exam-figures/arabic/ara-2016-ol-q12-e-line.png",
+  "md5": "68b96461259225ca4eca0485d156fbb3",
+  "alt": "The printed line of 2016 OL Q12(e), exactly as the examination set it: \"(ه) لا تأكلوا الطعام حاراً.\". The paper underlines \"حاراً\".",
+  "attribution": "SEC Leaving Certificate Arabic 2016 Ordinary Level examination paper — © State Examinations Commission"
+ },
  "ara-2017-hl-q11-a-line": {
   "src": "/exam-figures/arabic/ara-2017-hl-q11-a-line.png",
   "md5": "e28c9c50cee9e972267f2e51e66f5450",
@@ -97,7 +157,7 @@
  },
  "ara-2018-hl-q11-e-line": {
   "src": "/exam-figures/arabic/ara-2018-hl-q11-e-line.png",
-  "md5": "0012ff87663d6d020463d05b4c714e09",
+  "md5": "af8bfa50dbed4f9e3e162a9c6cd7ec0a",
   "alt": "The printed line of 2018 HL Q11(e), exactly as the examination set it: \"(ه) أليست الصلاةُ واجبة؟\". The paper underlines \"واجبة\".",
   "attribution": "SEC Leaving Certificate Arabic 2018 Higher Level examination paper — © State Examinations Commission"
  },
@@ -495,7 +555,7 @@
  },
  "ara-2024-hl-q11-a-line": {
   "src": "/exam-figures/arabic/ara-2024-hl-q11-a-line.png",
-  "md5": "66c5ef122a60fe6b84eb8e506056bf6c",
+  "md5": "a24b119be62bf20a7f422fec1a0409f3",
   "alt": "The printed line of 2024 HL Q11(a), exactly as the examination set it: \"(أ) هل عادت البنت سعيدة بعد زيارة جدتها؟\". The paper underlines \"سعيدة\".",
   "attribution": "SEC Leaving Certificate Arabic 2024 Higher Level examination paper — © State Examinations Commission"
  },
@@ -579,7 +639,7 @@
  },
  "ara-2025-hl-q11-e-line": {
   "src": "/exam-figures/arabic/ara-2025-hl-q11-e-line.png",
-  "md5": "2d79a9a49281700bcb4e724171398209",
+  "md5": "2bc2adfc8acab64a8071ab0ad0fbe9e3",
   "alt": "The printed line of 2025 HL Q11(e), exactly as the examination set it: \"(ه) يا أحمد٬ ماذا تفعل هنا؟\". The paper underlines \"أحمد\".",
   "attribution": "SEC Leaving Certificate Arabic 2025 Higher Level examination paper — © State Examinations Commission"
  },
@@ -603,13 +663,13 @@
  },
  "ara-2025-ol-q11-d-line": {
   "src": "/exam-figures/arabic/ara-2025-ol-q11-d-line.png",
-  "md5": "dda9cb2f2b8ac2880b8de65db773ea9d",
+  "md5": "4a95e789828543d493db10d4910dfeb6",
   "alt": "The printed line of 2025 OL Q11(d), exactly as the examination set it: \"(د) هل هذه نحلة أم ذبابة؟\". The paper underlines \"ذبابة\".",
   "attribution": "SEC Leaving Certificate Arabic 2025 Ordinary Level examination paper — © State Examinations Commission"
  },
  "ara-2025-ol-q11-e-line": {
   "src": "/exam-figures/arabic/ara-2025-ol-q11-e-line.png",
-  "md5": "001ef8eace060dd188520218c4723b53",
+  "md5": "49148d4770412ca7639d239a816da9e6",
   "alt": "The printed line of 2025 OL Q11(e), exactly as the examination set it: \"(ه) يا محمد أين كتابك؟\". The paper underlines \"محمد\".",
   "attribution": "SEC Leaving Certificate Arabic 2025 Ordinary Level examination paper — © State Examinations Commission"
  },
@@ -633,7 +693,7 @@
  },
  "ara-2026-hl-q11-d-line": {
   "src": "/exam-figures/arabic/ara-2026-hl-q11-d-line.png",
-  "md5": "03324430398bbc422e0e86dcff458a6f",
+  "md5": "d9c36b3434bfa5fa66c02a3b3298d41e",
   "alt": "The printed line of 2026 HL Q11(d), exactly as the examination set it: \"(د) هل رجعت سامية تعبانة بعد زيارة صديقاتها؟\". The paper underlines \"تعبانة\".",
   "attribution": "SEC Leaving Certificate Arabic 2026 Higher Level examination paper — © State Examinations Commission"
  },

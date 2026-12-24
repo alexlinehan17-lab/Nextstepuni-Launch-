@@ -23,9 +23,7 @@
  * passage, the English summary and the vocabulary the SEC glossed it with, bound
  * to the page of the question paper they were printed on; a card whose ask names
  * a photograph opens the plate page at the back of the same booklet. Translation
- * asks are NOT carded: the scheme prices them by segment, and the segments are
- * the source text — Greek for the unseen passages, English for the composition —
- * and never a model answer.
+ * cards preserve the priced source units. No model translation is supplied.
  */
 
 import type { SecCard } from '../../../../types/markBank';
@@ -7274,6 +7272,6065 @@ export const CARDS: SecCard[] = [
           ],
           "attribution": "SEC Ancient Greek 2024 Higher Level examination paper — © State Examinations Commission.",
           "presentationNote": "The plates exactly as the examination printed them at the back of the booklet."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Ancient Greek 2010 Higher Level — © State Examinations Commission.",
+    id: "agr-2010-hl-a-q1", topicId: "ancient-greek-4-0", conceptId: "agr-according-again-army-behalf",
+    section: "Q1", questionRef: "2010 HL Section A Q1",
+    questionText: "Translate into Greek:- Epaminondas was a good man, who so loved the truth that he never told a lie. Under his leadership the Thebans defeated the Spartans. However, when the army finally returned home, he was seized as a traitor — for according to the law a citizen could hold the supreme power for only one month. Epaminondas did not try to escape. “If I must die,” he said, “write on my tombstone that I died on behalf of my country.” Hearing this, the judges made him their leader again. Epaminondas: ὁ Ἐπαμεινώνδας –ου. traitor: ὁ προδότης –ου. supreme power: ἡ ἀρχή –ῆς. month: ὁ μήν -μηνός. tombstone: ἡ στήλη –ης.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 50,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 50, unprinted: true },
+    ],
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": false,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "2010 HL Section A Q1",
+                "pages": [
+                      2
+                ],
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0.045,
+                                  0.101125,
+                                  0.96,
+                                  0.433529
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC007ALP000EV",
+                "attribution": "SEC Ancient Greek 2010 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original allocation and guidance for this question only."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2010, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2010 Higher Level, p.3 — © State Examinations Commission.",
+    id: "agr-2010-hl-a-q2-i", topicId: "ancient-greek-4-2", conceptId: "agr-against-although-attempt-decision",
+    section: "Q2", questionRef: "2010 HL Section A Q2(i)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(Xenophon tells the soldiers it was their decision to join Seuthes, although earlier he himself was against this move.) ἐκ δὲ τούτου, Ξενοφῶν ἔλεξεν ὧδε· “ Ἐπεὶ ἐνθάδε ἦλθον, Σεύθου πολλοὺς ἀγγέλους πρὸς ἐμε πέμποντος καὶ πολλὰ ὑπισχνουμένου μοι εἰ πείσαιμι ὑμᾶς πρὸς αὐτὸν ἐλθεῖν, τοῦτο μὲν οὐκ ἐπεχείρησα ποιεῖν, ὡς αὐτοὶ ὑμεῖς ἐπίστασθε. ἦγον δὲ πρὸς τόπον ὅθεν ᾠόμην τάχιστ’ ἂν ὑμᾶς εἰς τὴν Ἀσίαν διαβῆναι. ταῦτα γὰρ καὶ βέλτιστα ἐνόμιζον ὑμῖν εἶναι καὶ ὑμᾶς ᾒδειν βουλομένους. ἐπεὶ δ’ Ἀρίσταρχος ἒλθων σὺν τριήρεσιν ἐκώλυε διαπλεῖν ἡμᾶς, ἐκ τούτου συνέλεξα ὑμᾶς ὅπως βουλευσαίμεθα ὅ τι χρὴ ποιεῖν. οὐκοῦν ὑμεῖς ἀκούοντες μὲν Ἀριστάρχου ἐπιτάττοντος ὑμῖν εἰς Χερρόνησον πορεύεσθαι. ἀκούοντες δὲ Σεύθου πείθοντος ἑαυτῷ συστρατεύεσθαι, πάντες μὲν ἐλέγετε σὺν Σεύθῃ ἰέναι, πάντες δ’ ἐψηφίσασθε ταῦτα. XENOPHON ἐπιχειρέω: I attempt. οἴμαι: I think. ᾔδειν: “I knew”. συλλέγω: I gather together. οὐκοῦν: therefore. ψηφίζομαι: I vote.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "ἐκ δὲ ……………………………....................ὧδε·",
+                      "marks": 5
+                },
+                {
+                      "id": "u-2",
+                      "text": "“ Ἐπει ………………………………...........ἐλθεῖν,",
+                      "marks": 18
+                },
+                {
+                      "id": "u-3",
+                      "text": "τοῦτο μὲν …………………………........ἐπίστασθε.",
+                      "marks": 8
+                },
+                {
+                      "id": "u-4",
+                      "text": "ἦγον δὲ …………………………........βουλομένους.",
+                      "marks": 18
+                },
+                {
+                      "id": "u-5",
+                      "text": "ἐπει δ’ ………………………..........................ποιεῖν.",
+                      "marks": 15
+                },
+                {
+                      "id": "u-6",
+                      "text": "οὐκοῦν ……………………… συστρατεύεσθαι,",
+                      "marks": 18
+                },
+                {
+                      "id": "u-7",
+                      "text": "πάντες μὲν ………………….. ταῦτα.",
+                      "marks": 8
+                }
+          ],
+          "schemePages": [
+                3
+          ],
+          "schemeGuidance": [
+                "A. (i)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2010, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2010 Higher Level, p.3 — © State Examinations Commission.",
+    id: "agr-2010-hl-a-q2-ii", topicId: "ancient-greek-4-2", conceptId: "agr-all-appropriate-away-case",
+    section: "Q2", questionRef: "2010 HL Section A Q2(ii)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(Despite regarding pigs as unclean and swineherds as socially inferior, the Egyptians celebrate one festival at which they sacrifice pigs and eat the meat. However Herodotus does not tell all he knows.) ὗν δὲ Αἰγύπτιοι μιαρὸν ἥγηνται θηρίον εἶναι· καὶ ἤν τιςͺ αὐτῶν παριὼν ψαύση ὑός, αὐτοῖσι τοῖσι ἱματίοισι ἀπέβαψε ἑωυτὸν βὰς ἐς τὸν ποταμόν. οἱ δὲ συβῶται, καίπερ ἐόντες Αἰγύπτιοι ἐγγενέες, ἐς ἱρὸν οὐδὲν τῶν ἐν Αἰγύπτῳ ἐσέρχονται, οὐδέ σφι ἐκδίδοσθαι οὐδεὶς θυγατέρα ἐθέλει οὐδ’ ἄγεσθαι ἐξ αὐτῶν, ἀλλ’ ἐκδίδονταί τε οἱ συβῶται καὶ ἄγονται ἐξ ἀλλήλων. τοῖσι μέν νυν ἄλλοισι θεοῖσι θύειν ὑὰς οὐ δικαιεῦσι Αἰγύπτιοι, Σελήνῃ δὲ καὶ Διονύσῳ μούνοισι τοῦ αὐτοῦ χρόνου, τῇ αὐτῇ πανσελήνῳ, τοὺς ὑὰς θύσαντες πατέονται τῶν κρεῶν. διότι δὲ τοὺς ὑὰς ἐν μὲν τῇσι ἄλλῃσι ὁρτῇσι ἀπεστυγήκασι, ἐν δὲ ταύτῃ θύουσι, ἔστι μὲν λόγος περὶ αὐτοῦ ὑπ’ Αἰγυπτίων λεγόμενος, ἐμοὶ μέντοι ἐπισταμένῳ οὐκ εὐπρεπέστερός ἐστι λέγεσθαι. HERODOTUS ὗς: pig. μιαρός: unclean. ἤν = ἐάν. ψαύω (+ Genitive Case): I touch. ἱμάτιον: clothing. ἀποβάπτω: I plunge. συβώτης: swineherd ἐγγενής: native. ἐκδίδομαι: I give away in marriage. δικαιόω: I think it right. πανσέληνος: the time of the full moon. πατέομαι (+ Genitive Case): I eat. ὁρτή = ἑορτή. ἀποστυγέω: I hate. εὐπρεπής: appropriate.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "ὗν δὲ ……………………………….. θηρίον εἶναι·",
+                      "marks": 6
+                },
+                {
+                      "id": "u-2",
+                      "text": "καὶ ἤν ……………………………… τὸν ποταμόν.",
+                      "marks": 13
+                },
+                {
+                      "id": "u-3",
+                      "text": "οἱ δὲ συβῶται ………………………. ἐσέρχονται,",
+                      "marks": 11
+                },
+                {
+                      "id": "u-4",
+                      "text": "οὐδέ σφι …………………………….. ἐξ ἀλλήλων.",
+                      "marks": 15
+                },
+                {
+                      "id": "u-5",
+                      "text": "τοῖσι μέν ……………………………… Αἰγύπτιοι,",
+                      "marks": 8
+                },
+                {
+                      "id": "u-6",
+                      "text": "Σελήνῃ δὲ ……………………………. τῶν κρεῶν.",
+                      "marks": 14
+                },
+                {
+                      "id": "u-7",
+                      "text": "διότι δὲ …………………………………… θύουσι,",
+                      "marks": 11
+                },
+                {
+                      "id": "u-8",
+                      "text": "ἔστι μὲν …………………………………. λέγεσθαι.",
+                      "marks": 12
+                }
+          ],
+          "schemePages": [
+                3
+          ],
+          "schemeGuidance": [
+                "A. (ii)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2010, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2010 Higher Level, p.3 — © State Examinations Commission.",
+    id: "agr-2010-hl-b-q2-i", topicId: "ancient-greek-4-2", conceptId: "agr-anger-athenian-avoid-bring",
+    section: "Q2", questionRef: "2010 HL Section B Q2(i)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(A Theban herald urges the Athenian King to do what he is told to avoid the storm of war. Hope is untrustworthy. Often those voting for war do not see the risk to themselves.) κἂν μὲν πίθῃ μοι, κυμάτων ἄτερ πόλιν σὴν ναυστολήσεις· εἰ δὲ μή, πολὺς κλύδων ἡμῖν τε καὶ σοὶ συμμάχοις τ’ ἔσται δορός. σκέψαι δέ, καὶ μὴ, τοῖς ἐμοῖς θυμούμενος λόγοισιν, ὡς δὴ πόλιν ἐλευθέραν ἔχων, σφριγῶντ’ ἀμείψῃ μῦθον ἐκ βραχιόνων· ἐλπὶς γάρ ἐστ’ ἄπιστον, ἣ πολλὰς πόλεις συνῆψ’, ἄγουσα θυμὸν εἰς ὑπερβολάς. ὅταν γὰρ ἔλθῃ πόλεμος ἐς ψῆφον λεώ, οὐδεὶς ἐφ’ αὑτοῦ θάνατον ἐκλογίζεται, τὸ δυστυχὲς δὲ τοῦτ’ ἐς ἄλλον ἐκτρέπει. EURIPIDES κἂν = καὶ ἐάν. ἄτερ (+ Genitive Case): without. ναυστολέω: I steer. κλύδων: storm. δορός- Genitive Case of δορύ : warfare. μή....ἀμείψῃ: “Do not answer”. θυμόω: I anger. σφριγάω: I am swollen, puffed up. ἐκ βραχιόνων: “from your weaker position”. συνάπτω: I bring into conflict. ὑπερβολή: excess. ψῆφος: vote. λεώ - Genitive Case of λεώς : the people. ἐκλογίζομαι: I reckon on.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "κἂν μὲν …………………………….... ναυστολήσεις·",
+                      "marks": 12
+                },
+                {
+                      "id": "u-2",
+                      "text": "εἰ δὲ μή ………………………………………. δορός.",
+                      "marks": 13
+                },
+                {
+                      "id": "u-3",
+                      "text": "σκέψαι δέ ………………………….... ἐκ βραχιόνων·",
+                      "marks": 22
+                },
+                {
+                      "id": "u-4",
+                      "text": "ἐλπὶς γάρ …………………………….... ὑπερβολάς.",
+                      "marks": 16
+                },
+                {
+                      "id": "u-5",
+                      "text": "ὅταν γὰρ …………………………………….... λεώ,",
+                      "marks": 9
+                },
+                {
+                      "id": "u-6",
+                      "text": "οὐδεὶς ………………………………..... ἐκλογίζεται,",
+                      "marks": 9
+                },
+                {
+                      "id": "u-7",
+                      "text": "τὸ δυστυχὲς ……………………………..... ἐκτρέπει·",
+                      "marks": 9
+                }
+          ],
+          "schemePages": [
+                3
+          ],
+          "schemeGuidance": [
+                "B. (i)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2010, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2010 Higher Level, p.4 — © State Examinations Commission.",
+    id: "agr-2010-hl-b-q2-ii", topicId: "ancient-greek-4-2", conceptId: "agr-befoul-blaze-bring-case",
+    section: "Q2", questionRef: "2010 HL Section B Q2(ii)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(Odysseus orders Telemachus to move the weapons from the walls of the great hall and tells him what to say if the Suitors notice that the weapons are missing.) Τὸν δ’ ἀπαμειβόμενος προσέφη πολυμήτις Ὀδυσσεύς· “Τηλέμαχος, χρὴ τεύχε’ ἀρήϊα κατθέμεν εἴσω πάντα μάλ’· αὐτὰρ μνηστῆρας μαλακοῖς ἐπέεσσι παρφάσθαι, ὅτε κέν σε μεταλλῶσιν ποθέοντες· “ἐκ καπνοῦ κατέθηκ’, ἐπεὶ οὐκέτι τοῖσιν ἐῴκει οἷά ποτε Τροίηνδε κιὼν κατέλειπεν Ὀδυσσεύς, ἀλλὰ κατῄκισται, ὅσσον πυρὸς ἵκετ’ ἀϋτμή. πρὸς δ’ ἔτι καὶ τόδε μεῖζον ἐνὶ φρεσὶν ἔβαλε δαίμων, μή πως οἰνωθέντες, ἔριν στήσαντες ἐν ὑμῖν, ἀλλήλους τρώσητε καταισχύνητέ τε δαῖτα.” HOMER ἀπαμείβομαι: I answer. ἀρήϊος: warlike. κατθέμεν: Infinitive from κατατίθημι. μνηστήρ: suitor. μαλακός: gentle. παράφημι: I persuade. μεταλλάω: I question. ποθέω: I miss. καπνός: smoke. ἔοικα (+ Dative Case): I am like. κίω: I go. καταικίζω: I befoul, dirty. ἀϋτμή: blaze . ἔρις: quarrel. τρώω: I wound. καταισχύνω: I bring shame on. δαίς: feast.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "Τὸν δ’………………………..………….Ὀδυσσεύς·",
+                      "marks": 9
+                },
+                {
+                      "id": "u-2",
+                      "text": "‘Τηλέμαχε, …………………………….. πάντα μάλ’·",
+                      "marks": 11
+                },
+                {
+                      "id": "u-3",
+                      "text": "αὐτὰρ ………………………………….... ποθέοντες·",
+                      "marks": 16
+                },
+                {
+                      "id": "u-4",
+                      "text": "“ἐκ καπνοῦ …………………………….... Ὀδυσσεύς,",
+                      "marks": 18
+                },
+                {
+                      "id": "u-5",
+                      "text": "ἀλλὰ κατῄκισται …………………………… ἀϋτμή.",
+                      "marks": 9
+                },
+                {
+                      "id": "u-6",
+                      "text": "πρὸς δ’ ἔτι ……………………………….... δαίμων,",
+                      "marks": 9
+                },
+                {
+                      "id": "u-7",
+                      "text": "μή πως ……………………………....………..δαῖτα.",
+                      "marks": 18
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "schemeGuidance": [
+                "B. (ii)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2010, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2010 Higher Level, p.4 — © State Examinations Commission.",
+    id: "agr-2010-hl-a-q3-i", topicId: "ancient-greek-4-4", conceptId: "agr-english-heroes-into-translate",
+    section: "Q3", questionRef: "2010 HL Section A Q3(i)",
+    questionText: "Translate into English: ταῦτα εἴπας καὶ Ἀρτάβανον ἀποστείλας ἐς Σοῦσα δεύτερα μετεπέμψατο Ξέρξης Περσέων τοὺς δοκιμωτάτους· ἐπεὶ δέ οἱ παρῆσαν, ἔλεγέ σφι τάδε· ‘ὦ Πέρσαι, τῶνδ’ ἐγὼ ὑμέων χρηίζων συνέλεξα, ἄνδρας τε γίνεσθαι ἀγαθοὺς καὶ μὴ καταισχύνειν τὰ πρόσθε ἐργασμένα Πέρσῃσι, ἐόντα μεγάλα τε καὶ πολλοῦ ἄξια, ἀλλ’ εἷς τε ἕκαστος καὶ οἱ σύμπαντες προθυμίην ἔχωμεν· ξυνὸν γὰρ πᾶσι τοῦτο ἀγαθὸν σπεύδεται. τῶνδε δὲ εἵνεκα προαγορεύω ἀντέχεσθαι τοῦ πολέμου ἐντεταμένως· ὡς γὰρ ἐγὼ πυνθάνομαι, ἐπ’ ἄνδρας στρατευόμεθα ἀγαθούς, τῶν ἢν κρατήσωμεν, οὐ μή τις ἡμῖν ἄλλος στρατὸς ἀντιστῇ κοτε ἀνθρώπων. νῦν δὲ διαβαίνωμεν ἐπευξάμενοι τοῖσι θεοῖσι οἳ Περσίδα γῆν λελόγχασι.’ A WORLD OF HEROES",
+    totalMarks: 50,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "ταῦτα εἴπας ……………………….. δοκιμωτάτους·",
+                      "marks": 7
+                },
+                {
+                      "id": "u-2",
+                      "text": "ἐπεὶ δέ ……………………………………. σφι τάδε·",
+                      "marks": 4
+                },
+                {
+                      "id": "u-3",
+                      "text": "‘ὦ Πέρσαι ……………………………. πολλοῦ ἄξια,",
+                      "marks": 12
+                },
+                {
+                      "id": "u-4",
+                      "text": "ἀλλ’ εἷς …………………………………….. ἔχωμεν·",
+                      "marks": 5
+                },
+                {
+                      "id": "u-5",
+                      "text": "ξυνὸν γὰρ ……………………………….. σπεύδεται.",
+                      "marks": 3
+                },
+                {
+                      "id": "u-6",
+                      "text": "τῶνδε δὲ …………………………….. ἐντεταμένως·",
+                      "marks": 4
+                },
+                {
+                      "id": "u-7",
+                      "text": "ὡς γὰρ ……………………………….... ἀνθρώπων.",
+                      "marks": 10
+                },
+                {
+                      "id": "u-8",
+                      "text": "νῦν δὲ ………………………………….. λελόγχασι.’",
+                      "marks": 5
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "schemeGuidance": [
+                "(i) Translate into English. (50)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2010, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2010 Higher Level, p.5 — © State Examinations Commission.",
+    id: "agr-2010-hl-b-q3-i", topicId: "ancient-greek-4-3", conceptId: "agr-english-intellectual-into-revolution",
+    section: "Q3", questionRef: "2010 HL Section B Q3(i)",
+    questionText: "Translate into English:- ΜΗ. ἀλλ’ ὧνπερ οὕνεκ’ εἰς ἐμοὺς ἥκεις λόγους, τὰ μὲν λέλεκται, τῶν δ’ ἐγὼ μνησθήσομαι. ἐπεὶ τυράννοις γῆς μ’ ἀποστεῖλαι δοκεῖ — κἀμοὶ τάδ’ ἐστὶ λῷστα, γιγνώσκω καλῶς, μήτ’ ἐμποδὼν σοὶ μήτε κοιράνοις χθονὸς ναίειν· δοκῶ γὰρ δυσμενὴς εἶναι δόμοις — ἡμεῖς μὲν ἐκ γῆς τῆσδ’ ἀπαίρομεν φυγῇ, παῖδες δ’ ὅπως ἂν ἐκτραφῶσι σῇ χερί, αἰτοῦ Κρέοντα τήνδε μὴ φεύγειν χθόνα. ΙΑ. οὐκ οἶδ’ ἂν εἰ πείσαιμι, πειρᾶσθαι δὲ χρή. ΜΗ. σὺ δ’ ἀλλὰ σὴν κέλευσον αἰτεῖσθαι πατρὸς γυναῖκα παῖδας τήνδε μὴ φεύγειν χθόνα. ΙΑ. μάλιστα, καὶ πείσειν γε δοξάζω σφ’ ἐγώ. ΜΗ. εἴπερ γυναικῶν ἐστι τῶν ἄλλων μία. συλλήψομαι δὲ τοῦδέ σοι κἀγὼ πόνου. THE INTELLECTUAL REVOLUTION",
+    totalMarks: 50,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "ἀλλ’ ὧνπερ ………………………….. μνησθήσομαι.",
+                      "marks": 7
+                },
+                {
+                      "id": "u-2",
+                      "text": "ἐπεὶ τυράννοις …………………………….. δοκεῖ —",
+                      "marks": 3
+                },
+                {
+                      "id": "u-3",
+                      "text": "κἀμοὶ τάδ’ …………………………………… ναίειν·",
+                      "marks": 7
+                },
+                {
+                      "id": "u-4",
+                      "text": "δοκῶ γὰρ ………………………………… δόμοις —",
+                      "marks": 3
+                },
+                {
+                      "id": "u-5",
+                      "text": "ἡμεῖς μὲν ……………………………………... φυγῇ,",
+                      "marks": 3
+                },
+                {
+                      "id": "u-6",
+                      "text": "παῖδες δ’ …………………………………….. χθόνα.",
+                      "marks": 7
+                },
+                {
+                      "id": "u-7",
+                      "text": "οὐκ οἶδ’ …………………………………….... δὲ χρή.",
+                      "marks": 4
+                },
+                {
+                      "id": "u-8",
+                      "text": "σὺ δ’ …………………………………………..χθόνα.",
+                      "marks": 7
+                },
+                {
+                      "id": "u-9",
+                      "text": "μάλιστα, ……………………………………σφ’ ἐγώ.",
+                      "marks": 3
+                },
+                {
+                      "id": "u-10",
+                      "text": "εἴπερ …………………………………………… μία.",
+                      "marks": 3
+                },
+                {
+                      "id": "u-11",
+                      "text": "συλλήψομαι …………………………………. πόνου.",
+                      "marks": 3
+                }
+          ],
+          "schemePages": [
+                5
+          ],
+          "schemeGuidance": [
+                "(i) Translate into English. (50)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Ancient Greek 2010 Higher Level — © State Examinations Commission.",
+    id: "agr-2010-hl-b-q3-ii-e", topicId: "ancient-greek-4-3", conceptId: "agr-first-line-mark-metre",
+    section: "Q3", questionRef: "2010 HL Section B Q3(ii)(e)",
+    stem: "ΜΗ. ἀλλ’ ὧνπερ οὕνεκ’ εἰς ἐμοὺς ἥκεις λόγους,",
+    questionText: "Scan the first line in the passage above. Mark the quantities and name the metre.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    rows: [
+    { id: "scan", kind: "point", verbatim: "Iambic Trimeter.", marks: null, contextNote: "(e) 5 feet x 2. Omit name of metre –2." },
+    ],
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": false,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "2010 HL Section B Q3(ii)(e)",
+                "pages": [
+                      5,
+                      7
+                ],
+                "regions": [
+                      {
+                            "p": 5,
+                            "r": [
+                                  0.045,
+                                  0.590746,
+                                  0.96,
+                                  0.608898
+                            ]
+                      },
+                      {
+                            "p": 7,
+                            "r": [
+                                  0.045,
+                                  0.702547,
+                                  0.96,
+                                  0.756692
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC007ALP000EV",
+                "attribution": "SEC Ancient Greek 2010 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original allocation and guidance for this question only."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Ancient Greek 2011 Higher Level — © State Examinations Commission.",
+    id: "agr-2011-hl-a-q1", topicId: "ancient-greek-4-0", conceptId: "agr-alexander-asked-behind-camp",
+    section: "Q1", questionRef: "2011 HL Section A Q1",
+    questionText: "Translate into Greek:- When Darius, king of the Persians, saw the Greeks seizing his camp, he fled so quickly that he left behind his shield. Alexander pursued as quickly as possible but could not capture him. Having returned in the night to the camp, he entered Darius’ tent and heard women lamenting nearby. He asked who the women were and why they were lamenting. ‘They are Darius’ mother and wife and daughters,’ a slave said. ‘They think that, if you have his shield, he must be dead.’ Darius: ὁ Δαρεῖος -ου. I leave behind: ἀπολείπω. shield: ἡ ἀσπίς -ίδος. Alexander: ὁ Ἀλέξανδρος -ου. tent: ἡ σκηνή -ῆς. I lament: ὀλοφύρομαι.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 50,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 50, unprinted: true },
+    ],
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": false,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "2011 HL Section A Q1",
+                "pages": [
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.045,
+                                  0.10869,
+                                  0.96,
+                                  0.208965
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC007ALP000EV",
+                "attribution": "SEC Ancient Greek 2011 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original allocation and guidance for this question only."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2011, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2011 Higher Level, p.3 — © State Examinations Commission.",
+    id: "agr-2011-hl-a-q2-i", topicId: "ancient-greek-4-2", conceptId: "agr-academy-accusative-aside-case",
+    section: "Q2", questionRef: "2011 HL Section A Q2(i)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(Socrates tells how once, while going from the Academy to the Lyceum, he met a group of young men. One of them, Hippothales, tried to persuade him to join them.) ἐπορευόμην μὲν ἐξ Ἀκαδημείας εὐθὺ Λυκείου τὴν ὁδὸν τὴν ἔξω τείχους ὑπ’ αὐτὸ τὸ τεῖχος· ἐπειδὴ δ’ ἐγενόμην κατὰ τὴν πυλίδα, ἐνταῦθα συνέτυχον Ἱπποθάλει τε καὶ ἄλλοις νεανίσκοις ἁθρόοις συνεστῶσι. καί με προσιόντα ὁ Ἱπποθάλης ἰδών, “ὦ Σώκρατες,” ἔφη, “ποῖ δὴ πορεύῃ καὶ πόθεν;” “ἐξ Ἀκαδημείας,” ἔφην δ’ ἐγώ, “πορεύομαι εὐθὺ Λυκείου.” “ ἐλθὲ δεῦρο δή,” ἦ δ’ ὅς, “εὐθὺ ἡμῶν. οὐ παραβαλεῖς;” “ποῖ,” ἔφην ἐγώ, “λέγεις;” “δεῦρο,” ἔφη, δείξας μοι περίβολόν τέ τινα καὶ θύραν ἀνεῳγμένην. “διατρίβομεν δ’ αὐτόθι ἧμεις.” “τί δή ἔστιν τοῦτο, καὶ τίς ἡ διατριβή;” “παλαίστρα,” ἔφη, “νεωστὶ ᾠκοδομημένη· ἡ δὲ διατριβὴ τὰ πολλὰ ἐν λόγοις, ὧν ἡδέως ἄν σοι μεταδιδοῖμεν.” “καλῶς γε,” ἔφην, “διδασκει δὲ τίς αὐτόθι;” “σὸς ἑταῖρος,” ἦ δ’ ὅς, “Μικκος.” PLATO εὐθύ (+ Genitive Case): straight towards. ὑπό (+Accusative Case): under. πυλίς: small gate. ἁθρόος: in a crowd. παραβάλλω: I turn aside. περίβολος: enclosure. ἀνοίγνυμι: I open. διατρίβω: I pass the time. διατριβή: way of passing the time. νεωστί: recently. μεταδίδωμι (+ Genitive Case): I share, partake in.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "ἐπορευόμην μὲν ........................................................ τὸ τεῖχος·",
+                      "marks": 12
+                },
+                {
+                      "id": "u-2",
+                      "text": "ἐπειδὴ δ’ .................................................. ἁθρόοις συνεστῶσι.",
+                      "marks": 13
+                },
+                {
+                      "id": "u-3",
+                      "text": "καί με .................................................... εὐθὺ Λυκείου.”",
+                      "marks": 16
+                },
+                {
+                      "id": "u-4",
+                      "text": "“ἐλθὲ δεῦρο ............................................ αὐτόθι ἧμεις.”",
+                      "marks": 21
+                },
+                {
+                      "id": "u-5",
+                      "text": "“τί δή ἔστιν ` .................................... σοι μεταδιδοῖμεν.”",
+                      "marks": 18
+                },
+                {
+                      "id": "u-6",
+                      "text": "“καλῶς γε,”.................................................................Μικκος.”",
+                      "marks": 10
+                }
+          ],
+          "schemePages": [
+                3
+          ],
+          "schemeGuidance": [
+                "(i)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2011, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2011 Higher Level, p.3 — © State Examinations Commission.",
+    id: "agr-2011-hl-a-q2-ii", topicId: "ancient-greek-4-2", conceptId: "agr-accusative-admetus-assistance-athenians",
+    section: "Q2", questionRef: "2011 HL Section A Q2(ii)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(Themistocles, on the run from the Athenians, seeks refuge with Admetus. Despite the latter’s assistance, he has not yet got away from the Athenians.) καὶ διωκόμενος ὁ Θεμιστοκλῆς ἀναγκάζεται παρὰ Ἄδμητον τὸν Μολοσσῶν βασιλέα ὄντα αὐτῷ οὐ φίλον καταλῦσαι. καὶ ὁ μὲν οὐκ ἔτυχεν ἐπιδημῶν, ὁ δὲ τῆς γυναικὸς ἱκέτης γενόμενος διδάσκεται ὑπ’ αὐτῆς τὸν παῖδα σφῶν λαβὼν καθέζεσθαι ἐπὶ τὴν ἑστίαν. καὶ ἐλθόντος οὐ πολὺ ὕστερον τοῦ Ἀδμήτου, ὁ Θεμιστοκλῆς δηλοῖ τε ὅς ἐστι καὶ οὐκ ἀξιοῖ φεύγοντα τιμωρεῖσθαι. ὁ δὲ ἀκούσας ἀνίστησιν αὐτόν, καὶ, ὕστερον οὐ πολλῷ, τοῖς τε Λακεδαιμονίοις καὶ Ἀθηναίοις ἐλθοῦσι καὶ πολλὰ εἰποῦσιν οὐκ ἐκδίδωσιν, ἀλλ’ ἀποστέλλει αὐτὸν βουλόμενον ὡς βασιλέα πορευθῆναι ἐπὶ τὴν ἑτέραν θάλασσαν ἐς Πύδναν. ἐκεῖ ὁλκάδος τυχὼν ἀναγομένης ἐπ’ Ἰωνίας καὶ ἐπιβὰς καταφέρεται χειμῶνι ἐς τὸν τῶν Ἀθηναίων στρατὸν ὃς ἐπολιόρκει Νάξον. THUCYDIDES καταλύω: I take refuge. ἐπιδημέω: I am at home. ἱκέτης: suppliant. καθέζομαι: I sit. ἑστία: hearth. οὐκ ἀξιοῖ: he says that it is not right to… τιμωρέομαι: I take vengeance on. ἀνίστημι: I raise up. ὡς (+ Accusative Case): to. ὁλκάς: cargo ship. ἀναγόμαι: I set sail.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "καὶ διωκόμενος ......................................... φίλον καταλῦσαι.",
+                      "marks": 12
+                },
+                {
+                      "id": "u-2",
+                      "text": "καὶ ὁ ......................................................... τὴν ἑστίαν.",
+                      "marks": 18
+                },
+                {
+                      "id": "u-3",
+                      "text": "καὶ ἐλθόντος ............................. φεύγοντα τιμωρεῖσθαι·",
+                      "marks": 13
+                },
+                {
+                      "id": "u-4",
+                      "text": "ὁ δὲ.............................................................ἐκδίδωσιν,",
+                      "marks": 19
+                },
+                {
+                      "id": "u-5",
+                      "text": "ἀλλ ἀποστέλλει ......................................... ἐς Πύδναν..",
+                      "marks": 11
+                },
+                {
+                      "id": "u-6",
+                      "text": "ἐκεῖ .................................................................. Νάξον.",
+                      "marks": 17
+                }
+          ],
+          "schemePages": [
+                3
+          ],
+          "schemeGuidance": [
+                "(ii)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2011, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2011 Higher Level, p.4 — © State Examinations Commission.",
+    id: "agr-2011-hl-b-q2-i", topicId: "ancient-greek-4-2", conceptId: "agr-advantage-begot-born-come",
+    section: "Q2", questionRef: "2011 HL Section B Q2(i)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(Odysseus is trying to persuade a reluctant Neoptolemus to use deceit to get Philoktetes to Troy. The Greeks need his weapons to succeed there.) ΝΕΟΠΤΟΛΕΜΟΣ τί οὖν μ’ ἄνωγας ἄλλο πλὴν ψευδῆ λέγειν; ΟΔΥΣΣΕΥΣ λέγω σ’ ἐγὼ δόλῳ Φιλοκτήτην λαβεῖν. ΝΕΟΠΤΟΛΕΜΟΣ τί δ’ ἐν δόλῳ δεῖ μᾶλλον ἢ πείσαντ’ ἄγειν; ΟΔΥΣΣΕΥΣ οὐ μὴ πίθηται· πρὸς βίαν δ’ οὐκ ἂν λάβοις. ΝΕΟΠΤΟΛΕΜΟΣ οὐκ αἰσχρὸν ἡγῇ δῆτα τὸ ψευδῆ λέγειν; ΟΔΥΣΣΕΥΣ οὔκ, εἰ τὸ σωθῆναί γε τὸ ψεῦδος φέρει. ΝΕΟΠΤΟΛΕΜΟΣ κέρδος δ’ ἐμοὶ τί τοῦτον ἐς Τροίαν μολεῖν; ΟΔΥΣΣΕΥΣ αἱρεῖ τὰ τόξα ταῦτα τὴν Τροίαν μόνα. ΝΕΟΠΤΟΛΕΜΟΣ ἐγὼ μὲν οὓς ἂν τῶν λόγων ἀλγῶ κλύων, Λαερτίου παῖ, τούσδε καὶ πράσσειν στυγῶ· ἒφυν γὰρ οὐδὲν ἐκ τέχνης πράσσειν κακῆς, οὒτ’ αὐτὸς οὒθ’, ὥς φασιν, οὑκφύσας ἐμέ. SOPHOCLES τί: what? (lines 1 & 7); why? (line 3). ἄνωγα: I urge. πλήν: except. οὐ μή (+ Subjunctive Mood): he will not … πρὸς βίαν: by force. ἡγέομαι: I think. τὸ σωθῆναι: salvation. κέρδος: profit, advantage. μολεῖν: to come. ἀλγῶ: I am pained. κλύω: I hear. στυγῶ: I hate. ἒφυν: I was born. οὑκφύσας = ὁ ἐκφύσας: he who begot.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "τί οὖν .............................................Φιλοκτήτην λαβεῖν.",
+                      "marks": 15
+                },
+                {
+                      "id": "u-2",
+                      "text": "τί δ’ .......................................................... ἂν λάβοις.",
+                      "marks": 15
+                },
+                {
+                      "id": "u-3",
+                      "text": "οὐκ αἰσχρὸν ........................................... ψεῦδος φέρει.",
+                      "marks": 15
+                },
+                {
+                      "id": "u-4",
+                      "text": "κέρδος δ’ ................................................ Τροίαν μόνα.",
+                      "marks": 15
+                },
+                {
+                      "id": "u-5",
+                      "text": "ἐγὼ μὲν…………………………………………………στυγῶ.",
+                      "marks": 15
+                },
+                {
+                      "id": "u-6",
+                      "text": "ἔφυν γὰρ…………...………………………………………..ἐμέ.",
+                      "marks": 15
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "schemeGuidance": [
+                "(i)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2011, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2011 Higher Level, p.4 — © State Examinations Commission.",
+    id: "agr-2011-hl-b-q2-ii", topicId: "ancient-greek-4-2", conceptId: "agr-arrogant-battle-broke-broken",
+    section: "Q2", questionRef: "2011 HL Section B Q2(ii)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(Meriones has broken his spear while fighting the Trojan Deiphobus. He meets the Cretan leader Idomeneus, who enquires why he has left the battle.) Μηριόνης δ’ ἄρα οἱ θεράπων ἐὺς ἀντεβόλησεν ἐγγὺς ἔτι κλισίης· μετὰ γὰρ δόρυ χάλκεον ᾔει οἰσόμενος· τὸν δὲ προσέφη σθένος Ἰδομενῆος· “Μηριόνη, Μόλου υἱέ, πόδας ταχύ, φίλταθ’ ἑταίρων, τίπτ’ ἦλθες, πόλεμόν τε λιπὼν καὶ δηϊοτῆτα; τὸν δ’ αὖ Μηριόνης πεπνυμένος ἀντίον ηὔδα· “ Ἰδομενεῦ, Κρητῶν βουληφόρε χαλκοχιτώνων, ἔρχομαι, εἴ τί τοι ἔγχος ἐνὶ κλισίῃσι λέλειπται, οἰσόμενος· τό νυ γὰρ κατεάξαμεν, ὃ πρὶν ἔχεσκον, ἀσπίδα Δηϊφόβοιο βαλὼν ὑπερηνορέοντος.” HOMER οἱ = αὐτῷ. ἐύς: good. ἀντιβολέω (+ Dative Case): I meet. κλισίη: hut. δόρυ: spear. οἰσόμενος: in order to fetch. σθένος Ἰδομενῆος: mighty Idomeneus. τίπτε: why? δηϊοτής: battle. πεπνυμένος: wise. βουληφόρος: counsellor. χαλκοχιτών: bronze-clad. τοι = σοι. ἔγχος: spear. κατεάξαμεν: I broke. ἔχεσκον = εἶχον. ὑπερηνορῶν: arrogant.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "Μηριόνης……………….…………………………….κλισίης·",
+                      "marks": 13
+                },
+                {
+                      "id": "u-2",
+                      "text": "μετὰ γὰρ…………………………………………..Ἰδομενῆος·",
+                      "marks": 14
+                },
+                {
+                      "id": "u-3",
+                      "text": "“Μηριόνη, Μόλου ............................................. καὶ δηϊοτῆτα;",
+                      "marks": 18
+                },
+                {
+                      "id": "u-4",
+                      "text": "τὸν δ’ ................................................................... ἀντίον ηὔδα·",
+                      "marks": 9
+                },
+                {
+                      "id": "u-5",
+                      "text": "“ Ἰδομενεῦ, Κρητῶν ...................................... οἰσόμενος·",
+                      "marks": 20
+                },
+                {
+                      "id": "u-6",
+                      "text": "τό νυ .............................................. ..ὑπερηνορέοντος.”",
+                      "marks": 16
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "schemeGuidance": [
+                "(ii)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2011, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2011 Higher Level, p.4 — © State Examinations Commission.",
+    id: "agr-2011-hl-a-q3-i", topicId: "ancient-greek-4-3", conceptId: "agr-english-intellectual-into-revolution",
+    section: "Q3", questionRef: "2011 HL Section A Q3(i)",
+    questionText: "Translate into English:- μηνύεται οὖν ἀπὸ μετοίκων τέ τινων καὶ ἀκολούθων περὶ μὲν τῶν Ἑρμῶν οὐδέν, ἄλλων δὲ ἀγαλμάτων περικοπαί τινες πρότερον ὑπὸ νεωτέρων μετὰ παιδιᾶς καὶ οἴνου γεγενημέναι, καὶ τὰ μυστήρια ἅμα ὡς ποιεῖται ἐν οἰκίαις ἐφ’ ὕβρει· ὧν καὶ τὸν Ἀλκιβιάδην ἐπῃτιῶντο. καὶ αὐτὰ ὑπολαμβάνοντες οἱ μάλιστα τῷ Ἀλκιβιάδῃ ἀχθόμενοι ἐμποδὼν ὄντι σφίσι μὴ αὐτοῖς τοῦ δήμου βεβαίως προεστάναι, καὶ νομίσαντες, εἰ αὐτὸν ἐξελάσειαν, πρῶτοι ἂν εἶναι, ἐμεγάλυνον καὶ ἐβόων ὡς ἐπὶ δήμου καταλύσει τά τε μυστικὰ καὶ ἡ τῶν Ἑρμῶν περικοπὴ γένοιτο καὶ οὐδὲν εἴη αὐτῶν ὅτι οὐ μετ’ ἐκείνου ἐπράχθη, ἐπιλέγοντες τεκμήρια τὴν ἄλλην αὐτοῦ ἐς τὰ ἐπιτηδεύματα οὐ δημοτικὴν παρανομίαν. THE INTELLECTUAL REVOLUTION",
+    totalMarks: 50,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "μηνύεται οὖν ........................................... Ἑρμῶν οὐδέν,",
+                      "marks": 6
+                },
+                {
+                      "id": "u-2",
+                      "text": "ἄλλων δὲ ......................................... οἴνου γεγενημέναι,",
+                      "marks": 7
+                },
+                {
+                      "id": "u-3",
+                      "text": "καὶ τὰ ...................................... Ἀλκιβιάδην ἐπῃτιῶντο.",
+                      "marks": 7
+                },
+                {
+                      "id": "u-4",
+                      "text": "καὶ αὐτὰ ....................................................... ἂν εἶναι,",
+                      "marks": 12
+                },
+                {
+                      "id": "u-5",
+                      "text": "ἐμεγάλυνον καὶ .................................... ἐκείνου ἐπράχθη,",
+                      "marks": 12
+                },
+                {
+                      "id": "u-6",
+                      "text": "ἐπιλέγοντες τεκμήρια ................. δημοτικὴν παρανομίαν.",
+                      "marks": 6
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "schemeGuidance": [
+                "(i) Translate into English. (50)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2011, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2011 Higher Level, pp.4-5 — © State Examinations Commission.",
+    id: "agr-2011-hl-b-q3-i", topicId: "ancient-greek-4-4", conceptId: "agr-english-heroes-into-translate",
+    section: "Q3", questionRef: "2011 HL Section B Q3(i)",
+    questionText: "Translate into English:- εἰ καὶ τυραννεῖς, ἐξισωτέον τὸ γοῦν ἴσ’ ἀντιλέξαι· τοῦδε γὰρ κἀγὼ κρατῶ. οὐ γάρ τι σοὶ ζῶ δοῦλος, ἀλλὰ Λοξίᾳ· ὥστ’ οὐ Κρέοντος προστάτου γεγράψομαι. λέγω δ’, ἐπειδὴ καὶ τυφλόν μ’ ὠνείδισας· σὺ καὶ δέδορκας κοὐ βλέπεις ἵν’ εἶ κακοῦ, οὐδ’ ἔνθα ναίεις, οὐδ’ ὅτων οἰκεῖς μέτα. ἆρ’ οἶσθ’ ἀφ’ ὧν εἶ; καὶ λέληθας ἐχθρὸς ὢν τοῖς σοῖσιν αὐτοῦ νέρθε κἀπὶ γῆς ἄνω, καί σ’ ἀμφιπλὴξ μητρός τε καὶ τοῦ σοῦ πατρὸς ἐλᾷ ποτ’ ἐκ γῆς τῆσδε δεινόπους ἀρά, βλέποντα νῦν μὲν ὄρθ’, ἔπειτα δὲ σκότον. βοῆς δὲ τῆς σῆς ποῖος οὐκ ἔσται λιμήν, ποῖος Κιθαιρὼν οὐχὶ σύμφωνος τάχα, ὅταν καταίσθῃ τὸν ὑμέναιον, ὃν δόμοις ἄνορμον εἰσέπλευσας, εὐπλοίας τυχών; A WORLD OF HEROES",
+    totalMarks: 50,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "εἰ καὶ ..................................................... κἀγὼ κρατῶ.",
+                      "marks": 6
+                },
+                {
+                      "id": "u-2",
+                      "text": "οὐ γάρ .................................... προστάτου γεγράψομαι.",
+                      "marks": 6
+                },
+                {
+                      "id": "u-3",
+                      "text": "λέγω δ’ ...................................................... οἰκεῖς μέτα.",
+                      "marks": 10
+                },
+                {
+                      "id": "u-4",
+                      "text": "ἆρ’ οἶσθ’ ........................................................ γῆς ἄνω,",
+                      "marks": 6
+                },
+                {
+                      "id": "u-5",
+                      "text": "καί σ’ ........................................................... δὲ σκότον.",
+                      "marks": 10
+                },
+                {
+                      "id": "u-6",
+                      "text": "βοῆς δὲ .............................................. σύμφωνος τάχα,",
+                      "marks": 6
+                },
+                {
+                      "id": "u-7",
+                      "text": "ὅταν καταίσθῃ .................................... εὐπλοίας τυχών;",
+                      "marks": 6
+                }
+          ],
+          "schemePages": [
+                4,
+                5
+          ],
+          "schemeGuidance": [
+                "(i) Translate into English. (50)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Ancient Greek 2011 Higher Level — © State Examinations Commission.",
+    id: "agr-2011-hl-b-q3-ii-e", topicId: "ancient-greek-4-4", conceptId: "agr-first-line-mark-metre",
+    section: "Q3", questionRef: "2011 HL Section B Q3(ii)(e)",
+    stem: "εἰ καὶ τυραννεῖς, ἐξισωτέον τὸ γοῦν",
+    questionText: "Scan the first line in the passage above. Mark the quantities and name the metre.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    rows: [
+    { id: "scan", kind: "point", verbatim: "Iambic Trimeter.", marks: null, contextNote: "(e) 5 feet x 2. Omit name of metre: –2." },
+    ],
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": false,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "2011 HL Section B Q3(ii)(e)",
+                "pages": [
+                      5,
+                      6
+                ],
+                "regions": [
+                      {
+                            "p": 5,
+                            "r": [
+                                  0.045,
+                                  0.226339,
+                                  0.96,
+                                  0.244645
+                            ]
+                      },
+                      {
+                            "p": 6,
+                            "r": [
+                                  0.045,
+                                  0.813884,
+                                  0.96,
+                                  0.892198
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC007ALP000EV",
+                "attribution": "SEC Ancient Greek 2011 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original allocation and guidance for this question only."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2012, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Ancient Greek 2012 Higher Level — © State Examinations Commission.",
+    id: "agr-2012-hl-a-q1", topicId: "ancient-greek-4-0", conceptId: "agr-back-beautifully-bring-could",
+    section: "Q1", questionRef: "2012 HL Section A Q1",
+    questionText: "Translate into Greek:- Orpheus could play the lyre so beautifully that even stones and trees followed him. When a snake killed his wife Eurydice, he went down to the land of the dead, in order to bring her back; for he thought that with his music he could persuade Hades to release her. The god, when he heard him playing the lyre, said: “I shall give Eurydice to you with pleasure, and she will follow you. But you must not turn back as you go towards the light.” Orpheus: ὁ Ὀρφεύς (-έως). I play the lyre: κιθαρίζω. snake: ὁ δράκων (– οντος). Eurydice: ἡ Εὐρυδίκη (– ης). music: ἡ μουσική (– ῆς). Hades: ὁ Ἅιδης (– ου). light: τὸ φῶς (φωτός).",
+    tariffModel: {"kind":"fixed"}, totalMarks: 50,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 50, unprinted: true },
+    ],
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": false,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "2012 HL Section A Q1",
+                "pages": [
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.045,
+                                  0.129673,
+                                  0.96,
+                                  0.246311
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC007ALP000EV",
+                "attribution": "SEC Ancient Greek 2012 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original allocation and guidance for this question only."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2012, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2012 Higher Level, p.3 — © State Examinations Commission.",
+    id: "agr-2012-hl-a-q2-i", topicId: "ancient-greek-4-2", conceptId: "agr-accept-accessible-also-ask",
+    section: "Q2", questionRef: "2012 HL Section A Q2(i)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(Teleutias, the new naval commander, pledges that to supply provisions for his men is more important than his own well-being. He will also be accessible to his men.) ἐκ δὲ τούτου οἱ Λακεδαιμόνιοι Τελευτίαν ἐκπέμπουσιν ἐπὶ ταύτας τὰς ναῦς ναύαρχον. ὡς δὲ εἶδον αὐτὸν ἥκοντα οἱ ναῦται, ὑπερήσθησαν. ὁ δ’ αὐτοὺς συγκαλέσας εἶπε τοιάδε· “ ὦ ἄνδρες στρατιῶται, ἐγὼ χρήματα μὲν οὐκ ἔχων ἥκω· ἐὰν μέντοι θεὸς ἐθέλῃ, πειράσομαι τὰ ἐπιτήδεια ὑμῖν ὡς πλεῖστα πορίζειν. εὖ δ’ ἴστε, ἐγὼ ὅταν ὑμῶν ἄρχω, εὔχομαί τε οὐδὲν ἧττον ζῆν ὑμᾶς ἢ καὶ ἐμαυτόν, τά τ’ ἐπιτήδεια θαυμάσαιτε μὲν ἂν ἴσως, εἰ φαίην βούλεσθαι ὑμᾶς μᾶλλον ἢ ἐμὲ ἔχειν· ἐγὼ δὲ νὴ τοὺς θεοὺς καὶ δεξαίμην ἂν αὐτὸς μᾶλλον δύο ἡμέρας ἄσιτος ἢ ὑμᾶς μίαν γένεσθαι. ἥ γε μὴν θύρα ἡ ἐμὴ ἀνέῳκτο μὲν καὶ πρόσθεν τῷ τι δεομένῳ ἐμοῦ, ἀνεῴξεται δὲ καὶ νῦν ὑμῖν.” XENOPHON ὑπερήδομαι: I am overjoyed. εὔχομαι: I promise. ἧττον: less, worse. φαίην: “I were to say”. δέχομαι: I accept, tolerate. ἀνοίγνυμαι: I am open. δέομαι: I ask for.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "ἐκ δὲ ...................................................................................... ναύαρχον.",
+                      "marks": 12
+                },
+                {
+                      "id": "u-2",
+                      "text": "ὡς δὲ ........................................................................ τοιάδε·",
+                      "marks": 13
+                },
+                {
+                      "id": "u-3",
+                      "text": "“ ὦ ἄνδρες ............................................................... πορίζειν",
+                      "marks": 18
+                },
+                {
+                      "id": "u-4",
+                      "text": "εὖ δ’ ........................................................................ἐμαυτόν,",
+                      "marks": 10
+                },
+                {
+                      "id": "u-5",
+                      "text": "τά τ’ ἐπιτήδεια ............................................................. ἔχειν·",
+                      "marks": 12
+                },
+                {
+                      "id": "u-6",
+                      "text": "ἐγὼ δὲ..............................................................................γένεσθαι,",
+                      "marks": 13
+                },
+                {
+                      "id": "u-7",
+                      "text": "ἥ γε μὴν ....................................................................... ὑμιν.”",
+                      "marks": 12
+                }
+          ],
+          "schemePages": [
+                3
+          ],
+          "schemeGuidance": [
+                "A. (i)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2012, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2012 Higher Level, p.3 — © State Examinations Commission.",
+    id: "agr-2012-hl-a-q2-ii", topicId: "ancient-greek-4-2", conceptId: "agr-abroad-appearance-approach-bewitch",
+    section: "Q2", questionRef: "2012 HL Section A Q2(ii)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(Meno, reduced to perplexity by Socrates, compares him to a torpedo ray, a fish that gives a shock causing numbness.) ὦ Σώκρατες, ἤκουον μὲν ἔγωγε πρὶν καὶ συγγενέσθαι σοι ὅτι σὺ αὐτός τε ἀπορεῖς καὶ τοὺς ἄλλους ποιεῖς ἀπορεῖν· καὶ νῦν, ὥς γέ μοι δοκεῖς, γοητεύεις με, ὥστε μεστὸν ἀπορίας γεγονέναι. καὶ δοκεῖς μοι παντελῶς ὁμοιότατος εἶναι τό τε εἶδος καὶ τἆλλα ταύτῃ τῇ πλατείᾳ νάρκῃ τῇ θαλαττίᾳ· καὶ γὰρ αὕτη τὸν ἀεὶ πλησιάζοντα καὶ ἁπτόμενον ναρκᾶν ποιεῖ, καὶ σὺ δοκεῖς μοι νῦν ἐμὲ τοιοῦτόν τι πεποιηκέναι, ναρκᾶν· ἀληθῶς γὰρ ἔγωγε καὶ τὴν ψυχὴν καὶ τὸ στόμα ναρκῶ, καὶ οὐκ ἔχω ὅτι ἀποκρίνωμαί σοι. καί μοι δοκεῖς εὖ βουλεύεσθαι οὐκ ἐκπλέων ἐνθένδε οὐδ’ ἀποδημῶν· εἰ γὰρ ξένος ἐν ἄλλῃ πόλει τοιαῦτα ποιοῖς, τάχ’ ἂν ὡς γόης ἀπαχθείης. PLATO γοητεύω: I bewitch. μεστός (+ Genitive Case): full of. εἶδος: appearance. πλατύς: flat. νάρκη: torpedo ray. πλησιάζω: I approach. ναρκάω: I grow numb. ἀποδημέω: I go abroad. γόης: wizard. ἀπάγω: I carry off to prison.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "ὦ Σώκρατες, ............................................................. ποιεῖς ἀπορεῖν·",
+                      "marks": 16
+                },
+                {
+                      "id": "u-2",
+                      "text": "καὶ νῦν, .................................................... ἀπορίας γεγονέναι.",
+                      "marks": 10
+                },
+                {
+                      "id": "u-3",
+                      "text": "καὶ δοκεῖς ......................................................... τῇ θαλαττίᾳ·",
+                      "marks": 14
+                },
+                {
+                      "id": "u-4",
+                      "text": "καὶ γὰρ.................................................. πεποιηκέναι, ναρκᾶν·",
+                      "marks": 17
+                },
+                {
+                      "id": "u-5",
+                      "text": "ἀληθῶς γὰρ ................................................ ἀποκρίνωμαί σοι.",
+                      "marks": 14
+                },
+                {
+                      "id": "u-6",
+                      "text": "καί μοι ........................................................... οὐδ’ ἀποδημῶν·",
+                      "marks": 9
+                },
+                {
+                      "id": "u-7",
+                      "text": "εἰ γὰρ .......................................................... γόης ἀπαχθείης.",
+                      "marks": 10
+                }
+          ],
+          "schemePages": [
+                3
+          ],
+          "schemeGuidance": [
+                "A. (ii)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2012, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2012 Higher Level, p.4 — © State Examinations Commission.",
+    id: "agr-2012-hl-b-q2-i", topicId: "ancient-greek-4-2", conceptId: "agr-admire-aigisthos’-ambiguously-argive",
+    section: "Q2", questionRef: "2012 HL Section B Q2(i)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(Electra is told of her brother Orestes’ trial before the Argive assembly, and of the part played in it by Talthybios. Once their father’s herald, he now curries favour with Aigisthos’ supporters.) ἐπεὶ δὲ πλήρης ἐγένετ’ Ἀργείων ὄχλος, κῆρυξ ἀναστὰς εἶπε· “τίς χρῄζει λέγειν, πότερον Ὀρέστην κατθανεῖν ἢ μὴ χρεών, μητροκτονοῦντα;” κἀπὶ τῷδ’ ἀνίσταται Ταλθύβιος, ὃς σῷ πατρὶ συνεπόρθει Φρύγας. ἔλεξε δ’, ὑπὸ τοῖς δυναμένοισιν ὢν ἀεί, διχόμυθα, πατέρα μὲν σὸν ἐκπαγλούμενος, σὸν δ’ οὐκ ἐπαινῶν σύγγονον, καλοῖς κακοὺς λόγους ἑλίσσων, ὅτι καθισταίη νόμους ἐς τοὺς τεκόντας οὐ καλούς· τὸ δ’ ὄμμ’ ἀεὶ φαιδρωπὸν ἐδίδου τοῖσιν Αἰγίσθου φίλοις. τὸ γὰρ γένος τοιοῦτον· ἐπὶ τὸν εὐτυχῆ πηδῶσ’ ἀεὶ κήρυκες. EURIPIDES πλήρης: full. ὄχλος: assembly. χρῄζω: I want. χρεών = χρή. κἀπί = καὶ ἐπί. συμπορθέω: I help to destroy. Φρύγες: the Phrygians (= Trojans). ὑπό (+ Dative Case): under the influence of. δύναμαι: I am in power. διχόμυθα: ambiguously. ἐκπαγλέομαι: I admire. ἐπαινέω: I praise. ἑλίσσω: I twist. καθισταίη: “he might establish”. ὄμμα: eye. φαιδρωπός: twinkling. πηδάω ἐπὶ: I leap to the side of.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "ἐπεὶ δὲ ........................................................................... ἀναστὰς εἶπε·",
+                      "marks": 11
+                },
+                {
+                      "id": "u-2",
+                      "text": "“τίς χρῄζει ................................................. μητροκτονοῦντα;”",
+                      "marks": 14
+                },
+                {
+                      "id": "u-3",
+                      "text": "κἀπὶ τῷδ’ ............................................... συνεπόρθει Φρύγας.",
+                      "marks": 11
+                },
+                {
+                      "id": "u-4",
+                      "text": "ἔλεξε δ’, ....................................................... ἐκπαγλούμενος,",
+                      "marks": 14
+                },
+                {
+                      "id": "u-5",
+                      "text": "σὸν δ’ ...................................................................... καλούς·",
+                      "marks": 19
+                },
+                {
+                      "id": "u-6",
+                      "text": "τὸ δ’ ............................................................ Αἰγίσθου φίλοις.",
+                      "marks": 10
+                },
+                {
+                      "id": "u-7",
+                      "text": "τὸ γὰρ ................................................................ ἀεὶ κήρυκες.",
+                      "marks": 11
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "schemeGuidance": [
+                "B. (i)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2012, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2012 Higher Level, p.4 — © State Examinations Commission.",
+    id: "agr-2012-hl-b-q2-ii", topicId: "ancient-greek-4-2", conceptId: "agr-aias-anthemion-breast-cost",
+    section: "Q2", questionRef: "2012 HL Section B Q2(ii)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(Simoeisios son of Anthemion is killed by the spear of Aias son of Telamon.) ἔνθ’ ἔβαλ’ Ἀνθεμίωνος υἱὸν Τελαμώνιος Αἴας, ἠΐθεον θαλερὸν Σιμοείσιον, ὅν ποτε μήτηρ Ἴδηθεν κατιοῦσα παρ’ ὄχθῃσιν Σιμόεντος γείνατ’, ἐπεί ῥα τοκεῦσιν ἅμ’ ἕσπετο μῆλα ἰδέσθαι· τοὔνεκά μιν κάλεον Σιμοείσιον· οὐδὲ τοκεῦσι θρέπτρα φίλοις ἀπέδωκε, μινυνθάδιος δέ οἱ αἰὼν ἔπλεθ’ ὑπ’ Αἴαντος μεγαθύμου δουρὶ δαμέντι. πρῶτον γάρ μιν ἰόντα βάλε στῆθος παρὰ μαζὸν δεξιόν· ἀντικρὺ δὲ δι’ ὤμου χάλκεον ἔγχος ἦλθεν· ὃ δ’ ἐν κονίῃσι χαμαὶ πέσεν, αἴγειρος ὥς. HOMER ἠΐθεος: young man. θαλερός: flourishing. Ἴδηθεν: from Mount Ida. ὄχθη: riverbank. Σιμόεις: Simois (a river). μῆλον: sheep. τοὒνεκά: on account of this. θρέπτρα: cost of rearing. μινυνθάδιος: brief. αἰών: lifespan. ἒπλετο = ἦν. μαζός: breast. ἀντικρύ: straight on. ὦμος: shoulder. χαμαί: to the ground. αἴγειρος: poplar-tree.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "ἔνθ’ ἔβαλ’ ............................................................. θαλερὸν Σιμοείσιον,",
+                      "marks": 14
+                },
+                {
+                      "id": "u-2",
+                      "text": "ὅν ποτε ..................................................................... γείνατ’,",
+                      "marks": 14
+                },
+                {
+                      "id": "u-3",
+                      "text": "ἐπεί ῥα ............................................................... Σιμοείσιον·",
+                      "marks": 13
+                },
+                {
+                      "id": "u-4",
+                      "text": "οὐδὲ τοκεῦσι .................................................. φίλοις ἀπέδωκε,",
+                      "marks": 8
+                },
+                {
+                      "id": "u-5",
+                      "text": "μινυνθάδιος δέ .................................................. δουρὶ δαμέντι.",
+                      "marks": 13
+                },
+                {
+                      "id": "u-6",
+                      "text": "πρῶτον γάρ ............................................................... δεξιόν·",
+                      "marks": 10
+                },
+                {
+                      "id": "u-7",
+                      "text": "ἀντικρὺ δὲ ......................................................... αἴγειρος ὥς.",
+                      "marks": 18
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "schemeGuidance": [
+                "B. (ii)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2012, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2012 Higher Level, p.4 — © State Examinations Commission.",
+    id: "agr-2012-hl-a-q3-i", topicId: "ancient-greek-4-3", conceptId: "agr-english-intellectual-into-revolution",
+    section: "Q3", questionRef: "2012 HL Section A Q3(i)",
+    questionText: "Translate into English:- ὁ δὲ περιελθών, ἐπειδή οἱ βαρύνεσθαι ἔφη τὰ σκέλη, κατεκλίνη ὕπτιος — οὕτω γὰρ ἐκέλευεν ὁ ἄνθρωπος — καὶ ἅμα ἐφαπτόμενος αὐτοῦ οὗτος ὁ δοὺς τὸ φάρμακον, διαλιπὼν χρόνον ἐπεσκόπει τοὺς πόδας καὶ τὰ σκέλη, κἄπειτα σφόδρα πιέσας αὐτοῦ τὸν πόδα ἤρετο εἰ αἰσθάνοιτο, ὁ δ’ οὐκ ἔφη. καὶ μετὰ τοῦτο αὖθις τὰς κνήμας· καὶ ἐπανιὼν οὕτως ἡμῖν ἐπεδείκνυτο ὅτι ψύχοιτό τε καὶ πήγνυτο. καὶ αὐτὸς ἥπτετο καὶ εἶπεν ὅτι, ἐπειδὰν πρὸς τῇ καρδίᾳ γένηται αὐτῷ, τότε οἰχήσεται. ἤδη οὖν σχεδόν τι αὐτοῦ ἦν τὰ περὶ τὸ ἦτρον ψυχόμενα, καὶ ἐκκαλυψάμενος — ἐνεκεκάλυπτο γάρ — εἶπεν — ὃ δὴ τελευταῖον ἐφθέγξατο — ‘ὦ Κρίτων’, ἔφη, ‘τῷ Ἀσκληπιῷ ὀφείλομεν ἀλεκτρυόνα· ἀλλὰ ἀπόδοτε καὶ μὴ ἀμελήσητε.’ THE INTELLECTUAL REVOLUTION",
+    totalMarks: 50,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "ὁ δὲ ........................................................................ ὁ ἄνθρωπος —",
+                      "marks": 7
+                },
+                {
+                      "id": "u-2",
+                      "text": "καὶ ἅμα ............................................................. τὰ σκέλη,",
+                      "marks": 8
+                },
+                {
+                      "id": "u-3",
+                      "text": "κἄπειτα σφόδρα .................................................. οὐκ ἔφη.",
+                      "marks": 7
+                },
+                {
+                      "id": "u-4",
+                      "text": "καὶ μετὰ ...................................................... καὶ πήγνυτο.",
+                      "marks": 7
+                },
+                {
+                      "id": "u-5",
+                      "text": "καὶ αὐτὸς ................................................. τότε οἰχήσεται.",
+                      "marks": 6
+                },
+                {
+                      "id": "u-6",
+                      "text": "ἤδη οὖν ....................................... τελευταῖον ἐφθέγξατο —",
+                      "marks": 9
+                },
+                {
+                      "id": "u-7",
+                      "text": "ὦ Κρίτων , .......................................... μὴ ἀμελήσητε.",
+                      "marks": 6
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "schemeGuidance": [
+                "(i) Translate into English. (50)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2012, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2012 Higher Level, p.5 — © State Examinations Commission.",
+    id: "agr-2012-hl-b-q3-i", topicId: "ancient-greek-4-4", conceptId: "agr-english-heroes-into-translate",
+    section: "Q3", questionRef: "2012 HL Section B Q3(i)",
+    questionText: "Translate into English:- ὣς τοῦ μὲν κεκόνιτο κάρη ἅπαν· ἡ δέ νυ μήτηρ τίλλε κόμην, ἀπὸ δὲ λιπαρὴν ἔρριψε καλύπτρην τηλόσε, κώκυσεν δὲ μάλα μέγα παῖδ’ ἐσιδοῦσα· ᾤμωξεν δ’ ἐλεεινὰ πατὴρ φίλος, ἀμφὶ δὲ λαοὶ κωκυτῷ τ’ εἴχοντο καὶ οἰμωγῇ κατὰ ἄστυ. τῷ δὲ μάλιστ’ ἄρ’ ἔην ἐναλίγκιον, ὡς εἰ ἅπασα Ἴλιος ὀφρυόεσσα πυρὶ σμύχοιτο κατ’ ἄκρης. λαοὶ μέν ῥα γέροντα μόγις ἔχον ἀσχαλόωντα, ἐξελθεῖν μεμαῶτα πυλάων Δαρδανιάων. πάντας δὲ λιτάνευε κυλινδόμενος κατὰ κόπρον, ἐξ ὀνομακλήδην ὀνομάζων ἄνδρα ἕκαστον· ‘σχέσθε, φίλοι, καί μ’ οἶον ἐάσατε κηδόμενοί περ ἐξελθόντα πόληος ἱκέσθ’ ἐπὶ νῆας Ἀχαιῶν, λίσσωμ’ ἀνέρα τοῦτον ἀτάσθαλον ὀβριμοεργόν.’ A WORLD OF HEROES",
+    totalMarks: 50,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "ὣς τοῦ ........................................................................... ἐσιδοῦσα·",
+                      "marks": 11
+                },
+                {
+                      "id": "u-2",
+                      "text": "ᾤμωξεν δ’ ............................................................. ἄστυ.",
+                      "marks": 7
+                },
+                {
+                      "id": "u-3",
+                      "text": "τῷ δὲ ............................................................. κατ’ ἄκρης.",
+                      "marks": 7
+                },
+                {
+                      "id": "u-4",
+                      "text": "λαοὶ μέν ..................................................... Δαρδανιάων.",
+                      "marks": 7
+                },
+                {
+                      "id": "u-5",
+                      "text": "πάντας δὲ ......................................................... ἕκαστον·",
+                      "marks": 7
+                },
+                {
+                      "id": "u-6",
+                      "text": "σχέσθε, φίλοι, ......................................... ὀβριμοεργόν.",
+                      "marks": 11
+                }
+          ],
+          "schemePages": [
+                5
+          ],
+          "schemeGuidance": [
+                "(i) Translate into English. (50)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2013, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Ancient Greek 2013 Higher Level — © State Examinations Commission.",
+    id: "agr-2013-hl-a-q1", topicId: "ancient-greek-4-0", conceptId: "agr-always-anaxagoras-answered-asked",
+    section: "Q1", questionRef: "2013 HL Section A Q1",
+    questionText: "Translate into Greek:- Anaxagoras, a philosopher, lived in Athens for many years and taught Pericles himself. However, the enemies of Pericles prosecuted Anaxagoras in order to harm Pericles. They said that he was impious, for he believed that the sun was not a god but a red-hot stone larger than the Peloponnesus. Anaxagoras then fled to Lampsacus. The citizens of Lampsacus loved him greatly. When they asked him what honour he wished to receive, Anaxagoras answered, “ Let the children always play in the month in which I die.” Anaxagoras: ὁ Ἀναξαγόρας (-ου). Pericles: ὁ Περικλῆς (-κλέους). I prosecute: διώκω. I am impious: ἀσεβέω. red-hot: ἔμπυρος. Peloponnesus: ἡ Πελοπόννησος (-ου). Lampsacus: ἡ Λάμψακος (-ου). I play: παίζω. month: ὁ μήν (μηνός).",
+    tariffModel: {"kind":"fixed"}, totalMarks: 50,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 50, unprinted: true },
+    ],
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": false,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "2013 HL Section A Q1",
+                "pages": [
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.045,
+                                  0.14837,
+                                  0.96,
+                                  0.267821
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC007ALP000EV",
+                "attribution": "SEC Ancient Greek 2013 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original allocation and guidance for this question only."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2013, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2013 Higher Level, p.3 — © State Examinations Commission.",
+    id: "agr-2013-hl-a-q2-i", topicId: "ancient-greek-4-2", conceptId: "agr-approve-becomes-benefactor-buy",
+    section: "Q2", questionRef: "2013 HL Section A Q2(i)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(The Greek Syloson joins the Persian king Cambyses on a campaign in Egypt. At Memphis he is generous to someone who later becomes important.) Καμβύσεω στρατευομένου ἐπ’ Αἴγυπτον, ἄλλοι τε πολλοὶ ἐς τὴν Αἴγυπτον ἀπίκοντο Ἑλλήνων, οἱ μὲν κατ’ ἐμπορίην στρατευόμενοι, οἱ δὲ τινὲς καὶ αὐτῆς τῆς χώρης θεηταί· τῶν ἦν καὶ Συλοσῶν. χλανίδα δὲ περιβαλόμενος πυρρὴν, ἠγόραζε ἐν τῇ Μέμφι· ἰδὼν δὲ αὐτὸν Δαρεῖος, δορυφόρος τε ἐὼν Καμβύσεω καὶ λόγου οὐδενός πω μεγάλου, ἐπεθύμησε τῆς χλανίδος καὶ αὐτὴν προσελθὼν ὠνέετο. ὁ δὲ Συλοσῶν, ὁρέων τὸν Δαρεῖον μεγάλως ἐπιθυμέοντα τῆς χλανίδος, λέγει· “ἐγὼ ταύτην πωλέω μὲν οὐδενὸς χρήματος, δίδωμι δὲ ἄλλως.” αἰνέσας ταῦτα ὁ Δαρεῖος παραλαμβάνει τὸ εἷμα. τοῦ δὲ χρόνου προβαίνοντος, Καμβύσης τε ἀπέθανε καὶ Δαρεῖος τὴν βασιληίην ἔσχε. τοῦτο δὲ πυνθάνεται ὁ Συλοσῶν· ἀναβὰς δὲ ἐς τὰ Σοῦσα ἵζετο ἐς τὰ πρόθυρα τῶν βασιλέος οἰκίων καὶ ἔφη Δαρείου εὐεργέτης εἶναι. HERODOTUS Καμβύσεω – Genitive Case of Καμβύσης. ἐμπορίη: commerce, trade. θεητής: sightseer. χλανίς: cloak. πυρρός: red. ἀγοράζω: I am in the market-place. λόγος: importance. ὠνέομαι: I offer to buy. πωλέω: I sell. χρῆμα: money. ἄλλως: for nothing. αἰνέω: I praise, approve. εἷμα: garment. εὐεργέτης: benefactor.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "Καμβύσεω στρατευομένου .................................................. χώρης θεηταί·",
+                      "marks": 20
+                },
+                {
+                      "id": "u-2",
+                      "text": "τῶν ἦν ............................................................................................ τῇ Μέμφι·",
+                      "marks": 9
+                },
+                {
+                      "id": "u-3",
+                      "text": "ἰδὼν δε .......................................................................... προσελθὼν ὠνέετο.",
+                      "marks": 16
+                },
+                {
+                      "id": "u-4",
+                      "text": "ὁ δὲ Συλοσῶν, .................................................................... χλανίδος, λέγει·",
+                      "marks": 9
+                },
+                {
+                      "id": "u-5",
+                      "text": "“ἐγὼ ταύτην ............................................................................... δὲ ἄλλως.”",
+                      "marks": 5
+                },
+                {
+                      "id": "u-6",
+                      "text": "αἰνέσας ταῦτα .................................................................................. τὸ εἷμα.",
+                      "marks": 6
+                },
+                {
+                      "id": "u-7",
+                      "text": "τοῦ δὲ ................................................................................... βασιληίην ἔσχε.",
+                      "marks": 9
+                },
+                {
+                      "id": "u-8",
+                      "text": "τοῦτο δὲ .............................................................................. εὐεργέτης εἶναι.",
+                      "marks": 16
+                }
+          ],
+          "schemePages": [
+                3
+          ],
+          "schemeGuidance": [
+                "A. (i)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2013, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2013 Higher Level, p.3 — © State Examinations Commission.",
+    id: "agr-2013-hl-a-q2-ii", topicId: "ancient-greek-4-2", conceptId: "agr-better-case-different-distressed",
+    section: "Q2", questionRef: "2013 HL Section A Q2(ii)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(Simonides visits the tyrant Hiero. They discuss whether the life of a tyrant or that of a private person is better.) Σιμωνίδης ὁ ποιητὴς ἀφίκετό ποτε πρὸς Ἱέρωνα τὸν τύραννον. σχολῆς δὲ γενομένης ἀμφοῖν εἶπεν ὁ Σιμωνίδης· “ἆρ’ ἄν μοι ἐθελήσαις, ὦ Ἱέρων, διηγήσασθαι ἃ εἰκός σε εἰδέναι βέλτιον ἐμοῦ;” “καὶ ποῖα ταῦτ’ ἐστίν,” ἔφη ὁ Ἱέρων, “ὁποῖα δὴ ἐγὼ ἂν εἰδείην βέλτιον σοῦ οὕτως ὄντος σοφοῦ ἀνδρός;” “οἶδά σε,” ἔφη, “καὶ ἰδιώτην γεγενημένον καὶ νῦν τύραννον ὄντα· εἰκὸς οὖν ἀμφοτέρων πεπειραμένον σε εἰδέναι μᾶλλον ἐμοῦ, πῇ διαφέρει ὁ τυραννικός τε καὶ ὁ ἰδιωτικὸς βίος.” καὶ ὁ Ἱέρων εἶπεν· “ὦ Σιμωνίδη, μείω πολὺ εὐφραίνονται οἱ τύραννοι τῶν μετρίως διαγόντων ἰδιωτῶν, πολὺ δὲ πλείω καὶ μείζω λυποῦνται.” “ἄπιστα λέγεις,” ἔφη ὁ Σιμωνίδης. “εἰ γὰρ οὕτω ταῦτ’ εἶχε, πῶς ἂν πολλοὶ ἐπεθύμουν τυραννεῖν;” XENOPHON σχολή: leisure. διηγέομαι: I explain. εἰκός: it is likely. ἰδιώτης: private person. πειράομαι (+ Genitive Case): I have experience of. διαφέρω: I am different. μείω: less. εὐφραίνομαι: I enjoy myself. διάγω: I live. λυπέομαι: I am distressed.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "Σιμωνίδης ὁ ποιητὴς ........................................................... τὸν τύραννον.",
+                      "marks": 7
+                },
+                {
+                      "id": "u-2",
+                      "text": "σχολῆς δὲ................................................................................. ὁ Σιμωνίδης·",
+                      "marks": 6
+                },
+                {
+                      "id": "u-3",
+                      "text": "“ἆρ’ ἄν μοι .............................................................................. βέλτιον ἐμοῦ;”",
+                      "marks": 10
+                },
+                {
+                      "id": "u-4",
+                      "text": "“καὶ ποῖα ............................................................................. σοφοῦ ἀνδρός;”",
+                      "marks": 14
+                },
+                {
+                      "id": "u-5",
+                      "text": "“οἶδά σε, .............................................................................. τύραννον ὄντα·",
+                      "marks": 10
+                },
+                {
+                      "id": "u-6",
+                      "text": "εἰκὸς οὖν ............................................................................ ἰδιωτικὸς βίος.”",
+                      "marks": 14
+                },
+                {
+                      "id": "u-7",
+                      "text": "καὶ ὁ Ἱέρων ..................................................................... μείζω λυποῦνται.”",
+                      "marks": 17
+                },
+                {
+                      "id": "u-8",
+                      "text": "“ἄπιστα λέγεις, ....................................................... ἐπεθύμουν τυραννεῖν;”",
+                      "marks": 12
+                }
+          ],
+          "schemePages": [
+                3
+          ],
+          "schemeGuidance": [
+                "A. (ii)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2013, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2013 Higher Level, p.4 — © State Examinations Commission.",
+    id: "agr-2013-hl-b-q2-i", topicId: "ancient-greek-4-2", conceptId: "agr-able-accuses-between-bird",
+    section: "Q2", questionRef: "2013 HL Section B Q2(i)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(Pentheus accuses the seer Teiresias of introducing a new god for selfish motives. Teiresias in reply sets out the difference between good and flawed speakers.) ΠΕΝΘΕΥΣ σὺ ταῦτ’ ἔπεισας, Τειρεσία· τόνδ’ αὖ θέλεις τὸν δαίμον’ ἀνθρώποισιν εἰσφέρων νέον σκοπεῖν πτερωτοὺς κἀμπύρων μισθοὺς φέρειν. ΤΕΙΡΕΣΙΑΣ ὅταν λάβῃ τις τῶν λόγων ἀνὴρ σοφὸς καλὰς ἀφορμάς, οὐ μέγ’ ἔργον εὖ λέγειν· σὺ δ’ εὔτροχον μὲν γλῶσσαν ὡς φρονῶν ἔχεις, ἐν τοῖς λόγοισι δ’ οὐκ ἔνεισί σοι φρένες. θρασὺς δέ, δυνατὸς καὶ λέγειν οἷός τ’ ἀνήρ, κακὸς πολίτης γίγνεται νοῦν οὐκ ἔχων. οὗτος δ’ ὁ δαίμων ὁ νέος ὃν σὺ διαγελᾷς, οὐκ ἂν δυναίμην μέγεθος ἐξειπεῖν ὅσος καθ’ Ἑλλάδ’ ἔσται. EURIPIDES πτερωτός: bird. κἀμπύρων = καὶ ἐμπύρων - τὰ ἔμπυρα: omens. μισθός: payment. ἀφορμή: theme, subject. εὔτροχος: eloquent φρονέω: I think sensibly. θρασύς: confident. οἷός τε: able to. διαγελάω: I mock.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "σὺ ταῦτ’ .......................................................................................... Τειρεσία·",
+                      "marks": 5
+                },
+                {
+                      "id": "u-2",
+                      "text": "τὸνδ αὖ ............................................................................................... φέρειν.",
+                      "marks": 18
+                },
+                {
+                      "id": "u-3",
+                      "text": "ὅταν...................................................................................................... λέγειν.",
+                      "marks": 16
+                },
+                {
+                      "id": "u-4",
+                      "text": "σὺ δ’ ...................................................................................................... φρενες.",
+                      "marks": 16
+                },
+                {
+                      "id": "u-5",
+                      "text": "θρασὺς ................................................................................................. ἔχων..",
+                      "marks": 16
+                },
+                {
+                      "id": "u-6",
+                      "text": "οὗτος ..................................................................................................... ἔσται.",
+                      "marks": 19
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "schemeGuidance": [
+                "B. (i)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2013, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2013 Higher Level, p.4 — © State Examinations Commission.",
+    id: "agr-2013-hl-b-q2-ii", topicId: "ancient-greek-4-2", conceptId: "agr-aeneas-aeneas’-alone-anchises",
+    section: "Q2", questionRef: "2013 HL Section B Q2(ii)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(Diomedes, son of Tydeus, injures Aeneas, son of Anchises, with a huge stone. Aeneas’ mother intervenes to protect him.) ὁ δὲ χερμάδιον λάβε χειρὶ Τυδεΐδης, μέγα ἔργον, ὃ οὐ δύο γ’ ἄνδρε φέροιεν, οἷοι νῦν βροτοί εἰσ’· ὁ δέ μιν ῥέα πάλλε καὶ οἶος. τῷ βάλεν Αἰνείαο κατ’ ἰσχίον· αὐτὰρ ὅ γ’ ἥρως ἔστη γνὺξ ἐριπὼν καὶ ἐρείσατο χειρὶ παχείῃ γαίης· ἀμφὶ δὲ ὄσσε κελαινὴ νὺξ ἐκάλυψε. καί νύ κεν ἔνθ’ ἀπόλοιτο ἄναξ ἀνδρῶν Αἰνείας, εἰ μὴ ἄρ’ ὀξὺ νόησε Διὸς θυγάτηρ Ἀφροδίτη, μήτηρ, ἥ μιν ὑπ’ Ἀγχίσῃ τέκε βουκολέοντι· ἀμφὶ δ’ ἑὸν φίλον υἱὸν ἐχεύατο πήχεε λευκώ, πρόσθε δέ οἱ πέπλοιο φαεινοῦ πτύγμ’ ἐκάλυψεν. HOMER χερμάδιον: stone. ῥέα: easily. πάλλω: I brandish. οἶος: alone. ἰσχίον: hip. γνύξ: to his knees. ἐριπών: falling. ἐρείδομαι (+ Genitive Case): I lean upon. παχύς: sturdy. κελαινός: black. βουκολέω: I tend cattle. χέομαι: I fling. πῆχυς: arm. λευκός: white. φαεινός: shining. πτύγμα: fold.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "ὁ δὲ χερμάδιον ............................................................................βροτοί εἰσ’·",
+                      "marks": 19
+                },
+                {
+                      "id": "u-2",
+                      "text": "ὁ δέ μιν ............................................................................................. καὶ οἶος.",
+                      "marks": 7
+                },
+                {
+                      "id": "u-3",
+                      "text": "τῷ βάλεν .................................................................................... κατ’ ἰσχίον·",
+                      "marks": 6
+                },
+                {
+                      "id": "u-4",
+                      "text": "αὐτὰρ ὅ γ’ ........................................................................................... γαίης·",
+                      "marks": 12
+                },
+                {
+                      "id": "u-5",
+                      "text": "ἀμφὶ δὲ ....................................................................................... νὺξ ἐκάλυψε.",
+                      "marks": 7
+                },
+                {
+                      "id": "u-6",
+                      "text": "καί νύ κεν ........................................................................... ἀνδρῶν Αἰνείας,",
+                      "marks": 8
+                },
+                {
+                      "id": "u-7",
+                      "text": "εἰ μὴ ἄρ’ ............................................................................ τέκε βουκολέοντι·",
+                      "marks": 16
+                },
+                {
+                      "id": "u-8",
+                      "text": "ἀμφὶ δ’ ἑὸν ................................................................................ πήχεε λευκώ,",
+                      "marks": 8
+                },
+                {
+                      "id": "u-9",
+                      "text": "πρόσθε δέ ........................................................................... πτύγμ’ ἐκάλυψεν.",
+                      "marks": 7
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "schemeGuidance": [
+                "B. (ii)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2013, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2013 Higher Level, p.4 — © State Examinations Commission.",
+    id: "agr-2013-hl-a-q3-i", topicId: "ancient-greek-4-4", conceptId: "agr-english-heroes-into-translate",
+    section: "Q3", questionRef: "2013 HL Section A Q3(i)",
+    questionText: "Translate into English:- δόρατα μέν νυν τοῖσι πλέοσι αὐτῶν τηνικαῦτα ἤδη ἐτύγχανε κατεηγότα, οἱ δὲ τοῖσι ξίφεσι διεργάζοντο τοὺς Πέρσας. καὶ Λεωνίδης τε ἐν τούτῳ τῷ πόνῳ πίπτει ἀνὴρ γενόμενος ἄριστος, καὶ ἕτεροι μετ’ αὐτοῦ ὀνομαστοὶ Σπαρτιητέων, τῶν ἐγὼ ὡς ἀνδρῶν ἀξίων γενομένων ἐπυθόμην τὰ οὐνόματα, ἐπυθόμην δὲ καὶ ἁπάντων τῶν τριηκοσίων. καὶ δὴ Περσέων πίπτουσι ἐνθαῦτα ἄλλοι τε πολλοὶ καὶ ὀνομαστοί, ἐν δὲ δὴ καὶ Δαρείου δύο παῖδες, Ἀβροκόμης τε καὶ Ὑπεράνθης, ἐκ τῆς Ἀρτάνεω θυγατρὸς Φραταγούνης γεγονότες Δαρείῳ. ὁ δὲ Ἀρτάνης Δαρείου μὲν τοῦ βασιλέος ἦν ἀδελφεός, Ὑστάσπεος δὲ τοῦ Ἀρσάμεος παῖς· ὃς καὶ ἐκδιδοὺς τὴν θυγατέρα Δαρείῳ τὸν οἶκον πάντα τὸν ἑωυτοῦ ἐπέδωκε, ὡς μούνου οἱ ἐούσης ταύτης τέκνου. A WORLD OF HEROES",
+    totalMarks: 50,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "δόρατα μέν ..............................................................................τοὺς Πέρσας.",
+                      "marks": 8
+                },
+                {
+                      "id": "u-2",
+                      "text": "καὶ Λεωνίδης .................................................................... τῶν τριηκοσίων.",
+                      "marks": 15
+                },
+                {
+                      "id": "u-3",
+                      "text": "καὶ δὴ Περσέων............................................................ γεγονότες Δαρείῳ.",
+                      "marks": 13
+                },
+                {
+                      "id": "u-4",
+                      "text": "ὁ δὲ Ἀρτάνης ............................................................ τοῦ Ἀρσάμεος παῖς·",
+                      "marks": 6
+                },
+                {
+                      "id": "u-5",
+                      "text": "ὃς καὶ ἐκδιδοὺς .................................................................... ταύτης τέκνου.",
+                      "marks": 8
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "schemeGuidance": [
+                "(i) Translate into English. (50)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2013, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2013 Higher Level, p.5 — © State Examinations Commission.",
+    id: "agr-2013-hl-b-q3-i", topicId: "ancient-greek-4-3", conceptId: "agr-english-intellectual-into-revolution",
+    section: "Q3", questionRef: "2013 HL Section B Q3(i)",
+    questionText: "Translate into English:- πέμψασ’ ἐμῶν τιν’ οἰκετῶν Ἰάσονα ἐς ὄψιν ἐλθεῖν τὴν ἐμὴν αἰτήσομαι· μολόντι δ’ αὐτῷ μαλθακοὺς λέξω λόγους, ὣς καὶ δοκεῖν μοι ταῦτα, καὶ καλῶς ἔχειν γάμους τυράννων οὓς προδοὺς ἡμᾶς ἔχει, καὶ ξύμφορ’ εἶναι καὶ καλῶς ἐγνωσμένα. παῖδας δὲ μεῖναι τοὺς ἐμοὺς αἰτήσομαι, οὐχ ὡς λιποῦσ’ ἂν πολεμίας ἐπὶ χθονὸς ἐχθροῖσι παῖδας τοὺς ἐμοὺς καθυβρίσαι, ἀλλ’ ὡς δόλοισι παῖδα βασιλέως κτάνω. πέμψω γὰρ αὐτοὺς δῶρ’ ἔχοντας ἐν χεροῖν, λεπτόν τε πέπλον καὶ πλόκον χρυσήλατον· κἄνπερ λαβοῦσα κόσμον ἀμφιθῇ χροΐ, κακῶς ὀλεῖται, πᾶς θ’ ὃς ἂν θίγῃ κόρης· τοιοῖσδε χρίσω φαρμάκοις δωρήματα. THE INTELLECTUAL REVOLUTION",
+    totalMarks: 50,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "πέμψασ’ ἐμῶν ...................................................................... ἐμὴν αἰτήσομαι·",
+                      "marks": 6
+                },
+                {
+                      "id": "u-2",
+                      "text": "μολόντι δ’ ...................................................................... καλῶς ἐγνωσμένα.",
+                      "marks": 14
+                },
+                {
+                      "id": "u-3",
+                      "text": "παῖδας δὲ ......................................................................... βασιλέως κτάνω.",
+                      "marks": 13
+                },
+                {
+                      "id": "u-4",
+                      "text": "πέμψω γὰρ ..................................................................πλόκον χρυσήλατον·",
+                      "marks": 7
+                },
+                {
+                      "id": "u-5",
+                      "text": "κἄνπερ λαβοῦσα ........................................................................ θίγῃ κόρης·",
+                      "marks": 7
+                },
+                {
+                      "id": "u-6",
+                      "text": "τοιοῖσδε χρίσω ........................................................................... δωρήματα.",
+                      "marks": 3
+                }
+          ],
+          "schemePages": [
+                5
+          ],
+          "schemeGuidance": [
+                "(i) Translate into English. (50)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Ancient Greek 2014 Higher Level — © State Examinations Commission.",
+    id: "agr-2014-hl-a-q1", topicId: "ancient-greek-4-0", conceptId: "agr-answered-ask-baby-believing",
+    section: "Q1", questionRef: "2014 HL Section A Q1",
+    questionText: "Translate into Greek:- The king went to Delphi to ask about children. However, the god answered that his daughter’s son would kill him. Fearing this, the king made a chamber under the earth and kept his daughter there; for by doing this he hoped to save himself. But Zeus, loving the king’s daughter, secretly entered the chamber; and soon she had a son. The king, not believing that this was the son of Zeus, put his daughter and the baby into a box and threw it into the sea. Delphi: οἱ Δελφοί (-ῶν). chamber: ὁ θάλαμος (-ου). box: ἡ λάρναξ (λάρνακος).",
+    tariffModel: {"kind":"fixed"}, totalMarks: 50,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 50, unprinted: true },
+    ],
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": false,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "2014 HL Section A Q1",
+                "pages": [
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.045,
+                                  0.160486,
+                                  0.96,
+                                  0.279936
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC007ALP000EV",
+                "attribution": "SEC Ancient Greek 2014 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original allocation and guidance for this question only."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2014, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2014 Higher Level, p.3 — © State Examinations Commission.",
+    id: "agr-2014-hl-a-q2-i", topicId: "ancient-greek-4-2", conceptId: "agr-accustomed-affected-blend-case",
+    section: "Q2", questionRef: "2014 HL Section A Q2(i)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(Phaedo remembers the strange mixture of emotions that he and the others who were present felt when conversing with their friend Socrates on the day of his death.) καὶ ἔγωγε θαυμάσια ἔπαθον παραγενόμενος. οὐ γὰρ ἔλεος εἰσῄει ὥς με παρόντα θανάτῳ ἀνδρὸς ἐπιτηδείου ὄντος· εὐδαίμων γάρ μοι ὁ ἀνὴρ ἐφαίνετο καὶ τοῦ τρόπου καὶ τῶν λόγων· ὣς ἀδεῶς καὶ γενναίως ἐτελεύτα, ὥστε μοι παρίστασθαι ἐκεῖνον μηδ’ εἰς Ἅιδου ἰόντα ἄνευ θείας μοίρας ἰέναι, ἀλλὰ καὶ ἐκεῖσε ἀφικόμενον εὖ πράξειν. διὰ δὴ ταῦτα οὐδὲν πάνυ μοι ἐλεινὸν εἰσῄει, οὐδ’ ἡδονὴ ὡς ἐν φιλοσοφίᾳ ἡμῶν ὄντων ὥσπερ εἰώθεμεν· ἀλλ’ ἄτοπόν τι μοι πάθος παρῆν καί τις ἀήθης κρᾶσις ἀπό τε τῆς ἡδονῆς συγκεκραμένη ὁμοῦ καὶ ἀπὸ τῆς λύπης μοι ἐνθυμουμένῳ ὅτι αὐτίκα ἐκεῖνος ἔμελλε τελευτᾶν. καὶ πάντες οἱ παρόντες σχεδόν τι οὕτω διεκείμεθα, τοτὲ μὲν γελῶντες, ἐνίοτε δὲ δακρύοντες. PLATO ἔλεος: pity. ἐπιτήδειος: close friend. τρόπος: manner. ἀδεῶς: fearlessly. παρίσταται (+ Dative Case): it occurs to, it comes into the mind of. μοῖρα: plan, purpose. ἐλεινός: sorrowful. εἴωθα: I am accustomed. ἄτοπος: strange. ἀήθης: unusual. κρᾶσις: mixing, blend. συγκεράννυμι: I mix together. ἐνθυμέομαι: I consider, ponder. διάκειμαι: I am affected.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "καὶ ἔγωγε .................................................... ἔπαθον παραγενόμενος.",
+                      "marks": 5
+                },
+                {
+                      "id": "u-2",
+                      "text": "οὐ γὰρ ............................................................... ἔλεος εἰσῄει·",
+                      "marks": 8
+                },
+                {
+                      "id": "u-3",
+                      "text": "εὐδαίμων γάρ ...................................................... τῶν λόγων·",
+                      "marks": 10
+                },
+                {
+                      "id": "u-4",
+                      "text": "ὣς ἀδεῶς ............................................................ εὖ πράξειν.",
+                      "marks": 19
+                },
+                {
+                      "id": "u-5",
+                      "text": "διὰ δὴ .......................................................... ὥσπερ εἰώθεμεν·",
+                      "marks": 14
+                },
+                {
+                      "id": "u-6",
+                      "text": "ἀλλ’ ἀτεχνῶς ............................................... ἔμελλε τελευτᾶν.",
+                      "marks": 22
+                },
+                {
+                      "id": "u-7",
+                      "text": "καὶ πάντες ...................................................... δὲ δακρύοντες.",
+                      "marks": 12
+                }
+          ],
+          "schemePages": [
+                3
+          ],
+          "schemeGuidance": [
+                "A. (i)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2014, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2014 Higher Level, p.3 — © State Examinations Commission.",
+    id: "agr-2014-hl-a-q2-ii", topicId: "ancient-greek-4-2", conceptId: "agr-ablaze-acquainted-aetolians-allied",
+    section: "Q2", questionRef: "2014 HL Section A Q2(ii)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(Athenian hoplites and allied archers in the end are defeated by the Aetolians. Many are killed while seeking to escape through difficult and unfamiliar terrain.) μέχρι μὲν οὖν οἱ τῶν ξυμμάχων τοξόται εἶχόν τε τὰ βέλη αὐτοῖς καὶ οἷοί τε ἦσαν χρῆσθαι, οἱ δὲ Ἀθηναῖοι ἀντεῖχον· ἐπειδὴ δὲ τοῦ τε τοξάρχου ἀποθανόντος οἱ τοξόται διεσκεδάσθησαν καὶ οἱ Ἀθηναῖοι αὐτοὶ ἐκεκμήκεσαν, οἱ Αἰτωλοὶ ἐνέκειντο καὶ ἐσηκόντιζον. οἱ δ’ οὕτω δὴ τραπόμενοι ἔφευγον, καὶ ἐσπίπτοντες ἔς τε χαράδρας ἀνεκβάτους καὶ χωρία ὧν οὐκ ἦσαν ἔμπειροι διεφθείροντο. οἱ δὲ Αἰτωλοὶ ἐσακοντίζοντες πολλοὺς μὲν ἐν τῇ τροπῇ διέφθειρον, τοὺς δὲ πλείους τῶν ὁδῶν ἁμαρτάνοντας καὶ ἐς τὴν ὕλην ἐσφερομένους, ὅθεν ἔξοδοι οὐκ ἦσαν. ἐν δὲ τούτῳ οἱ Αἰτωλοὶ πῦρ κομισάμενοι περιεπίμπρασαν· μόλις τε ἐπὶ τὴν θάλασσαν οἱ περιγενόμενοι κατέφυγον. ἀπέθανον δὲ τῶν τε ξυμμάχων πολλοὶ καὶ αὐτῶν Ἀθηναίων ὁπλῖται περὶ εἴκοσι καὶ ἑκατόν. THUCYDIDES μέχρι: while. ἀντέχω: I hold out, endure. τόξαρχος: captain of the archers. διασκεδάννυμι: I scatter. κάμνω: I grow weary. ἔγκειμαι: I press hard. ἐσακοντίζω: I hurl javelins. χαράδρα: ravine, gully. ἔμπειρος (+ Genitive Case): acquainted with. τροπή: rout. ἁμαρτάνω (+ Genitive Case): I make a mistake in, go astray on. περιπίμπρημι: I set the area ablaze. περιγίγνομαι: I survive.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "μέχρι μὲν ...............................................................Ἀθηναῖοι ἀντεῖχον·",
+                      "marks": 17
+                },
+                {
+                      "id": "u-2",
+                      "text": "ἐπειδὴ δὲ ....................................................... καὶ ἐσηκόντιζον,",
+                      "marks": 17
+                },
+                {
+                      "id": "u-3",
+                      "text": "οὕτω δὴ ............................................... ἔμπειροι διεφθείροντο.",
+                      "marks": 14
+                },
+                {
+                      "id": "u-4",
+                      "text": "οἱ δὲ .......................................... κομισάμενοι περιεπίμπρασαν·",
+                      "marks": 23
+                },
+                {
+                      "id": "u-5",
+                      "text": "μόλις τε .......................................... περιγενόμενοι κατέφυγον.",
+                      "marks": 7
+                },
+                {
+                      "id": "u-6",
+                      "text": "ἀπέθανον δὲ ......................................................... καὶ ἑκατόν.",
+                      "marks": 12
+                }
+          ],
+          "schemePages": [
+                3
+          ],
+          "schemeGuidance": [
+                "A. (ii)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2014, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2014 Higher Level, p.4 — © State Examinations Commission.",
+    id: "agr-2014-hl-b-q2-i", topicId: "ancient-greek-4-2", conceptId: "agr-advantages-aright-back-beget",
+    section: "Q2", questionRef: "2014 HL Section B Q2(i)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(Haemon tells his father Creon that he will follow his father’s judgement about his marriage. Creon then reflects on the advantages of having obedient sons.) ΑΙΜΩΝ πάτερ, σός εἰμι· καὶ σύ με γνώμας ἔχων χρηστὰς ἀπορθοῖς, αἷς ἔγωγ’ ἐφέψομαι. ἐμοὶ γὰρ οὐδεὶς ἀξιώσεται γάμος μείζων φέρεσθαι σοῦ καλῶς ἡγουμένου. ΚΡΕΩΝ οὕτω γάρ, ὦ παῖ, χρὴ διὰ στέρνων ἔχειν, γνώμης πατρῴας πάντ’ ὄπισθεν ἑστάναι. τούτου γὰρ οὕνεκ’ ἄνδρες εὔχονται γονὰς κατηκόους φύσαντες ἐν δόμοις ἔχειν, ὡς καὶ τὸν ἐχθρὸν ἀνταμύνωνται κακοῖς, καὶ τὸν φίλον τιμῶσιν ἐξ ἴσου πατρί. ὅστις δ' ἀνωφέλητα φιτύει τέκνα, τί τόνδ ἂν εἴποις ἄλλο πλὴν αὑτῷ πόνους φῦσαι, πολὺν δὲ τοῖσιν ἐχθροῖσιν γέλων; SOPHOCLES γνώμη: judgement. ἀπορθόω: I guide aright. ἀξιόω: I consider, value. διὰ στέρνων ἔχειν: to feel at heart. ὄπισθεν (+ Genitive Case): behind. γονή : offspring. κατήκοος: obedient. φύω / φιτύω: I beget. ἀνταμύνομαι: I pay back. ἀνωφέλητος: unhelpful. πλήν: except. γέλως: laughter.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "πάτερ, σός ..................................................................... εἰμι·",
+                      "marks": 3
+                },
+                {
+                      "id": "u-2",
+                      "text": "καὶ σύ ........................................................... ἔγωγ’ ἐφέψομαι.",
+                      "marks": 11
+                },
+                {
+                      "id": "u-3",
+                      "text": "ἐμοὶ γὰρ .................................................... καλῶς ἡγουμένου.",
+                      "marks": 14
+                },
+                {
+                      "id": "u-4",
+                      "text": "οὕτω γάρ, ...................................................... στέρνων ἔχειν,",
+                      "marks": 6
+                },
+                {
+                      "id": "u-5",
+                      "text": "γνώμης πατρῴας......................................... ὄπισθεν ἑστάναι.",
+                      "marks": 7
+                },
+                {
+                      "id": "u-6",
+                      "text": "τούτου γὰρ ........................................................ δόμοις ἔχειν,",
+                      "marks": 14
+                },
+                {
+                      "id": "u-7",
+                      "text": "ὡς καὶ ................................................................ ἴσου πατρί.",
+                      "marks": 14
+                },
+                {
+                      "id": "u-8",
+                      "text": "ὅστις……………………………………………………….....τέκνα,",
+                      "marks": 7
+                },
+                {
+                      "id": "u-9",
+                      "text": "τί τόνδ’………………………………………………………..γέλων.",
+                      "marks": 14
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "schemeGuidance": [
+                "B. (i)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2014, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2014 Higher Level, p.4 — © State Examinations Commission.",
+    id: "agr-2014-hl-b-q2-ii", topicId: "ancient-greek-4-2", conceptId: "agr-asks-beak-beautiful-break",
+    section: "Q2", questionRef: "2014 HL Section B Q2(ii)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(Penelope asks her disguised husband Odysseus to interpret a dream that she has had involving twenty geese and an eagle.) τὸν δ’ αὖτε προσέειπε περίφρων Πηνελόπεια· “ἀλλ’ ἄγε μοι, τὸν ὄνειρον ὑπόκριναι καὶ ἄκουσον· χῆνές μοι κατὰ οἶκον ἐείκοσι πυρὸν ἔδουσιν ἐξ ὕδατος, καί τέ σφιν ἰαίνομαι εἰσορόωσα· ἐλθὼν δ’ ἐξ ὄρεος μέγας αἰετὸς ἀγκυλοχείλης πᾶσι κατ’ αὐχένας ἦξε καὶ ἔκτανεν· οἱ δ’ ἐκεχυντο ἀθρόοι ἐν μεγάροις, ὁ δ’ ἐς αἰθέρα δῖαν ἀέρθη. αὐτὰρ ἐγὼ κλαῖον καὶ ἐκώκυον ἔν περ ὀνείρῳ, ἀμφὶ δ’ ἔμ’ ἠγερέθοντο ἐϋπλοκαμῖδες Ἀχαιαί, οἴκτρ’ ὀλοφυρομένην ὅ μοι αἰετὸς ἔκτανε χῆνας.” HOMER περίφρων: very wise. ὑποκρίνομαι: I interpret. χήν: goose. πυρός: wheat. ἔδω: I eat. ἰαίνομαι (+ Dative Case): I take delight in. αἰετός: eagle. ἀγκυλοχείλης: with hooked beak. αὐχήν: neck. κατα…..ἄγνυμι: I break. χέομαι: I am piled up. ἀθρόος: in heaps. ἀείρω: I raise up. κωκύω: I wail. ἠγερέθομαι: I gather together. ἐϋπλοκαμίς: with beautiful tresses. οἴκτρα: piteously. ὀλοφύρομαι: I lament.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "τὸν δ’ .............................................................. περίφρων Πηνελόπεια·",
+                      "marks": 8
+                },
+                {
+                      "id": "u-2",
+                      "text": "“ἀλλ’ ἄγε ........................................................... καὶ ἄκουσον·",
+                      "marks": 9
+                },
+                {
+                      "id": "u-3",
+                      "text": "χῆνές μοι ............................................... ἰαίνομαι εἰσορόωσα·",
+                      "marks": 16
+                },
+                {
+                      "id": "u-4",
+                      "text": "ἐλθὼν δ’ .............................................................. καὶ ἔκτανεν·",
+                      "marks": 16
+                },
+                {
+                      "id": "u-5",
+                      "text": "οἱ δ’ ..................................................................... δῖαν ἀέρθη.",
+                      "marks": 14
+                },
+                {
+                      "id": "u-6",
+                      "text": "αὐτὰρ ἐγὼ .......................................................... περ ὀνείρῳ,",
+                      "marks": 9
+                },
+                {
+                      "id": "u-7",
+                      "text": "ἀμφὶ δ’ ................................................. ἐϋπλοκαμῖδες Ἀχαιαί,",
+                      "marks": 9
+                },
+                {
+                      "id": "u-8",
+                      "text": "οἴκτρ’ ὀλοφυρομένην ......................................... ἔκτανε χῆνας.”",
+                      "marks": 9
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "schemeGuidance": [
+                "B. (ii)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2014, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2014 Higher Level, p.4 — © State Examinations Commission.",
+    id: "agr-2014-hl-a-q3-i", topicId: "ancient-greek-4-3", conceptId: "agr-english-intellectual-into-revolution",
+    section: "Q3", questionRef: "2014 HL Section A Q3(i)",
+    questionText: "Translate into English:- Νικίας δ’ ἐπειδὴ ἡμέρα ἐγένετο ἦγε τὴν στρατιάν· οἱ δὲ Συρακόσιοι καὶ οἱ ξύμμαχοι προσέκειντο τὸν αὐτὸν τρόπον πανταχόθεν βάλλοντές τε καὶ κατακοντίζοντες. καὶ οἱ Ἀθηναῖοι ἠπείγοντο πρὸς τὸν Ἀσσίναρον ποταμόν, ἅμα μὲν βιαζόμενοι ὑπὸ τῆς πανταχόθεν προσβολῆς ἱππέων τε πολλῶν καὶ τοῦ ἄλλου ὄχλου, οἰόμενοι ῥᾷόν τι σφίσιν ἔσεσθαι, ἢν διαβῶσι τὸν ποταμόν, ἅμα δ’ ὑπὸ τῆς ταλαιπωρίας καὶ τοῦ πιεῖν ἐπιθυμίᾳ. ὡς δὲ γίγνονται ἐπ’ αὐτῷ, ἐσπίπτουσιν οὐδενὶ κόσμῳ ἔτι, ἀλλὰ πᾶς τέ τις διαβῆναι αὐτὸς πρῶτος βουλόμενος καὶ οἱ πολέμιοι ἐπικείμενοι χαλεπὴν ἤδη τὴν διάβασιν ἐποίουν· ἁθρόοι γὰρ ἀναγκαζόμενοι χωρεῖν ἐπέπιπτόν τε ἀλλήλοις καὶ κατεπάτουν, περί τε τοῖς δορατίοις καὶ σκεύεσιν οἱ μὲν εὐθὺς διεφθείροντο, οἱ δὲ ἐμπαλασσόμενοι κατέρρεον. THE INTELLECTUAL REVOLUTION",
+    totalMarks: 50,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "Νικίας δ’ ................................................................ τὴν στρατιάν·",
+                      "marks": 4
+                },
+                {
+                      "id": "u-2",
+                      "text": "οἱ δὲ ................................................ καὶ κατακοντίζοντες.",
+                      "marks": 7
+                },
+                {
+                      "id": "u-3",
+                      "text": "καὶ οἱ ............................................... Ἀσσίναρον ποταμόν,",
+                      "marks": 4
+                },
+                {
+                      "id": "u-4",
+                      "text": "ἅμα μὲν ...................................................... ἄλλου ὄχλου,",
+                      "marks": 6
+                },
+                {
+                      "id": "u-5",
+                      "text": "οἰόμενοι ῥᾷόν .............................................. τὸν ποταμόν,",
+                      "marks": 4
+                },
+                {
+                      "id": "u-6",
+                      "text": "ἅμα δ’ ....................................................... πιεῖν ἐπιθυμίᾳ.",
+                      "marks": 4
+                },
+                {
+                      "id": "u-7",
+                      "text": "ὡς δὲ .............................................................. κόσμῳ ἔτι,",
+                      "marks": 4
+                },
+                {
+                      "id": "u-8",
+                      "text": "ἀλλὰ πᾶς ............................................. διάβασιν ἐποίουν·",
+                      "marks": 7
+                },
+                {
+                      "id": "u-9",
+                      "text": "ἁθρόοι γὰρ .............................................. καὶ κατεπάτουν,",
+                      "marks": 4
+                },
+                {
+                      "id": "u-10",
+                      "text": "περί τε .................................... ἐμπαλασσόμενοι κατέρρεον.",
+                      "marks": 6
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "schemeGuidance": [
+                "(i) Translate into English. (50)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2014, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2014 Higher Level, p.5 — © State Examinations Commission.",
+    id: "agr-2014-hl-b-q3-i", topicId: "ancient-greek-4-4", conceptId: "agr-english-heroes-into-translate",
+    section: "Q3", questionRef: "2014 HL Section B Q3(i)",
+    questionText: "Translate into English:- ΙΟ. οὔκουν ἐγώ σοι ταῦτα προύλεγον πάλαι; ΟΙ. ηὔδας· ἐγὼ δὲ τῷ φόβῳ παρηγόμην. ΙΟ. μή νυν ἔτ’ αὐτῶν μηδὲν ἐς θυμὸν βάλῃς. ΟΙ. καὶ πῶς τὸ μητρὸς οὐκ ὀκνεῖν λέχος με δεῖ; ΙΟ. τί δ’ ἂν φοβοῖτ’ ἄνθρωπος ᾧ τὰ τῆς τύχης κρατεῖ, πρόνοια δ’ ἐστὶν οὐδενὸς σαφής; εἰκῆ κράτιστον ζῆν, ὅπως δύναιτό τις. σὺ δ’ ἐς τὰ μητρὸς μὴ φοβοῦ νυμφεύματα· πολλοὶ γὰρ ἤδη κἀν ὀνείρασιν βροτῶν μητρὶ ξυνηυνάσθησαν. ἀλλὰ ταῦθ’ ὅτῳ παρ’ οὐδέν ἐστι, ῥᾷστα τὸν βίον φέρει. ΟΙ. καλῶς ἅπαντα ταῦτ’ ἂν ἐξείρητό σοι, εἰ μὴ ’κύρει ζῶσ’ ἡ τεκοῦσα· νῦν δ’ ἐπεὶ ζῇ, πᾶσ’ ἀνάγκη, κεἰ καλῶς λέγεις, ὀκνεῖν. ΙΟ. καὶ μὴν μέγας γ’ ὀφθαλμὸς οἱ πατρὸς τάφοι. ΟΙ. μέγας, ξυνίημ’· ἀλλὰ τῆς ζώσης φόβος. A WORLD OF HEROES",
+    totalMarks: 50,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "οὔκουν ἐγώ .................................................... προύλεγον πάλαι;",
+                      "marks": 3
+                },
+                {
+                      "id": "u-2",
+                      "text": "ηὔδας· ἐγὼ.......................................... φόβῳ παρηγόμην.",
+                      "marks": 3
+                },
+                {
+                      "id": "u-3",
+                      "text": "μή νυν ......................................................... θυμὸν βάλῃς.",
+                      "marks": 4
+                },
+                {
+                      "id": "u-4",
+                      "text": "καὶ πῶς ................................................................ με δεῖ;",
+                      "marks": 4
+                },
+                {
+                      "id": "u-5",
+                      "text": "τί δ’ ......................................................... οὐδενὸς σαφής;",
+                      "marks": 7
+                },
+                {
+                      "id": "u-6",
+                      "text": "εἰκῆ κράτιστον .............................................. δύναιτό τις.",
+                      "marks": 3
+                },
+                {
+                      "id": "u-7",
+                      "text": "σὺ δ’ .................................................. φοβοῦ νυμφεύματα·",
+                      "marks": 4
+                },
+                {
+                      "id": "u-8",
+                      "text": "πολλοὶ γὰρ ..................................... μητρὶ ξυνηυνάσθησαν.",
+                      "marks": 4
+                },
+                {
+                      "id": "u-9",
+                      "text": "ἀλλὰ ταῦθ’ ...................................................... βίον φέρει.",
+                      "marks": 4
+                },
+                {
+                      "id": "u-10",
+                      "text": "καλῶς ἅπαντα ................................................ ἡ τεκοῦσα·",
+                      "marks": 4
+                },
+                {
+                      "id": "u-11",
+                      "text": "νῦν δ’ ......................................................... λέγεις, ὀκνεῖν.",
+                      "marks": 4
+                },
+                {
+                      "id": "u-12",
+                      "text": "καὶ μὴν ...................................................... πατρὸς τάφοι.",
+                      "marks": 3
+                },
+                {
+                      "id": "u-13",
+                      "text": "μέγας, ξυνίημ’ ............................................. ζώσης φόβος.",
+                      "marks": 3
+                }
+          ],
+          "schemePages": [
+                5
+          ],
+          "schemeGuidance": [
+                "(i) Translate into English. (50)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2015, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2015 Higher Level, p.3 — © State Examinations Commission.",
+    id: "agr-2015-hl-a-q1", topicId: "ancient-greek-4-0", conceptId: "agr-after-alive-became-behind",
+    section: "Q1", questionRef: "2015 HL Section A Q1",
+    questionText: "Translate into Greek:- Once Zeus decided to destroy the race of men with a great flood. Having learned this, Prometheus ordered his son Deucalion to make a ship in order to save himself and his wife Pyrrha. After the flood they saw that no one else was alive upon the earth. Ordered by an oracle to throw behind them the bones of their grandmother, at first they were confused. But at last they took some stones and threw these behind them. The stones thrown by Deucalion and Pyrrha became men and women. flood: ὁ κατακλυσμός (-οῦ). Prometheus: ὁ Προμηθεύς (-έως). Deucalion: ὁ Δευκαλίων (-ωνος). Pyrrha: ἡ Πύρρα (-ας). oracle: τὸ χρηστήριον (-ου). behind them: εἰς τοὔπισθεν. bones: τὰ ὀστᾶ (-ῶν). grandmother: ἡ τήθη (-ης). I am confused: ἀπορέω.",
+    totalMarks: 50,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "Once Zeus .................................................................................... a great flood.",
+                      "marks": 8
+                },
+                {
+                      "id": "u-2",
+                      "text": "Having learned....................................................................... his wife, Pyrrha.",
+                      "marks": 13
+                },
+                {
+                      "id": "u-3",
+                      "text": "After the flood .......................................................................... upon the earth.",
+                      "marks": 7
+                },
+                {
+                      "id": "u-4",
+                      "text": "Ordered by an oracle ................................................ threw these behind them.",
+                      "marks": 15
+                },
+                {
+                      "id": "u-5",
+                      "text": "The stones .................................................................. those by Pyrrha women.",
+                      "marks": 7
+                }
+          ],
+          "schemePages": [
+                3
+          ],
+          "schemeGuidance": [
+                "Apply Positive Credit Marking system"
+          ],
+          "sourceLanguage": "en",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2015, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2015 Higher Level, p.3 — © State Examinations Commission.",
+    id: "agr-2015-hl-a-q2-i", topicId: "ancient-greek-4-2", conceptId: "agr-advice-agreeing-before-better",
+    section: "Q2", questionRef: "2015 HL Section A Q2(i)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(Proxenus invites Xenophon to join the expedition in support of Cyrus. Before agreeing, Xenophon consults Socrates for advice.) ἦν δέ τις ἐν τῇ στρατιᾷ Ξενοφῶν Ἀθηναῖος. Πρόξενος γὰρ αὐτὸν μετεπέμψατο οἴκοθεν, ξένος ὢν ἀρχαῖος· ὑπισχνεῖτο δὲ αὐτῷ, εἰ ἔλθοι, φίλον αὐτὸν Κύρῳ ποιήσειν, ὃν αὐτὸς ἔφη κρείττω ἑαυτῷ νομίζειν τῆς πατρίδος. ὁ μέντοι Ξενοφῶν ἀναγνοὺς τὴν ἐπιστολὴν ἀνακοινοῦται Σωκράτει· ὁ δὲ συμβουλεύει αὐτῷ ἐλθόντι εἰς Δελφοὺς ἀνακοινῶσαι τῷ θεῷ. ἐλθὼν δ’ ὁ Ξενοφῶν ἐπήρετο τὸν Ἀπόλλω τίνι ἂν θεῶν θύων καὶ εὐχόμενος ἀσφαλῶς ἔλθοι τὴν ὁδὸν ἣν ἐπινοεῖ· καὶ ἀνεῖλεν αὐτῷ ὁ Ἀπόλλων θεοῖς οἷς ἔδει θύειν. ἐπεὶ δὲ πάλιν ἦλθε, λέγει τὴν μαντείαν τῷ Σωκράτει. ὁ δ’ ᾐτιᾶτο αὐτὸν ὅτι οὐ τοῦτο πρῶτον ἠρώτα, πότερον λῷον εἴη αὐτῷ πορεύεσθαι ἢ μένειν. “ἐπεὶ μέντοι οὕτως ἤρου, ταῦτ’,” ἔφη, “χρὴ ποιεῖν ὅσα ὁ θεὸς ἐκέλευσεν.” XENOPHON μεταπέμπομαι: I summon. ξένος: friend κρείττω ... νομίζω: I have more regard. ἀναγιγνώσκω: I read. ἀνακοινόω/ ἀνακοινόομαι (+ Dative Case): I consult. ἐπινοέω: I have in mind. ἀναιρέω: I answer. αἰτιάομαι: I criticise. λῴων, λῷον: better.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "ἦν δέ τις .......................................................................... ξένος ὢν ἀρχαῖος·",
+                      "marks": 12
+                },
+                {
+                      "id": "u-2",
+                      "text": "ὑπισχνεῖτο δὲ αὐτῷ ............................................................. τῆς πατρίδος.",
+                      "marks": 13
+                },
+                {
+                      "id": "u-3",
+                      "text": "ὁ μέντοι Ξενοφῶν .................................................... ἀνακοινῶσαι τῷ θεῷ.",
+                      "marks": 14
+                },
+                {
+                      "id": "u-4",
+                      "text": "ἐλθὼν δ’ ........................................................................................ ἣν ἐπινοεῖ·",
+                      "marks": 16
+                },
+                {
+                      "id": "u-5",
+                      "text": "καὶ ἀνεῖλεν αὐτῷ ................................................................... τῷ Σωκράτει.",
+                      "marks": 14
+                },
+                {
+                      "id": "u-6",
+                      "text": "ὁ δ’ ᾐτιᾶτο ....................................................................................... ἢ μένειν.",
+                      "marks": 12
+                },
+                {
+                      "id": "u-7",
+                      "text": "“ἐπεὶ μέντοι ...................................................................... ὁ θεὸς ἐκέλευσεν.”",
+                      "marks": 9
+                }
+          ],
+          "schemePages": [
+                3
+          ],
+          "schemeGuidance": [
+                "A. (i)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2015, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2015 Higher Level, p.3 — © State Examinations Commission.",
+    id: "agr-2015-hl-a-q2-ii", topicId: "ancient-greek-4-2", conceptId: "agr-advantages-alongside-believe-bewitch",
+    section: "Q2", questionRef: "2015 HL Section A Q2(ii)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(Socrates ironically points out the advantages of dying in war. He notes in particular the speeches in praise of the dead, which have a bewitching effect on those who hear them.) καλόν ἐστι τὸ ἐν πολέμῳ ἀποθνῄσκειν. ταφῆς γὰρ καλῆς τυγχάνει, καὶ ἐὰν πένης τις ὢν τελευτήσῃ· καὶ ἐπαίνου τυγχάνει, καὶ ἐὰν φαῦλος ᾖ, ὑπ’ ἀνδρῶν σοφῶν, οἳ οὕτως καλῶς ἐπαινοῦσιν, ὥστε γοητεύουσιν ἡμῶν τὰς ψυχάς. καὶ τὴν πόλιν ἐπαινοῦσι καὶ τοὺς τετελευτηκότας ἐν τῷ πολέμῳ καὶ τοὺς προγόνους ἡμῶν καὶ ἡμᾶς αὐτοὺς, ὥστ’ ἔγωγε ἡγοῦμαι μείζων καὶ γενναιότερος καὶ καλλίων γεγονέναι. καὶ ἀεὶ μετ’ ἐμοῦ ξένοι τινὲς συνακροῶνται, πρὸς οὓς ἐγὼ σεμνότερος γίγνομαι· καὶ ἐκεῖνοι δοκοῦσί μοι ἡγεῖσθαι τὴν πόλιν θαυμασιωτέραν εἶναι ἢ πρότερον, ὑπὸ τοῦ λέγοντος ἀναπειθόμενοι. καὶ αὕτη ἡ σεμνότης παραμένει ἡμέρας πλείω ἢ τρεῖς· μόγις δὲ τετάρτῃ ἢ πέμπτῃ ἡμέρᾳ ἀναμιμνῄσκομαι ἐμαυτοῦ καὶ αἰσθάνομαι ὅπου γῆς εἰμι, τέως δὲ οἶμαι ἐν μακάρων νήσοις οἰκεῖν. PLATO ταφή: burial. φαῦλος: contemptible. γοητεύω: I bewitch. ἡγέομαι: I believe. γενναῖος: noble. συνακροάομαι: I listen alongside. σεμνός: grand, majestic. θαυμάσιος: wonderful. σεμνότης: grandeur, majesty. μόγις: with difficulty. ἀναμιμνῄσκομαι (+ Genitive Case): I remember. τέως: in the meantime. μάκαρ: blessed.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "καλόν ἐστι............................................................ πένης τις ὢν τελευτήσῃ·",
+                      "marks": 13
+                },
+                {
+                      "id": "u-2",
+                      "text": "καὶ ἐπαίνου τυγχάνει ............................................................... τὰς ψυχάς.",
+                      "marks": 15
+                },
+                {
+                      "id": "u-3",
+                      "text": "καὶ τὴν πόλιν ........................................................ καὶ καλλίων γεγονέναι.",
+                      "marks": 19
+                },
+                {
+                      "id": "u-4",
+                      "text": "καὶ ἀεὶ μετ’ ἐμοῦ .............................................. ἐγὼ σεμνότερος γίγνομαι·",
+                      "marks": 9
+                },
+                {
+                      "id": "u-5",
+                      "text": "καὶ ἐκεῖνοι δοκοῦσί μοι ........................ ὑπὸ τοῦ λέγοντος ἀναπειθόμενοι.",
+                      "marks": 12
+                },
+                {
+                      "id": "u-6",
+                      "text": "καὶ αὕτη ἡ σεμνότης .............................................. ἡμέρας πλείω ἢ τρεῖς·",
+                      "marks": 7
+                },
+                {
+                      "id": "u-7",
+                      "text": "μόγις δὲ τετάρτῃ .............................................. ἐν μακάρων νήσοις οἰκεῖν.",
+                      "marks": 15
+                }
+          ],
+          "schemePages": [
+                3
+          ],
+          "schemeGuidance": [
+                "A. (ii)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2015, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2015 Higher Level, p.4 — © State Examinations Commission.",
+    id: "agr-2015-hl-b-q2-i", topicId: "ancient-greek-4-2", conceptId: "agr-adrastos-advice-advises-argives",
+    section: "Q2", questionRef: "2015 HL Section B Q2(i)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "( Athena advises Theseus for the good of his city not to return the bones of dead warriors to the Argives before getting an oath from Adrastos, their king. Theseus welcomes her advice.) ΑΘΗΝΑ ἄκουε, Θησεῦ, τούσδ’ Ἀθηναίας λόγους, ἃ χρή σε δρᾶσαι, δρῶντα δ’ ὠφελεῖν τάδε. μὴ δῷς τάδ’ ὀστᾶ τοῖσδ’ ἐς Ἀργείαν χθόνα παισὶν κομίζειν ῥᾳδίως οὕτω μεθείς, ἀλλ’ ἀντὶ τῶν σῶν καὶ πόλεως μοχθημάτων πρῶτον λάβ’ ὅρκον, τόνδε ὀμνύναι χρεών Ἄδραστον· οὕτος κύριος, τύραννος ὢν, πάσης ὑπὲρ γῆς Δαναϊδῶν ὁρκωμοτεῖν. ΘΗΣΕΥΣ δέσποιν’ Ἀθάνα, πείσομαι λόγοισι σοῖς· σὺ γάρ μ’ ἀνορθοῖς, ὥστε μὴ ’ξαμαρτάνειν· καὶ τόνδ’ ἐν ὅρκοις ζεύξομαι· μόνον σύ με εἰς ὀρθὸν ἵστη· σοῦ γὰρ εὐμενοῦς πόλει οὔσης, τὸ λοιπὸν ἀσφαλῶς οἰκήσομεν. EURIPIDES Ἀθηναία = Ἀθηνᾶ. ὠφελέω: I help, benefit. χθών: land, country. μεθείς: giving back. μόχθημα: hardship. ὄμνυμι: I swear. χρεών = χρῆ. κύριος: (he) has the right to…. Δαναΐδαι: Argives. ὁρκωμοτέω: I swear an oath. ἀνορθόω: I keep right. ἐξαμαρτάνω: I make a mistake. εὐμενής: favourable.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "ἄκουε, Θησεῦ .......................................................................... ὠφελεῖν τάδε.",
+                      "marks": 14
+                },
+                {
+                      "id": "u-2",
+                      "text": "μὴ δῷς ...................................................................................... οὕτω μεθείς,",
+                      "marks": 14
+                },
+                {
+                      "id": "u-3",
+                      "text": "ἀλλ’ ἀντὶ ....................................................................... χρεών Ἄδραστον·",
+                      "marks": 14
+                },
+                {
+                      "id": "u-4",
+                      "text": "οὕτος κύριος ............................................................................. ὁρκωμοτεῖν.",
+                      "marks": 13
+                },
+                {
+                      "id": "u-5",
+                      "text": "δέσποιν’ Ἀθάνα ...................................................................... ᾿ξαμαρτάνειν·",
+                      "marks": 14
+                },
+                {
+                      "id": "u-6",
+                      "text": "καὶ τόνδ’ ...................................................................................... ὀρθὸν ἵστη·",
+                      "marks": 10
+                },
+                {
+                      "id": "u-7",
+                      "text": "σοῦ γὰρ ͺ ........................................................................................ οἰκήσομεν.",
+                      "marks": 11
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "schemeGuidance": [
+                "B. (i)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2015, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2015 Higher Level, p.4 — © State Examinations Commission.",
+    id: "agr-2015-hl-b-q2-ii", topicId: "ancient-greek-4-2", conceptId: "agr-aias-all-alone-case",
+    section: "Q2", questionRef: "2015 HL Section B Q2(ii)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(The lot of Aias comes out of the helmet to decide who will fight Hector. The herald shows it to all, but Aias alone recognizes his mark on it and is pleased.) ἐκ δ’ ἔθορε κλῆρος κυνέης, ὃν ἄρ’ ἤθελον αὐτοί, Αἴαντος· κῆρυξ δὲ φέρων ἀν’ ὅμιλον ἁπάντῃ δεῖξ’ ἐνδέξια πᾶσιν ἀριστήεσσιν Ἀχαιῶν· οἱ δ’ οὐ γιγνώσκοντες ἀπηνήναντο ἕκαστος. ἀλλ’ ὅτε δὴ τὸν ἵκανε φέρων ἀν’ ὅμιλον ἁπάντῃ, ὅς μιν ἐπιγράψας κυνέῃ βάλε, φαίδιμος Αἴας, ἦ τοι ὑπέσχεθε χεῖρ’, ὁ δ’ ἄρ’ ἔμβαλεν ἄγχι παραστάς, γνῶ δὲ κλήρου σῆμα ἰδών, γήθησε δὲ θυμῷ. τὸν μὲν πὰρ πόδ’ ἑὸν χαμάδις βάλε φώνησέν τε· “ὦ φίλοι, ἦ τοι κλῆρος ἐμός, χαίρω δὲ καὶ αὐτὸς θυμῷ, ἐπεὶ δοκέω νικησέμεν Ἕκτορα δῖον.” HOMER ἐκθρῴσκω (+ Genitive Case): I leap out of. κλῆρος: lot. κυνέη: helmet. ὅμιλος: crowd. ἐνδέξια: from left to right. ἀριστεύς: chieftain. ἀπαναίνομαι: I disown, reject. ὑπέχω: I hold out. ὁ (line 7): i.e. the κῆρυξ (line 2). σῆμα: sign, mark. γηθέω: I rejoice. χαμάδις: to the ground. δοκέω: I think.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "ἐκ δ’ ἔθορε ........................................................................................ Αἴαντος·",
+                      "marks": 11
+                },
+                {
+                      "id": "u-2",
+                      "text": "κῆρυξ δὲ..................................................................... ἀριστήεσσιν Ἀχαιῶν·",
+                      "marks": 11
+                },
+                {
+                      "id": "u-3",
+                      "text": "οἱ δ’ οὐ .......................................................................ἀπηνήναντο ἕκαστος.",
+                      "marks": 7
+                },
+                {
+                      "id": "u-4",
+                      "text": "ἀλλ’ ὅτε δὴ ................................................................... ἀν’ ὅμιλον ἁπάντῃ,",
+                      "marks": 9
+                },
+                {
+                      "id": "u-5",
+                      "text": "ὅς μιν ἐπιγράψας ................................................................ ὑπέσχεθε χεῖρ’,",
+                      "marks": 12
+                },
+                {
+                      "id": "u-6",
+                      "text": "ὁ δ’ ἄρ’ ................................................................................ γήθησε δὲ θυμῷ.",
+                      "marks": 14
+                },
+                {
+                      "id": "u-7",
+                      "text": "τὸν μὲν πὰρ ................................................................................φώνησέν τε·",
+                      "marks": 9
+                },
+                {
+                      "id": "u-8",
+                      "text": "“ὦ φίλοι,............................................................................... Ἕκτορα δῖον.”",
+                      "marks": 17
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "schemeGuidance": [
+                "B. (ii)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2015, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2015 Higher Level, p.4 — © State Examinations Commission.",
+    id: "agr-2015-hl-a-q3-i", topicId: "ancient-greek-4-3", conceptId: "agr-english-intellectual-into-revolution",
+    section: "Q3", questionRef: "2015 HL Section A Q3(i)",
+    questionText: "Translate into English:- μὴ θορυβεῖτε, ὦ ἄνδρες Ἀθηναῖοι, ἀλλ’ ἐμμείνατέ μοι οἷς ἐδεήθην ὑμῶν, μὴ θορυβεῖν ἐφ’ οἷς ἂν λέγω ἀλλ’ ἀκούειν· καὶ γάρ, ὡς ἐγὼ οἶμαι, ὀνήσεσθε ἀκούοντες. μέλλω γὰρ οὖν ἄττα ὑμῖν ἐρεῖν καὶ ἄλλα ἐφ’ οἷς ἴσως βοήσεσθε· ἀλλὰ μηδαμῶς ποιεῖτε τοῦτο. εὐ γὰρ ἴστε, ἐάν με ἀποκτείνητε τοιοῦτον ὄντα οἷον ἐγὼ λέγω, οὐκ ἐμὲ μείζω βλάψετε ἢ ὑμᾶς αὐτούς· ἐμὲ μὲν γὰρ οὐδὲν ἂν βλάψειεν οὔτε Μέλητος οὔτε Ἄνυτος — οὐδὲ γὰρ ἂν δύναιτο — οὐ γὰρ οἴομαι θεμιτὸν εἶναι ἀμείνονι ἀνδρὶ ὑπὸ χείρονος βλάπτεσθαι. ἀποκτείνειε μεντἂν ἴσως ἢ ἐξελάσειεν ἢ ἀτιμώσειεν· ἀλλὰ ταῦτα οὗτος μὲν ἴσως οἴεται καὶ ἄλλος τίς που μεγάλα κακά, ἐγὼ δ’ οὐκ οἴομαι, ἀλλὰ πολὺ μᾶλλον ποιεῖν ἃ οὑτοσὶ νῦν ποιεῖ, ἄνδρα ἀδίκως ἐπιχειρεῖν ἀποκτείνυναι. THE INTELLECTUAL REVOLUTION",
+    totalMarks: 50,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "μὴ θορυβεῖτε ............................................................................ ἀλλ’ ἀκούειν·",
+                      "marks": 8
+                },
+                {
+                      "id": "u-2",
+                      "text": "καὶ γάρ ................................................................................. ἴσως βοήσεσθε·",
+                      "marks": 8
+                },
+                {
+                      "id": "u-3",
+                      "text": "ἀλλὰ μηδαμῶς ..................................................................... ἢ ὑμᾶς αὐτούς·",
+                      "marks": 10
+                },
+                {
+                      "id": "u-4",
+                      "text": "ἐμὲ μὲν γὰρ ....................................................... ὑπὸ χείρονος βλάπτεσθαι.",
+                      "marks": 10
+                },
+                {
+                      "id": "u-5",
+                      "text": "ἀποκτείνειε μεντἂν ................................................................. ἢ ἀτιμώσειεν·",
+                      "marks": 3
+                },
+                {
+                      "id": "u-6",
+                      "text": "ἀλλὰ ταῦτα ..........................................................ἐπιχειρεῖν ἀποκτείνυναι.",
+                      "marks": 11
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "schemeGuidance": [
+                "(i) Translate into English. (50)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2015, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2015 Higher Level, p.5 — © State Examinations Commission.",
+    id: "agr-2015-hl-b-q3-i", topicId: "ancient-greek-4-4", conceptId: "agr-english-heroes-into-translate",
+    section: "Q3", questionRef: "2015 HL Section B Q3(i)",
+    questionText: "Translate into English:- ὣς ὅρμαινε μένων, ὁ δέ οἱ σχεδὸν ἦλθεν Ἀχιλλεὺς ἶσος Ἐνυαλίῳ, κορυθάϊκι πτολεμιστῇ, σείων Πηλιάδα μελίην κατὰ δεξιὸν ὦμον δεινήν· ἀμφὶ δὲ χαλκὸς ἐλάμπετο εἴκελος αὐγῇ ἢ πυρὸς αἰθομένου ἢ ἠελίου ἀνιόντος. Ἕκτορα δ’, ὡς ἐνόησεν, ἕλε τρόμος· οὐδ’ ἄρ’ ἔτ’ ἔτλη αὖθι μένειν, ὀπίσω δὲ πύλας λίπε, βῆ δὲ φοβηθείς· Πηλεΐδης δ’ ἐπόρουσε ποσὶ κραιπνοῖσι πεποιθώς. ἠΰτε κίρκος ὄρεσφιν, ἐλαφρότατος πετεηνῶν, ῥηϊδίως οἴμησε μετὰ τρήρωνα πέλειαν, ἡ δέ θ’ ὕπαιθα φοβεῖται, ὁ δ’ ἐγγύθεν ὀξὺ λεληκὼς ταρφέ’ ἐπαΐσσει, ἑλέειν τέ ἑ θυμὸς ἀνώγει· ὣς ἄρ’ ὅ γ’ ἐμμεμαὼς ἰθὺς πέτετο, τρέσε δ’ Ἕκτωρ τεῖχος ὕπο Τρώων, λαιψηρὰ δὲ γούνατ’ ἐνώμα. A WORLD OF HEROES",
+    totalMarks: 50,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "ὣς ὅρμαινε .......................................................................................... δεινήν·",
+                      "marks": 10
+                },
+                {
+                      "id": "u-2",
+                      "text": "ἀμφὶ δὲ χαλκὸς .............................................................. ἢ ἠελίου ἀνιόντος.",
+                      "marks": 6
+                },
+                {
+                      "id": "u-3",
+                      "text": "Ἕκτορα δ’ .............................................................................. βῆ δὲ φοβηθείς·",
+                      "marks": 9
+                },
+                {
+                      "id": "u-4",
+                      "text": "Πηλεΐδης δ’ ..................................................................... τρήρωνα πέλειαν,",
+                      "marks": 9
+                },
+                {
+                      "id": "u-5",
+                      "text": "ἡ δέ θ’ ὕπαιθα ....................................................................... θυμὸς ἀνώγει·",
+                      "marks": 8
+                },
+                {
+                      "id": "u-6",
+                      "text": "ὣς ἄρ’ ὅ γ’ .......................................................................... γούνατ’ ἐνώμα.",
+                      "marks": 8
+                }
+          ],
+          "schemePages": [
+                5
+          ],
+          "schemeGuidance": [
+                "(i) Translate into English. (50)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2016, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2016 Higher Level, p.3 — © State Examinations Commission.",
+    id: "agr-2016-hl-a-q1", topicId: "ancient-greek-4-0", conceptId: "agr-alcibiades-another-asked-assembly",
+    section: "Q1", questionRef: "2016 HL Section A Q1",
+    questionText: "Translate into Greek:- Timon the Athenian hated people so much that he never came to the citizens’ assembly. Only with Alcibiades was he willing to spend time. When somebody asked why he loved him so much, for there was no man worse than he in the city, Timon said, “Because I know he will be the cause of many evils to the Athenians.” And when he was dining with another man, who said that the food was very good, Timon replied, “It will be even better when you are not here.” Timon: Τίμων (–ωνος). Alcibiades: Ἀλκιβιάδης (–ου). I spend: διάγω. I dine: δειπνέω food: ὁ σῖτος.",
+    totalMarks: 50,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "Timon the Athenian ...................................................... the citizens’ assembly.",
+                      "marks": 10
+                },
+                {
+                      "id": "u-2",
+                      "text": "Only with ........................................................................................ spend time.",
+                      "marks": 6
+                },
+                {
+                      "id": "u-3",
+                      "text": "When somebody ............................................................................ Timon said,",
+                      "marks": 12
+                },
+                {
+                      "id": "u-4",
+                      "text": "“Because I know ...................................................................... the Athenians.”",
+                      "marks": 7
+                },
+                {
+                      "id": "u-5",
+                      "text": "And when .................................................................................. Timon replied,",
+                      "marks": 9
+                },
+                {
+                      "id": "u-6",
+                      "text": "“It will ............................................................................................... not here.”",
+                      "marks": 6
+                }
+          ],
+          "schemePages": [
+                3
+          ],
+          "schemeGuidance": [
+                "Apply Positive Credit Marking system"
+          ],
+          "sourceLanguage": "en",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2016, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2016 Higher Level, p.3 — © State Examinations Commission.",
+    id: "agr-2016-hl-a-q2-i", topicId: "ancient-greek-4-2", conceptId: "agr-ant-ants-besides-burden",
+    section: "Q2", questionRef: "2016 HL Section A Q2(i)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(Indians living near Caspatyrus find gold in the desert with the help of ants and camels.) ἄλλοι δὲ τῶν Ἰνδῶν Κασπατύρῳ πόλει εἰσὶ πρόσουροι. οὗτοι καὶ μαχιμώτατοί εἰσι Ἰνδῶν καὶ οἱ ἐπὶ τὸν χρυσὸν στελλόμενοί εἰσι οὗτοι· κατὰ γὰρ τοῦτό ἐστι ἐρημίη διὰ τὴν ψάμμον. ἐν δὴ ὦν τῇ ἐρημίῃ ταύτῃ καὶ τῇ ψάμμῳ γίνονται μύρμηκες μεγάθεα ἔχοντες κυνῶν μὲν ἐλάσσονα, ἀλωπέκων δὲ μέζονα. οὗτοι ὦν οἱ μύρμηκες ποιεύμενοι οἴκησιν ὑπὸ γῆν ἀναφορέουσι τὴν ψάμμον κατά περ οἱ ἐν τοῖσι Ἕλλησι μύρμηκες κατὰ τὸν αὐτὸν τρόπον, εἰσὶ δὲ καὶ τὸ εἶδος ὁμοιότατοι· ἡ δὲ ψάμμος ἡ ἀναφερομένη ἐστὶ χρυσῖτις. ἐπὶ δὴ ταύτην τὴν ψάμμον στέλλονται ἐς τὴν ἐρημίην οἱ Ἰνδοί, ζευξάμενος ἕκαστος καμήλους τρεῖς· αἱ γάρ σφι κάμηλοι ἵππων οὐκ ἥσσονες ἐς ταχυτῆτά εἰσι, χωρὶς δὲ ἄχθεα δυνατώτεραι πολλὸν φέρειν. HERODOTUS πρόσουρος (+ Dative Case): near to. στέλλω ἐπί: I send out for. κατὰ … τοῦτο: in this region. ἐρημίη: desert. ψάμμος: sand. μύρμηξ: ant. ἀλώπηξ: fox. κατά περ: exactly as. εἶδος: form, shape. ζεύγνυμαι: I harness. χωρίς: besides. ἄχθος: burden.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "ἄλλοι δὲ ................................................................................ εἰσὶ πρόσουροι.",
+                      "marks": 7
+                },
+                {
+                      "id": "u-2",
+                      "text": "οὗτοι καὶ ..................................................................................... τὴν ψάμμον.",
+                      "marks": 17
+                },
+                {
+                      "id": "u-3",
+                      "text": "ἐν δὴ ὦν ......................................................................................... δὲ μέζονα.",
+                      "marks": 15
+                },
+                {
+                      "id": "u-4",
+                      "text": "οὗτοι ὦν ........................................................................... εἶδος ὁμοιότατοι·",
+                      "marks": 20
+                },
+                {
+                      "id": "u-5",
+                      "text": "ἡ δὲ ψάμμος ......................................................................... καμήλους τρεῖς·",
+                      "marks": 19
+                },
+                {
+                      "id": "u-6",
+                      "text": "αἱ γάρ σφι ............................................................................. πολλὸν φέρειν.",
+                      "marks": 12
+                }
+          ],
+          "schemePages": [
+                3
+          ],
+          "schemeGuidance": [
+                "A. (i)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2016, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2016 Higher Level, p.3 — © State Examinations Commission.",
+    id: "agr-2016-hl-a-q2-ii", topicId: "ancient-greek-4-2", conceptId: "agr-army-asleep-assembly-baggage",
+    section: "Q2", questionRef: "2016 HL Section A Q2(ii)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(At an assembly of the army, Leon of Thurii expresses his weariness of journeying by land; Cheirisophus proposes a solution.) ἐκ δὲ τούτου συνελθόντες ἐβουλεύοντο περὶ τῆς λοιπῆς πορείας· ἀνέστη δὲ πρῶτος Λέων Θούριος καὶ ἔλεξεν ὧδε. “ἐγὼ μὲν τοίνυν,” ἔφη, “ὦ ἄνδρες, ἀπείρηκα ἤδη συσκευαζόμενος καὶ βαδίζων καὶ τρέχων καὶ τὰ ὅπλα φέρων καὶ ἐν τάξει ἰὼν καὶ φυλακὰς φυλάττων καὶ μαχόμενος. ἐπιθυμῶ δὲ ἤδη παυσάμενος τούτων τῶν πόνων, ἐπεὶ θάλατταν ἔχομεν, πλεῖν τὸ λοιπὸν καὶ ἐκταθεὶς ὥσπερ Ὀδυσσεὺς ἀφικέσθαι εἰς τὴν Ἑλλάδα.” ταῦτα ἀκούσαντες οἱ στρατιῶται ἀνεθορύβησαν ὡς εὖ λέγοι· καὶ ἄλλος τὰ αὐτὰ ἔλεγε, καὶ πάντες οἱ παριόντες. ἔπειτα δὲ Χειρίσοφος ἀνέστη καὶ εἶπεν ὧδε. “φίλος μοί ἐστιν, ὦ ἄνδρες, Ἀναξίβιος, ναυαρχῶν δὲ καὶ τυγχάνει. ἐὰν οὖν πέμψητέ με, οἴομαι ἂν ἐλθεῖν καὶ τριήρεις ἔχων καὶ πλοῖα τὰ ἡμᾶς ἄξοντα.” XENOPHON ἀπείρηκα (+ Participle): I am tired of. συσκευάζομαι: I pack up my baggage. ἐκτείνομαι: I am stretched out (asleep). ναυαρχέω: I command a fleet.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "ἐκ δὲ τούτου ................................................................................. ἔλεξεν ὧδε.",
+                      "marks": 14
+                },
+                {
+                      "id": "u-2",
+                      "text": "“ἐγὼ μὲν ................................................................................. καὶ μαχόμενος,",
+                      "marks": 20
+                },
+                {
+                      "id": "u-3",
+                      "text": "ἐπιθυμῶ δὲ ...............................................................................τὴν Ἑλλάδα.”",
+                      "marks": 17
+                },
+                {
+                      "id": "u-4",
+                      "text": "ταῦτα ἀκούσαντες ................................................................. οἱ παριόντες.",
+                      "marks": 14
+                },
+                {
+                      "id": "u-5",
+                      "text": "ἔπειτα δὲ .................................................................................. καὶ τυγχάνει.",
+                      "marks": 13
+                },
+                {
+                      "id": "u-6",
+                      "text": "ἢν οὖν ..................................................................................... ἡμᾶς ἄξοντα.”",
+                      "marks": 12
+                }
+          ],
+          "schemePages": [
+                3
+          ],
+          "schemeGuidance": [
+                "A. (ii)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2016, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2016 Higher Level, p.4 — © State Examinations Commission.",
+    id: "agr-2016-hl-b-q2-i", topicId: "ancient-greek-4-2", conceptId: "agr-achilles-all-approval-being",
+    section: "Q2", questionRef: "2016 HL Section B Q2(i)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(Neoptolemus is about to sacrifice the Trojan princess Polyxena to the ghost of his father Achilles. Polyxena demands the right to face her death free, without being held.) εἶτ’ ἀμφίχρυσον φάσγανον κώπης λαβὼν ἐξεῖλκε κολεοῦ, λογάσι δὲ Ἀργείων στρατοῦ νεανίαις ἔνευσε παρθένον λαβεῖν. ἡ δ’, ὡς ἐφράσθη, τόνδ’ ἐσήμηνεν λόγον· “ὦ τὴν ἐμὴν πέρσαντες Ἀργεῖοι πόλιν, ἑκοῦσα θνῄσκω· μή τις ἅψηται χροὸς τοὐμοῦ· παρέξω γὰρ δέρην εὐκαρδίως. ἐλευθέραν δέ μ’, ὡς ἐλευθέρα θάνω, πρὸς θεῶν, μεθέντες κτείνατ’· ἐν νεκροῖσι γὰρ δούλη κεκλῆσθαι βασιλὶς οὖσ’ αἰσχύνομαι.” λαοὶ δ’ ἐπερρόθησαν, Ἀγαμέμνων τ’ ἄναξ εἶπεν μεθεῖναι παρθένον νεανίαις. EURIPIDES ἀμφίχρυσος: gilded all over. φάσγανον: sword. κώπη: hilt, handle. κολεόν: sheath. λογάς: picked, chosen. νεύω: I nod, signal with a nod. φράζομαι: I perceive. σημαίνω: I declare, utter. πέρθω: I ravage, sack. ἅπτομαι (+ Genitive Case): I touch. χροός: (Genitive Case of χρώς) skin. δέρη: neck. μεθίημι: I release, set loose. βασιλίς: princess. ἐπιρροθέω: I shout in approval.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "εἶτ’ ἀμφίχρυσον .....................................................................ἐξεῖλκε κολεοῦ,",
+                      "marks": 10
+                },
+                {
+                      "id": "u-2",
+                      "text": "λογάσι δὲ ........................................................................... παρθένον λαβεῖν.",
+                      "marks": 12
+                },
+                {
+                      "id": "u-3",
+                      "text": "ἡ δ’, ὡς ................................................................................ ἐσήμηνεν λόγον·",
+                      "marks": 8
+                },
+                {
+                      "id": "u-4",
+                      "text": "“ὦ τὴν ἐμὴν .......................................................................... ἑκοῦσα θνῄσκω·",
+                      "marks": 10
+                },
+                {
+                      "id": "u-5",
+                      "text": "μή τις ἅψηται ................................................................... δέρην εὐκαρδίως.",
+                      "marks": 13
+                },
+                {
+                      "id": "u-6",
+                      "text": "ἐλευθέραν δέ......................................................................μεθέντες κτείνατ’·",
+                      "marks": 12
+                },
+                {
+                      "id": "u-7",
+                      "text": "ἐν νεκροῖσι ........................................................................ οὖσ’ αἰσχύνομαι.”",
+                      "marks": 10
+                },
+                {
+                      "id": "u-8",
+                      "text": "λαοὶ δ’ ............................................................................ παρθένον νεανίαις.",
+                      "marks": 15
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "schemeGuidance": [
+                "B. (i)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2016, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2016 Higher Level, p.4 — © State Examinations Commission.",
+    id: "agr-2016-hl-b-q2-ii", topicId: "ancient-greek-4-2", conceptId: "agr-against-agamemnon-ally-antenor",
+    section: "Q2", questionRef: "2016 HL Section B Q2(ii)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(Homer appeals to the Muses as he introduces Iphidamas, son of Antenor. He was the first to engage with Agamemnon in the current battle.) ἔσπετε νῦν μοι, Μοῦσαι Ὀλύμπια δώματ’ ἔχουσαι, ὅς τις δὴ πρῶτος Ἀγαμέμνονος ἀντίος ἦλθεν ἢ αὐτῶν Τρώων ἠὲ κλειτῶν ἐπικούρων. Ἰφιδάμας Ἀντηνορίδης ἠύς τε μέγας τε, ὃς τράφη ἐν Θρήκῃ ἐριβώλακι, μητέρι μήλων· ὅς ῥα τότ’ Ἀτρεΐδεω Ἀγαμέμνονος ἀντίος ἦλθεν. οἱ δ’ ὅτε δὴ σχεδὸν ἦσαν ἐπ’ ἀλλήλοισιν ἰόντες, Ἀτρεΐδης μὲν ἅμαρτε, παραὶ δέ οἱ ἐτράπετ’ ἔγχος, Ἰφιδάμας δὲ κατὰ ζώνην θώρηκος ἔνερθεν νύξ’, ἐπὶ δ’ αὐτὸς ἔρεισε βαρείῃ χειρὶ πιθήσας. HOMER ἔσπετε: (Imperative) Tell. ἐπίκουρος: ally ἠύς: good. ἐριβῶλαξ: fertile τὰ μῆλα: sheep. σχεδόν: near. παραί: close by the side ζώνη: waist, middle. θώρηξ: breastplate. νύσσω: I pierce. ἐπερείδω: I press on, drive against. πίθεω (+ Dative Case): I rely on.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "ἔσπετε ................................................................................................ ἔχουσαι,",
+                      "marks": 9
+                },
+                {
+                      "id": "u-2",
+                      "text": "ὅς τις ........................................................................................... ἐπικούρων.",
+                      "marks": 18
+                },
+                {
+                      "id": "u-3",
+                      "text": "Ἰφιδάμας ............................................................................................. μήλων·",
+                      "marks": 18
+                },
+                {
+                      "id": "u-4",
+                      "text": "ὅς ῥα ......................................................................................................ἦλθεν.",
+                      "marks": 9
+                },
+                {
+                      "id": "u-5",
+                      "text": "οἱ δ’ ὅτε ............................................................................................... ἔγχος,",
+                      "marks": 18
+                },
+                {
+                      "id": "u-6",
+                      "text": "Ἰφιδάμας .......................................................................................... πιθήσας.",
+                      "marks": 18
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "schemeGuidance": [
+                "B. (ii)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2016, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2016 Higher Level, p.4 — © State Examinations Commission.",
+    id: "agr-2016-hl-a-q3-i", topicId: "ancient-greek-4-4", conceptId: "agr-english-heroes-into-translate",
+    section: "Q3", questionRef: "2016 HL Section A Q3(i)",
+    questionText: "Translate into English:- λέγει Ἀρτάβανος μετὰ ταῦτα· ‘ὦ βασιλεῦ, ἐπείτε ἀρρωδέειν οὐδὲν ἐᾷς πρῆγμα, σὺ δέ μευ συμβουλίην ἔνδεξαι· ἀναγκαίως γὰρ ἔχει περὶ πολλῶν πρηγμάτων πλεῦνα λόγον ἐκτεῖναι. Κῦρος ὁ Καμβύσεω Ἰωνίην πᾶσαν πλὴν Ἀθηνέων κατεστρέψατο δασμοφόρον εἶναι Πέρσῃσι. τούτους ὦν τοὺς ἄνδρας συμβουλεύω τοι μηδεμιῇ μηχανῇ ἄγειν ἐπὶ τοὺς πατέρας· καὶ γὰρ ἄνευ τούτων οἷοί τέ εἰμεν τῶν ἐχθρῶν κατυπέρτεροι γίνεσθαι. ἢ γάρ σφεας, ἢν ἕπωνται, δεῖ ἀδικωτάτους γίνεσθαι καταδουλουμένους τὴν μητρόπολιν, ἢ δικαιοτάτους συνελευθεροῦντας. ἀδικώτατοι μέν νυν γινόμενοι οὐδὲν κέρδος μέγα ἡμῖν προσβάλλουσι, δικαιότατοι δὲ γινόμενοι οἷοί τε δηλήσασθαι μεγάλως τὴν σὴν στρατιὴν γίνονται. ἐς θυμὸν ὦν βαλεῦ καὶ τὸ παλαιὸν ἔπος ὡς εὖ εἴρηται, τὸ “μὴ ἅμα ἀρχῇ πᾶν τέλος καταφαίνεσθαι.” ’ A WORLD OF HEROES",
+    totalMarks: 50,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "λέγει Ἀρτάβανος ........................................................ συμβουλίην ἔνδεξαι·",
+                      "marks": 7
+                },
+                {
+                      "id": "u-2",
+                      "text": "ἀναγκαίως γὰρ ..................................................................... εἶναι Πέρσῃσι.",
+                      "marks": 10
+                },
+                {
+                      "id": "u-3",
+                      "text": "τούτους ὦν ............................................................ κατυπέρτεροι γίνεσθαι.",
+                      "marks": 10
+                },
+                {
+                      "id": "u-4",
+                      "text": "ἢ γάρ σφεας ........................................... δικαιοτάτους συνελευθεροῦντας.",
+                      "marks": 6
+                },
+                {
+                      "id": "u-5",
+                      "text": "ἀδικώτατοι μέν ............................................................. στρατιὴν γίνονται.",
+                      "marks": 9
+                },
+                {
+                      "id": "u-6",
+                      "text": "ἐς θυμὸν.................................................................. τέλος καταφαίνεσθαι.” ’",
+                      "marks": 8
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "schemeGuidance": [
+                "(i) Translate into English. (50)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2016, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2016 Higher Level, p.5 — © State Examinations Commission.",
+    id: "agr-2016-hl-b-q3-i", topicId: "ancient-greek-4-3", conceptId: "agr-english-intellectual-into-revolution",
+    section: "Q3", questionRef: "2016 HL Section B Q3(i)",
+    questionText: "Translate into English:- ΜΗ. Ἰᾶσον, αἰτοῦμαί σε τῶν εἰρημένων συγγνώμον’ εἶναι· τὰς δ’ ἐμὰς ὀργὰς φέρειν εἰκός σ’, ἐπεὶ νῷν πόλλ’ ὑπείργασται φίλα. ἐγὼ δ’ ἐμαυτῇ διὰ λόγων ἀφικόμην κἀλοιδόρησα· ‘σχετλία, τί μαίνομαι καὶ δυσμεναίνω τοῖσι βουλεύουσιν εὖ, ἐχθρὰ δὲ γαίας κοιράνοις καθίσταμαι πόσει θ’, ὃς ἡμῖν δρᾷ τὰ συμφορώτατα, γήμας τύραννον καὶ κασιγνήτους τέκνοις ἐμοῖς φυτεύων; οὐκ ἀπαλλαχθήσομαι θυμοῦ; τί πάσχω, θεῶν ποριζόντων καλῶς; οὐκ εἰσὶ μέν μοι παῖδες, οἶδα δὲ χθόνα φεύγοντας ἡμᾶς καὶ σπανίζοντας φίλων;’ ταῦτ’ ἐννοήσασ’ ᾐσθόμην ἀβουλίαν πολλὴν ἔχουσα καὶ μάτην θυμουμένη. THE INTELLECTUAL REVOLUTION",
+    totalMarks: 50,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "Ἰᾶσον, αἰτοῦμαί ............................................................. ὑπείργασται φίλα.",
+                      "marks": 10
+                },
+                {
+                      "id": "u-2",
+                      "text": "ἐγὼ δ’ ....................................................................................... κἀλοιδόρησα·",
+                      "marks": 5
+                },
+                {
+                      "id": "u-3",
+                      "text": "‘σχετλία, τί ...................................................................................... πόσει θ’,",
+                      "marks": 9
+                },
+                {
+                      "id": "u-4",
+                      "text": "ὃς ἡμῖν ................................................................................... ἐμοῖς φυτεύων;",
+                      "marks": 7
+                },
+                {
+                      "id": "u-5",
+                      "text": "οὐκ ἀπαλλαχθήσομαι .................................................. ποριζόντων καλῶς;",
+                      "marks": 5
+                },
+                {
+                      "id": "u-6",
+                      "text": "οὐκ εἰσὶ ........................................................................ σπανίζοντας φίλων;’",
+                      "marks": 7
+                },
+                {
+                      "id": "u-7",
+                      "text": "ταῦτ’ ἐννοήσασ’ ................................................................ μάτην θυμουμένη.",
+                      "marks": 7
+                }
+          ],
+          "schemePages": [
+                5
+          ],
+          "schemeGuidance": [
+                "(i) Translate into English. (50)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2017, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Ancient Greek 2017 Higher Level — © State Examinations Commission.",
+    id: "agr-2017-hl-a-q1", topicId: "ancient-greek-4-0", conceptId: "agr-all-alone-because-bowl",
+    section: "Q1", questionRef: "2017 HL Section A Q1",
+    questionText: "Translate into Greek:- When the king was an old man, the citizens honoured him with a feast; for they said he was the wisest of rulers. They decided to give him a great jar of wine. Because they all loved the king very much, each citizen had to bring a bowl of wine and pour it into this jar. The king then sent a slave to fill a cup. On drinking, he discovered it was water and not wine; for each citizen said to himself, “If I alone give water, no one else will know.” feast: τὸ δεῖπνον (-ου). jar: ὁ πίθος (-ου). bowl: τὸ τρύβλιον (-ου). I pour: χέω. I fill: πληρόω. cup: ἡ κύλιξ (κύλικος).",
+    tariffModel: {"kind":"fixed"}, totalMarks: 50,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 50, unprinted: true },
+    ],
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": false,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "2017 HL Section A Q1",
+                "pages": [
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.045,
+                                  0.167797,
+                                  0.96,
+                                  0.31001
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC007ALP000EV",
+                "attribution": "SEC Ancient Greek 2017 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original allocation and guidance for this question only."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2017, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2017 Higher Level, p.3 — © State Examinations Commission.",
+    id: "agr-2017-hl-a-q2-i", topicId: "ancient-greek-4-2", conceptId: "agr-accusative-addition-almost-also",
+    section: "Q2", questionRef: "2017 HL Section A Q2(i)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(Pericles, having made his fellow citizens better rather than worse, was in the end put on trial. Socrates asks if other famous Athenian political leaders were also badly treated.) ἀλλὰ τόδε μοι εἰπέ, εἰ λέγονται Ἀθηναῖοι διὰ Περικλέα βελτίονες γεγονέναι, ἢ διαφθαρῆναι ὑπ’ ἐκείνου. τὸ μὲν γὰρ πρῶτον ηὐδοκίμει Περικλῆς καὶ οὐδεμίαν αἰσχρὰν δίκην κατεψηφίσαντο αὐτοῦ Ἀθηναῖοι, ὅτε χείρονες ἦσαν· ἐπειδὴ δὲ καλοὶ κἀγαθοὶ ἐγεγόνεσαν ὑπ’ αὐτοῦ, ἐπὶ τελευτῇ τοῦ βίου τοῦ Περικλέους, κλοπὴν αὐτοῦ κατεψηφίσαντο, ὀλίγου δὲ καὶ θανάτου ἐτίμησαν, ὡς πονηροῦ ὄντος. πάλιν δὲ λέγε μοι περὶ Κίμωνος· οὐκ ἐξωστράκισαν αὐτὸν οὗτοι οὓς ἐθεράπευεν, ἵνα δέκα ἐτῶν μὴ ἀκούσειαν αὐτου τῆς φωνῆς; καὶ Θεμιστοκλέα τὰ αὐτὰ ταῦτα ἐποίησαν καὶ φυγῇ προσεζημίωσαν; Μιλτιάδην δὲ τὸν Μαραθῶνι νικήσαντα εἰς τὸ βάραθρον ἐμβαλεῖν ἐψηφίσαντο, καὶ εἰ μὴ τότε πρύτανις ἐγένετο, αὐτὸν εἰςτὸ βάραθρον ἂν ἐνέβαλον; PLATO διαφθείρω: I corrupt. εὐδοκιμέω: I am of good repute. αἰσχρός: shameful. δίκη: charge. καταψηφίζομαι: I convict someone (Genitive Case) of something (Accusative Case). χείρων: worse. κλοπή: theft. ὀλίγου: almost. τιμάω: (+ Genitive Case): I pass a sentence of. πονηρός: wicked. ἐξοστρακίζω: I banish by ostracism. φυγή: exile. προσζημιόω: I punish in addition. βάραθρον: pit (into which criminals were thrown). πρύτανις: President of the Council.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "ἀλλὰ τόδε ……………………………………………………….ὑπ’ ἐκείνου.",
+                      "marks": 12
+                },
+                {
+                      "id": "u-2",
+                      "text": "τὸ μὲν γὰρ ……………………………………………………χείρους ἦσαν·",
+                      "marks": 14
+                },
+                {
+                      "id": "u-3",
+                      "text": "ἐπειδὴ δὲ καλοὶ ………………………………………..ὡς πονηροῦ ὄντος.",
+                      "marks": 20
+                },
+                {
+                      "id": "u-4",
+                      "text": "πάλιν δὲ …………………………………………………………τῆς φωνῆς;",
+                      "marks": 15
+                },
+                {
+                      "id": "u-5",
+                      "text": "καὶ Θεμιστοκλέα ……………………………………φυγῇ προσεζημίωσαν;",
+                      "marks": 9
+                },
+                {
+                      "id": "u-6",
+                      "text": "Μιλτιάδην δὲ ………………………………………………….ἂν ἐνέβαλον;",
+                      "marks": 20
+                }
+          ],
+          "schemePages": [
+                3
+          ],
+          "schemeGuidance": [
+                "A. (i)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2017, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2017 Higher Level, p.3 — © State Examinations Commission.",
+    id: "agr-2017-hl-a-q2-ii", topicId: "ancient-greek-4-2", conceptId: "agr-ally-along-athenians-case",
+    section: "Q2", questionRef: "2017 HL Section A Q2(ii)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(The Syracusans and Leontines are at war; in this conflict the other cities of Sicily ally themselves along tribal lines. The Athenians, for a number of reasons, help the Leontines.) τοῦ δ’ αὐτοῦ θέρους τελευτῶντος Ἀθηναῖοι εἴκοσι ναῦς ἔστειλαν ἐς Σικελίαν. οἱ γὰρ Συρακόσιοι καὶ Λεοντῖνοι ἐς πόλεμον ἀλλήλοις καθέστασαν. ξύμμαχοι δὲ τοῖς μὲν Συρακοσίοις ἦσαν αἱ ἄλλαι Δωρίδες πόλεις, αἵπερ καὶ τὸ πρῶτον ἀρχομένου τοῦ πολέμου πρὸς τὴν τῶν Λακεδαιμονίων ξυμμαχίαν ἐτάχθησαν· τοῖς δὲ Λεοντίνοις αἱ Χαλκιδικαὶ πόλεις ἦσαν ξύμμαχοι. ἀγγέλους οὖν ἐς τὰς Ἀθήνας πέμψαντες οἱ τῶν Λεοντίνων ξύμμαχοι, κατά τε παλαιὰν ξυμμαχίαν καὶ ὅτι Ἴωνες ἦσαν, πείθουσι τοὺς Ἀθηναίους πέμψαι σφίσι ναῦς· καὶ ἔπεμψαν αὐτὰς οἱ Ἀθηναῖοι τῆς μὲν οἰκειότητος προφάσει, βουλόμενοι μηδένα σῖτον ἐς τὴν Πελοπόννησον ἄγεσθαι ἀπο τῆς Σικελίας. πρόπειραν δ’ ἐποιοῦντο εἰ δυνατὰ εἴη τὰ ἐν τῇ Σικελίᾳ πράγματα σφίσι ὑποχείρια γενέσθαι. τὸν οὖν πόλεμον ἐποιοῦντο μετὰ τῶν ξυμμάχων. καὶ τὸ θέρος ἐτελεύτα. THUCYDIDES θέρος: summer. Δωρίς: Dorian. Χαλκιδικός: Chalcidian (i.e. founded by Ionian settlers from Chalcis). Ἴωνες: Ionians. οἰκειότης: relationship, kinship. προφάσις: pretext, pretence. πρόπειρα: trial, preliminary test. ὑποχείριος: (+ Dative Case): under the control of.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "τοῦ δ’ αὐτοῦ ………………………………………………… ἐς Σικελίαν.",
+                      "marks": 9
+                },
+                {
+                      "id": "u-2",
+                      "text": "οἱ γὰρ Συρακόσιοι ……………………………… ἀλλήλοις καθέστασαν.",
+                      "marks": 7
+                },
+                {
+                      "id": "u-3",
+                      "text": "ξύμμαχοι δὲ ………………………………………..ξυμμαχίαν ἐτάχθησαν·",
+                      "marks": 19
+                },
+                {
+                      "id": "u-4",
+                      "text": "τοῖς δὲ Λεοντίνοις …………………………………αἱ Χαλκιδικαὶ πόλεις.",
+                      "marks": 5
+                },
+                {
+                      "id": "u-5",
+                      "text": "ἐς οὖν τὰς ………………………………………………………σφίσι ναῦς·",
+                      "marks": 18
+                },
+                {
+                      "id": "u-6",
+                      "text": "καὶ ἔπεμψαν ………………………………………………….τῆς Σικελίας,",
+                      "marks": 14
+                },
+                {
+                      "id": "u-7",
+                      "text": "πρόπειραν…………………………………….……….ὑποχείρια γενέσθαι.",
+                      "marks": 9
+                },
+                {
+                      "id": "u-8",
+                      "text": "τὸν οὖν πόλεμον …………………………………………..θέρος ἐτελεύτα.",
+                      "marks": 9
+                }
+          ],
+          "schemePages": [
+                3
+          ],
+          "schemeGuidance": [
+                "A. (ii)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2017, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2017 Higher Level, p.4 — © State Examinations Commission.",
+    id: "agr-2017-hl-b-q2-i", topicId: "ancient-greek-4-2", conceptId: "agr-anger-angry-another-argos",
+    section: "Q2", questionRef: "2017 HL Section B Q2(i)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(At dinner Eurytus throws his drunken guest Heracles out of the house. When Heracles murders Eurytus’ son Iphitus in retaliation, Zeus punishes him by selling him into slavery.) δείπνοις δ’ ἡνίκ’ ἦν ᾠνωμένος, ἔρριψεν ἐκτὸς αὐτόν. ὧν ἔχων χόλον, ὡς ἵκετ’ αὖθις Ἴφιτος Τιρυνθίαν πρὸς κλειτύν, ἵππους νομάδας ἐξιχνοσκοπῶν, τότ’ ἄλλοσ’ αὐτὸν ὄμμα, θἠτέρᾳ δὲ νοῦν ἔχοντ’, ἀπ’ ἄκρας ἧκε πυργώδους πλακός. ἔργου δ’ ἕκατι τοῦδε μηνίσας ἄναξ, ὁ τῶν ἁπάντων Ζεὺς πατὴρ Ὀλύμπιος, πρατόν νιν ἐξέπεμψεν, οὐδ’ ἠνέσχετο, ὁθούνεκ’ αὐτὸν μοῦνον ἀνθρώπων δόλῳ ἔκτεινεν. εἰ γὰρ ἐμφανῶς ἠμύνατο, Ζεὺς τἂν συνέγνω ξὺν δίκῃ χειρουμένῳ· ὕβριν γὰρ οὐ στέργουσιν οὐδὲ δαίμονες. SOPHOCLES ἦν: the subject is Heracles. οἰνόομαι: I get drunk. ἔρριψεν: the subject is Eurytus. χόλος: anger. Τιρύνθιος: of Tiryns (city in Argos). κλειτύς: ridge. νομάς: roaming. ἐξιχνοσκοπέω: I seek by tracking. ἄλλοσ’ … θἠτέρᾳ …: in one direction … in another direction …. ἵημι: I hurl. πυργώδης: towering. πλάξ: platform. ἕκατι: (+ Genitive Case): on account of. μηνίω: I am angry. πρατός: for sale. ἀνέχομαι: I tolerate. ὁθούνεκα: because. ἀμύνομαι: I avenge myself. τἂν = τοι ἂν, “would surely have …” συγγιγνώσκω: (+ Dative Case): I pardon. χειρόομαι: I overpower him (Iphitus). ὕβρις: outrageous conduct. στέργω: I love.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "δείπνοις δ’ ……………………………………………………ἐκτὸς αὐτόν.",
+                      "marks": 10
+                },
+                {
+                      "id": "u-2",
+                      "text": "ὧν ἔχων ………………………………………….νομάδας ἐξιχνοσκοπῶν,",
+                      "marks": 16
+                },
+                {
+                      "id": "u-3",
+                      "text": "τότ’ ἄλλοσ’ ………………………………………….πυργώδους πλακός.",
+                      "marks": 16
+                },
+                {
+                      "id": "u-4",
+                      "text": "ἔργου δ’ ἕκατι ………………………………………….πατὴρ Ὀλύμπιος,",
+                      "marks": 15
+                },
+                {
+                      "id": "u-5",
+                      "text": "πρατόν νιν ………………………………………………….δόλῳ ἔκτεινεν.",
+                      "marks": 14
+                },
+                {
+                      "id": "u-6",
+                      "text": "εἰ γὰρ ……………………………………………………..δίκῃ χειρουμένῳ·",
+                      "marks": 12
+                },
+                {
+                      "id": "u-7",
+                      "text": "ὕβριν γὰρ ……………………………………………………οὐδὲ δαίμονες.",
+                      "marks": 7
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "schemeGuidance": [
+                "B. (i)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2017, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2017 Higher Level, p.4 — © State Examinations Commission.",
+    id: "agr-2017-hl-b-q2-ii", topicId: "ancient-greek-4-2", conceptId: "agr-absence-achilles-angry-arrow",
+    section: "Q2", questionRef: "2017 HL Section B Q2(ii)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(Patroclus expresses to Achilles his distress at the suffering of the Greek leaders in the absence from battle of Achilles and his Myrmidons. He questions the parentage which produced such a person.) “ὦ Ἀχιλεῦ, Πηλῆος υἱέ, μέγα φέρτατ’ Ἀχαιῶν, μὴ νεμέσα· τοῖον γὰρ ἄχος βεβίηκεν Ἀχαιούς. οἱ μὲν γὰρ δὴ πάντες, ὅσοι πάρος ἦσαν ἄριστοι, ἐν νηυσὶν κέαται βεβλημένοι οὐτάμενοί τε. βέβληται μὲν ὁ Τυδεΐδης κρατερὸς Διομήδης, οὔτασται δ’ ὁ Ὀδυσεὺς δουρικλυτὸς ἠδ’ Ἀγαμέμνων, βέβληται δὲ καὶ Εὐρύπυλος κατὰ μηρὸν ὀϊστῷ. νηλεές, οὐκ ἄρα σοί γε πατὴρ ἦν ἱππότα Πηλεὺς οὐδὲ Θέτις μήτηρ· γλαυκὴ δέ σε τίκτε θάλασσα πέτραι τ’ ἠλίβατοι, ὅτι τοι νόος ἐστὶν ἀπηνής.” HOMER φέρτατος: bravest. νεμεσάω: I am angry. ἄχος: pain. κέαται = κεῖνται. οὐτάω: I wound. δουρικλυτός: famed for the spear. μηρός: thigh. ὀϊστός: arrow. νηλεής: pitiless. ἱππότα = ἱππότης. γλαυκός: blue-green. ἠλίβατος: steep. ἀπηνής: harsh.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "“ὦ Ἀχιλεῦ, ………………………………………………………μὴ νεμέσα·",
+                      "marks": 11
+                },
+                {
+                      "id": "u-2",
+                      "text": "τοῖον γὰρ ………………………………………………βεβίηκεν Ἀχαιούς.",
+                      "marks": 6
+                },
+                {
+                      "id": "u-3",
+                      "text": "οἱ μὲν γὰρ …………………………………………………….οὐτάμενοί τε.",
+                      "marks": 18
+                },
+                {
+                      "id": "u-4",
+                      "text": "βέβληται μὲν …………………………………………κρατερὸς Διομήδης,",
+                      "marks": 7
+                },
+                {
+                      "id": "u-5",
+                      "text": "οὔτασται δ’ ………………………………………………ἠδ’ Ἀγαμέμνων,",
+                      "marks": 9
+                },
+                {
+                      "id": "u-6",
+                      "text": "βέβληται δὲ καὶ ………………………………………………μηρὸν ὀϊστῷ.",
+                      "marks": 9
+                },
+                {
+                      "id": "u-7",
+                      "text": "νηλεές, ………………………………………………………………..μήτηρ·",
+                      "marks": 14
+                },
+                {
+                      "id": "u-8",
+                      "text": "γλαυκὴ ……………………………………………………………..ἠλίβατοι",
+                      "marks": 10
+                },
+                {
+                      "id": "u-9",
+                      "text": "ὅτι τοι ………………………………………………………………ἀπηνής”",
+                      "marks": 6
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "schemeGuidance": [
+                "B. (ii)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2017, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2017 Higher Level, p.4 — © State Examinations Commission.",
+    id: "agr-2017-hl-a-q3-i", topicId: "ancient-greek-4-3", conceptId: "agr-english-intellectual-into-revolution",
+    section: "Q3", questionRef: "2017 HL Section A Q3(i)",
+    questionText: "Translate into English:- ἐπειδὴ δὲ οἱ ἄλλοι Ἀθηναῖοι προσέμισγον τῷ ζεύγματι, τῇ μὲν πρώτῃ ῥύμῃ ἐπιπλέοντες ἐκράτουν τῶν τεταγμένων νεῶν πρὸς αὐτῷ καὶ ἐπειρῶντο λύειν τὰς κλῄσεις· μετὰ δὲ τοῦτο πανταχόθεν σφίσι τῶν Συρακοσίων καὶ ξυμμάχων ἐπιφερομένων οὐ πρὸς τῷ ζεύγματι ἔτι μόνον ἡ ναυμαχία, ἀλλὰ καὶ κατὰ τὸν λιμένα ἐγίγνετο, καὶ ἦν καρτερὰ καὶ οἵα οὐχ ἑτέρα τῶν προτέρων. πολλὴ μὲν γὰρ ἑκατέροις προθυμία ἀπὸ τῶν ναυτῶν ἐς τὸ ἐπιπλεῖν ὁπότε κελευσθείη ἐγίγνετο, πολλὴ δὲ ἡ ἀντιτέχνησις τῶν κυβερνητῶν καὶ ἀγωνισμὸς πρὸς ἀλλήλους· οἵ τε ἐπιβάται ἐθεράπευον, ὁπότε προσπέσοι ναῦς νηί, μὴ λείπεσθαι τὰ ἀπὸ τοῦ καταστρώματος τῆς ἄλλης τέχνης· πᾶς τέ τις ἐν ᾧ προσετέτακτο αὐτὸς ἕκαστος ἠπείγετο πρῶτος φαίνεσθαι. THE INTELLECTUAL REVOLUTION",
+    totalMarks: 50,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "ἐπειδὴ δὲ ………………………………………………………τὰς κλῄσεις·",
+                      "marks": 11
+                },
+                {
+                      "id": "u-2",
+                      "text": "μετὰ δὲ τοῦτο ……………………………………………..τῶν προτέρων.",
+                      "marks": 15
+                },
+                {
+                      "id": "u-3",
+                      "text": "πολλὴ μὲν …………………………………………………πρὸς ἀλλήλους·",
+                      "marks": 11
+                },
+                {
+                      "id": "u-4",
+                      "text": "οἵ τε ἐπιβάται …………………………………………τῆς ἄλλης τέχνης·",
+                      "marks": 8
+                },
+                {
+                      "id": "u-5",
+                      "text": "πᾶς τέ τις ……………………………………………..πρῶτος φαίνεσθαι.",
+                      "marks": 5
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "schemeGuidance": [
+                "(i) Translate into English. (50)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2017, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2017 Higher Level, p.5 — © State Examinations Commission.",
+    id: "agr-2017-hl-b-q3-i", topicId: "ancient-greek-4-4", conceptId: "agr-english-heroes-into-translate",
+    section: "Q3", questionRef: "2017 HL Section B Q3(i)",
+    questionText: "Translate into English:- ΟΙ. σὺ πρὸς χάριν μὲν οὐκ ἐρεῖς, κλαίων δ’ ἐρεῖς. ΘΕ. μὴ δῆτα, πρὸς θεῶν, τὸν γέροντά μ’ αἰκίσῃ. ΟΙ. οὐχ ὡς τάχος τις τοῦδ’ ἀποστρέψει χέρας; ΘΕ. δύστηνος, ἀντὶ τοῦ; τί προσχρῄζων μαθεῖν; ΟΙ. τὸν παῖδ’ ἔδωκας τῷδ’ ὃν οὗτος ἱστορεῖ; ΘΕ. ἔδωκ’· ὀλέσθαι δ’ ὤφελον τῇδ’ ἡμέρᾳ. ΟΙ. ἀλλ’ ἐς τόδ’ ἥξεις μὴ λέγων γε τοὔνδικον. ΘΕ. πολλῷ γε μᾶλλον, ἢν φράσω, διόλλυμαι. ΟΙ. ἁνὴρ ὅδ’, ὡς ἔοικεν, ἐς τριβὰς ἐλᾷ. ΘΕ. οὐ δῆτ’ ἔγωγ’, ἀλλ’ εἶπον ὡς δοίην πάλαι. ΟΙ. πόθεν λαβών; οἰκεῖον, ἢ ’ξ ἄλλου τινός; ΘΕ. ἐμὸν μὲν οὐκ ἔγωγ’, ἐδεξάμην δέ του. ΟΙ. τίνος πολιτῶν τῶνδε κἀκ ποίας στέγης; ΘΕ. μὴ πρὸς θεῶν, μή, δέσποθ’, ἱστόρει πλέον. ΟΙ. ὄλωλας, εἴ σε ταῦτ’ ἐρήσομαι πάλιν. ΘΕ. τῶν Λαΐου τοίνυν τις ἦν γεννημάτων. A WORLD OF HEROES",
+    totalMarks: 50,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "σὺ πρὸς……………………………………………… προσχρῄζων μαθεῖν;",
+                      "marks": 13
+                },
+                {
+                      "id": "u-2",
+                      "text": "τὸν παῖδ’ ………………………………………………………...διόλλυμαι.",
+                      "marks": 13
+                },
+                {
+                      "id": "u-3",
+                      "text": "ἁνὴρ ὅδ’, …………………………………………………..ἐδεξάμην δέ του.",
+                      "marks": 12
+                },
+                {
+                      "id": "u-4",
+                      "text": "τίνος πολιτῶν …………………………………………… ἦν γεννημάτων.",
+                      "marks": 12
+                }
+          ],
+          "schemePages": [
+                5
+          ],
+          "schemeGuidance": [
+                "(i) Translate into English. (50)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2018, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Ancient Greek 2018 Higher Level — © State Examinations Commission.",
+    id: "agr-2018-hl-a-q1", topicId: "ancient-greek-4-0", conceptId: "agr-agree-agreed-all-always",
+    section: "Q1", questionRef: "2018 HL Section A Q1",
+    questionText: "Translate into Greek:- Theodorus was present when a sophist was speaking about the laws. “We should not make laws,” he said, “that seem good to the many. For the wise are always few, and fools many.” However Theodorus said that he did not agree, and that many who praised him did not really believe him. “Then let us vote,” answered the sophist. Soon it was clear that all the other citizens agreed with the sophist. Smiling, Theodorus said, “I am the winner; for the few are wiser than the many.” Theodorus: ὁ Θεόδωρος (–ου). sophist: ὁ σοφιστής (–οῦ). I agree with: ὁμολογέω (+ Dative Case). I vote: ψηφίζομαι.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 50,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 50, unprinted: true },
+    ],
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": false,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "2018 HL Section A Q1",
+                "pages": [
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.045,
+                                  0.174781,
+                                  0.96,
+                                  0.351772
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC007ALP000EV",
+                "attribution": "SEC Ancient Greek 2018 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original allocation and guidance for this question only."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2018, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2018 Higher Level, p.3 — © State Examinations Commission.",
+    id: "agr-2018-hl-a-q2-i", topicId: "ancient-greek-4-2", conceptId: "agr-agis-ashore-atalante-away",
+    section: "Q2", questionRef: "2018 HL Section A Q2(i)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(The Peloponnesian force, led by King Agis, turns back at the Isthmus of Corinth because of earthquakes. Flooding causes destruction at Orobiae on Euboea and at Atalante.) τοῦ δ’ ἐπιγιγνομένου θέρους Πελοποννήσιοι καὶ οἱ ξύμμαχοι μέχρι μὲν τοῦ Ἰσθμοῦ ἦλθον, ὡς ἐς τὴν Ἀττικὴν ἐσβαλοῦντες, Ἄγιδος τοῦ Ἀρχιδάμου ἡγουμένου, Λακεδαιμονίων βασιλέως. σεισμῶν δὲ γενομένων πολλῶν, ἀπετράποντο πάλιν καὶ οὐκ ἐγένετο ἐσβολή. καὶ περὶ τούτους τοὺς χρόνους, τῶν σεισμῶν κατεχόντων, ἐν Ὀροβίαις τῆς Εὐβοίας ἡ θάλασσα ἐπανελθοῦσα ἀπὸ τῆς τότε οὔσης γῆς καὶ κυματωθεῖσα ἐπῆλθε τῆς πόλεως μέρος τι, καὶ τὸ μὲν κατέκλυσε, τὸ δ’ ὑπενόστησε· καὶ θάλασσα νῦν ἐστι, πρότερον οὖσα γῆ. καὶ ἡ θάλασσα ἀνθρώπους διέφθειρεν, ὅσοι μὴ ἐδύναντο πρὸς τὰ μετέωρα ἀναφυγεῖν. καὶ περὶ Ἀταλάντην τὴν νῆσον παραπλησία γίγνεται ἐπίκλυσις· καὶ τοῦ τε φρουρίου τῶν Ἀθηναίων παρεῖλε καὶ δύο ναῦς ἀνειλκυσμένας κατέαξεν. THUCYDIDES κατέχω: I happen frequently. κυματόομαι: I rise in a wave. τὸ μὲν… τὸ δ’… : partly… partly. κατακλύζω: I flood. ὑπονοστέω: I sink back. τὰ μετέωρα: the high ground. παραπλήσιος: similar. ἐπίκλυσις: flood. φρούριον: fort. παραιρέω (+ Genitive Case): I take away part of. ἀνελκω: I drag ashore. κατάγνυμι: I shatter, wreck.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "τοῦ δ’ ἐπιγιγνομένου ........................... Λακεδαιμονίων βασιλέως.",
+                      "marks": 21
+                },
+                {
+                      "id": "u-2",
+                      "text": "σεισμῶν δὲ ............................................................... ἐγένετο ἐσβολή.",
+                      "marks": 9
+                },
+                {
+                      "id": "u-3",
+                      "text": "καὶ περὶ τούτους .............................................................. οὔσης γῆς",
+                      "marks": 15
+                },
+                {
+                      "id": "u-4",
+                      "text": "και `κυματωθεῖσα ................................................. τὸ δ’ ὑπενόστησε·",
+                      "marks": 9
+                },
+                {
+                      "id": "u-5",
+                      "text": "καὶ θάλασσα ........................................................................ οὖσα γῆ.",
+                      "marks": 6
+                },
+                {
+                      "id": "u-6",
+                      "text": "καὶ ἡ θάλασσα ........................................... τὰ μετέωρα ἀναφυγεῖν.",
+                      "marks": 12
+                },
+                {
+                      "id": "u-7",
+                      "text": "καὶ περὶ Ἀταλάντην ....................................... γίγνεται ἐπίκλυσις·",
+                      "marks": 7
+                },
+                {
+                      "id": "u-8",
+                      "text": "καὶ τοῦ τε .......................................................................... κατέαξεν.",
+                      "marks": 11
+                }
+          ],
+          "schemePages": [
+                3
+          ],
+          "schemeGuidance": [
+                "A. (i)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2018, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2018 Higher Level, p.4 — © State Examinations Commission.",
+    id: "agr-2018-hl-a-q2-ii", topicId: "ancient-greek-4-2", conceptId: "agr-after-being-between-blessed",
+    section: "Q2", questionRef: "2018 HL Section A Q2(ii)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(Zeus, Poseidon, and Pluto divide their fatherʼs kingdom between them. The system of reward and punishment after death is explained, but Zeus is told wrong judgments are being made.) ὥσπερ γὰρ Ὅμηρος λέγει, διενείμαντο τὴν ἀρχὴν ὁ Ζεὺς καὶ ὁ Ποσειδῶν καὶ ὁ Πλούτων, ἐπειδὴ παρὰ τοῦ πατρὸς παρέλαβον. ἦν οὖν νόμος ὅδε περὶ ἀνθρώπων ἐπὶ Κρόνου, καὶ ἀεὶ καὶ νῦν ἔτι ἔστιν ἐν θεοῖς. τῶν γὰρ ἀνθρώπων ὁ μὲν δικαίως καὶ ὁσίως τὸν βίον διελθών, ἐπειδὰν τελευτήσῃ, εἰς μακάρων νήσους ἀπιὼν οἰκεῖ ἐν πάσῃ εὐδαιμονίᾳ ἐκτὸς κακῶν· ὁ δὲ ἀδίκως καὶ ἀθέως τὸν βίον διελθὼν εἰς τὸ τῆς τίσεώς τε καὶ δίκης δεσμωτήριον, ὃ δὴ Τάρταρον καλοῦσι, ἔρχεται. τούτων δὲ δικασταὶ ζῶντες ἦσαν ζώντων, δικάζοντες ἐκείνῃ τῇ ἡμέρᾳ ᾗ μέλλοιεν τελευτᾶν, ὥστε κακῶς αἱ δίκαι πολλάκις ἐκρίνοντο. ὅ οὖν Πλούτων καὶ οἱ ἐπιμεληταὶ οἱ ἐκ μακάρων νήσων ἰόντες ἔλεγον πρὸς τὸν Δία ὅτι φοιτῷέν ἄνθρωποι ἑκατέρωσε ἀνάξιοι. PLATO διανέμομαι: I divide. ἐπί (+ Genitive Case): in the time of. ὁσίως: religiously. μάκαρ: blessed. τίσις: retribution. δεσμωτήριον: prison. μέλλω: I am about to. ἐπιμελητής: overseer. φοιτάω: I go. ἑκατέρωσε: to each place. ἀνάξιος: unworthy, undeserving.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "ὥσπερ γὰρ ....................................................... πατρὸς παρέλαβον.",
+                      "marks": 16
+                },
+                {
+                      "id": "u-2",
+                      "text": "ἦν οὖν νόμος ......................................................................... ἐν θεοῖς.",
+                      "marks": 11
+                },
+                {
+                      "id": "u-3",
+                      "text": "τῶν ἀνθρώπων ........................................................... ἐκτὸς κακῶν·",
+                      "marks": 19
+                },
+                {
+                      "id": "u-4",
+                      "text": "ὁ δὲ ἀδίκως ...........................................................καλοῦσι, ἔρχεται.",
+                      "marks": 13
+                },
+                {
+                      "id": "u-5",
+                      "text": "τούτων δὲ δικασταὶ .......................................... αἱ δίκαι ἐκρίνοντο.",
+                      "marks": 14
+                },
+                {
+                      "id": "u-6",
+                      "text": "ὅ οὖν Πλούτων ................................................. ἑκατέρωσε ἀνάξιοι.",
+                      "marks": 17
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "schemeGuidance": [
+                "A. (ii)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2018, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2018 Higher Level, p.4 — © State Examinations Commission.",
+    id: "agr-2018-hl-b-q2-i", topicId: "ancient-greek-4-2", conceptId: "agr-aegisthus-also-approaching-avenge",
+    section: "Q2", questionRef: "2018 HL Section B Q2(i)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(Orestes has killed Aegisthus. His sister Electra, seeing Clytaemnestra approaching, encourages the wavering Orestes to keep to their plan and kill their mother also.) ΗΛ. ἐπίσχες· ἐμβάλωμεν εἰς ἄλλον λόγον. ΟΡ. τί δ’; ἐκ Μυκηνῶν μῶν βοηδρόμους ὁρᾷς; ΗΛ. οὔκ, ἀλλὰ τὴν τεκοῦσαν ἥ μ’ ἐγείνατο. ΟΡ. τί δῆτα δρῶμεν; μητέρ’ ἦ φονεύσομεν; ΗΛ. μῶν σ’ οἶκτος εἷλε, μητρὸς ὡς εἶδες δέμας; ΟΡ. φεῦ· πῶς γὰρ κτάνω νιν, ἥ μ’ ἔθρεψε κἄτεκεν; ΗΛ. ὥσπερ πατέρα σὸν ἥδε κἀμὸν ὤλεσεν. ΟΡ. ὦ Φοῖβε, πολλήν γ’ ἀμαθίαν ἐθέσπισας ΗΛ. ὅπου δ’ Ἀπόλλων σκαιὸς ᾖ, τίνες σοφοί; ΟΡ. ὅστις μ’ ἔχρησας μητέρ’, ἣν οὐ χρή, κτανεῖν. ΗΛ. βλάπτῃ δὲ δὴ τί, πατρὶ τιμωρῶν σέθεν; ΟΡ. μητροκτόνος νῦν φεύξομαι, τόθ’ ἁγνὸς ὤν. EURIPIDES ἐπέχω: I stop, wait. ἐμβάλλω: I embark. μῶν: surely not? βοήδρομος: bringing help. οἶκτος: pity. δέμας: person. κἄτεκεν = καὶ ἔτεκεν. κἀμόν = καὶ ἐμόν. ἀμαθία: folly. θεσπίζω: I prophesy. σκαιός: foolish. ὅστις: “you (Phoebus) who.” χράω: I order by oracle. τιμωρέω (+ Dative Case): I avenge. τόθ’: formerly. ἁγνός: pure, guiltless.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "ἐπίσχες· ........................................................................ ἄλλον λόγον.",
+                      "marks": 8
+                },
+                {
+                      "id": "u-2",
+                      "text": "τί δ’; ..................................................................... βοηδρόμους ὁρᾷς;",
+                      "marks": 8
+                },
+                {
+                      "id": "u-3",
+                      "text": "οὔκ, ἀλλὰ .....................................................................ἥ μ’ ἐγείνατο.",
+                      "marks": 7
+                },
+                {
+                      "id": "u-4",
+                      "text": "τί δῆτα ........................................................................ ἦ φονεύσομεν;",
+                      "marks": 7
+                },
+                {
+                      "id": "u-5",
+                      "text": "μῶν σ’ ............................................................................. εἶδες δέμας;",
+                      "marks": 8
+                },
+                {
+                      "id": "u-6",
+                      "text": "φεῦ· ............................................................................ ἔθρεψε κἄτεκεν;",
+                      "marks": 8
+                },
+                {
+                      "id": "u-7",
+                      "text": "ὥσπερ πατέρα .......................................................... κἀμὸν ὤλεσεν.",
+                      "marks": 7
+                },
+                {
+                      "id": "u-8",
+                      "text": "ὦ Φοῖβε, ............................................................. ἀμαθίαν ἐθέσπισας",
+                      "marks": 7
+                },
+                {
+                      "id": "u-9",
+                      "text": "ὅπου δ’ ............................................................................ τίνες σοφοί;",
+                      "marks": 8
+                },
+                {
+                      "id": "u-10",
+                      "text": "ὅστις μ’ ........................................................................ χρή, κτανεῖν.",
+                      "marks": 7
+                },
+                {
+                      "id": "u-11",
+                      "text": "βλάπτῃ δὲ ................................................................ τιμωρῶν σέθεν;",
+                      "marks": 8
+                },
+                {
+                      "id": "u-12",
+                      "text": "μητροκτόνος ..................................................................... ἁγνὸς ὤν.",
+                      "marks": 7
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "schemeGuidance": [
+                "B. (i)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2018, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2018 Higher Level, p.4 — © State Examinations Commission.",
+    id: "agr-2018-hl-b-q2-ii", topicId: "ancient-greek-4-2", conceptId: "agr-abundance-achaean-achilles-agamemnon",
+    section: "Q2", questionRef: "2018 HL Section B Q2(ii)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(Agamemnon outlines the gifts and marriage prospects that Achilles can expect to have once the Greeks capture Troy and return home to Achaean Argos.) Τρωϊάδας δὲ γυναῖκας ἐείκοσιν αὐτὸς ἑλέσθω, αἵ κε μετ’ Ἀργείην Ἑλένην κάλλισται ἔωσιν. εἰ δέ κεν Ἄργος ἱκοίμεθ’ Ἀχαιϊκόν, οὖθαρ ἀρούρης, γαμβρός κέν μοι ἔοι· τίσω δέ μιν ἶσον Ὀρέστῃ, ὅς μοι τηλύγετος τρέφεται θαλίῃ ἔνι πολλῇ. τρεῖς δέ μοί εἰσι θύγατρες ἐνὶ μεγάρῳ ἐϋπήκτῳ, Χρυσόθεμις καὶ Λαοδίκη καὶ Ἰφιάνασσα, τάων ἥν κ’ ἐθέλῃσι φίλην ἀνάεδνον ἀγέσθω πρὸς οἶκον Πηλῆος· ἐγὼ δ’ ἐπὶ μείλια δώσω πολλὰ μάλ’, ὅσσ’ οὔ πώ τις ἑῇ ἐπέδωκε θυγατρί. HOMER ἐείκοσιν = εἴκοσι. ἑλέσθω: ʻlet him [i.e. Achilles] choose.’ οὖθαρ ἀρούρης: fertile ploughland. γαμβρός: son-in-law. τίω: I honour. τηλύγετος: cherished. θαλίη: abundance. μέγαρον: hall. ἐΰπηκτος: well built. ἀνάεδνος: without a bride-price. μείλια: dowry gifts.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "Τρωϊάδας δὲ ............................................................. αὐτὸς ἑλέσθω,",
+                      "marks": 9
+                },
+                {
+                      "id": "u-2",
+                      "text": "αἵ κε μετ’ ................................................................ κάλλισται ἔωσιν.",
+                      "marks": 9
+                },
+                {
+                      "id": "u-3",
+                      "text": "εἰ δέ κεν Ἄργος .............................................. γαμβρός κέν μοι ἔοι·",
+                      "marks": 14
+                },
+                {
+                      "id": "u-4",
+                      "text": "τίσω δέ μιν ............................................................. θαλίῃ ἔνι πολλῇ.",
+                      "marks": 13
+                },
+                {
+                      "id": "u-5",
+                      "text": "τρεῖς δέ μοί .......................................................... μεγάρῳ ἐϋπήκτῳ,",
+                      "marks": 9
+                },
+                {
+                      "id": "u-6",
+                      "text": "Χρυσόθεμις .............................................................. καὶ Ἰφιάνασσα,",
+                      "marks": 9
+                },
+                {
+                      "id": "u-7",
+                      "text": "τάων ἥν κ’ ........................................................ πρὸς οἶκον Πηλῆος·",
+                      "marks": 13
+                },
+                {
+                      "id": "u-8",
+                      "text": "ἐγὼ δ’ ἐπὶ ............................................................. ἐπέδωκε θυγατρί.",
+                      "marks": 14
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "schemeGuidance": [
+                "B. (ii)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2018, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2018 Higher Level, p.5 — © State Examinations Commission.",
+    id: "agr-2018-hl-a-q3-i", topicId: "ancient-greek-4-3", conceptId: "agr-english-intellectual-into-revolution",
+    section: "Q3", questionRef: "2018 HL Section A Q3(i)",
+    questionText: "Translate into English:- ὥστε οὐδ’ εἴ με νῦν ὑμεῖς ἀφίετε Ἀνύτῳ ἀπιστήσαντες, ὃς ἔφη ἢ τὴν ἀρχὴν οὐ δεῖν ἐμὲ δεῦρο εἰσελθεῖν ἤ, ἐπειδὴ εἰσῆλθον, οὐχ οἷόν τ’ εἶναι τὸ μὴ ἀποκτεῖναί με, λέγων πρὸς ὑμᾶς ὡς, εἰ διαφευξοίμην, ἤδη ὑμῶν οἱ ὑεῖς, ἐπιτηδεύοντες ἃ Σωκράτης διδάσκει, πάντες παντάπασι διαφθαρήσονται, — εἴ μοι πρὸς ταῦτα εἴποιτε· “ὦ Σώκρατες, νῦν μὲν Ἀνύτῳ οὐ πεισόμεθα ἀλλ’ ἀφίεμέν σε, ἐπὶ τούτῳ μέντοι, ἐφ’ ᾧτε μηκέτι ἐν ταύτῃ τῇ ζητήσει διατρίβειν μηδὲ φιλοσοφεῖν· ἐὰν δὲ ἁλῷς ἔτι τοῦτο πράττων, ἀποθανῇ” — εἰ οὖν με, ὅπερ εἶπον, ἐπὶ τούτοις ἀφίοιτε, εἴποιμ’ ἂν ὑμῖν ὅτι “ἐγὼ ὑμᾶς, ὦ ἄνδρες Ἀθηναῖοι, ἀσπάζομαι μὲν καὶ φιλῶ, πείσομαι δὲ μᾶλλον τῷ θεῷ ἢ ὑμῖν, καὶ ἕωσπερ ἂν ἐμπνέω καὶ οἷός τε ὦ, οὐ μὴ παύσωμαι φιλοσοφῶν.” THE INTELLECTUAL REVOLUTION",
+    totalMarks: 50,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "ὥστε οὐδ’ ................................................................... ἀποκτεῖναί με,",
+                      "marks": 10
+                },
+                {
+                      "id": "u-2",
+                      "text": "λέγων πρὸς ὑμᾶς ........................... παντάπασι διαφθαρήσονται,",
+                      "marks": 8
+                },
+                {
+                      "id": "u-3",
+                      "text": "— εἴ μοι πρὸς ταῦτα ........................................................... εἴποιτε·",
+                      "marks": 3
+                },
+                {
+                      "id": "u-4",
+                      "text": "“ὦ Σώκρατες, ....................................................... μηδὲ φιλοσοφεῖν·",
+                      "marks": 9
+                },
+                {
+                      "id": "u-5",
+                      "text": "ἐὰν δὲ ἁλῷς ....................................................................... ἀποθανῇ”",
+                      "marks": 5
+                },
+                {
+                      "id": "u-6",
+                      "text": "— εἰ οὖν με,......................................................... εἴποιμ’ ἂν ὑμῖν ὅτι",
+                      "marks": 5
+                },
+                {
+                      "id": "u-7",
+                      "text": "“ἐγὼ ὑμᾶς,................................................ παύσωμαι φιλοσοφῶν.”",
+                      "marks": 10
+                }
+          ],
+          "schemePages": [
+                5
+          ],
+          "schemeGuidance": [
+                "(i) Translate into English. (50)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2018, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2018 Higher Level, p.5 — © State Examinations Commission.",
+    id: "agr-2018-hl-b-q3-i", topicId: "ancient-greek-4-4", conceptId: "agr-english-heroes-into-translate",
+    section: "Q3", questionRef: "2018 HL Section B Q3(i)",
+    questionText: "Translate into English:- ἀλλ’ ὅτε δὴ τὸ τέταρτον ἐπὶ κρουνοὺς ἀφίκοντο, καὶ τότε δὴ χρύσεια πατὴρ ἐτίταινε τάλαντα, ἐν δὲ τίθει δύο κῆρε τανηλεγέος θανάτοιο, τὴν μὲν Ἀχιλλῆος, τὴν δ’ Ἕκτορος ἱπποδάμοιο, ἕλκε δὲ μέσσα λαβών· ῥέπε δ’ Ἕκτορος αἴσιμον ἦμαρ, ᾤχετο δ’ εἰς Ἀΐδαο, λίπεν δέ ἑ Φοῖβος Ἀπόλλων. Πηλεΐωνα δ’ ἵκανε θεὰ γλαυκῶπις Ἀθήνη, ἀγχοῦ δ’ ἱσταμένη ἔπεα πτερόεντα προσηύδα· “νῦν δὴ νῶι ἔολπα, Διῒ φίλε φαίδιμ’ Ἀχιλλεῦ, οἴσεσθαι μέγα κῦδος Ἀχαιοῖσι προτὶ νῆας, Ἕκτορα δῃώσαντε μάχης ἄατόν περ ἐόντα. οὔ οἱ νῦν ἔτι γ’ ἔστι πεφυγμένον ἄμμε γενέσθαι, οὐδ’ εἴ κεν μάλα πολλὰ πάθοι ἑκάεργος Ἀπόλλων προπροκυλινδόμενος πατρὸς Διὸς αἰγιόχοιο.” A WORLD OF HEROES",
+    totalMarks: 50,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "ἀλλ’ ὅτε ............................................................... ἐτίταινε τάλαντα,",
+                      "marks": 7
+                },
+                {
+                      "id": "u-2",
+                      "text": "ἐν δὲ τίθει ..................................................... Ἕκτορος ἱπποδάμοιο,",
+                      "marks": 7
+                },
+                {
+                      "id": "u-3",
+                      "text": "ἕλκε δὲ ................................................................. Φοῖβος Ἀπόλλων.",
+                      "marks": 7
+                },
+                {
+                      "id": "u-4",
+                      "text": "Πηλεΐωνα δ’ ......................................... ἔπεα πτερόεντα προσηύδα·",
+                      "marks": 7
+                },
+                {
+                      "id": "u-5",
+                      "text": "“νῦν δὴ νῶι .......................................................... ἄατόν περ ἐόντα.",
+                      "marks": 11
+                },
+                {
+                      "id": "u-6",
+                      "text": "οὔ οἱ νῦν ................................................................ Διὸς αἰγιόχοιο.”",
+                      "marks": 11
+                }
+          ],
+          "schemePages": [
+                5
+          ],
+          "schemeGuidance": [
+                "(i) Translate into English. (50)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Ancient Greek 2019 Higher Level — © State Examinations Commission.",
+    id: "agr-2019-hl-a-q1", topicId: "ancient-greek-4-0", conceptId: "agr-again-although-anything-back",
+    section: "Q1", questionRef: "2019 HL Section A Q1",
+    questionText: "Translate into Greek:- Once a thief learned that a farmer would lead his ox to the village, to sell it there. Taking a beautiful sandal, he put it on the road and waited. The farmer, although noticing the sandal, left it. “One sandal,” he said, “is not worth anything.” When he had gone, the thief took the sandal and, running through the trees, again put it on the road. The farmer, thinking that this was the second sandal, ran back to get the first. The thief then led off the ox. thief: ὁ κλέπτης. I sell: πωλέω. sandal: τὸ ὑπόδημα.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 50,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 50, unprinted: true },
+    ],
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": false,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "2019 HL Section A Q1",
+                "pages": [
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.045,
+                                  0.150807,
+                                  0.96,
+                                  0.271829
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC007ALP000EV",
+                "attribution": "SEC Ancient Greek 2019 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original allocation and guidance for this question only."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Ancient Greek 2019 Higher Level — © State Examinations Commission.",
+    id: "agr-2019-hl-a-q2-i", topicId: "ancient-greek-4-2", conceptId: "agr-astounded-being-case-catch",
+    section: "Q2", questionRef: "2019 HL Section A Q2(i)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(A king discovers his money is being mysteriously stolen from his secure chamber. He sets a trap to catch the thieves.) ὡς δὲ ἔτυχε ὁ βασιλεὺς ἀνοίξας τὸ οἴκημα, ἐθώμασε ἰδὼν τὰ ἀγγήϊα τῶν χρημάτων καταδεᾶ, τῶν τε σημάντρων ἐόντων σόων καὶ τοῦ οἰκήματος κεκληϊμένου. ὡς δὲ αὐτῷ καὶ δὶς καὶ τρὶς ἀνοίξαντι αἰεὶ ἐλάσσω ἐφαίνετο τὰ χρήματα, ἐποίησε τάδε· πάγας προσέταξε ἐργάσασθαι καὶ ταύτας περὶ τὰ ἀγγήϊα στῆσαι. τῶν δὲ φωρῶν ἐλθόντων καὶ ἐσδύντος τοῦ ἑτέρου αὐτῶν, ἐπεὶ πρὸς ἀγγήϊον προσῆλθε, ἰθέως τῇ πάγῃ ἐνείχετο. ὡς δὲ ἔγνω ἐν οἵῳ κακῷ ἦν, ἐκέλευσε τὸν ἀδελφεὸν ἀποταμεῖν τὴν κεφαλήν, ὅκως μὴ αὐτὸς ὀφθεὶς καὶ γνωρισθεὶς ἀπολέσῃ κἀκεῖνον. αὐτῷ δὲ ἔδοξε εὖ λέγειν, καὶ ἐποίησε πεισθεὶς ταῦτα, καὶ ἀπῆλθε φέρων τὴν κεφαλὴν τοῦ ἀδελφεοῦ. ὡς δὲ ἡμέρη ἐγένετο, ἐσελθὼν ὁ βασιλεὺς ἐς τὸ οἴκημα ἐκπεπληγμένος ἦν ὁρέων τὸ σῶμα τοῦ φωρός, τὸ δὲ οἴκημα οὔτε ἔσοδον οὔτε ἔκδυσιν οὐδεμίαν ἔχον. HERODOTUS οἴκημα: chamber. καταδεής (+ Genitive Case): lacking. ἀγγήϊον: vessel, container. σήμαντρον: seal. κληΐω: I shut. πάγη: snare, trap. προστάσσω: I command. φώρ: thief. ἐσδύνω: I crawl inside. ἰθέως: at once. γνωρίζω: I recognise. κἀκεῖνον = καὶ ἐκεῖνον. ἐκπεπληγμένος: astounded. ἔκδυσις:exit.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 90,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 90, unprinted: true },
+    ],
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": false,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "2019 HL Section A Q2(i)",
+                "pages": [
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.045,
+                                  0.531544,
+                                  0.96,
+                                  0.652565
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC007ALP000EV",
+                "attribution": "SEC Ancient Greek 2019 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original allocation and guidance for this question only."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Ancient Greek 2019 Higher Level — © State Examinations Commission.",
+    id: "agr-2019-hl-a-q2-ii", topicId: "ancient-greek-4-2", conceptId: "agr-acquire-against-allow-allowed",
+    section: "Q2", questionRef: "2019 HL Section A Q2(ii)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(At Athens the Thirty Tyrants take measures to acquire money. They turn against Theramenes when he refuses to join them in their unjust conduct.) τούτων δὲ γενομένων, ὡς ἐξὸν ἤδη αὐτοῖς ποιεῖν ὅ τι βούλοιντο, πολλοὺς μὲν ἔχθρας ἕνεκα ἀπέκτεινον, πολλοὺς δὲ χρημάτων. ἔδοξε δ’ αὐτοῖς, ἵνα ἔχοιεν χρήματα τοῖς φρουροῖς διδόναι, τοὺς μετοίκους λαβεῖν, καὶ αὐτοὺς μὲν ἀποκτεῖναι, τὰ δὲ χρήματα αὐτῶν ἀποσημήνασθαι. ἐκέλευον δὲ καὶ τὸν Θηραμένην λαβεῖν ὅντινα τῶν μετοίκων βούλοιτο. ὁ δ’ ἀπεκρίνατο· “ἀλλ’ οὐ δοκεῖ μοι,” ἔφη, “καλὸν εἶναι τοὺς φάσκοντας βελτίστους εἶναι ἀδικώτερα τῶν συκοφαντῶν ποιεῖν. ἐκεῖνοι μὲν γὰρ παρ’ ὧν χρήματα λαμβάνοιεν ζῆν εἴων, ἡμεῖς δὲ ἀποκτενοῦμεν τοὺς μηδὲν ἀδικοῦντας, ἵνα χρήματα λαμβάνωμεν.” οἱ δ’ ἐπιβουλεύουσιν αὐτῷ, καὶ πρὸς τοὺς βουλευτὰς ἄλλος πρὸς ἄλλον διέβαλλον αὐτόν. καὶ παραγγείλαντες νεανίσκοις οἳ ἐδόκουν θρασύτατοι εἶναι παραγένεσθαι ξιφίδια ἔχουσιν, συνέλεξαν τὴν βουλήν. XENOPHON ἔξεστι ( + Dative Case): it is allowed. ἔχθρα: hatred. φρουρός: watcher, guard. μέτοικος: immigrant. ἀποσημαίνομαι: I confiscate. φάσκω: I claim. συκοφάντης: informer. ἐάω: I allow, let. ἐπιβουλεύω (+ Dative Case): I plot against. βουλευτής: councillor. διαβάλλω: I slander. θρασύς: daring. ξιφίδιον: dagger. συλλέγω: I call a meeting of.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 90,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 90, unprinted: true },
+    ],
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": false,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "2019 HL Section A Q2(ii)",
+                "pages": [
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.045,
+                                  0.687102,
+                                  0.96,
+                                  0.808123
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC007ALP000EV",
+                "attribution": "SEC Ancient Greek 2019 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original allocation and guidance for this question only."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Ancient Greek 2019 Higher Level — © State Examinations Commission.",
+    id: "agr-2019-hl-b-q2-i", topicId: "ancient-greek-4-2", conceptId: "agr-achilles-armour-ask-bitterly",
+    section: "Q2", questionRef: "2019 HL Section B Q2(i)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(Peleus, father of Achilles, bitterly rebukes Menelaus for causing death and sorrow to so many Greeks for the sake of his wife Helen, and surviving unscathed himself.) κἄπειτ’ ἐκείνης οὕνεκ’ Ἑλλήνων ὄχλον τοσόνδ’ ἀθροίσας ἤγαγες πρὸς Ἴλιον; ψυχὰς δὲ πολλὰς κἀγαθὰς ἀπώλεσας, παίδων τ’ ἄπαιδας γραῦς ἔθηκας ἐν δόμοις, πολιούς τ’ ἀφείλου πατέρας εὐγενῆ τέκνα. ὧν εἷς ἐγὼ δύστηνος· αὐθέντην δέ σε μιάστορ’ ὥς τιν’ ἐσδέδορκ’ Ἀχιλλέως. ὃς οὐδὲ τρωθεὶς ἦλθες ἐκ Τροίας μόνος, κάλλιστα τεύχη δ’ ἐν καλοῖσι σάγμασιν ὅμοι’ ἐκεῖσε δεῦρό τ’ ἤγαγες πάλιν. Ἑλένην ἔρεσθαι χρῆν τάδ , ἥτις ἐκ δόμων τὸν σὸν λιποῦσα Φίλιον ἐξεκώμασε νεανίου μετ’ ἀνδρὸς εἰς ἄλλην χθόνα. EURIPIDES κἄπειτ’ = καὶ ἔπειτα. ἐκείνης: i.e. Helen. ὄχλος: crowd, mass. ἀθροίζω: I gather together. κἀγαθάς = καὶ ἀγαθάς. γραῦς: old woman. πολιός: grey-haired. αὐθέντης: murderer. μιάστωρ: pollution, polluted fiend. ἐσδέρκομαι: I look upon. τιτρώσκω: I wound. τεύχη: armour. σάγμα: covering. ὅμοιος: in the same condition. ἔρομαι: I ask. Φίλιος: hearth. ἐκκωμάζω: I rush joyfully.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 90,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 90, unprinted: true },
+    ],
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": false,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "2019 HL Section B Q2(i)",
+                "pages": [
+                      4
+                ],
+                "regions": [
+                      {
+                            "p": 4,
+                            "r": [
+                                  0.045,
+                                  0.134774,
+                                  0.96,
+                                  0.255795
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC007ALP000EV",
+                "attribution": "SEC Ancient Greek 2019 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original allocation and guidance for this question only."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Ancient Greek 2019 Higher Level — © State Examinations Commission.",
+    id: "agr-2019-hl-b-q2-ii", topicId: "ancient-greek-4-2", conceptId: "agr-all-alone-ambush-boreas",
+    section: "Q2", questionRef: "2019 HL Section B Q2(ii)",
+    stem: "Translate into English one passage from Section A and one passage from Section B:-",
+    questionText: "(The speaker tells of a raid where he was lying in ambush with other Greeks. As the night turned cold, he regretted that he — unlike his comrades — had not brought a cloak.) ἡγείσθην δ’ Ὀδυσεύς τε καὶ Ἀτρείδης Μενέλαος· τοῖσι δ’ ἅμα τρίτος ἦρχον ἐγών· αὐτοὶ γὰρ ἄνωγον. ἀλλ’ ὅτε δή ῥ ἱκόμεσθα ποτὶ πτόλιν αἰπύ τε τεῖχος, ἡμεῖς μὲν περὶ ἄστυ κατὰ ῥωπήϊα πυκνά κείμεθα. νὺξ δ’ ἄρ’ ἐπῆλθε κακή, Βορέαο πεσόντος, πηγυλίς· αὐτὰρ ὕπερθε χιὼν γένετ’ ἠΰτε πάχνη. ἔνθ’ ἄλλοι πάντες χλαίνας ἔχον ἠδὲ χιτῶνας, εὗδον δ’ εὔκηλοι, σάκεσιν εἰλυμένοι ὤμους· αὐτὰρ ἐγὼ χλαῖναν μὲν ἰὼν ἑτάροισιν ἔλειπον ἀφραδίῃς, ἐπεὶ οὐκ ἐφάμην ῥιγωσέμεν ἔμπης, ἀλλ’ ἑπόμην σάκος οἶον ἔχων καὶ ζῶμα φαεινόν. HOMER ἡγείσθην: they led. ἦρχον: I was a leader. ἄνωγα: I order. αἰπύς: steep. ῥωπήϊα: bushes. πυκνός: dense. Βορέης: Boreas (the north wind). πηγυλίς: frosty. χιών: snow. ἠΰτε: like. πάχνη: hoar frost. χλαῖνα: cloak. εὔκηλος: at ease. σάκος: shield. εἰλυμένος: covered. ἀφραδίαι: folly. ῥιγόω: I feel cold. ἔμπης: even so, all the same. οἶος: alone, only. ζῶμα: loincloth. φαεινός: shining, splendid.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 90,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 90, unprinted: true },
+    ],
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": false,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "2019 HL Section B Q2(ii)",
+                "pages": [
+                      4
+                ],
+                "regions": [
+                      {
+                            "p": 4,
+                            "r": [
+                                  0.045,
+                                  0.340498,
+                                  0.96,
+                                  0.46152
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC007ALP000EV",
+                "attribution": "SEC Ancient Greek 2019 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original allocation and guidance for this question only."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Ancient Greek 2019 Higher Level — © State Examinations Commission.",
+    id: "agr-2019-hl-a-q3-i", topicId: "ancient-greek-4-4", conceptId: "agr-english-heroes-into-translate",
+    section: "Q3", questionRef: "2019 HL Section A Q3(i)",
+    questionText: "Translate into English:- Ξέρξης δέ, ἐπεὶ ἠριθμήθη τε καὶ διετάχθη ὁ στρατός, ἐπεθύμησε αὐτός σφεας διεξελάσας θεήσασθαι. μετὰ δὲ ἐποίεε ταῦτα καί, διεξελαύνων ἐπὶ ἅρματος παρὰ ἔθνος ἓν ἕκαστον, ἐπυνθάνετο, καὶ ἀπέγραφον οἱ γραμματισταί, ἕως ἐξ ἐσχάτων ἐς ἔσχατα ἀπίκετο καὶ τῆς ἵππου καὶ τοῦ πεζοῦ. ὡς δὲ ταῦτά οἱ ἐπεποίητο, τῶν νεῶν κατελκυσθεισέων ἐς θάλασσαν, ἐνθαῦτα ὁ Ξέρξης, μετεκβὰς ἐκ τοῦ ἅρματος ἐς νέα Σιδωνίην, ἵζετο ὑπὸ σκηνῇ χρυσέῃ καὶ παρέπλεε παρὰ τὰς πρῴρας τῶν νεῶν, ἐπειρωτῶν τε ἑκάστας ὁμοίως καὶ τὸν πεζὸν καὶ ἀπογραφόμενος. τὰς δὲ νέας οἱ ναύαρχοι, ἀναγαγόντες ὅσον τε τέσσερα πλέθρα ἀπὸ τοῦ αἰγιαλοῦ, ἀνεκώχευον, τὰς πρῷρας ἐς γῆν τρέψαντες πάντες μετωπηδὸν καὶ ἐξοπλίσαντες τοὺς ἐπιβάτας ὡς ἐς πόλεμον. ὁ δ’ ἐντὸς τῶν πρῳρέων πλέων ἐθηεῖτο καὶ τοῦ αἰγιαλοῦ. A WORLD OF HEROES",
+    tariffModel: {"kind":"fixed"}, totalMarks: 50,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 50, unprinted: true },
+    ],
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": false,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "2019 HL Section A Q3(i)",
+                "pages": [
+                      4
+                ],
+                "regions": [
+                      {
+                            "p": 4,
+                            "r": [
+                                  0.045,
+                                  0.547292,
+                                  0.96,
+                                  0.633468
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC007ALP000EV",
+                "attribution": "SEC Ancient Greek 2019 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original allocation and guidance for this question only."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Ancient Greek 2019 Higher Level — © State Examinations Commission.",
+    id: "agr-2019-hl-b-q3-i", topicId: "ancient-greek-4-3", conceptId: "agr-english-intellectual-into-revolution",
+    section: "Q3", questionRef: "2019 HL Section B Q3(i)",
+    questionText: "Translate into English:- κἀν τῷδ’ ἀγὼν μέγιστος, ἢ κακὸν λαβεῖν ἢ χρηστόν. οὐ γὰρ εὐκλεεῖς ἀπαλλαγαὶ γυναιξίν, οὐδ’ οἷόν τ’ ἀνήνασθαι πόσιν. ἐς καινὰ δ’ ἤθη καὶ νόμους ἀφιγμένην δεῖ μάντιν εἶναι, μὴ μαθοῦσαν οἴκοθεν, ὅπως μάλιστα χρήσεται ξυνευνέτῃ. κἂν μὲν τάδ’ ἡμῖν ἐκπονουμέναισιν εὖ πόσις ξυνοικῇ, μὴ βίᾳ φέρων ζυγόν, ζηλωτὸς αἰών· εἰ δὲ μή, θανεῖν χρεών. ἀνὴρ δ’, ὅταν τοῖς ἔνδον ἄχθηται ξυνών, ἔξω μολὼν ἔπαυσε καρδίαν ἄσης· ἡμῖν δ’ ἀνάγκη πρὸς μίαν ψυχὴν βλέπειν. λέγουσι δ’ ἡμᾶς ὡς ἀκίνδυνον βίον ζῶμεν κατ’ οἴκους, οἳ δὲ μάρνανται δορί· κακῶς φρονοῦντες· ὡς τρὶς ἂν παρ’ ἀσπίδα στῆναι θέλοιμ’ ἂν μᾶλλον ἢ τεκεῖν ἅπαξ. THE INTELLECTUAL REVOLUTION",
+    tariffModel: {"kind":"fixed"}, totalMarks: 50,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 50, unprinted: true },
+    ],
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": false,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "2019 HL Section B Q3(i)",
+                "pages": [
+                      5
+                ],
+                "regions": [
+                      {
+                            "p": 5,
+                            "r": [
+                                  0.045,
+                                  0.118384,
+                                  0.96,
+                                  0.256793
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC007ALP000EV",
+                "attribution": "SEC Ancient Greek 2019 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original allocation and guidance for this question only."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "No marking scheme: the SEC published none for Ancient Greek 2021 Higher Level. Question quoted from the SEC examination paper — © State Examinations Commission.",
+    id: "agr-2021-hl-a-q1", topicId: "ancient-greek-4-0", conceptId: "agr-able-although-army-asked",
+    section: "Q1", questionRef: "2021 HL Section A Q1",
+    questionText: "Translate into Greek:- Messengers said that the enemy were coming with a very large army. For a long time the citizens deliberated. “Must we stay here and fight,” they asked, “or flee and give our city to the enemy?” Finally they decided to obey the wisest of the citizens. “Although loving our city,” he said, “let us leave it. Send the women and children to the islands. We ourselves must go onto the ships, in order to fight the enemy by sea. For only if we leave our city will we be able to save it.” I deliberate: βουλεύομαι.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 50,
+    noScheme: true,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The SEC published no marking scheme for this paper.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "No marking scheme: the SEC published none for Ancient Greek 2021 Higher Level. Question quoted from the SEC examination paper — © State Examinations Commission.",
+    id: "agr-2021-hl-b-q1-a", topicId: "ancient-greek-4-1", conceptId: "agr-armenian-command-cyrus-messenger",
+    section: "Q1", questionRef: "2021 HL Section B Q1(a)",
+    stem: "Read the following passage and answer, in English, all the questions which follow:- (Cyrus the Great, king of Persia, is about to lead his army against the Armenian king, who has not kept his promises. But first Cyrus sends him a message.) Κῦρος δ’ ἄγγελον προύπεμπε πρὸς τὸν Ἀρμένιον, εἰπὼν αὐτῷ λέγειν ὧδε· ʻ “Κῦρος, ὦ Ἀρμένιε, κελεύει σε ὡς τάχιστα φέρειν καὶ τὸν δασμὸν καὶ τὸ στράτευμα.” ἢν δ’ ἐρωτᾷ ὅπου εἰμί, λέγε τὰ ἀληθῆ, ὅτι ἐπὶ τοῖς ὁρίοις. ἢν δ’ ἐρωτᾷ εἰ καὶ αὐτὸς ἔρχομαι, λέγε καὶ ἐνταῦθα τὰ ἀληθῆ, ὅτι οὐκ οἶσθα. ἐὰν δὲ πυνθάνηται ὁπόσοι ἐσμέν, συμπέμπειν τινὰ κέλευε καὶ μαθεῖν.ʼ τὸν μὲν δὴ ἄγγελον ἔπεμψε, νομίζων φιλικώτερον οὕτως εἶναι ἢ μὴ προειπόντα πορεύεσθαι. ὁ δὲ Ἀρμένιος, ὡς ἤκουσε τοῦ ἀγγέλου τὰ παρὰ Κύρου, ἐξεπλάγη, ἐννοήσας ὅτι αὐτὸς ἀδικοίη καὶ τὸν δασμὸν καὶ τὸ στράτευμα οὐ πέμπων. ἁθροίζων οὖν τὴν ἑαυτοῦ δύναμιν, ἔπεμπεν εἰς τὰ ὄρη τὸν νεώτερον υἱὸν καὶ τὰς γυναῖκας (τήν τε ἑαυτοῦ καὶ τὴν τοῦ υἱοῦ), καὶ τὰς θυγατέρας· καὶ κόσμον δὲ καὶ κατασκευὴν τὴν πλείστου ἀξίαν συναπέπεμπε, προπομποὺς δοὺς αὐτοῖς. Ἀρμένιος: Armenian. δασμός: tribute. τὰ ὅρια: the frontier. φιλικός: friendly. ἐκπλήσσω: I strike with panic. ἐννοέω: I consider, reflect. ἁθροίζω: I muster, collect. κόσμος: jewellery. κατασκευή: furniture. προπομπός: escort, protector.",
+    questionText: "What command is the messenger to give to the Armenian from Cyrus?",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    noScheme: true,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The SEC published no marking scheme for this paper.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "No marking scheme: the SEC published none for Ancient Greek 2021 Higher Level. Question quoted from the SEC examination paper — © State Examinations Commission.",
+    id: "agr-2021-hl-b-q1-b", topicId: "ancient-greek-4-1", conceptId: "agr-armenian-asks-coming-cyrus",
+    section: "Q1", questionRef: "2021 HL Section B Q1(b)",
+    stem: "Read the following passage and answer, in English, all the questions which follow:- (Cyrus the Great, king of Persia, is about to lead his army against the Armenian king, who has not kept his promises. But first Cyrus sends him a message.) Κῦρος δ’ ἄγγελον προύπεμπε πρὸς τὸν Ἀρμένιον, εἰπὼν αὐτῷ λέγειν ὧδε· ʻ “Κῦρος, ὦ Ἀρμένιε, κελεύει σε ὡς τάχιστα φέρειν καὶ τὸν δασμὸν καὶ τὸ στράτευμα.” ἢν δ’ ἐρωτᾷ ὅπου εἰμί, λέγε τὰ ἀληθῆ, ὅτι ἐπὶ τοῖς ὁρίοις. ἢν δ’ ἐρωτᾷ εἰ καὶ αὐτὸς ἔρχομαι, λέγε καὶ ἐνταῦθα τὰ ἀληθῆ, ὅτι οὐκ οἶσθα. ἐὰν δὲ πυνθάνηται ὁπόσοι ἐσμέν, συμπέμπειν τινὰ κέλευε καὶ μαθεῖν.ʼ τὸν μὲν δὴ ἄγγελον ἔπεμψε, νομίζων φιλικώτερον οὕτως εἶναι ἢ μὴ προειπόντα πορεύεσθαι. ὁ δὲ Ἀρμένιος, ὡς ἤκουσε τοῦ ἀγγέλου τὰ παρὰ Κύρου, ἐξεπλάγη, ἐννοήσας ὅτι αὐτὸς ἀδικοίη καὶ τὸν δασμὸν καὶ τὸ στράτευμα οὐ πέμπων. ἁθροίζων οὖν τὴν ἑαυτοῦ δύναμιν, ἔπεμπεν εἰς τὰ ὄρη τὸν νεώτερον υἱὸν καὶ τὰς γυναῖκας (τήν τε ἑαυτοῦ καὶ τὴν τοῦ υἱοῦ), καὶ τὰς θυγατέρας· καὶ κόσμον δὲ καὶ κατασκευὴν τὴν πλείστου ἀξίαν συναπέπεμπε, προπομποὺς δοὺς αὐτοῖς. Ἀρμένιος: Armenian. δασμός: tribute. τὰ ὅρια: the frontier. φιλικός: friendly. ἐκπλήσσω: I strike with panic. ἐννοέω: I consider, reflect. ἁθροίζω: I muster, collect. κόσμος: jewellery. κατασκευή: furniture. προπομπός: escort, protector.",
+    questionText: "How should the messenger respond if the Armenian asks where Cyrus is and if he is coming in person?",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    noScheme: true,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The SEC published no marking scheme for this paper.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "No marking scheme: the SEC published none for Ancient Greek 2021 Higher Level. Question quoted from the SEC examination paper — © State Examinations Commission.",
+    id: "agr-2021-hl-b-q1-c", topicId: "ancient-greek-4-1", conceptId: "agr-armenian-cyrus-know-many",
+    section: "Q1", questionRef: "2021 HL Section B Q1(c)",
+    stem: "Read the following passage and answer, in English, all the questions which follow:- (Cyrus the Great, king of Persia, is about to lead his army against the Armenian king, who has not kept his promises. But first Cyrus sends him a message.) Κῦρος δ’ ἄγγελον προύπεμπε πρὸς τὸν Ἀρμένιον, εἰπὼν αὐτῷ λέγειν ὧδε· ʻ “Κῦρος, ὦ Ἀρμένιε, κελεύει σε ὡς τάχιστα φέρειν καὶ τὸν δασμὸν καὶ τὸ στράτευμα.” ἢν δ’ ἐρωτᾷ ὅπου εἰμί, λέγε τὰ ἀληθῆ, ὅτι ἐπὶ τοῖς ὁρίοις. ἢν δ’ ἐρωτᾷ εἰ καὶ αὐτὸς ἔρχομαι, λέγε καὶ ἐνταῦθα τὰ ἀληθῆ, ὅτι οὐκ οἶσθα. ἐὰν δὲ πυνθάνηται ὁπόσοι ἐσμέν, συμπέμπειν τινὰ κέλευε καὶ μαθεῖν.ʼ τὸν μὲν δὴ ἄγγελον ἔπεμψε, νομίζων φιλικώτερον οὕτως εἶναι ἢ μὴ προειπόντα πορεύεσθαι. ὁ δὲ Ἀρμένιος, ὡς ἤκουσε τοῦ ἀγγέλου τὰ παρὰ Κύρου, ἐξεπλάγη, ἐννοήσας ὅτι αὐτὸς ἀδικοίη καὶ τὸν δασμὸν καὶ τὸ στράτευμα οὐ πέμπων. ἁθροίζων οὖν τὴν ἑαυτοῦ δύναμιν, ἔπεμπεν εἰς τὰ ὄρη τὸν νεώτερον υἱὸν καὶ τὰς γυναῖκας (τήν τε ἑαυτοῦ καὶ τὴν τοῦ υἱοῦ), καὶ τὰς θυγατέρας· καὶ κόσμον δὲ καὶ κατασκευὴν τὴν πλείστου ἀξίαν συναπέπεμπε, προπομποὺς δοὺς αὐτοῖς. Ἀρμένιος: Armenian. δασμός: tribute. τὰ ὅρια: the frontier. φιλικός: friendly. ἐκπλήσσω: I strike with panic. ἐννοέω: I consider, reflect. ἁθροίζω: I muster, collect. κόσμος: jewellery. κατασκευή: furniture. προπομπός: escort, protector.",
+    questionText: "What should the messenger say if the Armenian wants to know how many men Cyrus has?",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    noScheme: true,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The SEC published no marking scheme for this paper.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "No marking scheme: the SEC published none for Ancient Greek 2021 Higher Level. Question quoted from the SEC examination paper — © State Examinations Commission.",
+    id: "agr-2021-hl-b-q1-d", topicId: "ancient-greek-4-1", conceptId: "agr-armenian-cyrus-message-send",
+    section: "Q1", questionRef: "2021 HL Section B Q1(d)",
+    stem: "Read the following passage and answer, in English, all the questions which follow:- (Cyrus the Great, king of Persia, is about to lead his army against the Armenian king, who has not kept his promises. But first Cyrus sends him a message.) Κῦρος δ’ ἄγγελον προύπεμπε πρὸς τὸν Ἀρμένιον, εἰπὼν αὐτῷ λέγειν ὧδε· ʻ “Κῦρος, ὦ Ἀρμένιε, κελεύει σε ὡς τάχιστα φέρειν καὶ τὸν δασμὸν καὶ τὸ στράτευμα.” ἢν δ’ ἐρωτᾷ ὅπου εἰμί, λέγε τὰ ἀληθῆ, ὅτι ἐπὶ τοῖς ὁρίοις. ἢν δ’ ἐρωτᾷ εἰ καὶ αὐτὸς ἔρχομαι, λέγε καὶ ἐνταῦθα τὰ ἀληθῆ, ὅτι οὐκ οἶσθα. ἐὰν δὲ πυνθάνηται ὁπόσοι ἐσμέν, συμπέμπειν τινὰ κέλευε καὶ μαθεῖν.ʼ τὸν μὲν δὴ ἄγγελον ἔπεμψε, νομίζων φιλικώτερον οὕτως εἶναι ἢ μὴ προειπόντα πορεύεσθαι. ὁ δὲ Ἀρμένιος, ὡς ἤκουσε τοῦ ἀγγέλου τὰ παρὰ Κύρου, ἐξεπλάγη, ἐννοήσας ὅτι αὐτὸς ἀδικοίη καὶ τὸν δασμὸν καὶ τὸ στράτευμα οὐ πέμπων. ἁθροίζων οὖν τὴν ἑαυτοῦ δύναμιν, ἔπεμπεν εἰς τὰ ὄρη τὸν νεώτερον υἱὸν καὶ τὰς γυναῖκας (τήν τε ἑαυτοῦ καὶ τὴν τοῦ υἱοῦ), καὶ τὰς θυγατέρας· καὶ κόσμον δὲ καὶ κατασκευὴν τὴν πλείστου ἀξίαν συναπέπεμπε, προπομποὺς δοὺς αὐτοῖς. Ἀρμένιος: Armenian. δασμός: tribute. τὰ ὅρια: the frontier. φιλικός: friendly. ἐκπλήσσω: I strike with panic. ἐννοέω: I consider, reflect. ἁθροίζω: I muster, collect. κόσμος: jewellery. κατασκευή: furniture. προπομπός: escort, protector.",
+    questionText: "Why does Cyrus send this message to the Armenian?",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 7,
+    noScheme: true,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The SEC published no marking scheme for this paper.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "No marking scheme: the SEC published none for Ancient Greek 2021 Higher Level. Question quoted from the SEC examination paper — © State Examinations Commission.",
+    id: "agr-2021-hl-b-q1-e", topicId: "ancient-greek-4-1", conceptId: "agr-armenian-behaviour-message-receiving",
+    section: "Q1", questionRef: "2021 HL Section B Q1(e)",
+    stem: "Read the following passage and answer, in English, all the questions which follow:- (Cyrus the Great, king of Persia, is about to lead his army against the Armenian king, who has not kept his promises. But first Cyrus sends him a message.) Κῦρος δ’ ἄγγελον προύπεμπε πρὸς τὸν Ἀρμένιον, εἰπὼν αὐτῷ λέγειν ὧδε· ʻ “Κῦρος, ὦ Ἀρμένιε, κελεύει σε ὡς τάχιστα φέρειν καὶ τὸν δασμὸν καὶ τὸ στράτευμα.” ἢν δ’ ἐρωτᾷ ὅπου εἰμί, λέγε τὰ ἀληθῆ, ὅτι ἐπὶ τοῖς ὁρίοις. ἢν δ’ ἐρωτᾷ εἰ καὶ αὐτὸς ἔρχομαι, λέγε καὶ ἐνταῦθα τὰ ἀληθῆ, ὅτι οὐκ οἶσθα. ἐὰν δὲ πυνθάνηται ὁπόσοι ἐσμέν, συμπέμπειν τινὰ κέλευε καὶ μαθεῖν.ʼ τὸν μὲν δὴ ἄγγελον ἔπεμψε, νομίζων φιλικώτερον οὕτως εἶναι ἢ μὴ προειπόντα πορεύεσθαι. ὁ δὲ Ἀρμένιος, ὡς ἤκουσε τοῦ ἀγγέλου τὰ παρὰ Κύρου, ἐξεπλάγη, ἐννοήσας ὅτι αὐτὸς ἀδικοίη καὶ τὸν δασμὸν καὶ τὸ στράτευμα οὐ πέμπων. ἁθροίζων οὖν τὴν ἑαυτοῦ δύναμιν, ἔπεμπεν εἰς τὰ ὄρη τὸν νεώτερον υἱὸν καὶ τὰς γυναῖκας (τήν τε ἑαυτοῦ καὶ τὴν τοῦ υἱοῦ), καὶ τὰς θυγατέρας· καὶ κόσμον δὲ καὶ κατασκευὴν τὴν πλείστου ἀξίαν συναπέπεμπε, προπομποὺς δοὺς αὐτοῖς. Ἀρμένιος: Armenian. δασμός: tribute. τὰ ὅρια: the frontier. φιλικός: friendly. ἐκπλήσσω: I strike with panic. ἐννοέω: I consider, reflect. ἁθροίζω: I muster, collect. κόσμος: jewellery. κατασκευή: furniture. προπομπός: escort, protector.",
+    questionText: "On receiving the message, what is the Armenianʼs reflection on his own behaviour?",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 7,
+    noScheme: true,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The SEC published no marking scheme for this paper.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "No marking scheme: the SEC published none for Ancient Greek 2021 Higher Level. Question quoted from the SEC examination paper — © State Examinations Commission.",
+    id: "agr-2021-hl-b-q1-f", topicId: "ancient-greek-4-1", conceptId: "agr-armenian-clear-cyrus-fight",
+    section: "Q1", questionRef: "2021 HL Section B Q1(f)",
+    stem: "Read the following passage and answer, in English, all the questions which follow:- (Cyrus the Great, king of Persia, is about to lead his army against the Armenian king, who has not kept his promises. But first Cyrus sends him a message.) Κῦρος δ’ ἄγγελον προύπεμπε πρὸς τὸν Ἀρμένιον, εἰπὼν αὐτῷ λέγειν ὧδε· ʻ “Κῦρος, ὦ Ἀρμένιε, κελεύει σε ὡς τάχιστα φέρειν καὶ τὸν δασμὸν καὶ τὸ στράτευμα.” ἢν δ’ ἐρωτᾷ ὅπου εἰμί, λέγε τὰ ἀληθῆ, ὅτι ἐπὶ τοῖς ὁρίοις. ἢν δ’ ἐρωτᾷ εἰ καὶ αὐτὸς ἔρχομαι, λέγε καὶ ἐνταῦθα τὰ ἀληθῆ, ὅτι οὐκ οἶσθα. ἐὰν δὲ πυνθάνηται ὁπόσοι ἐσμέν, συμπέμπειν τινὰ κέλευε καὶ μαθεῖν.ʼ τὸν μὲν δὴ ἄγγελον ἔπεμψε, νομίζων φιλικώτερον οὕτως εἶναι ἢ μὴ προειπόντα πορεύεσθαι. ὁ δὲ Ἀρμένιος, ὡς ἤκουσε τοῦ ἀγγέλου τὰ παρὰ Κύρου, ἐξεπλάγη, ἐννοήσας ὅτι αὐτὸς ἀδικοίη καὶ τὸν δασμὸν καὶ τὸ στράτευμα οὐ πέμπων. ἁθροίζων οὖν τὴν ἑαυτοῦ δύναμιν, ἔπεμπεν εἰς τὰ ὄρη τὸν νεώτερον υἱὸν καὶ τὰς γυναῖκας (τήν τε ἑαυτοῦ καὶ τὴν τοῦ υἱοῦ), καὶ τὰς θυγατέρας· καὶ κόσμον δὲ καὶ κατασκευὴν τὴν πλείστου ἀξίαν συναπέπεμπε, προπομποὺς δοὺς αὐτοῖς. Ἀρμένιος: Armenian. δασμός: tribute. τὰ ὅρια: the frontier. φιλικός: friendly. ἐκπλήσσω: I strike with panic. ἐννοέω: I consider, reflect. ἁθροίζω: I muster, collect. κόσμος: jewellery. κατασκευή: furniture. προπομπός: escort, protector.",
+    questionText: "How is it clear that the Armenian intends to fight Cyrus?",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    noScheme: true,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The SEC published no marking scheme for this paper.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "No marking scheme: the SEC published none for Ancient Greek 2021 Higher Level. Question quoted from the SEC examination paper — © State Examinations Commission.",
+    id: "agr-2021-hl-b-q1-g", topicId: "ancient-greek-4-1", conceptId: "agr-armenian-mountains-send-whom",
+    section: "Q1", questionRef: "2021 HL Section B Q1(g)",
+    stem: "Read the following passage and answer, in English, all the questions which follow:- (Cyrus the Great, king of Persia, is about to lead his army against the Armenian king, who has not kept his promises. But first Cyrus sends him a message.) Κῦρος δ’ ἄγγελον προύπεμπε πρὸς τὸν Ἀρμένιον, εἰπὼν αὐτῷ λέγειν ὧδε· ʻ “Κῦρος, ὦ Ἀρμένιε, κελεύει σε ὡς τάχιστα φέρειν καὶ τὸν δασμὸν καὶ τὸ στράτευμα.” ἢν δ’ ἐρωτᾷ ὅπου εἰμί, λέγε τὰ ἀληθῆ, ὅτι ἐπὶ τοῖς ὁρίοις. ἢν δ’ ἐρωτᾷ εἰ καὶ αὐτὸς ἔρχομαι, λέγε καὶ ἐνταῦθα τὰ ἀληθῆ, ὅτι οὐκ οἶσθα. ἐὰν δὲ πυνθάνηται ὁπόσοι ἐσμέν, συμπέμπειν τινὰ κέλευε καὶ μαθεῖν.ʼ τὸν μὲν δὴ ἄγγελον ἔπεμψε, νομίζων φιλικώτερον οὕτως εἶναι ἢ μὴ προειπόντα πορεύεσθαι. ὁ δὲ Ἀρμένιος, ὡς ἤκουσε τοῦ ἀγγέλου τὰ παρὰ Κύρου, ἐξεπλάγη, ἐννοήσας ὅτι αὐτὸς ἀδικοίη καὶ τὸν δασμὸν καὶ τὸ στράτευμα οὐ πέμπων. ἁθροίζων οὖν τὴν ἑαυτοῦ δύναμιν, ἔπεμπεν εἰς τὰ ὄρη τὸν νεώτερον υἱὸν καὶ τὰς γυναῖκας (τήν τε ἑαυτοῦ καὶ τὴν τοῦ υἱοῦ), καὶ τὰς θυγατέρας· καὶ κόσμον δὲ καὶ κατασκευὴν τὴν πλείστου ἀξίαν συναπέπεμπε, προπομποὺς δοὺς αὐτοῖς. Ἀρμένιος: Armenian. δασμός: tribute. τὰ ὅρια: the frontier. φιλικός: friendly. ἐκπλήσσω: I strike with panic. ἐννοέω: I consider, reflect. ἁθροίζω: I muster, collect. κόσμος: jewellery. κατασκευή: furniture. προπομπός: escort, protector.",
+    questionText: "Whom does the Armenian send to the mountains?",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    noScheme: true,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The SEC published no marking scheme for this paper.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "No marking scheme: the SEC published none for Ancient Greek 2021 Higher Level. Question quoted from the SEC examination paper — © State Examinations Commission.",
+    id: "agr-2021-hl-b-q1-h", topicId: "ancient-greek-4-1", conceptId: "agr-along-armenian-precaution-send",
+    section: "Q1", questionRef: "2021 HL Section B Q1(h)",
+    stem: "Read the following passage and answer, in English, all the questions which follow:- (Cyrus the Great, king of Persia, is about to lead his army against the Armenian king, who has not kept his promises. But first Cyrus sends him a message.) Κῦρος δ’ ἄγγελον προύπεμπε πρὸς τὸν Ἀρμένιον, εἰπὼν αὐτῷ λέγειν ὧδε· ʻ “Κῦρος, ὦ Ἀρμένιε, κελεύει σε ὡς τάχιστα φέρειν καὶ τὸν δασμὸν καὶ τὸ στράτευμα.” ἢν δ’ ἐρωτᾷ ὅπου εἰμί, λέγε τὰ ἀληθῆ, ὅτι ἐπὶ τοῖς ὁρίοις. ἢν δ’ ἐρωτᾷ εἰ καὶ αὐτὸς ἔρχομαι, λέγε καὶ ἐνταῦθα τὰ ἀληθῆ, ὅτι οὐκ οἶσθα. ἐὰν δὲ πυνθάνηται ὁπόσοι ἐσμέν, συμπέμπειν τινὰ κέλευε καὶ μαθεῖν.ʼ τὸν μὲν δὴ ἄγγελον ἔπεμψε, νομίζων φιλικώτερον οὕτως εἶναι ἢ μὴ προειπόντα πορεύεσθαι. ὁ δὲ Ἀρμένιος, ὡς ἤκουσε τοῦ ἀγγέλου τὰ παρὰ Κύρου, ἐξεπλάγη, ἐννοήσας ὅτι αὐτὸς ἀδικοίη καὶ τὸν δασμὸν καὶ τὸ στράτευμα οὐ πέμπων. ἁθροίζων οὖν τὴν ἑαυτοῦ δύναμιν, ἔπεμπεν εἰς τὰ ὄρη τὸν νεώτερον υἱὸν καὶ τὰς γυναῖκας (τήν τε ἑαυτοῦ καὶ τὴν τοῦ υἱοῦ), καὶ τὰς θυγατέρας· καὶ κόσμον δὲ καὶ κατασκευὴν τὴν πλείστου ἀξίαν συναπέπεμπε, προπομποὺς δοὺς αὐτοῖς. Ἀρμένιος: Armenian. δασμός: tribute. τὰ ὅρια: the frontier. φιλικός: friendly. ἐκπλήσσω: I strike with panic. ἐννοέω: I consider, reflect. ἁθροίζω: I muster, collect. κόσμος: jewellery. κατασκευή: furniture. προπομπός: escort, protector.",
+    questionText: "What does the Armenian send along with them? What precaution does he take?",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    noScheme: true,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The SEC published no marking scheme for this paper.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "No marking scheme: the SEC published none for Ancient Greek 2021 Higher Level. Question quoted from the SEC examination paper — © State Examinations Commission.",
+    id: "agr-2021-hl-a-q2-i", topicId: "ancient-greek-4-2", conceptId: "agr-advice-advise-ally-assemble",
+    section: "Q2", questionRef: "2021 HL Section A Q2(i)",
+    stem: "Translate into English one passage from either Section A or Section B:-",
+    questionText: "(While the Peloponnesians gather at the Isthmus of Corinth prior to invading Attica, Pericles son of Xanthippus gives the Athenians the same advice that he had previously given them concerning how to proceed in the present circumstances.) ἔτι δὲ τῶν Πελοποννησίων ξυλλεγομένων τε ἐς τὸν Ἰσθμὸν καὶ ἐν ὁδῷ ὄντων, πρὶν ἐσβαλεῖν ἐς τὴν Ἀττικήν, Περικλῆς ὁ Ξανθίππου, στρατηγὸς ὢν Ἀθηναίων, ἔγνω τὴν ἐσβολὴν ἐσομένην· παρῄνει οὖν τοῖς Ἀθηναίοις περὶ τῶν παρόντων ἅπερ καὶ πρότερον, παρασκευάζεσθαί τε ἐς τὸν πόλεμον καὶ τὰ ἐκ τῶν ἀγρῶν ἐσκομίζεσθαι ἐς τὴν πόλιν, ἔς τε μάχην μὴ ἐπεξιέναι, ἀλλὰ τὴν πόλιν ἐσελθόντας φυλάσσειν, καὶ τὸ ναυτικόν, ᾗπερ ἰσχύουσιν, ἐξαρτύεσθαι, τά τε τῶν ξυμμάχων διὰ χειρὸς ἔχειν. οἱ δὲ Ἀθηναῖοι ἀκούσαντες ἀνεπείθοντό τε καὶ ἐσεκομίζοντο ἐκ τῶν ἀγρῶν παῖδας καὶ γυναῖκας καὶ τὴν κατασκευὴν ᾗ κατ’ οἶκον ἐχρῶντο, καὶ αὐτῶν τῶν οἰκιῶν καθαιροῦντες τὴν ξύλωσιν· πρόβατα δὲ καὶ ὑποζύγια ἐς τὴν Εὔβοιαν διεπέμψαντο. THUCYDIDES ξυλλέγομαι: I gather, assemble. παραινέω (+ Dative Case): I advise. παρασκευάζομαι: I prepare. ᾗπερ: in which. ἰσχύω: I am strong. ἐξαρτύομαι: I equip, get ready. ξύμμαχος: ally. διὰ χειρὸς: under control. κατασκευή: furniture. καθαιρέω: I pull down. ξύλωσις: woodwork. πρόβατον: sheep. ὑποζύγιον: draught-animal.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 90,
+    noScheme: true,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The SEC published no marking scheme for this paper.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "No marking scheme: the SEC published none for Ancient Greek 2021 Higher Level. Question quoted from the SEC examination paper — © State Examinations Commission.",
+    id: "agr-2021-hl-a-q2-ii", topicId: "ancient-greek-4-2", conceptId: "agr-after-although-arrives-athens",
+    section: "Q2", questionRef: "2021 HL Section A Q2(ii)",
+    stem: "Translate into English one passage from either Section A or Section B:-",
+    questionText: "(Socrates must die on the day after the return of the Sacred Ship to Athens from its mission to Delos. Crito arrives early at the prison to tell him that the ship will be back that very day. Socrates, although not disturbed if Crito's news is true, does not think it is so.) ΣΩ. ἀλλὰ τί δὴ πρῲ ἀφῖξαι σύ; ΚΡ. ἀγγελίαν, ὦ Σώκρατες, φέρων χαλεπήν, οὐ σοί, ὡς ἐμοὶ φαίνεται, ἀλλ’ ἐμοὶ καὶ τοῖς σοῖς ἐπιτηδείοις πᾶσιν καὶ χαλεπὴν καὶ βαρεῖαν. ΣΩ. τίνα ταύτην; ἢ τὸ πλοῖον ἀφῖκται ἐκ Δήλου, οὗ δεῖ ἀφικομένου τεθνάναι με; ΚΡ. οὔτοι δὴ ἀφῖκται, ἀλλὰ δοκεῖ μοι ἥξειν τήμερον ἐξ ὧν ἀπαγγέλλουσιν ἥκοντές τινες ἀπὸ Σουνίου καὶ καταλιπόντες ἐκεῖ αὐτό. δῆλον οὖν ἐκ τούτων ὅτι ἥξει τήμερον, καὶ ἀνάγκη δὴ εἰς αὔριον ἔσται, ὦ Σώκρατες, τὸν βίον σε τελευτᾶν. ΣΩ. ἀλλ’, ὦ Κρίτων, τύχῃ ἀγαθῇ, εἰ ταύτῃ τοῖς θεοῖς φίλον ἐστί, ταύτῃ ἔστω· οὐ μέντοι οἶμαι ἥξειν αὐτὸ τήμερον. τεκμαίρομαι δὲ ἔκ τινος ἐνυπνίου ὃ ἑώρακα ὀλίγον πρότερον ταύτης τῆς νυκτός. PLATO πρῴ: early. ἐπιτήδειος: close friend. τεθνάναι = τεθνηκέναι. Σούνιον: Sunium ( a headland in southern Attica). εἰς αὔριον: tomorrow. τελευτάω: I end. τύχη: fortune, chance, luck. ταύτῃ: in this way, so. τεκμαίρομαι: I judge. ἐνύπνιον: dream.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 90,
+    noScheme: true,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The SEC published no marking scheme for this paper.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "No marking scheme: the SEC published none for Ancient Greek 2021 Higher Level. Question quoted from the SEC examination paper — © State Examinations Commission.",
+    id: "agr-2021-hl-b-q2-i", topicId: "ancient-greek-4-2", conceptId: "agr-accusative-antigone-became-case",
+    section: "Q2", questionRef: "2021 HL Section B Q2(i)",
+    stem: "Translate into English one passage from either Section A or Section B:-",
+    questionText: "(Jocasta recalls how, when her husband was dead, her son Oedipus married her as the reward for solving the riddle of the Sphinx, became king of Thebes, and had four children by her — Eteocles, Polynices, Ismene, and Antigone.) ὡς δ’ ἐπεζάρει Σφὶγξ ἁρπαγαῖσι πόλιν ἐμός τ’ οὐκ ἦν πόσις, Κρέων ἀδελφὸς τἀμὰ κηρύσσει λέχη, ὅστις σοφῆς αἴνιγμα παρθένου μάθοι, τούτῳ ξυνάψειν λέκτρα. τυγχάνει δέ πως μούσας ἐμὸς παῖς Οἰδίπους Σφιγγὸς μαθών· καὶ σκῆπτρ’ ἔπαθλα τῆσδε λαμβάνει χθονός. γαμεῖ δὲ τὴν τεκοῦσαν οὐκ εἰδὼς τάλας οὐδ’ ἡ τεκοῦσα παιδὶ συγκοιμωμένη. τίκτω δὲ παῖδας παιδὶ δύο μὲν ἄρσενας, Ἐτεοκλέα κλεινήν τε Πολυνείκους βίαν, κόρας τε δισσάς· τὴν μὲν Ἰσμήνην πατὴρ ὠνόμασε, τὴν δὲ πρόσθεν Ἀντιγόνην ἐγώ. EURIPIDES ἐπιζαρέω: I oppress. ἁρπαγή: plundering. τἀμά = τὰ ἐμά. λέχος: marriage-bed. αἴνιγμα: riddle. ξυνάπτω: I unite (Accusative Case) with (Dative Case). λέκτρον: marriage-couch. μοῦσα: song. σκῆπτρον: sceptre, staff of kingship. ἔπαθλον: prize. χθών = γῆ. τάλας: wretched. συγκοιμάομαι (+ Dative Case): I sleep with. ἄρσην: male. κλεινός: glorious. βία: power, might. δισσός = δύο. τὴν … πρόσθεν: the elder.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 90,
+    noScheme: true,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The SEC published no marking scheme for this paper.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "No marking scheme: the SEC published none for Ancient Greek 2021 Higher Level. Question quoted from the SEC examination paper — © State Examinations Commission.",
+    id: "agr-2021-hl-b-q2-ii", topicId: "ancient-greek-4-2", conceptId: "agr-achilles-away-back-case",
+    section: "Q2", questionRef: "2021 HL Section B Q2(ii)",
+    stem: "Translate into English one passage from either Section A or Section B:-",
+    questionText: "(Thetis speaks about the life and current situation of Achilles, her son by Peleus.) υἱὸν ἐπεί μοι δῶκε γενέσθαι τε τραφέμεν τε, ἔξοχον ἡρώων (ὁ δ’ ἀνέδραμεν ἔρνεϊ ἶσος), τὸν μὲν ἐγὼ θρέψασα φυτὸν ὣς γουνῷ ἀλωῆς, νηυσὶν ἐπιπροέηκα κορωνίσιν Ἴλιον εἴσω Τρωσὶ μαχησόμενον· τὸν δ’ οὐχ ὑποδέξομαι αὖτις οἴκαδε νοστήσαντα δόμον Πηλήϊον εἴσω. ὄφρα δέ μοι ζώει καὶ ὁρᾷ φάος ἠελίοιο, ἄχνυται, οὐδέ τί οἱ δύναμαι χραισμῆσαι ἰοῦσα. κούρην ἣν ἄρα οἱ γέρας ἔξελον υἷες Ἀχαιῶν, τὴν ἂψ ἐκ χειρῶν ἕλετο κρείων Ἀγαμέμνων. HOMER δῶκε: the subject is ʻheʼ (Peleus). τραφέμεν: ʻto growʼ. ἔξοχος: pre-eminent. ἀνατρέχω: I shoot up. ἔρνος: sapling. φυτόν: tree. γουνός: hillock, ridge. ἀλωή: orchard. ἐπιπροΐημι: I send forth. κορωνίς: curved. νοστέω: I return. Πηλήϊος: of Peleus. ὄφρα: while. φάος: light. ἄχνυμαι: I am troubled. οἱ = αὐτῷ. χραισμέω (+ Dative Case): I help. κούρη = κόρη. γέρας: prize. ἄψ: back, away. κρείων: lordly.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 90,
+    noScheme: true,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The SEC published no marking scheme for this paper.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "No marking scheme: the SEC published none for Ancient Greek 2021 Higher Level. Question quoted from the SEC examination paper — © State Examinations Commission.",
+    id: "agr-2021-hl-a-q3-i", topicId: "ancient-greek-4-3", conceptId: "agr-english-intellectual-into-revolution",
+    section: "Q3", questionRef: "2021 HL Section A Q3(i)",
+    questionText: "Translate into English:- ʻφαῦλοι γὰρ ἂν τῷ γε σῷ λόγῳ εἶεν τῶν ἡμιθέων ὅσοι ἐν Τροίᾳ τετελευτήκασιν οἵ τε ἄλλοι καὶ ὁ τῆς Θέτιδος ὑός, ὃς τοσοῦτον τοῦ κινδύνου κατεφρόνησεν παρὰ τὸ αἰσχρόν τι ὑπομεῖναι ὥστε, ἐπειδὴ εἶπεν ἡ μήτηρ αὐτῷ προθυμουμένῳ Ἕκτορα ἀποκτεῖναι, θεὸς οὖσα, οὑτωσί πως, ὡς ἐγὼ οἶμαι· “ὦ παῖ, εἰ τιμωρήσεις Πατρόκλῳ τῷ ἑταίρῳ τὸν φόνον καὶ Ἕκτορα ἀποκτενεῖς, αὐτὸς ἀποθανῇ — αὐτίκα γάρ τοι”, φησί, “μεθ’ Ἕκτορα πότμος ἑτοῖμος” — ὁ δὲ τοῦτο ἀκούσας τοῦ μὲν θανάτου καὶ τοῦ κινδύνου ὠλιγώρησε, πολὺ δὲ μᾶλλον δείσας τὸ ζῆν κακὸς ὢν καὶ τοῖς φίλοις μὴ τιμωρεῖν, “αὐτίκα”, φησί, “τεθναίην, δίκην ἐπιθεὶς τῷ ἀδικοῦντι, ἵνα μὴ ἐνθάδε μένω καταγέλαστος παρὰ νηυσὶ κορωνίσιν ἄχθος ἀρούρης.” ʼ THE INTELLECTUAL REVOLUTION",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 50,
+    noScheme: true,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The SEC published no marking scheme for this paper.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "No marking scheme: the SEC published none for Ancient Greek 2021 Higher Level. Question quoted from the SEC examination paper — © State Examinations Commission.",
+    id: "agr-2021-hl-a-q3-ii-a", topicId: "ancient-greek-4-3", conceptId: "agr-death-defence-heroes-homeric",
+    section: "Q3", questionRef: "2021 HL Section A Q3(ii)(a)",
+    stem: "Answer any three of the following questions. They carry ten marks each:-",
+    questionText: "Outline Socrates’ views on death. Why does he refer to Homeric heroes in his defence?",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    noScheme: true,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The SEC published no marking scheme for this paper.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "No marking scheme: the SEC published none for Ancient Greek 2021 Higher Level. Question quoted from the SEC examination paper — © State Examinations Commission.",
+    id: "agr-2021-hl-a-q3-ii-b", topicId: "ancient-greek-4-3", conceptId: "agr-against-brought-charges-him",
+    section: "Q3", questionRef: "2021 HL Section A Q3(ii)(b)",
+    stem: "Answer any three of the following questions. They carry ten marks each:-",
+    questionText: "Identify Socratesʼ prosecutors and the charges that they brought against him.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    noScheme: true,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The SEC published no marking scheme for this paper.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "No marking scheme: the SEC published none for Ancient Greek 2021 Higher Level. Question quoted from the SEC examination paper — © State Examinations Commission.",
+    id: "agr-2021-hl-a-q3-ii-c", topicId: "ancient-greek-4-3", conceptId: "agr-differs-socrates-sophists-think",
+    section: "Q3", questionRef: "2021 HL Section A Q3(ii)(c)",
+    stem: "Answer any three of the following questions. They carry ten marks each:-",
+    questionText: "Write a short note on the Sophists. In what ways does Socrates think that he differs from them?",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    noScheme: true,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The SEC published no marking scheme for this paper.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "No marking scheme: the SEC published none for Ancient Greek 2021 Higher Level. Question quoted from the SEC examination paper — © State Examinations Commission.",
+    id: "agr-2021-hl-a-q3-ii-d", topicId: "ancient-greek-4-3", conceptId: "agr-based-encounter-like-method",
+    section: "Q3", questionRef: "2021 HL Section A Q3(ii)(d)",
+    stem: "Answer any three of the following questions. They carry ten marks each:-",
+    questionText: "Describe what a typical encounter with Socrates might have been like, based on your understanding of his philosophical method.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    noScheme: true,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The SEC published no marking scheme for this paper.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "No marking scheme: the SEC published none for Ancient Greek 2021 Higher Level. Question quoted from the SEC examination paper — © State Examinations Commission.",
+    id: "agr-2021-hl-a-q3-ii-e", topicId: "ancient-greek-4-3", conceptId: "agr-judging-socrates-trial-voted",
+    section: "Q3", questionRef: "2021 HL Section A Q3(ii)(e)",
+    stem: "Answer any three of the following questions. They carry ten marks each:-",
+    questionText: "If you had been one of those judging Socrates at his trial, how would you have voted? Explain your answer.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    noScheme: true,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The SEC published no marking scheme for this paper.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "No marking scheme: the SEC published none for Ancient Greek 2021 Higher Level. Question quoted from the SEC examination paper — © State Examinations Commission.",
+    id: "agr-2021-hl-a-q3-ii-f", topicId: "ancient-greek-4-3", conceptId: "agr-dikasts-leon-prytanis-salamis",
+    section: "Q3", questionRef: "2021 HL Section A Q3(ii)(f)",
+    stem: "Answer any three of the following questions. They carry ten marks each:-",
+    questionText: "Write a short note on any two of the following:- Leon of Salamis; the Dikasts; Socrates as prytanis.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    noScheme: true,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The SEC published no marking scheme for this paper.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "No marking scheme: the SEC published none for Ancient Greek 2021 Higher Level. Question quoted from the SEC examination paper — © State Examinations Commission.",
+    id: "agr-2021-hl-a-q3-ii-g", topicId: "ancient-greek-4-3", conceptId: "agr-case-mood-underlined",
+    section: "Q3", questionRef: "2021 HL Section A Q3(ii)(g)",
+    stem: "ʻφαῦλοι γὰρ ἂν τῷ γε σῷ λόγῳ εἶεν τῶν ἡμιθέων ὅσοι ἐν Τροίᾳ τετελευτήκασιν οἵ τε ἄλλοι καὶ ὁ τῆς Θέτιδος ὑός, ὃς τοσοῦτον τοῦ κινδύνου κατεφρόνησεν παρὰ τὸ αἰσχρόν τι ὑπομεῖναι ὥστε, ἐπειδὴ εἶπεν ἡ μήτηρ αὐτῷ προθυμουμένῳ Ἕκτορα ἀποκτεῖναι, θεὸς οὖσα, οὑτωσί πως, ὡς ἐγὼ οἶμαι· “ὦ παῖ, εἰ τιμωρήσεις Πατρόκλῳ τῷ ἑταίρῳ τὸν φόνον καὶ Ἕκτορα ἀποκτενεῖς, αὐτὸς ἀποθανῇ — αὐτίκα γάρ τοι”, φησί, “μεθ’ Ἕκτορα πότμος ἑτοῖμος” — ὁ δὲ τοῦτο ἀκούσας τοῦ μὲν θανάτου καὶ τοῦ κινδύνου ὠλιγώρησε, πολὺ δὲ μᾶλλον δείσας τὸ ζῆν κακὸς ὢν καὶ τοῖς φίλοις μὴ τιμωρεῖν, “αὐτίκα”, φησί, “τεθναίην, δίκην ἐπιθεὶς τῷ ἀδικοῦντι, ἵνα μὴ ἐνθάδε μένω καταγέλαστος παρὰ νηυσὶ κορωνίσιν ἄχθος ἀρούρης.” ʼ THE INTELLECTUAL REVOLUTION",
+    questionText: "Explain the case of φίλοις and the mood of μένω underlined in the passage above.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    noScheme: true,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The SEC published no marking scheme for this paper.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "No marking scheme: the SEC published none for Ancient Greek 2021 Higher Level. Question quoted from the SEC examination paper — © State Examinations Commission.",
+    id: "agr-2021-hl-b-q3-i", topicId: "ancient-greek-4-4", conceptId: "agr-english-heroes-into-translate",
+    section: "Q3", questionRef: "2021 HL Section B Q3(i)",
+    questionText: "Translate into English:- μήτηρ δ’ αὖθ’ ἑτέρωθεν ὀδύρετο δάκρυ χέουσα, κόλπον ἀνιεμένη , ἑτέρηφι δὲ μαζὸν ἀνέσχε· καί μιν δάκρυ χέουσ’ ἔπεα πτερόεντα προσηύδα· ʻ Ἕκτορ, τέκνον ἐμόν, τάδε τ’ αἴδεο καί μ’ ἐλέησον αὐτήν, εἴ ποτέ τοι λαθικηδέα μαζὸν ἐπέσχον· τῶν μνῆσαι, φίλε τέκνον, ἄμυνε δὲ δήϊον ἄνδρα τείχεος ἐντὸς ἐών, μηδὲ πρόμος ἵστασο τούτῳ, σχέτλιος· εἴ περ γάρ σε κατακτάνῃ, οὔ σ’ ἔτ’ ἔγωγε κλαύσομαι ἐν λεχέεσσι, φίλον θάλος, ὃν τέκον αὐτή, οὐδ’ ἄλοχος πολύδωρος· ἄνευθε δέ σε μέγα νῶϊν Ἀργείων παρὰ νηυσὶ κύνες ταχέες κατέδονται.ʼ ὣς τώ γε κλαίοντε προσαυδήτην φίλον υἱόν, πολλὰ λισσομένω· οὐδ’ Ἕκτορι θυμὸν ἔπειθον, ἀλλ’ ὅ γε μίμν’ Ἀχιλῆα πελώριον ἆσσον ἰόντα. A WORLD OF HEROES",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 50,
+    noScheme: true,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The SEC published no marking scheme for this paper.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "No marking scheme: the SEC published none for Ancient Greek 2021 Higher Level. Question quoted from the SEC examination paper — © State Examinations Commission.",
+    id: "agr-2021-hl-b-q3-ii-a", topicId: "ancient-greek-4-4", conceptId: "agr-context-iliad-immediate-involved",
+    section: "Q3", questionRef: "2021 HL Section B Q3(ii)(a)",
+    stem: "μήτηρ δ’ αὖθ’ ἑτέρωθεν ὀδύρετο δάκρυ χέουσα, κόλπον ἀνιεμένη , ἑτέρηφι δὲ μαζὸν ἀνέσχε· καί μιν δάκρυ χέουσ’ ἔπεα πτερόεντα προσηύδα· ʻ Ἕκτορ, τέκνον ἐμόν, τάδε τ’ αἴδεο καί μ’ ἐλέησον αὐτήν, εἴ ποτέ τοι λαθικηδέα μαζὸν ἐπέσχον· τῶν μνῆσαι, φίλε τέκνον, ἄμυνε δὲ δήϊον ἄνδρα τείχεος ἐντὸς ἐών, μηδὲ πρόμος ἵστασο τούτῳ, σχέτλιος· εἴ περ γάρ σε κατακτάνῃ, οὔ σ’ ἔτ’ ἔγωγε κλαύσομαι ἐν λεχέεσσι, φίλον θάλος, ὃν τέκον αὐτή, οὐδ’ ἄλοχος πολύδωρος· ἄνευθε δέ σε μέγα νῶϊν Ἀργείων παρὰ νηυσὶ κύνες ταχέες κατέδονται.ʼ ὣς τώ γε κλαίοντε προσαυδήτην φίλον υἱόν, πολλὰ λισσομένω· οὐδ’ Ἕκτορι θυμὸν ἔπειθον, ἀλλ’ ὅ γε μίμν’ Ἀχιλῆα πελώριον ἆσσον ἰόντα. A WORLD OF HEROES",
+    questionText: "Explain the immediate context of the passage above from Book 22 of the Iliad. What is the situation, and who are involved?",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    noScheme: true,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The SEC published no marking scheme for this paper.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "No marking scheme: the SEC published none for Ancient Greek 2021 Higher Level. Question quoted from the SEC examination paper — © State Examinations Commission.",
+    id: "agr-2021-hl-b-q3-ii-b", topicId: "ancient-greek-4-4", conceptId: "agr-approaches-arouse-death-hektor",
+    section: "Q3", questionRef: "2021 HL Section B Q3(ii)(b)",
+    stem: "Answer any three of the following questions. They carry ten marks each:-",
+    questionText: "Within Book 22 of the Iliad, how does Homer arouse sympathy for Hektor as he approaches his death?",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    noScheme: true,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The SEC published no marking scheme for this paper.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "No marking scheme: the SEC published none for Ancient Greek 2021 Higher Level. Question quoted from the SEC examination paper — © State Examinations Commission.",
+    id: "agr-2021-hl-b-q3-ii-c", topicId: "ancient-greek-4-4", conceptId: "agr-athene-iliad-role",
+    section: "Q3", questionRef: "2021 HL Section B Q3(ii)(c)",
+    stem: "Answer any three of the following questions. They carry ten marks each:-",
+    questionText: "Outline the role of Athene in Book 22 of the Iliad.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    noScheme: true,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The SEC published no marking scheme for this paper.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "No marking scheme: the SEC published none for Ancient Greek 2021 Higher Level. Question quoted from the SEC examination paper — © State Examinations Commission.",
+    id: "agr-2021-hl-b-q3-ii-d", topicId: "ancient-greek-4-4", conceptId: "agr-akhilleus-character-iliad-presented",
+    section: "Q3", questionRef: "2021 HL Section B Q3(ii)(d)",
+    stem: "Answer any three of the following questions. They carry ten marks each:-",
+    questionText: "Comment briefly on the character of Akhilleus as presented in Book 22 of the Iliad.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    noScheme: true,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The SEC published no marking scheme for this paper.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "No marking scheme: the SEC published none for Ancient Greek 2021 Higher Level. Question quoted from the SEC examination paper — © State Examinations Commission.",
+    id: "agr-2021-hl-b-q3-ii-e", topicId: "ancient-greek-4-4", conceptId: "agr-effective-encountered-homer-iliad",
+    section: "Q3", questionRef: "2021 HL Section B Q3(ii)(e)",
+    stem: "Answer any three of the following questions. They carry ten marks each:-",
+    questionText: "In your view, does Homer make effective use of similes? Support your answer with reference to similes that you have encountered in Book 22 of the Iliad.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    noScheme: true,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The SEC published no marking scheme for this paper.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "No marking scheme: the SEC published none for Ancient Greek 2021 Higher Level. Question quoted from the SEC examination paper — © State Examinations Commission.",
+    id: "agr-2021-hl-b-q3-ii-f", topicId: "ancient-greek-4-4", conceptId: "agr-alexandros-patroklos-peleus",
+    section: "Q3", questionRef: "2021 HL Section B Q3(ii)(f)",
+    stem: "Answer any three of the following questions. They carry ten marks each:-",
+    questionText: "Write a short note on any two of the following:- Patroklos; Peleus; Alexandros.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    noScheme: true,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The SEC published no marking scheme for this paper.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "No marking scheme: the SEC published none for Ancient Greek 2021 Higher Level. Question quoted from the SEC examination paper — © State Examinations Commission.",
+    id: "agr-2021-hl-b-q3-ii-g", topicId: "ancient-greek-4-4", conceptId: "agr-first-line-mark-metre",
+    section: "Q3", questionRef: "2021 HL Section B Q3(ii)(g)",
+    stem: "μήτηρ δ’ αὖθ’ ἑτέρωθεν ὀδύρετο δάκρυ χέουσα,",
+    questionText: "Scan the first line of the passage above. Mark the quantities and name the metre.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    noScheme: true,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The SEC published no marking scheme for this paper.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "No marking scheme: the SEC published none for Ancient Greek 2021 Higher Level. Question quoted from the SEC examination paper — © State Examinations Commission.",
+    id: "agr-2021-hl-q4-i", topicId: "ancient-greek-4-5", conceptId: "agr-cause-events-important-led",
+    section: "Q4", questionRef: "2021 HL Q4(i)",
+    stem: "Answer any two of the following questions. (Each question carries thirty marks):- [60]",
+    questionText: "Give an account of the main events that led up to the outbreak of the Peloponnesian War in 431 BC. Explain what, in your opinion, the single most important cause of the war was.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    noScheme: true,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The SEC published no marking scheme for this paper.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "No marking scheme: the SEC published none for Ancient Greek 2021 Higher Level. Question quoted from the SEC examination paper — © State Examinations Commission.",
+    id: "agr-2021-hl-q4-ii", topicId: "ancient-greek-4-5", conceptId: "agr-arginusae-brasidas-parmenio-pylos",
+    section: "Q4", questionRef: "2021 HL Q4(ii)",
+    stem: "Answer any two of the following questions. (Each question carries thirty marks):- [60]",
+    questionText: "Write notes on any two of the following:- Pylos and Sphacteria; Brasidas; Arginusae; Parmenio.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    noScheme: true,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The SEC published no marking scheme for this paper.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "No marking scheme: the SEC published none for Ancient Greek 2021 Higher Level. Question quoted from the SEC examination paper — © State Examinations Commission.",
+    id: "agr-2021-hl-q4-iii", topicId: "ancient-greek-4-5", conceptId: "agr-between-come-dominance-end",
+    section: "Q4", questionRef: "2021 HL Q4(iii)",
+    stem: "Answer any two of the following questions. (Each question carries thirty marks):- [60]",
+    questionText: "Thebes enjoyed a period of dominance over Greece between 371 and 362 BC. Identify three significant events in this period and explain their importance. In your view, why did Thebesʼ dominance come to an end?",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    noScheme: true,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The SEC published no marking scheme for this paper.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "No marking scheme: the SEC published none for Ancient Greek 2021 Higher Level. Question quoted from the SEC examination paper — © State Examinations Commission.",
+    id: "agr-2021-hl-q4-iv", topicId: "ancient-greek-4-5", conceptId: "agr-components-government-greatest-key",
+    section: "Q4", questionRef: "2021 HL Q4(iv)",
+    stem: "Answer any two of the following questions. (Each question carries thirty marks):- [60]",
+    questionText: "Outline the key components of the Spartan system of government. In your opinion, what was its greatest strength, and what was its greatest weakness?",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    noScheme: true,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The SEC published no marking scheme for this paper.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "No marking scheme: the SEC published none for Ancient Greek 2021 Higher Level. Question quoted from the SEC examination paper — © State Examinations Commission.",
+    id: "agr-2021-hl-q4-v", topicId: "ancient-greek-4-5", conceptId: "agr-both-deserve-epics-highly",
+    section: "Q4", questionRef: "2021 HL Q4(v)",
+    stem: "Answer any two of the following questions. (Each question carries thirty marks):- [60]",
+    questionText: "In your view, do the Homeric epics deserve to be highly regarded today? Support your answer with reference to both the Iliad and the Odyssey.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    noScheme: true,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The SEC published no marking scheme for this paper.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "No marking scheme: the SEC published none for Ancient Greek 2021 Higher Level. Question quoted from the SEC examination paper — © State Examinations Commission.",
+    id: "agr-2021-hl-q4-vi", topicId: "ancient-greek-4-5", conceptId: "agr-achievements-choices-greatest-justify",
+    section: "Q4", questionRef: "2021 HL Q4(vi)",
+    stem: "Answer any two of the following questions. (Each question carries thirty marks):- [60]",
+    questionText: "What were Platoʼs three greatest achievements, in your opinion? Justify your choices.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    noScheme: true,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The SEC published no marking scheme for this paper.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "No marking scheme: the SEC published none for Ancient Greek 2021 Higher Level. Question quoted from the SEC examination paper — © State Examinations Commission.",
+    id: "agr-2021-hl-q4-vii", topicId: "ancient-greek-4-5", conceptId: "agr-black-characteristics-choice-favourite",
+    section: "Q4", questionRef: "2021 HL Q4(vii)",
+    stem: "Answer any two of the following questions. (Each question carries thirty marks):- [60]",
+    questionText: "Outline the identifying characteristics of these three styles of ancient Greek vase- painting: (a) Geometric, (b) Black Figure, and (c) Red Figure. Which of these styles is your favourite? Support your choice with reference to one specific vase.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    noScheme: true,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The SEC published no marking scheme for this paper.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "No marking scheme: the SEC published none for Ancient Greek 2021 Higher Level. Question quoted from the SEC examination paper — © State Examinations Commission.",
+    id: "agr-2021-hl-q4-viii", topicId: "ancient-greek-4-5", conceptId: "agr-art-artistic-belong-belonged",
+    section: "Q4", questionRef: "2021 HL Q4(viii)(a), (b), (c)",
+    stem: "Having looked at Photographs A, B and C below, answer any two of the following questions:-",
+    questionText: "(a) Name the building to which the relief sculpture in Photograph A originally belonged. Comment briefly on the composition of the sculpture and the artistic skill involved in executing this work of art. (b) To what period does the statue in Photograph B belong? Discuss the elements of this statue that are typical of this period. (c) What type of building is shown in Photograph C? Identify its main features and briefly explain how these features relate to the function of the space.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    noScheme: true,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The SEC published no marking scheme for this paper.", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Photograph A, Photograph B, Photograph C",
+          "title": "The photographs printed with this question",
+          "pages": [
+                10,
+                11
+          ],
+          "attribution": "SEC Ancient Greek 2021 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The plates exactly as the examination printed them at the back of the booklet.",
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.1,
+                            0.05,
+                            0.84,
+                            0.9
+                      ]
+                },
+                {
+                      "p": 11,
+                      "r": [
+                            0.08,
+                            0.05,
+                            0.94,
+                            0.52
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2022 Higher Level, p.3 — © State Examinations Commission.",
+    id: "agr-2022-hl-a-q1", topicId: "ancient-greek-4-0", conceptId: "agr-all-away-because-beggar",
+    section: "Q1", questionRef: "2022 HL Section A Q1",
+    questionText: "Translate into Greek:- Once a beggar came to town, seeking hospitality. All the other citizens sent him away, but a poor man and his wife received him into their home. They had little food and wine, but they gave him all that they had. The woman, having filled his cup often, saw that the jar was still full of wine. Marvelling, she told her husband. They raised their hands and prayed, for they knew that the beggar must be a god. Destroying the town, the god saved the poor man and his wife because of their hospitality. beggar: ὁ πτωχός. hospitality: ἡ ξενία. poor man: ὁ πένης (-ητος). food: ὁ σῖτος. I fill: πληρόω. jar: ὁ ἀμφορεύς. full of: πλήρης (+ Genitive Case). I raise: ἀνέχω.",
+    totalMarks: 50,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "Once a beggar ............................................................................... hospitality.",
+                      "marks": 6
+                },
+                {
+                      "id": "u-2",
+                      "text": "All the other ................................................................................. their home.",
+                      "marks": 9
+                },
+                {
+                      "id": "u-3",
+                      "text": "They had ........................................................................................... they had.",
+                      "marks": 7
+                },
+                {
+                      "id": "u-4",
+                      "text": "The woman, ................................................................................. full of wine.",
+                      "marks": 7
+                },
+                {
+                      "id": "u-5",
+                      "text": "Marvelling, she ........................................................................... her husband.",
+                      "marks": 5
+                },
+                {
+                      "id": "u-6",
+                      "text": "They raised ............................................................................................ a god.",
+                      "marks": 7
+                },
+                {
+                      "id": "u-7",
+                      "text": "Destroying the town, ............................................................ their hospitality.",
+                      "marks": 9
+                }
+          ],
+          "schemePages": [
+                3
+          ],
+          "schemeGuidance": [
+                "Apply Positive Credit Marking system"
+          ],
+          "sourceLanguage": "en",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2022 Higher Level, p.3 — © State Examinations Commission.",
+    id: "agr-2022-hl-a-q2-i", topicId: "ancient-greek-4-2", conceptId: "agr-army-case-contribute-dative",
+    section: "Q2", questionRef: "2022 HL Section A Q2(i)",
+    stem: "Translate into English one passage from either Section A or Section B:-",
+    questionText: "(Pythios, a Lydian man, receives Xerxes and his army with hospitality.) ἐν ταύτῃ τῇ πόλι Πύθιος Λυδὸς ἐξείνισε τὴν βασιλέος στρατιὴν πᾶσαν ξεινίοισι μεγίστοισι καὶ αὐτὸν Ξέρξην, χρήματά τε ἐπαγγέλλετο βουλόμενος ἐς τὸν πόλεμον παρέχειν. εἴρετο δὲ Ξέρξης Περσέων τοὺς παρεόντας τίς τε ἐὼν ἀνδρῶν Πύθιος καὶ κόσα χρήματα ἐκτημένος ἐπαγγέλλοιτο ταῦτα· οἳ δὲ εἶπαν, “ὦ βασιλεῦ, οὗτος ἐστὶ πρῶτος ἀνθρώπων πλούτῳ τῶν ἡμεῖς ἴδμεν μετὰ σέ.” θωμάσας δὲ Ξέρξης εἶπε, “ξεῖνε Λυδέ, ἐγὼ ἐπείτε ἐξῆλθον τὴν Περσίδα χώρην, οὐδενὶ ἀνδρὶ συνέμιξα ἐς τόδε ὅστις ἠθέλησε ξείνια προθεῖναι στρατῷ τῷ ἐμῷ, οὐδὲ ὅστις ἐς τὸν πόλεμον ἐμοὶ ἠθέλησε συμβαλέσθαι χρήματα, ἔξω σεῦ. σὺ δὲ καὶ ἐξείνισας μεγάλως στρατὸν τὸν ἐμὸν καὶ χρήματα μεγάλα ἐπαγγέλλεαι. σοὶ ὦν ἐγὼ ἀντὶ αὐτῶν γέρεα δίδωμι.” HERODOTUS ξεινίζω: I entertain. ξείνια: friendly gifts. ἐπαγγέλλομαι: I promise, offer. κόσα = πόσα. συμμείγνυμι (+ Dative Case): I meet. προτίθημι: I provide. συμβάλλομαι: I contribute. γέρας: gift of honour.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "ἐν ταύτῃ .................................................................................. αὐτὸν Ξέρξην,",
+                      "marks": 13
+                },
+                {
+                      "id": "u-2",
+                      "text": "χρήματά τε ..................................................................... πόλεμον παρέχειν.",
+                      "marks": 8
+                },
+                {
+                      "id": "u-3",
+                      "text": "εἴρετο δὲ .................................................................... ἐπαγγέλλοιτο ταῦτα·",
+                      "marks": 14
+                },
+                {
+                      "id": "u-4",
+                      "text": "οἳ δὲ εἶπαν, ...................................................................................... μετὰ σέ.”",
+                      "marks": 11
+                },
+                {
+                      "id": "u-5",
+                      "text": "θωμάσας δὲ ........................................................................ Περσίδα χώρην,",
+                      "marks": 9
+                },
+                {
+                      "id": "u-6",
+                      "text": "οὐδενὶ ἀνδρὶ ..................................................................................... τῷ ἐμῷ,",
+                      "marks": 10
+                },
+                {
+                      "id": "u-7",
+                      "text": "οὐδὲ ὅστις ........................................................................ ἔξω σεῦ.",
+                      "marks": 9
+                },
+                {
+                      "id": "u-8",
+                      "text": "σὺ δὲ καὶ .................................................................... μεγάλα ἐπαγγέλλεαι.",
+                      "marks": 10
+                },
+                {
+                      "id": "u-9",
+                      "text": "σοὶ ὦν ἐγὼ ........................................................................... γέρεα δίδωμι.”",
+                      "marks": 6
+                }
+          ],
+          "schemePages": [
+                3
+          ],
+          "schemeGuidance": [
+                "Each mark allocation represents a complete unit of meaning to be translated, most often it is a full sentence.",
+                "Full marks are awarded per unit of meaning based on demonstrating thorough understanding of syntax and vocabulary.",
+                "Partial marks are awarded based on demonstrating sufficient understanding of vocabulary and grammatical function of individual words and phrases within the wider unit of meaning."
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2022 Higher Level, p.3 — © State Examinations Commission.",
+    id: "agr-2022-hl-a-q2-ii", topicId: "ancient-greek-4-2", conceptId: "agr-arcadian-army-case-cleanor",
+    section: "Q2", questionRef: "2022 HL Section A Q2(ii)",
+    stem: "Translate into English one passage from either Section A or Section B:-",
+    questionText: "(The Greek army has just learned of Cyrus’ death. Messengers from the Persian King make demands; Clearchus, Cleanor the Arcadian and Proxenus the Theban respond.) καὶ ἤδη ἔρχονται παρὰ βασιλέως κήρυκες, λέγοντες ὅτι βασιλεὺς κελεύει τοὺς Ἕλληνας, ἐπεὶ νικῶν τυγχάνει καὶ Κῦρον ἀπέκτονε, παραδόντας τὰ ὅπλα ἰόντας ἐπὶ βασιλέως θύρας εὑρίσκεσθαι ἄν τι δύνωνται ἀγαθόν. ταῦτα δὲ οἱ Ἕλληνες βαρέως μὲν ἤκουσαν, ὅμως δὲ Κλέαρχος εἶπεν ὅτι οὐ τῶν νικώντων εἴη τὰ ὅπλα παραδιδόναι. ἔνθα δὴ ἀπεκρίνατο Κλεάνωρ ὁ Ἀρκάς, ὅτι πρόσθεν ἂν ἀποθάνοιεν ἢ τὰ ὅπλα παραδοῖεν. Πρόξενος δὲ ὁ Θηβαῖος, “ἀλλ’ ἐγώ,” ἔφη, “θαυμάζω πότερα ὡς κρατῶν βασιλεὺς αἰτεῖ τὰ ὅπλα ἢ ὡς διὰ φιλίαν δῶρα. εἰ μὲν γὰρ ὡς κρατῶν, τί δεῖ αἰτεῖν ἀλλ’ οὐ λαβεῖν ἐλθόντα; εἰ δὲ πείσας βούλεται λαβεῖν, λεγέτω τί ἔσται τοῖς στρατιώταις, ἐὰν αὐτῷ ταῦτα χαρίσωνται.” XENOPHON παραδίδωμι: I hand over, surrender. θύραι: doors, court (of a king). βαρέως: “with disgust”. πότερα: whether. κρατέω: I am victorious. χαρίζομαι (+ Dative Case): I do … as a favour to.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "καὶ ἤδη ............................................................................ βασιλέως κήρυκες,",
+                      "marks": 5
+                },
+                {
+                      "id": "u-2",
+                      "text": "λέγοντες ὅτι ......................................................................... τοὺς Ἕλληνας,",
+                      "marks": 6
+                },
+                {
+                      "id": "u-3",
+                      "text": "ἐπεὶ νικῶν ............................................................. Κῦρον ἀπέκτονε,",
+                      "marks": 6
+                },
+                {
+                      "id": "u-4",
+                      "text": "παραδόντας τὰ ............................................................. δύνωνται ἀγαθόν.",
+                      "marks": 11
+                },
+                {
+                      "id": "u-5",
+                      "text": "ταῦτα δὲ ................................................................................... μὲν ἤκουσαν,",
+                      "marks": 5
+                },
+                {
+                      "id": "u-6",
+                      "text": "ὅμως δὲ ......................................................................... ὅπλα παραδιδόναι.",
+                      "marks": 11
+                },
+                {
+                      "id": "u-7",
+                      "text": "ἔνθα δὴ ............................................................................... ὅπλα παραδοῖεν.",
+                      "marks": 11
+                },
+                {
+                      "id": "u-8",
+                      "text": "Πρόξενος δὲ ............................................................................ φιλίαν δῶρα.",
+                      "marks": 15
+                },
+                {
+                      "id": "u-9",
+                      "text": "εἰ μὲν γὰρ ............................................................................ λαβεῖν ἐλθόντα;",
+                      "marks": 8
+                },
+                {
+                      "id": "u-10",
+                      "text": "εἰ δὲ πείσας .................................................................. ταῦτα χαρίσωνται.",
+                      "marks": 12
+                }
+          ],
+          "schemePages": [
+                3
+          ],
+          "schemeGuidance": [
+                "Each mark allocation represents a complete unit of meaning to be translated, most often it is a full sentence.",
+                "Full marks are awarded per unit of meaning based on demonstrating thorough understanding of syntax and vocabulary.",
+                "Partial marks are awarded based on demonstrating sufficient understanding of vocabulary and grammatical function of individual words and phrases within the wider unit of meaning."
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2022 Higher Level, p.4 — © State Examinations Commission.",
+    id: "agr-2022-hl-b-q2-i", topicId: "ancient-greek-4-2", conceptId: "agr-aegisthus-all-ruinous-apollo's-avenge",
+    section: "Q2", questionRef: "2022 HL Section B Q2(i)",
+    stem: "Translate into English one passage from either Section A or Section B:-",
+    questionText: "(Orestes explains to his friend Pylades that he has come from Apollo's oracle at Delphi in order to avenge his father’s death at the hands of Aegisthus and his mother Clytaemnestra. But first they must find his sister Electra.) Πυλάδη, σὲ γὰρ δὴ πρῶτον ἀνθρώπων ἐγὼ πιστὸν νομίζω καὶ φίλον ξένον τ’ ἐμοί· μόνος δ ᾿ Ὀρέστην τόνδ ᾿ ἐθαύμαζες φίλων, πράσσονθ ᾿ ἃ πράσσω δείν ᾿ ὑπ ᾿ Αἰγίσθου παθών, ὅς μου κατέκτα πατέρα — χἡ πανώλεθρος μήτηρ. ἀφῖγμαι δ ᾿ ἐκ θεοῦ μυστηρίων, φόνον φονεῦσι πατρὸς ἀλλάξων ἐμοῦ. νῦν οὖν — Ἕως γὰρ λευκὸν ὄμμ’ ἀναίρεται — ἔξω τρίβου τοῦδ’ ἴχνος ἀλλαξώμεθα. ἢ γάρ τις ἀροτὴρ ἤ τις οἰκέτις γυνὴ φανήσεται νῷν, ἥντιν’ ἱστορήσομεν εἰ τούσδε ναίει σύγγονος τόπους ἐμή. EURIPIDES θαυμάζω: I honour. πράσσω: I experience. κατακτείνω: I kill. χἡ = καὶ ἡ. πανώλεθρος: all-ruinous. μυστήρια: secret rites. φόνος: murder. φονεύς: murderer. ἀλλάσσω: I repay. Ἕως: Dawn. λευκός: bright. ὄμμα: eye. τρίβος: path. ἴχνος ἀλλάσσομαι: I step. ἀροτήρ: ploughman. οἰκέτις: household slave. νῷν = ἡμῖν. ἱστορέω: I question. ναίω: I inhabit. σύγγονος: sister.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "Πυλάδη, σὲ ............................................................................... ξένον τ’ ἐμοί·",
+                      "marks": 15
+                },
+                {
+                      "id": "u-2",
+                      "text": "μόνος δ’ ............................................................................. ἐθαύμαζες φίλων,",
+                      "marks": 8
+                },
+                {
+                      "id": "u-3",
+                      "text": "πράσσονθ ᾿ ἃ ...................................................................... Αἰγίσθου παθών,",
+                      "marks": 8
+                },
+                {
+                      "id": "u-4",
+                      "text": "ὅς μου .......................................................................... πανώλεθρος/ μήτηρ.",
+                      "marks": 9
+                },
+                {
+                      "id": "u-5",
+                      "text": "ἀφῖγμαι δ ᾿ .......................................................................... θεοῦ μυστηρίων,",
+                      "marks": 6
+                },
+                {
+                      "id": "u-6",
+                      "text": "φόνον φονεῦσι ....................................................................... ἀλλάξων ἐμοῦ.",
+                      "marks": 8
+                },
+                {
+                      "id": "u-7",
+                      "text": "νῦν οὖν .............................................................................. ὄμμ’ ἀναίρεται —",
+                      "marks": 8
+                },
+                {
+                      "id": "u-8",
+                      "text": "ἔξω τρίβου ................................................................... ἴχνος ἀλλαξώμεθα.",
+                      "marks": 8
+                },
+                {
+                      "id": "u-9",
+                      "text": "ἢ γάρ .................................................................................... φανήσεται νῷν,",
+                      "marks": 10
+                },
+                {
+                      "id": "u-10",
+                      "text": "ἥντιν’ ἱστορήσομεν .................................................................... τόπους ἐμή.",
+                      "marks": 10
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "schemeGuidance": [
+                "Each mark allocation represents a complete unit of meaning to be translated, most often it is a full sentence.",
+                "Full marks are awarded per unit of meaning based on demonstrating thorough understanding of syntax and vocabulary.",
+                "Partial marks are awarded based on demonstrating sufficient understanding of vocabulary and grammatical function of individual words and phrases within the wider unit of meaning."
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2022 Higher Level, p.4 — © State Examinations Commission.",
+    id: "agr-2022-hl-b-q2-ii", topicId: "ancient-greek-4-2", conceptId: "agr-calypso-case-come-command",
+    section: "Q2", questionRef: "2022 HL Section B Q2(ii)",
+    stem: "Translate into English one passage from either Section A or Section B:-",
+    questionText: "(Calypso receives an unexpected visitor — Hermes, who reports to her the command of Zeus, that she must let Odysseus go.) Ἑρμείαν δ ᾿ ἐρέεινε Καλυψώ, δῖα θεάων· “τίπτε μοι, Ἑρμεία χρυσόρραπι, εἰλήλουθας αἰδοῖός τε φίλος τε; πάρος γε μὲν οὔ τι θαμίζεις.” καὶ τότε δή μιν ἔπεσσιν ἀμειβόμενος προσέειπεν· “Ζεὺς ἐμέ γ ᾿ ἠνώγει δεῦρ ᾿ ἐλθέμεν οὐκ ἐθέλοντα. φησί τοι ἄνδρα παρεῖναι ὀϊζυρώτατον ἄλλων· τὸν νῦν σ ᾿ ἠνώγειν ἀποπεμπέμεν ὅττι τάχιστα. οὐ γάρ οἱ τῇδ ᾿ αἶσα φίλων ἀπονόσφιν ὀλέσθαι, ἀλλ ᾿ ἔτι οἱ μοῖρ ᾿ ἐστὶ φίλους τ ᾿ ἰδέειν καὶ ἱκέσθαι οἶκον ἐς ὑψόροφον καὶ ἑὴν ἐς πατρίδα γαῖαν.” HOMER ἐρέεινω: I question. δῖος: noble. τίπτε: why? χρυσόρραπις: with wand of gold. αἰδοῖος: revered, respected. θαμίζω: I come often. ἄνωγα: I order. ὀϊζυρός: miserable. οἱ = αὐτῷ. αἶσα: fate. ἀπονόσφι (+ Genitive Case): far from. μοῖρα: lot, destiny. ὑψόροφος: high-roofed. ἑός: his/her own.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "Ἑρμείαν δ ᾿ ἐρέεινε ........................................................................ δῖα θεάων·",
+                      "marks": 9
+                },
+                {
+                      "id": "u-2",
+                      "text": "“τίπτε μοι ........................................................................................ φίλος τε;",
+                      "marks": 13
+                },
+                {
+                      "id": "u-3",
+                      "text": "πάρος γε .................................................................................... τι θαμίζεις.”",
+                      "marks": 5
+                },
+                {
+                      "id": "u-4",
+                      "text": "καὶ τότε δή .......................................................... ἀμειβόμενος προσέειπεν·",
+                      "marks": 9
+                },
+                {
+                      "id": "u-5",
+                      "text": "“Ζεὺς ἐμέ .................................................................................. οὐκ ἐθέλοντα·",
+                      "marks": 9
+                },
+                {
+                      "id": "u-6",
+                      "text": "φησί τοι ...................................................................... ὀϊζυρώτατον ἄλλων·",
+                      "marks": 9
+                },
+                {
+                      "id": "u-7",
+                      "text": "τὸν νῦν .................................................................................... ὅττι τάχιστα.",
+                      "marks": 9
+                },
+                {
+                      "id": "u-8",
+                      "text": "οὐ γάρ ........................................................................... ἀπονόσφιν ὀλέσθαι,",
+                      "marks": 9
+                },
+                {
+                      "id": "u-9",
+                      "text": "ἀλλ ᾿ ἔτι .............................................................................. πατρίδα γαῖαν.”",
+                      "marks": 18
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "schemeGuidance": [
+                "Each mark allocation represents a complete unit of meaning to be translated, most often it is a full sentence.",
+                "Full marks are awarded per unit of meaning based on demonstrating thorough understanding of syntax and vocabulary.",
+                "Partial marks are awarded based on demonstrating sufficient understanding of vocabulary and grammatical function of individual words and phrases within the wider unit of meaning."
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2022 Higher Level, p.4 — © State Examinations Commission.",
+    id: "agr-2022-hl-a-q3-i", topicId: "ancient-greek-4-4", conceptId: "agr-english-heroes-into-translate",
+    section: "Q3", questionRef: "2022 HL Section A Q3(i)",
+    questionText: "Translate into English:- Ξέρξης δὲ ἀμείβετο λέγων· “ Ἀρτάβανε, βιοτῆς μέν νυν ἀνθρωπηίης πέρι, ἐούσης τοιαύτης οἵην περ σὺ διαιρέαι εἶναι, παυσώμεθα, μηδὲ κακῶν μεμνώμεθα, χρηστὰ ἔχοντες πρήγματα ἐν χερσί· φράσον δέ μοι τόδε· εἴ τοι ἡ ὄψις τοῦ ἐνυπνίου μὴ ἐναργὴς οὕτω ἐφάνη, εἶχες ἂν τὴν ἀρχαίην γνώμην, οὐκ ἐῶν με στρατεύεσθαι ἐπὶ τὴν Ἑλλάδα, ἢ μετέστης ἄν; φέρε τοῦτό μοι ἀτρεκέως εἰπέ.” ὁ δὲ ἀμείβετο λέγων· “ὦ βασιλεῦ, ὄψις μὲν ἡ ἐπιφανεῖσα τοῦ ὀνείρου, ὡς βουλόμεθα ἀμφότεροι, τελευτήσειε· ἐγὼ δ ᾿ ἔτι καὶ ἐς τόδε δείματός εἰμι ὑπόπλεος, οὐδ ᾿ ἐντὸς ἐμεωυτοῦ, ἄλλα τε πολλὰ ἐπιλεγόμενος καὶ δὴ καὶ ὁρῶν τοι δύο τὰ μέγιστα πάντων ἐόντα πολεμιώτατα.” A WORLD OF HEROES",
+    totalMarks: 50,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "Ξέρξης δε ......................................................................................... ἐν χερσί·",
+                      "marks": 13
+                },
+                {
+                      "id": "u-2",
+                      "text": "φράσον δέ μοι ............................................................... μοι ἀτρεκέως εἰπέ.”",
+                      "marks": 16
+                },
+                {
+                      "id": "u-3",
+                      "text": "ὁ δὲ ἀμείβετο ......................................................... ἀμφότεροι, τελευτήσειε·",
+                      "marks": 8
+                },
+                {
+                      "id": "u-4",
+                      "text": "ἐγὼ δ ᾿ ἔτι .................................................................. ἐόντα πολεμιώτατα.”",
+                      "marks": 13
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "schemeGuidance": [
+                "(i) Translate into English. (50)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2022 Higher Level, p.5 — © State Examinations Commission.",
+    id: "agr-2022-hl-b-q3-i", topicId: "ancient-greek-4-3", conceptId: "agr-english-intellectual-into-revolution",
+    section: "Q3", questionRef: "2022 HL Section B Q3(i)",
+    questionText: "Translate into English:- ἄγ’· ὡς φίλῳ γὰρ ὄντι σοι κοινώσομαι· δοκοῦσα μὲν τί πρός γε σοῦ πράξειν καλῶς; ὅμως δ’· ἐρωτηθεὶς γὰρ αἰσχίων φανῇ· νῦν ποῖ τράπωμαι; πότερα πρὸς πατρὸς δόμους, οὓς σοὶ προδοῦσα καὶ πάτραν ἀφικόμην; ἢ πρὸς ταλαίνας Πελιάδας; καλῶς γ’ ἂν οὖν δέξαιντό μ’ οἴκοις ὧν πατέρα κατέκτανον. ἔχει γὰρ οὕτω· τοῖς μὲν οἴκοθεν φίλοις ἐχθρὰ καθέστηχ ᾿, οὓς δέ μ ᾿ οὐκ ἐχρῆν κακῶς δρᾶν, σοὶ χάριν φέρουσα πολεμίους ἔχω. τοιγάρ με πολλαῖς μακαρίαν Ἑλληνίδων ἔθηκας ἀντὶ τῶνδε· θαυμαστὸν δέ σε ἔχω πόσιν καὶ πιστὸν ἡ τάλαιν ᾿ ἐγώ, εἰ φεύξομαί γε γαῖαν ἐκβεβλημένη, φίλων ἔρημος, σὺν τέκνοις μόνη μόνοις. THE INTELLECTUAL REVOLUTION",
+    totalMarks: 50,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "ἄγ ᾿· ὡς φίλῳ ...................................................................... πράξειν καλῶς;",
+                      "marks": 7
+                },
+                {
+                      "id": "u-2",
+                      "text": "ὅμως δ’· ......................................................................... νῦν ποῖ τράπωμαι;",
+                      "marks": 4
+                },
+                {
+                      "id": "u-3",
+                      "text": "πότερα πρὸς .............................................................. ταλαίνας Πελιάδας;",
+                      "marks": 7
+                },
+                {
+                      "id": "u-4",
+                      "text": "καλῶς γ ᾿ ἂν ................................................................ πατέρα κατέκτανον.",
+                      "marks": 5
+                },
+                {
+                      "id": "u-5",
+                      "text": "ἔχει γὰρ οὕτω· ................................................................... πολεμίους ἔχω.",
+                      "marks": 10
+                },
+                {
+                      "id": "u-6",
+                      "text": "τοιγάρ με .................................................................................... ἀντὶ τῶνδε·",
+                      "marks": 5
+                },
+                {
+                      "id": "u-7",
+                      "text": "θαυμαστὸν δέ σε .................................................................... ἡ τάλαιν ᾿ ἐγώ,",
+                      "marks": 5
+                },
+                {
+                      "id": "u-8",
+                      "text": "εἰ φεύξομαί ................................................................................ μόνη μόνοις.",
+                      "marks": 7
+                }
+          ],
+          "schemePages": [
+                5
+          ],
+          "schemeGuidance": [
+                "(i) Translate into English. (50)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2023 Higher Level, p.3 — © State Examinations Commission.",
+    id: "agr-2023-hl-a-q1", topicId: "ancient-greek-4-0", conceptId: "agr-always-can-can’t-day",
+    section: "Q1", questionRef: "2023 HL Section A Q1",
+    questionText: "Translate into Greek. The philosopher was a poor man and he always had his door unlocked. One night, he saw a thief enter the house to find something valuable. The thief thought that the philosopher was sleeping, for he was motionless. At last, having found nothing, the thief swore at the philosopher, but quietly; for he did not want to wake him. Hearing this, the philosopher said, “My friend, if I can’t find something valuable here during the day, how can you hope to find it by night?” poor man: πένης, πένητος, ὁ. unlocked: ἄκλῃστος, -ον. thief: κλέπτης, -ου, ὁ. valuable: πολυτελής, -ές. motionless: ἀκίνητος, -ον. I swear at: κακῶς λέγω. quietly: ἥσυχως I wake: ἐγείρω.",
+    totalMarks: 50,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "The philosopher ................................................................................ unlocked.",
+                      "marks": 6
+                },
+                {
+                      "id": "u-2",
+                      "text": "One night ........................................................................................... valuable.",
+                      "marks": 7
+                },
+                {
+                      "id": "u-3",
+                      "text": "The thief ......................................................................................... motionless.",
+                      "marks": 9
+                },
+                {
+                      "id": "u-4",
+                      "text": "At last, .............................................................................................. wake him.",
+                      "marks": 10
+                },
+                {
+                      "id": "u-5",
+                      "text": "Hearing this .............................................................................................. said,",
+                      "marks": 4
+                },
+                {
+                      "id": "u-6",
+                      "text": "“My friend, ........................................................................................... the day,",
+                      "marks": 8
+                },
+                {
+                      "id": "u-7",
+                      "text": "how can you ..................................................................................... by night?”",
+                      "marks": 6
+                }
+          ],
+          "schemePages": [
+                3
+          ],
+          "schemeGuidance": [
+                "Apply Positive Credit Marking system."
+          ],
+          "sourceLanguage": "en",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2023 Higher Level, p.3 — © State Examinations Commission.",
+    id: "agr-2023-hl-a-q2-i", topicId: "ancient-greek-4-2", conceptId: "agr-accusative-along-arcadian-army",
+    section: "Q2", questionRef: "2023 HL Section A Q2(i)",
+    stem: "Translate into English one passage from Section A and one passage from Section B.",
+    questionText: "(The Greek army is on the march through difficult weather and terrain, with Cheirisophus in the lead and Xenophon in charge of the rearguard. Coming under attack, they lose two men.) ἔπειτα δὲ γίγνεται χειμὼν πολύς, ἀναγκαῖον δʼ ἦν πορεύεσθαι· οὐ γὰρ ἦν ἱκανὰ τὰ ἐπιτήδεια. καὶ ἡγεῖτο μὲν Χειρίσοφος, ὠπισθοφυλάκει δὲ Ξενοφῶν. καὶ οἱ πολέμιοι ἰσχυρῶς ἐπετίθεντο, καὶ στενῶν ὄντων τῶν χωρίων ἐγγὺς προσιόντες ἐτόξευον· ὥστε οἱ Ἕλληνες ἐπιδιώκοντες καὶ πάλιν ἀναχάζοντες βραδέως πορεύεσθαι ἠναγκάζοντο· καὶ πολλάκις παρήγγελλεν ὁ Ξενοφῶν ὑπομένειν, ἀλλʼ ὁ Χειρίσοφος ἦγε ταχέως καὶ παρηγγύα ἕπεσθαι, ὥστε δῆλον ἦν ὅτι πρᾶγμά τι εἴη· σχολὴ δʼ οὐκ ἦν τῷ Ξενοφῶντι παρελθόντι ἰδεῖν τὸ αἴτιον τῆς σπουδῆς· ὥστε ἡ πορεία ὁμοία φυγῇ ἐγίγνετο τοῖς ὀπισθοφύλαξι. καὶ ἐνταῦθα ἀποθνῄσκει ἀνὴρ ἀγαθὸς Λακωνικὸς Κλεώνυμος τοξευθεὶς διὰ τῆς ἀσπίδος εἰς τὰς πλευράς, καὶ Βασίας Ἀρκὰς διαμπερὲς τὴν κεφαλήν. XENOPHON Χειρίσοφος, -ου, ὁ: Cheirisophus. ὀπισθοφυλακέω: I guard the rear. Ξενοφῶν, -ῶντος, ὁ: Xenophon. ἐπιτίθεμαι: I attack. στενός, -ή, -όν: narrow. τοξεύω: I shoot (with arrows). ἀναχάζω: I fall back. παρεγγυάω: I pass along the order. πρᾶγμα, -ατος, τό: (the) matter, trouble. σχολή, -ῆς, ἡ: opportunity, spare-time. σπουδή, -ῆς, ἡ: haste. πορεία, -ας, ἡ: march, journey. ὀπισθοφύλακες, -ων, οἱ: the rearguard. Λακωνικός, -ή, -όν: Spartan. Κλεώνυμος, -ου, ὁ: Cleonymus. πλευρά, -ᾶς, ἡ: rib, side. Βασίας, -ου, ὁ: Basias. Ἀρκάς, -άδος, ὁ: Arcadian. διαμπερές (+ Accusative Case): through.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "ἔπειτα δὲ γίγνεται ....................................................................... πορεύεσθαι·",
+                      "marks": 7
+                },
+                {
+                      "id": "u-2",
+                      "text": "οὐ γὰρ ........................................................................................... ἐπιτήδεια.",
+                      "marks": 4
+                },
+                {
+                      "id": "u-3",
+                      "text": "καί ἡεγεῖτο μὲν ........................................................................... ..... Ξενοφῶν.",
+                      "marks": 6
+                },
+                {
+                      "id": "u-4",
+                      "text": "καὶ οἱ πολέμιοι ................................................................................. ἐτόξευον·",
+                      "marks": 11
+                },
+                {
+                      "id": "u-5",
+                      "text": "ὣστε οἱ Ἓλληνες ......................................................................... ἠναγκάζοντο·",
+                      "marks": 10
+                },
+                {
+                      "id": "u-6",
+                      "text": "καὶ πολλάκις .................................................................................... ὑπομένειν",
+                      "marks": 6
+                },
+                {
+                      "id": "u-7",
+                      "text": "ἀλλ’ ὁ ................................................................................................. ἓπεσθαι,",
+                      "marks": 6
+                },
+                {
+                      "id": "u-8",
+                      "text": "ὣστε δῆλον ............................................................................................. τι εἲη·",
+                      "marks": 6
+                },
+                {
+                      "id": "u-9",
+                      "text": "σχολὴ δ’ ........................................................................................... σπουδῆς·",
+                      "marks": 10
+                },
+                {
+                      "id": "u-10",
+                      "text": "ὣστε ἡ ..................................................................................... ὀπισθοφύλαξι.",
+                      "marks": 8
+                },
+                {
+                      "id": "u-11",
+                      "text": "καὶ ἐνταῦθα ....................................................................................... πλευράς,",
+                      "marks": 12
+                },
+                {
+                      "id": "u-12",
+                      "text": "καὶ Βασίας ........................................................................................ κεφαλήν.",
+                      "marks": 4
+                }
+          ],
+          "schemePages": [
+                3
+          ],
+          "schemeGuidance": [
+                "Each mark allocation represents a complete unit of meaning to be translated, most often it is a full sentence.",
+                "Full marks are awarded per unit of meaning based on demonstrating thorough understanding of syntax and vocabulary.",
+                "Partial marks are awarded based on demonstrating sufficient understanding of vocabulary and grammatical function of individual words and phrases within the wider unit of meaning."
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2023 Higher Level, p.3 — © State Examinations Commission.",
+    id: "agr-2023-hl-a-q2-ii", topicId: "ancient-greek-4-2", conceptId: "agr-achelous-after-alcmaeon-amphiaraus",
+    section: "Q2", questionRef: "2023 HL Section A Q2(ii)",
+    stem: "Translate into English one passage from Section A and one passage from Section B.",
+    questionText: "(Opposite the town of Oeniadae lie the Echinades islands, formed from silt deposited into the sea by the Achelous river. Alcmaeon son of Amphiaraus settled in this region, after following the god Apollo’s instructions about how to cleanse himself after committing murder.) κεῖνται δὲ αἱ πολλαὶ τῶν νήσων τῶν Ἐχινάδων καταντικρὺ Οἰνιαδῶν, οὐδὲν ἀπέχουσαι τῶν ἐκβολῶν τοῦ Ἀχελῴου, ὥστε μέγας ὢν ὁ ποταμὸς προσχοῖ αἰεὶ καὶ εἰσί τινες τῶν νήσων αἳ ἠπείρωνται. ἐρῆμοι δʼ εἰσὶ αἱ νῆσοι καὶ οὐ μεγάλαι. μετὰ τὸν τῆς μητρὸς φόνον λέγεται δὲ τὸν Ἀπόλλω χρῆσαι Ἀλκμαίωνι τῷ Ἀμφιαράου ταύτην τὴν γῆν οἰκεῖν, εἰπόντα οὐκ εἶναι λύσιν τῶν φόβων πρὶν ἂν ἐν ταύτῃ τῇ χώρᾳ κατοικίσηται ἥτις ὅτε τὴν μητέρα ἔκτεινε μηδὲ ὑπὸ ἡλίου ἑωρᾶτο μηδὲ γῆ ἦν, ὡς τῆς γε ἄλλης γῆς αὐτῷ μεμιασμένης. ὁ δʼ ἀπορῶν, ὥς φασι, κατενόησε τὴν πρόσχωσιν ταύτην τοῦ Ἀχελῴου, καὶ ἐδόκει αὐτῷ ἱκανὴ γῆ ἂν προσχεῶσθαι ἀφʼ οὗπερ τὴν μητέρα ἔκτεινε. THUCYDIDES Ἐχινάδες, -ων, αἱ: Echinades. καταντικρύ (+ Genitive Case): opposite. Οἰνιάδαι, -ῶν, αἱ: Oeniadae. ἀπέχω (+ Genitive Case): I am far from. ἐκβολή, -ῆς, ἡ: outlet, mouth (of a river). Ἀχελῷος, -ου, ὁ: Achelous river. προσχόω: I deposit silt, I silt up. ἠπειρόω: I make part of the mainland. ἐρῆμος, -ον: deserted. Ἀπόλλων, -ωνος, ὁ: Apollo. χράω: I give direction, I prophesise. Ἀλκμαίων, -ωνος, ὁ: Alcmaeon. Ἀμφιάραος, -ου, ὁ: Amphiaraus. λύσις, -εως, ἡ: release. κατοικίζομαι: I settle. ἑωρᾶτο = “was seen”. μιαίνω: I pollute. κατανοέω: I see. πρόσχωσις, -εως, ἡ: sand-bar, deposit. ἀφʼ οὗπερ: from the time that.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "κεῖνται δὲ ......................................................................................... Οἰνιαδῶν,",
+                      "marks": 8
+                },
+                {
+                      "id": "u-2",
+                      "text": "οὐδὲν ................................................................................................ Ἀχελῴου,",
+                      "marks": 6
+                },
+                {
+                      "id": "u-3",
+                      "text": "ὣστε μέγας ................................................................................... ἠπείρωνται.",
+                      "marks": 12
+                },
+                {
+                      "id": "u-4",
+                      "text": "ἐρῆμοι ................................................................................................ μεγάλαι.",
+                      "marks": 7
+                },
+                {
+                      "id": "u-5",
+                      "text": "μετὰ τὸν ................................................................................................. οἰκεῖν,",
+                      "marks": 14
+                },
+                {
+                      "id": "u-6",
+                      "text": "εἰπόντα ....................................................................................... κατοικίσηται.",
+                      "marks": 10
+                },
+                {
+                      "id": "u-7",
+                      "text": "ἣτις ὃτε ................................................................................................... γῆ ἦν.",
+                      "marks": 10
+                },
+                {
+                      "id": "u-8",
+                      "text": "ὡς τῆς ........................................................................................ μεμιασμένης.",
+                      "marks": 7
+                },
+                {
+                      "id": "u-9",
+                      "text": "ὁ δ’ ἀπορῶν ...................................................................................... Ἀχελῴου,",
+                      "marks": 8
+                },
+                {
+                      "id": "u-10",
+                      "text": "καὶ ἐδόκει ............................................................................................ ἒκτεινε.",
+                      "marks": 8
+                }
+          ],
+          "schemePages": [
+                3
+          ],
+          "schemeGuidance": [
+                "Each mark allocation represents a complete unit of meaning to be translated, most often it is a full sentence.",
+                "Full marks are awarded per unit of meaning based on demonstrating thorough understanding of syntax and vocabulary.",
+                "Partial marks are awarded based on demonstrating sufficient understanding of vocabulary and grammatical function of individual words and phrases within the wider unit of meaning."
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2023 Higher Level, p.4 — © State Examinations Commission.",
+    id: "agr-2023-hl-b-q2-i", topicId: "ancient-greek-4-2", conceptId: "agr-achilles-after-already-arms",
+    section: "Q2", questionRef: "2023 HL Section B Q2(i)",
+    stem: "Translate into English one passage from Section A and one passage from Section B.",
+    questionText: "(Neoptolemus, son of Achilles, speaks about his arrival at Troy after his fatherʼs death. Welcomed by the army, he was denied his fatherʼs arms by the sons of Atreus, as they had already been awarded to Odysseus.) κἀγὼ πικρὸν Σίγειον οὐρίῳ πλάτῃ κατηγόμην· καί μʼ εὐθὺς ἐν κύκλῳ στρατὸς ἐκβάντα πᾶς ἠσπάζετʼ, ὀμνύντες βλέπειν τὸν οὐκέτʼ ὄντα ζῶντʼ Ἀχιλλέα πάλιν. κεῖνος μὲν οὖν ἔκειτʼ· ἐγὼ δʼ ὁ δύσμορος, ἐπεὶ ʼδάκρυσα κεῖνον, οὐ μακρῷ χρόνῳ ἐλθὼν Ἀτρείδας προσφιλῶς, ὡς εἰκὸς ἦν, τά θʼ ὅπλʼ ἀπῄτουν τοῦ πατρὸς τά τʼ ἄλλʼ ὅσʼ ἦν. οἱ δʼ εἶπον, οἴμοι, τλημονέστατον λόγον, “ὦ σπέρμʼ Ἀχιλλέως, τἄλλα μὲν πάρεστί σοι πατρῷʼ ἑλέσθαι, τῶν δʼ ὅπλων κείνων ἀνὴρ ἄλλος κρατύνει νῦν, ὁ Λαέρτου γόνος.” SOPHOCLES κἀγώ = καὶ ἐγώ πικρός, -ά, -όν: hateful. Σίγειον, -ου, τό: Sigeum (a city near Troy). οὔριος, -ον: favourable. πλάτη, -ης, ἡ: oar, voyage. ἀσπάζομαι: I greet. ὄμνυμι: I swear. Ἀχιλλεύς, -έως, ὁ: Achilles. κεῖμαι: I lay (unburied). δύσμορος, -ον: ill-fated. Ἀτρείδης, -ου, ὁ: son of Atreus. εἰκώς, -υῖα, -ός: reasonable. τλήμων, -ον: miserable. σπέρμα, -ατος, τό: son, seed. τἄλλα = τά ἄλλα κρατύνω (+ Genitive Case): I take hold of. Λαέρτης, -ου, ὁ: Laertes. γόνος, -ου, ὁ: son.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "κἀγὼ .............................................................................................. κατηγόμην·",
+                      "marks": 9
+                },
+                {
+                      "id": "u-2",
+                      "text": "καὶ μ’ ................................................................................................. ἠσπάζετ’,",
+                      "marks": 10
+                },
+                {
+                      "id": "u-3",
+                      "text": "ὀμνύντες ................................................................................................ πάλιν.",
+                      "marks": 10
+                },
+                {
+                      "id": "u-4",
+                      "text": "κεῖνος μὲν .............................................................................................. ἒκειτ’·",
+                      "marks": 5
+                },
+                {
+                      "id": "u-5",
+                      "text": "ἐγὼ δ’ ..................................................................................................... χρόνῳ",
+                      "marks": 10
+                },
+                {
+                      "id": "u-6",
+                      "text": "ἐλθὼν ................................................................................................. εἰκὸς ἦν,",
+                      "marks": 8
+                },
+                {
+                      "id": "u-7",
+                      "text": "τά θ’ ....................................................................................................... ὁσ’ ἦν.",
+                      "marks": 10
+                },
+                {
+                      "id": "u-8",
+                      "text": "οἱ δʼ εἶπον, ............................................................................................. λόγον,",
+                      "marks": 8
+                },
+                {
+                      "id": "u-9",
+                      "text": "“ὦ σπέρμ’ ........................................................................................... ἑλέσθαι,",
+                      "marks": 11
+                },
+                {
+                      "id": "u-10",
+                      "text": "τῶν δ’ .................................................................................................... γόνος.”",
+                      "marks": 9
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "schemeGuidance": [
+                "Each mark allocation represents a complete unit of meaning to be translated, most often it is a full sentence.",
+                "Full marks are awarded per unit of meaning based on demonstrating thorough understanding of syntax and vocabulary.",
+                "Partial marks are awarded based on demonstrating sufficient understanding of vocabulary and grammatical function of individual words and phrases within the wider unit of meaning."
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2023 Higher Level, p.4 — © State Examinations Commission.",
+    id: "agr-2023-hl-b-q2-ii", topicId: "ancient-greek-4-2", conceptId: "agr-against-agree-attempt-case",
+    section: "Q2", questionRef: "2023 HL Section B Q2(ii)",
+    stem: "Translate into English one passage from Section A and one passage from Section B.",
+    questionText: "(Zeus orders the gods and goddesses not to help the Trojans or the Greeks in the Trojan War. Zeus warns that if any of them try to disobey, he will punish them.) “κέκλυτέ μευ πάντες τε θεοὶ πᾶσαί τε θέαιναι, ὄφρ’ εἴπω τά με θυμὸς ἐνὶ στήθεσσι κελεύει. μήτέ τις οὖν θήλεια θεὸς τό γε μήτέ τις ἄρσην πειράτω διακέρσαι ἐμὸν ἔπος, ἀλλ’ ἅμα πάντες αἰνεῖτ’, ὄφρα τάχιστα τελευτήσω τάδε ἔργα. ὃν δ’ ἂν ἐγὼν ἀπάνευθε θεῶν ἐθέλοντα νοήσω ἐλθόντ’ ἢ Τρώεσσιν ἀρηγέμεν ἢ Δαναοῖσι πληγεὶς οὐ κατὰ κόσμον, ἐλεύσεται Οὔλυμπονδέ· ἤ μιν ἑλὼν ῥίψω ἐς Τάρταρον ἠερόεντα τῆλε μάλ’, ἧχι βάθιστον ὑπὸ χθονός ἐστι βέρεθρον.” HOMER κλύω: I listen, I obey (+ Genitive Case). στῆθος, -εος, τό: chest. θῆλυς, -εια, -υ: female. ἄρσην, -εν: male. πειράω: I attempt, I try. διακείρω: I disregard, I disobey. αἰνέω: I agree. ἀπάνευθε (+ Genitive Case): against. νοέω: I notice, I observe. Τρῶες, -ων, οἱ: Trojans. ἀρήγω: I help. Δαναοί, -ῶν, οἱ: Greeks. πλήσσω: I strike down. ἐλεύσεται = Future Tense of ἒρχομαι. Οὔλυμπος, -οιο, ὁ: Olympus. Τάρταρος, -ου, ὁ: Tartarus. ἠερόεις, -εσσα, -εν: murky. τῆλε: far. ἧχι: where. βέρεθρον, -ου, τό: pit.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "“κέκλυτέ μευ ........................................................................ πᾶσαι τε θέαιναι,",
+                      "marks": 9
+                },
+                {
+                      "id": "u-2",
+                      "text": "ὄφρ’ εἴπω ............................................................................ στήθεσσι κελεύει.",
+                      "marks": 9
+                },
+                {
+                      "id": "u-3",
+                      "text": "μήτέ τις οὖν .................................................................................... ἐμὸν ἔπος,",
+                      "marks": 16
+                },
+                {
+                      "id": "u-4",
+                      "text": "ἀλλ’ ἅμα πάντες ............................................................................. τάδε ἔργα.",
+                      "marks": 12
+                },
+                {
+                      "id": "u-5",
+                      "text": "ὃν δ’ ἂν ἐγὼν ....................................................................................... ἐλθόντ’",
+                      "marks": 10
+                },
+                {
+                      "id": "u-6",
+                      "text": "ἢ Τρώεσσιν ........................................................................................ Δαναοῖσι",
+                      "marks": 8
+                },
+                {
+                      "id": "u-7",
+                      "text": "πληγεὶς ....................................................................................... Οὔλυμπονδέ·",
+                      "marks": 10
+                },
+                {
+                      "id": "u-8",
+                      "text": "ἤ μιν ἑλὼν ......................................................................................... τῆλε μάλ’",
+                      "marks": 9
+                },
+                {
+                      "id": "u-9",
+                      "text": "ἧχι ................................................................................................. βέρεθρον.”",
+                      "marks": 7
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "schemeGuidance": [
+                "Each mark allocation represents a complete unit of meaning to be translated, most often it is a full sentence.",
+                "Full marks are awarded per unit of meaning based on demonstrating thorough understanding of syntax and vocabulary.",
+                "Partial marks are awarded based on demonstrating sufficient understanding of vocabulary and grammatical function of individual words and phrases within the wider unit of meaning."
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2023 Higher Level, p.4 — © State Examinations Commission.",
+    id: "agr-2023-hl-a-q3-i", topicId: "ancient-greek-4-3", conceptId: "agr-english-intellectual-into-revolution",
+    section: "Q3", questionRef: "2023 HL Section A Q3(i)",
+    questionText: "Translate into English. ὥστε βουλόμενοι αὐτὸν ἐς κρίσιν ἀγαγόντες ἀποκτεῖναι, πέμπουσιν οὕτω τὴν Σαλαμινίαν ναῦν ἐς τὴν Σικελίαν ἐπί τε ἐκεῖνον καὶ ὧν πέρι ἄλλων ἐμεμήνυτο. εἴρητο δὲ προειπεῖν αὐτῷ ἀπολογησομένῳ ἀκολουθεῖν, ξυλλαμβάνειν δὲ μή, θεραπεύοντες τό τε πρὸς τοὺς ἐν τῇ Σικελίᾳ στρατιώτας τε σφετέρους καὶ πολεμίους μὴ θορυβεῖν καὶ οὐχ ἥκιστα τοὺς Μαντινέας καὶ Ἀργείους βουλόμενοι παραμεῖναι, διʼ ἐκείνου νομίζοντες πεισθῆναι σφίσι ξυστρατεύειν. καὶ ὁ μὲν ἔχων τὴν ἑαυτοῦ ναῦν καὶ οἱ ξυνδιαβεβλημένοι ἀπέπλεον μετὰ τῆς Σαλαμινίας ἐκ τῆς Σικελίας ὡς ἐς τὰς Ἀθήνας· καὶ ἐπειδὴ ἐγένοντο ἐν Θουρίοις, οὐκέτι ξυνείποντο, ἀλλʼ ἀπελθόντες ἀπὸ τῆς νεὼς οὐ φανεροὶ ἦσαν, δείσαντες τὸ ἐπὶ διαβολῇ ἐς δίκην καταπλεῦσαι. THE INTELLECTUAL REVOLUTION",
+    totalMarks: 50,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "ὣστε .............................................................................................. ἐμεμήνυτο.",
+                      "marks": 10
+                },
+                {
+                      "id": "u-2",
+                      "text": "εἲρητο δὲ ......................................................................... ξυλλαμβάνειν δὲ μή,",
+                      "marks": 8
+                },
+                {
+                      "id": "u-3",
+                      "text": "θεραπεύοντες τό .......................................................................... παραμεῖναι,",
+                      "marks": 12
+                },
+                {
+                      "id": "u-4",
+                      "text": "δι’ ἐκείνου ................................................................................. ξυστρατεύειν.",
+                      "marks": 4
+                },
+                {
+                      "id": "u-5",
+                      "text": "καὶ ὀ μὲν ἒχων ......................................................................... ἐς τὰς Ἀθήνας·",
+                      "marks": 8
+                },
+                {
+                      "id": "u-6",
+                      "text": "καὶ ἐπειδὴ ..................................................................................... ξυνείποντο,",
+                      "marks": 4
+                },
+                {
+                      "id": "u-7",
+                      "text": "ἀλλ’ ἀπελθόντες ....................................................................... καταπλεῦσαι.",
+                      "marks": 4
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "schemeGuidance": [
+                "(i) Translate into English. (50)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2023 Higher Level, p.5 — © State Examinations Commission.",
+    id: "agr-2023-hl-b-q3-i", topicId: "ancient-greek-4-4", conceptId: "agr-english-heroes-into-translate",
+    section: "Q3", questionRef: "2023 HL Section B Q3(i)",
+    questionText: "Translate into English. ΤΕ. λέγω δέ σοι· τὸν ἄνδρα τοῦτον, ὃν πάλαι ζητεῖς ἀπειλῶν κἀνακηρύσσων φόνον τὸν Λαΐειον, οὗτός ἐστιν ἐνθάδε. ξένος λόγῳ μέτοικος, εἶτα δ’ ἐγγενὴς φανήσεται Θηβαῖος, οὐδ’ ἡσθήσεται τῇ ξυμφορᾷ· τυφλὸς γὰρ ἐκ δεδορκότος καὶ πτωχὸς ἀντὶ πλουσίου ξένην ἔπι σκήπτρῳ προδεικνὺς γαῖαν ἐμπορεύσεται. φανήσεται δὲ παισὶ τοῖς αὑτοῦ ξυνὼν ἀδελφὸς αὑτὸς καὶ πατήρ, κἀξ ἧς ἔφυ γυναικὸς υἱὸς καὶ πόσις, καὶ τοῦ πατρὸς ὁμόσπορός τε καὶ φονεύς. καὶ ταῦτ’ ἰὼν εἴσω λογίζου· κἂν λάβῃς ἐψευσμένον, φάσκειν ἔμ’ ἤδη μαντικῇ μηδὲν φρονεῖν. A WORLD OF HEROES",
+    totalMarks: 50,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "λέγω δέ σοι· ..................................................................... οὗτός ἐστιν ἐνθάδε.",
+                      "marks": 10
+                },
+                {
+                      "id": "u-2",
+                      "text": "ξένος λόγῳ μέτοικος, ................................................................... τῇ ξυμφορᾷ·",
+                      "marks": 8
+                },
+                {
+                      "id": "u-3",
+                      "text": "τυφλὸς γὰρ ἐκ ................................................................ γαῖαν ἐμπορεύσεται.",
+                      "marks": 10
+                },
+                {
+                      "id": "u-4",
+                      "text": "φανήσεται δὲ .................................................................................. καὶ πατήρ,",
+                      "marks": 5
+                },
+                {
+                      "id": "u-5",
+                      "text": "κἀξ ἧς ἔφυ ................................................................................ τε καὶ φονεύς.",
+                      "marks": 7
+                },
+                {
+                      "id": "u-6",
+                      "text": "καὶ ταῦτ’ ἰὼν ........................................................................... μηδὲν φρονεῖν.",
+                      "marks": 10
+                }
+          ],
+          "schemePages": [
+                5
+          ],
+          "schemeGuidance": [
+                "(i) Translate into English. (50)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2024 Higher Level, p.1 — © State Examinations Commission.",
+    id: "agr-2024-hl-a-q1", topicId: "ancient-greek-4-0", conceptId: "agr-called-case-city-coin",
+    section: "Q1", questionRef: "2024 HL Section A Q1",
+    questionText: "Translate into Greek. Once the queen of the city called her maidservant. Seeking her, she found the girl sleeping. She was about to wake the maidservant, but saw a letter. The queen took the letter and read it. In the words which were written, the girl’s mother gave thanks to her daughter for having sent money and told her to serve the queen well. The queen, greatly pleased, decided not to wake the maidservant; she left the letter with a gold coin. queen: βασίλεια, -ας, ἡ. maidservant: θεράπαινα, -ης, ἡ. I am about to: μέλλω (+ Infinitive). I wake: ἐγείρω. I read: ἀναγιγνώσκω. I give thanks: χάριν δίδωμι (+ Dative Case). I serve: θεραπεύω. I am pleased: ἥδομαι. gold coin: δαρεικός, -οῦ, ὁ.",
+    totalMarks: 50,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "Once the .................................................................................. her maidservant.",
+                      "marks": 6
+                },
+                {
+                      "id": "u-2",
+                      "text": "Seeking her, .................................................................................... girl sleeping.",
+                      "marks": 5
+                },
+                {
+                      "id": "u-3",
+                      "text": "She was about ........................................................................................ a letter.",
+                      "marks": 10
+                },
+                {
+                      "id": "u-4",
+                      "text": "The queen ............................................................................................... read it.",
+                      "marks": 4
+                },
+                {
+                      "id": "u-5",
+                      "text": "In the words ..................................................................................... queen well.",
+                      "marks": 13
+                },
+                {
+                      "id": "u-6",
+                      "text": "The queen, ............................................................................... the maidservant;",
+                      "marks": 8
+                },
+                {
+                      "id": "u-7",
+                      "text": "she left ............................................................................................... gold coin.",
+                      "marks": 4
+                }
+          ],
+          "schemePages": [
+                1
+          ],
+          "schemeGuidance": [
+                "Apply Positive Credit Marking system"
+          ],
+          "sourceLanguage": "en",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2024 Higher Level, p.1 — © State Examinations Commission.",
+    id: "agr-2024-hl-a-q2-i", topicId: "ancient-greek-4-2", conceptId: "agr-approach-approaching-ashamed-assist",
+    section: "Q2", questionRef: "2024 HL Section A Q2(i)",
+    stem: "Translate into English one passage from Section A and one passage from Section B.",
+    questionText: "(Epaminondas sends his horsemen to attack Mantineia. Athenian horsemen, who by chance are approaching the city, come to assist the Mantineans.) ὁ δʼ Ἐπαμεινώνδας τοὺς ἱππέας ἔπεμψεν εἰς τὴν Μαντίνειαν, διδάσκων ὡς πάντα μὲν εἰκὸς ἔξω τῆς πόλεως εἶναι τὰ τῶν Μαντινέων βοσκήματα, πάντας δὲ τοὺς ἀνθρώπους. οἱ δʼ Ἀθηναῖοι ἱππεῖς ἐτύγχανον προσιόντες εἰς τὴν Μαντίνειαν. ἐπεὶ δὲ δῆλοι ἦσαν προσελαύνοντες οἱ πολέμιοι, ἐδέοντο οἱ Μαντινεῖς τῶν Ἀθηναίων ἱππέων βοηθῆσαι, εἴ τι δύναιντο· ἔξω γὰρ εἶναι καὶ τὰ βοσκήματα πάντα καὶ τοὺς ἐργάτας, πολλοὺς δὲ καὶ παῖδας καὶ γεραιτέρους. ἀκούσαντες δὲ ταῦτα οἱ Ἀθηναῖοι ἐκβοηθοῦσιν, ἔτι ὄντες ἀνάριστοι καὶ αὐτοὶ καὶ οἱ ἵπποι. εἶδον δὲ πολὺ πλείους τοὺς πολεμίους ὄντας, ἀλλ’ αἰσχυνόμενοι εἰ παρόντες μηδὲν ὠφελήσειαν τοὺς συμμάχους, ὡς εἶδον τάχιστα τοὺς πολεμίους, συνέρραξαν. XENOPHON Ἐπαμεινώνδας, -ου, ὁ: Epaminondas. Μαντίνεια, -ας, ἡ: Mantineia. εἰκός: probably. Μαντινεῖς, -έων, οἱ: Mantineans. βοσκήματα, -άτων, τά: cattle. προσελαύνω: I approach. δέομαι (+ Genitive Case): I beg. ἐργάτης, -ου, ὁ: workman, labourer. γεραιός, -ά, -όν: old. ἀνάριστος, -ον: unfed, not having breakfasted. αἰσχύνομαι: I am ashamed. ὠφελέω: I help. συρράσσω: I join battle.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "ὁ δʼ ............................................................................................ τὴν Μαντίνειαν,",
+                      "marks": 8
+                },
+                {
+                      "id": "u-2",
+                      "text": "διδάσκων ὡς ........................................................................... τοὺς ἀνθρώπους.",
+                      "marks": 15
+                },
+                {
+                      "id": "u-3",
+                      "text": "οἱ δ᾽ .......................................................................................... τὴν Μαντίνειαν.",
+                      "marks": 8
+                },
+                {
+                      "id": "u-4",
+                      "text": "ἐπεὶ δὲ ............................................................................................. οἱ πολέμιοι,",
+                      "marks": 6
+                },
+                {
+                      "id": "u-5",
+                      "text": "ἐδέοντο ............................................................................................ τι δύναιντο·",
+                      "marks": 8
+                },
+                {
+                      "id": "u-6",
+                      "text": "ἔξω γὰρ ......................................................................................... τοὺς ἐργάτας,",
+                      "marks": 8
+                },
+                {
+                      "id": "u-7",
+                      "text": "πολλοὺς .................................................................................... καὶ γεραιτέρους.",
+                      "marks": 5
+                },
+                {
+                      "id": "u-8",
+                      "text": "ἀκούσαντες δὲ ............................................................................... ἐκβοηθοῦσιν,",
+                      "marks": 6
+                },
+                {
+                      "id": "u-9",
+                      "text": "ἔτι ὄντες ................................................................................................ οἱ ἵπποι.",
+                      "marks": 6
+                },
+                {
+                      "id": "u-10",
+                      "text": "εἶδον δὲ ................................................................................... πολεμίους ὄντας,",
+                      "marks": 6
+                },
+                {
+                      "id": "u-11",
+                      "text": "ἀλλ᾽ αἰσχυνόμενοι .................................................................... τοὺς συμμάχους,",
+                      "marks": 8
+                },
+                {
+                      "id": "u-12",
+                      "text": "ὡς εἶδον ........................................................................ πολεμίους, συνέρραξαν.",
+                      "marks": 6
+                }
+          ],
+          "schemePages": [
+                1
+          ],
+          "schemeGuidance": [
+                "Each mark allocation represents a complete unit of meaning to be translated, most often it is a full sentence.",
+                "Full marks are awarded per unit of meaning based on demonstrating thorough understanding of syntax and vocabulary.",
+                "Partial marks are awarded based on demonstrating sufficient understanding of vocabulary and grammatical function of individual words and phrases within the wider unit of meaning."
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2024 Higher Level, p.2 — © State Examinations Commission.",
+    id: "agr-2024-hl-a-q2-ii", topicId: "ancient-greek-4-2", conceptId: "agr-annual-apollo-around-back",
+    section: "Q2", questionRef: "2024 HL Section A Q2(ii)",
+    stem: "Translate into English one passage from Section A and one passage from Section B.",
+    questionText: "(Phaedo explains that an annual religious event has delayed the execution of Socrates.) τοῦτ᾽ ἔστι τὸ πλοῖον, ὥς φασιν Ἀθηναῖοι, ἐν ᾧ Θησεύς ποτε εἰς Κρήτην τοὺς δὶς ἑπτὰ ἐκείνους ᾤχετο ἄγων καὶ ἔσωσέ τε καὶ αὐτὸς ἐσώθη. τῷ οὖν Ἀπόλλωνι ηὔξαντο, ὡς λέγεται, τότε εἰ σωθεῖεν, ἑκάστου ἔτους θεωρίαν ἀπάξειν εἰς Δῆλον· ἣν δὴ ἀεὶ καὶ νῦν ἔτι ἐξ ἐκείνου κατ᾽ ἐνιαυτὸν τῷ θεῷ πέμπουσιν. ἐπειδὰν οὖν ἄρξωνται τῆς θεωρίας, νόμος ἐστὶν αὐτοῖς ἐν τῷ χρόνῳ τούτῳ καθαρεύειν τὴν πόλιν καὶ δημοσίᾳ μηδένα ἀποκτεινύναι, πρὶν ἂν εἰς Δῆλόν τε ἀφίκηται τὸ πλοῖον καὶ πάλιν δεῦρο· ἀρχὴ δ᾽ ἐστὶ τῆς θεωρίας ἐπειδὰν ὁ ἱερεὺς τοῦ Ἀπόλλωνος στέψῃ τὴν πρύμναν τοῦ πλοίου· τοῦτο δ᾽ ἔτυχεν, ὥσπερ λέγω, τῇ προτεραίᾳ τῆς δίκης γεγονός. διὰ ταῦτα καὶ πολὺς χρόνος ἐγένετο τῷ Σωκράτει ἐν τῷ δεσμωτηρίῳ ὁ μεταξὺ τῆς δίκης τε καὶ τοῦ θανάτου. PLATO Θησεύς, -εως, ὁ: Theseus. Κρήτη, -ης, ἡ: Crete. οἴχομαι: I go, set out. Ἀπόλλων, -ωνος, ὁ: Apollo. θεωρία, -ας, ἡ: a mission, pilgrimage. Δῆλος, -ου, ἡ: Delos. κατ᾽ ἐνιαυτόν = “yearly”. καθαρεύω: I keep clean, purify. δημοσίᾳ: publicly, in public. στέφω: I crown, put a garland around. πρύμνα, -ης, ἡ: stern, back of the ship. δίκη, -ης, ἡ: trial. μεταξύ: between.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "τοῦτ᾽ ἔστι ........................................................................................ ᾤχετο ἄγων",
+                      "marks": 12
+                },
+                {
+                      "id": "u-2",
+                      "text": "καὶ ἔτους ....................................................................................... αὐτὸς ἐσώθη.",
+                      "marks": 4
+                },
+                {
+                      "id": "u-3",
+                      "text": "τῷ οὖν ............................................................................................... εἰ σωθεῖεν,",
+                      "marks": 7
+                },
+                {
+                      "id": "u-4",
+                      "text": "ἑκάστου ἔτους ..................................................................................... εἰς Δῆλον·",
+                      "marks": 6
+                },
+                {
+                      "id": "u-5",
+                      "text": "ἣν δὴ ἀεὶ .................................................................................... θεῷ πέμπουσιν.",
+                      "marks": 9
+                },
+                {
+                      "id": "u-6",
+                      "text": "ἐπειδὰν οὖν ........................................................................................ τὴν πόλιν",
+                      "marks": 11
+                },
+                {
+                      "id": "u-7",
+                      "text": "καὶ δημοσίᾳ ................................................................................. ἀποκτεινύναι,",
+                      "marks": 5
+                },
+                {
+                      "id": "u-8",
+                      "text": "πρὶν ἂν .......................................................................................... πάλιν δεῦρο·",
+                      "marks": 7
+                },
+                {
+                      "id": "u-9",
+                      "text": "ἀρχὴ δ᾽ ............................................................................................. τοῦ πλοίου·",
+                      "marks": 9
+                },
+                {
+                      "id": "u-10",
+                      "text": "τοῦτο δ᾽ ........................................................................................ δίκης γεγονός.",
+                      "marks": 7
+                },
+                {
+                      "id": "u-11",
+                      "text": "διὰ ταῦτα ................................................................................... τῷ δεσμωτηρίῳ",
+                      "marks": 8
+                },
+                {
+                      "id": "u-12",
+                      "text": "ὁ μεταξὺ ......................................................................................... τοῦ θανάτου.",
+                      "marks": 5
+                }
+          ],
+          "schemePages": [
+                2
+          ],
+          "schemeGuidance": [
+                "Each mark allocation represents a complete unit of meaning to be translated, most often it is a full sentence.",
+                "Full marks are awarded per unit of meaning based on demonstrating thorough understanding of syntax and vocabulary.",
+                "Partial marks are awarded based on demonstrating sufficient understanding of vocabulary and grammatical function of individual words and phrases within the wider unit of meaning."
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2024 Higher Level, p.2 — © State Examinations Commission.",
+    id: "agr-2024-hl-b-q2-i", topicId: "ancient-greek-4-2", conceptId: "agr-abusive-achaeans-being-booty",
+    section: "Q2", questionRef: "2024 HL Section B Q2(i)",
+    stem: "Translate into English one passage from Section A and one passage from Section B.",
+    questionText: "(Odysseus, known for being deceitful, captured the Trojan prophet Helenus. Helenus then prophesied that the Greeks would not destroy Troy until they brought Philoctetes from the island of Lemnos. Odysseus pledged to do this.) μάντις ἦν τις εὐγενής, Πριάμου μὲν υἱός, ὄνομα δʼ ὠνομάζετο Ἕλενος, ὃν οὗτος, νυκτὸς ἐξελθὼν μόνος, ὁ πάντʼ ἀκούων αἰσχρὰ καὶ λωβήτʼ ἔπη, δόλιος Ὀδυσσεὺς εἷλε· δέσμιόν τʼ ἄγων ἔδειξʼ Ἀχαιοῖς ἐς μέσον, θήραν καλήν· ὃς δὴ τά τʼ ἄλλʼ αὐτοῖσι πάντʼ ἐθέσπισεν καὶ τἀπὶ Τροίᾳ πέργαμʼ ὡς οὐ μή ποτε πέρσοιεν, εἰ μὴ τόνδε πείσαντες λόγῳ ἄγοιντο νήσου τῆσδʼ ἐφʼ ἧς ναίει τὰ νῦν. καὶ ταῦθʼ ὅπως ἤκουσʼ ὁ Λαέρτου τόκος τὸν μάντιν εἰπόντʼ, εὐθέως ὑπέσχετο τὸν ἄνδρʼ Ἀχαιοῖς τόνδε δηλώσειν ἄγων. SOPHOCLES μάντις, -εως, ὁ: prophet. Πρίαμος, -ου, ὁ: Priam. Ἕλενος, -ου, ὁ: Helenus. ἀκούων (line 4) = “being called”. λωβητός, -ή, -όν: insulting, abusive. δόλιος, -α, -ον: deceitful. Ὀδυσσεύς, -έως, ὁ: Odysseus. δέσμιος, -ον: bound, captive. Ἀχαιοί, -ῶν, οἱ: Achaeans, Greeks. θήρα, -ας, ἡ: prey, booty. θεσπίζω: I prophesy. τἀπί = τὰ ἐπί. Τροία, -ας, ἡ: Troy. πέργαμα, -ων, τά: towers, ramparts. οὐ μή ποτε: never. πέρθω: I destroy, sack. τόνδε: i.e. Philoctetes. ναίω: I live, inhabit. τὰ νῦν = νῦν. ὅπως: when. Λαέρτης, -ου, ὁ: Laertes. τόκος, -ου, ὁ: son.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "μάντις ἦν .............................................................................................. μὲν υἱός,",
+                      "marks": 8
+                },
+                {
+                      "id": "u-2",
+                      "text": "ὄνομα δ᾽ ................................................................................................. Ἕλενος,",
+                      "marks": 6
+                },
+                {
+                      "id": "u-3",
+                      "text": "ὃν οὗτος, ..................................................................................... Ὀδυσσεὺς εἷλε·",
+                      "marks": 16
+                },
+                {
+                      "id": "u-4",
+                      "text": "δέσμιόν τʼ ...................................................................................... θήραν καλήν·",
+                      "marks": 10
+                },
+                {
+                      "id": "u-5",
+                      "text": "ὃς δὴ .................................................................................................. ἐθέσπισεν",
+                      "marks": 8
+                },
+                {
+                      "id": "u-6",
+                      "text": "καὶ τἀπὶ ............................................................................................... πέρσοιεν,",
+                      "marks": 10
+                },
+                {
+                      "id": "u-7",
+                      "text": "εἰ μὴ ........................................................................................................ τὰ νῦν.",
+                      "marks": 14
+                },
+                {
+                      "id": "u-8",
+                      "text": "καὶ ταῦθʼ ...................................................................................... μάντιν εἰπόντʼ,",
+                      "marks": 9
+                },
+                {
+                      "id": "u-9",
+                      "text": "εὐθέως ὑπέσχετο ........................................................................ δηλώσειν ἄγων.",
+                      "marks": 9
+                }
+          ],
+          "schemePages": [
+                2
+          ],
+          "schemeGuidance": [
+                "Each mark allocation represents a complete unit of meaning to be translated, most often it is a full sentence.",
+                "Full marks are awarded per unit of meaning based on demonstrating thorough understanding of syntax and vocabulary.",
+                "Partial marks are awarded based on demonstrating sufficient understanding of vocabulary and grammatical function of individual words and phrases within the wider unit of meaning."
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2024 Higher Level, p.2 — © State Examinations Commission.",
+    id: "agr-2024-hl-b-q2-ii", topicId: "ancient-greek-4-2", conceptId: "agr-achaean-achaeans-achilles-agamemnon",
+    section: "Q2", questionRef: "2024 HL Section B Q2(ii)",
+    stem: "Translate into English one passage from Section A and one passage from Section B.",
+    questionText: "(Achilles is determined not to marry Agamemnon’s daughter. He says that on his return home to Phthia, he will easily find a bride with the help of his father, Peleus.) κούρην δʼ οὐ γαμέω Ἀγαμέμνονος Ἀτρεΐδαο, οὐδʼ εἰ χρυσείῃ Ἀφροδίτῃ κάλλος ἐρίζοι, ἔργα δʼ Ἀθηναίῃ γλαυκώπιδι ἰσοφαρίζοι· οὐδέ μιν ὣς γαμέω· ὃ δʼ Ἀχαιῶν ἄλλον ἑλέσθω, ὅς τις οἷ τʼ ἐπέοικε καὶ ὃς βασιλεύτερός ἐστιν. ἢν γὰρ δή με σαῶσι θεοὶ καὶ οἴκαδʼ ἵκωμαι, Πηλεύς θήν μοι ἔπειτα γυναῖκά γε μάσσεται αὐτός. πολλαὶ Ἀχαιΐδες εἰσὶν ἀνʼ Ἑλλάδα τε Φθίην τε, κοῦραι ἀριστήων, οἵ τε πτολίεθρα ῥύονται, τάων ἥν κʼ ἐθέλωμι φίλην ποιήσομʼ ἄκοιτιν. HOMER Ἀγαμέμνων, -ονος, ὁ: Agamemnon. Ἀτρεΐδης, -αο, ὁ: son of Atreus. χρύσειος, -η, -ον: golden. Ἀφροδίτη, -ης, ἡ: Aphrodite. κάλλος, -ους, τό: beauty. ἐρίζω (+ Dative Case): I rival. Ἀθηναίη, -ης, ἡ: Athena. γλαυκῶπις, -ιδος: bright-eyed. ἰσοφαρίζω (+ Dative Case): I am equal. Ἀχαιοί, -ῶν, οἱ: Achaeans, Greeks. ἑλέσθω = “let him choose”. οἷ = αὐτῷ. ἐπέοικα (+ Dative Case): I suit. σαῶσι = σῴζωσι. Πηλεύς, -εως, ὁ: Peleus. θην: in truth, surely. μαίομαι: I seek. Ἀχαιΐδες, -ων, αἱ: Achaean women. Ἑλλάς, -άδος, ἡ: Hellas. Φθίη, -ης, ἡ: Phthia. ἀριστεύς, -έως, ὁ: chieftain. πτολίεθρον, -ου, τό: city. ῥύομαι: I protect. τάων = τούτων. ἄκοιτις, ἡ: wife.",
+    totalMarks: 90,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "κούρην δʼ ...................................................................... Ἀγαμέμνονος Ἀτρεΐδαο,",
+                      "marks": 9
+                },
+                {
+                      "id": "u-2",
+                      "text": "οὐδʼ εἰ ........................................................................................... κάλλος ἐρίζοι,",
+                      "marks": 9
+                },
+                {
+                      "id": "u-3",
+                      "text": "ἔργα δʼ ......................................................................... γλαυκώπιδι ἰσοφαρίζοι·",
+                      "marks": 9
+                },
+                {
+                      "id": "u-4",
+                      "text": "οὐδέ μιν ............................................................................................. ὣς γαμέω·",
+                      "marks": 4
+                },
+                {
+                      "id": "u-5",
+                      "text": "ὁ δʼ ............................................................................................. ἄλλον ἑλέσθω,",
+                      "marks": 5
+                },
+                {
+                      "id": "u-6",
+                      "text": "ὅς τις .................................................................................... βασιλεύτερός ἐστιν.",
+                      "marks": 9
+                },
+                {
+                      "id": "u-7",
+                      "text": "ἢν γὰρ .......................................................................................... οἴκαδʼ ἵκωμαι,",
+                      "marks": 9
+                },
+                {
+                      "id": "u-8",
+                      "text": "Πηλεύς θήν ................................................................................ μάσσεται αὐτός.",
+                      "marks": 9
+                },
+                {
+                      "id": "u-9",
+                      "text": "πολλαὶ Ἀχαιΐδες ................................................................................... Φθίην τε,",
+                      "marks": 9
+                },
+                {
+                      "id": "u-10",
+                      "text": "κοῦραι ἀριστήων, ................................................................. πτολίεθρα ῥύονται,",
+                      "marks": 9
+                },
+                {
+                      "id": "u-11",
+                      "text": "τάων ἥν .................................................................................... ποιήσομʼ ἄκοιτιν.",
+                      "marks": 9
+                }
+          ],
+          "schemePages": [
+                2
+          ],
+          "schemeGuidance": [
+                "Each mark allocation represents a complete unit of meaning to be translated, most often it is a full sentence.",
+                "Full marks are awarded per unit of meaning based on demonstrating thorough understanding of syntax and vocabulary.",
+                "Partial marks are awarded based on demonstrating sufficient understanding of vocabulary and grammatical function of individual words and phrases within the wider unit of meaning."
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2024 Higher Level, p.3 — © State Examinations Commission.",
+    id: "agr-2024-hl-a-q3-i", topicId: "ancient-greek-4-3", conceptId: "agr-english-intellectual-into-revolution",
+    section: "Q3", questionRef: "2024 HL Section A Q3(i)",
+    questionText: "Translate into English: τοιοῦτος οὖν ἄλλος οὐ ῥᾳδίως ὑμῖν γενήσεται, ὦ ἄνδρες, ἀλλʼ ἐὰν ἐμοὶ πείθησθε, φείσεσθέ μου· ὑμεῖς δʼ ἴσως τάχʼ ἂν ἀχθόμενοι, ὥσπερ οἱ νυστάζοντες ἐγειρόμενοι, κρούσαντες ἄν με, πειθόμενοι Ἀνύτῳ, ῥᾳδίως ἂν ἀποκτείναιτε, εἶτα τὸν λοιπὸν βίον καθεύδοντες διατελοῖτε ἄν, εἰ μή τινα ἄλλον ὁ θεὸς ὑμῖν ἐπιπέμψειεν, κηδόμενος ὑμῶν. ὅτι δʼ ἐγὼ τυγχάνω ὢν τοιοῦτος οἷος ὑπὸ τοῦ θεοῦ τῇ πόλει δεδόσθαι, ἐνθένδε ἂν κατανοήσαιτε· οὐ γὰρ ἀνθρωπίνῳ ἔοικε τὸ ἐμὲ τῶν μὲν ἐμαυτοῦ πάντων ἠμεληκέναι καὶ ἀνέχεσθαι τῶν οἰκείων ἀμελουμένων τοσαῦτα ἤδη ἔτη, τὸ δὲ ὑμέτερον πράττειν ἀεί, ἰδίᾳ ἑκάστῳ προσιόντα ὥσπερ πατέρα ἢ ἀδελφὸν πρεσβύτερον πείθοντα ἐπιμελεῖσθαι ἀρετῆς. THE INTELLECTUAL REVOLUTION",
+    totalMarks: 50,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "τοιοῦτος οὖν ................................................................................. φείσεσθέ μου·",
+                      "marks": 8
+                },
+                {
+                      "id": "u-2",
+                      "text": "ὑμεῖς δʼ .................................................................................... κηδόμενος ὑμῶν.",
+                      "marks": 17
+                },
+                {
+                      "id": "u-3",
+                      "text": "ὅτι δʼ ....................................................................................... ἂν κατανοήσαιτε·",
+                      "marks": 8
+                },
+                {
+                      "id": "u-4",
+                      "text": "οὐ γὰρ ................................................................................ ἐπιμελεῖσθαι ἀρετῆς.",
+                      "marks": 17
+                }
+          ],
+          "schemePages": [
+                3
+          ],
+          "schemeGuidance": [
+                "(i) Translate into English. (50)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Ancient Greek 2024 Higher Level, p.4 — © State Examinations Commission.",
+    id: "agr-2024-hl-b-q3-i", topicId: "ancient-greek-4-4", conceptId: "agr-english-heroes-into-translate",
+    section: "Q3", questionRef: "2024 HL Section B Q3(i)",
+    questionText: "Translate into English: τὸν δʼ ἄρʼ ὑπόδρα ἰδὼν προσέφη πόδας ὠκὺς Ἀχιλλεύς· “ Ἕκτορ, μή μοι, ἄλαστε, συνημοσύνας ἀγορεύε· ὡς οὐκ ἔστι λέουσι καὶ ἀνδράσιν ὅρκια πιστά, οὐδὲ λύκοι τε καὶ ἄρνες ὁμόφρονα θυμὸν ἔχουσιν, ἀλλὰ κακὰ φρονέουσι διαμπερὲς ἀλλήλοισιν, ὣς οὐκ ἔστʼ ἐμὲ καὶ σὲ φιλήμεναι, οὐδέ τι νῶϊν ὅρκια ἔσσονται, πρίν γʼ ἢ ἕτερόν γε πεσόντα αἵματος ἆσαι Ἄρηα, ταλαύρινον πολεμιστήν. παντοίης ἀρετῆς μιμνήσκεο· νῦν σε μάλα χρῆ αἰχμητήν τʼ ἔμεναι καὶ θαρσαλέον πολεμιστήν. οὔ τοι ἔτʼ ἔσθʼ ὑπάλυξις, ἄφαρ δέ σε Παλλὰς Ἀθήνη ἔγχει ἐμῷ δαμάᾳ· νῦν δʼ ἀθρόα πάντʼ ἀποτείσεις κήδεʼ ἐμῶν ἑτάρων, οὓς ἔκτανες ἔγχεϊ θύων.” A WORLD OF HEROES",
+    totalMarks: 50,
+    rubric: {
+          "system": "translation",
+          "units": [
+                {
+                      "id": "u-1",
+                      "text": "τὸν δʼ .......................................................................................... ὠκὺς Ἀχιλλεύς·",
+                      "marks": 5
+                },
+                {
+                      "id": "u-2",
+                      "text": "“ Ἕκτορ, μή ...................................................................... συνημοσύνας ἀγόρευε·",
+                      "marks": 4
+                },
+                {
+                      "id": "u-3",
+                      "text": "ὡς οὐκ ............................................................................................. ὅρκια πιστά,",
+                      "marks": 4
+                },
+                {
+                      "id": "u-4",
+                      "text": "οὐδὲ λύκοι ................................................................................... θυμὸν ἔχουσιν,",
+                      "marks": 4
+                },
+                {
+                      "id": "u-5",
+                      "text": "ἀλλὰ κακὰ ........................................................................ διαμπερὲς ἀλλήλοισιν,",
+                      "marks": 4
+                },
+                {
+                      "id": "u-6",
+                      "text": "ὣς οὐκ ........................................................................................ ὅρκια ἔσσονται,",
+                      "marks": 6
+                },
+                {
+                      "id": "u-7",
+                      "text": "πρίν γʼ ............................................................................ ταλαύρινον πολεμιστήν.",
+                      "marks": 5
+                },
+                {
+                      "id": "u-8",
+                      "text": "παντοίης ἀρετῆς ............................................................. θαρσαλέον πολεμιστήν.",
+                      "marks": 6
+                },
+                {
+                      "id": "u-9",
+                      "text": "οὔ τοι ............................................................................................... ἐμῷ δαμάᾳ·",
+                      "marks": 6
+                },
+                {
+                      "id": "u-10",
+                      "text": "νῦν δʼ .............................................................................................. ἔγχεϊ θύων.”",
+                      "marks": 6
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "schemeGuidance": [
+                "(i) Translate into English. (50)"
+          ],
+          "sourceLanguage": "grc",
+          "markingGuideNote": "The scheme prints no model translation.",
+          "schemeFileid": "LC007ALP000EV"
     },
   } as SecCard,
 ];

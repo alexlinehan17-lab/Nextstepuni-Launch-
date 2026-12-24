@@ -1,4 +1,41 @@
 {
+ "audio/2010/LC001ZLP017IV.mp3": {
+  "bitRate": 128000,
+  "bytes": 38471356,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC001ZLP017IV.mp3",
+  "durationSeconds": 2404.362437,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "xYJpGTIa/wzBRAlXkFFv1A==",
+  "path": "audio/2010/LC001ZLP017IV.mp3",
+  "secFileid": "LC001ZLP017IV.mp3",
+  "sha256": "b7c119e99e57a5f7e1d3445a167f4860752e07b75c81aee63295936610e02184",
+  "sitting": "june",
+  "source": {
+   "contentLength": 38471356,
+   "contentType": "audio/mpeg",
+   "etag": "\"24b06bc-489c77453f880\"",
+   "fetchedAt": "2026-12-23T09:35:31.375Z",
+   "lastModified": "Thu, 24 Jun 2010 14:27:30 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "MleZWw==",
+   "generation": "1798018658367471",
+   "md5Hash": "xYJpGTIa/wzBRAlXkFFv1A==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2010/LC001ZLP017IV.mp3",
+   "sha256Metadata": "b7c119e99e57a5f7e1d3445a167f4860752e07b75c81aee63295936610e02184",
+   "size": 38471356,
+   "uploadedAt": "2026-12-23T09:37:39+00:00"
+  },
+  "subjects": [
+   "irish"
+  ],
+  "year": 2010
+ },
  "audio/2010/LC010ZLP017EV.mp3": {
   "bitRate": 128000,
   "bytes": 37733658,
@@ -76,6 +113,80 @@
   ],
   "year": 2010
  },
+ "audio/2011/LC001BLP017IV.mp3": {
+  "bitRate": 128000,
+  "bytes": 29851366,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2011/LC001BLP017IV.mp3",
+  "durationSeconds": 1865.613063,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "fP8EcAv/yiNlQCTEadoEKg==",
+  "path": "audio/2011/LC001BLP017IV.mp3",
+  "secFileid": "LC001BLP017IV.mp3",
+  "sha256": "e2991ee3bcb727864e70c4a609a748a4a76bf62418dd5aa5c72e3e6ca09972b5",
+  "sitting": "june",
+  "source": {
+   "contentLength": 29851366,
+   "contentType": "audio/mpeg",
+   "etag": "\"1c77ee6-4a67687878540\"",
+   "fetchedAt": "2026-12-23T09:27:35.510Z",
+   "lastModified": "Fri, 24 Jun 2011 15:05:17 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "p6kKBg==",
+   "generation": "1798018124537908",
+   "md5Hash": "fP8EcAv/yiNlQCTEadoEKg==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2011/LC001BLP017IV.mp3",
+   "sha256Metadata": "e2991ee3bcb727864e70c4a609a748a4a76bf62418dd5aa5c72e3e6ca09972b5",
+   "size": 29851366,
+   "uploadedAt": "2026-12-23T09:28:45+00:00"
+  },
+  "subjects": [
+   "irish"
+  ],
+  "year": 2011
+ },
+ "audio/2011/LC001ZLP017IV.mp3": {
+  "bitRate": 128000,
+  "bytes": 39464427,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2011/LC001ZLP017IV.mp3",
+  "durationSeconds": 2466.429375,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "Qpnelwi1zdeXy/Bz4bXwsQ==",
+  "path": "audio/2011/LC001ZLP017IV.mp3",
+  "secFileid": "LC001ZLP017IV.mp3",
+  "sha256": "6b14783218531eb6db398fd7df8539582c09062dbd523db8b816cacd0f5030d3",
+  "sitting": "june",
+  "source": {
+   "contentLength": 39464427,
+   "contentType": "audio/mpeg",
+   "etag": "\"25a2deb-4a6768cf41200\"",
+   "fetchedAt": "2026-12-23T09:27:50.955Z",
+   "lastModified": "Fri, 24 Jun 2011 15:06:48 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "/UPudg==",
+   "generation": "1798018132710413",
+   "md5Hash": "Qpnelwi1zdeXy/Bz4bXwsQ==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2011/LC001ZLP017IV.mp3",
+   "sha256Metadata": "6b14783218531eb6db398fd7df8539582c09062dbd523db8b816cacd0f5030d3",
+   "size": 39464427,
+   "uploadedAt": "2026-12-23T09:28:53+00:00"
+  },
+  "subjects": [
+   "irish"
+  ],
+  "year": 2011
+ },
  "audio/2011/LC010ZLP017EV.mp3": {
   "bitRate": 128000,
   "bytes": 36421266,
@@ -110,6 +221,80 @@
    "french"
   ],
   "year": 2011
+ },
+ "audio/2012/LC001BLPO17IV.mp3": {
+  "bitRate": 128000,
+  "bytes": 21707013,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2012/LC001BLPO17IV.mp3",
+  "durationSeconds": 1356.591,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "MBTkG9kYwW6PRvMfPUE8Bg==",
+  "path": "audio/2012/LC001BLPO17IV.mp3",
+  "secFileid": "LC001BLPO17IV.mp3",
+  "sha256": "f7a099c78cd94a06018190705e36c83c24c852914a4ed1131982d6064f25bd7c",
+  "sitting": "june",
+  "source": {
+   "contentLength": 21707013,
+   "contentType": "audio/mpeg",
+   "etag": "\"14b3905-4c34a66690f00\"",
+   "fetchedAt": "2026-12-23T09:27:03.888Z",
+   "lastModified": "Mon, 25 Jun 2012 11:37:00 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "CGg/nQ==",
+   "generation": "1798018137682888",
+   "md5Hash": "MBTkG9kYwW6PRvMfPUE8Bg==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2012/LC001BLPO17IV.mp3",
+   "sha256Metadata": "f7a099c78cd94a06018190705e36c83c24c852914a4ed1131982d6064f25bd7c",
+   "size": 21707013,
+   "uploadedAt": "2026-12-23T09:28:58+00:00"
+  },
+  "subjects": [
+   "irish"
+  ],
+  "year": 2012
+ },
+ "audio/2012/LC001ZLPO17IV.mp3": {
+  "bitRate": 128000,
+  "bytes": 24654879,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2012/LC001ZLPO17IV.mp3",
+  "durationSeconds": 1540.832625,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "UIkYUwl1UsqCGkr84+2D9A==",
+  "path": "audio/2012/LC001ZLPO17IV.mp3",
+  "secFileid": "LC001ZLPO17IV.mp3",
+  "sha256": "a2c5ecc793f3c6784ff821b23bcf7efbaf0aa491a0dcdbb9722c059de8506d5d",
+  "sitting": "june",
+  "source": {
+   "contentLength": 24654879,
+   "contentType": "audio/mpeg",
+   "etag": "\"178341f-4c34a69ed53c0\"",
+   "fetchedAt": "2026-12-23T09:27:21.755Z",
+   "lastModified": "Mon, 25 Jun 2012 11:37:59 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "FbtFLQ==",
+   "generation": "1798018143479382",
+   "md5Hash": "UIkYUwl1UsqCGkr84+2D9A==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2012/LC001ZLPO17IV.mp3",
+   "sha256Metadata": "a2c5ecc793f3c6784ff821b23bcf7efbaf0aa491a0dcdbb9722c059de8506d5d",
+   "size": 24654879,
+   "uploadedAt": "2026-12-23T09:29:04+00:00"
+  },
+  "subjects": [
+   "irish"
+  ],
+  "year": 2012
  },
  "audio/2012/LC010ZLPO17EV.mp3": {
   "bitRate": 128000,
@@ -187,6 +372,80 @@
   ],
   "year": 2012
  },
+ "audio/2013/LC001BLP017IV.mp3": {
+  "bitRate": 192000,
+  "bytes": 32946771,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2013/LC001BLP017IV.mp3",
+  "durationSeconds": 1372.708542,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "0EaXPoLdvFvrID/WXfLYaQ==",
+  "path": "audio/2013/LC001BLP017IV.mp3",
+  "secFileid": "LC001BLP017IV.mp3",
+  "sha256": "638220db9e2c12f2dd78ca3262609b3dc42129c2670202d93f325c43178dff40",
+  "sitting": "june",
+  "source": {
+   "contentLength": 32946771,
+   "contentType": "audio/mpeg",
+   "etag": "\"1f6ba53-4dfab71d48f40\"",
+   "fetchedAt": "2026-12-23T09:26:35.752Z",
+   "lastModified": "Fri, 21 Jun 2013 15:09:09 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "o/0Inw==",
+   "generation": "1798018150438965",
+   "md5Hash": "0EaXPoLdvFvrID/WXfLYaQ==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2013/LC001BLP017IV.mp3",
+   "sha256Metadata": "638220db9e2c12f2dd78ca3262609b3dc42129c2670202d93f325c43178dff40",
+   "size": 32946771,
+   "uploadedAt": "2026-12-23T09:29:11+00:00"
+  },
+  "subjects": [
+   "irish"
+  ],
+  "year": 2013
+ },
+ "audio/2013/LC001ZLP017IV.mp3": {
+  "bitRate": 192000,
+  "bytes": 34462709,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2013/LC001ZLP017IV.mp3",
+  "durationSeconds": 1435.872625,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "YU8TohZhTZajAfQ+gv67wg==",
+  "path": "audio/2013/LC001ZLP017IV.mp3",
+  "secFileid": "LC001ZLP017IV.mp3",
+  "sha256": "c1a35f1ddae1a77b61bc7dab40664ba1948802147fd6ba5306b8e478eacf466d",
+  "sitting": "june",
+  "source": {
+   "contentLength": 34462709,
+   "contentType": "audio/mpeg",
+   "etag": "\"20ddbf5-4dfab6f076580\"",
+   "fetchedAt": "2026-12-23T09:26:48.155Z",
+   "lastModified": "Fri, 21 Jun 2013 15:08:22 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "fKomwQ==",
+   "generation": "1798018158076997",
+   "md5Hash": "YU8TohZhTZajAfQ+gv67wg==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2013/LC001ZLP017IV.mp3",
+   "sha256Metadata": "c1a35f1ddae1a77b61bc7dab40664ba1948802147fd6ba5306b8e478eacf466d",
+   "size": 34462709,
+   "uploadedAt": "2026-12-23T09:29:18+00:00"
+  },
+  "subjects": [
+   "irish"
+  ],
+  "year": 2013
+ },
  "audio/2013/LC010ZLP017EV.mp3": {
   "bitRate": 192000,
   "bytes": 54186830,
@@ -221,6 +480,80 @@
    "french"
   ],
   "year": 2013
+ },
+ "audio/2014/LC001BLP017IV.mp3": {
+  "bitRate": 192000,
+  "bytes": 35403117,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2014/LC001BLP017IV.mp3",
+  "durationSeconds": 1475.056292,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "49we01nJgswtPqSvSu9nOw==",
+  "path": "audio/2014/LC001BLP017IV.mp3",
+  "secFileid": "LC001BLP017IV.mp3",
+  "sha256": "ca24ecdb575cd780e74e93b7299b7d137bbad8fb35658fefc3a80f526abd01cd",
+  "sitting": "june",
+  "source": {
+   "contentLength": 35403117,
+   "contentType": "audio/mpeg",
+   "etag": "\"21c356d-4fc45a93af940\"",
+   "fetchedAt": "2026-12-23T09:25:25.726Z",
+   "lastModified": "Fri, 20 Jun 2014 14:53:49 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "Tws8KA==",
+   "generation": "1798017997097676",
+   "md5Hash": "49we01nJgswtPqSvSu9nOw==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2014/LC001BLP017IV.mp3",
+   "sha256Metadata": "ca24ecdb575cd780e74e93b7299b7d137bbad8fb35658fefc3a80f526abd01cd",
+   "size": 35403117,
+   "uploadedAt": "2026-12-23T09:26:37+00:00"
+  },
+  "subjects": [
+   "irish"
+  ],
+  "year": 2014
+ },
+ "audio/2014/LC001ZLP017IV.mp3": {
+  "bitRate": 192000,
+  "bytes": 35000623,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2014/LC001ZLP017IV.mp3",
+  "durationSeconds": 1458.285708,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "laTCTnWAPiY8zWC9x8qt1w==",
+  "path": "audio/2014/LC001ZLP017IV.mp3",
+  "secFileid": "LC001ZLP017IV.mp3",
+  "sha256": "7f1fbb1e67eef8ad725729cc3db8568d4772c33e5278dd34d4b47e811c87e19c",
+  "sitting": "june",
+  "source": {
+   "contentLength": 35000623,
+   "contentType": "audio/mpeg",
+   "etag": "\"216112f-4fc45a64008c0\"",
+   "fetchedAt": "2026-12-23T09:26:18.207Z",
+   "lastModified": "Fri, 20 Jun 2014 14:52:59 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "njDmWw==",
+   "generation": "1798018165862841",
+   "md5Hash": "laTCTnWAPiY8zWC9x8qt1w==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2014/LC001ZLP017IV.mp3",
+   "sha256Metadata": "7f1fbb1e67eef8ad725729cc3db8568d4772c33e5278dd34d4b47e811c87e19c",
+   "size": 35000623,
+   "uploadedAt": "2026-12-23T09:29:26+00:00"
+  },
+  "subjects": [
+   "irish"
+  ],
+  "year": 2014
  },
  "audio/2014/LC010ZLP017EV.mp3": {
   "bitRate": 192000,
@@ -257,6 +590,80 @@
   ],
   "year": 2014
  },
+ "audio/2015/LC001BLP017IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 46688851,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2015/LC001BLP017IV.mp3",
+  "durationSeconds": 1458.964875,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "NSMDkyEgfXUSK0gi41TYEQ==",
+  "path": "audio/2015/LC001BLP017IV.mp3",
+  "secFileid": "LC001BLP017IV.mp3",
+  "sha256": "9077c3da2975ddc798d2f2ee00c8858b2da857878f560f4dea1f2b8f065c1b37",
+  "sitting": "june",
+  "source": {
+   "contentLength": 46688851,
+   "contentType": "audio/mpeg",
+   "etag": "\"2c86a53-51afb4bb7bf40\"",
+   "fetchedAt": "2026-12-23T09:24:53.363Z",
+   "lastModified": "Thu, 16 Jul 2015 10:11:33 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "DA99+g==",
+   "generation": "1798018006457800",
+   "md5Hash": "NSMDkyEgfXUSK0gi41TYEQ==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2015/LC001BLP017IV.mp3",
+   "sha256Metadata": "9077c3da2975ddc798d2f2ee00c8858b2da857878f560f4dea1f2b8f065c1b37",
+   "size": 46688851,
+   "uploadedAt": "2026-12-23T09:26:47+00:00"
+  },
+  "subjects": [
+   "irish"
+  ],
+  "year": 2015
+ },
+ "audio/2015/LC001ZLP017IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 41622350,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2015/LC001ZLP017IV.mp3",
+  "durationSeconds": 1300.636719,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "ETUREkNr9SoV1VP/ozYk5Q==",
+  "path": "audio/2015/LC001ZLP017IV.mp3",
+  "secFileid": "LC001ZLP017IV.mp3",
+  "sha256": "2a11d9633f18e37f9afe2696d2a3d0cf947e4a64ca998c744f11eebb5b4d1dc1",
+  "sitting": "june",
+  "source": {
+   "contentLength": 41622350,
+   "contentType": "audio/mpeg",
+   "etag": "\"27b1b4e-51afb4ad2dd80\"",
+   "fetchedAt": "2026-12-23T09:25:10.862Z",
+   "lastModified": "Thu, 16 Jul 2015 10:11:18 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "6wNvNg==",
+   "generation": "1798018014958433",
+   "md5Hash": "ETUREkNr9SoV1VP/ozYk5Q==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2015/LC001ZLP017IV.mp3",
+   "sha256Metadata": "2a11d9633f18e37f9afe2696d2a3d0cf947e4a64ca998c744f11eebb5b4d1dc1",
+   "size": 41622350,
+   "uploadedAt": "2026-12-23T09:26:55+00:00"
+  },
+  "subjects": [
+   "irish"
+  ],
+  "year": 2015
+ },
  "audio/2015/LC010ZLP017EV.mp3": {
   "bitRate": 256000,
   "bytes": 72685913,
@@ -292,6 +699,80 @@
   ],
   "year": 2015
  },
+ "audio/2016/LC001BLP017IV.mp3": {
+  "bitRate": 38212,
+  "bytes": 7762980,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2016/LC001BLP017IV.mp3",
+  "durationSeconds": 1624.944,
+  "fileType": "MPG3",
+  "format": "2 ch,  24000 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 576 frames/packet, 0 bytes/frame",
+  "md5": "FQVJwlFZfGRJsRJMHfDrAA==",
+  "path": "audio/2016/LC001BLP017IV.mp3",
+  "secFileid": "LC001BLP017IV.mp3",
+  "sha256": "e6ec583e15dec0f2bb26b8e010f3e4e4c34c3ed788a69a87dda16cbb224e810f",
+  "sitting": "june",
+  "source": {
+   "contentLength": 7762980,
+   "contentType": "audio/mpeg",
+   "etag": "\"767424-5525f4bc31480\"",
+   "fetchedAt": "2026-12-23T09:24:20.066Z",
+   "lastModified": "Tue, 20 Jun 2017 07:35:30 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "jEDOfw==",
+   "generation": "1798018017793056",
+   "md5Hash": "FQVJwlFZfGRJsRJMHfDrAA==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2016/LC001BLP017IV.mp3",
+   "sha256Metadata": "e6ec583e15dec0f2bb26b8e010f3e4e4c34c3ed788a69a87dda16cbb224e810f",
+   "size": 7762980,
+   "uploadedAt": "2026-12-23T09:26:58+00:00"
+  },
+  "subjects": [
+   "irish"
+  ],
+  "year": 2016
+ },
+ "audio/2016/LC001ZLP017IV.mp3": {
+  "bitRate": 40641,
+  "bytes": 7211652,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2016/LC001ZLP017IV.mp3",
+  "durationSeconds": 1419.288,
+  "fileType": "MPG3",
+  "format": "2 ch,  24000 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 576 frames/packet, 0 bytes/frame",
+  "md5": "WCskXR/8u3Ujl/hBDHMLTw==",
+  "path": "audio/2016/LC001ZLP017IV.mp3",
+  "secFileid": "LC001ZLP017IV.mp3",
+  "sha256": "c96610933bc31bcce3da3e4e7d822f2dd854a0c6dfb3f5184cf4aaf17d3a96dd",
+  "sitting": "june",
+  "source": {
+   "contentLength": 7211652,
+   "contentType": "audio/mpeg",
+   "etag": "\"6e0a84-5525f514e25c0\"",
+   "fetchedAt": "2026-12-23T09:24:36.469Z",
+   "lastModified": "Tue, 20 Jun 2017 07:37:03 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "KvIW+w==",
+   "generation": "1798018020584632",
+   "md5Hash": "WCskXR/8u3Ujl/hBDHMLTw==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2016/LC001ZLP017IV.mp3",
+   "sha256Metadata": "c96610933bc31bcce3da3e4e7d822f2dd854a0c6dfb3f5184cf4aaf17d3a96dd",
+   "size": 7211652,
+   "uploadedAt": "2026-12-23T09:27:01+00:00"
+  },
+  "subjects": [
+   "irish"
+  ],
+  "year": 2016
+ },
  "audio/2016/LC010ZLP017EV.mp3": {
   "bitRate": 46909,
   "bytes": 13025412,
@@ -326,6 +807,80 @@
    "french"
   ],
   "year": 2016
+ },
+ "audio/2017/LC001BLP017IV.mp3": {
+  "bitRate": 28387,
+  "bytes": 6123778,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2017/LC001BLP017IV.mp3",
+  "durationSeconds": 1725.361633,
+  "fileType": "MPG3",
+  "format": "2 ch,  22050 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 576 frames/packet, 0 bytes/frame",
+  "md5": "YU/qhnkF3VxEMLIEUeTqPg==",
+  "path": "audio/2017/LC001BLP017IV.mp3",
+  "secFileid": "LC001BLP017IV.mp3",
+  "sha256": "0a52504b17e4b5b7e5819649880f2bb342119896c474bb21d3b3042af3dc248c",
+  "sitting": "june",
+  "source": {
+   "contentLength": 6123778,
+   "contentType": "audio/mpeg",
+   "etag": "\"5d7102-5539224e6f640\"",
+   "fetchedAt": "2026-12-23T09:23:47.937Z",
+   "lastModified": "Wed, 05 Jul 2017 13:40:33 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "7jQRhQ==",
+   "generation": "1798018023282936",
+   "md5Hash": "YU/qhnkF3VxEMLIEUeTqPg==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2017/LC001BLP017IV.mp3",
+   "sha256Metadata": "0a52504b17e4b5b7e5819649880f2bb342119896c474bb21d3b3042af3dc248c",
+   "size": 6123778,
+   "uploadedAt": "2026-12-23T09:27:04+00:00"
+  },
+  "subjects": [
+   "irish"
+  ],
+  "year": 2017
+ },
+ "audio/2017/LC001ZLP017IV.mp3": {
+  "bitRate": 29654,
+  "bytes": 5288546,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2017/LC001ZLP017IV.mp3",
+  "durationSeconds": 1426.364082,
+  "fileType": "MPG3",
+  "format": "2 ch,  22050 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 576 frames/packet, 0 bytes/frame",
+  "md5": "Acws1h4SElI7rJaYqpGzrw==",
+  "path": "audio/2017/LC001ZLP017IV.mp3",
+  "secFileid": "LC001ZLP017IV.mp3",
+  "sha256": "537cdbcf7c55c9c6df1abbb3fba7d6ca88fb66fe6a94b6d46aa13a4682abde46",
+  "sitting": "june",
+  "source": {
+   "contentLength": 5288546,
+   "contentType": "audio/mpeg",
+   "etag": "\"50b262-5539229319840\"",
+   "fetchedAt": "2026-12-23T09:24:04.545Z",
+   "lastModified": "Wed, 05 Jul 2017 13:41:45 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "xsifZA==",
+   "generation": "1798018025821986",
+   "md5Hash": "Acws1h4SElI7rJaYqpGzrw==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2017/LC001ZLP017IV.mp3",
+   "sha256Metadata": "537cdbcf7c55c9c6df1abbb3fba7d6ca88fb66fe6a94b6d46aa13a4682abde46",
+   "size": 5288546,
+   "uploadedAt": "2026-12-23T09:27:06+00:00"
+  },
+  "subjects": [
+   "irish"
+  ],
+  "year": 2017
  },
  "audio/2017/LC010ZLP017EV.mp3": {
   "bitRate": 29168,
@@ -398,6 +953,80 @@
   ],
   "year": 2017
  },
+ "audio/2018/LC001BLP017IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 54144407,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2018/LC001BLP017IV.mp3",
+  "durationSeconds": 1691.951,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "xnAGm9Zsnj605c4W9pI8mA==",
+  "path": "audio/2018/LC001BLP017IV.mp3",
+  "secFileid": "LC001BLP017IV.mp3",
+  "sha256": "c5deb474be5a855832aa515021718defdab5bb50f54c307efe72cde4c2d40873",
+  "sitting": "june",
+  "source": {
+   "contentLength": 54144407,
+   "contentType": "audio/mpeg",
+   "etag": "\"33a2d97-56f884ae04380\"",
+   "fetchedAt": "2026-12-23T09:23:27.020Z",
+   "lastModified": "Tue, 26 Jun 2018 09:40:46 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "YL6gYw==",
+   "generation": "1798018036266815",
+   "md5Hash": "xnAGm9Zsnj605c4W9pI8mA==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2018/LC001BLP017IV.mp3",
+   "sha256Metadata": "c5deb474be5a855832aa515021718defdab5bb50f54c307efe72cde4c2d40873",
+   "size": 54144407,
+   "uploadedAt": "2026-12-23T09:27:16+00:00"
+  },
+  "subjects": [
+   "irish"
+  ],
+  "year": 2018
+ },
+ "audio/2018/LC001ZLP017IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 45275313,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2018/LC001ZLP017IV.mp3",
+  "durationSeconds": 1414.791812,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "gf2WIVoeEcMEAY6nDIUoXQ==",
+  "path": "audio/2018/LC001ZLP017IV.mp3",
+  "secFileid": "LC001ZLP017IV.mp3",
+  "sha256": "ccfe4a967016fb2fcfd6ba2dbe75315b8f77a1ca8367e2308cb1bf56b09f0744",
+  "sitting": "june",
+  "source": {
+   "contentLength": 45275313,
+   "contentType": "audio/mpeg",
+   "etag": "\"2b2d8b1-56f884ae04380\"",
+   "fetchedAt": "2026-12-23T09:23:38.957Z",
+   "lastModified": "Tue, 26 Jun 2018 09:40:46 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "tZ+QGQ==",
+   "generation": "1798018045260379",
+   "md5Hash": "gf2WIVoeEcMEAY6nDIUoXQ==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2018/LC001ZLP017IV.mp3",
+   "sha256Metadata": "ccfe4a967016fb2fcfd6ba2dbe75315b8f77a1ca8367e2308cb1bf56b09f0744",
+   "size": 45275313,
+   "uploadedAt": "2026-12-23T09:27:25+00:00"
+  },
+  "subjects": [
+   "irish"
+  ],
+  "year": 2018
+ },
  "audio/2018/LC010ZLP017EV.mp3": {
   "bitRate": 256000,
   "bytes": 71155346,
@@ -432,6 +1061,80 @@
    "french"
   ],
   "year": 2018
+ },
+ "audio/2019/LC001BLP017IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 57150370,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2019/LC001BLP017IV.mp3",
+  "durationSeconds": 1785.887344,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "TNe6zhla8KFwZncL8OhADg==",
+  "path": "audio/2019/LC001BLP017IV.mp3",
+  "secFileid": "LC001BLP017IV.mp3",
+  "sha256": "b4ced01d687a462e491d812a29cd1742ee768c6d796f3503d6a9d4053366e333",
+  "sitting": "june",
+  "source": {
+   "contentLength": 57150370,
+   "contentType": "audio/mpeg",
+   "etag": "\"3680ba2-58961ae42ce00\"",
+   "fetchedAt": "2026-12-23T09:21:55.728Z",
+   "lastModified": "Tue, 21 May 2019 08:31:52 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "WTITNQ==",
+   "generation": "1798017805468077",
+   "md5Hash": "TNe6zhla8KFwZncL8OhADg==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2019/LC001BLP017IV.mp3",
+   "sha256Metadata": "b4ced01d687a462e491d812a29cd1742ee768c6d796f3503d6a9d4053366e333",
+   "size": 57150370,
+   "uploadedAt": "2026-12-23T09:23:26+00:00"
+  },
+  "subjects": [
+   "irish"
+  ],
+  "year": 2019
+ },
+ "audio/2019/LC001ZLP017IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 45394850,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2019/LC001ZLP017IV.mp3",
+  "durationSeconds": 1418.527344,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "LLJGdL9qZWd9LF+vh3z+eA==",
+  "path": "audio/2019/LC001ZLP017IV.mp3",
+  "secFileid": "LC001ZLP017IV.mp3",
+  "sha256": "441fe1c1ea5a1c008d4a0cd6a0d8c79a458694ba52e52f3e0e27877ab0d56dd4",
+  "sitting": "june",
+  "source": {
+   "contentLength": 45394850,
+   "contentType": "audio/mpeg",
+   "etag": "\"2b4aba2-58961aa90c280\"",
+   "fetchedAt": "2026-12-23T09:23:02.805Z",
+   "lastModified": "Tue, 21 May 2019 08:30:50 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "Ui/ikQ==",
+   "generation": "1798018054268769",
+   "md5Hash": "LLJGdL9qZWd9LF+vh3z+eA==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2019/LC001ZLP017IV.mp3",
+   "sha256Metadata": "441fe1c1ea5a1c008d4a0cd6a0d8c79a458694ba52e52f3e0e27877ab0d56dd4",
+   "size": 45394850,
+   "uploadedAt": "2026-12-23T09:27:34+00:00"
+  },
+  "subjects": [
+   "irish"
+  ],
+  "year": 2019
  },
  "audio/2019/LC010ZLP017EV.mp3": {
   "bitRate": 256000,
@@ -468,6 +1171,80 @@
   ],
   "year": 2019
  },
+ "audio/2020/LC001BLP017IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 58509285,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2020/LC001BLP017IV.mp3",
+  "durationSeconds": 1828.415156,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "WIToz5ITMT0BzDWkG0tDIw==",
+  "path": "audio/2020/LC001BLP017IV.mp3",
+  "secFileid": "LC001BLP017IV.mp3",
+  "sha256": "c5502bff7c85c1ac28ee34188a1d2601ba6ff25060edf70550f8390c1014a1e5",
+  "sitting": "june",
+  "source": {
+   "contentLength": 58509285,
+   "contentType": "audio/mpeg",
+   "etag": "\"37cc7e5-5a8ef01a82480\"",
+   "fetchedAt": "2026-12-23T09:21:23.990Z",
+   "lastModified": "Thu, 25 Jun 2020 21:09:22 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "9SLdPQ==",
+   "generation": "1798017817365723",
+   "md5Hash": "WIToz5ITMT0BzDWkG0tDIw==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2020/LC001BLP017IV.mp3",
+   "sha256Metadata": "c5502bff7c85c1ac28ee34188a1d2601ba6ff25060edf70550f8390c1014a1e5",
+   "size": 58509285,
+   "uploadedAt": "2026-12-23T09:23:38+00:00"
+  },
+  "subjects": [
+   "irish"
+  ],
+  "year": 2020
+ },
+ "audio/2020/LC001ZLP017IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 45899115,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2020/LC001ZLP017IV.mp3",
+  "durationSeconds": 1434.347344,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "5Cf8rg8yjPkB1Akv2fJQXA==",
+  "path": "audio/2020/LC001ZLP017IV.mp3",
+  "secFileid": "LC001ZLP017IV.mp3",
+  "sha256": "c8d5a6874911a5bc5b2151b4ef9b49e41a19456377a9db1c7376853411264400",
+  "sitting": "june",
+  "source": {
+   "contentLength": 45899115,
+   "contentType": "audio/mpeg",
+   "etag": "\"2bc5d6b-5a8eee1786580\"",
+   "fetchedAt": "2026-12-23T09:21:39.400Z",
+   "lastModified": "Thu, 25 Jun 2020 21:00:22 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "plGhwA==",
+   "generation": "1798017826473313",
+   "md5Hash": "5Cf8rg8yjPkB1Akv2fJQXA==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2020/LC001ZLP017IV.mp3",
+   "sha256Metadata": "c8d5a6874911a5bc5b2151b4ef9b49e41a19456377a9db1c7376853411264400",
+   "size": 45899115,
+   "uploadedAt": "2026-12-23T09:23:47+00:00"
+  },
+  "subjects": [
+   "irish"
+  ],
+  "year": 2020
+ },
  "audio/2020/LC010ZLP017EV.mp3": {
   "bitRate": 256000,
   "bytes": 72042130,
@@ -502,6 +1279,80 @@
    "french"
   ],
   "year": 2020
+ },
+ "audio/2021/LC001BLP017IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 59230725,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2021/LC001BLP017IV.mp3",
+  "durationSeconds": 1850.960156,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "aw1LwjpFldRb3WwqFFrO6g==",
+  "path": "audio/2021/LC001BLP017IV.mp3",
+  "secFileid": "LC001BLP017IV.mp3",
+  "sha256": "f318a7f294715858e00d2c36be01a0250dcedbc0cb72ffe85db156b092935de2",
+  "sitting": "june",
+  "source": {
+   "contentLength": 59230725,
+   "contentType": "audio/mpeg",
+   "etag": "\"387ca05-5be99a13daa00\"",
+   "fetchedAt": "2026-12-23T09:20:52.039Z",
+   "lastModified": "Sun, 28 Mar 2021 14:32:08 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "FvlCJQ==",
+   "generation": "1798017838193611",
+   "md5Hash": "aw1LwjpFldRb3WwqFFrO6g==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2021/LC001BLP017IV.mp3",
+   "sha256Metadata": "f318a7f294715858e00d2c36be01a0250dcedbc0cb72ffe85db156b092935de2",
+   "size": 59230725,
+   "uploadedAt": "2026-12-23T09:23:59+00:00"
+  },
+  "subjects": [
+   "irish"
+  ],
+  "year": 2021
+ },
+ "audio/2021/LC001ZLP017IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 45914145,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2021/LC001ZLP017IV.mp3",
+  "durationSeconds": 1434.817031,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "iu0UXhBBflqjcuoSiEFYzQ==",
+  "path": "audio/2021/LC001ZLP017IV.mp3",
+  "secFileid": "LC001ZLP017IV.mp3",
+  "sha256": "88d659537f942cc4c98fd93af48af4727f65ad0a2e1513a4679986597ae7647d",
+  "sitting": "june",
+  "source": {
+   "contentLength": 45914145,
+   "contentType": "audio/mpeg",
+   "etag": "\"2bc9821-5be98ee8bd080\"",
+   "fetchedAt": "2026-12-23T09:21:07.729Z",
+   "lastModified": "Sun, 28 Mar 2021 13:42:10 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "1GrWbg==",
+   "generation": "1798017848085140",
+   "md5Hash": "iu0UXhBBflqjcuoSiEFYzQ==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2021/LC001ZLP017IV.mp3",
+   "sha256Metadata": "88d659537f942cc4c98fd93af48af4727f65ad0a2e1513a4679986597ae7647d",
+   "size": 45914145,
+   "uploadedAt": "2026-12-23T09:24:08+00:00"
+  },
+  "subjects": [
+   "irish"
+  ],
+  "year": 2021
  },
  "audio/2021/LC010ZLP017EV.mp3": {
   "bitRate": 256000,
@@ -538,6 +1389,565 @@
   ],
   "year": 2021
  },
+ "audio/2021/LC012ZLP017EV.mp3": {
+  "bitRate": 256000,
+  "bytes": 78535925,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2021/LC012ZLP017EV.mp3",
+  "durationSeconds": 2454.247656,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "3s47YsRw8kiM70DHEC4k9g==",
+  "path": "audio/2021/LC012ZLP017EV.mp3",
+  "priorVerification": [
+   "data/spanishAudio.json",
+   "~/Documents/NextStepUni-MarkBank-Lanes-20261104/languages/audio/audio-verify.json"
+  ],
+  "secFileid": "LC012ZLP017EV.mp3",
+  "sha256": "54be01f3bc58680b79f5890bbfab746678921528691a57af931d01c3fed7442d",
+  "sitting": "june",
+  "source": {
+   "contentLength": 78535925,
+   "contentType": "audio/mpeg",
+   "etag": "\"4ae5cf5-5be99cb8f6780\"",
+   "fetchedAt": "2026-12-23T09:37:04.202Z",
+   "lastModified": "Sun, 28 Mar 2021 14:43:58 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "DlfLaQ==",
+   "generation": "1798018672966631",
+   "md5Hash": "3s47YsRw8kiM70DHEC4k9g==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2021/LC012ZLP017EV.mp3",
+   "sha256Metadata": "54be01f3bc58680b79f5890bbfab746678921528691a57af931d01c3fed7442d",
+   "size": 78535925,
+   "uploadedAt": "2026-12-23T09:37:53+00:00"
+  },
+  "subjects": [
+   "spanish"
+  ],
+  "year": 2021
+ },
+ "audio/2022/JC001ZLP017IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 21617315,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+  "durationSeconds": 675.541094,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "4jaC81ocZWDcO7izUyZpXA==",
+  "path": "audio/2022/JC001ZLP017IV.mp3",
+  "secFileid": "JC001ZLP017IV.mp3",
+  "sha256": "5cc74054778dd0d7536dbbe43457feadefee4e07047f225f4958551f8e6f4b5d",
+  "sitting": "june",
+  "source": {
+   "contentLength": 21617315,
+   "contentType": "audio/mpeg",
+   "etag": "\"149daa3-5df830418d780\"",
+   "fetchedAt": "2026-12-24T13:09:47.698Z",
+   "lastModified": "Sat, 21 May 2022 10:24:46 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "y3CTfQ==",
+   "generation": "1798117833645437",
+   "md5Hash": "4jaC81ocZWDcO7izUyZpXA==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2022/JC001ZLP017IV.mp3",
+   "sha256Metadata": "5cc74054778dd0d7536dbbe43457feadefee4e07047f225f4958551f8e6f4b5d",
+   "size": 21617315,
+   "uploadedAt": "2026-12-24T13:10:34+00:00"
+  },
+  "subjects": [
+   "jc-irish"
+  ],
+  "year": 2022
+ },
+ "audio/2022/JC010CLP017BV.mp3": {
+  "bitRate": 256000,
+  "bytes": 51423475,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/JC010CLP017BV.mp3",
+  "durationSeconds": 1606.983594,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "U5SBqlUHTqwUYCiDB1RuqQ==",
+  "path": "audio/2022/JC010CLP017BV.mp3",
+  "secFileid": "JC010CLP017BV.mp3",
+  "sha256": "7b159a3194ed7b15442e750b296bcfdff881d87eb36164f34bbc4a8c7bf9c4ae",
+  "sitting": "june",
+  "source": {
+   "contentLength": 51423475,
+   "contentType": "audio/mpeg",
+   "etag": "\"310a8f3-5df83834b1900\"",
+   "fetchedAt": "2026-12-24T13:12:19.338Z",
+   "lastModified": "Sat, 21 May 2022 11:00:20 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "3qMUzA==",
+   "generation": "1798117983618429",
+   "md5Hash": "U5SBqlUHTqwUYCiDB1RuqQ==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2022/JC010CLP017BV.mp3",
+   "sha256Metadata": "7b159a3194ed7b15442e750b296bcfdff881d87eb36164f34bbc4a8c7bf9c4ae",
+   "size": 51423475,
+   "uploadedAt": "2026-12-24T13:13:04+00:00"
+  },
+  "subjects": [
+   "jc-french"
+  ],
+  "year": 2022
+ },
+ "audio/2022/JC011CLP017BV.mp3": {
+  "bitRate": 256000,
+  "bytes": 58975215,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/JC011CLP017BV.mp3",
+  "durationSeconds": 1842.975469,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "c3FkwovU5YZjUCJjvO6PyA==",
+  "path": "audio/2022/JC011CLP017BV.mp3",
+  "secFileid": "JC011CLP017BV.mp3",
+  "sha256": "d8f839ee9e24147e506d28d81f86055c96e5f2c879c211e31665848aa3313544",
+  "sitting": "june",
+  "source": {
+   "contentLength": 58975215,
+   "contentType": "audio/mpeg",
+   "etag": "\"383e3ef-5df83c8ac5400\"",
+   "fetchedAt": "2026-12-24T13:14:52.430Z",
+   "lastModified": "Sat, 21 May 2022 11:19:44 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "ULjOPA==",
+   "generation": "1798118152375992",
+   "md5Hash": "c3FkwovU5YZjUCJjvO6PyA==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2022/JC011CLP017BV.mp3",
+   "sha256Metadata": "d8f839ee9e24147e506d28d81f86055c96e5f2c879c211e31665848aa3313544",
+   "size": 58975215,
+   "uploadedAt": "2026-12-24T13:15:53+00:00"
+  },
+  "subjects": [
+   "jc-german"
+  ],
+  "year": 2022
+ },
+ "audio/2022/JC012CLP017BV.mp3": {
+  "bitRate": 256000,
+  "bytes": 56724055,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/JC012CLP017BV.mp3",
+  "durationSeconds": 1772.626719,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "rmceQ1P3cmM+0726sT7sew==",
+  "path": "audio/2022/JC012CLP017BV.mp3",
+  "secFileid": "JC012CLP017BV.mp3",
+  "sha256": "843468b4b60938e967f1ae2a65481d3dd082c0746c5fff17fec1b4eb8e791f57",
+  "sitting": "june",
+  "source": {
+   "contentLength": 56724055,
+   "contentType": "audio/mpeg",
+   "etag": "\"3618a57-5df8408b04480\"",
+   "fetchedAt": "2026-12-24T13:17:40.427Z",
+   "lastModified": "Sat, 21 May 2022 11:37:38 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "8QOgWQ==",
+   "generation": "1798118316176614",
+   "md5Hash": "rmceQ1P3cmM+0726sT7sew==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2022/JC012CLP017BV.mp3",
+   "sha256Metadata": "843468b4b60938e967f1ae2a65481d3dd082c0746c5fff17fec1b4eb8e791f57",
+   "size": 56724055,
+   "uploadedAt": "2026-12-24T13:18:36+00:00"
+  },
+  "subjects": [
+   "jc-spanish"
+  ],
+  "year": 2022
+ },
+ "audio/2022/JC013CLP017BV.mp3": {
+  "bitRate": 256000,
+  "bytes": 58469205,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/JC013CLP017BV.mp3",
+  "durationSeconds": 1827.162656,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "hlAAMYoKxTES4A8WF7H2zg==",
+  "path": "audio/2022/JC013CLP017BV.mp3",
+  "secFileid": "JC013CLP017BV.mp3",
+  "sha256": "463d41d5798dd266640718edb847f7e18d8a9ac4450259ec155e711c4b9ec547",
+  "sitting": "june",
+  "source": {
+   "contentLength": 58469205,
+   "contentType": "audio/mpeg",
+   "etag": "\"37c2b55-5df844225bd80\"",
+   "fetchedAt": "2026-12-24T13:20:23.844Z",
+   "lastModified": "Sat, 21 May 2022 11:53:42 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "drk6Qw==",
+   "generation": "1798118485315794",
+   "md5Hash": "hlAAMYoKxTES4A8WF7H2zg==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2022/JC013CLP017BV.mp3",
+   "sha256Metadata": "463d41d5798dd266640718edb847f7e18d8a9ac4450259ec155e711c4b9ec547",
+   "size": 58469205,
+   "uploadedAt": "2026-12-24T13:21:26+00:00"
+  },
+  "subjects": [
+   "jc-italian"
+  ],
+  "year": 2022
+ },
+ "audio/2022/JC046CLP045EV.mp3": {
+  "bitRate": 256000,
+  "bytes": 101010785,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/JC046CLP045EV.mp3",
+  "durationSeconds": 3156.587031,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "aWj6fSI0Jy751SmU+QMTuw==",
+  "path": "audio/2022/JC046CLP045EV.mp3",
+  "secFileid": "JC046CLP045EV.mp3",
+  "sha256": "f2c106f5786240e5224a6882560c5347469995e39ddce4f7401a2893cebce26f",
+  "sitting": "june",
+  "source": {
+   "contentLength": 101010785,
+   "contentType": "audio/mpeg",
+   "etag": "\"6054d61-5df8519cc0a00\"",
+   "fetchedAt": "2026-12-24T13:24:42.699Z",
+   "lastModified": "Sat, 21 May 2022 12:54:00 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "URDsfw==",
+   "generation": "1798118801976358",
+   "md5Hash": "aWj6fSI0Jy751SmU+QMTuw==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2022/JC046CLP045EV.mp3",
+   "sha256Metadata": "f2c106f5786240e5224a6882560c5347469995e39ddce4f7401a2893cebce26f",
+   "size": 101010785,
+   "uploadedAt": "2026-12-24T13:26:42+00:00"
+  },
+  "subjects": [
+   "jc-music"
+  ],
+  "year": 2022
+ },
+ "audio/2022/JC046CLP045IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 101098460,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/JC046CLP045IV.mp3",
+  "durationSeconds": 3159.326875,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "zHTTt/iCY6YVaZVbuIT4BQ==",
+  "path": "audio/2022/JC046CLP045IV.mp3",
+  "secFileid": "JC046CLP045IV.mp3",
+  "sha256": "e187fb631adb055f371e15c3e129a25b1b21f8c93d17693ce9b6521ee7b44f32",
+  "sitting": "june",
+  "source": {
+   "contentLength": 101098460,
+   "contentType": "audio/mpeg",
+   "etag": "\"606a3dc-5df8550df2900\"",
+   "fetchedAt": "2026-12-24T13:33:56.166Z",
+   "lastModified": "Sat, 21 May 2022 13:09:24 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "kQTU5Q==",
+   "generation": "1798119411013592",
+   "md5Hash": "zHTTt/iCY6YVaZVbuIT4BQ==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2022/JC046CLP045IV.mp3",
+   "sha256Metadata": "e187fb631adb055f371e15c3e129a25b1b21f8c93d17693ce9b6521ee7b44f32",
+   "size": 101098460,
+   "uploadedAt": "2026-12-24T13:36:51+00:00"
+  },
+  "subjects": [
+   "jc-music"
+  ],
+  "year": 2022
+ },
+ "audio/2022/JC046CLP046EV.mp3": {
+  "bitRate": 256000,
+  "bytes": 77818660,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/JC046CLP046EV.mp3",
+  "durationSeconds": 2431.833125,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "vii0//BQE6hmBlLGS1oipA==",
+  "path": "audio/2022/JC046CLP046EV.mp3",
+  "secFileid": "JC046CLP046EV.mp3",
+  "sha256": "7878ae12bf61f85b62d570e0b1ad951f691719bcb652794fcdd25f82dbf7d326",
+  "sitting": "june",
+  "source": {
+   "contentLength": 77818660,
+   "contentType": "audio/mpeg",
+   "etag": "\"4a36b24-5df8531297c00\"",
+   "fetchedAt": "2026-12-24T13:25:11.399Z",
+   "lastModified": "Sat, 21 May 2022 13:00:32 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "LtnAJQ==",
+   "generation": "1798118816784910",
+   "md5Hash": "vii0//BQE6hmBlLGS1oipA==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2022/JC046CLP046EV.mp3",
+   "sha256Metadata": "7878ae12bf61f85b62d570e0b1ad951f691719bcb652794fcdd25f82dbf7d326",
+   "size": 77818660,
+   "uploadedAt": "2026-12-24T13:26:57+00:00"
+  },
+  "subjects": [
+   "jc-music"
+  ],
+  "year": 2022
+ },
+ "audio/2022/JC046CLP046IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 77796950,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/JC046CLP046IV.mp3",
+  "durationSeconds": 2431.154687,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "o/Q3KErV4FTN6NuoU6rAag==",
+  "path": "audio/2022/JC046CLP046IV.mp3",
+  "secFileid": "JC046CLP046IV.mp3",
+  "sha256": "dd6dfad985117c36573382a60803a4aead5503dbe96854fd9ba922359ff86dc1",
+  "sitting": "june",
+  "source": {
+   "contentLength": 77796950,
+   "contentType": "audio/mpeg",
+   "etag": "\"4a31656-5df85696dc800\"",
+   "fetchedAt": "2026-12-24T13:34:42.203Z",
+   "lastModified": "Sat, 21 May 2022 13:16:16 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "LtIV/w==",
+   "generation": "1798119425522246",
+   "md5Hash": "o/Q3KErV4FTN6NuoU6rAag==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2022/JC046CLP046IV.mp3",
+   "sha256Metadata": "dd6dfad985117c36573382a60803a4aead5503dbe96854fd9ba922359ff86dc1",
+   "size": 77796950,
+   "uploadedAt": "2026-12-24T13:37:06+00:00"
+  },
+  "subjects": [
+   "jc-music"
+  ],
+  "year": 2022
+ },
+ "audio/2022/JC046ZLP024EV.mp3": {
+  "bitRate": 256000,
+  "bytes": 14736080,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/JC046ZLP024EV.mp3",
+  "durationSeconds": 460.5025,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "D3QiVEmDrFADyCt175bx5Q==",
+  "path": "audio/2022/JC046ZLP024EV.mp3",
+  "secFileid": "JC046ZLP024EV.mp3",
+  "sha256": "dbbbc20fe863bf0d96a63c347a0c3894bc40167973752b2ec3daf6604795c719",
+  "sitting": "june",
+  "source": {
+   "contentLength": 14736080,
+   "contentType": "audio/mpeg",
+   "etag": "\"e0dad0-5ea5ccbf0ccc0\"",
+   "fetchedAt": "2026-12-24T13:25:40.125Z",
+   "lastModified": "Thu, 06 Oct 2022 12:26:03 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "vboW4g==",
+   "generation": "1798118820804837",
+   "md5Hash": "D3QiVEmDrFADyCt175bx5Q==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2022/JC046ZLP024EV.mp3",
+   "sha256Metadata": "dbbbc20fe863bf0d96a63c347a0c3894bc40167973752b2ec3daf6604795c719",
+   "size": 14736080,
+   "uploadedAt": "2026-12-24T13:27:01+00:00"
+  },
+  "subjects": [
+   "jc-music"
+  ],
+  "year": 2022
+ },
+ "audio/2022/JC046ZLP025EV.mp3": {
+  "bitRate": 256000,
+  "bytes": 23334910,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/JC046ZLP025EV.mp3",
+  "durationSeconds": 729.215937,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "PpPGlZnLrevtsHI1K4hb9A==",
+  "path": "audio/2022/JC046ZLP025EV.mp3",
+  "secFileid": "JC046ZLP025EV.mp3",
+  "sha256": "dc1aef7a03e2756fe389e2775722026fffb0cc28278d391be24d08f1214c1b19",
+  "sitting": "june",
+  "source": {
+   "contentLength": 23334910,
+   "contentType": "audio/mpeg",
+   "etag": "\"1640ffe-5ea5ccbf0ccc0\"",
+   "fetchedAt": "2026-12-24T13:26:18.108Z",
+   "lastModified": "Thu, 06 Oct 2022 12:26:03 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "R3k8Fw==",
+   "generation": "1798118943426181",
+   "md5Hash": "PpPGlZnLrevtsHI1K4hb9A==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2022/JC046ZLP025EV.mp3",
+   "sha256Metadata": "dc1aef7a03e2756fe389e2775722026fffb0cc28278d391be24d08f1214c1b19",
+   "size": 23334910,
+   "uploadedAt": "2026-12-24T13:29:04+00:00"
+  },
+  "subjects": [
+   "jc-music"
+  ],
+  "year": 2022
+ },
+ "audio/2022/JC083ZLP017IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 22318715,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/JC083ZLP017IV.mp3",
+  "durationSeconds": 697.459844,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "PTxsm7WCBxWzUkN4ex2gPw==",
+  "path": "audio/2022/JC083ZLP017IV.mp3",
+  "secFileid": "JC083ZLP017IV.mp3",
+  "sha256": "ca0788cde7d71d177b23d31e7b61a23627e13dbe1435c6efc5e1c30e9c1e4097",
+  "sitting": "june",
+  "source": {
+   "contentLength": 22318715,
+   "contentType": "audio/mpeg",
+   "etag": "\"1548e7b-5df82f56f2e00\"",
+   "fetchedAt": "2026-12-24T13:23:04.178Z",
+   "lastModified": "Sat, 21 May 2022 10:20:40 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "ym5Z1A==",
+   "generation": "1798118629350946",
+   "md5Hash": "PTxsm7WCBxWzUkN4ex2gPw==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2022/JC083ZLP017IV.mp3",
+   "sha256Metadata": "ca0788cde7d71d177b23d31e7b61a23627e13dbe1435c6efc5e1c30e9c1e4097",
+   "size": 22318715,
+   "uploadedAt": "2026-12-24T13:23:49+00:00"
+  },
+  "subjects": [
+   "jc-irish-t1"
+  ],
+  "year": 2022
+ },
+ "audio/2022/LC001BLP017IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 57850470,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC001BLP017IV.mp3",
+  "durationSeconds": 1807.827188,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "OmKblmiV1iqjg013n1/D7A==",
+  "path": "audio/2022/LC001BLP017IV.mp3",
+  "secFileid": "LC001BLP017IV.mp3",
+  "sha256": "cb15c19c3d564a038356704ca74e945203fe42b343725e374b300be88d4e6238",
+  "sitting": "june",
+  "source": {
+   "contentLength": 57850470,
+   "contentType": "audio/mpeg",
+   "etag": "\"372ba66-5df84001b0080\"",
+   "fetchedAt": "2026-12-23T09:20:19.853Z",
+   "lastModified": "Sat, 21 May 2022 11:35:14 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "Vuru1A==",
+   "generation": "1798017860749914",
+   "md5Hash": "OmKblmiV1iqjg013n1/D7A==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2022/LC001BLP017IV.mp3",
+   "sha256Metadata": "cb15c19c3d564a038356704ca74e945203fe42b343725e374b300be88d4e6238",
+   "size": 57850470,
+   "uploadedAt": "2026-12-23T09:24:21+00:00"
+  },
+  "subjects": [
+   "irish"
+  ],
+  "year": 2022
+ },
+ "audio/2022/LC001ZLP017IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 45869890,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC001ZLP017IV.mp3",
+  "durationSeconds": 1433.434062,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "ov01pZW9PZ9rnHejQ6e2/Q==",
+  "path": "audio/2022/LC001ZLP017IV.mp3",
+  "secFileid": "LC001ZLP017IV.mp3",
+  "sha256": "a6b31158467b3c0a958d616373f6a56d4c393f3778eef16ac5613e9c28c5b60c",
+  "sitting": "june",
+  "source": {
+   "contentLength": 45869890,
+   "contentType": "audio/mpeg",
+   "etag": "\"2bbeb42-5df83ed26b500\"",
+   "fetchedAt": "2026-12-23T09:20:36.484Z",
+   "lastModified": "Sat, 21 May 2022 11:29:56 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "qJeGoQ==",
+   "generation": "1798017870546449",
+   "md5Hash": "ov01pZW9PZ9rnHejQ6e2/Q==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2022/LC001ZLP017IV.mp3",
+   "sha256Metadata": "a6b31158467b3c0a958d616373f6a56d4c393f3778eef16ac5613e9c28c5b60c",
+   "size": 45869890,
+   "uploadedAt": "2026-12-23T09:24:31+00:00"
+  },
+  "subjects": [
+   "irish"
+  ],
+  "year": 2022
+ },
  "audio/2022/LC010CLP017BV.mp3": {
   "bitRate": 256000,
   "bytes": 76083530,
@@ -570,6 +1980,47 @@
   },
   "subjects": [
    "french"
+  ],
+  "year": 2022
+ },
+ "audio/2022/LC012ZLP017BV.mp3": {
+  "bitRate": 256000,
+  "bytes": 78649485,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC012ZLP017BV.mp3",
+  "durationSeconds": 2457.796406,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "m3ZJCroCAYcTC5JaxX0oew==",
+  "path": "audio/2022/LC012ZLP017BV.mp3",
+  "priorVerification": [
+   "data/spanishAudio.json",
+   "~/Documents/NextStepUni-MarkBank-Lanes-20261104/languages/audio/audio-verify.json"
+  ],
+  "secFileid": "LC012ZLP017BV.mp3",
+  "sha256": "1bf6d322f9addb53043573870f5f4584989ed0c8d673eabdc7442d341a1748ba",
+  "sitting": "june",
+  "source": {
+   "contentLength": 78649485,
+   "contentType": "audio/mpeg",
+   "etag": "\"4b0188d-5df84f6645180\"",
+   "fetchedAt": "2026-12-23T09:36:47.377Z",
+   "lastModified": "Sat, 21 May 2022 12:44:06 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "PIPdYg==",
+   "generation": "1798018695155406",
+   "md5Hash": "m3ZJCroCAYcTC5JaxX0oew==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2022/LC012ZLP017BV.mp3",
+   "sha256Metadata": "1bf6d322f9addb53043573870f5f4584989ed0c8d673eabdc7442d341a1748ba",
+   "size": 78649485,
+   "uploadedAt": "2026-12-23T09:38:16+00:00"
+  },
+  "subjects": [
+   "spanish"
   ],
   "year": 2022
  },
@@ -647,6 +2098,524 @@
   ],
   "year": 2022
  },
+ "audio/2023/JC001ZLP017IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 21183115,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+  "durationSeconds": 661.972344,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "52jaDj80PBz+aXSCwNAkdw==",
+  "path": "audio/2023/JC001ZLP017IV.mp3",
+  "secFileid": "JC001ZLP017IV.mp3",
+  "sha256": "72fa4aac24141518d8d0d331828e74242690a4eace34956cd647a2123f8018b8",
+  "sitting": "june",
+  "source": {
+   "contentLength": 21183115,
+   "contentType": "audio/mpeg",
+   "etag": "\"1433a8b-5fca8e983fd80\"",
+   "fetchedAt": "2026-12-24T13:09:16.471Z",
+   "lastModified": "Sat, 27 May 2023 08:48:06 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "rHIbEg==",
+   "generation": "1798117839899545",
+   "md5Hash": "52jaDj80PBz+aXSCwNAkdw==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2023/JC001ZLP017IV.mp3",
+   "sha256Metadata": "72fa4aac24141518d8d0d331828e74242690a4eace34956cd647a2123f8018b8",
+   "size": 21183115,
+   "uploadedAt": "2026-12-24T13:10:40+00:00"
+  },
+  "subjects": [
+   "jc-irish"
+  ],
+  "year": 2023
+ },
+ "audio/2023/JC010CLP017BV.mp3": {
+  "bitRate": 256000,
+  "bytes": 52336965,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC010CLP017BV.mp3",
+  "durationSeconds": 1635.530156,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "tL6as0wahI6bSJlmLtXG4A==",
+  "path": "audio/2023/JC010CLP017BV.mp3",
+  "secFileid": "JC010CLP017BV.mp3",
+  "sha256": "9f13253bb672b4a379932cf1a9e6a0359a7e02cbcbf4329fd95939bc8fc11817",
+  "sitting": "june",
+  "source": {
+   "contentLength": 52336965,
+   "contentType": "audio/mpeg",
+   "etag": "\"31e9945-5fca92c45d580\"",
+   "fetchedAt": "2026-12-24T13:11:49.333Z",
+   "lastModified": "Sat, 27 May 2023 09:06:46 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "Oj7bZA==",
+   "generation": "1798117994040663",
+   "md5Hash": "tL6as0wahI6bSJlmLtXG4A==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2023/JC010CLP017BV.mp3",
+   "sha256Metadata": "9f13253bb672b4a379932cf1a9e6a0359a7e02cbcbf4329fd95939bc8fc11817",
+   "size": 52336965,
+   "uploadedAt": "2026-12-24T13:13:14+00:00"
+  },
+  "subjects": [
+   "jc-french"
+  ],
+  "year": 2023
+ },
+ "audio/2023/JC011CLP017BV.mp3": {
+  "bitRate": 256000,
+  "bytes": 59213190,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+  "durationSeconds": 1850.412188,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "b8+YGhc3VCn6FW4oE1pCxg==",
+  "path": "audio/2023/JC011CLP017BV.mp3",
+  "secFileid": "JC011CLP017BV.mp3",
+  "sha256": "3dd130a90cdc248b589bf17da98acd5269ee867540ad24f1b09f04c4e4d13c62",
+  "sitting": "june",
+  "source": {
+   "contentLength": 59213190,
+   "contentType": "audio/mpeg",
+   "etag": "\"3878586-5fca986a22880\"",
+   "fetchedAt": "2026-12-24T13:14:22.352Z",
+   "lastModified": "Sat, 27 May 2023 09:32:02 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "F8JvcA==",
+   "generation": "1798118164691568",
+   "md5Hash": "b8+YGhc3VCn6FW4oE1pCxg==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2023/JC011CLP017BV.mp3",
+   "sha256Metadata": "3dd130a90cdc248b589bf17da98acd5269ee867540ad24f1b09f04c4e4d13c62",
+   "size": 59213190,
+   "uploadedAt": "2026-12-24T13:16:05+00:00"
+  },
+  "subjects": [
+   "jc-german"
+  ],
+  "year": 2023
+ },
+ "audio/2023/JC012CLP017EV.mp3": {
+  "bitRate": 256000,
+  "bytes": 54664945,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+  "durationSeconds": 1708.279531,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "HF+62KE93Jy5HlVSYtabfQ==",
+  "path": "audio/2023/JC012CLP017EV.mp3",
+  "secFileid": "JC012CLP017EV.mp3",
+  "sha256": "e084c1749f339c66cb140aa34b537ded6383490e05d74ef3e82b81d2c3d05186",
+  "sitting": "june",
+  "source": {
+   "contentLength": 54664945,
+   "contentType": "audio/mpeg",
+   "etag": "\"3421ef1-5fca9c832d380\"",
+   "fetchedAt": "2026-12-24T13:17:11.140Z",
+   "lastModified": "Sat, 27 May 2023 09:50:22 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "HUgDAQ==",
+   "generation": "1798118327140520",
+   "md5Hash": "HF+62KE93Jy5HlVSYtabfQ==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2023/JC012CLP017EV.mp3",
+   "sha256Metadata": "e084c1749f339c66cb140aa34b537ded6383490e05d74ef3e82b81d2c3d05186",
+   "size": 54664945,
+   "uploadedAt": "2026-12-24T13:18:47+00:00"
+  },
+  "subjects": [
+   "jc-spanish"
+  ],
+  "year": 2023
+ },
+ "audio/2023/JC013CLP017BV.mp3": {
+  "bitRate": 256000,
+  "bytes": 55996770,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC013CLP017BV.mp3",
+  "durationSeconds": 1749.899063,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "LLtevd6jt7UMh3b5wyOLng==",
+  "path": "audio/2023/JC013CLP017BV.mp3",
+  "secFileid": "JC013CLP017BV.mp3",
+  "sha256": "846f45dc9f6b391ff92527d7c4cdf36549d62ecf3a301ab8e52e49acfc042310",
+  "sitting": "june",
+  "source": {
+   "contentLength": 55996770,
+   "contentType": "audio/mpeg",
+   "etag": "\"3567162-5fcaa07bcb200\"",
+   "fetchedAt": "2026-12-24T13:19:53.692Z",
+   "lastModified": "Sat, 27 May 2023 10:08:08 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "CQC2Gw==",
+   "generation": "1798118496367321",
+   "md5Hash": "LLtevd6jt7UMh3b5wyOLng==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2023/JC013CLP017BV.mp3",
+   "sha256Metadata": "846f45dc9f6b391ff92527d7c4cdf36549d62ecf3a301ab8e52e49acfc042310",
+   "size": 55996770,
+   "uploadedAt": "2026-12-24T13:21:37+00:00"
+  },
+  "subjects": [
+   "jc-italian"
+  ],
+  "year": 2023
+ },
+ "audio/2023/JC046CLP045EV.mp3": {
+  "bitRate": 256000,
+  "bytes": 107001075,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC046CLP045EV.mp3",
+  "durationSeconds": 3343.783594,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "NbPMt3KAl3JI6MHiuRy3EA==",
+  "path": "audio/2023/JC046CLP045EV.mp3",
+  "secFileid": "JC046CLP045EV.mp3",
+  "sha256": "aeb350473fb9f86dd384480ac68eab2ea5bcab09b103c2d3412e07d7ff2dc08c",
+  "sitting": "june",
+  "source": {
+   "contentLength": 107001075,
+   "contentType": "audio/mpeg",
+   "etag": "\"660b4f3-5fcaa34153c00\"",
+   "fetchedAt": "2026-12-24T13:26:54.002Z",
+   "lastModified": "Sat, 27 May 2023 10:20:32 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "WrnjYw==",
+   "generation": "1798118962566848",
+   "md5Hash": "NbPMt3KAl3JI6MHiuRy3EA==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2023/JC046CLP045EV.mp3",
+   "sha256Metadata": "aeb350473fb9f86dd384480ac68eab2ea5bcab09b103c2d3412e07d7ff2dc08c",
+   "size": 107001075,
+   "uploadedAt": "2026-12-24T13:29:23+00:00"
+  },
+  "subjects": [
+   "jc-music"
+  ],
+  "year": 2023
+ },
+ "audio/2023/JC046CLP045IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 107018610,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC046CLP045IV.mp3",
+  "durationSeconds": 3344.331563,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "/TYLxaNurfjW7iOrkPokgQ==",
+  "path": "audio/2023/JC046CLP045IV.mp3",
+  "secFileid": "JC046CLP045IV.mp3",
+  "sha256": "dcaf9eb595e5ad628fc539bb7f893126d06718dbc879e889a599cf03b321d1bb",
+  "sitting": "june",
+  "source": {
+   "contentLength": 107018610,
+   "contentType": "audio/mpeg",
+   "etag": "\"660f972-5fcaa6b09d680\"",
+   "fetchedAt": "2026-12-24T13:35:01.102Z",
+   "lastModified": "Sat, 27 May 2023 10:35:54 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "vOaRHQ==",
+   "generation": "1798119445016189",
+   "md5Hash": "/TYLxaNurfjW7iOrkPokgQ==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2023/JC046CLP045IV.mp3",
+   "sha256Metadata": "dcaf9eb595e5ad628fc539bb7f893126d06718dbc879e889a599cf03b321d1bb",
+   "size": 107018610,
+   "uploadedAt": "2026-12-24T13:37:25+00:00"
+  },
+  "subjects": [
+   "jc-music"
+  ],
+  "year": 2023
+ },
+ "audio/2023/JC046CLP046EV.mp3": {
+  "bitRate": 256000,
+  "bytes": 70620125,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC046CLP046EV.mp3",
+  "durationSeconds": 2206.878906,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "090oWeMr5S7/bRv1v28MVw==",
+  "path": "audio/2023/JC046CLP046EV.mp3",
+  "secFileid": "JC046CLP046EV.mp3",
+  "sha256": "e64716373e5717b14f60eca7c7fd1e0bb801cc975083e34ab9095a0604560c58",
+  "sitting": "june",
+  "source": {
+   "contentLength": 70620125,
+   "contentType": "audio/mpeg",
+   "etag": "\"43593dd-5fcaa4a600580\"",
+   "fetchedAt": "2026-12-24T13:27:20.422Z",
+   "lastModified": "Sat, 27 May 2023 10:26:46 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "Ym5BCw==",
+   "generation": "1798118976011779",
+   "md5Hash": "090oWeMr5S7/bRv1v28MVw==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2023/JC046CLP046EV.mp3",
+   "sha256Metadata": "e64716373e5717b14f60eca7c7fd1e0bb801cc975083e34ab9095a0604560c58",
+   "size": 70620125,
+   "uploadedAt": "2026-12-24T13:29:36+00:00"
+  },
+  "subjects": [
+   "jc-music"
+  ],
+  "year": 2023
+ },
+ "audio/2023/JC046CLP046IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 70615115,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC046CLP046IV.mp3",
+  "durationSeconds": 2206.722344,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "mcq7uMYW5wxvwGWM7RA8YA==",
+  "path": "audio/2023/JC046CLP046IV.mp3",
+  "secFileid": "JC046CLP046IV.mp3",
+  "sha256": "83a4783450107ce3cb326929422899068d94cbf0c43c8793925e985568cbaa0f",
+  "sitting": "june",
+  "source": {
+   "contentLength": 70615115,
+   "contentType": "audio/mpeg",
+   "etag": "\"435804b-5fcaa8191a900\"",
+   "fetchedAt": "2026-12-24T13:35:28.971Z",
+   "lastModified": "Sat, 27 May 2023 10:42:12 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "ndgi9A==",
+   "generation": "1798119458257498",
+   "md5Hash": "mcq7uMYW5wxvwGWM7RA8YA==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2023/JC046CLP046IV.mp3",
+   "sha256Metadata": "83a4783450107ce3cb326929422899068d94cbf0c43c8793925e985568cbaa0f",
+   "size": 70615115,
+   "uploadedAt": "2026-12-24T13:37:38+00:00"
+  },
+  "subjects": [
+   "jc-music"
+  ],
+  "year": 2023
+ },
+ "audio/2023/JC046ZLP024EV.mp3": {
+  "bitRate": 256000,
+  "bytes": 15044195,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC046ZLP024EV.mp3",
+  "durationSeconds": 470.131094,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "aul5+OOwxjAwQ5wa5QdKwA==",
+  "path": "audio/2023/JC046ZLP024EV.mp3",
+  "secFileid": "JC046ZLP024EV.mp3",
+  "sha256": "e5eabd1533dee67cc864cd101daa87f32e4c32f9ff649077f0f90e0637778209",
+  "sitting": "june",
+  "source": {
+   "contentLength": 15044195,
+   "contentType": "audio/mpeg",
+   "etag": "\"e58e63-610122146ae80\"",
+   "fetchedAt": "2026-12-24T13:27:47.878Z",
+   "lastModified": "Mon, 29 Jan 2024 09:18:34 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "wCLCDg==",
+   "generation": "1798118980255102",
+   "md5Hash": "aul5+OOwxjAwQ5wa5QdKwA==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2023/JC046ZLP024EV.mp3",
+   "sha256Metadata": "e5eabd1533dee67cc864cd101daa87f32e4c32f9ff649077f0f90e0637778209",
+   "size": 15044195,
+   "uploadedAt": "2026-12-24T13:29:40+00:00"
+  },
+  "subjects": [
+   "jc-music"
+  ],
+  "year": 2023
+ },
+ "audio/2023/JC046ZLP025EV.mp3": {
+  "bitRate": 256000,
+  "bytes": 22393865,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC046ZLP025EV.mp3",
+  "durationSeconds": 699.808281,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "zhrONpQfLx7mOa+JijNLEg==",
+  "path": "audio/2023/JC046ZLP025EV.mp3",
+  "secFileid": "JC046ZLP025EV.mp3",
+  "sha256": "32c74cecf5574170b8f597952ad1734bfd359b72a17a38b5f79f9371023f0f0c",
+  "sitting": "june",
+  "source": {
+   "contentLength": 22393865,
+   "contentType": "audio/mpeg",
+   "etag": "\"155b409-6101221282a00\"",
+   "fetchedAt": "2026-12-24T13:28:18.033Z",
+   "lastModified": "Mon, 29 Jan 2024 09:18:32 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "6GgUzQ==",
+   "generation": "1798118985759592",
+   "md5Hash": "zhrONpQfLx7mOa+JijNLEg==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2023/JC046ZLP025EV.mp3",
+   "sha256Metadata": "32c74cecf5574170b8f597952ad1734bfd359b72a17a38b5f79f9371023f0f0c",
+   "size": 22393865,
+   "uploadedAt": "2026-12-24T13:29:46+00:00"
+  },
+  "subjects": [
+   "jc-music"
+  ],
+  "year": 2023
+ },
+ "audio/2023/JC083ZLP017IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 18936130,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC083ZLP017IV.mp3",
+  "durationSeconds": 591.754063,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "/6mA36csflvMak68Rs/RIg==",
+  "path": "audio/2023/JC083ZLP017IV.mp3",
+  "secFileid": "JC083ZLP017IV.mp3",
+  "sha256": "03430caa91ebe56670cdd76f08ae79fa14a8067933777d7c86dbc7fb732dbaef",
+  "sitting": "june",
+  "source": {
+   "contentLength": 18936130,
+   "contentType": "audio/mpeg",
+   "etag": "\"120f142-5fca8e0562300\"",
+   "fetchedAt": "2026-12-24T13:22:33.115Z",
+   "lastModified": "Sat, 27 May 2023 08:45:32 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "SEvsSQ==",
+   "generation": "1798118634235097",
+   "md5Hash": "/6mA36csflvMak68Rs/RIg==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2023/JC083ZLP017IV.mp3",
+   "sha256Metadata": "03430caa91ebe56670cdd76f08ae79fa14a8067933777d7c86dbc7fb732dbaef",
+   "size": 18936130,
+   "uploadedAt": "2026-12-24T13:23:54+00:00"
+  },
+  "subjects": [
+   "jc-irish-t1"
+  ],
+  "year": 2023
+ },
+ "audio/2023/LC001BLP017IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 54901250,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC001BLP017IV.mp3",
+  "durationSeconds": 1715.664062,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "M4g17JwJ4LeNUQW1TrFWQQ==",
+  "path": "audio/2023/LC001BLP017IV.mp3",
+  "secFileid": "LC001BLP017IV.mp3",
+  "sha256": "5077c0d3cefc58cbbd0a1629ba7b52af44f5a5a19de74010ff189627bb7dae30",
+  "sitting": "june",
+  "source": {
+   "contentLength": 54901250,
+   "contentType": "audio/mpeg",
+   "etag": "\"345ba02-5fca88d20de00\"",
+   "fetchedAt": "2026-12-23T09:19:47.834Z",
+   "lastModified": "Sat, 27 May 2023 08:22:16 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "6N9ORQ==",
+   "generation": "1798017881033472",
+   "md5Hash": "M4g17JwJ4LeNUQW1TrFWQQ==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2023/LC001BLP017IV.mp3",
+   "sha256Metadata": "5077c0d3cefc58cbbd0a1629ba7b52af44f5a5a19de74010ff189627bb7dae30",
+   "size": 54901250,
+   "uploadedAt": "2026-12-23T09:24:41+00:00"
+  },
+  "subjects": [
+   "irish"
+  ],
+  "year": 2023
+ },
+ "audio/2023/LC001ZLP017IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 44765185,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC001ZLP017IV.mp3",
+  "durationSeconds": 1398.912031,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "eBG40k/LQctilBC9yOcb6w==",
+  "path": "audio/2023/LC001ZLP017IV.mp3",
+  "secFileid": "LC001ZLP017IV.mp3",
+  "sha256": "e010d32b1b62cba381603f18a5b43d870edf6e025bcfb533268eedcdce62454e",
+  "sitting": "june",
+  "source": {
+   "contentLength": 44765185,
+   "contentType": "audio/mpeg",
+   "etag": "\"2ab1001-5fca878be5c80\"",
+   "fetchedAt": "2026-12-23T09:20:03.615Z",
+   "lastModified": "Sat, 27 May 2023 08:16:34 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "5v24YQ==",
+   "generation": "1798017890461777",
+   "md5Hash": "eBG40k/LQctilBC9yOcb6w==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2023/LC001ZLP017IV.mp3",
+   "sha256Metadata": "e010d32b1b62cba381603f18a5b43d870edf6e025bcfb533268eedcdce62454e",
+   "size": 44765185,
+   "uploadedAt": "2026-12-23T09:24:51+00:00"
+  },
+  "subjects": [
+   "irish"
+  ],
+  "year": 2023
+ },
  "audio/2023/LC010CLP017EV.mp3": {
   "bitRate": 256000,
   "bytes": 76646320,
@@ -679,6 +2648,47 @@
   },
   "subjects": [
    "french"
+  ],
+  "year": 2023
+ },
+ "audio/2023/LC012ZLP017BV.mp3": {
+  "bitRate": 256000,
+  "bytes": 75929890,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC012ZLP017BV.mp3",
+  "durationSeconds": 2372.809062,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "G/9rv+H2EHCBQTbuPLEfHg==",
+  "path": "audio/2023/LC012ZLP017BV.mp3",
+  "priorVerification": [
+   "data/spanishAudio.json",
+   "~/Documents/NextStepUni-MarkBank-Lanes-20261104/languages/audio/audio-verify.json"
+  ],
+  "secFileid": "LC012ZLP017BV.mp3",
+  "sha256": "3e58e74fb218308b9064f19abecabe4ab310a1e41245831b33bf62b9fb12c2cb",
+  "sitting": "june",
+  "source": {
+   "contentLength": 75929890,
+   "contentType": "audio/mpeg",
+   "etag": "\"4869922-5fca9a76a7e00\"",
+   "fetchedAt": "2026-12-23T09:36:33.111Z",
+   "lastModified": "Sat, 27 May 2023 09:41:12 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "U2SocQ==",
+   "generation": "1798018710811712",
+   "md5Hash": "G/9rv+H2EHCBQTbuPLEfHg==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2023/LC012ZLP017BV.mp3",
+   "sha256Metadata": "3e58e74fb218308b9064f19abecabe4ab310a1e41245831b33bf62b9fb12c2cb",
+   "size": 75929890,
+   "uploadedAt": "2026-12-23T09:38:31+00:00"
+  },
+  "subjects": [
+   "spanish"
   ],
   "year": 2023
  },
@@ -756,6 +2766,524 @@
   ],
   "year": 2023
  },
+ "audio/2024/JC001ZLP017IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 25566865,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+  "durationSeconds": 798.964531,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "GG+JhckEMaXd+hZckioHLw==",
+  "path": "audio/2024/JC001ZLP017IV.mp3",
+  "secFileid": "JC001ZLP017IV.mp3",
+  "sha256": "74fb07dbd3061b61e4ec957bdd4eaf35a83ec5fbae22fc6a78d406d4819f66c1",
+  "sitting": "june",
+  "source": {
+   "contentLength": 25566865,
+   "contentType": "audio/mpeg",
+   "etag": "\"1861e91-6179f82164380\"",
+   "fetchedAt": "2026-12-24T13:08:45.681Z",
+   "lastModified": "Sat, 04 May 2024 11:55:10 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "IfVtYQ==",
+   "generation": "1798117846667876",
+   "md5Hash": "GG+JhckEMaXd+hZckioHLw==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2024/JC001ZLP017IV.mp3",
+   "sha256Metadata": "74fb07dbd3061b61e4ec957bdd4eaf35a83ec5fbae22fc6a78d406d4819f66c1",
+   "size": 25566865,
+   "uploadedAt": "2026-12-24T13:10:47+00:00"
+  },
+  "subjects": [
+   "jc-irish"
+  ],
+  "year": 2024
+ },
+ "audio/2024/JC010CLP017EV.mp3": {
+  "bitRate": 256000,
+  "bytes": 53833285,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC010CLP017EV.mp3",
+  "durationSeconds": 1682.290156,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "YiN+N/yeDJIsEKUivn5RAA==",
+  "path": "audio/2024/JC010CLP017EV.mp3",
+  "secFileid": "JC010CLP017EV.mp3",
+  "sha256": "a53432b241dba03e96581ed4e6b22ae3517436e99624e923a34cd7f162ed4fcb",
+  "sitting": "june",
+  "source": {
+   "contentLength": 53833285,
+   "contentType": "audio/mpeg",
+   "etag": "\"3356e45-617a060e39e00\"",
+   "fetchedAt": "2026-12-24T13:11:19.685Z",
+   "lastModified": "Sat, 04 May 2024 12:57:28 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "zFNE9w==",
+   "generation": "1798118005170954",
+   "md5Hash": "YiN+N/yeDJIsEKUivn5RAA==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2024/JC010CLP017EV.mp3",
+   "sha256Metadata": "a53432b241dba03e96581ed4e6b22ae3517436e99624e923a34cd7f162ed4fcb",
+   "size": 53833285,
+   "uploadedAt": "2026-12-24T13:13:25+00:00"
+  },
+  "subjects": [
+   "jc-french"
+  ],
+  "year": 2024
+ },
+ "audio/2024/JC011ZLP017BV.mp3": {
+  "bitRate": 256000,
+  "bytes": 61369160,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC011ZLP017BV.mp3",
+  "durationSeconds": 1917.78625,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "OqFMtw1Vpw4/3tL4FaZWyg==",
+  "path": "audio/2024/JC011ZLP017BV.mp3",
+  "secFileid": "JC011ZLP017BV.mp3",
+  "sha256": "d1fbe63bd9878eeaffca8c7d160cdf9a84cec4e85e71d986cd589b477d316271",
+  "sitting": "june",
+  "source": {
+   "contentLength": 61369160,
+   "contentType": "audio/mpeg",
+   "etag": "\"3a86b48-6183ff8c61000\"",
+   "fetchedAt": "2026-12-24T13:13:52.937Z",
+   "lastModified": "Sun, 12 May 2024 11:21:36 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "TUy5rg==",
+   "generation": "1798118176821360",
+   "md5Hash": "OqFMtw1Vpw4/3tL4FaZWyg==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2024/JC011ZLP017BV.mp3",
+   "sha256Metadata": "d1fbe63bd9878eeaffca8c7d160cdf9a84cec4e85e71d986cd589b477d316271",
+   "size": 61369160,
+   "uploadedAt": "2026-12-24T13:16:17+00:00"
+  },
+  "subjects": [
+   "jc-german"
+  ],
+  "year": 2024
+ },
+ "audio/2024/JC012CLP017EV.mp3": {
+  "bitRate": 256000,
+  "bytes": 57423785,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC012CLP017EV.mp3",
+  "durationSeconds": 1794.493281,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "bIvNJpf88WxB0ssldggkkA==",
+  "path": "audio/2024/JC012CLP017EV.mp3",
+  "secFileid": "JC012CLP017EV.mp3",
+  "sha256": "5c6c8420667501118bd7c4456b64e3a76c2650083af26c7c7e62137f4030dff8",
+  "sitting": "june",
+  "source": {
+   "contentLength": 57423785,
+   "contentType": "audio/mpeg",
+   "etag": "\"36c37a9-61958a49f8c80\"",
+   "fetchedAt": "2026-12-24T13:16:41.490Z",
+   "lastModified": "Sun, 26 May 2024 10:12:50 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "llmJGA==",
+   "generation": "1798118338100512",
+   "md5Hash": "bIvNJpf88WxB0ssldggkkA==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2024/JC012CLP017EV.mp3",
+   "sha256Metadata": "5c6c8420667501118bd7c4456b64e3a76c2650083af26c7c7e62137f4030dff8",
+   "size": 57423785,
+   "uploadedAt": "2026-12-24T13:18:58+00:00"
+  },
+  "subjects": [
+   "jc-spanish"
+  ],
+  "year": 2024
+ },
+ "audio/2024/JC013CLP017BV.mp3": {
+  "bitRate": 256000,
+  "bytes": 57232570,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+  "durationSeconds": 1788.517812,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "js2YUtlsUUlhMGYAJHr4Gw==",
+  "path": "audio/2024/JC013CLP017BV.mp3",
+  "secFileid": "JC013CLP017BV.mp3",
+  "sha256": "0cf2093f89851e65d5b120570c03b5d667c42d84284e0d9dcab36febfba60873",
+  "sitting": "june",
+  "source": {
+   "contentLength": 57232570,
+   "contentType": "audio/mpeg",
+   "etag": "\"3694cba-619590aaa9880\"",
+   "fetchedAt": "2026-12-24T13:19:23.104Z",
+   "lastModified": "Sun, 26 May 2024 10:41:22 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "Oj8y6g==",
+   "generation": "1798118507496554",
+   "md5Hash": "js2YUtlsUUlhMGYAJHr4Gw==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2024/JC013CLP017BV.mp3",
+   "sha256Metadata": "0cf2093f89851e65d5b120570c03b5d667c42d84284e0d9dcab36febfba60873",
+   "size": 57232570,
+   "uploadedAt": "2026-12-24T13:21:48+00:00"
+  },
+  "subjects": [
+   "jc-italian"
+  ],
+  "year": 2024
+ },
+ "audio/2024/JC046CLP045EV.mp3": {
+  "bitRate": 256000,
+  "bytes": 97682475,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC046CLP045EV.mp3",
+  "durationSeconds": 3052.577344,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "XJa4tcIKIykvV1RS5locfw==",
+  "path": "audio/2024/JC046CLP045EV.mp3",
+  "secFileid": "JC046CLP045EV.mp3",
+  "sha256": "167545cfdc1907ac3e90ee72dc0982bc6dcb0bbfe3e5de7b4d920b8c13e99503",
+  "sitting": "june",
+  "source": {
+   "contentLength": 97682475,
+   "contentType": "audio/mpeg",
+   "etag": "\"5d2842b-61841dce1f280\"",
+   "fetchedAt": "2026-12-24T13:28:51.300Z",
+   "lastModified": "Sun, 12 May 2024 13:36:58 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "Dt1Hlg==",
+   "generation": "1798119098295611",
+   "md5Hash": "XJa4tcIKIykvV1RS5locfw==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2024/JC046CLP045EV.mp3",
+   "sha256Metadata": "167545cfdc1907ac3e90ee72dc0982bc6dcb0bbfe3e5de7b4d920b8c13e99503",
+   "size": 97682475,
+   "uploadedAt": "2026-12-24T13:31:39+00:00"
+  },
+  "subjects": [
+   "jc-music"
+  ],
+  "year": 2024
+ },
+ "audio/2024/JC046CLP045IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 97598140,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC046CLP045IV.mp3",
+  "durationSeconds": 3049.941875,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "VeyO2MBja77bXSBU+xWpMA==",
+  "path": "audio/2024/JC046CLP045IV.mp3",
+  "secFileid": "JC046CLP045IV.mp3",
+  "sha256": "933749f8568dd9f989808dc97f21ae40d7bfd6cdad2eec26ab9667045654adb5",
+  "sitting": "june",
+  "source": {
+   "contentLength": 97598140,
+   "contentType": "audio/mpeg",
+   "etag": "\"5d13abc-6184215634780\"",
+   "fetchedAt": "2026-12-24T13:35:59.358Z",
+   "lastModified": "Sun, 12 May 2024 13:52:46 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "5m1Z0g==",
+   "generation": "1798119475963611",
+   "md5Hash": "VeyO2MBja77bXSBU+xWpMA==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2024/JC046CLP045IV.mp3",
+   "sha256Metadata": "933749f8568dd9f989808dc97f21ae40d7bfd6cdad2eec26ab9667045654adb5",
+   "size": 97598140,
+   "uploadedAt": "2026-12-24T13:37:56+00:00"
+  },
+  "subjects": [
+   "jc-music"
+  ],
+  "year": 2024
+ },
+ "audio/2024/JC046CLP046EV.mp3": {
+  "bitRate": 256000,
+  "bytes": 75402170,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC046CLP046EV.mp3",
+  "durationSeconds": 2356.317812,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "86wTKBAoyUQBTJC9/f9g0A==",
+  "path": "audio/2024/JC046CLP046EV.mp3",
+  "secFileid": "JC046CLP046EV.mp3",
+  "sha256": "754a1888bce07e47bd893aa406b89e234b0c3a9892e452413bf580e4322e9ec6",
+  "sitting": "june",
+  "source": {
+   "contentLength": 75402170,
+   "contentType": "audio/mpeg",
+   "etag": "\"47e8bba-61841f6a1be80\"",
+   "fetchedAt": "2026-12-24T13:29:23.330Z",
+   "lastModified": "Sun, 12 May 2024 13:44:10 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "u/a0UA==",
+   "generation": "1798119112805490",
+   "md5Hash": "86wTKBAoyUQBTJC9/f9g0A==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2024/JC046CLP046EV.mp3",
+   "sha256Metadata": "754a1888bce07e47bd893aa406b89e234b0c3a9892e452413bf580e4322e9ec6",
+   "size": 75402170,
+   "uploadedAt": "2026-12-24T13:31:53+00:00"
+  },
+  "subjects": [
+   "jc-music"
+  ],
+  "year": 2024
+ },
+ "audio/2024/JC046CLP046IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 75313660,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC046CLP046IV.mp3",
+  "durationSeconds": 2353.551875,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "4abfk186J2PffQhE0hd81Q==",
+  "path": "audio/2024/JC046CLP046IV.mp3",
+  "secFileid": "JC046CLP046IV.mp3",
+  "sha256": "74faccbea3400359a5d74c4642b5cffccba920aff8b991d5d06504e069e54b6e",
+  "sitting": "june",
+  "source": {
+   "contentLength": 75313660,
+   "contentType": "audio/mpeg",
+   "etag": "\"47d31fc-618422e106b00\"",
+   "fetchedAt": "2026-12-24T13:36:30.216Z",
+   "lastModified": "Sun, 12 May 2024 13:59:40 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "Gz25/A==",
+   "generation": "1798119523755614",
+   "md5Hash": "4abfk186J2PffQhE0hd81Q==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2024/JC046CLP046IV.mp3",
+   "sha256Metadata": "74faccbea3400359a5d74c4642b5cffccba920aff8b991d5d06504e069e54b6e",
+   "size": 75313660,
+   "uploadedAt": "2026-12-24T13:38:44+00:00"
+  },
+  "subjects": [
+   "jc-music"
+  ],
+  "year": 2024
+ },
+ "audio/2024/JC046ZLP024EV.mp3": {
+  "bitRate": 256000,
+  "bytes": 17217700,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC046ZLP024EV.mp3",
+  "durationSeconds": 538.053125,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "VYpkjjZrw+F59K1USOT4Rw==",
+  "path": "audio/2024/JC046ZLP024EV.mp3",
+  "secFileid": "JC046ZLP024EV.mp3",
+  "sha256": "95d83a31b50c50663f4629fe34d360ded4fc972a3fb2c6e23890ab23e5b8c065",
+  "sitting": "june",
+  "source": {
+   "contentLength": 17217700,
+   "contentType": "audio/mpeg",
+   "etag": "\"106b8a4-619e95f776b00\"",
+   "fetchedAt": "2026-12-24T13:29:50.354Z",
+   "lastModified": "Sun, 02 Jun 2024 14:53:00 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "eJh2kg==",
+   "generation": "1798119117449638",
+   "md5Hash": "VYpkjjZrw+F59K1USOT4Rw==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2024/JC046ZLP024EV.mp3",
+   "sha256Metadata": "95d83a31b50c50663f4629fe34d360ded4fc972a3fb2c6e23890ab23e5b8c065",
+   "size": 17217700,
+   "uploadedAt": "2026-12-24T13:31:58+00:00"
+  },
+  "subjects": [
+   "jc-music"
+  ],
+  "year": 2024
+ },
+ "audio/2024/JC046ZLP025EV.mp3": {
+  "bitRate": 256000,
+  "bytes": 23614635,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC046ZLP025EV.mp3",
+  "durationSeconds": 737.957344,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "GlVg9w44zlzxUPU/zvlHnw==",
+  "path": "audio/2024/JC046ZLP025EV.mp3",
+  "secFileid": "JC046ZLP025EV.mp3",
+  "sha256": "6f0a1c17cdaa645992fe63cf9d2fa5897ec8b2e958653f8c4247800933d06833",
+  "sitting": "june",
+  "source": {
+   "contentLength": 23614635,
+   "contentType": "audio/mpeg",
+   "etag": "\"16854ab-619e96bdd3f00\"",
+   "fetchedAt": "2026-12-24T13:30:21.533Z",
+   "lastModified": "Sun, 02 Jun 2024 14:56:28 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "67LcUg==",
+   "generation": "1798119123116737",
+   "md5Hash": "GlVg9w44zlzxUPU/zvlHnw==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2024/JC046ZLP025EV.mp3",
+   "sha256Metadata": "6f0a1c17cdaa645992fe63cf9d2fa5897ec8b2e958653f8c4247800933d06833",
+   "size": 23614635,
+   "uploadedAt": "2026-12-24T13:32:03+00:00"
+  },
+  "subjects": [
+   "jc-music"
+  ],
+  "year": 2024
+ },
+ "audio/2024/JC083ZLP017IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 17220205,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC083ZLP017IV.mp3",
+  "durationSeconds": 538.131406,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "YGQ7eQyd0ALzNeXIHSwM/Q==",
+  "path": "audio/2024/JC083ZLP017IV.mp3",
+  "secFileid": "JC083ZLP017IV.mp3",
+  "sha256": "b5697f1bb34e1493be27b0a2c42c1ae6fa19ef445d4d39ead119509607135384",
+  "sitting": "june",
+  "source": {
+   "contentLength": 17220205,
+   "contentType": "audio/mpeg",
+   "etag": "\"106c26d-6179f6ff79780\"",
+   "fetchedAt": "2026-12-24T13:22:03.261Z",
+   "lastModified": "Sat, 04 May 2024 11:50:06 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "uakMmA==",
+   "generation": "1798118638683995",
+   "md5Hash": "YGQ7eQyd0ALzNeXIHSwM/Q==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2024/JC083ZLP017IV.mp3",
+   "sha256Metadata": "b5697f1bb34e1493be27b0a2c42c1ae6fa19ef445d4d39ead119509607135384",
+   "size": 17220205,
+   "uploadedAt": "2026-12-24T13:23:59+00:00"
+  },
+  "subjects": [
+   "jc-irish-t1"
+  ],
+  "year": 2024
+ },
+ "audio/2024/LC001BLP017IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 53345645,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC001BLP017IV.mp3",
+  "durationSeconds": 1667.051406,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "LdbcpRGqi+byKwm20+XoQQ==",
+  "path": "audio/2024/LC001BLP017IV.mp3",
+  "secFileid": "LC001BLP017IV.mp3",
+  "sha256": "70851523e84716b6ee3ffad0d64d6731ba78341ae42eec027c4e50dc3a65a2f0",
+  "sitting": "june",
+  "source": {
+   "contentLength": 53345645,
+   "contentType": "audio/mpeg",
+   "etag": "\"32dfd6d-617a09fd4e600\"",
+   "fetchedAt": "2026-12-23T09:19:18.439Z",
+   "lastModified": "Sat, 04 May 2024 13:15:04 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "qfJuAg==",
+   "generation": "1798017901785676",
+   "md5Hash": "LdbcpRGqi+byKwm20+XoQQ==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2024/LC001BLP017IV.mp3",
+   "sha256Metadata": "70851523e84716b6ee3ffad0d64d6731ba78341ae42eec027c4e50dc3a65a2f0",
+   "size": 53345645,
+   "uploadedAt": "2026-12-23T09:25:02+00:00"
+  },
+  "subjects": [
+   "irish"
+  ],
+  "year": 2024
+ },
+ "audio/2024/LC001ZLP017IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 43417495,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC001ZLP017IV.mp3",
+  "durationSeconds": 1356.796719,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "2GBS6KAhX8BIgyWalg/dTw==",
+  "path": "audio/2024/LC001ZLP017IV.mp3",
+  "secFileid": "LC001ZLP017IV.mp3",
+  "sha256": "f3167507902618290b7c7a18511a6bdda5b0f679cca6845f692305e7175310c0",
+  "sitting": "june",
+  "source": {
+   "contentLength": 43417495,
+   "contentType": "audio/mpeg",
+   "etag": "\"2967f97-617a067cda300\"",
+   "fetchedAt": "2026-12-23T09:19:33.038Z",
+   "lastModified": "Sat, 04 May 2024 12:59:24 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "ENlUxw==",
+   "generation": "1798017910963976",
+   "md5Hash": "2GBS6KAhX8BIgyWalg/dTw==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2024/LC001ZLP017IV.mp3",
+   "sha256Metadata": "f3167507902618290b7c7a18511a6bdda5b0f679cca6845f692305e7175310c0",
+   "size": 43417495,
+   "uploadedAt": "2026-12-23T09:25:11+00:00"
+  },
+  "subjects": [
+   "irish"
+  ],
+  "year": 2024
+ },
  "audio/2024/LC010CLP017EV.mp3": {
   "bitRate": 256000,
   "bytes": 77210780,
@@ -788,6 +3316,47 @@
   },
   "subjects": [
    "french"
+  ],
+  "year": 2024
+ },
+ "audio/2024/LC012ZLP017BV.mp3": {
+  "bitRate": 256000,
+  "bytes": 78450755,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC012ZLP017BV.mp3",
+  "durationSeconds": 2451.586094,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "3w5x8uhntLhjwc0otJ1QLA==",
+  "path": "audio/2024/LC012ZLP017BV.mp3",
+  "priorVerification": [
+   "data/spanishAudio.json",
+   "~/Documents/NextStepUni-MarkBank-Lanes-20261104/languages/audio/audio-verify.json"
+  ],
+  "secFileid": "LC012ZLP017BV.mp3",
+  "sha256": "ea4c5679f3ef086f898b2e37d76c4d02fb0e361b9eed4164c92ca3801a52c1fe",
+  "sitting": "june",
+  "source": {
+   "contentLength": 78450755,
+   "contentType": "audio/mpeg",
+   "etag": "\"4ad1043-6195993e05400\"",
+   "fetchedAt": "2026-12-23T09:36:17.444Z",
+   "lastModified": "Sun, 26 May 2024 11:19:44 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "0QT6qg==",
+   "generation": "1798018725266479",
+   "md5Hash": "3w5x8uhntLhjwc0otJ1QLA==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2024/LC012ZLP017BV.mp3",
+   "sha256Metadata": "ea4c5679f3ef086f898b2e37d76c4d02fb0e361b9eed4164c92ca3801a52c1fe",
+   "size": 78450755,
+   "uploadedAt": "2026-12-23T09:38:46+00:00"
+  },
+  "subjects": [
+   "spanish"
   ],
   "year": 2024
  },
@@ -828,6 +3397,524 @@
   ],
   "year": 2024
  },
+ "audio/2025/JC001ZLP017IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 27017260,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+  "durationSeconds": 844.289375,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "n4CSvtM9J23L0myym8TuLA==",
+  "path": "audio/2025/JC001ZLP017IV.mp3",
+  "secFileid": "JC001ZLP017IV.mp3",
+  "sha256": "eb3bb12f78d6daa0d3d9d5cddbd9d0c080646d7db326f365f5664049a9b15619",
+  "sitting": "june",
+  "source": {
+   "contentLength": 27017260,
+   "contentType": "audio/mpeg",
+   "etag": "\"19c402c-6355058ef5680\"",
+   "fetchedAt": "2026-12-24T13:08:14.636Z",
+   "lastModified": "Sat, 17 May 2025 08:04:26 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "i9/zgA==",
+   "generation": "1798117853272546",
+   "md5Hash": "n4CSvtM9J23L0myym8TuLA==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2025/JC001ZLP017IV.mp3",
+   "sha256Metadata": "eb3bb12f78d6daa0d3d9d5cddbd9d0c080646d7db326f365f5664049a9b15619",
+   "size": 27017260,
+   "uploadedAt": "2026-12-24T13:10:54+00:00"
+  },
+  "subjects": [
+   "jc-irish"
+  ],
+  "year": 2025
+ },
+ "audio/2025/JC010CLP017BV.mp3": {
+  "bitRate": 256000,
+  "bytes": 54039530,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC010CLP017BV.mp3",
+  "durationSeconds": 1688.735312,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "vkb705H7Y3Ec0QBX2kY+vQ==",
+  "path": "audio/2025/JC010CLP017BV.mp3",
+  "secFileid": "JC010CLP017BV.mp3",
+  "sha256": "2e822a800db525fdce32c98b83a68e5190e7bc763a0177cb6b1605e27a73c7c7",
+  "sitting": "june",
+  "source": {
+   "contentLength": 54039530,
+   "contentType": "audio/mpeg",
+   "etag": "\"33893ea-635f484688a80\"",
+   "fetchedAt": "2026-12-24T13:10:53.691Z",
+   "lastModified": "Sun, 25 May 2025 11:56:10 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "6i7rhQ==",
+   "generation": "1798118015871882",
+   "md5Hash": "vkb705H7Y3Ec0QBX2kY+vQ==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2025/JC010CLP017BV.mp3",
+   "sha256Metadata": "2e822a800db525fdce32c98b83a68e5190e7bc763a0177cb6b1605e27a73c7c7",
+   "size": 54039530,
+   "uploadedAt": "2026-12-24T13:13:36+00:00"
+  },
+  "subjects": [
+   "jc-french"
+  ],
+  "year": 2025
+ },
+ "audio/2025/JC011CLP000BV.mp3": {
+  "bitRate": 256000,
+  "bytes": 58088445,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+  "durationSeconds": 1815.263906,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "AJ8JkRJdhFPZ4ocwX9dp7A==",
+  "path": "audio/2025/JC011CLP000BV.mp3",
+  "secFileid": "JC011CLP000BV.mp3",
+  "sha256": "c21357f9c8371cea6895a9d0048713331be6ffabbfdaffd3aa07c791e8e4de04",
+  "sitting": "june",
+  "source": {
+   "contentLength": 58088445,
+   "contentType": "audio/mpeg",
+   "etag": "\"3765bfd-635f3d9765580\"",
+   "fetchedAt": "2026-12-24T13:13:22.844Z",
+   "lastModified": "Sun, 25 May 2025 11:08:22 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "wreTdQ==",
+   "generation": "1798118188730000",
+   "md5Hash": "AJ8JkRJdhFPZ4ocwX9dp7A==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2025/JC011CLP000BV.mp3",
+   "sha256Metadata": "c21357f9c8371cea6895a9d0048713331be6ffabbfdaffd3aa07c791e8e4de04",
+   "size": 58088445,
+   "uploadedAt": "2026-12-24T13:16:29+00:00"
+  },
+  "subjects": [
+   "jc-german"
+  ],
+  "year": 2025
+ },
+ "audio/2025/JC012CLP017EV.mp3": {
+  "bitRate": 256000,
+  "bytes": 55567580,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC012CLP017EV.mp3",
+  "durationSeconds": 1736.486875,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "mu/+3dWdD8PGQNYkHmqH/Q==",
+  "path": "audio/2025/JC012CLP017EV.mp3",
+  "secFileid": "JC012CLP017EV.mp3",
+  "sha256": "36f59f370fb063dc0da8654056a724baba5040732de280aff09aca762a8247b3",
+  "sitting": "june",
+  "source": {
+   "contentLength": 55567580,
+   "contentType": "audio/mpeg",
+   "etag": "\"34fe4dc-635f462ac1100\"",
+   "fetchedAt": "2026-12-24T13:16:12.398Z",
+   "lastModified": "Sun, 25 May 2025 11:46:44 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "PwmxBg==",
+   "generation": "1798118348894305",
+   "md5Hash": "mu/+3dWdD8PGQNYkHmqH/Q==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2025/JC012CLP017EV.mp3",
+   "sha256Metadata": "36f59f370fb063dc0da8654056a724baba5040732de280aff09aca762a8247b3",
+   "size": 55567580,
+   "uploadedAt": "2026-12-24T13:19:09+00:00"
+  },
+  "subjects": [
+   "jc-spanish"
+  ],
+  "year": 2025
+ },
+ "audio/2025/JC013CLP017BV.mp3": {
+  "bitRate": 256000,
+  "bytes": 57769475,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC013CLP017BV.mp3",
+  "durationSeconds": 1805.296094,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "Ggeo0pap9dJAguLymnIxug==",
+  "path": "audio/2025/JC013CLP017BV.mp3",
+  "secFileid": "JC013CLP017BV.mp3",
+  "sha256": "770be030439fd0bea8e956a7bd8e0ab1edd24cd5ac0fdbc6486fe6a1fedfe5d1",
+  "sitting": "june",
+  "source": {
+   "contentLength": 57769475,
+   "contentType": "audio/mpeg",
+   "etag": "\"3717e03-635f2d0573d80\"",
+   "fetchedAt": "2026-12-24T13:18:56.375Z",
+   "lastModified": "Sun, 25 May 2025 09:54:14 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "iTS6/Q==",
+   "generation": "1798118518726169",
+   "md5Hash": "Ggeo0pap9dJAguLymnIxug==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2025/JC013CLP017BV.mp3",
+   "sha256Metadata": "770be030439fd0bea8e956a7bd8e0ab1edd24cd5ac0fdbc6486fe6a1fedfe5d1",
+   "size": 57769475,
+   "uploadedAt": "2026-12-24T13:21:59+00:00"
+  },
+  "subjects": [
+   "jc-italian"
+  ],
+  "year": 2025
+ },
+ "audio/2025/JC046CLP045EV.mp3": {
+  "bitRate": 256000,
+  "bytes": 100490580,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC046CLP045EV.mp3",
+  "durationSeconds": 3140.330625,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "d4tNFUy5+hn1Aya+Pk5GWw==",
+  "path": "audio/2025/JC046CLP045EV.mp3",
+  "secFileid": "JC046CLP045EV.mp3",
+  "sha256": "bd4414accdf443bd384faa21f3b6d313b46d3af6b384f6a4f1db226caa85385e",
+  "sitting": "june",
+  "source": {
+   "contentLength": 100490580,
+   "contentType": "audio/mpeg",
+   "etag": "\"5fd5d54-635f4e5aee280\"",
+   "fetchedAt": "2026-12-24T13:30:54.130Z",
+   "lastModified": "Sun, 25 May 2025 12:23:22 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "7AZz0w==",
+   "generation": "1798119141622582",
+   "md5Hash": "d4tNFUy5+hn1Aya+Pk5GWw==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2025/JC046CLP045EV.mp3",
+   "sha256Metadata": "bd4414accdf443bd384faa21f3b6d313b46d3af6b384f6a4f1db226caa85385e",
+   "size": 100490580,
+   "uploadedAt": "2026-12-24T13:32:22+00:00"
+  },
+  "subjects": [
+   "jc-music"
+  ],
+  "year": 2025
+ },
+ "audio/2025/JC046CLP045IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 100306880,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC046CLP045IV.mp3",
+  "durationSeconds": 3134.59,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "ANvCbE1N/yQ6t0+TV+vgDg==",
+  "path": "audio/2025/JC046CLP045IV.mp3",
+  "secFileid": "JC046CLP045IV.mp3",
+  "sha256": "d3e7c21c37bd4a41d4904e6d035f6c7680dfe6f065aab70f9474fd21993232b3",
+  "sitting": "june",
+  "source": {
+   "contentLength": 100306880,
+   "contentType": "audio/mpeg",
+   "etag": "\"5fa8fc0-635f505090200\"",
+   "fetchedAt": "2026-12-24T13:37:06.195Z",
+   "lastModified": "Sun, 25 May 2025 12:32:08 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "2ft6cA==",
+   "generation": "1798119542152108",
+   "md5Hash": "ANvCbE1N/yQ6t0+TV+vgDg==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2025/JC046CLP045IV.mp3",
+   "sha256Metadata": "d3e7c21c37bd4a41d4904e6d035f6c7680dfe6f065aab70f9474fd21993232b3",
+   "size": 100306880,
+   "uploadedAt": "2026-12-24T13:39:02+00:00"
+  },
+  "subjects": [
+   "jc-music"
+  ],
+  "year": 2025
+ },
+ "audio/2025/JC046CLP046EV.mp3": {
+  "bitRate": 256000,
+  "bytes": 76951095,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC046CLP046EV.mp3",
+  "durationSeconds": 2404.721719,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "TmBcEws9Ml8jHVh4VcnFeg==",
+  "path": "audio/2025/JC046CLP046EV.mp3",
+  "secFileid": "JC046CLP046EV.mp3",
+  "sha256": "e9df242af4ae99d8863b85c2edacc3fea748ac6a6b1cc8765ec6979d6e0eb34f",
+  "sitting": "june",
+  "source": {
+   "contentLength": 76951095,
+   "contentType": "audio/mpeg",
+   "etag": "\"4962e37-635f51ff9fb00\"",
+   "fetchedAt": "2026-12-24T13:31:23.075Z",
+   "lastModified": "Sun, 25 May 2025 12:39:40 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "pfqhJQ==",
+   "generation": "1798119250698601",
+   "md5Hash": "TmBcEws9Ml8jHVh4VcnFeg==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2025/JC046CLP046EV.mp3",
+   "sha256Metadata": "e9df242af4ae99d8863b85c2edacc3fea748ac6a6b1cc8765ec6979d6e0eb34f",
+   "size": 76951095,
+   "uploadedAt": "2026-12-24T13:34:11+00:00"
+  },
+  "subjects": [
+   "jc-music"
+  ],
+  "year": 2025
+ },
+ "audio/2025/JC046CLP046IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 76912685,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC046CLP046IV.mp3",
+  "durationSeconds": 2403.521406,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "YiNYmDQwVV6Wuxxkthq7aw==",
+  "path": "audio/2025/JC046CLP046IV.mp3",
+  "secFileid": "JC046CLP046IV.mp3",
+  "sha256": "e69df4fa1cef52ad8199b53e3a165ed429b27162d59b89e46a931f9333f0bac4",
+  "sitting": "june",
+  "source": {
+   "contentLength": 76912685,
+   "contentType": "audio/mpeg",
+   "etag": "\"495982d-635f538a71e80\"",
+   "fetchedAt": "2026-12-24T13:37:34.948Z",
+   "lastModified": "Sun, 25 May 2025 12:46:34 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "NQ8aVQ==",
+   "generation": "1798119556503500",
+   "md5Hash": "YiNYmDQwVV6Wuxxkthq7aw==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2025/JC046CLP046IV.mp3",
+   "sha256Metadata": "e69df4fa1cef52ad8199b53e3a165ed429b27162d59b89e46a931f9333f0bac4",
+   "size": 76912685,
+   "uploadedAt": "2026-12-24T13:39:17+00:00"
+  },
+  "subjects": [
+   "jc-music"
+  ],
+  "year": 2025
+ },
+ "audio/2025/JC046ZLP024EV.mp3": {
+  "bitRate": 256000,
+  "bytes": 16147230,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC046ZLP024EV.mp3",
+  "durationSeconds": 504.600938,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "ZTF7DFAMCY5SjCDu3cVqPA==",
+  "path": "audio/2025/JC046ZLP024EV.mp3",
+  "secFileid": "JC046ZLP024EV.mp3",
+  "sha256": "8c502f97491f406d76b794184597bced5dcf7e993793c8e84e66ab5bfb26728e",
+  "sitting": "june",
+  "source": {
+   "contentLength": 16147230,
+   "contentType": "audio/mpeg",
+   "etag": "\"f6631e-6437c4e10e640\"",
+   "fetchedAt": "2026-12-24T13:31:53.363Z",
+   "lastModified": "Thu, 13 Nov 2025 16:23:45 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "k/kZzw==",
+   "generation": "1798119255464945",
+   "md5Hash": "ZTF7DFAMCY5SjCDu3cVqPA==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2025/JC046ZLP024EV.mp3",
+   "sha256Metadata": "8c502f97491f406d76b794184597bced5dcf7e993793c8e84e66ab5bfb26728e",
+   "size": 16147230,
+   "uploadedAt": "2026-12-24T13:34:16+00:00"
+  },
+  "subjects": [
+   "jc-music"
+  ],
+  "year": 2025
+ },
+ "audio/2025/JC046ZLP025EV.mp3": {
+  "bitRate": 256000,
+  "bytes": 23473520,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC046ZLP025EV.mp3",
+  "durationSeconds": 733.5475,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "XZ3I4B+HS1wl4nkQjFS7dQ==",
+  "path": "audio/2025/JC046ZLP025EV.mp3",
+  "secFileid": "JC046ZLP025EV.mp3",
+  "sha256": "26d4587bba81e1b29fe0650c219d37471826356de8422a29419634d54e26c30d",
+  "sitting": "june",
+  "source": {
+   "contentLength": 23473520,
+   "contentType": "audio/mpeg",
+   "etag": "\"1662d70-6437c4e10e640\"",
+   "fetchedAt": "2026-12-24T13:32:23.546Z",
+   "lastModified": "Thu, 13 Nov 2025 16:23:45 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "sePyXA==",
+   "generation": "1798119263158689",
+   "md5Hash": "XZ3I4B+HS1wl4nkQjFS7dQ==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2025/JC046ZLP025EV.mp3",
+   "sha256Metadata": "26d4587bba81e1b29fe0650c219d37471826356de8422a29419634d54e26c30d",
+   "size": 23473520,
+   "uploadedAt": "2026-12-24T13:34:23+00:00"
+  },
+  "subjects": [
+   "jc-music"
+  ],
+  "year": 2025
+ },
+ "audio/2025/JC083ZLP017IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 23447635,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC083ZLP017IV.mp3",
+  "durationSeconds": 732.738594,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "QFX0wM/YHxsSEP4eWByYYw==",
+  "path": "audio/2025/JC083ZLP017IV.mp3",
+  "secFileid": "JC083ZLP017IV.mp3",
+  "sha256": "196fdea44d9c7bb533e790b6144c3ce287c3b6aa326e01bd078a711e63499e30",
+  "sitting": "june",
+  "source": {
+   "contentLength": 23447635,
+   "contentType": "audio/mpeg",
+   "etag": "\"165c853-635504c0f7080\"",
+   "fetchedAt": "2026-12-24T13:21:34.400Z",
+   "lastModified": "Sat, 17 May 2025 08:00:50 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "jYTFtA==",
+   "generation": "1798118644255090",
+   "md5Hash": "QFX0wM/YHxsSEP4eWByYYw==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2025/JC083ZLP017IV.mp3",
+   "sha256Metadata": "196fdea44d9c7bb533e790b6144c3ce287c3b6aa326e01bd078a711e63499e30",
+   "size": 23447635,
+   "uploadedAt": "2026-12-24T13:24:04+00:00"
+  },
+  "subjects": [
+   "jc-irish-t1"
+  ],
+  "year": 2025
+ },
+ "audio/2025/LC001BLP017IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 56620515,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC001BLP017IV.mp3",
+  "durationSeconds": 1769.391094,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "6Z09l+nlnp4Z5axU6lmx1g==",
+  "path": "audio/2025/LC001BLP017IV.mp3",
+  "secFileid": "LC001BLP017IV.mp3",
+  "sha256": "0667cdc98dbd0e99ceee797cfe20433080eee74081755370921a758f4d8e4310",
+  "sitting": "june",
+  "source": {
+   "contentLength": 56620515,
+   "contentType": "audio/mpeg",
+   "etag": "\"35ff5e3-6355497e29d80\"",
+   "fetchedAt": "2026-12-23T09:18:46.626Z",
+   "lastModified": "Sat, 17 May 2025 13:08:22 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "yyN8bw==",
+   "generation": "1798017925085298",
+   "md5Hash": "6Z09l+nlnp4Z5axU6lmx1g==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2025/LC001BLP017IV.mp3",
+   "sha256Metadata": "0667cdc98dbd0e99ceee797cfe20433080eee74081755370921a758f4d8e4310",
+   "size": 56620515,
+   "uploadedAt": "2026-12-23T09:25:25+00:00"
+  },
+  "subjects": [
+   "irish"
+  ],
+  "year": 2025
+ },
+ "audio/2025/LC001ZLP017IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 41807615,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC001ZLP017IV.mp3",
+  "durationSeconds": 1306.487969,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "zrPhtTxy5c/S8immqH9frw==",
+  "path": "audio/2025/LC001ZLP017IV.mp3",
+  "secFileid": "LC001ZLP017IV.mp3",
+  "sha256": "87d211b89b76963a25542e37f0e4f5b91c59a49729ef0ba73ea0d33c4d366f1d",
+  "sitting": "june",
+  "source": {
+   "contentLength": 41807615,
+   "contentType": "audio/mpeg",
+   "etag": "\"27deeff-6355069814800\"",
+   "fetchedAt": "2026-12-23T09:19:02.396Z",
+   "lastModified": "Sat, 17 May 2025 08:09:04 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "E+Szaw==",
+   "generation": "1798017933562393",
+   "md5Hash": "zrPhtTxy5c/S8immqH9frw==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2025/LC001ZLP017IV.mp3",
+   "sha256Metadata": "87d211b89b76963a25542e37f0e4f5b91c59a49729ef0ba73ea0d33c4d366f1d",
+   "size": 41807615,
+   "uploadedAt": "2026-12-23T09:25:34+00:00"
+  },
+  "subjects": [
+   "irish"
+  ],
+  "year": 2025
+ },
  "audio/2025/LC010CLP017EV.mp3": {
   "bitRate": 256000,
   "bytes": 75338710,
@@ -860,6 +3947,47 @@
   },
   "subjects": [
    "french"
+  ],
+  "year": 2025
+ },
+ "audio/2025/LC012ZLP017BV.mp3": {
+  "bitRate": 256000,
+  "bytes": 77899655,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC012ZLP017BV.mp3",
+  "durationSeconds": 2434.364219,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "jLALZhV8M2cwhLuy2+5UQg==",
+  "path": "audio/2025/LC012ZLP017BV.mp3",
+  "priorVerification": [
+   "data/spanishAudio.json",
+   "~/Documents/NextStepUni-MarkBank-Lanes-20261104/languages/audio/audio-verify.json"
+  ],
+  "secFileid": "LC012ZLP017BV.mp3",
+  "sha256": "8feba46df2858302242d807fe5fe657dc19b6fbbf3f1a1031c3dfd7439173026",
+  "sitting": "june",
+  "source": {
+   "contentLength": 77899655,
+   "contentType": "audio/mpeg",
+   "etag": "\"4a4a787-635f450e8f280\"",
+   "fetchedAt": "2026-12-23T09:36:04.167Z",
+   "lastModified": "Sun, 25 May 2025 11:41:46 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "Ofo3Xg==",
+   "generation": "1798018739940443",
+   "md5Hash": "jLALZhV8M2cwhLuy2+5UQg==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2025/LC012ZLP017BV.mp3",
+   "sha256Metadata": "8feba46df2858302242d807fe5fe657dc19b6fbbf3f1a1031c3dfd7439173026",
+   "size": 77899655,
+   "uploadedAt": "2026-12-23T09:39:00+00:00"
+  },
+  "subjects": [
+   "spanish"
   ],
   "year": 2025
  },
@@ -1009,6 +4137,450 @@
   ],
   "year": 2025
  },
+ "audio/2026/JC001ZLP017IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 26566360,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+  "durationSeconds": 830.19875,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "gAjb44VVIgemMyxfQ8i/0g==",
+  "path": "audio/2026/JC001ZLP017IV.mp3",
+  "secFileid": "JC001ZLP017IV.mp3",
+  "sha256": "d98579b84a0426d0381d828674c19acc5ec26f84ace921f4f530e29b4eca6601",
+  "sitting": "june",
+  "source": {
+   "contentLength": 26566360,
+   "contentType": "audio/mpeg",
+   "etag": "\"1955ed8-65160f6b48580\"",
+   "fetchedAt": "2026-12-24T13:07:44.205Z",
+   "lastModified": "Sat, 09 May 2026 11:39:18 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=86400",
+   "contentType": "audio/mpeg",
+   "crc32c": "bkUDcg==",
+   "generation": "1798117859605853",
+   "md5Hash": "gAjb44VVIgemMyxfQ8i/0g==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2026/JC001ZLP017IV.mp3",
+   "sha256Metadata": "d98579b84a0426d0381d828674c19acc5ec26f84ace921f4f530e29b4eca6601",
+   "size": 26566360,
+   "uploadedAt": "2026-12-24T13:11:00+00:00"
+  },
+  "subjects": [
+   "jc-irish"
+  ],
+  "year": 2026
+ },
+ "audio/2026/JC010CLP017BV.mp3": {
+  "bitRate": 256000,
+  "bytes": 55843965,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/JC010CLP017BV.mp3",
+  "durationSeconds": 1745.123906,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "12ObYLL8Lu1755QJkNhLfA==",
+  "path": "audio/2026/JC010CLP017BV.mp3",
+  "secFileid": "JC010CLP017BV.mp3",
+  "sha256": "4db6d8d5a06d07669669dd2c9d9426488865114eae1f712338bd36be877cf96a",
+  "sitting": "june",
+  "source": {
+   "contentLength": 55843965,
+   "contentType": "audio/mpeg",
+   "etag": "\"3541c7d-651610d1dd380\"",
+   "fetchedAt": "2026-12-24T13:10:19.417Z",
+   "lastModified": "Sat, 09 May 2026 11:45:34 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=86400",
+   "contentType": "audio/mpeg",
+   "crc32c": "hHHL1Q==",
+   "generation": "1798118026644739",
+   "md5Hash": "12ObYLL8Lu1755QJkNhLfA==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2026/JC010CLP017BV.mp3",
+   "sha256Metadata": "4db6d8d5a06d07669669dd2c9d9426488865114eae1f712338bd36be877cf96a",
+   "size": 55843965,
+   "uploadedAt": "2026-12-24T13:13:47+00:00"
+  },
+  "subjects": [
+   "jc-french"
+  ],
+  "year": 2026
+ },
+ "audio/2026/JC011CLP000BV.mp3": {
+  "bitRate": 256000,
+  "bytes": 58785670,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/JC011CLP000BV.mp3",
+  "durationSeconds": 1837.052188,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "iPoEJ0ZdzTr9j4Nz9oLdPw==",
+  "path": "audio/2026/JC011CLP000BV.mp3",
+  "secFileid": "JC011CLP000BV.mp3",
+  "sha256": "df1956f2a3d176d4e84c00ce31e8bda053b0a0dc46e9037a6a970f7ab37aee2b",
+  "sitting": "june",
+  "source": {
+   "contentLength": 58785670,
+   "contentType": "audio/mpeg",
+   "etag": "\"380ff86-65161232b9400\"",
+   "fetchedAt": "2026-12-24T13:12:50.930Z",
+   "lastModified": "Sat, 09 May 2026 11:51:44 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=86400",
+   "contentType": "audio/mpeg",
+   "crc32c": "kn7tCQ==",
+   "generation": "1798118200599964",
+   "md5Hash": "iPoEJ0ZdzTr9j4Nz9oLdPw==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2026/JC011CLP000BV.mp3",
+   "sha256Metadata": "df1956f2a3d176d4e84c00ce31e8bda053b0a0dc46e9037a6a970f7ab37aee2b",
+   "size": 58785670,
+   "uploadedAt": "2026-12-24T13:16:41+00:00"
+  },
+  "subjects": [
+   "jc-german"
+  ],
+  "year": 2026
+ },
+ "audio/2026/JC012CLP017EV.mp3": {
+  "bitRate": 256000,
+  "bytes": 56705685,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/JC012CLP017EV.mp3",
+  "durationSeconds": 1772.052656,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "SfOREBXIUQcMAyxuN46s0g==",
+  "path": "audio/2026/JC012CLP017EV.mp3",
+  "secFileid": "JC012CLP017EV.mp3",
+  "sha256": "61a5eba5145a9c9fa99b018d22439f34c88a8e17672a5a7d879b13b0d7e5ba34",
+  "sitting": "june",
+  "source": {
+   "contentLength": 56705685,
+   "contentType": "audio/mpeg",
+   "etag": "\"3614295-6516139b36680\"",
+   "fetchedAt": "2026-12-24T13:15:40.805Z",
+   "lastModified": "Sat, 09 May 2026 11:58:02 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=86400",
+   "contentType": "audio/mpeg",
+   "crc32c": "Yqbdnw==",
+   "generation": "1798118359827123",
+   "md5Hash": "SfOREBXIUQcMAyxuN46s0g==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2026/JC012CLP017EV.mp3",
+   "sha256Metadata": "61a5eba5145a9c9fa99b018d22439f34c88a8e17672a5a7d879b13b0d7e5ba34",
+   "size": 56705685,
+   "uploadedAt": "2026-12-24T13:19:20+00:00"
+  },
+  "subjects": [
+   "jc-spanish"
+  ],
+  "year": 2026
+ },
+ "audio/2026/JC013CLP017BV.mp3": {
+  "bitRate": 256000,
+  "bytes": 58797360,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/JC013CLP017BV.mp3",
+  "durationSeconds": 1837.4175,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "kxgsbCp0SubjJPxhG8Ip3Q==",
+  "path": "audio/2026/JC013CLP017BV.mp3",
+  "secFileid": "JC013CLP017BV.mp3",
+  "sha256": "7ca7b3ff8524d3302d4f1bea11573dda4722856de2df369b09fbb944c8163782",
+  "sitting": "june",
+  "source": {
+   "contentLength": 58797360,
+   "contentType": "audio/mpeg",
+   "etag": "\"3812d30-651614ffe3000\"",
+   "fetchedAt": "2026-12-24T13:18:23.570Z",
+   "lastModified": "Sat, 09 May 2026 12:04:16 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=86400",
+   "contentType": "audio/mpeg",
+   "crc32c": "iuZVzg==",
+   "generation": "1798118530203716",
+   "md5Hash": "kxgsbCp0SubjJPxhG8Ip3Q==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2026/JC013CLP017BV.mp3",
+   "sha256Metadata": "7ca7b3ff8524d3302d4f1bea11573dda4722856de2df369b09fbb944c8163782",
+   "size": 58797360,
+   "uploadedAt": "2026-12-24T13:22:10+00:00"
+  },
+  "subjects": [
+   "jc-italian"
+  ],
+  "year": 2026
+ },
+ "audio/2026/JC046CLP045EV.mp3": {
+  "bitRate": 256000,
+  "bytes": 101350630,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/JC046CLP045EV.mp3",
+  "durationSeconds": 3167.207188,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "1h6P5ov/abnJL+VOStRnnQ==",
+  "path": "audio/2026/JC046CLP045EV.mp3",
+  "secFileid": "JC046CLP045EV.mp3",
+  "sha256": "9dca5608649bae85fa2be5db8970bd573d22f8a69c7279d2595e420f00f68516",
+  "sitting": "june",
+  "source": {
+   "contentLength": 101350630,
+   "contentType": "audio/mpeg",
+   "etag": "\"60a7ce6-651617271c480\"",
+   "fetchedAt": "2026-12-24T13:23:42.793Z",
+   "lastModified": "Sat, 09 May 2026 12:13:54 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=86400",
+   "contentType": "audio/mpeg",
+   "crc32c": "f+uIEw==",
+   "generation": "1798118839259402",
+   "md5Hash": "1h6P5ov/abnJL+VOStRnnQ==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2026/JC046CLP045EV.mp3",
+   "sha256Metadata": "9dca5608649bae85fa2be5db8970bd573d22f8a69c7279d2595e420f00f68516",
+   "size": 101350630,
+   "uploadedAt": "2026-12-24T13:27:20+00:00"
+  },
+  "subjects": [
+   "jc-music"
+  ],
+  "year": 2026
+ },
+ "audio/2026/JC046CLP045IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 101392380,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/JC046CLP045IV.mp3",
+  "durationSeconds": 3168.511875,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "xh1wCJ7FV1DtGFKzrxOysA==",
+  "path": "audio/2026/JC046CLP045IV.mp3",
+  "secFileid": "JC046CLP045IV.mp3",
+  "sha256": "3383fd8a450b93a1be15f83076e1de284678cb180deee2132033a322eae5fa0f",
+  "sitting": "june",
+  "source": {
+   "contentLength": 101392380,
+   "contentType": "audio/mpeg",
+   "etag": "\"60b1ffc-65161ac614f80\"",
+   "fetchedAt": "2026-12-24T13:32:56.554Z",
+   "lastModified": "Sat, 09 May 2026 12:30:06 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=86400",
+   "contentType": "audio/mpeg",
+   "crc32c": "0nmJLQ==",
+   "generation": "1798119284270193",
+   "md5Hash": "xh1wCJ7FV1DtGFKzrxOysA==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2026/JC046CLP045IV.mp3",
+   "sha256Metadata": "3383fd8a450b93a1be15f83076e1de284678cb180deee2132033a322eae5fa0f",
+   "size": 101392380,
+   "uploadedAt": "2026-12-24T13:34:44+00:00"
+  },
+  "subjects": [
+   "jc-music"
+  ],
+  "year": 2026
+ },
+ "audio/2026/JC046CLP046EV.mp3": {
+  "bitRate": 256000,
+  "bytes": 75944920,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/JC046CLP046EV.mp3",
+  "durationSeconds": 2373.27875,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "LG4v/nEKcVNOIaCXyx8I2w==",
+  "path": "audio/2026/JC046CLP046EV.mp3",
+  "secFileid": "JC046CLP046EV.mp3",
+  "sha256": "845aace194e8f3bd59c2461696afa9a6c7fbace3a0d0ddb791a548cc03cba4b2",
+  "sitting": "june",
+  "source": {
+   "contentLength": 75944920,
+   "contentType": "audio/mpeg",
+   "etag": "\"486d3d8-651618a0c3f80\"",
+   "fetchedAt": "2026-12-24T13:24:11.188Z",
+   "lastModified": "Sat, 09 May 2026 12:20:30 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=86400",
+   "contentType": "audio/mpeg",
+   "crc32c": "hWGU8w==",
+   "generation": "1798118853901406",
+   "md5Hash": "LG4v/nEKcVNOIaCXyx8I2w==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2026/JC046CLP046EV.mp3",
+   "sha256Metadata": "845aace194e8f3bd59c2461696afa9a6c7fbace3a0d0ddb791a548cc03cba4b2",
+   "size": 75944920,
+   "uploadedAt": "2026-12-24T13:27:34+00:00"
+  },
+  "subjects": [
+   "jc-music"
+  ],
+  "year": 2026
+ },
+ "audio/2026/JC046CLP046IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 75974145,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/JC046CLP046IV.mp3",
+  "durationSeconds": 2374.192031,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "Ym3IAWJCaVHFQ35rAWxdQw==",
+  "path": "audio/2026/JC046CLP046IV.mp3",
+  "secFileid": "JC046CLP046IV.mp3",
+  "sha256": "3677f4514cb3b4598b2e4064242654d6312d1d3dd1d600f2646345ba188f6328",
+  "sitting": "june",
+  "source": {
+   "contentLength": 75974145,
+   "contentType": "audio/mpeg",
+   "etag": "\"4874601-65161c3a03d00\"",
+   "fetchedAt": "2026-12-24T13:33:25.285Z",
+   "lastModified": "Sat, 09 May 2026 12:36:36 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=86400",
+   "contentType": "audio/mpeg",
+   "crc32c": "WPSRUg==",
+   "generation": "1798119298461869",
+   "md5Hash": "Ym3IAWJCaVHFQ35rAWxdQw==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2026/JC046CLP046IV.mp3",
+   "sha256Metadata": "3677f4514cb3b4598b2e4064242654d6312d1d3dd1d600f2646345ba188f6328",
+   "size": 75974145,
+   "uploadedAt": "2026-12-24T13:34:59+00:00"
+  },
+  "subjects": [
+   "jc-music"
+  ],
+  "year": 2026
+ },
+ "audio/2026/JC083ZLP017IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 19801190,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/JC083ZLP017IV.mp3",
+  "durationSeconds": 618.787188,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "9KGRUUPuNv2HKTzuxBkooQ==",
+  "path": "audio/2026/JC083ZLP017IV.mp3",
+  "secFileid": "JC083ZLP017IV.mp3",
+  "sha256": "c1278df77cf5eb09c765b408ef355c46791c2107af892ad135bdba58829aac2c",
+  "sitting": "june",
+  "source": {
+   "contentLength": 19801190,
+   "contentType": "audio/mpeg",
+   "etag": "\"12e2466-65278a03a6a80\"",
+   "fetchedAt": "2026-12-24T13:21:03.383Z",
+   "lastModified": "Sat, 23 May 2026 09:18:18 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=86400",
+   "contentType": "audio/mpeg",
+   "crc32c": "VeRYTA==",
+   "generation": "1798118649118271",
+   "md5Hash": "9KGRUUPuNv2HKTzuxBkooQ==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2026/JC083ZLP017IV.mp3",
+   "sha256Metadata": "c1278df77cf5eb09c765b408ef355c46791c2107af892ad135bdba58829aac2c",
+   "size": 19801190,
+   "uploadedAt": "2026-12-24T13:24:09+00:00"
+  },
+  "subjects": [
+   "jc-irish-t1"
+  ],
+  "year": 2026
+ },
+ "audio/2026/LC001BLP017IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 56491925,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC001BLP017IV.mp3",
+  "durationSeconds": 1765.372656,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "xU1Yq7QbLFmmAUbPWxC5zw==",
+  "path": "audio/2026/LC001BLP017IV.mp3",
+  "secFileid": "LC001BLP017IV.mp3",
+  "sha256": "6bc08e22cf076394657ac5f2a36cc62a025c3809c26075d90a3db3c99f01de8b",
+  "sitting": "june",
+  "source": {
+   "contentLength": 56491925,
+   "contentType": "audio/mpeg",
+   "etag": "\"35dff95-651625a4e7500\"",
+   "fetchedAt": "2026-12-23T09:18:15.869Z",
+   "lastModified": "Sat, 09 May 2026 13:18:44 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=86400",
+   "contentType": "audio/mpeg",
+   "crc32c": "qC7QsQ==",
+   "generation": "1798017944342538",
+   "md5Hash": "xU1Yq7QbLFmmAUbPWxC5zw==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2026/LC001BLP017IV.mp3",
+   "sha256Metadata": "6bc08e22cf076394657ac5f2a36cc62a025c3809c26075d90a3db3c99f01de8b",
+   "size": 56491925,
+   "uploadedAt": "2026-12-23T09:25:45+00:00"
+  },
+  "subjects": [
+   "irish"
+  ],
+  "year": 2026
+ },
+ "audio/2026/LC001ZLP017IV.mp3": {
+  "bitRate": 256000,
+  "bytes": 43718095,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC001ZLP017IV.mp3",
+  "durationSeconds": 1366.190469,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "bswoeMKzAoxYI2ZThTA+dQ==",
+  "path": "audio/2026/LC001ZLP017IV.mp3",
+  "secFileid": "LC001ZLP017IV.mp3",
+  "sha256": "6e7814d4e44d020a4b48b92ebaf37f9e4f759fbe0a3a6e61e2781a57d3b73f1f",
+  "sitting": "june",
+  "source": {
+   "contentLength": 43718095,
+   "contentType": "audio/mpeg",
+   "etag": "\"29b15cf-6516247973280\"",
+   "fetchedAt": "2026-12-23T09:18:31.217Z",
+   "lastModified": "Sat, 09 May 2026 13:13:30 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=86400",
+   "contentType": "audio/mpeg",
+   "crc32c": "NmMHMg==",
+   "generation": "1798017953318581",
+   "md5Hash": "bswoeMKzAoxYI2ZThTA+dQ==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2026/LC001ZLP017IV.mp3",
+   "sha256Metadata": "6e7814d4e44d020a4b48b92ebaf37f9e4f759fbe0a3a6e61e2781a57d3b73f1f",
+   "size": 43718095,
+   "uploadedAt": "2026-12-23T09:25:54+00:00"
+  },
+  "subjects": [
+   "irish"
+  ],
+  "year": 2026
+ },
  "audio/2026/LC010CLP017EV.mp3": {
   "bitRate": 256000,
   "bytes": 78597715,
@@ -1041,6 +4613,47 @@
   },
   "subjects": [
    "french"
+  ],
+  "year": 2026
+ },
+ "audio/2026/LC012ZLP017BV.mp3": {
+  "bitRate": 256000,
+  "bytes": 78497515,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC012ZLP017BV.mp3",
+  "durationSeconds": 2453.047344,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "TiMQRkzMikBnratCAIUjMQ==",
+  "path": "audio/2026/LC012ZLP017BV.mp3",
+  "priorVerification": [
+   "data/spanishAudio.json",
+   "~/Documents/NextStepUni-MarkBank-Lanes-20261104/languages/audio/audio-verify.json"
+  ],
+  "secFileid": "LC012ZLP017BV.mp3",
+  "sha256": "fcd0e7e4eaad8af1881230daa885b4b63899f173eb75123733c3a63fadc3a70c",
+  "sitting": "june",
+  "source": {
+   "contentLength": 78497515,
+   "contentType": "audio/mpeg",
+   "etag": "\"4adc6eb-6517167bf2b80\"",
+   "fetchedAt": "2026-12-23T09:35:47.568Z",
+   "lastModified": "Sun, 10 May 2026 07:16:14 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=86400",
+   "contentType": "audio/mpeg",
+   "crc32c": "gLkYig==",
+   "generation": "1798018755008400",
+   "md5Hash": "TiMQRkzMikBnratCAIUjMQ==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2026/LC012ZLP017BV.mp3",
+   "sha256Metadata": "fcd0e7e4eaad8af1881230daa885b4b63899f173eb75123733c3a63fadc3a70c",
+   "size": 78497515,
+   "uploadedAt": "2026-12-23T09:39:15+00:00"
+  },
+  "subjects": [
+   "spanish"
   ],
   "year": 2026
  },

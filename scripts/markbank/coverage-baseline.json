@@ -30,11 +30,11 @@
     "refsHash": "fa2d8993a6e34b69"
   },
   "ancient-greek": {
-    "cards": 405,
-    "contentHash": "a1ab513b2cd874a1",
+    "cards": 753,
+    "contentHash": "da151586523b1d44",
     "coveragePct": 100.0,
-    "covered": 408,
-    "excluded": 350,
+    "covered": 758,
+    "excluded": 0,
     "leaves": 758,
     "open": 0,
     "orphans": 0,
@@ -42,7 +42,7 @@
       "count": 27,
       "hash": "211caedff97f5a80"
     },
-    "refsHash": "209b4846abcd3a0f"
+    "refsHash": "75509c30aaca175e"
   },
   "applied-maths": {
     "cards": 1581,
@@ -63,19 +63,19 @@
     "sourceTaskLinks": 3067
   },
   "arabic": {
-    "cards": 682,
-    "contentHash": "ff0014520b69d59b",
-    "coveragePct": 59.1,
-    "covered": 682,
+    "cards": 750,
+    "contentHash": "ee1bf3d55ce29b78",
+    "coveragePct": 65.0,
+    "covered": 750,
     "excluded": 0,
     "leaves": 1154,
-    "open": 472,
+    "open": 404,
     "orphans": 0,
     "papers": {
       "count": 33,
       "hash": "eb1fc9842013387a"
     },
-    "refsHash": "83e9680d1118bf08"
+    "refsHash": "0b10da71ddf91797"
   },
   "art": {
     "cards": 1870,
@@ -527,6 +527,21 @@
     },
     "refsHash": "4ffd36c271d2ab8c"
   },
+  "jc-classics": {
+    "cards": 352,
+    "contentHash": "8494777fab7ba9c4",
+    "coveragePct": 100.0,
+    "covered": 514,
+    "excluded": 0,
+    "leaves": 514,
+    "open": 0,
+    "orphans": 0,
+    "papers": {
+      "count": 5,
+      "hash": "26b19a582e98255b"
+    },
+    "refsHash": "080ee53357d7cb8f"
+  },
   "jc-engineering": {
     "cards": 252,
     "contentHash": "889eb46da603c172",
@@ -662,6 +677,21 @@
     },
     "refsHash": "041dcfd639595c64"
   },
+  "jc-irish-t1": {
+    "cards": 162,
+    "contentHash": "b47e4e26a413a2c4",
+    "coveragePct": 61.2,
+    "covered": 194,
+    "excluded": 0,
+    "leaves": 317,
+    "open": 123,
+    "orphans": 0,
+    "papers": {
+      "count": 10,
+      "hash": "b8c9f655263e8d2b"
+    },
+    "refsHash": "6a6c997724316808"
+  },
   "jc-italian": {
     "cards": 137,
     "contentHash": "3aaedc28880c9b81",
@@ -676,6 +706,21 @@
       "hash": "9d241eae3950cb87"
     },
     "refsHash": "92eb573f96c365f9"
+  },
+  "jc-jewish-studies": {
+    "cards": 79,
+    "contentHash": "65df8dbd19a6cc16",
+    "coveragePct": 100.0,
+    "covered": 79,
+    "excluded": 0,
+    "leaves": 79,
+    "open": 0,
+    "orphans": 0,
+    "papers": {
+      "count": 3,
+      "hash": "ffc3f97744da4f4a"
+    },
+    "refsHash": "8933f03d731793e5"
   },
   "jc-mathematics": {
     "cards": 308,
@@ -768,19 +813,19 @@
     "refsHash": "e676a44d8c9193a8"
   },
   "latin": {
-    "cards": 231,
-    "contentHash": "1824b58aa2fa3d6a",
-    "coveragePct": 27.0,
-    "covered": 241,
-    "excluded": 87,
+    "cards": 293,
+    "contentHash": "48139e4fceb20428",
+    "coveragePct": 30.4,
+    "covered": 305,
+    "excluded": 64,
     "leaves": 1213,
-    "open": 885,
+    "open": 844,
     "orphans": 0,
     "papers": {
       "count": 30,
       "hash": "a0c2528352166fcb"
     },
-    "refsHash": "1068c61a33369766"
+    "refsHash": "460c85a6923c6235"
   },
   "latvian": {
     "cards": 167,
@@ -933,19 +978,19 @@
     "refsHash": "c8412e48ab29b939"
   },
   "physics-and-chemistry": {
-    "cards": 3647,
-    "contentHash": "c798a36b08670af0",
-    "coveragePct": 82.2,
-    "covered": 2979,
+    "cards": 4209,
+    "contentHash": "cb570abd6706727a",
+    "coveragePct": 91.5,
+    "covered": 3316,
     "excluded": 0,
     "leaves": 3626,
-    "open": 647,
+    "open": 310,
     "orphans": 0,
     "papers": {
       "count": 33,
       "hash": "ca91ccb9ea534750"
     },
-    "refsHash": "eb20dac9e805b36b"
+    "refsHash": "d8be5e90ba5d0666"
   },
   "polish": {
     "cards": 805,

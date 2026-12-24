@@ -18,7 +18,10 @@
     "examiner-reports/arabic/papers/2021-ol-paper.pdf": "4e974805e3ee8ab2435b3d84234da9ba573ce585fee301ebebb2d5a1cabb2815",
     "examiner-reports/arabic/papers/2022-hl-paper.pdf": "3c4088fbb917149de2a8403755669d1009395f84a184bd5d7a7d8dd19c606495",
     "examiner-reports/arabic/papers/2022-ol-paper.pdf": "f6232fe8cfdb3fb91b9e37c3690a2262d2fb7360abb910c19078a5db1e706651",
-    "examiner-reports/arabic/papers/2023-ol-paper.pdf": "c5e1f09a98fc5c8d64bc58ae92b0efb0afa2db427b417af215feb902812a42c5"
+    "examiner-reports/arabic/papers/2023-ol-paper.pdf": "c5e1f09a98fc5c8d64bc58ae92b0efb0afa2db427b417af215feb902812a42c5",
+    "examiner-reports/arabic/papers/2016-hl-paper.pdf": "27415de83f968e13e31b58237c719957cddce141b93a7ee1e52f13a559ef6e75",
+    "examiner-reports/arabic/papers/2016-ol-paper.pdf": "4ffbe53f7db4aabdc22e47849850e73859d24c152290ad4cbdb7a86d8460c7ba",
+    "examiner-reports/arabic/papers/2023-hl-paper.pdf": "88b667b2509e9b9d6730dd868b7960104dfb664b6df35e0421a19b266ac1bb39"
   },
   "cards": {
     "ara-2024-hl-q5": {
@@ -4645,7 +4648,1521 @@
         "text": "٤. الشباب هم أكثر الفئات..."
       },
       "pdf": "examiner-reports/arabic/papers/2025-ol-paper.pdf"
+    },
+    "ara-2016-hl-q1": {
+      "pages": [
+        2,
+        3
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0,
+            0.084374,
+            1,
+            0.871857
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0,
+            0.08345,
+            1,
+            0.359007
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0,
+            0.374186,
+            1,
+            0.574349
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 3,
+        "text": "١. لعبت الأسواق دوراً كبيراً في...."
+      },
+      "pdf": "examiner-reports/arabic/papers/2016-hl-paper.pdf"
+    },
+    "ara-2016-hl-q2": {
+      "pages": [
+        2,
+        3
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0,
+            0.084374,
+            1,
+            0.871857
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0,
+            0.08345,
+            1,
+            0.359007
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0,
+            0.600572,
+            1,
+            0.784133
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 3,
+        "text": "٢. أصبحت الأسواق عند العرب في القدم..."
+      },
+      "pdf": "examiner-reports/arabic/papers/2016-hl-paper.pdf"
+    },
+    "ara-2016-hl-q3": {
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0,
+            0.084374,
+            1,
+            0.871857
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0,
+            0.08345,
+            1,
+            0.359007
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0,
+            0.810782,
+            1,
+            0.902212
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0,
+            0.083876,
+            1,
+            0.177508
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 3,
+        "text": "٣. سوق عكاظ من ..."
+      },
+      "pdf": "examiner-reports/arabic/papers/2016-hl-paper.pdf"
+    },
+    "ara-2016-hl-q4": {
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0,
+            0.084374,
+            1,
+            0.871857
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0,
+            0.08345,
+            1,
+            0.359007
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0,
+            0.203731,
+            1,
+            0.387289
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 4,
+        "text": "٤. ظهرت المجمعات التجارية الكبيرة..."
+      },
+      "pdf": "examiner-reports/arabic/papers/2016-hl-paper.pdf"
+    },
+    "ara-2016-hl-q5": {
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0,
+            0.084374,
+            1,
+            0.871857
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0,
+            0.08345,
+            1,
+            0.276315
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0,
+            0.413086,
+            1,
+            0.47722
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 4,
+        "text": "٥. اكتب حوالي 40 كلمة عن أهمية الأسواق التقليدية العربية."
+      },
+      "pdf": "examiner-reports/arabic/papers/2016-hl-paper.pdf"
+    },
+    "ara-2016-hl-q6": {
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0,
+            0.084374,
+            1,
+            0.871857
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0,
+            0.08345,
+            1,
+            0.276315
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0,
+            0.503449,
+            1,
+            0.567082
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 4,
+        "text": "٦. اكتب حوالي 40 كلمة عن انواع الأسواق العربية كما جاء في النص."
+      },
+      "pdf": "examiner-reports/arabic/papers/2016-hl-paper.pdf"
+    },
+    "ara-2016-hl-q7": {
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0,
+            0.083945,
+            1,
+            0.693139
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0,
+            0.701265,
+            1,
+            0.764968
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 5,
+        "text": "٧. أكتب عن عظمة الله تعالى في الآيات الكريمة أعلاه وتوسع في ذلك."
+      },
+      "pdf": "examiner-reports/arabic/papers/2016-hl-paper.pdf"
+    },
+    "ara-2016-hl-q8": {
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0,
+            0.083945,
+            1,
+            0.693139
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0,
+            0.773021,
+            1,
+            0.853399
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 5,
+        "text": "٨. بيّن كيف حذَّرالله تعالى الرافضين كما جاء في الآيات الكريمة وتوسع في ذلك."
+      },
+      "pdf": "examiner-reports/arabic/papers/2016-hl-paper.pdf"
+    },
+    "ara-2016-hl-q9-a": {
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0,
+            0.130262,
+            1,
+            0.642337
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0,
+            0.710387,
+            1,
+            0.786136
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 6,
+        "text": "٩. (أ) اكتب حوالي ٨٠ كلمة عن وصف الشاعر لهند كما جاء في الأبيات اعلاه."
+      },
+      "pdf": "examiner-reports/arabic/papers/2016-hl-paper.pdf"
+    },
+    "ara-2016-hl-q9-b": {
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0,
+            0.130262,
+            1,
+            0.642337
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0,
+            0.794262,
+            1,
+            0.869796
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 6,
+        "text": "٩. (ب) اكتب حوالي ٨٠ كلمة عن نوع هذا الشعر وبين مميزاته وخصائصه."
+      },
+      "pdf": "examiner-reports/arabic/papers/2016-hl-paper.pdf"
+    },
+    "ara-2016-hl-q9-c": {
+      "pages": [
+        7
+      ],
+      "regions": [
+        {
+          "p": 7,
+          "r": [
+            0,
+            0.083945,
+            1,
+            0.613114
+          ]
+        },
+        {
+          "p": 7,
+          "r": [
+            0,
+            0.672615,
+            1,
+            0.736392
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 7,
+        "text": "٩. (ج) أكتب حوالي ٨٠ كلمة عن الآلام التي يتكلم عنها الكاتب وتوسع في ذلك."
+      },
+      "pdf": "examiner-reports/arabic/papers/2016-hl-paper.pdf"
+    },
+    "ara-2016-hl-q9-d": {
+      "pages": [
+        7
+      ],
+      "regions": [
+        {
+          "p": 7,
+          "r": [
+            0,
+            0.083945,
+            1,
+            0.613114
+          ]
+        },
+        {
+          "p": 7,
+          "r": [
+            0,
+            0.744443,
+            1,
+            0.82475
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 7,
+        "text": "٩. (د) أكتب حوالي ٨٠ كلمة عن علاقة الأخ بأخته وما دليلك على ذلك."
+      },
+      "pdf": "examiner-reports/arabic/papers/2016-hl-paper.pdf"
+    },
+    "ara-2016-hl-q15": {
+      "pages": [
+        10,
+        11
+      ],
+      "regions": [
+        {
+          "p": 10,
+          "r": [
+            0,
+            0.084303,
+            1,
+            0.748937
+          ]
+        },
+        {
+          "p": 11,
+          "r": [
+            0,
+            0.207648,
+            1,
+            0.572209
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 10,
+        "text": "١٥. اكتب ما بين ٣٠٠ - ٤٠٠ كلمة في أحد الموضوعات التالية مع مراعاة الإستخدام السليم"
+      },
+      "pdf": "examiner-reports/arabic/papers/2016-hl-paper.pdf"
+    },
+    "ara-2016-ol-q1": {
+      "pages": [
+        2,
+        3
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0,
+            0.084303,
+            1,
+            0.863732
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0,
+            0.083876,
+            1,
+            0.322593
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0,
+            0.331072,
+            1,
+            0.52604
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 3,
+        "text": "١. ذهب سامي مع صديقه أحمد إلى الغابة..."
+      },
+      "pdf": "examiner-reports/arabic/papers/2016-ol-paper.pdf"
+    },
+    "ara-2016-ol-q2": {
+      "pages": [
+        2,
+        3
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0,
+            0.084303,
+            1,
+            0.863732
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0,
+            0.083876,
+            1,
+            0.322593
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0,
+            0.557253,
+            1,
+            0.75243
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 3,
+        "text": "٢. أكل الصديقان طعامهما..."
+      },
+      "pdf": "examiner-reports/arabic/papers/2016-ol-paper.pdf"
+    },
+    "ara-2016-ol-q3": {
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0,
+            0.084303,
+            1,
+            0.863732
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0,
+            0.083876,
+            1,
+            0.322593
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0,
+            0.783431,
+            1,
+            0.881767
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0,
+            0.083876,
+            1,
+            0.181366
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 3,
+        "text": "٣. نقلت الحيوانات الماء ..."
+      },
+      "pdf": "examiner-reports/arabic/papers/2016-ol-paper.pdf"
+    },
+    "ara-2016-ol-q4": {
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0,
+            0.084303,
+            1,
+            0.863732
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0,
+            0.083876,
+            1,
+            0.322593
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0,
+            0.181366,
+            1,
+            0.376323
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 4,
+        "text": "٤. رجع الصديقان إلى الغابة..."
+      },
+      "pdf": "examiner-reports/arabic/papers/2016-ol-paper.pdf"
+    },
+    "ara-2016-ol-q5": {
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0,
+            0.084303,
+            1,
+            0.863732
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0,
+            0.083876,
+            1,
+            0.248737
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0,
+            0.407251,
+            1,
+            0.473308
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 4,
+        "text": "٥. أكتب بما يُقارب 40 كلمة عن نتائج إهمال سامي كما جاء في النص."
+      },
+      "pdf": "examiner-reports/arabic/papers/2016-ol-paper.pdf"
+    },
+    "ara-2016-ol-q6": {
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0,
+            0.084303,
+            1,
+            0.863732
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0,
+            0.083876,
+            1,
+            0.248737
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0,
+            0.504306,
+            1,
+            0.602784
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 4,
+        "text": "٦. ما الدروس التي تعلَمها الصديقان من تجربتهما كما جاء في النص؟ أكتب بما يقارب 40 كلمة في"
+      },
+      "pdf": "examiner-reports/arabic/papers/2016-ol-paper.pdf"
+    },
+    "ara-2016-ol-q7": {
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0,
+            0.083728,
+            1,
+            0.694773
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0,
+            0.70197,
+            1,
+            0.790617
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 5,
+        "text": "٧. ما النصيحة التي يقدمها الإسلام للمسلمين في تعاملهم مع بعضهم البعض حسب ما ورد في الآيات الكريمة"
+      },
+      "pdf": "examiner-reports/arabic/papers/2016-ol-paper.pdf"
+    },
+    "ara-2016-ol-q8": {
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0,
+            0.083728,
+            1,
+            0.694773
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0,
+            0.790617,
+            1,
+            0.855894
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 5,
+        "text": "٨. بماذا وعد الله المتقين ولماذا؟"
+      },
+      "pdf": "examiner-reports/arabic/papers/2016-ol-paper.pdf"
+    },
+    "ara-2016-ol-q9-a": {
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0,
+            0.122635,
+            1,
+            0.531376
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0,
+            0.554178,
+            1,
+            0.654223
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 6,
+        "text": "٩. (أ) صف مشاعر الشاعر وتمنياته من خلال ذكراياته إلى الأندلس كما جاء في الأبيات أعلاه. إدعم"
+      },
+      "pdf": "examiner-reports/arabic/papers/2016-ol-paper.pdf"
+    },
+    "ara-2016-ol-q9-b": {
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0,
+            0.122635,
+            1,
+            0.531376
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0,
+            0.658567,
+            1,
+            0.731969
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 6,
+        "text": "٩. (ب) تتميز لغة الموشحات بخصائص لغوية وأدبية. بيّن تلك الخصائص؟"
+      },
+      "pdf": "examiner-reports/arabic/papers/2016-ol-paper.pdf"
+    },
+    "ara-2016-ol-q9-c": {
+      "pages": [
+        7
+      ],
+      "regions": [
+        {
+          "p": 7,
+          "r": [
+            0,
+            0.083728,
+            1,
+            0.49767
+          ]
+        },
+        {
+          "p": 7,
+          "r": [
+            0,
+            0.505294,
+            1,
+            0.604915
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 7,
+        "text": "٩. (ج) قصة \"دومة ود حامد\" مكتوبة على شكل حوار بين شاب صغير وشيخ كبير في السن. صف"
+      },
+      "pdf": "examiner-reports/arabic/papers/2016-ol-paper.pdf"
+    },
+    "ara-2016-ol-q9-d": {
+      "pages": [
+        7
+      ],
+      "regions": [
+        {
+          "p": 7,
+          "r": [
+            0,
+            0.083728,
+            1,
+            0.49767
+          ]
+        },
+        {
+          "p": 7,
+          "r": [
+            0,
+            0.612539,
+            1,
+            0.741517
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 7,
+        "text": "٩. (د) من بعض الموضوعات التي يتطرق إليها الكاتب في قصة \"دومة ود حامد\" الحضارة والتراث. اشرح"
+      },
+      "pdf": "examiner-reports/arabic/papers/2016-ol-paper.pdf"
+    },
+    "ara-2016-ol-q15": {
+      "pages": [
+        10,
+        11
+      ],
+      "regions": [
+        {
+          "p": 10,
+          "r": [
+            0,
+            0.084156,
+            1,
+            0.644187
+          ]
+        },
+        {
+          "p": 11,
+          "r": [
+            0,
+            0.081948,
+            1,
+            0.490048
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 10,
+        "text": "١٥. اكتب ما بين ٣٠٠ -٤٠٠ كلمة في أحد الموضوعات التالية مع مراعاة الاستخدام السليم لعلامات"
+      },
+      "pdf": "examiner-reports/arabic/papers/2016-ol-paper.pdf"
+    },
+    "ara-2017-hl-q1": {
+      "pages": [
+        2,
+        3
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0,
+            0.082882,
+            1,
+            0.884965
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0,
+            0.082027,
+            1,
+            0.640322
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0,
+            0.655145,
+            1,
+            0.855604
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 3,
+        "text": "١. الاعتقاد الشائع هو أن...."
+      },
+      "pdf": "examiner-reports/arabic/papers/2017-hl-paper.pdf"
+    },
+    "ara-2017-hl-q6": {
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0,
+            0.082882,
+            1,
+            0.884965
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0,
+            0.082027,
+            1,
+            0.557574
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0,
+            0.782913,
+            1,
+            0.847622
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 4,
+        "text": "٦. اكتب بِما يُقارب٤۰ كلمة عن سبب ذكر فيتنام في النص."
+      },
+      "pdf": "examiner-reports/arabic/papers/2017-hl-paper.pdf"
+    },
+    "ara-2017-ol-q8": {
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0,
+            0.082611,
+            1,
+            0.731022
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0,
+            0.800601,
+            1,
+            0.902385
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 5,
+        "text": "٨. ذكرت الكلمات التالية في النص. علل سبب ذكرها:"
+      },
+      "pdf": "examiner-reports/arabic/papers/2017-ol-paper.pdf"
+    },
+    "ara-2018-hl-q4": {
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0,
+            0.084374,
+            1,
+            0.916046
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0,
+            0.08345,
+            1,
+            0.272854
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0,
+            0.08345,
+            1,
+            0.267438
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 4,
+        "text": "٤. النفعيون الذين يتكلم عنهم الكاتب هم ...."
+      },
+      "pdf": "examiner-reports/arabic/papers/2018-hl-paper.pdf"
+    },
+    "ara-2018-hl-q9-a": {
+      "pages": [
+        7
+      ],
+      "regions": [
+        {
+          "p": 7,
+          "r": [
+            0,
+            0.130262,
+            1,
+            0.54178
+          ]
+        },
+        {
+          "p": 7,
+          "r": [
+            0,
+            0.565011,
+            1,
+            0.664557
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 7,
+        "text": "9. (أ) كيف يصف الشاعر ذكراياته في الأندلس كما جاء في الأبيات أعلاه. إدعم أجوبتك بأمثلة من"
+      },
+      "pdf": "examiner-reports/arabic/papers/2018-hl-paper.pdf"
+    },
+    "ara-2018-ol-q7": {
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0,
+            0.083728,
+            1,
+            0.727913
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0,
+            0.733686,
+            1,
+            0.797318
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 5,
+        "text": "(٧) كيف يعرض القرآن الكريم قضية القضاء والقدر في الآيات الكريمة أعلاه؟"
+      },
+      "pdf": "examiner-reports/arabic/papers/2018-ol-paper.pdf"
+    },
+    "ara-2018-ol-q8": {
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0,
+            0.083728,
+            1,
+            0.727913
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0,
+            0.803093,
+            1,
+            0.913401
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 5,
+        "text": "(٨) تكررت كلمة \"صبراً\" أكثر من مرة في الآيات الكريمة أعلاه. بين الوظيفة التي يؤديها"
+      },
+      "pdf": "examiner-reports/arabic/papers/2018-ol-paper.pdf"
+    },
+    "ara-2019-hl-q7": {
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0,
+            0.083952,
+            1,
+            0.671258
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0,
+            0.679322,
+            1,
+            0.773016
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 5,
+        "text": "(٧) من خلال قراءتك للآيات السابقة، ما الصفات التي أعطاها الله تعالى للمقربين إليه؟ أعطِ"
+      },
+      "pdf": "examiner-reports/arabic/papers/2019-hl-paper.pdf"
+    },
+    "ara-2019-ol-q5": {
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0,
+            0.084303,
+            1,
+            0.888816
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0,
+            0.083657,
+            1,
+            0.368412
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0,
+            0.504095,
+            1,
+            0.570366
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 4,
+        "text": "٥. لماذا تعتبر مدينة دمشق مشهورة وتاريخية؟ اكتب بحوالي ٤۰ كلمة في ذلك."
+      },
+      "pdf": "examiner-reports/arabic/papers/2019-ol-paper.pdf"
+    },
+    "ara-2019-ol-q8": {
+      "pages": [
+        5,
+        6
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0,
+            0.083728,
+            1,
+            0.673741
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0,
+            0.083876,
+            1,
+            0.117581
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0,
+            0.452339,
+            1,
+            0.611619
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 6,
+        "text": "٨. من هم الذين يخاطبهم رب العالمين في الآيتين ۱۰۳ و١٠٤ أعلاه؟ وما الذي يطلب منهم"
+      },
+      "pdf": "examiner-reports/arabic/papers/2019-ol-paper.pdf"
+    },
+    "ara-2021-ol-q1": {
+      "pages": [
+        3,
+        4
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0,
+            0.127927,
+            1,
+            0.912559
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0,
+            0.080184,
+            1,
+            0.469685
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0,
+            0.47717,
+            1,
+            0.670425
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 4,
+        "text": "١. يستعدّ الناس لاستقبال شهر رمضان الكريم ..."
+      },
+      "pdf": "examiner-reports/arabic/papers/2021-ol-paper.pdf"
+    },
+    "ara-2021-ol-q2": {
+      "pages": [
+        3,
+        4
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0,
+            0.127927,
+            1,
+            0.912559
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0,
+            0.080184,
+            1,
+            0.469685
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0,
+            0.670425,
+            1,
+            0.864818
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 4,
+        "text": "٢. يتكوّن السحور من..."
+      },
+      "pdf": "examiner-reports/arabic/papers/2021-ol-paper.pdf"
+    },
+    "ara-2022-ol-q4": {
+      "pages": [
+        3,
+        4,
+        5
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0,
+            0.126511,
+            1,
+            0.911791
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0,
+            0.080477,
+            1,
+            0.421523
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0,
+            0.377353,
+            1,
+            0.578582
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 5,
+        "text": "٤. عرف البدوي أن الجمل كان أعور..."
+      },
+      "pdf": "examiner-reports/arabic/papers/2022-ol-paper.pdf"
+    },
+    "ara-2023-hl-q5": {
+      "pages": [
+        3,
+        4,
+        5
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0,
+            0.125941,
+            1,
+            0.824393
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0,
+            0.084193,
+            1,
+            0.357255
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0,
+            0.581876,
+            1,
+            0.689314
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 5,
+        "text": "٥. أين يستخدم الكاتب السخرية ليعبر عن رأيه؟ كيف عرفتم ذلك؟ اكتب حوالي ٧٠ كلمة عن"
+      },
+      "pdf": "examiner-reports/arabic/papers/2023-hl-paper.pdf"
+    },
+    "ara-2023-ol-q5": {
+      "pages": [
+        3,
+        4,
+        5
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0,
+            0.08418,
+            1,
+            0.903619
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0,
+            0.083319,
+            1,
+            0.310788
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0,
+            0.546409,
+            1,
+            0.615537
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 5,
+        "text": "٥. لماذا يعتبر نجيب محفوظ واحداً من أهم الكتّاب العرب؟ بين ذلك بما يقارب ٥٠ كلمة معتمداً"
+      },
+      "pdf": "examiner-reports/arabic/papers/2023-ol-paper.pdf"
+    },
+    "ara-2023-ol-q8-b": {
+      "pages": [
+        7
+      ],
+      "regions": [
+        {
+          "p": 7,
+          "r": [
+            0,
+            0.083762,
+            1,
+            0.56052
+          ]
+        },
+        {
+          "p": 7,
+          "r": [
+            0,
+            0.651465,
+            1,
+            0.685092
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 7,
+        "text": "٨ (ب) بيّن المعنى العام للأبيات أعلاه بما يقارب ٦٠ كلمة. (٣٥ درجة)"
+      },
+      "pdf": "examiner-reports/arabic/papers/2023-ol-paper.pdf"
     }
   },
-  "reviewStatus": "All118 unique original-PDF regions visually inspected across final29 sheets on1December2026. Runtime/current-design integration checks remain required. On 14 December 2026, 59 further source bindings were visually reviewed: 110 retained regions across 13 original PDFs; two blank-page regions rejected. Current-design reader checks recorded in the 2017-2021 release proof."
+  "reviewStatus": "All118 unique original-PDF regions visually inspected across final29 sheets on1December2026. Runtime/current-design integration checks remain required. On 14 December 2026, 59 further source bindings were visually reviewed: 110 retained regions across 13 original PDFs; two blank-page regions rejected. Current-design reader checks recorded in the 2017-2021 release proof. 2016 release: 42 further sources, 80 visually accepted regions; both 2016 blank end sheets excluded."
 }

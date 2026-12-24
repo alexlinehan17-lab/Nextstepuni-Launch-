@@ -62,7 +62,7 @@ MARKS_SPECKS = {(2019, 'hl'): {'6 marks4': '6 marks'}}
 
 def row_id(text):
     """Which of the three grid rows a printed line names, or None."""
-    return ROW_IDS.get(re.sub(r'\s+', ' ', text).strip().rstrip(':').strip().lower())
+    return ROW_IDS.get(re.sub(r'\s+', ' ', text).strip().rstrip(':.').strip().lower())
 
 
 def row_name(text):

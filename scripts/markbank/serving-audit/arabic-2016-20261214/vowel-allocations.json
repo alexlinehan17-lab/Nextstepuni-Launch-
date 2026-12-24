@@ -1,0 +1,1445 @@
+{
+  "baseCommit": "7214713a9092ca0e0570129e1025e72b80b018f2",
+  "unchangedRecords": 680,
+  "onlyAllocationMetadataChanged": false,
+  "sourceCases": [
+    {
+      "id": "ara-2016-hl-q11-a",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"(2 marks for the correct vowel, and 1 mark for the justification.)\"",
+      "labels": [
+        "correct vowel",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2016-hl-q11-b",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"(2 marks for the correct vowel, and 1 mark for the justification.)\"",
+      "labels": [
+        "correct vowel",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2016-hl-q11-c",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"(2 marks for the correct vowel, and 1 mark for the justification.)\"",
+      "labels": [
+        "correct vowel",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2016-hl-q11-d",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"(2 marks for the correct vowel, and 1 mark for the justification.)\"",
+      "labels": [
+        "correct vowel",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2016-hl-q11-e",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"(2 marks for the correct vowel, and 1 mark for the justification.)\"",
+      "labels": [
+        "correct vowel",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2016-ol-q12-a",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"(2 marks for the correct vowel, and 1 mark for the justification.(\"",
+      "labels": [
+        "correct vowel",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2016-ol-q12-b",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"(2 marks for the correct vowel, and 1 mark for the justification.(\"",
+      "labels": [
+        "correct vowel",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2016-ol-q12-c",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"(2 marks for the correct vowel, and 1 mark for the justification.(\"",
+      "labels": [
+        "correct vowel",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2016-ol-q12-d",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"(2 marks for the correct vowel, and 1 mark for the justification.(\"",
+      "labels": [
+        "correct vowel",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2016-ol-q12-e",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"(2 marks for the correct vowel, and 1 mark for the justification.(\"",
+      "labels": [
+        "correct vowel",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2019-hl-q11-a",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2019-hl-q11-b",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2019-hl-q11-c",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2019-hl-q11-d",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2019-hl-q11-e",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2020-hl-q11-a",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2020-hl-q11-b",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2020-hl-q11-c",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2020-hl-q11-d",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2020-hl-q11-e",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2021-hl-q11-a",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2021-hl-q11-b",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2021-hl-q11-c",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2021-hl-q11-d",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2021-hl-q11-e",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2022-hl-q11-a",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2022-hl-q11-b",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2022-hl-q11-c",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2022-hl-q11-d",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2022-hl-q11-e",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2022-ol-q11-a",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2022-ol-q11-b",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2022-ol-q11-c",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2022-ol-q11-d",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2022-ol-q11-e",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2023-hl-q11-a",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2023-hl-q11-b",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2023-hl-q11-c",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2023-hl-q11-d",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2023-hl-q11-e",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2024-hl-q11-a",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2024-hl-q11-b",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2024-hl-q11-c",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2024-hl-q11-d",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2024-hl-q11-e",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2024-ol-q12-a",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2024-ol-q12-b",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2024-ol-q12-c",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2024-ol-q12-d",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2024-ol-q12-e",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2025-hl-q11-a",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2025-hl-q11-b",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2025-hl-q11-c",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2025-hl-q11-d",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2025-hl-q11-e",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2025-ol-q11-a",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2025-ol-q11-b",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2025-ol-q11-c",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2025-ol-q11-d",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2025-ol-q11-e",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2026-hl-q11-a",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2026-hl-q11-b",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2026-hl-q11-c",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2026-hl-q11-d",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ara-2026-hl-q11-e",
+      "printedNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+      "labels": [
+        "ending accent",
+        "justification"
+      ],
+      "componentMarks": [
+        2,
+        1
+      ],
+      "permittedComponentMarks": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  ],
+  "sourceConflictExceptions": [
+    "ara-2023-ol-q11-a",
+    "ara-2023-ol-q11-b",
+    "ara-2023-ol-q11-c",
+    "ara-2023-ol-q11-d",
+    "ara-2023-ol-q11-e"
+  ],
+  "scope": "65 genuine vowel allocations plus five extraction-note disclosures. The five extraction answers retain their original single three-mark awards."
+}

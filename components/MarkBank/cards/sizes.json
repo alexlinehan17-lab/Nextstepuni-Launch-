@@ -109,7 +109,7 @@
   "ordinary": 398
  },
  "latin": {
-  "higher": 149,
+  "higher": 211,
   "ordinary": 82
  },
  "polish": {
@@ -117,8 +117,8 @@
   "ordinary": 337
  },
  "arabic": {
-  "higher": 358,
-  "ordinary": 324
+  "higher": 392,
+  "ordinary": 358
  },
  "portuguese": {
   "higher": 450,
@@ -141,8 +141,8 @@
   "higher": 155
  },
  "ancient-greek": {
-  "higher": 370,
-  "ordinary": 35
+  "higher": 500,
+  "ordinary": 253
  },
  "modern-greek": {
   "higher": 142
@@ -205,8 +205,8 @@
   "ordinary": 804
  },
  "physics-and-chemistry": {
-  "higher": 2008,
-  "ordinary": 1639
+  "higher": 2311,
+  "ordinary": 1898
  },
  "hebrew-studies": {
   "higher": 144,
@@ -268,5 +268,15 @@
  },
  "jc-applied-technology": {
   "common": 209
+ },
+ "jc-irish-t1": {
+  "higher": 72,
+  "ordinary": 90
+ },
+ "jc-jewish-studies": {
+  "common": 79
+ },
+ "jc-classics": {
+  "common": 352
  }
 }
