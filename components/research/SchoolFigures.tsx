@@ -1,3 +1,5 @@
+import { TextButton } from '../ui/Button';
+import { Menu } from '../ui/Menu';
 import React, { useState } from 'react';
 import { mark, Metrics } from './ReportKit';
 type School = { c: string; x: number; y: number; km: number; size: number };
@@ -82,22 +84,19 @@ export function CountyMap({ data }: { data: SchoolData }) {
       <div className="toolrow">
         <h3>{county || 'Ireland'}</h3>
         {focus ? (
-          <button onClick={() => choose('')}>← All counties</button>
+          <TextButton onClick={() => choose('')}>← All counties</TextButton>
         ) : (
           <label className="switch">
             <input type="checkbox" checked={pins} onChange={() => toggle(!pins)} />
             Show schools
           </label>
         )}
-        <span className="report-select">
-          <select aria-label="Distance threshold" value={r} onChange={(e) => setR(+e.target.value)}>
-            {[2, 5, 10, 15].map((n) => (
-              <option key={n} value={n}>
-                {n} km
-              </option>
-            ))}
-          </select>
-        </span>
+        <Menu
+          label="Distance threshold"
+          options={[2, 5, 10, 15].map((n) => ({ value: String(n), label: n + ' km' }))}
+          value={String(r)}
+          onChange={(value) => setR(Number(value))}
+        />
       </div>
       <Metrics
         label="Shade counties by"
@@ -216,10 +215,10 @@ export function CountyMap({ data }: { data: SchoolData }) {
                       onClick={() => choose(c.n)}
                     >
                       <td>
-                        <button onFocus={() => hover(c.n)} onBlur={() => hover('')}>
+                        <TextButton onFocus={() => hover(c.n)} onBlur={() => hover('')}>
                           <i style={{ background: color(c.values[metric]) }} />
                           {c.n}
-                        </button>
+                        </TextButton>
                       </td>
                       <td>{c.points.length}</td>
                       {c.values.map((n, i) => (
@@ -259,7 +258,7 @@ export function CountyMap({ data }: { data: SchoolData }) {
         <div>
           <div className="county-dots">
             {counties.map((c) => (
-              <button
+              <TextButton
                 key={c.n}
                 data-detail={c.n + ' · ' + labels[metric] + ' · ' + display(c.values[metric], metric)}
                 aria-label={c.n + ' ' + display(c.values[metric], metric)}

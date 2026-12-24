@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ReportTips, ReportOpening, Finding, Metrics, Crew, mark } from './ReportKit';
+import { ReportTips, ReportNav, Finding, Metrics, Crew, mark } from './ReportKit';
 import data from './ambition-data.json';
 import bounds from './ambition-boundaries.json';
 import './choice.css';
@@ -311,21 +311,9 @@ const census = (
 );
 export default function Report() {
   return (
-    <article className="report-kit ch ambition">
+    <>
       <ReportTips />
-      <ReportOpening
-        topic="Irish education  ·  December 2026"
-        title={
-          <>
-            The geography
-            <br />
-            of ambition
-          </>
-        }
-        deck="Two students can earn the same points and put different courses first. In Ireland, one clue lies in the distance from the school gate."
-        art="/assets/research/the-geography-of-ambition/flight.png"
-        chapters={sections}
-      />
+      <ReportNav chapters={sections} />
       <Chapter
         i={0}
         title="What never makes the list?"
@@ -688,7 +676,7 @@ export default function Report() {
         </p>
         {census}
       </details>
-    </article>
+    </>
   );
 }
 function Advice() {

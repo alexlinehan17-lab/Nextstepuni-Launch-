@@ -14,13 +14,15 @@ import { usePublicTheme } from '../landing/usePublicTheme';
  * allows no inline script, so the report's code arrives as one file.
  */
 
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { TextButton } from '../ui/Button';
 import { COPY } from '../landing/copy';
 import { Container, Display, Eyebrow, Lede } from '../landing/primitives';
 import PublicHeader from '../landing/sections/PublicHeader';
 import { FONT } from '../landing/theme';
 import { RESEARCH_ENTRIES } from './entries';
 import { presentReport } from './corner';
+import { ReportArticle } from './ReportArticle';
 import { ReportCover } from './ReportCover';
 
 declare global {
@@ -28,7 +30,18 @@ declare global {
 }
 
 const Index: React.FC = () => {
-  const [lead, ...rest] = RESEARCH_ENTRIES;
+  const [preview, setPreview] = useState<string | null>(null);
+  const selected = preview ?? RESEARCH_ENTRIES[0]?.href;
+  const expanded = useRef<HTMLAnchorElement>(null);
+
+  // The chosen row moves when a taller preview above it closes. Keep it in view
+  // and transfer keyboard focus from the removed button to the report link.
+  useLayoutEffect(() => {
+    if (!preview || !expanded.current) return;
+    expanded.current.focus({ preventScroll: true });
+    expanded.current.scrollIntoView({ block: 'start', behavior: 'instant' });
+  }, [preview]);
+
   return (
     <>
       <Container className="research-head">
@@ -39,31 +52,36 @@ const Index: React.FC = () => {
         </Lede>
       </Container>
       <Container className="research-body">
-        <a className="research-lead" href={lead.href}>
-          <span className="research-cover">
-            <ReportCover cover={lead.cover} />
-          </span>
-          <span className="research-lead-text">
-            <span className="research-kind">{lead.kind} · {lead.date}</span>
-            <Display as="h2" size="section" className="research-lead-title">{lead.title}</Display>
-            <span className="research-deck">{lead.deck}</span>
-            <span className="research-read">Read the {lead.kind.toLowerCase()}<span aria-hidden="true">→</span></span>
-          </span>
-        </a>
-        {rest.length > 0 && (
-          <ul className="research-list">
-            {rest.map(e => (
-              <li key={e.href}>
-                <a className="research-row" href={e.href}>
-                  <span className="research-kind">{e.kind} · {e.date}</span>
-                  <span className="research-row-title">{e.title}</span>
-                  <span className="research-row-deck">{e.deck}</span>
-                  <span className="research-row-go" aria-hidden="true">→</span>
+        <ul className="research-list">
+          {RESEARCH_ENTRIES.map(({ href, title, deck, kind, date, cover }) => (
+            <li key={href}>
+              {selected === href ? (
+                <a className="research-lead" href={href} ref={expanded}>
+                  <span className="research-cover">
+                    <ReportCover cover={cover} />
+                  </span>
+                  <span className="research-lead-text">
+                    <span className="research-kind">{kind} · {date}</span>
+                    <Display as="h2" size="section" className="research-lead-title">{title}</Display>
+                    <span className="research-deck">{deck}</span>
+                    <span className="research-read">Read the {kind.toLowerCase()}<span aria-hidden="true">→</span></span>
+                  </span>
                 </a>
-              </li>
-            ))}
-          </ul>
-        )}
+              ) : (
+                <>
+                  <TextButton className="research-row" aria-label={`Preview ${title}`} aria-expanded={false} onClick={() => setPreview(href)}>
+                    <span className="research-kind">{kind} · {date}</span>
+                    <span className="research-row-title">{title}</span>
+                    <span className="research-row-deck">{deck}</span>
+                  </TextButton>
+                  <a className="research-row-go" href={href} aria-label={`Read ${title}`}>
+                    <span aria-hidden="true">→</span>
+                  </a>
+                </>
+              )}
+            </li>
+          ))}
+        </ul>
       </Container>
     </>
   );
@@ -147,20 +165,13 @@ const ResearchFooter: React.FC = () => (
   </footer>
 );
 
-const Dropout = React.lazy(() => import('./Dropout'));
-const Ambition = React.lazy(() => import('./Ambition'));
-const Choice = React.lazy(() => import('./Choice'));
-
 const ResearchPage: React.FC<{ view: 'index' | 'the-dropout-equation' | 'the-geography-of-ambition' | 'around-the-corner' | 'the-choice-you-never-had' }> = ({ view }) => {
   const [dark, setDark] = usePublicTheme();
   return <div className="concept landing-page research-page">
     <PublicHeader dark={dark} onTheme={() => setDark(!dark)} />
     <main>
       {view === 'index' ? <Index /> : view === 'around-the-corner' ? <AroundTheCorner dark={dark} /> : (
-        <React.Suspense fallback={<p role="status">Loading report…</p>}>
-          {view === 'the-dropout-equation' ? <Dropout dark={dark} /> :
-            view === 'the-choice-you-never-had' ? <Choice /> : <Ambition />}
-        </React.Suspense>
+        <ReportArticle view={view} dark={dark} />
       )}
     </main>
     <ResearchFooter />

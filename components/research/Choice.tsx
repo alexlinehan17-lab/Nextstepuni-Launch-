@@ -1,6 +1,9 @@
+import { TextButton } from '../ui/Button';
+import { Menu } from '../ui/Menu';
 import React, { useEffect, useState } from 'react';
+import { PressBox } from '../ui/List';
 import series from './subjects.json';
-import { ReportTips, mark, Crew, ReportOpening, Finding, Metrics } from './ReportKit';
+import { ReportTips, mark, Crew, ReportNav, Finding, Metrics } from './ReportKit';
 import { SchoolDots, CountyMap, type SchoolData } from './SchoolFigures';
 import './choice.css';
 
@@ -111,16 +114,15 @@ function Trends() {
       <h3>Schools providing each subject</h3>
       <div className="ch-split">
         <div>
-          <label className="subject-select">
+          <div className="subject-select">
             Schools providing
-            <span className="report-select">
-              <select value={s} onChange={(e) => set(e.target.value as Subject)}>
-                {names.map((n) => (
-                  <option key={n}>{n}</option>
-                ))}
-              </select>
-            </span>
-          </label>
+            <Menu<Subject>
+              label="Subject"
+              options={names.map((n) => ({ value: n, label: n }))}
+              value={s}
+              onChange={set}
+            />
+          </div>
           <div aria-live="polite">
             <strong className="ch-stat">
               {value} <small>schools</small>
@@ -187,7 +189,7 @@ function Trends() {
         </div>
         <div>
           {sorted.map((n) => (
-            <button
+            <TextButton
               data-detail={
                 n +
                 ' · ' +
@@ -206,7 +208,7 @@ function Trends() {
               <span>{n}</span>
               <i style={{ width: series[n][year] / 7.2 + '%' }} />
               <b>{series[n][year]}</b>
-            </button>
+            </TextButton>
           ))}
         </div>
       </div>
@@ -268,13 +270,13 @@ function Courses() {
       </p>
       <div className="ch-tabs">
         {subjects.map((s, i) => (
-          <button
+          <PressBox
             key={s}
-            aria-pressed={has(i)}
-            onClick={() => set(has(i) ? picked.filter((j) => j !== i) : [...picked, i])}
+            pressed={has(i)}
+            onPress={() => set(has(i) ? picked.filter((j) => j !== i) : [...picked, i])}
           >
             {s}
-          </button>
+          </PressBox>
         ))}
       </div>
       <div aria-live="polite">
@@ -369,21 +371,9 @@ export default function Choice() {
     'Loading school data…'
   );
   return (
-    <article className="report-kit ch">
+    <>
       <ReportTips />
-      <ReportOpening
-        topic="Leaving Cert subjects  ·  December 2026"
-        title={
-          <>
-            The Choice
-            <br />
-            You Never Had
-          </>
-        }
-        deck="Eight subjects. Four choices. A single timetable can turn 70 possible combinations into 16."
-        art={assets + '/timetable.png'}
-        chapters={sections}
-      />
+      <ReportNav chapters={sections} />
       <Finding
         index={0}
         name={sections[0]}
@@ -673,7 +663,7 @@ export default function Choice() {
       <a className="back" href="/research">
         ← All research
       </a>
-    </article>
+    </>
   );
 }
 function Pairs({ data }: { data: SchoolData }) {

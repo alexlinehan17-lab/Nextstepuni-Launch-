@@ -2,17 +2,17 @@
   --page: var(--pg);
   --ink: var(--fg);
   --ink2: var(--sub);
-  --line2: #a9a9a2;
+  --line2: var(--research-outline);
   --line: var(--stroke);
-  --dot: #b9b9b2;
-  --orange: #eb692a;
-  --r1: #84b9f3;
-  --r2: #519ced;
-  --r3: #2370cd;
-  --r4: #1757ac;
-  --r5: #0e3d7e;
-  --soft: #f5f5f1;
-  --ni: #f4f4f0;
+  --dot: var(--research-dot);
+  --orange: var(--nsu-orange);
+  --r1: var(--research-blue-1);
+  --r2: var(--research-blue-2);
+  --r3: var(--research-blue-3);
+  --r4: var(--research-blue-4);
+  --r5: var(--research-blue-5);
+  --soft: var(--research-soft);
+  --ni: var(--research-map-background);
   color: var(--ink);
   font:
     400 16px/1.45 Diatype,
@@ -23,17 +23,7 @@
   padding: 0 clamp(20px, 4vw, 70px) 60px;
   margin: auto;
 }
-.dark .report-kit {
-  --line2: #777773;
-  --dot: #686862;
-  --r1: #1757ac;
-  --r2: #2370cd;
-  --r3: #338ced;
-  --r4: #6aabf1;
-  --r5: #b6d5f8;
-  --soft: #242424;
-  --ni: #252525;
-}
+
 .report-kit {
   & * {
     box-sizing: border-box;
@@ -528,7 +518,6 @@
   }
 }
 .report-kit .report-tip {
-  position: fixed;
   pointer-events: none;
   z-index: 10000;
   max-width: min(282px, 92vw);
@@ -623,5 +612,49 @@
 @media (prefers-reduced-motion: no-preference) {
   .report-kit .orbit-art canvas + canvas {
     animation: stardust-pulse 4.7s ease-in-out infinite;
+  }
+}
+
+/* Centre the student below the tossed cap. Leave the top of the orbit clear at full tilt. */
+.drop .opening .sky .rider {
+  width: 57%;
+  left: 22%;
+  top: 11%;
+}
+@media (max-width: 800px) {
+  .ambition .sky .rider {
+    max-height: none;
+  }
+}
+
+.report-pending {
+  min-height: 65vh;
+  padding-top: 40px;
+}
+.report-pending > div {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px 6%;
+  padding-top: 76px;
+  border-top: 1px dashed var(--line);
+}
+.report-pending i {
+  height: 1em;
+  border-radius: 4px;
+  background: var(--line);
+  opacity: 0.55;
+}
+.report-pending i:first-child {
+  width: 72%;
+  height: 2.2em;
+  grid-row: span 2;
+}
+.report-pending i:last-child {
+  width: 60%;
+}
+@media (max-width: 800px) {
+  .report-pending > div {
+    grid-template-columns: 1fr;
+    padding-top: 48px;
   }
 }

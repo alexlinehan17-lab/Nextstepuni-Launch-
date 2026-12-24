@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
-import { ReportTips, ReportOpening, Finding, Metrics, Crew, mark } from './ReportKit';
-import { drawStardust } from './stardust.js';
+import { ReportTips, ReportNav, Stardust, Finding, Metrics, Crew, mark } from './ReportKit';
 import data from './dropout-data.json';
 import src from './dropout-sources.json';
 import './dropout.css';
@@ -821,32 +820,11 @@ const plan = [
     'Offer a record of credits, a fee and grant check, a named contact and an agreed date to reconnect. With permission, introduce an Education and Training Board adviser. Keep a way back open for three years.',
   ],
 ];
-function Stardust({ dark }) {
-  const ring = React.useRef(null);
-  React.useEffect(() => {
-    drawStardust(ring.current, dark);
-  }, [dark]);
-  return <div ref={ring} className="orbit-art" />;
-}
-
 export default function Dropout({ dark }) {
   return (
-    <article className="report-kit drop">
+    <>
       <ReportTips />
-      <ReportOpening
-        topic="Irish higher education　 ·　 December 2026"
-        title={
-          <>
-            The dropout
-            <br />
-            equation
-          </>
-        }
-        art="/assets/research/the-dropout-equation/reach.png"
-        orbit={<Stardust dark={dark} />}
-        deck="In an Irish survey, 63% of students who considered leaving mainly because of money would still recommend their college. What would help them stay?"
-        chapters={chapters}
-      />
+      <ReportNav chapters={chapters} />
       <Finding
         index={0}
         name={chapters[0]}
@@ -1189,6 +1167,6 @@ export default function Dropout({ dark }) {
           proposals for testing.
         </p>
       </details>
-    </article>
+    </>
   );
 }

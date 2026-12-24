@@ -20,12 +20,12 @@
     align-items: start;
   }
   & .map-body svg,
-  & .ch-split svg {
+  & .ch-split > div > svg {
     display: block;
     width: 100%;
     margin: auto;
   }
-  & .ch-split svg {
+  & .ch-split > div > svg {
     margin: 20px 0;
   }
   & .map-body svg {
@@ -57,7 +57,7 @@
   & .toolrow h3 {
     margin-right: auto;
   }
-  & .toolrow select {
+  & .toolrow .ui-menu-btn {
     min-width: 120px;
   }
   & .switch {
@@ -189,6 +189,8 @@
     margin-bottom: 6px;
   }
   & .county-dots button {
+    /* Keep the shared touch layer inside each adjacent data point. */
+    --frame-hit: 100%;
     aspect-ratio: 1;
     width: 20px;
     min-height: 0;
@@ -239,7 +241,11 @@
     accent-color: var(--ink);
     height: 44px;
   }
+  & .ch-bar > span {
+    display: contents;
+  }
   & .ch-bar {
+    gap: 0;
     display: grid;
     grid-template-columns: 43% 1fr 42px;
     align-items: center;
@@ -432,7 +438,7 @@
     & .toolrow {
       gap: 8px;
     }
-    & .toolrow select {
+    & .toolrow .ui-menu-btn {
       min-width: 0;
     }
     & .toolrow h3 {
@@ -471,7 +477,7 @@
       font-size: 14px;
       padding: 6px;
     }
-    & .ch-split select {
+    & .ch-split .ui-menu-btn {
       max-width: 100%;
       margin: 6px 0;
     }
@@ -571,7 +577,14 @@
   gap: 8px 20px;
   margin-bottom: 16px;
 }
+.ch .ui-menu-btn {
+  justify-content: space-between;
+  gap: 16px;
+  padding-inline: 14px;
+  box-shadow: none;
+}
 .ch .ch-tabs button {
+  width: auto;
   display: inline-flex;
   align-items: center;
   gap: 10px;

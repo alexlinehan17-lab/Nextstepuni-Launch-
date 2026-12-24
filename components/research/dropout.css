@@ -713,12 +713,6 @@
   stroke-width: 3px;
 }
 
-/* Centre the student below the tossed cap. Leave the top of the orbit clear at full tilt. */
-.drop .opening .sky .rider {
-  width: 57%;
-  left: 22%;
-  top: 11%;
-}
 .drop .closing .sky .rider {
   width: 88%;
   left: 6%;

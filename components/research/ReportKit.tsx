@@ -1,5 +1,16 @@
 import React, { useState } from 'react';
+import { PressBox } from '../ui/List';
+import { drawStardust } from './stardust.js';
 import './report-kit.css';
+
+export function Stardust({ dark }: { dark: boolean }) {
+  const ring = React.useRef<HTMLDivElement>(null);
+  React.useEffect(() => {
+    if (ring.current) drawStardust(ring.current, dark);
+  }, [dark]);
+  return <div ref={ring} className="orbit-art" />;
+}
+
 export function Crew({ src, orbit }: { src: string; orbit?: React.ReactNode }) {
   const cleanAlpha = React.useId();
   return (
@@ -50,62 +61,63 @@ export function ReportOpening({
   deck,
   art,
   orbit,
-  chapters,
 }: {
   topic: string;
   title: React.ReactNode;
   deck: string;
   art: string;
   orbit?: React.ReactNode;
-  chapters: string[];
 }) {
+  return (
+    <header className="opening">
+      <div>
+        <div className="date">{topic}</div>
+        <h1>
+          {title}
+          <span>.</span>
+        </h1>
+        <p className="report-lede">{deck}</p>
+      </div>
+      <Crew src={art} orbit={orbit} />
+    </header>
+  );
+}
+
+export function ReportNav({ chapters }: { chapters: string[] }) {
   const [active, set] = useState(0);
   const [hover, preview] = useState<number>();
   const i = hover ?? active;
   return (
-    <>
-      <header className="opening">
-        <div>
-          <div className="date">{topic}</div>
-          <h1>
-            {title}
-            <span>.</span>
-          </h1>
-          <p className="report-lede">{deck}</p>
-        </div>
-        <Crew src={art} orbit={orbit} />
-      </header>
-      <nav
-        aria-label="Report sections"
-        style={
-          {
-            '--step': i,
-            '--column': i % 3,
-            '--row': Math.floor(i / 3),
-            '--count': chapters.length,
-            '--rows': Math.ceil(chapters.length / 3),
-          } as React.CSSProperties
-        }
-        onPointerLeave={() => preview(undefined)}
-        onBlur={() => preview(undefined)}
-      >
-        {chapters.map((n, j) => (
-          <a
-            href={'#' + n.toLowerCase()}
-            key={n}
-            onClick={() => set(j)}
-            onFocus={() => preview(j)}
-            onPointerEnter={() => preview(j)}
-          >
-            <i aria-hidden="true" />
-            {n}
-          </a>
-        ))}
-        <div className="ship" aria-hidden="true">
-          <img src="/assets/research/around-the-corner/pilot.webp" alt="" />
-        </div>
-      </nav>
-    </>
+    <nav
+      aria-label="Report sections"
+      style={
+        {
+          '--step': i,
+          '--column': i % 3,
+          '--row': Math.floor(i / 3),
+          '--count': chapters.length,
+          '--rows': Math.ceil(chapters.length / 3),
+        } as React.CSSProperties
+      }
+      onPointerLeave={() => preview(undefined)}
+      onBlur={() => preview(undefined)}
+    >
+      {chapters.map((n, j) => (
+        <a
+          href={'#' + n.toLowerCase()}
+          key={n}
+          onClick={() => set(j)}
+          onFocus={() => preview(j)}
+          onPointerEnter={() => preview(j)}
+        >
+          <i aria-hidden="true" />
+          {n}
+        </a>
+      ))}
+      <div className="ship" aria-hidden="true">
+        <img src="/assets/research/around-the-corner/pilot.webp" alt="" />
+      </div>
+    </nav>
   );
 }
 export function Finding({
@@ -156,11 +168,11 @@ export function Metrics({
   return (
     <div className="metrics" role="group" aria-label={label}>
       {items.map((m, i) => (
-        <button key={m.label} aria-pressed={i === current} onClick={() => onPick(i)}>
+        <PressBox key={m.label} pressed={i === current} onPress={() => onPick(i)}>
           <span>{m.label}</span>
           <strong>{m.value}</strong>
           <small>{m.note}</small>
-        </button>
+        </PressBox>
       ))}
     </div>
   );
@@ -263,5 +275,5 @@ export function ReportTips() {
       window.removeEventListener('resize', hide);
     };
   }, []);
-  return <div ref={ref} className="report-tip" role="tooltip" hidden />;
+  return <div ref={ref} className="report-tip frame-float" role="tooltip" hidden />;
 }

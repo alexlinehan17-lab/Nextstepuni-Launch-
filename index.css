@@ -125,6 +125,17 @@
   /* Amber reads as a status colour but #F59E0B is 2.15:1 on white — a fill, not
      an ink. Same split as the accent. */
   --warning-text: #96600A;
+  /* Research maps, scales and chart marks */
+  --research-outline: #a9a9a2;
+  --research-dot: #b9b9b2;
+  --research-blue-1: #84b9f3;
+  --research-blue-2: #519ced;
+  --research-blue-3: #2370cd;
+  --research-blue-4: #1757ac;
+  --research-blue-5: #0e3d7e;
+  --research-soft: #f5f5f1;
+  --research-map-background: #f4f4f0;
+
   /* Student dashboard data-visualisation palette. Series colours are stable
      across charts; structural colours stay neutral and theme-aware. */
   --dashboard-series-1: var(--nsu-orange);
@@ -369,6 +380,17 @@
   --ink-primary: #f5f5f5;
   --ink-secondary: #bbbbbb;
   --ink-muted: #9a9a9a;
+  /* Research maps, scales and chart marks */
+  --research-outline: #777773;
+  --research-dot: #686862;
+  --research-blue-1: #1757ac;
+  --research-blue-2: #2370cd;
+  --research-blue-3: #338ced;
+  --research-blue-4: #6aabf1;
+  --research-blue-5: #b6d5f8;
+  --research-soft: #242424;
+  --research-map-background: #252525;
+
   --dashboard-series-2: #72B8B0;
   --dashboard-series-3: #E3AD5B;
   --dashboard-series-4: #A795D0;
