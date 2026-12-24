@@ -252,6 +252,13 @@ const SUBJECTS = {
     figureDir: 'public/exam-figures/jc-home-economics',
     blocked: new Set(),
   },
+  'jc-classics': {
+    title: 'Junior Cycle Classics',
+    specVersion: 'jc-classics-specification',
+    specNote: 'Cards are tagged to the learning outcomes of the Junior Cycle Classics specification.\n * One Common Level paper a sitting: Section A, and one of Section B, Section C (Latin) and Section D (Ancient Greek); every section is carded.',
+    figureDir: 'public/exam-figures/jc-classics',
+    blocked: new Set(),
+  },
   'jc-engineering': {
     title: 'Junior Cycle Engineering',
     specVersion: 'jc-engineering-specification',
@@ -656,7 +663,7 @@ const SUBJECTS = {
      * the legacy paper's own six task types. See ANCIENT_GREEK_STRANDS in
      * deck.ts. */
     specVersion: 'lc-ancient-greek-syllabus',
-    specNote: 'Cards are tagged to the task types of the legacy Leaving Certificate Ancient\n * Greek written paper, which is the paper every sitting in the bank was sat on.\n * Ancient Greek is examined in ONE booklet with no listening test. Its questions\n * print a CHOICE of routes a candidate answers one of — "Answer Section A or\n * Section B" — so a card names the route it was set under, and Question 3\'s two\n * routes are the syllabus\'s two prescribed courses, A World of Heroes and The\n * Intellectual Revolution. Every unseen comprehension card carries the Greek\n * passage, the English summary and the vocabulary the SEC glossed it with, bound\n * to the page of the question paper they were printed on; a card whose ask names\n * a photograph opens the plate page at the back of the same booklet. Translation\n * asks are NOT carded: the scheme prices them by segment, and the segments are\n * the source text — Greek for the unseen passages, English for the composition —\n * and never a model answer.',
+    specNote: 'Cards are tagged to the task types of the legacy Leaving Certificate Ancient\n * Greek written paper, which is the paper every sitting in the bank was sat on.\n * Ancient Greek is examined in ONE booklet with no listening test. Its questions\n * print a CHOICE of routes a candidate answers one of — "Answer Section A or\n * Section B" — so a card names the route it was set under, and Question 3\'s two\n * routes are the syllabus\'s two prescribed courses, A World of Heroes and The\n * Intellectual Revolution. Every unseen comprehension card carries the Greek\n * passage, the English summary and the vocabulary the SEC glossed it with, bound\n * to the page of the question paper they were printed on; a card whose ask names\n * a photograph opens the plate page at the back of the same booklet. Translation\n * cards preserve the priced source units. No model translation is supplied.',
     figureDir: 'public/exam-figures/ancient-greek',
     blocked: new Set(),
   },
@@ -1539,8 +1546,12 @@ function brokenGlyphs(text) {
   // U+01C3 does. The 2024 Ordinary Irish T1 paper closes 'An caitheamh aimsire is
   // fearr liom' (p13, Q10) with the same character. Junior Cycle Irish (T2 and T1)
   // only; every other deck is checked as before.
+  // The 2023 Junior Cycle Classics scheme marks Q21's third sentence "Psȳchē ...
+  // cōnspexit," with y-macron (U+0233), the long vowel Latin texts mark: printed
+  // so in the scheme and drawn as that letter. Junior Cycle Classics only.
   const hits = (text.match(BROKEN) ?? []).filter(ch => !REAL.test(ch) && !(SUBJECT_ID === 'music' && ch === 'ƒ')
-    && !((SUBJECT_ID === 'jc-irish' || SUBJECT_ID === 'jc-irish-t1') && ch === '\u055A'));
+    && !((SUBJECT_ID === 'jc-irish' || SUBJECT_ID === 'jc-irish-t1') && ch === '\u055A')
+    && !(SUBJECT_ID === 'jc-classics' && ch === '\u0233'));
   if (!hits.length) return null;
   const uniq = [...new Set(hits)];
   return `${hits.length} unreadable glyph(s) from a broken font subset, e.g. `

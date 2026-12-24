@@ -574,6 +574,10 @@ JUNIOR_SUBJECTS = {
     # Section B Questions 16-18 with (a)-(c) and (i)-(iv), numbered straight
     # through; the merged walker reads every part (2026: 42 printed parts).
     'jc-business-studies': {'mode': 'merged'},
+    # One Common Level paper in Sections A-D, Questions 1-28 numbered straight
+    # through (Section A Questions 1-6; the student answers one of B 7-12,
+    # C 13-20 Latin, D 21-28 Ancient Greek), with lettered parts and romans.
+    'jc-classics': {'mode': 'merged', 'walker': 'jcl'},
     # One Common Level paper: Section A listening, B reading, C writing,
     # Questions 1-18 numbered straight through; read by the Spanish lane's own
     # walker (census_jc_spanish), which skips white text the page does not
@@ -1050,6 +1054,10 @@ SHORT_ASKS = {
     # lead-in "Answer the following questions on the survey in French." (p19); the field is the whole of the ask.
     ('jc-french', 2026, 'cl', 'Q16(a)'): ('Nom :', 'p19: the survey field "Nom :" under Q16\'s lead-in "Answer the '
                                                   'following questions on the survey in French."'),
+    # Junior Cycle Classics 2026 Q21(b)(i): the paper prints the philosopher's name alone ("Θαλης") beside its numeral,
+    # under Q21(b)'s lead-in "Transliterate into English the following names of Ancient Greek philosophers." (p37).
+    ('jc-classics', 2026, 'cl', 'Q21(b)(i)'): ('Θαλης', 'p37: the name "Θαλης" under Q21(b)\'s lead-in "Transliterate '
+                                                       'into English the following names of Ancient Greek philosophers."'),
     # Junior Cycle French 2025: Q16(a) is the form's field "Âge :" beside an answer box, under "Fill in the
     # following form in French." (p19). Listening Q2(a)-(d) are the names in the first column of a tick table
     # ("Tick the correct box to identify their favourite pastime", p4); Q7(d) prints its (i) and (ii) inside the
@@ -3636,7 +3644,7 @@ def agr_flags(P, S):
         # is what keeps its asks from looking like a reader failure.
         flags.append({'type': 'no-scheme', 'where': f'{P.year} {P.level}',
                       'detail': 'the SEC published no marking scheme for this '
-                                'sitting; every ask on it is excluded'})
+                                'sitting; use question-only cards'})
         return flags
     entries = S.entries()
     paper_keys = {a.key for a in asks}
@@ -4594,6 +4602,25 @@ def census_jc_home_economics(subject, year, level):
     return set(texts), texts, [paper_path(year)], s['total']
 
 
+def census_jc_classics(subject, year, level):
+    """Junior Cycle Classics: the lane's reader, jc_classics_paper.py.
+
+    One Common Level paper a sitting in four sections, Questions 1-28 numbered
+    straight through. The reader keys each printed ask by its question, part
+    letter and numeral, (n, letter, roman) -- 2026: 28 questions, 104 parts,
+    checked by eye against the paper. Every section's asks are counted, the
+    three a candidate chooses between included, and the checksum is the total
+    the paper prints for one candidate (360 in 2026).
+    """
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from jc_classics_paper import paper_path, summary, key   # noqa: E402
+    s = summary(year)
+    texts = {key(leaf): leaf['text'] for leaf in s['leaves']}
+    if len(texts) != len(s['leaves']):
+        raise AssertionError(f'jc-classics {year}: two printed asks share one key')
+    return set(texts), texts, [paper_path(year)], s['total']
+
+
 def census_jc_spanish(subject, year, level):
     """Junior Cycle Spanish: the Spanish lane's reader, jc_spanish_paper.py.
 
@@ -5334,6 +5361,9 @@ def _census_subject(subject):
                 elif cfg.get('walker') == 'jmu':
                     parts, texts, files, jce_total = census_jc_music(
                         subject, year, level)
+                elif cfg.get('walker') == 'jcl':
+                    parts, texts, files, jce_total = census_jc_classics(
+                        subject, year, level)
                 elif cfg.get('walker') == 'jcwt':
                     parts, texts, files, jce_total = census_jc_wood_technology(
                         subject, year, level)
@@ -5538,7 +5568,7 @@ def _census_subject(subject):
             elif cfg.get('walker') == 're':
                 total = re_cover_marks(files[0])
                 marks = {(None, 0): total} if total else {}
-            elif cfg.get('walker') in ('jce', 'jci', 'ji1', 'jch', 'jfr', 'jhe', 'jge', 'jes', 'jit', 'jcg', 'jcgr', 'jmu', 'jcwt'):
+            elif cfg.get('walker') in ('jce', 'jci', 'ji1', 'jch', 'jfr', 'jhe', 'jge', 'jes', 'jit', 'jcg', 'jcgr', 'jmu', 'jcl', 'jcwt'):
                 marks = {(None, 0): jce_total}
             elif subject == 'physics' and year == 2022:
                 # Both official 2022 papers print Section B as 224 marks and

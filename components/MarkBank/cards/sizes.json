@@ -109,7 +109,7 @@
   "ordinary": 398
  },
  "latin": {
-  "higher": 149,
+  "higher": 211,
   "ordinary": 82
  },
  "polish": {
@@ -141,8 +141,8 @@
   "higher": 155
  },
  "ancient-greek": {
-  "higher": 370,
-  "ordinary": 35
+  "higher": 500,
+  "ordinary": 253
  },
  "modern-greek": {
   "higher": 142
@@ -275,5 +275,8 @@
  },
  "jc-jewish-studies": {
   "common": 79
+ },
+ "jc-classics": {
+  "common": 352
  }
 }

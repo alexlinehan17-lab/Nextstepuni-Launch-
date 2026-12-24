@@ -196,6 +196,7 @@ class AgrScheme:
         a line holding one bare number and nothing else.
         """
         out = []
+        self.regions = []
         for pno in range(len(self._doc)):
             page = self._doc[pno]
             lines = []
@@ -210,17 +211,18 @@ class AgrScheme:
                     if not text.strip():
                         continue
                     x0, y0, _, y1 = line['bbox']
-                    lines.append(((y0 + y1) / 2, x0, text))
+                    lines.append(((y0 + y1) / 2, x0, text, y0, y1))
             rows, anchor = [], None
-            for y, x, text in sorted(lines):
+            for y, x, text, top, bottom in sorted(lines):
                 if anchor is None or y - anchor > ROW_BAND:
                     rows.append([])
                     anchor = y
-                rows[-1].append((x, text))
+                rows[-1].append((x, text, top, bottom))
             for row in rows:
-                text = _clean(' '.join(t for _, t in sorted(row)))
+                text = _clean(' '.join(t for _, t, *_ in sorted(row)))
                 if text:
                     out.append((pno + 1, text))
+                    self.regions.append((min(r[2] for r in row), max(r[3] for r in row)))
         fixes = MISPRINTS.get((self.year, self.level), [])
         if fixes:
             done = set()

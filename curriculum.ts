@@ -14479,42 +14479,264 @@ export const CURRICULUM: CurriculumSubject[] = [
     ],
     "strands": [
       {
-        "id": "jc-classics-0",
-        "name": "Section A — Myth and Daily Life",
+        "id": "jc-classics-4",
+        "name": "Myth",
         "subtopics": [
           {
-            "id": "jc-classics-0-0",
-            "name": "Myth & daily life in Greece and Rome"
+            "id": "jc-classics-4-1",
+            "name": "A visual representation of a myth’s theme, motif or message"
+          },
+          {
+            "id": "jc-classics-4-2",
+            "name": "How gods, goddesses, heroes and heroines are represented in visual sources"
+          },
+          {
+            "id": "jc-classics-4-3",
+            "name": "Storytelling techniques: plot and character development in myths"
+          },
+          {
+            "id": "jc-classics-4-4",
+            "name": "Retelling myths in your own words"
+          },
+          {
+            "id": "jc-classics-4-5",
+            "name": "Creating a myth or story with classmates"
+          },
+          {
+            "id": "jc-classics-4-6",
+            "name": "Motifs, themes, values and messages of myths"
+          },
+          {
+            "id": "jc-classics-4-7",
+            "name": "Attitudes to gender and sexual norms that myths reflect"
+          },
+          {
+            "id": "jc-classics-4-8",
+            "name": "Central moments in myths: characters’ decisions and actions"
+          },
+          {
+            "id": "jc-classics-4-9",
+            "name": "Different versions of myths and the reasons for them"
+          },
+          {
+            "id": "jc-classics-4-10",
+            "name": "Expressions from Greek and Roman myths (Achilles heel, Pandora’s box)"
           }
         ]
       },
       {
-        "id": "jc-classics-1",
-        "name": "Section B — The World of Achilles, Rome",
+        "id": "jc-classics-5",
+        "name": "Daily life",
         "subtopics": [
           {
-            "id": "jc-classics-1-0",
-            "name": "The World of Achilles & Rome (classical studies)"
+            "id": "jc-classics-5-1",
+            "name": "A young person’s daily life in the ancient world compared with today"
+          },
+          {
+            "id": "jc-classics-5-2",
+            "name": "What archaeological and visual evidence shows about daily life"
+          },
+          {
+            "id": "jc-classics-5-3",
+            "name": "The Greek or Roman home and the functions of its rooms"
+          },
+          {
+            "id": "jc-classics-5-4",
+            "name": "Occupations in the ancient world"
+          },
+          {
+            "id": "jc-classics-5-5",
+            "name": "Social status: male and female, citizen and non-citizen, free and slave, wealthy and poor"
+          },
+          {
+            "id": "jc-classics-5-6",
+            "name": "Religious beliefs, practices and daily rituals"
+          },
+          {
+            "id": "jc-classics-5-7",
+            "name": "Rules, duties and relationships in Greek, Roman and modern households"
+          },
+          {
+            "id": "jc-classics-5-8",
+            "name": "Recreating daily life: dining, playing, praying, events, school"
+          },
+          {
+            "id": "jc-classics-5-9",
+            "name": "Gods and humans in myths against the norms of daily life"
+          },
+          {
+            "id": "jc-classics-5-10",
+            "name": "Greek and Latin terms of daily life and their modern derivations"
           }
         ]
       },
       {
-        "id": "jc-classics-2",
-        "name": "Section C — Latin",
+        "id": "jc-classics-6",
+        "name": "The world of Achilles",
         "subtopics": [
           {
-            "id": "jc-classics-2-0",
-            "name": "Latin — classical language & comprehension"
+            "id": "jc-classics-6-1",
+            "name": "The mythological background to the Trojan War"
+          },
+          {
+            "id": "jc-classics-6-2",
+            "name": "Poetic devices of epic: epithets, similes, digressions, repetition"
+          },
+          {
+            "id": "jc-classics-6-3",
+            "name": "Key sites of the Iliad and its historical background"
+          },
+          {
+            "id": "jc-classics-6-4",
+            "name": "Key characters in the Iliad"
+          },
+          {
+            "id": "jc-classics-6-5",
+            "name": "Characters from the Iliad in visual sources"
+          },
+          {
+            "id": "jc-classics-6-6",
+            "name": "Heroes compared with the non-combatants of the Trojan War"
+          },
+          {
+            "id": "jc-classics-6-7",
+            "name": "Achilles’ decisions and actions compared with other heroes"
+          },
+          {
+            "id": "jc-classics-6-8",
+            "name": "Greek concepts of Homeric epic: timé, kleos, aidós, areté, pathos"
+          },
+          {
+            "id": "jc-classics-6-9",
+            "name": "Gods, goddesses and mortals in the Iliad"
+          },
+          {
+            "id": "jc-classics-6-10",
+            "name": "The Homeric code of honour and modern heroes"
+          },
+          {
+            "id": "jc-classics-6-11",
+            "name": "Other ancient sources on anger and the Iliad"
           }
         ]
       },
       {
-        "id": "jc-classics-3",
-        "name": "Section D — Ancient Greek",
+        "id": "jc-classics-7",
+        "name": "Rome, centre of an empire",
         "subtopics": [
           {
-            "id": "jc-classics-3-0",
-            "name": "Ancient Greek — classical language & comprehension"
+            "id": "jc-classics-7-1",
+            "name": "Types of Roman public architecture"
+          },
+          {
+            "id": "jc-classics-7-2",
+            "name": "Functions and uses of Roman buildings, structures and public spaces"
+          },
+          {
+            "id": "jc-classics-7-3",
+            "name": "Events and activities at Roman buildings and public spaces"
+          },
+          {
+            "id": "jc-classics-7-4",
+            "name": "Representing a favourite Roman building, structure or site"
+          },
+          {
+            "id": "jc-classics-7-5",
+            "name": "Terms of Roman architecture: thermae, portico, capital, aqueduct, dome"
+          },
+          {
+            "id": "jc-classics-7-6",
+            "name": "Roman history, society and public life through its buildings and spaces"
+          },
+          {
+            "id": "jc-classics-7-7",
+            "name": "The figures who commissioned Roman buildings: careers and political goals"
+          },
+          {
+            "id": "jc-classics-7-8",
+            "name": "Comparing a building in your area with a building in Rome"
+          },
+          {
+            "id": "jc-classics-7-9",
+            "name": "The usefulness and limitations of historical sources"
+          }
+        ]
+      },
+      {
+        "id": "jc-classics-8",
+        "name": "Classical language",
+        "subtopics": [
+          {
+            "id": "jc-classics-8-1",
+            "name": "Meaning of frequently-used words and phrases"
+          },
+          {
+            "id": "jc-classics-8-2",
+            "name": "The general sense of a text"
+          },
+          {
+            "id": "jc-classics-8-3",
+            "name": "Specific information in a text"
+          },
+          {
+            "id": "jc-classics-8-4",
+            "name": "Discussing original literary texts"
+          },
+          {
+            "id": "jc-classics-8-5",
+            "name": "Translating sentences and passages"
+          },
+          {
+            "id": "jc-classics-8-6",
+            "name": "Pronouncing words and sentences"
+          },
+          {
+            "id": "jc-classics-8-7",
+            "name": "Recognising words and phrases in listening"
+          },
+          {
+            "id": "jc-classics-8-8",
+            "name": "Vocabulary and grammar: writing, completing and transforming sentences"
+          },
+          {
+            "id": "jc-classics-8-9",
+            "name": "What the language shows about the roles, conventions and values of daily life"
+          },
+          {
+            "id": "jc-classics-8-10",
+            "name": "Language resources across a range of media"
+          },
+          {
+            "id": "jc-classics-8-11",
+            "name": "Language patterns: word types, inflection, grammatical function, word order"
+          },
+          {
+            "id": "jc-classics-8-12",
+            "name": "Explaining the reasoning behind an interpretation"
+          },
+          {
+            "id": "jc-classics-8-13",
+            "name": "Deducing unfamiliar words from known words and context"
+          },
+          {
+            "id": "jc-classics-8-14",
+            "name": "How word choice, syntax and grammar vary with genre, purpose and time"
+          },
+          {
+            "id": "jc-classics-8-15",
+            "name": "Comparing the language with other languages"
+          },
+          {
+            "id": "jc-classics-8-16",
+            "name": "Etymology: modern words derived from Latin or Ancient Greek"
+          },
+          {
+            "id": "jc-classics-8-17",
+            "name": "Monitoring language confidence and learning strategies"
+          },
+          {
+            "id": "jc-classics-8-18",
+            "name": "Creating language learning resources with classmates"
           }
         ]
       }

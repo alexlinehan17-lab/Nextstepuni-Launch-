@@ -30,11 +30,11 @@
     "refsHash": "fa2d8993a6e34b69"
   },
   "ancient-greek": {
-    "cards": 405,
-    "contentHash": "a1ab513b2cd874a1",
+    "cards": 753,
+    "contentHash": "da151586523b1d44",
     "coveragePct": 100.0,
-    "covered": 408,
-    "excluded": 350,
+    "covered": 758,
+    "excluded": 0,
     "leaves": 758,
     "open": 0,
     "orphans": 0,
@@ -42,7 +42,7 @@
       "count": 27,
       "hash": "211caedff97f5a80"
     },
-    "refsHash": "209b4846abcd3a0f"
+    "refsHash": "75509c30aaca175e"
   },
   "applied-maths": {
     "cards": 1581,
@@ -527,6 +527,21 @@
     },
     "refsHash": "4ffd36c271d2ab8c"
   },
+  "jc-classics": {
+    "cards": 352,
+    "contentHash": "8494777fab7ba9c4",
+    "coveragePct": 100.0,
+    "covered": 514,
+    "excluded": 0,
+    "leaves": 514,
+    "open": 0,
+    "orphans": 0,
+    "papers": {
+      "count": 5,
+      "hash": "26b19a582e98255b"
+    },
+    "refsHash": "080ee53357d7cb8f"
+  },
   "jc-engineering": {
     "cards": 252,
     "contentHash": "889eb46da603c172",
@@ -798,19 +813,19 @@
     "refsHash": "e676a44d8c9193a8"
   },
   "latin": {
-    "cards": 231,
-    "contentHash": "1824b58aa2fa3d6a",
-    "coveragePct": 27.0,
-    "covered": 241,
-    "excluded": 87,
+    "cards": 293,
+    "contentHash": "48139e4fceb20428",
+    "coveragePct": 30.4,
+    "covered": 305,
+    "excluded": 64,
     "leaves": 1213,
-    "open": 885,
+    "open": 844,
     "orphans": 0,
     "papers": {
       "count": 30,
       "hash": "a0c2528352166fcb"
     },
-    "refsHash": "1068c61a33369766"
+    "refsHash": "460c85a6923c6235"
   },
   "latvian": {
     "cards": 167,

@@ -403,7 +403,7 @@ export default defineConfig(() => {
               // registry; on their own they keep exam-topic-data under the 3 MiB
               // precache ceiling instead of silently dropping it from the cache.
               // The single model: one small eager heading manifest, and one lazy chunk per subject's filing.
-              const atlasModel = id.match(/\/data\/atlasModel\/([a-z-]+)\.json$/);
+              const atlasModel = id.match(/\/data\/atlasModel\/([a-z0-9-]+)\.json$/);
               if (atlasModel) return atlasModel[1] === 'headings' ? 'atlas-model-headings' : `atlas-asks-${atlasModel[1]}`;
               if (id.includes('/data/examTopics/french-')) return 'exam-topic-french';
               if (id.includes('/data/examTopics/')) return 'exam-topic-data';
