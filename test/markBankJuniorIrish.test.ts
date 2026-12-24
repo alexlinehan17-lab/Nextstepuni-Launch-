@@ -100,7 +100,7 @@ describe('Junior Cycle Irish', () => {
         .map(part => `${year} ${level.toUpperCase()} Q${part[0]}(${part[1]})`));
       expect(listening.reduce((sum, card) => sum + Number(card.totalMarks), 0), level).toBe(marks);
       for (const card of listening) {
-        const audio = card.audioMaterial as Record<string, string>;
+        const audio = card.audioMaterial as NonNullable<Card['audioMaterial']>;
         expect(audio.secFileid, card.id).toBe('JC001ZLP017IV.mp3');
         expect(audio.canonicalUrl, card.id).toBe(`https://www.examinations.ie/archive/exampapers/${year}/JC001ZLP017IV.mp3`);
         expect(audio.label, card.id).toMatch(question(card) === 3 ? /^Ceist 3 · Mír [12]$/ : /^Ceist [12]$/);
