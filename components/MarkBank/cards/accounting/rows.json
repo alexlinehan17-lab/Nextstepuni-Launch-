@@ -674,7 +674,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "as a result of wear and tear, passage of time, obsolescence or extraction",
+     "text": "(i) Depreciation is the measure of the wearing away or loss in value of a fixed asset as a result of wear and tear, passage of time, obsolescence or extraction",
      "marks": 4,
      "page": 10
     }
@@ -1451,7 +1451,7 @@
     },
     {
      "id": "r10",
-     "text": "incorporating a restocking charge.",
+     "text": "Being recording of return of motor vehicle and credit note, incorporating a restocking charge.",
      "marks": 1,
      "page": 19
     },
@@ -1526,7 +1526,7 @@
     },
     {
      "id": "r21",
-     "text": "to creditors and motor vehicles account.",
+     "text": "Being cash payments for repairs credited in error to creditors and motor vehicles account.",
      "marks": 1,
      "page": 19
     },
@@ -1553,7 +1553,7 @@
     },
     {
      "id": "r25",
-     "text": "current year and three months rent prepaid.",
+     "text": "Being private funds used to pay twelve months rent for the current year and three months rent prepaid.",
      "marks": 1,
      "page": 19
     }
@@ -1644,7 +1644,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "different amount on the credit side of another ledger account.",
+     "text": "Entering one amount on the debit side of one ledger account and entering a different amount on the credit side of another ledger account.",
      "marks": 4,
      "page": 20
     },
@@ -3240,13 +3240,14 @@
    ]
   },
   "acc-2010-ol-q5(a)(v)-and-5(c)": {
-   "how": "partition",
+   "how": "span",
    "rows": [
     {
      "id": "r1",
-     "text": "Reserves. (ii) Interest Paid: This is the extra money paid back to the lender for the use of money borrowed from a Bank.",
+     "text": ": 1",
      "marks": 10,
-     "page": 9
+     "page": 9,
+     "figure": "1"
     }
    ]
   },
@@ -3266,7 +3267,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "This the extra money paid back the lender for the use money borrowed from Bank.",
+     "text": "This is the extra money paid back to the lender for the use of money borrowed from a Bank.",
      "marks": 10,
      "page": 9
     }
@@ -3277,7 +3278,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "time. A business will decide on a suitable %.",
+     "text": "This is the loss in value of a Fixed Asset during the year because of usage or the passage of time. A business will decide on a suitable %.",
      "marks": 10,
      "page": 9
     }
@@ -4784,7 +4785,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "in the accounts and a note should show the nature of the loss.",
+     "text": "When a Contingent Liability is probable, the estimated amount should be provided for in the accounts and a note should show the nature of the loss.",
      "marks": 4,
      "page": 9
     }
@@ -4996,31 +4997,31 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Return on Capital Employed",
+     "text": "Return on Capital Employed The company is profitable but less profitable in 2010 than in 2009. The ROCE has disimproved from 8.1% to 7.0%. This is less than the 8% interest to be charged on the loan. Why borrow/ loan at 8% if the return is only 7%.",
      "marks": 7,
      "page": 12
     },
     {
      "id": "r2",
-     "text": "Liquidity",
+     "text": "Liquidity The acid test ratio of 0.43 to 1 is very poor. It has worsened from 0.7 to 1 since 2009. Sully plc has a serious liquidity problem. It has only 43c of liquid assets available for each €1 owed. The Liquidity problem will worsen if loan is granted. The company will/may not be able to pay extra interest",
      "marks": 7,
      "page": 12
     },
     {
      "id": "r3",
-     "text": "Gearing The company is lowly geared but gearing has become less favourable after rising from 32% to 36.45%. The gearing will get worse with a further loan of €400,000. The gearing with the loan will be",
+     "text": "Gearing The company is lowly geared but gearing has become less favourable after rising from 32% to 36.45%. The gearing will get worse with a further loan of €400,000. The gearing with the loan will be 56%. The Interest Cover has disimproved from 5 times in 2009 to 3.3 times in 2010. This cover will get much worse if a loan of €400,000 is granted",
      "marks": 6,
      "page": 13
     },
     {
      "id": "r4",
-     "text": "Security The Fixed Assets are valued at cost at €942,800 but one should question the depreciation policy to ascertain the real value of the tangible assets. One should also question the value of intangible assets",
+     "text": "Security The Fixed Assets are valued at cost at €942,800 but one should question the depreciation policy to ascertain the real value of the tangible assets. One should also question the value of intangible assets The Investments have a market value of €90,000 but cost €150,800. Already €240,000 is committed to securing debenture. The balance sheet value of tangible fixed assets is €642,000 leaving €402,000 after security committed to debentures. The security is not adequate.",
      "marks": 6,
      "page": 13
     },
     {
      "id": "r5",
-     "text": "Dividend Cover/policy",
+     "text": "Dividend Cover/policy The Dividend Cover is 1.6 times. This has worsened from 1.9 times in 2009. The Dividend Cover is low. Not enough of earnings are retained. This would jeopardise the repayment of the loan.",
      "marks": 5,
      "page": 13
     },
@@ -5397,7 +5398,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(d) (ii) Yes I would advise the treasurer to go ahead and install the floodlights. The improved facilities would allow longer use of club courts resulting in added income from usage. This could enable the club to increase its membership and thereby increase the annual surplus of income as well as greater usage of restaurant and bar. The club is in a strong financial position: It has a surplus of income over expenditure of €34,894 in the current year. At this rate of surplus enough funds would be generated in little over two years.",
+     "text": "(d) (ii) Yes I would advise the treasurer to go ahead and install the floodlights. The improved facilities would allow longer use of club courts resulting in added income from usage. This could enable the club to increase its membership and thereby increase the annual surplus of income as well as greater usage of restaurant and bar. The club is in a strong financial position: It has a surplus of income over expenditure of €34,894 in the current year. At this rate of surplus enough funds would be generated in little over two years. The club has increased its bank balance to €45,180 after paying off a loan of €30,000 during the year. [includes levy €20,000] To fund the expenditure of €70,000 the club could use the cash balance of €45,180, the prize bonds of €4,400 and withdraw €20,420 from the investment fund. The club should avoid using any of the funds raised through the levy as this is more than likely earmarked for other purposes and these funds may be needed for future capital expenditure. Funds available without Reserve Fund Investments 50,000 Prize bonds 4,400 Bank balance 45,180 Less Levy (40,000) Net available 59,580 Borrow the remainder in the short term as the club is capable of paying back quickly through its regular income sources.",
      "marks": 9,
      "page": 16
     }
@@ -7083,7 +7084,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "in full during the years 2017/2018. They carry a fixed annual rate of interest of 6%.",
+     "text": "(b) (i) 6% Debentures (2017/2018) - Debentures are long term loans. They will be repaid in full during the years 2017/2018. They carry a fixed annual rate of interest of 6%.",
      "marks": 10,
      "page": 10
     }
@@ -7094,7 +7095,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Examples are patents and goodwill.",
+     "text": "(ii) Intangible Assets - These are assets that have real value but we cannot see. Examples are patents and goodwill.",
      "marks": 10,
      "page": 10
     }
@@ -7105,7 +7106,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "and the Issued Share Capital.",
+     "text": "(iii) Ordinary Dividend - The part of the net profit paid out to the Ordinary Shareholders. They are paid after the preference shareholders. The rate is decided by the Directors and is a % of the Issued Share Capital.",
      "marks": 10,
      "page": 10
     }
@@ -7116,20 +7117,21 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Issued Share Capital plus reserves plus long-term liabilities.",
+     "text": "(iv) Capital Employed This is the total amount invested in the business. It is made up of Issued Share Capital plus reserves plus long-term liabilities.",
      "marks": 10,
      "page": 10
     }
    ]
   },
   "acc-2011-ol-q5(c)": {
-   "how": "partition",
+   "how": "span",
    "rows": [
     {
      "id": "r1",
-     "text": "in full during the years 2017/2018. They carry a fixed annual rate of interest of 6%. (ii) Intangible Assets - These are assets that have real value but we cannot see.",
+     "text": "(c) (i) Acid Test Ratio – (210,000 – 64,000) : 83,000 1.76: 1 (ii) This ratio tells us that for every €1 they owe they have liquid assets of €1.76. This is better than the recommended ratio of 1 : 1.",
      "marks": 10,
-     "page": 10
+     "page": 10,
+     "block": true
     }
    ]
   },
@@ -8415,7 +8417,7 @@
     },
     {
      "id": "r6",
-     "text": "and creditors account. (iii)",
+     "text": "Being correction of incorrect entries in purchases returns and creditors account.",
      "marks": 1,
      "page": 7
     },
@@ -8442,7 +8444,7 @@
     },
     {
      "id": "r10",
-     "text": "a debt owed to a creditor of O’Connell’s business.",
+     "text": "Being private debt owed to O’Connell offset against a debt owed to a creditor of O’Connell’s business.",
      "marks": 1,
      "page": 7
     },
@@ -8524,10 +8526,9 @@
     },
     {
      "id": "r22",
-     "text": "account and 290",
+     "text": "Being sales returns 920 entered in error as 20 in equipment account and 290 in purchases account.",
      "marks": 1,
-     "page": 7,
-     "figure": "290"
+     "page": 7
     }
    ]
   },
@@ -11012,7 +11013,7 @@
     },
     {
      "id": "r3",
-     "text": "purchases book.",
+     "text": "Being correction of an error under posting the purchases book.",
      "marks": 1,
      "page": 7
     },
@@ -11032,7 +11033,7 @@
     },
     {
      "id": "r6",
-     "text": "posted to the ledger.",
+     "text": "Being correction of an error of omission: wages not posted to the ledger.",
      "marks": 1,
      "page": 7
     },
@@ -11052,7 +11053,7 @@
     },
     {
      "id": "r9",
-     "text": "instead of Aoife O’Brien.",
+     "text": "Being correction of sales debited to Ellen O’Brien instead of Aoife O’Brien.",
      "marks": 1,
      "page": 7
     },
@@ -11072,7 +11073,7 @@
     },
     {
      "id": "r12",
-     "text": "entered in the books.",
+     "text": "Being correction of error, good taken by owner not entered in the books.",
      "marks": 1,
      "page": 7
     },
@@ -11092,7 +11093,7 @@
     },
     {
      "id": "r15",
-     "text": "returns book.",
+     "text": "Being correction of error of under totting of sales returns book.",
      "marks": 1,
      "page": 7
     }
@@ -11387,7 +11388,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "borrowed from a bank. It is the cost of borrowing money.",
+     "text": "(i) Interest Paid: This is the extra money paid back to the lender for the use of money borrowed from a bank. It is the cost of borrowing money.",
      "marks": 10,
      "page": 9
     }
@@ -11398,7 +11399,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "full during the years They carry fixed annual rate interest",
+     "text": "(ii) 5% Debentures (2018/2019): Debentures are long-term loans. They will be repaid in full during the years 2018/2019. They carry a fixed annual rate of interest of 5% .",
      "marks": 10,
      "page": 9
     }
@@ -11409,7 +11410,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Assets are made cash, bank and debtors. current assets less closing stock.",
+     "text": "(iii) Liquid Assets: These are current assets that can be turned into cash quickly. Liquid Assets are made up of cash, bank and debtors. It is current assets less closing stock.",
      "marks": 10,
      "page": 9
     }
@@ -12016,7 +12017,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "e.g. raw materials.",
+     "text": "(g) Variable Cost is a cost that varies with the number of units produced e.g. raw materials.",
      "marks": 8,
      "page": 13
     }
@@ -12325,7 +12326,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "meet sales demand and satisfy stock requirements.",
+     "text": "(f) A Production Budget tells us the number of units of a product that should be made in order to meet sales demand and satisfy stock requirements.",
      "marks": 6,
      "page": 14
     }
@@ -13326,7 +13327,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(ii)",
+     "text": "(ii) The proposed levy would raise €150,000 over the next 5 years [200 x 150 x 5] The club has funds amounting to: Investments 30,000 Building society 28,000 Cash 4,310 As a member I would make the case: The proposed levy of €200 [120 +80] amounts to 66% of the annual subscription. An increased levy would discourage new members and perhaps cause a drop in membership. The club is capable of generating enough income from within as it has a surplus of income amounting to €69,099 and it is financially sound as it has a cash balance of €4,310, building society investment of €28,000 and 4% government investments €30,000 totalling €62,310. Although a sizeable proportion of the surplus is provided by sponsorship of €73,000 and it cannot be guaranteed in future years it should be noted that this figure is well below the non-recurring capital amounts paid during the year i.e. equipment €41,000 and loan €44,800 amounting to €85,800. The club should use the cash and investments totalling €62,310 and borrow the remainder of €90,000 approx or continue with current levy of €80 for 5 years plus use current funds and borrow €28,000 approx. The improved facilities could: Increase the rent earned from the arena Increase membership Encourage increased advertising income",
      "marks": 7,
      "page": 10
     }
@@ -13403,13 +13404,13 @@
     },
     {
      "id": "r2",
-     "text": "Market price/value of shares The share price is on a downward slide. The trend is negative. The shares can be purchased at 80c. This is below the market price of 85c and further below market price in 2011 of 90c. This is a worrying trend and should not be ignored. It indicates a lack of confidence by the stock market. The purchase price may seem good value but one should be cautious and question why such a large block of the shares is available. By purchasing 200,000 shares a shareholder would own 36% of the company and may well have to bid for the remaining 64% of the shares",
+     "text": "Market price/value of shares The share price is on a downward slide. The trend is negative. The shares can be purchased at 80c. This is below the market price of 85c and further below market price in 2011 of 90c. This is a worrying trend and should not be ignored. It indicates a lack of confidence by the stock market. The purchase price may seem good value but one should be cautious and question why such a large block of the shares is available. By purchasing 200,000 shares a shareholder would own 36% of the company and may well have to bid for the remaining 64% of the shares Price earnings ratio is 18 years and in 2011 it was 16.4 years. This is not very appealing if one is seeking a quick return on investment.",
      "marks": 8,
      "page": 12
     },
     {
      "id": "r3",
-     "text": "Dividend Policy",
+     "text": "Dividend Policy The dividend yield was 4.28% in 2012 but was 5.22% in 2011. The dividend cover in 2012 was 1.3 times and in 2011 was 1.17 times. Although the dividend per share has been reduced from 4.7c in 2011 to 3.64c in 2012, Dantzig plc is paying out too much of profits in dividends. In the short-term the interest on borrowings of €160,000 would amount to €12,800. The income available from dividends is €7,280. This annual shortfall of €5,620 would have to be funded by the purchaser. The real return to ordinary shareholders would be 5.56% compared to 8% interest on borrowed money.",
      "marks": 8,
      "page": 12
     },
@@ -13421,13 +13422,13 @@
     },
     {
      "id": "r5",
-     "text": "Liquidity",
+     "text": "Liquidity The company has a liquidity problem. The quick ratio in 2011 was 0.85 to 1 but this deteriorated to 0.75 to 1 in 2012. The company has only 75c available to pay every €1 owed in the short term. The deterioration of the ratio indicates a difficulty in paying debts and possible future interest. This would be a worry for both current shareholders and purchaser as it could result in the company becoming unable to pay interest and dividends even though it had made a profit.",
      "marks": 6,
      "page": 12
     },
     {
      "id": "r6",
-     "text": "Gearing Dantzig plc is a low geared company. Its gearing is 34.24%. Its gearing in 2011 was 30%. This is a worsening situation as the gearing has risen by 4.24% and gives more control to outside investors. If this trend continues they could be at risk from outside investors. However, at the moment, there is little risk from outside investors. The interest cover is 2.94 times and this shows that the company has the ability to meet its interest",
+     "text": "Gearing Dantzig plc is a low geared company. Its gearing is 34.24%. Its gearing in 2011 was 30%. This is a worsening situation as the gearing has risen by 4.24% and gives more control to outside investors. If this trend continues they could be at risk from outside investors. However, at the moment, there is little risk from outside investors. The interest cover is 2.94 times and this shows that the company has the ability to meet its interest charges. However the cover has dropped from 4 times in 2011 and this reveals that the profit has dropped from €64,000 in 2011 or by 26.6%. If this trend continues there is a risk that the company will not be able to meet its interest charges.",
      "marks": 6,
      "page": 13
     },
@@ -15522,7 +15523,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "decided by the directors and is a % of the Issued Ordinary share Capital.",
+     "text": "(i) Ordinary dividend: Part of net profit paid out to ordinary shareholders. It is decided by the directors and is a % of the Issued Ordinary share Capital.",
      "marks": 10,
      "page": 10
     }
@@ -15533,7 +15534,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Examples are patents or goodwill.",
+     "text": "(ii) Intangible Assets: These are assets that have real value but cannot be seen. Examples are patents or goodwill.",
      "marks": 10,
      "page": 10
     }
@@ -15544,7 +15545,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "of getting the goods from the sellers premises to his/hers own place of business.",
+     "text": "(iii) Carriage Inwards: This is the amount of money the buyer has to pay for the cost of getting the goods from the sellers premises to his/hers own place of business.",
      "marks": 10,
      "page": 10
     }
@@ -15555,7 +15556,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "wear and tear or the passage of time. .",
+     "text": "(iv) Depreciation: This is the loss in value of a Fixed Asset during the year due to wear and tear or the passage of time. .",
      "marks": 10,
      "page": 10
     }
@@ -16919,7 +16920,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(i) Doyle plc has generated €59,000 [€244,000 - €185,000] more cash inflow during the year because:",
+     "text": "(i) Doyle plc has generated €59,000 [€244,000 - €185,000] more cash inflow during the year because: Depreciation €60,000 and loss on sale of machinery €25,000 reduce profit but had no affect on cash inflow. An increase in creditors during the year increases cash inflow by €5,000 but has nil affect on profit. The increase in debtors and stock during the year of €8,000 and €23,000 respectively also contributed to a reduction in net cash inflow but have no effect on profits.",
      "marks": 6,
      "page": 8
     }
@@ -17294,7 +17295,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Profitability",
+     "text": "Profitability The company is profitable but less profitable in 2013 than in 2012. The ROCE has disimproved from 10.1% to 8.21%. This is less than the interest of 9% to be charged on the loan. The manager would have to question why the company would borrow at 9% if the ROCE in the company was only 8.21%.",
      "marks": 6,
      "page": 13
     },
@@ -17306,19 +17307,19 @@
     },
     {
      "id": "r3",
-     "text": "Gearing The company is just above the neutral gearing point at 50.5% [1.02 to 1] and now can be termed highly geared. This gearing has become less favourable after rising from 48% to 50.5%. The gearing will get worse if a loan of €350,000 is given. The gearing with the loan would rise to 65.67% [1.91 to 1].",
+     "text": "Gearing The company is just above the neutral gearing point at 50.5% [1.02 to 1] and now can be termed highly geared. This gearing has become less favourable after rising from 48% to 50.5%. The gearing will get worse if a loan of €350,000 is given. The gearing with the loan would rise to 65.67% [1.91 to 1]. The interest cover has disimproved from 4 times to 3.61 times. This cover will get much worse if a loan of €350,000 is given.",
      "marks": 6,
      "page": 13
     },
     {
      "id": "r4",
-     "text": "Security The fixed assets are valued at cost €790,000 but one should question the depreciation policy to ascertain the real value of the tangible assets. One should also question the value of the intangible assets. The",
+     "text": "Security The fixed assets are valued at cost €790,000 but one should question the depreciation policy to ascertain the real value of the tangible assets. One should also question the value of the intangible assets. The investments have a market value of €200,000 but cost €210,000. Already, €300,000 is committed to securing the debentures. The balance sheet value of tangible fixed assets is €480,000 leaving €180,000 after security committed to debentures. The security is not adequate.",
      "marks": 6,
      "page": 13
     },
     {
      "id": "r5",
-     "text": "Dividend Cover/Policy",
+     "text": "Dividend Cover/Policy The dividend cover is 1.2 times. This has worsened from 1.25 times in 2012. The dividend cover is low and will get worse. Not enough of the company’s earnings are being retained. This would jeopardise repayment of the loan.",
      "marks": 5,
      "page": 13
     },
@@ -17347,7 +17348,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "ratio is a good indicator of liquidity as it includes only liquid assets i.e. cash and debtors. Solvency is the ability of a company to pay all of its debts as they fall due for payment (long term). Solvency is the most important indicator of a business’s ability to survive in the long term. A business is solvent if its total assets exceed its outside liabilities. Debt to equity or total debt to total assets are good",
+     "text": "(c) Liquidity and Solvency Liquidity measures the ability of the company to pay its short term debts as they fall due. The acid test ratio is a good indicator of liquidity as it includes only liquid assets i.e. cash and debtors. Solvency is the ability of a company to pay all of its debts as they fall due for payment (long term). Solvency is the most important indicator of a business’s ability to survive in the long term. A business is solvent if its total assets exceed its outside liabilities. Debt to equity or total debt to total assets are good",
      "marks": 5,
      "page": 13
     },
@@ -17830,7 +17831,7 @@
     },
     {
      "id": "r7",
-     "text": "final payment of debt",
+     "text": "Being recording of dishonoured cheque received by Cagney and the payment 10 cent in the €1 as a first and final payment of debt",
      "marks": 1,
      "page": 16
     },
@@ -17857,7 +17858,7 @@
     },
     {
      "id": "r11",
-     "text": "incorporating a restocking charge.",
+     "text": "Being recording of return of goods and credit note incorporating a restocking charge.",
      "marks": 1,
      "page": 16
     },
@@ -17884,7 +17885,7 @@
     },
     {
      "id": "r15",
-     "text": "rent for the current year and three months rent prepaid.",
+     "text": "Being recording of private funds used to pay twelve months rent for the current year and three months rent prepaid.",
      "marks": 1,
      "page": 16
     },
@@ -17918,7 +17919,7 @@
     },
     {
      "id": "r20",
-     "text": "purpose of clearing a debt and payment of commission",
+     "text": "Being recording of capital introduced used for the purpose of clearing a debt and payment of commission",
      "marks": 1,
      "page": 16
     },
@@ -17966,7 +17967,7 @@
     },
     {
      "id": "r27",
-     "text": "business by Cagney and freezer taken as part payment",
+     "text": "Being recording of a private motor car given to the business by Cagney and freezer taken as part payment",
      "marks": 1,
      "page": 16
     }
@@ -19599,10 +19600,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "e.g. €1",
+     "text": "(iii) Authorised Share Capital: The amount of shares that Robinson can issue e.g. 500,000 €1 Ordinary Shares.",
      "marks": 10,
-     "page": 8,
-     "figure": "€1"
+     "page": 8
     }
    ]
   },
@@ -19611,19 +19611,18 @@
    "rows": [
     {
      "id": "r1",
-     "text": "will pay for them later as in €36,000",
+     "text": "(iv) Trade Creditors: People from whom you have bought goods on credit and you will pay for them later as in €36,000 above.",
      "marks": 10,
-     "page": 8,
-     "figure": "€36,000"
+     "page": 8
     }
    ]
   },
   "acc-2014-ol-q5(c)": {
-   "how": "partition",
+   "how": "heading",
    "rows": [
     {
      "id": "r1",
-     "text": "2019/2020 = Loan must be paid back in full during those years. (ii) Shareholders Funds: The amount of money that belongs to the shareholders in the business made up of:",
+     "text": "(c) No: Because Acid Test Ratio is 1.14 : 1, which means that for every €1 they owe they have Liquid Assets of €1.14.",
      "marks": 10,
      "page": 8
     }
@@ -19634,7 +19633,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Return Capital Employed has gone from increase This good",
+     "text": "Return on Capital Employed has gone from 12% to 14.48% an increase of 2.28%. This is a good return, the business is profitable, you would only get a return of about 3% from a Bank.",
      "marks": 10,
      "page": 8
     }
@@ -20203,7 +20202,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "time e.g. rent.",
+     "text": "(g) Fixed Cost is a cost that does not change with the amounts of units made. It is fixed for a period of time e.g. rent.",
      "marks": 4,
      "page": 13
     }
@@ -22167,7 +22166,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Items sold on credit must be treated as income immediately and not when the money is actually received. Financial Statements are prepared on an accruals rather than on a cash basis. If Financial Statements are not prepared on an accruals basis profits and assets will be overstated or understated for the period covered by",
+     "text": "Items sold on credit must be treated as income immediately and not when the money is actually received.",
      "marks": 4,
      "page": 18
     }
@@ -22178,7 +22177,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "the statements because expenses and income included or excluded may refer to a past or future period.",
+     "text": "Financial Statements are prepared on an accruals rather than on a cash basis. If Financial Statements are not prepared on an accruals basis profits and assets will be overstated or understated for the period covered by the statements because expenses and income included or excluded may refer to a past or future period.",
      "marks": 4,
      "page": 18
     }
@@ -23284,7 +23283,7 @@
     },
     {
      "id": "r3",
-     "text": "of sales in book.",
+     "text": "Being correction of an error of omission of sales in book.",
      "marks": 1,
      "page": 8
     },
@@ -23435,10 +23434,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "a Debenture loan of €80,000",
+     "text": "Debentures are long term loans. They will be repaid in full during the years 2021/2022. They carry a fixed annual rate of interest of 9%. Springfield Ltd has a Debenture loan of €80,000",
      "marks": 10,
-     "page": 9,
-     "figure": "€80,000"
+     "page": 9
     }
    ]
   },
@@ -23447,10 +23445,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "these goods at a later date. Springfield Ltd has trade creditors of €32,000",
+     "text": "(ii) Trade Debtors: Goods are sold on credit to Debtors and payment is received for these goods at a later date. Springfield Ltd has trade creditors of €32,000",
      "marks": 10,
-     "page": 9,
-     "figure": "€32,000"
+     "page": 9
     }
    ]
   },
@@ -23459,10 +23456,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "yearly charge. There is depreciation of €30,000",
+     "text": "(iii) Depreciation: This is the loss in value of a Fixed Asset during the year due to wear and tear or the passage of time. A business will decide a suitable % for the yearly charge. There is depreciation of €30,000 in the above Balance Sheet.",
      "marks": 10,
-     "page": 9,
-     "figure": "€30,000"
+     "page": 9
     }
    ]
   },
@@ -23471,10 +23467,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "€9,000 interest at a rate of 9% €9,000",
+     "text": "(iv) Interest Paid: This is the extra money paid to the lender for the use of money borrowed from a bank. It is the cost of borrowing money. Springfield Ltd paid €9,000 interest at a rate of 9%",
      "marks": 10,
-     "page": 9,
-     "figure": "€9,000"
+     "page": 9
     }
    ]
   },
@@ -25188,31 +25183,31 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Profitability",
+     "text": "Profitability The ROCE has improved from 10.3% in 2014 to 12.85% in 2015. Doherty Ltd is a profitable company. The return is well above the return from risk free investments of 2%. The return is also above the company’s cost of borrowing of 6%. The company is making efficient use of its resources. Shareholders will be pleased with this. If this upward trend continues the debentures can be paid in 2017 without having to sell the secured assets.",
      "marks": 6,
      "page": 11
     },
     {
      "id": "r2",
-     "text": "Dividend Policy",
+     "text": "Dividend Policy The dividend per share has improved from 6c in 2014 to 7c in 2015. The dividend yield has improved from 5.22% in 2014 to 5.6% in 2015. This is above the return from risk free investments of 2%. The dividend cover has also improved from 2.2 times in 2014 to 3.37 times in 2015. While shareholders will be happy with the improving trends, they will feel that the company has the scope to pay a higher proportion of profits in dividends. Alternatively they could be pleased that profits and cash are retained for the purpose of repaying debenture holders/expansion.",
      "marks": 6,
      "page": 12
     },
     {
      "id": "r3",
-     "text": "Liquidity",
+     "text": "Liquidity The quick ratio has improved from 1.2 to 1 in 2014 to 1.63 to 1 in 2015. Doherty Ltd. has good liquidity. It should have no problem paying short term debts when they fall due. There is 163c available in liquid assets for every €1 owed in the short term. Shareholders will be pleased with this as there is good ability to pay a dividend and interest as well as having funds available for investment.",
      "marks": 5,
      "page": 12
     },
     {
      "id": "r4",
-     "text": "Market Price of a Share",
+     "text": "Market Price of a Share The market price of a share has improved from €1.15 in 2014 to €1.25 in 2015. This indicates market confidence in the company which will please shareholders. The price earnings ratio has fallen from 8.7 years to 5.3 years and this means it will take a shorter time-period for an ordinary shareholder to recover his/her investment in one share.",
      "marks": 4,
      "page": 12
     },
     {
      "id": "r5",
-     "text": "Gearing",
+     "text": "Gearing The gearing has improved from 54% in 2014 to 44.33% in 2015. The company has moved into a low geared position. The company is not dependent on outside borrowing and is not at risk from outside investors. The interest cover has improved from 6 times in 2014 to 12.08 times in 2015. The company has no problem paying its interest charges.",
      "marks": 6,
      "page": 12
     },
@@ -25351,7 +25346,7 @@
     },
     {
      "id": "r16",
-     "text": "omitted from books",
+     "text": "Being recording of insurance due and rent receivable prepaid omitted from books",
      "marks": 1,
      "page": 13
     },
@@ -27560,10 +27555,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "McBreen has fixed assets worth €450,000.",
+     "text": "(ii) Tangible Assets: These are assets that have real value and can be seen. McBreen has fixed assets worth €450,000.",
      "marks": 10,
-     "page": 9,
-     "figure": "€450,000."
+     "page": 9
     }
    ]
   },
@@ -27584,10 +27578,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "issue €1",
+     "text": "(iv) Authorised Share Capital: The amount of shares that McBreen Ltd can issue e.g. €600,000 €1 ordinary shares.",
      "marks": 10,
-     "page": 9,
-     "figure": "€1"
+     "page": 9
     }
    ]
   },
@@ -28079,7 +28072,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "e.g. packaging, raw materials, labour.",
+     "text": "(g) Variable cost is a cost that changes with the amounts of units made. e.g. packaging, raw materials, labour.",
      "marks": 4,
      "page": 13
     }
@@ -29551,7 +29544,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(b) Recommendations to the Manager:",
+     "text": "(b) Recommendations to the Manager: 1. Downsize the Ladieswear Department and expand the Menswear Department as the €4.35 profit earned per square metre in the Ladies section is far less than the €98.60 profit per square metre earned in the Menswear section. 2. Rent out the Ladieswear Department as the €35 per square metre (€28,000) earned from rent would be far greater than the profit made per square metre of €4.35 (€3,480). 3. Close the business and rent out all the floor space as the rental income of €35,000 (€35 per square metre) is greater than the combined profit from the two Departments of €23,200 (€23.2 per square metre).",
      "marks": 10,
      "page": 10
     }
@@ -29628,25 +29621,25 @@
     },
     {
      "id": "r2",
-     "text": "Liquidity",
+     "text": "Liquidity The company is liquid. The acid test ratio has improved from 0.8:1 in 2015 to 1.11:1 in 2016. It has €1.11 in liquid assets to cover each €1 owed in the short term. There should be no difficulty paying short term debts as they fall due. If the loan is granted the company should be able to pay the interest of €18,000.",
      "marks": 6,
      "page": 11
     },
     {
      "id": "r3",
-     "text": "Gearing",
+     "text": "Gearing The company is lowly geared. The gearing position has improved from 45% in 2015 to 39.82% in 2016 (or if using the debt/equity ratio it has disimproved from 45% to 66.16%). If the €300,000 loan is granted, the gearing will worsen to 55.13% (122.87%). This means the business will become highly geared. The business will be financed, on a long‐term basis, more by debt than by equity. The interest cover has improved from 6 times in 2015 to 8.1 times in 2016.",
      "marks": 6,
      "page": 12
     },
     {
      "id": "r4",
-     "text": "Security The total value of fixed assets at cost is €830,000/€580,000/€680,000. The lender should question the depreciation policy of the company, to ascertain the real value of the fixed assets. The investments",
+     "text": "Security The total value of fixed assets at cost is €830,000/€580,000/€680,000. The lender should question the depreciation policy of the company, to ascertain the real value of the fixed assets. The investments cost €100,000 but now have a market value of €120,000. There is already €200,000 of the fixed assets committed to securing the existing debenture. The value of tangible fixed assets is €580,000 leaving €380,000 as security against the new loan. The security for the new loan is adequate.",
      "marks": 6,
      "page": 12
     },
     {
      "id": "r5",
-     "text": "Dividend Policy",
+     "text": "Dividend Policy The dividend cover has improved from 2.25 times in 2015 to 2.51 times in 2016. This indicates that sufficient profits are being retained while shareholders are receiving a reasonable dividend. This high retention of profits will ensure that the new loan is more easily repaid.",
      "marks": 5,
      "page": 12
     },
@@ -31788,10 +31781,9 @@
     },
     {
      "id": "r3",
-     "text": "Sales returns 600",
+     "text": "Being correction of an error of incorrect posting of sales book figure.",
      "marks": 1,
-     "page": 9,
-     "figure": "600"
+     "page": 9
     },
     {
      "id": "r4",
@@ -31809,10 +31801,9 @@
     },
     {
      "id": "r6",
-     "text": "Sales returns 600",
+     "text": "Being correction of an error of undertotting the total in the sales returns.",
      "marks": 1,
-     "page": 9,
-     "figure": "600"
+     "page": 9
     },
     {
      "id": "r7",
@@ -31830,7 +31821,7 @@
     },
     {
      "id": "r9",
-     "text": "purchased on credit in Martin Smyth’s account instead of Mary Smyth’s account.",
+     "text": "Being correction of an error of entering goods purchased on credit in Martin Smyth’s account instead of Mary Smyth’s account.",
      "marks": 1,
      "page": 9
     },
@@ -31850,10 +31841,9 @@
     },
     {
      "id": "r12",
-     "text": "Drawings 800",
+     "text": "Being correction of an error omitting interest received.",
      "marks": 1,
-     "page": 9,
-     "figure": "800"
+     "page": 9
     },
     {
      "id": "r13",
@@ -31871,10 +31861,9 @@
     },
     {
      "id": "r15",
-     "text": "Drawings 800",
+     "text": "Being correction of an error of omitting goods by Claire Fennelly for her own use.",
      "marks": 1,
-     "page": 9,
-     "figure": "800"
+     "page": 9
     }
    ]
   },
@@ -31975,7 +31964,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "ordinary shares.",
+     "text": "(i) Authorised Share Capital: This is the maximum amount of shares a company can issue. In this case Goggin has an authorised share capital of €900,000 €1 ordinary shares.",
      "marks": 10,
      "page": 10
     }
@@ -31986,10 +31975,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "paid for at a later date. In this case they are €53,000.",
+     "text": "(ii) Trade Creditors: Goods are bought on credit from creditors and paid for at a later date. In this case they are €53,000.",
      "marks": 10,
-     "page": 10,
-     "figure": "€53,000."
+     "page": 10
     }
    ]
   },
@@ -32010,7 +31998,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "ordinary shares. (ii) Trade Creditors: Goods are bought on credit from creditors and",
+     "text": "(iv) Interest Paid: This is the extra money paid to the lender for the use of money borrowed from a bank. It is the cost of borrowing money. Goggin Ltd had to pay €8,000 interest on the money he borrowed.",
      "marks": 10,
      "page": 10
     }
@@ -32021,10 +32009,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "This ratio tells that for every they owe they have liquid assets €1.47.",
+     "text": "(ii) This ratio tells us that for every €1 they owe they have liquid assets of €1.47. This is better than the recommended ratio of 1 : 1.",
      "marks": 10,
-     "page": 10,
-     "figure": "€1.47."
+     "page": 10
     }
    ]
   },
@@ -32558,7 +32545,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Direct labour hour rate",
+     "text": "Direct labour hour rate = Budget factory overheads = €120,000 = €7.50 per labour hour Budgeted direct labour hours 16,000 hrs",
      "marks": 15,
      "page": 14
     }
@@ -32569,7 +32556,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) Overhead absorption rate per Machine Hour Machine hour rate",
+     "text": "(ii) Overhead absorption rate per Machine Hour Machine hour rate = Budgeted factory overheads = €120,000 = €15 per machine hour Budgeted machine hours 8,000 hrs",
      "marks": 15,
      "page": 14
     }
@@ -33913,31 +33900,31 @@
    "rows": [
     {
      "id": "r1",
-     "text": "of the company for the following reasons: Performance",
+     "text": "The debenture holders would not be satisfied with the performance, state of affairs and prospects of the company for the following reasons: Performance",
      "marks": 4,
      "page": 15
     },
     {
      "id": "r2",
-     "text": "Profitability The company is profitable earning a return on capital employed in 2017 of 10.75% which is well above the return from risk‐free investments of 2% and the cost of borrowing of 6%. Profitability, however, has disimproved (negative trend) by 1.65% compared to 2016 when the return was 12.4%. Born2Run plc is definitely making less efficient use of its resources this year and the debenture holders would not be pleased with the dip in performance in 2017.",
+     "text": "Profitability The company is profitable earning a return on capital employed in 2017 of 10.75% which is well above the return from risk‐free investments of 2% and the cost of borrowing of 6%. Profitability, however, has disimproved (negative trend) by 1.65% compared to 2016 when the return was 12.4%. Born2Run plc is definitely making less efficient use of its resources this year and the debenture holders would not be pleased with the dip in performance in 2017. The earnings per share has fallen from 20 cent in 2016 to 18.86 cent in 2017. This is also a negative trend and cause for concern.",
      "marks": 7,
      "page": 15
     },
     {
      "id": "r3",
-     "text": "Dividend Policy",
+     "text": "Dividend Policy The dividend cover is 2.28 times and this is an improvement on last year’s dividend cover of 1.3 times (2 times). Debenture holders would be happy that Born2Run plc is retaining more of its profits for expansion and future repayments of loans. The percentage of the profits distributed to shareholders is 43.96% which is an improvement on the 50% distributed in 2016. If there is any evidence that candidates’ dividend cover figure has been affected by the incorrect dividend cover figure in 2016 accept candidates own figure for dividend cover. State of Affairs",
      "marks": 4,
      "page": 15
     },
     {
      "id": "r4",
-     "text": "Liquidity Born2Run plc has liquidity problems with an acid test ratio of 0.88:1, for every €1 of short‐term",
+     "text": "Liquidity Born2Run plc has liquidity problems with an acid test ratio of 0.88:1, for every €1 of short‐term debt the firm has only 88 cent in liquid assets. This is also a disimproving trend compared to 2016 when the acid test ratio was 1.3:1. The worsening of the ratio is a major cause of concern to debenture holders because the company may have difficulty paying future interest. If this trend continues, the ability to pay interest would come under pressure and funds would not be available to invest for the purpose of repaying the loan.",
      "marks": 7,
      "page": 15
     },
     {
      "id": "r5",
-     "text": "Gearing Born2Run plc is highly geared with a debt to capital employed of 53.76% and a debt to equity ratio of 116.28%. The company’s long‐term finance is sourced more by long‐term debt than by equity which means it is a higher risk and will have high interest payments. The gearing position has worsened from 2016 when it was lowly geared with a gearing percentage of 41%. Born2Run are now more dependent on outside borrowing.",
+     "text": "Gearing Born2Run plc is highly geared with a debt to capital employed of 53.76% and a debt to equity ratio of 116.28%. The company’s long‐term finance is sourced more by long‐term debt than by equity which means it is a higher risk and will have high interest payments. The gearing position has worsened from 2016 when it was lowly geared with a gearing percentage of 41%. Born2Run are now more dependent on outside borrowing. Interest cover has worsened from 6.3 times in 2016 to 5.5 times in 2017. The company is still well able to meet its interest commitments, but the worsening trend combined with poor liquidity would concern debenture holders.",
      "marks": 7,
      "page": 16
     },
@@ -34380,7 +34367,7 @@
     },
     {
      "id": "r24",
-     "text": "exclusive figure entered in creditors account",
+     "text": "Being correction of VAT inclusive figure for purchases entered in equipment and VAT exclusive figure entered in creditors account",
      "marks": 1,
      "page": 21
     }
@@ -36011,10 +35998,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "debenture €90,000.",
+     "text": "Debentures are long term loans. They will be repaid in full during the years 2022/2023. They carry a fixed annual rate of interest of 6%. Larchfield has a debenture of €90,000.",
      "marks": 10,
-     "page": 9,
-     "figure": "€90,000."
+     "page": 9
     }
    ]
   },
@@ -36035,10 +36021,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "have a book value of €917,000.",
+     "text": "These are assets that have real value and can be seen. They are items of value that you see and touch, e.g. buildings. Larchfield Ltd has fixed assets which cost €980,000 and have a book value of €917,000.",
      "marks": 10,
-     "page": 9,
-     "figure": "€917,000."
+     "page": 9
     }
    ]
   },
@@ -36047,7 +36032,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "and is a percentage of the issued ordinary share capital.",
+     "text": "Part of net profit paid out to ordinary shareholders. It is decided by the directors and is a percentage of the issued ordinary share capital.",
      "marks": 10,
      "page": 9
     }
@@ -38140,19 +38125,19 @@
    "rows": [
     {
      "id": "r1",
-     "text": "prospects of the company for the following reasons: Performance",
+     "text": "The shareholders would be very satisfied with the performance, state of affairs and prospects of the company for the following reasons: Performance",
      "marks": 2,
      "page": 12
     },
     {
      "id": "r2",
-     "text": "Profitability",
+     "text": "Profitability The return on capital employed for 2018 is 9.66%. In 2017 the return was 5.8%. It has increased by 3.86%, this indicates a healthy trend. Shannon plc is a profitable company as the return of 9.66% is better than the return from risk free investments of 1 ‐ 2% and is better than the debenture rate of 6%. They are making more efficient use of their resources this year.",
      "marks": 7,
      "page": 12
     },
     {
      "id": "r3",
-     "text": "Dividend Policy",
+     "text": "Dividend Policy The dividend cover is 2 times. Last year’s dividend cover was also 2 times. Shareholders would like to see slightly more profits being retained for expansion purposes and the repayment of loans. The dividend per share has risen from 5c in 2017 to 7c in 2018. Shareholders would be happy with this improvement, based on current performance this trend is likely to continue. Dividend yield has improved from 4% to 5.19%. Shareholders would be happy that the dividend yield is above the return from risk free investments of 1 – 2%. State of Affairs",
      "marks": 7,
      "page": 12
     },
@@ -38164,7 +38149,7 @@
     },
     {
      "id": "r5",
-     "text": "Gearing The gearing has improved. It has gone from being highly geared in 2017 at 56% to being lowly geared in 2018 at 46%/85.18%. The firm is now financed more by equity than debt.",
+     "text": "Gearing The gearing has improved. It has gone from being highly geared in 2017 at 56% to being lowly geared in 2018 at 46%/85.18%. The firm is now financed more by equity than debt. Interest cover has improved from 4.3 times in 2017 to 7 times in 2018. This improving trend would please shareholders as it will make the payment of interest easier. Investment Policy Investments which cost €210,000 now have a market value of €250,000, which represents an increase of €40,000 (19%). This indicates efficient use of resources by management and would please shareholders. Prospects",
      "marks": 7,
      "page": 12
     },
@@ -38176,7 +38161,7 @@
     },
     {
      "id": "r7",
-     "text": "Market Value of Shares",
+     "text": "Market Value of Shares The share price has risen from €1.25 to €1.35 (10c/8%) since 2017 and this trend is likely to continue based on this year’s performance. This will please shareholders as it indicates stock market confidence in the company. Based on current earnings, the time it takes to recover its value is 9.6 years which is also an improvement from 2017 of 12.5 years. This means the share is becoming relatively less expensive to buy as it will take a shorter time period for a shareholder to recover his/her investment in one ordinary share.",
      "marks": 5,
      "page": 13
     }
@@ -40411,7 +40396,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "the passage time. business will decide suitable percentage for the yearly",
+     "text": "This is the loss in value of a fixed asset during the year due to wear and tear or the passage of time. A business will decide a suitable percentage for the yearly charge. €50,000 depreciation in the above balance sheet.",
      "marks": 10,
      "page": 10
     }
@@ -41662,7 +41647,7 @@
     },
     {
      "id": "r3",
-     "text": "Financial Fixed Assets",
+     "text": "Financial Fixed Assets Quoted Investments cost 250,000 with a market value of 290,000 Unquoted Investments cost 85,000 with a directors’ value of 98,000",
      "marks": 2,
      "page": 7
     },
@@ -42258,31 +42243,31 @@
    "rows": [
     {
      "id": "r1",
-     "text": "prospects of the company for the following reasons: Performance",
+     "text": "The Shareholders would be/not be satisfied with the performance, state of affairs and prospects of the company for the following reasons: Performance",
      "marks": 2,
      "page": 16
     },
     {
      "id": "r2",
-     "text": "Profitability",
+     "text": "Profitability • The return on capital employed for 2019 is 10.15%. In 2018 the return was 9.8%. It has improved very slightly by 0.35%. • The return on shareholder’s funds is also very good at 15.81%. • The company is in a profitable position as the return of 10.15% is better than the return from risk free investments of 1-2% maximum and is above the debenture interest rate of 4% and the preference share capital rate of 6%. • The company is making efficient use of its resources this year. • The earnings per share have improved by 1.5c per share from 18.5c in 2018 to 20c in",
      "marks": 7,
      "page": 16
     },
     {
      "id": "r3",
-     "text": "Dividend Policy",
+     "text": "Dividend Policy • The dividend per share has disimproved, falling slightly from 8.33c in 2018 to 7.83 cent • The dividend cover is 2.56 times, the firm is paying out 39.06% of its available profits in dividends. Last year’s dividend cover was 2.22 times meaning the firm was paying out 45.03% of available profits to shareholders. This is a small improvement, as slightly more is being retained for expansion purposes and the repayments of loans. • The yield is 6.53%, a slight disimprovement from last year’s 6.72% but is higher than the return from risk free investments of 1-2% and 4% debentures, but similar to the 6% return on preference shares. State of Affairs",
      "marks": 7,
      "page": 16
     },
     {
      "id": "r4",
-     "text": "Liquidity",
+     "text": "Liquidity • The acid test (quick ratio) has disimproved slightly from 1.1:1 in 2018 to 1.08:1 in 2019, above the ideal of 1:1. • Robinson plc does not have liquidity problems and is able to pay its bills as they arise because it has 108c available in liquid assets for every euro it owes in the short-term. • It will not have problems paying dividends and other short-term debts as they fall due.",
      "marks": 7,
      "page": 16
     },
     {
      "id": "r5",
-     "text": "Gearing • Gearing has improved. It has gone from being highly geared in 2018 at 55.76% down to 50.76% in 2019, still technically highly geared, but only just. The debt to equity ratio has disimproved from 55.76% to 103.1%. • This is a positive trend, Robinson plc are now less dependent on outside borrowing and would appear to be less of a risk from outside investors. If using the debt to equity ratio it is a negative trend etc.",
+     "text": "Gearing • Gearing has improved. It has gone from being highly geared in 2018 at 55.76% down to 50.76% in 2019, still technically highly geared, but only just. The debt to equity ratio has disimproved from 55.76% to 103.1%. • This is a positive trend, Robinson plc are now less dependent on outside borrowing and would appear to be less of a risk from outside investors. If using the debt to equity ratio it is a negative trend etc. • Interest cover has risen slightly from 7 times in 2018 to 7.5 times in 2019. The firm should not have any difficulty making interest payments. • These figures should mean that the firm has more money available for paying dividends, or reinvesting, or paying off debt. However, the debentures are listed for repayment in 2023/2024. Robinson plc has not put aside sufficient resources to be able to repay these when the time comes. • Selling the investments is not going to raise enough to pay off the debentures, and if the firm delays, the investments may fall further in value. Investment Policy • The firm has investments currently valued at €130,000 which is a fall in value from €200,000. Shareholders would be disappointed with this. This would indicate poor management of those resources by management. Prospects",
      "marks": 7,
      "page": 17
     },
@@ -42294,7 +42279,7 @@
     },
     {
      "id": "r7",
-     "text": "Share Performance",
+     "text": "Share Performance • The earnings per share has risen slightly from 18.5c in 20.18 to 20c in 2019. • The price earnings ratio has dropped slightly in the same period from 6.7 years to 6 years, meaning it will take 6 years to make back the market price of the share at current performance levels. The share price has fallen slightly from €1.24 to €1.20 since 2018. • This indicates a lack of confidence in the firm by the stock market.",
      "marks": 5,
      "page": 17
     }
@@ -42352,7 +42337,7 @@
     },
     {
      "id": "r6",
-     "text": "the incorrect accounts. (ii) [11 marks] € €",
+     "text": "Being correction of equipment purchased on credit being entered on the incorrect side of the incorrect accounts.",
      "marks": 1,
      "page": 19
     },
@@ -42454,7 +42439,7 @@
     },
     {
      "id": "r21",
-     "text": "insurance accounts.",
+     "text": "Being correction of repairs and drawings entered incorrectly in both the creditors and insurance accounts.",
      "marks": 1,
      "page": 19
     },
@@ -42495,7 +42480,7 @@
     },
     {
      "id": "r27",
-     "text": "cover the payment.",
+     "text": "Being omission of a dishonoured cheque issued by the firm and new capital introduced to cover the payment.",
      "marks": 1,
      "page": 20
     }
@@ -43157,13 +43142,13 @@
    "rows": [
     {
      "id": "r1",
-     "text": "outside of that range. E.g. rent could be fixed up to a certain level of production. However, if production increases and results in the rental of more factory space, then the rent would increase",
+     "text": "Step fixed costs are costs that are fixed within a certain range of activity but change outside of that range.",
      "marks": 2,
      "page": 27
     },
     {
      "id": "r2",
-     "text": "to a new level. Thus, the fixed costs would increase in steps.",
+     "text": "E.g. rent could be fixed up to a certain level of production. However, if production increases and results in the rental of more factory space, then the rent would increase to a new level. Thus, the fixed costs would increase in steps.",
      "marks": 2,
      "page": 27
     }
@@ -44722,10 +44707,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "date. In this case they are €45,500.",
+     "text": "(iv) Trade Creditors: Goods are bought on credit from creditors and paid for at a later date. In this case they are €45,500.",
      "marks": 10,
-     "page": 9,
-     "figure": "€45,500."
+     "page": 9
     }
    ]
   },
@@ -45139,7 +45123,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(a)",
+     "text": "(a) Selling price per Unit 750,000 €15 per unit 50,000 units",
      "marks": 10,
      "page": 16
     }
@@ -45150,7 +45134,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(b)",
+     "text": "(b) Variable cost per unit 475,000 €9 .50 per unit",
      "marks": 10,
      "page": 16
     }
@@ -45205,7 +45189,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "e.g. rent of factory, Insurance, salary, fixed interest payments property tax, rates.",
+     "text": "(g) A fixed cost is a cost that stays the same regardless of the amount of units produced e.g. rent of factory, Insurance, salary, fixed interest payments property tax, rates.",
      "marks": 5,
      "page": 16
     }
@@ -46743,31 +46727,31 @@
    "rows": [
     {
      "id": "r1",
-     "text": "the company, for the following reasons: Performance",
+     "text": "The Shareholders would be broadly satisfied with the performance, state of affairs and prospects of the company, for the following reasons: Performance",
      "marks": 2,
      "page": 15
     },
     {
      "id": "r2",
-     "text": "Profitability",
+     "text": "Profitability The return on capital employed for 2020 is 9.5%. It has improved by 0.43% from 2019 when the return was 9.07%. The Return on Equity Finance is also very good at 11.07%. The company is in a relatively profitable position as the return of 9.5% is much better than the return from risk free investments of 0‐2% and is above the Debenture rate of 8% and the Preference Capital rate of 9%. The company is making efficient use of its resources this year. The earnings per share have disimproved slightly by 1 cent per share from 16 cent in 2019 to 15 cent in 2020.",
      "marks": 7,
      "page": 15
     },
     {
      "id": "r3",
-     "text": "Dividend Policy The dividend cover is 7.5 times, the firm is paying out 13.33% of its available profits in dividends. Last year’s dividend cover was 2.5 times meaning the firm was paying out 40% of available profits to shareholders. This is an improvement, as much more profit is being retained for expansion purposes and the repayment of loans.",
+     "text": "Dividend Policy The dividend cover is 7.5 times, the firm is paying out 13.33% of its available profits in dividends. Last year’s dividend cover was 2.5 times meaning the firm was paying out 40% of available profits to shareholders. This is an improvement, as much more profit is being retained for expansion purposes and the repayment of loans. The dividend per share has fallen from 6.4 cent in 2019 to 2 cent in 2020 which will make shareholders unhappy. The dividend yield has disimproved from 4% last year to 1.1% this year and is only marginally above the return on risk free investments of 0‐2%. State of Affairs",
      "marks": 7,
      "page": 15
     },
     {
      "id": "r4",
-     "text": "Liquidity",
+     "text": "Liquidity The Acid Test (Quick Ratio) has improved from 1.8:1 in 2019 to 2.49:1 in 2020, and is above the ideal The Working Capital Ratio is also an extremely safe 3.37 to 1. Fauci plc does not have liquidity problems and is able to pay its bills as they arise. They have 249 cent available in Liquid Assets for every Euro they owe in the short run which means they will have no trouble paying interest and future dividends. However Fauci’s liquidity figures are too conservative. Too much capital is tied up in Debtors and is unavailable for other purposes.",
      "marks": 8,
      "page": 15
     },
     {
      "id": "r5",
-     "text": "Gearing",
+     "text": "Gearing Gearing has improved from 62% in 2019 to 56.36% in 2020, but it is still highly geared. This is a positive trend, Fauci plc are now less dependent on outside borrowing than before but there would appear to be significant risk to the firm from outside investors. They are less financed by debt this year than last year but are still financed more by debt than equity. If using the debt to equity ratio the gearing position has disimproved from 62% to 129.15% which is a negative trend. The company is now more dependent on outside borrowing than before and there is significant risk to the firm from outside investors. The business is highly geared and is financed more by debt than by equity. Interest cover has worsened from 3.2 times in 2019 to 2.95 times in 2020. The firm could have trouble making their interest payments in the future. These figures mean that the firm may not have extra funds available for paying dividends, or reinvesting for expansion purposes, or paying off debt. However, the Debentures are not listed for repayment until 2030. Fauci plc has enough time to put aside resources to be able to repay these when the time comes. The bank account is overdrawn yet Debtors owe €174,000. Fauci should follow up on this. Prospects",
      "marks": 7,
      "page": 16
     },
@@ -46779,7 +46763,7 @@
     },
     {
      "id": "r7",
-     "text": "Share Performance",
+     "text": "Share Performance The earnings per share has disimproved slightly from 16c per share in 2018 to 15 c per share in 2020.The Price Earnings Ratio has increased slightly in the same period from 10 years to 12 years, meaning it will take a longer time to earn back the Market Price of the share at current performance levels. The market share price has improved from €1.60 to €1.80 since last year. This indicates that the investors in the stock market have confidence in the company.",
      "marks": 5,
      "page": 16
     }
@@ -48528,10 +48512,9 @@
     },
     {
      "id": "r3",
-     "text": "Shane Keane 990",
+     "text": "Being correction of an error of incorrect posting of purchases book figure.",
      "marks": 1,
-     "page": 9,
-     "figure": "990"
+     "page": 9
     },
     {
      "id": "r4",
@@ -48549,10 +48532,9 @@
     },
     {
      "id": "r6",
-     "text": "Shane Keane 990",
+     "text": "Being correction of an error of entering goods purchased on credit in Shane Keane’s account instead of Sean Keane’s account.",
      "marks": 1,
-     "page": 9,
-     "figure": "990"
+     "page": 9
     },
     {
      "id": "r7",
@@ -48591,10 +48573,9 @@
     },
     {
      "id": "r12",
-     "text": "Drawings 650",
+     "text": "Being correction of an error omission of interest received.",
      "marks": 1,
-     "page": 9,
-     "figure": "650"
+     "page": 9
     },
     {
      "id": "r13",
@@ -48612,10 +48593,9 @@
     },
     {
      "id": "r15",
-     "text": "Drawings 650",
+     "text": "Being correction of an error of omitting goods by Donal Power for his own use.",
      "marks": 1,
-     "page": 9,
-     "figure": "650"
+     "page": 9
     }
    ]
   },
@@ -48880,10 +48860,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "at a later date. In this question trade creditors are €93,000.",
+     "text": "People from whom you have bought goods on credit and you will pay for them at a later date. In this question trade creditors are €93,000.",
      "marks": 10,
-     "page": 11,
-     "figure": "€93,000."
+     "page": 11
     }
    ]
   },
@@ -48892,10 +48871,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "expense the O’Connell Ltd has depreciated its fixed assets €40,000.",
+     "text": "Depreciation is the loss in value of a fixed asset due to wear and tear or age. It is an expense in the P&L. O’Connell Ltd has depreciated its fixed assets by €40,000.",
      "marks": 10,
-     "page": 11,
-     "figure": "€40,000."
+     "page": 11
     }
    ]
   },
@@ -48916,10 +48894,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "term liabilities. In this question it is €997,000.",
+     "text": "This is the total amount invested in the business. It is in Financed by section of Balance Sheet. It is made up of Issued Share Capital plus reserves and long term liabilities. In this question it is €997,000.",
      "marks": 10,
-     "page": 11,
-     "figure": "€997,000."
+     "page": 11
     }
    ]
   },
@@ -48928,10 +48905,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "available for every €1",
+     "text": "O’Connell Ltd has an acid test ratio of 1.83:1 which is greater than the ideal of 1:1. This means that they have €1.83 available for every €1 they owe in the short term.",
      "marks": 10,
-     "page": 11,
-     "figure": "€1"
+     "page": 11
     }
    ]
   },
@@ -48940,7 +48916,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "and is profitable.",
+     "text": "(d) Return on capital employed for 2020 was 17.55% which is an increase of 5.55% from 12% in 2019. This is a good return. The business is profitable. The current return available from the banks or risk free investments is less than 2%. Overall O’Connell Ltd is performing well and is profitable.",
      "marks": 10,
      "page": 11
     }
@@ -48998,7 +48974,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Operating Activities",
+     "text": "Cash Flow Statement of Betts Ltd for the year ended 31/12/2020 € Operating Activities",
      "marks": 2,
      "page": 12
     },
@@ -49408,7 +49384,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Direct Labour Hour rate",
+     "text": "Direct Labour Hour rate = Budget Factory overheads = 120,000 = €8 per labour hour Budgeted Direct labour hours 15,000hrs",
      "marks": 15,
      "page": 15
     }
@@ -49419,7 +49395,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) Overhead absorption rate per Machine Hour Machine Hour rate",
+     "text": "(ii) Overhead absorption rate per Machine Hour Machine Hour rate = Budgeted factory Overheads = 120,000 = €10 per machine hour Budgeted Machinery Hours 12,000hrs",
      "marks": 15,
      "page": 15
     }
@@ -49805,7 +49781,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "needed for production. It is also used to plan the future stock requirements.",
+     "text": "(f) A material usage budget is used to calculate the amount of raw materials that are needed for production. It is also used to plan the future stock requirements.",
      "marks": 8,
      "page": 16
     }
@@ -50651,7 +50627,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Sheet and will not show true and fair view (true value).",
+     "text": "(i) Depreciation is an expense. Depreciation is charged so as to write off the cost of the fixed asset over its useful economic life. Failure to include depreciation in the final accounts will result in the profit being overstated and the net worth being overstated in the Balance Sheet and will not show a true and fair view (true value).",
      "marks": 4,
      "page": 11
     }
@@ -51016,13 +50992,13 @@
    "rows": [
     {
      "id": "r1",
-     "text": "of the company for the following reasons:",
+     "text": "(b) The Shareholders would not satisfied with the performance, state of affairs and prospects of the company for the following reasons:",
      "marks": 2,
      "page": 17
     },
     {
      "id": "r2",
-     "text": "Profitability",
+     "text": "Profitability The return on capital employed for 2021 is 9.09%. It has dis-improved by 0.91%, from 2020 when the return was 10%. The Return on shareholders funds is also very good at 9.19%. The company is profitable .The return of 9.09/9.19% is much better than the return from risk free investments of 0-1% & the Preference Capital rate of 7%. However it is below the Debenture rate of 10% .Why borrow money if the return is less than the cost of borrowing. The company is not making efficient use of its resources this year.",
      "marks": 7,
      "page": 17
     },
@@ -51034,13 +51010,13 @@
     },
     {
      "id": "r4",
-     "text": "Liquidity",
+     "text": "Liquidity The Acid Test (Quick Ratio) is improved slightly from 0.95:1 in 2020 to 1:1 in 2021, and equals the ideal of 1:1. Ash ltd does not have liquidity problems and is able to pay its bills as they arise. They have 1 euro available in Liquid Assets for every Euro they owe in the short run which means they will have no trouble paying interest and if the trend continues allows for future improved dividends.",
      "marks": 7,
      "page": 17
     },
     {
      "id": "r5",
-     "text": "Gearing Gearing has dis-improved. It has gone from being low geared in 2019 at 45% up to 51.14% in 2020, which is highly geared. This is a negative trend, Ash plc are now more dependent on outside borrowing than before but there would appear to be a significant risk to the firm from outside investors. They are more financed by debt than equity this year.",
+     "text": "Gearing Gearing has dis-improved. It has gone from being low geared in 2019 at 45% up to 51.14% in 2020, which is highly geared. This is a negative trend, Ash plc are now more dependent on outside borrowing than before but there would appear to be a significant risk to the firm from outside investors. They are more financed by debt than equity this year. Interest cover has worsened from 8 times in 2019 to 2.67 times in 2020. The firm could have trouble making their interest payments in the future if this trend continues. These figures mean that the firm may not have more money available for paying dividends, or reinvesting for expansion purposes, or paying off debt. The Debentures are not listed for repayment until 2026. Ash Ltd has enough time to put aside resources to be able to repay these when the time comes. The bank account is overdrawn yet Debtors owe €100,000. Ash should follow up on this. Prospects",
      "marks": 7,
      "page": 17
     },
@@ -51052,7 +51028,7 @@
     },
     {
      "id": "r7",
-     "text": "Share Performance",
+     "text": "Share Performance The earnings per share have dis-improved by 18.71 cent per share from 30 cent in 2020 to 11.29 cent in 2021 The Price Earnings Ratio has increased slightly in the same period from 6.33 years to 14.17 years, meaning it will take a longer time to earn back the Market Price of the share at current performance levels. The share price has disimproved from €1.90 in 2020 to €1.60 since 2019. This indicates that the stock market has reduced confidence in the company. Investment Policy The market value of investments at €60,000 is lower than the cost of €80,000 and this 25% fall in value indicates poor management of resources. Shareholders will not be pleased with this.",
      "marks": 5,
      "page": 18
     }
@@ -53039,7 +53015,7 @@
     },
     {
      "id": "r8",
-     "text": "Fletcher . (iii) 12 € €",
+     "text": "Being omission of private debt owed by Fletcher , offset against a business debt owed to Fletcher .",
      "marks": 1,
      "page": 13
     },
@@ -53632,7 +53608,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Profitability",
+     "text": "Profitability The return on capital employed for 2021 is 6.81 %. In 2020 the return was 4.56%. Profitability has improved very slightly by 2.25%. The company is profitable/not very profitable as while the return of 6.81% is better than the return from risk free investments of 0-1% it is below the Debenture rate of 7 % and only just above the Preference Capital rate of 6%. The company is currently borrowing at an interest rate of 7% and using that money to make a return of less than this. Why borrow at a rate that is higher than the return on capital. The company is not making efficient use of its resources this year . The retained profit for 2021 would be insufficient to cover the annual interest charge of €40,000 on the new loan if it were to be granted.",
      "marks": 7,
      "page": 20
     },
@@ -53652,7 +53628,7 @@
     },
     {
      "id": "r4",
-     "text": "Gearing The firm is already highly geared at 58.24%/139.48 %. Watson Plc is dependent on outside borrowing and there would appear to be a significant risk to the firm from outside investors. They are already financed more by debt than equity . The loan would adversely impact the gearing to 71.16%/246.78 %. Interest cover is slightly improved from 1.9 times in",
+     "text": "Gearing The firm is already highly geared at 58.24%/139.48 %. Watson Plc is dependent on outside borrowing and there would appear to be a significant risk to the firm from outside investors. They are already financed more by debt than equity . The loan would adversely impact the gearing to 71.16%/246.78 %. Interest cover is slightly improved from 1.9 times in 2020 to 2.17 times in 2021 . This is concerning as it is significantly below the ideal of 3 to 1 or greater. The firm could have trouble making their interest payments on existing and any new loans. These figures should mean that the firm is unlikely to have more money available for paying dividends, reinvesting, or paying off debt. The interest cover will get much worse if the loan of €500,000 is granted. The interest on the new loan would be €40,000.",
      "marks": 6,
      "page": 21
     },
@@ -55705,10 +55681,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Authorised Share Capital of €1",
+     "text": "This the maximum amount of shares a company can issue. In this case Summer Ltd. has an Authorised Share Capital of 800,000 €1 ordinary shares.",
      "marks": 10,
-     "page": 12,
-     "figure": "€1"
+     "page": 12
     }
    ]
   },
@@ -55741,7 +55716,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "of the idle cash.",
+     "text": "Summer Ltd has liquid assets of €1.23 for every €1 that it owes in the short term. This is better than the accepted norm of 1:1 and maybe summer Ltd should look at investing some of the idle cash.",
      "marks": 10,
      "page": 12
     }
@@ -55752,7 +55727,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "higher than cost of borrowing for summer ltd indicates an efficient use of resources.",
+     "text": "This is a good return, the business is profitable. The trend is encouraging and it is much greater than the return of approximately 1% from a bank or risk free investments. 11.56% higher than cost of borrowing for summer ltd indicates an efficient use of resources.",
      "marks": 10,
      "page": 12
     }
@@ -56217,7 +56192,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "materials, direct wages, direct expenses.",
+     "text": "(g) A variable cost is a cost that varies directly with the number of units produced, e.g. direct materials, direct wages, direct expenses.",
      "marks": 5,
      "page": 16
     }
@@ -56289,7 +56264,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "• \u0003 A cash budget can show the inflows and outflows for a period of time",
+     "text": "• \u0003 It can help Joan to decide how to invest the surplus • \u0003 A cash budget can show the inflows and outflows for a period of time",
      "marks": 4,
      "page": 17
     }
@@ -56643,7 +56618,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iv) Price Earnings Ratio .",
+     "text": "(iv) Price Earnings Ratio . Market Price per Share = 135 cent = 10.87 years *Earnings per Share 12.42 cent *EPS = Profit after interest/tax/pref divs = 87,500 – 6,800 x 100 = 12.42 cent Number of Ordinary Shares 650,000",
      "marks": 10,
      "page": 6
     }
@@ -56671,7 +56646,7 @@
     },
     {
      "id": "r2",
-     "text": "Dividend Policy.",
+     "text": "Dividend Policy. The Dividend per Share (dps) in 2022 is 4.34 cent (€35,000 – €6,800 / 650,000 x 100). In",
      "marks": 6,
      "page": 7
     },
@@ -56695,16 +56670,15 @@
     },
     {
      "id": "r6",
-     "text": "Market Value of a Share.",
+     "text": "Market Value of a Share. The price earnings ratio (per) in 2022 is 10.87 years (135 cent / 12.42 cent). In 2021, it was 8.75 years (140 cent / 16 cent), which is a negative trend. This means the share is becoming relatively more expensive to buy as it will take a longer time period for a shareholder to recover their investment in one ordinary share. The price dividend ratio (pdr) in 2022 is 31.11 years (135 cent / 4.34 cent). In 2021, it was",
      "marks": 6,
      "page": 8
     },
     {
      "id": "r7",
-     "text": "buy 150,000",
+     "text": "31.11 years (140 cent / 4.5 cent). There was no change. The share price has dropped from €1.40 in 2021 to €1.35 in 2022, which is concerning. This decrease in share price does not indicate stock market confidence in the company. Overall, profitability, dividend policy, liquidity, gearing and the investment policy are all showing worrying trends this year. Recommendations: I would recommend that you would NOT invest your money to buy 150,000 ordinary shares in Desmond PLC Signature: Sarah Murphy Title of Report Writer: Financial Consultant",
      "marks": 3,
-     "page": 8,
-     "figure": "150,000"
+     "page": 8
     }
    ]
   },
@@ -56761,7 +56735,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "calculated in part (i). Costs/ T R revenue Output (Units)",
+     "text": "(ii) Roughly sketch a graph, showing McDonagh’s breakeven point and margin of safety as calculated in part (i). Costs/ T R revenue Output (Units)",
      "marks": 8,
      "page": 15
     }
@@ -58457,7 +58431,7 @@
     },
     {
      "id": "r2",
-     "text": "Dividend Policy",
+     "text": "Dividend Policy The Dividend Cover has improved from 2.57 times to 2.78 times in 2022. In 2021 38.9% of the company’s profits was paid out in dividends. In 2022 35.97% is being paid out. This shows that more money is being retained in the company for repayment of the loan, loan interest and expansion purposes. The Dividend per share has disimproved from 8.95 cent to 8 cent. State of Affairs Liquidity",
      "marks": 4,
      "page": 16
     },
@@ -58476,7 +58450,7 @@
     },
     {
      "id": "r5",
-     "text": "Security Debentures are secured on Fixed Assets. Debenture holders would like to question the depreciation policy to ascertain the real value of assets. The value of Fixed Assets is €670,000/€970,000. There is adequate security for the loan of €400,000 due for repayment in 2026. Debenture holders would be satisfied that the investments which",
+     "text": "Security Debentures are secured on Fixed Assets. Debenture holders would like to question the depreciation policy to ascertain the real value of assets. The value of Fixed Assets is €670,000/€970,000. There is adequate security for the loan of €400,000 due for repayment in 2026. Debenture holders would be satisfied that the investments which were bought for €300,000 are now worth €310,000 . This shows good management of investments by the management of the company. Prospects Sector",
      "marks": 7,
      "page": 16
     },
@@ -60556,10 +60530,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "current asset in the balance sheet. Ryan Ltd has trade debtors of €55,000.",
+     "text": "Goods are sold on credit to debtors and payment is received for these goods at a later date. Debtors are people who owe a business money. They appear as a current asset in the balance sheet. Ryan Ltd has trade debtors of €55,000.",
      "marks": 10,
-     "page": 14,
-     "figure": "€55,000."
+     "page": 14
     }
    ]
   },
@@ -60568,10 +60541,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "loan secured €250,000.",
+     "text": "Debentures are a long term loan. They carry a fixed annual rate of interest, in this instance 6%. They will be repaid in full in the years 2028.The loan is secured on fixed assets. The 6% Debentures repayable in 2028 of €250,000.",
      "marks": 10,
-     "page": 14,
-     "figure": "€250,000."
+     "page": 14
     }
    ]
   },
@@ -62562,19 +62534,19 @@
     },
     {
      "id": "r2",
-     "text": "Profitability • Kelly plc is a profitable company. • The return on capital employed in 2023 is 17.3%. • Profitability has improved compared to 2022 when the return was 15%. • This is well above the return from risk-free investments of 0.25% - 3.75% and the cost of borrowing of 8%, and 9% on the new loan. • This indicates efficient use of its resources this year.",
+     "text": "Profitability • Kelly plc is a profitable company. • The return on capital employed in 2023 is 17.3%. • Profitability has improved compared to 2022 when the return was 15%. • This is well above the return from risk-free investments of 0.25% - 3.75% and the cost of borrowing of 8%, and 9% on the new loan. • This indicates efficient use of its resources this year. The earnings per share has increased from 15 cent in 2022 to 27.1 cent in 2023. This is a positive trend and would satisfy the bank manager.",
      "marks": 7,
      "page": 19
     },
     {
      "id": "r3",
-     "text": "Dividend Policy",
+     "text": "Dividend Policy • In 2023 the dividend cover is 5.89 times. (16.98% of the profits are paid out to the ordinary shareholders). • In 2022 the dividend cover was 2.5 times. (40% of the profits are paid out to the ordinary shareholders).This is an improving trend. • Bank Manager would be happy that Kelly plc is retaining profits for expansion and future repayments of loans and interest. State of Affairs",
      "marks": 4,
      "page": 19
     },
     {
      "id": "r4",
-     "text": "Liquidity Acid test/Quick ratio in 2023 is 1.37:1.",
+     "text": "Liquidity Acid test/Quick ratio in 2023 is 1.37:1. This means that for every €1 of short-term debt the firm has €1.37 in liquid assets to cover that debt. The Acid Test Ratio in 2022 was 1.20:1. This is an improving trend and the company is liquid. The ratio is above the ideal ratio of 1:1 There should be no issue meeting interest repayments.",
      "marks": 5,
      "page": 19
     },
@@ -62586,7 +62558,7 @@
     },
     {
      "id": "r6",
-     "text": "Security • Debentures are €150,000 are secured against the fixed assets and and due for repayment in 2027. • Tangible Fixed assets are valued at €480,000/€530,000/€630,000. • There is sufficient security to cover the existing debentures, however the bank manager would like to question the depreciation policy of the business to ascertain the real value of the fixed assets. • The existing Tangible Fixed Assets if valued correctly could also be used as security for the new loan (480,000 – 150,000 = 330,000) with €330,000(adequate security) available, this more than covers the new loan of €200,000.",
+     "text": "Security • Debentures are €150,000 are secured against the fixed assets and and due for repayment in 2027. • Tangible Fixed assets are valued at €480,000/€530,000/€630,000. • There is sufficient security to cover the existing debentures, however the bank manager would like to question the depreciation policy of the business to ascertain the real value of the fixed assets. • The existing Tangible Fixed Assets if valued correctly could also be used as security for the new loan (480,000 – 150,000 = 330,000) with €330,000(adequate security) available, this more than covers the new loan of €200,000. • Kelly plc also has investments which cost €100,000 and are now worth €120,000. This would indicate good investment decisions by management. Prospects",
      "marks": 7,
      "page": 20
     },
@@ -63118,7 +63090,7 @@
     },
     {
      "id": "r27",
-     "text": "restocking charge",
+     "text": "Being the correction of incorrect recording of purchases returns and a restocking charge",
      "marks": 1,
      "page": 25
     }
@@ -63162,7 +63134,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "suspense account, the account should be clear.",
+     "text": "The closing balance on the suspense account is always zero. This is because the suspense account is a temporary account which holds some errors which prevent the trial balance from balancing. Once these errors have been corrected through the suspense account, the account should be clear.",
      "marks": 2,
      "page": 26
     }
@@ -63480,7 +63452,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "the sales manager.",
+     "text": "(v) Controllable costs are costs that can be overseen by the manager of the cost centre. The manager will make the decision about the amount of the cost or if the cost should be incurred and can be held responsible for variances in these costs. e.g. all variable costs are controllable. Commission to sales personnel can be controlled by the sales manager.",
      "marks": 4,
      "page": 29
     }
@@ -63555,27 +63527,42 @@
    ]
   },
   "acc-2024-hl-q8(b)(ii)": {
-   "how": "partition",
+   "how": "span",
    "rows": [
     {
      "id": "r1",
-     "text": "per unit €7.80",
-     "marks": 6,
-     "page": 28,
-     "figure": "€7.80"
-    },
-    {
-     "id": "r2",
-     "text": "the sales manager. (b) (i) Stock Valuation",
-     "marks": 4,
-     "page": 29
-    },
-    {
-     "id": "r3",
      "text": "Sales 179,800",
      "marks": 3,
      "page": 30,
      "figure": "179,800"
+    },
+    {
+     "id": "r2",
+     "text": "Opening Stock 40,000",
+     "marks": 2,
+     "page": 30,
+     "figure": "40,000"
+    },
+    {
+     "id": "r3",
+     "text": "Purchases 131,000",
+     "marks": 3,
+     "page": 30,
+     "figure": "131,000"
+    },
+    {
+     "id": "r4",
+     "text": "Closing Stock (51,600)",
+     "marks": 2,
+     "page": 30,
+     "figure": "(51,600)"
+    },
+    {
+     "id": "r5",
+     "text": "Gross Profit 60,400",
+     "marks": 3,
+     "page": 30,
+     "figure": "60,400"
     }
    ]
   },
@@ -64791,10 +64778,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "loan of €100,000.",
+     "text": "Debentures are long term loans. They will be repaid in full during the years 2028/ 2029. They carry a fixed annual rate of interest of 8% per annum. O’Neill Ltd has a Debenture loan of €100,000.",
      "marks": 10,
-     "page": 13,
-     "figure": "€100,000."
+     "page": 13
     }
    ]
   },
@@ -64803,10 +64789,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "the tangible fixed assets have a value of €815,000",
+     "text": "Tangible fixed assets are assets that have a physical presence. They can be seen and touched and have a value. Examples are premises, motor vehicles, etc. In this question the tangible fixed assets have a value of €815,000 after depreciation.",
      "marks": 10,
-     "page": 13,
-     "figure": "€815,000"
+     "page": 13
     }
    ]
   },
@@ -65635,7 +65620,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "d. A cash budget can show the expected inflows and outflows for a period of time",
+     "text": "a. It shows the expected surplus/deficit at the end of each month b. It can help Joan to decide when a bank overdraft is needed c. It can help Joan to decide how to invest the surplus d. A cash budget can show the expected inflows and outflows for a period of time",
      "marks": 5,
      "page": 18
     }
@@ -67200,7 +67185,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(a)",
+     "text": "(a) Break Even Point Fixed Costs 218,460 = 17,435 Units CPU 36.4 -23.87 Margin of Safety Budgeted Sales – Break Even Point",
      "marks": 15,
      "page": 26
     }
@@ -68438,7 +68423,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "membership and use of the club facilities for the year.",
+     "text": "(d) Subscriptions: A payment received in advance from club members in return for membership and use of the club facilities for the year.",
      "marks": 6,
      "page": 11
     }
@@ -68516,10 +68501,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "in the balance sheet. Dunphy Ltd has trade debtors of €54,000.",
+     "text": "Goods are sold on credit to debtors and payment is received for these goods at a later date. Debtors are people who owe a business money. They appear as a current asset in the balance sheet. Dunphy Ltd has trade debtors of €54,000.",
      "marks": 10,
-     "page": 12,
-     "figure": "€54,000."
+     "page": 12
     }
    ]
   },
@@ -69286,7 +69270,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "calculated is needed to find out what materials need to be produced.",
+     "text": "A production budget is prepared in order to determine the total number of units the company needs to produce (make) for the coming period. The figure calculated is needed to find out what materials need to be produced.",
      "marks": 4,
      "page": 18
     }
@@ -70533,31 +70517,31 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Profitability Power plc is a profitable company. The return on capital employed in 2025 is 15.27%. Profitability has improved compared to 2024 when the return was 14%. This is well above the return from risk-free investments of 1% - 3% and the cost of borrowing of 7%. Above/better than return of 5% to preference shareholders. This indicates a more efficient use of its resources this year.",
+     "text": "Profitability Power plc is a profitable company. The return on capital employed in 2025 is 15.27%. Profitability has improved compared to 2024 when the return was 14%. This is well above the return from risk-free investments of 1% - 3% and the cost of borrowing of 7%. Above/better than return of 5% to preference shareholders. This indicates a more efficient use of its resources this year. The earnings per share has increased from 22 cent in 2024 to 27.74 cent in 2025. All very positive trends.",
      "marks": 7,
      "page": 18
     },
     {
      "id": "r2",
-     "text": "Dividend Policy",
+     "text": "Dividend Policy In 2025 the dividend cover is 3.24 times. (30.89% of the profits are paid out to the ordinary shareholders). In 2024 the dividend cover was 3.14 times. (31.82% of the profits are paid out to the ordinary shareholders). This is an improving trend. Debenture holders would be happy that Power plc is retaining more of the profits for future expansion and repayment of loans. State of Affairs",
      "marks": 5,
      "page": 18
     },
     {
      "id": "r3",
-     "text": "Liquidity The acid test/quick ratio in 2025 is 2.33:1. The acid Test ratio in 2024 was 1.80:1. This is an improving trend. May be a disimproving trend and may be too conservative and business should consider investing funds in fixed/ financial assets that would generate a return. The company is liquid/above the ideal ratio 1:1",
+     "text": "Liquidity The acid test/quick ratio in 2025 is 2.33:1. The acid Test ratio in 2024 was 1.80:1. This is an improving trend. May be a disimproving trend and may be too conservative and business should consider investing funds in fixed/ financial assets that would generate a return. The company is liquid/above the ideal ratio 1:1 This means that for every €1 of short-term debt the firm has €2.33 in liquid assets to cover that debt. There should be no issue meeting interest repayments.",
      "marks": 6,
      "page": 18
     },
     {
      "id": "r4",
-     "text": "Gearing Gearing ratio in 2025 is 40.18% (debt to capital employed)/67.18% (debt to equity) The company is lowly geared as this is below 50%/100% (debt to equity). This means the business is financed more by equity than debt and is not reliant on outside investors. Gearing in 2024 was 36%, the trend is dis-improving. Power plc is becoming more reliant on debt, but the company is still lowly geared.",
+     "text": "Gearing Gearing ratio in 2025 is 40.18% (debt to capital employed)/67.18% (debt to equity) The company is lowly geared as this is below 50%/100% (debt to equity). This means the business is financed more by equity than debt and is not reliant on outside investors. Gearing in 2024 was 36%, the trend is dis-improving. Power plc is becoming more reliant on debt, but the company is still lowly geared. The interest cover in 2025 is 7.6 times. The interest cover in 2024 was 3.5 times, so this is an improving trend. This indicates that the company has sufficient profits to meet interest payments.",
      "marks": 8,
      "page": 18
     },
     {
      "id": "r5",
-     "text": "Security Debentures are €250,000 and are secured against the fixed assets and are due for repayment in 2028. There is no evidence of any fund to repay debenture due to be repaid in full in three years. Tangible fixed assets are valued at €602,000/€652,000/€752,000. There is sufficient security to cover the existing debentures. The debenture holders should question the depreciation policy of the business to ascertain the real value of the fixed assets.",
+     "text": "Security Debentures are €250,000 and are secured against the fixed assets and are due for repayment in 2028. There is no evidence of any fund to repay debenture due to be repaid in full in three years. Tangible fixed assets are valued at €602,000/€652,000/€752,000. There is sufficient security to cover the existing debentures. The debenture holders should question the depreciation policy of the business to ascertain the real value of the fixed assets. Power plc also has investments which cost €100,000 and are now worth €115,000. This would indicate good investment decisions/efficient management. Investments are generating €6,000 in interest every year. Prospects",
      "marks": 6,
      "page": 19
     },
@@ -70932,7 +70916,7 @@
     },
     {
      "id": "r14",
-     "text": "and VAT exclusive figure in creditors account",
+     "text": "Being the correction of VAT inclusive figure for purchases entered in equipment and VAT exclusive figure in creditors account",
      "marks": 1,
      "page": 26
     },
@@ -70986,7 +70970,7 @@
     },
     {
      "id": "r22",
-     "text": "Kearns personal account.",
+     "text": "Being the posting of annual insurance premium and office expenses paid from F Kearns personal account.",
      "marks": 1,
      "page": 26
     },
@@ -71013,7 +70997,7 @@
     },
     {
      "id": "r26",
-     "text": "restocking charge",
+     "text": "Being the correction of incorrect recording of purchases returns and a restocking charge",
      "marks": 1,
      "page": 26
     }
@@ -72767,7 +72751,7 @@
     },
     {
      "id": "r3",
-     "text": "and not Lisa Powers.",
+     "text": "Being correction of an error of posting goods purchased on credit to Liam Powers account and not Lisa Powers.",
      "marks": 1,
      "page": 9
     },
@@ -72786,7 +72770,7 @@
     },
     {
      "id": "r6",
-     "text": "drawings of stock.",
+     "text": "Being correction of an error of omitting drawings of stock.",
      "marks": 1,
      "page": 9
     },
@@ -72825,7 +72809,7 @@
     },
     {
      "id": "r12",
-     "text": "amount posted to Sales",
+     "text": "Being correction of an error of incorrect amount posted to Sales",
      "marks": 1,
      "page": 9
     },
@@ -72845,7 +72829,7 @@
     },
     {
      "id": "r15",
-     "text": "sales returns book.",
+     "text": "Being correction of an error of under totting sales returns book.",
      "marks": 1,
      "page": 9
     }
@@ -73374,10 +73358,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "and tear. In this question, depreciation is €60,000.",
+     "text": "This is the loss in value of a fixed asset due to the passage of time or wear and tear. In this question, depreciation is €60,000.",
      "marks": 10,
-     "page": 13,
-     "figure": "€60,000."
+     "page": 13
     }
    ]
   },
@@ -73398,7 +73381,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "paying their short term debts as they fall due.",
+     "text": "(c) Kenny Ltd has an acid test ratio of 1.40:1 which is higher than the ideal ratio of 1:1 which is good. This means the Kenny Ltd is liquid, for every €1 owed in the short term they have €1.40 available in liquid assets. Kenny Ltd will have no problem paying their short term debts as they fall due.",
      "marks": 10,
      "page": 14
     }
@@ -73409,7 +73392,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "and is profitable.",
+     "text": "8.58% from 8% in 2024. This is a very good return and indicates a healthy trend. Kenny Ltd is making efficient use of their resources. The current return available from the banks or risk free investments is approx. 1/3%. Overall, Kenny Ltd is performing well and is profitable.",
      "marks": 10,
      "page": 14
     }
@@ -73467,7 +73450,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Operating Activities",
+     "text": "(b) Cash Flow Statement of Carroll Ltd for the year ended 31/12/2025 € Operating Activities",
      "marks": 2,
      "page": 15
     },
@@ -73985,7 +73968,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "decreases, e.g. direct materials, direct wages, direct expenses.",
+     "text": "(g) A variable cost is a cost that changes as the number of units produced increases or decreases, e.g. direct materials, direct wages, direct expenses.",
      "marks": 5,
      "page": 18
     }

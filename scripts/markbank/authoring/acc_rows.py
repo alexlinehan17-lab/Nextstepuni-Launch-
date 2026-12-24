@@ -218,6 +218,37 @@ def answer_lines(ls):
             if sum(1 for t in page if re.search(r'\d', t))>0.3*len(page): break
         out.append(l)
     return out
+def closing_marks(lines):
+    """Theory answers priced at their END: "(ii) Trade Creditors: Goods are bought on credit from creditors and / paid
+    for at a later date. [10]". For each such marks line, the first line of the answer it closes: the lines above it in
+    the same paragraph (no wider gap, no mark, no ledger figures), back to the part's own "(ii)"."""
+    words=lambda l: sum(1 for *_,t in l['ws'] if LETTERS.search(t))
+    text=lambda l: ' '.join(t for *_,t in l['ws'])
+    def prose(l, n): return words(l)>=n and not any(MARK.match(t) or BOX.match(t) for *_,t in l['ws']) and words(l)>2*sum(1 for *_,t in l['ws'] if FIG.match(t))
+    near=lambda a,b: a['p']==b['p'] and b['yf']-a['yf']<=0.022
+    out={}
+    for i,l in enumerate(lines):
+        ts=[t for *_,t in l['ws']]
+        if i==0 or sum(1 for t in ts if MARK.match(t))!=1 or any(BOX.match(t) for t in ts): continue
+        above=lines[i-1]
+        if not near(above,l): continue
+        if any(t in ('+','x','X','×','÷') for *_,t in above['ws']+l['ws']): continue   # a ratio set out as a sum, not a sentence
+        if len(ts)>1 and MARK.match(ts[-1]):
+            own=ts[:-1]; asks=text(above)
+            if HEAD.match(own[0]): continue
+            if FIG.match(own[-1]) and not re.match(r'[a-z]',own[0]) and sum(1 for t in own if LETTERS.search(t))<=4: continue   # "9% Debentures 80,000" under its heading
+            if FIG.match(above['ws'][-1][3]) and not re.match(r'[a-z]',own[0]): continue
+            low=re.match(r'[a-z]',own[0]) and prose({**l,'ws':l['ws'][:-1]},2) and prose(above,4)
+            runs=prose(above,8) and not re.search(r'[.:;?!]$',asks) and len(own)>=2
+            part=prose(above,8) and HEAD.match(above['ws'][0][3]) and prose({**l,'ws':l['ws'][:-1]},3)
+            if not (low or runs or part): continue
+        elif len(ts)==1:
+            if not prose(above,5): continue
+        else: continue
+        j=i-1
+        while j>0 and not HEAD.match(lines[j]['ws'][0][3]) and not re.match(r'^(?:\d{1,2}[.)]|[•‣-])', text(lines[j])) and near(lines[j-1],lines[j]) and prose(lines[j-1],3): j-=1
+        out[i]=j
+    return out
 def rows_of(lines, totals, grid_mode=False):
     """Rows from lines: each [N] with the figure before it and its label; a mark with no figure (a theory part)
     takes the unpriced lines after it as its text; a boxed total with no marks after it prices a block."""
@@ -235,7 +266,7 @@ def rows_of(lines, totals, grid_mode=False):
             if sum(ch.isalpha() for ch in ' '.join(body))>=10:   # a block of points, not a bare heading under a section total
                 rows.append({'text':' '.join(texts),'figure':None,'marks':n,'p':p,'y':y,'block':True})
         pending_box=None
-    alternative=False
+    alternative=False; closes=closing_marks(lines); claimed={j for i,a in closes.items() for j in range(a,i)}
     for i,line in enumerate(lines):
         ws=line['ws']; texts=[t for *_,t in ws]
         if line['xf']<0.3 and re.fullmatch(r'Alternative(?:ly)?(?: (?:solution|method|presentation|approach))?:?', ' '.join(texts), re.I): alternative=True; continue
@@ -284,6 +315,17 @@ def rows_of(lines, totals, grid_mode=False):
                     if BOX.match(nt[0]): break
                     if any(MARK.match(t) for t in nt) and any(FIG.match(t) and not re.fullmatch(r'(?:19|20)\d{2}', t) for t in nt): priced_after=True; break
                 if priced_after: continue
+        if i in closes:
+            own=[l for l in lines[closes[i]:i+1]]; after=[]; j=i+1
+            text=' '.join(t for l in own for *_,t in l['ws'] if not MARK.match(t))
+            # the sentence, or points under it, may go on below its mark, as far as the next answer
+            while j<len(lines) and j not in claimed:
+                nt=[t for *_,t in lines[j]['ws']]
+                if any(MARK.match(t) or BOX.match(t) for t in nt) or (HEAD.match(nt[0]) and lines[j]['xf']<0.3): break
+                if sum(1 for t in nt if FIG.match(t))>=2 and sum(1 for t in nt if LETTERS.search(t))<6: break
+                after.append(lines[j]); j+=1
+            more=[' '.join(t for *_,t in l['ws']) for l in answer_lines([line]+after)[1:]]
+            rows.append({'text':' '.join([text]+[t for t in more if LETTERS.search(t)]).strip(),'figure':None,'marks':n,'p':line['p'],'y':round(line['y'])}); continue
         label=[]
         for k,(x0,y0,x1,t) in enumerate(ws):
             if MARK.match(t) or BOX.match(t): break
@@ -337,8 +379,9 @@ def rows_of(lines, totals, grid_mode=False):
                 after=[]; j=i+1
                 while j<len(lines):
                     nt=[t for *_,t in lines[j]['ws']]
-                    if any(MARK.match(t) or BOX.match(t) for t in nt) or (HEAD.match(nt[0]) and lines[j]['xf']<0.3 and j>i+1): break
-                    if sum(1 for t in nt if FIG.match(t))>=2: break
+                    if j in claimed or any(MARK.match(t) or BOX.match(t) for t in nt) or (HEAD.match(nt[0]) and lines[j]['xf']<0.3 and j>i+1): break
+                    # figures inside a sentence ("bought for €300,000 are now worth €310,000") are not a ledger line
+                    if sum(1 for t in nt if FIG.match(t))>=2 and sum(1 for t in nt if LETTERS.search(t))<6: break
                     after.append(lines[j]); j+=1
                 after=[' '.join(t for *_,t in l['ws']) for l in answer_lines([line]+after)[1:]]
                 after=[t for t in after if LETTERS.search(t)]
@@ -492,6 +535,18 @@ print(stats, 'questions', len(groups), file=sys.stderr)
 tot=[0,0]
 for k in sorted(per): tot[0]+=per[k][0]; tot[1]+=per[k][1]
 print(f'{tot[0]} of {tot[1]} tasks carry rows', file=sys.stderr)
+# Tasks the sharing-out handed another part's lines: where the scheme prints their own answer (page, top, bottom as
+# fractions of the page), read off the page on 24 December 2026. The words and marks still come from the page itself;
+# where the printed marks do not add up to the task's total the answer is one block at that total.
+SPANS=json.load(open(os.path.join(HERE, 'acc_spans.json')))
+for c in cards:
+    if c['id'] not in SPANS: continue
+    p,y0,y1=SPANS[c['id']]
+    ls=[l for l in page_lines(c['year'],c['paperFileid'],p) if y0<=l['yf']<=y1]
+    got=rows_of(ls,[c['totalMarks']]) if ls else []
+    if sum(r['marks'] for r in got)!=c['totalMarks']:
+        got=[{'text':' '.join(t for l in answer_lines(ls) for *_,t in l['ws'] if not BOX.match(t) and not MARK.match(t)),'figure':None,'marks':c['totalMarks'],'p':p,'y':round(ls[0]['y']),'block':True}]
+    out[c['id']]={'scale':1,'how':'span','rows':got}
 def row_id(i, r): return f"r{i+1}"
 sidecar={}
 for cid in sorted(out):
