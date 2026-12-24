@@ -3,8 +3,8 @@
  * SPDX-License-Identifier: Apache-2.0
  *
  * Mark Bank and Topic Atlas open to a junior student once a Junior Cycle subject is released (Mathematics was the
- * first); Listening Studio stays shut until a released one has listening cards, and the Leaving Cert's own tools
- * always. Behind a shut door are Leaving Cert decks, matched by subject name ("Mathematics" opened LC Maths).
+ * first), and Listening Studio once a released one has listening cards (Irish was the first); the Leaving Cert's own
+ * tools stay shut always. Behind a shut door are Leaving Cert decks, matched by subject name ("Mathematics" opened LC Maths).
  * No door shows them (the laptop sidebar, the command palette, the site guide, My Progress's practise hand-off),
  * and any other way in (an old address, a remembered tool, a link) lands on the Launchpad's front page and takes
  * over its history entry. A senior student sees no change (jc/groundwork, 15 Dec 2026).
@@ -58,8 +58,8 @@ import { NavigationProvider, useNavigation } from '@/contexts/NavigationContext'
 
 const GATED = ['mark-bank', 'topic-atlas', 'listening-studio'] as const;
 /** As the app ships: what a junior student's doors open and shut today. */
-const OPEN_TO_JUNIORS = ['mark-bank', 'topic-atlas'] as const;
-const SHUT_TO_JUNIORS = ['listening-studio', ...SENIOR_ONLY_TOOL_IDS];
+const OPEN_TO_JUNIORS = ['mark-bank', 'topic-atlas', 'listening-studio'] as const;
+const SHUT_TO_JUNIORS = [...SENIOR_ONLY_TOOL_IDS];
 
 beforeEach(() => {
   nav.state = { viewState: 'innovation-zone', activeTool: null };
@@ -118,7 +118,7 @@ const sidebarRows = () => within(screen.getByRole('navigation', { name: 'Main na
   .getAllByRole('button').map(button => button.getAttribute('aria-label'));
 
 describe('what is released today', () => {
-  it('opens Mark Bank and Topic Atlas to a junior student, and not Listening Studio', () => {
+  it('opens Mark Bank, Topic Atlas and Listening Studio to a junior student', () => {
     expect(GATED.filter(tool => juniorToolOpen(tool))).toEqual([...OPEN_TO_JUNIORS]);
   });
 });
@@ -148,10 +148,9 @@ describe('any other way in', () => {
     zone('junior');
     expect(screen.getByRole('searchbox', { name: 'Find a tool or task' })).toBeInTheDocument();
     expect(nav.setActiveTool).toHaveBeenCalledWith(null, { replace: true });
-    expect(screen.queryByRole('button', { name: 'Open Listening Studio' })).toBeNull();
-    for (const name of ['Open Mark Bank', 'Open Topic Atlas']) expect(screen.getByRole('button', { name })).toBeInTheDocument();
+    for (const name of ['Open Mark Bank', 'Open Topic Atlas', 'Open Listening Studio']) expect(screen.getByRole('button', { name })).toBeInTheDocument();
   });
-  it.each([['mark-bank', 'Mark Bank is open'], ['topic-atlas', 'Topic Atlas is open']])('an address or remembered tool %s opens for a junior student', async (tool, screenText) => {
+  it.each([['mark-bank', 'Mark Bank is open'], ['listening-studio', 'Mark Bank is open'], ['topic-atlas', 'Topic Atlas is open']])('an address or remembered tool %s opens for a junior student', async (tool, screenText) => {
     nav.state = { viewState: 'innovation-zone', activeTool: tool };
     zone('junior');
     expect(await screen.findByText(screenText)).toBeInTheDocument();

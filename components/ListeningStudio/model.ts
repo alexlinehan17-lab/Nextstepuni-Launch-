@@ -35,24 +35,32 @@ import HOSTED_AUDIO from '../MarkBank/hostedAudio.json';
 export const LISTENING_SUBJECT_IDS = [
   'irish', 'french', 'german', 'spanish', 'italian', 'music',
   'japanese', 'russian', 'polish', 'portuguese', 'lithuanian',
+  'jc-irish',
 ] as const;
 
 /**
  * The SEC's own subject code, as it appears in every recording's file id
- * (LC067ZLP046EV.mp3 is Music). It lets the front page say how many of a
+ * (LC067ZLP046EV.mp3 is Music). The two letters before it are the exam: LC, or
+ * JC for a Junior Cycle subject (secFilePrefix). It lets the front page say how many of a
  * subject's recordings the app holds without loading that subject's decks.
  * test/listeningStudioModel.test.ts checks each code against every card.
  */
 export const SEC_SUBJECT_CODES: Record<(typeof LISTENING_SUBJECT_IDS)[number], string> = {
   irish: '001', french: '010', german: '011', spanish: '012', italian: '013',
   music: '067', japanese: '058', russian: '099', polish: '548', portuguese: '018',
-  lithuanian: '550',
+  lithuanian: '550', 'jc-irish': '001',
+};
+
+/** How a subject's recordings' file ids begin: "LC067" for Music, "JC001" for Junior Cycle Irish. */
+export const secFilePrefix = (subjectId: string): string | null => {
+  const code = (SEC_SUBJECT_CODES as Record<string, string | undefined>)[subjectId];
+  return code ? `${subjectId.startsWith('jc-') ? 'JC' : 'LC'}${code}` : null;
 };
 
 /** How many of a subject's recordings have a copy the app can play. */
 export const hostedRecordingCount = (subjectId: string): number => {
-  const code = (SEC_SUBJECT_CODES as Record<string, string | undefined>)[subjectId];
-  return code ? (HOSTED_AUDIO as string[]).filter(path => path.startsWith('audio/') && path.includes(`/LC${code}`)).length : 0;
+  const prefix = secFilePrefix(subjectId);
+  return prefix ? (HOSTED_AUDIO as string[]).filter(path => path.startsWith('audio/') && path.includes(`/${prefix}`)).length : 0;
 };
 
 export type ListeningCard = SecCard & { audioMaterial: CardAudioMaterial };
@@ -216,6 +224,15 @@ const place = (card: ListeningCard): Placement => {
         lead: [/Dara/.test(third) ? 2 : third ? 1 : 0, ceist ? Number(ceist[1]) : 0],
       };
     }
+    case 'jc-irish': {
+      // Roinn A is three Ceisteanna, each sat on its own. Ceist 3 is heard in
+      // two parts, named in the recording's label: "Ceist 3 · Mír 2".
+      const mir = /·\s*(Mír (\d+))\s*$/.exec(card.audioMaterial.label);
+      return {
+        sectionKey: `Ceist ${question}`, sectionTitle: `Ceist ${question}`, sectionOrder: question,
+        extractKey: mir?.[1] ?? 'all', extractTitle: mir?.[1] ?? null, extractOrder: Number(mir?.[2] ?? 0), lead: [],
+      };
+    }
     case 'german':
     case 'polish':
       return {
@@ -367,7 +384,7 @@ export function listeningSittings(cards: SecCard[]): StudioSitting[] {
 
 /**
  * What the sheet prints beside a part: "(a)", "(e)(i)", "2(b)", "3". Where the
- * section is itself the question (Music, Spanish) the number is left off.
+ * section is itself the question (Music, Spanish, Junior Cycle Irish) the number is left off.
  */
 export function partLabel(card: SecCard): string {
   const ref = refOf(card);
@@ -383,6 +400,6 @@ export function partLabel(card: SecCard): string {
   const tail = ref.slice(question.index + question[0].length);
   const bracket = tail.indexOf('(');
   const parts = bracket >= 0 ? tail.slice(bracket).trim() : '';
-  const sectionIsQuestion = card.subjectId === 'music' || card.subjectId === 'spanish';
+  const sectionIsQuestion = ['music', 'spanish', 'jc-irish'].includes(card.subjectId);
   return sectionIsQuestion ? parts : `${question[1]}${parts}`;
 }

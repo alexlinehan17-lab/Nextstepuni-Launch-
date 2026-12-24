@@ -15,9 +15,10 @@ import { describe, expect, it } from 'vitest';
 import { builtDecks, loadCards } from '../components/MarkBank/deck';
 import { CARDS as GERMAN_HIGHER } from '../components/MarkBank/cards/german/higher';
 import { CARDS as IRISH_HIGHER } from '../components/MarkBank/cards/irish/higher';
+import { CARDS as JUNIOR_IRISH_HIGHER } from '../components/MarkBank/cards/jc-irish/higher';
 import { CARDS as MUSIC_HIGHER } from '../components/MarkBank/cards/music/higher';
 import {
-  LISTENING_SUBJECT_IDS, SEC_SUBJECT_CODES, hostedRecordingCount, listeningSittings, partLabel, type StudioSitting,
+  LISTENING_SUBJECT_IDS, hostedRecordingCount, listeningSittings, partLabel, secFilePrefix, type StudioSitting,
 } from '../components/ListeningStudio/model';
 import HOSTED_AUDIO from '../components/MarkBank/hostedAudio.json';
 
@@ -121,6 +122,19 @@ describe('printed order is read from the reference, not from the deck', () => {
   });
 });
 
+describe('Junior Cycle Irish', () => {
+  it('is the three Ceisteanna of Roinn A, with Ceist 3 heard in its two parts', () => {
+    const papers = listeningSittings(JUNIOR_IRISH_HIGHER);
+    expect(papers.map(paper => paper.year)).toEqual([2026, 2025, 2024, 2023, 2022]);
+    for (const paper of papers) {
+      expect(paper.sections.map(section => section.title)).toEqual(['Ceist 1', 'Ceist 2', 'Ceist 3']);
+      expect(paper.sections[2].extracts.map(extract => extract.title)).toEqual(['Mír 1', 'Mír 2']);
+      expect(paper.playsInApp, paper.title).toBe(true);
+    }
+    expect(papers[0].sections[2].cards.slice(0, 3).map(card => partLabel(card))).toEqual(['(a)', '(b)', '(c)']);
+  });
+});
+
 describe('every deck', () => {
   it('places each recording card once, in a subject the Studio lists', async () => {
     const withRecordings = new Set<string>();
@@ -141,10 +155,10 @@ describe('every deck', () => {
         problems.push(`${deck.label}: ${recorded.length} recording cards, ${placed.length} placed`);
       }
       // The front page counts a subject's hosted recordings by the SEC's subject code in the file id.
-      const code = (SEC_SUBJECT_CODES as Record<string, string | undefined>)[deck.subjectId];
+      const prefix = secFilePrefix(deck.subjectId);
       for (const card of placed) {
-        if (!code || !card.audioMaterial.secFileid.startsWith(`LC${code}`)) {
-          problems.push(`${card.id}: file id ${card.audioMaterial.secFileid} does not carry the subject code LC${code}`);
+        if (!prefix || !card.audioMaterial.secFileid.startsWith(prefix)) {
+          problems.push(`${card.id}: file id ${card.audioMaterial.secFileid} does not begin ${prefix}`);
         }
       }
       for (const paper of papers) {
@@ -174,13 +188,16 @@ describe('every deck', () => {
     // grouping rule if the general one does not suit its paper).
     expect([...withRecordings].sort()).toEqual([...LISTENING_SUBJECT_IDS].sort());
     expect(sittings).toBeGreaterThanOrEqual(297);
-    // Every hosted Leaving Cert recording is counted under exactly one subject.
-    // Junior Cycle recordings (file ids starting JC) are hosted ahead of their
-    // cards; the Studio lists no Junior Cycle subject yet, so they are left out
-    // here until it does.
-    const audio = (HOSTED_AUDIO as string[]).filter(path => path.startsWith('audio/') && !/\/JC/.test(path));
+    // Every hosted recording is counted under exactly one subject. Junior Cycle
+    // recordings (file ids starting JC) are hosted ahead of their cards: those of
+    // a subject the Studio does not list yet are left out here until it does.
+    const listed = LISTENING_SUBJECT_IDS.map(id => `/${secFilePrefix(id)}`);
+    const audio = (HOSTED_AUDIO as string[]).filter(path => path.startsWith('audio/')
+      && (!/\/JC/.test(path) || listed.some(prefix => path.includes(prefix))));
     expect(LISTENING_SUBJECT_IDS.reduce((sum, id) => sum + hostedRecordingCount(id), 0)).toBe(audio.length);
     expect(hostedRecordingCount('french')).toBeGreaterThanOrEqual(17);
+    // The two Irish exams share the subject code 001 and never each other's recordings.
+    expect(hostedRecordingCount('jc-irish')).toBe(5);
     expect(hostedRecordingCount('biology')).toBe(0);
   }, 240_000);
 });
