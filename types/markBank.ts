@@ -571,7 +571,7 @@ export interface SecCardBase extends CardBase {
   // Polish's Listening Comprehension Test prints five parts, "Część A" to
   // "Część E", each numbering its questions from 1, so the part is in the
   // address: "2026 HL Section LA Q1" files under 'LA' (pl_listen_specs).
-  | 'LA' | 'LB' | 'LC' | 'LD' | 'LE'
+  | 'LA' | 'LB' | 'LC' | 'LD' | 'LE' | 'LF'
   // Polish's old examination (2010-2021) prints Część I, II and III -- the
   // text and its questions, a ~100-word commentary, the essay -- each
   // numbering from 1: "2020 HL Section III Q1" files under 'III'.

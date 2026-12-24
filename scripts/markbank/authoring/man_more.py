@@ -909,8 +909,7 @@ def spec_cards(P, S, D, spec, year, level, listening=True):
                                     else (e.get('directive'), e.get('note'))):
                         if printed:
                             bits.append(f'The scheme prints “{printed}”')
-                if unit == 'listening' and rule:
-                    bits.append(f'The scheme states: “{rule}”')
+                # The answer-language control displays the full rule below the rows.
                 if e.get('answerIn') == 'chinese':
                     bits.append(SIMPLIFIED)
             if bits:

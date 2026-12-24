@@ -319,6 +319,9 @@ export function questionLabel(
   q: Pick<TopicSibling, 'subjectId' | 'fileid' | 'n'>,
   { short = false }: { short?: boolean } = {},
 ): string {
+  if (q.subjectId === 'mandarin-chinese' && /^LC566[AG]LPA00EV\.pdf$/.test(q.fileid) && /^[1-6]$/.test(q.n)) {
+    return `Section ${'ABCDEF'[Number(q.n) - 1]}`;
+  }
   const shared = q.subjectId === 'geography' ? GEOGRAPHY_SHARED_BOOKLET.exec(q.fileid) : null;
   const printed = Number(q.n) - GEOGRAPHY_PART_ONE_OFFSET;
   if (shared && Number.isInteger(printed) && printed >= 1) {
