@@ -39,4 +39,13 @@ describe('generated point-card recordings', () => {
       expect(audioMaterialFault({ ...c, audioMaterial: { ...c.audioMaterial, ...patch } }, 'russian')).not.toBeNull();
     }
   });
+  it('accepts a Junior Cycle recording only on a Junior Cycle deck that carries one', () => {
+    const secFileid = 'JC001ZLP017IV.mp3';
+    const canonicalUrl = `https://www.examinations.ie/archive/exampapers/2026/${secFileid}`;
+    const jc = { ...card('russian'), id: 'jc-irish-2026-hl-q1-a', audioMaterial: { ...card('russian').audioMaterial,
+      secFileid, canonicalUrl, playbackUrl: canonicalUrl } };
+    expect(audioMaterialFault(jc, 'jc-irish')).toBeNull();
+    expect(audioMaterialFault(jc, 'irish')).toContain('LC file');
+    expect(audioMaterialFault(card('russian'), 'jc-irish')).toContain('JC file');
+  });
 });

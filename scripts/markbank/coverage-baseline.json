@@ -663,19 +663,19 @@
     "refsHash": "7435edf9af99d691"
   },
   "jc-irish": {
-    "cards": 216,
-    "contentHash": "59b1a264097dc1f3",
-    "coveragePct": 64.3,
-    "covered": 220,
+    "cards": 338,
+    "contentHash": "61505ae55e5e1009",
+    "coveragePct": 100.0,
+    "covered": 342,
     "excluded": 0,
     "leaves": 342,
-    "open": 122,
+    "open": 0,
     "orphans": 0,
     "papers": {
       "count": 10,
       "hash": "24711a76ddd49c38"
     },
-    "refsHash": "96863bec29f12acf"
+    "refsHash": "995e401370fa9552"
   },
   "jc-irish-t1": {
     "cards": 162,

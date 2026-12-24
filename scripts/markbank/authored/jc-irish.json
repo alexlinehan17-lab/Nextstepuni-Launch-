@@ -1,5 +1,573 @@
 [
  {
+  "id": "jc-irish-2026-hl-q1-a",
+  "subjectId": "jc-irish",
+  "year": 2026,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2026 HL Q1(a)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-ainm-don-chaife-nua-cuir-tic",
+  "questionText": "Cad is ainm don chaifé nua?\nCuir tic (✓) leis an bhfreagra ceart.\nCathair na Gaillimhe\nAn Cáca Blasta\nAn Banc",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Cathair na Gaillimhe",
+   "An Cáca Blasta",
+   "An Banc"
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-a-1",
+    "kind": "point",
+    "verbatim": "An Cáca Blasta",
+    "marks": 3
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2026-hl-q1-b",
+  "subjectId": "jc-irish",
+  "year": 2026,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2026 HL Q1(b)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-bhfuil-caife-nua-suite-cuir-tic",
+  "questionText": "Cá bhfuil an caifé nua suite?\nCuir tic (✓) leis an bhfreagra ceart.\nAr an bpríomhshráid\nSa leabharlann\nSa scoil",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Ar an bpríomhshráid",
+   "Sa leabharlann",
+   "Sa scoil"
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-b-1",
+    "kind": "point",
+    "verbatim": "Ar an bpríomhshráid",
+    "marks": 3
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2026-hl-q1-c",
+  "subjectId": "jc-irish",
+  "year": 2026,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2026 HL Q1(c)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-luaigh-dha-rud-fail-chaife",
+  "questionText": "Luaigh dhá rud atá ar fáil sa chaifé.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-c-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 3,
+     "options": [
+      "Caife",
+      "bia",
+      "cístí",
+      "cáca",
+      "ceapairí",
+      "lón"
+     ]
+    }
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2026-hl-q1-d",
+  "subjectId": "jc-irish",
+  "year": 2026,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2026 HL Q1(d)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-dhuntar-caife-gach-trathnona",
+  "questionText": "Cén t-am a dhúntar an caifé gach tráthnóna?",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-d-1",
+    "kind": "point",
+    "verbatim": "Ar leathuair tar éis a sé / 6.30",
+    "marks": 3
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2026-hl-q2-a",
+  "subjectId": "jc-irish",
+  "year": 2026,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2026 HL Q2(a)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-chuir-amach-fogra",
+  "questionText": "Cé a chuir amach an fógra seo?",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-a-1",
+    "kind": "point",
+    "verbatim": "Met Éireann",
+    "marks": 3
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2026-hl-q2-b",
+  "subjectId": "jc-irish",
+  "year": 2026,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2026 HL Q2(b)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-ainmnigh-dha-chontae-mbeidh-folaireamh-dearg",
+  "questionText": "Ainmnigh dhá chontae a mbeidh an foláireamh dearg stoirme i bhfeidhm iontu.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-b-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 3,
+     "options": [
+      "Dún na nGall",
+      "Maigh Eo",
+      "Gaillimh"
+     ]
+    }
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2026-hl-q2-c",
+  "subjectId": "jc-irish",
+  "year": 2026,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2026 HL Q2(c)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-luaigh-dha-chontuirt-bhaineann-stoirm-mhor",
+  "questionText": "Luaigh dhá chontúirt a bhaineann leis an stoirm mhór seo.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-c-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 3,
+     "options": [
+      "Gálaí gaoithe",
+      "báisteach throm",
+      "tuilte",
+      "titfidh crainn ar na bóithre",
+      "caillfidh daoine leictreachas",
+      "beidh tonnta móra ann",
+      "beidh sé contúirteach cois cósta"
+     ]
+    }
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2026-hl-q3-a",
+  "subjectId": "jc-irish",
+  "year": 2026,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2026 HL Q3(a)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-bhfuil-diarmaid-dul-cuir-tic-bhfreagra",
+  "questionText": "Cá bhfuil Diarmaid ag dul?\nCuir tic (✓) leis an bhfreagra ceart.\nAg siopadóireacht\nGo dtí an banc\nGo dtí an siopa spóirt",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Ag siopadóireacht",
+   "Go dtí an banc",
+   "Go dtí an siopa spóirt"
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-a-1",
+    "kind": "point",
+    "verbatim": "Go dtí an siopa spóirt",
+    "marks": 3
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2026-hl-q3-b",
+  "subjectId": "jc-irish",
+  "year": 2026,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2026 HL Q3(b)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-inis-dhiarmaid-poist",
+  "questionText": "Cé a d'inis do Dhiarmaid faoi na poist?",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-b-1",
+    "kind": "point",
+    "verbatim": "A dheirfiúr / Orla",
+    "marks": 3
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2026-hl-q3-c",
+  "subjectId": "jc-irish",
+  "year": 2026,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2026 HL Q3(c)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-raibh-diarmaid-obair-samhradh-caite",
+  "questionText": "Cá háit a raibh Diarmaid ag obair an samhradh seo caite?",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-c-1",
+    "kind": "point",
+    "verbatim": "I siopa milseán",
+    "marks": 3
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2026-hl-q3-d",
+  "subjectId": "jc-irish",
+  "year": 2026,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2026 HL Q3(d)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-luaite-poist",
+  "questionText": "Cén pá atá luaite leis na poist?",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-d-1",
+    "kind": "point",
+    "verbatim": "Cúig euro déag san uair / €15 san uair",
+    "marks": 3
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2026-hl-q3-e",
+  "subjectId": "jc-irish",
+  "year": 2026,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2026 HL Q3(e)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-iad-huaireanta-oibre-luaite-poist",
+  "questionText": "Cad iad na huaireanta oibre atá luaite leis na poist?",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-e-1",
+    "kind": "point",
+    "verbatim": "Óna naoi a chlog go dtí a sé a chlog Dé Sathairn / 9.00 – 6.00 Dé Sathairn",
+    "marks": 3
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
   "id": "jc-irish-2026-hl-q4-a",
   "subjectId": "jc-irish",
   "year": 2026,
@@ -1673,6 +2241,594 @@
   "schemePages": [
    19
   ]
+ },
+ {
+  "id": "jc-irish-2026-ol-q1-a",
+  "subjectId": "jc-irish",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2026 OL Q1(a)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-pictiur-theann-bpiosa-cainte-cuir-tic",
+  "questionText": "Cén pictiúr a théann leis an bpíosa cainte seo? Cuir tic (✓) leis an bpictiúr ceart.",
+  "questionFigureKey": "jc-irish-2026-ol-q1",
+  "questionFigureIncludesPrompt": false,
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-a-1",
+    "kind": "point",
+    "verbatim": "Fourth picture from the left",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2026-ol-q1-b",
+  "subjectId": "jc-irish",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2026 OL Q1(b)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-aice-gcaife-nua-cuir-tic-bhfreagra",
+  "questionText": "Cad atá in aice leis an gcaifé nua?\nCuir tic (✓) leis an bhfreagra ceart.\nSiopa bláthanna\nOllmhargadh\nSiopa poitigéara",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Siopa bláthanna",
+   "Ollmhargadh",
+   "Siopa poitigéara"
+  ],
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-b-1",
+    "kind": "point",
+    "verbatim": "Ollmhargadh",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2026-ol-q1-c",
+  "subjectId": "jc-irish",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2026 OL Q1(c)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-osclaitear-caife-gach-maidin-cuir-tic",
+  "questionText": "Cén t-am a osclaítear an caifé gach maidin?\nCuir tic (✓) leis an bhfreagra ceart.\nAr a leathuair tar éis a sé\nAr a dó a chlog\nAr a hocht a chlog",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Ar a leathuair tar éis a sé",
+   "Ar a dó a chlog",
+   "Ar a hocht a chlog"
+  ],
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-c-1",
+    "kind": "point",
+    "verbatim": "Ar a hocht a chlog",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2026-ol-q1-d",
+  "subjectId": "jc-irish",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2026 OL Q1(d)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-ainmnigh-rud-cheannaionn-daoine-chaife",
+  "questionText": "Ainmnigh rud amháin a cheannaíonn daoine sa chaifé.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-d-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 5,
+     "options": [
+      "Caife",
+      "bia",
+      "cístí",
+      "ceapairí",
+      "lón"
+     ]
+    }
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2026-ol-q2-a",
+  "subjectId": "jc-irish",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2026 OL Q2(a)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-teacht-isteach-atlantach-dar-met-eireann",
+  "questionText": "Cad atá ag teacht isteach ón Atlantach, dar le Met Éireann?\nCuir tic (✓) leis an bhfreagra ceart.\nBád mór\nAimsir bhreá\nStoirm mhór",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Bád mór",
+   "Aimsir bhreá",
+   "Stoirm mhór"
+  ],
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-a-1",
+    "kind": "point",
+    "verbatim": "Stoirm mhór",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2026-ol-q2-b",
+  "subjectId": "jc-irish",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2026 OL Q2(b)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-cathain-shroichfidh-stoirm-naoise-costa-thiar",
+  "questionText": "Cathain a shroichfidh stoirm ‘Naoise’ cósta thiar na hÉireann?\nCuir tic (✓) leis an bhfreagra ceart.\nTráthnóna Dé hAoine\nMaidin Dé Sathairn\nMaidin Dé Domhnaigh",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Tráthnóna Dé hAoine",
+   "Maidin Dé Sathairn",
+   "Maidin Dé Domhnaigh"
+  ],
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-b-1",
+    "kind": "point",
+    "verbatim": "Tráthnóna Dé hAoine",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2026-ol-q2-c",
+  "subjectId": "jc-irish",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2026 OL Q2(c)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-ainmnigh-contae-mbeidh-folaireamh-dearg-stoirme",
+  "questionText": "Ainmnigh contae amháin a mbeidh foláireamh dearg stoirme i bhfeidhm ann.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-c-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 5,
+     "options": [
+      "Dún na nGall",
+      "Maigh Eo",
+      "Gaillimh"
+     ]
+    }
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2026-ol-q2-d",
+  "subjectId": "jc-irish",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2026 OL Q2(d)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-luaigh-contuirt-bhaineann-stoirm-mhor",
+  "questionText": "Luaigh contúirt amháin a bhaineann leis an stoirm mhór seo.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-d-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 5,
+     "options": [
+      "Gálaí gaoithe",
+      "báisteach throm",
+      "tuilte",
+      "titfidh crainn ar na bóithre",
+      "caillfidh daoine leictreachas",
+      "tonnta móra",
+      "beidh sé contúirteach cois cósta"
+     ]
+    }
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2026-ol-q3-a",
+  "subjectId": "jc-irish",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2026 OL Q3(a)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-bhfuil-diarmaid-dul-bhaile-mor-cuir",
+  "questionText": "Cá bhfuil Diarmaid ag dul sa bhaile mór?\nCuir tic (✓) leis an bhfreagra ceart.\nGo dtí an siopa milseán\nGo dtí an scoil\nGo dtí an siopa spóirt",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Go dtí an siopa milseán",
+   "Go dtí an scoil",
+   "Go dtí an siopa spóirt"
+  ],
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-a-1",
+    "kind": "point",
+    "verbatim": "Go dtí an siopa spóirt",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2026-ol-q3-b",
+  "subjectId": "jc-irish",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2026 OL Q3(b)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-bheidh-siul-diarmaid-tri-chlog-cuir",
+  "questionText": "Cad a bheidh ar siúl ag Diarmaid ar a trí a chlog?\nCuir tic (✓) leis an bhfreagra ceart.\nBeidh agallamh aige.\nBeidh sé ag ceannach éadaí.\nBuailfidh sé lena dheirfiúr.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Beidh agallamh aige.",
+   "Beidh sé ag ceannach éadaí.",
+   "Buailfidh sé lena dheirfiúr."
+  ],
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-b-1",
+    "kind": "point",
+    "verbatim": "Beidh agallamh aige.",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2026-ol-q3-c",
+  "subjectId": "jc-irish",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2026 OL Q3(c)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-saghas-siopa-raibh-diarmaid-obair-samhradh",
+  "questionText": "Cén saghas siopa a raibh Diarmaid ag obair ann an samhradh seo caite?",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-c-1",
+    "kind": "point",
+    "verbatim": "Siopa milseán",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2026-ol-q3-d",
+  "subjectId": "jc-irish",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2026 OL Q3(d)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-sheolfaidh-diarmaid-chuig-ciara-nios-deanai",
+  "questionText": "Cad a sheolfaidh Diarmaid chuig Ciara níos déanaí?",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-d-1",
+    "kind": "point",
+    "verbatim": "Téacs",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
  },
  {
   "id": "jc-irish-2026-ol-q4-a",
@@ -3371,6 +4527,682 @@
   "schemePages": [
    17
   ]
+ },
+ {
+  "id": "jc-irish-2025-hl-q1-a",
+  "subjectId": "jc-irish",
+  "year": 2025,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2025 HL Q1(a)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-fhad-madra-treorach-iarraidh-cuir-tic",
+  "questionText": "Cá fhad atá an madra treorach ar iarraidh?\nCuir tic (✓) leis an bhfreagra ceart.\n1 lá\n3 lá\n7 lá",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "1 lá",
+   "3 lá",
+   "7 lá"
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-a-1",
+    "kind": "point",
+    "verbatim": "3 lá",
+    "marks": 3
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2025-hl-q1-b",
+  "subjectId": "jc-irish",
+  "year": 2025,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2025 HL Q1(b)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-aois-madra-treorach-cuir-tic-bhfreagra",
+  "questionText": "Cén aois é an madra treorach?\nCuir tic (✓) leis an bhfreagra ceart.\nDhá bhliain d'aois\nTrí bliana d'aois\nCeithre bliana d'aois",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Dhá bhliain d'aois",
+   "Trí bliana d'aois",
+   "Ceithre bliana d'aois"
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-b-1",
+    "kind": "point",
+    "verbatim": "Ceithre bliana d'aois",
+    "marks": 3
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2025-hl-q1-c",
+  "subjectId": "jc-irish",
+  "year": 2025,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2025 HL Q1(c)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-uair-goideadh-madra-dar-gardai",
+  "questionText": "Cén uair a goideadh an madra, dar leis na Gardaí?",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-c-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [
+      "Trí lá ó shin",
+      "idir a sé agus a seacht a chlog tráthnóna Dé Sathairn seo caite"
+     ]
+    }
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2025-hl-q1-d",
+  "subjectId": "jc-irish",
+  "year": 2025,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2025 HL Q1(d)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-duais-sean-sasta-bhronnadh-duine-thugann",
+  "questionText": "Cén duais atá Seán sásta a bhronnadh ar aon duine a thugann a mhadra ar ais dó?",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-d-1",
+    "kind": "point",
+    "verbatim": "€100",
+    "marks": 3
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2025-hl-q1-e",
+  "subjectId": "jc-irish",
+  "year": 2025,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2025 HL Q1(e)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-choir-dhaoine-dheanamh-eolas-madra",
+  "questionText": "Cad ba chóir do dhaoine a dhéanamh má tá aon eolas acu faoin madra seo?",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-e-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [
+      "Ba cheart dóibh glaoch ar na gardaí",
+      "glaoch ar an uimhir 096 21789"
+     ]
+    }
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2025-hl-q2-a",
+  "subjectId": "jc-irish",
+  "year": 2025,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2025 HL Q2(a)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-ainm-don-fheachtas-nua",
+  "questionText": "Cad is ainm don fheachtas nua?",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-a-1",
+    "kind": "point",
+    "verbatim": "Glas agus Glan",
+    "marks": 3
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2025-hl-q2-b",
+  "subjectId": "jc-irish",
+  "year": 2025,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2025 HL Q2(b)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-bheidh-cur-boscai-nua-glasa",
+  "questionText": "Cad a bheidh le cur sna boscaí nua glasa?",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-b-1",
+    "kind": "point",
+    "verbatim": "Bruscar páipéir",
+    "marks": 3
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2025-hl-q2-c",
+  "subjectId": "jc-irish",
+  "year": 2025,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2025 HL Q2(c)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-air-mbeidh-cosc-deireadh-fomhair-aghaidh",
+  "questionText": "Cad air a mbeidh cosc ón 1 Deireadh Fómhair ar aghaidh?\nCuir tic (✓) leis an bhfreagra ceart.\nBeidh cosc ar cheapairí.\nBeidh cosc ar bhoscaí lóin.\nBeidh cosc ar phlaisteach aonúsáide.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Beidh cosc ar cheapairí.",
+   "Beidh cosc ar bhoscaí lóin.",
+   "Beidh cosc ar phlaisteach aonúsáide."
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-c-1",
+    "kind": "point",
+    "verbatim": "Beidh cosc ar phlaisteach aonúsáide.",
+    "marks": 3
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2025-hl-q2-d",
+  "subjectId": "jc-irish",
+  "year": 2025,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2025 HL Q2(d)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-bheidh-dhaoine-gcuid-ceapairi-iompar-cuir",
+  "questionText": "Conas a bheidh ar dhaoine a gcuid ceapairí a iompar?\nCuir tic (✓) leis an bhfreagra ceart.\nI málaí plaisteacha\nI mboscaí lóin\nI bhfleascanna",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "I málaí plaisteacha",
+   "I mboscaí lóin",
+   "I bhfleascanna"
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-d-1",
+    "kind": "point",
+    "verbatim": "I mboscaí lóin",
+    "marks": 3
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2025-hl-q2-e",
+  "subjectId": "jc-irish",
+  "year": 2025,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2025 HL Q2(e)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-duais-mhaith-scoil-bhuachan-roimh-dheireadh",
+  "questionText": "Cén duais ba mhaith leis an scoil a bhuachan roimh dheireadh na bliana?",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-e-1",
+    "kind": "point",
+    "verbatim": "Bratach ghlas",
+    "marks": 3
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2025-hl-q3-a",
+  "subjectId": "jc-irish",
+  "year": 2025,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2025 HL Q3(a)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-bhfuil-ruairi-anois-cuir-tic-bhfreagra",
+  "questionText": "Cá bhfuil Ruairí anois?\nCuir tic (✓) leis an bhfreagra ceart.\nSa seomra ranga\nSa halla spóirt\nI gceaintín na scoile",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Sa seomra ranga",
+   "Sa halla spóirt",
+   "I gceaintín na scoile"
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-a-1",
+    "kind": "point",
+    "verbatim": "Sa seomra ranga",
+    "marks": 3
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2025-hl-q3-b",
+  "subjectId": "jc-irish",
+  "year": 2025,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2025 HL Q3(b)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-fath-nach-raibh-ruairi-eisteacht-muinteoir",
+  "questionText": "Cén fáth nach raibh Ruairí ag éisteacht leis an múinteoir?",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-b-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [
+      "Bhí cluasáin ina chluasa aige",
+      "bhí sé ag éisteacht le ceol"
+     ]
+    }
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2025-hl-q3-c",
+  "subjectId": "jc-irish",
+  "year": 2025,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2025 HL Q3(c)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-luaigh-dha-ait-raibh-ruairi-aintin",
+  "questionText": "Luaigh dhá áit a raibh Ruairí agus a aintín Nóra inné.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-c-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 3,
+     "options": [
+      "Siopaí",
+      "Bialann",
+      "Pictiúrlann",
+      "Cathair",
+      "Baile mór"
+     ]
+    }
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2025-hl-q3-d",
+  "subjectId": "jc-irish",
+  "year": 2025,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2025 HL Q3(d)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-bheidh-ruairi-dheanamh-trathnona-haoine",
+  "questionText": "Cad a bheidh ar Ruairí a dhéanamh tráthnóna Dé hAoine?",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-d-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [
+      "Fanacht siar ar feadh uair an chloig leis an obair bhaile sin a chríochnú!",
+      "Fanacht siar sa scoil",
+      "Obair bhaile"
+     ]
+    }
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
  },
  {
   "id": "jc-irish-2025-hl-q4-a",
@@ -5115,6 +6947,581 @@
   "schemePages": [
    18
   ]
+ },
+ {
+  "id": "jc-irish-2025-ol-q1-a",
+  "subjectId": "jc-irish",
+  "year": 2025,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2025 OL Q1(a)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-pictiur-theann-bpiosa-cainte-cuir-tic",
+  "questionText": "Cén pictiúr a théann leis an bpíosa cainte seo? Cuir tic (✓) leis an bpictiúr ceart.",
+  "questionFigureKey": "jc-irish-2025-ol-q1",
+  "questionFigureIncludesPrompt": false,
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-a-1",
+    "kind": "point",
+    "verbatim": "Third picture from the left",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2025-ol-q1-b",
+  "subjectId": "jc-irish",
+  "year": 2025,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2025 OL Q1(b)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-mhead-madra-iarraidh-cuir-tic-bhfreagra",
+  "questionText": "Cé mhéad lá atá an madra ar iarraidh?\nCuir tic (✓) leis an bhfreagra ceart.\n3 lá\n6 lá\n7 lá",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "3 lá",
+   "6 lá",
+   "7 lá"
+  ],
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-b-1",
+    "kind": "point",
+    "verbatim": "3 lá",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2025-ol-q1-c",
+  "subjectId": "jc-irish",
+  "year": 2025,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2025 OL Q1(c)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-goideadh-madra-cuir-tic-bhfreagra-haoine",
+  "questionText": "Cén lá a goideadh an madra?\nCuir tic (✓) leis an bhfreagra ceart.\nDé hAoine seo caite\nDé Sathairn seo caite\nDé Domhnaigh seo caite",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Dé hAoine seo caite",
+   "Dé Sathairn seo caite",
+   "Dé Domhnaigh seo caite"
+  ],
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-c-1",
+    "kind": "point",
+    "verbatim": "Dé Sathairn seo caite",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2025-ol-q1-d",
+  "subjectId": "jc-irish",
+  "year": 2025,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2025 OL Q1(d)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-duais-sean-sasta-bhronnadh-duine-thugann-2025-ol-q1-d",
+  "questionText": "Cén duais atá Seán sásta a bhronnadh ar aon duine a thugann an madra ar ais dó?",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-d-1",
+    "kind": "point",
+    "verbatim": "€100",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2025-ol-q2-a",
+  "subjectId": "jc-irish",
+  "year": 2025,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2025 OL Q2(a)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-caint-fhogra-cuir-tic-bhfreagra-scolaire",
+  "questionText": "Cé atá ag caint san fhógra seo?\nCuir tic (✓) leis an bhfreagra ceart.\nAn scoláire\nAn pobal\nAn príomhoide",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "An scoláire",
+   "An pobal",
+   "An príomhoide"
+  ],
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-a-1",
+    "kind": "point",
+    "verbatim": "An príomhoide",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2025-ol-q2-b",
+  "subjectId": "jc-irish",
+  "year": 2025,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2025 OL Q2(b)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-ainm-don-fheachtas-nua-cuir-tic",
+  "questionText": "Cad is ainm don fheachtas nua?\nCuir tic (✓) leis an bhfreagra ceart.\nGlas agus Glan\nGlan agus Buí\nGlas agus Gaelach",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Glas agus Glan",
+   "Glan agus Buí",
+   "Glas agus Gaelach"
+  ],
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-b-1",
+    "kind": "point",
+    "verbatim": "Glas agus Glan",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2025-ol-q2-c",
+  "subjectId": "jc-irish",
+  "year": 2025,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2025 OL Q2(c)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-bheidh-gach-duine-gcuid-ceapairi-iompar",
+  "questionText": "Conas a bheidh ar gach duine a gcuid ceapairí a iompar?\nCuir tic (✓) leis an bhfreagra ceart.\nI málaí plaisteacha\nI mboscaí lóin\nI mboscaí páipéir",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "I málaí plaisteacha",
+   "I mboscaí lóin",
+   "I mboscaí páipéir"
+  ],
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-c-1",
+    "kind": "point",
+    "verbatim": "I mboscaí lóin",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2025-ol-q2-d",
+  "subjectId": "jc-irish",
+  "year": 2025,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2025 OL Q2(d)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-duais-mhaith-scoil-bhuachan-roimh-dheireadh-2025-ol-q2-d",
+  "questionText": "Cén duais ba mhaith leis an scoil a bhuachan roimh dheireadh na bliana?\nCuir tic (✓) leis an bhfreagra ceart.\nBratach ghlas\nDuais don idirbhliain\nDuais Glas agus Glan",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Bratach ghlas",
+   "Duais don idirbhliain",
+   "Duais Glas agus Glan"
+  ],
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-d-1",
+    "kind": "point",
+    "verbatim": "Bratach ghlas",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2025-ol-q3-a",
+  "subjectId": "jc-irish",
+  "year": 2025,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2025 OL Q3(a)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-bhfuil-ruairi-anois-cuir-tic-bpictiur",
+  "questionText": "Cá háit a bhfuil Ruairí anois? Cuir tic (✓) leis an bpictiúr ceart.",
+  "questionFigureKey": "jc-irish-2025-ol-q3",
+  "questionFigureIncludesPrompt": false,
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-a-1",
+    "kind": "point",
+    "verbatim": "First picture from the left",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2025-ol-q3-b",
+  "subjectId": "jc-irish",
+  "year": 2025,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2025 OL Q3(b)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-raibh-ruairi-eisteacht",
+  "questionText": "Cad leis a raibh Ruairí ag éisteacht?",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-b-1",
+    "kind": "point",
+    "verbatim": "Ceol",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2025-ol-q3-c",
+  "subjectId": "jc-irish",
+  "year": 2025,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2025 OL Q3(c)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-luaigh-ait-raibh-ruairi-aintin-nora",
+  "questionText": "Luaigh áit amháin a raibh Ruairí agus a aintín Nóra inné.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-c-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 5,
+     "options": [
+      "Siopaí",
+      "siopa",
+      "bialann",
+      "pictiúrlann",
+      "lár na cathrach"
+     ]
+    }
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2025-ol-q3-d",
+  "subjectId": "jc-irish",
+  "year": 2025,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2025 OL Q3(d)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-bheidh-ruairi-dheanamh-trathnona-haoine-cuir",
+  "questionText": "Cad a bheidh ar Ruairí a dhéanamh tráthnóna Dé hAoine?\nCuir tic (✓) leis an bhfreagra ceart.\nFanacht siar ar feadh uair an chloig\nAn seomra ranga a ghlanadh\nAn dinnéar a dhéanamh",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Fanacht siar ar feadh uair an chloig",
+   "An seomra ranga a ghlanadh",
+   "An dinnéar a dhéanamh"
+  ],
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-d-1",
+    "kind": "point",
+    "verbatim": "Fanacht siar ar feadh uair an chloig",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
  },
  {
   "id": "jc-irish-2025-ol-q4-a",
@@ -6862,6 +9269,618 @@
   ]
  },
  {
+  "id": "jc-irish-2024-hl-q1-a",
+  "subjectId": "jc-irish",
+  "year": 2024,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2024 HL Q1(a)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-cineal-clinic-maire-mhurchu-cuir-tic",
+  "questionText": "Cén cineál clinic atá ag Máire Ní Mhurchú?\nCuir tic (✓) leis an bhfreagra ceart.\nClinic d’ainmhithe fiáine\nClinic d’ainmhithe móra\nClinic d’ainmhithe beaga",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Clinic d’ainmhithe fiáine",
+   "Clinic d’ainmhithe móra",
+   "Clinic d’ainmhithe beaga"
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-a-1",
+    "kind": "point",
+    "verbatim": "Clinic d’ainmhithe beaga",
+    "marks": 3
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2024-hl-q1-b",
+  "subjectId": "jc-irish",
+  "year": 2024,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2024 HL Q1(b)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-ainmnigh-dha-chineal-peata-thugann-daoine",
+  "questionText": "Ainmnigh dhá chineál peata a thugann daoine chuig Máire sa chlinic.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-b-1",
+    "kind": "point",
+    "verbatim": "Madraí",
+    "marks": 3
+   },
+   {
+    "id": "q1-b-2",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [
+      "cait",
+      "hamstair",
+      "éin",
+      "coiníní"
+     ]
+    }
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2024-hl-q1-c",
+  "subjectId": "jc-irish",
+  "year": 2024,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2024 HL Q1(c)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-tabhair-dha-chuis-dtugann-daoine-peatai",
+  "questionText": "Tabhair dhá chúis a dtugann daoine peataí chuig Máire sa chlinic.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-c-1",
+    "kind": "point",
+    "verbatim": "Nuair a bhíonn siad tinn.",
+    "marks": 3
+   },
+   {
+    "id": "q1-c-2",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [
+      "Nuair a bhíonn vacsaín le tabhairt dóibh",
+      "nuair bíonn obráidí le déanamh ar ainmhithe",
+      "má tharlaíonn timpiste dóibh"
+     ]
+    }
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2024-hl-q2-a",
+  "subjectId": "jc-irish",
+  "year": 2024,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2024 HL Q2(a)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-caint-fhogra-cuir-tic-bhfreagra-gadai",
+  "questionText": "Cé atá ag caint san fhógra seo?\nCuir tic (✓) leis an bhfreagra ceart.\nGadaí\nÚinéir tí\nAn Garda Síochána",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Gadaí",
+   "Úinéir tí",
+   "An Garda Síochána"
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-a-1",
+    "kind": "point",
+    "verbatim": "An Garda Síochána",
+    "marks": 3
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2024-hl-q2-b",
+  "subjectId": "jc-irish",
+  "year": 2024,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2024 HL Q2(b)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-oiche-tharla-ghadaiocht",
+  "questionText": "Cén oíche a tharla an ghadaíocht?",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-b-1",
+    "kind": "point",
+    "verbatim": "Oíche Dé hAoine seo caite",
+    "marks": 3
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2024-hl-q2-c",
+  "subjectId": "jc-irish",
+  "year": 2024,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2024 HL Q2(c)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-scriobh-sios-dha-rud-goideadh-teach",
+  "questionText": "Scríobh síos dhá rud a goideadh as an teach.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-c-1",
+    "kind": "point",
+    "verbatim": "Airgead",
+    "marks": 3
+   },
+   {
+    "id": "q2-c-2",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [
+      "Uaireadóirí",
+      "ríomhairí",
+      "teilifíseáin"
+     ]
+    }
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2024-hl-q2-d",
+  "subjectId": "jc-irish",
+  "year": 2024,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2024 HL Q2(d)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-luaigh-rud-mholtar-dheanamh-chun-teach",
+  "questionText": "Luaigh rud amháin a mholtar a dhéanamh chun an teach a choimeád slán.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-d-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [
+      "Moltar don phobal glas a chur ar na fuinneoga",
+      "glas a chur ar na doirse",
+      "earraí luachmhara a choimeád as radharc an t-am go léir",
+      "aláram a chur ar an teach más féidir"
+     ]
+    }
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2024-hl-q3-a",
+  "subjectId": "jc-irish",
+  "year": 2024,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2024 HL Q3(a)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-scairt-mamai-liam-cuir-tic-bhfreagra",
+  "questionText": "Cén t-am a scairt Mamaí ar Liam?\nCuir tic (✓) leis an bhfreagra ceart.\n8.00 a.m.\n8.30 a.m.\n9.00 a.m.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "8.00 a.m.",
+   "8.30 a.m.",
+   "9.00 a.m."
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-a-1",
+    "kind": "point",
+    "verbatim": "8.30 a.m.",
+    "marks": 3
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2024-hl-q3-b",
+  "subjectId": "jc-irish",
+  "year": 2024,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2024 HL Q3(b)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-luaigh-ait-bhfuil-pian-liam-dar",
+  "questionText": "Luaigh áit amháin a bhfuil pian ar Liam, dar leis féin.\nCuir tic (✓) leis an bhfreagra ceart.\nIna bholg\nIna chos\nIna lámh",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Ina bholg",
+   "Ina chos",
+   "Ina lámh"
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-b-1",
+    "kind": "point",
+    "verbatim": "Ina bholg",
+    "marks": 3
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2024-hl-q3-c",
+  "subjectId": "jc-irish",
+  "year": 2024,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2024 HL Q3(c)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-ainmnigh-bia-ith-liam",
+  "questionText": "Ainmnigh bia amháin a d'ith Liam.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-c-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [
+      "Sceallóga",
+      "uachtar reoite"
+     ]
+    }
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2024-hl-q3-d",
+  "subjectId": "jc-irish",
+  "year": 2024,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2024 HL Q3(d)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-luaigh-rud-ordaionn-mamai-liam-dheanamh",
+  "questionText": "Luaigh rud amháin a ordaíonn Mamaí do Liam a dhéanamh.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-d-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [
+      "Éirí as an leaba",
+      "Cuir ort do chulaith scoile anois díreach"
+     ]
+    }
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2024-hl-q3-e",
+  "subjectId": "jc-irish",
+  "year": 2024,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2024 HL Q3(e)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-bheidh-deanamh-liam-nuair-rachaidh-isteach",
+  "questionText": "Cad a bheidh le déanamh ag Liam nuair a rachaidh sé isteach ar scoil?",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-e-1",
+    "kind": "point",
+    "verbatim": "Scrúdú Mata",
+    "marks": 3
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
   "id": "jc-irish-2024-hl-q4-a",
   "subjectId": "jc-irish",
   "year": 2024,
@@ -8539,6 +11558,544 @@
   "schemePages": [
    19
   ]
+ },
+ {
+  "id": "jc-irish-2024-ol-q1-a",
+  "subjectId": "jc-irish",
+  "year": 2024,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2024 OL Q1(a)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-pictiur-theann-bpiosa-cainte-cuir-tic",
+  "questionText": "Cén pictiúr a théann leis an bpíosa cainte seo? Cuir tic (✓) leis an bpictiúr ceart.",
+  "questionFigureKey": "jc-irish-2024-ol-q1",
+  "questionFigureIncludesPrompt": false,
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-a-1",
+    "kind": "point",
+    "verbatim": "First picture from the left",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2024-ol-q1-b",
+  "subjectId": "jc-irish",
+  "year": 2024,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2024 OL Q1(b)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-cuir-tic-dha-chineal-peata-thugann",
+  "questionText": "Cuir tic (✓) le dhá chineál peata a thugann daoine chuig an gclinic.\nMadraí\nCapaill\nÉin\nCaoirigh",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 10,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-b-1",
+    "kind": "point",
+    "verbatim": "Madraí",
+    "marks": 5
+   },
+   {
+    "id": "q1-b-2",
+    "kind": "point",
+    "verbatim": "Éin",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2024-ol-q1-c",
+  "subjectId": "jc-irish",
+  "year": 2024,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2024 OL Q1(c)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-uair-thugann-daoine-gcuid-peatai-chuig",
+  "questionText": "Cén uair a thugann daoine a gcuid peataí chuig an gclinic?\nCuir tic (✓) leis an bhfreagra ceart.\nNuair a bhíonn siad tinn.\nNuair a bhíonn siad ar laethanta saoire.\nNuair a bhíonn siad i nDún na nGall.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Nuair a bhíonn siad tinn.",
+   "Nuair a bhíonn siad ar laethanta saoire.",
+   "Nuair a bhíonn siad i nDún na nGall."
+  ],
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-c-1",
+    "kind": "point",
+    "verbatim": "Nuair a bhíonn siad tinn.",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2024-ol-q2-a",
+  "subjectId": "jc-irish",
+  "year": 2024,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2024 OL Q2(a)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-caint-fhogra-cuir-tic-bhfreagra-gadai-2024-ol-q2-a",
+  "questionText": "Cé atá ag caint san fhógra seo?\nCuir tic (✓) leis an bhfreagra ceart.\nGadaí\nÚinéir tí\nAn Garda Síochána",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Gadaí",
+   "Úinéir tí",
+   "An Garda Síochána"
+  ],
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-a-1",
+    "kind": "point",
+    "verbatim": "An Garda Síochána",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2024-ol-q2-b",
+  "subjectId": "jc-irish",
+  "year": 2024,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2024 OL Q2(b)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-contae-luaitear-phiosa-cuir-tic-bhfreagra",
+  "questionText": "Cén contae a luaitear sa phíosa seo?\nCuir tic (✓) leis an bhfreagra ceart.\nContae Chiarraí\nContae Chorcaí\nContae Dhún na nGall",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Contae Chiarraí",
+   "Contae Chorcaí",
+   "Contae Dhún na nGall"
+  ],
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-b-1",
+    "kind": "point",
+    "verbatim": "Contae Chiarraí",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2024-ol-q2-c",
+  "subjectId": "jc-irish",
+  "year": 2024,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2024 OL Q2(c)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-luaigh-rud-goideadh-teach",
+  "questionText": "Luaigh rud amháin a goideadh as an teach.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-c-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 5,
+     "options": [
+      "Airgead",
+      "uaireadóirí",
+      "ríomhairí",
+      "teilifíseáin"
+     ]
+    }
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2024-ol-q2-d",
+  "subjectId": "jc-irish",
+  "year": 2024,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2024 OL Q2(d)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-luaigh-rud-mholann-gardai-don-phobal",
+  "questionText": "Luaigh rud amháin a mholann na Gardaí don phobal.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-d-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 5,
+     "options": [
+      "Glas a chur ar na fuinneoga",
+      "glas a chur ar na doirse",
+      "earraí luachmhara a choimeád as radharc",
+      "aláram a chur ar an teach más féidir"
+     ]
+    }
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2024-ol-q3-a",
+  "subjectId": "jc-irish",
+  "year": 2024,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2024 OL Q3(a)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-bhfuil-liam-cuir-tic-bpictiur",
+  "questionText": "Cá háit a bhfuil Liam? Cuir tic (✓) leis an bpictiúr ceart.",
+  "questionFigureKey": "jc-irish-2024-ol-q3",
+  "questionFigureIncludesPrompt": false,
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-a-1",
+    "kind": "point",
+    "verbatim": "Third picture from the left",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2024-ol-q3-b",
+  "subjectId": "jc-irish",
+  "year": 2024,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2024 OL Q3(b)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-scriobh-sios-bia-ith-liam-inne",
+  "questionText": "Scríobh síos bia amháin a d'ith Liam inné.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-b-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 5,
+     "options": [
+      "Sceallóga",
+      "uachtar reoite"
+     ]
+    }
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2024-ol-q3-c",
+  "subjectId": "jc-irish",
+  "year": 2024,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2024 OL Q3(c)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-reiteach-simpli-liam-sceal-cuir-tic",
+  "questionText": "Cén réiteach an-simplí atá ag Liam ar an scéal?\nCuir tic (✓) leis an bhfreagra ceart.\nFanacht sa leaba agus gan dul ar scoil.\nÉirí as an leaba agus dul ar scoil.\nCabhrú lena mham sa teach ar feadh an lae.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Fanacht sa leaba agus gan dul ar scoil.",
+   "Éirí as an leaba agus dul ar scoil.",
+   "Cabhrú lena mham sa teach ar feadh an lae."
+  ],
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-c-1",
+    "kind": "point",
+    "verbatim": "Fanacht sa leaba agus gan dul ar scoil.",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2024-ol-q3-d",
+  "subjectId": "jc-irish",
+  "year": 2024,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2024 OL Q3(d)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-bheidh-scrudu-mata-siul",
+  "questionText": "Cén t-am a bheidh an scrúdú Mata ar siúl?",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-d-1",
+    "kind": "point",
+    "verbatim": "Naoi a chlog / 9.00",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
  },
  {
   "id": "jc-irish-2024-ol-q4-a",
@@ -10272,6 +13829,645 @@
   ]
  },
  {
+  "id": "jc-irish-2023-hl-q1-a",
+  "subjectId": "jc-irish",
+  "year": 2023,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2023 HL Q1(a)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-bhfuil-sean-ina-chonai",
+  "questionText": "Cá bhfuil Seán ina chónaí?",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-a-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [
+      "Corcaigh",
+      "cathair chorcaí",
+      "contae Chorcaí",
+      "lasmuigh de chathair Chorcaí",
+      "faoin tuath"
+     ]
+    }
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2023-hl-q1-b",
+  "subjectId": "jc-irish",
+  "year": 2023,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2023 HL Q1(b)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-scriobh-sios-dha-phointe-eolais-dheirfiur",
+  "questionText": "Scríobh síos dhá phointe eolais faoi dheirfiúr Sheáin.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-b-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 3,
+     "options": [
+      "Cáit is ainm di",
+      "tá sí fiche bliain d’aois",
+      "is imreoir haca í",
+      "imríonn sí le foireann na hÉireann"
+     ]
+    }
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2023-hl-q1-c",
+  "subjectId": "jc-irish",
+  "year": 2023,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2023 HL Q1(c)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-sport-bhfuil-suim-mhor-sean",
+  "questionText": "Cén spórt a bhfuil suim mhór ag Seán ann?",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-c-1",
+    "kind": "point",
+    "verbatim": "Snámh",
+    "marks": 3
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2023-hl-q1-d",
+  "subjectId": "jc-irish",
+  "year": 2023,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2023 HL Q1(d)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-mhaith-sean-dheanamh-eigin-cuir-tic",
+  "questionText": "Cad ba mhaith le Seán a dhéanamh lá éigin?\nCuir tic (✓) leis an bhfreagra ceart.\nDul chuig an linn snámha ar a sé a chlog ar maidin.\nHaca a imirt le foireann na hÉireann sna Cluichí Oilimpeacha.\nSnámh ar son na hÉireann sna Cluichí Oilimpeacha.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Dul chuig an linn snámha ar a sé a chlog ar maidin.",
+   "Haca a imirt le foireann na hÉireann sna Cluichí Oilimpeacha.",
+   "Snámh ar son na hÉireann sna Cluichí Oilimpeacha."
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-d-1",
+    "kind": "point",
+    "verbatim": "Snámh ar son na hÉireann sna Cluichí Oilimpeacha",
+    "marks": 3
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2023-hl-q2-a",
+  "subjectId": "jc-irish",
+  "year": 2023,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2023 HL Q2(a)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-aois-roise-bean-neill-inniu",
+  "questionText": "Cén aois í Róise Bean Uí Néill inniu?",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-a-1",
+    "kind": "point",
+    "verbatim": "Céad bliain d’aois / 100",
+    "marks": 3
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2023-hl-q2-b",
+  "subjectId": "jc-irish",
+  "year": 2023,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2023 HL Q2(b)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-sheol-litir-speisialta-chuig-roise-bean",
+  "questionText": "Cé a sheol an litir speisialta chuig Róise Bean Uí Néill?\nCuir tic (✓) leis an bhfreagra cearta.\nA cuid páistí\nA cuid garpháistí\nUachtarán na hÉireann",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "A cuid páistí",
+   "A cuid garpháistí",
+   "Uachtarán na hÉireann"
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-b-1",
+    "kind": "point",
+    "verbatim": "Uachtarán na hÉireann",
+    "marks": 3
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2023-hl-q2-c",
+  "subjectId": "jc-irish",
+  "year": 2023,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2023 HL Q2(c)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-bhfuil-roise-bean-neill-ina-conai",
+  "questionText": "Cá háit a bhfuil Róise Bean Uí Néill ina cónaí?\nCuir tic (✓) leis an bhfreagra ceart.\nLena páistí i Meiriceá\nLena garpháistí san Astráil\nAr Árainn Mhór, i gCo. Dhún na nGall",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Lena páistí i Meiriceá",
+   "Lena garpháistí san Astráil",
+   "Ar Árainn Mhór, i gCo. Dhún na nGall"
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-c-1",
+    "kind": "point",
+    "verbatim": "Ar Árainn Mhór, i gCo. Dhún na nGall",
+    "marks": 3
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2023-hl-q2-d",
+  "subjectId": "jc-irish",
+  "year": 2023,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2023 HL Q2(d)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-mhead-garphaiste-roise-cuir-tic-bhfreagra",
+  "questionText": "Cé mhéad garpháiste atá ag Róise?\nCuir tic (✓) leis an bhfreagra ceart.\nCeathrar\nDeichniúr\nFiche",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Ceathrar",
+   "Deichniúr",
+   "Fiche"
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-d-1",
+    "kind": "point",
+    "verbatim": "Deichniúr",
+    "marks": 3
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2023-hl-q2-e",
+  "subjectId": "jc-irish",
+  "year": 2023,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2023 HL Q2(e)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-bheidh-siul-halla-phobail-anocht",
+  "questionText": "Cad a bheidh ar siúl i halla an phobail anocht?",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-e-1",
+    "kind": "point",
+    "verbatim": "Cóisir.",
+    "marks": 3
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2023-hl-q3-a",
+  "subjectId": "jc-irish",
+  "year": 2023,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2023 HL Q3(a)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-air-raibh-sile-feachaint-teilifis-cuir",
+  "questionText": "Cad air a raibh Síle ag féachaint ar an teilifís?\nCuir tic (✓) leis an bhfreagra ceart.\nAr scannán\nAr réamhaisnéis na haimsire\nAr Thír na nÓg",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Ar scannán",
+   "Ar réamhaisnéis na haimsire",
+   "Ar Thír na nÓg"
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-a-1",
+    "kind": "point",
+    "verbatim": "Ar réamhaisnéis na haimsire",
+    "marks": 3
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2023-hl-q3-b",
+  "subjectId": "jc-irish",
+  "year": 2023,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2023 HL Q3(b)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-tabhair-pointe-eolais-aimsir-anocht",
+  "questionText": "Tabhair pointe amháin eolais faoin aimsir anocht.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-b-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [
+      "Níl cuma rómhaith ar chúrsaí",
+      "sa tuaisceart agus san iarthar a bheidh an aimsir is measa",
+      "beidh gaoth láidir ann",
+      "beidh báisteach throm ann"
+     ]
+    }
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2023-hl-q3-c",
+  "subjectId": "jc-irish",
+  "year": 2023,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2023 HL Q3(c)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-rachaidh-sile-cairde-anocht",
+  "questionText": "Cá rachaidh Síle agus a cairde anocht?",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-c-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [
+      "Ag rince",
+      "Tír na nÓg",
+      "Amach lena cairde",
+      "amach"
+     ]
+    }
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2023-hl-q3-d",
+  "subjectId": "jc-irish",
+  "year": 2023,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2023 HL Q3(d)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-tabhair-dha-phointe-eolais-thir-nog",
+  "questionText": "Tabhair dhá phointe eolais faoi Thír na nÓg.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-d-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 3,
+     "options": [
+      "Bíonn craic ann",
+      "bíonn an t-atmaisféar go maith",
+      "bíonn rince ann"
+     ]
+    }
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
   "id": "jc-irish-2023-hl-q4-a",
   "subjectId": "jc-irish",
   "year": 2023,
@@ -11919,6 +16115,589 @@
   "schemePages": [
    19
   ]
+ },
+ {
+  "id": "jc-irish-2023-ol-q1-a",
+  "subjectId": "jc-irish",
+  "year": 2023,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2023 OL Q1(a)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-pictiur-theann-bpiosa-cainte-cuir-tic",
+  "questionText": "Cén pictiúr a théann leis an bpíosa cainte seo? Cuir tic (✓) leis an bpictiúr ceart.",
+  "questionFigureKey": "jc-irish-2023-ol-q1",
+  "questionFigureIncludesPrompt": false,
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-a-1",
+    "kind": "point",
+    "verbatim": "Third picture from the left",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2023-ol-q1-b",
+  "subjectId": "jc-irish",
+  "year": 2023,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2023 OL Q1(b)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-aois-cait-deirfiur-sheain-cuir-tic",
+  "questionText": "Cén aois í Cáit, deirfiúr Sheáin?\nCuir tic (✓) leis an bhfreagra ceart.\nCúig bliana déag d’aois\nSé bliana déag d’aois\nFiche bliain d’aois",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Cúig bliana déag d’aois",
+   "Sé bliana déag d’aois",
+   "Fiche bliain d’aois"
+  ],
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-b-1",
+    "kind": "point",
+    "verbatim": "20 bliain d’aois",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2023-ol-q1-c",
+  "subjectId": "jc-irish",
+  "year": 2023,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2023 OL Q1(c)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-sport-bhfuil-suim-mhor-sean-cuir",
+  "questionText": "Cén spórt a bhfuil suim mhór ag Seán ann?\nCuir tic (✓) leis an bhfreagra ceart.\nSa snámh\nSa haca\nSa pheil",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Sa snámh",
+   "Sa haca",
+   "Sa pheil"
+  ],
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-c-1",
+    "kind": "point",
+    "verbatim": "Sa snámh",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2023-ol-q1-d",
+  "subjectId": "jc-irish",
+  "year": 2023,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2023 OL Q1(d)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-mhaith-sean-dheanamh-eigin-cuir-tic-2023-ol-q1-d",
+  "questionText": "Cad ba mhaith le Seán a dhéanamh lá éigin?\nCuir tic (✓) leis an bhfreagra ceart.\nHaca a imirt sna Cluichí Oilimpeacha\nSnámh sna Cluichí Oilimpeacha\nImirt le foireann iománaíochta Chorcaí",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Haca a imirt sna Cluichí Oilimpeacha",
+   "Snámh sna Cluichí Oilimpeacha",
+   "Imirt le foireann iománaíochta Chorcaí"
+  ],
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-d-1",
+    "kind": "point",
+    "verbatim": "Snámh sna Cluichí Oilimpeacha",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2023-ol-q2-a",
+  "subjectId": "jc-irish",
+  "year": 2023,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2023 OL Q2(a)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-pictiur-theann-bhfogra-cuir-tic-bhfreagra",
+  "questionText": "Cén pictiúr a théann leis an bhfógra seo? Cuir tic (✓) leis an bhfreagra ceart.",
+  "questionFigureKey": "jc-irish-2023-ol-q2",
+  "questionFigureIncludesPrompt": false,
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-a-1",
+    "kind": "point",
+    "verbatim": "Third picture from the left",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2023-ol-q2-b",
+  "subjectId": "jc-irish",
+  "year": 2023,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2023 OL Q2(b)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-chuir-litir-speisialta-chuig-roise-bean",
+  "questionText": "Cé a chuir litir speisialta chuig Róise Bean Uí Néill?\nCuir tic (✓) leis an bhfreagra ceart.\nMuintir Árainn Mhór\nUachtarán na hÉireann\nMuintir Dhún na nGall",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Muintir Árainn Mhór",
+   "Uachtarán na hÉireann",
+   "Muintir Dhún na nGall"
+  ],
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-b-1",
+    "kind": "point",
+    "verbatim": "Uachtarán na hÉireann",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2023-ol-q2-c",
+  "subjectId": "jc-irish",
+  "year": 2023,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2023 OL Q2(c)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-mhead-paiste-roise-bean-neill-cuir",
+  "questionText": "Cé mhéad páiste atá ag Róise Bean Uí Néill?\nCuir tic (✓) leis an bhfreagra ceart.\nCeathrar\nNaonúr\nDeichniúr",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Ceathrar",
+   "Naonúr",
+   "Deichniúr"
+  ],
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-c-1",
+    "kind": "point",
+    "verbatim": "Ceathrar",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2023-ol-q2-d",
+  "subjectId": "jc-irish",
+  "year": 2023,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2023 OL Q2(d)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-mbeidh-coisir-mhor-roise-siul-anocht",
+  "questionText": "Cá háit a mbeidh cóisir mhór Róise ar siúl anocht?\nCuir tic (✓) leis an bhfreagra ceart.\nI Meiriceá\nI dteach Róise\nI halla an phobail",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "I Meiriceá",
+   "I dteach Róise",
+   "I halla an phobail"
+  ],
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-d-1",
+    "kind": "point",
+    "verbatim": "I halla an phobail",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2023-ol-q3-a",
+  "subjectId": "jc-irish",
+  "year": 2023,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2023 OL Q3(a)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-bhi-siul-sile-cuir-tic-bpictiur",
+  "questionText": "Cad a bhí ar siúl ag Síle? Cuir tic (✓) leis an bpictiúr ceart.",
+  "questionFigureKey": "jc-irish-2023-ol-q3",
+  "questionFigureIncludesPrompt": false,
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-a-1",
+    "kind": "point",
+    "verbatim": "Fourth picture from the left",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2023-ol-q3-b",
+  "subjectId": "jc-irish",
+  "year": 2023,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2023 OL Q3(b)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-scriobh-sios-pointe-eolais-aimsir-anocht",
+  "questionText": "Scríobh síos pointe amháin eolais faoin aimsir anocht.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-b-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 5,
+     "options": [
+      "Níl cuma rómhaith ar chúrsaí",
+      "sa tuaisceart agus san iarthar a bheidh an aimsir is measa",
+      "gaoth láidir",
+      "báisteach throm"
+     ]
+    }
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2023-ol-q3-c",
+  "subjectId": "jc-irish",
+  "year": 2023,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2023 OL Q3(c)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-diobh-fhearr-sile-cuir-tic-bhfreagra",
+  "questionText": "Cé acu díobh seo ab fhearr le Síle?\nCuir tic (✓) leis an bhfreagra ceart.\nDul ag rince\nDul chuig scannán\nFéachaint ar an teilifís",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Dul ag rince",
+   "Dul chuig scannán",
+   "Féachaint ar an teilifís"
+  ],
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-c-1",
+    "kind": "point",
+    "verbatim": "Dul ag rince",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2023-ol-q3-d",
+  "subjectId": "jc-irish",
+  "year": 2023,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2023 OL Q3(d)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-bheidh-buaileadh-isteach-chuig-eibhlin-thart",
+  "questionText": "Cé a bheidh ag buaileadh isteach chuig Eibhlín thart ar a seacht?\nCuir tic (✓) leis an bhfreagra ceart\nSíle agus a cairde\nEibhlín agus a cairde\nMairéad agus a cairde",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Síle agus a cairde",
+   "Eibhlín agus a cairde",
+   "Mairéad agus a cairde"
+  ],
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-d-1",
+    "kind": "point",
+    "verbatim": "Mairéad agus a cairde",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
  },
  {
   "id": "jc-irish-2023-ol-q4-a",
@@ -13639,6 +18418,611 @@
   ]
  },
  {
+  "id": "jc-irish-2022-hl-q1-a",
+  "subjectId": "jc-irish",
+  "year": 2022,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2022 HL Q1(a)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-bhliain-ina-bhfuil-aine-scoil-cuir",
+  "questionText": "Cén bhliain ina bhfuil Áine ar scoil?\nCuir tic (✓) leis an bhfreagra ceart.\nAn chéad bhliain\nAn dara bliain\nAn tríú bliain",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "An chéad bhliain",
+   "An dara bliain",
+   "An tríú bliain"
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-a-1",
+    "kind": "point",
+    "verbatim": "An tríú bliain",
+    "marks": 3
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2022-hl-q1-b",
+  "subjectId": "jc-irish",
+  "year": 2022,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2022 HL Q1(b)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-luaigh-sport-imrionn-aine",
+  "questionText": "Luaigh spórt amháin a imríonn Áine.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-b-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [
+      "Camógaíocht",
+      "sacar"
+     ]
+    }
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2022-hl-q1-c",
+  "subjectId": "jc-irish",
+  "year": 2022,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2022 HL Q1(c)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-scor-fuair-aine-chluiche-anuraidh",
+  "questionText": "Cén scór a fuair Áine sa chluiche anuraidh?",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-c-1",
+    "kind": "point",
+    "verbatim": "2 chúl",
+    "marks": 3
+   },
+   {
+    "id": "q1-c-2",
+    "kind": "point",
+    "verbatim": "cúig chúilín",
+    "marks": 3,
+    "contextNote": "The scheme also prints the whole score as 2 - 5."
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2022-hl-q1-d",
+  "subjectId": "jc-irish",
+  "year": 2022,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2022 HL Q1(d)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-tharla-daine-roimh-dheireadh-chluiche",
+  "questionText": "Cad a tharla d’Áine roimh dheireadh an chluiche?",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-d-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [
+      "Ghortaigh sí a cos",
+      "Bhris sí a cos",
+      "Baineadh den pháirc í"
+     ]
+    }
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2022-hl-q2-a",
+  "subjectId": "jc-irish",
+  "year": 2022,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2022 HL Q2(a)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-bhfuil-aras-cheoil",
+  "questionText": "Cá háit a bhfuil Áras an Cheoil?",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-a-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [
+      "Leitir Ceanainn",
+      "Contae Dhún na nGall"
+     ]
+    }
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2022-hl-q2-b",
+  "subjectId": "jc-irish",
+  "year": 2022,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2022 HL Q2(b)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-bheidh-siul-idir-altan-ceoltoiri-bhaile",
+  "questionText": "Cad a bheidh ar siúl idir 6.30 – 8.00 p.m. ag Altan agus ag ceoltóirí an bhaile?\nCuir tic (✓) leis an bhfreagra ceart.\nRanganna ceoil\nFíseán ceoil\nSeisiún ceoil",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Ranganna ceoil",
+   "Físeán ceoil",
+   "Seisiún ceoil"
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-b-1",
+    "kind": "point",
+    "verbatim": "Seisiún ceoil",
+    "marks": 3
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2022-hl-q2-c",
+  "subjectId": "jc-irish",
+  "year": 2022,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2022 HL Q2(c)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-ainmnigh-dha-uirlis-cheoil-luaite",
+  "questionText": "Ainmnigh dhá uirlis cheoil atá luaite.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-c-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 3,
+     "options": [
+      "Bodhrán",
+      "fidil",
+      "giotár"
+     ]
+    }
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2022-hl-q2-d",
+  "subjectId": "jc-irish",
+  "year": 2022,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2022 HL Q2(d)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-mhead-chosnoidh-cuig-rang-ceoil",
+  "questionText": "Cé mhéad a chosnóidh cúig rang ceoil?",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-d-1",
+    "kind": "point",
+    "verbatim": "Céad euro /€100",
+    "marks": 3
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2022-hl-q3-a",
+  "subjectId": "jc-irish",
+  "year": 2022,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2022 HL Q3(a)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-mhead-airgid-lorg-ruairi-cuir-tic",
+  "questionText": "Cé mhéad airgid atá á lorg ag Ruairí?\nCuir tic (✓) leis an bhfreagra ceart.\n€8\n€18\n€80\n€88",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "€8",
+   "€18",
+   "€80",
+   "€88"
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-a-1",
+    "kind": "point",
+    "verbatim": "€80",
+    "marks": 3
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2022-hl-q3-b",
+  "subjectId": "jc-irish",
+  "year": 2022,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2022 HL Q3(b)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-fath-bhfuil-airgead-lorg-ruairi",
+  "questionText": "Cén fáth a bhfuil airgead á lorg ag Ruairí?",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-b-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [
+      "Chun cluiche ríomhaire a cheannach",
+      "do chluiche ríomhaire",
+      "Fifa 2022"
+     ]
+    }
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2022-hl-q3-c",
+  "subjectId": "jc-irish",
+  "year": 2022,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2022 HL Q3(c)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-luaigh-dha-abhar-bhfuair-ruairi-teip",
+  "questionText": "Luaigh dhá ábhar a bhfuair Ruairí teip iontu.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-c-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 3,
+     "options": [
+      "Béarla",
+      "Eolaíocht",
+      "Mata"
+     ]
+    }
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2022-hl-q3-d",
+  "subjectId": "jc-irish",
+  "year": 2022,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2022 HL Q3(d)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-scriobh-sios-rud-dheanfaidh-ruairi-thugann",
+  "questionText": "Scríobh síos rud amháin a dhéanfaidh Ruairí má thugann a Mham seans eile dó.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-d-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [
+      "Déanfaidh sé staidéar gach oíche",
+      "Glanfaidh sé a sheomra",
+      "Nífidh sé na gréithe gach lá",
+      "obair bhaile",
+      "staidéar"
+     ]
+    }
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
   "id": "jc-irish-2022-hl-q4-a",
   "subjectId": "jc-irish",
   "year": 2022,
@@ -15205,6 +20589,593 @@
   "schemePages": [
    18
   ]
+ },
+ {
+  "id": "jc-irish-2022-ol-q1-a",
+  "subjectId": "jc-irish",
+  "year": 2022,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2022 OL Q1(a)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-pictiur-theann-bpiosa-cainte-cuir-tic",
+  "questionText": "Cén pictiúr a théann leis an bpíosa cainte seo? Cuir tic (✓) leis an bpictiúr ceart.",
+  "questionFigureKey": "jc-irish-2022-ol-q1",
+  "questionFigureIncludesPrompt": false,
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-a-1",
+    "kind": "point",
+    "verbatim": "First picture from the left",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2022-ol-q1-b",
+  "subjectId": "jc-irish",
+  "year": 2022,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2022 OL Q1(b)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-bhliain-ina-bhfuil-aine-scoil-cuir-2022-ol-q1-b",
+  "questionText": "Cén bhliain ina bhfuil Áine ar scoil?\nCuir tic (✓) leis an bhfreagra ceart.\nSa dara bliain\nSa tríú bliain\nSa cheathrú bliain",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Sa dara bliain",
+   "Sa tríú bliain",
+   "Sa cheathrú bliain"
+  ],
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-b-1",
+    "kind": "point",
+    "verbatim": "Sa tríú bliain",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2022-ol-q1-c",
+  "subjectId": "jc-irish",
+  "year": 2022,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2022 OL Q1(c)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-comortas-chamogaiocht-bhuaigh-aine-anuraidh-cuir",
+  "questionText": "Cén comórtas sa chamógaíocht a bhuaigh Áine anuraidh?\nCuir tic (✓) leis an bhfreagra ceart.\nCraobh an Chontae\nCraobh na hÉireann\nCraobh na Scoile",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Craobh an Chontae",
+   "Craobh na hÉireann",
+   "Craobh na Scoile"
+  ],
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-c-1",
+    "kind": "point",
+    "verbatim": "Craobh an Chontae",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2022-ol-q1-d",
+  "subjectId": "jc-irish",
+  "year": 2022,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2022 OL Q1(d)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-fath-baineadh-aine-den-phairc-roimh",
+  "questionText": "Cén fáth ar baineadh Áine den pháirc roimh dheireadh an chluiche?\nCuir tic (✓) leis an bhfreagra ceart.\nBhí a camán briste.\nBhí a lámh briste.\nBhí a cos briste.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Bhí a camán briste.",
+   "Bhí a lámh briste.",
+   "Bhí a cos briste."
+  ],
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-d-1",
+    "kind": "point",
+    "verbatim": "Bhí a cos briste.",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2022-ol-q2-a",
+  "subjectId": "jc-irish",
+  "year": 2022,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2022 OL Q2(a)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-contae-luaite-phiosa-cuir-tic-bhfreagra",
+  "questionText": "Cén contae atá luaite sa phíosa seo?\nCuir tic (✓) leis an bhfreagra ceart.\nContae an Dúin\nContae Dhoire\nContae Dhún na nGall",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Contae an Dúin",
+   "Contae Dhoire",
+   "Contae Dhún na nGall"
+  ],
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-a-1",
+    "kind": "point",
+    "verbatim": "Contae Dhún na nGall",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2022-ol-q2-b",
+  "subjectId": "jc-irish",
+  "year": 2022,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2022 OL Q2(b)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-thosoidh-seisiun-ceoil-cuir-tic-bhfreagra",
+  "questionText": "Cén t-am a thosóidh an seisiún ceoil?\nCuir tic (✓) leis an bhfreagra ceart.\n6.00 p.m.\n6.30 p.m.\n8.00 p.m.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "6.00 p.m.",
+   "6.30 p.m.",
+   "8.00 p.m."
+  ],
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-b-1",
+    "kind": "point",
+    "verbatim": "6.30 p.m.",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2022-ol-q2-c",
+  "subjectId": "jc-irish",
+  "year": 2022,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2022 OL Q2(c)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-luaigh-uirlis-cheoil-luaite-fhogra",
+  "questionText": "Luaigh uirlis amháin cheoil atá luaite san fhógra seo.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-c-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 5,
+     "options": [
+      "Bodhrán",
+      "fidil",
+      "giotár"
+     ]
+    }
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2022-ol-q2-d",
+  "subjectId": "jc-irish",
+  "year": 2022,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2022 OL Q2(d)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-mhead-chosnoidh-cuig-rang-ceoil-2022-ol-q2-d",
+  "questionText": "Cé mhéad a chosnóidh cúig rang ceoil?",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-d-1",
+    "kind": "point",
+    "verbatim": "Céad euro / €100",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2022-ol-q3-a",
+  "subjectId": "jc-irish",
+  "year": 2022,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2022 OL Q3(a)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-rud-mhaith-ruairi-cheannach-cuir-tic",
+  "questionText": "Cén rud ba mhaith le Ruairí a cheannach? Cuir tic (✓) leis an bpictiúr ceart.",
+  "questionFigureKey": "jc-irish-2022-ol-q3",
+  "questionFigureIncludesPrompt": false,
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-a-1",
+    "kind": "point",
+    "verbatim": "FIFA 2022",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2022-ol-q3-b",
+  "subjectId": "jc-irish",
+  "year": 2022,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2022 OL Q3(b)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-mhead-airgid-lorg-ruairi-cuir-tic-2022-ol-q3-b",
+  "questionText": "Cé mhéad airgid atá á lorg ag Ruairí? Cuir tic (✓) leis an bhfreagra ceart.\n€88\n€80\n€78",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 1",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "€88",
+   "€80",
+   "€78"
+  ],
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-b-1",
+    "kind": "point",
+    "verbatim": "€80",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2022-ol-q3-c",
+  "subjectId": "jc-irish",
+  "year": 2022,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2022 OL Q3(c)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-luaigh-abhar-scoile-bhfuair-ruairi-teip",
+  "questionText": "Luaigh ábhar amháin scoile a bhfuair Ruairí teip ann.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-c-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 5,
+     "options": [
+      "Mata",
+      "Eolaíocht",
+      "Béarla"
+     ]
+    }
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-irish-2022-ol-q3-d",
+  "subjectId": "jc-irish",
+  "year": 2022,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2022 OL Q3(d)",
+  "topicId": "jc-irish-0-0",
+  "conceptId": "jc-irish-scriobh-sios-rud-dheanfaidh-ruairi-thugann-2022-ol-q3-d",
+  "questionText": "Scríobh síos rud amháin a dhéanfaidh Ruairí má thugann a Mham seans eile dó.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Ceist 3 · Mír 2",
+   "title": "Roinn A · Cluastuiscint",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "secFileid": "JC001ZLP017IV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/JC001ZLP017IV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-d-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 5,
+     "options": [
+      "Déanfaidh sé staidéar gach oíche",
+      "Glanfaidh sé a sheomra",
+      "Nífidh sé na gréithe gach lá",
+      "obair bhaile",
+      "staidéar"
+     ]
+    }
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
  },
  {
   "id": "jc-irish-2022-ol-q4-a",

@@ -2,6 +2,8 @@
 import { resolveCompanionFileid } from './paperIndex.mjs';
 
 const SEPARATE_AURAL_SUBJECTS = new Set(['japanese', 'russian']);
+/** Junior Cycle decks whose cards carry a recording: their SEC file ids start JC, every other deck's LC. */
+const JC_RECORDING_SUBJECTS = new Set(['jc-irish']);
 
 /** These languages publish the listening questions in a separate booklet. */
 export function audioQuestionPaperFileid(card, subjectId) {
@@ -32,7 +34,11 @@ export function audioMaterialFault(card, subjectId) {
   } catch {
     return 'audioMaterial URLs must be absolute HTTPS URLs';
   }
-  const identity = canonical.pathname.match(/^\/archive\/(exampapers|deferredexams)\/(\d{4})\/(LC\d{3}[A-Z]L?P[0-9A-Z]{3,4}[BEI]V\.mp3)$/);
+  const cycle = JC_RECORDING_SUBJECTS.has(subjectId) ? 'JC' : 'LC';
+  const identity = canonical.pathname.match(/^\/archive\/(exampapers|deferredexams)\/(\d{4})\/((?:LC|JC)\d{3}[A-Z]L?P[0-9A-Z]{3,4}[BEI]V\.mp3)$/);
+  if (identity && identity[3].slice(0, 2) !== cycle) {
+    return `audioMaterial recording must be a ${cycle} file for this deck`;
+  }
   if (canonical.hostname !== 'www.examinations.ie' || canonical.search || canonical.hash || !identity
     || Number(identity[2]) !== card.year || identity[3] !== source.secFileid) {
     return 'audioMaterial canonical URL must match its SEC filename and examination year';

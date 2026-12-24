@@ -174,8 +174,11 @@ describe('every deck', () => {
     // grouping rule if the general one does not suit its paper).
     expect([...withRecordings].sort()).toEqual([...LISTENING_SUBJECT_IDS].sort());
     expect(sittings).toBeGreaterThanOrEqual(297);
-    // Every hosted recording is counted under exactly one subject.
-    const audio = (HOSTED_AUDIO as string[]).filter(path => path.startsWith('audio/'));
+    // Every hosted Leaving Cert recording is counted under exactly one subject.
+    // Junior Cycle recordings (file ids starting JC) are hosted ahead of their
+    // cards; the Studio lists no Junior Cycle subject yet, so they are left out
+    // here until it does.
+    const audio = (HOSTED_AUDIO as string[]).filter(path => path.startsWith('audio/') && !/\/JC/.test(path));
     expect(LISTENING_SUBJECT_IDS.reduce((sum, id) => sum + hostedRecordingCount(id), 0)).toBe(audio.length);
     expect(hostedRecordingCount('french')).toBeGreaterThanOrEqual(17);
     expect(hostedRecordingCount('biology')).toBe(0);
