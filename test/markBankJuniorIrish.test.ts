@@ -125,6 +125,14 @@ describe('Junior Cycle Irish', () => {
     }
   });
 
+  // The card's choice list takes one answer only, so a part that asks for two ticks (2024 Ordinary Q1(b)) prints its
+  // options as lines of the question instead.
+  it('never offers a one-answer list where the question asks for two ticks', () => {
+    for (const card of all.filter(item => item.questionChoices)) expect(card.questionText, card.id).not.toMatch(/tic \(✓\) le dhá/);
+    expect(all.find(card => card.id === 'jc-irish-2024-ol-q1-b')!.questionText)
+      .toBe('Cuir tic (✓) le dhá chineál peata a thugann daoine chuig an gclinic.\nMadraí\nCapaill\nÉin\nCaoirigh');
+  });
+
   // build-deck and the bank's provenance check read this one rule (scripts/markbank/jcIrishScheme.mjs): the place
   // wording traces only on a jc-irish card that carries the pictures and the tick gate, where the scheme prints the
   // card's question followed by this row's marks.
