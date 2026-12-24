@@ -7,4 +7,8 @@ import "./components/landing/study-home.css";
 import "./components/research/research.css";
 // Each Research document names its own view on the root element (research.html, research-around-the-corner.html).
 const root = document.getElementById("root");
-if (root) createRoot(root).render(<ResearchPage view={root.dataset.view === "the-choice-you-never-had" ? "the-choice-you-never-had" : root.dataset.view === "around-the-corner" ? "around-the-corner" : "index"} />);
+if (root) {
+  const view = root.dataset.view;
+  const report = view === 'the-geography-of-ambition' || view === 'the-choice-you-never-had' || view === 'around-the-corner';
+  createRoot(root).render(<ResearchPage view={report ? view : 'index'} />);
+}
