@@ -1000,9 +1000,9 @@ describe('answer clarity: priced answers are rows, not prose', () => {
     // reviewed cards move from per-response to a pool. Every other layout is preserved.
     const layouts = lifted.map(card => businessExpectedLayout(card.rubric)!.kind);
     // 24 Dec 2026: eleven answers whose headings now read cleanly name their responses (pool to per response), and the
-    // two break-even chart parts and one typeset fraction and five drawings show the printed answer instead of rows. One answer read cell by cell names its responses.
+    // two break-even chart parts and one typeset fraction and five drawings show the printed answer instead of rows.
     // Deferred: per response 8 + 4 + 3, pooled 47 + 64 + 46 (2022 Higher, 2022 Ordinary, 2023 Higher).
-    expect([layouts.filter(kind => kind === 'per-response').length, layouts.filter(kind => kind === 'pool').length]).toEqual([258 + 15 - 4 - 2 + 11 + 1, 1721 + 157 - 14 + 2 - 11 - 3 - 5 - 1]);
+    expect([layouts.filter(kind => kind === 'per-response').length, layouts.filter(kind => kind === 'pool').length]).toEqual([258 + 15 - 4 - 2 + 11, 1721 + 157 - 14 + 2 - 11 - 3 - 5]);
     // What bus_expected.py could not lift — the text-layer reason, then the slice's — each with the pages it looked at.
     // Every entry is a recorded exclusion whose slice reason carries the page evidence; a new shape here needs its own evidence.
     const review = JSON.parse(readFileSync(resolve(__dirname, '..', 'scripts', 'markbank', 'authored', 'business-expected-review.json'), 'utf8')) as Array<{ id: string; reason: string; schemePages: number[] }>;
