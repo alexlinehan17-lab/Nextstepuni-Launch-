@@ -99,7 +99,7 @@ export function ResearchExample({ researchUrl = '/research', startAt = 0 }: { re
         <div className="nsuCheck"><h4>Proposed student trial</h4><p>{tool.trial}</p></div>
       </div>
       <a className="nsuReport" href={researchUrl + '/around-the-corner'}>
-        <ReportCover cover={RESEARCH_ENTRIES[0].cover} alt="" width={90} height={113} />
+        <ReportCover cover={RESEARCH_ENTRIES.find(entry => entry.href === '/research/around-the-corner')!.cover} alt="" width={90} height={113} />
         <span><small>Our research in Ireland</small><strong>Around the corner, out of reach</strong>
           <span>How far are Irish secondary schools from the nearest grind school?</span>
         </span>

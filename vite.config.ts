@@ -34,6 +34,7 @@ function landingRoute(): Plugin {
     if (pathname === '/landing' || pathname === '/faq' || pathname === '/faq/' || isTool) req.url = '/landing-dev.html' + (query ? `?${query}` : '');
     if (pathname === '/certle' || pathname === '/certle/') req.url = '/certle.html' + (query ? `?${query}` : '');
     if (pathname === '/research' || pathname === '/research/') req.url = '/research.html' + (query ? `?${query}` : '');
+    if (pathname === '/research/the-choice-you-never-had') req.url = '/research-the-choice-you-never-had.html' + (query ? `?${query}` : '');
     if (pathname === '/research/around-the-corner') req.url = '/research-around-the-corner.html' + (query ? `?${query}` : '');
     next();
   };
@@ -373,6 +374,7 @@ export default defineConfig(() => {
             landing: path.resolve(__dirname, 'landing-dev.html'),
             certle: path.resolve(__dirname, 'certle.html'),
             research: path.resolve(__dirname, 'research.html'),
+            researchChoice: path.resolve(__dirname, 'research-the-choice-you-never-had.html'),
             researchAroundTheCorner: path.resolve(__dirname, 'research-around-the-corner.html'),
             landingDemo: path.resolve(__dirname, 'landing-demo.html'),
           },

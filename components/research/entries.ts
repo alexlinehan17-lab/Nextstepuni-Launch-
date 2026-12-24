@@ -32,6 +32,19 @@ export interface ResearchEntry {
 export const RESEARCH_ENTRIES: ResearchEntry[] = [
   {
     kind: 'Report',
+    title: 'The Choice You Never Had',
+    deck: 'Two subjects can appear on the same form and never fit on the same timetable. Explore what that means for Irish students and where schools could share classes.',
+    date: 'December 2026',
+    href: '/research/the-choice-you-never-had',
+    cover: {
+      src: '/assets/research/the-choice-you-never-had/cover-light.svg',
+      darkSrc: '/assets/research/the-choice-you-never-had/cover-dark.svg',
+      alt: 'Irish schools with first-year Leaving Cert pupils. Orange marks those more than five kilometres from the next school in the study.',
+      width: 960, height: 1200,
+    },
+  },
+  {
+    kind: 'Report',
     title: 'Around the corner, out of reach',
     deck: 'How far are Irish schools from the nearest grind school? Explore the map and see how fees and distance relate to college progression at DEIS and other schools.',
     date: 'December 2026',

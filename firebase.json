@@ -30,6 +30,10 @@
         "destination": "/certle.html"
       },
       {
+        "source": "/research/the-choice-you-never-had",
+        "destination": "/research-the-choice-you-never-had.html"
+      },
+      {
         "source": "/research/around-the-corner",
         "destination": "/research-around-the-corner.html"
       },

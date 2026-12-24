@@ -147,11 +147,13 @@ const ResearchFooter: React.FC = () => (
   </footer>
 );
 
-const ResearchPage: React.FC<{ view: 'index' | 'around-the-corner' }> = ({ view }) => {
+const Choice = React.lazy(() => import('./Choice'));
+
+const ResearchPage: React.FC<{ view: 'index' | 'around-the-corner' | 'the-choice-you-never-had' }> = ({ view }) => {
   const [dark, setDark] = usePublicTheme();
   return <div className="concept landing-page research-page">
     <PublicHeader dark={dark} onTheme={() => setDark(!dark)} />
-    <main>{view === 'index' ? <Index /> : <AroundTheCorner dark={dark} />}</main>
+    <main>{view === 'index' ? <Index /> : view === 'the-choice-you-never-had' ? <React.Suspense fallback={<p role="status">Loading report…</p>}><Choice /></React.Suspense> : <AroundTheCorner dark={dark} />}</main>
     <ResearchFooter />
   </div>;
 };
