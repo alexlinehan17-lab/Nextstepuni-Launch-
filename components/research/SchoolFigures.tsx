@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Metrics } from './ReportKit';
+import { mark, Metrics } from './ReportKit';
 type School = { c: string; x: number; y: number; km: number; size: number };
 export type SchoolData = {
   points: School[];
@@ -19,6 +19,18 @@ function stats(points: School[], r: number) {
   return [median(points), far.length, total(far), (100 * far.length) / points.length];
 }
 const display = (n: number, i: number) => (i === 0 ? dec(n) + ' km' : i === 3 ? dec(n) + '%' : fmt(n));
+function schoolLabel(p: School, all: School[]) {
+  return (
+    'School ' +
+    (all.indexOf(p) + 1) +
+    ' · ' +
+    p.c +
+    '\n' +
+    p.size +
+    ' first-year LC pupils\nNearest school · ' +
+    (p.km < 1 ? Math.round(p.km * 1000) + ' m' : p.km.toFixed(2) + ' km')
+  );
+}
 export function CountyMap({ data }: { data: SchoolData }) {
   const [metric, pick] = useState(3),
     [r, setR] = useState(5),
@@ -35,7 +47,12 @@ export function CountyMap({ data }: { data: SchoolData }) {
   const focus = counties.find((c) => c.n === county);
   const pts = focus?.points ?? data.points,
     vals = stats(pts, r);
-  const labels = ['Typical distance', 'Schools over ' + r + ' km', 'Pupils over ' + r + ' km', 'Share of schools'];
+  const labels = [
+    'Typical distance',
+    'Schools over ' + r + ' km',
+    'Pupils over ' + r + ' km',
+    'Share of schools',
+  ];
   const notes = [
     'Median to the next school',
     'of ' + pts.length + ' schools',
@@ -72,26 +89,34 @@ export function CountyMap({ data }: { data: SchoolData }) {
             Show schools
           </label>
         )}
-        <select aria-label="Distance threshold" value={r} onChange={(e) => setR(+e.target.value)}>
-          {[2, 5, 10, 15].map((n) => (
-            <option key={n} value={n}>
-              {n} km
-            </option>
-          ))}
-        </select>
+        <span className="report-select">
+          <select aria-label="Distance threshold" value={r} onChange={(e) => setR(+e.target.value)}>
+            {[2, 5, 10, 15].map((n) => (
+              <option key={n} value={n}>
+                {n} km
+              </option>
+            ))}
+          </select>
+        </span>
       </div>
       <Metrics
         label="Shade counties by"
         current={metric}
         onPick={pick}
-        items={labels.map((label, i) => ({ label, value: display(vals[i], i), note: notes[i] }))}
+        items={labels.map((label, i) => ({
+          label,
+          value: display(vals[i], i),
+          note: notes[i],
+        }))}
       />
       <div className="map-body">
         <div className="county-drawing">
           <svg
             viewBox={[x - 20, y - 20, w, h].join(' ')}
-            role="img"
-            aria-label={(county || 'Ireland') + ' by ' + labels[metric] + '. County values are listed alongside.'}
+            role="group"
+            aria-label={
+              (county || 'Ireland') + ' by ' + labels[metric] + '. County values are listed alongside.'
+            }
           >
             {data.counties.map((c) => {
               const row = counties.find((a) => a.n === c.n);
@@ -99,6 +124,11 @@ export function CountyMap({ data }: { data: SchoolData }) {
               return (
                 <path
                   key={c.n}
+                  data-detail={
+                    enabled
+                      ? c.n + ' · ' + labels[metric] + ' · ' + display(row.values[metric], metric)
+                      : undefined
+                  }
                   d={c.d}
                   fill={row && (!focus || c.n === county) ? color(row.values[metric]) : 'var(--ni)'}
                   opacity={hot && hot !== c.n ? 0.6 : 1}
@@ -113,23 +143,37 @@ export function CountyMap({ data }: { data: SchoolData }) {
             })}
             {(pins || focus) &&
               pts.map((p, i) => (
-                <circle
-                  key={i}
-                  cx={p.x}
-                  cy={p.y}
-                  r={(focus ? 10 : 4.7) * unit}
-                  fill={p.km > r ? '#191919' : 'white'}
-                  stroke={p.km > r ? 'white' : '#191919'}
-                  strokeWidth={unit * 1.6}
-                  pointerEvents="none"
-                />
+                <g key={i} transform={'translate(' + p.x + ' ' + p.y + ')'}>
+                  <path
+                    d="M0 0h0.001"
+                    vectorEffect="non-scaling-stroke"
+                    strokeLinecap="round"
+                    stroke={p.km > r ? 'var(--page)' : 'var(--ink)'}
+                    strokeWidth={focus ? (p.km > r ? 12 : 9) : p.km > r ? 9.5 : 7}
+                  />
+                  <path
+                    d="M0 0h0.001"
+                    vectorEffect="non-scaling-stroke"
+                    strokeLinecap="round"
+                    stroke={p.km > r ? 'var(--ink)' : 'var(--page)'}
+                    strokeWidth={focus ? (p.km > r ? 9 : 6) : p.km > r ? 7 : 4.4}
+                  />
+                  <circle
+                    {...mark(
+                      schoolLabel(p, data.points) + '\n' + (p.km > r ? 'Over ' : 'Within ') + r + ' km',
+                      i,
+                    )}
+                    r={unit * 14}
+                    fill="transparent"
+                  />
+                </g>
               ))}
           </svg>
           <div className="map-tip" aria-live="polite">
             {highlighted
               ? highlighted.n + ' · ' + display(highlighted.values[metric], metric)
               : pins || focus
-                ? 'Black dots are over ' + r + ' km away. White dots are within range.'
+                ? 'Solid dots are over ' + r + ' km away. Hollow dots are within range.'
                 : 'Select a county to see its schools.'}
           </div>
         </div>
@@ -217,7 +261,7 @@ export function CountyMap({ data }: { data: SchoolData }) {
             {counties.map((c) => (
               <button
                 key={c.n}
-                title={c.n + ' · ' + display(c.values[metric], metric)}
+                data-detail={c.n + ' · ' + labels[metric] + ' · ' + display(c.values[metric], metric)}
                 aria-label={c.n + ' ' + display(c.values[metric], metric)}
                 aria-pressed={county === c.n}
                 onClick={() => choose(c.n)}
@@ -268,7 +312,7 @@ function position(km: number) {
   if (i < 0) return 700;
   return (i + (km - ticks[i]) / (ticks[i + 1] - ticks[i])) * 100;
 }
-function DotRow({ rows, active }: { rows: School[]; active: boolean }) {
+function DotRow({ rows, active, all }: { all: School[]; rows: School[]; active: boolean }) {
   const stacks = Array(100).fill(0);
   const dots = rows.map((s) => {
     const bin = Math.min(99, Math.floor(position(s.km) / 7));
@@ -278,7 +322,7 @@ function DotRow({ rows, active }: { rows: School[]; active: boolean }) {
   return (
     <svg
       viewBox={[-5, 0, 710, height * 7].join(' ')}
-      role="img"
+      role="group"
       aria-label={rows.length + ' schools, median ' + dec(median(rows)) + ' km'}
     >
       {ticks.map((n) => (
@@ -287,13 +331,19 @@ function DotRow({ rows, active }: { rows: School[]; active: boolean }) {
       {dots.map(([x, i], j) => (
         <circle
           key={j}
+          {...mark(schoolLabel(rows[j], all), j)}
           cx={x * 7 + 3.5}
           cy={(height - stacks[x] + 1) * 3.5 + i * 7}
           r="3"
           fill={active ? 'var(--r3)' : 'var(--dot)'}
         />
       ))}
-      <path d={'M' + position(median(rows)) + ' 3v' + (height * 7 - 6)} stroke="var(--ink)" strokeWidth="1.6" />
+      <path
+        pointerEvents="none"
+        d={'M' + position(median(rows)) + ' 3v' + (height * 7 - 6)}
+        stroke="var(--ink)"
+        strokeWidth="1.6"
+      />
     </svg>
   );
 }
@@ -318,10 +368,10 @@ export function SchoolDots({ data }: { data: SchoolData }) {
       <div className="dot-body">
         <div>
           {sets.map((rows, i) => (
-            <button key={i} className="swarm" onClick={() => pick(i)}>
+            <div key={i} className="swarm" onClick={() => pick(i)}>
               <b>{groups[i]} pupils</b>&emsp;{rows.length} schools · median {dec(median(rows))} km
-              <DotRow rows={rows} active={i === group} />
-            </button>
+              <DotRow all={data.points} rows={rows} active={i === group} />
+            </div>
           ))}
           <div className="axis">
             {ticks.map((n) => (
@@ -341,9 +391,9 @@ export function SchoolDots({ data }: { data: SchoolData }) {
         </div>
       </div>
       <figcaption>
-        Blue dots show the selected group. Each dot is one school. The scale expands short distances. Each labelled
-        interval has equal width. The black or white line marks the median. Pupil counts cover the first year of
-        the Leaving Cert only.
+        Blue dots show the selected group. Each dot is one school. The scale expands short distances. Each
+        labelled interval has equal width. The black or white line marks the median. Pupil counts cover the
+        first year of the Leaving Cert only.
       </figcaption>
     </figure>
   );

@@ -22,7 +22,12 @@ export function Crew({ src }: { src: string }) {
       ].map(([left, top, size], i) => (
         <b
           key={i}
-          style={{ left: left + '%', top: top + '%', width: size / 6 + '%', animationDelay: -i * 0.6 + 's' }}
+          style={{
+            left: left + '%',
+            top: top + '%',
+            width: size / 6 + '%',
+            animationDelay: -i * 0.6 + 's',
+          }}
         />
       ))}
     </div>
@@ -146,4 +151,104 @@ export function Metrics({
       ))}
     </div>
   );
+}
+
+// One floating label per article. Dense series use a single tab stop and arrow keys.
+export function mark(text: string, index = 0) {
+  return { 'data-detail': text, 'aria-label': text, tabIndex: index ? -1 : 0 };
+}
+export function ReportTips() {
+  const ref = React.useRef<HTMLDivElement>(null);
+  React.useEffect(() => {
+    const tip = ref.current!;
+    const root = tip.parentElement!;
+    let active: Element | null = null;
+    let lastY = 0;
+    function scroll() {
+      if (active && Math.abs(active.getBoundingClientRect().top - lastY) > 1) hide();
+    }
+    function hide() {
+      active?.removeAttribute('data-show');
+      active = null;
+      tip.hidden = true;
+    }
+    function show(event: Event) {
+      let target = event.target instanceof Element ? event.target.closest('[data-detail]') : null;
+      if (!target || !root.contains(target)) return hide();
+      if (event instanceof PointerEvent && target instanceof SVGCircleElement) {
+        // Keep browser focus from replacing the nearest point with the topmost overlapping one.
+        if (event.type === 'pointerdown') event.preventDefault();
+        let best = Infinity;
+        for (const candidate of document.elementsFromPoint(event.clientX, event.clientY)) {
+          if (!(candidate instanceof SVGCircleElement) || !candidate.hasAttribute('data-detail')) continue;
+          const box = candidate.getBoundingClientRect();
+          const distance = Math.hypot(
+            box.left + box.width / 2 - event.clientX,
+            box.top + box.height / 2 - event.clientY,
+          );
+          if (distance < best) {
+            best = distance;
+            target = candidate;
+          }
+        }
+      }
+      if (target !== active || tip.textContent !== target.getAttribute('data-detail')) {
+        hide();
+        active = target;
+        target.setAttribute('data-show', '');
+        tip.textContent = target.getAttribute('data-detail');
+        tip.hidden = false;
+      }
+      const box = target.getBoundingClientRect();
+      lastY = box.top;
+      const pointer = event instanceof PointerEvent;
+      const x = pointer ? event.clientX : box.left + box.width / 2;
+      const y = pointer ? event.clientY : box.top;
+      tip.style.left =
+        Math.max(8, Math.min(innerWidth - tip.offsetWidth - 8, x - tip.offsetWidth / 2)) + 'px';
+      tip.style.top = (y > tip.offsetHeight + 24 ? y - tip.offsetHeight - 18 : y + 24) + 'px';
+    }
+    function keys(e: KeyboardEvent) {
+      if (e.key === 'Escape') hide();
+      if (!(e.target instanceof Element) || !e.target.matches('circle[data-detail], .ch-grid i[data-detail]'))
+        return;
+      const items = Array.from(
+        e.target
+          .closest('svg,.ch-grid')!
+          .querySelectorAll<SVGCircleElement | HTMLElement>('circle[data-detail],i[data-detail]'),
+      );
+      const step = ['ArrowLeft', 'ArrowUp'].includes(e.key)
+        ? -1
+        : ['ArrowRight', 'ArrowDown'].includes(e.key)
+          ? 1
+          : 0;
+      if (!step) return;
+      e.preventDefault();
+      items[
+        (items.indexOf(e.target as SVGCircleElement | HTMLElement) + step + items.length) % items.length
+      ].focus();
+    }
+    const leave = (e: PointerEvent) => {
+      if (e.pointerType === 'mouse') hide();
+    };
+    root.addEventListener('pointermove', show);
+    document.addEventListener('pointerdown', show);
+    root.addEventListener('pointerleave', leave);
+    root.addEventListener('focusin', show);
+    root.addEventListener('focusout', hide);
+    document.addEventListener('keydown', keys);
+    window.addEventListener('scroll', scroll, true);
+    window.addEventListener('resize', hide);
+    return () => {
+      root.removeEventListener('pointermove', show);
+      document.removeEventListener('pointerdown', show);
+      root.removeEventListener('pointerleave', leave);
+      root.removeEventListener('focusin', show);
+      root.removeEventListener('focusout', hide);
+      document.removeEventListener('keydown', keys);
+      window.removeEventListener('scroll', scroll, true);
+      window.removeEventListener('resize', hide);
+    };
+  }, []);
+  return <div ref={ref} className="report-tip" role="tooltip" hidden />;
 }

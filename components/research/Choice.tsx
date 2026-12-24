@@ -1,11 +1,12 @@
 import React, { useEffect, useState } from 'react';
 import series from './subjects.json';
-import { Crew, ReportOpening, Finding, Metrics } from './ReportKit';
+import { ReportTips, mark, Crew, ReportOpening, Finding, Metrics } from './ReportKit';
 import { SchoolDots, CountyMap, type SchoolData } from './SchoolFigures';
 import './choice.css';
 
 const assets = '/assets/research/the-choice-you-never-had';
-const source = 'https://data.gov.ie/dataset/eda86-leaving-certificate-programme-lcp-subject-provision-and-take-up';
+const source =
+  'https://data.gov.ie/dataset/eda86-leaving-certificate-programme-lcp-subject-provision-and-take-up';
 const schools =
   'https://assets.gov.ie/static/documents/0308298d/Data_on_Individual_Schools_post_primary_to_publish_010726.xlsx';
 const esri = 'https://www.esri.ie/system/files/publications/BKMNEXT194.pdf#page=125';
@@ -21,6 +22,11 @@ function choices(groups: string[][]): string[][] {
   return groups.reduce<string[][]>((rows, g) => rows.flatMap((row) => g.map((x) => [...row, x])), [[]]);
 }
 const keyOf = (row: string[]) => [...row].sort().join('|');
+function combinations(items: string[], n: number): string[][] {
+  if (!n) return [[]];
+  return items.flatMap((item, i) => combinations(items.slice(i + 1), n - 1).map((rest) => [item, ...rest]));
+}
+const allChoices = combinations(blocks.flat(), 4).map(keyOf);
 function Timetable() {
   const [extra, set] = useState(false);
   const groups = blocks.map((b, i) => (extra && i === 1 ? [...b, 'Biology'] : b));
@@ -37,8 +43,16 @@ function Timetable() {
         current={Number(extra)}
         onPick={(i) => set(i === 1)}
         items={[
-          { label: 'Four blocks', value: '16 of 70', note: 'Each subject runs once' },
-          { label: 'Add a Biology class', value: '20 of 70', note: 'Biology also runs in block B' },
+          {
+            label: 'Four blocks',
+            value: '16 of 70',
+            note: 'Each subject runs once',
+          },
+          {
+            label: 'Add a Biology class',
+            value: '20 of 70',
+            note: 'Biology also runs in block B',
+          },
         ]}
       />
       <div className="ch-split">
@@ -58,9 +72,16 @@ function Timetable() {
           <strong className="ch-stat">
             {sets.size} <small>of 70</small>
           </strong>
-          <div className="ch-grid" aria-hidden="true">
-            {Array.from({ length: 70 }, (_, i) => (
-              <i key={i} className={i < sets.size ? 'lit' : ''} />
+          <div className="ch-grid" role="group" aria-label="Subject combinations. Use arrow keys to explore.">
+            {[...sets, ...allChoices.filter((k) => !sets.has(k))].map((k, i) => (
+              <i
+                key={k}
+                {...mark(
+                  (sets.has(k) ? 'Fits the timetable' : 'Timetable clash') + '\n' + k.split('|').join(', '),
+                  i,
+                )}
+                className={sets.has(k) ? 'lit' : ''}
+              />
             ))}
           </div>
           <b>
@@ -71,8 +92,8 @@ function Timetable() {
         </div>
       </div>
       <figcaption>
-        Each dot represents one possible set of four. Blue shows the sets that fit. This illustration assumes one
-        choice per block, no repeated subjects and enough seats.
+        Each dot represents one possible set of four. Blue shows the sets that fit. This illustration assumes
+        one choice per block, no repeated subjects and enough seats.
       </figcaption>
     </figure>
   );
@@ -90,13 +111,15 @@ function Trends() {
       <h3>Schools providing each subject</h3>
       <div className="ch-split">
         <div>
-          <label>
-            Schools providing{' '}
-            <select value={s} onChange={(e) => set(e.target.value as Subject)}>
-              {names.map((n) => (
-                <option key={n}>{n}</option>
-              ))}
-            </select>
+          <label className="subject-select">
+            Schools providing
+            <span className="report-select">
+              <select value={s} onChange={(e) => set(e.target.value as Subject)}>
+                {names.map((n) => (
+                  <option key={n}>{n}</option>
+                ))}
+              </select>
+            </span>
           </label>
           <div aria-live="polite">
             <strong className="ch-stat">
@@ -109,7 +132,7 @@ function Trends() {
           </div>
           <svg
             viewBox="0 0 340 187"
-            role="img"
+            role="group"
             aria-label={s + ' annual school counts from 2005/06 to 2020/21, ' + list.join(', ')}
           >
             {[0, 200, 400, 600].map((n) => (
@@ -129,6 +152,11 @@ function Trends() {
             {list.map((v, i) => (
               <circle
                 key={i}
+                {...mark(
+                  s + ' · ' + (2005 + i) + '/' + String(2006 + i).slice(-2) + '\n' + v + ' schools',
+                  i,
+                )}
+                onClick={() => pick(i)}
                 cx={32 + i * 20}
                 cy={161 - v / 5}
                 r={i === year ? 6 : 2.5}
@@ -159,7 +187,22 @@ function Trends() {
         </div>
         <div>
           {sorted.map((n) => (
-            <button className="ch-bar" key={n} aria-pressed={s === n} onClick={() => set(n)}>
+            <button
+              data-detail={
+                n +
+                ' · ' +
+                (2005 + year) +
+                '/' +
+                String(2006 + year).slice(-2) +
+                ' · ' +
+                series[n][year] +
+                ' schools'
+              }
+              className="ch-bar"
+              key={n}
+              aria-pressed={s === n}
+              onClick={() => set(n)}
+            >
               <span>{n}</span>
               <i style={{ width: series[n][year] / 7.2 + '%' }} />
               <b>{series[n][year]}</b>
@@ -168,9 +211,9 @@ function Trends() {
         </div>
       </div>
       <figcaption>
-        Select a subject and move the year slider. Each bar starts at zero. Counts cover 12 selected subjects in
-        the Department’s <a href={source}>Leaving Certificate Programme series</a>. A school can count in several
-        rows.
+        Select a subject and move the year slider. Each bar starts at zero. Counts cover 12 selected subjects
+        in the Department’s <a href={source}>Leaving Certificate Programme series</a>. A school can count in
+        several rows.
       </figcaption>
     </figure>
   );
@@ -230,7 +273,6 @@ function Courses() {
             aria-pressed={has(i)}
             onClick={() => set(has(i) ? picked.filter((j) => j !== i) : [...picked, i])}
           >
-            {has(i) ? '✓ ' : ''}
             {s}
           </button>
         ))}
@@ -249,10 +291,10 @@ function Courses() {
       </div>
       <figcaption>
         ¹ Physics/Chemistry is one combined subject. Trinity excludes pairing it with Physics or Chemistry for
-        these tests. This comparison checks subject names assuming the grades shown. It omits general entry rules,
-        language requirements, points, HPAT, exemptions and other conditions, including Trinity Pharmacy’s O4/H6
-        Maths and Trinity Medicine’s O4/H6 Maths without Physics. Follow each course link for the full rules for
-        your entry year.
+        these tests. This comparison checks subject names assuming the grades shown. It omits general entry
+        rules, language requirements, points, HPAT, exemptions and other conditions, including Trinity
+        Pharmacy’s O4/H6 Maths and Trinity Medicine’s O4/H6 Maths without Physics. Follow each course link for
+        the full rules for your entry year.
       </figcaption>
     </figure>
   );
@@ -276,10 +318,21 @@ function Survey() {
           ['Construction Studies', 6, 81],
         ] as const
       ).map(([name, a, b]) => (
-        <div className="ch-dumb" key={name}>
+        <div
+          className="ch-dumb"
+          key={name}
+          {...mark(
+            name + ' · Girls reporting provision\nGirls’ schools ' + a + '% · Mixed schools ' + b + '%',
+          )}
+        >
           <b>{name}</b>
           <div aria-hidden="true">
-            <i style={{ left: Math.min(a, b) + '%', width: Math.abs(b - a) + '%' }} />
+            <i
+              style={{
+                left: Math.min(a, b) + '%',
+                width: Math.abs(b - a) + '%',
+              }}
+            />
             <em style={{ left: b + '%' }} />
             <em className="lit" style={{ left: a + '%' }} />
           </div>
@@ -289,8 +342,8 @@ function Survey() {
         </div>
       ))}
       <figcaption>
-        Percentage of girls reporting each subject, by school setting. The scale runs from 0 to 100%. Respondents
-        can attend the same school. <a href={wish}>I Wish 2026 survey, pp. 10–11</a>.
+        Percentage of girls reporting each subject, by school setting. The scale runs from 0 to 100%.
+        Respondents can attend the same school. <a href={wish}>I Wish 2026 survey, pp. 10–11</a>.
       </figcaption>
     </figure>
   );
@@ -317,6 +370,7 @@ export default function Choice() {
   );
   return (
     <article className="report-kit ch">
+      <ReportTips />
       <ReportOpening
         topic="Leaving Cert subjects  ·  December 2026"
         title={
@@ -327,7 +381,7 @@ export default function Choice() {
           </>
         }
         deck="Eight subjects. Four choices. A single timetable can turn 70 possible combinations into 16."
-        art="/assets/star-crew/personal/08-stargazer-transparent.png"
+        art={assets + '/timetable.png'}
         chapters={sections}
       />
       <Finding
@@ -338,8 +392,8 @@ export default function Choice() {
         notes={
           <>
             <p>
-              The boy chose Physics. A record of who took Technical Graphics would miss him entirely. That is why
-              we think schools should collect students’ preferences before putting classes into blocks.
+              The boy chose Physics. A record of who took Technical Graphics would miss him entirely. That is
+              why we think schools should collect students’ preferences before putting classes into blocks.
             </p>
             <p>
               In <a href={esri}>Smyth and Calvert’s Irish case studies</a>, most students got their preferred
@@ -363,16 +417,16 @@ export default function Choice() {
         notes={
           <>
             <p>
-              Music gained 145 schools. Physics gained two. These totals cannot tell us whether any school swapped
-              one subject for another. <a href={source}>The Department series</a> ends in 2020/21.
+              Music gained 145 schools. Physics gained two. These totals cannot tell us whether any school
+              swapped one subject for another. <a href={source}>The Department series</a> ends in 2020/21.
             </p>
             <p>
-              In that year, 705 schools provided Biology and 610 provided Chemistry. Even if every Chemistry school
-              taught Biology, at least 95 Biology schools went without Chemistry.
+              In that year, 705 schools provided Biology and 610 provided Chemistry. Even if every Chemistry
+              school taught Biology, at least 95 Biology schools went without Chemistry.
             </p>
             <p>
-              The 2026 survey above asks girls what their school offers. Several respondents can attend one school,
-              so it cannot measure national change since 2021.
+              The 2026 survey above asks girls what their school offers. Several respondents can attend one
+              school, so it cannot measure national change since 2021.
             </p>
           </>
         }
@@ -381,8 +435,8 @@ export default function Choice() {
         <div className="finding-head subhead">
           <h2>Whose school offers it?</h2>
           <p className="report-lede">
-            Girls in both settings reported similar access to Biology. For Construction Studies, the gap was 75
-            percentage points.
+            Girls in both settings reported similar access to Biology. For Construction Studies, the gap was
+            75 percentage points.
           </p>
         </div>
         <Survey />
@@ -400,8 +454,9 @@ export default function Choice() {
               courses you could enter.
             </p>
             <p>
-              Engineering illustrates the opposite risk. The subject can help you discover a talent, but Trinity’s
-              Engineering degree asks for Higher Level Maths. You can apply without a school workshop.
+              Engineering illustrates the opposite risk. The subject can help you discover a talent, but
+              Trinity’s Engineering degree asks for Higher Level Maths. You can apply without a school
+              workshop.
             </p>
           </>
         }
@@ -416,16 +471,17 @@ export default function Choice() {
         notes={
           <>
             <p>
-              We used the <a href={schools}>Department’s 2025/26 school list</a>. Of 721 aided schools, 719 had
-              first-year Leaving Cert pupils. Distances cross county boundaries within the Republic. Shared sites
-              count separately. Dots can overlap.
+              We used the <a href={schools}>Department’s 2025/26 school list</a>. Of 721 aided schools, 719
+              had first-year Leaving Cert pupils. Distances cross county boundaries within the Republic.
+              Shared sites count separately. Dots can overlap.
             </p>
             <p>
-              Of 534 schools within 5 km of a neighbour, 488 are within 2 km. The 185 schools further than 5 km
-              away enrolled 17,251 first-year Leaving Cert pupils.
+              Of 534 schools within 5 km of a neighbour, 488 are within 2 km. The 185 schools further than 5
+              km away enrolled 17,251 first-year Leaving Cert pupils.
             </p>
             <p>
-              County outlines © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.{' '}
+              County outlines ©{' '}
+              <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.{' '}
               <a href={assets + '/counties.csv'} download>
                 Download the county results
               </a>
@@ -436,8 +492,8 @@ export default function Choice() {
       >
         {data ? <CountyMap data={data} /> : waiting}
         <p className="caveat">
-          Straight-line distances between schools, 2025/26. A nearby school may have no spare seats or the same gap
-          in its timetable. Pupil counts cover first-year Leaving Cert students.
+          Straight-line distances between schools, 2025/26. A nearby school may have no spare seats or the
+          same gap in its timetable. Pupil counts cover first-year Leaving Cert students.
         </p>
       </Finding>
       <Finding
@@ -448,9 +504,9 @@ export default function Choice() {
         notes={
           <>
             <p>
-              We grouped schools by the number of pupils starting the Leaving Cert. The thresholds are ours. Small
-              cohorts and long distances may both reflect where schools are located. We cannot infer what subjects
-              they teach.
+              We grouped schools by the number of pupils starting the Leaving Cert. The thresholds are ours.
+              Small cohorts and long distances may both reflect where schools are located. We cannot infer
+              what subjects they teach.
             </p>
             <p>
               School numbers correspond to the order in our map data, starting at one. The{' '}
@@ -467,8 +523,8 @@ export default function Choice() {
         <div className="finding-head subhead">
           <h2>Who gets left out?</h2>
           <p className="report-lede">
-            At 5 km, 534 schools have a neighbour. If each takes just one partner, at most 248 pairs can form. That
-            leaves 38 schools with a neighbour but no partner.
+            At 5 km, 534 schools have a neighbour. If each takes just one partner, at most 248 pairs can form.
+            That leaves 38 schools with a neighbour but no partner.
           </p>
         </div>
         {data && <Pairs data={data} />}
@@ -485,7 +541,9 @@ export default function Choice() {
                 Northern Ireland’s Entitlement Framework
               </a>{' '}
               helps pay for joint courses. Ireland’s{' '}
-              <a href="https://assets.gov.ie/static/documents/17be75a1-00092025-.pdf#page=5">Gaeltacht e-Hub</a>{' '}
+              <a href="https://assets.gov.ie/static/documents/17be75a1-00092025-.pdf#page=5">
+                Gaeltacht e-Hub
+              </a>{' '}
               included Physics and Chemistry in its 2025/26 plans.
             </p>
             <p>
@@ -496,11 +554,15 @@ export default function Choice() {
               <h3>Can an extra class change what students do next?</h3>
               <p>
                 In Maine and Vermont, researchers randomly assigned 68 schools to offer online Algebra I or
-                continue as usual. They followed pupils ready for algebra to see who went on to an advanced maths
-                sequence by tenth grade.
+                continue as usual. They followed pupils ready for algebra to see who went on to an advanced
+                maths sequence by tenth grade.
               </p>
               {['Online class offered', 'Usual provision'].map((l, i) => (
-                <div className="ch-trial" key={l}>
+                <div
+                  className="ch-trial"
+                  key={l}
+                  {...mark(l + ' · ' + (i ? 26 : 51) + '% continued to advanced maths')}
+                >
                   <b>{l}</b>
                   <div className="ch-grid" aria-hidden="true">
                     {Array.from({ length: 100 }, (_, j) => (
@@ -524,8 +586,8 @@ export default function Choice() {
             </figure>
             <p>
               Where funding is limited, draw lots among willing groups for who starts first. Compare how many
-              students get all their choices, stay after Christmas and sit the exam. Count supervision, lab and
-              travel costs and any classes lost to make room.
+              students get all their choices, stay after Christmas and sit the exam. Count supervision, lab
+              and travel costs and any classes lost to make room.
             </p>
           </>
         }
@@ -539,26 +601,27 @@ export default function Choice() {
             </p>
             <h3>For schools</h3>
             <p>
-              Collect preferences in third year and TY. When a clash blocks a route to college, offer a guidance
-              appointment before choices close.
+              Collect preferences in third year and TY. When a clash blocks a route to college, offer a
+              guidance appointment before choices close.
             </p>
             <h3>For the Department</h3>
             <p>
-              Fund a shared double period and transport between nearby schools. Where travel is impractical, trial
-              live teaching with local supervision and booked lab sessions.
+              Fund a shared double period and transport between nearby schools. Where travel is impractical,
+              trial live teaching with local supervision and booked lab sessions.
             </p>
           </div>
-          <Crew src="/assets/research/around-the-corner/pilot.webp" />
+          <Crew src={assets + '/pencil.png'} />
         </div>
       </Finding>
       <details id="method">
         <summary>Methods, sources and downloads</summary>
         <h3>Provision and preference</h3>
         <p>
-          NextStepUni analysis of <a href={source}>Department of Education EDA86, hosted by the CSO</a>, all aided
-          second-level institutions, 2005/06–2020/21. We use the schools providing each subject, not exam entries.
-          The series ends in 2021. It cannot describe a school’s current offer or show unmet demand. Blank cells
-          remain blank in the extract. The minimum gap is 705 minus the largest possible overlap of 610.
+          NextStepUni analysis of <a href={source}>Department of Education EDA86, hosted by the CSO</a>, all
+          aided second-level institutions, 2005/06–2020/21. We use the schools providing each subject, not
+          exam entries. The series ends in 2021. It cannot describe a school’s current offer or show unmet
+          demand. Blank cells remain blank in the extract. The minimum gap is 705 minus the largest possible
+          overlap of 610.
         </p>
         <p>
           <a href={assets + '/subjects.csv'} download>
@@ -566,23 +629,24 @@ export default function Choice() {
           </a>
         </p>
         <p>
-          Student experiences come from Smyth and Calvert, <a href={esri}>Choices and Challenges</a>, chapter 4,
-          pp. 103–104 and conclusions. The first section retells one student’s account. The timetable is our own
-          example. There are 8 × 7 × 6 × 5 ÷ 24 unordered sets. Four independent pairs give 2 × 2 × 2 × 2. A second
-          Biology class creates four extra sets after excluding duplicates.
+          Student experiences come from Smyth and Calvert, <a href={esri}>Choices and Challenges</a>, chapter
+          4, pp. 103–104 and conclusions. The first section retells one student’s account. The timetable is
+          our own example. There are 8 × 7 × 6 × 5 ÷ 24 unordered sets. Four independent pairs give 2 × 2 × 2
+          × 2. A second Biology class creates four extra sets after excluding duplicates.
         </p>
         <p>
-          The <a href={wish}>I Wish survey</a> is a separate snapshot of respondents’ perceptions. We do not use it
-          to estimate change since 2021. The seven standard undergraduate examples link directly to university
-          requirements as consulted in December 2026. Other entry routes can differ.
+          The <a href={wish}>I Wish survey</a> is a separate snapshot of respondents’ perceptions. We do not
+          use it to estimate change since 2021. The seven standard undergraduate examples link directly to
+          university requirements as consulted in December 2026. Other entry routes can differ.
         </p>
         <h3>Geography</h3>
         <p>
-          We joined School Lists to Programme &amp; Year in the <a href={schools}>2025/26 Department workbook</a>{' '}
-          by roll number, kept schools reporting LC 1 above zero and used the listed coordinates. Each school
-          counts once, including separate roll numbers sharing a site. We used the haversine formula with Earth
-          radius 6,371 km and included distances equal to each threshold. Pupil totals sum LC 1 at the schools in
-          each group. They do not measure pupils’ home locations, demand or access to any specific subject.
+          We joined School Lists to Programme &amp; Year in the{' '}
+          <a href={schools}>2025/26 Department workbook</a> by roll number, kept schools reporting LC 1 above
+          zero and used the listed coordinates. Each school counts once, including separate roll numbers
+          sharing a site. We used the haversine formula with Earth radius 6,371 km and included distances
+          equal to each threshold. Pupil totals sum LC 1 at the schools in each group. They do not measure
+          pupils’ home locations, demand or access to any specific subject.
         </p>
         <p>
           <a href={assets + '/counties.csv'} download>
@@ -594,13 +658,14 @@ export default function Choice() {
           <a href="https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.matching.max_weight_matching.html">
             maximum cardinality matching
           </a>{' '}
-          to maximise the number of separate pairs, then minimise total distance rounded per link to the nearest
-          metre. Results are hypothetical upper limits. Ties can change which schools pair up. Indices in the pairs
-          file refer to the zero-based points array in the <a href={assets + '/map.json'}>map data</a>.
+          to maximise the number of separate pairs, then minimise total distance rounded per link to the
+          nearest metre. Results are hypothetical upper limits. Ties can change which schools pair up. Indices
+          in the pairs file refer to the zero-based points array in the{' '}
+          <a href={assets + '/map.json'}>map data</a>.
         </p>
         <p>
-          County outlines © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, ODbL.
-          The map uses the same boundaries as{' '}
+          County outlines © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>,
+          ODbL. The map uses the same boundaries as{' '}
           <a href="/research/around-the-corner">Around the corner, out of reach</a>.
         </p>
       </details>
@@ -627,9 +692,37 @@ function Pairs({ data }: { data: SchoolData }) {
         return (
           <div key={r} className="ch-pair">
             <b>{r} km</b>
-            <div aria-hidden="true">
-              <i style={{ width: pctExact(matched) }} />
-              <i className="lit" style={{ width: pctExact(left) }} />
+            <div>
+              <i
+                {...mark(
+                  r +
+                    ' km · ' +
+                    matched +
+                    ' paired schools\n' +
+                    matched / 2 +
+                    ' pairs can share a class in this model.',
+                )}
+                style={{ width: pctExact(matched) }}
+              />
+              <i
+                {...mark(
+                  r +
+                    ' km · ' +
+                    left +
+                    ' nearby but unpaired\nA neighbour is in range but already paired with another school.',
+                )}
+                className="lit"
+                style={{ width: pctExact(left) }}
+              />
+              <i
+                {...mark(
+                  r +
+                    ' km · ' +
+                    (data.points.length - matched - left) +
+                    ' schools out of range\nNo other school is within this straight-line distance.',
+                )}
+                style={{ flex: 1 }}
+              />
             </div>
             <span>
               {matched} / {left}
@@ -638,8 +731,8 @@ function Pairs({ data }: { data: SchoolData }) {
         );
       })}
       <figcaption>
-        All 719 schools. The grey remainder of each bar represents schools with no neighbour in range. Counts are
-        schools, two per pair.{' '}
+        All 719 schools. The grey remainder of each bar represents schools with no neighbour in range. Counts
+        are schools, two per pair.{' '}
         <a href={assets + '/pairs.csv'} download>
           Download the modelled pairs
         </a>
