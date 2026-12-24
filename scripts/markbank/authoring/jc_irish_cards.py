@@ -19,7 +19,7 @@ text layer; every row, option, guidance line, band descriptor and note is the sc
 add up to the marks the paper prints for it; every census leaf is on exactly one card, but for Roinn A (listening)
 in a sitting whose spec names no recording, where its parts are counted as waiting.
 
-Listening (Roinn A, Ceisteanna 1-3, from 2026: LISTENING.md in the lanes folder): a sitting whose spec has
+Listening (Roinn A, Ceisteanna 1-3: LISTENING.md in the lanes folder): a sitting whose spec has
 "listening": {"recording": <SEC file>, "title": [pieces]} cards every listening part like any other and gives each
 card audioMaterial naming that one recording (Higher and Ordinary share it) by its SEC address; nothing is fetched.
 The label is the paper's "Ceist N" and, in a Ceist heard in míreanna, its "Mír N", so the card says which part to

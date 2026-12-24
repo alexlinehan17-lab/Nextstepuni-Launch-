@@ -5,9 +5,8 @@
 /* Junior Cycle Irish (T2): the Irish lane's deck, built from
  * scripts/markbank/authoring/jc_irish_sittings.json by jc_irish_cards.py and
  * build-deck. Every printed part has a card, but for the listening questions
- * (Roinn A, Questions 1 to 3) of a sitting whose recording is not yet named:
- * 2026's are carded (each card carries the SEC recording JC001ZLP017IV.mp3),
- * 2022 to 2025's are not yet. */
+ * (Roinn A, Questions 1 to 3) of a sitting whose recording is not yet named.
+ * Each listening card carries its year's SEC recording, JC001ZLP017IV.mp3. */
 import { createHash } from 'node:crypto';
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -15,6 +14,7 @@ import { inflateSync } from 'node:zlib';
 import { describe, expect, it } from 'vitest';
 import { CARDS as HIGHER } from '../components/MarkBank/cards/jc-irish/higher';
 import { CARDS as ORDINARY } from '../components/MarkBank/cards/jc-irish/ordinary';
+import HOSTED from '../components/MarkBank/hostedAudio.json';
 import PICTURES from '../components/MarkBank/cards/pictures/jc-irish.json';
 import { rubricLanguage } from '../components/MarkBank/frenchRubric';
 import { irishPictureTickTraces } from '../scripts/markbank/jcIrishScheme.mjs';
@@ -66,8 +66,15 @@ const SITTINGS = {
   2022: { higher: 17, ordinary: 25, hlMarks: { 4: 65, 5: 40, 6: 50, 7: 10, 8: 25, 9: 10, 10: 25 }, olMarks: { 4: 20, 5: 20, 6: 30, 7: 80, 8: 25, 9: 35 } },
 } as const;
 
+// Per sitting: the Roinn A (Cluastuiscint) parts the paper prints, and what the scheme ticks where a part asks which
+// of a row of unnumbered pictures goes with what is heard (its place, or the words printed on it).
+const LISTENING: Record<number, { hl: string; ol: string; pictures: Record<string, string> }> = {
+  2026: { hl: '1a 1b 1c 1d 2a 2b 2c 3a 3b 3c 3d 3e', ol: '1a 1b 1c 1d 2a 2b 2c 2d 3a 3b 3c 3d', pictures: { 'q1-a': 'Fourth picture from the left' } },
+  2025: { hl: '1a 1b 1c 1d 1e 2a 2b 2c 2d 2e 3a 3b 3c 3d', ol: '1a 1b 1c 1d 2a 2b 2c 2d 3a 3b 3c 3d', pictures: { 'q1-a': 'Third picture from the left', 'q3-a': 'First picture from the left' } },
+};
+
 describe('Junior Cycle Irish', () => {
-  it('cards every Roinn B part at both levels, and the listening parts of 2026 alone', () => {
+  it('cards every Roinn B part at both levels, and Roinn A only where the sitting names its recording', () => {
     const written = (cards: Card[]) => cards.filter(card => card.section === 'B');
     for (const [year, want] of Object.entries(SITTINGS)) {
       expect(written(sitting(HIGHER as Card[], Number(year))), year).toHaveLength(want.higher);
@@ -76,40 +83,43 @@ describe('Junior Cycle Irish', () => {
     expect([...new Set(all.map(card => card.year))].sort()).toEqual([2022, 2023, 2024, 2025, 2026]);
     for (const card of all) {
       if (card.section === 'B') expect(question(card), card.id).toBeGreaterThanOrEqual(4);
-      else expect([card.section, card.year, question(card) <= 3], card.id).toEqual(['A', 2026, true]);
+      else expect([card.section, card.year, question(card) <= 3], card.id).toEqual(['A', card.year in LISTENING ? card.year : 'no recording', true]);
     }
   });
 
-  // Roinn A, Cluastuiscint, 2026 (the paper prints 45 marks at Higher, 60 at Ordinary): one card per printed part,
-  // and each carries the one recording both levels share, never a word of what is heard.
-  it('cards each 2026 listening part with its printed marks and the SEC recording', () => {
-    const listening = all.filter(card => card.section === 'A');
-    const parts = (cards: Card[]) => cards.filter(card => card.section === 'A').map(card => String(card.questionRef));
-    expect(parts(HIGHER as Card[])).toEqual(['Q1(a)', 'Q1(b)', 'Q1(c)', 'Q1(d)', 'Q2(a)', 'Q2(b)', 'Q2(c)',
-      'Q3(a)', 'Q3(b)', 'Q3(c)', 'Q3(d)', 'Q3(e)'].map(part => `2026 HL ${part}`));
-    expect(parts(ORDINARY as Card[])).toEqual(['Q1(a)', 'Q1(b)', 'Q1(c)', 'Q1(d)', 'Q2(a)', 'Q2(b)', 'Q2(c)', 'Q2(d)',
-      'Q3(a)', 'Q3(b)', 'Q3(c)', 'Q3(d)'].map(part => `2026 OL ${part}`));
-    const marks = (cards: Card[]) => cards.filter(card => card.section === 'A').reduce((sum, card) => sum + Number(card.totalMarks), 0);
-    expect([marks(HIGHER as Card[]), marks(ORDINARY as Card[])]).toEqual([45, 60]);
-    for (const card of listening) {
-      const audio = card.audioMaterial as Record<string, string>;
-      expect(audio.secFileid, card.id).toBe('JC001ZLP017IV.mp3');
-      expect(audio.canonicalUrl, card.id).toBe('https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3');
-      expect(audio.label, card.id).toMatch(/^Ceist [123]( · Mír [12])?$/);
-      expect(card.topicId, card.id).toBe('jc-irish-0-0');
-      expect(JSON.stringify(card), card.id).not.toMatch(/T[ée]ipscript/i);
+  // Roinn A, Cluastuiscint (every paper prints 45 marks at Higher, 60 at Ordinary): one card per printed part, and
+  // each carries the one recording both levels share, never a word of what is heard.
+  it.each(Object.keys(LISTENING).map(Number))('cards each %i listening part with its printed marks and the SEC recording', year => {
+    const heard = (cards: Card[]) => sitting(cards, year).filter(card => card.section === 'A');
+    for (const [cards, level, marks] of [[HIGHER, 'hl', 45], [ORDINARY, 'ol', 60]] as const) {
+      const listening = heard(cards as Card[]);
+      expect(listening.map(card => card.questionRef)).toEqual(LISTENING[year][level].split(' ')
+        .map(part => `${year} ${level.toUpperCase()} Q${part[0]}(${part[1]})`));
+      expect(listening.reduce((sum, card) => sum + Number(card.totalMarks), 0), level).toBe(marks);
+      for (const card of listening) {
+        const audio = card.audioMaterial as Record<string, string>;
+        expect(audio.secFileid, card.id).toBe('JC001ZLP017IV.mp3');
+        expect(audio.canonicalUrl, card.id).toBe(`https://www.examinations.ie/archive/exampapers/${year}/JC001ZLP017IV.mp3`);
+        expect(audio.label, card.id).toMatch(question(card) === 3 ? /^Ceist 3 · Mír [12]$/ : /^Ceist [12]$/);
+        expect(card.topicId, card.id).toBe('jc-irish-0-0');
+        expect(JSON.stringify(card), card.id).not.toMatch(/T[ée]ipscript/i);
+      }
     }
-    // The one picture-tick part: the scheme ticks the fourth picture, so the card names it by its place.
-    const tick = all.find(card => card.id === 'jc-irish-2026-ol-q1-a')!;
-    expect((tick.rows as { verbatim: string }[]).map(row => row.verbatim)).toEqual(['Fourth picture from the left']);
-    // Its pictures are its question figure, drawn above the typed question: beside a recording the card screen
-    // draws no source-illustration (the pilot's photographs, 23 Dec 2026).
-    const figure = tick.questionFigure as { src: string; srcHash: string; includesPrompt: boolean };
-    expect(tick.sourceMaterial).toBeUndefined();
-    expect(figure.src).toBe('/exam-figures/jc-irish/markbank/jc-irish-2026-ol-q1.png');
-    expect(figure.includesPrompt).toBe(false);
-    const png = join(process.cwd(), 'public', figure.src);
-    expect(createHash('md5').update(readFileSync(png)).digest('hex')).toBe(figure.srcHash);
+    expect(HOSTED, 'its recording is hosted').toContain(`audio/${year}/JC001ZLP017IV.mp3`);
+    // The picture-tick parts: the pictures are the card's question figure, drawn above the typed question (beside a
+    // recording the card screen draws no source-illustration: the pilot's photographs, 23 Dec 2026).
+    const drawn = heard(ORDINARY as Card[]).filter(card => card.questionFigure);
+    expect(Object.fromEntries(drawn.map(card => [card.id.replace(`jc-irish-${year}-ol-`, ''),
+      (card.rows as { verbatim: string }[]).map(row => row.verbatim).join()]))).toEqual(LISTENING[year].pictures);
+    expect(heard(HIGHER as Card[]).some(card => card.questionFigure)).toBe(false);
+    for (const card of drawn) {
+      const figure = card.questionFigure as { src: string; srcHash: string; includesPrompt: boolean };
+      expect(card.sourceMaterial, card.id).toBeUndefined();
+      expect(figure.src).toBe(`/exam-figures/jc-irish/markbank/${card.id.replace(/-a$/, '')}.png`);
+      expect(figure.includesPrompt, card.id).toBe(false);
+      const png = join(process.cwd(), 'public', figure.src);
+      expect(createHash('md5').update(readFileSync(png)).digest('hex'), card.id).toBe(figure.srcHash);
+    }
   });
 
   // build-deck and the bank's provenance check read this one rule (scripts/markbank/jcIrishScheme.mjs): the place
