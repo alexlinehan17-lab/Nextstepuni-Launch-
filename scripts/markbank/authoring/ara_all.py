@@ -77,7 +77,7 @@ import ara_crops                                               # noqa: E402
 SUBJECT = 'arabic'
 CROPS = (json.load(open(ara_crops.MANIFEST, encoding='utf-8'))
          if os.path.exists(ara_crops.MANIFEST) else {})
-YEARS = (2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026)
+YEARS = (2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026)
 # The ten sittings carded on 10 September 2026: their 250 cards are live and
 # are rebuilt here byte for byte (Q1-4, Q10-14), their grid asks excluded
 # until this lane cards them.
@@ -87,6 +87,8 @@ LIVE = frozenset((y, l) for y in (2021, 2022, 2023, 2024, 2025)
 # printed ask a card, the grid asks (Q5, Q6, Q7-9's nine alternatives, Q15)
 # as rubric cards on the scheme's own three rows. Grows one sitting a commit.
 LANE_SITTINGS = (
+    (2016, 'hl'),
+    (2016, 'ol'),
     (2026, 'hl'),
     (2026, 'ol'),
     (2025, 'hl'),
@@ -553,6 +555,43 @@ class Author:
                           f'The paper prints it on page {ask.page} of the '
                           f'question booklet.'),
             })
+            # Keep each explicitly priced vowel/justification component independently claimable.
+            # Labels are literal words from the source note; the full Arabic answer stays intact.
+            component_sources = [
+                (('2 marks for the correct vowel, and 1 mark for the justification',),
+                 ('correct vowel', 'justification')),
+                (('2 marks allocated for each ending accent and 1 mark for the justification',),
+                 ('ending accent', 'justification')),
+                (('2 marks for the vowel, and 1 mark for the justification',),
+                 ('vowel', 'justification')),
+                (('2 marks for the correct vowel ending.', '1 mark for grammatical justification'),
+                 ('correct vowel ending', 'grammatical justification')),
+            ]
+            source_note = re.sub(r'\s+', ' ', notes)
+            component_matches = [labels for phrases, labels in component_sources
+                                 if all(phrase in source_note for phrase in phrases)]
+            assert len(component_matches) <= 1, (ref, notes)
+            if (year, level, ask.question) == (2023, 'ol', 11):
+                # The scheme puts its vowel note under extraction Q11 (printed p12).
+                # Keep the quoted conflict and the priced answer; do not move it to Q12.
+                assert not underlined and 'استخرج' in stem and component_matches, ref
+                self.cards[-1]['rows'][0]['contextNote'] += (
+                    ' The paper asks for words or grammatical forms from the quotation, '
+                    'not a vowel ending and its justification. The scheme prints the quoted '
+                    'allocation note under Question 11, alongside three marks for each '
+                    'extraction answer. This card keeps that three-mark award without '
+                    'inventing separate vowel or justification marks.')
+                component_matches = []
+            if component_matches:
+                assert underlined, (ref, 'A vowel allocation must belong to a vowel ask')
+                criterion = self.cards[-1]['rows'][0]
+                assert marks == 3 and criterion['kind'] == 'point', (ref, criterion)
+                ending_label, reason_label = component_matches[0]
+                criterion.update(kind='criterion', permittedMarks=[0, 1, 2, 3],
+                                 parts=[{'id': 'vowel', 'verbatim': ending_label,
+                                         'marks': 2, 'permittedMarks': [0, 2]},
+                                        {'id': 'justification', 'verbatim': reason_label,
+                                         'marks': 1, 'permittedMarks': [0, 1]}])
             self.covered.add(ref)
 
     def parsing(self, P, S, year, level, ask, topic):
@@ -717,6 +756,19 @@ class Author:
         return ' '.join(out)
 
     @staticmethod
+    def _older_word_count(P, ask):
+        """The printed length instruction shared by two older literature asks.
+
+        It stands above the pair, on their own page. Keep its exact wording;
+        the source reader still supplies the passage and the paper's choices.
+        """
+        if P.era != 'older' or re.search(r'[0-9٠-٩۰-۹]+\s*كلمة', ask.text):
+            return ''
+        lines = [text for pno, text in P.lines if pno == ask.page
+                 and 'كلمة' in text and 'السؤالين' in text]
+        return lines[0] if len(lines) == 1 else ''
+
+    @staticmethod
     def _section_pages(P, ask):
         """The pages a literature alternative is answered from: its section
         head's page to its own. The text it is set on is printed there."""
@@ -751,7 +803,7 @@ class Author:
                     or re.fullmatch(r'\s*\d{1,2}\s*', text) or not any(
                         ara_text.is_arabic(c) for c in text):
                 continue
-            if qm or re.match(r'^\s*[١-٦]\s*[).]', text):
+            if qm or re.match(r'^\s*(?:[١-٦]\s*[().]|\(\s*[أابجدهـو]+\s*\))', text):
                 titles.append(text.strip())
             elif titles:
                 titles[-1] = f'{titles[-1]} {text.strip()}'
@@ -781,6 +833,14 @@ class Author:
                     continue
             else:
                 picture = None
+            source_error = None
+            if (year, level, q, ask.letter) == (2016, 'ol', 9, 'c') and block and criteria:
+                if [m for _n, m in criteria] == [3, 7, 5] and block.total() == 35:
+                    criteria = [(criteria[0][0], 35 - 7 - 5), *criteria[1:]]
+                    source_error = ('The scheme prints 3 marks for Communication and Content, '
+                                    '7 for Knowledge and Application of Language, and 5 for Accuracy '
+                                    'of language, but gives 35 marks in total (page 8). '
+                                    'Communication and Content is scored out of 23: 35 − 7 − 5.')
             if (block is None or not criteria or tariff is None
                     or block.total() != tariff or block.tariff() != tariff
                     or sum(m for _n, m in criteria) != tariff
@@ -801,9 +861,12 @@ class Author:
             # The rows by the names this scheme prints (some sittings print one in other capitals,
             # or rename the second for the poetry question: ara_grid.ROW_IDS).
             names = [n for n, _m in criteria]
+            last_name = names[2].rstrip('.')
             practice = [GRID_PRACTICE if names == list(GRID_IDS) else
                         'Write your answer in Arabic, then place it on the scheme’s three '
-                        f'printed rows: {names[0]}, {names[1]}, {names[2]}.']
+                        f'printed rows: {names[0]}, {names[1]}, {last_name}.']
+            if source_error:
+                practice.append(source_error)
             if picture:
                 practice.append('The scheme sets its list for this question as a picture in its own '
                                 'file, so it is shown as printed, with the marking scheme.')
@@ -831,6 +894,11 @@ class Author:
                 card['questionText'] = self._ask_words(ask)
                 if ask.part == 2:
                     card['stem'] = self._part2_rubric(P)
+                    shared_length = self._older_word_count(P, ask)
+                    picture_has_length = ara_crops.PRINTED_QUESTIONS.get(
+                        (year, level, q, ask.letter), {}).get('lead_in', False)
+                    if shared_length and not picture_has_length:
+                        card['stem'] = '\n'.join(filter(None, (card['stem'], shared_length)))
             # A quoted vowelled Qur'an verse the text layer cannot carry (its marks come apart and
             # out of order, a ligature is left unnamed): the card shows the SEC's print of the whole
             # question in place of its words (Alex, 8 Dec 2026: "Show the three arabic Qur'an verses

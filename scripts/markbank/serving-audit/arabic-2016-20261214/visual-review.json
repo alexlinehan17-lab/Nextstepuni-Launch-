@@ -1,0 +1,686 @@
+{
+  "at": "2026-12-15T07:49:05.702888+00:00",
+  "status": "accepted",
+  "cards": 175,
+  "sourceBindings": 42,
+  "states": 868,
+  "images": 1892,
+  "contactSheets": 533,
+  "chunks": [
+    {
+      "kind": "card",
+      "start": 0,
+      "ids": [
+        "ara-2016-hl-q1",
+        "ara-2016-hl-q10-a",
+        "ara-2016-hl-q10-b",
+        "ara-2016-hl-q10-c",
+        "ara-2016-hl-q10-d",
+        "ara-2016-hl-q10-e"
+      ],
+      "states": 24,
+      "images": 36,
+      "contacts": 12,
+      "reviewReceipt": "2016-release/card-shots/chunk-0/visual-review.json",
+      "reviewSha256": "b53ef7900bcaa9dc04fa1ade0775660d31fb099927fc7531a91add128e6ae20c"
+    },
+    {
+      "kind": "card",
+      "start": 6,
+      "ids": [
+        "ara-2016-hl-q11-a",
+        "ara-2016-hl-q11-b",
+        "ara-2016-hl-q11-c",
+        "ara-2016-hl-q11-d",
+        "ara-2016-hl-q11-e",
+        "ara-2016-hl-q12-a"
+      ],
+      "states": 24,
+      "images": 46,
+      "contacts": 12,
+      "reviewReceipt": "2016-release/card-shots/chunk-6/visual-review.json",
+      "reviewSha256": "13e1b6a4740b5391695d7717fe1105a58ee864a42fec7ba358dbfc95d3e772c3"
+    },
+    {
+      "kind": "card",
+      "start": 12,
+      "ids": [
+        "ara-2016-hl-q12-b",
+        "ara-2016-hl-q12-c",
+        "ara-2016-hl-q12-d",
+        "ara-2016-hl-q12-e",
+        "ara-2016-hl-q13-a",
+        "ara-2016-hl-q13-b"
+      ],
+      "states": 24,
+      "images": 36,
+      "contacts": 12,
+      "reviewReceipt": "2016-release/card-shots/chunk-12/visual-review.json",
+      "reviewSha256": "89957310e2e6be51350f5fce338469a8f1ddba012a457bce7978327129eb5e41"
+    },
+    {
+      "kind": "card",
+      "start": 18,
+      "ids": [
+        "ara-2016-hl-q13-c",
+        "ara-2016-hl-q13-d",
+        "ara-2016-hl-q13-e",
+        "ara-2016-hl-q14",
+        "ara-2016-hl-q15",
+        "ara-2016-hl-q2"
+      ],
+      "states": 24,
+      "images": 44,
+      "contacts": 14,
+      "reviewReceipt": "2016-release/card-shots/chunk-18/visual-review.json",
+      "reviewSha256": "3d3965dd0a2545bfaef46ac35ffa48bdbf5a00d20df284c4d3caed96d242aed1"
+    },
+    {
+      "kind": "card",
+      "start": 24,
+      "ids": [
+        "ara-2016-hl-q3",
+        "ara-2016-hl-q4",
+        "ara-2016-hl-q5",
+        "ara-2016-hl-q6",
+        "ara-2016-hl-q7",
+        "ara-2016-hl-q8"
+      ],
+      "states": 24,
+      "images": 60,
+      "contacts": 16,
+      "reviewReceipt": "2016-release/card-shots/chunk-24/visual-review.json",
+      "reviewSha256": "cad6ac95583705af324aafffa8bf6198d66e7c965be12307940d1b36dc562391"
+    },
+    {
+      "kind": "card",
+      "start": 30,
+      "ids": [
+        "ara-2016-hl-q9-a",
+        "ara-2016-hl-q9-b",
+        "ara-2016-hl-q9-c",
+        "ara-2016-hl-q9-d",
+        "ara-2016-ol-q1",
+        "ara-2016-ol-q10-a"
+      ],
+      "states": 24,
+      "images": 56,
+      "contacts": 16,
+      "reviewReceipt": "2016-release/card-shots/chunk-30/visual-review.json",
+      "reviewSha256": "a07e5883e2e987959010f77a53414c203a2d8f6e5664737d6afbe3bcdff2c480"
+    },
+    {
+      "kind": "card",
+      "start": 36,
+      "ids": [
+        "ara-2016-ol-q10-b",
+        "ara-2016-ol-q10-c",
+        "ara-2016-ol-q10-d",
+        "ara-2016-ol-q10-e",
+        "ara-2016-ol-q11-a",
+        "ara-2016-ol-q11-b"
+      ],
+      "states": 24,
+      "images": 36,
+      "contacts": 12,
+      "reviewReceipt": "2016-release/card-shots/chunk-36/visual-review.json",
+      "reviewSha256": "508911592d910cc013560526ff695728bca6ab3478ff1d51eccef900077fe1dd"
+    },
+    {
+      "kind": "card",
+      "start": 42,
+      "ids": [
+        "ara-2016-ol-q11-c",
+        "ara-2016-ol-q11-d",
+        "ara-2016-ol-q11-e",
+        "ara-2016-ol-q12-a",
+        "ara-2016-ol-q12-b",
+        "ara-2016-ol-q12-c"
+      ],
+      "states": 24,
+      "images": 42,
+      "contacts": 12,
+      "reviewReceipt": "2016-release/card-shots/chunk-42/visual-review.json",
+      "reviewSha256": "17599a8499d0fefb8b1be69e30b4c7d1928ee10389194de3d1a85a81454d2cb8"
+    },
+    {
+      "kind": "card",
+      "start": 48,
+      "ids": [
+        "ara-2016-ol-q12-d",
+        "ara-2016-ol-q12-e",
+        "ara-2016-ol-q13-a",
+        "ara-2016-ol-q13-b",
+        "ara-2016-ol-q13-c",
+        "ara-2016-ol-q13-d"
+      ],
+      "states": 24,
+      "images": 40,
+      "contacts": 12,
+      "reviewReceipt": "2016-release/card-shots/chunk-48/visual-review.json",
+      "reviewSha256": "e4364cbaffcb81f569dc7d8efa72240bf4cf2bfda9a86fcaf5bbc357214181c5"
+    },
+    {
+      "kind": "card",
+      "start": 54,
+      "ids": [
+        "ara-2016-ol-q13-e",
+        "ara-2016-ol-q14",
+        "ara-2016-ol-q15",
+        "ara-2016-ol-q2",
+        "ara-2016-ol-q3",
+        "ara-2016-ol-q4"
+      ],
+      "states": 24,
+      "images": 44,
+      "contacts": 14,
+      "reviewReceipt": "2016-release/card-shots/chunk-54/visual-review.json",
+      "reviewSha256": "1f84d0efcd28f84fe9b56eaf50eb178a27c5034826247464c7f56e0ab0f4a65b"
+    },
+    {
+      "kind": "card",
+      "start": 60,
+      "ids": [
+        "ara-2016-ol-q5",
+        "ara-2016-ol-q6",
+        "ara-2016-ol-q7",
+        "ara-2016-ol-q8",
+        "ara-2016-ol-q9-a",
+        "ara-2016-ol-q9-b"
+      ],
+      "states": 24,
+      "images": 66,
+      "contacts": 18,
+      "reviewReceipt": "2016-release/card-shots/chunk-60/visual-review.json",
+      "reviewSha256": "34b7db3ad7f45c1d03dcc8b9f0b93ca73acbf01381e75a4b5716861bbe1e4cfd"
+    },
+    {
+      "kind": "card",
+      "start": 66,
+      "ids": [
+        "ara-2016-ol-q9-c",
+        "ara-2016-ol-q9-d",
+        "ara-2017-hl-q1",
+        "ara-2017-hl-q6",
+        "ara-2017-hl-q7",
+        "ara-2017-hl-q8"
+      ],
+      "states": 24,
+      "images": 68,
+      "contacts": 19,
+      "reviewReceipt": "2016-release/card-shots/chunk-66/visual-review.json",
+      "reviewSha256": "2e30e97cb3edf8b4a62b97e5be295e166e66a3c8a10fafa988bfdeea8bd3acfc"
+    },
+    {
+      "kind": "card",
+      "start": 72,
+      "ids": [
+        "ara-2017-hl-q9-a",
+        "ara-2017-hl-q9-c",
+        "ara-2017-hl-q9-d",
+        "ara-2017-ol-q10-e",
+        "ara-2017-ol-q12-a",
+        "ara-2017-ol-q13-a"
+      ],
+      "states": 24,
+      "images": 56,
+      "contacts": 16,
+      "reviewReceipt": "2016-release/card-shots/chunk-72/visual-review.json",
+      "reviewSha256": "0acc4594c4cc02f2dc718cc807893af7e8ef1073b5c5e4445acc3943d12a5690"
+    },
+    {
+      "kind": "card",
+      "start": 78,
+      "ids": [
+        "ara-2017-ol-q7",
+        "ara-2017-ol-q8",
+        "ara-2017-ol-q9-c",
+        "ara-2017-ol-q9-d",
+        "ara-2018-hl-q11-e",
+        "ara-2018-hl-q4"
+      ],
+      "states": 24,
+      "images": 58,
+      "contacts": 16,
+      "reviewReceipt": "2016-release/card-shots/chunk-78/visual-review.json",
+      "reviewSha256": "9a6fdfee6e7512e9eb6e2903b4a7c0f7ea6dfed7223c646953f6e1d83f89fcc8"
+    },
+    {
+      "kind": "card",
+      "start": 84,
+      "ids": [
+        "ara-2018-hl-q7",
+        "ara-2018-hl-q8",
+        "ara-2018-hl-q9-a",
+        "ara-2018-hl-q9-d",
+        "ara-2018-ol-q10-d",
+        "ara-2018-ol-q7"
+      ],
+      "states": 24,
+      "images": 68,
+      "contacts": 18,
+      "reviewReceipt": "2016-release/card-shots/chunk-84/visual-review.json",
+      "reviewSha256": "e0b45f911b7296e458d9186beef3004363c19cc0efc911664081d2c69f4b74f5"
+    },
+    {
+      "kind": "card",
+      "start": 90,
+      "ids": [
+        "ara-2018-ol-q8",
+        "ara-2018-ol-q9-c",
+        "ara-2018-ol-q9-d",
+        "ara-2019-hl-q11-a",
+        "ara-2019-hl-q11-b",
+        "ara-2019-hl-q11-c"
+      ],
+      "states": 24,
+      "images": 56,
+      "contacts": 15,
+      "reviewReceipt": "2016-release/card-shots/chunk-90/visual-review.json",
+      "reviewSha256": "5da4b9cbef2d380586dae69daa69645c3e467c09ef4bf62ce230f2278de2a8ba"
+    },
+    {
+      "kind": "card",
+      "start": 96,
+      "ids": [
+        "ara-2019-hl-q11-d",
+        "ara-2019-hl-q11-e",
+        "ara-2019-hl-q14",
+        "ara-2019-hl-q5",
+        "ara-2019-hl-q7",
+        "ara-2019-hl-q8"
+      ],
+      "states": 24,
+      "images": 62,
+      "contacts": 16,
+      "reviewReceipt": "2016-release/card-shots/chunk-96/visual-review.json",
+      "reviewSha256": "0d623592b916b959cc56579765d83915bc6f71b0e2f38df5ee86771274038f3f"
+    },
+    {
+      "kind": "card",
+      "start": 102,
+      "ids": [
+        "ara-2019-ol-q10-d",
+        "ara-2019-ol-q5",
+        "ara-2019-ol-q8",
+        "ara-2019-ol-q9-c",
+        "ara-2019-ol-q9-d",
+        "ara-2020-hl-q11-a"
+      ],
+      "states": 24,
+      "images": 60,
+      "contacts": 17,
+      "reviewReceipt": "2016-release/card-shots/chunk-102/visual-review.json",
+      "reviewSha256": "2c82ded2670aae456d37068996eaded9e4cee4c7aa5c9c8bf284c560a8db349b"
+    },
+    {
+      "kind": "card",
+      "start": 108,
+      "ids": [
+        "ara-2020-hl-q11-b",
+        "ara-2020-hl-q11-c",
+        "ara-2020-hl-q11-d",
+        "ara-2020-hl-q11-e",
+        "ara-2021-hl-q11-a",
+        "ara-2021-hl-q11-b"
+      ],
+      "states": 24,
+      "images": 48,
+      "contacts": 12,
+      "reviewReceipt": "2016-release/card-shots/chunk-108/visual-review.json",
+      "reviewSha256": "dc0867c2a7e33c826c073d7957a2c0f0e52dc358393f460581642b534970c93d"
+    },
+    {
+      "kind": "card",
+      "start": 114,
+      "ids": [
+        "ara-2021-hl-q11-c",
+        "ara-2021-hl-q11-d",
+        "ara-2021-hl-q11-e",
+        "ara-2021-ol-q1",
+        "ara-2021-ol-q2",
+        "ara-2022-hl-q11-a"
+      ],
+      "states": 24,
+      "images": 44,
+      "contacts": 12,
+      "reviewReceipt": "2016-release/card-shots/chunk-114/visual-review.json",
+      "reviewSha256": "b60afc78fee65ebaa74e6ed19078d8754426d3b0bb880f60bdcd7c2bfc166c6c"
+    },
+    {
+      "kind": "card",
+      "start": 120,
+      "ids": [
+        "ara-2022-hl-q11-b",
+        "ara-2022-hl-q11-c",
+        "ara-2022-hl-q11-d",
+        "ara-2022-hl-q11-e",
+        "ara-2022-ol-q11-a",
+        "ara-2022-ol-q11-b"
+      ],
+      "states": 24,
+      "images": 48,
+      "contacts": 12,
+      "reviewReceipt": "2016-release/card-shots/chunk-120/visual-review.json",
+      "reviewSha256": "16a16bf327973f763911d8f0f5a34a06477233ab695a1968432b9dcc44db73dc"
+    },
+    {
+      "kind": "card",
+      "start": 126,
+      "ids": [
+        "ara-2022-ol-q11-c",
+        "ara-2022-ol-q11-d",
+        "ara-2022-ol-q11-e",
+        "ara-2022-ol-q4",
+        "ara-2022-ol-q9-c",
+        "ara-2023-hl-q11-a"
+      ],
+      "states": 24,
+      "images": 52,
+      "contacts": 14,
+      "reviewReceipt": "2016-release/card-shots/chunk-126/visual-review.json",
+      "reviewSha256": "e7c27fb834b4ffa85e6c2b41b876b26102f04c4c64ff2fee6ff9d19b183ffd48"
+    },
+    {
+      "kind": "card",
+      "start": 132,
+      "ids": [
+        "ara-2023-hl-q11-b",
+        "ara-2023-hl-q11-c",
+        "ara-2023-hl-q11-d",
+        "ara-2023-hl-q11-e",
+        "ara-2023-hl-q5",
+        "ara-2023-ol-q11-a"
+      ],
+      "states": 24,
+      "images": 50,
+      "contacts": 13,
+      "reviewReceipt": "2016-release/card-shots/chunk-132/visual-review.json",
+      "reviewSha256": "af2b7ebb4462e002c301d281b890d10698acc031bd47fc190419b7922e28ad5e"
+    },
+    {
+      "kind": "card",
+      "start": 138,
+      "ids": [
+        "ara-2023-ol-q11-b",
+        "ara-2023-ol-q11-c",
+        "ara-2023-ol-q11-d",
+        "ara-2023-ol-q11-e",
+        "ara-2023-ol-q5",
+        "ara-2023-ol-q8-b"
+      ],
+      "states": 24,
+      "images": 56,
+      "contacts": 14,
+      "reviewReceipt": "2016-release/card-shots/chunk-138/visual-review.json",
+      "reviewSha256": "fda45be7ee4d78edd29d7307c387bccf10ed337fe92754508a1685e4c610cf53"
+    },
+    {
+      "kind": "card",
+      "start": 144,
+      "ids": [
+        "ara-2024-hl-q11-a",
+        "ara-2024-hl-q11-b",
+        "ara-2024-hl-q11-c",
+        "ara-2024-hl-q11-d",
+        "ara-2024-hl-q11-e",
+        "ara-2024-ol-q12-a"
+      ],
+      "states": 24,
+      "images": 48,
+      "contacts": 12,
+      "reviewReceipt": "2016-release/card-shots/chunk-144/visual-review.json",
+      "reviewSha256": "3dab9842653ebe85dcdc2916dddbb061d6e806cde3eec9cf25a2cc3473353115"
+    },
+    {
+      "kind": "card",
+      "start": 150,
+      "ids": [
+        "ara-2024-ol-q12-b",
+        "ara-2024-ol-q12-c",
+        "ara-2024-ol-q12-d",
+        "ara-2024-ol-q12-e",
+        "ara-2024-ol-q14",
+        "ara-2025-hl-q11-a"
+      ],
+      "states": 24,
+      "images": 48,
+      "contacts": 12,
+      "reviewReceipt": "2016-release/card-shots/chunk-150/visual-review.json",
+      "reviewSha256": "9a15ed11f85e5d4770879401decb8c7425441db53bd2611f0426cb7baa84e6e0"
+    },
+    {
+      "kind": "card",
+      "start": 156,
+      "ids": [
+        "ara-2025-hl-q11-b",
+        "ara-2025-hl-q11-c",
+        "ara-2025-hl-q11-d",
+        "ara-2025-hl-q11-e",
+        "ara-2025-hl-q7-c",
+        "ara-2025-ol-q10-a"
+      ],
+      "states": 24,
+      "images": 50,
+      "contacts": 13,
+      "reviewReceipt": "2016-release/card-shots/chunk-156/visual-review.json",
+      "reviewSha256": "10133bff32186a104c4d6d25518c8012bc09dff7d76cb444c36cff28a8e3184c"
+    },
+    {
+      "kind": "card",
+      "start": 162,
+      "ids": [
+        "ara-2025-ol-q11-a",
+        "ara-2025-ol-q11-b",
+        "ara-2025-ol-q11-c",
+        "ara-2025-ol-q11-d",
+        "ara-2025-ol-q11-e",
+        "ara-2025-ol-q15"
+      ],
+      "states": 24,
+      "images": 54,
+      "contacts": 14,
+      "reviewReceipt": "2016-release/card-shots/chunk-162/visual-review.json",
+      "reviewSha256": "1cefeec57e47c5dba5157d071638aaf317f9281b72f4df82ee4dea35e2bd9816"
+    },
+    {
+      "kind": "card",
+      "start": 168,
+      "ids": [
+        "ara-2026-hl-q11-a",
+        "ara-2026-hl-q11-b",
+        "ara-2026-hl-q11-c",
+        "ara-2026-hl-q11-d",
+        "ara-2026-hl-q11-e",
+        "ara-2026-hl-q3"
+      ],
+      "states": 24,
+      "images": 46,
+      "contacts": 12,
+      "reviewReceipt": "2016-release/card-shots/chunk-168/visual-review.json",
+      "reviewSha256": "1a28b1870076e921a86e161a2405495e75b6f14ea3cc2afc75936885cdeb20a0"
+    },
+    {
+      "kind": "card",
+      "start": 174,
+      "ids": [
+        "ara-2026-ol-q3"
+      ],
+      "states": 4,
+      "images": 6,
+      "contacts": 2,
+      "reviewReceipt": "2016-release/card-shots/chunk-174/visual-review.json",
+      "reviewSha256": "92deabbd15b7653e775b8f013dc232079646b442a63a946463032492a2eda83f"
+    },
+    {
+      "kind": "reader",
+      "start": 0,
+      "ids": [
+        "ara-2016-hl-q1",
+        "ara-2016-hl-q15",
+        "ara-2016-hl-q2",
+        "ara-2016-hl-q3"
+      ],
+      "states": 16,
+      "images": 44,
+      "contacts": 13,
+      "reviewReceipt": "source-boundaries-B/reader-shots/chunk-000/visual-review.json",
+      "reviewSha256": "2caa7ee54dd1febee26b3525b4c69e8f5239ac280c8302498500257a15232225"
+    },
+    {
+      "kind": "reader",
+      "start": 4,
+      "ids": [
+        "ara-2016-hl-q4",
+        "ara-2016-hl-q5",
+        "ara-2016-hl-q6",
+        "ara-2016-hl-q7"
+      ],
+      "states": 16,
+      "images": 48,
+      "contacts": 14,
+      "reviewReceipt": "source-boundaries-B/reader-shots/chunk-004/visual-review.json",
+      "reviewSha256": "541bed9e98176d17f620ec8319f886cf2dc376fae4318b9ebd406ff3c2ad4df1"
+    },
+    {
+      "kind": "reader",
+      "start": 8,
+      "ids": [
+        "ara-2016-hl-q8",
+        "ara-2016-hl-q9-a",
+        "ara-2016-hl-q9-b",
+        "ara-2016-hl-q9-c"
+      ],
+      "states": 16,
+      "images": 24,
+      "contacts": 8,
+      "reviewReceipt": "source-boundaries-B/reader-shots/chunk-008/visual-review.json",
+      "reviewSha256": "d0c7292b52175c2e99faa64163374879fd4c011bc21f3df81d92ead1ea14cace"
+    },
+    {
+      "kind": "reader",
+      "start": 12,
+      "ids": [
+        "ara-2016-hl-q9-d",
+        "ara-2016-ol-q1",
+        "ara-2016-ol-q15",
+        "ara-2016-ol-q2"
+      ],
+      "states": 16,
+      "images": 36,
+      "contacts": 11,
+      "reviewReceipt": "source-boundaries-B/reader-shots/chunk-012/visual-review.json",
+      "reviewSha256": "17b087e91a8bd741ecd64fc6f853857ee93634d379e61a6d692d2c9620ed60e4"
+    },
+    {
+      "kind": "reader",
+      "start": 16,
+      "ids": [
+        "ara-2016-ol-q3",
+        "ara-2016-ol-q4",
+        "ara-2016-ol-q5",
+        "ara-2016-ol-q6"
+      ],
+      "states": 16,
+      "images": 56,
+      "contacts": 16,
+      "reviewReceipt": "source-boundaries-B/reader-shots/chunk-016/visual-review.json",
+      "reviewSha256": "6711668ff638cbcc7c0c6deea8974459cdb33db178ed572ad16400600652cf49"
+    },
+    {
+      "kind": "reader",
+      "start": 20,
+      "ids": [
+        "ara-2016-ol-q7",
+        "ara-2016-ol-q8",
+        "ara-2016-ol-q9-a",
+        "ara-2016-ol-q9-b"
+      ],
+      "states": 16,
+      "images": 22,
+      "contacts": 7,
+      "reviewReceipt": "source-boundaries-B/reader-shots/chunk-020/visual-review.json",
+      "reviewSha256": "501f1123579b9a8767d7c0092564ff28ee53b37805700ed775a1016aba9afe00"
+    },
+    {
+      "kind": "reader",
+      "start": 24,
+      "ids": [
+        "ara-2016-ol-q9-c",
+        "ara-2016-ol-q9-d",
+        "ara-2017-hl-q1",
+        "ara-2017-hl-q6"
+      ],
+      "states": 16,
+      "images": 38,
+      "contacts": 12,
+      "reviewReceipt": "source-boundaries-B/reader-shots/chunk-024/visual-review.json",
+      "reviewSha256": "81d4c901a58f01c30c1b36cc1ac079b663cd7bacbf49cd0bdaa1635a24978dc6"
+    },
+    {
+      "kind": "reader",
+      "start": 28,
+      "ids": [
+        "ara-2017-ol-q8",
+        "ara-2018-hl-q4",
+        "ara-2018-hl-q9-a",
+        "ara-2018-ol-q7"
+      ],
+      "states": 16,
+      "images": 32,
+      "contacts": 10,
+      "reviewReceipt": "source-boundaries-B/reader-shots/chunk-028/visual-review.json",
+      "reviewSha256": "dbc02d76dc470997c459167ae3df0b27594059319ff3814274d7e28206f2e6c1"
+    },
+    {
+      "kind": "reader",
+      "start": 32,
+      "ids": [
+        "ara-2018-ol-q8",
+        "ara-2019-hl-q7",
+        "ara-2019-ol-q5",
+        "ara-2019-ol-q8"
+      ],
+      "states": 16,
+      "images": 36,
+      "contacts": 11,
+      "reviewReceipt": "source-boundaries-B/reader-shots/chunk-032/visual-review.json",
+      "reviewSha256": "892b295fa5e257b9c515362febb8546c19df9a237a9ff4c00b47bd9681d3a771"
+    },
+    {
+      "kind": "reader",
+      "start": 36,
+      "ids": [
+        "ara-2021-ol-q1",
+        "ara-2021-ol-q2",
+        "ara-2022-ol-q4",
+        "ara-2023-hl-q5"
+      ],
+      "states": 16,
+      "images": 52,
+      "contacts": 16,
+      "reviewReceipt": "source-boundaries-B/reader-shots/chunk-036/visual-review.json",
+      "reviewSha256": "3ae651a2fad8800fc034b231599bdcd21cd8cbbbb88c7e180bf65a17452e6f9e"
+    },
+    {
+      "kind": "reader",
+      "start": 40,
+      "ids": [
+        "ara-2023-ol-q5",
+        "ara-2023-ol-q8-b"
+      ],
+      "states": 8,
+      "images": 20,
+      "contacts": 6,
+      "reviewReceipt": "source-boundaries-B/reader-shots/chunk-040/visual-review.json",
+      "reviewSha256": "e70b7d40955c622b37a56a234bf2b39676c1f74778c40ae92f1945acbb9775ac"
+    }
+  ],
+  "selectedControlReceiptSha256": "af97e0261a513bb497099ac88ffeee129600f4c7de8b71e6f8430a1af5f6079a",
+  "scoringRetentionReceiptSha256": "d2c97fd182a989c65db6642d0b0b41fecc8b9595bb94f6e1586c4957422cc88b",
+  "scope": "Every planned card and attached source reader was personally reviewed in phone/laptop/light/dark. Source/merge/latest-head CI/deployment remain separate gates.",
+  "extractionRetentionReceiptSha256": "c133c60915daabb489535fbfe1a897287a7102f934e1aab7181ada31ed1eaec7",
+  "authoredSha256": "2f04aedd1e821c1a3de33e3f75298df78cc96e07e5d22694e7abe5ff42a9a638",
+  "sourceCommit": "e4816ff2f71da30539b89a6ab68e6e7df33ebb5b",
+  "sourceConflictPacketSha256": "4226c1abfb2d41d081c9720752aecc44b89aab9d065d82191a551410266a04f2"
+}

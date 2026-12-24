@@ -196,6 +196,13 @@ const SUBJECTS = {
     figureDir: 'public/exam-figures/jc-irish',
     blocked: new Set(),
   },
+  'jc-irish-t1': {
+    title: 'Junior Cycle Irish T1',
+    specVersion: 'jc-irish-t1-specification',
+    specNote: 'Cards are tagged to the learning outcomes of the Junior Cycle Irish T1 specification, in Irish.\n * Higher and Ordinary each sit one paper (T1, code 083); the listening questions wait for their recordings.',
+    figureDir: 'public/exam-figures/jc-irish-t1',
+    blocked: new Set(),
+  },
   'jc-german': {
     title: 'Junior Cycle German',
     specVersion: 'jc-german-specification',
@@ -245,6 +252,13 @@ const SUBJECTS = {
     figureDir: 'public/exam-figures/jc-home-economics',
     blocked: new Set(),
   },
+  'jc-classics': {
+    title: 'Junior Cycle Classics',
+    specVersion: 'jc-classics-specification',
+    specNote: 'Cards are tagged to the learning outcomes of the Junior Cycle Classics specification.\n * One Common Level paper a sitting: Section A, and one of Section B, Section C (Latin) and Section D (Ancient Greek); every section is carded.',
+    figureDir: 'public/exam-figures/jc-classics',
+    blocked: new Set(),
+  },
   'jc-engineering': {
     title: 'Junior Cycle Engineering',
     specVersion: 'jc-engineering-specification',
@@ -264,6 +278,13 @@ const SUBJECTS = {
     specVersion: 'jc-religious-education-specification',
     specNote: 'Cards are tagged to the learning outcomes of the Junior Cycle Religious Education specification.\n * One Common Level paper a sitting; most parts are marked on the scheme\'s grid of bands.',
     figureDir: 'public/exam-figures/jc-religious-education',
+    blocked: new Set(),
+  },
+  'jc-jewish-studies': {
+    title: 'Junior Cycle Jewish Studies',
+    specVersion: 'jc-jewish-studies-specification',
+    specNote: 'Cards are tagged to the learning outcomes of the Junior Cycle Jewish Studies specification.\n * One Common Level paper a sitting; most parts are marked on the scheme\'s grid of bands.',
+    figureDir: 'public/exam-figures/jc-jewish-studies',
     blocked: new Set(),
   },
   'jc-science': {
@@ -642,7 +663,7 @@ const SUBJECTS = {
      * the legacy paper's own six task types. See ANCIENT_GREEK_STRANDS in
      * deck.ts. */
     specVersion: 'lc-ancient-greek-syllabus',
-    specNote: 'Cards are tagged to the task types of the legacy Leaving Certificate Ancient\n * Greek written paper, which is the paper every sitting in the bank was sat on.\n * Ancient Greek is examined in ONE booklet with no listening test. Its questions\n * print a CHOICE of routes a candidate answers one of — "Answer Section A or\n * Section B" — so a card names the route it was set under, and Question 3\'s two\n * routes are the syllabus\'s two prescribed courses, A World of Heroes and The\n * Intellectual Revolution. Every unseen comprehension card carries the Greek\n * passage, the English summary and the vocabulary the SEC glossed it with, bound\n * to the page of the question paper they were printed on; a card whose ask names\n * a photograph opens the plate page at the back of the same booklet. Translation\n * asks are NOT carded: the scheme prices them by segment, and the segments are\n * the source text — Greek for the unseen passages, English for the composition —\n * and never a model answer.',
+    specNote: 'Cards are tagged to the task types of the legacy Leaving Certificate Ancient\n * Greek written paper, which is the paper every sitting in the bank was sat on.\n * Ancient Greek is examined in ONE booklet with no listening test. Its questions\n * print a CHOICE of routes a candidate answers one of — "Answer Section A or\n * Section B" — so a card names the route it was set under, and Question 3\'s two\n * routes are the syllabus\'s two prescribed courses, A World of Heroes and The\n * Intellectual Revolution. Every unseen comprehension card carries the Greek\n * passage, the English summary and the vocabulary the SEC glossed it with, bound\n * to the page of the question paper they were printed on; a card whose ask names\n * a photograph opens the plate page at the back of the same booklet. Translation\n * cards preserve the priced source units. No model translation is supplied.',
     figureDir: 'public/exam-figures/ancient-greek',
     blocked: new Set(),
   },
@@ -985,7 +1006,7 @@ function historyEssayFault(c, scheme) {
 // Junior Cycle English joins for the parts its scheme marks by level of
 // answering (bands of marks against printed descriptors); its tick-box and
 // point marks are ordinary point rows. Groundwork lane, 15 Dec 2026.
-const GRID_SUBJECTS = new Set(['spanish', 'german', 'music', 'polish', 'italian', 'portuguese', 'lithuanian', 'arabic', 'hebrew-studies', 'mandarin-chinese', 'jc-english', 'jc-irish', 'jc-french', 'jc-german', 'jc-spanish', 'jc-italian', 'jc-music', 'jc-religious-education']);
+const GRID_SUBJECTS = new Set(['spanish', 'german', 'music', 'polish', 'italian', 'portuguese', 'lithuanian', 'arabic', 'hebrew-studies', 'mandarin-chinese', 'jc-english', 'jc-irish', 'jc-irish-t1', 'jc-french', 'jc-german', 'jc-spanish', 'jc-italian', 'jc-music', 'jc-religious-education', 'jc-jewish-studies']);
 /** Music is sat in separate booklets; a card's section names the booklet it is
  *  printed in, by the Paper Trail index's own label. */
 const MUSIC_BOOKLET = { L: 'Listening', A: 'Composing', B: 'Composing', E: 'Elective' };
@@ -1010,7 +1031,7 @@ const bandNameTraces = (scheme, label) => {
 };
 function spanishGridFault(c, scheme, schemeCells = '', schemeRanges = '') {
   const r = c.rubric;
-  if (!GRID_SUBJECTS.has(SUBJECT_ID) || r?.system !== 'french') return 'a rubric card here must be a Spanish, German, Music, Polish, Italian, Portuguese, Lithuanian, Arabic, Hebrew Studies, Mandarin Chinese, Junior Cycle English, Junior Cycle Irish, Junior Cycle French, Junior Cycle German, Junior Cycle Spanish, Junior Cycle Italian, Junior Cycle Music or Junior Cycle Religious Education marking grid';
+  if (!GRID_SUBJECTS.has(SUBJECT_ID) || r?.system !== 'french') return 'a rubric card here must be a Spanish, German, Music, Polish, Italian, Portuguese, Lithuanian, Arabic, Hebrew Studies, Mandarin Chinese, Junior Cycle English, Junior Cycle Irish, Junior Cycle Irish T1, Junior Cycle French, Junior Cycle German, Junior Cycle Spanish, Junior Cycle Italian, Junior Cycle Music or Junior Cycle Religious Education marking grid';
   if (r.allocation || r.answerGuide) return 'a marking grid carries no answer rows';
   const criteria = r.criteria ?? [];
   if (!criteria.length || new Set(criteria.map(k => k.id)).size !== criteria.length) return 'no criteria, or two with one id';
@@ -1522,9 +1543,15 @@ function brokenGlyphs(text) {
   // The 2022 Higher Junior Cycle Irish paper closes 'Amhrán Tí' (p7, Q4(b))
   // with U+055A, which Calibri draws as its own glyph 6722 (rendered: a right
   // single quote): the SEC's document holds the character itself, as Croatian's
-  // U+01C3 does. Junior Cycle Irish only; every other deck is checked as before.
+  // U+01C3 does. The 2024 Ordinary Irish T1 paper closes 'An caitheamh aimsire is
+  // fearr liom' (p13, Q10) with the same character. Junior Cycle Irish (T2 and T1)
+  // only; every other deck is checked as before.
+  // The 2023 Junior Cycle Classics scheme marks Q21's third sentence "Psȳchē ...
+  // cōnspexit," with y-macron (U+0233), the long vowel Latin texts mark: printed
+  // so in the scheme and drawn as that letter. Junior Cycle Classics only.
   const hits = (text.match(BROKEN) ?? []).filter(ch => !REAL.test(ch) && !(SUBJECT_ID === 'music' && ch === 'ƒ')
-    && !(SUBJECT_ID === 'jc-irish' && ch === '\u055A'));
+    && !((SUBJECT_ID === 'jc-irish' || SUBJECT_ID === 'jc-irish-t1') && ch === '\u055A')
+    && !(SUBJECT_ID === 'jc-classics' && ch === '\u0233'));
   if (!hits.length) return null;
   const uniq = [...new Set(hits)];
   return `${hits.length} unreadable glyph(s) from a broken font subset, e.g. `

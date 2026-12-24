@@ -152,7 +152,24 @@ def _piece(text, opts):
     return text
 
 
-def ledger_rows(u, spec, units=None):
+def _table_cells(scheme, u, page, boxes, formula=False, glyphs=None):
+    """Lift table cells with their printed headers; coordinates never supply answer text."""
+    if scheme is None or page not in u.pages:
+        raise ValueError(f'{u.label}: table cells must be on this unit\'s scheme page')
+    pg = scheme.doc[page - 1]
+    texts = []
+    for box in boxes:
+        rect = PCC.PS.fitz.Rect(box)
+        if rect.is_empty or not pg.rect.contains(rect):
+            raise ValueError(f'{u.label}: invalid table cell rectangle {box}')
+        text = PCC.PS.region_text(pg, box, inside=True, glyphs=glyphs or scheme.glyphs, single_line=formula).strip()
+        if not text:
+            raise ValueError(f'{u.label}: empty table cell rectangle {box}')
+        texts.append(text)
+    return (' ' if formula else ' — ').join(texts)
+
+
+def ledger_rows(u, spec, units=None, scheme=None):
     """Rows for a unit from its ledger entry (see the module docstring). In a split card (Sitting._ledger_split) a
     row's opts may name another unit whose lines it reads, {'unit': 'Q12(b)(iii)'}: a roman printed inline in the
     part's sentence, its rows merged into the part (`units`: those units by label)."""
@@ -189,6 +206,11 @@ def ledger_rows(u, spec, units=None):
             sels, claim, steps = item[1], item[2], item[3]
 
             def one(x):
+                if isinstance(x, dict) and 'cells' in x:
+                    return _table_cells(scheme, u, x['page'], x['cells'])
+                if isinstance(x, dict) and 'region' in x:
+                    source = units[x['unit']] if x.get('unit') else u
+                    return _table_cells(scheme, source, x['page'], x['region'], formula=True, glyphs=x.get('glyphs'))
                 # (F8) An option may be a line of another part of the same letter, {'unit': 'Q12(b)', 'line': 3}: one
                 # closing ("first correct…9, second correct…3") prices answers the scheme prints under two parts,
                 # "State (i) one physical property of CO₂," (a further ask of Q12(b)) and "(ii) one chemical property
@@ -204,7 +226,12 @@ def ledger_rows(u, spec, units=None):
             lines = [one(x) for x in sels]
             # (The scheme's margin closing glued to a line, "... tasteless, etc  any one" (S4), is no option's words.)
             lines = [re.sub(r'\s+any\s+(?:one|two|three|four)\s*$', '', t) for t in lines]
-            if opts.get('sep'):
+            table_options = (all(isinstance(x, dict) and 'cells' in x for x in sels)
+                             or any(isinstance(x, dict) and 'region' in x for x in sels))
+            if table_options:
+                # Commas or alternatives inside a table cell stay in that option.
+                opt_list = lines
+            elif opts.get('sep'):
                 opt_list = []
                 for t in lines:
                     opt_list += [o.strip(' /') for o in re.split(r'\s*' + re.escape(opts['sep']) + r'\s*', PCC.strip_any(t))
@@ -212,6 +239,8 @@ def ledger_rows(u, spec, units=None):
             else:
                 opt_list = PCC.options_of(lines)
             r = {'kind': 'anyN', 'options': opt_list, 'claim': claim, 'steps': steps, 'lines': lines}
+            if table_options:
+                r['joined'] = True
             if any(isinstance(x, (list, tuple)) and any(isinstance(p, int) and isinstance(q, int) and q != p + 1
                                                         for p, q in zip(x, x[1:])) for x in sels):
                 # (R7) An option joining lines the scheme does not print together (2015 Ordinary Q3: the rays' line and
@@ -224,9 +253,22 @@ def ledger_rows(u, spec, units=None):
                 r['notes'] = [opts['note'] if not isinstance(opts['note'], int) else
                               [a for a in u.answers if a.note][opts['note']].text]
             rows.append(r)
+        elif kind in ('cells', 'region'):
+            # A completed table: select its printed row/column headers and
+            # answer cell by PDF rectangles. Each cell remains a scored row;
+            # the ledger supplies coordinates, never replacement answer text.
+            page, boxes, marks = item[1:4]
+            r = {'kind': 'point', 'text': _table_cells(scheme, u, page, boxes, formula=kind == 'region', glyphs=opts.get('glyphs')), 'marks': marks, 'joined': True}
+            if 'route' in opts:
+                r['route'] = opts['route']
+            if 'note' in opts:
+                r['notes'] = [opts['note']]
+            rows.append(r)
         elif kind == 'rp':
             # The answer printed INSIDE the scheme's reprint (a completed equation set over the paper's own).
             r = {'kind': 'point', 'text': _piece(u.reprint[item[1]][1], opts), 'marks': item[2]}
+            if 'route' in opts:
+                r['route'] = opts['route']
             if 'note' in opts:
                 r['notes'] = [opts['note']]
             rows.append(r)
@@ -252,6 +294,21 @@ def ledger_rows(u, spec, units=None):
             rows.append({'kind': 'unprinted', 'marks': item[1], 'note': item[2]})
         else:
             raise ValueError(f'{u.label}: unknown ledger row kind {kind!r}')
+        if 'permittedMarks' in opts:
+            # 2013 Higher Q9(e), scheme p23, explicitly prices the acid-only
+            # answer and the volume/significant-figure deductions. Keep these
+            # source-defined awards selectable; do not infer them elsewhere.
+            if not (scheme and scheme.year == 2013 and scheme.level == 'hl'
+                    and not scheme.deferred and home.label == 'Q9(e)' and kind in ('pt', 'crit')):
+                raise ValueError(f'{home.label}: explicit partial awards require the reviewed 2013 Higher Q9(e) source')
+            permitted = opts['permittedMarks']
+            cap = rows[-1].get('marks')
+            if (not isinstance(permitted, list) or not permitted
+                    or any(type(n) is not int for n in permitted)
+                    or permitted != sorted(set(permitted)) or permitted[0] != 0
+                    or permitted[-1] != cap):
+                raise ValueError(f'{home.label}: partial awards must be sorted, unique and include 0 and {cap}')
+            rows[-1]['permittedMarks'] = permitted
     return rows
 
 
@@ -321,7 +378,7 @@ class Sitting:
                     d.in_joint[u.key] = None
                     continue
                 if 'rows' in spec:
-                    d.rows[u.key] = ledger_rows(u, spec)
+                    d.rows[u.key] = ledger_rows(u, spec, scheme=d.scheme)
         self.problems = []
         self.cards = []
         self.md_extra = []    # row texts a ledger cut from a line (pieces), for the provenance gate
@@ -1362,7 +1419,7 @@ class Sitting:
                 self.problems.append(f'{u.label}: split card {j + 1}\'s words hold a mark the paper prints inside them')
                 return []
             card_rows, total = self._rows(u, ledger_rows(u, g, {**{x.label: x for x in d.units if x.key[:2] == u.key[:2]},
-                                                                **merged}) if g.get('rows') else [])
+                                                                **merged}, scheme=d.scheme) if g.get('rows') else [])
             if card_rows is None:
                 return []
             acc, first = 0, ti
@@ -1655,6 +1712,8 @@ class Sitting:
                         return None, 0
             if note:
                 row['contextNote'] = note
+            if 'permittedMarks' in r:
+                row.update(kind='criterion', permittedMarks=r['permittedMarks'])
             if r.get('route'):
                 row['route'] = r['route']
                 routes[r['route']] = routes.get(r['route'], 0) + worth
@@ -1667,7 +1726,10 @@ class Sitting:
         # sum, the split said in a note. The first route keeps its split. Nothing is dropped or divided.
         if len(out) > 6 and routes and all(r['kind'] != 'anyN' for r in out):
             order = list(dict.fromkeys(r['route'] for r in out if r.get('route')))
-            for name in reversed(order[1:]):
+            # This pending sitting still has seven rows after its alternative
+            # is joined. Its first route also keeps all printed component marks.
+            join_order = order if self.year == 2013 and self.level == 'hl' and u.label == 'Q9(e)' else order[1:]
+            for name in reversed(join_order):
                 if len(out) <= 6:
                     break
                 grp = [r for r in out if r.get('route') == name]
@@ -1679,6 +1741,18 @@ class Sitting:
                           'marks': sum(r['marks'] for r in grp), 'route': name,
                           'contextNote': ' '.join(notes + [f'The scheme prices this answer in parts: '
                                                            f'{" + ".join(str(r["marks"]) for r in grp)}.'])}
+                if self.year <= 2013:
+                    # The existing criterion-parts controls preserve every
+                    # printed award when alternative routes exceed six rows.
+                    # Gate to this pending batch; shipped sittings stay exact.
+                    awards = {0}
+                    for part in grp:
+                        awards = {n + a for n in awards for a in part.get('permittedMarks', [0, part['marks']])}
+                    joined.update(kind='criterion', permittedMarks=sorted(awards),
+                                  parts=[{'id': f'p{j}', 'verbatim': part['verbatim'],
+                                          'marks': part['marks'],
+                                          'permittedMarks': part.get('permittedMarks', [0, part['marks']])}
+                                         for j, part in enumerate(grp, 1)])
                 at = out.index(grp[0])
                 out = [r for r in out if r not in grp]
                 out.insert(at, joined)
@@ -1953,6 +2027,63 @@ HEADING_VOCAB = {
 # Asks whose heading was decided by READING the part (CARD-STANDARD 9: the crosswalk and the words gave a
 # heading the part does not ask about), each with what it asks. 11 Dec 2026, from the StudyClix parity check.
 FILING_READ = {
+    # Read each 2012/2013 ask, 15 Dec 2026: choose its own operation or
+    # concept, including where the surrounding question concerns a compound.
+    'pc-2012-hl-q2-iv': ('p-work-energy-power', 'calculates power during braking'),
+    'pc-2012-hl-q7-e': ('c-chemical-equations', 'converts gas volume at STP to a number of molecules'),
+    'pc-2012-hl-q7-l': ('c-chemical-equations', 'calculates percentage composition from a formula'),
+    'pc-2012-hl-q8-c-5': ('c-bonding-and-molecular-theory', 'explains the molecular dipole of ammonia'),
+    'pc-2012-hl-q10-b': ('c-electrochemistry-and-the-activity-series', 'compares metal reactivities with water'),
+    'pc-2012-hl-q10-c': ('c-oxidation-and-reduction', 'defines oxidation by electron transfer'),
+    'pc-2012-hl-q10-d-3': ('c-electrochemistry-and-the-activity-series', 'writes the two electrode reactions in electrolysis'),
+    'pc-2012-hl-q10-d-i': ('c-electrochemistry-and-the-activity-series', 'calculates charge passed during electrolysis'),
+    'pc-2012-hl-q10-d-ii': ('c-electrochemistry-and-the-activity-series', 'calculates magnesium deposited during electrolysis'),
+    'pc-2012-hl-q12-c-2': ('c-oxides', 'explains the amphoteric character of aluminium oxide'),
+    'pc-2012-hl-q12-c-i': ('c-chemical-equations', 'calculates amount of aluminium oxide in a reaction'),
+    'pc-2012-hl-q12-c-iii': ('c-chemical-equations', 'calculates product mass using reaction stoichiometry'),
+    'pc-2012-ol-q2-iv': ('p-force-mass-momentum', 'calculates the net accelerating force'),
+    'pc-2012-ol-q7-f': ('c-chemical-equations', 'calculates percentage composition from a formula'),
+    'pc-2012-ol-q7-k': ('c-electrochemistry-and-the-activity-series', 'orders metals by increasing activity'),
+    'pc-2012-ol-q7-l': ('c-oxides', 'gives an example of an amphoteric oxide'),
+    'pc-2012-ol-q8-c': ('c-bonding-and-molecular-theory', 'identifies the most electronegative element'),
+    'pc-2012-ol-q8-c-2': ('c-bonding-and-molecular-theory', 'explains why argon has no electronegativity value'),
+    'pc-2012-ol-q12-a-2': ('c-the-elements', 'describes magnesium at room temperature'),
+    'pc-2012-ol-q12-a-3': ('c-the-elements', 'describes bromine at room temperature'),
+    'pc-2012-ol-q12-a-4': ('c-the-elements', 'gives a use of magnesium'),
+    'pc-2012-ol-q12-b-v': ('c-the-elements', 'describes the test for oxygen'),
+    'pc-2012-ol-q12-b-vi': ('c-the-elements', 'gives a commercial use of oxygen'),
+    'pc-2013-hl-q5-c': ('p-current-electricity', 'calculates shower current from electrical power and voltage'),
+    'pc-2013-hl-q8-a': ('c-bonding-and-molecular-theory', 'draws electron transfer forming an ionic bond'),
+    'pc-2013-hl-q8-a-2': ('c-bonding-and-molecular-theory', 'describes the arrangement of ions in an ionic crystal'),
+    'pc-2013-hl-q10-e': ('c-electrochemistry-and-the-activity-series', 'observes the joined zinc and copper electrodes in acid'),
+    'pc-2013-hl-q10-f-i': ('c-oxidation-and-reduction', 'defines oxidation by electron transfer'),
+    'pc-2013-hl-q12-b-3': ('c-electrochemistry-and-the-activity-series', 'writes the cathode reaction in electrolysis'),
+    'pc-2013-hl-q12-d': ('c-thermochemistry', 'states Hess law'),
+    'pc-2013-hl-q12-d-3': ('c-oxides', 'compares the environmental effects of exhaust gases and their converted products'),
+    'pc-2013-ol-q1-a': ('p-speed-displacement-velocity', 'calculates distance from constant speed and time'),
+    'pc-2013-ol-q1-b': ('p-force-mass-momentum', 'calculates force from mass and acceleration'),
+    'pc-2013-ol-q7-c': ('c-bonding-and-molecular-theory', 'compares electronegativity values'),
+    'pc-2013-ol-q7-d': ('c-electrochemistry-and-the-activity-series', 'identifies a low-activity metal found free in nature'),
+    'pc-2013-ol-q7-e': ('c-bonding-and-molecular-theory', 'identifies a molecule with a dipole moment'),
+    'pc-2013-ol-q7-f': ('c-chemical-equations', 'calculates atom count from mass and the Avogadro constant'),
+    'pc-2013-ol-q7-g': ('c-chemical-equations', 'calculates percentage composition from a formula'),
+    'pc-2013-ol-q7-k': ('c-thermochemistry', 'states Hess law'),
+    'pc-2013-ol-q7-n': ('c-organic-chemistry', 'gives a use of ethanoic acid'),
+    'pc-2013-ol-q8-a-2': ('c-the-elements', 'gives the molecular formula of elemental chlorine, not a chloride'),
+    'pc-2013-ol-q8-a-3': ('c-bonding-and-molecular-theory', 'draws the electron arrangement of covalently bonded chlorine'),
+    'pc-2013-ol-q11-c-2': ('c-thermochemistry', 'calculates energy released on combustion'),
+    'pc-2013-ol-q12-a': ('c-organic-chemistry', 'describes ethanol at room temperature'),
+    'pc-2013-ol-q12-a-2': ('c-the-elements', 'describes sodium at room temperature'),
+    # Read against the 2013/2012 papers: organic structures and preparation are
+    # not filed under Chemical Equations merely because their ask says formula.
+    'pc-2013-hl-q11-d': ('c-organic-chemistry', 'reagents and reaction for preparing ethyne'),
+    'pc-2013-hl-q7-l': ('c-organic-chemistry', 'water connection on a Liebig condenser used in preparation'),
+    'pc-2013-hl-q7-n': ('c-organic-chemistry', 'ultraviolet initiation of methane chlorination'),
+    'pc-2013-hl-q7-o': ('c-organic-chemistry', 'molecular structure of the ester methyl ethanoate'),
+    'pc-2013-ol-q7-o': ('c-organic-chemistry', 'chemical formula of benzene'),
+    'pc-2012-hl-q11-i': ('c-organic-chemistry', 'name and structural formula of ethyl ethanoate'),
+    'pc-2012-hl-q7-n': ('c-organic-chemistry', 'methane substitution with chlorine in sunlight'),
+    'pc-2012-ol-q11-iv': ('c-organic-chemistry', 'structural formula of butane'),
     'pc-2023-hl-q7-k': ('c-electrochemistry-and-the-activity-series',
                         'orders metals by how readily they give up electrons: the activity series'),
     'pc-2024-hl-q7-m': ('c-electrochemistry-and-the-activity-series', 'what rusting (corrosion) needs'),
@@ -1971,8 +2102,322 @@ FILING_READ = {
 }
 
 
+# Independently settled own-ask readings under CARD-STANDARD section 9.
+# r2: matching independent readings; r3: an eligible third reader settled a difference.
+FILING_SETTLED = {
+    'pc-2012-hl-q1-a': (('p-speed-displacement-velocity',), 'r2', 'Defines displacement as directed distance.'),
+    'pc-2012-hl-q1-d': (('p-reflection-and-mirrors',), 'r2', 'Explains lateral inversion of an image.'),
+    'pc-2012-hl-q1-h': (('p-heat',), 'r2', 'Identifies properties used to measure temperature.'),
+    'pc-2012-hl-q1-i': (('p-heat',), 'r2', 'Interprets thermometric property values on the Celsius scale.'),
+    'pc-2012-hl-q1-j': (('p-heat',), 'r2', 'States kinetic theory assumptions for gases.'),
+    'pc-2012-hl-q10-a': (('c-electrochemistry-and-the-activity-series',), 'r2', "Explains magnesium's reactivity and natural occurrence."),
+    'pc-2012-hl-q10-b': (('c-electrochemistry-and-the-activity-series',), 'r2', "Compares metals' reactivities with water."),
+    'pc-2012-hl-q10-c': (('c-oxidation-and-reduction',), 'r2', 'Defines oxidation by electron loss.'),
+    'pc-2012-hl-q10-c-2': (('c-oxidation-and-reduction',), 'r2', 'Identifies the species reduced during magnesium extraction.'),
+    'pc-2012-hl-q10-c-3': (('c-oxidation-and-reduction',), 'r2', 'Defines reduction by electron gain.'),
+    'pc-2012-hl-q10-c-4': (('c-oxidation-and-reduction',), 'r2', 'Identifies the reducing agent.'),
+    'pc-2012-hl-q10-c-5': (('c-electrochemistry-and-the-activity-series',), 'r2', "Explains sacrificial protection using magnesium's greater reactivity."),
+    'pc-2012-hl-q10-d': (('c-electrochemistry-and-the-activity-series',), 'r2', 'Defines electrolysis as electrically driven chemical change.'),
+    'pc-2012-hl-q10-d-2': (('c-electrochemistry-and-the-activity-series',), 'r2', "States Faraday's first law of electrolysis."),
+    'pc-2012-hl-q10-d-3': (('c-electrochemistry-and-the-activity-series',), 'r2', 'Writes the electrode reactions in magnesium chloride electrolysis.'),
+    'pc-2012-hl-q10-d-4': (('c-electrochemistry-and-the-activity-series',), 'r3', 'Molten salt must conduct during electrolysis.'),
+    'pc-2012-hl-q10-d-i': (('p-current-electricity',), 'r3', 'Charge follows directly from current and time.'),
+    'pc-2012-hl-q10-d-ii': (('c-electrochemistry-and-the-activity-series',), 'r2', "Uses Faraday's law to calculate deposited magnesium."),
+    'pc-2012-hl-q12-a': (('c-atomic-theory',), 'r2', 'Identifies an atomic orbital from its shape.'),
+    'pc-2012-hl-q12-a-2': (('c-atomic-theory',), 'r2', "Writes phosphorus's electron configuration."),
+    'pc-2012-hl-q12-a-3': (('c-atomic-theory',), 'r2', 'Counts occupied atomic orbitals.'),
+    'pc-2012-hl-q12-a-i': (('c-atomic-theory',), 'r2', 'Defines an atomic energy level.'),
+    'pc-2012-hl-q12-a-ii': (('c-atomic-theory',), 'r2', 'Defines an atomic orbital.'),
+    'pc-2012-hl-q12-b': (('c-acids-and-bases',), 'r2', 'Distinguishes strong and weak proton donors.'),
+    'pc-2012-hl-q12-b-2': (('c-acids-and-bases',), 'r2', 'Identifies conjugate partners and a proton acceptor.'),
+    'pc-2012-hl-q12-b-i': (('c-acids-and-bases',), 'r2', 'Defines a Brønsted-Lowry acid.'),
+    'pc-2012-hl-q12-b-ii': (('c-acids-and-bases',), 'r2', 'Defines a conjugate acid-base pair.'),
+    'pc-2012-hl-q12-c': (('c-chemical-equations',), 'r2', 'Defines the mole and amount of substance.'),
+    'pc-2012-hl-q12-c-2': (('c-acids-and-bases',), 'r3', 'Amphoteric means acting as either acid or base.'),
+    'pc-2012-hl-q12-c-i': (('c-chemical-equations',), 'r2', 'Converts aluminium oxide mass into moles.'),
+    'pc-2012-hl-q12-c-ii': (('c-chemical-equations',), 'r2', 'Uses reaction stoichiometry to find water moles.'),
+    'pc-2012-hl-q12-c-iii': (('c-chemical-equations',), 'r2', 'Calculates product mass using reaction stoichiometry.'),
+    'pc-2012-hl-q12-d': (('c-thermochemistry',), 'r2', 'Defines the molar heat of combustion.'),
+    'pc-2012-hl-q12-d-2': (('c-thermochemistry',), 'r2', "Combines reaction enthalpies using Hess's law."),
+    'pc-2012-hl-q12-d-3': (('c-organic-chemistry',), 'r2', 'Names the displayed aromatic hydrocarbon.'),
+    'pc-2012-hl-q2': (('p-work-energy-power',), 'r2', 'Defines kinetic energy.'),
+    'pc-2012-hl-q2-2': (('p-work-energy-power',), 'r2', 'Defines power as the rate of doing work.'),
+    'pc-2012-hl-q2-3': (('p-force-mass-momentum',), 'r2', "States Newton's second law."),
+    'pc-2012-hl-q2-4': (('p-force-mass-momentum',), 'r2', 'Derives the newton from force, mass and acceleration.'),
+    'pc-2012-hl-q2-5': (('p-force-mass-momentum',), 'r3', 'Apparatus tests how applied force determines acceleration.'),
+    'pc-2012-hl-q2-6': (('p-force-mass-momentum',), 'r3', 'Measurements establish the proportionality in Newton’s second law.'),
+    'pc-2012-hl-q2-7': (('p-work-energy-power',), 'r2', 'Identifies energy conversions during braking.'),
+    'pc-2012-hl-q2-iii': (('p-force-mass-momentum',), 'r2', "Calculates braking force using Newton's second law."),
+    'pc-2012-hl-q2-iv': (('p-work-energy-power',), 'r2', 'Calculates braking power from work and elapsed time.'),
+    'pc-2012-hl-q4': (('p-heat',), 'r2', 'States the gas pressure-volume relationship at constant temperature.'),
+    'pc-2012-hl-q4-2': (('p-heat',), 'r2', "Describes an experiment verifying Boyle's gas law."),
+    'pc-2012-hl-q4-3': (('p-heat',), 'r2', 'Distinguishes real and ideal gas behaviour.'),
+    'pc-2012-hl-q4-4': (('p-heat',), 'r2', 'Explains conditions for ideal gas behaviour.'),
+    'pc-2012-hl-q4-5': (('p-heat',), 'r2', 'Interprets absolute zero using gas volume and temperature.'),
+    'pc-2012-hl-q4-i': (('p-heat',), 'r2', 'Applies the ideal gas equation to measured gas data.'),
+    'pc-2012-hl-q4-ii': (('p-heat',), 'r2', "Uses Boyle's gas law to deduce pressure."),
+    'pc-2012-hl-q4-iii': (('p-heat',), 'r2', 'Identifies absolute zero on a temperature graph.'),
+    'pc-2012-hl-q6-a': (('p-gravitation',), 'r2', "States Newton's inverse-square law of gravitation."),
+    'pc-2012-hl-q6-a-2': (('p-gravitation',), 'r2', 'Measures gravitational acceleration experimentally.'),
+    'pc-2012-hl-q6-a-3': (('p-gravitation',), 'r2', 'Calculates gravitational attraction between two masses.'),
+    'pc-2012-hl-q6-a-4': (('p-force-mass-momentum',), 'r3', 'Friction resists the small attraction between stationary spheres.'),
+    'pc-2012-hl-q7-a-i': (('c-atomic-theory',), 'r2', 'Counts neutrons from mass and atomic numbers.'),
+    'pc-2012-hl-q7-a-ii': (('c-atomic-theory',), 'r2', 'Counts electrons in a charged ion.'),
+    'pc-2012-hl-q7-b': (('c-atomic-theory',), 'r2', 'Defines first ionisation energy.'),
+    'pc-2012-hl-q7-c': (('c-bonding-and-molecular-theory',), 'r2', "Relates diamond's hardness to its covalent network."),
+    'pc-2012-hl-q7-d': (('c-atomic-theory',), 'r2', 'Interprets electronic energy levels and transition frequency.'),
+    'pc-2012-hl-q7-e': (('c-chemical-equations',), 'r2', 'Converts gas volume into moles and molecules.'),
+    'pc-2012-hl-q7-f': (('c-thermochemistry',), 'r2', 'Distinguishes heat release from heat absorption.'),
+    'pc-2012-hl-q7-g': (('c-bonding-and-molecular-theory',), 'r3', 'Ionic mobility explains conductivity in solution versus solid.'),
+    'pc-2012-hl-q7-h': (('c-acids-and-bases',), 'r2', 'Calculates the pH of a strong base.'),
+    'pc-2012-hl-q7-i': (('c-chemical-equations',), 'r2', 'Writes the balanced sodium-water reaction equation.'),
+    'pc-2012-hl-q7-j': (('c-oxides',), 'r2', 'Identifies uses of sulfur dioxide and hydrogen peroxide.'),
+    'pc-2012-hl-q7-k': (('c-chemical-equations',), 'r2', 'Balances atoms in the supplied chemical equation.'),
+    'pc-2012-hl-q7-l': (('c-chemical-equations',), 'r2', 'Calculates percentage composition from relative formula mass.'),
+    'pc-2012-hl-q7-m': (('c-organic-chemistry',), 'r2', 'Draws a structural isomer of an alkane.'),
+    'pc-2012-hl-q7-n': (('c-organic-chemistry',), 'r2', 'Writes the photochemical substitution reaction of methane with chlorine.'),
+    'pc-2012-hl-q7-o': (('c-organic-chemistry',), 'r2', 'Draws the carbonyl functional group.'),
+    'pc-2012-hl-q8-b-3': (('c-the-elements',), 'r2', 'Identifies a characteristic property of transition metals.'),
+    'pc-2012-ol-q1-a': (('p-gravitation',), 'r3', 'Weight follows from mass and gravitational acceleration.'),
+    'pc-2012-ol-q1-b': (('p-work-energy-power',), 'r2', 'Calculates mechanical work from force and displacement.'),
+    'pc-2012-ol-q1-c': (('p-heat',), 'r2', 'Converts Celsius temperature to kelvin.'),
+    'pc-2012-ol-q1-d': (('p-heat',), 'r2', 'Identifies a thermometric property.'),
+    'pc-2012-ol-q1-e': (('p-refraction-and-lenses',), 'r2', 'Identifies total internal reflection inside a prism.'),
+    'pc-2012-ol-q1-f': (('p-reflection-and-mirrors',), 'r2', 'Identifies a use of a concave mirror.'),
+    'pc-2012-ol-q1-g': (('p-reflection-and-mirrors',), 'r2', 'Completes the law of reflection.'),
+    'pc-2012-ol-q1-h': (('p-conductors-insulators-and-electric-fields',), 'r2', 'Draws the electric field of a positive charge.'),
+    'pc-2012-ol-q1-i': (('p-conductors-insulators-and-electric-fields',), 'r2', "Identifies charge separation in Coulomb's law."),
+    'pc-2012-ol-q1-j': (('p-current-electricity',), 'r2', 'Calculates the equivalent resistance of series resistors.'),
+    'pc-2012-ol-q1-k': (('p-current-electricity',), 'r2', 'Calculates electrical energy consumption in kilowatt-hours.'),
+    'pc-2012-ol-q1-l': (('p-current-electricity',), 'r3', 'Higher voltage reduces resistive transmission losses.'),
+    'pc-2012-ol-q1-m': (('p-electromagnetic-induction-ac-dc-transformers',), 'r2', 'Identifies a device that uses a transformer.'),
+    'pc-2012-ol-q1-n': (('p-radioactivity',), 'r2', 'Applies successive radioactive half-lives.'),
+    'pc-2012-ol-q1-o': (('p-radioactivity',), 'r2', 'States mass-energy equivalence.'),
+    'pc-2012-ol-q10-i': (('c-acids-and-bases',), 'r2', 'Identifies an acid-base titration.'),
+    'pc-2012-ol-q10-ii': (('c-acids-and-bases',), 'r2', 'Identifies the apparatus used for an acid-base titration.'),
+    'pc-2012-ol-q10-iii': (('c-acids-and-bases',), 'r2', 'Describes correct pipette use in an acid-base titration.'),
+    'pc-2012-ol-q10-iv': (('c-acids-and-bases',), 'r2', "Explains an indicator's role in detecting neutralisation."),
+    'pc-2012-ol-q10-v': (('c-acids-and-bases',), 'r2', 'Identifies safety precautions for an acid-base titration.'),
+    'pc-2012-ol-q10-vi': (('c-chemical-equations',), 'r2', 'Completes the balanced neutralisation reaction equation.'),
+    'pc-2012-ol-q10-vii': (('c-acids-and-bases',), 'r3', 'Neutralisation volumes determine the sodium hydroxide concentration.'),
+    'pc-2012-ol-q10-viii': (('c-acids-and-bases',), 'r2', 'Explains improving the accuracy of an acid-base titration.'),
+    'pc-2012-ol-q11-ix': (('c-thermochemistry',), 'r2', 'Converts reaction enthalpy into molar heat of combustion.'),
+    'pc-2012-ol-q11-vii': (('c-thermochemistry',), 'r2', 'Identifies an exothermic reaction from its enthalpy change.'),
+    'pc-2012-ol-q11-viii': (('c-thermochemistry',), 'r2', 'Defines the heat of combustion.'),
+    'pc-2012-ol-q11-x': (('c-oxides',), 'r2', 'Identifies chemical tests for carbon dioxide.'),
+    'pc-2012-ol-q12-a': (('c-chemical-equations',), 'r2', 'Defines the mole as an amount of substance.'),
+    'pc-2012-ol-q12-a-2': (('c-the-elements',), 'r2', "Describes magnesium's physical appearance."),
+    'pc-2012-ol-q12-a-3': (('c-the-elements',), 'r2', "Describes bromine's physical appearance."),
+    'pc-2012-ol-q12-a-4': (('c-the-elements',), 'r2', 'Identifies a use of elemental magnesium.'),
+    'pc-2012-ol-q12-a-i': (('c-chemical-equations',), 'r2', 'Converts magnesium mass into moles.'),
+    'pc-2012-ol-q12-a-ii': (('c-chemical-equations',), 'r2', 'Calculates product mass using reaction stoichiometry.'),
+    'pc-2012-ol-q12-b-i': (('c-oxides',), 'r2', 'Identifies the formula of hydrogen peroxide.'),
+    'pc-2012-ol-q12-b-ii': (('c-oxides',), 'r2', "Describes hydrogen peroxide's appearance."),
+    'pc-2012-ol-q12-b-iii': (('c-the-elements',), 'r3', 'Identify manganese dioxide in the laboratory preparation of oxygen.'),
+    'pc-2012-ol-q12-b-iv': (('c-the-elements',), 'r3', 'Identify the catalyst’s role in oxygen preparation.'),
+    'pc-2012-ol-q12-b-v': (('c-the-elements',), 'r2', 'Describes the identification test for oxygen.'),
+    'pc-2012-ol-q12-b-vi': (('c-the-elements',), 'r2', 'Identifies a commercial use of oxygen.'),
+    'pc-2012-ol-q12-c': (('c-bonding-and-molecular-theory',), 'r2', 'Defines a nonbonding electron pair.'),
+    'pc-2012-ol-q12-c-2': (('c-bonding-and-molecular-theory',), 'r2', "Shows water's bonding and lone electron pairs."),
+    'pc-2012-ol-q12-c-3': (('c-bonding-and-molecular-theory',), 'r2', 'Relates electron pairs to molecular shapes.'),
+    'pc-2012-ol-q2': (('p-gravitation',), 'r2', 'Describes experimental measurement of gravitational acceleration.'),
+    'pc-2012-ol-q2-2': (('p-gravitation',), 'r2', 'Improves accuracy when measuring gravitational acceleration.'),
+    'pc-2012-ol-q2-3': (('p-force-mass-momentum',), 'r2', "Applies Newton's first law to constant velocity."),
+    'pc-2012-ol-q2-i': (('p-acceleration',), 'r2', 'Defines acceleration as velocity change per unit time.'),
+    'pc-2012-ol-q2-iii': (('p-acceleration',), 'r2', 'Calculates acceleration from velocity change and time.'),
+    'pc-2012-ol-q2-iv': (('p-force-mass-momentum',), 'r2', 'Calculates net force from mass and acceleration.'),
+    'pc-2012-ol-q6-b': (('p-light-waves-and-particles',), 'r2', 'Identifies radiations in the electromagnetic spectrum.'),
+    'pc-2012-ol-q6-b-2': (('p-conductors-insulators-and-electric-fields',), 'r2', 'Describes electrostatic charging by induction.'),
+    'pc-2012-ol-q6-b-3': (('p-light-waves-and-particles',), 'r2', 'Identifies the photoelectric effect.'),
+    'pc-2012-ol-q6-b-4': (('p-light-waves-and-particles',), 'r2', 'Explains electron emission under ultraviolet illumination.'),
+    'pc-2012-ol-q6-c': (('p-capacitor-and-capacitance',), 'r2', 'Shows opposite charges on capacitor plates.'),
+    'pc-2012-ol-q6-c-2': (('p-capacitor-and-capacitance',), 'r2', 'Identifies factors determining capacitance.'),
+    'pc-2012-ol-q6-c-3': (('p-capacitor-and-capacitance',), 'r2', 'Identifies an application of capacitors.'),
+    'pc-2012-ol-q6-c-i': (('p-capacitor-and-capacitance',), 'r2', 'Calculates effective series capacitance.'),
+    'pc-2012-ol-q6-c-ii': (('p-capacitor-and-capacitance',), 'r2', 'Calculates effective parallel capacitance.'),
+    'pc-2012-ol-q6-d': (('p-radioactivity',), 'r2', 'States properties of alpha radiation.'),
+    'pc-2012-ol-q6-d-2': (('p-radioactivity',), 'r2', 'Identifies beta and gamma nuclear radiation.'),
+    'pc-2012-ol-q6-d-3': (('p-radioactivity',), 'r2', 'Identifies applications of nuclear radiation.'),
+    'pc-2012-ol-q7-b': (('c-atomic-theory',), 'r2', "States a proton's properties."),
+    'pc-2012-ol-q7-c': (('c-atomic-theory',), 'r2', 'Calculates neutron number from isotope notation.'),
+    'pc-2012-ol-q7-d': (('c-atomic-theory',), 'r2', 'Identifies emission during an electronic energy transition.'),
+    'pc-2012-ol-q7-e': (('c-the-elements',), 'r3', 'Allotropes are physical forms of one element.'),
+    'pc-2012-ol-q7-f': (('c-chemical-equations',), 'r2', 'Calculates percentage composition from relative formula mass.'),
+    'pc-2012-ol-q7-h': (('c-electrochemistry-and-the-activity-series',), 'r2', 'Describes electrolysis of acidified water.'),
+    'pc-2012-ol-q7-i': (('c-chemical-equations',), 'r2', 'Completes and balances the carbonate-acid reaction.'),
+    'pc-2012-ol-q7-j': (('c-acids-and-bases',), 'r2', 'Calculates the pH of nitric acid.'),
+    'pc-2012-ol-q7-k': (('c-electrochemistry-and-the-activity-series',), 'r2', 'Orders metals by activity.'),
+    'pc-2012-ol-q7-l': (('c-oxides',), 'r2', 'Identifies an oxide with amphoteric properties.'),
+    'pc-2012-ol-q7-m': (('c-chemical-equations',), 'r2', "Converts moles into molecule count using Avogadro's constant."),
+    'pc-2012-ol-q7-n': (('c-organic-chemistry',), 'r2', 'Identifies a member of the alkene homologous series.'),
+    'pc-2012-ol-q7-o': (('c-organic-chemistry',), 'r2', 'Identifies benzene from its aromatic structure.'),
+    'pc-2012-ol-q8-a': (('c-atomic-theory',), 'r2', 'Defines an atomic orbital.'),
+    'pc-2012-ol-q8-a-2': (('c-atomic-theory',), 'r2', "Writes sodium's electron configuration."),
+    'pc-2012-ol-q8-a-i': (('c-atomic-theory',), 'r2', 'Draws the shape of an s orbital.'),
+    'pc-2012-ol-q8-a-ii': (('c-atomic-theory',), 'r2', 'Draws the shape of a p orbital.'),
+    'pc-2012-ol-q8-c': (('c-bonding-and-molecular-theory',), 'r2', 'Identifies the greatest electronegativity in the periodic table.'),
+    'pc-2012-ol-q8-c-2': (('c-bonding-and-molecular-theory',), 'r2', 'Explains why nonbonding argon lacks an electronegativity value.'),
+    'pc-2012-ol-q9-b': (('c-oxidation-and-reduction',), 'r2', 'Defines oxidation and reduction by electron transfer.'),
+    'pc-2012-ol-q9-b-2': (('c-chemical-equations',), 'r2', "Writes and balances magnesium's reaction with oxygen."),
+    'pc-2012-ol-q9-b-3': (('c-chemical-equations',), 'r2', 'Completes the copper oxide-hydrogen reaction equation.'),
+    'pc-2012-ol-q9-b-i': (('c-oxidation-and-reduction',), 'r2', 'Identifies the oxidised substance.'),
+    'pc-2012-ol-q9-b-ii': (('c-oxidation-and-reduction',), 'r2', 'Identifies the reduced substance.'),
+    'pc-2012-ol-q9-b-ii-2': (('c-oxidation-and-reduction',), 'r3', 'Copper oxide turns reddish brown when reduced to copper.'),
+    'pc-2013-hl-q1-h': (('p-heat',), 'r2', "States Boyle's gas law."),
+    'pc-2013-hl-q1-i': (('p-heat',), 'r2', 'Defines and exemplifies a thermometric property.'),
+    'pc-2013-hl-q10-a': (('c-electrochemistry-and-the-activity-series',), 'r2', 'Orders metals by electrochemical reactivity.'),
+    'pc-2013-hl-q10-a-2': (('c-electrochemistry-and-the-activity-series',), 'r2', 'Connects low metal reactivity with occurrence free in nature.'),
+    'pc-2013-hl-q10-b-2': (('c-the-elements',), 'r2', 'Identifies transition metals.'),
+    'pc-2013-hl-q10-b-3': (('c-the-elements',), 'r2', 'States characteristic properties of transition metals.'),
+    'pc-2013-hl-q10-c': (('c-electrochemistry-and-the-activity-series',), 'r3', 'Protective oxide prevents further corrosion of aluminium.'),
+    'pc-2013-hl-q10-c-2': (('c-electrochemistry-and-the-activity-series',), 'r2', 'Explains galvanising and sacrificial protection.'),
+    'pc-2013-hl-q10-d': (('c-chemical-equations',), 'r2', 'Writes and balances the sodium-water reaction.'),
+    'pc-2013-hl-q10-e': (('c-electrochemistry-and-the-activity-series',), 'r2', 'Describes observations from a zinc-copper electrochemical cell.'),
+    'pc-2013-hl-q10-e-2': (('c-electrochemistry-and-the-activity-series',), 'r2', 'Explains simple-cell observations using relative metal reactivity.'),
+    'pc-2013-hl-q10-f': (('c-oxidation-and-reduction',), 'r2', 'Identifies reducing agents in the displayed reactions.'),
+    'pc-2013-hl-q10-f-i': (('c-oxidation-and-reduction',), 'r2', 'Defines oxidation by electron loss.'),
+    'pc-2013-hl-q10-f-ii': (('c-oxidation-and-reduction',), 'r2', 'Defines reduction by electron gain.'),
+    'pc-2013-hl-q12-b': (('c-electrochemistry-and-the-activity-series',), 'r2', 'Identifies the cathode in water electrolysis.'),
+    'pc-2013-hl-q12-b-2': (('c-electrochemistry-and-the-activity-series',), 'r2', 'Identifies the gas produced at the cathode.'),
+    'pc-2013-hl-q12-b-3': (('c-electrochemistry-and-the-activity-series',), 'r2', 'Writes the cathodic half-reaction for water electrolysis.'),
+    'pc-2013-hl-q12-b-4': (('c-electrochemistry-and-the-activity-series',), 'r2', "Uses Faraday's law to calculate electrolytic gas yield."),
+    'pc-2013-hl-q12-c': (('c-the-elements',), 'r3', 'The question tests aluminium’s reaction with alkali.'),
+    'pc-2013-hl-q12-c-i-iii': (('c-chemical-equations',), 'r2', 'Calculates reactant moles, product mass and molecule count stoichiometrically.'),
+    'pc-2013-hl-q12-d': (('c-thermochemistry',), 'r2', "States Hess's law of reaction enthalpy."),
+    'pc-2013-hl-q12-d-2': (('c-thermochemistry',), 'r2', 'Calculates reaction enthalpy from heats of formation.'),
+    'pc-2013-hl-q12-d-3': (('c-oxides',), 'r2', 'Compares harmful properties of gaseous oxides.'),
+    'pc-2013-hl-q2-a-ii': (('p-work-energy-power',), 'r2', 'Defines potential energy.'),
+    'pc-2013-hl-q2-b': (('p-work-energy-power',), 'r2', 'States conservation of energy.'),
+    'pc-2013-hl-q2-c-i': (('p-work-energy-power',), 'r2', 'Identifies energy conversions during falling.'),
+    'pc-2013-hl-q2-c-ii': (('p-work-energy-power',), 'r2', 'Identifies energy conversions during impact.'),
+    'pc-2013-hl-q2-c-iii': (('p-work-energy-power',), 'r2', 'Identifies energy conversions during upward motion.'),
+    'pc-2013-hl-q2-e-iv': (('p-acceleration',), 'r2', 'Calculates maximum height under constant gravitational acceleration.'),
+    'pc-2013-hl-q3-a': (('p-reflection-and-mirrors',), 'r2', 'States the laws of reflection.'),
+    'pc-2013-hl-q3-b': (('p-reflection-and-mirrors',), 'r2', 'Distinguishes real and virtual image formation.'),
+    'pc-2013-hl-q3-c': (('p-reflection-and-mirrors',), 'r2', 'Constructs the ray diagram for a convex mirror.'),
+    'pc-2013-hl-q3-d-i-vi': (('p-reflection-and-mirrors',), 'r2', 'Measures convex-mirror focal length using image positions and parallax.'),
+    'pc-2013-hl-q3-e': (('p-reflection-and-mirrors',), 'r2', 'Compares convex and plane mirrors for driving.'),
+    'pc-2013-hl-q3-f-i': (('p-reflection-and-mirrors',), 'r2', 'Calculates image distance using the mirror equation.'),
+    'pc-2013-hl-q3-f-ii': (('p-reflection-and-mirrors',), 'r2', 'Calculates mirror magnification.'),
+    'pc-2013-hl-q4-a': (('p-heat',), 'r2', 'States assumptions of the kinetic theory of gases.'),
+    'pc-2013-hl-q4-a-2': (('p-heat',), 'r2', 'Defines an ideal gas.'),
+    'pc-2013-hl-q4-a-3': (('p-heat',), 'r2', 'Compares real and ideal gas behaviour.'),
+    'pc-2013-hl-q4-a-4': (('p-heat',), 'r2', 'Demonstrates Brownian motion as evidence of molecular motion.'),
+    'pc-2013-hl-q4-b': (('p-heat',), 'r2', "Graphs the gas volume-temperature relationship in Charles's law."),
+    'pc-2013-hl-q4-b-2': (('p-heat',), 'r2', "Relates absolute zero to Charles's gas law."),
+    'pc-2013-hl-q4-c': (('p-heat',), 'r2', "Uses Charles's law to calculate gas temperature."),
+    'pc-2013-hl-q4-c-2': (('p-heat',), 'r2', 'Uses the ideal gas equation to calculate gas amount.'),
+    'pc-2013-hl-q4-c-3': (('p-heat',), 'r2', 'Calculates atmospheric pressure using the gas laws.'),
+    'pc-2013-hl-q5-c': (('p-current-electricity',), 'r2', 'Calculates electrical current from power and voltage.'),
+    'pc-2013-hl-q6-a': (('p-gravitation',), 'r3', 'Weight is the gravitational force on a mass.'),
+    'pc-2013-hl-q6-a-2': (('p-gravitation',), 'r3', 'The apple’s weight depends on gravitational acceleration.'),
+    'pc-2013-hl-q6-a-3': (('p-gravitation',), 'r2', 'Measures gravitational acceleration experimentally.'),
+    'pc-2013-hl-q6-a-4': (('p-gravitation',), 'r2', "States Newton's universal law of gravitation."),
+    'pc-2013-hl-q6-a-5': (('p-gravitation',), 'r2', 'Calculates gravitational attraction between the earth and an apple.'),
+    'pc-2013-hl-q7-a': (('c-atomic-theory',), 'r2', 'Identifies metal ions from characteristic atomic emission colours.'),
+    'pc-2013-hl-q7-b': (('c-atomic-theory',), 'r2', 'Defines relative atomic mass using isotopes or carbon-12.'),
+    'pc-2013-hl-q7-c': (('c-atomic-theory',), 'r2', 'Interprets electron quantum numbers.'),
+    'pc-2013-hl-q7-d': (('c-atomic-theory',), 'r2', 'Explains periodic ionisation-energy and atomic-radius trends.'),
+    'pc-2013-hl-q7-e': (('c-bonding-and-molecular-theory',), 'r2', 'Explains electrical conduction using metallic bonding.'),
+    'pc-2013-hl-q7-f': (('c-bonding-and-molecular-theory',), 'r2', 'Identifies molecular dipole moments from bonding and shape.'),
+    'pc-2013-hl-q7-g': (('c-chemical-equations',), 'r2', 'Calculates percentage composition from relative formula mass.'),
+    'pc-2013-hl-q7-h': (('c-bonding-and-molecular-theory',), 'r2', 'Defines valency in terms of bonding capacity.'),
+    'pc-2013-hl-q7-i-i': (('c-acids-and-bases',), 'r2', 'Identifies a conjugate acid by adding a proton.'),
+    'pc-2013-hl-q7-i-ii': (('c-acids-and-bases',), 'r2', 'Identifies a conjugate base by removing a proton.'),
+    'pc-2013-hl-q7-j': (('c-oxides',), 'r2', 'Identifies basic and amphoteric oxides.'),
+    'pc-2013-hl-q7-k': (('c-thermochemistry',), 'r2', 'Defines the molar heat of solution.'),
+    'pc-2013-hl-q7-l': (('c-organic-chemistry',), 'r2', 'Connects cooling water correctly to a distillation condenser.'),
+    'pc-2013-hl-q7-m': (('c-organic-chemistry',), 'r2', 'Defines an organic functional group.'),
+    'pc-2013-hl-q7-n': (('c-organic-chemistry',), 'r2', 'Explains photochemical initiation of methane chlorination.'),
+    'pc-2013-hl-q7-o': (('c-organic-chemistry',), 'r2', 'Draws the molecular structure of an ester.'),
+    'pc-2013-hl-q8-a': (('c-bonding-and-molecular-theory',), 'r2', 'Shows electron transfer forming an ionic compound.'),
+    'pc-2013-hl-q8-a-2': (('c-bonding-and-molecular-theory',), 'r2', "Describes sodium chloride's ionic lattice."),
+    'pc-2013-hl-q8-b': (('c-bonding-and-molecular-theory',), 'r2', 'Uses electronegativity difference to classify a bond.'),
+    'pc-2013-hl-q8-b-2': (('c-bonding-and-molecular-theory',), 'r2', 'Uses electron-pair repulsion to predict molecular shape.'),
+    'pc-2013-hl-q8-b-3': (('c-bonding-and-molecular-theory',), 'r2', 'States the bond angle of water.'),
+    'pc-2013-hl-q8-b-4': (('c-bonding-and-molecular-theory',), 'r2', 'Identifies intermolecular bonding in ice.'),
+    'pc-2013-hl-q8-b-5': (('c-bonding-and-molecular-theory',), 'r2', 'Explains hydrogen bonding between water molecules.'),
+    'pc-2013-hl-q8-c-i': (('c-bonding-and-molecular-theory',), 'r2', 'Explains ionic crystal solubility in polar water.'),
+    'pc-2013-hl-q8-c-ii': (('c-bonding-and-molecular-theory',), 'r3', 'Mobile ions explain conductivity of dissolved salt.'),
+    'pc-2013-hl-q8-d': (('c-bonding-and-molecular-theory',), 'r2', "Classifies diamond's covalent crystal structure."),
+    'pc-2013-hl-q8-d-2': (('c-bonding-and-molecular-theory',), 'r2', "Identifies particles occupying diamond's lattice points."),
+    'pc-2013-hl-q8-d-3': (('c-bonding-and-molecular-theory',), 'r2', "Relates diamond's hardness to its covalent network."),
+    'pc-2013-ol-q1-a': (('p-speed-displacement-velocity',), 'r2', 'Calculates distance from constant speed and time.'),
+    'pc-2013-ol-q1-b': (('p-force-mass-momentum',), 'r2', "Calculates force using Newton's second law."),
+    'pc-2013-ol-q1-c': (('p-gravitation',), 'r2', 'Identifies the universal gravitational constant.'),
+    'pc-2013-ol-q1-d': (('p-heat',), 'r2', "States Boyle's gas pressure-volume law."),
+    'pc-2013-ol-q1-e': (('p-refraction-and-lenses',), 'r2', 'Draws refraction through a converging lens.'),
+    'pc-2013-ol-q1-f': (('p-light-waves-and-particles',), 'r2', 'Identifies dispersion into component colours.'),
+    'pc-2013-ol-q1-g': (('p-light-waves-and-particles',), 'r2', 'Identifies the photoelectric effect.'),
+    'pc-2013-ol-q1-h': (('p-capacitor-and-capacitance',), 'r2', 'Identifies how to increase capacitance.'),
+    'pc-2013-ol-q1-i': (('p-current-electricity',), 'r3', 'Current in a coil produces magnetism.'),
+    'pc-2013-ol-q1-j': (('p-current-electricity',), 'r2', 'Calculates current from electrical power and voltage.'),
+    'pc-2013-ol-q1-k': (('p-current-electricity',), 'r2', 'Calculates electrical energy use in kilowatt-hours.'),
+    'pc-2013-ol-q1-l': (('p-current-electricity',), 'r3', 'A current in a magnetic field experiences force.'),
+    'pc-2013-ol-q1-m': (('p-capacitor-and-capacitance',), 'r2', 'Adds parallel capacitances.'),
+    'pc-2013-ol-q1-n': (('p-radioactivity',), 'r2', 'Identifies shielding for nuclear radiation.'),
+    'pc-2013-ol-q1-o': (('p-radioactivity',), 'r2', 'Describes nuclei combining in nuclear fusion.'),
+    'pc-2013-ol-q11-c': (('c-thermochemistry',), 'r2', 'Defines the heat of combustion.'),
+    'pc-2013-ol-q11-c-2': (('c-thermochemistry',), 'r2', 'Calculates heat release from molar combustion enthalpy.'),
+    'pc-2013-ol-q11-d': (('c-oxides',), 'r2', 'Describes a chemical test for carbon dioxide.'),
+    'pc-2013-ol-q12-a': (('c-organic-chemistry',), 'r2', "Describes ethanol's physical appearance."),
+    'pc-2013-ol-q12-a-2': (('c-the-elements',), 'r2', "Describes sodium's physical appearance."),
+    'pc-2013-ol-q12-a-i': (('c-chemical-equations',), 'r2', 'Converts ethanol mass into moles.'),
+    'pc-2013-ol-q12-a-ii': (('c-chemical-equations',), 'r2', 'Calculates sodium mass using reaction stoichiometry.'),
+    'pc-2013-ol-q12-a-iii': (('c-chemical-equations',), 'r2', "Calculates hydrogen yield from the reaction's mole ratio."),
+    'pc-2013-ol-q12-b': (('c-atomic-theory',), 'r2', 'Completes properties of the three subatomic particles.'),
+    'pc-2013-ol-q12-b-2': (('c-atomic-theory',), 'r2', 'Counts protons and neutrons from atomic and mass numbers.'),
+    'pc-2013-ol-q12-b-3': (('c-atomic-theory',), 'r2', "Writes fluorine's electron configuration."),
+    'pc-2013-ol-q12-c': (('c-electrochemistry-and-the-activity-series',), 'r2', 'Defines the electrochemical series.'),
+    'pc-2013-ol-q12-c-2': (('c-electrochemistry-and-the-activity-series',), 'r2', 'Compares metal reactivities with water.'),
+    'pc-2013-ol-q12-c-3': (('c-electrochemistry-and-the-activity-series',), 'r2', 'Identifies a metal below copper in the activity series.'),
+    'pc-2013-ol-q2-a-2': (('p-acceleration',), 'r2', 'Defines acceleration.'),
+    'pc-2013-ol-q2-a-i': (('p-acceleration',), 'r2', 'Calculates acceleration from velocity change and time.'),
+    'pc-2013-ol-q2-a-iii': (('p-acceleration',), 'r2', 'Calculates travel time under constant acceleration.'),
+    'pc-2013-ol-q2-b-4': (('p-force-mass-momentum',), 'r2', 'Shows the forces balancing on a stationary person.'),
+    'pc-2013-ol-q2-b-i': (('p-gravitation',), 'r3', 'Calculate gravitational force from the student’s mass.'),
+    'pc-2013-ol-q6-b': (('p-heat',), 'r2', 'States assumptions of the kinetic theory of gases.'),
+    'pc-2013-ol-q6-b-2': (('p-heat',), 'r2', 'Describes experimental demonstration of Brownian motion.'),
+    'pc-2013-ol-q6-b-3': (('p-heat',), 'r2', 'Interprets Brownian motion as evidence for molecular motion.'),
+    'pc-2013-ol-q6-c': (('p-light-waves-and-particles',), 'r2', 'Defines wavelength in a light-wave experiment.'),
+    'pc-2013-ol-q6-c-2': (('p-light-waves-and-particles',), 'r2', 'Identifies a monochromatic light source.'),
+    'pc-2013-ol-q6-c-3': (('p-light-waves-and-particles',), 'r2', 'Identifies measurements for determining wavelength by interference.'),
+    'pc-2013-ol-q6-c-4': (('p-light-waves-and-particles',), 'r2', 'Shows wave superposition producing interference.'),
+    'pc-2013-ol-q6-d': (('p-radioactivity',), 'r2', 'Defines radioactivity and half-life.'),
+    'pc-2013-ol-q6-d-2': (('p-radioactivity',), 'r2', 'States a property of alpha radiation.'),
+    'pc-2013-ol-q6-d-3': (('p-radioactivity',), 'r2', 'Calculates the fraction remaining after two half-lives.'),
+    'pc-2013-ol-q6-d-4': (('p-radioactivity',), 'r2', 'States precautions for handling radioactive sources.'),
+    'pc-2013-ol-q7-a': (('c-atomic-theory',), 'r2', 'States the maximum electron occupancy of an orbital.'),
+    'pc-2013-ol-q7-b': (('c-atomic-theory',), 'r2', 'Defines isotopes through proton and neutron numbers.'),
+    'pc-2013-ol-q7-c': (('c-bonding-and-molecular-theory',), 'r2', "Compares elements' electronegativities."),
+    'pc-2013-ol-q7-d': (('c-electrochemistry-and-the-activity-series',), 'r2', 'Identifies a low-reactivity metal occurring free in nature.'),
+    'pc-2013-ol-q7-e': (('c-bonding-and-molecular-theory',), 'r2', 'Identifies a molecule with a dipole moment.'),
+    'pc-2013-ol-q7-f': (('c-chemical-equations',), 'r2', "Converts elemental mass into atoms using Avogadro's constant."),
+    'pc-2013-ol-q7-g': (('c-chemical-equations',), 'r2', 'Calculates percentage composition from relative formula mass.'),
+    'pc-2013-ol-q7-i': (('c-acids-and-bases',), 'r2', 'Calculates the pH of hydrochloric acid.'),
+    'pc-2013-ol-q7-j': (('c-thermochemistry',), 'r2', 'Defines an endothermic reaction.'),
+    'pc-2013-ol-q7-k': (('c-thermochemistry',), 'r2', "States Hess's law."),
+    'pc-2013-ol-q7-l': (('c-chemical-equations',), 'r2', 'Completes and balances the magnesium carbonate-acid reaction.'),
+    'pc-2013-ol-q7-n': (('c-organic-chemistry',), 'r2', 'Identifies uses of ethanoic acid.'),
+    'pc-2013-ol-q7-o': (('c-organic-chemistry',), 'r2', "States benzene's molecular formula."),
+    'pc-2013-ol-q8-a': (('c-atomic-theory',), 'r2', 'Shows electron shells in a chlorine atom.'),
+    'pc-2013-ol-q8-a-3': (('c-bonding-and-molecular-theory',), 'r2', 'Shows electron sharing in a chlorine molecule.'),
+    'pc-2013-ol-q8-a-4': (('c-bonding-and-molecular-theory',), 'r2', 'States the shape of a diatomic molecule.'),
+    'pc-2013-ol-q8-a-5': (('c-bonding-and-molecular-theory',), 'r2', "Relates chlorine's gaseous state to weak intermolecular forces."),
+    'pc-2013-ol-q8-b': (('c-bonding-and-molecular-theory',), 'r3', 'Electron transfer forms ions.'),
+    'pc-2013-ol-q8-b-2': (('c-bonding-and-molecular-theory',), 'r3', 'Identify the cation in an ionic crystal.'),
+    'pc-2013-ol-q8-b-3': (('c-atomic-theory',), 'r3', 'Occupied electron shells explain the difference in ionic radii.'),
+    'pc-2013-ol-q8-b-4': (('c-bonding-and-molecular-theory',), 'r2', 'Identifies ionic bonding in sodium chloride.'),
+    'pc-2013-ol-q8-b-5': (('c-bonding-and-molecular-theory',), 'r2', 'States characteristic properties of ionic substances.'),
+    'pc-2013-ol-q9-a': (('c-oxidation-and-reduction',), 'r2', 'Defines oxidation and reduction by electron transfer.'),
+    'pc-2013-ol-q9-a-2': (('c-electrochemistry-and-the-activity-series',), 'r2', 'Selects suitable electrodes for water electrolysis.'),
+    'pc-2013-ol-q9-a-3': (('c-electrochemistry-and-the-activity-series',), 'r2', 'Identifies products of water electrolysis.'),
+    'pc-2013-ol-q9-a-4': (('c-the-elements',), 'r3', 'Gas tests distinguish elemental hydrogen from oxygen.'),
+}
+
+
 def write_filing():
-    """scripts/atlas-model/filings/physics-and-chemistry.json from the shipped deck: one heading per ask.
+    """scripts/atlas-model/filings/physics-and-chemistry.json from the shipped deck: headings for each own ask.
 
     The heading list is the Topic Atlas's own 28 exam-topic headings for this subject (data/examTopics/
     physics-and-chemistry.json, "P | Heat", "C | Acids and Bases"...), the list the Atlas already shows
@@ -2006,9 +2451,23 @@ def write_filing():
         deck = os.path.join(ROOT, 'components', 'MarkBank', 'cards', SUBJECT, f'{level}.ts')
         if os.path.exists(deck):
             shipped |= set(re.findall(r'\bid: "(pc-[^"]+)"', open(deck, encoding='utf-8').read()))
+    settled = FILING_SETTLED
+    card_ids = {c['id'] for c in cards}
+    for cid, (headings, how, reason) in settled.items():
+        if cid not in card_ids or cid not in shipped:
+            raise ValueError(f'Independent filing has no shipped card: {cid}')
+        if (how not in ('r2', 'r3') or not 1 <= len(headings) <= 2
+                or len(set(headings)) != len(headings)
+                or any(H + heading not in topics for heading in headings)
+                or not isinstance(reason, str) or not 1 <= len(reason.split()) <= 12):
+            raise ValueError(f'Invalid independent filing: {cid}')
     asks = {}
     for c in sorted((c for c in cards if c['id'] in shipped), key=lambda c: c['id']):
         node = c['topicId']
+        if c['id'] in settled:
+            headings, how, _reason = settled[c['id']]
+            asks[c['id']] = [[H + heading for heading in headings], how]
+            continue
         if c['id'] in FILING_READ:
             asks[c['id']] = [[H + FILING_READ[c['id']][0]], 'r1']
             continue

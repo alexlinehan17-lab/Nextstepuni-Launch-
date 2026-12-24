@@ -195,7 +195,7 @@ class AraScheme:
                     grid = bool(GRID.search(text))
                     marks = None
                     mm = MARKS.search(text)
-                    if mm and not grid:
+                    if mm and not grid and not self._is_english_note(text):
                         marks = int(mm.group(1))
                         text = MARKS.sub(' ', text).strip()
                     text = re.sub(r'\s+', ' ', text).strip(' .••·')
@@ -255,6 +255,8 @@ class AraScheme:
         for entry in entries:
             above = [q for y, q in labels if y <= entry['y'] + LABEL_GRACE_PT]
             if above and above[-1] >= current:
+                if above[-1] != current:
+                    pending[0] = None  # a previous question’s unlabelled total cannot price this one
                 current = above[-1]
             if not current:
                 continue
@@ -282,6 +284,8 @@ class AraScheme:
                         self.rows[-1].marks = entry['marks']
                     else:
                         pending[0] = entry['marks']
+                continue
+            if re.fullmatch(r'_+', text):  # a typed table rule, not an answer
                 continue
             if text.isdigit():           # a page number, not an answer
                 continue
@@ -345,6 +349,14 @@ class AraScheme:
             rows = [Row(r.question, r.arabic_letter, f'{w.text} {r.text}'.strip(),
                         w.marks if w.marks is not None else r.marks, w.page, w.y)
                     for w, r in zip(rows[0::2], rows[1::2])]
+        if (len(rows) == len(paper_letters) + 1 and len(rows) >= 2
+                and rows[-1].letter is None and rows[-1].marks is None
+                and rows[-1].text.startswith('(') and 'Accept' in rows[-1].text
+                and rows[-2].letter == paper_letters[-1]
+                and rows[-1].page == rows[-2].page):
+            r, tail = rows[-2:]
+            rows = rows[:-2] + [Row(r.question, r.arabic_letter,
+                                   f'{r.text} {tail.text}', r.marks, r.page, r.y)]
         if len(rows) != len(paper_letters):
             return []
         printed = [r.letter for r in rows]

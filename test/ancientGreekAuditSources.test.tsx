@@ -16,9 +16,9 @@ afterEach(cleanup);
 const find = (id: string) => HIGHER.find(card => card.id === id) as SecQuestionCard;
 
 describe('Ancient Greek own questions and separately priced answers', () => {
-  it('retains the old scansion identity and all original deck identities while adding only the separately priced metre task', () => {
-    expect(HIGHER).toHaveLength(370);
-    expect(ORDINARY).toHaveLength(35);
+  it('retains the old scansion identity and all original deck identities including the separately priced metre task', () => {
+    expect(HIGHER).toHaveLength(500);
+    expect(ORDINARY).toHaveLength(253);
     const scan = find(evidence.split.originalId);
     const metre = find(evidence.split.addedId);
     expect(scan.questionText).toBe('Scan the first line in the passage above. Mark the quantities');

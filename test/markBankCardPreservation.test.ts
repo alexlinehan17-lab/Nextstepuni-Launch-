@@ -1282,10 +1282,8 @@ const decks = [
    * before 2023 sets its Greek in SPIonic, a pre-Unicode font embedded with no
    * ToUnicode map, so a card ID here is also a claim that the polytonic Greek
    * on it is the Greek the SEC printed (agr_text.py, and the audit it runs).
-   * Its 383 cards cover 387 of the 758 asks its papers print; the 371 that are
-   * not carded are excluded with the documents' own evidence — eleven sittings
-   * for which the SEC published no scheme at all, and every translation ask,
-   * whose scheme prices the SOURCE by segment and never states an answer. */
+   * Keep the original 383 pins. The 21 question-only prototypes and one
+   * audit split are pinned separately, as are the final 348 cards. */
   ['ancient-greek:higher', AGREEK_HIGHER, 369, 'e42e8aed0c67f36ef470d5d75acae61736068cf28d40b6d190cd08a6a842fdc1'],
   ['ancient-greek:ordinary', AGREEK_ORDINARY, 14, 'd4d868a488b2671d8c104506674b32ef0aa33dc94a4e67974349a8b1b9132492'],
   /* Modern Greek is the second NON-CURRICULAR EU LANGUAGE in the bank and the
@@ -2921,11 +2919,32 @@ const lcvpAdditionIds = new Set<string>([...LCVP_OLDER_ADDED_IDS, ...LCVP_2014_A
  * unseen passages, carded with the translation panel, and the 21 asks of
  * Ancient Greek 2022 Ordinary, a paper the SEC published no marking scheme
  * for. Every card frozen before them keeps its id. */
-const treatmentAdditionIds = new Set([...LATIN_HIGHER, ...AGREEK_ORDINARY]
+const latinHigherAdditions = new Set([
+  'lat-2023-hl-a-q1', 'lat-2023-hl-a-q3-i', 'lat-2023-hl-b-q3-i', 'lat-2023-hl-q4-ii',
+  'lat-2023-hl-q4-iii', 'lat-2024-hl-a-q1', 'lat-2024-hl-a-q2-i', 'lat-2024-hl-a-q2-ii',
+  'lat-2024-hl-a-q3-i', 'lat-2024-hl-b-q2-i', 'lat-2024-hl-b-q2-ii', 'lat-2024-hl-b-q3-i',
+  'lat-2024-hl-q4-ii', 'lat-2024-hl-q4-iii', 'lat-2025-hl-a-q1', 'lat-2025-hl-a-q2-i',
+  'lat-2025-hl-a-q2-ii', 'lat-2025-hl-a-q3-i', 'lat-2025-hl-b-q2-i', 'lat-2025-hl-b-q2-ii',
+  'lat-2025-hl-b-q3-i', 'lat-2025-hl-q4-ii', 'lat-2025-hl-q4-iii', 'lat-2026-hl-a-q1',
+  'lat-2026-hl-a-q2-i', 'lat-2026-hl-a-q2-ii', 'lat-2026-hl-a-q3-i', 'lat-2026-hl-a-q3-iia',
+  'lat-2026-hl-a-q3-iib', 'lat-2026-hl-a-q3-iic', 'lat-2026-hl-a-q3-iid', 'lat-2026-hl-a-q3-iie',
+  'lat-2026-hl-b-q1-i', 'lat-2026-hl-b-q1-ii', 'lat-2026-hl-b-q1-iii', 'lat-2026-hl-b-q1-iv',
+  'lat-2026-hl-b-q1-ix', 'lat-2026-hl-b-q1-v', 'lat-2026-hl-b-q1-vi', 'lat-2026-hl-b-q1-vii',
+  'lat-2026-hl-b-q1-viii', 'lat-2026-hl-b-q1-x', 'lat-2026-hl-b-q1-xi', 'lat-2026-hl-b-q1-xii',
+  'lat-2026-hl-b-q2-i', 'lat-2026-hl-b-q2-ii', 'lat-2026-hl-b-q3-i', 'lat-2026-hl-b-q3-iia',
+  'lat-2026-hl-b-q3-iib', 'lat-2026-hl-b-q3-iic', 'lat-2026-hl-b-q3-iid', 'lat-2026-hl-b-q3-iie',
+  'lat-2026-hl-q4-ia', 'lat-2026-hl-q4-ib', 'lat-2026-hl-q4-ii', 'lat-2026-hl-q4-iii',
+  'lat-2026-hl-q5-i', 'lat-2026-hl-q5-ii', 'lat-2026-hl-q5-iii', 'lat-2026-hl-q5-iv',
+  'lat-2026-hl-q5-v', 'lat-2026-hl-q5-via-c',
+]);
+const treatmentAdditionIds = new Set([...LATIN_HIGHER.filter(card => card.year === 2023 && card.section === 'Q2'), ...AGREEK_ORDINARY.filter(card => card.year === 2022)]
   .filter(card => (card.kind === 'rubric' && card.rubric.system === 'translation')
     || ((card.kind === 'question' || card.kind === 'diagram') && card.noScheme === true))
   .map(card => card.id));
 // Original2022 scheme separately prices scansion6 and metre4; old IDs remain.
+const ancientGreekCompletionIds = new Set([
+  ...AGREEK_HIGHER.slice(370), ...AGREEK_ORDINARY.slice(35),
+].map(card => card.id));
 const ancientGreekAuditAdditionIds = new Set(['agr-2022-hl-b-q3-ii-g-metre']);
 // Keep the previous309 Higher and377 Ordinary identities frozen; pin all
 // independently reviewed additions separately. Authorized content repairs retain IDs.
@@ -2975,8 +2994,9 @@ const classicalReviewedAdditionIds = new Set([
 const frozenIds = (name: string, cards: readonly { id: string }[]) => {
   const ids = cards.map(card => card.id);
   if (name.startsWith('classical-studies:')) return ids.filter(id => !classicalReviewedAdditionIds.has(id));
-  if (name === 'ancient-greek:higher') return ids.filter(id => !ancientGreekAuditAdditionIds.has(id));
-  if (name === 'latin:higher' || name === 'ancient-greek:ordinary') return ids.filter(id => !treatmentAdditionIds.has(id));
+  if (name.startsWith('ancient-greek:')) return ids.filter(id =>
+    !ancientGreekAuditAdditionIds.has(id) && !treatmentAdditionIds.has(id) && !ancientGreekCompletionIds.has(id));
+  if (name === 'latin:higher') return ids.filter(id => !latinHigherAdditions.has(id) && !treatmentAdditionIds.has(id));
   if (name.startsWith('history:')) return ids.filter(id => !historyEssayIds.has(id));
   if (name === 'lcvp:common') return ids.filter(id => !lcvpAdditionIds.has(id));
   if (name.startsWith('russian:')) {
@@ -3090,8 +3110,8 @@ const italianAdditions = {
   ordinary: [ITALIAN_ORDINARY, 858, '4a2020f09110a27759f86c3ed29234e369a879fb0411a57ff67bd7f98dfd46ea'],
 } as const;
 const arabicAdditions = {
-  higher: [ARABIC_HIGHER, 233, 'df0dc91965f8bad2691acad3f0f8bc92a4ff80a673c2c73503417c00e1d5fa6d'],
-  ordinary: [ARABIC_ORDINARY, 199, 'b05ffbcce870f32e2706d406fc332edfb12f569de3655b3d7af62b4e2c220e27'],
+  higher: [ARABIC_HIGHER, 267, '8c4bd29e2ce8f5cbfd985ea8f33074ba0674f30c4687744fda69a3f4bbce6844'],
+  ordinary: [ARABIC_ORDINARY, 233, '4424653afa094102c3032a520288f2d47456aa7f0b7ebe14fba3054d252be29a'],
 } as const;
 const dcgAdditions = {
   higher: [DCG_HIGHER, 460, 'f3f80dccc2dbf842c64db715d43b83169290d4cb7315d9eb2087ad8b29c0a4c1'],
@@ -3756,7 +3776,14 @@ describe('Mark Bank card preservation', () => {
       .toBe(true);
   });
 
+  it('pins the Ancient Greek cards for the remaining 350 printed parts', () => {
+    expect(ancientGreekCompletionIds.size).toBe(348);
+    expect(idHash([...ancientGreekCompletionIds])).toBe('41391fa2086672a83d7594886e16c0453968fb8901e488ad5d9b0e48bf32338b');
+  });
+
   it('pins the review pack 1 prototypes beside the frozen set', () => {
+    expect(LATIN_HIGHER.filter(card => latinHigherAdditions.has(card.id)).map(card => card.id).sort())
+      .toEqual([...latinHigherAdditions].sort());
     expect([...treatmentAdditionIds].sort()).toEqual([
       'agr-2022-ol-a-q1', 'agr-2022-ol-b-q1', 'agr-2022-ol-c-q1', 'agr-2022-ol-d-q1', 'agr-2022-ol-q2-i',
       'agr-2022-ol-q2-ii-a', 'agr-2022-ol-q2-ii-b', 'agr-2022-ol-q2-ii-c', 'agr-2022-ol-q2-ii-d', 'agr-2022-ol-q2-ii-e',
@@ -3945,8 +3972,9 @@ describe('Mark Bank card preservation', () => {
         : name.startsWith('technology:') ? cards.filter(card => isTechnologyAdded(card.id)).length
         : name.startsWith('engineering:') ? cards.filter(card => engineeringAdditionIds.has(card.id)).length
         : name.startsWith('dcg:') ? cards.filter(card => isDcgAdded(card.id)).length
-        : name === 'ancient-greek:higher' ? cards.filter(card => ancientGreekAuditAdditionIds.has(card.id)).length
-        : name === 'latin:higher' || name === 'ancient-greek:ordinary' ? cards.filter(card => treatmentAdditionIds.has(card.id)).length
+        : name.startsWith('ancient-greek:') ? cards.filter(card =>
+          ancientGreekAuditAdditionIds.has(card.id) || treatmentAdditionIds.has(card.id) || ancientGreekCompletionIds.has(card.id)).length
+        : name === 'latin:higher' ? cards.filter(card => latinHigherAdditions.has(card.id) || treatmentAdditionIds.has(card.id)).length
         : name.startsWith('italian:') ? cards.filter(card => isItalianAdded(card.id)).length
         : name.startsWith('arabic:') ? cards.filter(card => isArabicAdded(card.id)).length
         // The small languages (Claude queue 5): sl_additions.json, on top of each frozen deck.
@@ -3996,7 +4024,7 @@ describe('Mark Bank card preservation', () => {
         + physicsAdditionIds.size - physicsAliasIds.length + homeEconomicsAdditionIds.size - homeEconomicsAliasIds.length
         + japaneseAdditionIds.size - japaneseAliasIds.length + lcvpAdditionIds.size
         // Review pack 1 prototypes: Latin 4 + Ancient Greek 21.
-        + treatmentAdditionIds.size + ancientGreekAuditAdditionIds.size
+        + treatmentAdditionIds.size + ancientGreekAuditAdditionIds.size + ancientGreekCompletionIds.size + latinHigherAdditions.size
         // Italian (classics-italian lane): every card on top of the frozen 350.
         + italianAddedCount
         // Arabic (Arabic lane): every card on top of the frozen 250.

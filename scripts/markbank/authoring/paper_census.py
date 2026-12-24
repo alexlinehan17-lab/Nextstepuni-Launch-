@@ -527,6 +527,10 @@ JUNIOR_SUBJECTS = {
     # One paper per level (T2): Roinn A listening, Roinn B reading and
     # writing, read by the Irish lane's own walker (census_jc_irish).
     'jc-irish': {'mode': 'merged', 'walker': 'jci'},
+    # Irish T1 (code 083, the paper for L1 schools): the same layout as T2,
+    # read by its own copy of the reader (jc_irish_t1_paper.py) so the T2
+    # reader stays as it is.
+    'jc-irish-t1': {'mode': 'merged', 'walker': 'ji1'},
     # One Common Level paper, Questions 1-8 numbered straight through; its own
     # reader (jc_history_paper.py) because the merged walker misses a head set
     # with a non-breaking space ("Question\u00a02", 2026 page 7).
@@ -570,6 +574,10 @@ JUNIOR_SUBJECTS = {
     # Section B Questions 16-18 with (a)-(c) and (i)-(iv), numbered straight
     # through; the merged walker reads every part (2026: 42 printed parts).
     'jc-business-studies': {'mode': 'merged'},
+    # One Common Level paper in Sections A-D, Questions 1-28 numbered straight
+    # through (Section A Questions 1-6; the student answers one of B 7-12,
+    # C 13-20 Latin, D 21-28 Ancient Greek), with lettered parts and romans.
+    'jc-classics': {'mode': 'merged', 'walker': 'jcl'},
     # One Common Level paper: Section A listening, B reading, C writing,
     # Questions 1-18 numbered straight through; read by the Spanish lane's own
     # walker (census_jc_spanish), which skips white text the page does not
@@ -585,6 +593,9 @@ JUNIOR_SUBJECTS = {
     # One Common Level paper in Sections A, B and C, Questions 1-15 numbered
     # straight through, with lettered parts (2026 Q6(a) has romans).
     'jc-religious-education': {'mode': 'merged'},
+    # One Common Level paper in Sections A, B and C, Questions 1-15 numbered
+    # straight through, with lettered parts.
+    'jc-jewish-studies': {'mode': 'merged'},
     # One Common Level paper, Questions 1-4 all answered; its own reader
     # (jc_wood_technology_paper.py).
     'jc-wood-technology': {'mode': 'merged', 'walker': 'jcwt'},
@@ -1043,6 +1054,10 @@ SHORT_ASKS = {
     # lead-in "Answer the following questions on the survey in French." (p19); the field is the whole of the ask.
     ('jc-french', 2026, 'cl', 'Q16(a)'): ('Nom :', 'p19: the survey field "Nom :" under Q16\'s lead-in "Answer the '
                                                   'following questions on the survey in French."'),
+    # Junior Cycle Classics 2026 Q21(b)(i): the paper prints the philosopher's name alone ("Θαλης") beside its numeral,
+    # under Q21(b)'s lead-in "Transliterate into English the following names of Ancient Greek philosophers." (p37).
+    ('jc-classics', 2026, 'cl', 'Q21(b)(i)'): ('Θαλης', 'p37: the name "Θαλης" under Q21(b)\'s lead-in "Transliterate '
+                                                       'into English the following names of Ancient Greek philosophers."'),
     # Junior Cycle French 2025: Q16(a) is the form's field "Âge :" beside an answer box, under "Fill in the
     # following form in French." (p19). Listening Q2(a)-(d) are the names in the first column of a tick table
     # ("Tick the correct box to identify their favourite pastime", p4); Q7(d) prints its (i) and (ii) inside the
@@ -3629,7 +3644,7 @@ def agr_flags(P, S):
         # is what keeps its asks from looking like a reader failure.
         flags.append({'type': 'no-scheme', 'where': f'{P.year} {P.level}',
                       'detail': 'the SEC published no marking scheme for this '
-                                'sitting; every ask on it is excluded'})
+                                'sitting; use question-only cards'})
         return flags
     entries = S.entries()
     paper_keys = {a.key for a in asks}
@@ -4427,6 +4442,26 @@ def census_jc_english(subject, year, level):
     return set(texts), texts, [paper_path(year, full)], total
 
 
+def census_jc_irish_t1(subject, year, level):
+    """Junior Cycle Irish T1: the T1 lane's reader, jc_irish_t1_paper.py.
+
+    Keyed as T2 is, (n, letter or None, None), Roinn A listening (Questions
+    1-3) included: those parts stay open until their recordings are hosted.
+    Checked by eye against both 2026 papers: Higher 31 asks, Ordinary 33. The
+    checksum is the sum of the question totals the paper prints (270 at both
+    levels in 2026).
+    """
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from jc_irish_t1_paper import paper_path, summary           # noqa: E402
+    full = {'hl': 'higher', 'ol': 'ordinary'}[level]
+    s = summary(year, full)
+    texts = {(leaf['q'], leaf['label'], None): leaf['text'] for leaf in s['leaves']}
+    if len(texts) != len(s['leaves']):
+        raise AssertionError(f'jc-irish-t1 {year} {level}: two printed asks share one key')
+    total = sum(q['marks'] or 0 for q in s['questions'])
+    return set(texts), texts, [paper_path(year, full)], total
+
+
 def census_jc_irish(subject, year, level):
     """Junior Cycle Irish (T2): the Irish lane's reader, jc_irish_paper.py.
 
@@ -4564,6 +4599,25 @@ def census_jc_home_economics(subject, year, level):
     texts = {key(leaf): leaf['text'] for leaf in s['leaves']}
     if len(texts) != len(s['leaves']):
         raise AssertionError(f'jc-home-economics {year}: two printed asks share one key')
+    return set(texts), texts, [paper_path(year)], s['total']
+
+
+def census_jc_classics(subject, year, level):
+    """Junior Cycle Classics: the lane's reader, jc_classics_paper.py.
+
+    One Common Level paper a sitting in four sections, Questions 1-28 numbered
+    straight through. The reader keys each printed ask by its question, part
+    letter and numeral, (n, letter, roman) -- 2026: 28 questions, 104 parts,
+    checked by eye against the paper. Every section's asks are counted, the
+    three a candidate chooses between included, and the checksum is the total
+    the paper prints for one candidate (360 in 2026).
+    """
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from jc_classics_paper import paper_path, summary, key   # noqa: E402
+    s = summary(year)
+    texts = {key(leaf): leaf['text'] for leaf in s['leaves']}
+    if len(texts) != len(s['leaves']):
+        raise AssertionError(f'jc-classics {year}: two printed asks share one key')
     return set(texts), texts, [paper_path(year)], s['total']
 
 
@@ -5271,6 +5325,9 @@ def _census_subject(subject):
                 elif cfg.get('walker') == 'jci':
                     parts, texts, files, jce_total = census_jc_irish(
                         subject, year, level)
+                elif cfg.get('walker') == 'ji1':
+                    parts, texts, files, jce_total = census_jc_irish_t1(
+                        subject, year, level)
                 elif cfg.get('walker') == 'jceng':
                     parts, texts, files, jce_total = census_jc_engineering(
                         subject, year, level)
@@ -5303,6 +5360,9 @@ def _census_subject(subject):
                         subject, year, level)
                 elif cfg.get('walker') == 'jmu':
                     parts, texts, files, jce_total = census_jc_music(
+                        subject, year, level)
+                elif cfg.get('walker') == 'jcl':
+                    parts, texts, files, jce_total = census_jc_classics(
                         subject, year, level)
                 elif cfg.get('walker') == 'jcwt':
                     parts, texts, files, jce_total = census_jc_wood_technology(
@@ -5508,7 +5568,7 @@ def _census_subject(subject):
             elif cfg.get('walker') == 're':
                 total = re_cover_marks(files[0])
                 marks = {(None, 0): total} if total else {}
-            elif cfg.get('walker') in ('jce', 'jci', 'jch', 'jfr', 'jhe', 'jge', 'jes', 'jit', 'jcg', 'jcgr', 'jmu', 'jcwt'):
+            elif cfg.get('walker') in ('jce', 'jci', 'ji1', 'jch', 'jfr', 'jhe', 'jge', 'jes', 'jit', 'jcg', 'jcgr', 'jmu', 'jcl', 'jcwt'):
                 marks = {(None, 0): jce_total}
             elif subject == 'physics' and year == 2022:
                 # Both official 2022 papers print Section B as 224 marks and

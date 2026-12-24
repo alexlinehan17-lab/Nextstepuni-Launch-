@@ -1,0 +1,4093 @@
+{
+ "year": 2026,
+ "reviewedAt": "2026-12-23",
+ "rubric": {
+  "A": [
+   "All candidates must answer Section A: Myth and Daily Life.",
+   "Attempt all questions"
+  ],
+  "B": [
+   "This examination paper will be graded based on a total of 360 marks awarded from two sections:",
+   "180 marks from Section A",
+   "and",
+   "180 marks from one other section (B, C, or D).",
+   "Section B: The World of Achilles, Rome – Classical Studies",
+   "Attempt all questions"
+  ],
+  "C": [
+   "This examination paper will be graded based on a total of 360 marks awarded from two sections:",
+   "180 marks from Section A",
+   "and",
+   "180 marks from one other section (B, C, or D).",
+   "Section C*: Latin – Classical Language",
+   "Attempt all questions",
+   "* In Section C, the vocabulary glossaries use the following abbreviations:",
+   "m. = masculine f. = feminine n. = neuter pl. = plural"
+  ],
+  "D": [
+   "This examination paper will be graded based on a total of 360 marks awarded from two sections:",
+   "180 marks from Section A",
+   "and",
+   "180 marks from one other section (B, C, or D).",
+   "Section D: Ancient Greek – Classical Language",
+   "Attempt all questions"
+  ]
+ },
+ "questions": {
+  "1": {
+   "schemeTotal": 30,
+   "intro": [
+    "Answer the following questions about the symbols of ancient Greek/ Roman gods and goddesses."
+   ],
+   "sources": {
+    "symbols": {
+     "kind": "source-illustration",
+     "label": "Symbols 1–6",
+     "title": "The symbols of six gods and goddesses",
+     "p": 4,
+     "box": [
+      55,
+      154,
+      496,
+      447
+     ]
+    },
+    "table": {
+     "kind": "source-table",
+     "label": "Table",
+     "title": "Image number, Greek name, Roman name",
+     "p": 4,
+     "box": [
+      54,
+      504,
+      516,
+      733
+     ],
+     "inline": true
+    }
+   }
+  },
+  "2": {
+   "schemeTotal": 30,
+   "intro": [
+    "Read this passage about Penelope, a character in the Odyssey, and answer the questions below."
+   ],
+   "sources": {
+    "passage": {
+     "kind": "source-text",
+     "label": "Passage",
+     "title": "Penelope",
+     "p": 6,
+     "box": [
+      53,
+      101,
+      540,
+      396
+     ]
+    },
+    "tf": {
+     "kind": "source-illustration",
+     "label": "Statements",
+     "title": "Statements: the table printed with Question 2(a)",
+     "p": 6,
+     "box": [
+      82,
+      602,
+      512,
+      731
+     ],
+     "inline": true
+    }
+   }
+  },
+  "3": {
+   "schemeTotal": 30,
+   "intro": [
+    "Study these five images of married couples from Greek and Roman mythology."
+   ],
+   "sources": {
+    "couples": {
+     "kind": "source-illustration",
+     "label": "Images A–E",
+     "title": "Five married couples from Greek and Roman mythology",
+     "p": 8,
+     "box": [
+      60,
+      91,
+      532,
+      495
+     ]
+    }
+   }
+  },
+  "4": {
+   "schemeTotal": 30,
+   "intro": [
+    "Answer the following questions about public entertainment."
+   ],
+   "sources": {
+    "texts": {
+     "kind": "source-text",
+     "label": "Texts A and B",
+     "title": "Female gladiators",
+     "p": 10,
+     "box": [
+      54,
+      97,
+      520,
+      228
+     ]
+    }
+   }
+  },
+  "5": {
+   "schemeTotal": 30,
+   "intro": [
+    "Answer the questions below about the Roman artefacts shown in Images A–F."
+   ],
+   "sources": {
+    "artefacts": {
+     "kind": "source-illustration",
+     "label": "Images A–F",
+     "title": "Six Roman artefacts",
+     "boxes": [
+      [
+       12,
+       [
+        54,
+        100,
+        542,
+        746
+       ]
+      ],
+      [
+       13,
+       [
+        55,
+        69,
+        539,
+        410
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  "6": {
+   "schemeTotal": 30,
+   "intro": [
+    "Answer the following questions about daily life."
+   ],
+   "sources": {
+    "text": {
+     "kind": "source-text",
+     "label": "Text A",
+     "title": "Life in the ancient Greek countryside",
+     "p": 15,
+     "box": [
+      54,
+      96,
+      540,
+      261
+     ]
+    },
+    "lists": {
+     "kind": "source-table",
+     "label": "List A and List B",
+     "title": "The Roman home and the Greek home",
+     "p": 16,
+     "box": [
+      91,
+      90,
+      504,
+      210
+     ],
+     "inline": true
+    }
+   }
+  },
+  "7": {
+   "schemeTotal": 30,
+   "intro": [],
+   "sources": {
+    "table": {
+     "kind": "source-illustration",
+     "label": "Table",
+     "title": "Name of character, Greek, Trojan: the table printed with Question 7(a)",
+     "p": 18,
+     "box": [
+      160,
+      180,
+      436,
+      556
+     ],
+     "inline": true
+    }
+   }
+  },
+  "8": {
+   "schemeTotal": 30,
+   "intro": [
+    "Read Text A, which is similar to the story of the Iliad, and answer the following questions.",
+    "Text A is based on the Táin, an Irish epic poem which tells the story of the Irish hero Cú Chulainn."
+   ],
+   "sources": {
+    "texta": {
+     "kind": "source-text",
+     "label": "Text A",
+     "title": "The Táin, with pictures of Cú Chulainn and Achilles",
+     "p": 20,
+     "box": [
+      54,
+      112,
+      541,
+      535
+     ]
+    }
+   }
+  },
+  "9": {
+   "schemeTotal": 30,
+   "intro": [
+    "Study these sculptures of gods and goddesses who are in the Iliad."
+   ],
+   "sources": {
+    "gods": {
+     "kind": "source-illustration",
+     "label": "Images A–E",
+     "title": "Sculptures of gods and goddesses who are in the Iliad",
+     "p": 22,
+     "box": [
+      53,
+      95,
+      510,
+      546
+     ]
+    },
+    "table": {
+     "kind": "source-table",
+     "label": "Table",
+     "title": "The descriptions printed with Question 9(a), with its example",
+     "p": 22,
+     "box": [
+      54,
+      585,
+      541,
+      719
+     ],
+     "inline": true
+    }
+   }
+  },
+  "10": {
+   "schemeTotal": 30,
+   "intro": [
+    "Answer the following questions about classical architecture in Ireland."
+   ],
+   "sources": {
+    "courts": {
+     "kind": "source-illustration",
+     "label": "Image A",
+     "title": "Image A: The Four Courts in Dublin",
+     "p": 24,
+     "box": [
+      82,
+      96,
+      513,
+      372
+     ]
+    }
+   }
+  },
+  "11": {
+   "schemeTotal": 30,
+   "intro": [],
+   "sources": {}
+  },
+  "12": {
+   "schemeTotal": 30,
+   "intro": [
+    "Imagine that you are giving a guided tour of your favourite ancient Roman building, structure or site, and answer the following questions."
+   ],
+   "sources": {}
+  },
+  "13": {
+   "schemeTotal": 20,
+   "intro": [],
+   "sources": {
+    "grid": {
+     "kind": "source-table",
+     "label": "Table",
+     "title": "The six Latin legal terms and the table of English translations, with its example",
+     "p": 28,
+     "box": [
+      82,
+      166,
+      450,
+      500
+     ],
+     "inline": true
+    },
+    "terms": {
+     "kind": "source-text",
+     "label": "Question 13(a)",
+     "title": "The six Latin legal terms printed in part (a)",
+     "p": 28,
+     "box": [
+      82,
+      166,
+      260,
+      270
+     ]
+    }
+   }
+  },
+  "14": {
+   "schemeTotal": 20,
+   "intro": [],
+   "sources": {
+    "sets": {
+     "kind": "source-table",
+     "label": "Word sets",
+     "title": "The three sets of English words, with the first one completed as an example",
+     "p": 29,
+     "box": [
+      82,
+      112,
+      542,
+      277
+     ],
+     "inline": true
+    },
+    "seta": {
+     "kind": "source-table",
+     "label": "Question 14(a)",
+     "title": "The three sets of English words printed in part (a), with its example",
+     "p": 29,
+     "box": [
+      82,
+      112,
+      542,
+      277
+     ]
+    }
+   }
+  },
+  "15": {
+   "schemeTotal": 20,
+   "intro": [],
+   "sources": {
+    "images": {
+     "kind": "source-illustration",
+     "label": "Images 1–4",
+     "title": "Images from the myth of Romulus and Remus",
+     "p": 30,
+     "box": [
+      88,
+      133,
+      495,
+      495
+     ]
+    },
+    "table": {
+     "kind": "source-table",
+     "label": "Descriptions",
+     "title": "The four descriptions printed with Question 15",
+     "p": 30,
+     "box": [
+      53,
+      518,
+      537,
+      671
+     ],
+     "inline": true
+    }
+   }
+  },
+  "16": {
+   "schemeTotal": 6,
+   "intro": [],
+   "sources": {
+    "texta": {
+     "kind": "source-text",
+     "label": "Text A",
+     "title": "Text A, adapted from Cicero’s book On Divination, with its glossary",
+     "p": 31,
+     "box": [
+      54,
+      123,
+      537,
+      296
+     ]
+    },
+    "tf": {
+     "kind": "source-illustration",
+     "label": "Statements",
+     "title": "The statements about Text A, with their True and False boxes",
+     "p": 31,
+     "box": [
+      54,
+      308,
+      492,
+      476
+     ],
+     "inline": true
+    }
+   }
+  },
+  "17": {
+   "schemeTotal": 15,
+   "intro": [
+    "The following sentences are about the Vestal Virgins."
+   ],
+   "sources": {
+    "sentences": {
+     "kind": "source-text",
+     "label": "Sentences",
+     "title": "The five sentences of Question 17, with the words to translate in bold",
+     "boxes": [
+      [
+       32,
+       [
+        54,
+        121,
+        540,
+        139
+       ]
+      ],
+      [
+       32,
+       [
+        54,
+        199,
+        540,
+        217
+       ]
+      ],
+      [
+       32,
+       [
+        54,
+        278,
+        540,
+        296
+       ]
+      ],
+      [
+       32,
+       [
+        54,
+        356,
+        540,
+        374
+       ]
+      ],
+      [
+       32,
+       [
+        54,
+        434,
+        540,
+        452
+       ]
+      ]
+     ],
+     "inline": true
+    }
+   }
+  },
+  "18": {
+   "schemeTotal": 12,
+   "intro": [
+    "The following sentences are based on Livy’s History of Rome."
+   ],
+   "sources": {
+    "sentences": {
+     "kind": "source-text",
+     "label": "Example and sentences",
+     "title": "The example and the four sentences of Question 18, with the word to change in bold",
+     "boxes": [
+      [
+       33,
+       [
+        81,
+        129,
+        496,
+        211
+       ]
+      ],
+      [
+       33,
+       [
+        54,
+        222,
+        540,
+        240
+       ]
+      ],
+      [
+       33,
+       [
+        54,
+        294,
+        540,
+        312
+       ]
+      ],
+      [
+       33,
+       [
+        54,
+        371,
+        540,
+        389
+       ]
+      ],
+      [
+       33,
+       [
+        54,
+        448,
+        540,
+        466
+       ]
+      ]
+     ],
+     "inline": true
+    }
+   }
+  },
+  "19": {
+   "schemeTotal": 45,
+   "intro": [
+    "Read the following passage and answer the questions below in English. The passage tells the story of Aeneas’ escape from Troy. The underlined words are listed alphabetically in the glossary below."
+   ],
+   "sources": {
+    "passage": {
+     "kind": "source-text",
+     "label": "Passage",
+     "title": "The passage about Aeneas’ escape from Troy, with its glossary",
+     "p": 34,
+     "box": [
+      53,
+      116,
+      542,
+      570
+     ]
+    }
+   }
+  },
+  "20": {
+   "schemeTotal": 42,
+   "intro": [],
+   "sources": {
+    "passage": {
+     "kind": "source-text",
+     "label": "Passage",
+     "title": "The passage to translate, with its glossary",
+     "boxes": [
+      [
+       36,
+       [
+        53,
+        134,
+        542,
+        212
+       ]
+      ],
+      [
+       36,
+       [
+        52,
+        237,
+        283,
+        373
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  "21": {
+   "schemeTotal": 20,
+   "intro": [],
+   "sources": {
+    "grid": {
+     "kind": "source-table",
+     "label": "Phrases and table",
+     "title": "The six Ancient Greek phrases and the table of English translations, with its example",
+     "boxes": [
+      [
+       37,
+       [
+        80,
+        166,
+        275,
+        336
+       ]
+      ],
+      [
+       37,
+       [
+        54,
+        358,
+        530,
+        582
+       ]
+      ]
+     ],
+     "inline": true
+    },
+    "names": {
+     "kind": "source-text",
+     "label": "Names",
+     "title": "The three names of Ancient Greek philosophers printed in part (b)",
+     "p": 37,
+     "box": [
+      82,
+      622,
+      196,
+      738
+     ],
+     "inline": true
+    }
+   }
+  },
+  "22": {
+   "schemeTotal": 20,
+   "intro": [],
+   "sources": {
+    "sets": {
+     "kind": "source-table",
+     "label": "Word sets",
+     "title": "The three sets of English words, with the first one completed as an example",
+     "p": 38,
+     "box": [
+      82,
+      110,
+      500,
+      280
+     ],
+     "inline": true
+    },
+    "seta": {
+     "kind": "source-table",
+     "label": "Question 22(a)",
+     "title": "The three sets of English words printed in part (a), with its example",
+     "p": 38,
+     "box": [
+      82,
+      110,
+      500,
+      280
+     ]
+    }
+   }
+  },
+  "23": {
+   "schemeTotal": 20,
+   "intro": [],
+   "sources": {
+    "images": {
+     "kind": "source-illustration",
+     "label": "Images 1–4",
+     "title": "Images from Homer’s Odyssey",
+     "p": 39,
+     "box": [
+      65,
+      120,
+      510,
+      462
+     ]
+    },
+    "table": {
+     "kind": "source-table",
+     "label": "Descriptions",
+     "title": "The four descriptions printed with Question 23",
+     "p": 39,
+     "box": [
+      54,
+      470,
+      542,
+      616
+     ],
+     "inline": true
+    }
+   }
+  },
+  "24": {
+   "schemeTotal": 6,
+   "intro": [],
+   "sources": {
+    "texts": {
+     "kind": "source-text",
+     "label": "Text A and Text B",
+     "title": "Text A and Text B, the first lines of Homer’s Iliad and Odyssey, with their glossary",
+     "p": 40,
+     "box": [
+      54,
+      120,
+      541,
+      328
+     ]
+    },
+    "tf": {
+     "kind": "source-illustration",
+     "label": "Statements",
+     "title": "The statements about Text A and Text B, with their True and False boxes",
+     "p": 40,
+     "box": [
+      54,
+      330,
+      484,
+      462
+     ],
+     "inline": true
+    }
+   }
+  },
+  "25": {
+   "schemeTotal": 18,
+   "intro": [
+    "The following sentences are about Agamemnon, the leader of the Greeks in Homer’s Iliad."
+   ],
+   "sources": {
+    "sentences": {
+     "kind": "source-text",
+     "label": "Sentences",
+     "title": "The five sentences of Question 25, with the words to translate in bold",
+     "boxes": [
+      [
+       41,
+       [
+        54,
+        139,
+        540,
+        161
+       ]
+      ],
+      [
+       41,
+       [
+        54,
+        217,
+        540,
+        239
+       ]
+      ],
+      [
+       41,
+       [
+        54,
+        296,
+        540,
+        318
+       ]
+      ],
+      [
+       41,
+       [
+        54,
+        374,
+        540,
+        396
+       ]
+      ],
+      [
+       41,
+       [
+        54,
+        452,
+        540,
+        474
+       ]
+      ]
+     ],
+     "inline": true
+    }
+   }
+  },
+  "26": {
+   "schemeTotal": 12,
+   "intro": [],
+   "sources": {
+    "sentences": {
+     "kind": "source-text",
+     "label": "Example and sentences",
+     "title": "The example and the four sentences of Question 26, with the word to change in bold",
+     "boxes": [
+      [
+       42,
+       [
+        81,
+        350,
+        537,
+        432
+       ]
+      ],
+      [
+       42,
+       [
+        54,
+        452,
+        540,
+        473
+       ]
+      ],
+      [
+       42,
+       [
+        54,
+        524,
+        540,
+        545
+       ]
+      ],
+      [
+       42,
+       [
+        54,
+        601,
+        540,
+        622
+       ]
+      ],
+      [
+       42,
+       [
+        54,
+        678,
+        540,
+        699
+       ]
+      ]
+     ],
+     "inline": true
+    }
+   }
+  },
+  "27": {
+   "schemeTotal": 40,
+   "intro": [],
+   "sources": {
+    "passage": {
+     "kind": "source-text",
+     "label": "Passage",
+     "title": "The passage about the trial of Socrates, with its glossary",
+     "boxes": [
+      [
+       43,
+       [
+        53,
+        116,
+        542,
+        228
+       ]
+      ],
+      [
+       43,
+       [
+        66,
+        250,
+        284,
+        325
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  "28": {
+   "schemeTotal": 44,
+   "intro": [
+    "Read this passage and answer the questions below in English. This passage is about the contest between Athena and Poseidon. The underlined words are listed alphabetically in the glossary below."
+   ],
+   "sources": {
+    "passage": {
+     "kind": "source-text",
+     "label": "Passage",
+     "title": "The passage about the contest between Athena and Poseidon, with its glossary",
+     "p": 44,
+     "box": [
+      53,
+      130,
+      542,
+      572
+     ]
+    }
+   }
+  }
+ },
+ "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "symbols",
+    "table"
+   ],
+   "schemePages": [
+    4
+   ],
+   "topic": "jc-classics-4-2",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "2. — Poseidon, Neptune",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "contextNote": [
+      "15 marks: 3 marks each god/goddess (2+1)"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "3. — Aphrodite, Venus",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "4. — Demeter, Ceres",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "5. — Dionysus, Bacchus",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "6. — Apollo, Apollo; or Artemis, Diana; or Eros, Cupid.",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "symbols"
+   ],
+   "schemePages": [
+    4
+   ],
+   "topic": "jc-classics-4-2",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "good explanation",
+     "marks": 6,
+     "slide": [
+      3,
+      3
+     ],
+     "steps": [
+      0,
+      1,
+      3
+     ],
+     "partLabel": "Explanation",
+     "contextNote": [
+      "6 marks: 3 marks each explanation",
+      "3 marks: good explanation",
+      "1 mark: valid point, no explanation"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "symbols"
+   ],
+   "schemePages": [
+    4
+   ],
+   "topic": "jc-classics-4-2",
+   "also": [
+    "jc-classics-5-6"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "good understanding, detailed information",
+     "marks": 9,
+     "steps": [
+      0,
+      3,
+      6,
+      9
+     ],
+     "contextNote": [
+      "9 marks: good understanding, detailed information",
+      "6 marks: some understanding, mostly general information",
+      "3 marks: very basic statement"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a-i",
+    "a-ii",
+    "a-iii",
+    "a-iv",
+    "a-v"
+   ],
+   "sources": [
+    "passage",
+    "tf"
+   ],
+   "schemePages": [
+    4
+   ],
+   "topic": "jc-classics-4-8",
+   "text": [
+    "(a) Read the following statements about the passage. Put a tick (✓) in the box to indicate whether each statement is true or false."
+   ],
+   "matching": [
+    "(i) true",
+    "(ii) false",
+    "(iii) true",
+    "(iv) false",
+    "(v) false"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Penelope was the queen of Ithaca. — True",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "Penelope wove a funeral shroud for Odysseus’ brother. — False",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "Odysseus came home disguised as a beggar. — True",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "All suitors strung the bow, but only one shot the arrow. — False",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "Penelope remarried in Odysseus’ absence. — False",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    4
+   ],
+   "topic": "jc-classics-4-8",
+   "also": [
+    "jc-classics-4-7"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "very good discussion, developed points, supported by specific evidence in the story",
+     "marks": 14,
+     "steps": [
+      0,
+      3,
+      6,
+      9,
+      12,
+      14
+     ],
+     "contextNote": [
+      "14 marks: very good discussion, developed points, supported by specific evidence in the story",
+      "12 marks: good discussion, good points, supported by some evidence in the story",
+      "9 marks: general discussion, lacks detail and development, reference to the story",
+      "6 marks: basic explanation, lacking details or evidence",
+      "3 marks: very basic statement or example"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    4
+   ],
+   "topic": "jc-classics-4-3",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "good explanation of opinion, detailed evidence from story, focus on good ending",
+     "marks": 6,
+     "steps": [
+      0,
+      2,
+      4,
+      6
+     ],
+     "contextNote": [
+      "6 marks: good explanation of opinion, detailed evidence from story, focus on good ending",
+      "4 marks: some explanation, lacks detail or focus",
+      "2 marks: very basic statement"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "couples"
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-classics-4-2",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "correct name in the couple",
+     "marks": 4,
+     "slide": [
+      2,
+      2
+     ],
+     "steps": [
+      0,
+      2
+     ],
+     "partLabel": "Name",
+     "contextNote": [
+      "10 marks: 4 marks (2+2) for each correct name in the couple"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "good description of image",
+     "marks": 6,
+     "steps": [
+      0,
+      2,
+      4,
+      6
+     ],
+     "contextNote": [
+      "+ 6 marks banded description:",
+      "6 marks: good description of image",
+      "4 marks: some description of image",
+      "2 marks: very basic statement about image"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "couples"
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-classics-4-6",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "very good discusion, developed points, supported by detailed examples of 2 myths",
+     "marks": 14,
+     "steps": [
+      0,
+      3,
+      6,
+      9,
+      12,
+      14
+     ],
+     "contextNote": [
+      "14 marks: very good discusion, developed points, supported by detailed examples of 2 myths",
+      "12 marks: good discusion, some development of points, supported by examples of 2 myths",
+      "9 marks: general discussion, lacks detail and development, examples from at least one myth",
+      "6 marks: engagement with question, attempt at discussion",
+      "3 marks: very basic statement"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "couples"
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-classics-4-6",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "good explanation of opinion, detailed evidence, focus on relevance",
+     "marks": 6,
+     "steps": [
+      0,
+      2,
+      4,
+      6
+     ],
+     "contextNote": [
+      "6 marks: good explanation of opinion, detailed evidence, focus on relevance",
+      "4 marks: some explanation, lacks detail or focus",
+      "2 marks: very basic statement"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a-i"
+   ],
+   "sources": [
+    "texts"
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-classics-5-5",
+   "also": [
+    "jc-classics-7-9"
+   ],
+   "text": [
+    "(a) Use Text A and Text B to answer the questions below.",
+    "(i) What evidence is there in Text A and Text B that female gladiator contests were rare?"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "valid evidence from both texts",
+     "marks": 5,
+     "steps": [
+      0,
+      3,
+      5
+     ],
+     "contextNote": [
+      "5 marks banded (3+2)",
+      "5 marks: valid evidence from both texts",
+      "3 marks: valid evidence from one text"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a-ii"
+   ],
+   "sources": [
+    "texts"
+   ],
+   "schemePages": [
+    6
+   ],
+   "topic": "jc-classics-5-5",
+   "also": [
+    "jc-classics-4-7"
+   ],
+   "text": [
+    "(a) Use Text A and Text B to answer the questions below.",
+    "(ii) Explain what we learn from Text B about attitudes to women in ancient Rome."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "good explanation, specific evidence from Text B",
+     "marks": 5,
+     "steps": [
+      0,
+      1,
+      3,
+      5
+     ],
+     "contextNote": [
+      "5 marks: good explanation, specific evidence from Text B",
+      "3 marks: some explanation, reference to evidence in Text B",
+      "1 mark: very basic point"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "b"
+   ],
+   "sources": [],
+   "schemePages": [
+    6
+   ],
+   "topic": "jc-classics-5-8",
+   "also": [
+    "jc-classics-7-3"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "very detailed description of public entertainment",
+     "marks": 10,
+     "steps": [
+      0,
+      2,
+      4,
+      7,
+      10
+     ],
+     "contextNote": [
+      "10 marks: very detailed description of public entertainment",
+      "7 marks: detailed description of public entertainment",
+      "4 marks: mostly general information about public entertainment",
+      "2 marks: very basic or mostly inaccurate; or writes about gladiators"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "c"
+   ],
+   "sources": [],
+   "schemePages": [
+    6
+   ],
+   "topic": "jc-classics-5-8",
+   "also": [
+    "jc-classics-7-3"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "very good discussion, detailed information, focus on importance",
+     "marks": 10,
+     "steps": [
+      0,
+      2,
+      4,
+      7,
+      10
+     ],
+     "contextNote": [
+      "10 marks: very good discussion, detailed information, focus on importance",
+      "7 marks: good discussion, lacking in detail or focus",
+      "4 marks: some discussion, mostly general information",
+      "2 marks: very basic statement"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "artefacts"
+   ],
+   "schemePages": [
+    6
+   ],
+   "topic": "jc-classics-5-2",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "full description, very detailed",
+     "marks": 12,
+     "steps": [
+      0,
+      3,
+      6,
+      9,
+      12
+     ],
+     "contextNote": [
+      "• points may relate to shape, size, material, colour, pattern, condition, function",
+      "12 marks: full description, very detailed",
+      "9 marks: good description, detailed, with range of points",
+      "6 marks: some engagement with details in the image, good information about one aspect of artefact",
+      "3 marks: very basic description, not engaged with details in the image"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "artefacts"
+   ],
+   "schemePages": [
+    6
+   ],
+   "topic": "jc-classics-5-2",
+   "also": [
+    "jc-classics-5-5"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "excellent discussion, well-developed points, good analysis, detailed evidence from 2 artefacts",
+     "marks": 18,
+     "steps": [
+      0,
+      3,
+      6,
+      9,
+      12,
+      15,
+      18
+     ],
+     "contextNote": [
+      "18 marks: excellent discussion, well-developed points, good analysis, detailed evidence from 2 artefacts",
+      "15 marks: very good discusion, developed points, some analysis, specific evidence from 2 artefacts",
+      "12 marks: good discusion, good points, analysis lacking, reference to 2 artefacts",
+      "9 marks: discussion is generic, lacks detail and development, reference to at least 1 artefact",
+      "6 marks: engagement with question, attempt at discussion",
+      "3 marks: very basic statement"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "a-i"
+   ],
+   "sources": [
+    "text"
+   ],
+   "schemePages": [
+    6
+   ],
+   "topic": "jc-classics-5-7",
+   "also": [
+    "jc-classics-5-4"
+   ],
+   "text": [
+    "(a) Read Text A and answer the following questions.",
+    "(i) List two responsibilities of women who lived in the ancient Greek countryside."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "fully accurate point",
+     "marks": 8,
+     "slide": [
+      4,
+      4
+     ],
+     "steps": [
+      0,
+      2,
+      4
+     ],
+     "partLabel": "Responsibility",
+     "contextNote": [
+      "8 marks: 4 marks each",
+      "4 marks: fully accurate point",
+      "2 marks: valid point, not fully accurate"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "a-ii"
+   ],
+   "sources": [
+    "text"
+   ],
+   "schemePages": [
+    6
+   ],
+   "topic": "jc-classics-5-5",
+   "text": [
+    "(a) Read Text A and answer the following questions.",
+    "(ii) How was life in the ancient Greek countryside different for wealthy women compared to poor women?"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "good explanation of difference",
+     "marks": 8,
+     "steps": [
+      0,
+      2,
+      5,
+      8
+     ],
+     "contextNote": [
+      "8 marks: good explanation of difference",
+      "5 marks: some explanation of difference",
+      "2 marks: very basic statement"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "lists"
+   ],
+   "schemePages": [
+    6
+   ],
+   "topic": "jc-classics-5-3",
+   "also": [
+    "jc-classics-5-6"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "thorough knowledge of topic, variety of points, detailed information, includes key terms",
+     "marks": 14,
+     "steps": [
+      0,
+      3,
+      6,
+      9,
+      12,
+      14
+     ],
+     "contextNote": [
+      "14 marks: thorough knowledge of topic, variety of points, detailed information, includes key terms",
+      "12 marks: very good knowledge of topic, detailed information, includes key terms",
+      "9 marks: good knowledge of topic, specific points made",
+      "6 marks: basic knowledge, mostly general information",
+      "3 marks: very basic knowledge, many inaccuracies"
+     ]
+    }
+   ],
+   "text": [
+    "(b) Write about one topic from List A or List B. Include detailed information and key terms in your answer. You may use a labelled diagram as part of your answer."
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "table"
+   ],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-classics-6-4",
+   "text": [
+    "(a) Complete the following table by ticking the correct box to indicate whether this character from the Iliad is Trojan or Greek. The first one has been completed as an example."
+   ],
+   "ticks": {
+    "page": 7,
+    "columns": [
+     "Greek",
+     "Trojan"
+    ]
+   },
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Ajax — Greek",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Odysseus — Greek",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Priam — Trojan",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Diomedes — Greek",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Hector — Trojan",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Hecuba — Trojan",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Menelaus — Greek",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Paris — Trojan",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Andromache — Trojan",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Helen — Greek",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "b"
+   ],
+   "sources": [],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-classics-6-2",
+   "also": [
+    "jc-classics-6-4"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "correct epithet of character",
+     "marks": 4,
+     "slide": [
+      2,
+      2
+     ],
+     "steps": [
+      0,
+      2
+     ],
+     "partLabel": "Epithet",
+     "contextNote": [
+      "4 marks: 2 march each correct epithet of character",
+      "* no marks awarded if character name not given"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "c"
+   ],
+   "sources": [],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-classics-6-2",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "good understanding of how epithets impact on storytelling",
+     "marks": 4,
+     "steps": [
+      0,
+      2,
+      4
+     ],
+     "contextNote": [
+      "4 marks: good understanding of how epithets impact on storytelling",
+      "2 marks: very basic information about storytelling or epithets in Iliad"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "d"
+   ],
+   "sources": [],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-classics-6-10",
+   "also": [
+    "jc-classics-6-8"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "very good explanation of opinion, detailed examples, focus on honour",
+     "marks": 12,
+     "steps": [
+      0,
+      3,
+      6,
+      9,
+      12
+     ],
+     "contextNote": [
+      "12 marks: very good explanation of opinion, detailed examples, focus on honour",
+      "9 marks: good explanation, good examples, lacking in detail or focus",
+      "6 marks: some explanation, mostly general information",
+      "3 marks: very basic point or only opinion stated."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "texta"
+   ],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-classics-6-7",
+   "also": [
+    "jc-classics-6-4"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "detailed similarity",
+     "marks": 8,
+     "slide": [
+      4,
+      4
+     ],
+     "steps": [
+      0,
+      2,
+      4
+     ],
+     "partLabel": "Similarity",
+     "contextNote": [
+      "8 marks: 4 marks each similarity",
+      "4 marks: detailed similarity",
+      "2 marks: valid similarity"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "b"
+   ],
+   "sources": [],
+   "intro": [],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-classics-6-11",
+   "also": [
+    "jc-classics-6-8"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "very good point, some development, supported by detailed examples from Iliad",
+     "marks": 10,
+     "steps": [
+      0,
+      2,
+      4,
+      7,
+      10
+     ],
+     "contextNote": [
+      "10 marks: very good point, some development, supported by detailed examples from Iliad",
+      "7 marks: good point, lacking in development or detail, supported by reference to Iliad",
+      "4 marks: basic point or mostly general information, lacks focus",
+      "2 marks: very basic statement"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "c-i",
+    "c-ii"
+   ],
+   "sources": [],
+   "intro": [
+    "(b) How does the Iliad explore the theme of anger?"
+   ],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-classics-6-11",
+   "text": [
+    "(c) (i) Identify another ancient Greek or Roman source which deals with anger.",
+    "(ii) What does this source say about views or values related to anger in the ancient world?"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "author and title / identifying information",
+     "marks": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "contextNote": [
+      "2 marks: author and title / identifying information",
+      "1 mark: author or title / identifying information"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "very good point, detailed information, focus on view or values",
+     "marks": 10,
+     "steps": [
+      0,
+      1,
+      2,
+      4,
+      7,
+      10
+     ],
+     "contextNote": [
+      "10 marks: very good point, detailed information, focus on view or values",
+      "7 marks: good point, lacking in detail or focus",
+      "4 marks: basic point or mostly general informatin",
+      "2 marks: very basic statement",
+      "1 mark: writes about Iliad"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "gods",
+    "table"
+   ],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-classics-6-5",
+   "also": [
+    "jc-classics-6-9"
+   ],
+   "text": [
+    "(a) Complete the table by writing the letter of each god/ goddess shown beside the correct description below. The first one has been completed as an example."
+   ],
+   "matching": "E, A, D, C",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "a river god of Troy, who tries to prevent Achilles’ anger from destroying all the Trojans. — E",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "supports the Greeks, especially the heroes Achilles and Odysseus. — A",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "makes new armour and an elaborate shield for Achilles. — D",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "hates the Trojans with a passion and seduces Zeus to distract him. — C",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "gods"
+   ],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-classics-6-5",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "good explanation, related to details in image",
+     "marks": 6,
+     "slide": [
+      3,
+      3
+     ],
+     "steps": [
+      0,
+      1,
+      3
+     ],
+     "partLabel": "Explanation",
+     "contextNote": [
+      "6 marks: 3 marks each",
+      "3 marks: good explanation, related to details in image",
+      "1 mark: valid point"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "gods"
+   ],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-classics-6-9",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "full account of scene, very detailed information",
+     "marks": 20,
+     "steps": [
+      0,
+      2,
+      5,
+      9,
+      12,
+      16,
+      20
+     ],
+     "contextNote": [
+      "20 marks: full account of scene, very detailed information",
+      "16 marks: scene mostly accounted for, detailed information",
+      "12 marks: good account of scene, detail lacking",
+      "9 marks: basic account, mostly general",
+      "5 marks: very basic account, some inaccuracies",
+      "2 marks: not a valid scene"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "courts"
+   ],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-classics-7-5",
+   "also": [
+    "jc-classics-7-1"
+   ],
+   "text": [
+    "(a) Name and describe four features of classical architecture shown in Image A."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "correct feature",
+     "marks": 4,
+     "slide": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "steps": [
+      0,
+      1
+     ],
+     "partLabel": "Feature",
+     "contextNote": [
+      "20 marks, 5 marks each feature.",
+      "1 mark for each correct feature"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "good description",
+     "marks": 16,
+     "slide": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "steps": [
+      0,
+      2,
+      4
+     ],
+     "partLabel": "Description",
+     "contextNote": [
+      "4 marks: good description",
+      "2 marks: very basic description"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "b"
+   ],
+   "sources": [],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-classics-7-8",
+   "text": [
+    "(b) Explain what you have learnt from comparing a building in your local area with a building in ancient Rome. Make two points."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "good explanation, specific detail about link between local area and ancient Rome",
+     "marks": 10,
+     "slide": [
+      5,
+      5
+     ],
+     "steps": [
+      0,
+      2,
+      5
+     ],
+     "partLabel": "Point",
+     "contextNote": [
+      "10 marks, 5 marks each point:",
+      "5 marks: good explanation, specific detail about link between local area and ancient Rome",
+      "2 marks: very basic statement, lacking detail"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [],
+   "sources": [],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-classics-7-6",
+   "also": [
+    "jc-classics-7-2"
+   ],
+   "text": [
+    "Discuss three aspects of Roman history, society or public life which you explored in your study of Roman buildings, structures and public spaces."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "good discussion, developed point with detailed evidence from building, structure public space",
+     "marks": 30,
+     "slide": [
+      10,
+      10,
+      10
+     ],
+     "steps": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10
+     ],
+     "partLabel": "Aspect",
+     "contextNote": [
+      "30 marks, 10 marks each aspect:",
+      "10 marks: good discussion, developed point with detailed evidence from building, structure public space",
+      "8 marks: some discussion, good point and evidence, refers to building, structure public space",
+      "6 marks: good information, lacks discussion, or specific details refers to building, structure public space",
+      "4 marks: basic / mostly general information",
+      "2 marks: very basic statement; repeats information from another aspect without development."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "a",
+    "b"
+   ],
+   "sources": [],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-classics-7-9",
+   "also": [
+    "jc-classics-7-4"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "two sources, detailed description of both",
+     "marks": 10,
+     "steps": [
+      0,
+      2,
+      4,
+      7,
+      10
+     ],
+     "contextNote": [
+      "10 marks: two sources, detailed description of both",
+      "7 marks: two sources, detailed description of one",
+      "4 marks: at least one source described, mostly general information",
+      "2 marks: at least one source mentioned"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "good explanation, detailed information",
+     "marks": 8,
+     "steps": [
+      0,
+      2,
+      5,
+      8
+     ],
+     "contextNote": [
+      "8 marks: good explanation, detailed information",
+      "5 marks: some explanation, lacking details",
+      "2 marks: very basic statement"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "c"
+   ],
+   "sources": [],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-classics-7-4",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "very good engagement, detailed information, focus on highlight",
+     "marks": 12,
+     "steps": [
+      0,
+      3,
+      6,
+      9,
+      12
+     ],
+     "contextNote": [
+      "12 marks: very good engagement, detailed information, focus on highlight",
+      "9 marks: good engagement, lacking in detail or focus",
+      "6 marks: some engagement, mostly general points",
+      "3 marks: very basic statement"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "grid"
+   ],
+   "schemePages": [
+    10
+   ],
+   "topic": "jc-classics-8-9",
+   "also": [
+    "jc-classics-8-1"
+   ],
+   "text": [
+    "(a) Match the following Latin legal terms to their English translations. Write the number of each Latin term into the table beside its translation. The first one has been completed as an example."
+   ],
+   "matching": "3, 6, 5, 2, 4.",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "while not present — 3",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "a friend of the court — 6",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "law of the place — 5",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "in good faith — 2",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "for the public good — 4",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "terms"
+   ],
+   "schemePages": [
+    10
+   ],
+   "topic": "jc-classics-8-9",
+   "also": [
+    "jc-classics-8-1"
+   ],
+   "text": [
+    "(b) Give two other Latin phrases or abbreviations that you know, and explain the English meaning of each one."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "correct Latin phrase",
+     "marks": 4,
+     "slide": [
+      2,
+      2
+     ],
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "partLabel": "Latin phrase",
+     "contextNote": [
+      "10 marks: 5 marks each",
+      "2 marks: correct Latin phrase",
+      "1 mark: partially correct Latin phrase"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "full explanation of meaning",
+     "marks": 6,
+     "slide": [
+      3,
+      3
+     ],
+     "steps": [
+      0,
+      1,
+      3
+     ],
+     "partLabel": "Meaning",
+     "contextNote": [
+      "3 marks: full explanation of meaning",
+      "1 mark: partial explanation"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "a-i",
+    "a-ii",
+    "a-iii"
+   ],
+   "sources": [
+    "sets"
+   ],
+   "schemePages": [
+    10
+   ],
+   "topic": "jc-classics-8-16",
+   "text": [
+    "(a) For each of the following sets of English words, write the Latin word that the set derives from. The first one has been completed as an example."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "correct Latin word",
+     "marks": 6,
+     "slide": [
+      4,
+      2
+     ],
+     "steps": [
+      [
+       0,
+       1,
+       4
+      ],
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "partLabel": "Latin word",
+     "contextNote": [
+      "6 marks: 4+2 (in any order)",
+      "4 or 2 marks: for each correct Latin word",
+      "1 mark: partially correct word"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "b",
+    "c"
+   ],
+   "sources": [
+    "seta"
+   ],
+   "schemePages": [
+    10
+   ],
+   "topic": "jc-classics-8-16",
+   "also": [
+    "jc-classics-8-15"
+   ],
+   "text": [
+    "(b) Choose three of the English words below and give one Latin word which each derives from.",
+    "urban; empire; senatorial; legal; judicial; nautical.",
+    "(c) Explain the connection between the meaning of one English word from parts (a) or (b) and the meaning of the Latin word it derives from."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "correct Latin word",
+     "marks": 8,
+     "slide": [
+      4,
+      2,
+      2
+     ],
+     "steps": [
+      [
+       0,
+       1,
+       4
+      ],
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "partLabel": "Latin word",
+     "contextNote": [
+      "8 marks: 4+2+2 (in any order)",
+      "4 or 2 marks: for each correct Latin word",
+      "1 mark: partially correct word"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "full explanation of the connection between English meaning and Latin word",
+     "marks": 6,
+     "steps": [
+      0,
+      2,
+      4,
+      6
+     ],
+     "contextNote": [
+      "6 marks banded",
+      "6 marks full explanation of the connection between English meaning and Latin word",
+      "4 mark partial explanation",
+      "2 mark very basic statement or mostly inaccurate explanation"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [],
+   "sources": [
+    "images",
+    "table"
+   ],
+   "schemePages": [
+    10
+   ],
+   "topic": "jc-classics-8-2",
+   "also": [
+    "jc-classics-8-3"
+   ],
+   "text": [
+    "Match these images from the myth of Romulus and Remus to their descriptions below. Write the number of each image into the table beside its description."
+   ],
+   "matching": "2, 3, 4, 1.",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Romulus et Remus sunt infantes quos lupa prope aquam invenit. — 2",
+     "marks": 5
+    },
+    {
+     "kind": "point",
+     "verbatim": "Faustulus est pastor qui duos infantes prope aquam lupamque invenit. — 3",
+     "marks": 5
+    },
+    {
+     "kind": "point",
+     "verbatim": "Faustulus duos infantes ad uxorem suam portat. uxor et ancilla sua parvos pueros amant. — 4",
+     "marks": 5
+    },
+    {
+     "kind": "point",
+     "verbatim": "duo infantes, Romulus et Remus, sunt in cista quam aqua ad terram portat. — 1",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "sources": [
+    "texta",
+    "tf"
+   ],
+   "schemePages": [
+    11
+   ],
+   "topic": "jc-classics-8-11",
+   "also": [
+    "jc-classics-8-8"
+   ],
+   "text": [
+    "Read the following statements about Text A. Place a tick (✓) in each box below to indicate whether each statement is true or false."
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "(a) true / (b) true / (c) false / (d) true / (e) false",
+     "group": {
+      "claimMax": 5,
+      "perOption": 2,
+      "perOptionSteps": [
+       2,
+       1,
+       1,
+       1,
+       1
+      ],
+      "options": [
+       "(a) true",
+       "(b) true",
+       "(c) false",
+       "(d) true",
+       "(e) false"
+      ]
+     },
+     "contextNote": [
+      "6 marks:",
+      "2 marks: the 1st correct answer",
+      "1 mark: each other correct answer"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 17,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "sources": [
+    "sentences"
+   ],
+   "schemePages": [
+    11
+   ],
+   "topic": "jc-classics-8-5",
+   "also": [
+    "jc-classics-8-1"
+   ],
+   "text": [
+    "For each sentence, write the English translation of the words in bold."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "correct translation",
+     "marks": 15,
+     "slide": [
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "partLabel": "Translation",
+     "contextNote": [
+      "3 marks for each correct translation",
+      "1-3 marks based on accuracy of translation"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 18,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "sources": [
+    "sentences"
+   ],
+   "schemePages": [
+    11
+   ],
+   "topic": "jc-classics-8-8",
+   "also": [
+    "jc-classics-8-11"
+   ],
+   "text": [
+    "In each sentence, change the Latin word in bold from singular to plural.",
+    "An example is given below."
+   ],
+   "matching": [
+    "(a) ducebant",
+    "(b) multas",
+    "(c) regum",
+    "(d) deos"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Romulus populum Romae multos annos ducebat. — ducebant",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "contextNote": [
+      "3 marks for each correct transformation.",
+      "1 mark for correct stem",
+      "+ 2 marks for correct ending"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Romulus et Romani multam terram prope Romam regebant. — multas",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "post mortem regis Romuli, Romani erant tristissimi. — regum",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Romani Romulum deum facere constituerunt. — deos",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "q": 19,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    11,
+    12
+   ],
+   "topic": "jc-classics-8-3",
+   "also": [
+    "jc-classics-8-2"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "a Trojan soldier",
+     "marks": 2,
+     "contextNote": [
+      "Candidates will not be penalised for including additional incorrect information",
+      "Candidates may be awarded partial credit for answers that include:",
+      "Relevant information based on their understanding of individual words/ phrases",
+      "Relevant information based on their general understanding of the passage",
+      "5 marks: a Trojan soldier (2) who fought the Greeks (2) in war (1)"
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "who fought the Greeks",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "in war",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "q": 19,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    11,
+    12
+   ],
+   "topic": "jc-classics-8-3",
+   "text": [
+    "(b) List three members of Aeneas’ family and state their relationship to him."
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Venus / Anchises / Creusa / Ascanius",
+     "group": {
+      "claimMax": 3,
+      "perOption": 1,
+      "options": [
+       "Venus",
+       "Anchises",
+       "Creusa",
+       "Ascanius"
+      ]
+     },
+     "contextNote": [
+      "Candidates will not be penalised for including additional incorrect information",
+      "Candidates may be awarded partial credit for answers that include:",
+      "Relevant information based on their understanding of individual words/ phrases",
+      "Relevant information based on their general understanding of the passage",
+      "6 marks: 2 marks for each family member:",
+      "1 mark each for correct name (Venus, Anchises, Creusa, Ascanius)"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "correct relationship",
+     "marks": 3,
+     "slide": [
+      1,
+      1,
+      1
+     ],
+     "steps": [
+      0,
+      1
+     ],
+     "partLabel": "Relationship",
+     "contextNote": [
+      "+ 1 mark for each correct relationship"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 19,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    11,
+    12
+   ],
+   "topic": "jc-classics-8-3",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "to build a horse",
+     "marks": 2,
+     "contextNote": [
+      "Candidates will not be penalised for including additional incorrect information",
+      "Candidates may be awarded partial credit for answers that include:",
+      "Relevant information based on their understanding of individual words/ phrases",
+      "Relevant information based on their general understanding of the passage",
+      "6 marks: to build a horse (2) and leave the horse outside of Troy (4)"
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "leave the horse outside of Troy",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "q": 19,
+   "parts": [
+    "d"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    11,
+    12
+   ],
+   "topic": "jc-classics-8-3",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "They believed the horse was a gift",
+     "marks": 4,
+     "contextNote": [
+      "Candidates will not be penalised for including additional incorrect information",
+      "Candidates may be awarded partial credit for answers that include:",
+      "Relevant information based on their understanding of individual words/ phrases",
+      "Relevant information based on their general understanding of the passage"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 19,
+   "parts": [
+    "e"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    11,
+    12
+   ],
+   "topic": "jc-classics-8-3",
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "the horse is a trick (3), not a gift (3), soldiers are in the horse (3) / Hector warned Aeneas (2)",
+     "group": {
+      "claimMax": 3,
+      "perOption": 3,
+      "optionMarks": [
+       3,
+       3,
+       3,
+       2
+      ],
+      "options": [
+       "the horse is a trick",
+       "not a gift",
+       "soldiers are in the horse",
+       "Hector warned Aeneas"
+      ]
+     },
+     "contextNote": [
+      "Candidates will not be penalised for including additional incorrect information",
+      "Candidates may be awarded partial credit for answers that include:",
+      "Relevant information based on their understanding of individual words/ phrases",
+      "Relevant information based on their general understanding of the passage",
+      "9 marks: the horse is a trick (3), not a gift (3), soldiers are in the horse (3)",
+      "- Hector warned Aeneas (2)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 19,
+   "parts": [
+    "f"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    11,
+    12
+   ],
+   "topic": "jc-classics-8-3",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "the whole city",
+     "marks": 2,
+     "contextNote": [
+      "Candidates will not be penalised for including additional incorrect information",
+      "Candidates may be awarded partial credit for answers that include:",
+      "Relevant information based on their understanding of individual words/ phrases",
+      "Relevant information based on their general understanding of the passage",
+      "4 marks: the whole city (2) in flames (2)"
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "in flames",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "q": 19,
+   "parts": [
+    "g"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    11,
+    12
+   ],
+   "topic": "jc-classics-8-3",
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "He couldn’t save (2) his homeland (2). / He couldn’t find his wife (4)",
+     "group": {
+      "claimMax": 1,
+      "perOption": 4,
+      "options": [
+       "He couldn’t save (2) his homeland (2).",
+       "He couldn’t find his wife (4)"
+      ]
+     },
+     "contextNote": [
+      "Candidates will not be penalised for including additional incorrect information",
+      "Candidates may be awarded partial credit for answers that include:",
+      "Relevant information based on their understanding of individual words/ phrases",
+      "Relevant information based on their general understanding of the passage",
+      "4 marks: He couldn’t save (2) his homeland (2).",
+      "- He couldn’t find his wife (4)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 19,
+   "parts": [
+    "h"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    11,
+    12
+   ],
+   "topic": "jc-classics-8-4",
+   "also": [
+    "jc-classics-8-2"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "good explanation, fully accurate",
+     "marks": 7,
+     "steps": [
+      0,
+      2,
+      4,
+      7
+     ],
+     "contextNote": [
+      "Candidates will not be penalised for including additional incorrect information",
+      "Candidates may be awarded partial credit for answers that include:",
+      "Relevant information based on their understanding of individual words/ phrases",
+      "Relevant information based on their general understanding of the passage",
+      "7 marks banded:",
+      "7 marks: good explanation, fully accurate",
+      "4 marks: some explanation, mostly accurate",
+      "2 marks: states opinion"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 20,
+   "parts": [],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    12,
+    16
+   ],
+   "topic": "jc-classics-8-5",
+   "text": [
+    "Translate the following passage into English. It continues the story from the previous question. The underlined words are listed alphabetically in the glossary below."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Sentence 1: miser … navigat.",
+     "marks": 6,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "contextNote": [
+      "Candidates will not be penalised for adding in words or translating more succinctly as long as the overall meaning is retained.",
+      "Award full marks per sentence when at least synonymous with overall meaning.",
+      "Award 1 mark per word when translation is at least synonymous.",
+      "Award partial marks per word when there is one minor error. (See Appendix)",
+      "Award 0 marks per word for more than two minor errors or one major error. (See Appendix)",
+      "Award 0 marks per significant word that has been omitted from the translation.",
+      "Appendix: Examples of minor and major errors in translation",
+      "Translation of Latin into English",
+      "Examples of a ‘minor error’:",
+      "- when translation indicates incomplete understanding of:",
+      "tense, mood, or subject of verb",
+      "case or number of a noun",
+      "adjective agreement or degree (e.g. comparative instead of superlative)",
+      "number, person or gender of pronoun (e.g. him instead of it)",
+      "relationship between subject and object of verb",
+      "translation of dative, genitive or ablative case",
+      "meaning/ definition of word",
+      "Example of a ‘major error’:",
+      "- when translation indicates insufficient understanding of:",
+      "meaning/ definition of word"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Sentence 2: iter … habet.",
+     "marks": 8,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Sentence 3: una … necat.",
+     "marks": 7,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Sentence 4: Aeneas … perterritus.",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Sentence 5: Venus … petit.",
+     "marks": 11,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Sentence 6: dea … filio?\"",
+     "marks": 7,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "q": 21,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "grid"
+   ],
+   "schemePages": [
+    13
+   ],
+   "topic": "jc-classics-8-1",
+   "text": [
+    "(a) Match the following Ancient Greek phrases to their English translations. Write the number of each phrase into the table beside its translation. The first one has been completed as an example."
+   ],
+   "matching": "3, 4, 5, 2, 1.",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Everything flows and nothing remains. — 3",
+     "marks": 2,
+     "contextNote": [
+      "10 marks: 2 marks each correct identification."
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "War is the father of all things. — 4",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "I have discovered. — 5",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "The one thing that I know is that I know nothing. — 2",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "Know yourself. — 1",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "q": 21,
+   "parts": [
+    "b-i",
+    "b-ii",
+    "b-iii"
+   ],
+   "sources": [
+    "names"
+   ],
+   "schemePages": [
+    13
+   ],
+   "topic": "jc-classics-8-6",
+   "also": [
+    "jc-classics-8-1"
+   ],
+   "text": [
+    "(b) Transliterate into English the following names of Ancient Greek philosophers."
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Thales / Diogenes / Pythagoras",
+     "group": {
+      "claimMax": 3,
+      "perOption": 4,
+      "perOptionSteps": [
+       4,
+       3,
+       3
+      ],
+      "options": [
+       "Thales",
+       "Diogenes",
+       "Pythagoras"
+      ]
+     },
+     "contextNote": [
+      "10 marks: 4+3+3 (in any order)",
+      "4 or 3 marks: fully correct transliteration",
+      "1 mark: partial transliteration"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 22,
+   "parts": [
+    "a-i",
+    "a-ii",
+    "a-iii"
+   ],
+   "sources": [
+    "sets"
+   ],
+   "schemePages": [
+    13
+   ],
+   "topic": "jc-classics-8-16",
+   "text": [
+    "(a) For each of these sets of English words, write the Ancient Greek word that the set derives from. The first one has been completed as an example."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "fully correct Greek word",
+     "marks": 6,
+     "slide": [
+      4,
+      2
+     ],
+     "steps": [
+      [
+       0,
+       1,
+       4
+      ],
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "partLabel": "Greek word",
+     "contextNote": [
+      "6 marks: 4+2 (in any order)",
+      "4 or 2 marks: fully correct Greek word (in any order)",
+      "1 mark: partially correct"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 22,
+   "parts": [
+    "b",
+    "c"
+   ],
+   "sources": [
+    "seta"
+   ],
+   "schemePages": [
+    13
+   ],
+   "topic": "jc-classics-8-16",
+   "also": [
+    "jc-classics-8-15"
+   ],
+   "text": [
+    "(b) Choose three of the English words below and give one Ancient Greek word which each derives from.",
+    "acoustics; philanthropist; protagonist; geography; megaphone; democracy.",
+    "(c) Explain the connection between the meaning of one English word from parts (a) or (b) and the meaning of the Ancient Greek word which it derives from."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "fully correct Greek derivative",
+     "marks": 8,
+     "slide": [
+      4,
+      2,
+      2
+     ],
+     "steps": [
+      [
+       0,
+       1,
+       4
+      ],
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "partLabel": "Greek word",
+     "contextNote": [
+      "8 marks: 4+2+2 (in any order)",
+      "4 or 2 marks: fully correct Greek derivative",
+      "1 mark: partially correct"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "full explanation of the connection between English meaning and Ancient Greek word",
+     "marks": 6,
+     "steps": [
+      0,
+      2,
+      4,
+      6
+     ],
+     "contextNote": [
+      "6 marks banded",
+      "6 marks: full explanation of the connection between English meaning and Ancient Greek word",
+      "4 marks: partial explanation",
+      "2 marks: very basic statement or mostly inaccurate explanation"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 23,
+   "parts": [],
+   "sources": [
+    "images",
+    "table"
+   ],
+   "schemePages": [
+    13
+   ],
+   "topic": "jc-classics-8-2",
+   "also": [
+    "jc-classics-8-3"
+   ],
+   "text": [
+    "Match these images from Homer’s Odyssey to their descriptions below. Write the number of each image into the table beside its description."
+   ],
+   "matching": "4, 1, 3, 2.",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Τηλεμαχος, ὁς νεανιας ἐστι, τον ἀγαθον βασιλεα ἐν καλῃ οἰκιᾳ χαιρει. — 4",
+     "marks": 5,
+     "contextNote": [
+      "20 marks: 5 marks each correct identification."
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "ὁ των Φαιακων βασιλευς ἐν καλῃ οἰκιᾳ τῃ θυγατρι λεγει και ἡ κορη ἀκριβως ἀκουει. — 1",
+     "marks": 5
+    },
+    {
+     "kind": "point",
+     "verbatim": "ἡ δουλη, ἥ τους του γεροντος ποδας λουει, αὐτον γιγνωσκει. — 3",
+     "marks": 5
+    },
+    {
+     "kind": "point",
+     "verbatim": "ἐν τῳ πλοιῳ ὁ ἀνηρ τον νεανιαν κελευει πλειν προς την γην του βασιλεως. — 2",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "q": 24,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "sources": [
+    "texts",
+    "tf"
+   ],
+   "schemePages": [
+    14
+   ],
+   "topic": "jc-classics-8-11",
+   "also": [
+    "jc-classics-8-8"
+   ],
+   "text": [
+    "Read the following statements about Text A and Text B. Place a tick (✓) in the box to indicate whether each statement is true or false."
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "(a) true / (b) true / (c) true / (d) false / (e) false",
+     "group": {
+      "claimMax": 5,
+      "perOption": 2,
+      "perOptionSteps": [
+       2,
+       1,
+       1,
+       1,
+       1
+      ],
+      "options": [
+       "(a) true",
+       "(b) true",
+       "(c) true",
+       "(d) false",
+       "(e) false"
+      ]
+     },
+     "contextNote": [
+      "6 marks:",
+      "2 marks: the 1st correct answer",
+      "1 mark: each other correct answer"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 25,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "sources": [
+    "sentences"
+   ],
+   "schemePages": [
+    14
+   ],
+   "topic": "jc-classics-8-5",
+   "also": [
+    "jc-classics-8-1"
+   ],
+   "text": [
+    "For each sentence, write the English translation of the words in bold."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "accuracy of translation",
+     "marks": 18,
+     "slide": [
+      4,
+      3,
+      3,
+      5,
+      3
+     ],
+     "steps": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      [
+       0,
+       1,
+       2,
+       3
+      ],
+      [
+       0,
+       1,
+       2,
+       3
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      [
+       0,
+       1,
+       2,
+       3
+      ]
+     ],
+     "partLabel": "Translation",
+     "contextNote": [
+      "(a) 1-4 marks based on accuracy of translation",
+      "(b) 1-3 marks based on accuracy of translation",
+      "(c) 1-3 marks based on accuracy of translation",
+      "(d) 1-5 marks based on accuracy of translation",
+      "(e) 1-3 marks based on accuracy of translation"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 26,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "sources": [
+    "sentences"
+   ],
+   "schemePages": [
+    14
+   ],
+   "topic": "jc-classics-8-8",
+   "also": [
+    "jc-classics-8-11"
+   ],
+   "text": [
+    "For each sentence below, change the Ancient Greek word in bold from singular to plural.",
+    "An example is given below.",
+    "These sentences are based on a comedy by Aristophanes, which tells the story of an old man who loves to go to the lawcourts and his son who wants to stop him."
+   ],
+   "matching": [
+    "(a) αἱ",
+    "(b) οἰκιαις",
+    "(c) ἀνδρες",
+    "(d) ἐκλεψαν"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "ΓΕΡΩΝ: ἡ οἰκια το δεσμωτηριον ἐστι και οὐκ ἐξεστι μοι λειπειν. — αἱ",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "contextNote": [
+      "3 marks for each correct transformation.",
+      "1 mark for correct stem + 1 mark for correct breathing",
+      "+ 1 mark for correct ending"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "ὙΙΟΣ: ἀλλα νυν εἶ κριτης ἐν οἰκιᾳ. — οἰκιαις",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "ΓΕΡΩΝ: τίς κακος ἀνηρ ἐστι; τίνα κρινω; — ἀνδρες",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "ὙΙΟΣ: κρινεις τον κυνα διοτι ὁ κυων ἐκλεψε τον τυρον. — ἐκλεψαν",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "q": 27,
+   "parts": [],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    14,
+    15,
+    16
+   ],
+   "topic": "jc-classics-8-5",
+   "text": [
+    "Translate the following passage into English. It is about the trial of Socrates in Athens. The underlined words are listed alphabetically in the glossary below."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Sentence 1: Σωκρατης… ἐβαινεν.",
+     "marks": 6,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "contextNote": [
+      "Candidates will not be penalised for adding in words or translating more succinctly as long as the overall meaning is retained.",
+      "Award full marks per sentence when at least synonymous with overall meaning.",
+      "Award 1 mark per word when translation is at least synonymous.",
+      "Award partial marks per word when there is one minor error. (See Appendix)",
+      "Award 0 marks per word for more than two minor errors or one major error. (See Appendix)",
+      "Award 0 marks per significant word that has been omitted from the translation.",
+      "Appendix: Examples of minor and major errors in translation",
+      "Translation of Ancient Greek into English Examples of a ‘minor error’:",
+      "- when translation indicates incomplete understanding of:",
+      "tense, mood, or subject of verb",
+      "case or number of a noun",
+      "adjective agreement or degree (e.g. comparative instead of superlative)",
+      "number, person or gender of pronoun (e.g. him instead of it)",
+      "relationship between subject and object of verb",
+      "translation of dative or genitive case",
+      "meaning/ definition of word Example of a ‘major error’:",
+      "- when translation indicates insufficient understanding of:",
+      "meaning/ definition of word"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Sentence 2: Σωκρατης… ἐλεγεν.",
+     "marks": 9,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Sentence 3: οἱ πολλοι… ἐθαυμαζον.",
+     "marks": 5,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Sentence 4: ἀλλα… ἐφιλησαν.",
+     "marks": 5,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Sentence 5: ἐχθροι… προσεπεμψαν.",
+     "marks": 5,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Sentence 6: οἱ μεν… εἰχεν.",
+     "marks": 10,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "q": 28,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    15
+   ],
+   "topic": "jc-classics-8-3",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "god",
+     "marks": 2,
+     "contextNote": [
+      "Candidates will not be penalised for including additional incorrect information",
+      "Candidates may be awarded partial credit for answers that include:",
+      "Relevant information based on their understanding of individual words/ phrases",
+      "Relevant information based on their general understanding of the passage"
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "of the sea and horses",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "q": 28,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    15
+   ],
+   "topic": "jc-classics-8-3",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "goddess",
+     "marks": 2,
+     "contextNote": [
+      "Candidates will not be penalised for including additional incorrect information",
+      "Candidates may be awarded partial credit for answers that include:",
+      "Relevant information based on their understanding of individual words/ phrases",
+      "Relevant information based on their general understanding of the passage"
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "of the crafts and war",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "q": 28,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    15
+   ],
+   "topic": "jc-classics-8-3",
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "He is the hardest to please (2) and she is the wisest (2). / They don’t like the same things (2).",
+     "group": {
+      "claimMax": 2,
+      "perOption": 2,
+      "options": [
+       "He is the hardest to please",
+       "she is the wisest",
+       "They don’t like the same things"
+      ]
+     },
+     "contextNote": [
+      "Candidates will not be penalised for including additional incorrect information",
+      "Candidates may be awarded partial credit for answers that include:",
+      "Relevant information based on their understanding of individual words/ phrases",
+      "Relevant information based on their general understanding of the passage"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 28,
+   "parts": [
+    "d"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    15
+   ],
+   "topic": "jc-classics-8-3",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "The city was beautiful",
+     "marks": 2,
+     "contextNote": [
+      "Candidates will not be penalised for including additional incorrect information",
+      "Candidates may be awarded partial credit for answers that include:",
+      "Relevant information based on their understanding of individual words/ phrases",
+      "Relevant information based on their general understanding of the passage"
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "famous",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "q": 28,
+   "parts": [
+    "e"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    15
+   ],
+   "topic": "jc-classics-8-3",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Kekrops",
+     "marks": 2,
+     "contextNote": [
+      "Candidates will not be penalised for including additional incorrect information",
+      "Candidates may be awarded partial credit for answers that include:",
+      "Relevant information based on their understanding of individual words/ phrases",
+      "Relevant information based on their general understanding of the passage"
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "because of his reputation",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "q": 28,
+   "parts": [
+    "f"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    15
+   ],
+   "topic": "jc-classics-8-3",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "They didn’t like it",
+     "marks": 2,
+     "contextNote": [
+      "Candidates will not be penalised for including additional incorrect information",
+      "Candidates may be awarded partial credit for answers that include:",
+      "Relevant information based on their understanding of individual words/ phrases",
+      "Relevant information based on their general understanding of the passage"
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "it was not useful",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "q": 28,
+   "parts": [
+    "g"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    15
+   ],
+   "topic": "jc-classics-8-3",
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Athena’s olive tree (2) would always provide food for the city (4). / Kekrops announced Athena was the winner. (1)",
+     "group": {
+      "claimMax": 2,
+      "perOption": 4,
+      "options": [
+       "Athena’s olive tree",
+       "would always provide food for the city",
+       "Kekrops announced Athena was the winner."
+      ],
+      "optionMarks": [
+       2,
+       4,
+       1
+      ]
+     },
+     "contextNote": [
+      "Candidates will not be penalised for including additional incorrect information",
+      "Candidates may be awarded partial credit for answers that include:",
+      "Relevant information based on their understanding of individual words/ phrases",
+      "Relevant information based on their general understanding of the passage"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 28,
+   "parts": [
+    "h"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    15
+   ],
+   "topic": "jc-classics-8-3",
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "They sacrifice many things to Athena on the Acropolis (6); They named the city Athens (4).",
+     "group": {
+      "claimMax": 1,
+      "perOption": 6,
+      "options": [
+       "They sacrifice many things to Athena on the Acropolis",
+       "They named the city Athens"
+      ],
+      "optionMarks": [
+       6,
+       4
+      ]
+     },
+     "contextNote": [
+      "Candidates will not be penalised for including additional incorrect information",
+      "Candidates may be awarded partial credit for answers that include:",
+      "Relevant information based on their understanding of individual words/ phrases",
+      "Relevant information based on their general understanding of the passage"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 28,
+   "parts": [
+    "i"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    15
+   ],
+   "topic": "jc-classics-8-11",
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "μεταξυ των δυοιν θεων / δια την ἑαυτου δοξαν / ἐν τῃ ἀκροπολει / ἀπο της θαλασσης",
+     "group": {
+      "claimMax": 2,
+      "perOption": 2,
+      "options": [
+       "μεταξυ των δυοιν θεων",
+       "δια την ἑαυτου δοξαν",
+       "ἐν τῃ ἀκροπολει",
+       "ἀπο της θαλασσης"
+      ]
+     },
+     "contextNote": [
+      "Candidates will not be penalised for including additional incorrect information",
+      "Candidates may be awarded partial credit for answers that include:",
+      "Relevant information based on their understanding of individual words/ phrases",
+      "Relevant information based on their general understanding of the passage",
+      "8 marks: 4 marks for each phrase.",
+      "2 marks: identification of phrase: preposition (1) + noun in case taken (1)."
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "translation of phrase",
+     "marks": 4,
+     "slide": [
+      2,
+      2
+     ],
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "partLabel": "Translation",
+     "contextNote": [
+      "2 marks: translation of phrase: preposition (1) + noun in case taken (1)."
+     ]
+    }
+   ],
+   "also": [
+    "jc-classics-8-5"
+   ],
+   "text": [
+    "(i) Identify two Ancient Greek prepositional phrases in the passage and translate them into English."
+   ]
+  }
+ ]
+}
