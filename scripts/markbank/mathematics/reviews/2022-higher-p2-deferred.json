@@ -514,7 +514,7 @@
       "stem": "The diagram below shows a triangle ABC (not to scale). The co-ordinates of each point are given: A(8,4), B(5,8), C(−3,2).",
       "questionText": "Find the equation of the circumcircle of the triangle ABC. Give your answer in the form x²+y²+ax+by+c=0, where a,b,c ∈ ℝ.",
       "solutionQuotes": [
-        "Finds radius and centre"
+        "Finds radius and centre or equivalent sufficient to form equation of circle (for example, g, f, c from simultaneous equations)."
       ],
       "figureKey": "maths-2022-hl-p2-deferred-q4-a-ii-solution",
       "questionFigureKey": "maths-2022-hl-p2-deferred-q4-a-ii-question"
@@ -670,7 +670,7 @@
       ],
       "questionText": "The diagram below shows a line segment [XY] of length 1 unit. Use this to construct a line segment of length √3 units in the space below. Label this line segment clearly. Show all of your construction lines.",
       "solutionQuotes": [
-        "Equilateral triangle of side length"
+        "Equilateral triangle of side length |XY| constructed"
       ],
       "figureKey": "maths-2022-hl-p2-deferred-q6-a-solution",
       "questionFigureKey": "maths-2022-hl-p2-deferred-q6-a-question"
@@ -764,7 +764,7 @@
       "questionText": "(a) The points for acts B, D, and J have not been included on the scatter plot. Plot a point to represent each of these acts on the scatter plot, and label each one clearly. (b) Using a calculator, find the correlation coefficient between the scores of the two judges, correct to 2 decimal places.",
       "solutionQuotes": [
         "1 correct plot and labelled",
-        "Points and correlation correct"
+        "Points and correlation correct but no or incorrect labels on points"
       ],
       "figureKey": "maths-2022-hl-p2-deferred-q7-a-b-solution",
       "questionFigureKey": "maths-2022-hl-p2-deferred-q7-a-b-question"
@@ -1015,7 +1015,7 @@
       "stem": "The farmer has a coded lock on his office. He has forgotten the code. The code consists of one letter followed by a 4-digit number, for example, A6465. The farmer knows that the letter is a vowel (A, E, I, O, or U). He also remembers that the 4-digit number begins with a 6, and is an odd number.",
       "questionText": "Find how many different possibilities there are for the farmer’s code, given this information.",
       "solutionQuotes": [
-        "A listing of 3 possible codes"
+        "A listing of 3 possible codes, other than the given example"
       ],
       "figureKey": "maths-2022-hl-p2-deferred-q8-b-solution",
       "questionFigureKey": "maths-2022-hl-p2-deferred-q8-b-question"

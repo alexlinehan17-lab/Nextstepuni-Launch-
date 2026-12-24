@@ -387,7 +387,7 @@
       "stem": "In this question, i² = −1.",
       "questionText": "2 − i is a root of the equation z² + az + b = 0, where a, b ∈ ℤ. Find the value of a and the value of b.",
       "solutionQuotes": [
-        "Mention of sum of roots or product",
+        "Mention of sum of roots or product of roots",
         "Mentions conjugate",
         "A factor written"
       ],
@@ -454,7 +454,7 @@
       ],
       "questionText": "Prove by induction that 13ⁿ − 1 is divisible by 12 for all n ∈ ℕ.",
       "solutionQuotes": [
-        "Omits conclusion but otherwise"
+        "Omits conclusion but otherwise correct"
       ],
       "figureKey": "maths-2023-hl-p1-deferred-q4-a-solution",
       "questionFigureKey": "maths-2023-hl-p1-deferred-q4-a-question"
@@ -519,7 +519,7 @@
       "questionText": "Show that x = 10 is a root of the following equation, where x ∈ ℝ, and hence find the other two roots, in the form p ± √q, where p, q ∈ ℤ: x³ − 101x + 10 = 0.",
       "solutionQuotes": [
         "First cycle of long division correct",
-        "Only 1 of the irrational roots listed"
+        "Only 1 of the irrational roots listed but otherwise correct"
       ],
       "figureKey": "maths-2023-hl-p1-deferred-q4-b-ii-solution",
       "questionFigureKey": "maths-2023-hl-p1-deferred-q4-b-ii-question"
@@ -650,7 +650,7 @@
       ],
       "questionText": "The function g is defined as follows, for x ∈ ℝ: g: x ↦ 4x³ − 40x² + 77x. Use calculus to find the co-ordinates of the local minimum point of g and the point of inflection of g.",
       "solutionQuotes": [
-        "Minimum Point or inflection point"
+        "Minimum Point or inflection point found"
       ],
       "markingNote": "This task explicitly prints 15D (0,5,8,12,15). Its 5-mark low-partial band overrides the general table’s 4-mark band; every published numeric award is retained.",
       "figureKey": "maths-2023-hl-p1-deferred-q6-a-solution",
@@ -946,8 +946,8 @@
       "stem": "A triangle, XYZ is inscribed in a semi-circle of diameter d, as shown below. |XZ| = l and |XY| = m. P is the length of the perimeter of the triangle. A is the area of the triangle.",
       "questionText": "Find A, the area of triangle XYZ, in terms of l and m.",
       "solutionQuotes": [
-        "Some correct substitution into a",
-        "Recognition of 90° angle in semi-"
+        "Some correct substitution into a relevant formula",
+        "Recognition of 90° angle in semi-circle"
       ],
       "figureKey": "maths-2023-hl-p1-deferred-q8-a-i-solution",
       "questionFigureKey": "maths-2023-hl-p1-deferred-q8-a-i-question"
@@ -1080,8 +1080,8 @@
       "stem": "The diagram below (not drawn to scale) shows a sector POQ of a circle with centre O and radius r cm. The angle POQ is β radians. The area of the sector is 16 cm². The perimeter of the sector is 20 cm.",
       "questionText": "Show that r satisfies the equation r² − 10r + 16 = 0, and find the roots of this equation.",
       "solutionQuotes": [
-        "Relevant substitution into area of",
-        "Relevant substitution into perimeter",
+        "Relevant substitution into area of sector formula",
+        "Relevant substitution into perimeter of sector formula",
         "Any two from the MPC list"
       ],
       "figureKey": "maths-2023-hl-p1-deferred-q8-b-i-solution",
@@ -1149,7 +1149,7 @@
       "stem": "A lake was stocked with trout. The number of trout in the lake after time t can be approximated by N(t) = 3000/(1 + 6·5e^(−0·814t)), where t is the number of months since the lake was first stocked. Use N(t) to answer parts (i) to (v).",
       "questionText": "(i) Find the number of trout in the lake when it was first stocked. (ii) Find the approximate number of trout in the lake at the end of month 10.",
       "solutionQuotes": [
-        "Some correct substitution into",
+        "Some correct substitution into function",
         "(i) or (ii) correct"
       ],
       "figureKey": "maths-2023-hl-p1-deferred-q9-a-i-ii-solution",
@@ -1249,8 +1249,8 @@
       "stem": "A lake was stocked with trout. The number of trout in the lake after time t can be approximated by N(t) = 3000/(1 + 6·5e^(−0·814t)), where t is the number of months since the lake was first stocked. Use N(t) to answer parts (i) to (v).",
       "questionText": "Find in terms of t, the rate at which the number of trout in the lake is increasing.",
       "solutionQuotes": [
-        "Quotient rule correctly applied",
-        "Chain rule correctly applied but"
+        "Quotient rule correctly applied but with one error",
+        "Chain rule correctly applied but with one error"
       ],
       "figureKey": "maths-2023-hl-p1-deferred-q9-a-v-solution",
       "questionFigureKey": "maths-2023-hl-p1-deferred-q9-a-v-question"
@@ -1412,7 +1412,7 @@
       "stem": "[AB] and [CD] are two vertical poles of height 7 m and 13 m, respectively. They are 25 m apart on level ground, as shown on the diagram below. The poles are held in place by a taut wire which is attached to the top of each pole (B and D) and also to the ground at a point E directly between the poles. The point E is x m from the pole [AB], where x ∈ ℝ.",
       "questionText": "Show that the total length of the wire (from B to E to D) is √(x² + 49) + √(x² − 50x + 794).",
       "solutionQuotes": [
-        "Some correct substitution into"
+        "Some correct substitution into Pythagoras"
       ],
       "figureKey": "maths-2023-hl-p1-deferred-q10-a-ii-solution",
       "questionFigureKey": "maths-2023-hl-p1-deferred-q10-a-ii-question"
@@ -1545,7 +1545,7 @@
       "stem": "The diagram on the right shows a right circular cylinder that just fits inside a sphere of radius 12 cm. The diameter of the cylinder is 2x and its height is 2y. Part (i): x² = 144 − y².",
       "questionText": "Write the volume of the cylinder in terms of y and hence find the volume of the largest right circular cylinder that fits inside a sphere of radius 12 cm. Give your answer correct to the nearest cm³.",
       "solutionQuotes": [
-        "Some correct substitution into"
+        "Some correct substitution into volume of cylinder formula"
       ],
       "figureKey": "maths-2023-hl-p1-deferred-q10-c-ii-solution",
       "questionFigureKey": "maths-2023-hl-p1-deferred-q10-c-ii-question"

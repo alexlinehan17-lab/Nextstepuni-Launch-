@@ -521,7 +521,7 @@
       ],
       "questionText": "Multiply out and simplify (x − 1)³.",
       "solutionQuotes": [
-        "Binomial expanded correctly",
+        "Binomial expanded correctly (Method 2)",
         "One error in binomial expansion, but otherwise correct"
       ],
       "figureKey": "maths-2025-hl-p1-deferred-q5-a-solution",
@@ -852,7 +852,7 @@
       "stem": "John is researching the connection between air pressure and height above sea level. On a website, he finds a different formula to estimate air pressure, P: P(h) = 101·325(1 − 2·2557 × 10⁻⁵ × h)⁵·²⁵⁵⁸, where h ≥ 0 is the height in metres above sea level. Use this formula to answer parts (e)(i) and (e)(ii).",
       "questionText": "Work out the value of h for which the air pressure is 80 units, according to this formula. Give your answer correct to the nearest metre.",
       "solutionQuotes": [
-        "Equation with ℎ term to the power of 1",
+        "Equation with ℎ term to the power of 1 (3rd line of scheme)",
         "Apply a * for incorrect rounding or no rounding"
       ],
       "figureKey": "maths-2025-hl-p1-deferred-q7-e-ii-solution",
@@ -1206,7 +1206,7 @@
       "questionText": "Find the height of the liquid in the container when the volume of liquid is 203·285 m³. Give your answer in metres, correct to 1 decimal place.",
       "solutionQuotes": [
         "Equation set up",
-        "Equation with index removed"
+        "Equation with index removed (Line 3 of scheme)"
       ],
       "figureKey": "maths-2025-hl-p1-deferred-q9-b-i-solution",
       "questionFigureKey": "maths-2025-hl-p1-deferred-q9-b-i-question"
@@ -1406,7 +1406,7 @@
       ],
       "questionText": "The airplane flies d km out to a jumpsite, at an average speed of x km/hour. It then flies d km back from the jumpsite. Throughout the return journey, its speed is 10% less than x km/hour. Find the percentage increase in the time it will take for the return journey. Give your answer as a percentage, correct to 1 decimal place.",
       "solutionQuotes": [
-        "Work of merit, for example, return speed"
+        "Work of merit, for example, return speed = 0.9x"
       ],
       "figureKey": "maths-2025-hl-p1-deferred-q10-b-solution",
       "questionFigureKey": "maths-2025-hl-p1-deferred-q10-b-question"
