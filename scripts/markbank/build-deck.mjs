@@ -229,7 +229,7 @@ const SUBJECTS = {
   'jc-spanish': {
     title: 'Junior Cycle Spanish',
     specVersion: 'jc-spanish-specification',
-    specNote: 'Cards are tagged to the strands of the Junior Cycle Spanish specification.\n * One Common Level paper a sitting; the listening questions wait for their recordings.',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle Spanish specification.\n * One Common Level paper a sitting, its listening questions (Section A) included.',
     figureDir: 'public/exam-figures/jc-spanish',
     blocked: new Set(),
   },

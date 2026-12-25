@@ -783,19 +783,19 @@
     "refsHash": "30dd8250bd57560c"
   },
   "jc-spanish": {
-    "cards": 159,
-    "contentHash": "c98cd167b2835256",
-    "coveragePct": 57.2,
-    "covered": 215,
+    "cards": 191,
+    "contentHash": "5982740df677d935",
+    "coveragePct": 65.7,
+    "covered": 247,
     "excluded": 0,
     "leaves": 376,
-    "open": 161,
+    "open": 129,
     "orphans": 0,
     "papers": {
       "count": 5,
       "hash": "51f3643f710164cb"
     },
-    "refsHash": "64a35249e509efb6"
+    "refsHash": "086d12a11deca8e2"
   },
   "jc-wood-technology": {
     "cards": 163,

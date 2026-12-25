@@ -1,6 +1,24 @@
 {
  "year": 2026,
+ "listening": {
+  "recording": "JC012CLP017EV.mp3",
+  "title": [
+   "Section A",
+   "Listening"
+  ]
+ },
  "sources": {
+  "l1a": {
+   "kind": "question-figure",
+   "p": 3,
+   "box": [
+    86.2,
+    177.8,
+    509.1,
+    311.9
+   ],
+   "alt": "The three pictures printed in a row for Question 1(a), from left to right, each with a box to tick: a red bowling ball in front of white pins; two tennis rackets and balls beside a net; a basketball on an outdoor court."
+  },
   "q9": {
    "kind": "source-illustration",
    "label": "Section B",
@@ -104,6 +122,868 @@
   }
  },
  "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Nacho and Alejandra meet on the street. Tick (✓) one box only in each question.",
+   "source": "l1a",
+   "question": [
+    "Alejandra tiene que ir a la:"
+   ],
+   "topic": "0-0",
+   "marks": 5,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "baloncesto",
+     "m": 5
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Nacho and Alejandra meet on the street. Tick (✓) one box only in each question.",
+   "question": [
+    "¿Cuánto tiempo tuvo que pasar Alejandra en casa?"
+   ],
+   "choices": [
+    "un año",
+    "un mes",
+    "dos semanas",
+    "tres semanas"
+   ],
+   "topic": "0-0",
+   "marks": 5,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "dos semanas",
+     "m": 5
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Nacho and Alejandra meet on the street. Tick (✓) one box only in each question.",
+   "question": [
+    "¿Qué tal los exámenes?"
+   ],
+   "choices": [
+    "fáciles",
+    "difíciles",
+    "importantes",
+    "imposibles"
+   ],
+   "topic": "0-0",
+   "marks": 5,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "difíciles",
+     "m": 5
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Nacho and Alejandra meet on the street. Tick (✓) one box only in each question.",
+   "question": [
+    "Alejandra tiene mucho miedo:"
+   ],
+   "choices": [
+    "verdadero",
+    "falso"
+   ],
+   "topic": "0-0",
+   "marks": 5,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "verdadero",
+     "m": 5
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Juan is buying cinema tickets. Tick (✓) one box only in each question.",
+   "question": [
+    "Juan quiere comprar entradas para:"
+   ],
+   "choices": [
+    "mañana",
+    "esta noche",
+    "esta semana",
+    "esta tarde"
+   ],
+   "topic": "0-0",
+   "marks": 5,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "esta tarde",
+     "m": 5
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Juan is buying cinema tickets. Tick (✓) one box only in each question.",
+   "question": [
+    "¿Cuántos años tiene Miguel?"
+   ],
+   "choices": [
+    "siete",
+    "nueve",
+    "diez",
+    "catorce"
+   ],
+   "topic": "0-0",
+   "marks": 5,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "siete",
+     "m": 5
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Juan is buying cinema tickets. Tick (✓) one box only in each question.",
+   "question": [
+    "¿Qué tipo de película recomienda la señora?"
+   ],
+   "choices": [
+    "suspense",
+    "romántica",
+    "dibujos animados",
+    "terror"
+   ],
+   "topic": "0-0",
+   "marks": 5,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "dibujos animados",
+     "m": 5
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Juan is buying cinema tickets. Tick (✓) one box only in each question.",
+   "question": [
+    "Juan quiere pagar:"
+   ],
+   "choices": [
+    "en efectivo",
+    "con tarjeta de crédito"
+   ],
+   "topic": "0-0",
+   "marks": 5,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "con tarjeta de crédito",
+     "m": 5
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "María is talking to the man about a summer camp. Tick (✓) one box only in each question.",
+   "question": [
+    "María quiere hacer el campamento en:"
+   ],
+   "choices": [
+    "mayo",
+    "junio",
+    "julio",
+    "agosto"
+   ],
+   "topic": "0-0",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "julio",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "María is talking to the man about a summer camp. Tick (✓) one box only in each question.",
+   "question": [
+    "María nació en el año:"
+   ],
+   "choices": [
+    "2008",
+    "2009",
+    "2010",
+    "2011"
+   ],
+   "topic": "0-0",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "2009",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "María is talking to the man about a summer camp. Tick (✓) one box only in each question.",
+   "question": [
+    "El deporte más popular es:"
+   ],
+   "choices": [
+    "el baloncesto",
+    "el fútbol",
+    "el tenis",
+    "el vóleibol"
+   ],
+   "topic": "0-0",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "vóleibol",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "María is talking to the man about a summer camp. Tick (✓) one box only in each question.",
+   "question": [
+    "El señor recomienda el taller de:"
+   ],
+   "choices": [
+    "arte",
+    "cocina",
+    "pintura",
+    "teatro"
+   ],
+   "topic": "0-0",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "cocina",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "You will hear a weather forecast for Spain. Answer the questions in ENGLISH.",
+   "question": [
+    "For what day is the weather forecast?"
+   ],
+   "topic": "0-3",
+   "marks": 2,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Friday",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "You will hear a weather forecast for Spain. Answer the questions in ENGLISH.",
+   "question": [
+    "What will the weather be like in the South?"
+   ],
+   "topic": "0-3",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "clear skies",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "high temperatures",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "You will hear a weather forecast for Spain. Answer the questions in ENGLISH.",
+   "question": [
+    "What will the weather be like in the North?"
+   ],
+   "topic": "0-3",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "step",
+     "v": "light winds",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "[windy/wind = 1m]"
+     ]
+    },
+    {
+     "t": "step",
+     "v": "showers",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "[rain = 1m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Paco asks the lady for help in the metro station. Answer the questions in ENGLISH.",
+   "question": [
+    "Where does Paco want to go?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "city/town centre",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Paco asks the lady for help in the metro station. Answer the questions in ENGLISH.",
+   "question": [
+    "Which metro line should Paco take?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "3",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "yellow",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Paco asks the lady for help in the metro station. Answer the questions in ENGLISH.",
+   "question": [
+    "Who has Paco arranged to meet?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(his) girlfriend",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Paco asks the lady for help in the metro station. Answer the questions in ENGLISH.",
+   "question": [
+    "How long will Paco have to wait for the train to arrive?"
+   ],
+   "topic": "0-1",
+   "marks": 6,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "almost 6 minutes",
+     "m": 6
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "You will hear an announcement in a department store. Answer the questions in ENGLISH.",
+   "question": [
+    "What fruit is on special offer?"
+   ],
+   "topic": "0-3",
+   "marks": 6,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 4,
+     "per": 3,
+     "options": [
+      "apples",
+      "bananas",
+      "peaches",
+      "oranges"
+     ],
+     "steps": [
+      3,
+      1,
+      1,
+      1
+     ],
+     "schemeNote": [
+      "[First correct answer = 3m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "You will hear an announcement in a department store. Answer the questions in ENGLISH.",
+   "question": [
+    "What is the special offer in the stationery department?"
+   ],
+   "topic": "0-3",
+   "marks": 6,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "spend more than €50 (get a free) calculator",
+     "m": 6
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "You will hear an announcement in a department store. Answer the questions in ENGLISH.",
+   "question": [
+    "Name the items on offer in the sports section."
+   ],
+   "topic": "0-3",
+   "marks": 6,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "runners/sport shoes",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "tracksuits",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "jerseys/ tops or t-shirts",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Maribel talks about her stay in Ireland. Answer the questions in ENGLISH.",
+   "question": [
+    "Why is Maribel in Ireland?"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(to) improve (her) English",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "get to know (the) culture",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Maribel talks about her stay in Ireland. Answer the questions in ENGLISH.",
+   "question": [
+    "Where in Ireland is she staying?"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "country(side), (in the) southwest",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Maribel talks about her stay in Ireland. Answer the questions in ENGLISH.",
+   "question": [
+    "What are the typical afternoon activities?"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(visits to) touristic (places)",
+     "m": 2,
+     "schemeNote": [
+      "[tourism/tours/tourist = 2m]"
+     ]
+    },
+    {
+     "t": "step",
+     "v": "Irish dancing classes",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "[classes = 1m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Conor is giving a presentation on Cordoba to his class. Answer the questions in ENGLISH.",
+   "question": [
+    "What does Conor say about the climate in Cordoba?"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "step",
+     "v": "warmest/most hot",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "[warm/hot =1m]"
+     ]
+    },
+    {
+     "t": "step",
+     "v": "driest/most dry",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "[dry = 1m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Conor is giving a presentation on Cordoba to his class. Answer the questions in ENGLISH.",
+   "question": [
+    "How many kilometres is Cordoba from Madrid?"
+   ],
+   "topic": "0-2",
+   "marks": 3,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "394",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Conor is giving a presentation on Cordoba to his class. Answer the questions in ENGLISH.",
+   "question": [
+    "What is the fastest way to travel to Cordoba from Madrid?"
+   ],
+   "topic": "0-2",
+   "marks": 3,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "step",
+     "v": "high-speed train/AVE",
+     "m": 3,
+     "steps": [
+      0,
+      1,
+      3
+     ],
+     "schemeNote": [
+      "[train=1m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Conor is giving a presentation on Cordoba to his class. Answer the questions in ENGLISH.",
+   "question": [
+    "Why is it better to visit the cathedral at 8:30 am?"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "very few people/less busy",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "you don’t have to pay to enter",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Conor is giving a presentation on Cordoba to his class. Answer the questions in ENGLISH.",
+   "question": [
+    "Name the ingredients in flamenquín."
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 3,
+     "per": 2,
+     "options": [
+      "ham",
+      "pork",
+      "cheese"
+     ],
+     "steps": [
+      2,
+      1,
+      1
+     ],
+     "schemeNote": [
+      "[First correct answer = 2m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "f"
+   ],
+   "kind": "question",
+   "stem": "Conor is giving a presentation on Cordoba to his class. Answer the questions in ENGLISH.",
+   "question": [
+    "What is said about the Fiesta de los Patios?"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "popular flower festival (in) May",
+     "m": 4,
+     "schemeNote": [
+      "[accept: party/celebration/event for festival]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "g"
+   ],
+   "kind": "question",
+   "stem": "Conor is giving a presentation on Cordoba to his class. Answer the questions in ENGLISH.",
+   "question": [
+    "What is Conor’s cousin doing in Cordoba?"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "studying nursing",
+     "m": 4
+    }
+   ]
+  },
   {
    "q": 9,
    "parts": [],
