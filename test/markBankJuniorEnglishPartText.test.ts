@@ -28,3 +28,19 @@ describe('Junior Cycle English part text', () => {
     expect(card?.questionText.split('\n')[1]).toBe('(b) Author:');
   });
 });
+
+it('keeps printed answer fields with the first request on Ordinary English cards', () => {
+  const fields = {
+    '2022-ol-q10': ['Title of novel:', 'Author:'],
+    '2022-ol-q13': ['Title of poem:', 'Name of poet:'],
+    '2023-ol-q10': ['Name of novel:', 'Author:'],
+    '2023-ol-q14': ['Title of film:', 'Director of film:'],
+    '2024-ol-q7': ['Title of novel:', 'Author:', 'Name of an important character in your chosen novel:'],
+    '2025-ol-q10': ['Play:', 'Playwright:'],
+    '2026-ol-q6': ['Name of novel or short story:', 'Name of author:'],
+  };
+  for (const [id, labels] of Object.entries(fields)) {
+    const card = ORDINARY.find((c) => c.id === 'jc-english-' + id);
+    expect(card?.questionText.split('\n(b)')[0].split('\n').slice(1), id).toEqual(labels);
+  }
+});
