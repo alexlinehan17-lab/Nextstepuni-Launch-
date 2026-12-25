@@ -100,7 +100,25 @@ describe('every other card with printed choices', () => {
       }
     }
     expect(sets).toBeGreaterThan(1500);
-    expect(several).toContain('jc-irish-2024-ol-q1-b');
-    for (const id of several) expect(id).toMatch(/^jc-/);
+    // Every card that takes more than one tick today: all of them listening questions.
+    expect([...new Set(several)].sort()).toEqual([
+      'jc-irish-2024-ol-q1-b',
+      'jc-italian-2023-cl-q7-b',
+      'jc-italian-2024-cl-q4-b',
+      'jc-italian-2024-cl-q6-ci',
+      'mus-2014-ol-l-q5-x2-i',
+      'mus-2017-hl-l-q6-x1-iv',
+      'mus-2018-ol-l-q3-i',
+      'mus-2018-ol-l-q5-x2-ii',
+      'mus-2018-ol-l-q6-x1-ii',
+      'mus-2019-hl-l-q6-h',
+      'mus-2021-hl-l-q1-a-i',
+      'mus-2023-hl-l-q5-a-b',
+      'mus-2026-ol-l-q4-e',
+      'por-2024-ol-la-4',
+      'por-2026-ol-lc-3',
+      'por-2026-ol-ld-5',
+      'por-2026-ol-le-2',
+    ]);
   }, 120_000);
 });
