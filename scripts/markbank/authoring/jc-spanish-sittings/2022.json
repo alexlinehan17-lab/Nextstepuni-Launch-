@@ -1,6 +1,46 @@
 {
  "year": 2022,
+ "listening": {
+  "recording": "JC012CLP017BV.mp3",
+  "title": [
+   "Section A",
+   "Listening"
+  ]
+ },
  "sources": {
+  "l1a": {
+   "kind": "question-figure",
+   "p": 3,
+   "box": [
+    86.5,
+    179.5,
+    508.5,
+    313.7
+   ],
+   "alt": "The three pictures printed in a row for Question 1(a), from left to right, each with a box to tick: children in a swimming pool; a park with a bench and trees in front of a city; popcorn, a drink and a film clapperboard."
+  },
+  "l3a": {
+   "kind": "question-figure",
+   "p": 5,
+   "box": [
+    72.8,
+    146.6,
+    543.6,
+    346.1
+   ],
+   "alt": "The form printed for Question 3(a). Nombre: five empty spaces with the letter A printed third. Apellidos: García Santos. Edad: empty, años. Cumpleaños: el, empty, de enero. Vive en el centro de: empty. Pasatiempo favorito: jugar al, empty. Hermanos: Miguel y Enrique."
+  },
+  "l3b": {
+   "kind": "question-figure",
+   "p": 5,
+   "box": [
+    72.8,
+    395.7,
+    543.6,
+    595.3
+   ],
+   "alt": "The form printed for Question 3(b). Nombre: four empty spaces with the letter B printed third. Apellidos: Sánchez Bermejo. Edad: empty, años. Cumpleaños: el, empty, de mayo. Vive en las afueras de: empty. Pasatiempo favorito: escuchar, empty. Hermana: Julia."
+  },
   "q9": {
    "kind": "source-illustration",
    "label": "Section B",
@@ -104,6 +144,890 @@
   }
  },
  "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Jaime and Raquel are making plans for Friday afternoon. Tick (✓) one box only in each question.",
+   "source": "l1a",
+   "question": [
+    "Jaime y sus amigos van a:"
+   ],
+   "topic": "0-0",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "cine",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Jaime and Raquel are making plans for Friday afternoon. Tick (✓) one box only in each question.",
+   "question": [
+    "Jaime y sus amigos van a cenar en un restaurante:"
+   ],
+   "choices": [
+    "chino",
+    "español",
+    "italiano",
+    "mexicano"
+   ],
+   "topic": "0-0",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "mexicano",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Jaime and Raquel are making plans for Friday afternoon. Tick (✓) one box only in each question.",
+   "question": [
+    "El restaurante ofrece un descuento de:"
+   ],
+   "choices": [
+    "12,5%",
+    "20%",
+    "25%",
+    "35%"
+   ],
+   "topic": "0-0",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "25%",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Jaime and Raquel are making plans for Friday afternoon. Tick (✓) one box only in each question.",
+   "question": [
+    "Raquel va a hablar con sus padres:"
+   ],
+   "choices": [
+    "esta tarde",
+    "mañana"
+   ],
+   "topic": "0-0",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "mañana",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Juan is buying a birthday present for his son Sergio. Tick (✓) one box only in each question.",
+   "question": [
+    "¿Qué día es el cumpleaños de Sergio?"
+   ],
+   "choices": [
+    "lunes",
+    "miércoles",
+    "viernes",
+    "domingo"
+   ],
+   "topic": "0-0",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "miércoles",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Juan is buying a birthday present for his son Sergio. Tick (✓) one box only in each question.",
+   "question": [
+    "¿Cuántos años cumple Sergio?"
+   ],
+   "choices": [
+    "dieciocho",
+    "once",
+    "quince",
+    "ocho"
+   ],
+   "topic": "0-0",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "ocho",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Juan is buying a birthday present for his son Sergio. Tick (✓) one box only in each question.",
+   "question": [
+    "¿Qué recomienda la señora?"
+   ],
+   "choices": [
+    "un libro",
+    "una película",
+    "un videojuego",
+    "una revista"
+   ],
+   "topic": "0-0",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "un videojuego",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Juan is buying a birthday present for his son Sergio. Tick (✓) one box only in each question.",
+   "question": [
+    "Juan quiere pagar:"
+   ],
+   "choices": [
+    "en efectivo",
+    "con tarjeta de crédito"
+   ],
+   "topic": "0-0",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "con tarjeta de crédito",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "source": "l3a",
+   "question": [
+    "Listen carefully to the conversations and fill in the details about each person in SPANISH."
+   ],
+   "topic": "0-0",
+   "marks": 10,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Blanca",
+     "m": 2,
+     "note": "Nombre:",
+     "schemeNote": [
+      "[Correct spelling required for names Blanca & Pablo]"
+     ]
+    },
+    {
+     "t": "point",
+     "v": "14 / catorce",
+     "m": 2,
+     "note": "Edad:"
+    },
+    {
+     "t": "point",
+     "v": "30 / treinta",
+     "m": 2,
+     "note": "Cumpleaños:"
+    },
+    {
+     "t": "point",
+     "v": "Madrid",
+     "m": 2,
+     "note": "Vive en el centro de:"
+    },
+    {
+     "t": "point",
+     "v": "fútbol",
+     "m": 2,
+     "note": "Pasatiempo favorito:"
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "source": "l3b",
+   "question": [
+    "Listen carefully to the conversations and fill in the details about each person in SPANISH."
+   ],
+   "topic": "0-0",
+   "marks": 10,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Pablo",
+     "m": 2,
+     "note": "Nombre:",
+     "schemeNote": [
+      "[Correct spelling required for names Blanca & Pablo]"
+     ]
+    },
+    {
+     "t": "point",
+     "v": "15 / quince",
+     "m": 2,
+     "note": "Edad:"
+    },
+    {
+     "t": "point",
+     "v": "7 / siete",
+     "m": 2,
+     "note": "Cumpleaños:"
+    },
+    {
+     "t": "point",
+     "v": "Málaga",
+     "m": 2,
+     "note": "Vive en las afueras de:"
+    },
+    {
+     "t": "point",
+     "v": "música",
+     "m": 2,
+     "note": "Pasatiempo favorito:"
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "You will hear a weather forecast for Spain. Answer the questions in ENGLISH.",
+   "question": [
+    "When is the weather forecast for?"
+   ],
+   "topic": "0-3",
+   "marks": 3,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Tuesday 16th June",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "You will hear a weather forecast for Spain. Answer the questions in ENGLISH.",
+   "question": [
+    "What will the weather be like in the North of Spain?"
+   ],
+   "topic": "0-3",
+   "marks": 6,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "windy",
+     "m": 3
+    },
+    {
+     "t": "point",
+     "v": "cloudy",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "You will hear a weather forecast for Spain. Answer the questions in ENGLISH.",
+   "question": [
+    "What will the weather be like in Andalusia?"
+   ],
+   "topic": "0-3",
+   "marks": 12,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "good (weather)",
+     "m": 4
+    },
+    {
+     "t": "point",
+     "v": "clear skies",
+     "m": 4
+    },
+    {
+     "t": "point",
+     "v": "maximum 35 (degrees)",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Conor asks the lady for directions. Answer the questions in ENGLISH.",
+   "question": [
+    "How long does the bus journey take?"
+   ],
+   "topic": "0-1",
+   "marks": 3,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "step",
+     "v": "15 minutes more or less",
+     "m": 3,
+     "steps": [
+      0,
+      2,
+      3
+     ],
+     "schemeNote": [
+      "[15 minutes = 2m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Conor asks the lady for directions. Answer the questions in ENGLISH.",
+   "question": [
+    "Where is the bus stop?"
+   ],
+   "topic": "0-1",
+   "marks": 12,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "on the right",
+     "m": 4
+    },
+    {
+     "t": "step",
+     "v": "at the end of this street",
+     "m": 4,
+     "steps": [
+      0,
+      2,
+      4
+     ],
+     "schemeNote": [
+      "[at the end of the street = 2m]"
+     ]
+    },
+    {
+     "t": "point",
+     "v": "beside the post office",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Conor asks the lady for directions. Answer the questions in ENGLISH.",
+   "question": [
+    "Conor says his teacher is:",
+    "Tick (✓) one box only."
+   ],
+   "choices": [
+    "wonderful",
+    "strict"
+   ],
+   "topic": "0-1",
+   "marks": 3,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "wonderful",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "You will hear an announcement about World Book Day. Answer the questions in ENGLISH.",
+   "question": [
+    "When is World Book Day this year?"
+   ],
+   "topic": "0-3",
+   "marks": 3,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Friday 23rd April",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "You will hear an announcement about World Book Day. Answer the questions in ENGLISH.",
+   "question": [
+    "Children can read in public:",
+    "Tick (✓) one box only."
+   ],
+   "choices": [
+    "true",
+    "false"
+   ],
+   "topic": "0-3",
+   "marks": 3,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "true",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "You will hear an announcement about World Book Day. Answer the questions in ENGLISH.",
+   "question": [
+    "What special offer is mentioned?"
+   ],
+   "topic": "0-3",
+   "marks": 3,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "step",
+     "v": "buy 2 books for the price of 1",
+     "m": 3,
+     "steps": [
+      0,
+      2,
+      3
+     ],
+     "schemeNote": [
+      "[buy two for the price of one / Two books for the price of one = 2m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "You will hear a news item about a robbery in a shopping centre. Answer the questions in ENGLISH.",
+   "question": [
+    "What shop did the robbery take place in?"
+   ],
+   "topic": "0-3",
+   "marks": 1,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "sports (shop)",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "You will hear a news item about a robbery in a shopping centre. Answer the questions in ENGLISH.",
+   "question": [
+    "What time did the thief enter the shop?"
+   ],
+   "topic": "0-3",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "step",
+     "v": "around 11 this morning",
+     "m": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      4
+     ],
+     "schemeNote": [
+      "[11am = 2m]",
+      "[11 / this morning = 1m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "You will hear a news item about a robbery in a shopping centre. Answer the questions in ENGLISH.",
+   "question": [
+    "How did he escape?"
+   ],
+   "topic": "0-3",
+   "marks": 1,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "car",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "You will hear a news item about a robbery in a shopping centre. Answer the questions in ENGLISH.",
+   "question": [
+    "What are the police doing?"
+   ],
+   "topic": "0-3",
+   "marks": 3,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "step",
+     "v": "Looking at the (security) cameras of the shopping centre",
+     "m": 3,
+     "steps": [
+      0,
+      2,
+      3
+     ],
+     "schemeNote": [
+      "[looking at the cameras = 2m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "You will hear an announcement about a ski trip to Candanchú. Answer the questions in ENGLISH.",
+   "question": [
+    "Who is the ski trip organised for?"
+   ],
+   "topic": "0-2",
+   "marks": 1,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "One of:",
+     "claim": 1,
+     "per": 1,
+     "options": [
+      "students",
+      "third year(s)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "You will hear an announcement about a ski trip to Candanchú. Answer the questions in ENGLISH.",
+   "question": [
+    "What does the price include?"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "One of:",
+     "claim": 1,
+     "per": 4,
+     "options": [
+      "all the necessary material for skiing",
+      "8 hours of classes",
+      "ski material",
+      "classes"
+     ],
+     "optionMarks": [
+      4,
+      4,
+      2,
+      2
+     ],
+     "optionOf": [
+      null,
+      null,
+      0,
+      1
+     ],
+     "schemeNote": [
+      "[ski material / classes = 2m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "You will hear an announcement about a ski trip to Candanchú. Answer the questions in ENGLISH.",
+   "question": [
+    "In what year did the ski resort first open?"
+   ],
+   "topic": "0-2",
+   "marks": 3,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "1928",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "You will hear an announcement about a ski trip to Candanchú. Answer the questions in ENGLISH.",
+   "question": [
+    "What colours are mentioned?"
+   ],
+   "topic": "0-2",
+   "marks": 6,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 4,
+     "per": 3,
+     "options": [
+      "green",
+      "blue",
+      "red",
+      "black"
+     ],
+     "steps": [
+      3,
+      1,
+      1,
+      1
+     ],
+     "schemeNote": [
+      "[First correct answer = 3m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "You will hear an announcement about a ski trip to Candanchú. Answer the questions in ENGLISH.",
+   "question": [
+    "Give three details about the hotel bedrooms."
+   ],
+   "topic": "0-2",
+   "marks": 12,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Three of:",
+     "claim": 3,
+     "per": 4,
+     "options": [
+      "all ensuite",
+      "direct telephone",
+      "central heating",
+      "satellite TV",
+      "bathroom",
+      "telephone",
+      "heating",
+      "TV",
+      "toilet/bath",
+      "250 rooms"
+     ],
+     "optionMarks": [
+      4,
+      4,
+      4,
+      4,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1
+     ],
+     "optionOf": [
+      null,
+      null,
+      null,
+      null,
+      0,
+      1,
+      2,
+      3,
+      0,
+      null
+     ],
+     "schemeNote": [
+      "[bathroom = 2m]",
+      "[telephone = 2m]",
+      "[heating = 2m]",
+      "[TV = 2m]",
+      "[toilet/bath = 1m]",
+      "[250 rooms = 1m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "f"
+   ],
+   "kind": "question",
+   "stem": "You will hear an announcement about a ski trip to Candanchú. Answer the questions in ENGLISH.",
+   "question": [
+    "Name three facilities that the hotel has to offer."
+   ],
+   "topic": "0-2",
+   "marks": 5,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Three of:",
+     "claim": 3,
+     "per": 3,
+     "options": [
+      "restaurant",
+      "cafeteria or café",
+      "games room",
+      "(swimming) pool",
+      "ski storage"
+     ],
+     "steps": [
+      3,
+      1,
+      1
+     ],
+     "schemeNote": [
+      "[First correct answer=3m]"
+     ]
+    }
+   ]
+  },
   {
    "q": 9,
    "parts": [],
