@@ -377,7 +377,7 @@ describe('Business corpus completion in progress', () => {
     expect(stages.questionRef).toBe(diagram.questionRef);
     if (diagram.rubric.system !== 'business' || stages.rubric.system !== 'business') throw new Error('Wrong rubric');
     expect(diagram.sourceMaterial?.pages).toEqual([12]);
-    expect(diagram.rubric.schemePages).toEqual([13, 57]);
+    expect(diagram.rubric.schemePages).toEqual([57, 13]);   // the drawn answer opens first
     expect(diagram.rubric.responses[0].allocations.map(a => a.id)).toEqual([
       'introduction', 'growth', 'maturity', 'saturation', 'decline', 'title', 'sales', 'time', 'curve',
     ]);
@@ -507,7 +507,7 @@ describe('Business corpus completion in progress', () => {
     }
     if (original.rubric.system !== 'business' || changed.rubric.system !== 'business') throw new Error('Wrong rubric');
     expect(original.rubric.schemePages).toEqual([11, 41]);
-    expect(changed.rubric.schemePages).toEqual([11, 41, 42]);
+    expect(changed.rubric.schemePages).toEqual([42, 11, 41]);   // the printed working opens first
     expect(original.rubric.guidance.join(' ')).toContain('at most 12');
     expect(changed.rubric.guidance.join(' ')).toContain('at most 5');
   });

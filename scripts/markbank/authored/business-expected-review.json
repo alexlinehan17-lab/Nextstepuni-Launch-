@@ -125,5 +125,97 @@
    19
   ],
   "reason": "a drawing whose labels the text layer holds; slice: excluded: the answer is a drawn chart, as bars or as a line; the text layer holds only its labels, read across each other"
+ },
+ {
+  "id": "bus-2014-hl-s1-q10d",
+  "questionRef": "2014 HL Section 1 Q10(d)",
+  "schemePages": [
+   5,
+   14
+  ],
+  "reason": "a drawing whose labels the text layer holds; slice: excluded: the answer is a drawing, a table or a typeset fraction; the text layer holds only its labels, read across each other"
+ },
+ {
+  "id": "bus-2015-ol-s1-q6",
+  "questionRef": "2015 OL Section 1 Q6",
+  "schemePages": [
+   4,
+   10
+  ],
+  "reason": "a drawing whose labels the text layer holds; slice: excluded: the answer is a drawing, a table or a typeset fraction; the text layer holds only its labels, read across each other"
+ },
+ {
+  "id": "bus-2016-hl-s3-q6c-i",
+  "questionRef": "2016 HL Section 3 Q6(C)(i)",
+  "schemePages": [
+   11,
+   41,
+   42
+  ],
+  "reason": "a drawing whose labels the text layer holds; slice: excluded: the answer is a drawing, a table or a typeset fraction; the text layer holds only its labels, read across each other"
+ },
+ {
+  "id": "bus-2017-ol-s2-q7bii",
+  "questionRef": "2017 OL Section 2 Q7(B)(ii)",
+  "schemePages": [
+   7,
+   25
+  ],
+  "reason": "a drawing whose labels the text layer holds; slice: excluded: the answer is a drawing, a table or a typeset fraction; the text layer holds only its labels, read across each other"
+ },
+ {
+  "id": "bus-2018-hl-s3-q7a-i-diagram",
+  "questionRef": "2018 HL Section 3 Q7(A)(i)",
+  "schemePages": [
+   13,
+   57
+  ],
+  "reason": "a drawing whose labels the text layer holds; slice: excluded: the answer is a drawing, a table or a typeset fraction; the text layer holds only its labels, read across each other"
+ },
+ {
+  "id": "bus-2022-ol-s1-q5",
+  "questionRef": "2022 OL Section 1 Q5",
+  "schemePages": [
+   4,
+   9
+  ],
+  "reason": "a drawing whose labels the text layer holds; slice: excluded: the answer is a drawing, a table or a typeset fraction; the text layer holds only its labels, read across each other"
+ },
+ {
+  "id": "bus-2022-ol-s2-q9-a",
+  "questionRef": "2022 OL Section 2 Q9(A)",
+  "schemePages": [
+   7,
+   33
+  ],
+  "reason": "a drawing whose labels the text layer holds; slice: excluded: the answer is a drawing, a table or a typeset fraction; the text layer holds only its labels, read across each other"
+ },
+ {
+  "id": "bus-2026-hl-s3-q7b-i",
+  "questionRef": "2026 HL Section 3 Q7(B)(i)",
+  "schemePages": [
+   11,
+   63
+  ],
+  "reason": "workings table flattened by the text layer; slice: excluded: the answer is a drawing, a table or a typeset fraction; the text layer holds only its labels, read across each other"
+ },
+ {
+  "id": "bus-2026-hl-s3-q7b-iv",
+  "questionRef": "2026 HL Section 3 Q7(B)(iv)",
+  "schemePages": [
+   11,
+   64
+  ],
+  "reason": "a drawing whose labels the text layer holds; slice: excluded: the answer is a drawing, a table or a typeset fraction; the text layer holds only its labels, read across each other"
+ },
+ {
+  "id": "bus-2026-hl-s3-q7a",
+  "questionRef": "2026 HL Section 3 Q7(A)",
+  "schemePages": [
+   11,
+   61,
+   62
+  ],
+  "reason": "a drawing whose labels the text layer holds; slice: excluded: the answer is a drawing, a table or a typeset fraction; the text layer holds only its labels, read across each other"
  }
 ]

@@ -659,6 +659,476 @@
           }
         ]
       }
+    },
+    "bus-2014-hl-s1-q10d": {
+      "page": 14,
+      "region": [
+        0.215,
+        0.465,
+        0.72,
+        0.595
+      ],
+      "schemeFileid": "LC033ALP000EV",
+      "sourceSha256": "384b53315080007d7d800794ec501ca83ca634e9e91e6abdbd559da32de50846",
+      "reviewedPages": [
+        5,
+        14
+      ],
+      "finding": "The answer is a drawing, a table or a typeset fraction the text layer reads across itself; the printed answer is shown. Reviewed 25 December 2026 by Claude against the scheme page.",
+      "supportRegions": [
+        {
+          "p": 5,
+          "r": [
+            0.05,
+            0.69,
+            0.95,
+            0.78
+          ]
+        }
+      ],
+      "paper": {
+        "fileid": "LC033ALP000EV",
+        "sourceSha256": "8cc035ee46199beeec48cc47b76e1d86f2ab432e497922f9860ee965874caf9d",
+        "pages": [
+          4
+        ],
+        "regions": [
+          {
+            "p": 4,
+            "r": [
+              0.05,
+              0.445,
+              0.96,
+              0.9
+            ]
+          }
+        ]
+      }
+    },
+    "bus-2015-ol-s1-q6": {
+      "page": 10,
+      "region": [
+        0.1,
+        0.12,
+        0.9,
+        0.21
+      ],
+      "schemeFileid": "LC033GLP000EV",
+      "sourceSha256": "b39cc1b13eb412319da63fcfb75176119e561fee31408293c95a15b1b3445ded",
+      "reviewedPages": [
+        4,
+        10
+      ],
+      "finding": "The answer is a drawing, a table or a typeset fraction the text layer reads across itself; the printed answer is shown. Reviewed 25 December 2026 by Claude against the scheme page.",
+      "supportRegions": [
+        {
+          "p": 4,
+          "r": [
+            0.1,
+            0.485,
+            0.9,
+            0.525
+          ]
+        }
+      ],
+      "paper": {
+        "fileid": "LC033GLP000EV",
+        "sourceSha256": "1d347ab4b13c2accda6f2ce657a3eb0ec3625dcb696ef2eca6bc8d694ccf1b74",
+        "pages": [
+          3
+        ],
+        "regions": [
+          {
+            "p": 3,
+            "r": [
+              0.05,
+              0.195,
+              0.95,
+              0.37
+            ]
+          }
+        ]
+      }
+    },
+    "bus-2016-hl-s3-q6c-i": {
+      "page": 42,
+      "region": [
+        0.215,
+        0.165,
+        0.98,
+        0.29
+      ],
+      "schemeFileid": "LC033ALP000EV",
+      "sourceSha256": "9180c0efe0578c2490e80e2c14c98b228574b33d49ebba5f9ffa6372d7ae9682",
+      "reviewedPages": [
+        11,
+        41,
+        42
+      ],
+      "finding": "The answer is a drawing, a table or a typeset fraction the text layer reads across itself; the printed answer is shown. Reviewed 25 December 2026 by Claude against the scheme page.",
+      "supportRegions": [
+        {
+          "p": 11,
+          "r": [
+            0.14,
+            0.555,
+            0.88,
+            0.655
+          ]
+        },
+        {
+          "p": 41,
+          "r": [
+            0.215,
+            0.17,
+            0.8,
+            0.475
+          ]
+        }
+      ],
+      "paper": {
+        "fileid": "LC033ALP000EV",
+        "sourceSha256": "15a2e1570db9a178f4a5d1d7857a2b54c15dd9f20424df9c6a9fc2fd2b15c270",
+        "pages": [
+          9
+        ],
+        "regions": [
+          {
+            "p": 9,
+            "r": [
+              0.05,
+              0.32,
+              0.98,
+              0.655
+            ]
+          }
+        ]
+      }
+    },
+    "bus-2017-ol-s2-q7bii": {
+      "page": 25,
+      "region": [
+        0.17,
+        0.545,
+        0.98,
+        0.845
+      ],
+      "schemeFileid": "LC033GLP000EV",
+      "sourceSha256": "42e24945f268ccb72675c0e8435a568238ceb123f317e32cd33796d767cdeda7",
+      "reviewedPages": [
+        7,
+        25
+      ],
+      "finding": "The answer is a drawing, a table or a typeset fraction the text layer reads across itself; the printed answer is shown. Reviewed 25 December 2026 by Claude against the scheme page.",
+      "supportRegions": [
+        {
+          "p": 7,
+          "r": [
+            0.14,
+            0.405,
+            0.94,
+            0.445
+          ]
+        }
+      ],
+      "paper": {
+        "fileid": "LC033GLP000EV",
+        "sourceSha256": "2bda144de9110ae05f1a05c9bddc90e0dc3569bd906251e95c16321a6029b5d9",
+        "pages": [
+          11
+        ],
+        "regions": [
+          {
+            "p": 11,
+            "r": [
+              0.05,
+              0.455,
+              0.95,
+              0.49
+            ]
+          }
+        ]
+      }
+    },
+    "bus-2018-hl-s3-q7a-i-diagram": {
+      "page": 57,
+      "region": [
+        0.195,
+        0.235,
+        0.95,
+        0.495
+      ],
+      "schemeFileid": "LC033ALP000EV",
+      "sourceSha256": "c9125343e0a9836bdb179af604f689713052d1a7519b8d34d92b711e32c7c8d7",
+      "reviewedPages": [
+        13,
+        57
+      ],
+      "finding": "The answer is a drawing, a table or a typeset fraction the text layer reads across itself; the printed answer is shown. Reviewed 25 December 2026 by Claude against the scheme page.",
+      "supportRegions": [
+        {
+          "p": 13,
+          "r": [
+            0.06,
+            0.125,
+            0.94,
+            0.16
+          ]
+        }
+      ],
+      "paper": {
+        "fileid": "LC033ALP000EV",
+        "sourceSha256": "49ce2b99c974c5c75a710eee7df523b14a2ab7f3394b7648e06fc9d1847d9487",
+        "pages": [
+          12
+        ],
+        "regions": [
+          {
+            "p": 12,
+            "r": [
+              0.05,
+              0.375,
+              0.95,
+              0.395
+            ]
+          }
+        ]
+      }
+    },
+    "bus-2022-ol-s1-q5": {
+      "page": 9,
+      "region": [
+        0.19,
+        0.095,
+        0.9,
+        0.325
+      ],
+      "schemeFileid": "LC033GLP000EV",
+      "sourceSha256": "874549cabbbdcf1cf9c6962bba61afa91768402735038a2298c154cd9ccc215a",
+      "reviewedPages": [
+        4,
+        9
+      ],
+      "finding": "The answer is a drawing, a table or a typeset fraction the text layer reads across itself; the printed answer is shown. Reviewed 25 December 2026 by Claude against the scheme page.",
+      "supportRegions": [
+        {
+          "p": 4,
+          "r": [
+            0.11,
+            0.475,
+            0.89,
+            0.505
+          ]
+        }
+      ],
+      "paper": {
+        "fileid": "LC033GLP032EV",
+        "sourceSha256": "1f128b36e18c313f5f4c41b3a4e1c37b09f97e1c15b6dd277fbb2c9f1ff3c866",
+        "pages": [
+          4
+        ],
+        "regions": [
+          {
+            "p": 4,
+            "r": [
+              0.05,
+              0.485,
+              0.95,
+              0.795
+            ]
+          }
+        ]
+      }
+    },
+    "bus-2022-ol-s2-q9-a": {
+      "page": 33,
+      "region": [
+        0.19,
+        0.13,
+        0.9,
+        0.38
+      ],
+      "schemeFileid": "LC033GLP000EV",
+      "sourceSha256": "874549cabbbdcf1cf9c6962bba61afa91768402735038a2298c154cd9ccc215a",
+      "reviewedPages": [
+        7,
+        33
+      ],
+      "finding": "The answer is a drawing, a table or a typeset fraction the text layer reads across itself; the printed answer is shown. Reviewed 25 December 2026 by Claude against the scheme page.",
+      "supportRegions": [
+        {
+          "p": 7,
+          "r": [
+            0.11,
+            0.61,
+            0.89,
+            0.665
+          ]
+        }
+      ],
+      "paper": {
+        "fileid": "LC033GLP033EV",
+        "sourceSha256": "9b91b72b400d356cbadad2f5ba0781b48f9adab8e05735a5ba542ae16703a96f",
+        "pages": [
+          10
+        ],
+        "regions": [
+          {
+            "p": 10,
+            "r": [
+              0.05,
+              0.105,
+              0.95,
+              0.34
+            ]
+          }
+        ]
+      }
+    },
+    "bus-2026-hl-s3-q7b-i": {
+      "page": 63,
+      "region": [
+        0.205,
+        0.25,
+        0.94,
+        0.405
+      ],
+      "schemeFileid": "LC033ALP000EV",
+      "sourceSha256": "6bd92c4cc6b03d552083449c3088b1b5d6877bb2eaac4a2fbc9145f68fad874b",
+      "reviewedPages": [
+        11,
+        63
+      ],
+      "finding": "The answer is a drawing, a table or a typeset fraction the text layer reads across itself; the printed answer is shown. Reviewed 25 December 2026 by Claude against the scheme page.",
+      "supportRegions": [
+        {
+          "p": 11,
+          "r": [
+            0.05,
+            0.293,
+            0.95,
+            0.315
+          ]
+        }
+      ],
+      "paper": {
+        "fileid": "LC033ALP041EV",
+        "sourceSha256": "e5c1c56f6cde1eee3e26f35c3dd366d6380c70f915f28441363bf4bd9f903692",
+        "pages": [
+          9
+        ],
+        "regions": [
+          {
+            "p": 9,
+            "r": [
+              0.07,
+              0.35,
+              0.95,
+              0.635
+            ]
+          }
+        ]
+      }
+    },
+    "bus-2026-hl-s3-q7b-iv": {
+      "page": 64,
+      "region": [
+        0.215,
+        0.1,
+        0.94,
+        0.47
+      ],
+      "schemeFileid": "LC033ALP000EV",
+      "sourceSha256": "6bd92c4cc6b03d552083449c3088b1b5d6877bb2eaac4a2fbc9145f68fad874b",
+      "reviewedPages": [
+        11,
+        64
+      ],
+      "finding": "The answer is a drawing, a table or a typeset fraction the text layer reads across itself; the printed answer is shown. Reviewed 25 December 2026 by Claude against the scheme page.",
+      "supportRegions": [
+        {
+          "p": 11,
+          "r": [
+            0.05,
+            0.345,
+            0.95,
+            0.366
+          ]
+        }
+      ],
+      "paper": {
+        "fileid": "LC033ALP041EV",
+        "sourceSha256": "e5c1c56f6cde1eee3e26f35c3dd366d6380c70f915f28441363bf4bd9f903692",
+        "pages": [
+          9
+        ],
+        "regions": [
+          {
+            "p": 9,
+            "r": [
+              0.07,
+              0.35,
+              0.95,
+              0.7
+            ]
+          }
+        ]
+      }
+    },
+    "bus-2026-hl-s3-q7a": {
+      "page": 61,
+      "region": [
+        0.205,
+        0.165,
+        0.94,
+        0.45
+      ],
+      "schemeFileid": "LC033ALP000EV",
+      "sourceSha256": "6bd92c4cc6b03d552083449c3088b1b5d6877bb2eaac4a2fbc9145f68fad874b",
+      "reviewedPages": [
+        11,
+        61,
+        62
+      ],
+      "finding": "The answer is a drawing, a table or a typeset fraction the text layer reads across itself; the printed answer is shown. Reviewed 25 December 2026 by Claude against the scheme page.",
+      "supportRegions": [
+        {
+          "p": 11,
+          "r": [
+            0.05,
+            0.13,
+            0.95,
+            0.3
+          ]
+        },
+        {
+          "p": 62,
+          "r": [
+            0.2,
+            0.1,
+            0.94,
+            0.87
+          ]
+        }
+      ],
+      "paper": {
+        "fileid": "LC033ALP041EV",
+        "sourceSha256": "e5c1c56f6cde1eee3e26f35c3dd366d6380c70f915f28441363bf4bd9f903692",
+        "pages": [
+          9
+        ],
+        "regions": [
+          {
+            "p": 9,
+            "r": [
+              0.05,
+              0.135,
+              0.95,
+              0.31
+            ]
+          }
+        ]
+      }
     }
   },
   "recoveredFrom": "PR317 exact5efb1ddfffa0da6a48a7680a2480e88ef3bfd86e; six unchanged answer crops; supporting and question regions independently bounded for current section11"

@@ -8972,50 +8972,6 @@
       {
        "id": "e4",
        "text": "a limit is set on the amount of the overdraft."
-      },
-      {
-       "id": "e5",
-       "text": "Coimisiún na Scrúduithe Stáit",
-       "detail": [
-        "Marcanna Breise as ucht freagairt trí Ghaeilge",
-        "Léiríonn an tábla thíos an méid marcanna breise ba chóir a bhronnadh ar iarrthóirí a ghnóthaíonn",
-        "níos mó ná 75% d’iomlán na marcanna.",
-        "N.B. Ba chóir marcanna de réir an ghnáthráta a bhronnadh ar iarrthóirí nach ngnóthaíonn níos mó ná",
-        "75% d’iomlán na marcanna don scrúdú. Ba chóir freisin an marc bónais sin a shlánú síos.",
-        "Tábla 400 @ 10%",
-        "Bain úsáid as an tábla seo i gcás an ábhair a leanas, a bhfuil 400 marc san iomlán ag gabháil leis agus",
-        "inarb é 10% gnáthráta an bhónais:"
-       ]
-      },
-      {
-       "id": "e6",
-       "text": "Gnó – Gnáth Leibhéal",
-       "detail": [
-        "Iomlán: 400 marc Gnathráta: 10%",
-        "Bain úsáid as an ngnáthráta i gcás 300 marc agus faoina bhun sin.",
-        "Os cionn an mharc sin, féach an tábla thíos."
-       ]
-      },
-      {
-       "id": "e7",
-       "text": "Bunmharc Marc Bónais Bunmharc Marc Bónais",
-       "detail": [
-        "301 - 303 29 351 - 353",
-        "304 - 306 28 354 - 356",
-        "307 - 310 27 357 - 360",
-        "311 - 313 26 361 - 363",
-        "314 - 316 25 364 - 366",
-        "317 - 320 24 367 - 370",
-        "321 - 323 23 371 - 373",
-        "324 - 326 22 374 - 376",
-        "327 - 330 21 377 - 380",
-        "331 - 333 20 381 - 383",
-        "334 - 336 19 384 - 386",
-        "337 - 340 18 387 - 390",
-        "341 - 343 17 391 - 393",
-        "344 - 346 16 394 - 396",
-        "347 - 350 15 397 - 400"
-       ]
       }
      ]
     }
@@ -47990,29 +47946,54 @@
      "items": [
       {
        "id": "e1",
-       "text": "Yes No"
+       "text": "Yes"
       },
       {
        "id": "e2",
-       "text": "Positive cash flow for 3 months • Sales peak in Summer"
+       "text": "Positive cash flow for 3 months"
       },
       {
        "id": "e3",
-       "text": "Business is well able to cover • Risk of failure expenses • Business weather dependant"
+       "text": "Business is well able to cover expenses"
       },
       {
        "id": "e4",
-       "text": "More income in future if they • They may not have ability to expand repay in winter months"
+       "text": "More income in future if they expand"
       },
       {
        "id": "e5",
-       "text": "They can afford repayments • Cash Flow forecast not"
+       "text": "They can afford repayments"
       },
       {
        "id": "e6",
-       "text": "Café and activity centre may be used enough ‐ business plan as collateral. required by bank."
+       "text": "Café and activity centre may be used as collateral."
+      },
+      {
+       "id": "e7",
+       "text": "No"
+      },
+      {
+       "id": "e8",
+       "text": "Sales peak in Summer"
+      },
+      {
+       "id": "e9",
+       "text": "Risk of failure"
+      },
+      {
+       "id": "e10",
+       "text": "Business weather dependant"
+      },
+      {
+       "id": "e11",
+       "text": "They may not have ability to repay in winter months"
+      },
+      {
+       "id": "e12",
+       "text": "Cash Flow forecast not enough ‐ business plan required by bank."
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    }
   },
@@ -54127,16 +54108,7 @@
      5,
      14
     ],
-    "markingGuideNote": "Compare your working and answer with the official table. Retain the units shown in the question.",
-    "expected": {
-     "page": 14,
-     "items": [
-      {
-       "id": "e1",
-       "text": "B/E Formula 48,000_____ 16,000 units 5-2"
-      }
-     ]
-    }
+    "markingGuideNote": "Compare your working and answer with the official table. Retain the units shown in the question."
    }
   },
   {
@@ -61097,50 +61069,47 @@
      "items": [
       {
        "id": "e1",
-       "text": "Gross Pay: €60,000"
+       "text": "Gross Pay:",
+       "detail": [
+        "€60,000 (2)",
+        "Less Deductions:"
+       ]
       },
       {
        "id": "e2",
-       "text": "Less Deductions:"
+       "text": "PAYE:",
+       "detail": [
+        "20% of €32,800 = €6,560 (3)",
+        "41% of €27,200 = €11,152 (3)",
+        "Gross PAYE Payable = €17,712",
+        "Less Tax Credit: = (€3,600) (3)",
+        "Net PAYE Payable = €14,112"
+       ]
       },
       {
        "id": "e3",
-       "text": "PAYE: 20% of €32,800 = €6,560"
+       "text": "PRSI:",
+       "detail": [
+        "4% of €60,000 = €2,400 (3)"
+       ]
       },
       {
        "id": "e4",
-       "text": "41% of €27,200 = €11,152"
+       "text": "USC:",
+       "detail": [
+        "3% of €60,000 = €1,800 (3)",
+        "Total Deductions: €18,312"
+       ]
       },
       {
        "id": "e5",
-       "text": "Gross PAYE Payable = €17,712"
-      },
-      {
-       "id": "e6",
-       "text": "Less Tax Credit: = (€3,600)"
-      },
-      {
-       "id": "e7",
-       "text": "Net PAYE Payable = €14,112"
-      },
-      {
-       "id": "e8",
-       "text": "PRSI: 4% of €60,000 = €2,400"
-      },
-      {
-       "id": "e9",
-       "text": "USC: 3% of €60,000 = €1,800"
-      },
-      {
-       "id": "e10",
-       "text": "Total Deductions: €18,312 Must show"
-      },
-      {
-       "id": "e11",
-       "text": "Net Annual Take‐home pay: €41,688"
+       "text": "Net Annual Take‐home pay:",
+       "detail": [
+        "€41,688 (3)"
+       ]
       }
      ],
-     "lifted": "geometry"
+     "lifted": "slice"
     }
    }
   },
@@ -68778,16 +68747,7 @@
      4,
      10
     ],
-    "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
-    "expected": {
-     "page": 10,
-     "items": [
-      {
-       "id": "e1",
-       "text": "Formula:  4 Net Profit Margin:   NP  x  100  = 110,000  x  100  =  12.5% Figures: 2 x 2 Sales     1        880,000       1 Answer:   2"
-      }
-     ]
-    }
+    "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice."
    }
   },
   {
@@ -70739,17 +70699,22 @@
      "items": [
       {
        "id": "e1",
-       "text": "Primary Sector – Extractive industries Sectors:"
+       "text": "Primary Sector",
+       "detail": [
+        "– Extractive industries",
+        "Example: Farming, Fishing, Forestry, Mining"
+       ]
       },
       {
        "id": "e2",
-       "text": "Example: Farming, Fishing, Forestry, Mining",
+       "text": "Secondary Sector",
        "detail": [
-        "Secondary Sector – Manufacturing & Construction industries Examples:",
+        "– Manufacturing & Construction industries",
         "Example: Intel, Glanbia, Kerry Group, Pfizer, Sisk."
        ]
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    }
   },
@@ -70837,19 +70802,39 @@
      "items": [
       {
        "id": "e1",
-       "text": "LAND: All natural resources used in the production process, e.g. Factors:",
+       "text": "LAND:",
        "detail": [
-        "water, land, minerals.   The payment for land is rent.",
-        "LABOUR: The human input (physical and intellectual) used to produce",
-        "products.  Reward: wages.",
-        "CAPITAL: All man made goods used in the production process, e.g. Explanation",
-        "machinery.  The payment for the supply of capital is interest.",
-        "ENTERPRISE:  The character and skills of entrepreneurs who come up with",
+        "All natural resources used in the production process, e.g.",
+        "water, land, minerals. The payment for land is rent."
+       ]
+      },
+      {
+       "id": "e2",
+       "text": "LABOUR:",
+       "detail": [
+        "The human input (physical and intellectual) used to produce",
+        "products. Reward: wages."
+       ]
+      },
+      {
+       "id": "e3",
+       "text": "CAPITAL:",
+       "detail": [
+        "All man made goods used in the production process, e.g.",
+        "machinery. The payment for the supply of capital is interest."
+       ]
+      },
+      {
+       "id": "e4",
+       "text": "ENTERPRISE:",
+       "detail": [
+        "The character and skills of entrepreneurs who come up with",
         "the idea for a product and bring all other factors together. The",
         "reward is profit if the risk taken is successful or loss if not."
        ]
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    }
   },
@@ -72249,43 +72234,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "Notice: Notice",
-       "detail": [
-        "Ashfield Tidy Towns Committee 11 June 2015",
-        "(2m for all",
-        "The next monthly meeting of the Ashfield Tidy Towns Committee will take bolded",
-        "place on Friday 26th June 2015 at 7.30p.m. in Ashfield  Community Centre. terms)"
-       ]
+       "text": "Notice:"
       },
       {
        "id": "e2",
-       "text": "Agenda: Agenda"
-      },
-      {
-       "id": "e3",
-       "text": "Minutes of previous meeting (2m for"
-      },
-      {
-       "id": "e4",
-       "text": "Matters arising from minutes / Correspondence bolded"
-      },
-      {
-       "id": "e5",
-       "text": "Chairperson’s address / Treasurer’s report / Secretary’s report items"
-      },
-      {
-       "id": "e6",
-       "text": "Sources of finance  for improvement to our local park + 2 other"
-      },
-      {
-       "id": "e7",
-       "text": "Team responsibilities / other areas of village needing attention agenda"
-      },
-      {
-       "id": "e8",
-       "text": "AOB items) Signed: Brian O’Donnell, Secretary Sig.    1m Title   1m"
+       "text": "Ashfield Tidy Towns Committee",
+       "detail": [
+        "11 June 2015",
+        "The next monthly meeting of the Ashfield Tidy Towns Committee will take",
+        "place on Friday 26th June 2015 at 7.30p.m. in Ashfield Community Centre.",
+        "Agenda:",
+        "1. Minutes of previous meeting",
+        "2. Matters arising from minutes / Correspondence",
+        "3. Chairperson’s address / Treasurer’s report / Secretary’s report",
+        "4. Sources of finance for improvement to our local park",
+        "5. Team responsibilities / other areas of village needing attention",
+        "6. AOB",
+        "Signed: Brian O’Donnell, Secretary"
+       ]
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    }
   },
@@ -72686,31 +72655,40 @@
      "items": [
       {
        "id": "e1",
-       "text": "Indemnity: A person cannot make a profit from insurance – the purpose of insurance is to leave the person in the same financial position as before the claim.  A person cannot make a profit from the loss incurred.",
+       "text": "Indemnity:",
        "detail": [
-        "[Expl.",
-        "Example:   Car insured for €15,000.  Market value of €9,000.  Insured will",
-        "only receive €9,000 compensation in the event of a write‐off. +"
+        "A person cannot make a profit from insurance – the purpose of",
+        "insurance is to leave the person in the same financial position as before the",
+        "claim. A person cannot make a profit from the loss incurred.",
+        "Example: Car insured for €15,000. Market value of €9,000. Insured will",
+        "only receive €9,000 compensation in the event of a write‐off."
        ]
       },
       {
        "id": "e2",
-       "text": "Example",
+       "text": "Insurable Interest:",
        "detail": [
-        "Insurable Interest: The person taking out insurance must have a financial",
+        "The person taking out insurance must have a financial",
         "interest in the item being insured – must gain from its existence and suffer",
         "from its loss.",
-        "Example:   People can insure their own house but have no insurable interest",
-        "in insuring their neighbour’s house.",
-        "Utmost Good Faith: A person taking out insurance must be truthful when",
-        "completing proposal form – all material facts must be declared.   A material",
+        "Example: People can insure their own house but have no insurable interest",
+        "in insuring their neighbour’s house."
+       ]
+      },
+      {
+       "id": "e3",
+       "text": "Utmost Good Faith:",
+       "detail": [
+        "A person taking out insurance must be truthful when",
+        "completing proposal form – all material facts must be declared. A material",
         "fact is anything which affects the level of risk the insurer is being asked to",
         "cover and therefore the premium charged.",
-        "Example:    Medical condition must be declared when seeking life",
+        "Example: Medical condition must be declared when seeking life",
         "assurance. Any material fact must be disclosed."
        ]
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    }
   },
@@ -73011,22 +72989,26 @@
      "items": [
       {
        "id": "e1",
-       "text": "Payment to employees based on the level of sales of each employee – Expl.     6m employee is paid a percentage of the amount sold. Example 2m Example: Employee sells €6,000 worth of goods and receives 10%",
+       "text": "Commission",
        "detail": [
-        "commission = €600 +"
+        "Payment to employees based on the level of sales of each employee –",
+        "employee is paid a percentage of the amount sold.",
+        "Example: Employee sells €6,000 worth of goods and receives 10%",
+        "commission = €600"
        ]
       },
       {
        "id": "e2",
        "text": "Benefit‐in‐kind",
        "detail": [
-        "Non‐financial payment (also known as perks) given to employees, usually in Expl.     5m",
-        "addition to their wages/salaries or as part of an overall package. Example 2m",
-        "Examples:  Subsidised meals or lunch vouchers, company car, free",
+        "Non‐financial payment (also known as perks) given to employees, usually in",
+        "addition to their wages/salaries or as part of an overall package.",
+        "Examples: Subsidised meals or lunch vouchers, company car, free",
         "telephone, free laptop/tablet, free health insurance, free gym membership."
        ]
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    },
    "additionalTopicIds": [
@@ -74263,11 +74245,9 @@
      "items": [
       {
        "id": "e1",
-       "text": "This is the means by which the product gets from the manufacturer to the Explanation:",
+       "text": "This is the means by which the product gets from the manufacturer to the consumer.",
        "detail": [
-        "consumer.  The channel used may take the form of direct selling from the",
-        "manufacturer to the consumer or may include other intermediaries such as",
-        "wholesalers, agents and retailers."
+        "The channel used may take the form of direct selling from the manufacturer to the consumer or may include other intermediaries such as wholesalers, agents and retailers."
        ]
       },
       {
@@ -74276,17 +74256,14 @@
       },
       {
        "id": "e3",
-       "text": "Channel of"
+       "text": "MANUFACTURER"
       },
       {
        "id": "e4",
-       "text": "MANUFACTURER Distribution:",
-       "detail": [
-        "+",
-        "CONSUMER 1m for link"
-       ]
+       "text": "CONSUMER"
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    }
   },
@@ -84310,23 +84287,14 @@
      "items": [
       {
        "id": "e1",
-       "text": "Formula:",
-       "detail": [
-        "Visible Exports minus Visible Imports = Balance of Trade"
-       ]
+       "text": "Visible Exports minus Visible Imports = Balance of Trade"
       },
       {
        "id": "e2",
-       "text": "Workings"
-      },
-      {
-       "id": "e3",
-       "text": "Workings:",
-       "detail": [
-        "€4,800m – €3,700m = €1,100m"
-       ]
+       "text": "Workings: €4,800m – €3,700m = €1,100m"
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    }
   },
@@ -84382,9 +84350,10 @@
      "items": [
       {
        "id": "e1",
-       "text": "Formula"
+       "text": "(ii) Surplus."
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    }
   },
@@ -91593,33 +91562,7 @@
      41,
      42
     ],
-    "markingGuideNote": "Compare the new calculation, cost line and breakeven intersection with the official diagram. Do not include Part B’s 25 marks.",
-    "expected": {
-     "page": 42,
-     "items": [
-      {
-       "id": "e1",
-       "text": "Following a review of costs, Medron found their variable costs 20 marks per unit would decrease to €10. Calculate the new Break-Even point and illustrate how this decrease in variable costs will affect",
-       "detail": [
-        "the total cost line and the original break-even point. BEP2",
-        "Calculation 5m",
-        "BEP = Fixed Costs /Contribution = 400,000/30-10 = 20,000 units Illustration",
-        "BEP2 =5m",
-        "TC2= 5m",
-        "Units Selling Variable Fixed Total Costs Total Profit/loss"
-       ]
-      },
-      {
-       "id": "e2",
-       "text": "Price Costs Costs Revenue",
-       "detail": [
-        "0 30 10 400,000 400,000 0 (400,000)",
-        "20,000 30 10 400,000 600,000 600,000 0",
-        "60,000 30 10 400,000 1,000,000 1,800,000 800,000"
-       ]
-      }
-     ]
-    }
+    "markingGuideNote": "Compare the new calculation, cost line and breakeven intersection with the official diagram. Do not include Part B’s 25 marks."
    }
   },
   {
@@ -94964,23 +94907,26 @@
      "items": [
       {
        "id": "e1",
-       "text": "The government regulates business through its",
+       "text": "REGULATES",
        "detail": [
+        "The government regulates business through its",
         "legislation/laws/taxation.",
         "Legislation can protect stakeholders such as consumers,",
-        "employees, local communities, general public etc. Action",
-        "explanation and",
-        "How does regulation impact on business? relevant link"
+        "employees, local communities, general public etc."
        ]
       },
       {
        "id": "e2",
+       "text": "How does regulation impact on business?"
+      },
+      {
+       "id": "e3",
        "text": "National minimum wage",
        "detail": [
-        "Government sets the national minimum wage (the legal At least one",
-        "minimum hourly rate) that must be paid to employees thereby point under",
-        "protecting low paid employees/avoiding the exploitation of regulation is",
-        "workers. Businesses must abide by the national minimum wage required",
+        "Government sets the national minimum wage (the legal",
+        "minimum hourly rate) that must be paid to employees thereby",
+        "protecting low paid employees/avoiding the exploitation of",
+        "workers. Businesses must abide by the national minimum wage",
         "legislation.",
         "The cinema provided full-time employment for 10 employees in",
         "the past, although that number was reduced following the",
@@ -94989,7 +94935,7 @@
        ]
       },
       {
-       "id": "e3",
+       "id": "e4",
        "text": "Taxation",
        "detail": [
         "Business Taxation refers to a compulsory payment made by a",
@@ -95002,39 +94948,43 @@
        ]
       },
       {
-       "id": "e4",
-       "text": "Note:",
-       "detail": [
-        "Other pieces of legislation on the course may be acceptable if an",
-        "appropriate/relevant link is identified from the ABQ.",
-        "Sale of goods and supply of services Act 1980/services provided",
-        "must be as described/merchantable quality.",
-        "She launched a film club called ‘Friends of the Palace’ which",
-        "shows international cinema, targeting film lovers and provides",
-        "an opportunity for audiences of all ages to view films from all",
-        "over the world.",
-        "Consumer Protection Act 2007/ consumers are protected against",
-        "false or misleading advertising.",
-        "Members receive an e-newsletter once a month with links to the",
-        "trailers of upcoming films.",
-        "Data protection Acts ensure the privacy rights of individuals are",
-        "safeguarded in relation to the processing of their personal data.",
-        "Members’ details are stored by the Palace Cinema.",
-        "Members receive an e-newsletter once a month."
-       ]
-      },
-      {
        "id": "e5",
-       "text": "ENCOURAGES",
-       "detail": [
-        "The government encourages business though its state At least one",
-        "agencies providing training, mentoring and grants. point under",
-        "encouragement",
-        "The government through LEOs encourages business: is required"
-       ]
+       "text": "Sale of goods and supply of services Act 1980/services provided must be as described/merchantable quality."
       },
       {
        "id": "e6",
+       "text": "She launched a film club called ‘Friends of the Palace’ which shows international cinema, targeting film lovers and provides an opportunity for audiences of all ages to view films from all over the world."
+      },
+      {
+       "id": "e7",
+       "text": "Consumer Protection Act 2007/ consumers are protected against false or misleading advertising."
+      },
+      {
+       "id": "e8",
+       "text": "Members receive an e-newsletter once a month with links to the trailers of upcoming films."
+      },
+      {
+       "id": "e9",
+       "text": "Data protection Acts ensure the privacy rights of individuals are safeguarded in relation to the processing of their personal data. Members’ details are stored by the Palace Cinema."
+      },
+      {
+       "id": "e10",
+       "text": "Members receive an e-newsletter once a month."
+      },
+      {
+       "id": "e11",
+       "text": "ENCOURAGES",
+       "detail": [
+        "The government encourages business though its state",
+        "agencies providing training, mentoring and grants."
+       ]
+      },
+      {
+       "id": "e12",
+       "text": "The government through LEOs encourages business:"
+      },
+      {
+       "id": "e13",
        "text": "Education/Training",
        "detail": [
         "The Government established Local Enterprise Offices (LEOs)",
@@ -95048,7 +94998,7 @@
        ]
       },
       {
-       "id": "e7",
+       "id": "e14",
        "text": "Mentoring",
        "detail": [
         "The Local Enterprise Offices (LEOs) also provide a Mentoring",
@@ -95061,7 +95011,7 @@
        ]
       },
       {
-       "id": "e8",
+       "id": "e15",
        "text": "Finance",
        "detail": [
         "The government though various state agencies provides",
@@ -95076,8 +95026,17 @@
         "grant under the Government’s ‘Town and Village Renewal",
         "Scheme.’"
        ]
+      },
+      {
+       "id": "e16",
+       "text": "Note:"
+      },
+      {
+       "id": "e17",
+       "text": "Other pieces of legislation on the course may be acceptable if an appropriate/relevant link is identified from the ABQ."
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    }
   },
@@ -95290,46 +95249,29 @@
         "on the item such as the quality, packaging, after sales service, design",
         "of the item, brand name, and product life cycle etc.",
         "Joanne identified a gap in the market for multicultural and",
-        "international films."
+        "international films.",
+        "Or",
+        "...Films from all over the world.",
+        "Or",
+        "Film Club called “Friends of the Palace”."
        ]
       },
       {
        "id": "e2",
-       "text": "Or Name",
+       "text": "Price",
        "detail": [
-        "...Films from all over the world. element,"
-       ]
-      },
-      {
-       "id": "e3",
-       "text": "Or explain",
-       "detail": [
-        "Film Club called “Friends of the Palace”. the",
-        "element/"
-       ]
-      },
-      {
-       "id": "e4",
-       "text": "Price why the",
-       "detail": [
-        "This includes any issues which influence the selling price of the element",
-        "finished product/service. Factors in determining price may include: has",
-        "income of the target market, prices set by competitors, the level of changed",
-        "demand in the market, the desired image of the product/service etc. and",
-        "relevant",
-        "She adopted a flexible approach to pricing. link"
-       ]
-      },
-      {
-       "id": "e5",
-       "text": "OR",
-       "detail": [
+        "This includes any issues which influence the selling price of the",
+        "finished product/service. Factors in determining price may include:",
+        "income of the target market, prices set by competitors, the level of",
+        "demand in the market, the desired image of the product/service etc.",
+        "She adopted a flexible approach to pricing.",
+        "OR",
         "Members could either choose to pay a season subscription at reduced",
         "rates, or pay on the night for each film."
        ]
       },
       {
-       "id": "e6",
+       "id": "e3",
        "text": "Place",
        "detail": [
         "This concerns the distribution of the final product/service from the",
@@ -95345,7 +95287,7 @@
        ]
       },
       {
-       "id": "e7",
+       "id": "e4",
        "text": "Promotion",
        "detail": [
         "This involves all methods the seller uses to communicate its",
@@ -95354,18 +95296,14 @@
         "Social media has also provided a different platform for advertising to",
         "reach a large target market very quickly and cost effectively.",
         "Members receive an e-newsletter once a month with links to the",
-        "trailers of upcoming films."
-       ]
-      },
-      {
-       "id": "e8",
-       "text": "OR",
-       "detail": [
+        "trailers of upcoming films.",
+        "OR",
         "For those who choose to pay on the night, she also introduced a",
         "loyalty-card system to encourage repeat purchase."
        ]
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    }
   },
@@ -95639,17 +95577,11 @@
      "items": [
       {
        "id": "e1",
-       "text": "Joanne adopted a “facilitative” approach to managing the James Bond Film Festival 2017. She was not controlling the employees by giving orders about what to do but she provided them with the",
-       "detail": [
-        "opportunity to develop the film festival themselves."
-       ]
+       "text": "Joanne adopted a “facilitative” approach to managing the James Bond Film Festival 2017. She was not controlling the employees by giving orders about what to do but she provided them with the opportunity to develop the film festival themselves."
       },
       {
        "id": "e2",
-       "text": "Possible responses include:",
-       "detail": [
-        "1.Communication/ Consultation/Giving ideas"
-       ]
+       "text": "1.Communication/ Consultation/Giving ideas"
       },
       {
        "id": "e3",
@@ -95667,14 +95599,12 @@
        "id": "e6",
        "text": "Compromise may be reached – a mutual way forward with less chance of conflict if management and employees are involved.",
        "detail": [
-        "Joanne held a brainstorming meeting with her staff who",
-        "suggested a James Bond theme for the festival.",
-        "2.Empowerment/employee participation/delegation/"
+        "Joanne held a brainstorming meeting with her staff who suggested a James Bond theme for the festival."
        ]
       },
       {
        "id": "e7",
-       "text": "Shared decision-making/Initiative"
+       "text": "2.Empowerment/employee participation/delegation/ Shared decision-making/Initiative"
       },
       {
        "id": "e8",
@@ -95692,54 +95622,50 @@
        "id": "e11",
        "text": "With the increased responsibility comes increased enthusiasm for the job and doing it right.",
        "detail": [
-        "The team with responsibility for the festival programme",
-        "embraced the opportunity and invited guest speakers from the",
-        "UK to discuss the soundtracks and props used in the different",
-        "films."
+        "The team with responsibility for the festival programme embraced the opportunity and invited guest speakers from the UK to discuss the soundtracks and props used in the different films. OR The marketing and finance team accessed a substantial grant under the Government’s ‘Town and Village Renewal Scheme’ and managed to entice local businesses to become sponsors of the event."
        ]
       },
       {
        "id": "e12",
-       "text": "OR",
+       "text": "3.Training",
        "detail": [
-        "The marketing and finance team accessed a substantial grant",
-        "under the Government’s ‘Town and Village Renewal Scheme’",
-        "and managed to entice local businesses to become sponsors of",
-        "the event.",
-        "3.Training",
         "Staff must be trained to allay possible fears and to receive the",
         "necessary skills required to complete specific projects. In the",
         "absence of training staff may be fearful of taking on new",
         "challenges due to lack of appropriate skills / on-the-job training",
         "and off-the-job-training / induction training etc.",
         "Joanne arranged training on team working skills and effective",
-        "task management.",
-        "4.Resource Provider",
-        "Adequate finance and funding of human and physical resources",
-        "needs to be provided by management to get the task completed.",
-        "Joanne allocated a budget for the film festival."
+        "task management."
        ]
       },
       {
        "id": "e13",
-       "text": "Or",
+       "text": "4.Resource Provider",
        "detail": [
+        "Adequate finance and funding of human and physical resources",
+        "needs to be provided by management to get the task completed.",
+        "Joanne allocated a budget for the film festival.",
+        "Or",
         "... (Joanne) arranged two teams, one to organise the",
         "programme of events and create the film workshops and one to",
-        "take responsibility for the marketing and finance of the festival.",
-        "5.Teamwork",
-        "Reference to the Matrix structure..............................."
+        "take responsibility for the marketing and finance of the festival."
        ]
       },
       {
        "id": "e14",
-       "text": "Staff involvement in teams encourages commitment/greater",
+       "text": "5.Teamwork Reference to the Matrix structure...............................",
        "detail": [
+        "Staff involvement in teams encourages commitment/greater",
         "involvement and gives them a sense of purpose.",
         ".....Arranged two teams, one to organise the programme of",
         "events and create the film workshops and one to take",
-        "responsibility for the marketing and finance of the festival.",
-        "6.Total commitment by management",
+        "responsibility for the marketing and finance of the festival."
+       ]
+      },
+      {
+       "id": "e15",
+       "text": "6.Total commitment by management",
+       "detail": [
         "Management is completely committed to the process of making a",
         "work change in the business. Joanne invested time and resources",
         "in the project.",
@@ -95750,24 +95676,11 @@
        ]
       },
       {
-       "id": "e15",
-       "text": "Note:",
-       "detail": [
-        "Links can overlap but if a specific link is used to explain one point",
-        "within a section it cannot be repeated for another point within",
-        "the same section."
-       ]
-      },
-      {
        "id": "e16",
-       "text": "Evaluation of Joanne’s management approach required.",
-       "detail": [
-        "(C) Candidate must make a judgement on the effectiveness of the",
-        "management style adopted by Joanne, based on the evidence in",
-        "the ABQ."
-       ]
+       "text": "Evaluation of Joanne’s management approach required. Candidate must make a judgement on the effectiveness of the management style adopted by Joanne, based on the evidence in the ABQ."
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    }
   },
@@ -97861,11 +97774,11 @@
       },
       {
        "id": "e6",
-       "text": "Confident – he displays self-belief/belief in his idea and plans to be Must have a market leader for sports travel. reference to"
+       "text": "Confident – he displays self-belief/belief in his idea and plans to be market leader for sports travel."
       },
       {
        "id": "e7",
-       "text": "Flexible – Able to adapt to changing situations. Paul"
+       "text": "Flexible – Able to adapt to changing situations."
       },
       {
        "id": "e8",
@@ -97873,12 +97786,10 @@
       },
       {
        "id": "e9",
-       "text": "Future focused /ambitious – he looks to the future and identifies a profitable opportunity.",
-       "detail": [
-        "Accept other appropriate responses."
-       ]
+       "text": "Future focused /ambitious – he looks to the future and identifies a profitable opportunity. Accept other appropriate responses."
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    }
   },
@@ -98430,62 +98341,40 @@
      "items": [
       {
        "id": "e1",
-       "text": "NOTICE: Notice",
-       "detail": [
-        "8 September 2017",
-        "The AGM of Sport Trips Ireland Ltd will take place in the G Hotel, Co.",
-        "Galway on Saturday 30th September 2017 at 2.00 p.m."
-       ]
+       "text": "SPORT TRIPS IRELAND Ltd NOTICE: 8 September 2017"
       },
       {
        "id": "e2",
-       "text": "AGENDA: Agenda"
+       "text": "The AGM of Sport Trips Ireland Ltd will take place in the G Hotel, Co. Galway on Saturday 30th September 2017 at 2.00 p.m."
       },
       {
        "id": "e3",
-       "text": "Minutes of AGM 2016"
+       "text": "AGENDA:",
+       "detail": [
+        "1. Minutes of AGM 2016",
+        "2. Matters arising from minutes",
+        "3. Chairperson’s Report",
+        "4. Auditor’s Report",
+        "5. Declaration of Dividend",
+        "6. Appointment of Auditors",
+        "7. Election of Directors",
+        "8. AOB"
+       ]
       },
       {
        "id": "e4",
-       "text": "Matters arising from minutes"
+       "text": "Signed:",
+       "detail": [
+        "Emma Butler",
+        "Emma Butler"
+       ]
       },
       {
        "id": "e5",
-       "text": "Chairperson’s Report [Three bolded"
-      },
-      {
-       "id": "e6",
-       "text": "Auditor’s Report compulsory,"
-      },
-      {
-       "id": "e7",
-       "text": "Declaration of Dividend + two others]"
-      },
-      {
-       "id": "e8",
-       "text": "Appointment of Auditors"
-      },
-      {
-       "id": "e9",
-       "text": "Election of Directors"
-      },
-      {
-       "id": "e10",
-       "text": "AOB"
-      },
-      {
-       "id": "e11",
-       "text": "Signed: Emma Butler Signature"
-      },
-      {
-       "id": "e12",
-       "text": "Emma Butler"
-      },
-      {
-       "id": "e13",
        "text": "Company Secretary"
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    }
   },
@@ -100241,55 +100130,7 @@
      7,
      25
     ],
-    "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
-    "expected": {
-     "page": 25,
-     "items": [
-      {
-       "id": "e1",
-       "text": "Title:"
-      },
-      {
-       "id": "e2",
-       "text": "PRODUCT LIFE CYCLE"
-      },
-      {
-       "id": "e3",
-       "text": "SALES"
-      },
-      {
-       "id": "e4",
-       "text": "Sales:"
-      },
-      {
-       "id": "e5",
-       "text": "Time:"
-      },
-      {
-       "id": "e6",
-       "text": "Curved"
-      },
-      {
-       "id": "e7",
-       "text": "Line:"
-      },
-      {
-       "id": "e8",
-       "text": "Labels:",
-       "detail": [
-        "(in order)"
-       ]
-      },
-      {
-       "id": "e9",
-       "text": "Introduction/ Growth Maturity Saturation Decline"
-      },
-      {
-       "id": "e10",
-       "text": "Launch TIME"
-      }
-     ]
-    }
+    "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice."
    }
   },
   {
@@ -101404,47 +101245,7 @@
       },
       {
        "id": "e6",
-       "text": "Competitions - Billy and Bobby’s Boutique Coffee could run competitions to win prizes via social media.",
-       "detail": [
-        "400@10%"
-       ]
-      },
-      {
-       "id": "e7",
-       "text": "Coimisiún na Scrúduithe Stáit",
-       "detail": [
-        "Marcanna Breise as ucht freagairt trí Ghaeilge",
-        "Léiríonn an tábla thíos an méid marcanna breise ba chóir a bhronnadh ar iarrthóirí a ghnóthaíonn",
-        "níos mó ná 75% d’iomlán na marcanna.",
-        "N.B. Ba chóir marcanna de réir an ghnáthráta a bhronnadh ar iarrthóirí nach ngnóthaíonn níos mó",
-        "ná 75% d’iomlán na marcanna don scrúdú. Ba chóir freisin an marc bónais sin a shlánú síos.",
-        "Tábla 400 @ 10%",
-        "Bain úsáid as an tábla seo i gcás na n-ábhar a bhfuil 400 marc san iomlán ag gabháil leo agus inarb",
-        "é 10% gnáthráta an bhónais.",
-        "Bain úsáid as an ngnáthráta i gcás 300 marc agus faoina bhun sin. Os cionn an mharc sin, féach",
-        "an tábla thíos."
-       ]
-      },
-      {
-       "id": "e8",
-       "text": "Bunmharc Marc Bónais Bunmharc Marc Bónais",
-       "detail": [
-        "301 - 303 29 351 - 353",
-        "304 - 306 28 354 - 356",
-        "307 - 310 27 357 - 360",
-        "311 - 313 26 361 - 363",
-        "314 - 316 25 364 - 366",
-        "317 - 320 24 367 - 370",
-        "321 - 323 23 371 - 373",
-        "324 - 326 22 374 - 376",
-        "327 - 330 21 377 - 380",
-        "331 - 333 20 381 - 383",
-        "334 - 336 19 384 - 386",
-        "337 - 340 18 387 - 390",
-        "341 - 343 17 391 - 393",
-        "344 - 346 16 394 - 396",
-        "347 - 350 15 397 - 400"
-       ]
+       "text": "Competitions - Billy and Bobby’s Boutique Coffee could run competitions to win prizes via social media."
       }
      ]
     }
@@ -101643,17 +101444,11 @@
      "items": [
       {
        "id": "e1",
-       "text": "1 (A) (ii) • Employer and Employee"
+       "text": "Employer and Employee"
       },
       {
        "id": "e2",
-       "text": "Example of",
-       "detail": [
-        "benefit to",
-        "A fair wage, which reflects work being done and qualifications and each",
-        "skills of employees, is offered by the employer and a fair day’s work stakeholder",
-        "is provided by the employee. required"
-       ]
+       "text": "A fair wage, which reflects work being done and qualifications and skills of employees, is offered by the employer and a fair day’s work is provided by the employee."
       },
       {
        "id": "e3",
@@ -101665,42 +101460,42 @@
       },
       {
        "id": "e5",
-       "text": "Employer benefits from increased productivity/staff motivation/higher profits caused by employees working harder / job satisfaction.",
-       "detail": [
-        "Employee involvement in decision making results in less industrial",
-        "relations problems for the employer",
-        "Allowing a representative of the workforce on a board of directors or",
-        "allowing employees an input into decision making"
-       ]
+       "text": "Employer benefits from increased productivity/staff motivation/higher profits caused by employees working harder / job satisfaction."
       },
       {
        "id": "e6",
-       "text": "Employee benefits from gaining a greater understanding of employers viewpoints and are more likely to accept and embrace workplace change."
+       "text": "Employee involvement in decision making results in less industrial relations problems for the employer"
       },
       {
        "id": "e7",
-       "text": "Employer loses less days due to industrial relations conflict/strike.",
-       "detail": [
-        "They may also acquire new ideas from the employees which they",
-        "had not considered.",
-        "Delegation of responsibility to employees, leads to a more positive",
-        "workforce and increased productivity for the employer."
-       ]
+       "text": "Allowing a representative of the workforce on a board of directors or allowing employees an input into decision making"
       },
       {
        "id": "e8",
-       "text": "Union Recognition"
+       "text": "Employee benefits from gaining a greater understanding of employers viewpoints and are more likely to accept and embrace workplace change."
       },
       {
        "id": "e9",
-       "text": "Employees benefits from the knowledge that their rights have been accepted in the workplace. This leads to a good industrial relations climate."
+       "text": "Employer loses less days due to industrial relations conflict/strike. They may also acquire new ideas from the employees which they had not considered."
       },
       {
        "id": "e10",
-       "text": "Employer benefits from having an efficient mechanism for preventing/solving disputes."
+       "text": "Delegation of responsibility to employees, leads to a more positive workforce and increased productivity for the employer."
       },
       {
        "id": "e11",
+       "text": "Union Recognition"
+      },
+      {
+       "id": "e12",
+       "text": "Employees benefits from the knowledge that their rights have been accepted in the workplace. This leads to a good industrial relations climate."
+      },
+      {
+       "id": "e13",
+       "text": "Employer benefits from having an efficient mechanism for preventing/solving disputes."
+      },
+      {
+       "id": "e14",
        "text": "Safe and healthy work environment",
        "detail": [
         "The employer provides a better and healthy working environment,",
@@ -101709,11 +101504,15 @@
        ]
       },
       {
-       "id": "e12",
-       "text": "Investor and Manager The financial resources provided by investors are not wasted but are used productively by management to generate a fair return on investment for the investor."
+       "id": "e15",
+       "text": "Investor and Manager"
       },
       {
-       "id": "e13",
+       "id": "e16",
+       "text": "The financial resources provided by investors are not wasted but are used productively by management to generate a fair return on investment for the investor."
+      },
+      {
+       "id": "e17",
        "text": "Transparent Financial Information:",
        "detail": [
         "All financial information provided by the manager to investor is",
@@ -101722,54 +101521,60 @@
        ]
       },
       {
-       "id": "e14",
+       "id": "e18",
        "text": "Investor will benefit from seeing that their investment is safe."
       },
       {
-       "id": "e15",
-       "text": "Manager will find it easier to acquire the necessary finance to fund new projects.",
+       "id": "e19",
+       "text": "Manager will find it easier to acquire the necessary finance to fund new projects."
+      },
+      {
+       "id": "e20",
+       "text": "Reasonable remuneration",
        "detail": [
-        "Reasonable remuneration is sought by senior management:",
+        "is sought by senior management:",
         "If senior management avoid seeking excessive payments investors",
         "may be more willing to invest as fair return on investment can be",
         "received."
        ]
       },
       {
-       "id": "e16",
+       "id": "e21",
        "text": "Producer and Consumer"
       },
       {
-       "id": "e17",
+       "id": "e22",
        "text": "Brand Loyalty:",
        "detail": [
         "Where the consumer repeatedly purchases the good"
        ]
       },
       {
-       "id": "e18",
+       "id": "e23",
        "text": "Producer maintains the quality of the product"
       },
       {
-       "id": "e19",
-       "text": "Consumer benefits from certainty in the quality that they purchase, leading to repeat purchase and brand loyalty.",
-       "detail": [
-        "Agreed terms of sale (fair price, profit margin)"
-       ]
+       "id": "e24",
+       "text": "Consumer benefits from certainty in the quality that they purchase, leading to repeat purchase and brand loyalty."
       },
       {
-       "id": "e20",
+       "id": "e25",
+       "text": "Agreed terms of sale (fair price, profit margin)"
+      },
+      {
+       "id": "e26",
        "text": "Producer – provides a quality product at a reasonable price."
       },
       {
-       "id": "e21",
-       "text": "Consumer – pays a reasonable price for the product based on its quality/value for money.",
-       "detail": [
-        "The producer has an open and fair complaints procedure and",
-        "consumer complaints are dealt with in a fair manner."
-       ]
+       "id": "e27",
+       "text": "Consumer – pays a reasonable price for the product based on its quality/value for money."
+      },
+      {
+       "id": "e28",
+       "text": "The producer has an open and fair complaints procedure and consumer complaints are dealt with in a fair manner."
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    }
   },
@@ -102134,27 +101939,33 @@
      "items": [
       {
        "id": "e1",
-       "text": "Outline three provisions of the act regarding a consumer’s statutory (legal) rights in relation to the Samsung Galaxy Note 7."
+       "text": "Goods should be of merchantable quality",
+       "detail": [
+        "Goods should be of reasonable standard/quality taking into account",
+        "what they are supposed to do, their durability and their price. The",
+        "mobile phone is a high price commodity, therefore should be of a",
+        "high standard."
+       ]
       },
       {
        "id": "e2",
-       "text": "Goods should be of merchantable quality",
+       "text": "Goods must be fit for the purpose intended",
        "detail": [
-        "Goods should be of reasonable standard/quality taking into account Merchantable",
-        "what they are supposed to do, their durability and their price. The Quality",
-        "mobile phone is a high price commodity, therefore should be of a Compulsory",
-        "high standard. point.",
-        "Goods must be fit for the purpose intended",
         "This means that the goods must be able to do what they are",
         "supposed to do and what they were designed for (i.e. fit for the",
-        "particular purpose for which the buyer intends to use them).",
-        "Goods sold must be as described by the sales person",
+        "particular purpose for which the buyer intends to use them)."
+       ]
+      },
+      {
+       "id": "e3",
+       "text": "Goods sold must be as described by the sales person",
+       "detail": [
         "If phone is purchased from a demonstration of the salesperson, the",
         "actual phone purchased should correspond with the demonstration."
        ]
       },
       {
-       "id": "e3",
+       "id": "e4",
        "text": "Redress",
        "detail": [
         "If the complaint is valid the consumer is entitled to one of the three",
@@ -102162,21 +101973,27 @@
         "phone and complains promptly then s/he is entitled to a full cash",
         "refund or replacement. The form of redress is dependent on how",
         "serious the fault is, the time it occurred and how soon after the",
-        "purchase the complaint was made.",
-        "Retailer is legally responsible under the act",
+        "purchase the complaint was made."
+       ]
+      },
+      {
+       "id": "e5",
+       "text": "Retailer is legally responsible under the act",
+       "detail": [
         "The consumer’s legal right is against the retailer under the Act rather",
         "than the manufacturer."
        ]
       },
       {
-       "id": "e4",
+       "id": "e6",
        "text": "Guarantees",
        "detail": [
         "The guarantee is only an additional right whereby the consumer can",
         "have the product fixed under the manufacturer’s guarantee."
        ]
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    }
   },
@@ -102583,16 +102400,21 @@
      "items": [
       {
        "id": "e1",
-       "text": "2 (B) (ii) Benefits of a code of ethics Decision-Making At least 1 benefit and A code of ethics can provide a foundation on which to base 1 challenge required.",
+       "text": "Benefits of a code of ethics"
+      },
+      {
+       "id": "e2",
+       "text": "Decision-Making",
        "detail": [
+        "A code of ethics can provide a foundation on which to",
         "all decisions that affect internal and external stakeholders,",
         "such as employees or residents in the local community.",
-        "Having a solid code of ethics in place from the beginning can",
+        "Having a solid code of ethics in place from the beginning",
         "help to guide a business as it expands."
        ]
       },
       {
-       "id": "e2",
+       "id": "e3",
        "text": "Day-to-Day Decisions",
        "detail": [
         "A code of ethics helps employees to fully understand the",
@@ -102602,7 +102424,7 @@
        ]
       },
       {
-       "id": "e3",
+       "id": "e4",
        "text": "Business Reputation/good brand image",
        "detail": [
         "Displaying the business code of ethics on its website or in",
@@ -102614,7 +102436,7 @@
        ]
       },
       {
-       "id": "e4",
+       "id": "e5",
        "text": "Encourages “whistle blowing”",
        "detail": [
         "May include a “whistle blowing” clause which encourages",
@@ -102624,7 +102446,7 @@
        ]
       },
       {
-       "id": "e5",
+       "id": "e6",
        "text": "Encourages ethical behaviour",
        "detail": [
         "It helps encourage ethical behaviour of senior management",
@@ -102633,17 +102455,20 @@
        ]
       },
       {
-       "id": "e6",
+       "id": "e7",
        "text": "Clearly defined offences",
        "detail": [
         "The Code of Ethics will clearly define the behaviours which",
         "are not acceptable. This makes it easier to identify these",
-        "behaviours and deter them from happening.",
-        "Challenges of introducing a Code of Ethics."
+        "behaviours and deter them from happening."
        ]
       },
       {
-       "id": "e7",
+       "id": "e8",
+       "text": "Challenges of introducing a Code of Ethics."
+      },
+      {
+       "id": "e9",
        "text": "Culture",
        "detail": [
         "Often, newly implemented codes of ethics may not",
@@ -102660,7 +102485,7 @@
        ]
       },
       {
-       "id": "e8",
+       "id": "e10",
        "text": "Enforcement",
        "detail": [
         "Enforcing a code of ethics can also present challenges.",
@@ -102671,7 +102496,8 @@
         "financial costs for the business."
        ]
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    }
   },
@@ -102879,21 +102705,20 @@
      "items": [
       {
        "id": "e1",
-       "text": "2 (C) (ii) Benefits"
+       "text": "Benefits"
       },
       {
-       "id": "e3",
+       "id": "e2",
        "text": "Government Revenue:",
        "detail": [
         "Selling of a state enterprise provides the government with a large sum",
-        "of money e.g. Aer Lingus, AIB. The revenue can be used to build At least",
-        "infrastructure/repay the national debt. one of",
-        "each"
+        "of money e.g. Aer Lingus, AIB. The revenue can be used to build",
+        "infrastructure/repay the national debt."
        ]
       },
       {
-       "id": "e4",
-       "text": "Efficiency: required",
+       "id": "e3",
+       "text": "Efficiency:",
        "detail": [
         "State owned enterprises are often perceived as being inefficient",
         "because they can rely on government funding and have little",
@@ -102902,7 +102727,7 @@
        ]
       },
       {
-       "id": "e5",
+       "id": "e4",
        "text": "Access to Finance:",
        "detail": [
         "Privatised companies are able to take out loans and shares and",
@@ -102912,7 +102737,7 @@
        ]
       },
       {
-       "id": "e6",
+       "id": "e5",
        "text": "Industrial Relations:",
        "detail": [
         "With greater job security employees in state enterprises are more likely",
@@ -102921,17 +102746,20 @@
        ]
       },
       {
-       "id": "e7",
+       "id": "e6",
        "text": "Competition:",
        "detail": [
         "The elimination of a state monopoly can lead to open market",
         "competition and can lead to greater choice and lower prices for",
-        "consumers e.g. Eircom/Aer Lingus.",
-        "2 (C) Challenges:"
+        "consumers e.g. Eircom/Aer Lingus."
        ]
       },
       {
-       "id": "e9",
+       "id": "e7",
+       "text": "Challenges:"
+      },
+      {
+       "id": "e8",
        "text": "Loss of state assets",
        "detail": [
         "The state protects industries of strategic interest to the country e.g.",
@@ -102941,7 +102769,7 @@
        ]
       },
       {
-       "id": "e10",
+       "id": "e9",
        "text": "Increased Unemployment",
        "detail": [
         "There may be a loss of jobs through rationalisation of services, leading",
@@ -102949,7 +102777,7 @@
        ]
       },
       {
-       "id": "e11",
+       "id": "e10",
        "text": "Lack Social Commitments",
        "detail": [
         "Non-profit making essential services may be discontinued by the",
@@ -102959,7 +102787,7 @@
        ]
       },
       {
-       "id": "e12",
+       "id": "e11",
        "text": "Loss of Control /Costs to state",
        "detail": [
         "The shares of privatised companies may end up with foreign",
@@ -102968,7 +102796,7 @@
        ]
       },
       {
-       "id": "e13",
+       "id": "e12",
        "text": "Profit Motive/increased prices",
        "detail": [
         "Privatised companies must maximise returns to the shareholders and",
@@ -102976,10 +102804,11 @@
        ]
       },
       {
-       "id": "e14",
+       "id": "e13",
        "text": "Evaluation"
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    }
   },
@@ -104196,98 +104025,140 @@
      "items": [
       {
        "id": "e1",
-       "text": "REPORT ON THE DATA PROTECTION OBLIGATIONS"
+       "text": "REPORT ON THE DATA PROTECTION OBLIGATIONS OF BECTIVE MANOR (1m)"
       },
       {
        "id": "e2",
-       "text": "OF BECTIVE MANOR",
+       "text": "To:",
        "detail": [
-        "To: Mr Richard Daly, Managing Director(1m)",
-        "From: Ms Emer Kelly, Data Protection Officer Layout"
+        "Mr Richard Daly, Managing Director(1m)"
        ]
       },
       {
        "id": "e3",
-       "text": "Date: 15 June 2017"
+       "text": "From:",
+       "detail": [
+        "Ms Emer Kelly, Data Protection Officer (1m)"
+       ]
       },
       {
        "id": "e4",
-       "text": "Terms of Reference headings at",
+       "text": "Date:",
        "detail": [
-        "To outline the obligations of Bective Manor under the Data Protection each"
+        "15 June 2017 (1m)"
        ]
       },
       {
        "id": "e5",
-       "text": "Acts 1988 and 2003."
-      },
-      {
-       "id": "e6",
-       "text": "Introduction",
+       "text": "Terms of Reference (1m)",
        "detail": [
-        "Data protection is the means by which the privacy rights of individuals",
-        "are safeguarded in relation to the processing of their personal data.",
-        "The Data Protection Acts 1988 and 2003 confer rights on individuals as",
-        "well as placing responsibilities on those persons processing personal",
-        "data.",
-        "A data controller is an individual in your organisation who collects,",
-        "stores or processes any data about living people on any type of",
-        "computer or in a structured filing system.",
-        "The Data controller has the following obligations:",
-        "Findings/Obligations(1m)",
-        "According to the legislation my duties as the Data Protection Officer Content",
-        "are as follows:"
+        "To outline the obligations of Bective Manor under the Data Protection",
+        "Acts 1988 and 2003."
        ]
       },
       {
+       "id": "e6",
+       "text": "Introduction"
+      },
+      {
        "id": "e7",
-       "text": "Obtain and process data fairly and openly relevant"
+       "text": "Data protection",
+       "detail": [
+        "is the means by which the privacy rights of individuals",
+        "are safeguarded in relation to the processing of their personal data.",
+        "The Data Protection Acts 1988 and 2003 confer rights on individuals as",
+        "well as placing responsibilities on those persons processing personal",
+        "data."
+       ]
       },
       {
        "id": "e8",
-       "text": "Keep data only for one or more specified, explicit and lawful purposes"
+       "text": "A data controller",
+       "detail": [
+        "is an individual in your organisation who collects,",
+        "stores or processes any data about living people on any type of",
+        "computer or in a structured filing system.",
+        "The Data controller has the following obligations:"
+       ]
       },
       {
        "id": "e9",
-       "text": "Use and disclose data only in ways compatible with explicit and lawful purposes"
+       "text": "Findings/Obligations(1m) According to the legislation my duties as the Data Protection Officer are as follows:"
       },
       {
        "id": "e10",
-       "text": "Keep data safe and secure/protected against unauthorised access"
+       "text": "1.",
+       "detail": [
+        "Obtain and process data fairly and openly"
+       ]
       },
       {
        "id": "e11",
-       "text": "Keep data accurate, complete and up-to-date/keep a register of data kept"
+       "text": "2.",
+       "detail": [
+        "Keep data only for one or more specified, explicit and lawful",
+        "purposes"
+       ]
       },
       {
        "id": "e12",
-       "text": "Ensure that data is adequate, relevant and not excessive"
+       "text": "3.",
+       "detail": [
+        "Use and disclose data only in ways compatible with explicit and",
+        "lawful purposes"
+       ]
       },
       {
        "id": "e13",
-       "text": "Retain data for no longer than is necessary for the purpose or purposes"
+       "text": "4.",
+       "detail": [
+        "Keep data safe and secure/protected against unauthorised access"
+       ]
       },
       {
        "id": "e14",
-       "text": "Signed:"
+       "text": "5.",
+       "detail": [
+        "Keep data accurate, complete and up-to-date/keep a register of",
+        "data kept"
+       ]
       },
       {
        "id": "e15",
-       "text": "Emer Kelly",
+       "text": "6.",
        "detail": [
-        "______________"
+        "Ensure that data is adequate, relevant and not excessive"
        ]
       },
       {
        "id": "e16",
-       "text": "Emer Kelly"
+       "text": "7.",
+       "detail": [
+        "Retain data for no longer than is necessary for the purpose or",
+        "purposes"
+       ]
       },
       {
        "id": "e17",
-       "text": "Data Protection Officer"
+       "text": "8.",
+       "detail": [
+        "Provide copy of personal data to the individual, on request."
+       ]
+      },
+      {
+       "id": "e18",
+       "text": "Signed:"
+      },
+      {
+       "id": "e19",
+       "text": "Emer Kelly ______________",
+       "detail": [
+        "Emer Kelly",
+        "Data Protection Officer"
+       ]
       }
      ],
-     "lifted": "geometry"
+     "lifted": "slice"
     }
    },
    "additionalTopicIds": [
@@ -105782,18 +105653,11 @@
      "items": [
       {
        "id": "e1",
-       "text": "Analyse the profitability and liquidity of Equinox Design Ltd for 2016, with reference to the results for 2015 shown in the box above.",
+       "text": "Profitability",
        "detail": [
-        "6 (C) (i) Profitability",
         "The Net Profit Margin (NPM) has decreased from 20.5% to 15.2%",
         "The Return on Investment (ROI) has decreased from 8% to 4%.",
-        "Analysis of 2"
-       ]
-      },
-      {
-       "id": "e2",
-       "text": "Analysis of trends: trends",
-       "detail": [
+        "Analysis of trends:",
         "NPM: A major review of its costs will be required as well as a review of",
         "its sales strategy/seek cheaper raw materials/increase selling prices.",
         "This decrease in ROI (profitability) will concern the shareholders of the",
@@ -105802,27 +105666,19 @@
        ]
       },
       {
-       "id": "e3",
+       "id": "e2",
        "text": "Liquidity",
        "detail": [
-        "The Current Ratio has decreased from 2:1 to 1.25:1"
-       ]
-      },
-      {
-       "id": "e4",
-       "text": "Analysis of"
-      },
-      {
-       "id": "e5",
-       "text": "Analysis of trend: trend",
-       "detail": [
+        "The Current Ratio has decreased from 2:1 to 1.25:1",
+        "Analysis of trend:",
         "This is unsatisfactory for the business as while still having enough to",
         "pay their short term debts, liquidity has declined. This will be of",
         "concern to suppliers/could sell off slow moving lines to improve",
         "liquidity etc."
        ]
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    }
   },
@@ -107725,10 +107581,7 @@
      "items": [
       {
        "id": "e1",
-       "text": "It directly affects the liquidity position of the business. There repeating will be a cash flow problem. This may make it more difficult to the acquire loans/Short term funding problem/ Credit worthiness explanation",
-       "detail": [
-        "is reduced. in (a)"
-       ]
+       "text": "It directly affects the liquidity position of the business. There will be a cash flow problem. This may make it more difficult to acquire loans/Short term funding problem/ Credit worthiness is reduced."
       },
       {
        "id": "e2",
@@ -107736,10 +107589,9 @@
       },
       {
        "id": "e3",
-       "text": "The short term liabilities cannot be met on time. This will mean a lack of cash available to the business and will delay customer orders being met/ suppliers may no longer supply",
+       "text": "The short term liabilities cannot be met on time.",
        "detail": [
-        "goods on credit/service suppliers may cut off essential services",
-        "such as electricity etc."
+        "This will mean a lack of cash available to the business and will delay customer orders being met/ suppliers may no longer supply goods on credit/service suppliers may cut off essential services such as electricity etc."
        ]
       },
       {
@@ -107748,16 +107600,14 @@
       },
       {
        "id": "e5",
-       "text": "Production capacity is not fully utilised resulting in low levels of production. This may lead to failure to meet the regular consumer demands and consumers may switch to",
-       "detail": [
-        "competitors."
-       ]
+       "text": "Production capacity is not fully utilised resulting in low levels of production. This may lead to failure to meet the regular consumer demands and consumers may switch to competitors."
       },
       {
        "id": "e6",
        "text": "The business may be overtrading (carrying on too much business for the level of working capital available), which could result in closure."
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    }
   },
@@ -109934,8 +109784,7 @@
         "focused data is provided.",
         "“He read research published by the Irish Bicycle Business",
         "Association on the different types of bicycles suitable for different",
-        "terrains before purchasing bicycles to rent.”",
-        "Evaluation"
+        "terrains before purchasing bicycles to rent.”"
        ]
       }
      ],
@@ -116550,100 +116399,90 @@
      "page": 35,
      "items": [
       {
-       "id": "e2",
+       "id": "e1",
        "text": "Benefits"
       },
       {
+       "id": "e2",
+       "text": "Increased income for employees will increase consumption spending/higher standard of living"
+      },
+      {
        "id": "e3",
-       "text": "Increased income for employees will increase consumption Only one spending/higher standard of living government"
+       "text": "Increased taxation revenue for the government will lead to an improvement in public services or assist in paying of national debt/Reduction in Social Welfare as there is less unemployment."
       },
       {
        "id": "e4",
-       "text": "Increased taxation revenue for the government will lead to point an improvement in public services or assist in paying of accepted national debt/Reduction in Social Welfare as there is less",
-       "detail": [
-        "unemployment."
-       ]
-      },
-      {
-       "id": "e5",
        "text": "Increased confidence and local pride will mean more vibrant communities"
       },
       {
-       "id": "e6",
+       "id": "e5",
        "text": "May attract foreign direct investment as the reputation of ‘Ireland.inc’ improves."
       },
       {
+       "id": "e6",
+       "text": "Increase in the level of construction activity (very labour intensive activity): increased income will lead to more home buying and renovation. Business premises will also need to be built."
+      },
+      {
        "id": "e7",
-       "text": "Increase in the level of construction activity (very labour intensive activity): increased income will lead to more home buying and renovation. Business premises will also need to",
-       "detail": [
-        "be built."
-       ]
+       "text": "Improved infrastructure will need to be provided to facilitate the increase in employment (improved DART, Luas Cross City and Metro system )"
       },
       {
        "id": "e8",
-       "text": "Improved infrastructure will need to be provided to facilitate the increase in employment (improved DART, Luas"
-      },
-      {
-       "id": "e9",
-       "text": "Cross City and Metro system )"
-      },
-      {
-       "id": "e10",
        "text": "Political Stability/greater social cohesion. Generally the electorate becomes more settled when employment levels are high."
       },
       {
-       "id": "e11",
+       "id": "e9",
        "text": "Less emigration as more employment is available in Ireland/fall in “brain drain”."
       },
       {
-       "id": "e12",
+       "id": "e10",
        "text": "Challenges"
       },
       {
-       "id": "e13",
+       "id": "e11",
        "text": "A skills shortage may exist as some skills are in high demand (e.g. programmers, chefs, hospitality service)/Difficulty finding workers to fill vacancies."
       },
       {
-       "id": "e14",
+       "id": "e12",
        "text": "Pressure may be put on housing stock resulting in a rise in rents and a lack of suitable accommodation in critical areas."
       },
       {
-       "id": "e15",
+       "id": "e13",
        "text": "The lack of affordable accommodation may also reduce the attractiveness of Ireland as a location for multinational companies."
       },
       {
-       "id": "e16",
+       "id": "e14",
        "text": "Improvements in infrastructure take a long time to occur. A commuter culture may be created where employees are forced to travel long distances to get to work."
       },
       {
-       "id": "e17",
-       "text": "A commuting culture may create ‘commuter towns’ where residents are only present in the area in the evening. This can limit the development of community activities such as",
+       "id": "e15",
+       "text": "A commuting culture may create ‘commuter towns’ where residents are only present in the area in the evening.",
        "detail": [
-        "GAA Clubs and tidy towns committees as residents spend",
-        "less time at home."
+        "This can limit the development of community activities such as GAA Clubs and tidy towns committees as residents spend less time at home."
        ]
       },
       {
-       "id": "e18",
+       "id": "e16",
        "text": "High consumption spending leads to inflation which in turn causes wage demands affecting business competitiveness."
       },
       {
-       "id": "e19",
+       "id": "e17",
        "text": "In an effort to curb wage claims new contractual arrangements may reduce the quality of life of employees in low skilled jobs. (Part time employment, Zero hours contracts/the “gig economy”)."
       },
       {
-       "id": "e20",
+       "id": "e18",
        "text": "Immigration may increase as people come to Ireland seeking employment. This may result in cultural conflict."
       },
       {
-       "id": "e21",
-       "text": "In times where the increase in employment takes place in large cities, rural communities can fall into decline as residents leave the area to take employment in urban",
-       "detail": [
-        "areas.",
-        "Other relevant points are marked on their merits."
-       ]
+       "id": "e19",
+       "text": "In times where the increase in employment takes place in large cities, rural communities can fall into decline as residents leave the area to take employment in urban areas."
+      },
+      {
+       "id": "e20",
+       "text": "Other relevant points are marked on their merits."
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    }
   },
@@ -116955,112 +116794,84 @@
      "page": 38,
      "items": [
       {
-       "id": "e2",
+       "id": "e1",
        "text": "Opportunities"
       },
       {
+       "id": "e2",
+       "text": "Direct employment. Employ highly skilled graduates, right up to PhD level which prevents a ‘brain drain’ from the country. Many of these graduates are engaged in R&D, an important area in multinational businesses."
+      },
+      {
        "id": "e3",
-       "text": "Must"
+       "text": "Tax revenue for the Government e.g. transnationals pay 12.5% corporation tax on their profits. This low rate of corporation tax is a key Government strategy in attracting FDI."
       },
       {
        "id": "e4",
-       "text": "Direct employment. Employ highly skilled graduates, provide right up to PhD level which prevents a ‘brain drain’ from an the country. Many of these graduates are engaged in example",
+       "text": "Positive spin-off effects for the local economy and local indigenous firms.",
        "detail": [
-        "R&D, an important area in multinational businesses. specific",
-        "to the"
+        "They source their inputs from domestic companies where possible, thereby increasing employment in those firms. They mentor Irish firms to bring this about. Local taxis, catering firms, cleaners, security firms, local pubs and restaurants all benefit from the presence of a multinational in their locality."
        ]
       },
       {
        "id": "e5",
-       "text": "Tax revenue for the Government e.g. transnationals pay Irish 12.5% corporation tax on their profits. This low rate of economy corporation tax is a key Government strategy in for full",
-       "detail": [
-        "attracting FDI. marks."
-       ]
+       "text": "Enhance Ireland’s reputation and acts as a catalyst for further FDI. As companies such as Intel and Google have a major presence here, it can be inferred that Ireland is a good place to do business (international goodwill)."
       },
       {
        "id": "e6",
-       "text": "Positive spin-off effects for the local economy and local indigenous firms. They source their inputs from domestic companies where possible, thereby increasing employment in those firms. They mentor Irish firms to",
+       "text": "Bring a knowledge base and a business expertise to Ireland in terms of management systems and organisational culture.",
        "detail": [
-        "bring this about. Local taxis, catering firms, cleaners,",
-        "security firms, local pubs and restaurants all benefit from",
-        "the presence of a multinational in their locality."
+        "The latest technology is introduced based on research carried out in other countries, thereby requiring less Irish expenditure on R&D. Irish managers gain experience and learn from these foreign business executives."
        ]
       },
       {
        "id": "e7",
-       "text": "Enhance Ireland’s reputation and acts as a catalyst for further FDI. As companies such as Intel and Google have a major presence here, it can be inferred that Ireland is a",
-       "detail": [
-        "good place to do business (international goodwill)."
-       ]
+       "text": "Irish employees of foreign multinationals learn the best business practices and technologies. This makes it easy for ‘would be entrepreneurs’ to set up their own businesses, thereby promoting an entrepreneurial spirit."
       },
       {
        "id": "e8",
-       "text": "Bring a knowledge base and a business expertise to Ireland in terms of management systems and organisational culture. The latest technology is introduced based on research carried out in other",
-       "detail": [
-        "countries, thereby requiring less Irish expenditure on",
-        "R&D. Irish managers gain experience and learn from",
-        "these foreign business executives."
-       ]
-      },
-      {
-       "id": "e9",
-       "text": "Irish employees of foreign multinationals learn the best business practices and technologies. This makes it easy for ‘would be entrepreneurs’ to set up their own businesses, thereby promoting an entrepreneurial",
-       "detail": [
-        "spirit."
-       ]
-      },
-      {
-       "id": "e10",
        "text": "Positive impact on the Balance of Trade- They bring their own business plans and ready-made export markets."
       },
       {
-       "id": "e11",
+       "id": "e9",
        "text": "Challenges"
       },
       {
-       "id": "e12",
-       "text": "Excellent high-tech companies have easy access to international markets. Some FDI companies are considered footloose having no loyalty to Ireland. They may leave immediately if operating costs are lower",
-       "detail": [
-        "elsewhere."
-       ]
+       "id": "e10",
+       "text": "Excellent high-tech companies have easy access to international markets. Some FDI companies are considered footloose having no loyalty to Ireland. They may leave immediately if operating costs are lower elsewhere."
       },
       {
-       "id": "e13",
+       "id": "e11",
        "text": "Repatriation of profits, which means wealth leaves the Irish economy."
       },
       {
-       "id": "e14",
+       "id": "e12",
        "text": "Tax avoidance schemes such as those operated by Apple mean the actual tax gain for the country is much less than expected."
       },
       {
-       "id": "e15",
-       "text": "Brexit. The decision of the United Kingdom to leave the European Union will mean that the UK are free to ‘outbid’ Ireland to attract multinationals. Once it is outside the EU,",
+       "id": "e13",
+       "text": "Brexit.",
        "detail": [
-        "Britain would have even more leeway to offer special deals",
-        "to multinationals in the hope they would invest in the UK."
+        "The decision of the United Kingdom to leave the European Union will mean that the UK are free to ‘outbid’ Ireland to attract multinationals. Once it is outside the EU, Britain would have even more leeway to offer special deals to multinationals in the hope they would invest in the UK."
        ]
       },
       {
-       "id": "e16",
+       "id": "e14",
        "text": "New US Trade rules may attract multinationals back to the US resulting in a threat to the Irish model of economic development."
       },
       {
-       "id": "e17",
+       "id": "e15",
        "text": "Huge dependence on a small number of multinational companies and should one leave there would be a major fall in tax revenue for the government."
       },
       {
-       "id": "e18",
+       "id": "e16",
        "text": "Domestic firm closures-unable to compete with large multinationals."
       },
       {
-       "id": "e19",
+       "id": "e17",
        "text": "Less competition which could result in higher prices."
-      },
-      {
-       "id": "e20",
-       "text": "Evaluation"
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    }
   },
@@ -118317,57 +118128,43 @@
      "items": [
       {
        "id": "e1",
-       "text": "5 (A) Advantages:"
+       "text": "Advantages:"
       },
       {
        "id": "e2",
-       "text": "It is a form of expansion which requires, low capital investment by the franchisor as the capital used to expand the business comes from franchisees. Very suitable/popular in the",
+       "text": "It is a form of expansion which requires, low capital investment by the franchisor as the capital used to expand the business comes from franchisees.",
        "detail": [
-        "current economic climate as a form of expansion. At least",
-        "one of"
+        "Very suitable/popular in the current economic climate as a form of expansion."
        ]
       },
       {
        "id": "e3",
-       "text": "Franchising permits a more rapid expansion. By using the each franchisees' capital, the franchisor is able to establish a large required.",
+       "text": "Franchising permits a more rapid expansion.",
        "detail": [
-        "number of outlets in a short period of time. Rapid expansion",
-        "can be achieved without incurring the overheads and costs",
-        "associated with opening company-owned restaurants."
+        "By using the franchisees' capital, the franchisor is able to establish a large number of outlets in a short period of time. Rapid expansion can be achieved without incurring the overheads and costs associated with opening company-owned restaurants."
        ]
       },
       {
        "id": "e4",
-       "text": "An owner will be more attentive than a manager. This is the central point which makes franchising so attractive. The franchisor can be assured that the person operating its",
+       "text": "An owner will be more attentive than a manager.",
        "detail": [
-        "restaurant will be \"attending to business\" as much as they",
-        "would. By franchising the business, the franchisor places the",
-        "expansion of his/her business in the hands of people who are",
-        "motivated to make it work and are therefore more likely to",
-        "succeed."
+        "This is the central point which makes franchising so attractive. The franchisor can be assured that the person operating its restaurant will be \"attending to business\" as much as they would. By franchising the business, the franchisor places the expansion of his/her business in the hands of people who are motivated to make it work and are therefore more likely to succeed."
        ]
       },
       {
        "id": "e5",
-       "text": "Economies of scale exist. There is strength in numbers. The successful franchisor can command deals with various suppliers. Can control supplies to various franchisees. The cost",
+       "text": "Economies of scale exist.",
        "detail": [
-        "savings can increase the franchisor’s profits."
+        "There is strength in numbers. The successful franchisor can command deals with various suppliers. Can control supplies to various franchisees. The cost savings can increase the franchisor’s profits."
        ]
       },
       {
        "id": "e6",
-       "text": "Because there is a smaller capital investment required the franchisor's profits are generated on a much lower capital investment even though the revenue from franchised",
-       "detail": [
-        "restaurants may be less than that received from",
-        "company-owned restaurants."
-       ]
+       "text": "Because there is a smaller capital investment required the franchisor's profits are generated on a much lower capital investment even though the revenue from franchised restaurants may be less than that received from company-owned restaurants."
       },
       {
        "id": "e7",
-       "text": "A franchise system requires less management than a company owned chain of restaurants. Hiring, motivating and retaining competent staffing are all functions handled by the",
-       "detail": [
-        "franchisee, not the franchisor."
-       ]
+       "text": "A franchise system requires less management than a company owned chain of restaurants. Hiring, motivating and retaining competent staffing are all functions handled by the franchisee, not the franchisor."
       },
       {
        "id": "e8",
@@ -118393,7 +118190,8 @@
        "id": "e13",
        "text": "Franchisees will have to be monitored on a regular basis."
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    }
   },
@@ -118973,7 +118771,7 @@
      "items": [
       {
        "id": "e1",
-       "text": "6 (A) Person Specification"
+       "text": "Person Specification"
       },
       {
        "id": "e2",
@@ -118993,17 +118791,16 @@
       },
       {
        "id": "e6",
-       "text": "With requirements stated in the person specification the recruitment and selection process is free from bias and the HR department is most likely to get the best",
-       "detail": [
-        "candidate for Area Manager.",
-        "Examples: Area managers would require detailed knowledge of +2m for",
-        "retail trade/an ability to meet deadlines/ability to work under reference",
-        "pressure/at least three years’ experience of leading sales teams. to ‘Area"
-       ]
+       "text": "With requirements stated in the person specification the recruitment and selection process is free from bias and the HR department is most likely to get the best candidate for Area Manager."
       },
       {
        "id": "e7",
-       "text": "Manager’"
+       "text": "Examples:",
+       "detail": [
+        "Area managers would require detailed knowledge of",
+        "retail trade/an ability to meet deadlines/ability to work under",
+        "pressure/at least three years’ experience of leading sales teams."
+       ]
       },
       {
        "id": "e8",
@@ -119039,19 +118836,17 @@
       },
       {
        "id": "e15",
-       "text": "The expectations (targets to be achieved).",
-       "detail": [
-        "Both the Person Specification and the Job Description form the",
-        "basis of the job advertisement and subsequently the interview",
-        "questions."
-       ]
+       "text": "The expectations (targets to be achieved)."
       },
       {
        "id": "e16",
+       "text": "Both the Person Specification and the Job Description form the basis of the job advertisement and subsequently the interview questions."
+      },
+      {
+       "id": "e17",
        "text": "Panel Interview",
        "detail": [
-        "(Panel",
-        "A selection technique used to choose the candidate who most interview)",
+        "A selection technique used to choose the candidate who most",
         "closely matches the criteria set out in the person specification.",
         "The candidate is interviewed by a group of interviewers who",
         "meet the candidate in order to reduce the effect of a single",
@@ -119059,18 +118854,19 @@
        ]
       },
       {
-       "id": "e17",
+       "id": "e18",
        "text": "To avoid gender balance"
       },
       {
-       "id": "e18",
+       "id": "e19",
        "text": "To distribute questions across the panel"
       },
       {
-       "id": "e19",
+       "id": "e20",
        "text": "To determine the candidate fits with the corporate culture."
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    }
   },
@@ -119821,71 +119617,7 @@
      13,
      57
     ],
-    "markingGuideNote": "Compare the diagram with the original scheme on PDF page 57. Award each of the nine construction marks once.",
-    "expected": {
-     "page": 57,
-     "items": [
-      {
-       "id": "e1",
-       "text": "Diagram, stages and explanation",
-       "detail": [
-        "Diagram 9m",
-        "5@1: each",
-        "stage"
-       ]
-      },
-      {
-       "id": "e2",
-       "text": "Title"
-      },
-      {
-       "id": "e3",
-       "text": "Sales"
-      },
-      {
-       "id": "e4",
-       "text": "Time"
-      },
-      {
-       "id": "e5",
-       "text": "Curve"
-      },
-      {
-       "id": "e6",
-       "text": "Each stage",
-       "detail": [
-        "explained"
-       ]
-      },
-      {
-       "id": "e7",
-       "text": "Introduction-the product is launched onto the market. Sales may be low / costs of marketing the product will be high/Profits will be low if at all/Aim is to create product Accept 2",
-       "detail": [
-        "awareness. Heavy drain on cash flow. references to",
-        "impact on"
-       ]
-      },
-      {
-       "id": "e8",
-       "text": "Growth-customer awareness of the product increases /sales sales if clearly are growing rapidly/Profits should start to rise/Aim is to differentiated.",
-       "detail": [
-        "maximise market share. Cash Flow improves."
-       ]
-      },
-      {
-       "id": "e9",
-       "text": "Maturity-Sales are at their peak and product is commonplace in the market/Profits are maximised / market share is defended. Cash flow is excellent"
-      },
-      {
-       "id": "e10",
-       "text": "Saturation- Sales are levelling off/Profits should be steady/Market will have been fully exploited. Planning needs to happen to prevent a decline/Extend the life cycle."
-      },
-      {
-       "id": "e11",
-       "text": "Decline-many competitors in the market and new products will cause a decline in sales/Profits decline/May cut prices to sell/May phase out weak products/May even be making a loss."
-      }
-     ]
-    }
+    "markingGuideNote": "Compare the diagram with the original scheme on PDF page 57. Award each of the nine construction marks once."
    }
   },
   {
@@ -120006,9 +119738,26 @@
      "items": [
       {
        "id": "e1",
-       "text": "Draw a product life cycle diagram and explain each stage."
+       "text": "Introduction-the product is launched onto the market. Sales may be low / costs of marketing the product will be high/Profits will be low if at all/Aim is to create product awareness. Heavy drain on cash flow."
+      },
+      {
+       "id": "e2",
+       "text": "Growth-customer awareness of the product increases /sales are growing rapidly/Profits should start to rise/Aim is to maximise market share. Cash Flow improves."
+      },
+      {
+       "id": "e3",
+       "text": "Maturity-Sales are at their peak and product is commonplace in the market/Profits are maximised / market share is defended. Cash flow is excellent"
+      },
+      {
+       "id": "e4",
+       "text": "Saturation- Sales are levelling off/Profits should be steady/Market will have been fully exploited. Planning needs to happen to prevent a decline/Extend the life cycle."
+      },
+      {
+       "id": "e5",
+       "text": "Decline-many competitors in the market and new products will cause a decline in sales/Profits decline/May cut prices to sell/May phase out weak products/May even be making a loss."
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    }
   },
@@ -120087,21 +119836,50 @@
       },
       {
        "id": "e2",
-       "text": "Product Two different o New product features/new image/design/use elements of o Create a portfolio of products to increase popularity the of the brand marketing o Create line extensions (different flavours/sizes). mix required."
+       "text": "Product"
       },
       {
        "id": "e3",
-       "text": "Price o Image/reduce price to attract more customers."
+       "text": "New product features/new image/design/use"
       },
       {
        "id": "e4",
-       "text": "Promotion o Advertising Campaign/Sales Promotion techniques."
+       "text": "Create a portfolio of products to increase popularity of the brand"
       },
       {
        "id": "e5",
-       "text": "Place o Change Channel of Distribution o Sell on line to attract a worldwide audience."
+       "text": "Create line extensions (different flavours/sizes)."
+      },
+      {
+       "id": "e6",
+       "text": "Price"
+      },
+      {
+       "id": "e7",
+       "text": "Image/reduce price to attract more customers."
+      },
+      {
+       "id": "e8",
+       "text": "Promotion"
+      },
+      {
+       "id": "e9",
+       "text": "Advertising Campaign/Sales Promotion techniques."
+      },
+      {
+       "id": "e10",
+       "text": "Place"
+      },
+      {
+       "id": "e11",
+       "text": "Change Channel of Distribution"
+      },
+      {
+       "id": "e12",
+       "text": "Sell on line to attract a worldwide audience."
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    }
   },
@@ -137727,29 +137505,21 @@
      "items": [
       {
        "id": "e1",
-       "text": "B (i) Leadership:"
+       "text": "Leadership:"
       },
       {
        "id": "e2",
-       "text": "Leadership is the ability to inspire and influence others to go in a certain direction.",
-       "detail": [
-        "Types of leaders include autocratic, democratic and laissez",
-        "faire."
-       ]
+       "text": "Leadership is the ability to inspire and influence others to go in a certain direction. Types of leaders include autocratic, democratic and laissez faire."
       },
       {
        "id": "e3",
-       "text": "Managers with good leadership skills usually adhere to a State 2 Democratic leadership style. They engage with staff, Expl. 3 communicate well and consult with staff in relation to major Link 2",
-       "detail": [
-        "decisions in the business. Eval 1"
-       ]
+       "text": "Managers with good leadership skills usually adhere to a Democratic leadership style. They engage with staff, communicate well and consult with staff in relation to major decisions in the business."
       },
       {
        "id": "e4",
        "text": "The leader’s approach to delegation and trust can encourage and influence intrapreneurship and industrial relations.",
        "detail": [
-        "The management team feels frustrated with Maria’s approach to",
-        "decision making because Maria takes full control of all decisions."
+        "The management team feels frustrated with Maria’s approach to decision making because Maria takes full control of all decisions."
        ]
       },
       {
@@ -137772,30 +137542,20 @@
       },
       {
        "id": "e8",
-       "text": "There are many motivational theories and all employees have different motivators. Managers can study Maslow’s Hierarchy of needs theory and or McGregor’s theory of motivation in",
+       "text": "There are many motivational theories and all employees have different motivators.",
        "detail": [
-        "order to develop their ability to motivate others."
+        "Managers can study Maslow’s Hierarchy of needs theory and or McGregor’s theory of motivation in order to develop their ability to motivate others."
        ]
       },
       {
        "id": "e9",
        "text": "Employees generally are motivated to work hard in an environment where they feel valued, their input acknowledged, and a positive working environment is fostered.",
        "detail": [
-        "She regularly gives instructions to management, without taking any",
-        "valuable feedback."
+        "She regularly gives instructions to management, without taking any valuable feedback. OR On noticing this, Maria has decided to ensure that more staff social activities are arranged together with extra funding for the staff social club."
        ]
       },
       {
        "id": "e10",
-       "text": "OR",
-       "detail": [
-        "On noticing this, Maria has decided to ensure that more staff social",
-        "activities are arranged together with extra funding for the staff",
-        "social club."
-       ]
-      },
-      {
-       "id": "e11",
        "text": "Evaluation:",
        "detail": [
         "I don’t feel Maria is an effective motivator because she doesn’t meet",
@@ -137805,50 +137565,26 @@
        ]
       },
       {
-       "id": "e12",
+       "id": "e11",
        "text": "Communication:"
       },
       {
-       "id": "e13",
+       "id": "e12",
        "text": "Communication as a management skill involves the transfer of information in a way that the message is received, understood and gets an action."
       },
       {
-       "id": "e14",
+       "id": "e13",
        "text": "Managers require various levels of communication skills."
       },
       {
+       "id": "e14",
+       "text": "Effective communicators listen to staff, acknowledge their opinions, directly communicate with them in relation to the business and consult with them when decisions are being made which will affect them.",
+       "detail": [
+        "The management team feels frustrated with Maria’s approach to decision making because Maria takes full control of all decisions. OR She regularly gives instructions to management, without taking any valuable feedback. OR Her main method of staff communication is via e-mail OR Staff find it difficult to approach Maria about issues."
+       ]
+      },
+      {
        "id": "e15",
-       "text": "Effective communicators listen to staff, acknowledge their opinions, directly communicate with them in relation to the business and consult with them when decisions are being",
-       "detail": [
-        "made which will affect them.",
-        "The management team feels frustrated with Maria’s approach to",
-        "decision making because Maria takes full control of all decisions."
-       ]
-      },
-      {
-       "id": "e16",
-       "text": "OR",
-       "detail": [
-        "She regularly gives instructions to management, without taking any",
-        "valuable feedback."
-       ]
-      },
-      {
-       "id": "e17",
-       "text": "OR",
-       "detail": [
-        "Her main method of staff communication is via e-mail"
-       ]
-      },
-      {
-       "id": "e18",
-       "text": "OR",
-       "detail": [
-        "Staff find it difficult to approach Maria about issues."
-       ]
-      },
-      {
-       "id": "e19",
        "text": "Evaluation:",
        "detail": [
         "I don’t feel Maria is an effective communicator. I think she is a poor",
@@ -137858,7 +137594,8 @@
         "effective listener. Accept appropriate evaluation."
        ]
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    }
   },
@@ -151558,17 +151295,18 @@
       },
       {
        "id": "e3",
-       "text": "Qualifications – misrepresentation by employee (If only"
+       "text": "Qualifications – misrepresentation by employee"
       },
       {
        "id": "e4",
-       "text": "Misconduct / improper behaviour by employee examples"
+       "text": "Misconduct / improper behaviour by employee"
       },
       {
        "id": "e5",
-       "text": "Redundancy given, allow 4m each)"
+       "text": "Redundancy"
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    },
    "correction": {
@@ -154163,12 +153901,11 @@
        "detail": [
         "This covers the manufacturing, construction, and agribusiness industries.",
         "Raw materials from the primary sector are turned into finished products.",
-        "(The 2m is",
-        "Business involved: Glanbia, Kerry Group, Sisk, Boston Scientific for the",
-        "example)"
+        "Business involved: Glanbia, Kerry Group, Sisk, Boston Scientific"
        ]
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    },
    "correction": {
@@ -159459,19 +159196,16 @@
       },
       {
        "id": "e2",
-       "text": "Evaluation"
-      },
-      {
-       "id": "e3",
        "text": "Enforces consumer law:",
        "detail": [
         "The CCPC is the statutory body responsible for enforcing all",
         "consumer laws. They issue compliance notices, on the spot",
-        "fines, prohibition notices and produce a Consumer Protection"
+        "fines, prohibition notices and produce a Consumer Protection",
+        "List of all businesses who have breached consumer law."
        ]
       },
       {
-       "id": "e4",
+       "id": "e3",
        "text": "Advise the Government:",
        "detail": [
         "The CCPC advise the Government on consumer issues and",
@@ -159480,7 +159214,7 @@
        ]
       },
       {
-       "id": "e5",
+       "id": "e4",
        "text": "Conduct Research:",
        "detail": [
         "The CCPC engages in research into consumer behaviour. They",
@@ -159490,7 +159224,7 @@
        ]
       },
       {
-       "id": "e6",
+       "id": "e5",
        "text": "Educate consumers:",
        "detail": [
         "The CCPC website has many tools for consumers to use to make",
@@ -159500,18 +159234,17 @@
        ]
       },
       {
-       "id": "e7",
+       "id": "e6",
        "text": "Monitors Mergers & Acquisitions:",
        "detail": [
         "To ensure fair competition in the market for consumers, the",
         "CCPC monitors all mergers and acquisition in Ireland. This is to",
         "ensure that there are no dominant businesses in particular",
-        "markets.",
-        "Evaluation required."
+        "markets."
        ]
       }
      ],
-     "lifted": "geometry"
+     "lifted": "slice"
     }
    },
    "correction": {
@@ -167356,32 +167089,7 @@
      4,
      9
     ],
-    "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
-    "expected": {
-     "page": 9,
-     "items": [
-      {
-       "id": "e1",
-       "text": "CEO/MD"
-      },
-      {
-       "id": "e2",
-       "text": "Finance Human Marketing Production*"
-      },
-      {
-       "id": "e3",
-       "text": "Resources"
-      },
-      {
-       "id": "e4",
-       "text": "Production"
-      },
-      {
-       "id": "e5",
-       "text": "Compulsory"
-      }
-     ]
-    }
+    "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice."
    },
    "correction": {
     "originalQuestionText": "Complete the functional departments of a manufacturing company with four departments.",
@@ -168368,33 +168076,28 @@
      "items": [
       {
        "id": "e1",
-       "text": "Investors:"
+       "text": "1. Investors:"
       },
       {
        "id": "e2",
-       "text": "A business should be honest and transparent with investors at all times. The business should present a true and fair view of the financial performance and standing of the business. The",
+       "text": "A business should be honest and transparent with investors at all times.",
        "detail": [
-        "business have a duty to maintain accurate accounts."
+        "The business should present a true and fair view of the financial performance and standing of the business. The business have a duty to maintain accurate accounts."
        ]
       },
       {
        "id": "e3",
-       "text": "The business should also attempt to provide a reasonable Stakeholder return on the investment. Responsibility “Building relationships has also been vital to funding expansion.” Link",
-       "detail": [
-        "“Mike maintained open and regular communications with his",
-        "investors.”"
-       ]
+       "text": "The business should also attempt to provide a reasonable return on the investment. “Building relationships has also been vital to funding expansion.” “Mike maintained open and regular communications with his investors.”"
       },
       {
        "id": "e4",
-       "text": "Employees:"
+       "text": "2. Employees:"
       },
       {
        "id": "e5",
-       "text": "Business owners and management have a responsibility to pay fair wages to their staff. Employees must be paid at least the minimum wage and must be given wages which reflect the",
+       "text": "Business owners and management have a responsibility to pay fair wages to their staff.",
        "detail": [
-        "work which has been done and the qualifications and skills of",
-        "the employees."
+        "Employees must be paid at least the minimum wage and must be given wages which reflect the work which has been done and the qualifications and skills of the employees."
        ]
       },
       {
@@ -168403,48 +168106,40 @@
       },
       {
        "id": "e7",
-       "text": "The workplace should be maintained to meet legal and moral standards.",
-       "detail": [
-        "“Whilst many competitors in the industry experienced staff",
-        "shortages, ‘Mike’s Pizza’ has attracted and retained a loyal,",
-        "enthusiastic team of staff.”"
-       ]
+       "text": "The workplace should be maintained to meet legal and moral standards. “Whilst many competitors in the industry experienced staff shortages, ‘Mike’s Pizza’ has attracted and retained a loyal, enthusiastic team of staff.”"
       },
       {
        "id": "e8",
-       "text": "Customers/Consumers:"
+       "text": "3. Customers/Consumers:"
       },
       {
        "id": "e9",
-       "text": "The business should provide quality products at reasonable prices. The business must obey consumer legislation and not mislead consumers regarding product/service,",
+       "text": "The business should provide quality products at reasonable prices.",
        "detail": [
-        "price/advertising and information must be truthful and",
-        "appropriate to the audience targeted."
+        "The business must obey consumer legislation and not mislead consumers regarding product/service, price/advertising and information must be truthful and appropriate to the audience targeted."
        ]
       },
       {
        "id": "e10",
-       "text": "Dealing with complaints in a fair manner and provide customers with an adequate complaints procedure. The business should also provide an after-sales service.",
+       "text": "Dealing with complaints in a fair manner and provide customers with an adequate complaints procedure.",
        "detail": [
-        "“ Mike also runs competitions on social media to reward his",
-        "customers who like and share his content.”"
+        "The business should also provide an after-sales service. “ Mike also runs competitions on social media to reward his customers who like and share his content.”"
        ]
       },
       {
        "id": "e11",
-       "text": "Suppliers:"
+       "text": "4. Suppliers:"
       },
       {
        "id": "e12",
-       "text": "Honour the contracts agreed. Prompt payments within the time agreed. No pressure/duress. Follow tendering procedures where applicable. The business should pay affair price and be",
+       "text": "Honour the contracts agreed.",
        "detail": [
-        "ethical in negotiations.",
-        "“Mike also insisted on sourcing high quality suppliers.”"
+        "Prompt payments within the time agreed. No pressure/duress. Follow tendering procedures where applicable. The business should pay affair price and be ethical in negotiations. “Mike also insisted on sourcing high quality suppliers.”"
        ]
       },
       {
        "id": "e13",
-       "text": "Government:"
+       "text": "5. Government:"
       },
       {
        "id": "e14",
@@ -168452,13 +168147,10 @@
       },
       {
        "id": "e15",
-       "text": "Use government finance provided as intended (Grants). Co- operate with government departments and agencies.",
-       "detail": [
-        "“ The food truck was a huge success, the take-away business model",
-        "allowed for excellent profit margins.”"
-       ]
+       "text": "Use government finance provided as intended (Grants). Co- operate with government departments and agencies. “ The food truck was a huge success, the take-away business model allowed for excellent profit margins.”"
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    }
   },
@@ -174292,30 +173984,7 @@
      7,
      33
     ],
-    "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
-    "expected": {
-     "page": 33,
-     "items": [
-      {
-       "id": "e1",
-       "text": "Title: 1m Sales: 1m Time: 1m"
-      },
-      {
-       "id": "e2",
-       "text": "Curved",
-       "detail": [
-        "Line: 2m"
-       ]
-      },
-      {
-       "id": "e3",
-       "text": "Stages:",
-       "detail": [
-        "(in order)"
-       ]
-      }
-     ]
-    }
+    "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice."
    }
   },
   {
@@ -175691,10 +175360,7 @@
      "items": [
       {
        "id": "e1",
-       "text": "Evaluation",
-       "detail": [
-        "The following apply to both types of limited companies;"
-       ]
+       "text": "The following apply to both types of limited companies;"
       },
       {
        "id": "e2",
@@ -175743,7 +175409,8 @@
         "back into the business or paying to share holders as a dividend."
        ]
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    },
    "correction": {
@@ -180009,10 +179676,9 @@
      "items": [
       {
        "id": "e1",
-       "text": "Under the product element of the marketing mix, Explain the factors a business must consider when designing a new or a revised product.",
+       "text": "Functionality",
        "detail": [
-        "8 (B) Functionality",
-        "A business must consider how the product will be used. marks",
+        "A business must consider how the product will be used.",
         "It is must be feasible to produce and for the product to function correctly, with",
         "consumers not having difficulty using it.",
         "e.g. Functionality was a key factor in the design of the apple iPhone."
@@ -180064,7 +179730,8 @@
         "name?"
        ]
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    },
    "correction": {
@@ -181177,16 +180844,30 @@
      "items": [
       {
        "id": "e1",
-       "text": "Visible Imports = Total Imports – Invisible Imports Calculations:",
-       "detail": [
-        "€90bn - €40bn = €50bn ❷",
-        "Balance of Trade = Visible Exports – Visible Imports",
-        "€70bn - €50bn = ❶ €20bn ❶ surplus Own figure",
-        "Balance of Payments = Total Exports – Total Imports",
-        "100bn – 90bn = ❶ €10bn ❶ surplus"
-       ]
+       "text": "Visible Imports = Total Imports – Invisible Imports"
+      },
+      {
+       "id": "e2",
+       "text": "€90bn - €40bn = €50bn"
+      },
+      {
+       "id": "e3",
+       "text": "Balance of Trade = Visible Exports – Visible Imports"
+      },
+      {
+       "id": "e4",
+       "text": "€70bn - €50bn = €20bn surplus"
+      },
+      {
+       "id": "e5",
+       "text": "Balance of Payments = Total Exports – Total Imports"
+      },
+      {
+       "id": "e6",
+       "text": "100bn – 90bn = €10bn surplus"
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    },
    "correction": {
@@ -195945,11 +195626,7 @@
       },
       {
        "id": "e3",
-       "text": "Increased Motivation - Increased Staff Morale & Job"
-      },
-      {
-       "id": "e4",
-       "text": "Satisfaction:",
+       "text": "Increased Motivation - Increased Staff Morale & Job Satisfaction:",
        "detail": [
         "Employees will be empowered, allowing them to",
         "make decisions, increasing trust from management and allowing",
@@ -208570,42 +208247,24 @@
      "items": [
       {
        "id": "e1",
-       "text": "Balance of Trade BOT"
+       "text": "Balance of Trade",
+       "detail": [
+        "Visible Exports – Visible Imports",
+        "€ 72bn - € 34bn= € 38bn surplus"
+       ]
       },
       {
        "id": "e2",
-       "text": "Visible Exports – Visible Imports",
-       "detail": [
-        "(formula and",
-        "€ 72bn - € 34bn= € 38bn surplus each correct",
-        "figure 1mark",
-        "and surplus 1",
-        "mark)"
-       ]
-      },
-      {
-       "id": "e3",
-       "text": "BOP"
-      },
-      {
-       "id": "e4",
        "text": "Balance of Payments=",
        "detail": [
-        "(formula and",
-        "Total Exports – Total Imports each correct",
-        "figure 1mark",
-        "(72bn+93bn) - (34bn+84bn) = €47bn surplus [Own Figure Allowed] and surplus 1",
-        "mark)"
-       ]
-      },
-      {
-       "id": "e5",
-       "text": "OR",
-       "detail": [
+        "Total Exports – Total Imports",
+        "(72bn+93bn) - (34bn+84bn) = €47bn surplus [Own Figure Allowed]",
+        "OR",
         "€165bn- €118bn = €47bn surplus [Own Figure Allowed]"
        ]
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    },
    "correction": {
@@ -215877,46 +215536,49 @@
         "“Trisha knew she needed to recruit more staff.”",
         "“She opted to convert her shed into a mini-factory”",
         "“She knew she would need to expand the product range offered",
-        "by Inis Bia in order to stay ahead of competitors.”Confident/Self"
+        "by Inis Bia in order to stay ahead of competitors.”"
        ]
       },
       {
        "id": "e6",
-       "text": "Belief/Ambition/Determined/Self motivated",
+       "text": "Confident/Self Belief/Ambition/Determined/Self motivated",
        "detail": [
         "Entrepreneurs have belief in their idea and belief in their ability",
         "to turn the idea into a reality.",
         "“Trisha decided to move to a commercial premises as her",
-        "products were now being sold nationwide. “",
-        "Other relevant answers include:"
+        "products were now being sold nationwide. “"
        ]
       },
       {
        "id": "e7",
-       "text": "Proactive"
+       "text": "Other relevant answers include:"
       },
       {
        "id": "e8",
-       "text": "Initiative"
+       "text": "Proactive"
       },
       {
        "id": "e9",
-       "text": "Problem Solving"
+       "text": "Initiative"
       },
       {
        "id": "e10",
-       "text": "Human Relations"
+       "text": "Problem Solving"
       },
       {
        "id": "e11",
-       "text": "Flexible and Adaptable"
+       "text": "Human Relations"
       },
       {
        "id": "e12",
-       "text": "Time Management"
+       "text": "Flexible and Adaptable"
       },
       {
        "id": "e13",
+       "text": "Time Management"
+      },
+      {
+       "id": "e14",
        "text": "Independent / Inner Control"
       }
      ],
@@ -228070,8 +227732,10 @@
      "items": [
       {
        "id": "e1",
-       "text": "7 (C) Hire Purchase Is a medium source of finance that involves a three party agreement Source, between a retailer, finance company and a buyer. The finance company Explain",
+       "text": "Hire Purchase",
        "detail": [
+        "Is a medium source of finance that involves a three party agreement",
+        "between a retailer, finance company and a buyer. The finance company",
         "pay the retailer for the asset, the buyer gets the asset immediately and",
         "repays the finance company in regular instalments. Interest is included",
         "and a deposit and final payment are required. The buyer does not",
@@ -228100,17 +227764,14 @@
       },
       {
        "id": "e4",
-       "text": "Medium term needs:"
-      },
-      {
-       "id": "e5",
-       "text": "Aging fleet"
-      },
-      {
-       "id": "e6",
-       "text": "Outdated IT system"
+       "text": "Medium term needs:",
+       "detail": [
+        "Aging fleet",
+        "Outdated IT system"
+       ]
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    },
    "correction": {
@@ -229491,15 +229152,9 @@
       {
        "id": "e1",
        "text": "50,000 −30,000 = 20,000 units"
-      },
-      {
-       "id": "e2",
-       "text": "Own figures",
-       "detail": [
-        "shaded"
-       ]
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    }
   },
@@ -232193,15 +231848,15 @@
       },
       {
        "id": "e3",
-       "text": "Gross /Net Pay Reward"
+       "text": "Gross /Net Pay"
       },
       {
        "id": "e4",
-       "text": "PAYE Explain"
+       "text": "PAYE"
       },
       {
        "id": "e5",
-       "text": "Paid weekly or bi weekly. Link"
+       "text": "Paid weekly or bi weekly."
       },
       {
        "id": "e6",
@@ -232229,18 +231884,11 @@
       },
       {
        "id": "e12",
-       "text": "A sum of money raised for reaching a certain target / goal e.g.",
-       "detail": [
-        "making sales above an agreed limit."
-       ]
+       "text": "A sum of money raised for reaching a certain target / goal e.g. making sales above an agreed limit."
       },
       {
        "id": "e13",
-       "text": "Encourages employees to reach their targets.",
-       "detail": [
-        "“She gives all staff an additional payment at the end of the year,",
-        "which is appreciated.”"
-       ]
+       "text": "Encourages employees to reach their targets. “She gives all staff an additional payment at the end of the year, which is appreciated.”"
       },
       {
        "id": "e14",
@@ -232248,10 +231896,9 @@
       },
       {
        "id": "e15",
-       "text": "The employees are paid a percentage of the total sales they have achieved. This is normally paid in addition to a flat payment. It has the advantage of directly encouraging sales.",
+       "text": "The employees are paid a percentage of the total sales they have achieved.",
        "detail": [
-        "“The college student working in the coffee van receives a daily",
-        "fee plus extra if revenue is particularly high”"
+        "This is normally paid in addition to a flat payment. It has the advantage of directly encouraging sales. “The college student working in the coffee van receives a daily fee plus extra if revenue is particularly high”"
        ]
       },
       {
@@ -232266,7 +231913,8 @@
         "expiration date to take home.”"
        ]
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    }
   },
@@ -239313,13 +238961,18 @@
      "items": [
       {
        "id": "e1",
-       "text": "A condition is a major part/primary part/essential element of a Difference and contract. If it is broken the contract is terminated. Example A warranty is a minor part/secondary part/non-essential element of",
-       "detail": [
-        "a contract. If it is broken, the contract is not terminated.",
-        "Example Required."
-       ]
+       "text": "A condition is a major part/primary part/essential element of a contract. If it is broken the contract is terminated."
+      },
+      {
+       "id": "e2",
+       "text": "A warranty is a minor part/secondary part/non-essential element of a contract. If it is broken, the contract is not terminated."
+      },
+      {
+       "id": "e3",
+       "text": "Example Required."
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    }
   },
@@ -239945,8 +239598,10 @@
      "items": [
       {
        "id": "e1",
-       "text": "2 (A) Consultation Consultation with all the interested parties when developing and implementing policies that affect the environment.",
+       "text": "Consultation",
        "detail": [
+        "Consultation with all the interested parties when developing and",
+        "implementing policies that affect the environment.",
         "Consultation also involves getting the most up- to- date information",
         "on environmental issues."
        ]
@@ -239968,23 +239623,26 @@
         "Promotes environmental issues among its employees, customers",
         "and business community and spends money on the issues. Regular",
         "communication and engagement with staff in increasing awareness",
-        "and promoting positive behaviours with regard to the environment",
-        "Openness to development of new product design/ clean",
-        "manufacturing processes/ better product end-of life",
-        "solutions/recycling",
+        "and promoting positive behaviours with regard to the environment"
+       ]
+      },
+      {
+       "id": "e4",
+       "text": "Openness to development of new product design/ clean manufacturing processes/ better product end-of life solutions/recycling",
+       "detail": [
         "Designing products that are durable and capable of maximum",
         "possible lifespan /helping to reduce energy consumption/waste.",
         "Using parts that can be recycled/safely disposed/ avoiding",
         "environmentally sensitive materials/ pollution prevention.",
         "Continually reducing products impact on the environment through",
-        "improved recycling and reuse programmes.",
-        "Sensitive to all environmental considerations in its policy making."
+        "improved recycling and reuse programmes."
        ]
       },
       {
-       "id": "e4",
-       "text": "Conducts environmental audits (Environmental Impact Statements)",
+       "id": "e5",
+       "text": "Sensitive to all environmental considerations in its policy making.",
        "detail": [
+        "Conducts environmental audits (Environmental Impact Statements)",
         "to assess the impact of their business on the environment.",
         "Compliant with the law Conducts business with integrity and",
         "complies with the environmental laws and regulations. Seeks advice",
@@ -239992,7 +239650,7 @@
        ]
       },
       {
-       "id": "e5",
+       "id": "e6",
        "text": "Sustainable Development:",
        "detail": [
         "The business must consider future generations when using natural",
@@ -240002,7 +239660,8 @@
         "employees to become more environmentally aware."
        ]
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    }
   },
@@ -240155,20 +239814,16 @@
      "items": [
       {
        "id": "e1",
-       "text": "2 (B) Inflation:",
+       "text": "Inflation:",
        "detail": [
         "Inflation is the sustained percentage increase in the price of goods",
         "and services in an economy from one period to the next, usually over",
-        "one year. It is measured by the Consumer Price Index. Variable"
+        "one year. It is measured by the Consumer Price Index."
        ]
       },
       {
        "id": "e2",
-       "text": "Development"
-      },
-      {
-       "id": "e3",
-       "text": "Impact Impact",
+       "text": "Impact",
        "detail": [
         "If inflation rises, sales levels may decrease as consumers will",
         "purchase less goods/services as higher prices are passed on from",
@@ -240176,7 +239831,7 @@
        ]
       },
       {
-       "id": "e4",
+       "id": "e3",
        "text": "Interest Rates:",
        "detail": [
         "Interest Rates are expressed as a percentage of the amount",
@@ -240185,7 +239840,7 @@
        ]
       },
       {
-       "id": "e5",
+       "id": "e4",
        "text": "Impact:",
        "detail": [
         "Business sales and profits may increase as consumers will tend to",
@@ -240196,7 +239851,7 @@
        ]
       },
       {
-       "id": "e6",
+       "id": "e5",
        "text": "Exchange Rates:",
        "detail": [
         "An Exchange Rate is the price of one currency expressed in terms of",
@@ -240204,7 +239859,7 @@
        ]
       },
       {
-       "id": "e7",
+       "id": "e6",
        "text": "Impact:",
        "detail": [
         "If there is an increase in the value of the Euro, the businesses",
@@ -240214,8 +239869,13 @@
         "increase in demand for Irish exports, this will lead to an increase in",
         "employment as businesses facilitate the increased demand.",
         "However, it will be more expensive to import goods from outside of",
-        "the Eurozone.",
-        "2 (B) Unemployment:",
+        "the Eurozone."
+       ]
+      },
+      {
+       "id": "e7",
+       "text": "Unemployment:",
+       "detail": [
         "This is the percentage of people who are out of work but are actively",
         "seeking employment. Unemployment Rates are expressed as a",
         "percentage of the Labour Force."
@@ -240246,21 +239906,31 @@
       },
       {
        "id": "e10",
-       "text": "Impact:",
+       "text": "Impact:"
+      },
+      {
+       "id": "e11",
+       "text": "Lower taxes",
        "detail": [
-        "Lower taxes such as VAT lead to an increase in sales and profits.",
+        "such as VAT lead to an increase in sales and profits.",
         "When consumers have more disposable income they will spend",
         "more, especially on luxury goods/services. Increased sales and",
         "profits will allow for further business expansion or to pay off existing",
-        "debt.",
-        "Higher/Increasing taxes will increase the cost of doing business in",
+        "debt."
+       ]
+      },
+      {
+       "id": "e12",
+       "text": "Higher/Increasing",
+       "detail": [
+        "taxes will increase the cost of doing business in",
         "Ireland. This will make businesses less competitive. Consumers will",
         "have less disposable income which will result in reduced sales/profits",
         "for businesses."
        ]
       },
       {
-       "id": "e11",
+       "id": "e13",
        "text": "Grants",
        "detail": [
         "A grant is a sum of money paid by a government agency to a",
@@ -240269,7 +239939,7 @@
        ]
       },
       {
-       "id": "e12",
+       "id": "e14",
        "text": "Impact:",
        "detail": [
         "An increase in the amount of grant finance will influence business",
@@ -240278,22 +239948,32 @@
         "and the European Union can reduce the cost of starting or expanding",
         "a business, encourage firms to invest in innovation and training, and",
         "support sectors such as agriculture, enterprise, housing, and",
-        "renewable energy.",
-        "2 (B) Subsidies",
+        "renewable energy."
+       ]
+      },
+      {
+       "id": "e15",
+       "text": "Subsidies",
+       "detail": [
         "A subsidy is financial aid from government to business with the aim",
         "of lowering prices."
        ]
       },
       {
-       "id": "e13",
-       "text": "Impact:",
+       "id": "e16",
+       "text": "Impact:"
+      },
+      {
+       "id": "e17",
+       "text": "Higher subsidies",
        "detail": [
-        "Higher subsidies can protect employment, but interrupt market",
+        "can protect employment, but interrupt market",
         "forces leading to less competition. This keeps inefficient businesses",
         "open. It can lead to overproduction and higher public spending."
        ]
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    }
   },
@@ -240979,8 +240659,10 @@
      "items": [
       {
        "id": "e1",
-       "text": "High speed broadband/Wi-Fi/5G Impact Continuous advancements in technology has resulted in high speed Technology communication across the world.",
+       "text": "High speed broadband/Wi-Fi/5G",
        "detail": [
+        "Continuous advancements in technology has resulted in high speed",
+        "communication across the world.",
         "Irish business can communicate with customers, suppliers, service",
         "providers etc. at the touch of a button.",
         "It has reduced costs for business and given them greater access to",
@@ -241033,20 +240715,21 @@
         "themselves and how they interact with customers.",
         "Social media such as Facebook and Instagram, Snapchat, TikTok keep",
         "business connected to their customers 24/7.",
-        "It allows them to tailor advertising and develop customer loyalty.",
-        "3 (B) (ii) Email",
+        "It allows them to tailor advertising and develop customer loyalty."
+       ]
+      },
+      {
+       "id": "e6",
+       "text": "Email",
+       "detail": [
         "Electronic mail has transformed written communications.",
         "Data can be sent and received in large quantities. Email has reduced",
         "The cost and improved the speed of written communications."
        ]
       },
       {
-       "id": "e6",
-       "text": "Computer Aided Design"
-      },
-      {
        "id": "e7",
-       "text": "Computer Aided Manufacturing"
+       "text": "Computer Aided Design Computer Aided Manufacturing"
       },
       {
        "id": "e8",
@@ -241064,15 +240747,20 @@
        "detail": [
         "As trade becomes more digital, Irish firms are more exposed to",
         "cyberattacks, data breaches, and intellectual property theft, which can",
-        "disrupt trade and damage trust.",
-        "CAM - Pressure on Traditional Export Sectors:",
+        "disrupt trade and damage trust."
+       ]
+      },
+      {
+       "id": "e10",
+       "text": "CAM - Pressure on Traditional Export Sectors:",
+       "detail": [
         "Digitalisation can reduce demand for some traditional Irish exports",
         "(e.g. certain manufacturing or administrative services) as automation",
         "and online delivery replace physical trade."
        ]
       },
       {
-       "id": "e10",
+       "id": "e11",
        "text": "AI - Job Displacement:",
        "detail": [
         "Greater use of automation in trade-related industries can lead to",
@@ -241080,19 +240768,25 @@
        ]
       },
       {
-       "id": "e11",
+       "id": "e12",
        "text": "AI - Regulatory and Compliance Challenges:",
        "detail": [
         "Rapid ICT development can outpace international trade regulations,",
         "creating uncertainty around data protection, digital services, and",
-        "cross-border e-commerce.",
-        "Access to Broadband - Digital Divide for SMEs:",
+        "cross-border e-commerce."
+       ]
+      },
+      {
+       "id": "e13",
+       "text": "Access to Broadband - Digital Divide for SMEs:",
+       "detail": [
         "Smaller Irish firms may struggle to afford or implement advanced ICT",
         "systems, leaving them at a disadvantage compared to larger",
         "multinational competitors."
        ]
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    },
    "additionalTopicIds": [
@@ -242428,7 +242122,12 @@
      "items": [
       {
        "id": "e1",
-       "text": "5 (B) Language The use of jargon/over-complicated, unfamiliar and /or technical terms. Need to choose language appropriate to the audience. Short clear sentences, visual supports."
+       "text": "Language",
+       "detail": [
+        "The use of jargon/over-complicated, unfamiliar and /or technical",
+        "terms. Need to choose language appropriate to the audience. Short",
+        "clear sentences, visual supports."
+       ]
       },
       {
        "id": "e2",
@@ -242495,7 +242194,8 @@
         "all the barriers."
        ]
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    }
   },
@@ -243746,165 +243446,7 @@
      61,
      62
     ],
-    "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
-    "expected": {
-     "page": 61,
-     "items": [
-      {
-       "id": "e1",
-       "text": "7 (A) 10 marks"
-      },
-      {
-       "id": "e2",
-       "text": "Title",
-       "detail": [
-        "(product)",
-        "Axis 1m",
-        "Axis 1m",
-        "Curve 2m"
-       ]
-      },
-      {
-       "id": "e3",
-       "text": "Stages",
-       "detail": [
-        "7 (A) Introduction – Possible actions: 10 marks"
-       ]
-      },
-      {
-       "id": "e4",
-       "text": "Heavy promotional campaigns to build awareness"
-      },
-      {
-       "id": "e5",
-       "text": "Use promotional pricing (penetration pricing) or premium pricing (price skimming)"
-      },
-      {
-       "id": "e6",
-       "text": "Focus on building brand recognition"
-      },
-      {
-       "id": "e7",
-       "text": "Offer free samples or introductory offers"
-      },
-      {
-       "id": "e8",
-       "text": "Target early adopters"
-      },
-      {
-       "id": "e9",
-       "text": "Ensure strong distribution channels are established"
-      },
-      {
-       "id": "e10",
-       "text": "Growth – Possible actions:"
-      },
-      {
-       "id": "e11",
-       "text": "Increase production to meet demand"
-      },
-      {
-       "id": "e12",
-       "text": "Improve product features or quality"
-      },
-      {
-       "id": "e13",
-       "text": "Expand distribution channels"
-      },
-      {
-       "id": "e14",
-       "text": "Adjust pricing to remain competitive"
-      },
-      {
-       "id": "e15",
-       "text": "Strengthen brand loyalty through advertising"
-      },
-      {
-       "id": "e16",
-       "text": "Differentiate from competitors"
-      },
-      {
-       "id": "e17",
-       "text": "Maturity – Possible actions:"
-      },
-      {
-       "id": "e18",
-       "text": "Reduce costs to maintain profit margins"
-      },
-      {
-       "id": "e19",
-       "text": "Introduce product modifications or improvements"
-      },
-      {
-       "id": "e20",
-       "text": "Increase promotional offers (e.g. discounts, loyalty schemes)"
-      },
-      {
-       "id": "e21",
-       "text": "Focus on customer retention"
-      },
-      {
-       "id": "e22",
-       "text": "Explore new market segments or export markets"
-      },
-      {
-       "id": "e23",
-       "text": "Rebrand or refresh packaging"
-      },
-      {
-       "id": "e24",
-       "text": "Saturation - Possible actions:"
-      },
-      {
-       "id": "e25",
-       "text": "Use aggressive promotions or special offers"
-      },
-      {
-       "id": "e26",
-       "text": "Differentiate strongly from competitors"
-      },
-      {
-       "id": "e27",
-       "text": "Cut costs to remain competitive"
-      },
-      {
-       "id": "e28",
-       "text": "Introduce new uses for the product"
-      },
-      {
-       "id": "e29",
-       "text": "Bundle with other products"
-      },
-      {
-       "id": "e30",
-       "text": "Decline - Possible actions:"
-      },
-      {
-       "id": "e31",
-       "text": "Reduce marketing expenditure"
-      },
-      {
-       "id": "e32",
-       "text": "Cut production and operating costs"
-      },
-      {
-       "id": "e33",
-       "text": "Discontinue unprofitable versions"
-      },
-      {
-       "id": "e34",
-       "text": "Sell the product to another company"
-      },
-      {
-       "id": "e35",
-       "text": "Reposition the product for a niche market"
-      },
-      {
-       "id": "e36",
-       "text": "Withdraw the product from the market"
-      }
-     ]
-    }
+    "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice."
    }
   },
   {
@@ -243980,33 +243522,7 @@
      11,
      63
     ],
-    "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
-    "expected": {
-     "page": 63,
-     "items": [
-      {
-       "id": "e1",
-       "text": "Net profit margin"
-      },
-      {
-       "id": "e2",
-       "text": "Net profit x 100"
-      },
-      {
-       "id": "e3",
-       "text": "Sales 1"
-      },
-      {
-       "id": "e4",
-       "text": "33,750 x 100 = 7.5 %"
-      },
-      {
-       "id": "e5",
-       "text": "450,000 1 Own figures"
-      }
-     ],
-     "lifted": "geometry"
-    }
+    "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice."
    }
   },
   {
@@ -244088,18 +243604,18 @@
      "items": [
       {
        "id": "e1",
-       "text": "Current ratio 4 marks"
+       "text": "Current Assets : Current liabilities"
       },
       {
        "id": "e2",
-       "text": "Current Assets : Current liabilities",
-       "detail": [
-        "174,375 : 93,750",
-        "1.86 : 1 Own figures",
-        "shaded"
-       ]
+       "text": "174,375 : 93,750"
+      },
+      {
+       "id": "e3",
+       "text": "1.86 : 1"
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    }
   },
@@ -244307,34 +243823,7 @@
      11,
      64
     ],
-    "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
-    "expected": {
-     "page": 64,
-     "items": [
-      {
-       "id": "e1",
-       "text": "Return on investment 7 marks Net profit x 100 Capital Employed 1 Capital Employed [= Long term loan + Ordinary share capital + retained earnings.]"
-      },
-      {
-       "id": "e2",
-       "text": "Capital",
-       "detail": [
-        "33,750 x 100 Employed =",
-        "250,000+350,000+75,000 1",
-        "33,750 x 100 = 5 %",
-        "675,000 1"
-       ]
-      },
-      {
-       "id": "e3",
-       "text": "Own",
-       "detail": [
-        "figures",
-        "shaded"
-       ]
-      }
-     ]
-    }
+    "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice."
    }
   },
   {

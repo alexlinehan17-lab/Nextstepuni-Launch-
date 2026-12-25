@@ -59,5 +59,11 @@
  "bus-2012-ol-s2-q1b": {
   "startAt": "Offer:",
   "drops": "Explain three"
+ },
+ "bus-2010-ol-s2-q8e": {
+  "stopAt": "Coimisiún na Scrúduithe Stáit"
+ },
+ "bus-2017-ol-s2-q8e": {
+  "stopAt": "400@10%"
  }
 }

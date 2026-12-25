@@ -154,4 +154,18 @@ describe('the responses a Business scheme prints', () => {
     expect(trueFalse.rubric.expected!.items.some(item => item.text.endsWith('— False'))).toBe(true);
     expect(trueFalse.rubric.expected!.items.some(item => item.text.endsWith('— True'))).toBe(true);
   });
+
+  test('the marks column, a neighbouring column and the scheme\'s back pages stay out of the answer', () => {
+    const said = (id: string) => byId(id).rubric.expected!.items.map(item => [item.text, ...(item.detail ?? [])].join(' ')).join(' | ');
+    expect(said('bus-2018-hl-s3-q2b')).toContain('will increase consumption spending/higher standard of living');
+    expect(said('bus-2018-hl-s3-q2b')).not.toMatch(/Only one|point an improvement/);
+    expect(said('bus-2017-hl-s2-abq-a')).toContain('through its legislation/laws/taxation. Legislation can protect stakeholders such as consumers, employees, local communities, general public etc. |');
+    expect(said('bus-2017-hl-s3-q2c-ii')).toContain('The revenue can be used to build infrastructure/repay the national debt.');
+    expect(said('bus-2013-ol-s2-q6e')).toContain('More income in future if they expand | They can afford repayments');
+    expect(said('bus-2023-hl-s3-q7cii')).toContain('Increased Motivation - Increased Staff Morale & Job Satisfaction: Employees will be empowered');
+    expect(said('bus-2018-hl-s3-q7a-i-stages')).toMatch(/^Introduction-the product is launched onto the market/);
+    // The table of bonus marks for answering through Irish closes the scheme; it is no one's answer.
+    const irish = [...BUSINESS_HIGHER, ...BUSINESS_ORDINARY].filter(card => isRubricCard(card) && /Marcanna Breise|Bunmharc/.test(JSON.stringify(card.rubric)));
+    expect(irish.map(card => card.id)).toEqual([]);
+  });
 });

@@ -8,7 +8,7 @@ the lines under it are its detail. Nothing is typed: every word is the page's ow
 import re
 
 BULLET = re.compile(r'^[•●▪■➢\uf0b7\uf0a7\uf0d8\uf076o]$')
-MARK_DISC = re.compile(r'^[❶-❿]+$')
+MARK_DISC = re.compile(r'^[❶-❿\uf08c-\uf095]+$')   # U+F08C on: the same discs, in 2023's symbol font
 TABLE_HEAD = re.compile(r'^(?:Question\s+)?Possible\s+Responses?(?:\s+Max\.?\s+Marks?)?$', re.I)
 GLUED = re.compile(r'^([\w’\')]*[-–])(\S.*)$')
 QUOTE = re.compile(r'^[“"‘\'….]')
@@ -33,13 +33,24 @@ def _bold_boxes(page):
     return out
 
 
+def _apart(words):
+    """'competitors.”Confident/Self': a heading set hard against the quotation before it is a word of its own."""
+    for w in words:
+        if glued := re.fullmatch(r'(.*[.!?]”)([A-Z].+)', w[4]):
+            at = w[0] + (w[2] - w[0]) * len(glued[1]) / len(w[4])
+            yield (w[0], w[1], at, w[3], glued[1], *w[5:])
+            yield (at, w[1], w[2], w[3], glued[2], *w[5:])
+        else:
+            yield w
+
+
 def lines(page, region, page_words):
     W, H = page.rect.width, page.rect.height
     y0, y1 = region['y']
     x0, x1 = region['x']
     bold = _bold_boxes(page)
     words = []
-    for w in page_words(page):
+    for w in _apart(page_words(page)):
         mx, my = (w[0] + w[2]) / 2 / W, (w[1] + w[3]) / 2 / H
         if x0 <= mx <= x1 and y0 <= my <= y1 and w[4].strip():
             cx, cy = (w[0] + w[2]) / 2, (w[1] + w[3]) / 2
