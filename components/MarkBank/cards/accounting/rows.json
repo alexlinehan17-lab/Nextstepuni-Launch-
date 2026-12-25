@@ -40174,7 +40174,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "the shareholders",
+     "text": "(ii) Shareholders Funds: The amount of money that belongs to the shareholders in the business made up of: Issued share capital 720,000 Retained profit 155,000 875,000",
      "marks": 10,
      "page": 10
     }
@@ -72980,7 +72980,7 @@
     },
     {
      "id": "r5",
-     "text": "and not Lisa Powers.",
+     "text": "To Purchases 600",
      "marks": 3,
      "page": 9
     },
@@ -72992,14 +72992,13 @@
     },
     {
      "id": "r7",
-     "text": "Credit 500",
+     "text": "(iii) Bank 500",
      "marks": 3,
-     "page": 9,
-     "figure": "500"
+     "page": 9
     },
     {
      "id": "r8",
-     "text": "(iii) Bank",
+     "text": "To Interest received 500",
      "marks": 3,
      "page": 9
     },
@@ -73011,10 +73010,9 @@
     },
     {
      "id": "r10",
-     "text": "1,800 1,800",
+     "text": "(iv) Suspense 1,800",
      "marks": 3,
-     "page": 9,
-     "figure": "1,800"
+     "page": 9
     },
     {
      "id": "r11",
