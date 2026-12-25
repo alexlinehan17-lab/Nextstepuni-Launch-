@@ -49,6 +49,18 @@ describe('required recording availability', () => {
     expect(onFinish).toHaveBeenCalledExactlyOnceWith([]);
   });
 
+  it.each(['audio', 'video'] as const)('says from the start that an SEC %s with no copy in the app is unavailable', kind => {
+    const sec = `https://www.examinations.ie/archive/exampapers/2099/LC067ZLP999EV.${kind === 'audio' ? 'mp3' : 'mp4'}`;
+    const source = { playbackUrl: sec, canonicalUrl: sec };
+    const { onGrade } = mount([{ ...plain, ...(kind === 'audio' ? { audioMaterial: { ...audio, ...source } } : { videoMaterial: { ...video, ...source } }) }]);
+    expect(document.querySelector(kind)).toBeNull();
+    expect(screen.getByText(/required recording is unavailable/)).toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: /^Retry/ })).not.toBeInTheDocument();
+    reveal();
+    expect(screen.queryByRole('button', { name: 'Got it' })).not.toBeInTheDocument();
+    expect(onGrade).not.toHaveBeenCalled();
+  });
+
   it.each(['audio', 'video'] as const)('allows a recovered %s source to be assessed and blocks a later failure', kind => {
     const { onGrade } = mount([{ ...plain, ...(kind === 'audio' ? { audioMaterial: audio } : { videoMaterial: video }) }]);
     const media = document.querySelector(kind)!;

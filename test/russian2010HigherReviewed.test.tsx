@@ -14,6 +14,8 @@ const rubric=(suffix:string)=>{const c=card(suffix);if(!isRubricCard(c))throw ne
 const points=(suffix:string)=>{const c=rubric(suffix);if(c.rubric.system!=='language-points')throw new Error(suffix);return {...c,rubric:c.rubric};};
 const writing=(suffix:string)=>{const c=rubric(suffix);if(c.rubric.system!=='language-writing')throw new Error(suffix);return {...c,rubric:c.rubric};};
 const row=(group:string,id='full',value=1)=>({[languageGroupId(group)]:1,[languageRowId(group,id)]:value});
+// These test the page around a recording or video that loaded, or failed to; one with no copy in the app has its own tests.
+vi.mock('../components/MarkBank/audioStorage', async original => ({ ...await original<object>(), playsInApp: () => true }));
 afterEach(cleanup);
 
 describe('Russian 2010 Higher original-source tasks',()=>{

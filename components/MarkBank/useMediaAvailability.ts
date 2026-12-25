@@ -1,11 +1,13 @@
 import { useCallback, useEffect, useState } from 'react';
+import { playsInApp } from './audioStorage';
 
 export type MediaAvailability = 'pending' | 'ready' | 'unavailable';
 
-/** Readiness belongs to a recording URL, never to the preceding card. */
+/** Readiness belongs to a recording URL, never to the preceding card. A file the
+ *  app has no copy of is unavailable from the start. */
 export function useMediaAvailability(url: string, onChange?: (status: MediaAvailability) => void) {
   const [reported, setReported] = useState<{ url: string; status: MediaAvailability }>();
-  const status = reported?.url === url ? reported.status : 'pending';
+  const status = !playsInApp(url) ? 'unavailable' : reported?.url === url ? reported.status : 'pending';
   const update = useCallback((next: MediaAvailability) => {
     setReported(previous => previous?.url === url && previous.status === next
       ? previous : { url, status: next });

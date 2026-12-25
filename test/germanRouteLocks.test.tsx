@@ -20,6 +20,8 @@ import { CARDS as GERMAN_ORDINARY } from '@/components/MarkBank/cards/german/ord
 import { tariffReconciles } from '@/types/markBank';
 import type { SecCard, SecQuestionCard } from '@/types/markBank';
 
+// These test the page around a recording or video that loaded, or failed to; one with no copy in the app has its own tests.
+vi.mock('@/components/MarkBank/audioStorage', async original => ({ ...await original<object>(), playsInApp: () => true }));
 vi.mock('@/components/PaperTrail/vaultDocs', () => ({ vaultPdf: vi.fn(() => new Promise(() => {})) }));
 vi.mock('@/components/PaperTrail/CropView', () => ({ default: () => <div>Official PDF page</div> }));
 

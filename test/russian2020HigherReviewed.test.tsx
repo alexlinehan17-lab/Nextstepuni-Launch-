@@ -14,6 +14,8 @@ const writing=()=>{const card=get('gw');if(!isRubricCard(card)||card.rubric.syst
 const essay=()=>{const card=get('se');if(!isRubricCard(card)||card.rubric.system!=='language-writing')throw new Error('se');return {...card,rubric:card.rubric};};
 const slot=(n:number,value:number)=>({[languageGroupId(`detail-${n}`)]:1,[languageScoreId(`detail-${n}-credit`)]:value});
 const row=(id:string)=>({[languageGroupId(id)]:1,[languageRowId(id,'full')]:1});
+// These test the page around a recording or video that loaded, or failed to; one with no copy in the app has its own tests.
+vi.mock('../components/MarkBank/audioStorage', async original => ({ ...await original<object>(), playsInApp: () => true }));
 afterEach(cleanup);
 
 describe('Russian 2020 Higher approved individual questions and source marks',()=>{
