@@ -112,7 +112,7 @@ describe('Junior Cycle Spanish listening', () => {
     expect(card('2023-cl-q5-b').rows![0].group!.perOptionSteps).toEqual([7, 1, 1]);
     expect(card('2023-cl-q3-a').rows!.map(row => [row.contextNote, row.verbatim, row.marks])).toEqual([['León', '12', 3], ['Barcelona', '18', 3], ['Alicante', '20', 3]]);
     expect(card('2022-cl-q3-b').rows!.map(row => [row.contextNote, row.verbatim, row.marks])).toEqual([
-      ['Nombre:; [Correct spelling required for names Blanca & Pablo]', 'Pablo', 2], ['Edad:', '15 / quince', 2], ['Cumpleaños:', '7 / siete', 2],
+      ['Nombre: [Correct spelling required for names Blanca & Pablo]', 'Pablo', 2], ['Edad:', '15 / quince', 2], ['Cumpleaños:', '7 / siete', 2],
       ['Vive en las afueras de:', 'Málaga', 2], ['Pasatiempo favorito:', 'música', 2]]);
   });
 });

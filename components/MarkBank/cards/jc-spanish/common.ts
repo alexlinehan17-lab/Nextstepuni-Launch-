@@ -8832,7 +8832,7 @@ export const CARDS: SecCard[] = [
     questionText: "Listen carefully to the conversations and fill in the details about each person in SPANISH.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "q3-a-1", kind: "point", verbatim: "Blanca", marks: 2, contextNote: "Nombre:; [Correct spelling required for names Blanca & Pablo]" },
+    { id: "q3-a-1", kind: "point", verbatim: "Blanca", marks: 2, contextNote: "Nombre: [Correct spelling required for names Blanca & Pablo]" },
     { id: "q3-a-2", kind: "point", verbatim: "14 / catorce", marks: 2, contextNote: "Edad:" },
     { id: "q3-a-3", kind: "point", verbatim: "30 / treinta", marks: 2, contextNote: "Cumpleaños:" },
     { id: "q3-a-4", kind: "point", verbatim: "Madrid", marks: 2, contextNote: "Vive en el centro de:" },
@@ -8868,7 +8868,7 @@ export const CARDS: SecCard[] = [
     questionText: "Listen carefully to the conversations and fill in the details about each person in SPANISH.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "q3-b-1", kind: "point", verbatim: "Pablo", marks: 2, contextNote: "Nombre:; [Correct spelling required for names Blanca & Pablo]" },
+    { id: "q3-b-1", kind: "point", verbatim: "Pablo", marks: 2, contextNote: "Nombre: [Correct spelling required for names Blanca & Pablo]" },
     { id: "q3-b-2", kind: "point", verbatim: "15 / quince", marks: 2, contextNote: "Edad:" },
     { id: "q3-b-3", kind: "point", verbatim: "7 / siete", marks: 2, contextNote: "Cumpleaños:" },
     { id: "q3-b-4", kind: "point", verbatim: "Málaga", marks: 2, contextNote: "Vive en las afueras de:" },

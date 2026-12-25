@@ -162,7 +162,7 @@ def build(year):
         """A row's note: the paper's words it answers ("Tokyo:", "Why:"), then the scheme's own notes under it."""
         notes = [lifted(r['note'], 'paper', f'{cid} row note')] if r.get('note') else []
         notes += [lifted(x, 'scheme', f'{cid} scheme note') for x in r.get('schemeNote', [])]
-        return '; '.join(notes)
+        return '; '.join(notes).replace(':; ', ': ')
 
     def source_material(key, label):
         s = spec['sources'][key]
