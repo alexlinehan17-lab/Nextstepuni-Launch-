@@ -1016,6 +1016,8 @@ describe('answer clarity: priced answers are rows, not prose', () => {
       "the scheme prints the marker and the question but no response under it on the cited page; slice: excluded: The matching grid (1–5 over D E A C F) is an image; the region holds one image and thirteen drawn rules and no text.": 1,
       "the scheme prints the marker and the question but no response under it on the cited page; slice: excluded: The response is an organisation chart embedded as an image; the text layer holds only the marker and the marks cell \"3,3,2,2\" between y 0.144 and 0.463.": 1,
       "workings table flattened by the text layer; slice: excluded: The response is a drawn bar chart; the text layer prints only its title, the axis values and the series label, and the bars are 61 drawn line segments.": 1,
+      "a drawing whose labels the text layer holds; slice: excluded: the answer is a drawing, a table or a typeset fraction; the text layer holds only its labels, read across each other": 9,
+      "workings table flattened by the text layer; slice: excluded: the answer is a drawing, a table or a typeset fraction; the text layer holds only its labels, read across each other": 1,
       "a drawing whose labels the text layer holds; slice: excluded: the answer is a drawn product life cycle; the text layer holds only its labels, read across each other": 1,
       "a drawing whose labels the text layer holds; slice: excluded: the answer is a drawn channel of distribution; the text layer holds only its labels, read across each other": 2,
       "a drawing whose labels the text layer holds; slice: excluded: the answer is a drawn chart, as bars or as a line; the text layer holds only its labels, read across each other": 2,
