@@ -1,0 +1,29 @@
+{
+  "reader": "independent-second-reader-newer",
+  "filing": {
+    "clas-2021-ol-t9ivc": "philosophy",
+    "clas-2021-ol-t10id": "power-and-identity",
+    "clas-2022-hl-t7iiib": "mythology",
+    "clas-2022-ol-t3iic": "philosophy",
+    "clas-2022-ol-t10ivc": "power-and-identity",
+    "clas-2025-hl-q7a": "power-and-identity",
+    "clas-2025-hl-q7b": "power-and-identity",
+    "clas-2025-hl-q9c": "funerary-practices",
+    "clas-2025-ol-q3c": "funerary-practices",
+    "clas-2026-ol-q5a": "philosophy",
+    "clas-2026-ol-q5b": "philosophy"
+  },
+  "reasons": {
+    "clas-2021-ol-t9ivc": "Evaluates Cephalus' philosophical reflections on old age in Plato's Republic.",
+    "clas-2021-ol-t10id": "Compares the appeal of two Roman portrait images, including Commodus' imperial self-presentation.",
+    "clas-2022-hl-t7iiib": "The open choice of an Ovid poem is best placed with his standalone mythological storytelling.",
+    "clas-2022-ol-t3iic": "Evaluates Cicero's ethical judgement of Pythius' deception in a property transaction.",
+    "clas-2022-ol-t10ivc": "Evaluates a Roman mosaic depicting dining remains and everyday domestic life.",
+    "clas-2025-hl-q7a": "Explains Alexander's political and military strategies for imperial expansion.",
+    "clas-2025-hl-q7b": "Explains Caesar's political and military strategies for accumulating power.",
+    "clas-2025-hl-q9c": "Explains women's specific roles within Greek or Roman funeral ritual.",
+    "clas-2025-ol-q3c": "Compares ancient funerary customs with present-day practices.",
+    "clas-2026-ol-q5a": "Recounts Crito's arguments in Plato's philosophical dialogue about escape from prison.",
+    "clas-2026-ol-q5b": "Explains Socrates' ethical reasons for refusing escape in Plato's Crito."
+  }
+}

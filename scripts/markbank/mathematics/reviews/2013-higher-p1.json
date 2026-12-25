@@ -582,7 +582,7 @@
       "examTopicIds": [
         "mathematics-higher-sequences-series"
       ],
-      "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+      "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
       "questionText": "Draw the fourth pattern in the sequence."
     },
     {
@@ -609,7 +609,7 @@
       "examTopicIds": [
         "mathematics-higher-sequences-series"
       ],
-      "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+      "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
       "questionText": "The table below shows the number of small triangles in each pattern and the number of matchsticks needed to create each pattern. Complete the table."
     },
     {
@@ -635,7 +635,7 @@
       "examTopicIds": [
         "mathematics-higher-sequences-series"
       ],
-      "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+      "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
       "questionText": "Write an expression in n for the number of triangles in the nth pattern in the sequence."
     },
     {
@@ -663,7 +663,7 @@
       "examTopicIds": [
         "mathematics-higher-sequences-series"
       ],
-      "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+      "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
       "questionText": "Find an expression, in n, for the number of matchsticks needed to turn the (n − 1)th pattern into the nth pattern."
     },
     {
@@ -692,7 +692,7 @@
       "examTopicIds": [
         "mathematics-higher-sequences-series"
       ],
-      "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+      "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
       "questionText": "The number of matchsticks in the nth pattern in the sequence can be represented by the function uₙ = an² + bn where a, b ∈ ℚ and n ∈ ℕ. Find the value of a and the value of b."
     },
     {
@@ -720,7 +720,7 @@
       "examTopicIds": [
         "mathematics-higher-sequences-series"
       ],
-      "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank. Part (d): the number of matchsticks is represented by uₙ = an² + bn, where a, b ∈ ℚ and n ∈ ℕ.",
+      "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
       "questionText": "One of the patterns in the sequence has 4134 matchsticks. How many small triangles are in that pattern?"
     },
     {
@@ -828,7 +828,6 @@
       "examTopicIds": [
         "mathematics-higher-differentiation-rules"
       ],
-      "stem": "The original right-angled triangle has hypotenuse 1, side x opposite angle y and a marked right angle.",
       "questionText": "Write x in terms of sin y, using the diagram. Hence, show that dy/dx = 1/√(1 − x²)."
     },
     {

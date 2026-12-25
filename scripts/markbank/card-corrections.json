@@ -881,284 +881,284 @@
   }
  },
  "physics": {
-    "phys-2025-hl-q6-h-ii": {
-      "reason": "Q6(h) is one of the eight 7-mark parts of \"Answer any eight\" (8 x 7), and the scheme prices (i) and (ii) in one cell [4 + 3]: one card for the part, phys-2025-hl-q6-h-i.",
-      "drop": true,
-      "replacementId": "phys-2025-hl-q6-h-i"
-    },
-    "phys-2025-ol-q6a-fig": {
-      "reason": "A figure twin of phys-2025-ol-q6-a, which carries the reviewed task and its figure (the build already drops this twin as superseded by its base).",
-      "drop": true,
-      "replacementId": "phys-2025-ol-q6-a"
-    },
-    "phys-2025-ol-q10-vii": {
-      "reason": "Never shipped: the figureless twin of phys-2025-ol-q10vii-fig, which carries the reviewed task and its figure.",
-      "drop": true,
-      "replacementId": "phys-2025-ol-q10vii-fig"
-    },
-    "phys-2025-ol-q10-viii": {
-      "reason": "Never shipped: the figureless twin of phys-2025-ol-q10viii-fig, which carries the reviewed task and its figure.",
-      "drop": true,
-      "replacementId": "phys-2025-ol-q10viii-fig"
-    },
-    "phys-2024-hl-q6-h": {
-      "reason": "Never shipped: the figureless twin of phys-2024-hl-q6h-fig, which carries the reviewed task and the building photograph.",
-      "drop": true,
-      "replacementId": "phys-2024-hl-q6h-fig"
-    },
-    "phys-2024-ol-q6-c": {
-      "reason": "Never shipped: the figureless twin of phys-2024-ol-q6-c-fig, which carries the reviewed task and the diagram.",
-      "drop": true,
-      "replacementId": "phys-2024-ol-q6-c-fig"
-    },
-    "phys-2021-ol-q6-i": {
-      "reason": "Never shipped: the figureless twin of phys-2021-ol-q6i-fig, which carries the reviewed task and the X-ray tube photograph.",
-      "drop": true,
-      "replacementId": "phys-2021-ol-q6i-fig"
-    },
-    "phys-2021-ol-q9-iii": {
-      "reason": "Never shipped: the figureless twin of phys-2021-ol-q9iii-fig, which carries the reviewed task and the rheostat photograph.",
-      "drop": true,
-      "replacementId": "phys-2021-ol-q9iii-fig"
-    },
-    "phys-2021-ol-q9ix-fig": {
-      "reason": "Never shipped: a figure twin of phys-2021-ol-q9-ix, which carries the reviewed task and the labelled plug.",
-      "drop": true,
-      "replacementId": "phys-2021-ol-q9-ix"
-    },
-    "phys-2021-ol-q14d-iii-fig": {
-      "reason": "Never shipped: a figure twin of phys-2021-ol-q14d-iii, which carries the reviewed task and the sonometer photograph.",
-      "drop": true,
-      "replacementId": "phys-2021-ol-q14d-iii"
-    },
-    "phys-2021-ol-q14d-iv-v": {
-      "reason": "Bundled Q14(d)(iv) and (v), which the scheme prices apart and which are carded on their own (phys-2021-ol-q14d-iv-fig, phys-2021-ol-q14d-v-fig).",
-      "drop": true,
-      "replacementId": "phys-2021-ol-q14d-iv-fig"
-    },
-    "phys-2026-hl-q1-iv": {
-      "reason": "Retain only this task and the shared context needed to answer it, with its own original scheme region. Restore the original p/V table and the graph setup explicitly referenced by “your graph”; the preceding graph is context only, not a second assessment.",
-      "set": {
-        "additionalSourceMaterials": [
-          {
-            "kind": "marking-scheme",
-            "documentKind": "scheme",
-            "displayInline": false,
-            "label": "ORIGINAL MARKING GUIDANCE",
-            "title": "2026 HL Q1(iv)",
-            "pages": [
-              6
-            ],
-            "regions": [
-              {
-                "p": 6,
-                "r": [
-                  0.11760358,
-                  0.63182898,
-                  0.93746855,
-                  0.67339667
-                ]
-              }
-            ],
-            "sourceFileid": "LC021ALP000EV",
-            "attribution": "SEC Physics 2026 Higher Level marking scheme — © State Examinations Commission.",
-            "presentationNote": "The original marking guidance for this part only."
-          }
-        ],
-        "notes": "The graph setup in part (iii) is necessary context for “your graph” in part (iv). This card assesses only part (iv), worth 5 marks."
-      }
-    },
-    "phys-2026-hl-q4-vi-b": {
-      "reason": "Retain only this task and the shared context needed to answer it, with its own original scheme region. Restore the five measurement/value associations and common calculation directive, excluding (a), (c) and all other questions.",
-      "set": {
-        "additionalSourceMaterials": [
-          {
-            "kind": "marking-scheme",
-            "documentKind": "scheme",
-            "displayInline": false,
-            "label": "ORIGINAL MARKING GUIDANCE",
-            "title": "2026 HL Q4(vi)(b)",
-            "pages": [
-              9
-            ],
-            "regions": [
-              {
-                "p": 9,
-                "r": [
-                  0.16464501,
-                  0.7280285,
-                  0.9425087,
-                  0.77553444
-                ]
-              }
-            ],
-            "sourceFileid": "LC021ALP000EV",
-            "attribution": "SEC Physics 2026 Higher Level marking scheme — © State Examinations Commission.",
-            "presentationNote": "The original marking guidance for this part only."
-          }
-        ]
-      }
-    },
-    "phys-2026-ol-q1-vi": {
-      "reason": "Retain only this task and the shared context needed to answer it, with its own original scheme region. Restore the original apparatus and s/t table; remove the answer image containing the separately marked (iv)/(v) tables. Keep the published (vi) 3+6+3 criteria unchanged.",
-      "set": {
-        "additionalSourceMaterials": [
-          {
-            "kind": "marking-scheme",
-            "documentKind": "scheme",
-            "displayInline": false,
-            "label": "ORIGINAL MARKING GUIDANCE",
-            "title": "2026 OL Q1(vi)",
-            "pages": [
-              6
-            ],
-            "regions": [
-              {
-                "p": 6,
-                "r": [
-                  0.11760358,
-                  0.71615202,
-                  0.9425087,
-                  0.80522565
-                ]
-              }
-            ],
-            "sourceFileid": "LC021GLP000EV",
-            "attribution": "SEC Physics 2026 Ordinary Level marking scheme — © State Examinations Commission.",
-            "presentationNote": "The original marking guidance for this part only."
-          }
-        ],
-        "figureKey": null
-      }
-    },
-    "phys-2023-ol-q2-i": {
-      "reason": "Retain only this task and the shared context needed to answer it, with its own original scheme region. The previous whole-page reader opened at unrelated Q1. Use only Q2 context and (i). Replace binary apparatus ticks with the exact totals prescribed by 6+3+3 and the printed minus-one rule; retire the previous claim key.",
-      "set": {
-        "additionalSourceMaterials": [
-          {
-            "kind": "marking-scheme",
-            "documentKind": "scheme",
-            "displayInline": false,
-            "label": "ORIGINAL MARKING GUIDANCE",
-            "title": "2023 OL Q2(i)",
-            "pages": [
-              7
-            ],
-            "regions": [
-              {
-                "p": 7,
-                "r": [
-                  0.13942081,
-                  0.10333524,
-                  0.91547402,
-                  0.16628659
-                ]
-              }
-            ],
-            "sourceFileid": "LC021GLP000EV",
-            "attribution": "SEC Physics 2023 Ordinary Level marking scheme — © State Examinations Commission.",
-            "presentationNote": "The original marking guidance for this part only."
-          }
-        ],
-        "rows": [
-          {
-            "id": "apparatus-diagram",
-            "kind": "criterion",
-            "verbatim": "object, mirror, screen",
-            "marks": 12,
-            "permittedMarks": [
-              0,
-              5,
-              6,
-              8,
-              9,
-              11,
-              12
-            ],
-            "contextNote": "[6 + 3 + 3]\n[–1 if no label present on diagram]\nOne correct item earns 6 marks, two earn 9, and all three earn 12. If no label is present, subtract 1: the corresponding awards are 5, 8 and 11. No correct item earns 0."
-          }
-        ],
-        "notes": "Place the complete diagram using the original 6 + 3 + 3 award and the one-mark deduction when no label is present. The old apparatus ticks are retired because they could not record the deduction."
-      }
-    },
-    "phys-2017-ol-q11-h": {
-      "reason": "Retain only this task and the shared context needed to answer it, with its own original scheme region. Restore the two original headings and passage paragraphs without changing any words; retain the shared plug image. Make the explicitly printed 4-mark partial answer selectable alongside 0 and 7.",
-      "set": {
-        "additionalSourceMaterials": [
-          {
-            "kind": "marking-scheme",
-            "documentKind": "scheme",
-            "displayInline": false,
-            "label": "ORIGINAL MARKING GUIDANCE",
-            "title": "2017 OL Q11(h)",
-            "pages": [
-              14
-            ],
-            "regions": [
-              {
-                "p": 14,
-                "r": [
-                  0.11592742,
-                  0.83155145,
-                  0.79973117,
-                  0.90163936
-                ]
-              }
-            ],
-            "sourceFileid": "LC021GLP000EV",
-            "attribution": "SEC Physics 2017 Ordinary Level marking scheme — © State Examinations Commission.",
-            "presentationNote": "The original marking guidance for this part only."
-          }
-        ],
-        "stem": "The Electricity Connection to your Home\n\nThe electricity connection to your home is an a.c. supply and comes through ESB Networks’ main fuse and meter. The ordinary fuses or miniature circuit breakers in the distribution board respond to overloaded circuits by ‘blowing’ and switching off the flow of electricity in the circuit. Additional protection against electric shock or fire is provided by a Residual Current Device, RCD. In simple terms, an RCD detects an abnormal flow of electricity out of a circuit when, for instance, a cable is damaged or a fault develops in an appliance allowing electricity to ‘leak’ out. The RCD responds instantaneously to such ‘leakage’ and disconnects the supply from the circuit. All RCDs have a test button to check that the mechanism is working properly.\n\nMaking the Connection – Plugs and Cable Colours\n\nAlmost all new electric appliances now come complete with a fitted 13 A 3-pin plug. The first thing to know is the colour code for connecting the cables to the appropriate pin/terminal in the plug. When you connect each wire to the appropriate terminal, it is most important that no loose strands of wire are exposed and that all the screw connections are fully tightened. You should also leave a little extra slack on the green/yellow wire within the plug in order to avoid strain on this vital connection. The ordinary 13 A plug suits most of the commonly used ‘non-fixed’ appliances in the home – heaters, washing machines, dryers, microwave ovens, tools, entertainment equipment, etc. Appliances with a higher loading should be permanently connected to their own circuit through a switch. The most vulnerable parts of many appliances are the connecting flex and the plug. Most electrical accidents associated with electric appliances are caused either by damaged flexes or wrongly-wired plugs. For your own safety, keep electric appliances well maintained and don’t abuse them.\n\n(Adapted from The Safe Use of Electricity in the Home, ESB Networks)",
-        "rows": [
-          {
-            "id": "r1",
-            "kind": "criterion",
-            "verbatim": "(P=IV= 13 × 220= ) 2860 W",
-            "marks": 7,
-            "contextNote": "7 or 4: partial answer (4).",
-            "permittedMarks": [
-              0,
-              4,
-              7
-            ]
-          }
-        ]
-      }
-    },
-    "phys-2013-ol-q3-ii": {
-      "reason": "Keep the shared experiment stem and only Q3(ii), with its own original marking guidance. The source-priced partial route remains independent of the full methods.",
-      "set": {
-        "additionalSourceMaterials": [
-          {
-            "kind": "marking-scheme",
-            "documentKind": "scheme",
-            "displayInline": false,
-            "label": "ORIGINAL MARKING GUIDANCE",
-            "title": "2013 OL Q3(ii)",
-            "pages": [
-              6
-            ],
-            "regions": [
-              {
-                "p": 6,
-                "r": [
-                  0.10415337,
-                  0.3622801,
-                  0.8181079,
-                  0.50006532
-                ]
-              }
-            ],
-            "sourceFileid": "LC021GLP000EV",
-            "attribution": "SEC Physics 2013 Ordinary Level marking scheme — © State Examinations Commission.",
-            "presentationNote": "The original marking guidance for this part only."
-          }
-        ]
-      }
-    }
+  "phys-2025-hl-q6-h-ii": {
+   "reason": "Q6(h) is one of the eight 7-mark parts of \"Answer any eight\" (8 x 7), and the scheme prices (i) and (ii) in one cell [4 + 3]: one card for the part, phys-2025-hl-q6-h-i.",
+   "drop": true,
+   "replacementId": "phys-2025-hl-q6-h-i"
   },
+  "phys-2025-ol-q6a-fig": {
+   "reason": "A figure twin of phys-2025-ol-q6-a, which carries the reviewed task and its figure (the build already drops this twin as superseded by its base).",
+   "drop": true,
+   "replacementId": "phys-2025-ol-q6-a"
+  },
+  "phys-2025-ol-q10-vii": {
+   "reason": "Never shipped: the figureless twin of phys-2025-ol-q10vii-fig, which carries the reviewed task and its figure.",
+   "drop": true,
+   "replacementId": "phys-2025-ol-q10vii-fig"
+  },
+  "phys-2025-ol-q10-viii": {
+   "reason": "Never shipped: the figureless twin of phys-2025-ol-q10viii-fig, which carries the reviewed task and its figure.",
+   "drop": true,
+   "replacementId": "phys-2025-ol-q10viii-fig"
+  },
+  "phys-2024-hl-q6-h": {
+   "reason": "Never shipped: the figureless twin of phys-2024-hl-q6h-fig, which carries the reviewed task and the building photograph.",
+   "drop": true,
+   "replacementId": "phys-2024-hl-q6h-fig"
+  },
+  "phys-2024-ol-q6-c": {
+   "reason": "Never shipped: the figureless twin of phys-2024-ol-q6-c-fig, which carries the reviewed task and the diagram.",
+   "drop": true,
+   "replacementId": "phys-2024-ol-q6-c-fig"
+  },
+  "phys-2021-ol-q6-i": {
+   "reason": "Never shipped: the figureless twin of phys-2021-ol-q6i-fig, which carries the reviewed task and the X-ray tube photograph.",
+   "drop": true,
+   "replacementId": "phys-2021-ol-q6i-fig"
+  },
+  "phys-2021-ol-q9-iii": {
+   "reason": "Never shipped: the figureless twin of phys-2021-ol-q9iii-fig, which carries the reviewed task and the rheostat photograph.",
+   "drop": true,
+   "replacementId": "phys-2021-ol-q9iii-fig"
+  },
+  "phys-2021-ol-q9ix-fig": {
+   "reason": "Never shipped: a figure twin of phys-2021-ol-q9-ix, which carries the reviewed task and the labelled plug.",
+   "drop": true,
+   "replacementId": "phys-2021-ol-q9-ix"
+  },
+  "phys-2021-ol-q14d-iii-fig": {
+   "reason": "Never shipped: a figure twin of phys-2021-ol-q14d-iii, which carries the reviewed task and the sonometer photograph.",
+   "drop": true,
+   "replacementId": "phys-2021-ol-q14d-iii"
+  },
+  "phys-2021-ol-q14d-iv-v": {
+   "reason": "Bundled Q14(d)(iv) and (v), which the scheme prices apart and which are carded on their own (phys-2021-ol-q14d-iv-fig, phys-2021-ol-q14d-v-fig).",
+   "drop": true,
+   "replacementId": "phys-2021-ol-q14d-iv-fig"
+  },
+  "phys-2026-hl-q1-iv": {
+   "reason": "Retain only this task and the shared context needed to answer it, with its own original scheme region. Restore the original p/V table and the graph setup explicitly referenced by “your graph”; the preceding graph is context only, not a second assessment.",
+   "set": {
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "displayInline": false,
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "2026 HL Q1(iv)",
+      "pages": [
+       6
+      ],
+      "regions": [
+       {
+        "p": 6,
+        "r": [
+         0.11760358,
+         0.63182898,
+         0.93746855,
+         0.67339667
+        ]
+       }
+      ],
+      "sourceFileid": "LC021ALP000EV",
+      "attribution": "SEC Physics 2026 Higher Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "The original marking guidance for this part only."
+     }
+    ],
+    "notes": "The graph setup in part (iii) is necessary context for “your graph” in part (iv). This card assesses only part (iv), worth 5 marks."
+   }
+  },
+  "phys-2026-hl-q4-vi-b": {
+   "reason": "Retain only this task and the shared context needed to answer it, with its own original scheme region. Restore the five measurement/value associations and common calculation directive, excluding (a), (c) and all other questions.",
+   "set": {
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "displayInline": false,
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "2026 HL Q4(vi)(b)",
+      "pages": [
+       9
+      ],
+      "regions": [
+       {
+        "p": 9,
+        "r": [
+         0.16464501,
+         0.7280285,
+         0.9425087,
+         0.77553444
+        ]
+       }
+      ],
+      "sourceFileid": "LC021ALP000EV",
+      "attribution": "SEC Physics 2026 Higher Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "The original marking guidance for this part only."
+     }
+    ]
+   }
+  },
+  "phys-2026-ol-q1-vi": {
+   "reason": "Retain only this task and the shared context needed to answer it, with its own original scheme region. Restore the original apparatus and s/t table; remove the answer image containing the separately marked (iv)/(v) tables. Keep the published (vi) 3+6+3 criteria unchanged.",
+   "set": {
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "displayInline": false,
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "2026 OL Q1(vi)",
+      "pages": [
+       6
+      ],
+      "regions": [
+       {
+        "p": 6,
+        "r": [
+         0.11760358,
+         0.71615202,
+         0.9425087,
+         0.80522565
+        ]
+       }
+      ],
+      "sourceFileid": "LC021GLP000EV",
+      "attribution": "SEC Physics 2026 Ordinary Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "The original marking guidance for this part only."
+     }
+    ],
+    "figureKey": null
+   }
+  },
+  "phys-2023-ol-q2-i": {
+   "reason": "Retain only this task and the shared context needed to answer it, with its own original scheme region. The previous whole-page reader opened at unrelated Q1. Use only Q2 context and (i). Replace binary apparatus ticks with the exact totals prescribed by 6+3+3 and the printed minus-one rule; retire the previous claim key.",
+   "set": {
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "displayInline": false,
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "2023 OL Q2(i)",
+      "pages": [
+       7
+      ],
+      "regions": [
+       {
+        "p": 7,
+        "r": [
+         0.13942081,
+         0.10333524,
+         0.91547402,
+         0.16628659
+        ]
+       }
+      ],
+      "sourceFileid": "LC021GLP000EV",
+      "attribution": "SEC Physics 2023 Ordinary Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "The original marking guidance for this part only."
+     }
+    ],
+    "rows": [
+     {
+      "id": "apparatus-diagram",
+      "kind": "criterion",
+      "verbatim": "object, mirror, screen",
+      "marks": 12,
+      "permittedMarks": [
+       0,
+       5,
+       6,
+       8,
+       9,
+       11,
+       12
+      ],
+      "contextNote": "[6 + 3 + 3]\n[–1 if no label present on diagram]\nOne correct item earns 6 marks, two earn 9, and all three earn 12. If no label is present, subtract 1: the corresponding awards are 5, 8 and 11. No correct item earns 0."
+     }
+    ],
+    "notes": "Place the complete diagram using the original 6 + 3 + 3 award and the one-mark deduction when no label is present. The old apparatus ticks are retired because they could not record the deduction."
+   }
+  },
+  "phys-2017-ol-q11-h": {
+   "reason": "Retain only this task and the shared context needed to answer it, with its own original scheme region. Restore the two original headings and passage paragraphs without changing any words; retain the shared plug image. Make the explicitly printed 4-mark partial answer selectable alongside 0 and 7.",
+   "set": {
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "displayInline": false,
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "2017 OL Q11(h)",
+      "pages": [
+       14
+      ],
+      "regions": [
+       {
+        "p": 14,
+        "r": [
+         0.11592742,
+         0.83155145,
+         0.79973117,
+         0.90163936
+        ]
+       }
+      ],
+      "sourceFileid": "LC021GLP000EV",
+      "attribution": "SEC Physics 2017 Ordinary Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "The original marking guidance for this part only."
+     }
+    ],
+    "stem": "The Electricity Connection to your Home\n\nThe electricity connection to your home is an a.c. supply and comes through ESB Networks’ main fuse and meter. The ordinary fuses or miniature circuit breakers in the distribution board respond to overloaded circuits by ‘blowing’ and switching off the flow of electricity in the circuit. Additional protection against electric shock or fire is provided by a Residual Current Device, RCD. In simple terms, an RCD detects an abnormal flow of electricity out of a circuit when, for instance, a cable is damaged or a fault develops in an appliance allowing electricity to ‘leak’ out. The RCD responds instantaneously to such ‘leakage’ and disconnects the supply from the circuit. All RCDs have a test button to check that the mechanism is working properly.\n\nMaking the Connection – Plugs and Cable Colours\n\nAlmost all new electric appliances now come complete with a fitted 13 A 3-pin plug. The first thing to know is the colour code for connecting the cables to the appropriate pin/terminal in the plug. When you connect each wire to the appropriate terminal, it is most important that no loose strands of wire are exposed and that all the screw connections are fully tightened. You should also leave a little extra slack on the green/yellow wire within the plug in order to avoid strain on this vital connection. The ordinary 13 A plug suits most of the commonly used ‘non-fixed’ appliances in the home – heaters, washing machines, dryers, microwave ovens, tools, entertainment equipment, etc. Appliances with a higher loading should be permanently connected to their own circuit through a switch. The most vulnerable parts of many appliances are the connecting flex and the plug. Most electrical accidents associated with electric appliances are caused either by damaged flexes or wrongly-wired plugs. For your own safety, keep electric appliances well maintained and don’t abuse them.\n\n(Adapted from The Safe Use of Electricity in the Home, ESB Networks)",
+    "rows": [
+     {
+      "id": "r1",
+      "kind": "criterion",
+      "verbatim": "(P=IV= 13 × 220= ) 2860 W",
+      "marks": 7,
+      "contextNote": "7 or 4: partial answer (4).",
+      "permittedMarks": [
+       0,
+       4,
+       7
+      ]
+     }
+    ]
+   }
+  },
+  "phys-2013-ol-q3-ii": {
+   "reason": "Keep the shared experiment stem and only Q3(ii), with its own original marking guidance. The source-priced partial route remains independent of the full methods.",
+   "set": {
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "displayInline": false,
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "2013 OL Q3(ii)",
+      "pages": [
+       6
+      ],
+      "regions": [
+       {
+        "p": 6,
+        "r": [
+         0.10415337,
+         0.3622801,
+         0.8181079,
+         0.50006532
+        ]
+       }
+      ],
+      "sourceFileid": "LC021GLP000EV",
+      "attribution": "SEC Physics 2013 Ordinary Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "The original marking guidance for this part only."
+     }
+    ]
+   }
+  }
+ },
  "business": {
   "bus-2023-hl-s3-q8c1": {
    "reason": "This split card assesses the calculation component only, so its visible ask must not repeat the chart-drawing task assessed by its siblings.",
@@ -58950,6 +58950,834 @@
    "set": {
     "stem": "In order to estimate the area of the irregular shape shown below, a horizontal line was drawn across the widest part of the shape and five offsets (perpendicular lines) were drawn at equal intervals along this line."
    }
+  },
+  "maths-2013-fl-p1-project-q2-a": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP130EV.pdf, page 4): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "The table below shows a list of numbers and a list of sets that a number could be an element of."
+   }
+  },
+  "maths-2013-fl-p1-project-q3-a": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP130EV.pdf, page 5): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle."
+   }
+  },
+  "maths-2013-fl-p1-project-q3-b": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP130EV.pdf, page 5): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle."
+   }
+  },
+  "maths-2013-fl-p1-project-q5-a": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP130EV.pdf, page 7): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "The net for a figure with a square base is shown. Each grid unit is 5 mm."
+   }
+  },
+  "maths-2013-fl-p1-project-q5-b": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP130EV.pdf, page 7): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "The net for a figure with a square base is shown. Each grid unit is 5 mm."
+   }
+  },
+  "maths-2013-fl-p1-project-q5-c": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP130EV.pdf, page 7): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "The net for a figure with a square base is shown. Each grid unit is 5 mm."
+   }
+  },
+  "maths-2013-fl-p1-project-q10-a": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP130EV.pdf, page 14): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses."
+   }
+  },
+  "maths-2013-fl-p1-project-q10-b-row-2": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP130EV.pdf, page 14): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3."
+   }
+  },
+  "maths-2013-fl-p1-project-q10-d": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP130EV.pdf, page 14): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Jim uses 60 posts for his fence."
+   }
+  },
+  "maths-2013-fl-p1-project-q10-e": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP130EV.pdf, page 14): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Ann thinks that an alternative rule to find the number of rails is to multiply the number of posts by 3 and then subtract 3 from the answer."
+   }
+  },
+  "maths-2013-fl-p1-project-q10-f": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP130EV.pdf, page 14): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3."
+   }
+  },
+  "maths-2013-fl-p1-project-q10-g": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP130EV.pdf, page 14): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3."
+   }
+  },
+  "maths-2013-fl-p1-project-q10-h": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP130EV.pdf, page 14, 15): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3."
+   }
+  },
+  "maths-2013-fl-p1-q2-a": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP100EV.pdf, page 4): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "The table below shows a list of numbers and a list of sets that a number could be an element of."
+   }
+  },
+  "maths-2013-fl-p1-q3-a": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP100EV.pdf, page 5): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle."
+   }
+  },
+  "maths-2013-fl-p1-q3-b": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP100EV.pdf, page 5): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle."
+   }
+  },
+  "maths-2013-fl-p1-q5-a": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP100EV.pdf, page 7): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "The net for a figure with a square base is shown. Each grid unit is 5 mm."
+   }
+  },
+  "maths-2013-fl-p1-q5-b": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP100EV.pdf, page 7): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "The net for a figure with a square base is shown. Each grid unit is 5 mm."
+   }
+  },
+  "maths-2013-fl-p1-q5-c": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP100EV.pdf, page 7): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "The net for a figure with a square base is shown. Each grid unit is 5 mm."
+   }
+  },
+  "maths-2013-fl-p1-q9-a": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP100EV.pdf, page 12): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses."
+   }
+  },
+  "maths-2013-fl-p1-q9-b-row-2": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP100EV.pdf, page 12): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3."
+   }
+  },
+  "maths-2013-fl-p1-q9-d": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP100EV.pdf, page 12): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Jim uses 60 posts for his fence."
+   }
+  },
+  "maths-2013-fl-p1-q9-e": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP100EV.pdf, page 12): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Ann thinks that an alternative rule to find the number of rails is to multiply the number of posts by 3 and then subtract 3 from the answer."
+   }
+  },
+  "maths-2013-fl-p1-q9-f": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP100EV.pdf, page 12): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3."
+   }
+  },
+  "maths-2013-fl-p2-project-q5-a": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP230EV.pdf, page 8): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4)."
+   }
+  },
+  "maths-2013-fl-p2-project-q5-b-i": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP230EV.pdf, page 8): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4)."
+   }
+  },
+  "maths-2013-fl-p2-project-q5-b-ii": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP230EV.pdf, page 8): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4)."
+   }
+  },
+  "maths-2013-fl-p2-project-q5-c": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP230EV.pdf, page 8): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4)."
+   }
+  },
+  "maths-2013-fl-p2-project-q7-a": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP230EV.pdf, page 10): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "The diagram shows the point C and the right angled triangle XYZ."
+   }
+  },
+  "maths-2013-fl-p2-project-q7-b-i": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP230EV.pdf, page 10, 11): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "The diagram shows the point C and the right angled triangle XYZ. The length |XY| = 2 cm."
+   }
+  },
+  "maths-2013-fl-p2-project-q7-b-ii": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP230EV.pdf, page 10, 11): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "The diagram shows the point C and the right angled triangle XYZ. The length |Z′Y′| = 8 cm."
+   }
+  },
+  "maths-2013-fl-p2-project-q7-b-iii": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP230EV.pdf, page 10): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "The diagram shows the point C and the right angled triangle XYZ."
+   }
+  },
+  "maths-2013-fl-p2-project-q8b-a": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP230EV.pdf, page 13): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°."
+   }
+  },
+  "maths-2013-fl-p2-project-q8b-b": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP230EV.pdf, page 13): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°."
+   }
+  },
+  "maths-2013-fl-p2-project-q8b-c-ab-dc": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP230EV.pdf, page 13): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°."
+   }
+  },
+  "maths-2013-fl-p2-project-q8b-d": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP230EV.pdf, page 13): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°."
+   }
+  },
+  "maths-2013-fl-p2-project-q8b-e": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP230EV.pdf, page 13): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°."
+   }
+  },
+  "maths-2013-fl-p2-project-q9-a": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP230EV.pdf, page 14): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below."
+   }
+  },
+  "maths-2013-fl-p2-project-q9-b": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP230EV.pdf, page 14): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below."
+   }
+  },
+  "maths-2013-fl-p2-project-q9-c": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP230EV.pdf, page 14): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below."
+   }
+  },
+  "maths-2013-fl-p2-project-q9-d": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP230EV.pdf, page 14): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below."
+   }
+  },
+  "maths-2013-fl-p2-project-q9-e": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP230EV.pdf, page 14, 15): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Jerry spent a total of €140 during the week. He spent equal amounts on Saturday and Sunday."
+   }
+  },
+  "maths-2013-fl-p2-project-q9-f": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP230EV.pdf, page 14, 15): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below."
+   }
+  },
+  "maths-2013-fl-p2-q5-a": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP200EV.pdf, page 8): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4)."
+   }
+  },
+  "maths-2013-fl-p2-q5-b-i": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP200EV.pdf, page 8): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4)."
+   }
+  },
+  "maths-2013-fl-p2-q5-b-ii": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP200EV.pdf, page 8): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4)."
+   }
+  },
+  "maths-2013-fl-p2-q5-c": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP200EV.pdf, page 8): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4)."
+   }
+  },
+  "maths-2013-fl-p2-q7-a": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP200EV.pdf, page 10): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "The diagram shows the point C and the right angled triangle XYZ."
+   }
+  },
+  "maths-2013-fl-p2-q7-b-i": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP200EV.pdf, page 10, 11): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "The diagram shows the point C and the right angled triangle XYZ. The length |XY| = 2 cm."
+   }
+  },
+  "maths-2013-fl-p2-q7-b-ii": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP200EV.pdf, page 10, 11): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "The diagram shows the point C and the right angled triangle XYZ. The length |Z′Y′| = 8 cm."
+   }
+  },
+  "maths-2013-fl-p2-q7-b-iii": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP200EV.pdf, page 10): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "The diagram shows the point C and the right angled triangle XYZ."
+   }
+  },
+  "maths-2013-fl-p2-q8b-a": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP200EV.pdf, page 13): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°."
+   }
+  },
+  "maths-2013-fl-p2-q8b-b": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP200EV.pdf, page 13): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°."
+   }
+  },
+  "maths-2013-fl-p2-q8b-c-ab-dc": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP200EV.pdf, page 13): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°."
+   }
+  },
+  "maths-2013-fl-p2-q8b-d": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP200EV.pdf, page 13): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°."
+   }
+  },
+  "maths-2013-fl-p2-q8b-e": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP200EV.pdf, page 13): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°."
+   }
+  },
+  "maths-2013-fl-p2-q9-a": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP200EV.pdf, page 14): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below."
+   }
+  },
+  "maths-2013-fl-p2-q9-b": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP200EV.pdf, page 14): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below."
+   }
+  },
+  "maths-2013-fl-p2-q9-c": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP200EV.pdf, page 14): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below."
+   }
+  },
+  "maths-2013-fl-p2-q9-d": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP200EV.pdf, page 14): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below."
+   }
+  },
+  "maths-2013-fl-p2-q9-e": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP200EV.pdf, page 14, 15): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Jerry spent a total of €140 during the week. He spent equal amounts on Saturday and Sunday."
+   }
+  },
+  "maths-2013-fl-p2-q9-f": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP200EV.pdf, page 14, 15): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below."
+   }
+  },
+  "maths-2013-hl-p1-project-q5-a": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP130EV.pdf, page 8): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Each diagram below shows part of the graph of a function. Each of these functions is either quadratic or cubic or trigonometric or exponential (not necessarily in that order). Each diagram below shows part of the graph of the first derivative of one of the above functions (not necessarily in the same order). Each diagram below shows part of the graph of the second derivative of one of the original functions (not necessarily in the same order)."
+   }
+  },
+  "maths-2013-hl-p1-project-q5-b": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP130EV.pdf, page 8): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Each diagram below shows part of the graph of a function. Each of these functions is either quadratic or cubic or trigonometric or exponential (not necessarily in that order). Each diagram below shows part of the graph of the first derivative of one of the above functions (not necessarily in the same order). Each diagram below shows part of the graph of the second derivative of one of the original functions (not necessarily in the same order)."
+   }
+  },
+  "maths-2013-hl-p1-project-q9-a-i": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP130EV.pdf, page 14): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below."
+   }
+  },
+  "maths-2013-hl-p1-project-q9-a-ii": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP130EV.pdf, page 14): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below."
+   }
+  },
+  "maths-2013-hl-p1-project-q9-b": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP130EV.pdf, page 14): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below."
+   }
+  },
+  "maths-2013-hl-p1-project-q9-c": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP130EV.pdf, page 14): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below."
+   }
+  },
+  "maths-2013-hl-p1-project-q9-d": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP130EV.pdf, page 14): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below."
+   }
+  },
+  "maths-2013-hl-p1-project-q9-e": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP130EV.pdf, page 14): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below."
+   }
+  },
+  "maths-2013-hl-p1-q6-a-i": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP100EV.pdf, page 10): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below."
+   }
+  },
+  "maths-2013-hl-p1-q6-a-ii": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP100EV.pdf, page 10): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below."
+   }
+  },
+  "maths-2013-hl-p1-q6-b": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP100EV.pdf, page 10): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below."
+   }
+  },
+  "maths-2013-hl-p1-q6-c": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP100EV.pdf, page 10): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below."
+   }
+  },
+  "maths-2013-hl-p1-q6-d": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP100EV.pdf, page 10): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below."
+   }
+  },
+  "maths-2013-hl-p1-q6-e": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP100EV.pdf, page 10): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below."
+   }
+  },
+  "maths-2013-hl-p1-q7-c-i": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP100EV.pdf, page 13): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": null
+   }
+  },
+  "maths-2013-hl-p2-project-q6a-c": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP230EV.pdf, page 10): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": null
+   }
+  },
+  "maths-2013-hl-p2-project-q6b-b": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP230EV.pdf, page 11): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": null
+   }
+  },
+  "maths-2013-hl-p2-project-q7-c": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP230EV.pdf, page 12): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below."
+   }
+  },
+  "maths-2013-hl-p2-project-q8-a-i": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP230EV.pdf, page 16): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km, in the direction shown in the diagram, to the point R before turning through an angle of 124° and sailing 110 km directly to P."
+   }
+  },
+  "maths-2013-hl-p2-project-q8-a-ii": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP230EV.pdf, page 16): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km, in the direction shown in the diagram, to the point R before turning through an angle of 124° and sailing 110 km directly to P."
+   }
+  },
+  "maths-2013-hl-p2-project-q8-b": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP230EV.pdf, page 17): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": null
+   }
+  },
+  "maths-2013-hl-p2-project-q9-b-i": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP230EV.pdf, page 18): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "The shaded region in the diagram below is called an arbelos. It is a plane semicircular region of radius r₁ from which semicircles of radius r₂ and r₃ are removed, as shown. In the diagram SC ⊥ AF and |SC| = k."
+   }
+  },
+  "maths-2013-hl-p2-project-q9-b-ii": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP230EV.pdf, page 18): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "The shaded region in the diagram below is called an arbelos. It is a plane semicircular region of radius r₁ from which semicircles of radius r₂ and r₃ are removed, as shown. In the diagram SC ⊥ AF and |SC| = k."
+   }
+  },
+  "maths-2013-hl-p2-project-q9-c-i": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP230EV.pdf, page 20): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃."
+   }
+  },
+  "maths-2013-hl-p2-project-q9-c-ii": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP230EV.pdf, page 20): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃."
+   }
+  },
+  "maths-2013-hl-p2-project-q9-c-iii": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP230EV.pdf, page 20): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃."
+   }
+  },
+  "maths-2013-hl-p2-project-q9-d": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP230EV.pdf, page 18, 21): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": null
+   }
+  },
+  "maths-2013-hl-p2-q6a-c": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP200EV.pdf, page 10): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": null
+   }
+  },
+  "maths-2013-hl-p2-q6b-b": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP200EV.pdf, page 11): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": null
+   }
+  },
+  "maths-2013-hl-p2-q7-c": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP200EV.pdf, page 12): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below."
+   }
+  },
+  "maths-2013-hl-p2-q8-a-i": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP200EV.pdf, page 16): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km, in the direction shown in the diagram, to the point R before turning through an angle of 124° and sailing 110 km directly to P."
+   }
+  },
+  "maths-2013-hl-p2-q8-a-ii": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP200EV.pdf, page 16): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km, in the direction shown in the diagram, to the point R before turning through an angle of 124° and sailing 110 km directly to P."
+   }
+  },
+  "maths-2013-hl-p2-q8-b": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP200EV.pdf, page 17): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": null
+   }
+  },
+  "maths-2013-hl-p2-q9-b-i": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP200EV.pdf, page 18): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "The shaded region in the diagram below is called an arbelos. It is a plane semicircular region of radius r₁ from which semicircles of radius r₂ and r₃ are removed, as shown. In the diagram SC ⊥ AF and |SC| = k."
+   }
+  },
+  "maths-2013-hl-p2-q9-b-ii": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP200EV.pdf, page 18): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "The shaded region in the diagram below is called an arbelos. It is a plane semicircular region of radius r₁ from which semicircles of radius r₂ and r₃ are removed, as shown. In the diagram SC ⊥ AF and |SC| = k."
+   }
+  },
+  "maths-2013-hl-p2-q9-c-i": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP200EV.pdf, page 20): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃."
+   }
+  },
+  "maths-2013-hl-p2-q9-c-ii": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP200EV.pdf, page 20): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃."
+   }
+  },
+  "maths-2013-hl-p2-q9-c-iii": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP200EV.pdf, page 20): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃."
+   }
+  },
+  "maths-2013-hl-p2-q9-d": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP200EV.pdf, page 18, 21): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": null
+   }
+  },
+  "maths-2013-ol-p1-project-q1-a": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003GLP130EV.pdf, page 3): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1."
+   }
+  },
+  "maths-2013-ol-p1-project-q1-b": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003GLP130EV.pdf, page 3): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1."
+   }
+  },
+  "maths-2013-ol-p1-project-q1-c": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003GLP130EV.pdf, page 3): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1."
+   }
+  },
+  "maths-2013-ol-p1-project-q1-d": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003GLP130EV.pdf, page 3): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1."
+   }
+  },
+  "maths-2013-ol-p1-project-q8-h": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003GLP130EV.pdf, page 12): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue."
+   }
+  },
+  "maths-2013-ol-p1-q1-a": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003GLP100EV.pdf, page 3): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1."
+   }
+  },
+  "maths-2013-ol-p1-q1-b": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003GLP100EV.pdf, page 3): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1."
+   }
+  },
+  "maths-2013-ol-p1-q1-c": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003GLP100EV.pdf, page 3): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1."
+   }
+  },
+  "maths-2013-ol-p1-q1-d": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003GLP100EV.pdf, page 3): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1."
+   }
+  },
+  "maths-2013-ol-p1-q6-h": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003GLP100EV.pdf, page 10): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue."
+   }
+  },
+  "maths-2013-ol-p2-project-q6b": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003GLP230EV.pdf, page 11): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "In the acute-angled triangle ABC AP ⊥ BC, BQ ⊥ AC and CR ⊥ AB."
+   }
+  },
+  "maths-2013-ol-p2-project-q7-i": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003GLP230EV.pdf, page 12): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population."
+   }
+  },
+  "maths-2013-ol-p2-project-q8-a-i": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003GLP230EV.pdf, page 16): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB."
+   }
+  },
+  "maths-2013-ol-p2-project-q8-a-ii": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003GLP230EV.pdf, page 16): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB."
+   }
+  },
+  "maths-2013-ol-p2-project-q8-a-iii": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003GLP230EV.pdf, page 16): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB."
+   }
+  },
+  "maths-2013-ol-p2-project-q8-a-iv": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003GLP230EV.pdf, page 16): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB."
+   }
+  },
+  "maths-2013-ol-p2-project-q8-a-v": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003GLP230EV.pdf, page 16): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB."
+   }
+  },
+  "maths-2013-ol-p2-project-q8-b-i": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003GLP230EV.pdf, page 16): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F."
+   }
+  },
+  "maths-2013-ol-p2-project-q8-b-ii": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003GLP230EV.pdf, page 16, 18): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search."
+   }
+  },
+  "maths-2013-ol-p2-project-q8-b-iii": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003GLP230EV.pdf, page 16, 18): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search."
+   }
+  },
+  "maths-2013-ol-p2-project-q8-b-iv": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003GLP230EV.pdf, page 16, 18): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search."
+   }
+  },
+  "maths-2013-ol-p2-project-q8-c-i": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003GLP230EV.pdf, page 16, 19): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A lifeboat taking part in the search sailed, in a straight line, from the point K until it reached a point X, the midpoint of [ED]."
+   }
+  },
+  "maths-2013-ol-p2-project-q8-c-ii": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003GLP230EV.pdf, page 16, 19): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A lifeboat taking part in the search sailed, in a straight line, from the point K until it reached a point X, the midpoint of [ED]."
+   }
+  },
+  "maths-2013-ol-p2-q6b": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003GLP200EV.pdf, page 11): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "In the acute-angled triangle ABC AP ⊥ BC, BQ ⊥ AC and CR ⊥ AB."
+   }
+  },
+  "maths-2013-ol-p2-q7-i": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003GLP200EV.pdf, page 12): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population."
+   }
+  },
+  "maths-2013-ol-p2-q8-a-i": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003GLP200EV.pdf, page 16): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB."
+   }
+  },
+  "maths-2013-ol-p2-q8-a-ii": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003GLP200EV.pdf, page 16): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB."
+   }
+  },
+  "maths-2013-ol-p2-q8-a-iii": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003GLP200EV.pdf, page 16): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB."
+   }
+  },
+  "maths-2013-ol-p2-q8-a-iv": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003GLP200EV.pdf, page 16): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB."
+   }
+  },
+  "maths-2013-ol-p2-q8-a-v": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003GLP200EV.pdf, page 16): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB."
+   }
+  },
+  "maths-2013-ol-p2-q8-b-i": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003GLP200EV.pdf, page 16): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F."
+   }
+  },
+  "maths-2013-ol-p2-q8-b-ii": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003GLP200EV.pdf, page 16, 18): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search."
+   }
+  },
+  "maths-2013-ol-p2-q8-b-iii": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003GLP200EV.pdf, page 16, 18): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search."
+   }
+  },
+  "maths-2013-ol-p2-q8-b-iv": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003GLP200EV.pdf, page 16, 18): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search."
+   }
+  },
+  "maths-2013-ol-p2-q8-c-i": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003GLP200EV.pdf, page 16, 19): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A lifeboat taking part in the search sailed, in a straight line, from the point K until it reached a point X, the midpoint of [ED]."
+   }
+  },
+  "maths-2013-ol-p2-q8-c-ii": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003GLP200EV.pdf, page 16, 19): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A lifeboat taking part in the search sailed, in a straight line, from the point K until it reached a point X, the midpoint of [ED]."
+   }
+  },
+  "maths-2025-hl-deferred-p1-q3-a": {
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003ALP100EV-deferred.pdf, page 8): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Note: In this question, i² = −1."
+   }
   }
  },
  "engineering": {
@@ -59603,580 +60431,580 @@
    }
   }
  },
-  "ancient-greek": {
-    "agr-2022-hl-b-q3-ii-g": {
-      "reason": "CARD-STANDARD section5: separately priced scansion6 and metre4 are separately practicable tasks. Preserve the existing identity for scansion, add one metre identity; every other original authored card stays unchanged. All readers are clipped to their own clause, allocation and answer; both keep the necessary first Greek line.",
-      "set": {
-        "questionFigureKey": "ancient-greek-2022-HL-q3Bii-g-first-line-20261202",
-        "questionFigureIncludesPrompt": false,
-        "rows": [
-          {
-            "id": "scansion",
-            "kind": "point",
-            "verbatim": "– – u – | u – u – | – – u –",
-            "marks": 6
-          }
-        ],
-        "additionalSourceMaterials": [
-          {
-            "kind": "marking-scheme",
-            "documentKind": "scheme",
-            "displayInline": false,
-            "label": "ORIGINAL MARKING GUIDANCE",
-            "title": "2022 HL Section B Q3(ii)(g) — scansion",
-            "pages": [
-              5,
-              7
-            ],
-            "regions": [
-              {
-                "p": 5,
-                "r": [
-                  0.21166667,
-                  0.39672652,
-                  0.31666006,
-                  0.4204826
-                ]
-              },
-              {
-                "p": 7,
-                "r": [
-                  0.1444844,
-                  0.85273159,
-                  0.43177315,
-                  0.87410926
-                ]
-              }
-            ],
-            "sourceFileid": "LC007ALP000EV",
-            "attribution": "SEC Ancient Greek 2022 Higher Level marking scheme — © State Examinations Commission.",
-            "presentationNote": "The original allocation and guidance for this question only."
-          }
-        ],
-        "questionText": "Scan the first line in the passage above. Mark the quantities",
-        "totalMarks": 6,
-        "stem": null,
-        "notes": "The scheme separately allocates6 marks to scansion and4 to naming the metre. This existing identity retains the scansion task; the metre task is agr-2022-hl-b-q3-ii-g-metre. Original combined total10 preserved across the two tasks."
-      }
-    },
-    "agr-2022-hl-b-q3-ii-g-metre": {
-      "reason": "CARD-STANDARD section5: separately priced scansion6 and metre4 are separately practicable tasks. Preserve the existing identity for scansion, add one metre identity; every other original authored card stays unchanged. All readers are clipped to their own clause, allocation and answer; both keep the necessary first Greek line.",
-      "set": {
-        "questionFigureKey": "ancient-greek-2022-HL-q3Bii-g-first-line-20261202",
-        "questionFigureIncludesPrompt": false,
-        "additionalSourceMaterials": [
-          {
-            "kind": "marking-scheme",
-            "documentKind": "scheme",
-            "displayInline": false,
-            "label": "ORIGINAL MARKING GUIDANCE",
-            "title": "2022 HL Section B Q3(ii)(g) — metre",
-            "pages": [
-              5,
-              7
-            ],
-            "regions": [
-              {
-                "p": 5,
-                "r": [
-                  0.33093916,
-                  0.39672652,
-                  0.49220901,
-                  0.4204826
-                ]
-              },
-              {
-                "p": 7,
-                "r": [
-                  0.17640537,
-                  0.87470309,
-                  0.31920972,
-                  0.89548694
-                ]
-              }
-            ],
-            "sourceFileid": "LC007ALP000EV",
-            "attribution": "SEC Ancient Greek 2022 Higher Level marking scheme — © State Examinations Commission.",
-            "presentationNote": "The original allocation and guidance for this question only."
-          }
+ "ancient-greek": {
+  "agr-2022-hl-b-q3-ii-g": {
+   "reason": "CARD-STANDARD section5: separately priced scansion6 and metre4 are separately practicable tasks. Preserve the existing identity for scansion, add one metre identity; every other original authored card stays unchanged. All readers are clipped to their own clause, allocation and answer; both keep the necessary first Greek line.",
+   "set": {
+    "questionFigureKey": "ancient-greek-2022-HL-q3Bii-g-first-line-20261202",
+    "questionFigureIncludesPrompt": false,
+    "rows": [
+     {
+      "id": "scansion",
+      "kind": "point",
+      "verbatim": "– – u – | u – u – | – – u –",
+      "marks": 6
+     }
+    ],
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "displayInline": false,
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "2022 HL Section B Q3(ii)(g) — scansion",
+      "pages": [
+       5,
+       7
+      ],
+      "regions": [
+       {
+        "p": 5,
+        "r": [
+         0.21166667,
+         0.39672652,
+         0.31666006,
+         0.4204826
         ]
-      }
-    },
-    "agr-2023-hl-q4-viii": {
-      "reason": "Keep one complete printed any-two task with all three photographs; every reader contains only its own question or scheme. Restore the original5 + (5 + 5) allocation for each chosen option, without pricing indicative examples or creating combination cards.",
-      "set": {
-        "notes": "Any TWO photographs; each option has the printed5 + (5 + 5) allocation. Identification earns5; the developed response has two5-mark awards. Scheme examples are unpriced guidance. The existing identity, complete question and total30 remain.",
-        "additionalSourceMaterials": [
-          {
-            "kind": "marking-scheme",
-            "documentKind": "scheme",
-            "displayInline": false,
-            "label": "ORIGINAL MARKING GUIDANCE",
-            "title": "2023 HL Q4(viii) — any two photographs",
-            "pages": [
-              5,
-              8
-            ],
-            "regions": [
-              {
-                "p": 5,
-                "r": [
-                  0.08736266,
-                  0.58788599,
-                  0.29736905,
-                  0.64251781
-                ]
-              },
-              {
-                "p": 8,
-                "r": [
-                  0.09072276,
-                  0.67672209,
-                  0.90050742,
-                  0.80285036
-                ]
-              }
-            ],
-            "sourceFileid": "LC007ALP000EV",
-            "attribution": "SEC Ancient Greek 2023 Higher Level marking scheme — © State Examinations Commission.",
-            "presentationNote": "The original allocation and guidance for this question only."
-          }
-        ],
-        "kind": "rubric",
-        "rows": null,
-        "tariffModel": null,
-        "rubric": {
-          "system": "language-points",
-          "count": 2,
-          "taskRequirements": [
-            "Look at Photographs A, B and C below and answer any two of the following questions:",
-            "(a) 5 + (5 + 5)",
-            "(b) 5 + (5 + 5)",
-            "(c) 5 + (5 + 5)"
-          ],
-          "groups": [
-            {
-              "id": "a",
-              "label": "Photograph A",
-              "rows": [],
-              "criteria": [
-                {
-                  "id": "a-identification",
-                  "label": "Type of building",
-                  "maxMarks": 5,
-                  "permittedMarks": [
-                    0,
-                    5
-                  ],
-                  "guidance": [
-                    "Theatre"
-                  ]
-                },
-                {
-                  "id": "a-response",
-                  "label": "Features and their functions",
-                  "maxMarks": 10,
-                  "permittedMarks": [
-                    0,
-                    5,
-                    10
-                  ],
-                  "guidance": [
-                    "Photo A Theatre: Theatron, Orchestra, Skene, Parodos, Exodos, Altar. Seating set into a hill, good acoustics."
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "b",
-              "label": "Photograph B",
-              "rows": [],
-              "criteria": [
-                {
-                  "id": "b-identification",
-                  "label": "Red Figure or Black Figure",
-                  "maxMarks": 5,
-                  "permittedMarks": [
-                    0,
-                    5
-                  ],
-                  "guidance": [
-                    "Red figure"
-                  ]
-                },
-                {
-                  "id": "b-response",
-                  "label": "Evaluation of the scene",
-                  "maxMarks": 10,
-                  "permittedMarks": [
-                    0,
-                    5,
-                    10
-                  ],
-                  "guidance": [
-                    "Photo B Red figure vase comment may include: composition, poses, framing, proportion, details of figures and the action portrayed."
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "c",
-              "label": "Photograph C",
-              "rows": [],
-              "criteria": [
-                {
-                  "id": "c-identification",
-                  "label": "Period",
-                  "maxMarks": 5,
-                  "permittedMarks": [
-                    0,
-                    5
-                  ],
-                  "guidance": [
-                    "the beginning of the Classical period"
-                  ]
-                },
-                {
-                  "id": "c-response",
-                  "label": "Opinion and explanation",
-                  "maxMarks": 10,
-                  "permittedMarks": [
-                    0,
-                    5,
-                    10
-                  ],
-                  "guidance": [
-                    "Photo C The Artemision Bronze of Zeus/Poseidon from the beginning of the Classical period. Free standing, pose, emphasis on the human form, male nude, musculature, idealised but naturalistic"
-                  ]
-                }
-              ]
-            }
-          ],
-          "markingGuideNote": "Each chosen photograph is marked 5 + (5 + 5). Assess the identification and the developed response against the original guidance. The examples are guidance, not a checklist of separately priced answers."
+       },
+       {
+        "p": 7,
+        "r": [
+         0.1444844,
+         0.85273159,
+         0.43177315,
+         0.87410926
+        ]
+       }
+      ],
+      "sourceFileid": "LC007ALP000EV",
+      "attribution": "SEC Ancient Greek 2022 Higher Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "The original allocation and guidance for this question only."
+     }
+    ],
+    "questionText": "Scan the first line in the passage above. Mark the quantities",
+    "totalMarks": 6,
+    "stem": null,
+    "notes": "The scheme separately allocates6 marks to scansion and4 to naming the metre. This existing identity retains the scansion task; the metre task is agr-2022-hl-b-q3-ii-g-metre. Original combined total10 preserved across the two tasks."
+   }
+  },
+  "agr-2022-hl-b-q3-ii-g-metre": {
+   "reason": "CARD-STANDARD section5: separately priced scansion6 and metre4 are separately practicable tasks. Preserve the existing identity for scansion, add one metre identity; every other original authored card stays unchanged. All readers are clipped to their own clause, allocation and answer; both keep the necessary first Greek line.",
+   "set": {
+    "questionFigureKey": "ancient-greek-2022-HL-q3Bii-g-first-line-20261202",
+    "questionFigureIncludesPrompt": false,
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "displayInline": false,
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "2022 HL Section B Q3(ii)(g) — metre",
+      "pages": [
+       5,
+       7
+      ],
+      "regions": [
+       {
+        "p": 5,
+        "r": [
+         0.33093916,
+         0.39672652,
+         0.49220901,
+         0.4204826
+        ]
+       },
+       {
+        "p": 7,
+        "r": [
+         0.17640537,
+         0.87470309,
+         0.31920972,
+         0.89548694
+        ]
+       }
+      ],
+      "sourceFileid": "LC007ALP000EV",
+      "attribution": "SEC Ancient Greek 2022 Higher Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "The original allocation and guidance for this question only."
+     }
+    ]
+   }
+  },
+  "agr-2023-hl-q4-viii": {
+   "reason": "Keep one complete printed any-two task with all three photographs; every reader contains only its own question or scheme. Restore the original5 + (5 + 5) allocation for each chosen option, without pricing indicative examples or creating combination cards.",
+   "set": {
+    "notes": "Any TWO photographs; each option has the printed5 + (5 + 5) allocation. Identification earns5; the developed response has two5-mark awards. Scheme examples are unpriced guidance. The existing identity, complete question and total30 remain.",
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "displayInline": false,
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "2023 HL Q4(viii) — any two photographs",
+      "pages": [
+       5,
+       8
+      ],
+      "regions": [
+       {
+        "p": 5,
+        "r": [
+         0.08736266,
+         0.58788599,
+         0.29736905,
+         0.64251781
+        ]
+       },
+       {
+        "p": 8,
+        "r": [
+         0.09072276,
+         0.67672209,
+         0.90050742,
+         0.80285036
+        ]
+       }
+      ],
+      "sourceFileid": "LC007ALP000EV",
+      "attribution": "SEC Ancient Greek 2023 Higher Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "The original allocation and guidance for this question only."
+     }
+    ],
+    "kind": "rubric",
+    "rows": null,
+    "tariffModel": null,
+    "rubric": {
+     "system": "language-points",
+     "count": 2,
+     "taskRequirements": [
+      "Look at Photographs A, B and C below and answer any two of the following questions:",
+      "(a) 5 + (5 + 5)",
+      "(b) 5 + (5 + 5)",
+      "(c) 5 + (5 + 5)"
+     ],
+     "groups": [
+      {
+       "id": "a",
+       "label": "Photograph A",
+       "rows": [],
+       "criteria": [
+        {
+         "id": "a-identification",
+         "label": "Type of building",
+         "maxMarks": 5,
+         "permittedMarks": [
+          0,
+          5
+         ],
+         "guidance": [
+          "Theatre"
+         ]
+        },
+        {
+         "id": "a-response",
+         "label": "Features and their functions",
+         "maxMarks": 10,
+         "permittedMarks": [
+          0,
+          5,
+          10
+         ],
+         "guidance": [
+          "Photo A Theatre: Theatron, Orchestra, Skene, Parodos, Exodos, Altar. Seating set into a hill, good acoustics."
+         ]
         }
-      }
-    }
-  },
-  "dcg": {
-    "dcg-2017-hl-c5a-7": {
-      "reason": "Original paper and scheme visually inspected. Replace the shared whole-question thumbnail with exact own-question regions, required drawing/context and an initially open readable transcript. Exclude neighbouring printed asks and marking rows. Original question/stem/identity/saved rows/tariff/total remain; own solution appears only after reveal. This card assesses the published LCD bracket component (1+2), not the whole42mark assembly.",
-      "set": {
-        "questionFigureKey": null,
-        "questionFigureIncludesPrompt": null,
-        "sourceMaterial": {
-          "kind": "source-question",
-          "label": "ORIGINAL QUESTION",
-          "title": "LCD Mount Bracket · question and drawing",
-          "pages": [
-            9
-          ],
-          "regions": [
-            {
-              "p": 9,
-              "r": [
-                0.06720205,
-                0.08907363,
-                0.95426906,
-                0.29572447
-              ]
-            },
-            {
-              "p": 9,
-              "r": [
-                0.05040153,
-                0.36603325,
-                0.95426906,
-                0.78741093
-              ]
-            },
-            {
-              "p": 9,
-              "r": [
-                0.05040153,
-                0.78741093,
-                0.66866036,
-                0.94180523
-              ]
-            },
-            {
-              "p": 9,
-              "r": [
-                0.67034041,
-                0.78741093,
-                0.9458688,
-                0.94774347
-              ]
-            }
-          ],
-          "sourceFileid": "LC562ALP015EV",
-          "displayInline": true,
-          "transcripts": {
-            "9": "Details of a Desk Monitor Stand are shown in Fig. C-5. The parts list is given below together with a partially exploded 3D graphic of the stand and its constituent parts.\n\n(a) Draw a full-size sectional elevation on A-A, showing the parts fully assembled, with the Parallel Arms horizontal and the LCD Mount Bracket vertical. (Unless otherwise stated, fillets are 6mm and chamfers 1×1mm. Some dimensions have been removed for clarity and any omitted dimensions may be estimated.) Note: All assembly fits are loose, push or friction fit as required. Springs, which are required for the device to operate, have been omitted for clarity."
-          },
-          "transcriptInitiallyOpen": true,
-          "attribution": "SEC Design and Communication Graphics 2017 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The original question and the shared drawing needed for this task."
+       ]
+      },
+      {
+       "id": "b",
+       "label": "Photograph B",
+       "rows": [],
+       "criteria": [
+        {
+         "id": "b-identification",
+         "label": "Red Figure or Black Figure",
+         "maxMarks": 5,
+         "permittedMarks": [
+          0,
+          5
+         ],
+         "guidance": [
+          "Red figure"
+         ]
         },
-        "additionalSourceMaterials": [
-          {
-            "kind": "marking-scheme",
-            "documentKind": "scheme",
-            "label": "ORIGINAL MARKING GUIDANCE",
-            "title": "LCD Mount Bracket · marking guidance",
-            "pages": [
-              13
-            ],
-            "regions": [
-              {
-                "p": 13,
-                "r": [
-                  0.17304527,
-                  0.65320665,
-                  0.92066803,
-                  0.72090261
-                ]
-              }
-            ],
-            "sourceFileid": "LC562ALP000EV",
-            "displayInline": false,
-            "attribution": "SEC Design and Communication Graphics 2017 Higher Level marking scheme — © State Examinations Commission.",
-            "presentationNote": "The original marking guidance for the assessed part."
-          },
-          {
-            "kind": "source-scheme",
-            "documentKind": "scheme",
-            "label": "OFFICIAL SOLUTION",
-            "title": "LCD Mount Bracket · official drawing",
-            "pages": [
-              22
-            ],
-            "regions": [
-              {
-                "p": 22,
-                "r": [
-                  0.09576292,
-                  0.06769596,
-                  0.62497903,
-                  0.22565321
-                ],
-                "rotate": 90
-              }
-            ],
-            "sourceFileid": "LC562ALP000EV",
-            "displayInline": true,
-            "attribution": "SEC Design and Communication Graphics 2017 Higher Level marking scheme — © State Examinations Commission.",
-            "presentationNote": "The LCD Mount Bracket in the original sectional elevation. Assess its hinged portion (1 mark) and vertical face plate (2 marks)."
-          }
+        {
+         "id": "b-response",
+         "label": "Evaluation of the scene",
+         "maxMarks": 10,
+         "permittedMarks": [
+          0,
+          5,
+          10
+         ],
+         "guidance": [
+          "Photo B Red figure vase comment may include: composition, poses, framing, proportion, details of figures and the action portrayed."
+         ]
+        }
+       ]
+      },
+      {
+       "id": "c",
+       "label": "Photograph C",
+       "rows": [],
+       "criteria": [
+        {
+         "id": "c-identification",
+         "label": "Period",
+         "maxMarks": 5,
+         "permittedMarks": [
+          0,
+          5
+         ],
+         "guidance": [
+          "the beginning of the Classical period"
+         ]
+        },
+        {
+         "id": "c-response",
+         "label": "Opinion and explanation",
+         "maxMarks": 10,
+         "permittedMarks": [
+          0,
+          5,
+          10
+         ],
+         "guidance": [
+          "Photo C The Artemision Bronze of Zeus/Poseidon from the beginning of the Classical period. Free standing, pose, emphasis on the human form, male nude, musculature, idealised but naturalistic"
+         ]
+        }
+       ]
+      }
+     ],
+     "markingGuideNote": "Each chosen photograph is marked 5 + (5 + 5). Assess the identification and the developed response against the original guidance. The examples are guidance, not a checklist of separately priced answers."
+    }
+   }
+  }
+ },
+ "dcg": {
+  "dcg-2017-hl-c5a-7": {
+   "reason": "Original paper and scheme visually inspected. Replace the shared whole-question thumbnail with exact own-question regions, required drawing/context and an initially open readable transcript. Exclude neighbouring printed asks and marking rows. Original question/stem/identity/saved rows/tariff/total remain; own solution appears only after reveal. This card assesses the published LCD bracket component (1+2), not the whole42mark assembly.",
+   "set": {
+    "questionFigureKey": null,
+    "questionFigureIncludesPrompt": null,
+    "sourceMaterial": {
+     "kind": "source-question",
+     "label": "ORIGINAL QUESTION",
+     "title": "LCD Mount Bracket · question and drawing",
+     "pages": [
+      9
+     ],
+     "regions": [
+      {
+       "p": 9,
+       "r": [
+        0.06720205,
+        0.08907363,
+        0.95426906,
+        0.29572447
+       ]
+      },
+      {
+       "p": 9,
+       "r": [
+        0.05040153,
+        0.36603325,
+        0.95426906,
+        0.78741093
+       ]
+      },
+      {
+       "p": 9,
+       "r": [
+        0.05040153,
+        0.78741093,
+        0.66866036,
+        0.94180523
+       ]
+      },
+      {
+       "p": 9,
+       "r": [
+        0.67034041,
+        0.78741093,
+        0.9458688,
+        0.94774347
+       ]
+      }
+     ],
+     "sourceFileid": "LC562ALP015EV",
+     "displayInline": true,
+     "transcripts": {
+      "9": "Details of a Desk Monitor Stand are shown in Fig. C-5. The parts list is given below together with a partially exploded 3D graphic of the stand and its constituent parts.\n\n(a) Draw a full-size sectional elevation on A-A, showing the parts fully assembled, with the Parallel Arms horizontal and the LCD Mount Bracket vertical. (Unless otherwise stated, fillets are 6mm and chamfers 1×1mm. Some dimensions have been removed for clarity and any omitted dimensions may be estimated.) Note: All assembly fits are loose, push or friction fit as required. Springs, which are required for the device to operate, have been omitted for clarity."
+     },
+     "transcriptInitiallyOpen": true,
+     "attribution": "SEC Design and Communication Graphics 2017 Higher Level examination paper — © State Examinations Commission.",
+     "presentationNote": "The original question and the shared drawing needed for this task."
+    },
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "LCD Mount Bracket · marking guidance",
+      "pages": [
+       13
+      ],
+      "regions": [
+       {
+        "p": 13,
+        "r": [
+         0.17304527,
+         0.65320665,
+         0.92066803,
+         0.72090261
+        ]
+       }
+      ],
+      "sourceFileid": "LC562ALP000EV",
+      "displayInline": false,
+      "attribution": "SEC Design and Communication Graphics 2017 Higher Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "The original marking guidance for the assessed part."
+     },
+     {
+      "kind": "source-scheme",
+      "documentKind": "scheme",
+      "label": "OFFICIAL SOLUTION",
+      "title": "LCD Mount Bracket · official drawing",
+      "pages": [
+       22
+      ],
+      "regions": [
+       {
+        "p": 22,
+        "r": [
+         0.09576292,
+         0.06769596,
+         0.62497903,
+         0.22565321
         ],
-        "practiceFocus": "LCD Mount Bracket only — 3 marks. Use the printed assembly and dimensions as context."
-      }
-    },
-    "dcg-2018-ol-a4a": {
-      "reason": "Original paper and scheme visually inspected. Replace the shared whole-question thumbnail with exact own-question regions, required drawing/context and an initially open readable transcript. Exclude neighbouring printed asks and marking rows. Original question/stem/identity/saved rows/tariff/total remain; own solution appears only after reveal. ",
-      "set": {
-        "questionFigureKey": null,
-        "questionFigureIncludesPrompt": null,
-        "sourceMaterial": {
-          "kind": "source-question",
-          "label": "ORIGINAL QUESTION",
-          "title": "Part (a) · end view · question and drawing",
-          "pages": [
-            2
-          ],
-          "regions": [
-            {
-              "p": 2,
-              "r": [
-                0.51217464,
-                0.52019002,
-                0.9697733,
-                0.58907363
-              ]
-            },
-            {
-              "p": 2,
-              "r": [
-                0.5138539,
-                0.6175772,
-                0.97481108,
-                0.92755344
-              ]
-            }
-          ],
-          "sourceFileid": "LC562GLP014EV",
-          "displayInline": true,
-          "transcripts": {
-            "2": "The image below shows a concertina. The instrument is hexagonal in cross-section. The plan, elevation and the partially completed end view of the instrument are also shown.\n\n(a) Complete the end view."
-          },
-          "transcriptInitiallyOpen": true,
-          "attribution": "SEC Design and Communication Graphics 2018 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The original question and the shared drawing needed for this task."
-        },
-        "additionalSourceMaterials": [
-          {
-            "kind": "marking-scheme",
-            "documentKind": "scheme",
-            "label": "ORIGINAL MARKING GUIDANCE",
-            "title": "Part (a) · end view · marking guidance",
-            "pages": [
-              5
-            ],
-            "regions": [
-              {
-                "p": 5,
-                "r": [
-                  0.11760358,
-                  0.52019002,
-                  0.92066803,
-                  0.65320665
-                ]
-              }
-            ],
-            "sourceFileid": "LC562GLP000EV",
-            "displayInline": false,
-            "attribution": "SEC Design and Communication Graphics 2018 Ordinary Level marking scheme — © State Examinations Commission.",
-            "presentationNote": "The original marking guidance for the assessed part."
-          },
-          {
-            "kind": "source-scheme",
-            "documentKind": "scheme",
-            "label": "OFFICIAL SOLUTION",
-            "title": "Part (a) · end view · official drawing",
-            "pages": [
-              14
-            ],
-            "regions": [
-              {
-                "p": 14,
-                "r": [
-                  0.61321867,
-                  0.03325416,
-                  0.92066803,
-                  0.17220903
-                ],
-                "rotate": 90
-              }
-            ],
-            "sourceFileid": "LC562GLP000EV",
-            "displayInline": true,
-            "attribution": "SEC Design and Communication Graphics 2018 Ordinary Level marking scheme — © State Examinations Commission.",
-            "presentationNote": "The completed end view from the original solution; the given plan and elevation remain with the question."
-          }
-        ]
-      }
-    },
-    "dcg-2024-hl-c2d": {
-      "reason": "Original paper and scheme visually inspected. Replace the shared whole-question thumbnail with exact own-question regions, required drawing/context and an initially open readable transcript. Exclude neighbouring printed asks and marking rows. Original question/stem/identity/saved rows/tariff/total remain; own solution appears only after reveal. ",
-      "set": {
-        "questionFigureKey": null,
-        "questionFigureIncludesPrompt": null,
-        "sourceMaterial": {
-          "kind": "source-question",
-          "label": "ORIGINAL QUESTION",
-          "title": "Part (d) · curvature through D and B · question and drawing",
-          "pages": [
-            6
-          ],
-          "regions": [
-            {
-              "p": 6,
-              "r": [
-                0.08064246,
-                0.08313539,
-                0.59473811,
-                0.21140143
-              ]
-            },
-            {
-              "p": 6,
-              "r": [
-                0.62161893,
-                0.08313539,
-                0.93746855,
-                0.30285036
-              ]
-            },
-            {
-              "p": 6,
-              "r": [
-                0.12768389,
-                0.35391924,
-                0.91562788,
-                0.39311164
-              ]
-            },
-            {
-              "p": 6,
-              "r": [
-                0.08232251,
-                0.39786223,
-                0.92570819,
-                0.82541568
-              ]
-            }
-          ],
-          "sourceFileid": "LC562ALP039EV",
-          "displayInline": true,
-          "transcripts": {
-            "6": "The image on the right shows a golf practice net. The shape of the net is based on a hyperbolic paraboloid. The projections of a similar practice net are shown in Fig. C-2 below. The surface of the net is formed by extending the hyperbolic paraboloid surface ABCD.\n\n(d) Show the curvature of the surface when intersected by a horizontal cutting plane passing through points D and B."
-          },
-          "transcriptInitiallyOpen": true,
-          "attribution": "SEC Design and Communication Graphics 2024 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The original question and the shared drawing needed for this task."
-        },
-        "additionalSourceMaterials": [
-          {
-            "kind": "marking-scheme",
-            "documentKind": "scheme",
-            "label": "ORIGINAL MARKING GUIDANCE",
-            "title": "Part (d) · curvature through D and B · marking guidance",
-            "pages": [
-              10
-            ],
-            "regions": [
-              {
-                "p": 10,
-                "r": [
-                  0.11760358,
-                  0.53562945,
-                  0.91898798,
-                  0.66152019
-                ]
-              }
-            ],
-            "sourceFileid": "LC562ALP000EV",
-            "displayInline": false,
-            "attribution": "SEC Design and Communication Graphics 2024 Higher Level marking scheme — © State Examinations Commission.",
-            "presentationNote": "The original marking guidance for the assessed part."
-          },
-          {
-            "kind": "source-scheme",
-            "documentKind": "scheme",
-            "label": "OFFICIAL SOLUTION",
-            "title": "Part (d) · curvature through D and B · official drawing",
-            "pages": [
-              21
-            ],
-            "regions": [
-              {
-                "p": 21,
-                "r": [
-                  0.09263658,
-                  0.06720205,
-                  0.95961995,
-                  0.9492289
-                ]
-              }
-            ],
-            "sourceFileid": "LC562ALP000EV",
-            "displayInline": true,
-            "attribution": "SEC Design and Communication Graphics 2024 Higher Level marking scheme — © State Examinations Commission.",
-            "presentationNote": "The original curvature construction through D and B, with the shared projections needed to establish it. Assess part (d), worth 12 marks."
-          }
-        ]
-      }
-    }
+        "rotate": 90
+       }
+      ],
+      "sourceFileid": "LC562ALP000EV",
+      "displayInline": true,
+      "attribution": "SEC Design and Communication Graphics 2017 Higher Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "The LCD Mount Bracket in the original sectional elevation. Assess its hinged portion (1 mark) and vertical face plate (2 marks)."
+     }
+    ],
+    "practiceFocus": "LCD Mount Bracket only — 3 marks. Use the printed assembly and dimensions as context."
+   }
   },
+  "dcg-2018-ol-a4a": {
+   "reason": "Original paper and scheme visually inspected. Replace the shared whole-question thumbnail with exact own-question regions, required drawing/context and an initially open readable transcript. Exclude neighbouring printed asks and marking rows. Original question/stem/identity/saved rows/tariff/total remain; own solution appears only after reveal. ",
+   "set": {
+    "questionFigureKey": null,
+    "questionFigureIncludesPrompt": null,
+    "sourceMaterial": {
+     "kind": "source-question",
+     "label": "ORIGINAL QUESTION",
+     "title": "Part (a) · end view · question and drawing",
+     "pages": [
+      2
+     ],
+     "regions": [
+      {
+       "p": 2,
+       "r": [
+        0.51217464,
+        0.52019002,
+        0.9697733,
+        0.58907363
+       ]
+      },
+      {
+       "p": 2,
+       "r": [
+        0.5138539,
+        0.6175772,
+        0.97481108,
+        0.92755344
+       ]
+      }
+     ],
+     "sourceFileid": "LC562GLP014EV",
+     "displayInline": true,
+     "transcripts": {
+      "2": "The image below shows a concertina. The instrument is hexagonal in cross-section. The plan, elevation and the partially completed end view of the instrument are also shown.\n\n(a) Complete the end view."
+     },
+     "transcriptInitiallyOpen": true,
+     "attribution": "SEC Design and Communication Graphics 2018 Ordinary Level examination paper — © State Examinations Commission.",
+     "presentationNote": "The original question and the shared drawing needed for this task."
+    },
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "Part (a) · end view · marking guidance",
+      "pages": [
+       5
+      ],
+      "regions": [
+       {
+        "p": 5,
+        "r": [
+         0.11760358,
+         0.52019002,
+         0.92066803,
+         0.65320665
+        ]
+       }
+      ],
+      "sourceFileid": "LC562GLP000EV",
+      "displayInline": false,
+      "attribution": "SEC Design and Communication Graphics 2018 Ordinary Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "The original marking guidance for the assessed part."
+     },
+     {
+      "kind": "source-scheme",
+      "documentKind": "scheme",
+      "label": "OFFICIAL SOLUTION",
+      "title": "Part (a) · end view · official drawing",
+      "pages": [
+       14
+      ],
+      "regions": [
+       {
+        "p": 14,
+        "r": [
+         0.61321867,
+         0.03325416,
+         0.92066803,
+         0.17220903
+        ],
+        "rotate": 90
+       }
+      ],
+      "sourceFileid": "LC562GLP000EV",
+      "displayInline": true,
+      "attribution": "SEC Design and Communication Graphics 2018 Ordinary Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "The completed end view from the original solution; the given plan and elevation remain with the question."
+     }
+    ]
+   }
+  },
+  "dcg-2024-hl-c2d": {
+   "reason": "Original paper and scheme visually inspected. Replace the shared whole-question thumbnail with exact own-question regions, required drawing/context and an initially open readable transcript. Exclude neighbouring printed asks and marking rows. Original question/stem/identity/saved rows/tariff/total remain; own solution appears only after reveal. ",
+   "set": {
+    "questionFigureKey": null,
+    "questionFigureIncludesPrompt": null,
+    "sourceMaterial": {
+     "kind": "source-question",
+     "label": "ORIGINAL QUESTION",
+     "title": "Part (d) · curvature through D and B · question and drawing",
+     "pages": [
+      6
+     ],
+     "regions": [
+      {
+       "p": 6,
+       "r": [
+        0.08064246,
+        0.08313539,
+        0.59473811,
+        0.21140143
+       ]
+      },
+      {
+       "p": 6,
+       "r": [
+        0.62161893,
+        0.08313539,
+        0.93746855,
+        0.30285036
+       ]
+      },
+      {
+       "p": 6,
+       "r": [
+        0.12768389,
+        0.35391924,
+        0.91562788,
+        0.39311164
+       ]
+      },
+      {
+       "p": 6,
+       "r": [
+        0.08232251,
+        0.39786223,
+        0.92570819,
+        0.82541568
+       ]
+      }
+     ],
+     "sourceFileid": "LC562ALP039EV",
+     "displayInline": true,
+     "transcripts": {
+      "6": "The image on the right shows a golf practice net. The shape of the net is based on a hyperbolic paraboloid. The projections of a similar practice net are shown in Fig. C-2 below. The surface of the net is formed by extending the hyperbolic paraboloid surface ABCD.\n\n(d) Show the curvature of the surface when intersected by a horizontal cutting plane passing through points D and B."
+     },
+     "transcriptInitiallyOpen": true,
+     "attribution": "SEC Design and Communication Graphics 2024 Higher Level examination paper — © State Examinations Commission.",
+     "presentationNote": "The original question and the shared drawing needed for this task."
+    },
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "Part (d) · curvature through D and B · marking guidance",
+      "pages": [
+       10
+      ],
+      "regions": [
+       {
+        "p": 10,
+        "r": [
+         0.11760358,
+         0.53562945,
+         0.91898798,
+         0.66152019
+        ]
+       }
+      ],
+      "sourceFileid": "LC562ALP000EV",
+      "displayInline": false,
+      "attribution": "SEC Design and Communication Graphics 2024 Higher Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "The original marking guidance for the assessed part."
+     },
+     {
+      "kind": "source-scheme",
+      "documentKind": "scheme",
+      "label": "OFFICIAL SOLUTION",
+      "title": "Part (d) · curvature through D and B · official drawing",
+      "pages": [
+       21
+      ],
+      "regions": [
+       {
+        "p": 21,
+        "r": [
+         0.09263658,
+         0.06720205,
+         0.95961995,
+         0.9492289
+        ]
+       }
+      ],
+      "sourceFileid": "LC562ALP000EV",
+      "displayInline": true,
+      "attribution": "SEC Design and Communication Graphics 2024 Higher Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "The original curvature construction through D and B, with the shared projections needed to establish it. Assess part (d), worth 12 marks."
+     }
+    ]
+   }
+  }
+ },
  "lcvp": {
   "lcvp-2020-cl-b1": {
    "reason": "Original paper and scheme visually inspected. Keep only the own task, required shared context and original guidance. Restore readable original paragraphs and remove authoring-only prose; preserve every published allocation and card identity.",

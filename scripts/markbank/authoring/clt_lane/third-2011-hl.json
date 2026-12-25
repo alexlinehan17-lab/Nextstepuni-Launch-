@@ -1,0 +1,14 @@
+{
+  "reader": "independent-third-reader-2011",
+  "checked": 3,
+  "filing": {
+    "clas-2011-hl-t8ia": "art-and-material-culture",
+    "clas-2011-hl-t10iva": "mythology",
+    "clas-2011-hl-t10ivb": "art-and-material-culture"
+  },
+  "reasons": {
+    "clas-2011-hl-t8ia": "Identifies the lekythos as a vessel type and explains its practical use for holding oil.",
+    "clas-2011-hl-t10iva": "Describes the mythic reception of Io by Isis represented in the painting.",
+    "clas-2011-hl-t10ivb": "Explains impressionistic painting style, focusing on artistic execution rather than the depicted narrative."
+  }
+}

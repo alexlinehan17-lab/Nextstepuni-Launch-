@@ -1,0 +1,7317 @@
+{
+ "preparedParts": 1800,
+ "liveClaims": false,
+ "counts": {
+  "r1": 599,
+  "r2": 1124,
+  "r3": 77
+ },
+ "sittings": {
+  "2010-hl": {
+   "r1": 18,
+   "r2": 27,
+   "r3": 4
+  },
+  "2010-ol": {
+   "r2": 37,
+   "r1": 28,
+   "r3": 4
+  },
+  "2011-hl": {
+   "r2": 38,
+   "r1": 9,
+   "r3": 3
+  },
+  "2011-ol": {
+   "r2": 58,
+   "r1": 25,
+   "r3": 8
+  },
+  "2012-hl": {
+   "r2": 48,
+   "r1": 31,
+   "r3": 3
+  },
+  "2012-ol": {
+   "r2": 56,
+   "r1": 26,
+   "r3": 9
+  },
+  "2013-hl": {
+   "r2": 51,
+   "r1": 32,
+   "r3": 3
+  },
+  "2013-ol": {
+   "r2": 53,
+   "r1": 37
+  },
+  "2014-hl": {
+   "r2": 69,
+   "r1": 18,
+   "r3": 3
+  },
+  "2014-ol": {
+   "r2": 64,
+   "r1": 30,
+   "r3": 1
+  },
+  "2015-hl": {
+   "r2": 52,
+   "r1": 28
+  },
+  "2015-ol": {
+   "r2": 53,
+   "r1": 47,
+   "r3": 4
+  },
+  "2016-hl": {
+   "r2": 61,
+   "r1": 21,
+   "r3": 1
+  },
+  "2016-ol": {
+   "r3": 9,
+   "r2": 47,
+   "r1": 38
+  },
+  "2017-hl": {
+   "r2": 65,
+   "r1": 21,
+   "r3": 3
+  },
+  "2017-ol": {
+   "r2": 63,
+   "r1": 35,
+   "r3": 2
+  },
+  "2018-hl": {
+   "r2": 51,
+   "r1": 22,
+   "r3": 5
+  },
+  "2018-ol": {
+   "r2": 55,
+   "r1": 42,
+   "r3": 4
+  },
+  "2019-hl": {
+   "r2": 62,
+   "r1": 21,
+   "r3": 2
+  },
+  "2019-ol": {
+   "r2": 52,
+   "r1": 38,
+   "r3": 5
+  },
+  "2020-hl": {
+   "r2": 51,
+   "r1": 32,
+   "r3": 4
+  }
+ },
+ "newerParts": 11,
+ "cards": {
+  "clas-2010-hl-t2ia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2010-hl-t2ib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2010-hl-t2ii": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2010-hl-t2iiia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2010-hl-t2iiib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2010-hl-t2iva": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2010-hl-t2ivb": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2010-hl-t2ivc": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2010-hl-t3i": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-hl-t3iia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2010-hl-t3iib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2010-hl-t3iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-hl-t3iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-hl-t3iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-hl-t3ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-hl-t4ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-hl-t4ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-hl-t4ii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-hl-t4iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-hl-t4iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-hl-t4iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-hl-t4ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-hl-t5i": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2010-hl-t5iia": {
+   "heading": "greek-drama",
+   "reading": "r2"
+  },
+  "clas-2010-hl-t5iib": {
+   "heading": "greek-drama",
+   "reading": "r2"
+  },
+  "clas-2010-hl-t5iiia": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2010-hl-t5iiib": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2010-hl-t5iv": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2010-hl-t6i": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2010-hl-t6ii": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2010-hl-t6iii": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2010-hl-t6iv": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2010-hl-t7ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-hl-t7ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-hl-t7iia": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2010-hl-t7iib": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2010-hl-t7iiia": {
+   "heading": "philosophy",
+   "reading": "r1"
+  },
+  "clas-2010-hl-t7iiib": {
+   "heading": "philosophy",
+   "reading": "r1"
+  },
+  "clas-2010-hl-t7iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-hl-t7ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-hl-t8ia": {
+   "heading": "art-and-material-culture",
+   "reading": "r3"
+  },
+  "clas-2010-hl-t8ib": {
+   "heading": "art-and-material-culture",
+   "reading": "r3"
+  },
+  "clas-2010-hl-t8ic": {
+   "heading": "art-and-material-culture",
+   "reading": "r3"
+  },
+  "clas-2010-hl-t8id": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2010-hl-t8iia": {
+   "heading": "temples",
+   "reading": "r3"
+  },
+  "clas-2010-hl-t8iib": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2010-hl-t8iic": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2010-hl-t8iiid": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2010-hl-t8ivb": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2010-ol-t1ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-ol-t1ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-ol-t1iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-ol-t1iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-ol-t1iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-ol-t1iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-ol-t1iv": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-ol-t2ia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2010-ol-t2ib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2010-ol-t2ic": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2010-ol-t2iia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2010-ol-t2iib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2010-ol-t2iiia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2010-ol-t2iiib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2010-ol-t2iiic": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2010-ol-t2iv": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2010-ol-t3i": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-ol-t3iia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2010-ol-t3iib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2010-ol-t3iiia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2010-ol-t3iiib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2010-ol-t3iv": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-ol-t4ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-ol-t4ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-ol-t4iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-ol-t4iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-ol-t4iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-ol-t4iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-ol-t4iv": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-ol-t5ia": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2010-ol-t5ib": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2010-ol-t5ii": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2010-ol-t5iii": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2010-ol-t5iva": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2010-ol-t5ivb": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2010-ol-t6ia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2010-ol-t6ib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2010-ol-t6ic": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2010-ol-t6iia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2010-ol-t6iib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2010-ol-t6iiia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2010-ol-t6iiib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2010-ol-t6iva": {
+   "heading": "world-of-heroes",
+   "reading": "r3"
+  },
+  "clas-2010-ol-t6ivb": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2010-ol-t6ivc": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2010-ol-t7ia": {
+   "heading": "philosophy",
+   "reading": "r1"
+  },
+  "clas-2010-ol-t7ib": {
+   "heading": "philosophy",
+   "reading": "r1"
+  },
+  "clas-2010-ol-t7iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-ol-t7iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-ol-t7iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-ol-t7iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-ol-t7iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-ol-t7ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-ol-t7ivc": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-ol-t7ivd": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-ol-t8iia": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2010-ol-t8iib": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2010-ol-t8iic": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2010-ol-t8iiib": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2010-ol-t8iva": {
+   "heading": "temples",
+   "reading": "r3"
+  },
+  "clas-2010-ol-t8ivb": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2010-ol-t8ivc": {
+   "heading": "mythology",
+   "reading": "r3"
+  },
+  "clas-2010-ol-t8ivd": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2010-ol-t9iia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2010-ol-t10ia": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2010-ol-t10iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-ol-t10iid": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2010-ol-t10ivc": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2010-ol-t10ivd": {
+   "heading": "art-and-material-culture",
+   "reading": "r3"
+  },
+  "clas-2011-hl-t3ii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-hl-t4ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-hl-t4ii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-hl-t4iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-hl-t4iv": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-hl-t5ia": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2011-hl-t5ii": {
+   "heading": "greek-drama",
+   "reading": "r2"
+  },
+  "clas-2011-hl-t5iv": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2011-hl-t6iib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2011-hl-t6iii": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2011-hl-t6iv": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2011-hl-t7ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-hl-t7ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-hl-t7ii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-hl-t7iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-hl-t7iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-hl-t7iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-hl-t7ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-hl-t8ia": {
+   "heading": "art-and-material-culture",
+   "reading": "r3"
+  },
+  "clas-2011-hl-t8ib": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2011-hl-t8ic": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2011-hl-t8id": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2011-hl-t8iia": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2011-hl-t8iib": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2011-hl-t8iic": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2011-hl-t8iid": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2011-hl-t8iiia": {
+   "heading": "funerary-practices",
+   "reading": "r1"
+  },
+  "clas-2011-hl-t8iiib": {
+   "heading": "funerary-practices",
+   "reading": "r1"
+  },
+  "clas-2011-hl-t8iiic": {
+   "heading": "funerary-practices",
+   "reading": "r1"
+  },
+  "clas-2011-hl-t8iiid": {
+   "heading": "funerary-practices",
+   "reading": "r1"
+  },
+  "clas-2011-hl-t8iva": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2011-hl-t8ivb": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2011-hl-t8ivc": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2011-hl-t8ivd": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2011-hl-t8ive": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2011-hl-t9ii": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2011-hl-t10ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-hl-t10ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-hl-t10ic": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2011-hl-t10iia": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2011-hl-t10iib": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2011-hl-t10iic": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2011-hl-t10iid": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2011-hl-t10iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-hl-t10iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-hl-t10iiic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-hl-t10iiid": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-hl-t10iva": {
+   "heading": "mythology",
+   "reading": "r3"
+  },
+  "clas-2011-hl-t10ivb": {
+   "heading": "art-and-material-culture",
+   "reading": "r3"
+  },
+  "clas-2011-hl-t10ivc": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t1ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t1ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t1ic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t1ii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t1iii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t1iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t1ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t2ia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2011-ol-t2ib": {
+   "heading": "funerary-practices",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t2iia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2011-ol-t2iib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2011-ol-t2iii": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2011-ol-t2iv": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2011-ol-t3ia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2011-ol-t3ib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2011-ol-t3iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t3iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t3iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t3iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t3iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t3ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t4i": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t4iia": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t4iib": {
+   "heading": "power-and-identity",
+   "reading": "r3"
+  },
+  "clas-2011-ol-t4iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t4iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t4iv": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t5ia": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2011-ol-t5ib": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2011-ol-t5ii": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2011-ol-t5iiia": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2011-ol-t5iiib": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2011-ol-t5iva": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2011-ol-t5ivb": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2011-ol-t5ivc": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2011-ol-t6ia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2011-ol-t6ib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2011-ol-t6ic": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2011-ol-t6iia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2011-ol-t6iib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2011-ol-t6iic": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2011-ol-t6iiia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2011-ol-t6iiib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2011-ol-t6iiic": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2011-ol-t6iva": {
+   "heading": "world-of-heroes",
+   "reading": "r3"
+  },
+  "clas-2011-ol-t6ivb": {
+   "heading": "funerary-practices",
+   "reading": "r3"
+  },
+  "clas-2011-ol-t6ivc": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2011-ol-t7ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t7ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t7iia": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t7iib": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t7iiia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t7iiib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t7iva": {
+   "heading": "mythology",
+   "reading": "r3"
+  },
+  "clas-2011-ol-t7ivb": {
+   "heading": "mythology",
+   "reading": "r3"
+  },
+  "clas-2011-ol-t8ia": {
+   "heading": "temples",
+   "reading": "r3"
+  },
+  "clas-2011-ol-t8ib": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t8ic": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t8id": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t8iia": {
+   "heading": "temples",
+   "reading": "r3"
+  },
+  "clas-2011-ol-t8iib": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t8iic": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t8iiia": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t8iiib": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t8iiic": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t8iiid": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t8iiie": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t8iva": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t8ivb": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t8ivc": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t8ivd": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t9ia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t9ib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t9ic": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t9iia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t9iib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t9iiia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t9iiib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t9iv": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t10ia": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t10ib": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t10ic": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t10iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t10iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t10iic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t10iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t10iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t10iiic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t10iva": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2011-ol-t10ivb": {
+   "heading": "mythology",
+   "reading": "r3"
+  },
+  "clas-2011-ol-t10ivc": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t1ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t1ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t1ii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t1iii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t1iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t1ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t2ia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2012-hl-t2ib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2012-hl-t2iia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2012-hl-t2iib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2012-hl-t2iic": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2012-hl-t2iiia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2012-hl-t2iiib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2012-hl-t2iiic": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2012-hl-t2iv": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2012-hl-t3ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t3ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t3iia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2012-hl-t3iib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2012-hl-t3iic": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2012-hl-t3iii": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2012-hl-t3iv": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t4ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t4ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t4ic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t4iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t4iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t4iii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t4iv": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t5ia": {
+   "heading": "greek-drama",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t5ib": {
+   "heading": "greek-drama",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t5ii": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2012-hl-t5iii": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2012-hl-t5iv": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2012-hl-t6ia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2012-hl-t6ib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2012-hl-t6ic": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2012-hl-t6ii": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2012-hl-t6iii": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2012-hl-t6iv": {
+   "heading": "world-of-heroes",
+   "reading": "r3"
+  },
+  "clas-2012-hl-t7ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t7ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t7ic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t7iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t7iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t7iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t7iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t7iv": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t8ia": {
+   "heading": "funerary-practices",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t8ib": {
+   "heading": "funerary-practices",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t8ic": {
+   "heading": "art-and-material-culture",
+   "reading": "r3"
+  },
+  "clas-2012-hl-t8iia": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2012-hl-t8iib": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2012-hl-t8iic": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2012-hl-t8iiia": {
+   "heading": "mythology",
+   "reading": "r3"
+  },
+  "clas-2012-hl-t8iiib": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2012-hl-t8iiic": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2012-hl-t8iiid": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2012-hl-t8iva": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2012-hl-t8ivb": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2012-hl-t8ivc": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2012-hl-t8ivd": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2012-hl-t9ia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t9ib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t9ic": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t9ii": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t9iii": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t9iva": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t9ivb": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t9ivc": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t10ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t10ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t10ic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t10iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t10iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t10iic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t10iid": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t10iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t10iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t10iva": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t10ivb": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2012-hl-t10ivc": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t1ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t1ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t1iia": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t1iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t1iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t1iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t1iiic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t1iv": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t2ia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2012-ol-t2ib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2012-ol-t2ic": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2012-ol-t2iia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2012-ol-t2iib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2012-ol-t2iic": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2012-ol-t2iii": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2012-ol-t2iva": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2012-ol-t2ivb": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2012-ol-t3ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t3ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t3ic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t3iia": {
+   "heading": "philosophy",
+   "reading": "r3"
+  },
+  "clas-2012-ol-t3iib": {
+   "heading": "philosophy",
+   "reading": "r3"
+  },
+  "clas-2012-ol-t3iii": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2012-ol-t3iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t3ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t4ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t4ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t4iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t4iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t4iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t4iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t4iv": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t5ia": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2012-ol-t5ib": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2012-ol-t5iia": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2012-ol-t5iib": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2012-ol-t5iiia": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2012-ol-t5iiib": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2012-ol-t5iv": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2012-ol-t6ia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2012-ol-t6ib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2012-ol-t6ic": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2012-ol-t6iia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2012-ol-t6iib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2012-ol-t6iic": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2012-ol-t6iiia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2012-ol-t6iiib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2012-ol-t6iva": {
+   "heading": "world-of-heroes",
+   "reading": "r3"
+  },
+  "clas-2012-ol-t6ivb": {
+   "heading": "funerary-practices",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t6ivc": {
+   "heading": "world-of-heroes",
+   "reading": "r3"
+  },
+  "clas-2012-ol-t7ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t7ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t7iia": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t7iib": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t7iic": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t7iii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t7iv": {
+   "heading": "philosophy",
+   "reading": "r1"
+  },
+  "clas-2012-ol-t8ia": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t8ib": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t8ic": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t8iia": {
+   "heading": "temples",
+   "reading": "r3"
+  },
+  "clas-2012-ol-t8iib": {
+   "heading": "temples",
+   "reading": "r3"
+  },
+  "clas-2012-ol-t8iic": {
+   "heading": "temples",
+   "reading": "r3"
+  },
+  "clas-2012-ol-t8iiia": {
+   "heading": "mythology",
+   "reading": "r3"
+  },
+  "clas-2012-ol-t8iiib": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t8iiic": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t8iiid": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t8iva": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t8ivb": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t8ivc": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t9ia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t9ib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t9ic": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t9iia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t9iib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t9iiia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t9iiib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t9iva": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t9ivb": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t10ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t10ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t10ic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t10iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t10iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t10iic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t10iiia": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t10iiib": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t10iiic": {
+   "heading": "art-and-material-culture",
+   "reading": "r3"
+  },
+  "clas-2012-ol-t10iva": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t10ivb": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2012-ol-t10ivc": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t1ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t1ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t1ic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t1ii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t1iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t1iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t1iiic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t1iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t1ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t2ia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2013-hl-t2ib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2013-hl-t2ic": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2013-hl-t2iia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2013-hl-t2iib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2013-hl-t2iiia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2013-hl-t2iiib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2013-hl-t2iiic": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2013-hl-t2iva": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2013-hl-t2ivb": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2013-hl-t3ia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2013-hl-t3ib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2013-hl-t3ii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t3iiia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2013-hl-t3iiib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2013-hl-t3iva": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t3ivb": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t4ia": {
+   "heading": "power-and-identity",
+   "reading": "r3"
+  },
+  "clas-2013-hl-t4ib": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t4ii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t4iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t4iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t4iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t4ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t5i": {
+   "heading": "greek-drama",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t5ii": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2013-hl-t5iii": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2013-hl-t5iva": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2013-hl-t5ivb": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2013-hl-t5ivc": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2013-hl-t6i": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2013-hl-t6ii": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2013-hl-t6iii": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2013-hl-t6iv": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2013-hl-t7ia": {
+   "heading": "world-of-heroes",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t7ib": {
+   "heading": "world-of-heroes",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t7ii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t7iii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t7iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t7ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t7ivc": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t8ia": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t8ib": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t8ic": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t8id": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t8iia": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2013-hl-t8iib": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2013-hl-t8iic": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2013-hl-t8iiia": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t8iiib": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2013-hl-t8iiic": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2013-hl-t8iiid": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2013-hl-t8iva": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2013-hl-t8ivb": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t8ivc": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2013-hl-t8ivd": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2013-hl-t9ia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t9ib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t9iia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t9iib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t9iic": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t9iiia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t9iiib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t9iva": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t9ivb": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t10ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t10ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t10ic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t10id": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t10iia": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t10iib": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t10iic": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t10iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t10iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t10iva": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2013-hl-t10ivb": {
+   "heading": "art-and-material-culture",
+   "reading": "r3"
+  },
+  "clas-2013-hl-t10ivc": {
+   "heading": "art-and-material-culture",
+   "reading": "r3"
+  },
+  "clas-2013-ol-t1ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t1ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t1iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t1iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t1iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t1iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t1iv": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t2ia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2013-ol-t2ib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2013-ol-t2iia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2013-ol-t2iib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2013-ol-t2iic": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2013-ol-t2iiia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2013-ol-t2iiib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2013-ol-t2iv": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2013-ol-t3i": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t3iia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2013-ol-t3iib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2013-ol-t3iiia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2013-ol-t3iiib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2013-ol-t3iiic": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2013-ol-t3iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t3ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t4ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t4ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t4ii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t4iii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t4iv": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t5ia": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2013-ol-t5ib": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2013-ol-t5iia": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2013-ol-t5iib": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2013-ol-t5iic": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2013-ol-t5iiia": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2013-ol-t5iiib": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2013-ol-t5iva": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2013-ol-t5ivb": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2013-ol-t6ia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2013-ol-t6ib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2013-ol-t6iia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2013-ol-t6iib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2013-ol-t6iii": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2013-ol-t6iva": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2013-ol-t6ivb": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2013-ol-t7ia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2013-ol-t7ib": {
+   "heading": "funerary-practices",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t7iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t7iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t7iic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t7iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t7iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t7iiic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t7iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t7ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t7ivc": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t8ia": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t8ib": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t8ic": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t8iia": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t8iib": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t8iic": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t8iid": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t8iiia": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2013-ol-t8iiib": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2013-ol-t8iiic": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2013-ol-t8iiid": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2013-ol-t8iva": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t8ivb": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t8ivc": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t8ivd": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t9ia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t9ib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t9iia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t9iib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t9iic": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t9iiia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t9iiib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t9iv": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t10ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t10ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t10ic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t10iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t10iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t10iic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t10iiia": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t10iiib": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t10iiic": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2013-ol-t10iva": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2013-ol-t10ivb": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2013-ol-t10ivc": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2014-hl-t1ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t1ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t1iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t1iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t1iiia": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t1iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t1iiic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t1iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t1ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t2ia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2014-hl-t2ib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2014-hl-t2iia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2014-hl-t2iib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2014-hl-t2iic": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2014-hl-t2iiia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2014-hl-t2iiib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2014-hl-t2iv": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2014-hl-t3ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t3ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t3iia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2014-hl-t3iib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2014-hl-t3iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t3iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t3iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t3ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t4ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t4ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t4ii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t4iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t4iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t4iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t4ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t5i": {
+   "heading": "greek-drama",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t5iia": {
+   "heading": "greek-drama",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t5iib": {
+   "heading": "greek-drama",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t5iiia": {
+   "heading": "greek-drama",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t5iiib": {
+   "heading": "greek-drama",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t5iva": {
+   "heading": "greek-drama",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t5ivb": {
+   "heading": "greek-drama",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t6ia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2014-hl-t6ib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2014-hl-t6iia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2014-hl-t6iib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2014-hl-t6iii": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2014-hl-t6iva": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2014-hl-t6ivb": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2014-hl-t7ia": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t7ib": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t7ii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t7iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t7iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t7iva": {
+   "heading": "philosophy",
+   "reading": "r1"
+  },
+  "clas-2014-hl-t7ivb": {
+   "heading": "power-and-identity",
+   "reading": "r3"
+  },
+  "clas-2014-hl-t8ia": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t8ib": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t8ic": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t8id": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t8iia": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t8iib": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t8iic": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t8iid": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t8iiia": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t8iiib": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t8iiic": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t8iiid": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t8iva": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t8ivb": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t8ivc": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t9ia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t9ib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t9iia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t9iib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t9iiia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t9iiib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t9iva": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t9ivb": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t10ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t10ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t10ic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t10iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t10iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t10iic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t10iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t10iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t10iiic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t10iiid": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t10iva": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t10ivb": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2014-hl-t10ivc": {
+   "heading": "art-and-material-culture",
+   "reading": "r3"
+  },
+  "clas-2014-hl-t10ivd": {
+   "heading": "art-and-material-culture",
+   "reading": "r3"
+  },
+  "clas-2014-ol-t1ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t1ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t1ii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t1iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t1iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t1iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t1ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t2ia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2014-ol-t2ib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2014-ol-t2iia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2014-ol-t2iib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2014-ol-t2iii": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2014-ol-t2iva": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2014-ol-t2ivb": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2014-ol-t3ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t3ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t3iia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2014-ol-t3iib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2014-ol-t3iiia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t3iiib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t3iv": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t4ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t4ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t4iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t4iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t4iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t4iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t4iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t4ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t5ia": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2014-ol-t5ib": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2014-ol-t5iia": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2014-ol-t5iib": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2014-ol-t5iic": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2014-ol-t5iiia": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2014-ol-t5iiib": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2014-ol-t5iiic": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2014-ol-t5iva": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2014-ol-t5ivb": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2014-ol-t5ivc": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2014-ol-t6ia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2014-ol-t6ib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2014-ol-t6iia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2014-ol-t6iib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2014-ol-t6iic": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2014-ol-t6iiia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2014-ol-t6iiib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2014-ol-t6iva": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2014-ol-t6ivb": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2014-ol-t6ivc": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2014-ol-t7ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t7ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t7iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t7iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t7iiia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t7iiib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t7iva": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t7ivb": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t8ia": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t8ib": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t8ic": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t8id": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t8iia": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t8iib": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t8iic": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t8iid": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t8iiia": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t8iiib": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t8iiic": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t8iiid": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t8iva": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t8ivb": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t8ivc": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t9ia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t9ib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t9iia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t9iib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t9iiia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t9iiib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t9iiic": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t9iva": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t9ivb": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t10ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t10ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t10ic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t10id": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t10iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t10iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t10iic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t10iid": {
+   "heading": "art-and-material-culture",
+   "reading": "r3"
+  },
+  "clas-2014-ol-t10iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t10iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t10iiic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t10iva": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2014-ol-t10ivb": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t1ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t1ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t1iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t1iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t1iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t1iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t1iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t1ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t2i": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2015-hl-t2iia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2015-hl-t2iib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2015-hl-t2iic": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2015-hl-t2iiia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2015-hl-t2iiib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2015-hl-t2iiic": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2015-hl-t2iv": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2015-hl-t3ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t3ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t3ii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t3iiia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2015-hl-t3iiib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2015-hl-t3iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t3ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t3ivc": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t4ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t4ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t4ii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t4iii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t4iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t4ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t4ivc": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t5i": {
+   "heading": "greek-drama",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t5ii": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2015-hl-t5iii": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2015-hl-t5iv": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2015-hl-t6i": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2015-hl-t6ii": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2015-hl-t6iiia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2015-hl-t6iiib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2015-hl-t6iv": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2015-hl-t7ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t7ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t7ii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t7iii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t7iva": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t7ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t8ia": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2015-hl-t8ib": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2015-hl-t8ic": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2015-hl-t8id": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2015-hl-t8iia": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t8iib": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t8iic": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t8iiia": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2015-hl-t8iiib": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2015-hl-t8iiic": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2015-hl-t8iva": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2015-hl-t8ivb": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2015-hl-t8ivc": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2015-hl-t9ia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t9ib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t9ic": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t9iia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t9iib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t9iic": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t9iii": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t9iva": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t9ivb": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t10ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t10ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t10ic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t10iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t10iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t10iic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t10iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t10iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t10iiic": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t10iva": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t10ivb": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2015-hl-t10ivc": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t1ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t1ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t1iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t1iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t1iic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t1iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t1iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t1iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t1ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t2ia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t2ib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t2iia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t2iib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t2iic": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t2iiia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t2iiib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t2iva": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t2ivb": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t2ivc": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t3ia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t3ib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t3ii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t3iiia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t3iiib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t3iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t3ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t4ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t4ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t4ic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t4iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t4iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t4iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t4iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t4iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t4ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t5ia": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t5ib": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t5iia": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t5iib": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t5iic": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t5iiia": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t5iiib": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t5iva": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t5ivb": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t6ia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t6ib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t6ic": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t6iia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t6iib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t6iic": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t6iiia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t6iiib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t6iiic": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t6iva": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t6ivb": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t6ivc": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t7ia": {
+   "heading": "mythology",
+   "reading": "r3"
+  },
+  "clas-2015-ol-t7ib": {
+   "heading": "mythology",
+   "reading": "r3"
+  },
+  "clas-2015-ol-t7ic": {
+   "heading": "mythology",
+   "reading": "r3"
+  },
+  "clas-2015-ol-t7id": {
+   "heading": "mythology",
+   "reading": "r3"
+  },
+  "clas-2015-ol-t7iia": {
+   "heading": "philosophy",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t7iib": {
+   "heading": "philosophy",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t7iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t7iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t7iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t7ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t8ia": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t8ib": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t8ic": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t8iia": {
+   "heading": "funerary-practices",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t8iib": {
+   "heading": "funerary-practices",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t8iic": {
+   "heading": "funerary-practices",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t8iid": {
+   "heading": "funerary-practices",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t8iiia": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t8iiib": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t8iiic": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t8iiid": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2015-ol-t8iva": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t8ivb": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t8ivc": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t8ivd": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t8ive": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t9ia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t9ib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t9iia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t9iib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t9iii": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t9iva": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t9ivb": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t10ia": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t10ib": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t10ic": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t10id": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t10iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t10iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t10iic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t10iid": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t10iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t10iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t10iiic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t10iiid": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t10iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t10ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2015-ol-t10ivc": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t1ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t1ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t1iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t1iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t1iic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t1iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t1iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t1iv": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t2i": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2016-hl-t2iia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2016-hl-t2iib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2016-hl-t2iic": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2016-hl-t2iii": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2016-hl-t2iva": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2016-hl-t2ivb": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2016-hl-t3ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t3ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t3ii": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2016-hl-t3iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t3iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t3iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t3ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t4ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t4ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t4iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t4iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t4iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t4iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t4iv": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t5i": {
+   "heading": "greek-drama",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t5ii": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2016-hl-t5iii": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2016-hl-t5iv": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2016-hl-t6ia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2016-hl-t6ib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2016-hl-t6iia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2016-hl-t6iib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2016-hl-t6iiia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2016-hl-t6iiib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2016-hl-t6iv": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2016-hl-t7ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t7ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t7iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t7iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t7iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t7iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t7iv": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t8ia": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t8ib": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t8ic": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t8id": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t8iia": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t8iib": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t8iic": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t8iid": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t8iiia": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t8iiib": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t8iiic": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t8iva": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t8ivb": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t8ivc": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t9ia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t9ib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t9iia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t9iib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t9iiia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t9iiib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t9iiic": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t9iva": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t9ivb": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t9ivc": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t10ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t10ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t10ic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t10iia": {
+   "heading": "roman-spectacle",
+   "reading": "r1"
+  },
+  "clas-2016-hl-t10iib": {
+   "heading": "roman-spectacle",
+   "reading": "r1"
+  },
+  "clas-2016-hl-t10iic": {
+   "heading": "roman-spectacle",
+   "reading": "r1"
+  },
+  "clas-2016-hl-t10iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t10iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t10iiic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t10iva": {
+   "heading": "art-and-material-culture",
+   "reading": "r3"
+  },
+  "clas-2016-hl-t10ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-hl-t10ivc": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t1ia": {
+   "heading": "funerary-practices",
+   "reading": "r3"
+  },
+  "clas-2016-ol-t1ib": {
+   "heading": "power-and-identity",
+   "reading": "r3"
+  },
+  "clas-2016-ol-t1ii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t1iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t1iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t1iv": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t2ia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2016-ol-t2ib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2016-ol-t2ic": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2016-ol-t2iia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2016-ol-t2iib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2016-ol-t2iic": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2016-ol-t2iii": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2016-ol-t2iva": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2016-ol-t2ivb": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2016-ol-t3ia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2016-ol-t3ib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2016-ol-t3iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t3iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t3iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t3iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t3iiic": {
+   "heading": "funerary-practices",
+   "reading": "r3"
+  },
+  "clas-2016-ol-t3iva": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2016-ol-t3ivb": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2016-ol-t4ia": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t4ib": {
+   "heading": "power-and-identity",
+   "reading": "r3"
+  },
+  "clas-2016-ol-t4iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t4iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t4iii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t4iv": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t5ia": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2016-ol-t5ib": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2016-ol-t5iia": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2016-ol-t5iib": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2016-ol-t5iiia": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2016-ol-t5iiib": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2016-ol-t5iva": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2016-ol-t5ivb": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2016-ol-t6ia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2016-ol-t6ib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2016-ol-t6ic": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2016-ol-t6iia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2016-ol-t6iib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2016-ol-t6iic": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2016-ol-t6iiia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2016-ol-t6iiib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2016-ol-t6iva": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2016-ol-t6ivb": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2016-ol-t7ia": {
+   "heading": "world-of-heroes",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t7ib": {
+   "heading": "funerary-practices",
+   "reading": "r3"
+  },
+  "clas-2016-ol-t7ic": {
+   "heading": "world-of-heroes",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t7iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t7iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t7iic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t7iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t7iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t7iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t7ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t7ivc": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t8ia": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2016-ol-t8ib": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2016-ol-t8ic": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2016-ol-t8iia": {
+   "heading": "temples",
+   "reading": "r3"
+  },
+  "clas-2016-ol-t8iib": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t8iic": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t8iid": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t8iiia": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2016-ol-t8iiib": {
+   "heading": "temples",
+   "reading": "r3"
+  },
+  "clas-2016-ol-t8iiic": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2016-ol-t8iiid": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2016-ol-t8iiie": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2016-ol-t8iva": {
+   "heading": "temples",
+   "reading": "r3"
+  },
+  "clas-2016-ol-t8ivb": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t8ivc": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t8ivd": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t9ia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t9ib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t9iia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t9iib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t9iiia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t9iiib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t9iva": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t9ivb": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t10ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t10ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t10ic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t10iia": {
+   "heading": "funerary-practices",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t10iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t10iic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t10iiia": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t10iiib": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t10iva": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2016-ol-t10ivb": {
+   "heading": "mythology",
+   "reading": "r3"
+  },
+  "clas-2016-ol-t10ivc": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t1i": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t1iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t1iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t1iic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t1iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t1iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t1iiic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t1iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t1ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t2ia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2017-hl-t2ib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2017-hl-t2iia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2017-hl-t2iib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2017-hl-t2iic": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2017-hl-t2iiia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2017-hl-t2iiib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2017-hl-t2iv": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2017-hl-t3ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t3ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t3iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t3iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t3iic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t3iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t3iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t3iiic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t3iva": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t3ivb": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t4ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t4ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t4iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t4iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t4iic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t4iii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t4iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t4ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t5ia": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2017-hl-t5ib": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2017-hl-t5iia": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2017-hl-t5iib": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2017-hl-t5iii": {
+   "heading": "greek-drama",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t5iva": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2017-hl-t5ivb": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2017-hl-t6i": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2017-hl-t6ii": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2017-hl-t6iiia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2017-hl-t6iiib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2017-hl-t6iv": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2017-hl-t7ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t7ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t7iia": {
+   "heading": "philosophy",
+   "reading": "r1"
+  },
+  "clas-2017-hl-t7iib": {
+   "heading": "philosophy",
+   "reading": "r1"
+  },
+  "clas-2017-hl-t7iii": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t7iv": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t8ia": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t8ib": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t8ic": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t8id": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t8iia": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t8iib": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t8iic": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t8iid": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t8iiia": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t8iiib": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t8iiic": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t8iiid": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t8iva": {
+   "heading": "temples",
+   "reading": "r3"
+  },
+  "clas-2017-hl-t8ivb": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t8ivc": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t8ivd": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t9ia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t9ib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t9ic": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t9iia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t9iib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t9iiia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t9iiib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t9iv": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t10ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t10ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t10ic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t10iia": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t10iib": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t10iic": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t10iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t10iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t10iva": {
+   "heading": "art-and-material-culture",
+   "reading": "r3"
+  },
+  "clas-2017-hl-t10ivb": {
+   "heading": "power-and-identity",
+   "reading": "r3"
+  },
+  "clas-2017-hl-t10ivc": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2017-hl-t10ivd": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t1ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t1ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t1ic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t1iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t1iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t1iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t1iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t1iiic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t1iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t1ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t2ia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2017-ol-t2ib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2017-ol-t2iia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2017-ol-t2iib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2017-ol-t2iic": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2017-ol-t2iii": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2017-ol-t2iva": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2017-ol-t2ivb": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2017-ol-t2ivc": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2017-ol-t3ia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2017-ol-t3ib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2017-ol-t3iia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t3iib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t3iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t3iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t3iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t3ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t4ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t4ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t4ic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t4ii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t4iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t4iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t4iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t4ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t5ia": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2017-ol-t5ib": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2017-ol-t5iia": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2017-ol-t5iib": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2017-ol-t5iiia": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2017-ol-t5iiib": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2017-ol-t5iva": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2017-ol-t5ivb": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2017-ol-t5ivc": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2017-ol-t6ia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2017-ol-t6ib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2017-ol-t6iia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2017-ol-t6iib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2017-ol-t6iic": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2017-ol-t6iiia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2017-ol-t6iiib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2017-ol-t6iiic": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2017-ol-t6iva": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2017-ol-t6ivb": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2017-ol-t6ivc": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2017-ol-t7ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t7ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t7iia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t7iib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t7iiia": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t7iiib": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t7iva": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t7ivb": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t7ivc": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t8ia": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2017-ol-t8ib": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2017-ol-t8ic": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2017-ol-t8id": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2017-ol-t8iia": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t8iib": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t8iic": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t8iiia": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t8iiib": {
+   "heading": "funerary-practices",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t8iiic": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t8iiid": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t8iva": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t8ivb": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t8ivc": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t8ivd": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t9ia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t9ib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t9iia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t9iib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t9iiia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t9iiib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t9iva": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t9ivb": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t10ia": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t10ib": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t10ic": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t10iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t10iib": {
+   "heading": "art-and-material-culture",
+   "reading": "r3"
+  },
+  "clas-2017-ol-t10iic": {
+   "heading": "power-and-identity",
+   "reading": "r3"
+  },
+  "clas-2017-ol-t10iid": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t10iiia": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t10iiib": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t10iiic": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t10iva": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t10ivb": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2017-ol-t10ivc": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t1ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t1ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t1iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t1iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t1iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t1iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t1iiic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t1iv": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t2ia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2018-hl-t2ib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2018-hl-t2iia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2018-hl-t2iib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2018-hl-t2iiia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2018-hl-t2iiib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2018-hl-t2iv": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2018-hl-t3i": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t3ii": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2018-hl-t3iiia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t3iiib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t3iva": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2018-hl-t3ivb": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2018-hl-t4i": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t4iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t4iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t4iii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t4iv": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t5ia": {
+   "heading": "greek-drama",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t5ib": {
+   "heading": "greek-drama",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t5ii": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2018-hl-t5iii": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2018-hl-t5iva": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2018-hl-t5ivb": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2018-hl-t6ia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2018-hl-t6ib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2018-hl-t6ii": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2018-hl-t6iii": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2018-hl-t6iv": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2018-hl-t7i": {
+   "heading": "power-and-identity",
+   "reading": "r3"
+  },
+  "clas-2018-hl-t7ii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t7iii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t7iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t7ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t8ia": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t8ib": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t8ic": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t8id": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t8iia": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2018-hl-t8iib": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2018-hl-t8iic": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2018-hl-t8iiia": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t8iiib": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t8iiic": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t8iiid": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t8iva": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t8ivb": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t8ivc": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t9ia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t9ib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t9ii": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t9iiia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t9iiib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t9iiic": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t9iva": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t9ivb": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t9ivc": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t10ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t10ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t10ic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t10iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t10iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t10iic": {
+   "heading": "power-and-identity",
+   "reading": "r3"
+  },
+  "clas-2018-hl-t10iid": {
+   "heading": "power-and-identity",
+   "reading": "r3"
+  },
+  "clas-2018-hl-t10iiia": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t10iiib": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t10iiic": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2018-hl-t10iva": {
+   "heading": "art-and-material-culture",
+   "reading": "r3"
+  },
+  "clas-2018-hl-t10ivb": {
+   "heading": "art-and-material-culture",
+   "reading": "r3"
+  },
+  "clas-2018-hl-t10ivc": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t1ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t1ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t1iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t1iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t1iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t1iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t1iiic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t1iv": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t2ia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t2ib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t2ic": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t2ii": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t2iiia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t2iiib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t2iva": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t2ivb": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t3ia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t3ib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t3ic": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t3iia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t3iib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t3iiia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t3iiib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t3iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t3ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t4ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t4ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t4ic": {
+   "heading": "roman-spectacle",
+   "reading": "r3"
+  },
+  "clas-2018-ol-t4iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t4iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t4iii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t4iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t4ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t5ia": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t5ib": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t5ic": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t5iia": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t5iib": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t5iic": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t5iiia": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t5iiib": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t5iva": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t5ivb": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t6ia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t6ib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t6ic": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t6iia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t6iib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t6iic": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t6iid": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t6iiia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t6iiib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t6iva": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t6ivb": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t6ivc": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t7ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t7ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t7iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t7iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t7iiia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t7iiib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t7iva": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t7ivb": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t7ivc": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t8ia": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t8ib": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t8ic": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t8id": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t8iia": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t8iib": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t8iic": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t8iid": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t8iiia": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t8iiib": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t8iiic": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t8iiid": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2018-ol-t8iva": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t8ivb": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t8ivc": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t8ivd": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t9ia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t9ib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t9ic": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t9iia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t9iib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t9iiia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t9iiib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t9iva": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t9ivb": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t10ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t10ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t10ic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t10iia": {
+   "heading": "art-and-material-culture",
+   "reading": "r3"
+  },
+  "clas-2018-ol-t10iib": {
+   "heading": "art-and-material-culture",
+   "reading": "r3"
+  },
+  "clas-2018-ol-t10iic": {
+   "heading": "art-and-material-culture",
+   "reading": "r3"
+  },
+  "clas-2018-ol-t10iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t10iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t10iiic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t10iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t10ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2018-ol-t10ivc": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t1ia": {
+   "heading": "funerary-practices",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t1ib": {
+   "heading": "funerary-practices",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t1iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t1iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t1iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t1iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t1iiic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t1iv": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t2ia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2019-hl-t2ib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2019-hl-t2iia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2019-hl-t2iib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2019-hl-t2iic": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2019-hl-t2iiia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2019-hl-t2iiib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2019-hl-t2iv": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2019-hl-t3ia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t3ib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t3ii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t3iii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t3iva": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2019-hl-t3ivb": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2019-hl-t4i": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t4iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t4iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t4iii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t4iv": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t5i": {
+   "heading": "greek-drama",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t5ii": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2019-hl-t5iiia": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2019-hl-t5iiib": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2019-hl-t5iva": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2019-hl-t5ivb": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2019-hl-t6ia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2019-hl-t6ib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2019-hl-t6ii": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2019-hl-t6iiia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2019-hl-t6iiib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2019-hl-t6iv": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2019-hl-t7ia": {
+   "heading": "world-of-heroes",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t7ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t7ii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t7iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t7iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t7iiic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t7iva": {
+   "heading": "power-and-identity",
+   "reading": "r3"
+  },
+  "clas-2019-hl-t7ivb": {
+   "heading": "power-and-identity",
+   "reading": "r3"
+  },
+  "clas-2019-hl-t8ia": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t8ib": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t8ic": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t8id": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t8iia": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t8iib": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t8iic": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t8iid": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t8iiia": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t8iiib": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t8iiic": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t8iiid": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t8iva": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t8ivb": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t8ivc": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t8ivd": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t9ia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t9ib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t9ic": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t9iia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t9iib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t9iiia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t9iiib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t9iiic": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t9iva": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t9ivb": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t10ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t10ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t10ic": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t10id": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t10iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t10iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t10iic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t10iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t10iiib": {
+   "heading": "funerary-practices",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t10iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t10ivb": {
+   "heading": "art-and-material-culture",
+   "reading": "r2"
+  },
+  "clas-2019-hl-t10ivc": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t1ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t1ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t1ic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t1iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t1iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t1iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t1iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t1iv": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t2i": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2019-ol-t2iia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2019-ol-t2iib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2019-ol-t2iiia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2019-ol-t2iiib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2019-ol-t2iva": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2019-ol-t2ivb": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2019-ol-t3ia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2019-ol-t3ib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2019-ol-t3iia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2019-ol-t3iib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2019-ol-t3iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t3iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t3iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t3ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t4ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t4ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t4ii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t4iiia": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t4iiib": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t4iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t4ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t5ia": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2019-ol-t5ib": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2019-ol-t5ic": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2019-ol-t5iia": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2019-ol-t5iib": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2019-ol-t5iic": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2019-ol-t5iiia": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2019-ol-t5iiib": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2019-ol-t5iva": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2019-ol-t5ivb": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2019-ol-t5ivc": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2019-ol-t6ia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2019-ol-t6ib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2019-ol-t6ic": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2019-ol-t6iia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2019-ol-t6iib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2019-ol-t6iic": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2019-ol-t6iiia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2019-ol-t6iiib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2019-ol-t6iva": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2019-ol-t6ivb": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2019-ol-t6ivc": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2019-ol-t7ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t7ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t7iia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2019-ol-t7iib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2019-ol-t7iiia": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t7iiib": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t7iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t7ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t8ia": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2019-ol-t8ib": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2019-ol-t8ic": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2019-ol-t8iia": {
+   "heading": "temples",
+   "reading": "r3"
+  },
+  "clas-2019-ol-t8iib": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t8iic": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t8iid": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t8iiia": {
+   "heading": "temples",
+   "reading": "r3"
+  },
+  "clas-2019-ol-t8iiib": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t8iiic": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t8iva": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t8ivb": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t8ivc": {
+   "heading": "temples",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t9ia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t9ib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t9iia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t9iib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t9iiia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t9iiib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t9iva": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t9ivb": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t9ivc": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t10ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t10ib": {
+   "heading": "power-and-identity",
+   "reading": "r3"
+  },
+  "clas-2019-ol-t10ic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t10iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t10iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t10iic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t10iid": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t10iiia": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t10iiib": {
+   "heading": "roman-spectacle",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t10iva": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t10ivb": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2019-ol-t10ivc": {
+   "heading": "mythology",
+   "reading": "r3"
+  },
+  "clas-2019-ol-t10ivd": {
+   "heading": "power-and-identity",
+   "reading": "r3"
+  },
+  "clas-2020-hl-t1ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t1ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t1ic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t1iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t1iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t1iii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t1iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t1ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t2ia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2020-hl-t2ib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2020-hl-t2ic": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2020-hl-t2iia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2020-hl-t2iib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2020-hl-t2iic": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2020-hl-t2iiia": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2020-hl-t2iiib": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2020-hl-t2iiic": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2020-hl-t2iv": {
+   "heading": "power-and-identity",
+   "reading": "r1"
+  },
+  "clas-2020-hl-t3ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t3ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t3ic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t3ii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t3iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t3iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t3iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t3ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t4ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t4ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t4iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t4iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t4iiia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t4iiib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t4iv": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t5ia": {
+   "heading": "greek-drama",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t5ib": {
+   "heading": "greek-drama",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t5ii": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2020-hl-t5iiia": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2020-hl-t5iiib": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2020-hl-t5iv": {
+   "heading": "greek-drama",
+   "reading": "r1"
+  },
+  "clas-2020-hl-t6ia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2020-hl-t6ib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2020-hl-t6ii": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2020-hl-t6iiia": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2020-hl-t6iiib": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2020-hl-t6iv": {
+   "heading": "world-of-heroes",
+   "reading": "r1"
+  },
+  "clas-2020-hl-t7ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t7ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t7ii": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t7iii": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t7iva": {
+   "heading": "philosophy",
+   "reading": "r1"
+  },
+  "clas-2020-hl-t7ivb": {
+   "heading": "philosophy",
+   "reading": "r1"
+  },
+  "clas-2020-hl-t8ia": {
+   "heading": "funerary-practices",
+   "reading": "r3"
+  },
+  "clas-2020-hl-t8ib": {
+   "heading": "funerary-practices",
+   "reading": "r3"
+  },
+  "clas-2020-hl-t8ic": {
+   "heading": "funerary-practices",
+   "reading": "r3"
+  },
+  "clas-2020-hl-t8iia": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2020-hl-t8iib": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2020-hl-t8iic": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2020-hl-t8iiia": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2020-hl-t8iiib": {
+   "heading": "mythology",
+   "reading": "r3"
+  },
+  "clas-2020-hl-t8iiic": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2020-hl-t8iiid": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2020-hl-t8iva": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2020-hl-t8ivb": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2020-hl-t8ivc": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2020-hl-t8ivd": {
+   "heading": "temples",
+   "reading": "r1"
+  },
+  "clas-2020-hl-t9ia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t9ib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t9ii": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t9iiia": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t9iiib": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t9iiic": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t9iva": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t9ivb": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t9ivc": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t10ia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t10ib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t10ic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t10iia": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t10iib": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t10iic": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t10iid": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t10iiia": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t10iiib": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t10iiic": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t10iva": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t10ivb": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2020-hl-t10ivc": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2021-ol-t9ivc": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2021-ol-t10id": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2022-hl-t7iiib": {
+   "heading": "mythology",
+   "reading": "r2"
+  },
+  "clas-2022-ol-t3iic": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2022-ol-t10ivc": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2025-hl-q7a": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2025-hl-q7b": {
+   "heading": "power-and-identity",
+   "reading": "r2"
+  },
+  "clas-2025-hl-q9c": {
+   "heading": "funerary-practices",
+   "reading": "r2"
+  },
+  "clas-2025-ol-q3c": {
+   "heading": "funerary-practices",
+   "reading": "r2"
+  },
+  "clas-2026-ol-q5a": {
+   "heading": "philosophy",
+   "reading": "r2"
+  },
+  "clas-2026-ol-q5b": {
+   "heading": "philosophy",
+   "reading": "r2"
+  }
+ }
+}

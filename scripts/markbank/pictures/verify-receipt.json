@@ -1,7 +1,7 @@
 {
  "attached": {
   "missing": {},
-  "sources": 57082
+  "sources": 57163
  },
  "cuts": {
   "checked": 5690,
@@ -16,7 +16,7 @@
   "biology": "fdd063efac04f08a",
   "business": "b4802a14f32ec589",
   "chemistry": "04742ddc9021ea2a",
-  "classical-studies": "d68d40bbe58b05ed",
+  "classical-studies": "407d072d355c4663",
   "computer-science": "e59398ce5c3e40c4",
   "economics": "ede3bd34963b283c",
   "engineering": "3702792cfb251093",

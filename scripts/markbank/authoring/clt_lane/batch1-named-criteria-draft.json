@@ -1,0 +1,2694 @@
+[
+  {
+    "id": "clas-2020-hl-t2iv",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2020,
+    "section": "Topic 2(iv)",
+    "topicId": "classical-studies-legacy-2",
+    "conceptId": "perhaps-scale-his-achievements-alexander-great",
+    "questionRef": "2020 HL Topic 2(iv)",
+    "questionText": "“Perhaps in the scale of his achievements Alexander was great but in his nature he was terrible.” (J. D. Romm) Discuss this view of Alexander with reference to the prescribed texts.",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement: 20, Development: 20, Overall Evaluation: 10. (50)' for this part. Concrete rubric candidate for coordinator source-gate review; not built or released.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "Candidates should give a good overview of the scale of Alexander’s achievements including the consolidation of his control of the Greek world and his borders; his expedition east where he conquered Asia Minor so very quickly and by 331 BC had beaten the Persian king Darius to gain control over the Persian Empire. His military successes are almost unparalleled in history. His extending of the boundaries of the Persian Empire as far as modern day India and Pakistan makes his expedition quite remarkable. His army was almost completely successful and remained unbeaten in pitched battle. His mastery of siege warfare was second to none as shown in Tyre, Gaza and Aornos. The devotion of his men to the very end (with a few hiccups) was also notable. The achievement of all of this at such a young age makes his career quite an extraordinary one. Most of the answer will probably focus on the second part of the question – his character. Candidates could argue either way, that his personality was terrible or that his faults could be excused, on the basis of his overall greatness and that you have to weigh up his achievements against the minor nature of his flaws. Either case is fine, as long as the candidate backs up their case with reference to the texts. Alexander’s main faults could be described as cruelty, violent temper, over indulgence in alcohol, and in latter years, a tendency to paranoia and hasty judgement, as well as a dictatorial streak. References here could include the destruction of Thebes and the slaughter of its citizens; the barbaric treatment of Bessus; the brutal punishment of Hermolaus and the killing of Philotas and Parmenio. Also, relevant here are the Cleitus episode, the demand for proskynesis and the treatment of Callisthenes; his behaviour after the death of Hephaestion and the burning of the palace at Persepolis. His rupture of the truce in India, his appalling judgement in the crossing of the Gedrosian desert and his treatment of Abulites who had failed to get food for his horses; his excessive reaction to the death of Hephaestion, including the slaughter of the tribe of Cossaeans; his misreading of the situation at Opis when he tries to send home the Macedonians (even sending 13 of them for execution); his increasing willingness to listen to accusations of treachery and his increasing wild reliance on superstitions and omens, “he was a slave to his fears”; also, over the years, it seems that his drinking had certainly increased and contributed to his poor judgement. Candidates should mention a range of these references to back up the theory that his character was “terrible”, the list does not need to be exhaustive. Some candidates may not agree that his character was terrible. Arguments that they might use here include the basic argument of Arrian, that no one is in a position to criticise Alexander owing to the extraordinary nature of his achievements, that he was so remarkable that the standards applying to ordinary men do not apply to him. You could argue that his very nature, including his wild ambition, ego and even violence, was what enabled him to achieve all that he did. Also, one could argue that, yes, he had lapses in judgement, he did have flaws and made terrible mistakes, but that to describe his nature as “terrible” is not accurate. References here might include: his loyalty and generosity to his men; his willingness to suffer as they did (helmet of water in the desert); the men’s reaction to his injury at the Mallian Siege; his treatment of Porus after the Hydaspes; his repayment of his men’s debts. Again, a selection of references will be enough here to back up the main argument. Candidates should show a genuine engagement with the thesis and be rewarded for their own opinion, as long as it is backed up with reference to the texts.\n\nEngagement: 20, Development: 20, Overall Evaluation: 10. (50)"
+      ],
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    }
+  },
+  {
+    "id": "clas-2020-hl-t3ii",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2020,
+    "section": "Topic 3(ii)",
+    "topicId": "classical-studies-legacy-3",
+    "conceptId": "his-description-treatment-cicero-mark-antony",
+    "questionRef": "2020 HL Topic 3(ii)",
+    "questionText": "In his description of the treatment of Cicero by Mark Antony and Octavian (Augustus), Plutarch says that, “No wild beast is more savage than man when his passions are armed with power.” (Plutarch, Life of Cicero) Discuss this statement with reference to the downfall of Cicero.",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement: 20, Development: 20, Overall Evaluation: 10. (50)' for this part. Concrete rubric candidate for coordinator source-gate review; not built or released.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "Plutarch is critical of the treatment of Cicero by Mark Antony and Octavian, as is evident in this quote. He seems to be referring to Mark Antony, in particular in these words. He was the one with the real grudge against Cicero and it appears that the two men had always been “suspicious of each other because of the very wide difference in their ways of living.” Theirs was a quintessential clash of styles. Cicero feared that Antony would seek supreme power after Caesar’s murder while Antony knew that Cicero was in sympathy with Brutus and the conspirators. The immediate cause of Antony’s hatred was Cicero’s failure to attend a crucial meeting of the senate called by Antony who almost sent soldiers to bring Cicero by force. Cicero subsequently backed the young Octavian against Antony as well, of course, as delivering the vicious Philippics against Antony. Cicero blamed Antony for the loss of three Roman armies and the destruction of the Senate. Cicero’s main charge against Antony was that Antony had tried several times to force a crown on Julius Caesar and make him king and thus had behaved like a slave. It was during the festival of the Lupercalia when Antony was naked. Antony insisted on recording his efforts in the public record. Next, he condemned Antony for using force to intimidate his opponents. He said that Antony had surrounded the Senate with armed men and that the Forum was full of ‘the world’s most savage people.’ He claimed that Antony had shunned Rome and consorted with thieves and riff‐raff. He said that his ambition was to reign in Rome and that he was trying to replace law and courts by tyranny. So, Antony, despite the apparent pleading of Octavian bore a terrible grudge on account of these accusations from such a pre‐eminent public figure and would not rest until he had his revenge. Once reunited with Octavian, he was in a position to push for it. Plutarch makes it clear that he feels that Cicero did not deserve the treatment he received and that it was the disastrous combination of power with Antony’s passionate loathing of Cicero that allowed it to happen. In short, Cicero was doomed, even though Octavian supposedly argued against his proscription. He was hunted down and caught leaving his villa at Formiae in a litter. When his killers Herennius and Popilius arrived, his own slaves refused to give him away, but he was betrayed by a freed slave of his brother’s. He died with dignity, offering his throat to the killers, and asking them to give him a proper death, even though what they were doing was not proper. His grace under extreme duress here is remarkable and contrasts with the brutality of Antony’s power and passion.\n\nEngagement: 20, Development: 20, Overall Evaluation: 10. (50)"
+      ],
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    }
+  },
+  {
+    "id": "clas-2020-hl-t4iv",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2020,
+    "section": "Topic 4(iv)",
+    "topicId": "classical-studies-legacy-4",
+    "conceptId": "tacitus-serious-writer-who-made-accurate",
+    "questionRef": "2020 HL Topic 4(iv)",
+    "questionText": "Tacitus is a serious writer who has made an accurate contribution to history. Suetonius is purely entertaining. Do you agree with this assessment of the two historians on your course? Support your answer by reference to the prescribed texts.",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement: 20, Development: 20, Overall Evaluation: 10. (50)' for this part. Concrete rubric candidate for coordinator source-gate review; not built or released.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "This is an open question. Much will depend on how the individual candidate responds to it. Candidates may agree or disagree with the sentiment, as but they must back up their arguments with reference to the texts. There should be evidence of a genuine personal engagement with the statement. Some key points might include:\n\nThere is no doubting that Tacitus is a serious historian with a strong moral purpose in writing history. His accuracy is more difficult to ascertain, but overall, he does, as he states, attempt to be objective and impartial in his treatment of his subjects. His powerful dramatic sense (as seen in such set pieces as the rise and fall of Sejanus, the deaths of Agrippina, Seneca and Messalina which are powerfully described), the sweep of his narrative that ranges across much of the Roman Empire. He has a generally impartial attitude to his subjects (though he is subtly biased against Tiberius). It must also be said that his facts are almost always accurate. Tacitus is also fascinated by the psychology not just of individuals but also of groups (the senate, the army during the mutinies in Germany and Pannonia). He is much more informative than Suetonius on the major arenas of the provinces, the legions and legislation and his history has a broader sweep with more of what we would recognise as historical analysis.\n\nAs for Suetonius, who is undoubtedly the more entertaining writer, he is also generally trustworthy in the recording of facts and often goes so far as to give conflicting evidence without bias. In addition he does include a lot of rumour and anecdotes, which makes his account much more lively, if not as reliable. He does not match Tacitus’s high moral tone nor does he have that historian’s biting judgment of human failings. He is very readable and entertaining with a wealth of gossip and scandalous stories about the Caesars. He gives us great insights into the private lives of the emperors, where Tacitus takes a much wider and more analytical view.\n\nEngagement: 20, Development: 20, Overall Evaluation: 10. (50)"
+      ],
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    }
+  },
+  {
+    "id": "clas-2020-hl-t5ii",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2020,
+    "section": "Topic 5(ii)",
+    "topicId": "classical-studies-legacy-5",
+    "conceptId": "view-aeschylus-play-prometheus-bound-prometheus",
+    "questionRef": "2020 HL Topic 5(ii)",
+    "questionText": "Discuss the view that in Aeschylus’ play, Prometheus Bound, Prometheus is a flawed hero.",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement: 20, Development: 20, Overall Evaluation: 10. (50)' for this part. Concrete rubric candidate for coordinator source-gate review; not built or released.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "Candidates should deal with both aspects of this question: Firstly, do they agree that he is a hero and secondly, that he is flawed? Some may choose to argue that he is not heroic at all, merely stupid and willful, which is perfectly valid if backed up with reference to the text. Most will probably agree with the statement. Prometheus has risked his own well‐being for the sake of others (humans) and there is a strong case to be made for his heroic status. Also, as a character he dominates the play from start to finish. Prometheus had nothing to gain personally from his disobedience to Zeus and a great deal to lose. Everyone in the play fears the tyrant Zeus except for him. His punishment is hideous and long‐lasting, but he remains firm in his belief that he has done the right thing. As for his flaws, one could argue that he is unnecessarily confrontational in his dealings with Zeus and might have negotiated in a more reasonable and successful way with him. His boasting that he knows how Zeus might be overthrown and his refusal to divulge the means results in his punishment worsening. He is high‐handed and rude even in his dealings with his friends (particularly Oceanus) and is criticised by them, including the Chorus who are on his side. He is described as a bad doctor fallen ill who cannot cure himself and as a good counsellor of others, but not of himself. He is intransigent and stubborn. Hermes points out that he might be an even worse tyrant than Zeus if he had power. But his one soft spot is for humankind who are disregarded as worthless by the other immortals “man, whose life is but a day”. It is difficult not to concede his heroic status in the way he stands up for the underdog whose fate was to be annihilated if Zeus had his way. So, candidates may argue that he is not a hero at all, merely flawed, or that he is a flawed hero, as long as their arguments are backed up with references to the text.\n\nEngagement: 20, Development: 20, Overall Evaluation: 10. (50)"
+      ],
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    }
+  },
+  {
+    "id": "clas-2020-hl-t5iv",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2020,
+    "section": "Topic 5(iv)",
+    "topicId": "classical-studies-legacy-5",
+    "conceptId": "reading-euripides-medea-analyse-view-medea",
+    "questionRef": "2020 HL Topic 5(iv)",
+    "questionText": "From your reading of Euripides’ Medea, analyse the view that Medea’s capacity to manipulate others makes her both fascinating and horrible.",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement: 20, Development: 20, Overall Evaluation: 10. (50)' for this part. Concrete rubric candidate for coordinator source-gate review; not built or released.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "Candidates should explain how Medea’s powers of manipulation evoke reactions of fascination and horror as well as describing how she does manipulate the other characters in the play. Medea first gets the Chorus to promise their silence by her powerful speech making common cause with them as a woman; she tricks Creon into allowing her and the boys to stay one more day by appealing to his one weak point, his fatherhood; she manipulates Aegeus into promising an oath that will guarantee her sanctuary in Athens by promising him help to have a child; worst of all she uses the two children to give the gifts to Glauce to persuade her to let them stay; she manipulates Jason in their second encounter where she plays on his conceited and gullible nature in order to get him to think that she has been “foolish” and now is sorry and has come around to his view. All of these are valid examples of her astonishing power to manipulate others. The sheer cleverness of her scheming, the accomplishment with which she persuades these characters is fascinating. The fact that she, a mere woman, and a foreigner, outwits them all, adds to our fascination. She evokes great revulsion by her horrific deeds: the killing of Glauce and Creon; the slaughter of her own two children, a crime just as appalling today as it was when Euripides described it. Another factor, which candidates might add to the horror evoked, is revealed by her complete lack of remorse, even triumphalism, once she has committed her crimes.\n\nEngagement: 20, Development: 20, Overall Evaluation: 10. (50)"
+      ],
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    }
+  },
+  {
+    "id": "clas-2020-hl-t6ii",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2020,
+    "section": "Topic 6(ii)",
+    "topicId": "classical-studies-legacy-6",
+    "conceptId": "easier-admire-aeneas-than-like-him",
+    "questionRef": "2020 HL Topic 6(ii)",
+    "questionText": "“It is easier to admire Aeneas than to like him.” Discuss this view of the hero of Virgil’s Aeneid.",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement: 20, Development: 20, Overall Evaluation: 10. (50)' for this part. Concrete rubric candidate for coordinator source-gate review; not built or released.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "Candidates may agree or disagree with this statement, as long as they back up their arguments with reference to the text. If they are agreeing, they might use the following arguments:\n\nHis admirable qualities could include his bravery in battle (in Troy and against the Rutulians); his loyalty to his men, killing stags for them when they arrive in Africa, keeping up their morale in Book 1 even though he is sick at heart, his refusal to run from Troy despite the advice to save himself, his devotion to his father and how he carries him out of the city, his refusal to feast with Dido till his son is fetched from the ship, his leaving Dido when instructed by the gods, his devotion to his father’s memory in Sicily, his brave descent into the Underworld; his devotion as a son (his visit to the Underworld) and as a father (calls for Ascanius when he is in Carthage); his devastation at the loss of Creusa and when he meets Dido in the Underworld; his steadfastness against all odds; the devotion of his men to him as shown in Idomeneus’s speech at Carthage; his fight against the Latins and Italians to win his kingdom; his revenge for the death of Pallas. Throughout, his goal is his mission to reach Italy and to set up a new kingdom for the Trojans. His loyalty to the gods and to his people underpins everything he does. Above all, his pietas / devotion to duty is admirable, he does not let anything stand in the way of his mission which is willed by the gods, including his own feelings. He carries a huge burden of destiny. It often means that he cannot always be spontaneous in his actions and seems almost like a puppet of destiny than a freely acting character.\n\nWhether or not he is likeable is a personal response, the obvious areas that a candidate might criticise include: his devotion to duty making him a bit of an automaton, always putting his destiny first rather than his feelings; his lack of emotion and warmth when dealing with Dido; his lack of humour and light‐heartedness – he is quite dull; his tendency to despair and depression at times. In addition, his killing of Turnus at the very end seems cruel. Candidates may also argue that his mission and sense of duty give Aeneas a whole other dimension as a hero. He is not just a killing machine who fights and triumphs without thinking of what he is doing. The fact that he has been given a mission and that he must step up and take it on even when it doesn’t suit him personally, makes him a more believable character. We see that he has moments of doubt and uncertainty, even moments of despair and at times he is compelled do things he does not want to in order to carry out his duty.\n\nEngagement: 20, Development: 20, Overall Evaluation: 10. (50)"
+      ],
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    }
+  },
+  {
+    "id": "clas-2020-hl-t6iv",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2020,
+    "section": "Topic 6(iv)",
+    "topicId": "classical-studies-legacy-6",
+    "conceptId": "character-turnus-aeneid-character-ferdia",
+    "questionRef": "2020 HL Topic 6(iv)",
+    "questionText": "Compare the character of Turnus in the Aeneid with the character of Ferdia in the Táin.",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement: 20, Development: 20, Overall Evaluation: 10. (50)' for this part. Ledger: Scheme page 23 prints a stray label \"(i)\" under \"(iv)\"; the paper prints one undivided question (page 4). Found by the sitting's reviewer. Concrete rubric candidate for coordinator source-gate review; not built or released.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "Candidates should show a good knowledge of both characters. Both men are doomed to die at the hands of the heroes of the epics, (Cuchulainn and Aeneas). Both fight and die in single combat. Both men have a great sense of personal honour. Both are worthy of respect and admiration. However, there is more to say on the character of Turnus than on that of Ferdia. Ferdia’s main feature is that he is the close friend, almost brother of Cuchulainn. The tending of each other’s wounds is very touching. The key feature of Ferdia is that he grew up with Cuchulainn and is killed by him because of a nasty trick. Turnus is a more rounded character. Virgil uses powerful similes (boulder / volcano / lion) to describe his heroic and passionate character. He is very Homeric. We witness his deep love for Lavinia (in contrast to Aeneas whose feelings about her are not described), and his personal pride, his prowess in battle and his leadership qualities. He is brought down by Fate and by his seizing of the sword ‐ belt of Pallas. When both men die, the reader is sorry for them for different reasons.\n\nEngagement: 20, Development: 20, Overall Evaluation: 10. (50)"
+      ],
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    }
+  },
+  {
+    "id": "clas-2020-hl-t7ii",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2020,
+    "section": "Topic 7(ii)",
+    "topicId": "classical-studies-legacy-7",
+    "conceptId": "ovid-poem-baucis-philemon-touching-love",
+    "questionRef": "2020 HL Topic 7(ii)",
+    "questionText": "Ovid’s poem Baucis and Philemon is both a touching love story and a highly moral tale. Discuss this statement with reference to the poem.",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement: 20, Development: 20, Overall Evaluation: 10. (50)' for this part. Concrete rubric candidate for coordinator source-gate review; not built or released.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "Candidates should deal with two elements here. One is the quality of Ovid’s storytelling, the other is the moral purpose of the tale. The story is a simple one, beginning with a description of two trees intertwined. Ovid describes the gods, Jupiter and Mercury visiting the people of Phrygia and receiving no welcome. They are warmly received by Baucis and Philemon, an elderly couple. Most of the story is taken up with a lovingly detailed account of the very plain, but generous hospitality of the old couple, complete with homely touches about the food and furnishings. The twist in the tale is when the couple notice that the wine‐jug keeps refilling itself and they realise that the pair are gods. They go to kill their goose, but the gods stop them. They lead the pair to the top of the hill and they watch the whole plain being flooded but their own humble cottage is turned into a magnificent temple. The gods offer the old couple a wish and they confer. In keeping with their humility, they just wish to serve the gods, and, in a lovely, romantic touch, they wish to die together, so neither must go to the other’s funeral. It is a simply told tale, which has great charm and love at its heart.\n\nIts moral element lies in the couple’s acceptance of their humble condition and making the best of it and especially in their willingness to offer hospitality “beyond their means”. The two gods have had the doors of the other locals slammed in their faces. This lack of hospitality has been brutally punished with a flood. But the simple kindness and willingness to share what little the old couple had is rewarded handsomely by the gods. Ovid’s power to engage the reader while making a moral point should be emphasised.\n\nEngagement: 20, Development: 20, Overall Evaluation: 10. (50)"
+      ],
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    }
+  },
+  {
+    "id": "clas-2020-hl-t7iii",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2020,
+    "section": "Topic 7(iii)",
+    "topicId": "classical-studies-legacy-7",
+    "conceptId": "despite-fact-there-dark-intensity-many",
+    "questionRef": "2020 HL Topic 7(iii)",
+    "questionText": "Despite the fact that there is dark intensity in many of the poems of Propertius, there is also considerable humour in them. Discuss this view of the poetry of Propertius.",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement: 20, Development: 20, Overall Evaluation: 10. (50)' for this part. Concrete rubric candidate for coordinator source-gate review; not built or released.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "Candidates should deal with both the dark intensity of Propertius and his humour. In terms of the dark intensity, probably the best references will include: “you who were born to hurt me” from Two Requests; the comparison of his lover leaving him to the demolition of Thebes or the fall of Troy in Gone; his implication of stalking of Cynthia on her visit to Clitumnus. But the two most obvious examples here are Cynthia and Cynthia is dead. One, with its blatant expression of sexual violence and terror of death and the other with its gothic imagery of the dead Cynthia which is quite disturbing also. Finally, in The God of Love, Propertius describes the arrows of Cupid and how “once hit we’re never free from pain”. Thus, his view of love is a negative one, for him, love hurts.\n\nAs for his humour, this is best revealed in Susceptibility where Propertius light‐heartedly jokes to his friend about how he cannot resist love. Anywhere he sees a pretty girl, he falls in love and although he knows it is a form of madness, he cannot help it. To some degree his lighter side is evident in Love and Peace where he advises others who are battle‐crazy to go off and fight, he intends to drink wine, dance and fall in love. There is humour too in Gone to Clitumnus where Propertius sends up the country life as unbearably dull. He intends to follow Cynthia and go hunting (for birds and hares, not anything scary) which is a laugh at himself as a city dweller.\n\nEngagement: 20, Development: 20, Overall Evaluation: 10. (50)"
+      ],
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    }
+  },
+  {
+    "id": "clas-2020-hl-t9ii",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2020,
+    "section": "Topic 9(ii)",
+    "topicId": "classical-studies-legacy-9",
+    "conceptId": "reading-plutarch-life-dion-impression-character",
+    "questionRef": "2020 HL Topic 9(ii)",
+    "questionText": "From your reading of Plutarch’s Life of Dion, what is your impression of the character of Plato?",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement: 20, Development: 20, Overall Evaluation: 10. (50)' for this part. Concrete rubric candidate for coordinator source-gate review; not built or released.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "Firstly, it is obvious that Plato was very idealistic and perhaps naïve in his aspiration to apply his philosophical principles in a real ruler of a state. Also, one could argue that he is to be admired for wishing to put into action the theories in which he strongly believed. On his first visit to Syracuse, Plato felt that it was now or never that he might achieve what he wished because his friend, Dion was there and Dion, along with other friends, had urged him to visit to try to inculcate a philosophical view in the ruler of Syracuse. He felt that it was a unique opportunity to put his ideas into practice and feared being a man of words and no actions. He felt that this trip offered him a chance of having more self‐respect which concerned him deeply. He also worried that Dion, who was his friend, was in danger and might need help. On his second visit, Dionysius assured Plato that, if he arrived, Dion’s affairs would be settled satisfactorily, whereas, if he did not they might not. He was a good friend and was prepared to put himself at risk out of loyalty. Plato seems to have been quite naïve in his aspirations for influencing Dionysus to rule as a philosopher king. He did influence Dionysus to some degree, but the two men quarrelled when Dionysius was insulted by what he had to say about tyranny. His close friendship with Dionysus’s brother‐in‐law, Dion complicated matters. Dionysus did not trust Dion. Indeed, he tried to have Plato assassinated, which did not happen, though he was sold as a slave in Athens. When he returned to Syracuse for the second time, he tried to instruct Dionysius II in philosophy. The young king had a wild lifestyle and was not much given to a philosophical turn of mind. But Plato seems to have had some success in firing him with great ideas, at least initially. But enemies of Plato poisoned the young tyrant’s mind against him and he exiled Plato’s friend Dion. Plato intervened on Dion’s behalf and got himself into trouble. He demanded his friend’s recall, but this did not happen. Furthermore, Plato was not allowed to leave Sicily for some time. Eventually after a while back at his Academy in Athens, Plato was persuaded to return by Dionysius on the basis that his presence might help to sort out Dion’s affairs, but it did not. Dion was never allowed to return by Dionysius, and his property was confiscated. Again, Plato was not allowed to leave until Archytas intervened and he left. Later, Dionysius captured the town of Syracuse, but was killed in a plot. All of this was far from the lofty ambitions of the ideal state which Plato had hoped to bring to fruition in Syracuse when he first visited there but in terms of his character, it reveals a somewhat idealistic and even innocent man with very noble impulses and a great deal of loyalty. He lacked the hard‐nosed realism that might have served him in the arena of politics.\n\nEngagement: 20, Development: 20, Overall Evaluation: 10. (50)"
+      ],
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    }
+  },
+  {
+    "id": "clas-2019-hl-t1iv",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2019,
+    "section": "Topic 1(iv)",
+    "topicId": "classical-studies-legacy-1",
+    "conceptId": "his-history-peloponnesian-war-thucydides-presents",
+    "questionRef": "2019 HL Topic 1(iv)",
+    "questionText": "In his History of the Peloponnesian War, Thucydides presents us with a very dark view of human nature. Do you agree with this statement? Give reasons for your answer.",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Concrete rubric candidate for coordinator source-gate review; not built or released.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "Candidates may answer either way on this question, but will probably agree with the statement. If agreeing, there are several characters and episodes which could be described as exemplars of the darker side of humanity. Good choices might include: the behaviour of some Athenians during the Plague; the Mytilenian Debate; the behaviour of Alcibiades; the Melian Dialogue and the actions of Cleon. If arguing against, candidates might refer to Pericles’ funeral speech; the defence speeches at the Mytilenian Debate; the reasonable approach of Nicias before the Sicilian Expedition; the Melian Dialogue. Candidates should be able to use references to both actions and speeches from Thucydides to support their view on the statement.\n\nEngagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)"
+      ],
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    }
+  },
+  {
+    "id": "clas-2019-hl-t2iv",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2019,
+    "section": "Topic 2(iv)",
+    "topicId": "classical-studies-legacy-2",
+    "conceptId": "legendary-heroes-heracles-achilles-big-influence",
+    "questionRef": "2019 HL Topic 2(iv)",
+    "questionText": "The legendary heroes Heracles and Achilles had a big influence on the actions of Alexander. What evidence is there in the prescribed texts to support this view?",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Concrete rubric candidate for coordinator source-gate review; not built or released.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "There is ample evidence for the influence of both legendary heroes on the thinking of Alexander. Firstly it was believed that he was descended from Achilles through his mother’s side and from Heracles through his father’s side. When he was young, his tutor, Aristotle gave him a gift of The Iliad which was his most treasured possession. Later when he was given a beautiful casket, he used it as a “handbook” of war. When he arrived in Asia Minor, the first thing he did was to visit Troy where he and his companion Hephaestion paid respects at the graves of Achilles and Patroclus, leaving offerings and taking their shields with them. This suggests that he identifies with Achilles in some way. At the Mallian Siege, Arrian says that the sacred shield that he had taken from Troy was carried before him, as at all battles. Before the siege of Tyre, he has a dream that he is led into the city by Heracles and he uses the pretext of wanting to visit the shrine of Heracles to try to enter the city. After the victory there, he offers sacrifices to Heracles. There is mention of his behaviour at Gaza where he is said to have treated Batis in the same way as Achilles treated the body of Hector after their duel. This is not substantiated, but it is a significant story. As for Heracles, Alexander frequently makes sacrifices to him. He dreams of him before the Siege of Tyre, leading him in to the city and thanks him for his victory afterwards. Both on the occasion of the row with Cleitus and the row with Callisthenes, the flatterers of Alexander compare him to Heracles and mention his connection to him. This is in an attempt to either have Alexander worshipped as a god or get men to bow down to him. On several occasions, notably at the Rock of Aornos, Alexander takes note of the fact that Heracles had failed to take the citadel. This seems to spur him on, as if he was in competition with the hero. Interestingly, when his flatterers were praising him just before the death of Cleitus, they argue that, if Heracles was deified, then surely Alexander should be worshipped as a god too. This would suggest that he saw him basically as a rival, someone who he wanted to live up to and even surpass.\n\nEngagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)"
+      ],
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    }
+  },
+  {
+    "id": "clas-2019-hl-t3ii",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2019,
+    "section": "Topic 3(ii)",
+    "topicId": "classical-studies-legacy-3",
+    "conceptId": "statement-his-poems-catullus-reveals-himself",
+    "questionRef": "2019 HL Topic 3(ii)",
+    "questionText": "Discuss the statement that, in his poems, Catullus reveals himself to be a good friend, a devoted brother and a passionate lover. Support your answer by reference to poems on your course.",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Concrete rubric candidate for coordinator source-gate review; not built or released.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "The poems of Catullus show him to be a man of very strong emotions. He feels both love and hatred very intensely and human relationships are very important to him. He is a man who takes love and friendship very seriously and is very open about expressing his feelings.\n\nCatullus is a loyal friend and is very open and expressive in his love for his friends. This is evident in his poems Evening With Licinius, and Consolation. He is loyal and generous in his praise of his friends (Calvus) and kind in his condolences. His nature is very spontaneous and he was probably a good companion with a fine sense of humour (Evening with Licinius), which his friends must have appreciated.\n\nAs a brother he seems to have had a very close bond with his brother and this is evident in the poem At a Brother’s Grave. He is capable of deep empathy which is clear in his expressions of sympathy on loss (Consolation, The Same and At A Brother’s Grave). His poem to his dead brother is very touching.\n\nIn terms of love, Catullus shows himself to be a man of very extreme emotions, when he loves, it is with all his being as the Lesbia poems reveal. His feelings are all-consuming and it is all or nothing for him. He is passionate both as a lover and as a hater and, indeed, he swings from one emotion to the other. Lesbia seems to have taken him over completely and almost deprives him of the use of his senses. This is no ordinary lover but one who can think of nothing but his mistress. In Happiness, he is tongue-tied and almost in a dream world as he gazes on his girl. A Prayer is the poem of a man trying desperately to come safely out of a love which has been thrown back in his face. Just as he gave everything in love he is now in danger of losing everything. Catullus is a highly passionate lover, he feels things very acutely and often in a contradictory way, so he feels both pleasure and pain in his poems to Lesbia. He is very honest in his displays of emotion and very intense.\n\nEngagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)"
+      ],
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    }
+  },
+  {
+    "id": "clas-2019-hl-t3iii",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2019,
+    "section": "Topic 3(iii)",
+    "topicId": "classical-studies-legacy-3",
+    "conceptId": "study-plutarch-lives-consider-most-important",
+    "questionRef": "2019 HL Topic 3(iii)",
+    "questionText": "From your study of Plutarch’s Lives, what do you consider to have been the most important factors in the gaining of power in Rome at the time of the late Republic? Support your answer by reference to specific events.",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Concrete rubric candidate for coordinator source-gate review; not built or released.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "The important thing is that candidates be able to support their points by reference to Plutarch’s Lives, (Caesar, Pompey and Cicero). Factors of importance included family tradition and connections. (Cicero, being son of a freedman suffered from a lack of these). Caesar and Pompey were both from political families. Pompey’s father had been a general and Caesar’s connection through his aunt with the great general Marius gave him a support base particularly among the plebeians. There are many examples of ambitious men using marriage to further their careers. Winning the support of the people – as Caesar did when aedile and Clodius did throughout his public life – was also helpful as the mob could be inflamed to violence very easily. Being able to put on lavish games and spectacles always gained support. Having large sums of money at one’s disposal was always important for bribery and to buy off the support of various interests. The powers of the tribunes (veto and the right to put laws before the popular assembly) made it vital for ambitious men such as Caesar and Pompey to have tribunes supporting them. For example, when Caesar was in Gaul, his interests were looked after by tribunes such as Curio and Mark Antony. Election to high office brought power and prestige and opened the way to governorship of provinces. The latter was crucial to becoming wealthy and to building up a loyal army. The careers of Caesar and Pompey show the importance of military successes in gaining popularity in Rome and when it came to conflict it was vital to have the loyal support of your soldiers. Being able to stage a huge triumph after your military victories also raised a man’s profile. Another factor of note is success in the law courts which brought fame and fortune to Cicero.\n\nEngagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)"
+      ],
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    }
+  },
+  {
+    "id": "clas-2019-hl-t4i",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2019,
+    "section": "Topic 4(i)",
+    "topicId": "classical-studies-legacy-4",
+    "conceptId": "part-played-mark-antony-events-death",
+    "questionRef": "2019 HL Topic 4(i)",
+    "questionText": "Describe the part played by Mark Antony in events from 44 BC (the death of Julius Caesar) to 31 BC (the Battle of Actium).",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Concrete rubric candidate for coordinator source-gate review; not built or released.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "Candidates would have to start with the formation of the Second Triumvirate in 43 BC by the Treaty of Brundisium, with Lepidus and Octavian after the assassination of Julius Caesar and their war against the “Liberators” led by Brutus. After their victory at the Battle of Philippi, Octavian went back to Rome and Antony went to govern the east where he met Cleopatra. Severe proscriptions now resulted in many deaths, including that of Antony’s bitter enemy Cicero. He and Cleopatra allied and became lovers in the winter of 41-40 BC. There was war between Antony’s wife Fulvia who supported his brother against Octavian but they were defeated at the Battle of Perusia. Fulvia died in exile leaving Antony free to marry again. The alliance with Octavian was cemented by his marriage to Octavian’s sister, Octavia. But the alliance did not last, the two men fell out over resources to deal with the Parthians whom Anthony wanted to attack and things were settled only with the intervention of Octavia. But there was tension now and leaving Octavia pregnant, Antony rejoined Cleopatra in Alexandria. There followed a disastrous campaign against the Parthians where Antony lost a huge section of his army. Meanwhile back in Rome, Octavian had got rid of Lepidus and ran a very successful propaganda campaign against Antony, highlighting the immorality and treachery of his liaison with Cleopatra. After a new, more successful campaign against the Parthians, Antony announced the end of the alliance with Octavian in Alexandria. (Octavian had recalled him to Rome but he had refused to go.) After a propaganda war in which Antony called into question the legitimacy of Octavian’s succession, a civil war was inevitable. This culminated in the Battle of Actium. It was a disaster for Antony and Cleopatra who escaped to Egypt. They were pursued by Octavian. Eventually Antony committed suicide in the mistaken belief that Cleopatra had already done so. This was in accordance with a pact they had made that one would not live on without the other.\n\nEngagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)"
+      ],
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    }
+  },
+  {
+    "id": "clas-2019-hl-t4iii",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2019,
+    "section": "Topic 4(iii)",
+    "topicId": "classical-studies-legacy-4",
+    "conceptId": "though-often-mocked-foolish-useless-claudius",
+    "questionRef": "2019 HL Topic 4(iii)",
+    "questionText": "Though often mocked as foolish and useless, Claudius proved himself a good and capable ruler of Rome. Do you agree with this statement? Refer to the prescribed texts in your answer.",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Concrete rubric candidate for coordinator source-gate review; not built or released.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "Candidates should be able to mention how he was considered incompetent from an early age, due to his various ailments from which seemed to grow dull-witted. This also meant that he had little physical strength. In adulthood he still had a tutor; He was given no public office as a young man despite his application to literature; His mother called him a monster and would accuse a person of stupidity by saying: “He is a bigger fool than Claudius.” He was shunned in dining halls and was often the butt of practical jokes. Further evidence of his incompetence is very clear in his later years when he allowed himself to fall under the influence of his freedmen and wives. However, a study of the sources shows quite a range of good legislation and sensible measures. Examples include the insuring of grain importers against loss and his public works, the draining of the Fucine Marsh, the new harbour at Ostia, the completion of temples and especially the provision of a better water supply. He was anxious that the State be run well and took various measures to improve the efficiency of the Senate and at the same time built up a civil service of competent freedmen. He showed interest in the affairs of the provinces (notably the rioting between Greeks and Jews in Alexandria). He extended citizenship to parts of Gaul and of course, his invasion of Britain. If candidates wish to argue that he was, in fact foolish and useless, they could mention that he was cruel, timid and suspicious and too influenced by scheming wives and ambitious freedmen. His paranoia led him to execute thirty five senators and three hundred knights. Candidates may agree or disagree as long as they back up their opinion with references to the text.\n\nEngagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)"
+      ],
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    }
+  },
+  {
+    "id": "clas-2019-hl-t4iv",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2019,
+    "section": "Topic 4(iv)",
+    "topicId": "classical-studies-legacy-4",
+    "conceptId": "prescribed-texts-tacitus-suetonius-prefer-support",
+    "questionRef": "2019 HL Topic 4(iv)",
+    "questionText": "Of the prescribed texts by Tacitus and Suetonius which do you prefer? Support your answer with reference to the texts.",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Concrete rubric candidate for coordinator source-gate review; not built or released.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "Candidates may choose either historian as long as they show engagement with both and give good reasons for their preference with specific references to the texts. Some key points might include: Where Tacitus is chosen, examiners will look for awareness of his strong moral purpose in writing history, his powerful dramatic sense (as seen in such set pieces as the rise and fall of Sejanus, the deaths of Agrippina, Seneca and Messalina which are powerfully described); the sweep of his narrative that ranges across much of the Roman Empire. Candidates may also mention his generally impartial attitude to his subjects (though he is somewhat biased against Tiberius). It must also be said that his facts are almost always accurate. Tacitus is also fascinated by and informative about the psychology not just of individuals but also of groups (the senate, the army during the mutinies in Germany and Pannonia). He is much more informative than Suetonius on the major arenas of the provinces, the legions and legislation. Suetonius is also generally trustworthy in the recording of facts and often goes so far as to give conflicting evidence without bias, but he does include a lot of rumour and anecdotes which make his account much more lively, if not as reliable. He does not match Tacitus’ high moral sense nor does he have that historian’s biting judgment of human failings. He is very readable and entertaining with a wealth of gossip and scandalous anecdotes about the Caesars. He gives us great insights into the private lives of the emperors, where Tacitus takes a much wider view. Suetonius is probably the more readable and entertaining of the two.\n\nEngagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)"
+      ],
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    }
+  },
+  {
+    "id": "clas-2019-hl-t5i",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2019,
+    "section": "Topic 5(i)",
+    "topicId": "classical-studies-legacy-5",
+    "conceptId": "dionysus-comical-character-but-serious-task",
+    "questionRef": "2019 HL Topic 5(i)",
+    "questionText": "Dionysus is a comical character but he has a serious task to perform. Discuss this view of Dionysus in Aristophanes’ play Frogs.",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Concrete rubric candidate for coordinator source-gate review; not built or released.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "Dionysus is a comical character but he does have a serious role to play in Frogs. Dionysus is the god of wine and theatre. He holds the play together in his quest to bring the best poet back to Athens. In Frogs, the character of Dionysus is completely ridiculous especially in the first half of the play. He is a most ungodlike buffoon. He is dressed in a ludicrous fashion, a silly yellow garment. He is patently cowardly and not as smart as his slave. He is terrified of the Underworld and actually soils himself as he goes in. The irony of his Heraclean attire emphasises his cowardice. On the surface there is nothing god-like about him. He is very funny and clown-like in his behaviour. His humour is slapstick and vulgar with a lot of double meanings. Even when the contest is underway, he treats it flippantly and makes fun of everyone. It is only at the end, when he has to make a judgement that Dionysus takes on a more serious role and comes across as having genuine gravitas and dignity. His mission is a serious one, to decide which poet can save Athens in its hour of need. Candidates should be able to refer to the Peloponnesian War which was at a crucial stage when this play was performed and to the failed Oligarchic Coup. Aristophanes has important points to make about both of these issues (how unfairly the disenfranchised coup members were treated; whether or not the peace with Sparta should be accepted and if Alcibiades should be allowed to return). He is Aristophane’ vehicle for commenting on contemporary issues in Athens such as the war with Sparta, the foibles of politicians and corruption in the city. Most importantly he referees the debate between Euripides and Aeschylus. In choosing Aeschylus over Euripides, Aristophanes, through Dionysus, is making some strong political statements. Although Dionysus is a highly comical figure, by the end of the play, his task as chairman is very serious indeed.\n\nEngagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)"
+      ],
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    }
+  },
+  {
+    "id": "clas-2019-hl-t5ii",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2019,
+    "section": "Topic 5(ii)",
+    "topicId": "classical-studies-legacy-5",
+    "conceptId": "aeschylus-play-prometheus-bound-qualities-prometheus",
+    "questionRef": "2019 HL Topic 5(ii)",
+    "questionText": "In Aeschylus’ play Prometheus Bound what are the qualities of Prometheus that make him worthy to be a great tragic hero? Support your answer by reference to the play.",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Concrete rubric candidate for coordinator source-gate review; not built or released.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "The qualities of Prometheus that make him a great tragic hero might include: He rises to greatness by offering Zeus the advice by which the latter becomes the new ruler of the gods. Prometheus’ forethought affords him the opportunity to be part of Zeus’ new regime. However, his actions in trying to defend and promote the interests of the human race against the tyranny of Zeus that have led to his appalling punishment. So humanity naturally sees him as a hero, stirred by compassion and willing to risk, if not his life (as he is immortal), at least his liberty and well-being for us. He is outspoken and defiant and unwilling to do a deal with Zeus. His compassion towards Io reflects that his feelings towards the human race have not been changed by his punishment. Although advised by Oceanus and warned by Hermes, Prometheus does not choose to seek deliverance by way of negotiation. Prometheus remains stubborn and exacerbates his suffering. Candidates might argue that it is impossible to be a true tragic hero without the risk of death, but Prometheus’s punishment is almost unbearable and he is unlucky enough to foresee most of it. He may be stubborn and cranky, he may be his own worst enemy, but he does have the qualities of a great tragic hero and without him, the human race would have been annihilated.\n\nEngagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)"
+      ],
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    }
+  },
+  {
+    "id": "clas-2019-hl-t5iva",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2019,
+    "section": "Topic 5(iv)",
+    "topicId": "classical-studies-legacy-5",
+    "conceptId": "analyse-role-played-oracle-delphi-plot",
+    "questionRef": "2019 HL Topic 5(iv) Q(a)",
+    "questionText": "Analyse the role played by the Oracle at Delphi in the plot of Sophocles’ play Oedipus the King.",
+    "totalMarks": 40,
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 16; Development, 16; Overall Evaluation, 8. (40 marks)' for this part. Concrete rubric candidate for coordinator source-gate review; not built or released.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "The role of the Oracle at Delphi in Oedipus the King is central. The beginning of the whole sorry mess is with the oracle given to Laius at Delphi which, as Jocasta proudly asserts to Oedipus, came to nothing. She recounts the story of how Laius was told that he would die at the hands of his baby son so he was put out on Mt Cithaeron to die. Then later there is the message from the oracle received by Oedipus himself after he is led to doubt his parentage. This tells him that he will kill his father and sleep with his mother. It is by running away from Corinth, in order not to fulfil this terrible fate that he ends up in Thebes, solving the riddle of the Sphinx and marrying Jocasta, incidentally killing Laius at a place where three roads meet. The first mention of the Oracle in the play is at the start where, ahead of anyone suggesting it, Oedipus has sent his brother-in-law, Creon to find out from Apollo how the plague may be removed from the stricken city. The events of the play are set in motion as a result of what the Oracle has told Creon. When Creon tells him that the murderer of the previous king has to be found and expelled, Oedipus vows to do everything in his power to achieve this. The Oracle has, not only stated his fate at the beginning of his life, it has also woven a web around him to ensure that he will fulfil the prophecy and be the very detective who will find out his own crimes. Working in tandem with the Oracle are the pronouncements of Tiresias, the blind prophet who accuses Oedipus of being the murderer he seeks. At the time, it seems like a preposterous statement and is treated as such by Oedipus, who dismisses it as a vile plot to overthrow him as King of Thebes. The reaction of the chorus is significant here as they realise that either their trusted Oracle (therefore the gods themselves) or their beloved king have to be wrong. This is a terrible dilemma, they wonder if the gods are there at all or is their regime coming to an end. Who can they have faith in if the very Oracle of Apollo is not to be trusted? It is in persuading Oedipus that the sayings of the Oracle at Delphi are meaningless that she mentions Laius’s death at the place where three roads meet. The consequences of ignoring the oracle are, of course, terrible to both of them. The awful inevitability of his doom becomes clear. The moving force of the whole play is provided by the Oracle which affirms the total power of the gods and fate in contrast to the pathetic powerlessness of men, even the best of men, to control their own lives, exemplified by Oedipus himself.\n\nEngagement, 16; Development, 16; Overall Evaluation, 8. (40 marks)"
+      ],
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 16,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 16,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 8,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    }
+  },
+  {
+    "id": "clas-2019-hl-t6ii",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2019,
+    "section": "Topic 6(ii)",
+    "topicId": "classical-studies-legacy-6",
+    "conceptId": "aeneid-virgil-celebrates-greatness-rome-does",
+    "questionRef": "2019 HL Topic 6(ii)",
+    "questionText": "In the Aeneid, Virgil celebrates the greatness of Rome. How does Virgil bring Rome’s greatness and destiny to the attention of his readers in the Aeneid?",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Concrete rubric candidate for coordinator source-gate review; not built or released.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "The main points candidates may include here are: the mission of Aeneas to found the Roman people and its great significance; the superiority of the Romans over other races; the fact that the gods and fate have singled out the Roman race for mastery of the world. Key passages from the Aeneid which deal with these issues (some of which should feature in the answer) are: Juno’s resentment of the Trojans as they are destined to destroy Carthage, her favourite city; Creusa’s prediction to Aeneas of a divine plan; Jupiter’s speech to Venus where he spells out the future destiny and greatness of Aeneas’s descendants; the pageant of the unborn Romans in the Elysian Fields where Anchises spells out to his son the future great generations and the inevitability of Rome being the race that will pacify and civilize the world; the visit of Aeneas to Evander on the site of the future city and his display of where the future sites will be; the shield of Aeneas with the depictions of future great Romans including Augustus on it and Juno’s acceptance of Rome’s destiny in Book 12. Candidates could include the terrible cost to Aeneas and others, especially Dido and Turnus, references to the Punic wars, Julius Caesar and others and allusions to many Roman institutions and customs.\n\nEngagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)"
+      ],
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    }
+  },
+  {
+    "id": "clas-2019-hl-t6iv",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2019,
+    "section": "Topic 6(iv)",
+    "topicId": "classical-studies-legacy-6",
+    "conceptId": "character-chulainn-character-aeneas-virgil-aeneid",
+    "questionRef": "2019 HL Topic 6(iv)",
+    "questionText": "Compare the character of Cúchulainn in the Táin with the character of Aeneas in Virgil’s Aeneid.",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Concrete rubric candidate for coordinator source-gate review; not built or released.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "Both Aeneas and Cuchulainn are heroes and great warriors but there the similarity ends. Cúchulainn’s aim is simple: to keep the men of Ireland out of Ulster and to defend the honour of the men of Ulster. He fights brilliantly and happily – it is what he was born to do and he has no other interest. Aeneas is a far more complex character. He is a leader of comrades to whom he is devoted, Cúchulainn is a one-man operation. Aeneas’s mission is also more onerous – he has to found a new race of people in a new land. Unlike Cúchulainn, he is weighed down by Fate which makes demands of him. He has a more complex moral universe than the Celtic hero. Aeneas is not such a willing fighter, often he fights reluctantly because he must. He is generally not a warmonger. We do not hear about Cúchulainn’s emotions in general (except on the death of Ferdia) but Aeneas’ emotions are described in detail and often throughout the poem (e.g. Dido episode; feelings towards his father; comrades etc.) Cuchulainn is a more simple, heroic figure, he has a job to do and he does it with relish. Aeneas is the product of a more sophisticated society and this shows in his more nuanced character. Candidates should be able to refer to examples from the epics, by necessity they may concentrate more on the character of Aeneas than that of Cuchulainn.\n\nEngagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)"
+      ],
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    }
+  },
+  {
+    "id": "clas-2019-hl-t7ii",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2019,
+    "section": "Topic 7(ii)",
+    "topicId": "classical-studies-legacy-7",
+    "conceptId": "reading-propertius-poems-course-analyse-nature",
+    "questionRef": "2019 HL Topic 7(ii)",
+    "questionText": "From your reading of Propertius’ poems on your course, analyse the nature of his relationship with Cynthia.",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Concrete rubric candidate for coordinator source-gate review; not built or released.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "Candidates should base their answers mainly on the poems relating to Cynthia (Gone, Gone to Clitumnus, Cynthia is Dead, Cynthia). However they may draw on his other poems for additional supporting material. Candidates should deal with his conflicts with Cynthia, his intense devotion to her and his rivalry for her). His volatile relationship with Cynthia is best revealed in Cynthia which shows elements of sexual violence as well as emotional conflict. His neediness and insecurity leading to outbursts of violence are obvious here. His jealousy of her attentions from other potential lovers is clear in Gone to Clitumnus as is his desire for her. His obsession with love, but always as a source of pain is evident in Two Requests (“you who were born to hurt me”) showing that for Propertius, love is a source of pleasure but also, inevitably of pain too. He thinks that it is entirely appropriate that a little mischievous boy with a bow and arrow is the one in charge of love, which is a source of pain. His lament for Cynthia in Cynthia Is Dead is heart-wrenching and shows us his dark, gloomy side. One has to feel that as a lover, he was obsessive, demanding, possessive and very difficult.\n\nEngagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)"
+      ],
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    }
+  },
+  {
+    "id": "clas-2019-hl-t9iva",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2019,
+    "section": "Topic 9(iv)",
+    "topicId": "classical-studies-legacy-9",
+    "conceptId": "letter-vii-does-plato-justify-his",
+    "questionRef": "2019 HL Topic 9(iv) Q(a)",
+    "questionText": "In Letter VII, how does Plato explain and justify his return to Syracuse?",
+    "totalMarks": 40,
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 16; Development, 16; Overall Evaluation, 8. (40 marks)' for this part. Concrete rubric candidate for coordinator source-gate review; not built or released.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "The reasons Plato gives are: Dion begged him to go because Dionysius the king of Syracuse was said to be enthusiastic about philosophy; friends from Sicily and Italy urged the same course; Dionysius sent a letter promising to settle Dion’s affairs satisfactorily if Plato returned but threatening the reverse if he did not. Plato says that Dionysius was ashamed of how others might see him if he did not get Plato to return as he wanted the reputation of being a philosopher. Plato also wants to show that he is, indeed, a good friend to Dion and to philosophy.\n\nEngagement, 16; Development, 16; Overall Evaluation, 8. (40 marks)"
+      ],
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 16,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 16,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 8,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    }
+  }
+]

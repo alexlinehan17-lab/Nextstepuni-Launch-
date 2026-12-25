@@ -1,0 +1,13 @@
+{
+  "candidates": 3,
+  "controlFixtureSha256": "7c43ab2aab7ead3a866a5203025a80597d5c977db56e7ec49d6da0749322e78f",
+  "candidateSha256": "3b45394fec9c442fce51677a60d91dd1b27c58cfa28e2eccec91f63035381a8f",
+  "sourceQuestionStemGuidanceAndTotalsPreserved": true,
+  "rubricsExactlyMatchCheckedFixtures": true,
+  "retainedCoordinatorTests": 36,
+  "retainedCoordinatorControlCaptures": 24,
+  "sourceGateAccepted": false,
+  "wholeCardAccepted": false,
+  "authoredWritten": false,
+  "releaseReady": false
+}

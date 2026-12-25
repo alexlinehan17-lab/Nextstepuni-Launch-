@@ -1,0 +1,60 @@
+[
+  {
+    "id": "clas-2025-ol-q3c",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2025,
+    "section": "A",
+    "topicId": "classical-studies-3-2",
+    "conceptId": "greek-roman-funerary-practices-similarities-today",
+    "questionRef": "2025 OL Q3(c)",
+    "questionText": "Mention two ways that ancient Greek and Roman funerary practices are similar to funerary practices today.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 12,
+    "rows": [
+      {
+        "id": "points",
+        "kind": "criterion",
+        "verbatim": "12 marks (9+3 banded, in any order), one valid point for each.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          7,
+          9,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "band-1",
+            "verbatim": "9 marks: full 4 marks: partial",
+            "marks": 9,
+            "permittedMarks": [
+              0,
+              4,
+              9
+            ]
+          },
+          {
+            "id": "band-2",
+            "verbatim": "3 marks: full 1 mark: partial",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "coversAsks": 1,
+    "notes": "Source review: original two columns give9/full4/partial and3/full1/partial. In any order. No indicative answer is printed. The question is complete without the adjacent figures."
+  }
+]

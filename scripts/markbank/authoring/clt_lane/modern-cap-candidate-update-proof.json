@@ -1,0 +1,10 @@
+{
+  "canonicalCandidatesSha256": "30e3a2eb82735070f076147573683f0123fc216db20c12bc7e39e94accce49e1",
+  "equivalentStrategyCandidates": 2,
+  "unchangedRoleCandidate": 1,
+  "exactlyMatchesCheckedFixtures": true,
+  "sourceGateAccepted": false,
+  "authoredWritten": false,
+  "visualAccepted": false,
+  "releaseReady": false
+}

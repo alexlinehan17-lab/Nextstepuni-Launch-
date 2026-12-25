@@ -621,7 +621,6 @@
       "examTopicIds": [
         "mathematics-higher-geometry-constructions-proofs"
       ],
-      "stem": "Use the original obtuse triangle ABC shown on the paper.",
       "questionText": "Construct the orthocentre of the triangle ABC below. Show all construction lines clearly.",
       "measurementRequired": true
     },
@@ -675,7 +674,6 @@
       "examTopicIds": [
         "mathematics-higher-geometry-constructions-proofs"
       ],
-      "stem": "Refer to the original diagram with E and F on the diagonal AC.",
       "questionText": "In the parallelogram ABCD, DE is perpendicular to AC and BF is perpendicular to AC. Prove that EBFD is a parallelogram."
     },
     {
@@ -809,7 +807,7 @@
       "examTopicIds": [
         "mathematics-higher-statistics-descriptive-statistics"
       ],
-      "stem": "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. Refer to all three original graphs marked at 20 kg.",
+      "stem": "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below.",
       "questionText": "Which of the three graphs is most likely to represent the distribution of the weights of passenger baggage? Give a reason."
     },
     {
@@ -1051,7 +1049,7 @@
       "examTopicIds": [
         "mathematics-higher-trigonometry-triangles"
       ],
-      "stem": "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km to R in the direction shown, then turns through an angle of 124° and sails 110 km directly to P. The original diagram marks ∠RHP = 36° and ∠HRP = 124°. Use the original question data as printed.",
+      "stem": "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km, in the direction shown in the diagram, to the point R before turning through an angle of 124° and sailing 110 km directly to P.",
       "questionText": "Find the distance from R to HP.",
       "fullCreditMinusOne": true
     },
@@ -1081,7 +1079,7 @@
       "examTopicIds": [
         "mathematics-higher-trigonometry-triangles"
       ],
-      "stem": "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km to R in the direction shown, then turns through an angle of 124° and sails 110 km directly to P. The original diagram marks ∠RHP = 36° and ∠HRP = 124°. Use the original question data as printed. Part (a)(i): find the distance from R to HP.",
+      "stem": "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km, in the direction shown in the diagram, to the point R before turning through an angle of 124° and sailing 110 km directly to P.",
       "questionText": "Calculate |HP|.",
       "fullCreditMinusOne": true
     },
@@ -1111,7 +1109,6 @@
       "examTopicIds": [
         "mathematics-higher-trigonometry-triangles"
       ],
-      "stem": "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km to R in the direction shown, then turns through an angle of 124° and sails 110 km directly to P. The original diagram marks ∠RHP = 36° and ∠HRP = 124°. Use the original question data as printed. Part (a)(ii): calculate |HP|. Refer also to the diagram showing T.",
       "questionText": "The point T is directly east of R. |HT| = 110 km and |TP| = 80 km. Find |RT|.",
       "fullCreditMinusOne": true
     },
@@ -1166,7 +1163,7 @@
       "examTopicIds": [
         "mathematics-higher-area-volume"
       ],
-      "stem": "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram.",
+      "stem": "The shaded region in the diagram below is called an arbelos. It is a plane semicircular region of radius r₁ from which semicircles of radius r₂ and r₃ are removed, as shown. In the diagram SC ⊥ AF and |SC| = k.",
       "questionText": "Show that, for fixed r₁, the perimeter of the arbelos is independent of the values of r₂ and r₃."
     },
     {
@@ -1193,7 +1190,7 @@
       "examTopicIds": [
         "mathematics-higher-area-volume"
       ],
-      "stem": "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram.",
+      "stem": "The shaded region in the diagram below is called an arbelos. It is a plane semicircular region of radius r₁ from which semicircles of radius r₂ and r₃ are removed, as shown. In the diagram SC ⊥ AF and |SC| = k.",
       "questionText": "If r₂ = 2 and r₃ = 4, show that the area of the arbelos is the same as the area of the circle of diameter k."
     },
     {
@@ -1220,7 +1217,7 @@
       "examTopicIds": [
         "mathematics-higher-area-volume"
       ],
-      "stem": "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. To investigate its area, a student fixes r₁ at 6 cm and varies r₂ and r₃.",
+      "stem": "To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃.",
       "questionText": "Complete the table for r₂ = 1, 2, 3, 4, 5: fill in r₃ and the area of the arbelos for each row."
     },
     {
@@ -1248,7 +1245,7 @@
         "mathematics-higher-area-volume",
         "mathematics-higher-functions"
       ],
-      "stem": "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. To investigate its area, a student fixes r₁ at 6 cm and varies r₂ and r₃.",
+      "stem": "To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃.",
       "questionText": "In general, for r₁ = 6 cm and r₂ = x, 0 < x < 6, x ∈ ℝ, find an expression in x for the area of the arbelos.",
       "fullCreditMinusOne": true
     },
@@ -1278,7 +1275,7 @@
         "mathematics-higher-differentiation-applications",
         "mathematics-higher-area-volume"
       ],
-      "stem": "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. To investigate its area, a student fixes r₁ at 6 cm and varies r₂ and r₃. Part (c)(ii): find its area in terms of r₂ = x, with 0 < x < 6.",
+      "stem": "To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃.",
       "questionText": "Hence, or otherwise, find the maximum area of an arbelos that can be formed in a semicircle of radius 6 cm.",
       "fullCreditMinusOne": true
     },
@@ -1306,7 +1303,6 @@
       "examTopicIds": [
         "mathematics-higher-geometry-constructions-proofs"
       ],
-      "stem": "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram.",
       "questionText": "AS and FS cut the two smaller semicircles at T and R respectively. Prove that RSTC is a rectangle."
     }
   ],

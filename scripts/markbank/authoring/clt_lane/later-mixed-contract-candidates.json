@@ -1,0 +1,824 @@
+[
+  {
+    "id": "clas-2017-hl-t2iib",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2017,
+    "section": "Topic 2(ii)",
+    "topicId": "classical-studies-legacy-2",
+    "conceptId": "account-battle-hydaspes-explaining-alexander-won",
+    "questionRef": "2017 HL Topic 2(ii) Q(b)",
+    "questionText": "Give an account of the Battle of the Hydaspes explaining why Alexander won it.",
+    "totalMarks": 20,
+    "notes": "clt_all.py: reference. The scheme prints 'A coherent account of the battle. (5, 5, 5.) Explanation. (5.) (20 marks)' for this part. Prepared mixed/named contract only; shared source gate and app acceptance pending.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "Once they had crossed and travelled to the battlefield where Porus had ranged his troops, (including 4,000 cavalry, 300 chariots and 200 elephants), after a skirmish in which Porus’s son’s troops had been beaten off, Alexander first delayed to allow his men to get their breath back. He decided not to go against the centre where the elephants were placed at intervals along the line of Porus. He counted on his superior cavalry and focused his attack on the left wing of Porus’s line. Once the mounted archers had started to fire, he attacked with one cavalry unit and sent Coenus and Demetrius over to the left wing their orders being that when the enemy moved their cavalry across to their left to counter the massed formations of the Macedonians, they should hang on to their rear. Only after the cavalry charge were the infantry phalanx to move. As the Macedonian king had anticipated, the Indians moved their cavalry to counter Alexander’s assault and Coenus followed forcing the Indians to turn around. Thus their cavalry was forced to fight in two different directions. By now, the Indians’ ranks were thrown into confusion and many of them sent back among their own elephants which killed as many of their own side as of the enemy. During the battle, at a signal, the forces of Craterus arrived from across the river and joined in the attack. Porus lost about 20,000 infantry as well as two of his sons. Along with a straight account of the battle, the candidate should analyse the key factors which allowed Alexander’s army to win: his swift and unexpected river crossing; his holding back of much of the cavalry till after the elephants were dealt with; his clever deployment of the contingent under Coenus (brilliant strategy) in order to win the battle at a decisive point. Porus’ deficiencies may also have contributed to Alexander’s victory.\n\nA coherent account of the battle. (5, 5, 5.) Explanation. (5.) (20 marks)"
+      ],
+      "criteria": [
+        {
+          "id": "component-1-allocation-1",
+          "label": "A coherent account of the battle — allocation 1",
+          "maxMarks": 5,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "guidance": []
+        },
+        {
+          "id": "component-1-allocation-2",
+          "label": "A coherent account of the battle — allocation 2",
+          "maxMarks": 5,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "guidance": []
+        },
+        {
+          "id": "component-1-allocation-3",
+          "label": "A coherent account of the battle — allocation 3",
+          "maxMarks": 5,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "guidance": []
+        },
+        {
+          "id": "component-2-allocation-1",
+          "label": "Explanation",
+          "maxMarks": 5,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "guidance": []
+        }
+      ],
+      "markingGuideNote": "Assess the named parts of your complete response against the original guidance. The examples have no separate prices."
+    }
+  },
+  {
+    "id": "clas-2017-hl-t8ic",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2017,
+    "section": "Topic 8(i)",
+    "topicId": "classical-studies-legacy-8",
+    "conceptId": "scenes-shown-vase-comment-its-decoration",
+    "questionRef": "2017 HL Topic 8(i) Q(c)",
+    "questionText": "Describe the scenes shown on the vase and comment on its decoration.",
+    "totalMarks": 20,
+    "notes": "clt_all.py: reference. The scheme prints 'Three elements of the scene: (5, 5, 5.) Decoration: (5.) (20 marks)' for this part. Prepared mixed/named contract only; shared source gate and app acceptance pending.",
+    "stem": "Study the vase shown in Photograph A on Paper X.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "PAPER X — Photograph A",
+      "title": "Paper X — the printed images",
+      "pages": [
+        1
+      ],
+      "sourceLabel": "Picture/Illustration",
+      "attribution": "Photographs A, B, C, D and E are taken from A Handbook of Greek Art, G. Richter, Phaidon Press. SEC Classical Studies 2017 Higher Level Paper X — © State Examinations Commission.",
+      "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+      "sourceFileid": "LC008ALP004EV",
+      "regions": [
+        {
+          "p": 1,
+          "r": [
+            0.0393,
+            0.2362,
+            0.9326,
+            0.9035
+          ]
+        }
+      ]
+    },
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "The scenes on this pot, known as the Francois Vase contain over 200 separate figures. They are drawn in six rows, the lowest on the foot of the vase. The subjects are mythological and include the Kalydonian boar hunt, young men and women dancing, after being rescued from the Minotaur by Theseus, a chariot race after the funeral of Patroclus, gods at the wedding of Peleus and Thetis, Achilles and Troilus, Ajax carrying the dead Achilles and Artemis the huntress. The figures are full of life and energy, really lively and vigorous in a cartoon-strip style. Breaking up the levels of the vase are some repeated patterns of sunburst.\n\nThree elements of the scene: (5, 5, 5.) Decoration: (5.) (20 marks)"
+      ],
+      "criteria": [
+        {
+          "id": "component-1-allocation-1",
+          "label": "Three elements of the scene — allocation 1",
+          "maxMarks": 5,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "guidance": []
+        },
+        {
+          "id": "component-1-allocation-2",
+          "label": "Three elements of the scene — allocation 2",
+          "maxMarks": 5,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "guidance": []
+        },
+        {
+          "id": "component-1-allocation-3",
+          "label": "Three elements of the scene — allocation 3",
+          "maxMarks": 5,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "guidance": []
+        },
+        {
+          "id": "component-2-allocation-1",
+          "label": "Decoration",
+          "maxMarks": 5,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "guidance": []
+        }
+      ],
+      "markingGuideNote": "Assess the named parts of your complete response against the original guidance. The examples have no separate prices."
+    }
+  },
+  {
+    "id": "clas-2017-hl-t8iiid",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2017,
+    "section": "Topic 8(iii)",
+    "topicId": "classical-studies-legacy-8",
+    "conceptId": "comment-artistic-style-quality-sculpture",
+    "questionRef": "2017 HL Topic 8(iii) Q(d)",
+    "questionText": "Comment on the artistic style and quality of the sculpture.",
+    "totalMarks": 30,
+    "notes": "clt_all.py: reference. The scheme prints 'Artistic style: (8, 7.) Artistic quality: (8, 7.) (30 marks)' for this part. Prepared mixed/named contract only; shared source gate and app acceptance pending.",
+    "stem": "Photograph D shows a metope from the temple of Zeus at Olympia.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "PAPER X — Photograph D",
+      "title": "Paper X — the printed images",
+      "pages": [
+        3
+      ],
+      "sourceLabel": "Picture/Illustration",
+      "attribution": "Photographs A, B, C, D and E are taken from A Handbook of Greek Art, G. Richter, Phaidon Press. SEC Classical Studies 2017 Higher Level Paper X — © State Examinations Commission.",
+      "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+      "sourceFileid": "LC008ALP004EV",
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.0393,
+            0.0744,
+            0.8801,
+            0.6587
+          ]
+        }
+      ]
+    },
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "This is a quiet, still scene. The figures are beautifully carved with three different attitudes: Athene facing forward but with her head in profile; Herakles bowed under in profile and Atlas in an unusual kind of three quarters position. Their anatomy is finely observed and realistic. They are severe and grand with Athene’s peplos shown in very simple, natural folds and the expressions very solemn. The composition is simple but very effective. Notable details include the garment folds, the cushion on Herakles’ shoulders, the simple rendering of hair.\n\nArtistic style: (8, 7.) Artistic quality: (8, 7.) (30 marks)"
+      ],
+      "criteria": [
+        {
+          "id": "component-1-allocation-1",
+          "label": "Artistic style — allocation 1",
+          "maxMarks": 8,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "guidance": []
+        },
+        {
+          "id": "component-1-allocation-2",
+          "label": "Artistic style — allocation 2",
+          "maxMarks": 7,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "guidance": []
+        },
+        {
+          "id": "component-2-allocation-1",
+          "label": "Artistic quality — allocation 1",
+          "maxMarks": 8,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "guidance": []
+        },
+        {
+          "id": "component-2-allocation-2",
+          "label": "Artistic quality — allocation 2",
+          "maxMarks": 7,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "guidance": []
+        }
+      ],
+      "markingGuideNote": "Assess the named parts of your complete response against the original guidance. The examples have no separate prices."
+    }
+  },
+  {
+    "id": "clas-2017-hl-t10ib",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2017,
+    "section": "Topic 10(i)",
+    "topicId": "classical-studies-legacy-10",
+    "conceptId": "forum-caerwent-differed-typical-roman-forum",
+    "questionRef": "2017 HL Topic 10(i) Q(b)",
+    "questionText": "Describe the forum at Caerwent and explain how it differed from a typical Roman forum in Italy.",
+    "totalMarks": 25,
+    "notes": "clt_all.py: reference. The scheme prints 'Description. (6, 6, 6.) Difference. (7.) (25 marks)' for this part. Prepared mixed/named contract only; shared source gate and app acceptance pending.",
+    "stem": "Photograph F on Paper X shows the plan of Roman Caerwent in South Wales.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "PAPER X — Photograph F",
+      "title": "Paper X — the printed images",
+      "pages": [
+        5
+      ],
+      "sourceLabel": "Picture/Illustration",
+      "attribution": "Photographs F, G, H, I, J and K are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson. SEC Classical Studies 2017 Higher Level Paper X — © State Examinations Commission.",
+      "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+      "sourceFileid": "LC008ALP004EV",
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.0393,
+            0.0329,
+            0.9394,
+            0.5643
+          ]
+        }
+      ]
+    },
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "The forum at Caerwent was a forum typical of the type in Roman Britain. It was wide rather than long and had an arched entrance opposite the basilica which stretched the width of the forum. It had an open market place surrounded by shops and roofed porticos on three sides, with the basilica on the fourth side. There was a shrine on its western side. The features which make it different to a typical Mediterranean forum are: it is a wide square shape rather than a long rectangle; It is entered from the long side through a roofed arch and the buildings around it are plain and roofed, rather than its being surrounded with a colonnade; the basilica takes up the entire back end of the forum. Good contrasting examples from Italy include the forum of Pompeii or the forum of Ostia.\n\nDescription. (6, 6, 6.) Difference. (7.) (25 marks)"
+      ],
+      "criteria": [
+        {
+          "id": "component-1-allocation-1",
+          "label": "Description — allocation 1",
+          "maxMarks": 6,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "guidance": []
+        },
+        {
+          "id": "component-1-allocation-2",
+          "label": "Description — allocation 2",
+          "maxMarks": 6,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "guidance": []
+        },
+        {
+          "id": "component-1-allocation-3",
+          "label": "Description — allocation 3",
+          "maxMarks": 6,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "guidance": []
+        },
+        {
+          "id": "component-2-allocation-1",
+          "label": "Difference",
+          "maxMarks": 7,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "guidance": []
+        }
+      ],
+      "markingGuideNote": "Assess the named parts of your complete response against the original guidance. The examples have no separate prices."
+    }
+  },
+  {
+    "id": "clas-2017-hl-t10ivc",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2017,
+    "section": "Topic 10(iv)",
+    "topicId": "classical-studies-legacy-10",
+    "conceptId": "description-painting-commenting-its-artistic-quality",
+    "questionRef": "2017 HL Topic 10(iv) Q(c)",
+    "questionText": "Give a description of the painting commenting on its artistic quality.",
+    "totalMarks": 30,
+    "notes": "clt_all.py: reference. The scheme prints 'Three points of description (7, 7, 6.) Artistic quality. (10) (30 marks)' for this part. Prepared mixed/named contract only; shared source gate and app acceptance pending.",
+    "stem": "(a) Identify the painting shown in Photograph K on Paper X.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "PAPER X — Photograph K",
+      "title": "Paper X — the printed images",
+      "pages": [
+        7
+      ],
+      "sourceLabel": "Picture/Illustration",
+      "attribution": "Photographs F, G, H, I, J and K are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson. SEC Classical Studies 2017 Higher Level Paper X — © State Examinations Commission.",
+      "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+      "sourceFileid": "LC008ALP004EV",
+      "regions": [
+        {
+          "p": 7,
+          "r": [
+            0.0393,
+            0.4663,
+            0.9581,
+            0.8766
+          ]
+        }
+      ]
+    },
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "This is a beautiful fresco, a garden scene showing trees, fruits, blossoms, and birds. It is a view of a trellis fence and a grassy verge behind which is a low stone wall built in such a way as it curves behind a central tree. Birds fly about and perch on the profusion of shrubs and small trees that are lush with fruits and flowers and stand out against the blue sky in the distance. The sense of the wall curving behind the tree gives a hint of perspective as do the faded greens and blues employed by the artist. The painting suggests a keen observation of nature by the painter.\n\nThree points of description (7, 7, 6.) Artistic quality. (10) (30 marks)"
+      ],
+      "criteria": [
+        {
+          "id": "component-1-allocation-1",
+          "label": "Three points of description — allocation 1",
+          "maxMarks": 7,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "guidance": []
+        },
+        {
+          "id": "component-1-allocation-2",
+          "label": "Three points of description — allocation 2",
+          "maxMarks": 7,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "guidance": []
+        },
+        {
+          "id": "component-1-allocation-3",
+          "label": "Three points of description — allocation 3",
+          "maxMarks": 6,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "guidance": []
+        },
+        {
+          "id": "component-2-allocation-1",
+          "label": "Artistic quality",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": []
+        }
+      ],
+      "markingGuideNote": "Assess the named parts of your complete response against the original guidance. The examples have no separate prices."
+    }
+  },
+  {
+    "id": "clas-2012-hl-t1ia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2012,
+    "section": "Topic 1(i)",
+    "topicId": "classical-studies-legacy-1",
+    "conceptId": "summarise-arguments-made-cleon-diodotus-debate",
+    "questionRef": "2012 HL Topic 1(i) Q(a)",
+    "questionText": "Summarise the arguments made by Cleon and Diodotus in the debate.",
+    "totalMarks": 40,
+    "notes": "clt_all.py: reference. The scheme prints '40 marks ex 20 (10, 10)/20 (10, 10). Two developed points on each speech.' for this part. Prepared mixed/named contract only; shared source gate and app acceptance pending.",
+    "stem": "In 427 BC a motion to cancel the death sentence imposed on the people of Mytilene was put before the Athenian Assembly.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "40 marks ex 20 (10, 10)/20 (10, 10). Two developed points on each speech.\n\nCleon, responsible for putting forward the original motion to kill the Mytilenians was very violent in his speech and very influential. His arguments include: democracy is incapable of ruling others; compassion is a form of weakness; leadership depends on strength, not goodwill; allies will try to get away with anything if you show weakness; you must be consistent in enforcing laws and reprisal must be immediate; stop listening to fancy speeches and conserve your fine feelings for friends, not your enemies; Mytilene committed an act of calculated aggression they became greed and arrogant because we treated them too well; need to make an example of them so that other allies won’t act up; if you are not prepared to make tough decisions, you should give up the empire.\n\nDiodotus’ arguments against include: discussion is crucial to big decisions, the whole point of debate is to find what is right; the death penalty is not the right decision for Athens as it is clearly not a deterrent; we may make potential rebels desperate and with nothing to lose, they won’t listen to reason; the only way to prevent revolt is to treat people fairly; we should use force as sparingly as possible; by killing the Mytilenians you would be proving the Oligarchs right; try the guilty men, don’t kill the innocent; the wise are always most feared by their enemies."
+      ],
+      "criteria": [
+        {
+          "id": "component-1-allocation-1",
+          "label": "Cleon — allocation 1",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": []
+        },
+        {
+          "id": "component-1-allocation-2",
+          "label": "Cleon — allocation 2",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": []
+        },
+        {
+          "id": "component-2-allocation-1",
+          "label": "Diodotus — allocation 1",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": []
+        },
+        {
+          "id": "component-2-allocation-2",
+          "label": "Diodotus — allocation 2",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": []
+        }
+      ],
+      "markingGuideNote": "Assess the named parts of your complete response against the original guidance. The examples have no separate prices."
+    }
+  },
+  {
+    "id": "clas-2013-hl-t1iva",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2013,
+    "section": "Topic 1(iv)",
+    "topicId": "classical-studies-legacy-1",
+    "conceptId": "reading-debate-opinion-did-form-characters",
+    "questionRef": "2013 HL Topic 1(iv) Q(a)",
+    "questionText": "From your reading of the debate, what opinion did you form of the characters of Nicias and Alcibiades? Give reasons for your answer.",
+    "totalMarks": 40,
+    "notes": "clt_all.py: reference. The scheme prints 'Two points (10+10) Two points (10+10)' for this part. Ledger: The scheme gives Nicias20 and Alcibiades20 in two distinct complete passages. They sum to the paper’s40; the first20 is not the whole-question total. Preserve each inner10+10 allocation for the supported scoring route. These are assessed character discussions, not two factual checkboxes: retain the complete original guidance and both10+10 instructions until the named rubric is applied. Prepared mixed/named contract only; shared source gate and app acceptance pending.",
+    "stem": "In 415 BC Nicias and Alcibiades debated before the Athenian Assembly about sending an armed expedition to Sicily.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "Two points (10+10)\n\nNicias: He is cautious, does not want to get involved in a “foreign” situation, but not worried about his own safety. He says that it is not personal honour he is looking for in speaking out, but that this is a foolish plan. He is risk-averse and doubtful about whether the existing treaty will hold if circumstances change. His philosophy is to have what we hold rather than looking for new gains. He is forward looking and points out that once the Sicilian enemies have been conquered, how difficult they will be to rule. He is aware of the appeal of the expedition “what is most admired is what is farthest off”. He is very careful not to underestimate the Spartans. He is level-headed not at all rash about money which he feels the Athenians should be keeping. He is scathing about Alcibiades’ youth and rashness. He is very sensible and prudent, calm and measured in his thinking. Compared to Alcibiades he is calculating and seems to have studied the situation in Sicily more closely. When he realises that he has not persuaded the people, he then at least demands sufficient troops for the expedition to succeed. He is clever and uses a ploy to explain how large the force will have to be in the hope that he will put them off. But it does not work. His main concern now is security and certainty; he does not want to leave anything to chance. (20)\n\nTwo points (10+10)\n\nAlcibiades: He has already been described by Nicias as too young, out to have a “brilliant life” of his own, a “man in a hurry”. He is a keeper of horses and loves admiration. He is described as very extravagant. He has a quality in him “beyond the normal”, lawless in his private life and habits. He possibly was aiming at becoming dictator. He was, however a very good general. He first reminds the crowd of how he brought glory to the city at the Olympic Games when he entered 7 chariots for the chariot race, more than anyone else had ever done and got 1st, 2nd and 4th places, holding a huge victory celebration. So he is boastful and arrogant, not afraid of blowing his own trumpet. He also reminds them of the choruses he has provided, spending his own money to benefit the city. His speech is much about himself. He says that his enemies envy him. He says that his private life is irrelevant and points out that he brought the Spartans on board at a crucial point and handled public affairs really well. He is entirely dismissive of the possibility of the Sicilians putting up a strong resistance and very cavalier about the idea of a war on two fronts. He is extremely confident and optimistic and points to his youth as an advantage. You could describe him as ‘gung-ho’ and very imperial in his outlook. He wants to be constantly on the move and gaining conquests, not standing still, he despises inactivity. He is obviously a very charismatic and persuasive speaker. Nicias is notable for his wisdom, measured arguments and caution; Alcibiades for his flair, exciting style and flamboyance. (20)"
+      ],
+      "criteria": [
+        {
+          "id": "component-1-allocation-1",
+          "label": "Nicias — allocation 1",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": []
+        },
+        {
+          "id": "component-1-allocation-2",
+          "label": "Nicias — allocation 2",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": []
+        },
+        {
+          "id": "component-2-allocation-1",
+          "label": "Alcibiades — allocation 1",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": []
+        },
+        {
+          "id": "component-2-allocation-2",
+          "label": "Alcibiades — allocation 2",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": []
+        }
+      ],
+      "markingGuideNote": "Assess the named parts of your complete response against the original guidance. The examples have no separate prices."
+    }
+  },
+  {
+    "id": "clas-2016-hl-t8iid",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2016,
+    "section": "Topic 8(ii)",
+    "topicId": "classical-studies-legacy-8",
+    "conceptId": "era-greek-architecture-does-temple-belong",
+    "questionRef": "2016 HL Topic 8(ii) Q(d)",
+    "questionText": "To which era of Greek architecture does this temple belong? Give reasons for your answer.",
+    "totalMarks": 15,
+    "notes": "clt_all.py: reference. The scheme prints '(5, 5). (15 marks)' for this part. Prepared mixed factual/reasons contract only; shared source gate and app acceptance pending.",
+    "stem": "Study Photograph B and Photograph C on Paper X and answer the following questions.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "PAPER X — Photograph B, Photograph C",
+      "title": "Paper X — the printed images",
+      "pages": [
+        2
+      ],
+      "sourceLabel": "Picture/Illustration",
+      "attribution": "Photographs A, B, C, D, E and F are taken from A Handbook of Greek Art, G. Richter, Phaidon Press. SEC Classical Studies 2016 Higher Level Paper X — © State Examinations Commission.",
+      "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+      "sourceFileid": "LC008ALP004EV",
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.0393,
+            0.0464,
+            0.908,
+            0.372
+          ]
+        },
+        {
+          "p": 2,
+          "r": [
+            0.0998,
+            0.4074,
+            0.4543,
+            0.8245
+          ]
+        }
+      ]
+    },
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-points",
+      "count": 1,
+      "taskRequirements": [
+        "The dating of this temple is interesting. It dates from 460 BC so it is technically early classical temple. (5) However, its style (long length, very chunky columns quite close together with pronounced tapering, bulging echinus and high entablature) all mean that it is very archaic in style.\n\n(5, 5). (15 marks)"
+      ],
+      "groups": [
+        {
+          "id": "response",
+          "label": "Complete response",
+          "rows": [
+            {
+              "id": "era",
+              "text": "It dates from 460 BC so it is technically early classical temple.",
+              "marks": 5
+            }
+          ],
+          "criteria": [
+            {
+              "id": "reason-1",
+              "label": "Reason 1",
+              "maxMarks": 5,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "guidance": []
+            },
+            {
+              "id": "reason-2",
+              "label": "Reason 2",
+              "maxMarks": 5,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "guidance": []
+            }
+          ]
+        }
+      ],
+      "markingGuideNote": "Claim the printed era answer, then assess the two reasons against the original guidance."
+    }
+  }
+]

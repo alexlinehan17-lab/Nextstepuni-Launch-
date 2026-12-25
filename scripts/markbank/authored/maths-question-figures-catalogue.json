@@ -13325,14 +13325,14 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 1 Q5(a) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Each diagram shows part of the graph of a function: f, g, h and k. Each function is either quadratic or cubic or trigonometric or exponential (not necessarily in that order). Diagrams A\u2013D show their first derivatives, and I\u2013IV their second derivatives, not necessarily in the same order. Refer to all twelve original graphs. Complete the table by matching the function to its first derivative and its second derivative. Rows: Quadratic, Cubic, Trigonometric, Exponential. Columns: Function, First derivative, Second derivative."
+  "description": "The question as printed on the paper — Each diagram below shows part of the graph of a function. Each of these functions is either quadratic or cubic or trigonometric or exponential (not necessarily in that order). Each diagram below shows part of the graph of the first derivative of one of the above functions (not necessarily in the same order). Each diagram below shows part of the graph of the second derivative of one of the original functions (not necessarily in the same order). Complete the table by matching the function to its first derivative and its second derivative. Rows: Quadratic, Cubic, Trigonometric, Exponential. Columns: Function, First derivative, Second derivative."
  },
  {
   "file": "maths-2013-HL-ask-p1-project-q5-b.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 1 Q5(b) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Each diagram shows part of the graph of a function: f, g, h and k. Each function is either quadratic or cubic or trigonometric or exponential (not necessarily in that order). Diagrams A\u2013D show their first derivatives, and I\u2013IV their second derivatives, not necessarily in the same order. Refer to all twelve original graphs. Part (a): match each of the four function types to its function, first derivative and second derivative. For one row in the table, explain your choice of first derivative and second derivative."
+  "description": "The question as printed on the paper — Each diagram below shows part of the graph of a function. Each of these functions is either quadratic or cubic or trigonometric or exponential (not necessarily in that order). Each diagram below shows part of the graph of the first derivative of one of the above functions (not necessarily in the same order). Each diagram below shows part of the graph of the second derivative of one of the original functions (not necessarily in the same order). For one row in the table, explain your choice of first derivative and second derivative."
  },
  {
   "file": "maths-2013-HL-ask-p1-project-q6-a.png",
@@ -13451,42 +13451,42 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 1 Q9(a)(i) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1\u20134 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank. Draw the fourth pattern in the sequence."
+  "description": "The question as printed on the paper — Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below. Draw the fourth pattern in the sequence."
  },
  {
   "file": "maths-2013-HL-ask-p1-project-q9-a-ii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 1 Q9(a)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1\u20134 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank. The table below shows the number of small triangles in each pattern and the number of matchsticks needed to create each pattern. Complete the table."
+  "description": "The question as printed on the paper — Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below. The table below shows the number of small triangles in each pattern and the number of matchsticks needed to create each pattern. Complete the table."
  },
  {
   "file": "maths-2013-HL-ask-p1-project-q9-b.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 1 Q9(b) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1\u20134 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank. Write an expression in n for the number of triangles in the n\u1d57\u02b0 pattern in the sequence."
+  "description": "The question as printed on the paper — Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below. Write an expression in n for the number of triangles in the nᵗʰ pattern in the sequence."
  },
  {
   "file": "maths-2013-HL-ask-p1-project-q9-c.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 1 Q9(c) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1\u20134 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank. Find an expression, in n, for the number of matchsticks needed to turn the (n \u2212 1)\u1d57\u02b0 pattern into the n\u1d57\u02b0 pattern."
+  "description": "The question as printed on the paper — Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below. Find an expression, in n, for the number of matchsticks needed to turn the (n − 1)ᵗʰ pattern into the nᵗʰ pattern."
  },
  {
   "file": "maths-2013-HL-ask-p1-project-q9-d.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 1 Q9(d) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1\u20134 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank. The number of matchsticks in the n\u1d57\u02b0 pattern in the sequence can be represented by the function u\u2099 = an\u00b2 + bn where a, b \u2208 \u211a and n \u2208 \u2115. Find the value of a and the value of b."
+  "description": "The question as printed on the paper — Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below. The number of matchsticks in the nᵗʰ pattern in the sequence can be represented by the function uₙ = an² + bn where a, b ∈ ℚ and n ∈ ℕ. Find the value of a and the value of b."
  },
  {
   "file": "maths-2013-HL-ask-p1-project-q9-e.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 1 Q9(e) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1\u20134 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank. Part (d): the number of matchsticks is represented by u\u2099 = an\u00b2 + bn, where a, b \u2208 \u211a and n \u2208 \u2115. One of the patterns in the sequence has 4134 matchsticks. How many small triangles are in that pattern?"
+  "description": "The question as printed on the paper — Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below. One of the patterns in the sequence has 4134 matchsticks. How many small triangles are in that pattern?"
  },
  {
   "file": "maths-2013-HL-ask-p2-project-q1-a-i.png",
@@ -13619,7 +13619,7 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 2 Q6A(c) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Use the original obtuse triangle ABC shown on the paper. Construct the orthocentre of the triangle ABC below. Show all construction lines clearly."
+  "description": "The question as printed on the paper — Construct the orthocentre of the triangle ABC below. Show all construction lines clearly."
  },
  {
   "file": "maths-2013-HL-ask-p2-project-q6B-a.png",
@@ -13633,7 +13633,7 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 2 Q6B(b) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Refer to the original diagram with E and F on the diagonal AC. In the parallelogram ABCD, DE is perpendicular to AC and BF is perpendicular to AC. Prove that EBFD is a parallelogram."
+  "description": "The question as printed on the paper — In the parallelogram ABCD, DE is perpendicular to AC and BF is perpendicular to AC. Prove that EBFD is a parallelogram."
  },
  {
   "file": "maths-2013-HL-ask-p2-project-q7-a-i.png",
@@ -13668,7 +13668,7 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 2 Q7(c) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. Refer to all three original graphs marked at 20 kg. Which of the three graphs is most likely to represent the distribution of the weights of passenger baggage? Give a reason."
+  "description": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. Which of the three graphs is most likely to represent the distribution of the weights of passenger baggage? Give a reason."
  },
  {
   "file": "maths-2013-HL-ask-p2-project-q7-d-i.png",
@@ -13731,21 +13731,21 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 2 Q8(a)(i) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km to R in the direction shown, then turns through an angle of 124\u00b0 and sails 110 km directly to P. The original diagram marks \u2220RHP = 36\u00b0 and \u2220HRP = 124\u00b0. Use the original question data as printed. Find the distance from R to HP."
+  "description": "The question as printed on the paper — A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km, in the direction shown in the diagram, to the point R before turning through an angle of 124° and sailing 110 km directly to P. Find the distance from R to HP."
  },
  {
   "file": "maths-2013-HL-ask-p2-project-q8-a-ii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 2 Q8(a)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km to R in the direction shown, then turns through an angle of 124\u00b0 and sails 110 km directly to P. The original diagram marks \u2220RHP = 36\u00b0 and \u2220HRP = 124\u00b0. Use the original question data as printed. Part (a)(i): find the distance from R to HP. Calculate |HP|."
+  "description": "The question as printed on the paper — A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km, in the direction shown in the diagram, to the point R before turning through an angle of 124° and sailing 110 km directly to P. Calculate |HP|."
  },
  {
   "file": "maths-2013-HL-ask-p2-project-q8-b.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 2 Q8(b) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km to R in the direction shown, then turns through an angle of 124\u00b0 and sails 110 km directly to P. The original diagram marks \u2220RHP = 36\u00b0 and \u2220HRP = 124\u00b0. Use the original question data as printed. Part (a)(ii): calculate |HP|. Refer also to the diagram showing T. The point T is directly east of R. |HT| = 110 km and |TP| = 80 km. Find |RT|."
+  "description": "The question as printed on the paper — The point T is directly east of R. |HT| = 110 km and |TP| = 80 km. Find |RT|."
  },
  {
   "file": "maths-2013-HL-ask-p2-project-q9-a.png",
@@ -13759,63 +13759,63 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 2 Q9(b)(i) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The shaded region is an arbelos: a semicircular region of radius r\u2081 from which semicircles of radii r\u2082 and r\u2083 are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. Show that, for fixed r\u2081, the perimeter of the arbelos is independent of the values of r\u2082 and r\u2083."
+  "description": "The question as printed on the paper — The shaded region in the diagram below is called an arbelos. It is a plane semicircular region of radius r₁ from which semicircles of radius r₂ and r₃ are removed, as shown. In the diagram SC ⊥ AF and |SC| = k. Show that, for fixed r₁, the perimeter of the arbelos is independent of the values of r₂ and r₃."
  },
  {
   "file": "maths-2013-HL-ask-p2-project-q9-b-ii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 2 Q9(b)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The shaded region is an arbelos: a semicircular region of radius r\u2081 from which semicircles of radii r\u2082 and r\u2083 are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. If r\u2082 = 2 and r\u2083 = 4, show that the area of the arbelos is the same as the area of the circle of diameter k."
+  "description": "The question as printed on the paper — The shaded region in the diagram below is called an arbelos. It is a plane semicircular region of radius r₁ from which semicircles of radius r₂ and r₃ are removed, as shown. In the diagram SC ⊥ AF and |SC| = k. If r₂ = 2 and r₃ = 4, show that the area of the arbelos is the same as the area of the circle of diameter k."
  },
  {
   "file": "maths-2013-HL-ask-p2-project-q9-c-i.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 2 Q9(c)(i) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The shaded region is an arbelos: a semicircular region of radius r\u2081 from which semicircles of radii r\u2082 and r\u2083 are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. To investigate its area, a student fixes r\u2081 at 6 cm and varies r\u2082 and r\u2083. Complete the table for r\u2082 = 1, 2, 3, 4, 5: fill in r\u2083 and the area of the arbelos for each row."
+  "description": "The question as printed on the paper — To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃. Complete the table for r₂ = 1, 2, 3, 4, 5: fill in r₃ and the area of the arbelos for each row."
  },
  {
   "file": "maths-2013-HL-ask-p2-project-q9-c-ii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 2 Q9(c)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The shaded region is an arbelos: a semicircular region of radius r\u2081 from which semicircles of radii r\u2082 and r\u2083 are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. To investigate its area, a student fixes r\u2081 at 6 cm and varies r\u2082 and r\u2083. In general, for r\u2081 = 6 cm and r\u2082 = x, 0 < x < 6, x \u2208 \u211d, find an expression in x for the area of the arbelos."
+  "description": "The question as printed on the paper — To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃. In general, for r₁ = 6 cm and r₂ = x, 0 < x < 6, x ∈ ℝ, find an expression in x for the area of the arbelos."
  },
  {
   "file": "maths-2013-HL-ask-p2-project-q9-c-iii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 2 Q9(c)(iii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The shaded region is an arbelos: a semicircular region of radius r\u2081 from which semicircles of radii r\u2082 and r\u2083 are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. To investigate its area, a student fixes r\u2081 at 6 cm and varies r\u2082 and r\u2083. Part (c)(ii): find its area in terms of r\u2082 = x, with 0 < x < 6. Hence, or otherwise, find the maximum area of an arbelos that can be formed in a semicircle of radius 6 cm."
+  "description": "The question as printed on the paper — To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃. Hence, or otherwise, find the maximum area of an arbelos that can be formed in a semicircle of radius 6 cm."
  },
  {
   "file": "maths-2013-HL-ask-p2-project-q9-d.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 2 Q9(d) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The shaded region is an arbelos: a semicircular region of radius r\u2081 from which semicircles of radii r\u2082 and r\u2083 are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. AS and FS cut the two smaller semicircles at T and R respectively. Prove that RSTC is a rectangle."
+  "description": "The question as printed on the paper — AS and FS cut the two smaller semicircles at T and R respectively. Prove that RSTC is a rectangle."
  },
  {
   "file": "maths-2013-OL-ask-p1-project-q1-a.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q1(a) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Let z\u2081 = 3 \u2212 4i and z\u2082 = 1 + 2i, where i\u00b2 = \u22121. The original Argand diagram is provided. Plot z\u2081 and z\u2082 on the Argand diagram."
+  "description": "The question as printed on the paper — Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. Plot z₁ and z₂ on the Argand diagram."
  },
  {
   "file": "maths-2013-OL-ask-p1-project-q1-c.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q1(c) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Let z\u2081 = 3 \u2212 4i and z\u2082 = 1 + 2i, where i\u00b2 = \u22121. The original Argand diagram is provided. Verify algebraically that |z\u2081| > |z\u2082|."
+  "description": "The question as printed on the paper — Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. Verify algebraically that |z₁| > |z₂|."
  },
  {
   "file": "maths-2013-OL-ask-p1-project-q1-d.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q1(d) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Let z\u2081 = 3 \u2212 4i and z\u2082 = 1 + 2i, where i\u00b2 = \u22121. The original Argand diagram is provided. Find z\u2081/z\u2082 in the form x + yi, where x, y \u2208 \u211d."
+  "description": "The question as printed on the paper — Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. Find z₁/z₂ in the form x + yi, where x, y ∈ ℝ."
  },
  {
   "file": "maths-2013-OL-ask-p1-project-q2-a.png",
@@ -14018,7 +14018,7 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q8(h) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Eoin and Peter began work in 2005 on starting salaries of \u20ac20 000 and \u20ac17 000 per annum, respectively. Eoin\u2019s salary increased by \u20ac500 per annum and Peter\u2019s by \u20ac1250 per annum. This salary pattern will continue. Year 1 is 2005. Refer to the original salary graph. Give one reason why the graph below is not an accurate way to represent Peter\u2019s salary over the period 2005 to 2011."
+  "description": "The question as printed on the paper — Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue. Give one reason why the graph below is not an accurate way to represent Peter’s salary over the period 2005 to 2011."
  },
  {
   "file": "maths-2013-OL-ask-p1-project-q9-a.png",
@@ -14067,7 +14067,7 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q1(b) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Let z\u2081 = 3 \u2212 4i and z\u2082 = 1 + 2i, where i\u00b2 = \u22121. The original Argand diagram is provided. Part (a): plot z\u2081 and z\u2082. From your diagram, is it possible to say that |z\u2081| > |z\u2082|? Give the reason for your answer."
+  "description": "The question as printed on the paper — Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. From your diagram, is it possible to say that |z₁| > |z₂|? Give the reason for your answer."
  },
  {
   "file": "maths-2013-OL-ask-p2-project-q1-a.png",
@@ -14200,7 +14200,7 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 2 Q6B \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 In the acute-angled triangle ABC, AP \u27c2 BC, BQ \u27c2 AC and CR \u27c2 AB. The original diagram is supplied. Prove that |\u2220ABQ| + |\u2220BCR| + |\u2220CAP| = 90\u00b0."
+  "description": "The question as printed on the paper — In the acute-angled triangle ABC AP ⊥ BC, BQ ⊥ AC and CR ⊥ AB. Prove that |∠ABQ| + |∠BCR| + |∠CAP| = 90°."
  },
  {
   "file": "maths-2013-OL-ask-p2-project-q7-a.png",
@@ -14270,84 +14270,84 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 2 Q7(i) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Birth and death rates are per 10 000 of the estimated population in Ireland, 1990\u20132010. The original scatter plot is supplied. The birth rate and death rate over the 21 years are plotted against each other in the scatter plot below. The correlation coefficient between the two sets of data is \u22120\u00b785. Describe the relationship between the two sets of data and suggest a reason why this might be the case."
+  "description": "The question as printed on the paper — The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population. The birth rate and death rate over the 21 years are plotted against each other in the scatter plot below. The correlation coefficient between the two sets of data is −0·85. Describe the relationship between the two sets of data and suggest a reason why this might be the case."
  },
  {
   "file": "maths-2013-OL-ask-p2-project-q8-a-i.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 2 Q8(a)(i) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. Fishing boats search the triangular area KAB. Find |\u2220BKA|."
+  "description": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB. Find |∠BKA|."
  },
  {
   "file": "maths-2013-OL-ask-p2-project-q8-a-ii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 2 Q8(a)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. Fishing boats search the triangular area KAB. Find the area of the triangle KAB."
+  "description": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB. Find the area of the triangle KAB."
  },
  {
   "file": "maths-2013-OL-ask-p2-project-q8-a-iii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 2 Q8(a)(iii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. Write the area of the triangle KAB as a percentage of the area of the sector KAB."
+  "description": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB. Write the area of the triangle KAB as a percentage of the area of the sector KAB."
  },
  {
   "file": "maths-2013-OL-ask-p2-project-q8-a-iv.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 2 Q8(a)(iv) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. Use the cosine rule to find the length of [AB]."
+  "description": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB. Use the cosine rule to find the length of [AB]."
  },
  {
   "file": "maths-2013-OL-ask-p2-project-q8-a-v.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 2 Q8(a)(v) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. Part (a)(iv): use the cosine rule to find |AB|. What does your answer to (iv) above show about the triangle KAB?"
+  "description": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB. What does your answer to (iv) above show about the triangle KAB?"
  },
  {
   "file": "maths-2013-OL-ask-p2-project-q8-b-i.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 2 Q8(b)(i) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. A helicopter took part in the search. The helicopter flew from the point F around the perimeter of the search area. What distance did the helicopter fly, correct to the nearest km?"
+  "description": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search. The helicopter flew from the point F around the perimeter of the search area. What distance did the helicopter fly, correct to the nearest km?"
  },
  {
   "file": "maths-2013-OL-ask-p2-project-q8-b-ii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 2 Q8(b)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line. Draw the path of the helicopter on the diagram."
+  "description": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search. The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line. Draw the path of the helicopter on the diagram."
  },
  {
   "file": "maths-2013-OL-ask-p2-project-q8-b-iii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 2 Q8(b)(iii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line. A theorem on your course can be used to find |\u2220FDC|. Write down |\u2220FDC| and state the theorem."
+  "description": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search. A theorem on your course can be used to find |∠FDC|. Write down |∠FDC| and state the theorem."
  },
  {
   "file": "maths-2013-OL-ask-p2-project-q8-b-iv.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 2 Q8(b)(iv) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line. The helicopter flew at a speed of 80 km/h. How long did it take to fly from F to D and on to C?"
+  "description": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search. The helicopter flew at a speed of 80 km/h. How long did it take to fly from F to D and on to C?"
  },
  {
   "file": "maths-2013-OL-ask-p2-project-q8-c-i.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 2 Q8(c)(i) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. A lifeboat taking part in the search sailed, in a straight line, from K until it reached a point X, the midpoint of [ED]. Calculate |KX|."
+  "description": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A lifeboat taking part in the search sailed, in a straight line, from the point K until it reached a point X, the midpoint of [ED]. Calculate |KX|."
  },
  {
   "file": "maths-2013-OL-ask-p2-project-q8-c-ii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 2 Q8(c)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line. A lifeboat taking part in the search sailed, in a straight line, from K until it reached a point X, the midpoint of [ED]. The buoy was located at the point where the path KX, of the lifeboat, crossed the path FD of the helicopter. How far was the buoy from X?"
+  "description": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A lifeboat taking part in the search sailed, in a straight line, from the point K until it reached a point X, the midpoint of [ED]. The buoy was located at the point where the path KX, of the lifeboat, crossed the path FD of the helicopter. How far was the buoy from X?"
  },
  {
   "file": "maths-2013-FL-ask-p1-project-q1-a.png",
@@ -14361,7 +14361,7 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q2(a)(i), (a)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The table lists 3, \u22122, \u22120\u00b75, \u221a2, 2\u2154, sin 30\u00b0 and \u03c0. Its columns are natural numbers \u2115, integers \u2124, rational numbers \u211a and real numbers \u211d. The original table and number line are supplied. (i) Tick each box opposite a number if it belongs to that set. (ii) Mark every number in the table on the number line and label each clearly."
+  "description": "The question as printed on the paper — The table below shows a list of numbers and a list of sets that a number could be an element of. (i) Tick each box opposite a number if it belongs to that set. (ii) Mark every number in the table on the number line and label each clearly."
  },
  {
   "file": "maths-2013-FL-ask-p1-project-q2-b-i.png",
@@ -14375,14 +14375,14 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q3(a)(i), (a)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Liam draws a soccer pitch at a scale of 1 cm = 6\u00b725 m. His rectangle is 16 cm long and 11 cm wide; the original diagram includes the centre circle. (i) Find the length of the soccer pitch. (ii) Find its perimeter."
+  "description": "The question as printed on the paper — Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle. (i) Find the length of the soccer pitch. (ii) Find its perimeter."
  },
  {
   "file": "maths-2013-FL-ask-p1-project-q3-b-i.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q3(b)(i), (b)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Liam draws a soccer pitch at a scale of 1 cm = 6\u00b725 m. His rectangle is 16 cm long and 11 cm wide; the original diagram includes the centre circle. The centre circle has radius 9\u00b715 m. (i) Calculate its area on the soccer pitch. (ii) Find the correct radius for Liam\u2019s scaled diagram."
+  "description": "The question as printed on the paper — Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle. The centre circle has radius 9·15 m. (i) Calculate its area on the soccer pitch. (ii) Find the correct radius for Liam’s scaled diagram."
  },
  {
   "file": "maths-2013-FL-ask-p1-project-q4-a.png",
@@ -14403,21 +14403,21 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q5(a) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The original diagram shows the net of a figure with a square base and four triangular sides. Each grid unit is 5 mm. The base length is labelled w and each triangular side\u2019s height is labelled d. Find w, the length of the base, and d, the height of each triangular side."
+  "description": "The question as printed on the paper — The net for a figure with a square base is shown. Each grid unit is 5 mm. Find w, the length of the base, and d, the height of each triangular side."
  },
  {
   "file": "maths-2013-FL-ask-p1-project-q5-b.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q5(b) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The original diagram shows the net of a figure with a square base and four triangular sides. Each grid unit is 5 mm. The base length is labelled w and each triangular side\u2019s height is labelled d. Find the area of the base of the figure."
+  "description": "The question as printed on the paper — The net for a figure with a square base is shown. Each grid unit is 5 mm. Find the area of the base of the figure."
  },
  {
   "file": "maths-2013-FL-ask-p1-project-q5-c.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q5(c) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The original diagram shows the net of a figure with a square base and four triangular sides. Each grid unit is 5 mm. The base length is labelled w and each triangular side\u2019s height is labelled d. Find the total surface area of the figure."
+  "description": "The question as printed on the paper — The net for a figure with a square base is shown. Each grid unit is 5 mm. Find the total surface area of the figure."
  },
  {
   "file": "maths-2013-FL-ask-p1-project-q6-a.png",
@@ -14543,49 +14543,49 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q10(a) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Complete the table."
+  "description": "The question as printed on the paper — Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Complete the table."
  },
  {
   "file": "maths-2013-FL-ask-p1-project-q10-b.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q10(b), (c) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Jim\u2019s rule: subtract 1 from the number of posts and multiply the answer by 3. Write an expression for Jim\u2019s rule and test it using one row of the table."
+  "description": "The question as printed on the paper — Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Write an expression for Jim’s rule and test it using one row of the table."
  },
  {
   "file": "maths-2013-FL-ask-p1-project-q10-d.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q10(d) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Jim\u2019s rule: subtract 1 from the number of posts and multiply the answer by 3. Jim uses 60 posts. Find the number of rails he needs."
+  "description": "The question as printed on the paper — Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Jim uses 60 posts for his fence. Jim uses 60 posts. Find the number of rails he needs."
  },
  {
   "file": "maths-2013-FL-ask-p1-project-q10-e.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q10(e) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Ann\u2019s rule: multiply the number of posts by 3, then subtract 3. Write an algebraic expression for Ann\u2019s rule using x for posts and y for rails."
+  "description": "The question as printed on the paper — Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Ann thinks that an alternative rule to find the number of rails is to multiply the number of posts by 3 and then subtract 3 from the answer. Write an algebraic expression for Ann’s rule using x for posts and y for rails."
  },
  {
   "file": "maths-2013-FL-ask-p1-project-q10-f-i.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q10(f)(i), (f)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Ann\u2019s rule: multiply the number of posts by 3, then subtract 3. Use Ann\u2019s rule. (i) Find how many rails are needed for 10 posts. (ii) Find how many posts are used if 228 rails are needed."
+  "description": "The question as printed on the paper — Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Use Ann’s rule. (i) Find how many rails are needed for 10 posts. (ii) Find how many posts are used if 228 rails are needed."
  },
  {
   "file": "maths-2013-FL-ask-p1-project-q10-g.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q10(g) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Ann\u2019s rule: multiply the number of posts by 3, then subtract 3. Draw the graph representing Ann\u2019s rule for 0 \u2264 x \u2264 75, x \u2208 \u211d, on the supplied grid."
+  "description": "The question as printed on the paper — Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Draw the graph representing Ann’s rule for 0 ≤ x ≤ 75, x ∈ ℝ, on the supplied grid."
  },
  {
   "file": "maths-2013-FL-ask-p1-project-q10-h.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q10(h) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Ann\u2019s rule: multiply the number of posts by 3, then subtract 3. Part (g): draw the graph for 0 \u2264 x \u2264 75. Ann needs 180 rails for another fence built in the same way. Use your graph to find the number of posts."
+  "description": "The question as printed on the paper — Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Ann needs 180 rails for another fence built in the same way. Use your graph to find the number of posts."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q1-a-i.png",
@@ -14711,28 +14711,28 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q5(a) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The original coordinate grid shows triangle ABC, with A = (5, 4). Read B and C from the diagram. Write down the coordinates of B and C."
+  "description": "The question as printed on the paper — The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4). Write down the coordinates of B and C."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q5-b-i.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q5(b)(i) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The original coordinate grid shows triangle ABC, with A = (5, 4). B is at (\u22123, 6) and C is at (1, \u22122) on the supplied diagram. On the diagram mark M, the midpoint of [AB]."
+  "description": "The question as printed on the paper — The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4). On the diagram mark M, the midpoint of [AB]."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q5-b-ii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q5(b)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The original coordinate grid shows triangle ABC, with A = (5, 4). B is at (\u22123, 6) and C is at (1, \u22122) on the supplied diagram. Use a formula to find the coordinates of M, the midpoint of [AB]."
+  "description": "The question as printed on the paper — The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4). Use a formula to find the coordinates of M, the midpoint of [AB]."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q5-c.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q5(c) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The original coordinate grid shows triangle ABC, with A = (5, 4). B is at (\u22123, 6) and C is at (1, \u22122) on the supplied diagram. Use a formula to find the length of [BC], the longest side of the triangle."
+  "description": "The question as printed on the paper — The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4). Use a formula to find the length of [BC], the longest side of the triangle."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q6-a.png",
@@ -14760,28 +14760,28 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q7(a) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The original diagram shows C and right-angled triangle XYZ. X\u2032Y\u2032Z\u2032 is its image under an enlargement centred at C with scale factor 2\u00b75. Construct X\u2032Y\u2032Z\u2032 on the supplied diagram."
+  "description": "The question as printed on the paper — The diagram shows the point C and the right angled triangle XYZ. Construct X′Y′Z′ on the supplied diagram."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q7-b-i.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q7(b)(i) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The original diagram shows C and right-angled triangle XYZ. X\u2032Y\u2032Z\u2032 is its image under an enlargement centred at C with scale factor 2\u00b75. Given |XY| = 2 cm, find |X\u2032Y\u2032|."
+  "description": "The question as printed on the paper — The diagram shows the point C and the right angled triangle XYZ. The length |XY| = 2 cm. Given |XY| = 2 cm, find |X′Y′|."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q7-b-ii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q7(b)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The original diagram shows C and right-angled triangle XYZ. X\u2032Y\u2032Z\u2032 is its image under an enlargement centred at C with scale factor 2\u00b75. Given |Z\u2032Y\u2032| = 8 cm, find |ZY|. Show your calculations."
+  "description": "The question as printed on the paper — The diagram shows the point C and the right angled triangle XYZ. The length |Z′Y′| = 8 cm. Given |Z′Y′| = 8 cm, find |ZY|. Show your calculations."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q7-b-iii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q7(b)(iii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The original diagram shows C and right-angled triangle XYZ. X\u2032Y\u2032Z\u2032 is its image under an enlargement centred at C with scale factor 2\u00b75. |XY| = 2 cm and |Z\u2032Y\u2032| = 8 cm; the right angle is at Y. Find the area of triangle XYZ."
+  "description": "The question as printed on the paper — The diagram shows the point C and the right angled triangle XYZ. Find the area of triangle XYZ."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q8A-a.png",
@@ -14809,77 +14809,77 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q8B(a) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and \u2220DAB = 60\u00b0. The original diagram is supplied. Find |DC|."
+  "description": "The question as printed on the paper — ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°. Find |DC|."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q8B-b.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q8B(b) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and \u2220DAB = 60\u00b0. The original diagram is supplied. Find \u2220ABC."
+  "description": "The question as printed on the paper — ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°. Find ∠ABC."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q8B-c.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q8B(c) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and \u2220DAB = 60\u00b0. The original diagram is supplied. Name one pair of parallel lines in the diagram."
+  "description": "The question as printed on the paper — ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°. Name one pair of parallel lines in the diagram."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q8B-d.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q8B(d) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and \u2220DAB = 60\u00b0. The original diagram is supplied. Is the statement |DO| = |OB| and |AO| = |OC| true or false? Give a reason."
+  "description": "The question as printed on the paper — ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°. Is the statement |DO| = |OB| and |AO| = |OC| true or false? Give a reason."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q8B-e.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q8B(e) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and \u2220DAB = 60\u00b0. The original diagram is supplied. Construct the image of ABCD under axial symmetry in line AB on the supplied diagram."
+  "description": "The question as printed on the paper — ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°. Construct the image of ABCD under axial symmetry in line AB on the supplied diagram."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q9-a.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q9(a) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends \u20ac16, \u20ac12, \u20ac20, \u20ac5, \u20ac24, \u20ac8, \u20ac27. Jerry spends \u20ac10, \u20ac18, \u20ac25, \u20ac19, \u20ac26 on Monday to Friday; Saturday and Sunday are blank in the original table. On which day did Michelle spend the most?"
+  "description": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. On which day did Michelle spend the most?"
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q9-b.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q9(b) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends \u20ac16, \u20ac12, \u20ac20, \u20ac5, \u20ac24, \u20ac8, \u20ac27. Jerry spends \u20ac10, \u20ac18, \u20ac25, \u20ac19, \u20ac26 on Monday to Friday; Saturday and Sunday are blank in the original table. Find the difference between the most and least amount Michelle spent in a day."
+  "description": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Find the difference between the most and least amount Michelle spent in a day."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q9-c.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q9(c) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends \u20ac16, \u20ac12, \u20ac20, \u20ac5, \u20ac24, \u20ac8, \u20ac27. Jerry spends \u20ac10, \u20ac18, \u20ac25, \u20ac19, \u20ac26 on Monday to Friday; Saturday and Sunday are blank in the original table. Draw a bar chart to show the amount Michelle spent each day."
+  "description": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Draw a bar chart to show the amount Michelle spent each day."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q9-d.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q9(d) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends \u20ac16, \u20ac12, \u20ac20, \u20ac5, \u20ac24, \u20ac8, \u20ac27. Jerry spends \u20ac10, \u20ac18, \u20ac25, \u20ac19, \u20ac26 on Monday to Friday; Saturday and Sunday are blank in the original table. Calculate the mean amount per day spent by Michelle during that week."
+  "description": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Calculate the mean amount per day spent by Michelle during that week."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q9-e.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q9(e) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends \u20ac16, \u20ac12, \u20ac20, \u20ac5, \u20ac24, \u20ac8, \u20ac27. Jerry spends \u20ac10, \u20ac18, \u20ac25, \u20ac19, \u20ac26 on Monday to Friday; Saturday and Sunday are blank in the original table. Jerry spent \u20ac140 during the week and equal amounts on Saturday and Sunday. How much did he spend on Saturday?"
+  "description": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Jerry spent a total of €140 during the week. He spent equal amounts on Saturday and Sunday. Jerry spent €140 during the week and equal amounts on Saturday and Sunday. How much did he spend on Saturday?"
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q9-f.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q9(f) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends \u20ac16, \u20ac12, \u20ac20, \u20ac5, \u20ac24, \u20ac8, \u20ac27. Jerry spends \u20ac10, \u20ac18, \u20ac25, \u20ac19, \u20ac26 on Monday to Friday; Saturday and Sunday are blank in the original table. Jerry spent \u20ac140 during the week. On average he spent \u20ac4 per day more than Michelle. Justify this statement."
+  "description": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Jerry spent €140 during the week. On average he spent €4 per day more than Michelle. Justify this statement."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q10-a-i.png",
@@ -15019,42 +15019,42 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 1 Q6(a)(i)",
-  "description": "The question as printed on the paper — Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank. Draw the fourth pattern in the sequence."
+  "description": "The question as printed on the paper \u2014 Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below. Draw the fourth pattern in the sequence."
  },
  {
   "file": "maths-2013-HL-ask-p1-q6-a-ii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 1 Q6(a)(ii)",
-  "description": "The question as printed on the paper — Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank. The table below shows the number of small triangles in each pattern and the number of matchsticks needed to create each pattern. Complete the table."
+  "description": "The question as printed on the paper \u2014 Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below. The table below shows the number of small triangles in each pattern and the number of matchsticks needed to create each pattern. Complete the table."
  },
  {
   "file": "maths-2013-HL-ask-p1-q6-b.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 1 Q6(b)",
-  "description": "The question as printed on the paper — Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank. Write an expression in n for the number of triangles in the nth pattern in the sequence."
+  "description": "The question as printed on the paper \u2014 Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below. Write an expression in n for the number of triangles in the nth pattern in the sequence."
  },
  {
   "file": "maths-2013-HL-ask-p1-q6-c.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 1 Q6(c)",
-  "description": "The question as printed on the paper — Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank. Find an expression, in n, for the number of matchsticks needed to turn the (n − 1)th pattern into the nth pattern."
+  "description": "The question as printed on the paper \u2014 Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below. Find an expression, in n, for the number of matchsticks needed to turn the (n \u2212 1)th pattern into the nth pattern."
  },
  {
   "file": "maths-2013-HL-ask-p1-q6-d.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 1 Q6(d)",
-  "description": "The question as printed on the paper — Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank. The number of matchsticks in the nth pattern in the sequence can be represented by the function uₙ = an² + bn where a, b ∈ ℚ and n ∈ ℕ. Find the value of a and the value of b."
+  "description": "The question as printed on the paper \u2014 Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below. The number of matchsticks in the nth pattern in the sequence can be represented by the function u\u2099 = an\u00b2 + bn where a, b \u2208 \u211a and n \u2208 \u2115. Find the value of a and the value of b."
  },
  {
   "file": "maths-2013-HL-ask-p1-q6-e.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 1 Q6(e)",
-  "description": "The question as printed on the paper — Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank. Part (d): the number of matchsticks is represented by uₙ = an² + bn, where a, b ∈ ℚ and n ∈ ℕ. One of the patterns in the sequence has 4134 matchsticks. How many small triangles are in that pattern?"
+  "description": "The question as printed on the paper \u2014 Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below. One of the patterns in the sequence has 4134 matchsticks. How many small triangles are in that pattern?"
  },
  {
   "file": "maths-2013-HL-ask-p1-q7-a.png",
@@ -15082,7 +15082,7 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 1 Q7(c)(i)",
-  "description": "The question as printed on the paper — The original right-angled triangle has hypotenuse 1, side x opposite angle y and a marked right angle. Write x in terms of sin y, using the diagram. Hence, show that dy/dx = 1/√(1 − x²)."
+  "description": "The question as printed on the paper \u2014 Write x in terms of sin y, using the diagram. Hence, show that dy/dx = 1/\u221a(1 \u2212 x\u00b2)."
  },
  {
   "file": "maths-2013-HL-ask-p1-q7-c-ii.png",
@@ -15145,7 +15145,7 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q6(h)",
-  "description": "The question as printed on the paper \u2014 Eoin and Peter began work in 2005 on starting salaries of \u20ac20 000 and \u20ac17 000 per annum, respectively. Eoin\u2019s salary increased by \u20ac500 per annum and Peter\u2019s by \u20ac1250 per annum. This salary pattern will continue. Year 1 is 2005. Refer to the original salary graph. Give one reason why the graph below is not an accurate way to represent Peter\u2019s salary over the period 2005 to 2011."
+  "description": "The question as printed on the paper — Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue. Give one reason why the graph below is not an accurate way to represent Peter’s salary over the period 2005 to 2011."
  },
  {
   "file": "maths-2013-OL-ask-p1-q7-a.png",
@@ -15264,7 +15264,7 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q2(a)(i), (a)(ii)",
-  "description": "The question as printed on the paper — The table lists 3, −2, −0·5, √2, 2⅔, sin 30° and π. Its columns are natural numbers ℕ, integers ℤ, rational numbers ℚ and real numbers ℝ. The original table and number line are supplied. (i) Tick each box opposite a number if it belongs to that set. (ii) Mark every number in the table on the number line and label each clearly."
+  "description": "The question as printed on the paper \u2014 The table below shows a list of numbers and a list of sets that a number could be an element of. (i) Tick each box opposite a number if it belongs to that set. (ii) Mark every number in the table on the number line and label each clearly."
  },
  {
   "file": "maths-2013-FL-ask-p1-q2-b-i.png",
@@ -15327,35 +15327,35 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q9(a)",
-  "description": "The question as printed on the paper — Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Complete the table."
+  "description": "The question as printed on the paper \u2014 Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses. Complete the table."
  },
  {
   "file": "maths-2013-FL-ask-p1-q9-b.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q9(b), (c)",
-  "description": "The question as printed on the paper — Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Jim’s rule: subtract 1 from the number of posts and multiply the answer by 3. (b) Write an algebraic expression for Jim’s rule using x for posts and y for rails. (c) Test your expression using the table row with 6 posts. This is one of the five valid row selections."
+  "description": "The question as printed on the paper \u2014 Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. (b) Write an algebraic expression for Jim\u2019s rule using x for posts and y for rails. (c) Test your expression using the table row with 6 posts. This is one of the five valid row selections."
  },
  {
   "file": "maths-2013-FL-ask-p1-q9-d.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q9(d)",
-  "description": "The question as printed on the paper — Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Jim’s rule: subtract 1 from the number of posts and multiply the answer by 3. Jim uses 60 posts. Find the number of rails he needs."
+  "description": "The question as printed on the paper \u2014 Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Jim uses 60 posts for his fence. Jim uses 60 posts. Find the number of rails he needs."
  },
  {
   "file": "maths-2013-FL-ask-p1-q9-e.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q9(e)",
-  "description": "The question as printed on the paper — Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Ann’s rule: multiply the number of posts by 3, then subtract 3. Write an algebraic expression for Ann’s rule using x for posts and y for rails."
+  "description": "The question as printed on the paper \u2014 Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Ann thinks that an alternative rule to find the number of rails is to multiply the number of posts by 3 and then subtract 3 from the answer. Write an algebraic expression for Ann\u2019s rule using x for posts and y for rails."
  },
  {
   "file": "maths-2013-FL-ask-p1-q9-f-i.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q9(f)(i), (f)(ii)",
-  "description": "The question as printed on the paper — Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Ann’s rule: multiply the number of posts by 3, then subtract 3. Use Ann’s rule. (i) Find how many rails are needed for 10 posts. (ii) Find how many posts are used if 228 rails are needed."
+  "description": "The question as printed on the paper \u2014 Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Use Ann\u2019s rule. (i) Find how many rails are needed for 10 posts. (ii) Find how many posts are used if 228 rails are needed."
  },
  {
   "file": "maths-2013-FL-ask-p1-q10-a.png",
@@ -15383,35 +15383,35 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q8B(a)",
-  "description": "The question as printed on the paper — ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied. Find |DC|."
+  "description": "The question as printed on the paper \u2014 ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |\u2220DAB| = 60\u00b0. Find |DC|."
  },
  {
   "file": "maths-2013-FL-ask-p2-q8B-b.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q8B(b)",
-  "description": "The question as printed on the paper — ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied. Find ∠ABC."
+  "description": "The question as printed on the paper \u2014 ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |\u2220DAB| = 60\u00b0. Find \u2220ABC."
  },
  {
   "file": "maths-2013-FL-ask-p2-q8B-c.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q8B(c)",
-  "description": "The question as printed on the paper — ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied. Name one pair of parallel lines in the diagram. For this practice use the pair containing AD."
+  "description": "The question as printed on the paper \u2014 ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |\u2220DAB| = 60\u00b0. Name one pair of parallel lines in the diagram. For this practice use the pair containing AD."
  },
  {
   "file": "maths-2013-FL-ask-p2-q8B-d.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q8B(d)",
-  "description": "The question as printed on the paper — ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied. Is the statement |DO| = |OB| and |AO| = |OC| true or false? Give a reason."
+  "description": "The question as printed on the paper \u2014 ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |\u2220DAB| = 60\u00b0. Is the statement |DO| = |OB| and |AO| = |OC| true or false? Give a reason."
  },
  {
   "file": "maths-2013-FL-ask-p2-q8B-e.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q8B(e)",
-  "description": "The question as printed on the paper — ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied. Construct the image of ABCD under axial symmetry in line AB on the supplied diagram."
+  "description": "The question as printed on the paper \u2014 ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |\u2220DAB| = 60\u00b0. Construct the image of ABCD under axial symmetry in line AB on the supplied diagram."
  },
  {
   "file": "maths-2012-HL-ask-p1-q1-a.png",

@@ -1,0 +1,549 @@
+[
+  {
+    "id": "clas-2013-hl-t5i",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2013,
+    "section": "Topic 5(i)",
+    "topicId": "classical-studies-legacy-5",
+    "conceptId": "though-frogs-funny-also-serious-play",
+    "questionRef": "2013 HL Topic 5(i)",
+    "questionText": "Though Frogs is funny, it is also a serious play. Discuss this view of Aristophanes’ play Frogs, supporting your answer with reference to the text.",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints '(30 funny+ 20 serious. Two points on each)' for this part. Prepared named contract; shared source acceptance and actual app review pending.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "(30 funny+ 20 serious. Two points on each)\n\nFrogs is funny in several obvious ways which are easy to describe and to give examples of, but in terms of the seriousness contained, candidates would need to include reference to the Peloponnesian War which was reaching a crucial phase and the failed Oligarchic Coup both of which feature a lot in the play. The issue of whether or not to look for peace and the issue of whether or not to restore citizen rights to those who took part in the coup are both dealt with. Aristophanes gets involved in the debate on whether or not to accept the offer of peace by the Spartans. The chorus makes a strong plea for the restoration of the rights of those who took part in the coup on the basis of all they have done in the past and the fact that their talents are needed now. Another topical issue is the recall of Alcibiades which the two poets are asked their views on and which Aeschylus argues forcefully in favour of. The difficulty of daily life during the War, the corruption amongst officials and insights into the personal lives of politicians are all mentioned through the medium of humour. There are numerous examples of Aristophanes using humour to get across his message, especially in Act 2. Examples of humour could include slapstick and visual humour, sexual innuendo, and witty plays on words. Also Aristophanes uses ridicule and satire to send up individuals. Candidates should not be expected to deal equally with both sides of this question; an emphasis on either the humour or seriousness is fine as long as both are considered. (50)"
+      ],
+      "criteria": [
+        {
+          "id": "component-1",
+          "label": "funny",
+          "maxMarks": 30,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ],
+          "guidance": []
+        },
+        {
+          "id": "component-2",
+          "label": "serious",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": []
+        }
+      ],
+      "markingGuideNote": "Assess each named part against the complete original guidance. Indicative examples have no separate prices."
+    }
+  },
+  {
+    "id": "clas-2010-hl-t2ii",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2010,
+    "section": "Topic 2(ii)",
+    "topicId": "classical-studies-legacy-2",
+    "conceptId": "account-battle-gaugamela-under-headings-preparations",
+    "questionRef": "2010 HL Topic 2(ii)",
+    "questionText": "Give an account of the Battle of Gaugamela under the following headings: Preparations by Alexander and Darius for the battle; The course of the battle; The consequences of Alexander’s victory for his campaign to conquer the Persian Empire.",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints '50 marks. (15, 25, 10). (Arrian pp 161 -171) (Plutarch pp 288 -292)' for this part. Prepared named contract; shared source acceptance and actual app review pending.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "50 marks. (15, 25, 10). (Arrian pp 161 -171) (Plutarch pp 288 -292)\n\nPreparations on both sides should include Darius’ preparation of the ground to suit his scythe-chariots and his decision to keep his men at battle stations all night. On the Macedonian side, there is Alexander’s determination not to fight at night and his rejection of Parmenio’s advice to fight at night. He also accepted Parmenio’s advice to have a careful reconnaissance of the terrain before engaging. Candidates may use the line-up of the two armies as part of the preparations.\n\nCourse of the battle: Candidates must show a clear understanding of the way the battle developed from the early manoeuvres to its conclusion after the flight of Darius. Important points include: Alexander’s steady move rightwards to draw the Persian chariots onto rough ground and Darius’ attempt to stop this; this was followed by close fighting and the attack of the chariots which was overcome by the Madedonians; Alexander then crashed through a gap and made for Darius who fled. On the left, things were more difficult and some of the enemy broke right through but the reserves stationed behind came to the rescue. Parmenio, hard pressed, sent to Alexander for help. Alexander abandoned his pursuit of Darius and went to help. On the way, he encountered some of the fiercest fighting before cutting his way through. Meanwhile, Parmenio and his Thessalians had held firm.\n\nConsequences of victory: By his victory, Alexander had more or less finished the power and position of Darius whose flight laid open the way for the Macedonians into the heartland of Persia and the cities of Babylon, Susa and Persepolis. He was now the undisputed lord of Asia.",
+        "N.B. Answers may contain valid points other than those listed."
+      ],
+      "criteria": [
+        {
+          "id": "component-1",
+          "label": "Preparations by Alexander and Darius for the battle",
+          "maxMarks": 15,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "guidance": []
+        },
+        {
+          "id": "component-2",
+          "label": "The course of the battle",
+          "maxMarks": 25,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "guidance": []
+        },
+        {
+          "id": "component-3",
+          "label": "The consequences of Alexander’s victory for his campaign to conquer the Persian Empire",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": []
+        }
+      ],
+      "markingGuideNote": "Assess each named part against the complete original guidance. Indicative examples have no separate prices."
+    }
+  },
+  {
+    "id": "clas-2010-hl-t8ivb",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2010,
+    "section": "Topic 8(iv)",
+    "topicId": "classical-studies-legacy-8",
+    "conceptId": "temple-photograph-unusual",
+    "questionRef": "2010 HL Topic 8(iv) Q(b)",
+    "questionText": "Describe the temple in Photograph D and explain why it is so unusual.",
+    "totalMarks": 25,
+    "notes": "clt_all.py: reference. The scheme prints '25 marks.' for this part. Prepared named contract; shared source acceptance and actual app review pending.",
+    "stem": "Photograph D on Paper X shows the plan of the Doric temple of Zeus at Akragas (Agrigentum).",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "PAPER X — Photograph D",
+      "title": "Paper X — the printed images",
+      "pages": [
+        3
+      ],
+      "sourceLabel": "Picture/Illustration",
+      "attribution": "Photographs A, B, C and D are taken from A Handbook of Greek Art, G. Richter, Phaidon Press. SEC Classical Studies 2010 Higher Level Paper X — © State Examinations Commission.",
+      "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+      "sourceFileid": "LC008ALP004EV",
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.071,
+            0.063,
+            0.5054,
+            0.5314
+          ]
+        }
+      ]
+    },
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "25 marks.\n\n(description 15; why unusual 10) The description and the unusual features will overlap and the answers will be marked inclusively. The unusual features include the two rows of interior pillars, the absence of a pronaos, a narrow, small opisthodomos. In addition, the peristyle pillars are engaged and a series of colossal figures provided support.",
+        "N.B. Answers may contain valid points other than those listed."
+      ],
+      "criteria": [
+        {
+          "id": "component-1",
+          "label": "description",
+          "maxMarks": 15,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "guidance": []
+        },
+        {
+          "id": "component-2",
+          "label": "why unusual",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": []
+        }
+      ],
+      "markingGuideNote": "Assess each named part against the complete original guidance. Indicative examples have no separate prices."
+    }
+  },
+  {
+    "id": "clas-2010-ol-t3iv",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2010,
+    "section": "Topic 3(iv)",
+    "topicId": "classical-studies-legacy-3",
+    "conceptId": "reading-his-poems-impression-did-get",
+    "questionRef": "2010 OL Topic 3(iv)",
+    "questionText": "From your reading of his poems what impression did you get of Catullus:- - as a lover - as a friend - as a brother?",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints 'As a lover: 25 marks; as a friend: 15 marks; as a brother: 10 marks.' for this part. Ledger: The scheme names three component awards25+15+10; their sum is the paper’s50. The first25 is not a contradictory total. Named-criterion scoring remains to be supported. Prepared named contract; shared source acceptance and actual app review pending.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "As a lover: 25 marks; as a friend: 15 marks; as a brother: 10 marks.\n\nSix of the prescribed poems deal with the theme of love. While candidates do not have to name these poems, they need to be able to use some of them at least to build a picture of Catullus as a lover. He is passionate both as a lover and as a hater and, indeed, he swings from one emotion to the other in poems such as Love and Hatred and The Same. Lesbia seems to have taken him over completely and almost deprives him of the use of his senses in The Effects of Love. This is no ordinary lover but one who can think of nothing but his mistress. In Happiness, he is tongue-tied and almost in a dream world as he gazes on his girl. A Prayer is the poem of a man trying desperately to come safely out of a love which has been thrown back in his face. Just as he gave everything in love he is now in danger of losing everything.\n\nAs a friend: There are five poems showing Catullus as a friend. They show us someone that we would like to have as a friend: a relaxed, good-humoured companion to share interests with (Evening with Licinius), to have a glass of wine with (Wine), to be a source of consolation in time of grief (Consolation and The Same) or, in the case of To Cicero to show appreciation of one’s achievements.\n\nAs a brother: the famous poem At a Brother’s Grave is the only evidence for Catullus’ feelings for his brother but it is a very moving display of grief and piety. We do not learn anything about what sort of person Catullus’ brother was but we do gain insight into Catullus’ intense sense of loss. He has come a long way to pay the final tribute at the grave. There is a sense of the terrible grief caused by the premature death and by what seems to the poet a bleak and pointless loss.",
+        "NB Answers may contain valid points other than those listed."
+      ],
+      "criteria": [
+        {
+          "id": "component-1",
+          "label": "As a lover",
+          "maxMarks": 25,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "guidance": []
+        },
+        {
+          "id": "component-2",
+          "label": "as a friend",
+          "maxMarks": 15,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "guidance": []
+        },
+        {
+          "id": "component-3",
+          "label": "as a brother",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": []
+        }
+      ],
+      "markingGuideNote": "Assess each named part against the complete original guidance. Indicative examples have no separate prices."
+    }
+  },
+  {
+    "id": "clas-2010-ol-t10iid",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2010,
+    "section": "Topic 10(ii)",
+    "topicId": "classical-studies-legacy-10",
+    "conceptId": "artist-achieved-variety-depth-frieze",
+    "questionRef": "2010 OL Topic 10(ii) Q(d)",
+    "questionText": "How has the artist achieved variety and depth in this frieze?",
+    "totalMarks": 25,
+    "notes": "clt_all.py: reference. The scheme prints '25 marks. 15' for this part. Prepared named contract; shared source acceptance and actual app review pending.",
+    "stem": "Study Photograph F on Paper X.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "PAPER X — Photograph F",
+      "title": "Paper X — the printed images",
+      "pages": [
+        4
+      ],
+      "sourceLabel": "Picture/Illustration",
+      "attribution": "Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson. SEC Classical Studies 2010 Ordinary Level Paper X — © State Examinations Commission.",
+      "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+      "sourceFileid": "LC008GLP004EV",
+      "regions": [
+        {
+          "p": 4,
+          "r": [
+            0.0393,
+            0.5084,
+            0.9527,
+            0.9147
+          ]
+        }
+      ]
+    },
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "25 marks. 15\n\nfor variety; 10 for depth. Examiners will look for treatment of both variety and depth. The different positions and poses of the characters lend variety as they face different ways and hold their arms differently. The use of low relief and the contrast with high relief gives depth.",
+        "NB Answers may contain valid points other than those listed."
+      ],
+      "criteria": [
+        {
+          "id": "component-1",
+          "label": "variety",
+          "maxMarks": 15,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "guidance": []
+        },
+        {
+          "id": "component-2",
+          "label": "depth",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": []
+        }
+      ],
+      "markingGuideNote": "Assess each named part against the complete original guidance. Indicative examples have no separate prices."
+    }
+  },
+  {
+    "id": "clas-2012-hl-t5ia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2012,
+    "section": "Topic 5(i)",
+    "topicId": "classical-studies-legacy-5",
+    "conceptId": "his-play-frogs-does-aristophanes-believe",
+    "questionRef": "2012 HL Topic 5(i) Q(a)",
+    "questionText": "In his play Frogs, why does Aristophanes believe that Athens is in urgent need of a poet?",
+    "totalMarks": 25,
+    "notes": "clt_all.py: reference. The scheme prints '25 marks. 5: immediate danger; 5: politicians; 15: (impression) poet’s influence.' for this part. Prepared mixed contract: two exact factual answers at five marks and the printed impression criterion at fifteen. Shared source acceptance and app review pending.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-points",
+      "count": 1,
+      "taskRequirements": [
+        "25 marks. 5: immediate danger; 5: politicians; 15: (impression) poet’s influence.\n\nThe whole premise of the play is that Athens is in terrible danger. The city’s politicians and leaders have failed to find a solution, so only a wise and good poet can be relied upon to do so. “A poet should ... make people into better citizens.” A fine poet is seen as having the potential to change the course of events by having a good effect on the thinking of his audience."
+      ],
+      "groups": [
+        {
+          "id": "response",
+          "label": "Complete response",
+          "rows": [
+            {
+              "id": "danger",
+              "text": "The whole premise of the play is that Athens is in terrible danger.",
+              "marks": 5
+            },
+            {
+              "id": "politicians",
+              "text": "The city’s politicians and leaders have failed to find a solution",
+              "marks": 5
+            }
+          ],
+          "criteria": [
+            {
+              "id": "poet-influence",
+              "label": "poet’s influence",
+              "maxMarks": 15,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "guidance": []
+            }
+          ]
+        }
+      ],
+      "markingGuideNote": "Claim the two answers priced at five marks, then assess the poet’s influence against the original guidance."
+    }
+  }
+]

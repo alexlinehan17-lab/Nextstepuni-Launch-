@@ -189,11 +189,10 @@ def A(s,ref,scale,scheme,pages,topic,atlas,prompt,stem=None,extra=None):
  e=extra or {}
  if s in STAR:e['fullCreditMinusOne']=True
  p.A(s,ref,scale,scheme,pages,topic,atlas,prompt,stem=stem,extra=e)
-z='Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. The original Argand diagram is provided.'
-A('1-a','Q1(a)','5C',[7,22],[3],'3-1','complex-numbers','Plot z₁ and z₂ on the Argand diagram.',z)
-A('1-b','Q1(b)','5C',[7,22],[3],'3-1','complex-numbers','From your diagram, is it possible to say that |z₁| > |z₂|? Give the reason for your answer.',z+' Part (a): plot z₁ and z₂.')
-A('1-c','Q1(c)','5C',[7,22],[3],'3-1','complex-numbers','Verify algebraically that |z₁| > |z₂|.',z)
-A('1-d','Q1(d)','10C',[7,22],[3],'3-1','complex-numbers','Find z₁/z₂ in the form x + yi, where x, y ∈ ℝ.',z)
+A('1-a','Q1(a)','5C',[7,22],[3],'3-1','complex-numbers','Plot z₁ and z₂ on the Argand diagram.','Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1.')
+A('1-b','Q1(b)','5C',[7,22],[3],'3-1','complex-numbers','From your diagram, is it possible to say that |z₁| > |z₂|? Give the reason for your answer.','Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1.')
+A('1-c','Q1(c)','5C',[7,22],[3],'3-1','complex-numbers','Verify algebraically that |z₁| > |z₂|.','Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1.')
+A('1-d','Q1(d)','10C',[7,22],[3],'3-1','complex-numbers','Find z₁/z₂ in the form x + yi, where x, y ∈ ℝ.','Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1.')
 f='The diagram shows the graph of f(x) = 6x − x² in the domain 0 ≤ x ≤ 6, x ∈ ℝ.'
 A('2-a','Q2(a)','10D',[8,23],[4],'5-1','graphing-functions','Find f(0), f(1), f(2), f(3), f(4), f(5) and f(6). Hence, complete the table.',f)
 A('2-b','Q2(b)','15C',[8,23],[4],'3-4','area-volume','Use the trapezoidal rule to estimate the area of the region enclosed between the curve and the x-axis in the given domain.',f+' Part (a): evaluate the function at every integer from 0 to 6.')
@@ -223,7 +222,7 @@ A('6-d','Q6(d)','5B',[14, 28],[10],'4-1','sequences-series','Find, in terms of n
 A('6-e','Q6(e)','10C',[14, 28],[10],'4-1','sequences-series','Using your formula, or otherwise, find Eoin’s salary in 2015.',salaries+' Part (d): find Eoin’s salary in the nth year.')
 A('6-f','Q6(f)','5C',[15, 29],[10, 11],'4-1','sequences-series','Find, in terms of n, a formula that gives the total amount earned by Peter from the first to the nth year of the pattern.',salaries)
 A('6-g','Q6(g)','5C',[15, 29],[10, 11],'4-1','sequences-series','Using your formula, or otherwise, find the total amount earned by Peter from the start of 2005 up to the end of 2015.',salaries+' Part (f): find the sum of Peter’s first n annual salaries.')
-A('6-h','Q6(h)','5B',[15, 29],[10, 11],'5-1','graphing-functions','Give one reason why the graph below is not an accurate way to represent Peter’s salary over the period 2005 to 2011.',salaries+' Refer to the original salary graph.')
+A('6-h','Q6(h)','5B',[15, 29],[10, 11],'5-1','graphing-functions','Give one reason why the graph below is not an accurate way to represent Peter’s salary over the period 2005 to 2011.','Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue.')
 A('7-a','Q7(a)','10C',[16,30],[12],'5-2','differentiation','Let y = 2x³ − 3x² − 1. Find dy/dx.')
 A('7-b-i','Q7(b)(i)','5C',[16,30],[12],'5-2','differentiation','Differentiate (2x² + 3x + 1)(x³ − x + 2) with respect to x.')
 A('7-b-ii','Q7(b)(ii)','10D',[16,30],[12],'5-2','differentiation','Let y = 3x/(2x + 5), where 2x + 5 ≠ 0. Find the value of dy/dx at x = 0.')

@@ -1,0 +1,81 @@
+{
+ "units": {
+  "Topic 8(i) (a)": {
+   "rows": [
+    [
+     "The vase is an amphora",
+     5
+    ],
+    [
+     "used for carrying wine",
+     5
+    ]
+   ],
+   "why": "Type and use: two asked things, two stated answers, and the scheme prints (5, 5.) (10 marks), page 25. One mark for the type, one for the use."
+  },
+  "Topic 8(i) (b)": {
+   "anyN": {
+    "claimMax": 1,
+    "perOption": 5,
+    "options": [
+     "The potter was Ergotimos",
+     "the painter was Keitias"
+    ]
+   },
+   "why": "The paper asks for the potter's name (5). The scheme states two names and prints (either name acceptable) (5 marks), page 25: either name is the one answer. The automatic short-answer rule left it because of the word 'either'."
+  },
+  "Topic 8(ii) (c)": {
+   "rows": [
+    [
+     "The materials are local limestone",
+     5
+    ],
+    [
+     "on the façade, architectural and sculptural details on the front are picked out in Parian marble (earliest example of marble detail used on a temple)",
+     5
+    ]
+   ],
+   "why": "The question asks for the materials; the scheme names two, local limestone and Parian marble, and prints Two building materials. (5, 5.) (10 marks), page 25: one mark for each material. The two rows are the whole sentence, cut at 'and,'."
+  },
+  "Topic 10(i) (a)": {
+   "rows": [
+    [
+     "aa, is the decumanus",
+     3
+    ],
+    [
+     "b is the forum",
+     3
+    ],
+    [
+     "c is the basilica",
+     3
+    ],
+    [
+     "f is the amphitheatre",
+     3
+    ],
+    [
+     "g is the surrounding ditch",
+     3
+    ]
+   ],
+   "why": "Five features asked (aa, b, c, f, g), five stated, and the scheme prints (3, 3, 3, 3, 3.) (15 marks), page 30: one mark for each feature. Each row is cut inside the reader's line, which carries the part's label '(a )' at its head and a space before the first semicolon that the page does not print."
+  },
+  "Topic 10(iv) (d)": {
+   "anyN": {
+    "claimMax": 1,
+    "perOption": 5,
+    "options": [
+     "mythological/epic scenes",
+     "portraits",
+     "still life",
+     "fantastical architecture",
+     "theatre scenes",
+     "scenes from the amphitheatre"
+    ]
+   },
+   "why": "The paper asks for other subject matter (5). The scheme lists six after 'Any of:' and prints One subject matter. (5 marks), page 33: any one is the answer."
+  }
+ }
+}

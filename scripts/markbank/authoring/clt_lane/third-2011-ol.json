@@ -1,0 +1,24 @@
+{
+  "reader": "independent-third-reader-2011",
+  "checked": 8,
+  "filing": {
+    "clas-2011-ol-t4iib": "power-and-identity",
+    "clas-2011-ol-t6iva": "world-of-heroes",
+    "clas-2011-ol-t6ivb": "funerary-practices",
+    "clas-2011-ol-t7iva": "mythology",
+    "clas-2011-ol-t7ivb": "mythology",
+    "clas-2011-ol-t8ia": "temples",
+    "clas-2011-ol-t8iia": "temples",
+    "clas-2011-ol-t10ivb": "mythology"
+  },
+  "reasons": {
+    "clas-2011-ol-t4iib": "Asks why Augustus valued games as a ruler and public benefactor.",
+    "clas-2011-ol-t6iva": "Describes Charon as encountered in the epic Underworld of Virgil's Aeneid.",
+    "clas-2011-ol-t6ivb": "Charon's admission or rejection of souls depends on whether the dead have received burial.",
+    "clas-2011-ol-t7iva": "Summarises the standalone myth of Hercules and Cacus.",
+    "clas-2011-ol-t7ivb": "Evaluates the appeal of the Hercules and Cacus narrative.",
+    "clas-2011-ol-t8ia": "Identifies the Aphrodite of Knidos as a work of Greek sculpture.",
+    "clas-2011-ol-t8iia": "Identifies the central Medusa figure in a temple pediment without asking for the mythic story.",
+    "clas-2011-ol-t10ivb": "Examines the dramatic presentation of the Trojans bringing the wooden horse into Troy."
+  }
+}

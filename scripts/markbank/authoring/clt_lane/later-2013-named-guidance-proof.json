@@ -1,0 +1,21 @@
+{
+  "id": "clas-2013-hl-t1iva",
+  "paperTotal": 40,
+  "namedResponseTotals": [
+    20,
+    20
+  ],
+  "innerAllocations": [
+    [
+      10,
+      10
+    ],
+    [
+      10,
+      10
+    ]
+  ],
+  "sourceFlags": 0,
+  "authoredWritten": false,
+  "releaseReady": false
+}

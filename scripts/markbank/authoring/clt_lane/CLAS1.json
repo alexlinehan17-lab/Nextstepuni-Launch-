@@ -1,0 +1,96 @@
+{
+ "what": "Classical Studies batch 1 (2020 HL, 2019 HL, 2019 OL), light, 14 Dec 2026",
+ "cards": [
+  {
+   "subject": "classical-studies",
+   "level": "higher",
+   "card": "clas-2019-hl-t8iia",
+   "show": "revealed",
+   "why": "Shared introduction names the temple plan and the temple: photographs B and C; fixed rows"
+  },
+  {
+   "subject": "classical-studies",
+   "level": "higher",
+   "card": "clas-2019-hl-t8ia",
+   "show": "revealed",
+   "why": "photograph A, page 1; fixed"
+  },
+  {
+   "subject": "classical-studies",
+   "level": "higher",
+   "card": "clas-2020-hl-t8iiib",
+   "show": "revealed",
+   "why": "part names D only (lead-in names D and E)"
+  },
+  {
+   "subject": "classical-studies",
+   "level": "higher",
+   "card": "clas-2020-hl-t10iiic",
+   "show": "revealed",
+   "why": "any one of, paper 10 / scheme 5 note; photograph I"
+  },
+  {
+   "subject": "classical-studies",
+   "level": "higher",
+   "card": "clas-2020-hl-t1ia",
+   "show": "revealed",
+   "why": "reference card, discursive, 30+ marks"
+  },
+  {
+   "subject": "classical-studies",
+   "level": "higher",
+   "card": "clas-2020-hl-t6iv",
+   "show": "revealed",
+   "why": "reference, whole question 50 marks, stray label removed"
+  },
+  {
+   "subject": "classical-studies",
+   "level": "higher",
+   "card": "clas-2019-hl-t10iia",
+   "show": "revealed",
+   "why": "any one of (two places)"
+  },
+  {
+   "subject": "classical-studies",
+   "level": "ordinary",
+   "card": "clas-2019-ol-t10iva",
+   "show": "revealed",
+   "why": "ordered split 4 + 3 + 3; photograph I"
+  },
+  {
+   "subject": "classical-studies",
+   "level": "ordinary",
+   "card": "clas-2019-ol-t8ib",
+   "show": "revealed",
+   "why": "key list a, b, c; photograph A"
+  },
+  {
+   "subject": "classical-studies",
+   "level": "ordinary",
+   "card": "clas-2019-ol-t10iia",
+   "show": "revealed",
+   "why": "shared page: photograph F or G"
+  },
+  {
+   "subject": "classical-studies",
+   "level": "ordinary",
+   "card": "clas-2019-ol-t10ivd",
+   "show": "revealed",
+   "why": "open any-one list"
+  },
+  {
+   "subject": "classical-studies",
+   "level": "ordinary",
+   "card": "clas-2019-ol-t7iia",
+   "show": "revealed",
+   "why": "reference with a line-end hyphen repaired"
+  },
+  {
+   "subject": "classical-studies",
+   "level": "ordinary",
+   "card": "clas-2019-ol-t8iid",
+   "show": "revealed",
+   "why": "paper and scheme marks differ note"
+  }
+ ]
+}

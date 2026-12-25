@@ -1,0 +1,15 @@
+{
+  "reader": "Codex independent review agent atlas_batch4",
+  "filing": {
+    "clas-2015-ol-t7ia": "mythology",
+    "clas-2015-ol-t7ib": "mythology",
+    "clas-2015-ol-t7ic": "mythology",
+    "clas-2015-ol-t7id": "mythology"
+  },
+  "reasons": {
+    "clas-2015-ol-t7ia": "Retells Cacus' theft from Hercules in the standalone myth.",
+    "clas-2015-ol-t7ib": "Asks how Hercules discovers the theft within the Cacus myth.",
+    "clas-2015-ol-t7ic": "Asks how Hercules kills Cacus in the mythic narrative.",
+    "clas-2015-ol-t7id": "Evaluates enjoyment of the Cacus and Hercules story."
+  }
+}

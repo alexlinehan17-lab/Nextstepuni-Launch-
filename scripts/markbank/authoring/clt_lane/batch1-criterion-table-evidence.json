@@ -1,0 +1,212 @@
+[
+  {
+    "year": 2020,
+    "level": "hl",
+    "file": "examiner-reports/classical-studies/schemes/2020-hl.pdf",
+    "sha256": "fd99c406a8e6d2077253905fc383192f2bba464d91e69c9d8baacac729f01d06",
+    "page": 36,
+    "criteria": [
+      {
+        "criterionId": "engagement",
+        "cells": [
+          {
+            "box": [
+              195,
+              181,
+              288,
+              297
+            ],
+            "text": "Engagement with the question"
+          },
+          {
+            "box": [
+              288,
+              181,
+              405,
+              297
+            ],
+            "text": "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material"
+          },
+          {
+            "box": [
+              405,
+              181,
+              489,
+              297
+            ],
+            "text": "40%"
+          }
+        ]
+      },
+      {
+        "criterionId": "development",
+        "cells": [
+          {
+            "box": [
+              195,
+              297,
+              288,
+              411
+            ],
+            "text": "The extent to which ideas are developed"
+          },
+          {
+            "box": [
+              288,
+              297,
+              405,
+              411
+            ],
+            "text": "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy"
+          },
+          {
+            "box": [
+              405,
+              297,
+              489,
+              411
+            ],
+            "text": "40%"
+          }
+        ]
+      },
+      {
+        "criterionId": "overall-evaluation",
+        "cells": [
+          {
+            "box": [
+              195,
+              411,
+              288,
+              570
+            ],
+            "text": "The overall quality of the answer"
+          },
+          {
+            "box": [
+              288,
+              411,
+              405,
+              570
+            ],
+            "text": "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response"
+          },
+          {
+            "box": [
+              405,
+              411,
+              489,
+              570
+            ],
+            "text": "20%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": 2019,
+    "level": "hl",
+    "file": "examiner-reports/classical-studies/schemes/2019-hl.pdf",
+    "sha256": "b72207469f143484488a40f8766a42d9ffa3a6b45286c08772873718bd278cab",
+    "page": 30,
+    "criteria": [
+      {
+        "criterionId": "engagement",
+        "cells": [
+          {
+            "box": [
+              195,
+              150,
+              290,
+              268
+            ],
+            "text": "Engagement with the question"
+          },
+          {
+            "box": [
+              290,
+              150,
+              410,
+              268
+            ],
+            "text": "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material"
+          },
+          {
+            "box": [
+              410,
+              150,
+              498,
+              268
+            ],
+            "text": "40%"
+          }
+        ]
+      },
+      {
+        "criterionId": "development",
+        "cells": [
+          {
+            "box": [
+              195,
+              268,
+              290,
+              387
+            ],
+            "text": "The extent to which ideas are developed"
+          },
+          {
+            "box": [
+              290,
+              268,
+              410,
+              387
+            ],
+            "text": "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy"
+          },
+          {
+            "box": [
+              410,
+              268,
+              498,
+              387
+            ],
+            "text": "40%"
+          }
+        ]
+      },
+      {
+        "criterionId": "overall-evaluation",
+        "cells": [
+          {
+            "box": [
+              195,
+              387,
+              290,
+              549
+            ],
+            "text": "The overall quality of the answer"
+          },
+          {
+            "box": [
+              290,
+              387,
+              410,
+              549
+            ],
+            "text": "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response"
+          },
+          {
+            "box": [
+              410,
+              387,
+              498,
+              549
+            ],
+            "text": "20%"
+          }
+        ]
+      }
+    ]
+  }
+]

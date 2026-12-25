@@ -1,0 +1,13 @@
+{
+  "reader": "Codex independent review agent",
+  "filing": {
+    "clas-2017-hl-t8iva": "temples",
+    "clas-2017-hl-t10iva": "art-and-material-culture",
+    "clas-2017-hl-t10ivb": "power-and-identity"
+  },
+  "reasons": {
+    "clas-2017-hl-t8iva": "Identifies the Nike of Samothrace as a work of Greek sculpture; it does not ask for a mythic narrative.",
+    "clas-2017-hl-t10iva": "Identifies a garden wall painting, with no mythic or historical episode to explain.",
+    "clas-2017-hl-t10ivb": "Asks why Romans decorated their houses this way, focusing on domestic life and the function of house decoration."
+  }
+}

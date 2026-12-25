@@ -1,0 +1,19 @@
+{
+  "prepared": 1,
+  "reports": [
+    {
+      "sitting": "2015-hl",
+      "allocationCards": 1,
+      "sourceFlags": []
+    }
+  ],
+  "sourceFlags": 0,
+  "predicateAccepted": 1,
+  "authoredWritten": false,
+  "sourceClarificationsStillRequired": [
+    "clas-2016-ol-t6ia",
+    "clas-2015-hl-t10ivc"
+  ],
+  "visualAccepted": false,
+  "releaseReady": false
+}

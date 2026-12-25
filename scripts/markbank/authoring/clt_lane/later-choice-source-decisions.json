@@ -1,0 +1,262 @@
+[
+  {
+    "id": "clas-2018-ol-t1iv",
+    "questionOptions": [
+      "Agis, the Spartan king",
+      "Demosthenes, the Athenian general",
+      "Nicias, the Athenian general"
+    ],
+    "choose": 2,
+    "marksPerResponse": 25,
+    "allocationsPerResponse": [
+      9,
+      8,
+      8
+    ],
+    "omittedUnaskedParagraph": null,
+    "authoredWritten": false,
+    "releaseReady": false
+  },
+  {
+    "id": "clas-2018-ol-t2ii",
+    "questionOptions": [
+      "Philip, father of Alexander",
+      "Cleitus, commander in Alexander’s army",
+      "Hephaestion, Alexander’s companion"
+    ],
+    "choose": 2,
+    "marksPerResponse": 25,
+    "allocationsPerResponse": [
+      9,
+      8,
+      8
+    ],
+    "omittedUnaskedParagraph": null,
+    "authoredWritten": false,
+    "releaseReady": false
+  },
+  {
+    "id": "clas-2018-ol-t4iii",
+    "questionOptions": [
+      "Cleopatra, queen of Egypt",
+      "Marcus Agrippa, Augustus’s general",
+      "Agrippina, wife of Claudius"
+    ],
+    "choose": 2,
+    "marksPerResponse": 25,
+    "allocationsPerResponse": [
+      9,
+      8,
+      8
+    ],
+    "omittedUnaskedParagraph": null,
+    "authoredWritten": false,
+    "releaseReady": false
+  },
+  {
+    "id": "clas-2017-ol-t2iii",
+    "questionOptions": [
+      "Bucephalas (Alexander’s horse)",
+      "Callisthenes (philosopher)",
+      "Parmenio (general)"
+    ],
+    "choose": 2,
+    "marksPerResponse": 25,
+    "allocationsPerResponse": [
+      9,
+      8,
+      8
+    ],
+    "omittedUnaskedParagraph": null,
+    "authoredWritten": false,
+    "releaseReady": false
+  },
+  {
+    "id": "clas-2017-ol-t4ii",
+    "questionOptions": [
+      "Agrippa (Augustus’s right‐hand man)",
+      "Julia (Augustus’s daughter)",
+      "Sejanus (Praetorian Prefect)"
+    ],
+    "choose": 2,
+    "marksPerResponse": 25,
+    "allocationsPerResponse": [
+      9,
+      8,
+      8
+    ],
+    "omittedUnaskedParagraph": null,
+    "authoredWritten": false,
+    "releaseReady": false
+  },
+  {
+    "id": "clas-2016-ol-t1ii",
+    "questionOptions": [
+      "Cleon (the Athenian general)",
+      "Gylippus (the Spartan general)",
+      "Alcibiades (the Athenian politician)"
+    ],
+    "choose": 2,
+    "marksPerResponse": 25,
+    "allocationsPerResponse": [
+      9,
+      8,
+      8
+    ],
+    "omittedUnaskedParagraph": null,
+    "authoredWritten": false,
+    "releaseReady": false
+  },
+  {
+    "id": "clas-2016-ol-t2iii",
+    "questionOptions": [
+      "Cleitus (Alexander’s general)",
+      "Porus (Indian king)",
+      "Bessus (Persian commander)"
+    ],
+    "choose": 2,
+    "marksPerResponse": 25,
+    "allocationsPerResponse": [
+      9,
+      8,
+      8
+    ],
+    "omittedUnaskedParagraph": null,
+    "authoredWritten": false,
+    "releaseReady": false
+  },
+  {
+    "id": "clas-2016-ol-t4iv",
+    "questionOptions": [
+      "Livia (wife of Augustus)",
+      "Julia (daughter of Augustus)",
+      "Germanicus (nephew of Tiberius)"
+    ],
+    "choose": 2,
+    "marksPerResponse": 25,
+    "allocationsPerResponse": [
+      9,
+      8,
+      8
+    ],
+    "omittedUnaskedParagraph": null,
+    "authoredWritten": false,
+    "releaseReady": false
+  },
+  {
+    "id": "clas-2014-ol-t2iii",
+    "questionOptions": [
+      "Philip (Alexander’s father)",
+      "Hephaestion (Alexander’s companion)",
+      "Darius (King of the Persians)"
+    ],
+    "choose": 2,
+    "marksPerResponse": 25,
+    "allocationsPerResponse": [
+      13,
+      12
+    ],
+    "omittedUnaskedParagraph": null,
+    "authoredWritten": false,
+    "releaseReady": false
+  },
+  {
+    "id": "clas-2013-ol-t1iv",
+    "questionOptions": [
+      "Gylippus, the Spartan general",
+      "Agis, the Spartan king",
+      "Pericles, the Athenian politician"
+    ],
+    "choose": 2,
+    "marksPerResponse": 25,
+    "allocationsPerResponse": [
+      25
+    ],
+    "omittedUnaskedParagraph": null,
+    "authoredWritten": false,
+    "releaseReady": false
+  },
+  {
+    "id": "clas-2013-ol-t2iv",
+    "questionOptions": [
+      "Olympias, Alexander’s mother",
+      "Roxane, Alexander’s wife",
+      "Parmenio, Alexander’s general"
+    ],
+    "choose": 2,
+    "marksPerResponse": 25,
+    "allocationsPerResponse": [
+      25
+    ],
+    "omittedUnaskedParagraph": "Bessus was a relative of Darius and fled with him from Gaugamela. He seems to have been responsible for Darius’s death and assumed leadership of the Persians. Later he was betrayed by his own men and captured by Alexander whose brutal treatment of him was roundly criticised by Arrian who calls it barbarian.",
+    "authoredWritten": false,
+    "releaseReady": false
+  },
+  {
+    "id": "clas-2012-ol-t1iv",
+    "questionOptions": [
+      "Demosthenes, the Athenian general",
+      "Brasidas, the Spartan general",
+      "Archidamus, the Spartan king"
+    ],
+    "choose": 2,
+    "marksPerResponse": 25,
+    "allocationsPerResponse": [
+      13,
+      12
+    ],
+    "omittedUnaskedParagraph": null,
+    "authoredWritten": false,
+    "releaseReady": false
+  },
+  {
+    "id": "clas-2012-ol-t3iii",
+    "questionOptions": [
+      "methods of warfare",
+      "geography",
+      "physical appearance and clothing"
+    ],
+    "choose": 2,
+    "marksPerResponse": 25,
+    "allocationsPerResponse": [
+      13,
+      12
+    ],
+    "omittedUnaskedParagraph": null,
+    "authoredWritten": false,
+    "releaseReady": false
+  },
+  {
+    "id": "clas-2010-ol-t1iv",
+    "questionOptions": [
+      "Nicias (the Athenian general)",
+      "Brasidas (the Spartan general)",
+      "Archidamus (the Spartan king)"
+    ],
+    "choose": 2,
+    "marksPerResponse": 25,
+    "allocationsPerResponse": [
+      13,
+      12
+    ],
+    "omittedUnaskedParagraph": null,
+    "authoredWritten": false,
+    "releaseReady": false
+  },
+  {
+    "id": "clas-2010-ol-t4iv",
+    "questionOptions": [
+      "Julia (daughter of Augustus)",
+      "Quinctilius Varus (Augustus’ general)",
+      "Marcus Agrippa"
+    ],
+    "choose": 2,
+    "marksPerResponse": 25,
+    "allocationsPerResponse": [
+      25
+    ],
+    "omittedUnaskedParagraph": null,
+    "authoredWritten": false,
+    "releaseReady": false
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "candidates": 110,
+  "tariffsReconcile": 110,
+  "choiceContractsChecked": 15,
+  "sourceRequirementsTraced": true,
+  "correctedSourceBoundaries": [
+    "clas-2010-ol-t1iv",
+    "clas-2010-ol-t4iv"
+  ],
+  "previousSuccessfulTariffAndScoringChecksRepeated": false,
+  "sourceGateAccepted": false,
+  "authoredWritten": false,
+  "visualAccepted": false,
+  "releaseReady": false,
+  "additionalWhitespaceOnlySourceRefresh": {
+    "id": "clas-2014-ol-t2iii",
+    "sourceWordsAndMetadataUnchanged": true,
+    "sourceTraced": true
+  }
+}

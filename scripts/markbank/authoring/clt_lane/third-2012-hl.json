@@ -1,0 +1,13 @@
+{
+  "reader": "Codex independent review agent atlas_batch2, third reading for2012–2014",
+  "filing": {
+    "clas-2012-hl-t6iv": "world-of-heroes",
+    "clas-2012-hl-t8ic": "art-and-material-culture",
+    "clas-2012-hl-t8iiia": "mythology"
+  },
+  "reasons": {
+    "clas-2012-hl-t6iv": "Evaluates the Aeneid’s overarching theme and literary purpose as an epic, which this heading explicitly covers.",
+    "clas-2012-hl-t8ic": "Dates the vase through the formal features of its painting; this part does not ask about its funerary use or burial scene.",
+    "clas-2012-hl-t8iiia": "Asks for the god’s identity and the divine attributes that identify him in the sculpture."
+  }
+}

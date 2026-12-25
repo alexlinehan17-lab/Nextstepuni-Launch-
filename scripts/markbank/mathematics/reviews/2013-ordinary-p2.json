@@ -615,7 +615,7 @@
       "examTopicIds": [
         "mathematics-ordinary-geometry-proofs-and-constructions"
       ],
-      "stem": "In the acute-angled triangle ABC, AP ⟂ BC, BQ ⟂ AC and CR ⟂ AB. The original diagram is supplied.",
+      "stem": "In the acute-angled triangle ABC AP ⊥ BC, BQ ⊥ AC and CR ⊥ AB.",
       "questionText": "Prove that |∠ABQ| + |∠BCR| + |∠CAP| = 90°."
     },
     {
@@ -894,7 +894,7 @@
       "examTopicIds": [
         "mathematics-ordinary-statistics"
       ],
-      "stem": "Birth and death rates are per 10 000 of the estimated population in Ireland, 1990–2010. The original scatter plot is supplied.",
+      "stem": "The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population.",
       "questionText": "The birth rate and death rate over the 21 years are plotted against each other in the scatter plot below. The correlation coefficient between the two sets of data is −0·85. Describe the relationship between the two sets of data and suggest a reason why this might be the case."
     },
     {
@@ -920,7 +920,7 @@
       "examTopicIds": [
         "mathematics-ordinary-geometry"
       ],
-      "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. Fishing boats search the triangular area KAB.",
+      "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB.",
       "questionText": "Find |∠BKA|."
     },
     {
@@ -947,7 +947,7 @@
       "examTopicIds": [
         "mathematics-ordinary-trigonometry"
       ],
-      "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. Fishing boats search the triangular area KAB.",
+      "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB.",
       "questionText": "Find the area of the triangle KAB.",
       "fullCreditMinusOne": true
     },
@@ -976,7 +976,7 @@
       "examTopicIds": [
         "mathematics-ordinary-area-volume"
       ],
-      "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram.",
+      "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB.",
       "questionText": "Write the area of the triangle KAB as a percentage of the area of the sector KAB."
     },
     {
@@ -1004,7 +1004,7 @@
       "examTopicIds": [
         "mathematics-ordinary-trigonometry"
       ],
-      "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram.",
+      "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB.",
       "questionText": "Use the cosine rule to find the length of [AB].",
       "fullCreditMinusOne": true
     },
@@ -1032,7 +1032,7 @@
       "examTopicIds": [
         "mathematics-ordinary-geometry"
       ],
-      "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. Part (a)(iv): use the cosine rule to find |AB|.",
+      "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB.",
       "questionText": "What does your answer to (iv) above show about the triangle KAB?"
     },
     {
@@ -1060,7 +1060,7 @@
       "examTopicIds": [
         "mathematics-ordinary-area-volume"
       ],
-      "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram.",
+      "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F.",
       "questionText": "A helicopter took part in the search. The helicopter flew from the point F around the perimeter of the search area. What distance did the helicopter fly, correct to the nearest km?",
       "fullCreditMinusOne": true
     },
@@ -1088,7 +1088,7 @@
       "examTopicIds": [
         "mathematics-ordinary-geometry"
       ],
-      "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram.",
+      "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search.",
       "questionText": "The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line. Draw the path of the helicopter on the diagram."
     },
     {
@@ -1115,7 +1115,7 @@
       "examTopicIds": [
         "mathematics-ordinary-geometry-proofs-and-constructions"
       ],
-      "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line.",
+      "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search.",
       "questionText": "A theorem on your course can be used to find |∠FDC|. Write down |∠FDC| and state the theorem."
     },
     {
@@ -1143,7 +1143,7 @@
       "examTopicIds": [
         "mathematics-ordinary-trigonometry"
       ],
-      "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line.",
+      "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search.",
       "questionText": "The helicopter flew at a speed of 80 km/h. How long did it take to fly from F to D and on to C?",
       "fullCreditMinusOne": true
     },
@@ -1172,7 +1172,7 @@
       "examTopicIds": [
         "mathematics-ordinary-trigonometry"
       ],
-      "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. A lifeboat taking part in the search sailed, in a straight line, from K until it reached a point X, the midpoint of [ED].",
+      "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A lifeboat taking part in the search sailed, in a straight line, from the point K until it reached a point X, the midpoint of [ED].",
       "questionText": "Calculate |KX|.",
       "fullCreditMinusOne": true
     },
@@ -1202,7 +1202,7 @@
       "examTopicIds": [
         "mathematics-ordinary-trigonometry"
       ],
-      "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line. A lifeboat taking part in the search sailed, in a straight line, from K until it reached a point X, the midpoint of [ED].",
+      "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A lifeboat taking part in the search sailed, in a straight line, from the point K until it reached a point X, the midpoint of [ED].",
       "questionText": "The buoy was located at the point where the path KX, of the lifeboat, crossed the path FD of the helicopter. How far was the buoy from X?",
       "fullCreditMinusOne": true
     }

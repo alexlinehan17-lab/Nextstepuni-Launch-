@@ -1,0 +1,152 @@
+{
+  "sitting": "2013 hl",
+  "reader": "Codex, full86-part source text review",
+  "reviewedParts": 86,
+  "reviewedTopics": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "units": {
+    "Topic 8(ii) (a)": {
+      "rows": [
+        [
+          "The building shown is the Erechtheion",
+          5
+        ],
+        [
+          "on the Acropolis",
+          5
+        ]
+      ],
+      "why": "Two asked factual identities; each has its own printed5. Preserve final in Athens in answer context if needed; question already names Athens."
+    },
+    "Topic 8(ii) (c)": {
+      "anyN": {
+        "claimMax": 2,
+        "perOption": 5,
+        "options": [
+          "Pentelic marble",
+          "black limestone",
+          "Gilding",
+          "coloured glass beads"
+        ]
+      },
+      "why": "Explicit Any two5+5 with four named materials. Preserve Eleusinian limestone source qualifier in context."
+    },
+    "Topic 8(iii) (a)": {
+      "schemeTotal": {
+        "marks": 10,
+        "source": "One point. (10)"
+      },
+      "anyN": {
+        "claimMax": 1,
+        "perOption": 10,
+        "options": [
+          "In this sculpture, Aphrodite, who is born from the sea, is being helped out of the water by two nymphs or maidens.",
+          "A goddess"
+        ],
+        "optionMarks": [
+          10,
+          4
+        ],
+        "optionOf": [
+          null,
+          0
+        ]
+      },
+      "why": "Viewed scheme page20: complete identification10, genericA goddess4. The last4ispartialcredit, nottheparttotal."
+    },
+    "Topic 1(iv) (a)": {
+      "schemeTotalComponents": [
+        {
+          "source": "Nicias: He is cautious, does not want to get involved in a “foreign” situation, but not worried about his own safety. He says that it is not personal honour he is looking for in speaking out, but that this is a foolish plan. He is risk-averse and doubtful about whether the existing treaty will hold if circumstances change. His philosophy is to have what we hold rather than looking for new gains. He is forward looking and points out that once the Sicilian enemies have been conquered, how difficult they will be to rule. He is aware of the appeal of the expedition “what is most admired is what is farthest off”. He is very careful not to underestimate the Spartans. He is level-headed not at all rash about money which he feels the Athenians should be keeping. He is scathing about Alcibiades’ youth and rashness. He is very sensible and prudent, calm and measured in his thinking. Compared to Alcibiades he is calculating and seems to have studied the situation in Sicily more closely. When he realises that he has not persuaded the people, he then at least demands sufficient troops for the expedition to succeed. He is clever and uses a ploy to explain how large the force will have to be in the hope that he will put them off. But it does not work. His main concern now is security and certainty; he does not want to leave anything to chance. (20)",
+          "marks": 20
+        },
+        {
+          "source": "Alcibiades: He has already been described by Nicias as too young, out to have a “brilliant life” of his own, a “man in a hurry”. He is a keeper of horses and loves admiration. He is described as very extravagant. He has a quality in him “beyond the normal”, lawless in his private life and habits. He possibly was aiming at becoming dictator. He was, however a very good general. He first reminds the crowd of how he brought glory to the city at the Olympic Games when he entered 7 chariots for the chariot race, more than anyone else had ever done and got 1st, 2nd and 4th places, holding a huge victory celebration. So he is boastful and arrogant, not afraid of blowing his own trumpet. He also reminds them of the choruses he has provided, spending his own money to benefit the city. His speech is much about himself. He says that his enemies envy him. He says that his private life is irrelevant and points out that he brought the Spartans on board at a crucial point and handled public affairs really well. He is entirely dismissive of the possibility of the Sicilians putting up a strong resistance and very cavalier about the idea of a war on two fronts. He is extremely confident and optimistic and points to his youth as an advantage. You could describe him as ‘gung-ho’ and very imperial in his outlook. He wants to be constantly on the move and gaining conquests, not standing still, he despises inactivity. He is obviously a very charismatic and persuasive speaker. Nicias is notable for his wisdom, measured arguments and caution; Alcibiades for his flair, exciting style and flamboyance. (20)",
+          "marks": 20
+        }
+      ],
+      "why": "The scheme gives Nicias20 and Alcibiades20 in two distinct complete passages. They sum to the paper’s40; the first20 is not the whole-question total. Preserve each inner10+10 allocation for the supported scoring route. These are assessed character discussions, not two factual checkboxes: retain the complete original guidance and both10+10 instructions until the named rubric is applied.",
+      "reference": true
+    }
+  },
+  "contextDependencies": {
+    "1i": {
+      "c": "b"
+    },
+    "2i": {
+      "c": [
+        "a",
+        "b"
+      ]
+    },
+    "2iii": {
+      "c": "a"
+    },
+    "5iv": {
+      "c": "b"
+    },
+    "7iv": {
+      "b": "a"
+    },
+    "8i": {
+      "b": "a",
+      "c": "a",
+      "d": [
+        "a",
+        "c"
+      ]
+    },
+    "8iii": {
+      "b": "a",
+      "c": "a",
+      "d": "a"
+    },
+    "8iv": {
+      "b": "a",
+      "c": "a",
+      "d": [
+        "a",
+        "c"
+      ]
+    },
+    "9i": {
+      "b": "a"
+    },
+    "9iii": {
+      "b": "a"
+    }
+  },
+  "pending": [
+    "1(iv)(a): paper40, each named character has its own10+10 and total20. Reader falsely reports20 as whole-card total. Preserve two complete responses with20 each, not marksDiffer or40 duplicated.",
+    "8(iii)(a): guide One point10 plus A goddess4 partial. Body exact Aphrodite/sea/two nymphs answer totals10. Reader falsely reports4. Need full factual answer10 with explicitly printed partial-credit answer A goddess4, source-gated existing partial choice contract; no source-conflict note.",
+    "10(ii)(b): whole hypocaust description10 with explicit name-only hypocaust3. Preserve full and partial answer contracts without turning the remainder into an invented7-mark row.",
+    "3(ii): opening parenthesis regular weight, following17+17+16 guide bold; same font-boundary fault as2015. Repair punctuation ownership from source, then retain50 split.",
+    "5(i): named funny30/serious20 criteria, two points on each, exact text. Do not invent15+15 or10+10; route named criteria through approved shared scoring contract.",
+    "2013 allocations mostly at head with bare total at foot, sometimes plus notation, with source caps inside guide. Need supported source form, never rearrange into a closing footer.",
+    "Preserve all published caps:2(i)(a)max17without Theban gates;2(iii)(a)max7without epigonoi;5(iii)max40Medeaonly;5(iv)(b)max17without prediction;6(iv)max45voyageonly;7(i)(a)max30without bleakness;10(iv)(a)max10without names.",
+    "10(iii)(b): question is Roman portraits generally and source explicitly allows Philip. Exclude Greek Pericles PhotographH; use only the second shared lead/PhotographI if keeping a picture.",
+    "Questions1(i)(b),1(ii),1(iv)(a) have unusually long complete scheme entries; verify no source truncation or irrelevant page material.",
+    "Inspect photo contact sheet and final card boundaries; no authored additions yet."
+  ],
+  "viewedSourcePages": [
+    6,
+    7,
+    11,
+    20
+  ],
+  "sourceViewResult": "Confirmed two20-mark character responses,4-mark goddess partial, and intact opening parenthesis on17+17+16.",
+  "resolvedReaderFaults": [
+    "The opening parenthesis belongs to the allocation heading and no longer forms a standalone answer row. All first267 cards remain exactly unchanged.",
+    "Named source totals20+20 now bind to the paper40 through distinct source passages; no false source-conflict note."
+  ]
+}

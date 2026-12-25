@@ -1,0 +1,13 @@
+{
+  "reader": "Codex independent review agent atlas_batch2, third reading for2012–2014",
+  "filing": {
+    "clas-2013-hl-t4ia": "power-and-identity",
+    "clas-2013-hl-t10ivb": "art-and-material-culture",
+    "clas-2013-hl-t10ivc": "art-and-material-culture"
+  },
+  "reasons": {
+    "clas-2013-hl-t4ia": "Examines Augustus’ reasons for valuing public entertainment as a ruler, focusing on the political purpose of its provision.",
+    "clas-2013-hl-t10ivb": "Asks for an observation about the artistic rendering of Achilles’ head, rather than an event in his myth.",
+    "clas-2013-hl-t10ivc": "Asks about the painter’s means of conveying action and drama, not the mythic narrative itself."
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "sitting": "2012 hl",
+  "reader": "Codex, full82-part source text review",
+  "reviewedParts": 82,
+  "reviewedTopics": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "units": {
+    "Topic 8(i) (a)": {
+      "rows": [
+        [
+          "A krater",
+          5
+        ],
+        [
+          "it was used as a monument on a tomb; there was a hole in the bottom for pouring drink offerings to the dead.",
+          5
+        ]
+      ],
+      "why": "Two asked facts, vase type and use, source prices5+5."
+    },
+    "Topic 8(iii) (a)": {
+      "anyN": {
+        "fixedRows": [
+          [
+            "Poseidon",
+            5
+          ]
+        ],
+        "claimMax": 1,
+        "perOption": 5,
+        "options": [
+          "his trident (incomplete)",
+          "the dolphin beside him."
+        ]
+      },
+      "why": "Name5 plus either stated identifying attribute5, matching10 total and source either."
+    },
+    "Topic 9(i) (b)": {
+      "anyN": {
+        "claimMax": 2,
+        "perOption": 5,
+        "options": [
+          "Roast meat",
+          "no Syracusan spices or Attic confectionary.",
+          "Nothing too fussy and all in moderation."
+        ]
+      },
+      "why": "Source asks for two diet aspects at5each and gives three distinct factual aspects."
+    },
+    "Topic 10(ii) (c)": {
+      "anyN": {
+        "claimMax": 2,
+        "perOption": 5,
+        "options": [
+          "offices",
+          "an area which could be used as a law court",
+          "a general business centre."
+        ]
+      },
+      "why": "Two uses at5each; source explicitly names three facilities/uses. Keep general town-hall/indoor-market context as unpriced guidance if needed."
+    },
+    "Topic 10(ii) (d)": {
+      "anyN": {
+        "claimMax": 1,
+        "perOption": 10,
+        "options": [
+          "Basilicas in Britain tended to form one side of a square, enclosed forum.",
+          "It usually had a range of offices at the back and its entrance was on the long side.",
+          "Apse with tribunal at either end."
+        ]
+      },
+      "why": "Explicit One distinctive feature10 and three distinct stated features. The repeated long-side entrance sentence is not an extra answer; the final possible military-camp origin is explanatory context."
+    },
+    "Topic 6(i) (b)": {
+      "anyN": {
+        "claimMax": 2,
+        "perOption": 10,
+        "perOptionSteps": [
+          10,
+          5
+        ],
+        "options": [
+          "Poseidon sends the storm which leads to Odysseus’ arrival at the land of the Phaeacians.",
+          "He also punishes the Phaeacians for helping Odysseus and turns their ship to stone."
+        ],
+        "openList": true
+      },
+      "why": "Two asked factual acts, printed10+5 without pricing a named act; source explicitly allows Any other valid point."
+    },
+    "Topic 1(i) (b)": {
+      "rows": [
+        [
+          "Diodotus’ argument narrowly won the vote and a second ship was sent, arriving just in time to prevent a massacre of the Mytilenians.",
+          10
+        ]
+      ],
+      "why": "One complete short factual answer, with the printed whole mark. Preserve source qualifications, including permitted sketch where printed."
+    },
+    "Topic 7(i) (b)": {
+      "rows": [
+        [
+          "Propertius intends to spend his old age studying the universe, stars, seasons, geography, the afterlife, tides, rainbows and so on - all the important matters of life.",
+          15
+        ]
+      ],
+      "why": "One complete short factual answer, with the printed whole mark. Preserve source qualifications, including permitted sketch where printed."
+    },
+    "Topic 8(iv) (a)": {
+      "rows": [
+        [
+          "The frieze was located above the inner row of columns, inside the peristyle/colonnade. (Candidates may use a sketch to indicate the position)",
+          5
+        ]
+      ],
+      "why": "One complete short factual answer, with the printed whole mark. Preserve source qualifications, including permitted sketch where printed."
+    },
+    "Topic 8(ii) (a)": {
+      "anyN": {
+        "claimMax": 1,
+        "perOption": 10,
+        "options": [
+          "Libon of Elis",
+          "Early Classical",
+          "Classical"
+        ],
+        "optionMarks": [
+          10,
+          10,
+          7
+        ],
+        "optionOf": [
+          null,
+          null,
+          1
+        ]
+      },
+      "why": "The source explicitly permits the named full and partial alternatives; the partial points to the full answer it credits."
+    }
+  },
+  "contextDependencies": {
+    "2iii": {
+      "b": "a",
+      "c": "a"
+    },
+    "7i": {
+      "c": "a"
+    },
+    "7ii": {
+      "b": "a"
+    },
+    "8i": {
+      "b": "a",
+      "c": "a"
+    },
+    "8iii": {
+      "c": "b"
+    },
+    "9i": {
+      "b": "a",
+      "c": "a"
+    },
+    "10iv": {
+      "b": "a",
+      "c": "a"
+    }
+  },
+  "pending": [
+    "1(i)(a):40 total, separate Cleon and Diodotus responses20each, with10+10 inside each. Preserve both layers of printed allocation.",
+    "2(i)(b): scheme prints only Three developed points10,10,10, with total30 printed in paper. Do not invent a30marks heading in its original guidance. Source gate must bind the existing paper total.",
+    "5(i)(a): exact named allocations5 immediate danger,5 politicians,15 impression poets influence. Preserve the named contract; no invented per-sentence split.",
+    "8(i)(c): exact7forperiod plus threefeatures5,4,4. Period is a fact; features are a developed response. Requires mixed source contract.",
+    "8(ii)(a): paper asks designerANDperiod but scheme explicitly allows either full10:LibonofElis10,EarlyClassical10,Classical7. Preserve its partial alternative and visible either rule; no invented5+5.",
+    "2012 guidance puts marks and comma-separated allocations at head with intervening directions/qualifiers; cannot be rewritten into2011 short heading to fit shared predicate.",
+    "Check possible printed typos visually before any glyph repair:1(iv)(a)lo9nger;2(iii)(b)the destruction the destruction;10(i)(b)rally splendid. Keep actual printed mistakes.",
+    "Context/photo review:10(iii)(b) asks two OTHER portraits, so do not attach PhotographG as its required answer image. Use explicit emptyphotoLetters and stemLead if appropriate; the question stands alone.",
+    "Photo cuts and final card boundaries still require visual acceptance."
+  ],
+  "visualSourceChecks": [
+    "Viewed physical scheme page5: lo9nger is genuinely printed; preserve it.",
+    "Viewed physical scheme page6: the destruction the destruction is genuinely repeated; preserve it.",
+    "Viewed physical scheme page19 after resume: rally splendid is genuinely printed. Preserve it; no glyph repair or copy edit."
+  ]
+}

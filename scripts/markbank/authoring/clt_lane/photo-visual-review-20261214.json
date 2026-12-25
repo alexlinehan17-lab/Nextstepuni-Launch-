@@ -1,0 +1,107 @@
+{
+  "reader": "Codex",
+  "recordedAt": "2026-12-14T22:00:05.134506+00:00",
+  "sittings": [
+    {
+      "sitting": "2020 hl",
+      "contactSheet": "~/Documents/NextStepUni-MarkBank-Lanes-20261104/classical-studies/codex-review/2020-hl-cuts.png",
+      "result": "Viewed: complete own labelled images, no neighbouring label, footer or credit paragraph inside image boundary."
+    },
+    {
+      "sitting": "2019 hl",
+      "contactSheet": "~/Documents/NextStepUni-MarkBank-Lanes-20261104/classical-studies/codex-review/2019-hl-cuts.png",
+      "result": "Viewed: complete own labelled images, no neighbouring label, footer or credit paragraph inside image boundary."
+    },
+    {
+      "sitting": "2019 ol",
+      "contactSheet": "~/Documents/NextStepUni-MarkBank-Lanes-20261104/classical-studies/codex-review/2019-ol-cuts.png",
+      "result": "Viewed: complete own labelled images, no neighbouring label, footer or credit paragraph inside image boundary."
+    },
+    {
+      "sitting": "2018 hl",
+      "contactSheet": "~/Documents/NextStepUni-MarkBank-Lanes-20261104/classical-studies/codex-review/2018-hl-cuts.png",
+      "result": "Viewed: complete own labelled images, no neighbouring label, footer or credit paragraph inside image boundary."
+    },
+    {
+      "sitting": "2018 ol",
+      "contactSheet": "~/Documents/NextStepUni-MarkBank-Lanes-20261104/classical-studies/codex-review/2018-ol-cuts.png",
+      "result": "Viewed: complete own labelled images, no neighbouring label, footer or credit paragraph inside image boundary."
+    },
+    {
+      "sitting": "2017 hl",
+      "contactSheet": "~/Documents/NextStepUni-MarkBank-Lanes-20261104/classical-studies/codex-review/2017-hl-cuts-side-boundary-fixed.png",
+      "result": "Viewed: complete own labelled images, no neighbouring label, footer or credit paragraph inside image boundary."
+    },
+    {
+      "sitting": "2017 ol",
+      "contactSheet": "~/Documents/NextStepUni-MarkBank-Lanes-20261104/classical-studies/codex-review/2017-ol-cuts.png",
+      "result": "Viewed: complete own labelled images, no neighbouring label, footer or credit paragraph inside image boundary."
+    },
+    {
+      "sitting": "2016 hl",
+      "contactSheet": "~/Documents/NextStepUni-MarkBank-Lanes-20261104/classical-studies/codex-review/2016-hl-cuts-reviewed-reader.png",
+      "result": "Viewed: complete own labelled images, no neighbouring label, footer or credit paragraph inside image boundary."
+    },
+    {
+      "sitting": "2016 ol",
+      "contactSheet": "~/Documents/NextStepUni-MarkBank-Lanes-20261104/classical-studies/codex-review/2016-ol-cuts-reviewed-reader.png",
+      "result": "Viewed: complete own labelled images, no neighbouring label, footer or credit paragraph inside image boundary."
+    },
+    {
+      "sitting": "2015 hl",
+      "contactSheet": "~/Documents/NextStepUni-MarkBank-Lanes-20261104/classical-studies/codex-review/2015-hl-cuts-reviewed-reader.png",
+      "result": "Viewed: complete own labelled images, no neighbouring label, footer or credit paragraph inside image boundary."
+    },
+    {
+      "sitting": "2015 ol",
+      "contactSheet": "~/Documents/NextStepUni-MarkBank-Lanes-20261104/classical-studies/codex-review/2015-ol-cuts-reviewed-reader.png",
+      "result": "Viewed: complete own labelled images, no neighbouring label, footer or credit paragraph inside image boundary."
+    },
+    {
+      "sitting": "2014 hl",
+      "contactSheet": "~/Documents/NextStepUni-MarkBank-Lanes-20261104/classical-studies/codex-review/2014-hl-cuts-reviewed-reader.png",
+      "result": "Viewed: complete own labelled images, no neighbouring label, footer or credit paragraph inside image boundary."
+    },
+    {
+      "sitting": "2014 ol",
+      "contactSheet": "~/Documents/NextStepUni-MarkBank-Lanes-20261104/classical-studies/codex-review/2014-ol-cuts-reviewed-reader.png",
+      "result": "Viewed: complete own labelled images, no neighbouring label, footer or credit paragraph inside image boundary."
+    },
+    {
+      "sitting": "2013 hl",
+      "contactSheet": "~/Documents/NextStepUni-MarkBank-Lanes-20261104/classical-studies/codex-review/2013-hl-cuts-reviewed-reader.png",
+      "result": "Viewed: complete own labelled images, no neighbouring label, footer or credit paragraph inside image boundary."
+    },
+    {
+      "sitting": "2013 ol",
+      "contactSheet": "~/Documents/NextStepUni-MarkBank-Lanes-20261104/classical-studies/codex-review/2013-ol-cuts-reviewed-reader.png",
+      "result": "Viewed: complete own labelled images, no neighbouring label, footer or credit paragraph inside image boundary."
+    },
+    {
+      "sitting": "2012 hl",
+      "contactSheet": "~/Documents/NextStepUni-MarkBank-Lanes-20261104/classical-studies/codex-review/2012-hl-cuts-reviewed-reader.png",
+      "result": "Viewed: complete own labelled images, no neighbouring label, footer or credit paragraph inside image boundary."
+    },
+    {
+      "sitting": "2012 ol",
+      "contactSheet": "~/Documents/NextStepUni-MarkBank-Lanes-20261104/classical-studies/codex-review/2012-ol-cuts-reviewed-reader.png",
+      "result": "Viewed: complete own labelled images, no neighbouring label, footer or credit paragraph inside image boundary."
+    }
+  ],
+  "latestRepair": "2017 Higher I/J: actual image overlap governs the vertical stop; neighbouring label and image constrain side padding. Only these two metadata cuts changed across all17 sittings. Both final portrait cuts were viewed.",
+  "metadataDifference": "photo-side-boundary-diff.json",
+  "earlierAndNewerReview": {
+    "2010-hl": "codex-review/2010-hl-cuts-internal-label-fixed.png",
+    "2010-ol": "codex-review/2010-ol-cuts-reviewed-reader.png",
+    "2011-hl": "codex-review/2011-hl-cuts-reviewed-reader.png",
+    "2011-ol": "codex-review/2011-ol-cuts-reviewed-reader.png",
+    "2021-ol": "codex-review/2021-ol-cuts-missing-parts.png",
+    "2022-ol": "codex-review/2022-ol-cuts-missing-parts.png"
+  },
+  "internalMapLabelRepair": {
+    "onlyChange": "2010 Higher E",
+    "comparedSittings": 21,
+    "proof": "photo-internal-label-diff.json",
+    "result": "Viewed corrected sheet; full plan included, internal bold map keys no longer treated as photograph labels."
+  }
+}

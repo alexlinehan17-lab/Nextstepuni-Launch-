@@ -14670,7 +14670,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-project-q2-a", topicId: "maths-3-1", conceptId: "p1-project-q2-a",
     section: "A", questionRef: "2013 FL Paper 1 Q2(a)(i), (a)(ii) — Project Maths",
-    stem: "The table lists 3, −2, −0·5, √2, 2⅔, sin 30° and π. Its columns are natural numbers ℕ, integers ℤ, rational numbers ℚ and real numbers ℝ. The original table and number line are supplied.",
+    stem: "The table below shows a list of numbers and a list of sets that a number could be an element of.",
     questionText: "(i) Tick each box opposite a number if it belongs to that set. (ii) Mark every number in the table on the number line and label each clearly.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -14696,7 +14696,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q2-a-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q2-a-i.png",
           "srcHash": "fcd5f88b3234a2715a5a95a0072cf044",
-          "alt": "The question as printed on the paper — The table lists 3, −2, −0·5, √2, 2⅔, sin 30° and π. Its columns are natural numbers ℕ, integers ℤ, rational numbers ℚ and real numbers ℝ. The original table and number line are supplied. (i) Tick each box opposite a number if it belongs to that set. (ii) Mark every number in the table on the number line and label each clearly.",
+          "alt": "The question as printed on the paper — The table below shows a list of numbers and a list of sets that a number could be an element of. (i) Tick each box opposite a number if it belongs to that set. (ii) Mark every number in the table on the number line and label each clearly.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -14763,7 +14763,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-project-q3-a", topicId: "maths-3-4", conceptId: "p1-project-q3-a",
     section: "A", questionRef: "2013 FL Paper 1 Q3(a)(i), (a)(ii) — Project Maths",
-    stem: "Liam draws a soccer pitch at a scale of 1 cm = 6·25 m. His rectangle is 16 cm long and 11 cm wide; the original diagram includes the centre circle.",
+    stem: "Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle.",
     questionText: "(i) Find the length of the soccer pitch. (ii) Find its perimeter.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -14788,7 +14788,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q3-a-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q3-a-i.png",
           "srcHash": "2cdc87dcada651109354486ed2cc8bc4",
-          "alt": "The question as printed on the paper — Liam draws a soccer pitch at a scale of 1 cm = 6·25 m. His rectangle is 16 cm long and 11 cm wide; the original diagram includes the centre circle. (i) Find the length of the soccer pitch. (ii) Find its perimeter.",
+          "alt": "The question as printed on the paper — Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle. (i) Find the length of the soccer pitch. (ii) Find its perimeter.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -14809,7 +14809,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-project-q3-b", topicId: "maths-3-4", conceptId: "p1-project-q3-b",
     section: "A", questionRef: "2013 FL Paper 1 Q3(b)(i), (b)(ii) — Project Maths",
-    stem: "Liam draws a soccer pitch at a scale of 1 cm = 6·25 m. His rectangle is 16 cm long and 11 cm wide; the original diagram includes the centre circle.",
+    stem: "Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle.",
     questionText: "The centre circle has radius 9·15 m. (i) Calculate its area on the soccer pitch. (ii) Find the correct radius for Liam’s scaled diagram.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -14833,7 +14833,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q3-b-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q3-b-i.png",
           "srcHash": "bec59df7ffd9a44b6bc1285c0b0c748e",
-          "alt": "The question as printed on the paper — Liam draws a soccer pitch at a scale of 1 cm = 6·25 m. His rectangle is 16 cm long and 11 cm wide; the original diagram includes the centre circle. The centre circle has radius 9·15 m. (i) Calculate its area on the soccer pitch. (ii) Find the correct radius for Liam’s scaled diagram.",
+          "alt": "The question as printed on the paper — Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle. The centre circle has radius 9·15 m. (i) Calculate its area on the soccer pitch. (ii) Find the correct radius for Liam’s scaled diagram.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -14944,7 +14944,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-project-q5-a", topicId: "maths-3-4", conceptId: "p1-project-q5-a",
     section: "A", questionRef: "2013 FL Paper 1 Q5(a) — Project Maths",
-    stem: "The original diagram shows the net of a figure with a square base and four triangular sides. Each grid unit is 5 mm. The base length is labelled w and each triangular side’s height is labelled d.",
+    stem: "The net for a figure with a square base is shown. Each grid unit is 5 mm.",
     questionText: "Find w, the length of the base, and d, the height of each triangular side.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -14968,7 +14968,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q5-a",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q5-a.png",
           "srcHash": "2396cc7a36021b175d3fc5cf6b5d128c",
-          "alt": "The question as printed on the paper — The original diagram shows the net of a figure with a square base and four triangular sides. Each grid unit is 5 mm. The base length is labelled w and each triangular side’s height is labelled d. Find w, the length of the base, and d, the height of each triangular side.",
+          "alt": "The question as printed on the paper — The net for a figure with a square base is shown. Each grid unit is 5 mm. Find w, the length of the base, and d, the height of each triangular side.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -14989,7 +14989,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-project-q5-b", topicId: "maths-3-4", conceptId: "p1-project-q5-b",
     section: "A", questionRef: "2013 FL Paper 1 Q5(b) — Project Maths",
-    stem: "The original diagram shows the net of a figure with a square base and four triangular sides. Each grid unit is 5 mm. The base length is labelled w and each triangular side’s height is labelled d.",
+    stem: "The net for a figure with a square base is shown. Each grid unit is 5 mm.",
     questionText: "Find the area of the base of the figure.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -15012,7 +15012,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q5-b",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q5-b.png",
           "srcHash": "e5ec963ec01d3098188e8b9bb1167067",
-          "alt": "The question as printed on the paper — The original diagram shows the net of a figure with a square base and four triangular sides. Each grid unit is 5 mm. The base length is labelled w and each triangular side’s height is labelled d. Find the area of the base of the figure.",
+          "alt": "The question as printed on the paper — The net for a figure with a square base is shown. Each grid unit is 5 mm. Find the area of the base of the figure.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -15033,7 +15033,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-project-q5-c", topicId: "maths-3-4", conceptId: "p1-project-q5-c",
     section: "A", questionRef: "2013 FL Paper 1 Q5(c) — Project Maths",
-    stem: "The original diagram shows the net of a figure with a square base and four triangular sides. Each grid unit is 5 mm. The base length is labelled w and each triangular side’s height is labelled d.",
+    stem: "The net for a figure with a square base is shown. Each grid unit is 5 mm.",
     questionText: "Find the total surface area of the figure.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -15056,7 +15056,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q5-c",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q5-c.png",
           "srcHash": "c97e15b167dfe31014ebc358839d512d",
-          "alt": "The question as printed on the paper — The original diagram shows the net of a figure with a square base and four triangular sides. Each grid unit is 5 mm. The base length is labelled w and each triangular side’s height is labelled d. Find the total surface area of the figure.",
+          "alt": "The question as printed on the paper — The net for a figure with a square base is shown. Each grid unit is 5 mm. Find the total surface area of the figure.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -15835,7 +15835,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-project-q10-a", topicId: "maths-4-1", conceptId: "p1-project-q10-a",
     section: "B", questionRef: "2013 FL Paper 1 Q10(a) — Project Maths",
-    stem: "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks.",
+    stem: "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses.",
     questionText: "Complete the table.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -15858,7 +15858,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q10-a",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q10-a.png",
           "srcHash": "cc7eab7d6180bc99afdc44e45ea23480",
-          "alt": "The question as printed on the paper — Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Complete the table.",
+          "alt": "The question as printed on the paper — Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Complete the table.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -15879,7 +15879,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-project-q10-b-row-2", topicId: "maths-4-1", conceptId: "p1-project-q10-b-row-2",
     section: "B", questionRef: "2013 FL Paper 1 Q10(b), (c) — Project Maths",
-    stem: "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Jim’s rule: subtract 1 from the number of posts and multiply the answer by 3.",
+    stem: "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3.",
     questionText: "(b) Write an algebraic expression to represent Jim’s rule, using x to represent the number of posts and y to represent the number of rails. (c) Test your expression in (b) above using the numbers in one row of the table.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -15902,7 +15902,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q10-b",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q10-b.png",
           "srcHash": "955a32a3180b176365e26fe268f9bb89",
-          "alt": "The question as printed on the paper — Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Jim’s rule: subtract 1 from the number of posts and multiply the answer by 3. Write an expression for Jim’s rule and test it using one row of the table.",
+          "alt": "The question as printed on the paper — Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Write an expression for Jim’s rule and test it using one row of the table.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -15923,7 +15923,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-project-q10-d", topicId: "maths-4-1", conceptId: "p1-project-q10-d",
     section: "B", questionRef: "2013 FL Paper 1 Q10(d) — Project Maths",
-    stem: "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Jim’s rule: subtract 1 from the number of posts and multiply the answer by 3.",
+    stem: "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Jim uses 60 posts for his fence.",
     questionText: "Jim uses 60 posts. Find the number of rails he needs.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -15946,7 +15946,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q10-d",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q10-d.png",
           "srcHash": "a966827882499b15c318195cd06edad8",
-          "alt": "The question as printed on the paper — Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Jim’s rule: subtract 1 from the number of posts and multiply the answer by 3. Jim uses 60 posts. Find the number of rails he needs.",
+          "alt": "The question as printed on the paper — Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Jim uses 60 posts for his fence. Jim uses 60 posts. Find the number of rails he needs.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -15967,7 +15967,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-project-q10-e", topicId: "maths-4-1", conceptId: "p1-project-q10-e",
     section: "B", questionRef: "2013 FL Paper 1 Q10(e) — Project Maths",
-    stem: "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Ann’s rule: multiply the number of posts by 3, then subtract 3.",
+    stem: "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Ann thinks that an alternative rule to find the number of rails is to multiply the number of posts by 3 and then subtract 3 from the answer.",
     questionText: "Write an algebraic expression for Ann’s rule using x for posts and y for rails.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -15989,7 +15989,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q10-e",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q10-e.png",
           "srcHash": "4835a93a3dbe2e0064432e3a7e3f1cc2",
-          "alt": "The question as printed on the paper — Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Ann’s rule: multiply the number of posts by 3, then subtract 3. Write an algebraic expression for Ann’s rule using x for posts and y for rails.",
+          "alt": "The question as printed on the paper — Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Ann thinks that an alternative rule to find the number of rails is to multiply the number of posts by 3 and then subtract 3 from the answer. Write an algebraic expression for Ann’s rule using x for posts and y for rails.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -16010,7 +16010,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-project-q10-f", topicId: "maths-4-1", conceptId: "p1-project-q10-f",
     section: "B", questionRef: "2013 FL Paper 1 Q10(f)(i), (f)(ii) — Project Maths",
-    stem: "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Ann’s rule: multiply the number of posts by 3, then subtract 3.",
+    stem: "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3.",
     questionText: "Use Ann’s rule. (i) Find how many rails are needed for 10 posts. (ii) Find how many posts are used if 228 rails are needed.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -16034,7 +16034,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q10-f-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q10-f-i.png",
           "srcHash": "bcbdac23b8354e8ebb908b75a315155a",
-          "alt": "The question as printed on the paper — Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Ann’s rule: multiply the number of posts by 3, then subtract 3. Use Ann’s rule. (i) Find how many rails are needed for 10 posts. (ii) Find how many posts are used if 228 rails are needed.",
+          "alt": "The question as printed on the paper — Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Use Ann’s rule. (i) Find how many rails are needed for 10 posts. (ii) Find how many posts are used if 228 rails are needed.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -16055,7 +16055,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-project-q10-g", topicId: "maths-5-1", conceptId: "p1-project-q10-g",
     section: "B", questionRef: "2013 FL Paper 1 Q10(g) — Project Maths",
-    stem: "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Ann’s rule: multiply the number of posts by 3, then subtract 3.",
+    stem: "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3.",
     questionText: "Draw the graph representing Ann’s rule for 0 ≤ x ≤ 75, x ∈ ℝ, on the supplied grid.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -16082,7 +16082,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q10-g",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q10-g.png",
           "srcHash": "4c0164453fe3b90f1eff1873f8f456d6",
-          "alt": "The question as printed on the paper — Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Ann’s rule: multiply the number of posts by 3, then subtract 3. Draw the graph representing Ann’s rule for 0 ≤ x ≤ 75, x ∈ ℝ, on the supplied grid.",
+          "alt": "The question as printed on the paper — Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Draw the graph representing Ann’s rule for 0 ≤ x ≤ 75, x ∈ ℝ, on the supplied grid.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -16103,7 +16103,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-project-q10-h", topicId: "maths-5-1", conceptId: "p1-project-q10-h",
     section: "B", questionRef: "2013 FL Paper 1 Q10(h) — Project Maths",
-    stem: "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Ann’s rule: multiply the number of posts by 3, then subtract 3. Part (g): draw the graph for 0 ≤ x ≤ 75.",
+    stem: "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3.",
     questionText: "Ann needs 180 rails for another fence built in the same way. Use your graph to find the number of posts.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -16127,7 +16127,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q10-h",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q10-h.png",
           "srcHash": "e8992f12aa925fcc29d638f10d6e690b",
-          "alt": "The question as printed on the paper — Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Ann’s rule: multiply the number of posts by 3, then subtract 3. Part (g): draw the graph for 0 ≤ x ≤ 75. Ann needs 180 rails for another fence built in the same way. Use your graph to find the number of posts.",
+          "alt": "The question as printed on the paper — Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Ann needs 180 rails for another fence built in the same way. Use your graph to find the number of posts.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -16897,7 +16897,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q5-a", topicId: "maths-2-2", conceptId: "p2-project-q5-a",
     section: "A", questionRef: "2013 FL Paper 2 Q5(a) — Project Maths",
-    stem: "The original coordinate grid shows triangle ABC, with A = (5, 4). Read B and C from the diagram.",
+    stem: "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4).",
     questionText: "Write down the coordinates of B and C.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -16921,7 +16921,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q5-a",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q5-a.png",
           "srcHash": "e6e442d28abe2bc4f9d0134d2f705ecd",
-          "alt": "The question as printed on the paper — The original coordinate grid shows triangle ABC, with A = (5, 4). Read B and C from the diagram. Write down the coordinates of B and C.",
+          "alt": "The question as printed on the paper — The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4). Write down the coordinates of B and C.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -16942,7 +16942,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q5-b-i", topicId: "maths-2-2", conceptId: "p2-project-q5-b-i",
     section: "A", questionRef: "2013 FL Paper 2 Q5(b)(i) — Project Maths",
-    stem: "The original coordinate grid shows triangle ABC, with A = (5, 4). B is at (−3, 6) and C is at (1, −2) on the supplied diagram.",
+    stem: "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4).",
     questionText: "On the diagram mark M, the midpoint of [AB].",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -16964,7 +16964,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q5-b-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q5-b-i.png",
           "srcHash": "04db2730a78aa6d041acc46d19a1aecb",
-          "alt": "The question as printed on the paper — The original coordinate grid shows triangle ABC, with A = (5, 4). B is at (−3, 6) and C is at (1, −2) on the supplied diagram. On the diagram mark M, the midpoint of [AB].",
+          "alt": "The question as printed on the paper — The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4). On the diagram mark M, the midpoint of [AB].",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -16985,7 +16985,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q5-b-ii", topicId: "maths-2-2", conceptId: "p2-project-q5-b-ii",
     section: "A", questionRef: "2013 FL Paper 2 Q5(b)(ii) — Project Maths",
-    stem: "The original coordinate grid shows triangle ABC, with A = (5, 4). B is at (−3, 6) and C is at (1, −2) on the supplied diagram.",
+    stem: "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4).",
     questionText: "Use a formula to find the coordinates of M, the midpoint of [AB].",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -17008,7 +17008,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q5-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q5-b-ii.png",
           "srcHash": "1b6e9be7eb45a1c025be1c594f40b0d3",
-          "alt": "The question as printed on the paper — The original coordinate grid shows triangle ABC, with A = (5, 4). B is at (−3, 6) and C is at (1, −2) on the supplied diagram. Use a formula to find the coordinates of M, the midpoint of [AB].",
+          "alt": "The question as printed on the paper — The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4). Use a formula to find the coordinates of M, the midpoint of [AB].",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -17029,7 +17029,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q5-c", topicId: "maths-2-2", conceptId: "p2-project-q5-c",
     section: "A", questionRef: "2013 FL Paper 2 Q5(c) — Project Maths",
-    stem: "The original coordinate grid shows triangle ABC, with A = (5, 4). B is at (−3, 6) and C is at (1, −2) on the supplied diagram.",
+    stem: "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4).",
     questionText: "Use a formula to find the length of [BC], the longest side of the triangle.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -17052,7 +17052,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q5-c",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q5-c.png",
           "srcHash": "810c60e6da54de41ed96f0bfe75d058b",
-          "alt": "The question as printed on the paper — The original coordinate grid shows triangle ABC, with A = (5, 4). B is at (−3, 6) and C is at (1, −2) on the supplied diagram. Use a formula to find the length of [BC], the longest side of the triangle.",
+          "alt": "The question as printed on the paper — The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4). Use a formula to find the length of [BC], the longest side of the triangle.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -17207,7 +17207,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q7-a", topicId: "maths-2-4", conceptId: "p2-project-q7-a",
     section: "A", questionRef: "2013 FL Paper 2 Q7(a) — Project Maths",
-    stem: "The original diagram shows C and right-angled triangle XYZ. X′Y′Z′ is its image under an enlargement centred at C with scale factor 2·5.",
+    stem: "The diagram shows the point C and the right angled triangle XYZ.",
     questionText: "Construct X′Y′Z′ on the supplied diagram.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -17231,7 +17231,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q7-a",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q7-a.png",
           "srcHash": "293e8a2237377936c28b105233a4ecea",
-          "alt": "The question as printed on the paper — The original diagram shows C and right-angled triangle XYZ. X′Y′Z′ is its image under an enlargement centred at C with scale factor 2·5. Construct X′Y′Z′ on the supplied diagram.",
+          "alt": "The question as printed on the paper — The diagram shows the point C and the right angled triangle XYZ. Construct X′Y′Z′ on the supplied diagram.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -17252,7 +17252,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q7-b-i", topicId: "maths-2-4", conceptId: "p2-project-q7-b-i",
     section: "A", questionRef: "2013 FL Paper 2 Q7(b)(i) — Project Maths",
-    stem: "The original diagram shows C and right-angled triangle XYZ. X′Y′Z′ is its image under an enlargement centred at C with scale factor 2·5.",
+    stem: "The diagram shows the point C and the right angled triangle XYZ. The length |XY| = 2 cm.",
     questionText: "Given |XY| = 2 cm, find |X′Y′|.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -17276,7 +17276,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q7-b-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q7-b-i.png",
           "srcHash": "9723fdf9efb68636e51fc45ee7200615",
-          "alt": "The question as printed on the paper — The original diagram shows C and right-angled triangle XYZ. X′Y′Z′ is its image under an enlargement centred at C with scale factor 2·5. Given |XY| = 2 cm, find |X′Y′|.",
+          "alt": "The question as printed on the paper — The diagram shows the point C and the right angled triangle XYZ. The length |XY| = 2 cm. Given |XY| = 2 cm, find |X′Y′|.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -17297,7 +17297,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q7-b-ii", topicId: "maths-2-4", conceptId: "p2-project-q7-b-ii",
     section: "A", questionRef: "2013 FL Paper 2 Q7(b)(ii) — Project Maths",
-    stem: "The original diagram shows C and right-angled triangle XYZ. X′Y′Z′ is its image under an enlargement centred at C with scale factor 2·5.",
+    stem: "The diagram shows the point C and the right angled triangle XYZ. The length |Z′Y′| = 8 cm.",
     questionText: "Given |Z′Y′| = 8 cm, find |ZY|. Show your calculations.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -17321,7 +17321,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q7-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q7-b-ii.png",
           "srcHash": "8c7bc19ddfd7513bc379365df4ffcbed",
-          "alt": "The question as printed on the paper — The original diagram shows C and right-angled triangle XYZ. X′Y′Z′ is its image under an enlargement centred at C with scale factor 2·5. Given |Z′Y′| = 8 cm, find |ZY|. Show your calculations.",
+          "alt": "The question as printed on the paper — The diagram shows the point C and the right angled triangle XYZ. The length |Z′Y′| = 8 cm. Given |Z′Y′| = 8 cm, find |ZY|. Show your calculations.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -17342,7 +17342,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q7-b-iii", topicId: "maths-3-4", conceptId: "p2-project-q7-b-iii",
     section: "A", questionRef: "2013 FL Paper 2 Q7(b)(iii) — Project Maths",
-    stem: "The original diagram shows C and right-angled triangle XYZ. X′Y′Z′ is its image under an enlargement centred at C with scale factor 2·5. |XY| = 2 cm and |Z′Y′| = 8 cm; the right angle is at Y.",
+    stem: "The diagram shows the point C and the right angled triangle XYZ.",
     questionText: "Find the area of triangle XYZ.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -17366,7 +17366,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q7-b-iii",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q7-b-iii.png",
           "srcHash": "6813fb3b88625890342939a0ac426e01",
-          "alt": "The question as printed on the paper — The original diagram shows C and right-angled triangle XYZ. X′Y′Z′ is its image under an enlargement centred at C with scale factor 2·5. |XY| = 2 cm and |Z′Y′| = 8 cm; the right angle is at Y. Find the area of triangle XYZ.",
+          "alt": "The question as printed on the paper — The diagram shows the point C and the right angled triangle XYZ. Find the area of triangle XYZ.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -17519,7 +17519,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q8b-a", topicId: "maths-2-1", conceptId: "p2-project-q8b-a",
     section: "A", questionRef: "2013 FL Paper 2 Q8B(a) — Project Maths",
-    stem: "ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied.",
+    stem: "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°.",
     questionText: "Find |DC|.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -17541,7 +17541,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q8B-a",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q8B-a.png",
           "srcHash": "4c2a2980d87b4ac85e73857460aa1b4b",
-          "alt": "The question as printed on the paper — ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied. Find |DC|.",
+          "alt": "The question as printed on the paper — ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°. Find |DC|.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -17562,7 +17562,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q8b-b", topicId: "maths-2-1", conceptId: "p2-project-q8b-b",
     section: "A", questionRef: "2013 FL Paper 2 Q8B(b) — Project Maths",
-    stem: "ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied.",
+    stem: "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°.",
     questionText: "Find ∠ABC.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -17584,7 +17584,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q8B-b",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q8B-b.png",
           "srcHash": "f6c68e4051ddc20a6b9c2b16284d74ce",
-          "alt": "The question as printed on the paper — ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied. Find ∠ABC.",
+          "alt": "The question as printed on the paper — ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°. Find ∠ABC.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -17605,7 +17605,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q8b-c-ab-dc", topicId: "maths-2-1", conceptId: "p2-project-q8b-c-ab-dc",
     section: "A", questionRef: "2013 FL Paper 2 Q8B(c) — Project Maths",
-    stem: "ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied.",
+    stem: "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°.",
     questionText: "Name one pair of parallel lines in the diagram.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -17627,7 +17627,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q8B-c",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q8B-c.png",
           "srcHash": "c752311976f22d02f026deb6daada1e7",
-          "alt": "The question as printed on the paper — ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied. Name one pair of parallel lines in the diagram.",
+          "alt": "The question as printed on the paper — ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°. Name one pair of parallel lines in the diagram.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -17648,7 +17648,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q8b-d", topicId: "maths-2-1", conceptId: "p2-project-q8b-d",
     section: "A", questionRef: "2013 FL Paper 2 Q8B(d) — Project Maths",
-    stem: "ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied.",
+    stem: "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°.",
     questionText: "Is the statement |DO| = |OB| and |AO| = |OC| true or false? Give a reason.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -17671,7 +17671,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q8B-d",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q8B-d.png",
           "srcHash": "c2e5b9ddb27e6f494aaa7538d4027872",
-          "alt": "The question as printed on the paper — ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied. Is the statement |DO| = |OB| and |AO| = |OC| true or false? Give a reason.",
+          "alt": "The question as printed on the paper — ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°. Is the statement |DO| = |OB| and |AO| = |OC| true or false? Give a reason.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -17692,7 +17692,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q8b-e", topicId: "maths-2-1", conceptId: "p2-project-q8b-e",
     section: "A", questionRef: "2013 FL Paper 2 Q8B(e) — Project Maths",
-    stem: "ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied.",
+    stem: "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°.",
     questionText: "Construct the image of ABCD under axial symmetry in line AB on the supplied diagram.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -17715,7 +17715,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q8B-e",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q8B-e.png",
           "srcHash": "7a8c37d9380b8a876df69d2a53c57cf4",
-          "alt": "The question as printed on the paper — ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied. Construct the image of ABCD under axial symmetry in line AB on the supplied diagram.",
+          "alt": "The question as printed on the paper — ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°. Construct the image of ABCD under axial symmetry in line AB on the supplied diagram.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -17736,7 +17736,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q9-a", topicId: "maths-1-6", conceptId: "p2-project-q9-a",
     section: "B", questionRef: "2013 FL Paper 2 Q9(a) — Project Maths",
-    stem: "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+    stem: "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
     questionText: "On which day did Michelle spend the most?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -17758,7 +17758,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q9-a",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q9-a.png",
           "srcHash": "55d93fc2cc72f8abc9868b5b48ab26fd",
-          "alt": "The question as printed on the paper — Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table. On which day did Michelle spend the most?",
+          "alt": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. On which day did Michelle spend the most?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -17779,7 +17779,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q9-b", topicId: "maths-1-6", conceptId: "p2-project-q9-b",
     section: "B", questionRef: "2013 FL Paper 2 Q9(b) — Project Maths",
-    stem: "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+    stem: "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
     questionText: "Find the difference between the most and least amount Michelle spent in a day.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -17802,7 +17802,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q9-b",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q9-b.png",
           "srcHash": "0d3a7e22c561f773253e391cbc6abe38",
-          "alt": "The question as printed on the paper — Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table. Find the difference between the most and least amount Michelle spent in a day.",
+          "alt": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Find the difference between the most and least amount Michelle spent in a day.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -17823,7 +17823,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q9-c", topicId: "maths-1-6", conceptId: "p2-project-q9-c",
     section: "B", questionRef: "2013 FL Paper 2 Q9(c) — Project Maths",
-    stem: "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+    stem: "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
     questionText: "Draw a bar chart to show the amount Michelle spent each day.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -17846,7 +17846,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q9-c",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q9-c.png",
           "srcHash": "33a5d2fde44b285ac8707e848ed7ed26",
-          "alt": "The question as printed on the paper — Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table. Draw a bar chart to show the amount Michelle spent each day.",
+          "alt": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Draw a bar chart to show the amount Michelle spent each day.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -17867,7 +17867,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q9-d", topicId: "maths-1-6", conceptId: "p2-project-q9-d",
     section: "B", questionRef: "2013 FL Paper 2 Q9(d) — Project Maths",
-    stem: "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+    stem: "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
     questionText: "Calculate the mean amount per day spent by Michelle during that week.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -17892,7 +17892,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q9-d",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q9-d.png",
           "srcHash": "4f0fd87c3c4760103aa99958ac7a5890",
-          "alt": "The question as printed on the paper — Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table. Calculate the mean amount per day spent by Michelle during that week.",
+          "alt": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Calculate the mean amount per day spent by Michelle during that week.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -17913,7 +17913,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q9-e", topicId: "maths-1-6", conceptId: "p2-project-q9-e",
     section: "B", questionRef: "2013 FL Paper 2 Q9(e) — Project Maths",
-    stem: "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+    stem: "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Jerry spent a total of €140 during the week. He spent equal amounts on Saturday and Sunday.",
     questionText: "Jerry spent €140 during the week and equal amounts on Saturday and Sunday. How much did he spend on Saturday?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -17938,7 +17938,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q9-e",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q9-e.png",
           "srcHash": "81295fe010204dbc1004cf65c50f2b8b",
-          "alt": "The question as printed on the paper — Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table. Jerry spent €140 during the week and equal amounts on Saturday and Sunday. How much did he spend on Saturday?",
+          "alt": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Jerry spent a total of €140 during the week. He spent equal amounts on Saturday and Sunday. Jerry spent €140 during the week and equal amounts on Saturday and Sunday. How much did he spend on Saturday?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -17959,7 +17959,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q9-f", topicId: "maths-1-6", conceptId: "p2-project-q9-f",
     section: "B", questionRef: "2013 FL Paper 2 Q9(f) — Project Maths",
-    stem: "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+    stem: "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
     questionText: "Jerry spent €140 during the week. On average he spent €4 per day more than Michelle. Justify this statement.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -17983,7 +17983,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q9-f",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q9-f.png",
           "srcHash": "a49ee322a4e203c47a6f64d784e3a48c",
-          "alt": "The question as printed on the paper — Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table. Jerry spent €140 during the week. On average he spent €4 per day more than Michelle. Justify this statement.",
+          "alt": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Jerry spent €140 during the week. On average he spent €4 per day more than Michelle. Justify this statement.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -18269,7 +18269,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-q2-a", topicId: "maths-3-1", conceptId: "p1-q2-a",
     section: "A", questionRef: "2013 FL Paper 1 Q2(a)(i), (a)(ii)",
-    stem: "The table lists 3, −2, −0·5, √2, 2⅔, sin 30° and π. Its columns are natural numbers ℕ, integers ℤ, rational numbers ℚ and real numbers ℝ. The original table and number line are supplied.",
+    stem: "The table below shows a list of numbers and a list of sets that a number could be an element of.",
     questionText: "(i) Tick each box opposite a number if it belongs to that set. (ii) Mark every number in the table on the number line and label each clearly.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -18295,7 +18295,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-q2-a-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-q2-a-i.png",
           "srcHash": "8fb493f5d410a691d82a06b81c5d8c5d",
-          "alt": "The question as printed on the paper — The table lists 3, −2, −0·5, √2, 2⅔, sin 30° and π. Its columns are natural numbers ℕ, integers ℤ, rational numbers ℚ and real numbers ℝ. The original table and number line are supplied. (i) Tick each box opposite a number if it belongs to that set. (ii) Mark every number in the table on the number line and label each clearly.",
+          "alt": "The question as printed on the paper — The table below shows a list of numbers and a list of sets that a number could be an element of. (i) Tick each box opposite a number if it belongs to that set. (ii) Mark every number in the table on the number line and label each clearly.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -18362,7 +18362,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-q3-a", topicId: "maths-3-4", conceptId: "p1-q3-a",
     section: "A", questionRef: "2013 FL Paper 1 Q3(a)(i), (a)(ii)",
-    stem: "Liam draws a soccer pitch at a scale of 1 cm = 6·25 m. His rectangle is 16 cm long and 11 cm wide; the original diagram includes the centre circle.",
+    stem: "Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle.",
     questionText: "(i) Find the length of the soccer pitch. (ii) Find its perimeter.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -18387,7 +18387,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q3-a-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q3-a-i.png",
           "srcHash": "2cdc87dcada651109354486ed2cc8bc4",
-          "alt": "The question as printed on the paper — Liam draws a soccer pitch at a scale of 1 cm = 6·25 m. His rectangle is 16 cm long and 11 cm wide; the original diagram includes the centre circle. (i) Find the length of the soccer pitch. (ii) Find its perimeter.",
+          "alt": "The question as printed on the paper — Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle. (i) Find the length of the soccer pitch. (ii) Find its perimeter.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -18408,7 +18408,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-q3-b", topicId: "maths-3-4", conceptId: "p1-q3-b",
     section: "A", questionRef: "2013 FL Paper 1 Q3(b)(i), (b)(ii)",
-    stem: "Liam draws a soccer pitch at a scale of 1 cm = 6·25 m. His rectangle is 16 cm long and 11 cm wide; the original diagram includes the centre circle.",
+    stem: "Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle.",
     questionText: "The centre circle has radius 9·15 m. (i) Calculate its area on the soccer pitch. (ii) Find the correct radius for Liam’s scaled diagram.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -18432,7 +18432,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q3-b-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q3-b-i.png",
           "srcHash": "bec59df7ffd9a44b6bc1285c0b0c748e",
-          "alt": "The question as printed on the paper — Liam draws a soccer pitch at a scale of 1 cm = 6·25 m. His rectangle is 16 cm long and 11 cm wide; the original diagram includes the centre circle. The centre circle has radius 9·15 m. (i) Calculate its area on the soccer pitch. (ii) Find the correct radius for Liam’s scaled diagram.",
+          "alt": "The question as printed on the paper — Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle. The centre circle has radius 9·15 m. (i) Calculate its area on the soccer pitch. (ii) Find the correct radius for Liam’s scaled diagram.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -18543,7 +18543,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-q5-a", topicId: "maths-3-4", conceptId: "p1-q5-a",
     section: "A", questionRef: "2013 FL Paper 1 Q5(a)",
-    stem: "The original diagram shows the net of a figure with a square base and four triangular sides. Each grid unit is 5 mm. The base length is labelled w and each triangular side’s height is labelled d.",
+    stem: "The net for a figure with a square base is shown. Each grid unit is 5 mm.",
     questionText: "Find w, the length of the base, and d, the height of each triangular side.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -18567,7 +18567,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q5-a",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q5-a.png",
           "srcHash": "2396cc7a36021b175d3fc5cf6b5d128c",
-          "alt": "The question as printed on the paper — The original diagram shows the net of a figure with a square base and four triangular sides. Each grid unit is 5 mm. The base length is labelled w and each triangular side’s height is labelled d. Find w, the length of the base, and d, the height of each triangular side.",
+          "alt": "The question as printed on the paper — The net for a figure with a square base is shown. Each grid unit is 5 mm. Find w, the length of the base, and d, the height of each triangular side.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -18588,7 +18588,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-q5-b", topicId: "maths-3-4", conceptId: "p1-q5-b",
     section: "A", questionRef: "2013 FL Paper 1 Q5(b)",
-    stem: "The original diagram shows the net of a figure with a square base and four triangular sides. Each grid unit is 5 mm. The base length is labelled w and each triangular side’s height is labelled d.",
+    stem: "The net for a figure with a square base is shown. Each grid unit is 5 mm.",
     questionText: "Find the area of the base of the figure.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -18611,7 +18611,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q5-b",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q5-b.png",
           "srcHash": "e5ec963ec01d3098188e8b9bb1167067",
-          "alt": "The question as printed on the paper — The original diagram shows the net of a figure with a square base and four triangular sides. Each grid unit is 5 mm. The base length is labelled w and each triangular side’s height is labelled d. Find the area of the base of the figure.",
+          "alt": "The question as printed on the paper — The net for a figure with a square base is shown. Each grid unit is 5 mm. Find the area of the base of the figure.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -18632,7 +18632,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-q5-c", topicId: "maths-3-4", conceptId: "p1-q5-c",
     section: "A", questionRef: "2013 FL Paper 1 Q5(c)",
-    stem: "The original diagram shows the net of a figure with a square base and four triangular sides. Each grid unit is 5 mm. The base length is labelled w and each triangular side’s height is labelled d.",
+    stem: "The net for a figure with a square base is shown. Each grid unit is 5 mm.",
     questionText: "Find the total surface area of the figure.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -18655,7 +18655,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q5-c",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q5-c.png",
           "srcHash": "c97e15b167dfe31014ebc358839d512d",
-          "alt": "The question as printed on the paper — The original diagram shows the net of a figure with a square base and four triangular sides. Each grid unit is 5 mm. The base length is labelled w and each triangular side’s height is labelled d. Find the total surface area of the figure.",
+          "alt": "The question as printed on the paper — The net for a figure with a square base is shown. Each grid unit is 5 mm. Find the total surface area of the figure.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -19213,7 +19213,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-q9-a", topicId: "maths-4-1", conceptId: "p1-q9-a",
     section: "B", questionRef: "2013 FL Paper 1 Q9(a)",
-    stem: "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks.",
+    stem: "Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses.",
     questionText: "Complete the table.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -19236,7 +19236,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-q9-a",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-q9-a.png",
           "srcHash": "02904bd2cb8e6e2233d117a59aa006c5",
-          "alt": "The question as printed on the paper — Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Complete the table.",
+          "alt": "The question as printed on the paper — Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses. Complete the table.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -19257,7 +19257,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-q9-b-row-2", topicId: "maths-4-1", conceptId: "p1-q9-b-row-2",
     section: "B", questionRef: "2013 FL Paper 1 Q9(b), (c)",
-    stem: "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Jim’s rule: subtract 1 from the number of posts and multiply the answer by 3.",
+    stem: "Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3.",
     questionText: "(b) Write an algebraic expression to represent Jim’s rule, using x to represent the number of posts and y to represent the number of rails. (c) Test your expression in (b) above using the numbers in one row of the table.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -19280,7 +19280,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-q9-b",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-q9-b.png",
           "srcHash": "760d1a837da9655d53cadb606e062b97",
-          "alt": "The question as printed on the paper — Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Jim’s rule: subtract 1 from the number of posts and multiply the answer by 3. (b) Write an algebraic expression for Jim’s rule using x for posts and y for rails. (c) Test your expression using the table row with 6 posts. This is one of the five valid row selections.",
+          "alt": "The question as printed on the paper — Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. (b) Write an algebraic expression for Jim’s rule using x for posts and y for rails. (c) Test your expression using the table row with 6 posts. This is one of the five valid row selections.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -19301,7 +19301,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-q9-d", topicId: "maths-4-1", conceptId: "p1-q9-d",
     section: "B", questionRef: "2013 FL Paper 1 Q9(d)",
-    stem: "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Jim’s rule: subtract 1 from the number of posts and multiply the answer by 3.",
+    stem: "Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Jim uses 60 posts for his fence.",
     questionText: "Jim uses 60 posts. Find the number of rails he needs.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -19324,7 +19324,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-q9-d",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-q9-d.png",
           "srcHash": "4c68444ba173420f0d89d8b2a865ee48",
-          "alt": "The question as printed on the paper — Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Jim’s rule: subtract 1 from the number of posts and multiply the answer by 3. Jim uses 60 posts. Find the number of rails he needs.",
+          "alt": "The question as printed on the paper — Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Jim uses 60 posts for his fence. Jim uses 60 posts. Find the number of rails he needs.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -19345,7 +19345,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-q9-e", topicId: "maths-4-1", conceptId: "p1-q9-e",
     section: "B", questionRef: "2013 FL Paper 1 Q9(e)",
-    stem: "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Ann’s rule: multiply the number of posts by 3, then subtract 3.",
+    stem: "Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Ann thinks that an alternative rule to find the number of rails is to multiply the number of posts by 3 and then subtract 3 from the answer.",
     questionText: "Write an algebraic expression for Ann’s rule using x for posts and y for rails.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -19367,7 +19367,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-q9-e",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-q9-e.png",
           "srcHash": "dbc5d120fdb714d3b8879dd8608ce509",
-          "alt": "The question as printed on the paper — Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Ann’s rule: multiply the number of posts by 3, then subtract 3. Write an algebraic expression for Ann’s rule using x for posts and y for rails.",
+          "alt": "The question as printed on the paper — Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Ann thinks that an alternative rule to find the number of rails is to multiply the number of posts by 3 and then subtract 3 from the answer. Write an algebraic expression for Ann’s rule using x for posts and y for rails.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -19388,7 +19388,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-q9-f", topicId: "maths-4-1", conceptId: "p1-q9-f",
     section: "B", questionRef: "2013 FL Paper 1 Q9(f)(i), (f)(ii)",
-    stem: "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Ann’s rule: multiply the number of posts by 3, then subtract 3.",
+    stem: "Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3.",
     questionText: "Use Ann’s rule. (i) Find how many rails are needed for 10 posts. (ii) Find how many posts are used if 228 rails are needed.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -19412,7 +19412,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-q9-f-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-q9-f-i.png",
           "srcHash": "690a3d9995ba2067d5cff37a71e9a80a",
-          "alt": "The question as printed on the paper — Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Ann’s rule: multiply the number of posts by 3, then subtract 3. Use Ann’s rule. (i) Find how many rails are needed for 10 posts. (ii) Find how many posts are used if 228 rails are needed.",
+          "alt": "The question as printed on the paper — Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Use Ann’s rule. (i) Find how many rails are needed for 10 posts. (ii) Find how many posts are used if 228 rails are needed.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -20278,7 +20278,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q5-a", topicId: "maths-2-2", conceptId: "p2-q5-a",
     section: "A", questionRef: "2013 FL Paper 2 Q5(a)",
-    stem: "The original coordinate grid shows triangle ABC, with A = (5, 4). Read B and C from the diagram.",
+    stem: "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4).",
     questionText: "Write down the coordinates of B and C.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -20302,7 +20302,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q5-a",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q5-a.png",
           "srcHash": "e6e442d28abe2bc4f9d0134d2f705ecd",
-          "alt": "The question as printed on the paper — The original coordinate grid shows triangle ABC, with A = (5, 4). Read B and C from the diagram. Write down the coordinates of B and C.",
+          "alt": "The question as printed on the paper — The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4). Write down the coordinates of B and C.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -20323,7 +20323,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q5-b-i", topicId: "maths-2-2", conceptId: "p2-q5-b-i",
     section: "A", questionRef: "2013 FL Paper 2 Q5(b)(i)",
-    stem: "The original coordinate grid shows triangle ABC, with A = (5, 4). B is at (−3, 6) and C is at (1, −2) on the supplied diagram.",
+    stem: "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4).",
     questionText: "On the diagram mark M, the midpoint of [AB].",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -20346,7 +20346,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q5-b-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q5-b-i.png",
           "srcHash": "04db2730a78aa6d041acc46d19a1aecb",
-          "alt": "The question as printed on the paper — The original coordinate grid shows triangle ABC, with A = (5, 4). B is at (−3, 6) and C is at (1, −2) on the supplied diagram. On the diagram mark M, the midpoint of [AB].",
+          "alt": "The question as printed on the paper — The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4). On the diagram mark M, the midpoint of [AB].",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -20367,7 +20367,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q5-b-ii", topicId: "maths-2-2", conceptId: "p2-q5-b-ii",
     section: "A", questionRef: "2013 FL Paper 2 Q5(b)(ii)",
-    stem: "The original coordinate grid shows triangle ABC, with A = (5, 4). B is at (−3, 6) and C is at (1, −2) on the supplied diagram.",
+    stem: "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4).",
     questionText: "Use a formula to find the coordinates of M, the midpoint of [AB].",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -20390,7 +20390,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q5-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q5-b-ii.png",
           "srcHash": "1b6e9be7eb45a1c025be1c594f40b0d3",
-          "alt": "The question as printed on the paper — The original coordinate grid shows triangle ABC, with A = (5, 4). B is at (−3, 6) and C is at (1, −2) on the supplied diagram. Use a formula to find the coordinates of M, the midpoint of [AB].",
+          "alt": "The question as printed on the paper — The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4). Use a formula to find the coordinates of M, the midpoint of [AB].",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -20411,7 +20411,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q5-c", topicId: "maths-2-2", conceptId: "p2-q5-c",
     section: "A", questionRef: "2013 FL Paper 2 Q5(c)",
-    stem: "The original coordinate grid shows triangle ABC, with A = (5, 4). B is at (−3, 6) and C is at (1, −2) on the supplied diagram.",
+    stem: "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4).",
     questionText: "Use a formula to find the length of [BC], the longest side of the triangle.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -20434,7 +20434,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q5-c",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q5-c.png",
           "srcHash": "810c60e6da54de41ed96f0bfe75d058b",
-          "alt": "The question as printed on the paper — The original coordinate grid shows triangle ABC, with A = (5, 4). B is at (−3, 6) and C is at (1, −2) on the supplied diagram. Use a formula to find the length of [BC], the longest side of the triangle.",
+          "alt": "The question as printed on the paper — The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4). Use a formula to find the length of [BC], the longest side of the triangle.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -20589,7 +20589,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q7-a", topicId: "maths-2-4", conceptId: "p2-q7-a",
     section: "A", questionRef: "2013 FL Paper 2 Q7(a)",
-    stem: "The original diagram shows C and right-angled triangle XYZ. X′Y′Z′ is its image under an enlargement centred at C with scale factor 2·5.",
+    stem: "The diagram shows the point C and the right angled triangle XYZ.",
     questionText: "Construct X′Y′Z′ on the supplied diagram.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -20614,7 +20614,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q7-a",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q7-a.png",
           "srcHash": "293e8a2237377936c28b105233a4ecea",
-          "alt": "The question as printed on the paper — The original diagram shows C and right-angled triangle XYZ. X′Y′Z′ is its image under an enlargement centred at C with scale factor 2·5. Construct X′Y′Z′ on the supplied diagram.",
+          "alt": "The question as printed on the paper — The diagram shows the point C and the right angled triangle XYZ. Construct X′Y′Z′ on the supplied diagram.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -20635,7 +20635,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q7-b-i", topicId: "maths-2-4", conceptId: "p2-q7-b-i",
     section: "A", questionRef: "2013 FL Paper 2 Q7(b)(i)",
-    stem: "The original diagram shows C and right-angled triangle XYZ. X′Y′Z′ is its image under an enlargement centred at C with scale factor 2·5.",
+    stem: "The diagram shows the point C and the right angled triangle XYZ. The length |XY| = 2 cm.",
     questionText: "Given |XY| = 2 cm, find |X′Y′|.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -20659,7 +20659,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q7-b-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q7-b-i.png",
           "srcHash": "9723fdf9efb68636e51fc45ee7200615",
-          "alt": "The question as printed on the paper — The original diagram shows C and right-angled triangle XYZ. X′Y′Z′ is its image under an enlargement centred at C with scale factor 2·5. Given |XY| = 2 cm, find |X′Y′|.",
+          "alt": "The question as printed on the paper — The diagram shows the point C and the right angled triangle XYZ. The length |XY| = 2 cm. Given |XY| = 2 cm, find |X′Y′|.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -20680,7 +20680,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q7-b-ii", topicId: "maths-2-4", conceptId: "p2-q7-b-ii",
     section: "A", questionRef: "2013 FL Paper 2 Q7(b)(ii)",
-    stem: "The original diagram shows C and right-angled triangle XYZ. X′Y′Z′ is its image under an enlargement centred at C with scale factor 2·5.",
+    stem: "The diagram shows the point C and the right angled triangle XYZ. The length |Z′Y′| = 8 cm.",
     questionText: "Given |Z′Y′| = 8 cm, find |ZY|. Show your calculations.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -20704,7 +20704,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q7-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q7-b-ii.png",
           "srcHash": "8c7bc19ddfd7513bc379365df4ffcbed",
-          "alt": "The question as printed on the paper — The original diagram shows C and right-angled triangle XYZ. X′Y′Z′ is its image under an enlargement centred at C with scale factor 2·5. Given |Z′Y′| = 8 cm, find |ZY|. Show your calculations.",
+          "alt": "The question as printed on the paper — The diagram shows the point C and the right angled triangle XYZ. The length |Z′Y′| = 8 cm. Given |Z′Y′| = 8 cm, find |ZY|. Show your calculations.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -20725,7 +20725,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q7-b-iii", topicId: "maths-3-4", conceptId: "p2-q7-b-iii",
     section: "A", questionRef: "2013 FL Paper 2 Q7(b)(iii)",
-    stem: "The original diagram shows C and right-angled triangle XYZ. X′Y′Z′ is its image under an enlargement centred at C with scale factor 2·5. |XY| = 2 cm and |Z′Y′| = 8 cm; the right angle is at Y.",
+    stem: "The diagram shows the point C and the right angled triangle XYZ.",
     questionText: "Find the area of triangle XYZ.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -20749,7 +20749,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q7-b-iii",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q7-b-iii.png",
           "srcHash": "6813fb3b88625890342939a0ac426e01",
-          "alt": "The question as printed on the paper — The original diagram shows C and right-angled triangle XYZ. X′Y′Z′ is its image under an enlargement centred at C with scale factor 2·5. |XY| = 2 cm and |Z′Y′| = 8 cm; the right angle is at Y. Find the area of triangle XYZ.",
+          "alt": "The question as printed on the paper — The diagram shows the point C and the right angled triangle XYZ. Find the area of triangle XYZ.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -20905,7 +20905,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q8b-a", topicId: "maths-2-1", conceptId: "p2-q8b-a",
     section: "A", questionRef: "2013 FL Paper 2 Q8B(a)",
-    stem: "ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied.",
+    stem: "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°.",
     questionText: "Find |DC|.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -20927,7 +20927,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-q8B-a",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-q8B-a.png",
           "srcHash": "9f76f5d61f8a452d30595f8caf3d521b",
-          "alt": "The question as printed on the paper — ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied. Find |DC|.",
+          "alt": "The question as printed on the paper — ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°. Find |DC|.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -20948,7 +20948,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q8b-b", topicId: "maths-2-1", conceptId: "p2-q8b-b",
     section: "A", questionRef: "2013 FL Paper 2 Q8B(b)",
-    stem: "ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied.",
+    stem: "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°.",
     questionText: "Find ∠ABC.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -20971,7 +20971,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-q8B-b",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-q8B-b.png",
           "srcHash": "4789460459bd26ce3daddacd330efaff",
-          "alt": "The question as printed on the paper — ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied. Find ∠ABC.",
+          "alt": "The question as printed on the paper — ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°. Find ∠ABC.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -20992,7 +20992,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q8b-c-ab-dc", topicId: "maths-2-1", conceptId: "p2-q8b-c-ab-dc",
     section: "A", questionRef: "2013 FL Paper 2 Q8B(c)",
-    stem: "ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied.",
+    stem: "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°.",
     questionText: "Name one pair of parallel lines in the diagram.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -21014,7 +21014,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-q8B-c",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-q8B-c.png",
           "srcHash": "94df9500218710b398645a24f3bd1766",
-          "alt": "The question as printed on the paper — ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied. Name one pair of parallel lines in the diagram. For this practice use the pair containing AD.",
+          "alt": "The question as printed on the paper — ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°. Name one pair of parallel lines in the diagram. For this practice use the pair containing AD.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -21035,7 +21035,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q8b-d", topicId: "maths-2-1", conceptId: "p2-q8b-d",
     section: "A", questionRef: "2013 FL Paper 2 Q8B(d)",
-    stem: "ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied.",
+    stem: "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°.",
     questionText: "Is the statement |DO| = |OB| and |AO| = |OC| true or false? Give a reason.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -21058,7 +21058,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-q8B-d",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-q8B-d.png",
           "srcHash": "050de187b808ed2366966875863f91e7",
-          "alt": "The question as printed on the paper — ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied. Is the statement |DO| = |OB| and |AO| = |OC| true or false? Give a reason.",
+          "alt": "The question as printed on the paper — ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°. Is the statement |DO| = |OB| and |AO| = |OC| true or false? Give a reason.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -21079,7 +21079,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q8b-e", topicId: "maths-2-1", conceptId: "p2-q8b-e",
     section: "A", questionRef: "2013 FL Paper 2 Q8B(e)",
-    stem: "ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied.",
+    stem: "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°.",
     questionText: "Construct the image of ABCD under axial symmetry in line AB on the supplied diagram.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -21103,7 +21103,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-q8B-e",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-q8B-e.png",
           "srcHash": "8d87fe0c949c3b46acec69a174e4c653",
-          "alt": "The question as printed on the paper — ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied. Construct the image of ABCD under axial symmetry in line AB on the supplied diagram.",
+          "alt": "The question as printed on the paper — ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°. Construct the image of ABCD under axial symmetry in line AB on the supplied diagram.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -21124,7 +21124,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q9-a", topicId: "maths-1-6", conceptId: "p2-q9-a",
     section: "B", questionRef: "2013 FL Paper 2 Q9(a)",
-    stem: "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+    stem: "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
     questionText: "On which day did Michelle spend the most?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -21146,7 +21146,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q9-a",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q9-a.png",
           "srcHash": "55d93fc2cc72f8abc9868b5b48ab26fd",
-          "alt": "The question as printed on the paper — Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table. On which day did Michelle spend the most?",
+          "alt": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. On which day did Michelle spend the most?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -21167,7 +21167,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q9-b", topicId: "maths-1-6", conceptId: "p2-q9-b",
     section: "B", questionRef: "2013 FL Paper 2 Q9(b)",
-    stem: "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+    stem: "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
     questionText: "Find the difference between the most and least amount Michelle spent in a day.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -21190,7 +21190,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q9-b",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q9-b.png",
           "srcHash": "0d3a7e22c561f773253e391cbc6abe38",
-          "alt": "The question as printed on the paper — Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table. Find the difference between the most and least amount Michelle spent in a day.",
+          "alt": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Find the difference between the most and least amount Michelle spent in a day.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -21211,7 +21211,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q9-c", topicId: "maths-1-6", conceptId: "p2-q9-c",
     section: "B", questionRef: "2013 FL Paper 2 Q9(c)",
-    stem: "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+    stem: "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
     questionText: "Draw a bar chart to show the amount Michelle spent each day.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -21234,7 +21234,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q9-c",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q9-c.png",
           "srcHash": "33a5d2fde44b285ac8707e848ed7ed26",
-          "alt": "The question as printed on the paper — Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table. Draw a bar chart to show the amount Michelle spent each day.",
+          "alt": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Draw a bar chart to show the amount Michelle spent each day.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -21255,7 +21255,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q9-d", topicId: "maths-1-6", conceptId: "p2-q9-d",
     section: "B", questionRef: "2013 FL Paper 2 Q9(d)",
-    stem: "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+    stem: "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
     questionText: "Calculate the mean amount per day spent by Michelle during that week.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -21280,7 +21280,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q9-d",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q9-d.png",
           "srcHash": "4f0fd87c3c4760103aa99958ac7a5890",
-          "alt": "The question as printed on the paper — Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table. Calculate the mean amount per day spent by Michelle during that week.",
+          "alt": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Calculate the mean amount per day spent by Michelle during that week.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -21301,7 +21301,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q9-e", topicId: "maths-1-6", conceptId: "p2-q9-e",
     section: "B", questionRef: "2013 FL Paper 2 Q9(e)",
-    stem: "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+    stem: "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Jerry spent a total of €140 during the week. He spent equal amounts on Saturday and Sunday.",
     questionText: "Jerry spent €140 during the week and equal amounts on Saturday and Sunday. How much did he spend on Saturday?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -21326,7 +21326,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q9-e",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q9-e.png",
           "srcHash": "81295fe010204dbc1004cf65c50f2b8b",
-          "alt": "The question as printed on the paper — Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table. Jerry spent €140 during the week and equal amounts on Saturday and Sunday. How much did he spend on Saturday?",
+          "alt": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Jerry spent a total of €140 during the week. He spent equal amounts on Saturday and Sunday. Jerry spent €140 during the week and equal amounts on Saturday and Sunday. How much did he spend on Saturday?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -21347,7 +21347,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q9-f", topicId: "maths-1-6", conceptId: "p2-q9-f",
     section: "B", questionRef: "2013 FL Paper 2 Q9(f)",
-    stem: "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+    stem: "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
     questionText: "Jerry spent €140 during the week. On average he spent €4 per day more than Michelle. Justify this statement.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -21371,7 +21371,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q9-f",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q9-f.png",
           "srcHash": "a49ee322a4e203c47a6f64d784e3a48c",
-          "alt": "The question as printed on the paper — Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table. Jerry spent €140 during the week. On average he spent €4 per day more than Michelle. Justify this statement.",
+          "alt": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Jerry spent €140 during the week. On average he spent €4 per day more than Michelle. Justify this statement.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },

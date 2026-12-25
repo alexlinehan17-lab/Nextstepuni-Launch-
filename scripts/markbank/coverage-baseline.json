@@ -153,19 +153,19 @@
     "refsHash": "d5b9f16a1e1b4af7"
   },
   "classical-studies": {
-    "cards": 765,
-    "contentHash": "f873ddc4f0530f5c",
-    "coveragePct": 31.1,
-    "covered": 799,
+    "cards": 1032,
+    "contentHash": "6d3d1b94199ec501",
+    "coveragePct": 41.4,
+    "covered": 1066,
     "excluded": 9,
     "leaves": 2599,
-    "open": 1791,
+    "open": 1524,
     "orphans": 0,
     "papers": {
       "count": 66,
       "hash": "ef7a7a0650f38bef"
     },
-    "refsHash": "e1d7f65f1d369782"
+    "refsHash": "a852c31cb9c165a2"
   },
   "computer-science": {
     "cards": 582,
@@ -663,19 +663,19 @@
     "refsHash": "7435edf9af99d691"
   },
   "jc-irish": {
-    "cards": 216,
-    "contentHash": "59b1a264097dc1f3",
-    "coveragePct": 64.3,
-    "covered": 220,
+    "cards": 338,
+    "contentHash": "61505ae55e5e1009",
+    "coveragePct": 100.0,
+    "covered": 342,
     "excluded": 0,
     "leaves": 342,
-    "open": 122,
+    "open": 0,
     "orphans": 0,
     "papers": {
       "count": 10,
       "hash": "24711a76ddd49c38"
     },
-    "refsHash": "96863bec29f12acf"
+    "refsHash": "995e401370fa9552"
   },
   "jc-irish-t1": {
     "cards": 162,
@@ -904,7 +904,7 @@
   },
   "maths": {
     "cards": 5188,
-    "contentHash": "54b5c022accfb137",
+    "contentHash": "8f27e071a2a4e9b0",
     "coveragePct": 100.0,
     "covered": 5702,
     "excluded": 0,

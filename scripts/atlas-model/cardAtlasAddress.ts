@@ -293,6 +293,13 @@ export function atlasAddress(c: SecCard, atlas: string, ctx: ReturnType<typeof a
       }
       const q = qnum(ref); return q ? { fileid: fid, cands: [q], cls: 'inferred' } : { fail: 'unreadable-ref', cls: 'inferred' };
     }
+    case 'mandarin-chinese': {
+      // Each Aural Paper has six printed sections. Question numbers restart
+      // inside a section; the Atlas row identifies its whole section A–F.
+      const part = /\bSection L([A-F])\b/.exec(ref);
+      if (part) return { fileid: fid, cands: [String('ABCDEF'.indexOf(part[1]) + 1)], cls: 'inferred' };
+      const q = qnum(ref); return q ? { fileid: fid, cands: [q], cls: 'inferred' } : { fail: 'unreadable-ref', cls: 'inferred' };
+    }
     case 'polish': case 'portuguese': case 'lithuanian': {
       // A listening card cites "Section L<A-E> Q<n>" and carries the listening booklet's file id (…LPA00…, build-deck's
       // resolver, queue 3); the Atlas lists that booklet one row per part, A to E. The card's own Q<n> numbers the

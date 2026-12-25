@@ -1,0 +1,11 @@
+{
+  "reader": "Codex independent review agent atlas_batch3",
+  "filing": {
+    "clas-2017-ol-t10iib": "art-and-material-culture",
+    "clas-2017-ol-t10iic": "power-and-identity"
+  },
+  "reasons": {
+    "clas-2017-ol-t10iib": "This part requests general definitions of high and low relief, independent of the historical subject of the Arch of Titus.",
+    "clas-2017-ol-t10iic": "This part examines perspective within the specific historical relief on the Arch of Titus, an imperial commemorative monument."
+  }
+}
