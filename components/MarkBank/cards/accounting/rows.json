@@ -10729,10 +10729,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Creditors: amounts falling due within 1",
+     "text": "Creditors: amounts falling due within 1 year",
      "marks": 1,
-     "page": 6,
-     "figure": "1"
+     "page": 6
     },
     {
      "id": "r2",
@@ -13248,10 +13247,9 @@
     },
     {
      "id": "r7",
-     "text": "Creditors: amounts falling due within 1",
+     "text": "Creditors: amounts falling due within 1 year",
      "marks": 1,
-     "page": 14,
-     "figure": "1"
+     "page": 14
     },
     {
      "id": "r8",
@@ -25245,10 +25243,9 @@
     },
     {
      "id": "r7",
-     "text": "Creditors: amounts falling due within 1",
+     "text": "Creditors: amounts falling due within 1 year",
      "marks": 1,
-     "page": 15,
-     "figure": "1"
+     "page": 15
     },
     {
      "id": "r8",
@@ -33184,10 +33181,9 @@
     },
     {
      "id": "r7",
-     "text": "Creditors: amounts falling due within 1",
+     "text": "Creditors: amounts falling due within 1 year",
      "marks": 1,
-     "page": 18,
-     "figure": "1"
+     "page": 18
     },
     {
      "id": "r8",
@@ -42203,10 +42199,9 @@
     },
     {
      "id": "r6",
-     "text": "Less closing stock 3,000/15,000 = 20% of (7,230)",
+     "text": "Less closing stock 3,000/15,000 = 20% of €36,150 (7,230)",
      "marks": 2,
-     "page": 28,
-     "figure": "(7,230)"
+     "page": 28
     },
     {
      "id": "r7",
@@ -43120,10 +43115,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Creditors: amounts falling due within 1",
+     "text": "Creditors: amounts falling due within 1 year",
      "marks": 1,
-     "page": 6,
-     "figure": "1"
+     "page": 6
     },
     {
      "id": "r2",
@@ -57254,10 +57248,9 @@
     },
     {
      "id": "r7",
-     "text": "Creditors: amounts falling due within 1",
+     "text": "Creditors: amounts falling due within 1 year",
      "marks": 1,
-     "page": 20,
-     "figure": "1"
+     "page": 20
     },
     {
      "id": "r8",
@@ -63549,10 +63542,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Creditors: amounts falling due within 1",
+     "text": "Creditors: amounts falling due within 1 year",
      "marks": 1,
-     "page": 11,
-     "figure": "1"
+     "page": 11
     },
     {
      "id": "r2",
@@ -69710,10 +69702,9 @@
     },
     {
      "id": "r7",
-     "text": "Creditors: amounts falling due within 1",
+     "text": "Creditors: amounts falling due within 1 year",
      "marks": 1,
-     "page": 22,
-     "figure": "1"
+     "page": 22
     },
     {
      "id": "r8",

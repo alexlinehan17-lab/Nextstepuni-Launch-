@@ -117,6 +117,8 @@ describe('Accounting source review, 28 October 2026', () => {
     const byNeighbour = new RegExp(`^(?:${month} ${month} [(€]*\\d|${figure}(?: (?:grams|hrs|kg))? ${figure}$)`, 'i');
     const misnamed = Object.entries(rows).flatMap(([id, card]) => card.rows.filter(r => card.rows.length > 1 && byNeighbour.test(r.text)).map(r => `${id}: ${r.text}`));
     expect(misnamed).toEqual([]);
+    // "Creditors: amounts falling due within 1 year" keeps its last word.
+    expect(Object.values(rows).flatMap(card => card.rows).filter(r => /within 1$/.test(r.text))).toEqual([]);
     // No row is a bare name whose figure sits on the same card's other rows, but where the scheme marks the name itself.
     const nameItselfMarked = ['acc-2011-ol-q6(c)', 'acc-2014-hl-q6(d)', 'acc-2014-hl-q7(d)', 'acc-2016-hl-q7(a)-balance-sheet',
       'acc-2021-hl-q7(a)(ii)-cash-flow', 'acc-2022-hl-q2(a)-cash-flow', 'acc-2024-hl-q6(a)(ii)-cash-flow'];
