@@ -935,7 +935,7 @@ describe('answer clarity: priced answers are rows, not prose', () => {
       return schemes.get(key)!;
     };
     const lifted = cards.filter(card => card.rubric.expected);
-    // 1,554 from the text layer, 217 hand-checked slices (200 of them, 24 and 25 Dec 2026, one column of the ruled table read down, and including the reviewed
+    // 1,553 from the text layer, 218 hand-checked slices (201 of them, 24 and 25 Dec 2026, one column of the ruled table read down, and including the reviewed
     // 2013 Higher Q4 True/False repair and five last questions that had run on into
     // the scheme's instructions to examiners), 190 from page geometry.
     // The twenty-four cards without rows are the recorded exclusions in business-expected-slices.json: ten more drawings, tables and typeset fractions (25 Dec 2026), two image answers, a drawn organisation chart, three drawn charts, the two parts of the 2025 Higher break-even chart, the 2024 Higher typeset fraction, and five Ordinary drawings (a product life cycle, two channels of distribution, two charts).
@@ -943,7 +943,7 @@ describe('answer clarity: priced answers are rows, not prose', () => {
     // slices: 2022 Higher 55, 2022 Ordinary 68, 2023 Higher 49 (its Question 3 prints no answer: three cards without rows).
     expect(lifted).toHaveLength(1961 + 55 + 68 + 49);
     expect(lifted.filter(card => card.rubric.expected!.lifted === 'geometry')).toHaveLength(190);
-    expect(lifted.filter(card => card.rubric.expected!.lifted === 'slice')).toHaveLength(217 + 55 + 68 + 49);
+    expect(lifted.filter(card => card.rubric.expected!.lifted === 'slice')).toHaveLength(218 + 55 + 68 + 49);
     expect(lifted.find(card => card.id === 'bus-2013-hl-s1-q4')!.rubric.expected!.lifted).toBe('slice');
     // Five reviewed calculation summaries join original table cells or replace
     // the printed x with ×. Bind each exact string to its own page and reviewed crop,
