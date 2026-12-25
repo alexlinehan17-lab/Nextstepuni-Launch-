@@ -82,6 +82,23 @@ describe('a question that takes several ticks', () => {
   });
 });
 
+describe('every card that takes several ticks', () => {
+  it('shows its boxes on the card screen, also where a picture prints the question', async () => {
+    let seen = 0;
+    for (const { subjectId, level } of builtDecks()) {
+      for (const card of await loadCards(subjectId, level)) {
+        if (!card.questionChoicesPick) continue;
+        seen += 1;
+        render(<SessionScreen cards={[card]} subjectLabel={subjectId} onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
+        const boxes = screen.getAllByRole('checkbox').map(box => box.closest('label')!.textContent);
+        expect(boxes, card.id).toEqual(card.questionChoices);
+        cleanup();
+      }
+    }
+    expect(seen).toBeGreaterThanOrEqual(17);
+  }, 120_000);
+});
+
 describe('every other card with printed choices', () => {
   it('draws each one-pick set exactly as before', async () => {
     let sets = 0;

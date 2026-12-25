@@ -3498,6 +3498,8 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                 the typed text (a Japanese listening crop): hiding it withheld the one
                 thing the student has to hear. */}
             {printedQuestionReplacesText && audioMaterial && <AudioSourcePlayer source={audioMaterial} onAvailabilityChange={updateAudio} />}
+            {/* The picture prints the question and its boxes; the boxes a student can press are these. */}
+            {printedQuestionReplacesText && assessmentCard.questionChoices && <FrenchQuestionChoices key={assessmentCard.id} options={assessmentCard.questionChoices} pick={assessmentCard.questionChoicesPick} />}
             {assessmentCard.videoMaterial && <VideoSourcePlayer source={assessmentCard.videoMaterial} onAvailabilityChange={updateVideo} />}
             {!printedQuestionReplacesText && (audioMaterial && listeningScoredAlone(assessmentCard) ? (
               <>
