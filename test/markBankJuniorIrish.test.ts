@@ -132,7 +132,7 @@ describe('Junior Cycle Irish', () => {
     }
     const two = all.find(card => card.id === 'jc-irish-2024-ol-q1-b')!;
     expect(two.questionChoices).toEqual(['Madraí', 'Capaill', 'Éin', 'Caoirigh']);
-    expect(two.rows!.map(row => [row.verbatim, row.marks])).toEqual([['Madraí', 5], ['Éin', 5]]);
+    expect((two.rows as { verbatim: string; marks: number }[]).map(row => [row.verbatim, row.marks])).toEqual([['Madraí', 5], ['Éin', 5]]);
     expect(two.questionText)
       .toBe('Cuir tic (✓) le dhá chineál peata a thugann daoine chuig an gclinic.\nMadraí\nCapaill\nÉin\nCaoirigh');
   });
