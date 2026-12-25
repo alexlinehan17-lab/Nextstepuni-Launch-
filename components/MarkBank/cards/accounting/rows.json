@@ -1967,38 +1967,33 @@
     },
     {
      "id": "r7",
-     "text": "Aug Sept 123,000",
+     "text": "Cr Sales 1 month Aug 123,000",
      "marks": 1,
-     "page": 23,
-     "figure": "123,000"
+     "page": 23
     },
     {
      "id": "r8",
-     "text": "Sept Oct 129,000",
+     "text": "Cr Sales 1 month Sept 129,000",
      "marks": 1,
-     "page": 23,
-     "figure": "129,000"
+     "page": 23
     },
     {
      "id": "r9",
-     "text": "Oct Nov 168,000",
+     "text": "Cr Sales 1 month Oct 168,000",
      "marks": 1,
-     "page": 23,
-     "figure": "168,000"
+     "page": 23
     },
     {
      "id": "r10",
-     "text": "Nov Dec 174,000",
+     "text": "Cr Sales 1 month Nov 174,000",
      "marks": 1,
-     "page": 23,
-     "figure": "174,000"
+     "page": 23
     },
     {
      "id": "r11",
-     "text": "Dec Total 183,000",
+     "text": "Cr Sales 1 month Dec 183,000",
      "marks": 1,
-     "page": 23,
-     "figure": "183,000"
+     "page": 23
     },
     {
      "id": "r12",
@@ -2139,45 +2134,39 @@
     },
     {
      "id": "r32",
-     "text": "Jul Aug 44,200",
+     "text": "Fixed overhead Jul 44,200",
      "marks": 3,
-     "page": 23,
-     "figure": "44,200"
+     "page": 23
     },
     {
      "id": "r33",
-     "text": "Aug Sept 44,200",
+     "text": "Fixed overhead Aug 44,200",
      "marks": 1,
-     "page": 23,
-     "figure": "44,200"
+     "page": 23
     },
     {
      "id": "r34",
-     "text": "Sept Oct 44,200",
+     "text": "Fixed overhead Sept 44,200",
      "marks": 1,
-     "page": 23,
-     "figure": "44,200"
+     "page": 23
     },
     {
      "id": "r35",
-     "text": "Oct Nov 44,200",
+     "text": "Fixed overhead Oct 44,200",
      "marks": 1,
-     "page": 23,
-     "figure": "44,200"
+     "page": 23
     },
     {
      "id": "r36",
-     "text": "Nov Dec 44,200",
+     "text": "Fixed overhead Nov 44,200",
      "marks": 1,
-     "page": 23,
-     "figure": "44,200"
+     "page": 23
     },
     {
      "id": "r37",
-     "text": "Dec Total 44,200",
+     "text": "Fixed overhead Dec 44,200",
      "marks": 1,
-     "page": 23,
-     "figure": "44,200"
+     "page": 23
     },
     {
      "id": "r38",
@@ -3953,17 +3942,15 @@
     },
     {
      "id": "r5",
-     "text": "8,080 grams 8,080",
+     "text": "Material A 8,080",
      "marks": 2,
-     "page": 14,
-     "figure": "8,080"
+     "page": 14
     },
     {
      "id": "r6",
-     "text": "8,080 grams 14,110",
+     "text": "Material B 14,110",
      "marks": 2,
-     "page": 14,
-     "figure": "14,110"
+     "page": 14
     }
    ]
   },
@@ -4014,17 +4001,15 @@
     },
     {
      "id": "r7",
-     "text": "8,110 grams 8,110",
+     "text": "Material A 8,110",
      "marks": 1,
-     "page": 14,
-     "figure": "8,110"
+     "page": 14
     },
     {
      "id": "r8",
-     "text": "8,110 grams 14,240",
+     "text": "Material B 14,240",
      "marks": 1,
-     "page": 14,
-     "figure": "14,240"
+     "page": 14
     }
    ]
   },
@@ -4061,17 +4046,15 @@
     },
     {
      "id": "r5",
-     "text": "11,440 hrs 11,440",
+     "text": "Goldstar 11,440",
      "marks": 1,
-     "page": 14,
-     "figure": "11,440"
+     "page": 14
     },
     {
      "id": "r6",
-     "text": "11,440 hrs 8,700",
+     "text": "Silverstar 8,700",
      "marks": 1,
-     "page": 14,
-     "figure": "8,700"
+     "page": 14
     },
     {
      "id": "r7",
@@ -12088,31 +12071,27 @@
     },
     {
      "id": "r3",
-     "text": "No of hours per unit x 6",
+     "text": "No of hours per unit Mega x 6",
      "marks": 1,
-     "page": 14,
-     "figure": "6"
+     "page": 14
     },
     {
      "id": "r4",
-     "text": "Rapid 8",
+     "text": "No of hours per unit Rapid x 8",
      "marks": 1,
-     "page": 14,
-     "figure": "8"
+     "page": 14
     },
     {
      "id": "r5",
-     "text": "16,680 hrs 16,680",
+     "text": "Mega 16,680",
      "marks": 1,
-     "page": 14,
-     "figure": "16,680"
+     "page": 14
     },
     {
      "id": "r6",
-     "text": "16,680 hrs 10,880",
+     "text": "Rapid 10,880",
      "marks": 1,
-     "page": 14,
-     "figure": "10,880"
+     "page": 14
     },
     {
      "id": "r7",
@@ -17414,10 +17393,9 @@
     },
     {
      "id": "r9",
-     "text": "oil 600",
+     "text": "Closing stock oil 600",
      "marks": 1,
-     "page": 15,
-     "figure": "600"
+     "page": 15
     },
     {
      "id": "r10",
@@ -20137,24 +20115,21 @@
     },
     {
      "id": "r2",
-     "text": "Sheet 28,300",
+     "text": "Stock 28,300",
      "marks": 2,
-     "page": 15,
-     "figure": "28,300"
+     "page": 15
     },
     {
      "id": "r3",
-     "text": "Sheet 83,100",
+     "text": "Debtors 83,100",
      "marks": 1,
-     "page": 15,
-     "figure": "83,100"
+     "page": 15
     },
     {
      "id": "r4",
-     "text": "Sheet 87,500",
+     "text": "Cash 87,500",
      "marks": 2,
-     "page": 15,
-     "figure": "87,500"
+     "page": 15
     },
     {
      "id": "r5",
@@ -20690,10 +20665,9 @@
     },
     {
      "id": "r10",
-     "text": "July Nov 12,000",
+     "text": "Depreciation – Delivery Vans 12,000",
      "marks": 2,
-     "page": 8,
-     "figure": "12,000"
+     "page": 8
     },
     {
      "id": "r11",
@@ -23651,17 +23625,15 @@
     },
     {
      "id": "r5",
-     "text": "Comfort Wraparound €168,000",
+     "text": "Comfort €168,000",
      "marks": 2,
-     "page": 14,
-     "figure": "€168,000"
+     "page": 14
     },
     {
      "id": "r6",
-     "text": "€168,000 €154,000",
+     "text": "Wraparound €154,000",
      "marks": 2,
-     "page": 14,
-     "figure": "€154,000"
+     "page": 14
     }
    ]
   },
@@ -23829,17 +23801,15 @@
     },
     {
      "id": "r9",
-     "text": "Material €144,600",
+     "text": "Material A €144,600",
      "marks": 1,
-     "page": 14,
-     "figure": "€144,600"
+     "page": 14
     },
     {
      "id": "r10",
-     "text": "€144,600 €123,120",
+     "text": "Material B €123,120",
      "marks": 1,
-     "page": 14,
-     "figure": "€123,120"
+     "page": 14
     }
    ]
   },
@@ -23888,17 +23858,15 @@
     },
     {
      "id": "r7",
-     "text": "Comfort Wraparound 158,800",
+     "text": "Comfort 158,800",
      "marks": 1,
-     "page": 14,
-     "figure": "158,800"
+     "page": 14
     },
     {
      "id": "r8",
-     "text": "158,800 152,320",
+     "text": "Wraparound 152,320",
      "marks": 1,
-     "page": 14,
-     "figure": "152,320"
+     "page": 14
     },
     {
      "id": "r9",
@@ -32067,17 +32035,15 @@
     },
     {
      "id": "r9",
-     "text": "Material €132,750",
+     "text": "Material A €132,750",
      "marks": 1,
-     "page": 15,
-     "figure": "€132,750"
+     "page": 15
     },
     {
      "id": "r10",
-     "text": "€132,750 €99,750",
+     "text": "Material B €99,750",
      "marks": 1,
-     "page": 15,
-     "figure": "€99,750"
+     "page": 15
     }
    ]
   },
@@ -32400,10 +32366,9 @@
     },
     {
      "id": "r5",
-     "text": "% Investments 330,000",
+     "text": "4 % Investments 330,000",
      "marks": 3,
-     "page": 5,
-     "figure": "330,000"
+     "page": 5
     },
     {
      "id": "r6",
@@ -33705,10 +33670,9 @@
     },
     {
      "id": "r7",
-     "text": "Sheet 45,300",
+     "text": "Trade creditors (8,000 – 22,400 + 405 + 6,995) 45,300",
      "marks": 4,
-     "page": 23,
-     "figure": "45,300"
+     "page": 23
     },
     {
      "id": "r8",
@@ -33765,10 +33729,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "purchases (units) sales 5,400",
+     "text": "Closing stock in units = opening stock (units) + purchases (units) – sales (units) = 5,000 + 11,500 – 11,100 = 5,400",
      "marks": 21,
-     "page": 24,
-     "figure": "5,400"
+     "page": 24
     },
     {
      "id": "r2",
@@ -38143,25 +38106,25 @@
     },
     {
      "id": "r23",
-     "text": "996,750 594,550",
+     "text": "Production X 594,550",
      "marks": 1,
      "page": 21
     },
     {
      "id": "r24",
-     "text": "996,750 383,950",
+     "text": "Production Y 383,950",
      "marks": 1,
      "page": 21
     },
     {
      "id": "r25",
-     "text": "996,750 12,250",
+     "text": "Service 1 12,250",
      "marks": 1,
      "page": 21
     },
     {
      "id": "r26",
-     "text": "996,750 6,000",
+     "text": "Service 2 6,000",
      "marks": 1,
      "page": 21
     }
@@ -38499,31 +38462,27 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Material 15",
+     "text": "Material 1 5 kg × €3 15",
      "marks": 1,
-     "page": 26,
-     "figure": "15"
+     "page": 26
     },
     {
      "id": "r2",
-     "text": "Material 21",
+     "text": "Material 1 7 kg × €3 21",
      "marks": 1,
-     "page": 26,
-     "figure": "21"
+     "page": 26
     },
     {
      "id": "r3",
-     "text": "Material 36",
+     "text": "Material 2 6 kg × €6 36",
      "marks": 1,
-     "page": 26,
-     "figure": "36"
+     "page": 26
     },
     {
      "id": "r4",
-     "text": "Material 24",
+     "text": "Material 2 4 kg × €6 24",
      "marks": 1,
-     "page": 26,
-     "figure": "24"
+     "page": 26
     },
     {
      "id": "r5",
@@ -40225,17 +40184,15 @@
     },
     {
      "id": "r5",
-     "text": "Charger Standard €162,000",
+     "text": "Superior Charger €162,000",
      "marks": 1,
-     "page": 17,
-     "figure": "€162,000"
+     "page": 17
     },
     {
      "id": "r6",
-     "text": "€162,000 €56,000",
+     "text": "Standard Charger €56,000",
      "marks": 1,
-     "page": 17,
-     "figure": "€56,000"
+     "page": 17
     }
    ]
   },
@@ -40415,17 +40372,15 @@
     },
     {
      "id": "r11",
-     "text": "Material 209,340",
+     "text": "Material A 209,340",
      "marks": 1,
-     "page": 17,
-     "figure": "209,340"
+     "page": 17
     },
     {
      "id": "r12",
-     "text": "209,340 107,080",
+     "text": "Material B 107,080",
      "marks": 1,
-     "page": 17,
-     "figure": "107,080"
+     "page": 17
     }
    ]
   },
@@ -44031,10 +43986,9 @@
     },
     {
      "id": "r5",
-     "text": "sales total sales 394,300",
+     "text": "Credit sales + cash sales = total sales 178,300 + 216,000 = 394,300",
      "marks": 3,
-     "page": 13,
-     "figure": "394,300"
+     "page": 13
     },
     {
      "id": "r6",
@@ -44059,16 +44013,15 @@
     },
     {
      "id": "r9",
-     "text": "purchases 131,300",
+     "text": "Credit purchases 131,300",
      "marks": 1,
      "page": 13
     },
     {
      "id": "r10",
-     "text": "cash purchases total purchases 273,300",
+     "text": "Credit purchases + cash purchases = total purchases 131,300 + 142,000 = 273,300",
      "marks": 3,
-     "page": 13,
-     "figure": "273,300"
+     "page": 13
     }
    ]
   },
@@ -48670,17 +48623,15 @@
     },
     {
      "id": "r9",
-     "text": "Material 224,280",
+     "text": "Material A 224,280",
      "marks": 1,
-     "page": 16,
-     "figure": "224,280"
+     "page": 16
     },
     {
      "id": "r10",
-     "text": "224,280 110,700",
+     "text": "Material B 110,700",
      "marks": 1,
-     "page": 16,
-     "figure": "110,700"
+     "page": 16
     }
    ]
   },
@@ -49313,14 +49264,13 @@
     },
     {
      "id": "r7",
-     "text": "Progress 43,800",
+     "text": "Closing stock Work in Progress 43,800",
      "marks": 1,
-     "page": 8,
-     "figure": "43,800"
+     "page": 8
     },
     {
      "id": "r8",
-     "text": "goods (iii) 74,600",
+     "text": "Closing stock Finished goods (iii) 74,600",
      "marks": 1,
      "page": 8
     },
@@ -49333,10 +49283,9 @@
     },
     {
      "id": "r10",
-     "text": "(viii) 3,216",
+     "text": "Less Bad Debt Provision (viii) 3,216",
      "marks": 1,
-     "page": 8,
-     "figure": "3,216"
+     "page": 8
     },
     {
      "id": "r11",
@@ -49375,10 +49324,9 @@
     },
     {
      "id": "r16",
-     "text": "(viii) 16,650",
+     "text": "Debenture Interest due (viii) 16,650",
      "marks": 2,
-     "page": 8,
-     "figure": "16,650"
+     "page": 8
     },
     {
      "id": "r17",
@@ -49417,7 +49365,7 @@
     },
     {
      "id": "r22",
-     "text": "& Loss Balance 31/12/20 372,004",
+     "text": "Revenue reserve / Profit & Loss Balance 31/12/20 372,004",
      "marks": 1,
      "page": 8
     }
@@ -50522,167 +50470,145 @@
    "rows": [
     {
      "id": "r1",
-     "text": "JULY AUGUST 136,800",
+     "text": "Cash sales JULY 136,800",
      "marks": 2,
-     "page": 28,
-     "figure": "136,800"
+     "page": 28
     },
     {
      "id": "r2",
-     "text": "AUGUST SEPT 159,600",
+     "text": "Cash sales AUGUST 159,600",
      "marks": 1,
-     "page": 28,
-     "figure": "159,600"
+     "page": 28
     },
     {
      "id": "r3",
-     "text": "SEPT OCT 164,160",
+     "text": "Cash sales SEPT 164,160",
      "marks": 1,
-     "page": 28,
-     "figure": "164,160"
+     "page": 28
     },
     {
      "id": "r4",
-     "text": "OCT NOV 165,300",
+     "text": "Cash sales OCT 165,300",
      "marks": 1,
-     "page": 28,
-     "figure": "165,300"
+     "page": 28
     },
     {
      "id": "r5",
-     "text": "NOV DEC 171,000",
+     "text": "Cash sales NOV 171,000",
      "marks": 1,
-     "page": 28,
-     "figure": "171,000"
+     "page": 28
     },
     {
      "id": "r6",
-     "text": "DEC TOTAL 185,250",
+     "text": "Cash sales DEC 185,250",
      "marks": 1,
-     "page": 28,
-     "figure": "185,250"
+     "page": 28
     },
     {
      "id": "r7",
-     "text": "AUGUST SEPT 168,000",
+     "text": "month 1 AUGUST 168,000",
      "marks": 1,
-     "page": 28,
-     "figure": "168,000"
+     "page": 28
     },
     {
      "id": "r8",
-     "text": "SEPT OCT 196,000",
+     "text": "month 1 SEPT 196,000",
      "marks": 1,
-     "page": 28,
-     "figure": "196,000"
+     "page": 28
     },
     {
      "id": "r9",
-     "text": "OCT NOV 201,600",
+     "text": "month 1 OCT 201,600",
      "marks": 1,
-     "page": 28,
-     "figure": "201,600"
+     "page": 28
     },
     {
      "id": "r10",
-     "text": "NOV DEC 203,000",
+     "text": "month 1 NOV 203,000",
      "marks": 1,
-     "page": 28,
-     "figure": "203,000"
+     "page": 28
     },
     {
      "id": "r11",
-     "text": "DEC TOTAL 210,000",
+     "text": "month 1 DEC 210,000",
      "marks": 1,
-     "page": 28,
-     "figure": "210,000"
+     "page": 28
     },
     {
      "id": "r12",
-     "text": "SEPT OCT 168,000",
+     "text": "month 2 SEPT 168,000",
      "marks": 1,
-     "page": 28,
-     "figure": "168,000"
+     "page": 28
     },
     {
      "id": "r13",
-     "text": "OCT NOV 196,000",
+     "text": "month 2 OCT 196,000",
      "marks": 1,
-     "page": 28,
-     "figure": "196,000"
+     "page": 28
     },
     {
      "id": "r14",
-     "text": "NOV DEC 201,600",
+     "text": "month 2 NOV 201,600",
      "marks": 1,
-     "page": 28,
-     "figure": "201,600"
+     "page": 28
     },
     {
      "id": "r15",
-     "text": "DEC TOTAL 203,000",
+     "text": "month 2 DEC 203,000",
      "marks": 1,
-     "page": 28,
-     "figure": "203,000"
+     "page": 28
     },
     {
      "id": "r16",
-     "text": "AUGUST SEPT 141120",
+     "text": "purchases month 1 AUGUST 141120",
      "marks": 2,
-     "page": 28,
-     "figure": "141120"
+     "page": 28
     },
     {
      "id": "r17",
-     "text": "SEPT OCT 164640",
+     "text": "purchases month 1 SEPT 164640",
      "marks": 1,
-     "page": 28,
-     "figure": "164640"
+     "page": 28
     },
     {
      "id": "r18",
-     "text": "OCT NOV 169050",
+     "text": "purchases month 1 OCT 169050",
      "marks": 1,
-     "page": 28,
-     "figure": "169050"
+     "page": 28
     },
     {
      "id": "r19",
-     "text": "NOV DEC 171500",
+     "text": "purchases month 1 NOV 171500",
      "marks": 1,
-     "page": 28,
-     "figure": "171500"
+     "page": 28
     },
     {
      "id": "r20",
-     "text": "DEC TOTAL 176400",
+     "text": "purchases month 1 DEC 176400",
      "marks": 1,
-     "page": 28,
-     "figure": "176400"
+     "page": 28
     },
     {
      "id": "r21",
-     "text": "SEPT OCT 144,000",
+     "text": "purchases month 2 SEPT 144,000",
      "marks": 1,
-     "page": 28,
-     "figure": "144,000"
+     "page": 28
     },
     {
      "id": "r22",
-     "text": "DEC TOTAL 175,000",
+     "text": "purchases month 2 DEC 175,000",
      "marks": 1,
-     "page": 28,
-     "figure": "175,000"
+     "page": 28
     },
     {
      "id": "r23",
-     "text": "purchases month 168,000",
+     "text": "purchases month 2 OCT 168,000",
      "marks": 1,
      "page": 28
     },
     {
      "id": "r24",
-     "text": "purchases month 172,500",
+     "text": "purchases month 2 NOV 172,500",
      "marks": 1,
      "page": 28
     },
@@ -53276,25 +53202,25 @@
     },
     {
      "id": "r24",
-     "text": "1,343,000 644,250",
+     "text": "Product.1 644,250",
      "marks": 1,
      "page": 33
     },
     {
      "id": "r25",
-     "text": "1,343,000 477,100",
+     "text": "Product. 2 477,100",
      "marks": 1,
      "page": 33
     },
     {
      "id": "r26",
-     "text": "1,343,000 123,950",
+     "text": "Service A 123,950",
      "marks": 1,
      "page": 33
     },
     {
      "id": "r27",
-     "text": "1,343,000 97,700",
+     "text": "Service B 97,700",
      "marks": 1,
      "page": 33
     }
@@ -53471,31 +53397,27 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Material 90,660",
+     "text": "Material A Golden(15,110 units @ 6 kg) 90,660",
      "marks": 2,
-     "page": 36,
-     "figure": "90,660"
+     "page": 36
     },
     {
      "id": "r2",
-     "text": "Material 135,990",
+     "text": "Material B (15,110 units @ 9 kg) 135,990",
      "marks": 2,
-     "page": 36,
-     "figure": "135,990"
+     "page": 36
     },
     {
      "id": "r3",
-     "text": "Material 66,600",
+     "text": "Material A Portland(8,325 units @ 8 kg) 66,600",
      "marks": 2,
-     "page": 36,
-     "figure": "66,600"
+     "page": 36
     },
     {
      "id": "r4",
-     "text": "Material 99,900",
+     "text": "Material B (8,325 units @ 12 kg[) 99,900",
      "marks": 2,
-     "page": 36,
-     "figure": "99,900"
+     "page": 36
     },
     {
      "id": "r5",
@@ -53677,10 +53599,9 @@
     },
     {
      "id": "r2",
-     "text": "(8 Kgs x €5.50) 44.00",
+     "text": "Material A (8 Kgs x €5.50) 44.00",
      "marks": 1,
-     "page": 37,
-     "figure": "44.00"
+     "page": 37
     },
     {
      "id": "r3",
@@ -53691,59 +53612,51 @@
     },
     {
      "id": "r4",
-     "text": "(12 Kgs x €7.00) 84.00",
+     "text": "Material B (12 Kgs x €7.00) 84.00",
      "marks": 1,
-     "page": 37,
-     "figure": "84.00"
+     "page": 37
     },
     {
      "id": "r5",
-     "text": "Direct Labour (6 hours x 108.00",
+     "text": "Direct Labour (6 hours x €18.00) 108.00",
      "marks": 1,
-     "page": 37,
-     "figure": "108.00"
+     "page": 37
     },
     {
      "id": "r6",
-     "text": "(9 hours x 162.00",
+     "text": "Direct Labour (9 hours x €18.00) 162.00",
      "marks": 1,
-     "page": 37,
-     "figure": "162.00"
+     "page": 37
     },
     {
      "id": "r7",
-     "text": "Variable (6 hours x 72.00",
+     "text": "Variable Overheads (6 hours x €12.00) 72.00",
      "marks": 1,
-     "page": 37,
-     "figure": "72.00"
+     "page": 37
     },
     {
      "id": "r8",
-     "text": "(9 hours x 108.00",
+     "text": "Variable Overheads (9 hours x €12.00) 108.00",
      "marks": 1,
-     "page": 37,
-     "figure": "108.00"
+     "page": 37
     },
     {
      "id": "r9",
-     "text": "Fixed Overheads (6 hours x 21.00",
+     "text": "Fixed Overheads (6 hours x €3.50) 21.00",
      "marks": 1,
-     "page": 37,
-     "figure": "21.00"
+     "page": 37
     },
     {
      "id": "r10",
-     "text": "(9 hours x 31.50",
+     "text": "Fixed Overheads (9 hours x €3.50) 31.50",
      "marks": 1,
-     "page": 37,
-     "figure": "31.50"
+     "page": 37
     },
     {
      "id": "r11",
-     "text": "hrs €3.50",
+     "text": "Fixed Overheads per Direct Labour Hour = €3.50",
      "marks": 1,
-     "page": 38,
-     "figure": "€3.50"
+     "page": 38
     }
    ]
   },
@@ -62496,31 +62409,27 @@
     },
     {
      "id": "r6",
-     "text": "1,200 @ 12,000",
+     "text": "1,200 @ 10 12,000",
      "marks": 2,
-     "page": 30,
-     "figure": "12,000"
+     "page": 30
     },
     {
      "id": "r7",
-     "text": "2,600 @ 25,350",
+     "text": "2,600 @ 9.75 25,350",
      "marks": 2,
-     "page": 30,
-     "figure": "25,350"
+     "page": 30
     },
     {
      "id": "r8",
-     "text": "1,500 @ 14,250",
+     "text": "1,500 @ 9.50 14,250",
      "marks": 2,
-     "page": 30,
-     "figure": "14,250"
+     "page": 30
     },
     {
      "id": "r9",
-     "text": "5,300 51,600",
+     "text": "Value of Closing Stock: 5,300 51,600",
      "marks": 2,
-     "page": 30,
-     "figure": "51,600"
+     "page": 30
     }
    ]
   },
@@ -62677,10 +62586,9 @@
     },
     {
      "id": "r3",
-     "text": "July Aug 87,900",
+     "text": "Production Requirements 87,900",
      "marks": 1,
-     "page": 31,
-     "figure": "87,900"
+     "page": 31
     },
     {
      "id": "r4",
@@ -62740,10 +62648,9 @@
     },
     {
      "id": "r12",
-     "text": "July Aug €4",
+     "text": "Purchase Price per unit X €4",
      "marks": 1,
-     "page": 31,
-     "figure": "€4"
+     "page": 31
     },
     {
      "id": "r13",
@@ -64000,10 +63907,9 @@
     },
     {
      "id": "r5",
-     "text": "sales total sales 528,200",
+     "text": "Credit sales + cash sales = total sales 188,200 + 340,000 = 528,200",
      "marks": 3,
-     "page": 15,
-     "figure": "528,200"
+     "page": 15
     },
     {
      "id": "r6",
@@ -64035,10 +63941,9 @@
     },
     {
      "id": "r10",
-     "text": "cash purchases total purchases 314,600",
+     "text": "Credit purchases + cash purchases = total purchases 146,600 + 168,000 = 314,600",
      "marks": 3,
-     "page": 15,
-     "figure": "314,600"
+     "page": 15
     }
    ]
   },
@@ -70479,25 +70384,25 @@
     },
     {
      "id": "r19",
-     "text": "1,078,000 501,250",
+     "text": "Production 1 501,250",
      "marks": 2,
      "page": 29
     },
     {
      "id": "r20",
-     "text": "1,078,000 346,650",
+     "text": "Production 2 346,650",
      "marks": 2,
      "page": 29
     },
     {
      "id": "r21",
-     "text": "1,078,000 131,460",
+     "text": "Service A 131,460",
      "marks": 1,
      "page": 29
     },
     {
      "id": "r22",
-     "text": "1,078,000 98,640",
+     "text": "Service B 98,640",
      "marks": 1,
      "page": 29
     }
@@ -70812,10 +70717,9 @@
     },
     {
      "id": "r3",
-     "text": "Jan Feb 71,460",
+     "text": "Production requirements in kg 71,460",
      "marks": 1,
-     "page": 31,
-     "figure": "71,460"
+     "page": 31
     },
     {
      "id": "r4",

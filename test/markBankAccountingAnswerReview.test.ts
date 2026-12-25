@@ -111,6 +111,12 @@ describe('Accounting source review, 28 October 2026', () => {
     // These rows showed the figure and lost the item's name.
     expect(row('acc-2013-hl-q3', 1)).toBe('Jan Creditors 30,000');
     expect(said('acc-2014-ol-q9(a)')).toContain('Closing Cash May 87,500');
+    // A figure is never named by its neighbour: "Aug Sept 123,000", "€144,600 €123,120".
+    const month = '(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec|total)[a-z]*';
+    const figure = '[€(]*\\d[\\d,.]*\\)?';
+    const byNeighbour = new RegExp(`^(?:${month} ${month} [(€]*\\d|${figure}(?: (?:grams|hrs|kg))? ${figure}$)`, 'i');
+    const misnamed = Object.entries(rows).flatMap(([id, card]) => card.rows.filter(r => card.rows.length > 1 && byNeighbour.test(r.text)).map(r => `${id}: ${r.text}`));
+    expect(misnamed).toEqual([]);
     // No row is a bare name whose figure sits on the same card's other rows, but where the scheme marks the name itself.
     const nameItselfMarked = ['acc-2011-ol-q6(c)', 'acc-2014-hl-q6(d)', 'acc-2014-hl-q7(d)', 'acc-2016-hl-q7(a)-balance-sheet',
       'acc-2021-hl-q7(a)(ii)-cash-flow', 'acc-2022-hl-q2(a)-cash-flow', 'acc-2024-hl-q6(a)(ii)-cash-flow'];
