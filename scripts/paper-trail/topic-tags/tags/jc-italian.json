@@ -278,6 +278,62 @@
   "subjectId": "jc-italian",
   "level": "common",
   "lang": "iv",
+  "year": 2026,
+  "fileid": "JC013CLP000IV.pdf",
+  "paperKey": "single",
+  "q": [
+   {
+    "n": "9",
+    "primary": "jc-italian-0-6"
+   },
+   {
+    "n": "10",
+    "primary": "jc-italian-0-5",
+    "secondary": "jc-italian-0-7"
+   },
+   {
+    "n": "11",
+    "primary": "jc-italian-0-6"
+   },
+   {
+    "n": "12",
+    "primary": "jc-italian-0-4",
+    "secondary": "jc-italian-0-7"
+   },
+   {
+    "n": "13",
+    "primary": "jc-italian-0-4",
+    "secondary": "jc-italian-0-7"
+   },
+   {
+    "n": "14",
+    "primary": "jc-italian-0-4",
+    "secondary": "jc-italian-0-7"
+   },
+   {
+    "n": "15",
+    "primary": "jc-italian-0-4",
+    "secondary": "jc-italian-0-7"
+   },
+   {
+    "n": "16",
+    "primary": "jc-italian-0-10"
+   },
+   {
+    "n": "17",
+    "primary": "jc-italian-0-10"
+   },
+   {
+    "n": "18",
+    "primary": "jc-italian-1-0",
+    "secondary": "jc-italian-0-9"
+   }
+  ]
+ },
+ {
+  "subjectId": "jc-italian",
+  "level": "common",
+  "lang": "iv",
   "year": 2025,
   "fileid": "JC013CLP000IV.pdf",
   "paperKey": "single",
