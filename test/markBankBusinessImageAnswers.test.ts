@@ -7,7 +7,7 @@ import exceptions from '../scripts/markbank/authored/business-expected-review.js
 import { businessMarks, businessScoreId, type BusinessScores } from '../components/MarkBank/businessRubric';
 
 describe('reviewed Business image answers', () => {
-  it('opens all six answers first, preserving every support page and published scoring allocation', () => {
+  it('opens all twenty-four image answers first, preserving every support page and published scoring allocation', () => {
     expect(Object.keys(reviewed.cards).sort()).toEqual(exceptions.map(item => item.id).sort());
     for (const [id, image] of Object.entries(reviewed.cards)) {
       const card = [...higher, ...ordinary].find(card => card.id === id)!;

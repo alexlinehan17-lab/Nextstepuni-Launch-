@@ -911,7 +911,10 @@ def cuts_for_card(card, fault=None, min_ask=0.6):
     sources = [card.get('sourceMaterial')] + list(card.get('additionalSourceMaterials') or [])
     choice = PAGE_CHOICES.get(card['id'])
     for index, source in enumerate(sources):
-        if not source or source.get('displayInline') or source.get('regions') or not source.get('pages'):
+        if not source or source.get('displayInline') or not source.get('pages'):
+            continue
+        # The author's own regions stand, unless the cut itself was read off the paper by hand.
+        if source.get('regions') and not (choice and choice.get('regions') and choice.get('source', 0) == index):
             continue
         if is_scheme(source):
             continue                                       # the marking scheme is the answer, never the card's face

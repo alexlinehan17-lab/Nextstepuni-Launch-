@@ -70,7 +70,7 @@ A('4-c','Q4(c)','10D',[15],[11],'5-2','integration',
   ['Integration indicated','Integration of both functions (or combined function) fully correct'])
 A('5-a','Q5(a)','10C',[16],[12],'4-1','algebra-expressions-factorising',
   'Multiply out and simplify (x − 1)³.',
-  ['Binomial expanded correctly','One error in binomial expansion, but otherwise correct'])
+  ['Binomial expanded correctly (Method 2)','One error in binomial expansion, but otherwise correct'])
 A('5-b','Q5(b)','10D',[16],[12],'5-2','differentiation-applications',
   'A cubic function h(x) has the following equation in x ∈ ℝ: h(x) = x³ − 6x² − 15x + 10. Find the co-ordinates of the local maximum point and the local minimum point of h(x).',
   ['Differentiation fully correct','x values found','Turning points found, but max/min not identified'])
@@ -103,7 +103,7 @@ A('7-e-i','Q7(e)(i)','5B',[19],[18],'5-1','functions,indices-and-logs',
   ['Correct substitution for ℎ'],stem=air2)
 A('7-e-ii','Q7(e)(ii)','15C',[19],[18],'3-2','indices-and-logs',
   'Work out the value of h for which the air pressure is 80 units, according to this formula. Give your answer correct to the nearest metre.',
-  ['Equation with ℎ term to the power of 1','Apply a * for incorrect rounding or no rounding'],stem=air2)
+  ['Equation with ℎ term to the power of 1 (3rd line of scheme)','Apply a * for incorrect rounding or no rounding'],stem=air2)
 pension='Jon has decided to put money into a pension fund for the next 25 years. He puts €285 into his pension fund at the start of every month for 300 months, at an interest rate of 0·35% per month.'
 A('8-a-i','Q8(a)(i)','5C',[20],[19],'3-3','financial-maths,sequences-series',
   'Write the total amount of money in his pension fund at the end of the 25 years as the sum of a series. Include the first two and last two terms of the series.',
@@ -140,7 +140,7 @@ A('9-a-iv','Q9(a)(iv)','5C',[23],[22,23],'4-2','algebra-cubics,functions',
 liquid='The volume, V, of liquid in a different container can be calculated using the formula: V(h) = (5h² + 4)^(3/2) − 6, where h is the height of the liquid in the container, in m, and V is measured in m³.'
 A('9-b-i','Q9(b)(i)','5C',[23],[24],'3-2','indices-and-logs',
   'Find the height of the liquid in the container when the volume of liquid is 203·285 m³. Give your answer in metres, correct to 1 decimal place.',
-  ['Equation set up','Equation with index removed'],stem=liquid)
+  ['Equation set up','Equation with index removed (Line 3 of scheme)'],stem=liquid)
 A('9-b-ii','Q9(b)(ii)','15D',[23],[24,25],'5-2','differentiation-applications',
   'Liquid is leaking from this container. At a certain time, the height of the liquid in the container is 1 m. At this time, the height of the liquid is decreasing at a rate of 0·03 m/hour. Find the rate at which the volume of liquid in the container is decreasing at this time. Give your answer in m³/hour.',
   ['Steps can happen in different orders.','Step 2 does not need to be explicitly stated','2 steps correct','3 steps correct'],stem=liquid)
@@ -160,7 +160,7 @@ A('10-a-iv','Q10(a)(iv)','10B',[25],[26,27],'5-1','functions',
   ['Accept correct answers without work','substitutes 2 or more positive integers for t'],stem=speed)
 A('10-b','Q10(b)','5B',[25],[28],'3-3','algebra-expressions-factorising',
   'The airplane flies d km out to a jumpsite, at an average speed of x km/hour. It then flies d km back from the jumpsite. Throughout the return journey, its speed is 10% less than x km/hour. Find the percentage increase in the time it will take for the return journey. Give your answer as a percentage, correct to 1 decimal place.',
-  ['Work of merit, for example, return speed'])
+  ['Work of merit, for example, return speed = 0.9x'])
 
 assert len(p.cards)==40
 selection_review=[

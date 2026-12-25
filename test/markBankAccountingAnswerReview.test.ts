@@ -13,7 +13,9 @@ describe('Accounting source review, 28 October 2026', () => {
     const retained = review.tasks.filter(task => task.status === 'retained-source');
     // June's residue; a deferred sitting's residue (accounting/build.py) is its own, each with its reason.
     const deferredResidue = residue.tasks.filter(task => task.id.includes('-deferred-'));
-    expect(retained.map(task => task.id).sort())
+    // Two 2016 Higher budgets read as another part's figures and were withdrawn on 25 December 2026 (acc_row_spans.json).
+    const withdrawn = ['acc-2016-hl-q9(b)', 'acc-2016-hl-q9(c)'];
+    expect([...retained.map(task => task.id), ...withdrawn].sort())
       .toEqual(residue.tasks.filter(task => !deferredResidue.includes(task)).map(task => task.id).sort());
     expect(deferredResidue.map(task => task.id).sort()).toEqual([
       'acc-2022-hl-deferred-q7(a)', 'acc-2022-hl-deferred-q7(e)', 'acc-2022-hl-deferred-q8(a)(i)-break-even',
@@ -58,5 +60,73 @@ describe('Accounting source review, 28 October 2026', () => {
     // Explanations retain all source alternatives; they are not truncated to the parser's 400 characters.
     expect(rows['acc-2021-hl-q6(b)'].rows[0].text).toContain('The report will state the elements');
     expect(rows['acc-2023-hl-q8(b)(ii)'].rows[0].text).toContain('Profit is higher under absorption costing');
+  });
+
+  it('shows each part its own printed answer, whole', () => {
+    const text = (id: string) => rows[id].rows.map(row => row.text).join(' | ');
+    // These parts carried another part's figures: the scheme prints the marks on the account's title as well.
+    expect(text('acc-2023-ol-q4(b)')).toContain('Purchases 160,000');
+    expect(text('acc-2025-ol-q8(c)')).toContain('(80 x 17.50)');
+    expect(text('acc-2026-ol-q9(b)')).toContain('Fixed assets 490,000');
+    expect(text('acc-2026-ol-q9(c)')).toMatch(/surplus\/deficit at the end of each month/);
+    // These carried only the last printed line, or a heading in place of the note.
+    expect(text('acc-2010-ol-q5(b)(i)')).toMatch(/The amount owed to the shareholders by the Company/);
+    expect(text('acc-2018-hl-q6(a)-notes')).toMatch(/The operating profit is arrived at after charging/);
+    expect(text('acc-2025-hl-q9(e)')).toMatch(/Uncontrollable costs are costs over which/);
+    // No row ends on the next section's heading.
+    const headed = Object.entries(rows).filter(([, card]) => card.rows.some(row => row.text.length > 60 && /(?:Performance|Prospects|State of Affairs)$/.test(row.text)));
+    expect(headed.map(([id]) => id)).toEqual([]);
+  });
+
+  it('shows a one-answer part its whole working, never a scrap of the formula', () => {
+    const text = (id: string) => rows[id].rows.map(row => row.text).join(' | ');
+    // These carried the next part's figures.
+    expect(text('acc-2026-hl-q5(a)(i)')).toMatch(/€392,000 = Cash purchases$/);
+    expect(text('acc-2015-ol-q8(a)-production-fixed')).toContain('€6 per hour');
+    expect(text('acc-2011-hl-q8(a)-margin-of-safety')).toContain('45,129 units');
+    // This stopped before its last printed line, the answer.
+    expect(text('acc-2025-hl-q8(a)')).toMatch(/24,565 units$/);
+    // "x 100" or "= 3.17" alone is the end of a formula, not an answer.
+    const scraps = Object.entries(rows).filter(([, card]) => card.rows.length === 1 && (card.rows[0].text.length < 20 || /^[=×x:–+-]\s/.test(card.rows[0].text)));
+    expect(scraps.map(([id]) => id)).toEqual([]);
+  });
+
+  it('shows every mark in an account or grid its own printed figure', () => {
+    const row = (id: string, n: number) => rows[id].rows[n - 1].text;
+    // These rows named the account and left the figure out, or carried the next line's figure.
+    expect(row('acc-2022-ol-q4', 12)).toBe('Bank -2,400');
+    expect(row('acc-2020-hl-q4(a)', 8)).toBe('Bank 41,600');
+    expect(row('acc-2024-hl-q4(b)', 1)).toBe('01/09/2022 Disposal 54,900');
+    expect(row('acc-2021-hl-q9(b)(i)-option-2', 10)).toBe('Profit 326,681.25');
+    expect(row('acc-2023-hl-deferred-q9(a)', 7)).toBe('Credit Sales Receipts (1 month) 36,000');
+    // The Liabilities half was missing: a total was counted beside the two figures it is made of.
+    expect(row('acc-2022-hl-q7(a)', 16)).toBe('Accumulated Fund 01/01/2021 596,750');
+    // The two costings had each other's answers.
+    const said = (id: string) => rows[id].rows.map(r => r.text);
+    expect(said('acc-2014-hl-q8(b)(i)-marginal')).toContain('Contribution 22,500');
+    expect(said('acc-2014-hl-q8(b)(i)-absorption')).toContain('Fixed Overhead 4,000');
+    // Investment income due was given the VAT line's place.
+    expect(row('acc-2023-hl-q1B(b)', 12)).toBe('Investment Income due W18 1,860');
+    expect(row('acc-2023-hl-q1B(b)', 13)).toBe('VAT W19 5,980');
+    // These rows showed the figure and lost the item's name.
+    expect(row('acc-2013-hl-q3', 1)).toBe('Jan Creditors 30,000');
+    expect(said('acc-2014-ol-q9(a)')).toContain('Closing Cash May 87,500');
+    // A figure is never named by its neighbour: "Aug Sept 123,000", "€144,600 €123,120".
+    const month = '(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec|total)[a-z]*';
+    const figure = '[€(]*\\d[\\d,.]*\\)?';
+    const byNeighbour = new RegExp(`^(?:${month} ${month} [(€]*\\d|${figure}(?: (?:grams|hrs|kg))? ${figure}$)`, 'i');
+    const misnamed = Object.entries(rows).flatMap(([id, card]) => card.rows.filter(r => card.rows.length > 1 && byNeighbour.test(r.text)).map(r => `${id}: ${r.text}`));
+    expect(misnamed).toEqual([]);
+    // A figure printed a hair above its name takes that name, not the column heading over it ("Net 900,000", "Cost Dep. 430,000").
+    const byHeading = /^(?:Net|NBV|Dep\.?|(?:Cost|Dep|Acc\.?) (?:Dep\.?|Acc\.?|NBV)|Purchases Sales|Sales units|Authorised Issued|Production Service) [(€]*\d/;
+    expect(Object.entries(rows).flatMap(([id, card]) => card.rows.filter(r => byHeading.test(r.text)).map(r => `${id}: ${r.text}`))).toEqual([]);
+    // "Creditors: amounts falling due within 1 year" keeps its last word.
+    expect(Object.values(rows).flatMap(card => card.rows).filter(r => /within 1$/.test(r.text))).toEqual([]);
+    // No row is a bare name whose figure sits on the same card's other rows, but where the scheme marks the name itself.
+    const nameItselfMarked = ['acc-2011-ol-q6(c)', 'acc-2014-hl-q6(d)', 'acc-2014-hl-q7(d)', 'acc-2016-hl-q7(a)-balance-sheet',
+      'acc-2021-hl-q7(a)(ii)-cash-flow', 'acc-2022-hl-q2(a)-cash-flow', 'acc-2024-hl-q6(a)(ii)-cash-flow'];
+    const bare = Object.entries(rows).filter(([, card]) => card.rows.some(({ text }) => !/\d/.test(text)
+      && card.rows.some(other => other.text.startsWith(`${text} `) && /\d/.test(other.text.slice(text.length)))));
+    expect(bare.map(([id]) => id).filter(id => !nameItselfMarked.includes(id))).toEqual([]);
   });
 });

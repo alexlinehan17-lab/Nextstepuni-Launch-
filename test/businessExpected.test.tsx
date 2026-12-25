@@ -97,6 +97,30 @@ describe('the responses a Business scheme prints', () => {
     expect(layout.items.get(card.rubric.responses[1].id)!.text.startsWith('Off-the-job training')).toBe(true);
   });
 
+  test('a printed row that names no response still reaches the student, under the named row above it', () => {
+    const layout = businessExpectedLayout(byId('bus-2023-hl-s3-q2aii').rubric);
+    if (layout?.kind !== 'per-response') throw new Error('expected one row per response');
+    const [benefit, challenge] = [...layout.items.values()].map(item => item.detail!.join(' '));
+    expect(benefit).toMatch(/^Government Revenue: .*Competition: /);
+    expect(benefit).not.toContain('Loss of state assets');
+    expect(challenge).toMatch(/^Loss of state assets .*Loss of Control/);
+    // On every card, every line the scheme prints is in exactly one place.
+    for (const card of [...BUSINESS_HIGHER, ...BUSINESS_ORDINARY]) {
+      if (!isRubricCard(card) || card.rubric.system !== 'business') continue;
+      const shown = businessExpectedLayout(card.rubric);
+      if (shown?.kind !== 'per-response') continue;
+      const lines = (items: Iterable<{ text: string; detail?: string[] }>) => [...items].flatMap(item => [item.text, ...(item.detail ?? [])]).sort();
+      expect(lines(shown.items.values()), card.id).toEqual(lines(card.rubric.expected!.items));
+    }
+  });
+
+  test('no answer is the page\'s own furniture', () => {
+    for (const card of [...BUSINESS_HIGHER, ...BUSINESS_ORDINARY]) {
+      if (!isRubricCard(card) || card.rubric.system !== 'business') continue;
+      for (const item of (card.rubric.expected?.items ?? []).filter(row => !row.detail)) expect(item.text, card.id).not.toMatch(/^(?:AVAILABLE MARKS|Blank Page|(?:Question )?Possible Responses?.*)$/i);
+    }
+  });
+
   test('renders the printed responses as claimable rows whose claim places the response marks', () => {
     const card = byId('bus-2010-ol-s2-q2d');
     render(<SessionScreen cards={[card as SecCard]} subjectLabel="Business" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
@@ -129,5 +153,19 @@ describe('the responses a Business scheme prints', () => {
     const trueFalse = byId('bus-2016-ol-s1-q10');
     expect(trueFalse.rubric.expected!.items.some(item => item.text.endsWith('— False'))).toBe(true);
     expect(trueFalse.rubric.expected!.items.some(item => item.text.endsWith('— True'))).toBe(true);
+  });
+
+  test('the marks column, a neighbouring column and the scheme\'s back pages stay out of the answer', () => {
+    const said = (id: string) => byId(id).rubric.expected!.items.map(item => [item.text, ...(item.detail ?? [])].join(' ')).join(' | ');
+    expect(said('bus-2018-hl-s3-q2b')).toContain('will increase consumption spending/higher standard of living');
+    expect(said('bus-2018-hl-s3-q2b')).not.toMatch(/Only one|point an improvement/);
+    expect(said('bus-2017-hl-s2-abq-a')).toContain('through its legislation/laws/taxation. Legislation can protect stakeholders such as consumers, employees, local communities, general public etc. |');
+    expect(said('bus-2017-hl-s3-q2c-ii')).toContain('The revenue can be used to build infrastructure/repay the national debt.');
+    expect(said('bus-2013-ol-s2-q6e')).toContain('More income in future if they expand | They can afford repayments');
+    expect(said('bus-2023-hl-s3-q7cii')).toContain('Increased Motivation - Increased Staff Morale & Job Satisfaction: Employees will be empowered');
+    expect(said('bus-2018-hl-s3-q7a-i-stages')).toMatch(/^Introduction-the product is launched onto the market/);
+    // The table of bonus marks for answering through Irish closes the scheme; it is no one's answer.
+    const irish = [...BUSINESS_HIGHER, ...BUSINESS_ORDINARY].filter(card => isRubricCard(card) && /Marcanna Breise|Bunmharc/.test(JSON.stringify(card.rubric)));
+    expect(irish.map(card => card.id)).toEqual([]);
   });
 });

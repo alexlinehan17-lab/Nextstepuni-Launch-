@@ -62,6 +62,14 @@
    "reason": "Job 671 has separately priced materials, labour and two departments of fixed/variable overheads. Exclude the 24-mark heading and carry department labels into every row. Implement and visually verify the source mapping described above; retain the complete original scheme and half-mark stepper until then."
   },
   {
+   "id": "acc-2016-hl-q9(b)",
+   "reason": "the scheme prints this budget as a grid priced in half marks; the printed solution stands on its own"
+  },
+  {
+   "id": "acc-2016-hl-q9(c)",
+   "reason": "the scheme prints this budget as a grid whose figures the reader cannot label; the printed solution stands on its own"
+  },
+  {
    "id": "acc-2016-ol-q6(b)",
    "reason": "The cash-flow statement has a 65-mark allocation including named heading marks. Preserve section labels and bind each amount to its activity. Implement and visually verify the source mapping described above; retain the complete original scheme and half-mark stepper until then."
   },

@@ -67748,7 +67748,7 @@ export const CARDS: SecCard[] = [
     questionText: "Multiply out and simplify (x − 1)³.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
-    { id: "maths-2025-hl-deferred-p1-q5-a-solution-1", kind: "point", verbatim: "Binomial expanded correctly", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2025-hl-deferred-p1-q5-a-solution-1", kind: "point", verbatim: "Binomial expanded correctly (Method 2)", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     { id: "maths-2025-hl-deferred-p1-q5-a-solution-2", kind: "point", verbatim: "One error in binomial expansion, but otherwise correct", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"10C","marks":[0,4,6,10],"fullCreditMinusOne":true,"schemeFileid":"LC003ALP000EV-deferred.pdf","schemePages":[16],"generalNotesPages":[2,4,5,6,7]},
@@ -68190,7 +68190,7 @@ export const CARDS: SecCard[] = [
     questionText: "Work out the value of h for which the air pressure is 80 units, according to this formula. Give your answer correct to the nearest metre.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
-    { id: "maths-2025-hl-deferred-p1-q7-e-ii-solution-1", kind: "point", verbatim: "Equation with ℎ term to the power of 1", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2025-hl-deferred-p1-q7-e-ii-solution-1", kind: "point", verbatim: "Equation with ℎ term to the power of 1 (3rd line of scheme)", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     { id: "maths-2025-hl-deferred-p1-q7-e-ii-solution-2", kind: "point", verbatim: "Apply a * for incorrect rounding or no rounding", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"15C","marks":[0,4,8,15],"fullCreditMinusOne":true,"schemeFileid":"LC003ALP000EV-deferred.pdf","schemePages":[19],"generalNotesPages":[2,4,5,6,7]},
@@ -68672,7 +68672,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2025-hl-deferred-p1-q9-b-i-solution-1", kind: "point", verbatim: "Equation set up", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
-    { id: "maths-2025-hl-deferred-p1-q9-b-i-solution-2", kind: "point", verbatim: "Equation with index removed", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2025-hl-deferred-p1-q9-b-i-solution-2", kind: "point", verbatim: "Equation with index removed (Line 3 of scheme)", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"5C","marks":[0,2,3,5],"fullCreditMinusOne":true,"schemeFileid":"LC003ALP000EV-deferred.pdf","schemePages":[23],"generalNotesPages":[2,4,5,6,7]},
     sourceMaterial: {
@@ -68946,7 +68946,7 @@ export const CARDS: SecCard[] = [
     questionText: "The airplane flies d km out to a jumpsite, at an average speed of x km/hour. It then flies d km back from the jumpsite. Throughout the return journey, its speed is 10% less than x km/hour. Find the percentage increase in the time it will take for the return journey. Give your answer as a percentage, correct to 1 decimal place.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
-    { id: "maths-2025-hl-deferred-p1-q10-b-solution-1", kind: "point", verbatim: "Work of merit, for example, return speed", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2025-hl-deferred-p1-q10-b-solution-1", kind: "point", verbatim: "Work of merit, for example, return speed = 0.9x", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"5B","marks":[0,2,5],"fullCreditMinusOne":true,"schemeFileid":"LC003ALP000EV-deferred.pdf","schemePages":[25],"generalNotesPages":[2,4,5,6,7]},
     sourceMaterial: {
@@ -72333,7 +72333,7 @@ export const CARDS: SecCard[] = [
     questionText: "The volume of the cone of melted wax increases at a rate of 0·5 cm³ per second. Find the rate at which the radius of the cone of melted wax is increasing with respect to time when its radius is 4 cm. Give your answer in terms of π.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
-    { id: "maths-2024-hl-deferred-p1-q9-e-ii-solution-1", kind: "point", verbatim: "states a relevant derivative", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2024-hl-deferred-p1-q9-e-ii-solution-1", kind: "point", verbatim: "states a relevant derivative or some correct differentiation", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     { id: "maths-2024-hl-deferred-p1-q9-e-ii-solution-2", kind: "point", verbatim: "Have all 3 from MPC list", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"10D","marks":[0,3,5,7,10],"fullCreditMinusOne":true,"schemeFileid":"LC003ALP000EV-deferred.pdf","schemePages":[18],"generalNotesPages":[2,3,4,5]},
@@ -72644,8 +72644,8 @@ export const CARDS: SecCard[] = [
     questionText: "(i) Write down the midpoint of [PQ]. (ii) Hence, or otherwise, find the equation of the perpendicular bisector of [PQ].",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
-    { id: "maths-2024-hl-deferred-p2-q1-a-i-ii-solution-1", kind: "point", verbatim: "Find the midpoint", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
-    { id: "maths-2024-hl-deferred-p2-q1-a-i-ii-solution-2", kind: "point", verbatim: "Find slope of perpendicular bisector", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2024-hl-deferred-p2-q1-a-i-ii-solution-1", kind: "point", verbatim: "Find the midpoint of PQ", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2024-hl-deferred-p2-q1-a-i-ii-solution-2", kind: "point", verbatim: "Find slope of perpendicular bisector of PQ", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     { id: "maths-2024-hl-deferred-p2-q1-a-i-ii-solution-3", kind: "point", verbatim: "3 steps correct", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"15D","marks":[0,4,6,8,15],"fullCreditMinusOne":true,"schemeFileid":"LC003ALP000EV-deferred.pdf","schemePages":[23],"generalNotesPages":[2,21,22]},
@@ -72818,7 +72818,7 @@ export const CARDS: SecCard[] = [
     questionText: "The circle c has centre (9, −2). The point (3, −6) lies on the circle c. Using the diagram on the right, or otherwise, write down the co-ordinates of two other points that lie on the circle c.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
-    { id: "maths-2024-hl-deferred-p2-q2-b-solution-1", kind: "point", verbatim: "Any 2 of the following points", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2024-hl-deferred-p2-q2-b-solution-1", kind: "point", verbatim: "Any 2 of the following points: (15, 2), (15, −6), (5, 4), (5, −8), (3, 2), (13, 4), or (13, −8)", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     { id: "maths-2024-hl-deferred-p2-q2-b-solution-2", kind: "point", verbatim: "One correct point", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     { id: "maths-2024-hl-deferred-p2-q2-b-solution-3", kind: "point", verbatim: "Finds the equation of the circle", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
@@ -72907,7 +72907,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2024-hl-deferred-p2-q3-a-solution-1", kind: "point", verbatim: "Perpendicular line drawn without construction lines", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
-    { id: "maths-2024-hl-deferred-p2-q3-a-solution-2", kind: "point", verbatim: "equidistant", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2024-hl-deferred-p2-q3-a-solution-2", kind: "point", verbatim: "equidistant from Q marked on the line", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"10C","marks":[0,4,6,10],"fullCreditMinusOne":true,"schemeFileid":"LC003ALP000EV-deferred.pdf","schemePages":[26],"generalNotesPages":[2,21,22]},
     sourceMaterial: {
@@ -72950,7 +72950,7 @@ export const CARDS: SecCard[] = [
     questionText: "Another circle has a circumference of 30 cm. Work out the area of this circle. Give your answer in cm², in terms of π.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
-    { id: "maths-2024-hl-deferred-p2-q3-b-solution-1", kind: "point", verbatim: "Finds the radius", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2024-hl-deferred-p2-q3-b-solution-1", kind: "point", verbatim: "Finds the radius in terms of π", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     { id: "maths-2024-hl-deferred-p2-q3-b-solution-2", kind: "point", verbatim: "Answer not in correct form", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"10D","marks":[0,3,5,7,10],"fullCreditMinusOne":true,"schemeFileid":"LC003ALP000EV-deferred.pdf","schemePages":[26],"generalNotesPages":[2,21,22]},
@@ -72993,7 +72993,7 @@ export const CARDS: SecCard[] = [
     questionText: "O is the centre of a different circle. A and B are points on this circle, as shown in the diagram below. The chord [AB] is extended through B to C, so that |BC| is equal to the radius of the circle. CO intersects the circle at D and at E, with D ∈ [CO]. Let |∠BCO| = x. Write |∠AOE| in terms of x. Show your working out.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
-    { id: "maths-2024-hl-deferred-p2-q3-c-solution-1", kind: "point", verbatim: "marks isosceles triangles", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2024-hl-deferred-p2-q3-c-solution-1", kind: "point", verbatim: "marks isosceles triangles or finds |∠BOC| in terms of x", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"10D","marks":[0,3,5,7,10],"fullCreditMinusOne":true,"schemeFileid":"LC003ALP000EV-deferred.pdf","schemePages":[26],"generalNotesPages":[2,21,22]},
     sourceMaterial: {
@@ -74777,7 +74777,7 @@ export const CARDS: SecCard[] = [
     questionText: "2 − i is a root of the equation z² + az + b = 0, where a, b ∈ ℤ. Find the value of a and the value of b.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
-    { id: "maths-2023-hl-deferred-p1-q3-b-solution-1", kind: "point", verbatim: "Mention of sum of roots or product", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-hl-deferred-p1-q3-b-solution-1", kind: "point", verbatim: "Mention of sum of roots or product of roots", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     { id: "maths-2023-hl-deferred-p1-q3-b-solution-2", kind: "point", verbatim: "Mentions conjugate", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     { id: "maths-2023-hl-deferred-p1-q3-b-solution-3", kind: "point", verbatim: "A factor written", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
@@ -74868,7 +74868,7 @@ export const CARDS: SecCard[] = [
     questionText: "Prove by induction that 13ⁿ − 1 is divisible by 12 for all n ∈ ℕ.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
-    { id: "maths-2023-hl-deferred-p1-q4-a-solution-1", kind: "point", verbatim: "Omits conclusion but otherwise", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-hl-deferred-p1-q4-a-solution-1", kind: "point", verbatim: "Omits conclusion but otherwise correct", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"10D","marks":[0,3,5,8,10],"fullCreditMinusOne":true,"schemeFileid":"LC003ALP000EV-deferred.pdf","schemePages":[11],"generalNotesPages":[2,4]},
     sourceMaterial: {
@@ -74955,7 +74955,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
     { id: "maths-2023-hl-deferred-p1-q4-b-ii-solution-1", kind: "point", verbatim: "First cycle of long division correct", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
-    { id: "maths-2023-hl-deferred-p1-q4-b-ii-solution-2", kind: "point", verbatim: "Only 1 of the irrational roots listed", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-hl-deferred-p1-q4-b-ii-solution-2", kind: "point", verbatim: "Only 1 of the irrational roots listed but otherwise correct", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"15D","marks":[0,4,8,12,15],"fullCreditMinusOne":true,"schemeFileid":"LC003ALP000EV-deferred.pdf","schemePages":[12],"generalNotesPages":[2,4]},
     sourceMaterial: {
@@ -75127,7 +75127,7 @@ export const CARDS: SecCard[] = [
     questionText: "The function g is defined as follows, for x ∈ ℝ: g: x ↦ 4x³ − 40x² + 77x. Use calculus to find the co-ordinates of the local minimum point of g and the point of inflection of g.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
-    { id: "maths-2023-hl-deferred-p1-q6-a-solution-1", kind: "point", verbatim: "Minimum Point or inflection point", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-hl-deferred-p1-q6-a-solution-1", kind: "point", verbatim: "Minimum Point or inflection point found", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"15D","marks":[0,5,8,12,15],"markingNote":"This task explicitly prints 15D (0,5,8,12,15). Its 5-mark low-partial band overrides the general table’s 4-mark band; every published numeric award is retained.","fullCreditMinusOne":true,"schemeFileid":"LC003ALP000EV-deferred.pdf","schemePages":[14],"generalNotesPages":[2,4]},
     sourceMaterial: {
@@ -75525,8 +75525,8 @@ export const CARDS: SecCard[] = [
     questionText: "Find A, the area of triangle XYZ, in terms of l and m.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
-    { id: "maths-2023-hl-deferred-p1-q8-a-i-solution-1", kind: "point", verbatim: "Some correct substitution into a", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
-    { id: "maths-2023-hl-deferred-p1-q8-a-i-solution-2", kind: "point", verbatim: "Recognition of 90° angle in semi-", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-hl-deferred-p1-q8-a-i-solution-1", kind: "point", verbatim: "Some correct substitution into a relevant formula", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-hl-deferred-p1-q8-a-i-solution-2", kind: "point", verbatim: "Recognition of 90° angle in semi-circle", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"10C","marks":[0,4,7,10],"fullCreditMinusOne":true,"schemeFileid":"LC003ALP000EV-deferred.pdf","schemePages":[18],"generalNotesPages":[2,4]},
     sourceMaterial: {
@@ -75703,8 +75703,8 @@ export const CARDS: SecCard[] = [
     questionText: "Show that r satisfies the equation r² − 10r + 16 = 0, and find the roots of this equation.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
-    { id: "maths-2023-hl-deferred-p1-q8-b-i-solution-1", kind: "point", verbatim: "Relevant substitution into area of", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
-    { id: "maths-2023-hl-deferred-p1-q8-b-i-solution-2", kind: "point", verbatim: "Relevant substitution into perimeter", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-hl-deferred-p1-q8-b-i-solution-1", kind: "point", verbatim: "Relevant substitution into area of sector formula", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-hl-deferred-p1-q8-b-i-solution-2", kind: "point", verbatim: "Relevant substitution into perimeter of sector formula", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     { id: "maths-2023-hl-deferred-p1-q8-b-i-solution-3", kind: "point", verbatim: "Any two from the MPC list", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"10D","marks":[0,3,5,8,10],"fullCreditMinusOne":true,"schemeFileid":"LC003ALP000EV-deferred.pdf","schemePages":[19],"generalNotesPages":[2,4]},
@@ -75793,7 +75793,7 @@ export const CARDS: SecCard[] = [
     questionText: "(i) Find the number of trout in the lake when it was first stocked. (ii) Find the approximate number of trout in the lake at the end of month 10.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
-    { id: "maths-2023-hl-deferred-p1-q9-a-i-ii-solution-1", kind: "point", verbatim: "Some correct substitution into", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-hl-deferred-p1-q9-a-i-ii-solution-1", kind: "point", verbatim: "Some correct substitution into function", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     { id: "maths-2023-hl-deferred-p1-q9-a-i-ii-solution-2", kind: "point", verbatim: "(i) or (ii) correct", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"15C","marks":[0,6,12,15],"fullCreditMinusOne":true,"schemeFileid":"LC003ALP000EV-deferred.pdf","schemePages":[20],"generalNotesPages":[2,4]},
@@ -75927,8 +75927,8 @@ export const CARDS: SecCard[] = [
     questionText: "Find in terms of t, the rate at which the number of trout in the lake is increasing.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
-    { id: "maths-2023-hl-deferred-p1-q9-a-v-solution-1", kind: "point", verbatim: "Quotient rule correctly applied", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
-    { id: "maths-2023-hl-deferred-p1-q9-a-v-solution-2", kind: "point", verbatim: "Chain rule correctly applied but", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-hl-deferred-p1-q9-a-v-solution-1", kind: "point", verbatim: "Quotient rule correctly applied but with one error", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-hl-deferred-p1-q9-a-v-solution-2", kind: "point", verbatim: "Chain rule correctly applied but with one error", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"10C","marks":[0,4,7,10],"fullCreditMinusOne":true,"schemeFileid":"LC003ALP000EV-deferred.pdf","schemePages":[21],"generalNotesPages":[2,4]},
     sourceMaterial: {
@@ -76151,7 +76151,7 @@ export const CARDS: SecCard[] = [
     questionText: "Show that the total length of the wire (from B to E to D) is √(x² + 49) + √(x² − 50x + 794).",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
-    { id: "maths-2023-hl-deferred-p1-q10-a-ii-solution-1", kind: "point", verbatim: "Some correct substitution into", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-hl-deferred-p1-q10-a-ii-solution-1", kind: "point", verbatim: "Some correct substitution into Pythagoras", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"10C","marks":[0,4,7,10],"fullCreditMinusOne":true,"schemeFileid":"LC003ALP000EV-deferred.pdf","schemePages":[23],"generalNotesPages":[2,4]},
     sourceMaterial: {
@@ -76327,7 +76327,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write the volume of the cylinder in terms of y and hence find the volume of the largest right circular cylinder that fits inside a sphere of radius 12 cm. Give your answer correct to the nearest cm³.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
-    { id: "maths-2023-hl-deferred-p1-q10-c-ii-solution-1", kind: "point", verbatim: "Some correct substitution into", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-hl-deferred-p1-q10-c-ii-solution-1", kind: "point", verbatim: "Some correct substitution into volume of cylinder formula", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"5D","marks":[0,2,3,4,5],"fullCreditMinusOne":true,"schemeFileid":"LC003ALP000EV-deferred.pdf","schemePages":[24],"generalNotesPages":[2,4]},
     sourceMaterial: {
@@ -76676,8 +76676,8 @@ export const CARDS: SecCard[] = [
     questionText: "Prove that ∆AED and ∆EFC are similar (equiangular). Give a reason for any statement you make use of in your proof.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
-    { id: "maths-2023-hl-deferred-p2-q3-b-solution-1", kind: "point", verbatim: "3 correct statements for", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
-    { id: "maths-2023-hl-deferred-p2-q3-b-solution-2", kind: "point", verbatim: "3 correct steps with at least one", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-hl-deferred-p2-q3-b-solution-1", kind: "point", verbatim: "3 correct statements for similar triangles (with justifications) and a conclusion", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-hl-deferred-p2-q3-b-solution-2", kind: "point", verbatim: "3 correct steps with at least one justification", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"5D","marks":[0,2,3,4,5],"fullCreditMinusOne":true,"schemeFileid":"LC003ALP000EV-deferred.pdf","schemePages":[32],"generalNotesPages":[2,26]},
     sourceMaterial: {
@@ -77153,7 +77153,7 @@ export const CARDS: SecCard[] = [
     questionText: "In how many of these arrangements do all the vowels (A, E, I, O, and U) come together?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
-    { id: "maths-2023-hl-deferred-p2-q6-a-ii-solution-1", kind: "point", verbatim: "Vowels together", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-hl-deferred-p2-q6-a-ii-solution-1", kind: "point", verbatim: "Vowels together (EUAIO)CTDN", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     { id: "maths-2023-hl-deferred-p2-q6-a-ii-solution-2", kind: "point", verbatim: "5! calculated", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"5C","marks":[0,2,3,5],"fullCreditMinusOne":true,"schemeFileid":"LC003ALP000EV-deferred.pdf","schemePages":[38],"generalNotesPages":[2,26]},
@@ -77412,7 +77412,7 @@ export const CARDS: SecCard[] = [
     questionText: "Find |AB|, correct to 1 decimal place.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
-    { id: "maths-2023-hl-deferred-p2-q7-a-iii-solution-1", kind: "point", verbatim: "some of the components of", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-hl-deferred-p2-q7-a-iii-solution-1", kind: "point", verbatim: "some of the components of |AB|", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"10D","marks":[0,3,5,8,10],"fullCreditMinusOne":true,"schemeFileid":"LC003ALP000EV-deferred.pdf","schemePages":[40],"generalNotesPages":[2,26]},
     sourceMaterial: {
@@ -77985,7 +77985,7 @@ export const CARDS: SecCard[] = [
     questionText: "(i) Complete the table below to show the probability of scoring from 0 to 5 goals from these penalties. Give each answer in the form a/b, where a, b ∈ ℕ. Goals scored: 0, 1, 2, 3, 4, 5. Probability P(x): 1/243, blank, 40/243, blank, 80/243, blank. (ii) If this team were involved in a lot of 5 player penalty shoot-outs, on average, how many goals would you expect this team to score per penalty shoot-out.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
     rows: [
-    { id: "maths-2023-hl-deferred-p2-q9-c-i-ii-solution-1", kind: "point", verbatim: "Two correct new entries", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-hl-deferred-p2-q9-c-i-ii-solution-1", kind: "point", verbatim: "Two correct new entries in (c )(i)", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     { id: "maths-2023-hl-deferred-p2-q9-c-i-ii-solution-2", kind: "point", verbatim: "One part correct", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"20D","marks":[0,6,12,17,20],"markingNote":"Both printed parts share the detailed 20D allocation on scheme page 48. The summary’s extra 10C entry would incorrectly raise Q9 from 50 to 60 marks. Keep the table and expectation as one 20-mark task.","fullCreditMinusOne":true,"schemeFileid":"LC003ALP000EV-deferred.pdf","schemePages":[48],"generalNotesPages":[2,26]},
@@ -78294,7 +78294,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2023-hl-deferred-p2-q10-c-solution-1", kind: "point", verbatim: "Hypotheses", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
-    { id: "maths-2023-hl-deferred-p2-q10-c-solution-2", kind: "point", verbatim: "Calculations correct and one other", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-hl-deferred-p2-q10-c-solution-2", kind: "point", verbatim: "Calculations correct and one other step", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"10D","marks":[0,3,5,8,10],"markingNote":"At z≈−1.57, fail to reject H0 at 5%: there is insufficient evidence of a change. This does not prove that the mean has stayed at 10 ml. The original wording overstates the conclusion; NextStepUni supplies the precise interpretation.","fullCreditMinusOne":true,"schemeFileid":"LC003ALP000EV-deferred.pdf","schemePages":[51],"generalNotesPages":[2,26]},
     sourceMaterial: {
@@ -78380,7 +78380,7 @@ export const CARDS: SecCard[] = [
     questionText: "Use De Moivre’s theorem to write the following complex number in the form p + qi, where p,q ∈ ℝ and i² = −1: (3 − 3i)⁶.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
-    { id: "maths-2022-hl-deferred-p1-q1-b-solution-1", kind: "point", verbatim: "polar form must be used", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2022-hl-deferred-p1-q1-b-solution-1", kind: "point", verbatim: "polar form must be used to achieve any credit", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     { id: "maths-2022-hl-deferred-p1-q1-b-solution-2", kind: "point", verbatim: "Subs into de Moivre’s Theorem", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"10D","marks":[0,3,5,8,10],"fullCreditMinusOne":true,"schemeFileid":"LC003ALP000EV-deferred.pdf","schemePages":[5],"generalNotesPages":[2,4]},
@@ -78772,7 +78772,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
     { id: "maths-2022-hl-deferred-p1-q4-a-solution-1", kind: "point", verbatim: "Equation in one variable", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
-    { id: "maths-2022-hl-deferred-p1-q4-a-solution-2", kind: "point", verbatim: "Finds both", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2022-hl-deferred-p1-q4-a-solution-2", kind: "point", verbatim: "Finds both x values or both y values", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"15D","marks":[0,4,8,12,15],"fullCreditMinusOne":true,"schemeFileid":"LC003ALP000EV-deferred.pdf","schemePages":[11],"generalNotesPages":[2,4]},
     sourceMaterial: {
@@ -78902,7 +78902,7 @@ export const CARDS: SecCard[] = [
     questionText: "Find the value of g(4). Give your answer correct to 4 decimal places.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
-    { id: "maths-2022-hl-deferred-p1-q5-a-solution-1", kind: "point", verbatim: "1∙9817", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2022-hl-deferred-p1-q5-a-solution-1", kind: "point", verbatim: "1∙9817 [4 DP]", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"5B","marks":[0,2,5],"fullCreditMinusOne":true,"schemeFileid":"LC003ALP000EV-deferred.pdf","schemePages":[12],"generalNotesPages":[2,4]},
     sourceMaterial: {
@@ -79735,7 +79735,7 @@ export const CARDS: SecCard[] = [
     questionText: "Sketch the graph of y=U(x) on the axes below. On your sketch, show all three roots of U(x)=0 and mark in the value of each root.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
-    { id: "maths-2022-hl-deferred-p1-q8-c-ii-solution-1", kind: "point", verbatim: "Correct graph, but roots not indicated", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2022-hl-deferred-p1-q8-c-ii-solution-1", kind: "point", verbatim: "Correct graph, but roots not indicated on the graph", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"5C","marks":[0,2,3,5],"fullCreditMinusOne":true,"schemeFileid":"LC003ALP000EV-deferred.pdf","schemePages":[17],"generalNotesPages":[2,4]},
     sourceMaterial: {
@@ -80958,7 +80958,7 @@ export const CARDS: SecCard[] = [
     questionText: "Find the equation of the circumcircle of the triangle ABC. Give your answer in the form x²+y²+ax+by+c=0, where a,b,c ∈ ℝ.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
-    { id: "maths-2022-hl-deferred-p2-q4-a-ii-solution-1", kind: "point", verbatim: "Finds radius and centre", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2022-hl-deferred-p2-q4-a-ii-solution-1", kind: "point", verbatim: "Finds radius and centre or equivalent sufficient to form equation of circle (for example, g, f, c from simultaneous equations).", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"10C","marks":[0,3,7,10],"fullCreditMinusOne":true,"schemeFileid":"LC003ALP000EV-deferred.pdf","schemePages":[31],"generalNotesPages":[23,24]},
     sourceMaterial: {
@@ -81174,7 +81174,7 @@ export const CARDS: SecCard[] = [
     questionText: "The diagram below shows a line segment [XY] of length 1 unit. Use this to construct a line segment of length √3 units in the space below. Label this line segment clearly. Show all of your construction lines.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
-    { id: "maths-2022-hl-deferred-p2-q6-a-solution-1", kind: "point", verbatim: "Equilateral triangle of side length", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2022-hl-deferred-p2-q6-a-solution-1", kind: "point", verbatim: "Equilateral triangle of side length |XY| constructed", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"15D","marks":[0,4,8,12,15],"fullCreditMinusOne":true,"schemeFileid":"LC003ALP000EV-deferred.pdf","schemePages":[34],"generalNotesPages":[23,24]},
     sourceMaterial: {
@@ -81304,7 +81304,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2022-hl-deferred-p2-q7-a-b-solution-1", kind: "point", verbatim: "1 correct plot and labelled", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
-    { id: "maths-2022-hl-deferred-p2-q7-a-b-solution-2", kind: "point", verbatim: "Points and correlation correct", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2022-hl-deferred-p2-q7-a-b-solution-2", kind: "point", verbatim: "Points and correlation correct but no or incorrect labels on points", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"10C","marks":[0,3,7,10],"fullCreditMinusOne":true,"schemeFileid":"LC003ALP000EV-deferred.pdf","schemePages":[36],"generalNotesPages":[23,24]},
     sourceMaterial: {
@@ -81653,7 +81653,7 @@ export const CARDS: SecCard[] = [
     questionText: "Find how many different possibilities there are for the farmer’s code, given this information.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
-    { id: "maths-2022-hl-deferred-p2-q8-b-solution-1", kind: "point", verbatim: "A listing of 3 possible codes", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2022-hl-deferred-p2-q8-b-solution-1", kind: "point", verbatim: "A listing of 3 possible codes, other than the given example", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"10C","marks":[0,3,7,10],"fullCreditMinusOne":true,"schemeFileid":"LC003ALP000EV-deferred.pdf","schemePages":[39],"generalNotesPages":[23,24]},
     sourceMaterial: {

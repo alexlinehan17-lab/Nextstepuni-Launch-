@@ -12,6 +12,7 @@ import { withPoliticsAnswers } from '../components/MarkBank/cards/politics-and-s
 import { withSchemeCorrections } from '../components/MarkBank/cards/politics-and-society/corrections';
 import { OWN_QUESTION_REPAIRS, withOwnQuestionSources } from '../components/MarkBank/cards/politics-and-society/ownQuestions';
 import evidence from '../scripts/markbank/audit-20261130/politics-own-questions-20261202.json';
+import wholeLines from '../scripts/markbank/audit-20261130/politics-whole-lines-20261224.json';
 import type { PoliticsRubric, SecRubricCard } from '../types/markBank';
 
 vi.mock('../components/PaperTrail/vaultDocs', () => ({ vaultPdf: vi.fn().mockResolvedValue({}) }));
@@ -35,11 +36,16 @@ const show = (card: Card) => render(<SessionScreen cards={[card]} subjectLabel="
 describe('Politics own questions, original context and published assessment', () => {
   it('retains all 623 live identities and every other full card', () => {
     expect(cards.map(card => card.id)).toEqual(evidence.liveBefore.cards.map(card => card.id));
+    // The 52 cards whose scheme points were made whole on 24 Dec 2026, each pinned before and after.
+    const repaired = new Map(wholeLines.cards.map(card => [card.id, card]));
+    expect(repaired.size).toBe(52);
     let unchanged = 0;
     for (const card of cards) {
       const old = oldById.get(card.id)!;
       const live = evidence.liveBefore.cards.find(item => item.id === card.id)!;
-      expect(hash(old), `${card.id}: original deployed object`).toBe(live.sha256);
+      const repair = repaired.get(card.id);
+      if (repair) expect(repair.before, `${card.id}: before the repair`).toBe(live.sha256);
+      expect(hash(old), `${card.id}: original deployed object`).toBe(repair?.after ?? live.sha256);
       if (!OWN_QUESTION_REPAIRS[card.id]) { expect(card).toEqual(old); unchanged += 1; }
     }
     expect(unchanged).toBe(618);
