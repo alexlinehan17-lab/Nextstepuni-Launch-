@@ -18,9 +18,9 @@
  * Home Economics (2022 to 2026), Science (2019 to 2026), Business Studies (2019
  * to 2026), French, Spanish, German and Italian (2022 to 2026, their listening
  * included), Geography, Graphics, Engineering and Religious
- * Education (2022 to 2026), Music (2022 to 2026, listening still to come),
+ * Education (2022 to 2026), Music (2022 to 2026, its listening included),
  * Wood Technology and Applied Technology (2022 to 2026), Irish T1 (2022 to 2026,
- * its listening still to come), Jewish Studies (2022 and 2023, the years it has
+ * its listening included), Jewish Studies (2022 and 2023, the years it has
  * papers for), Classics (2022 to 2026).
  */
 export const JUNIOR_RELEASED_SUBJECT_IDS: readonly string[] = ['jc-mathematics', 'jc-english', 'jc-history', 'jc-irish', 'jc-home-economics', 'jc-science', 'jc-business-studies', 'jc-french', 'jc-german', 'jc-spanish', 'jc-italian', 'jc-geography', 'jc-graphics', 'jc-engineering', 'jc-religious-education', 'jc-music', 'jc-wood-technology', 'jc-applied-technology', 'jc-irish-t1', 'jc-jewish-studies', 'jc-classics'];
@@ -33,15 +33,9 @@ export const JUNIOR_RELEASED_SUBJECT_IDS: readonly string[] = ['jc-mathematics',
  * (test/markBankJuniorDecks.test.ts), so nothing else can be missing. `topicIds`
  * are its listening topics in Topic Atlas, which say "Still to come" in place of
  * "0 of 5 years". Take a subject out when its listening cards are in.
+ * Irish T1 was the last (25 Dec 2026), so the list is empty.
  */
-export const JUNIOR_LISTENING_TO_COME: Readonly<Record<string, { parts: number; topicIds: readonly string[] }>> = {
-  // Irish T1's listening parts (Questions 1 to 3) sit under the specification's own listening outcomes. These two are the
-  // ones they ask for: what a piece is about (1.1) and particular details in it (1.2).
-  'jc-irish-t1': { parts: 123, topicIds: ['jc-irish-t1-5-1', 'jc-irish-t1-5-2'] },
-  // Music's listening parts sit under the specification's own topics, many of them beside carded parts. These six
-  // hold listening parts only: Topic Atlas has no question to show under them yet.
-  'jc-music': { parts: 148, topicIds: ['jc-music-1-6', 'jc-music-1-11', 'jc-music-1-12', 'jc-music-1-13', 'jc-music-3-2', 'jc-music-3-6'] },
-};
+export const JUNIOR_LISTENING_TO_COME: Readonly<Record<string, { parts: number; topicIds: readonly string[] }>> = {};
 
 /** Whether a Topic Atlas topic is one of a released subject's listening topics, still to come. */
 export const isTopicToCome = (topicId: string): boolean =>
@@ -50,10 +44,10 @@ export const isTopicToCome = (topicId: string): boolean =>
 /**
  * Junior Cycle subjects whose decks carry listening cards (cards with
  * `audioMaterial`, sat in Listening Studio). An id goes here and into
- * LISTENING_SUBJECT_IDS (components/ListeningStudio/model.ts) together. Irish, French, Spanish, German
- * and Italian (2022 to 2026).
+ * LISTENING_SUBJECT_IDS (components/ListeningStudio/model.ts) together. Irish, French, Spanish, German,
+ * Italian, Music and Irish T1 (2022 to 2026).
  */
-export const JUNIOR_LISTENING_SUBJECT_IDS: readonly string[] = ['jc-irish', 'jc-french', 'jc-spanish', 'jc-german', 'jc-italian'];
+export const JUNIOR_LISTENING_SUBJECT_IDS: readonly string[] = ['jc-irish', 'jc-french', 'jc-spanish', 'jc-german', 'jc-italian', 'jc-music', 'jc-irish-t1'];
 
 /**
  * Whether a junior student's Launchpad shows a cycle-gated practice tool: Mark

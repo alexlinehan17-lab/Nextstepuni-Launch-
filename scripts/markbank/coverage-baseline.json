@@ -678,19 +678,19 @@
     "refsHash": "995e401370fa9552"
   },
   "jc-irish-t1": {
-    "cards": 162,
-    "contentHash": "b47e4e26a413a2c4",
-    "coveragePct": 61.2,
-    "covered": 194,
+    "cards": 285,
+    "contentHash": "7137dc8cb373bc52",
+    "coveragePct": 100.0,
+    "covered": 317,
     "excluded": 0,
     "leaves": 317,
-    "open": 123,
+    "open": 0,
     "orphans": 0,
     "papers": {
       "count": 10,
       "hash": "b8c9f655263e8d2b"
     },
-    "refsHash": "6a6c997724316808"
+    "refsHash": "9abf3a8768215f10"
   },
   "jc-italian": {
     "cards": 292,
@@ -738,19 +738,19 @@
     "refsHash": "4eb3afd95de2f819"
   },
   "jc-music": {
-    "cards": 48,
-    "contentHash": "cf2e35ab9550bdca",
-    "coveragePct": 36.5,
-    "covered": 85,
+    "cards": 166,
+    "contentHash": "65da9780cb90c4ab",
+    "coveragePct": 100.0,
+    "covered": 233,
     "excluded": 0,
     "leaves": 233,
-    "open": 148,
+    "open": 0,
     "orphans": 0,
     "papers": {
       "count": 5,
       "hash": "b81de7ae29204de7"
     },
-    "refsHash": "89605d993ac3b6c2"
+    "refsHash": "f675241949269a6c"
   },
   "jc-religious-education": {
     "cards": 140,

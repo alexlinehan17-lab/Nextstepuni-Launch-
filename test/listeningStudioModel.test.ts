@@ -20,9 +20,12 @@ import { CARDS as JUNIOR_FRENCH } from '../components/MarkBank/cards/jc-french/c
 import { CARDS as JUNIOR_SPANISH } from '../components/MarkBank/cards/jc-spanish/common';
 import { CARDS as JUNIOR_GERMAN } from '../components/MarkBank/cards/jc-german/common';
 import { CARDS as JUNIOR_ITALIAN } from '../components/MarkBank/cards/jc-italian/common';
+import { CARDS as JUNIOR_IRISH_T1_HIGHER } from '../components/MarkBank/cards/jc-irish-t1/higher';
+import { CARDS as JUNIOR_IRISH_T1_ORDINARY } from '../components/MarkBank/cards/jc-irish-t1/ordinary';
+import { CARDS as JUNIOR_MUSIC } from '../components/MarkBank/cards/jc-music/common';
 import { CARDS as MUSIC_HIGHER } from '../components/MarkBank/cards/music/higher';
 import {
-  LISTENING_SUBJECT_IDS, hostedRecordingCount, listeningSittings, partLabel, secFilePrefix, type StudioSitting,
+  LISTENING_SUBJECT_IDS, hostedRecordingCount, isUnusedRecording, listeningSittings, partLabel, secFilePrefix, type StudioSitting,
 } from '../components/ListeningStudio/model';
 import HOSTED_AUDIO from '../components/MarkBank/hostedAudio.json';
 
@@ -139,6 +142,22 @@ describe('Junior Cycle Irish', () => {
   });
 });
 
+describe('Junior Cycle Irish T1', () => {
+  it('is the three Ceisteanna of Roinn A at both levels, each heard whole, with its parts by letter', () => {
+    for (const [cards, marks] of [[JUNIOR_IRISH_T1_HIGHER, 45], [JUNIOR_IRISH_T1_ORDINARY, 60]] as const) {
+      const papers = listeningSittings(cards);
+      expect(papers.map(paper => paper.year)).toEqual([2026, 2025, 2024, 2023, 2022]);
+      for (const paper of papers) {
+        expect(paper.sections.map(section => section.title)).toEqual(['Ceist 1', 'Ceist 2', 'Ceist 3']);
+        expect(paper.sections.every(section => section.extracts.length === 1), paper.title).toBe(true);
+        expect(paper.sections.reduce((sum, section) => sum + section.marks, 0), paper.title).toBe(marks);
+        expect(paper.playsInApp, paper.title).toBe(true);
+      }
+      expect(papers[0].sections[0].cards.map(card => partLabel(card))).toEqual(['(a)', '(b)', '(c)', '(d)']);
+    }
+  });
+});
+
 describe('Junior Cycle French', () => {
   it('is the seven or eight Questions of Section A, each sat on its own, with its parts by letter', () => {
     const papers = listeningSittings(JUNIOR_FRENCH);
@@ -204,6 +223,30 @@ describe('Junior Cycle Italian', () => {
   });
 });
 
+describe('Junior Cycle Music', () => {
+  it('is the paper\'s Questions, each heard in its Excerpts', () => {
+    const papers = listeningSittings(JUNIOR_MUSIC);
+    expect(papers.map(paper => paper.year)).toEqual([2026, 2025, 2024, 2023, 2022]);
+    // The marks of the 280 that are answered from the recording.
+    expect(papers.map(paper => paper.sections.reduce((sum, section) => sum + section.marks, 0))).toEqual([173, 164, 179, 161, 139]);
+    for (const paper of papers) {
+      expect(paper.sections.map(section => section.title), paper.title).toEqual([1, 2, 3, 4, 5, 6].map(n => `Question ${n}`));
+      expect(paper.playsInApp, paper.title).toBe(true);
+      // Questions 1 to 3 are on the first sound file, 4 to 6 on the second.
+      for (const [i, section] of paper.sections.entries()) {
+        expect(new Set(section.cards.map(card => card.audioMaterial.secFileid)), `${paper.title} ${section.title}`)
+          .toEqual(new Set([i < 3 ? 'JC046CLP045EV.mp3' : 'JC046CLP046EV.mp3']));
+      }
+    }
+    const titles = (paper: number, question: number) => papers[paper].sections[question - 1].extracts.map(extract => extract.title);
+    // 2026 Question 4 compares Excerpts 7 and 8 in one part, filed with the later one.
+    expect(titles(0, 4)).toEqual(['Excerpt 1', 'Excerpt 2', 'Excerpt 3', 'Excerpt 4', 'Excerpt 5', 'Excerpt 6', 'Excerpt 8']);
+    expect(papers[3].sections[0].cards.map(card => partLabel(card))).toEqual(['(a)', '(a)', '(a)']);
+    // A part on its own keeps its sub-part; a card of several is named by its letter.
+    expect(papers[0].sections[4].cards.map(card => partLabel(card))).toEqual(['(a)', '(b)(i)']);
+  });
+});
+
 describe('every deck', () => {
   it('places each recording card once, in a subject the Studio lists', async () => {
     const withRecordings = new Set<string>();
@@ -262,7 +305,7 @@ describe('every deck', () => {
     // a subject the Studio does not list yet are left out here until it does.
     const listed = LISTENING_SUBJECT_IDS.map(id => `/${secFilePrefix(id)}`);
     const audio = (HOSTED_AUDIO as string[]).filter(path => path.startsWith('audio/')
-      && (!/\/JC/.test(path) || listed.some(prefix => path.includes(prefix))));
+      && !isUnusedRecording(path) && (!/\/JC/.test(path) || listed.some(prefix => path.includes(prefix))));
     expect(LISTENING_SUBJECT_IDS.reduce((sum, id) => sum + hostedRecordingCount(id), 0)).toBe(audio.length);
     expect(hostedRecordingCount('french')).toBeGreaterThanOrEqual(17);
     // The two Irish exams share the subject code 001 and never each other's recordings.
@@ -271,6 +314,9 @@ describe('every deck', () => {
     expect(hostedRecordingCount('jc-spanish')).toBe(5);
     expect(hostedRecordingCount('jc-german')).toBe(5);
     expect(hostedRecordingCount('jc-italian')).toBe(5);
+    // Two sound files a year. The Irish editions and the practical's Aural Memory Tests are held but play nowhere here.
+    expect(hostedRecordingCount('jc-music')).toBe(10);
+    expect(hostedRecordingCount('jc-irish-t1')).toBe(5);
     expect(hostedRecordingCount('biology')).toBe(0);
   }, 240_000);
 });

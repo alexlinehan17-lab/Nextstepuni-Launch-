@@ -4,11 +4,15 @@
  */
 /* Junior Cycle Irish T1 (code 083): its own deck, apart from Irish T2 (code 001), built from
  * scripts/markbank/authoring/jc_irish_t1_sittings.json by jc_irish_t1_cards.py and build-deck. The paper and the
- * cards are in Irish. The listening questions (Roinn A, Questions 1 to 3) have no card until their recordings are
- * hosted; every other printed part has one. */
+ * cards are in Irish. Every printed part has a card; each listening one (Roinn A, Questions 1 to 3) carries its
+ * year's SEC recording, JC083ZLP017IV.mp3. */
+import { createHash } from 'node:crypto';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { CARDS as HIGHER } from '../components/MarkBank/cards/jc-irish-t1/higher';
 import { CARDS as ORDINARY } from '../components/MarkBank/cards/jc-irish-t1/ordinary';
+import HOSTED from '../components/MarkBank/hostedAudio.json';
 import PICTURES from '../components/MarkBank/cards/pictures/jc-irish-t1.json';
 import { rubricLanguage } from '../components/MarkBank/frenchRubric';
 import { CURRICULUM } from '../curriculum';
@@ -17,11 +21,12 @@ type Card = (typeof HIGHER)[number] & Record<string, unknown>;
 type Criterion = { id: string; label: string; maxMarks: number; permittedMarks: number[]; bands?: { label: string; marks: number[] }[] };
 const all = [...HIGHER, ...ORDINARY] as Card[];
 const sitting = (cards: Card[], year: number) => cards.filter(card => card.year === year);
+const written = (cards: Card[], year: number) => sitting(cards, year).filter(card => card.section === 'B');
 const question = (card: Card) => Number(/Q(\d+)/.exec(String(card.questionRef))![1]);
 const byId = (id: string) => all.find(card => card.id === id)!;
 
 // Per sitting: the cards at each level and the marks each Roinn B question prints on the paper (225 Higher, 210
-// Ordinary; Roinn A's 45 and 60 wait for the recordings).
+// Ordinary; Roinn A's 45 and 60 are below).
 const SITTINGS = {
   // 2022: the schemes misprint several question totals ("Ceist 4 = 55" on the Higher, "45 marc" over Ordinary Q10);
   // the cards carry the marks the paper prints and the parts add to.
@@ -36,17 +41,70 @@ const SITTINGS = {
   2026: { higher: 15, ordinary: 18, hlMarks: { 4: 65, 5: 25, 6: 10, 7: 40, 8: 50, 9: 10, 10: 25 }, olMarks: { 4: 20, 5: 35, 6: 15, 7: 25, 8: 65, 9: 20, 10: 30 } },
 } as const;
 
+// Roinn A as printed: every part, its marks (3 an answer at Higher, 5 at Ordinary), and the parts answered by a picture.
+// The answer of a row of unnumbered pictures is its place in the row; a named picture's is its printed name.
+const LISTENING: Record<number, { hl: string; ol: string; pictures: Record<string, string> }> = {
+  2026: { hl: '1a 1b 1c 1d 2a 2b 2c 2d 3a 3b 3c 3d 3e', ol: '1a 1b 1c 1d 2a 2b 2c 2d 3a 3b 3c 3d', pictures: { 'q3-a': 'Gaelscoil' } },
+  2025: { hl: '1a 1b 1c 1d 2a 2b 2c 2d 2e 3a 3b 3c 3d', ol: '1a 1b 1c 1d 2a 2b 2c 2d 3a 3b 3c 3d', pictures: { 'q1-a': 'Third picture from the left', 'q3-a': 'Railí' } },
+  2024: { hl: '1a 1b 1c 1d 1e 2a 2b 2c 2d 3a 3b 3c 3d', ol: '1a 1b 1c 1d 2a 2b 2c 2d 3a 3b 3c 3d', pictures: { 'q1-b': 'Third picture from the left', 'q2-a': 'Dé Sathairn' } },
+  2023: { hl: '1a 1b 1c 1d 2a 2b 2c 2d 3a 3b 3c 3d', ol: '1a 1b 1c 1d 2a 2b 2c 2d 3a 3b 3c 3d', pictures: { 'q1-a': 'Second picture from the left', 'q3-a': 'Drámaíocht' } },
+  2022: { hl: '1a 1b 1c 1d 1e 2a 2b 2c 3a 3b 3c 3d', ol: '1a 1b 1c 1d 2a 2b 2c 2d 3a 3b 3c 3d', pictures: { 'q1-a': 'FÉILE LITEARTHA', 'q2-a': 'Second picture from the left' } },
+};
+
 describe('Junior Cycle Irish T1', () => {
-  it('cards every Roinn B part at both levels and no listening part yet', () => {
+  it('cards every Roinn B part at both levels, and Roinn A apart from it', () => {
     for (const [year, want] of Object.entries(SITTINGS)) {
-      expect(sitting(HIGHER as Card[], Number(year)), year).toHaveLength(want.higher);
-      expect(sitting(ORDINARY as Card[], Number(year)), year).toHaveLength(want.ordinary);
+      expect(written(HIGHER as Card[], Number(year)), year).toHaveLength(want.higher);
+      expect(written(ORDINARY as Card[], Number(year)), year).toHaveLength(want.ordinary);
     }
     expect([...new Set(all.map(card => card.year))].sort()).toEqual(Object.keys(SITTINGS).map(Number));
     for (const card of all) {
-      expect(card.section, card.id).toBe('B');
-      expect(question(card), card.id).toBeGreaterThanOrEqual(4);
+      expect(card.section, card.id).toBe(question(card) <= 3 ? 'A' : 'B');
+      expect(Boolean(card.audioMaterial), card.id).toBe(card.section === 'A');
       expect(card.subjectId, card.id).toBe('jc-irish-t1');
+    }
+  });
+
+  it.each(Object.keys(LISTENING).map(Number))('cards each %i listening part with its printed marks and the SEC recording', year => {
+    const heard = (cards: Card[]) => sitting(cards, year).filter(card => card.section === 'A');
+    for (const [cards, level, marks] of [[HIGHER, 'hl', 45], [ORDINARY, 'ol', 60]] as const) {
+      const listening = heard(cards as Card[]);
+      expect(listening.map(card => card.questionRef)).toEqual(LISTENING[year][level].split(' ')
+        .map(part => `${year} ${level.toUpperCase()} Q${part[0]}(${part[1]})`));
+      expect(listening.reduce((sum, card) => sum + Number(card.totalMarks), 0), level).toBe(marks);
+      for (const card of listening) {
+        const audio = card.audioMaterial as NonNullable<Card['audioMaterial']>;
+        expect(audio.secFileid, card.id).toBe('JC083ZLP017IV.mp3');
+        expect(audio.canonicalUrl, card.id).toBe(`https://www.examinations.ie/archive/exampapers/${year}/JC083ZLP017IV.mp3`);
+        expect(audio.label, card.id).toBe(`Ceist ${question(card)}`);
+        expect(audio.presentationNote, card.id).toMatch(new RegExp(`Ceist ${question(card)} starts at about \\d+:\\d\\d\\.`));
+        expect(['jc-irish-t1-5-1', 'jc-irish-t1-5-2'], card.id).toContain(card.topicId);
+        expect(JSON.stringify(card), card.id).not.toMatch(/T[ée]ipscript/i);
+      }
+    }
+    expect(HOSTED, 'its recording is hosted').toContain(`audio/${year}/JC083ZLP017IV.mp3`);
+    const drawn = heard(ORDINARY as Card[]).filter(card => card.questionFigure);
+    expect(Object.fromEntries(drawn.map(card => [card.id.replace(`jc-irish-t1-${year}-ol-`, ''),
+      (card.rows as { verbatim: string }[]).map(row => row.verbatim).join()]))).toEqual(LISTENING[year].pictures);
+    expect(heard(HIGHER as Card[]).some(card => card.questionFigure)).toBe(false);
+    for (const card of drawn) {
+      const figure = card.questionFigure as { src: string; srcHash: string; includesPrompt: boolean };
+      expect(card.sourceMaterial, card.id).toBeUndefined();
+      expect(figure.src).toBe(`/exam-figures/jc-irish-t1/markbank/${card.id.replace(/-[a-e]$/, '')}.png`);
+      expect(figure.includesPrompt, card.id).toBe(false);
+      expect(createHash('md5').update(readFileSync(join(process.cwd(), 'public', figure.src))).digest('hex'), card.id).toBe(figure.srcHash);
+    }
+  });
+
+  // Three Ordinary ticks the scheme prints disagree with the Higher scheme or paper for the same recording. The card
+  // keeps the scheme's tick and says so in its practice note, which shows after the reveal.
+  it('keeps the scheme’s tick where the two levels disagree, and says so', () => {
+    for (const [id, tick, other] of [
+      ['jc-irish-t1-2026-ol-q1-a', 'Bainisteoir ar RTÉ', 'Ard-Stiúrthóir TG4'], ['jc-irish-t1-2026-ol-q1-b', '2017', '1999'],
+      ['jc-irish-t1-2023-ol-q2-a', 'I nDún Droma', 'i nDún Garbhán'],
+    ]) {
+      expect((byId(id).rows as { verbatim: string }[]).map(row => row.verbatim), id).toEqual([tick]);
+      expect(byId(id).practiceNotes?.join(' '), id).toContain(other);
     }
   });
 
@@ -61,8 +119,8 @@ describe('Junior Cycle Irish T1', () => {
       return sum;
     }, {});
     for (const [year, want] of Object.entries(SITTINGS)) {
-      expect(byQuestion(sitting(HIGHER as Card[], Number(year))), year).toEqual(want.hlMarks);
-      expect(byQuestion(sitting(ORDINARY as Card[], Number(year))), year).toEqual(want.olMarks);
+      expect(byQuestion(written(HIGHER as Card[], Number(year))), year).toEqual(want.hlMarks);
+      expect(byQuestion(written(ORDINARY as Card[], Number(year))), year).toEqual(want.olMarks);
     }
   });
 
@@ -269,7 +327,8 @@ describe('Junior Cycle Irish T1', () => {
     const noted = all.filter(card => card.kind === 'question' && (card.practiceNotes ?? []).length > 0).map(card => card.id).sort();
     expect(noted).toEqual([
       'jc-irish-t1-2022-hl-q4-d', 'jc-irish-t1-2022-hl-q6-a', 'jc-irish-t1-2022-hl-q9-c',
-      'jc-irish-t1-2023-hl-q9-a', 'jc-irish-t1-2023-ol-q9-a', 'jc-irish-t1-2024-hl-q6-a',
+      'jc-irish-t1-2023-hl-q9-a', 'jc-irish-t1-2023-ol-q2-a', 'jc-irish-t1-2023-ol-q9-a', 'jc-irish-t1-2024-hl-q6-a',
+      'jc-irish-t1-2026-ol-q1-a', 'jc-irish-t1-2026-ol-q1-b',
     ]);
     const q9 = all.find(card => card.id === 'jc-irish-t1-2023-hl-q9-a');
     expect(q9?.practiceNotes?.[0]).toContain('which makes 9');

@@ -3,7 +3,7 @@ import { resolveCompanionFileid } from './paperIndex.mjs';
 
 const SEPARATE_AURAL_SUBJECTS = new Set(['japanese', 'russian']);
 /** Junior Cycle decks whose cards carry a recording: their SEC file ids start JC, every other deck's LC. */
-const JC_RECORDING_SUBJECTS = new Set(['jc-irish', 'jc-french', 'jc-spanish', 'jc-german', 'jc-italian']);
+const JC_RECORDING_SUBJECTS = new Set(['jc-irish', 'jc-irish-t1', 'jc-french', 'jc-spanish', 'jc-german', 'jc-italian', 'jc-music']);
 
 /** These languages publish the listening questions in a separate booklet. */
 export function audioQuestionPaperFileid(card, subjectId) {

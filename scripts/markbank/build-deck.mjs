@@ -201,7 +201,7 @@ const SUBJECTS = {
   'jc-irish-t1': {
     title: 'Junior Cycle Irish T1',
     specVersion: 'jc-irish-t1-specification',
-    specNote: 'Cards are tagged to the learning outcomes of the Junior Cycle Irish T1 specification, in Irish.\n * Higher and Ordinary each sit one paper (T1, code 083); the listening questions wait for their recordings.',
+    specNote: 'Cards are tagged to the learning outcomes of the Junior Cycle Irish T1 specification, in Irish.\n * Higher and Ordinary each sit one paper (T1, code 083), its listening questions (Roinn A) included.',
     figureDir: 'public/exam-figures/jc-irish-t1',
     blocked: new Set(),
   },
@@ -2681,7 +2681,7 @@ for (const c of cards) {
       // its printed mark notes ("6 mharc") lifted out. A Junior Cycle Wood
       // Technology tick answer the scheme prints only in its ticked picture
       // traces by that subject's own rule (woodTechnologyScheme.mjs). A Junior
-      // Cycle Irish ticked picture the paper numbers nowhere traces by
+      // Cycle Irish (T2 or T1) ticked picture the paper numbers nowhere traces by
       // jcIrishScheme.mjs, and the one ticked box Junior Cycle French prints
       // without words (2023 Q4(c)) by jcFrenchScheme.mjs.
       if (!claimMatches(scheme, claim) && !businessStudiesRowTraces(SUBJECT_ID, scheme, c, r, claim)
