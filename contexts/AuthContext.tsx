@@ -22,7 +22,7 @@ import {
   markDemoSessionActive,
 } from '../data/devStudent';
 import { isVerifiedAdminSession } from '../utils/adminIdentity';
-import { clearLocalSessionData } from '../utils/sessionPrivacy';
+import { clearLocalSessionData, clearTabSessionData } from '../utils/sessionPrivacy';
 import { isLocalDemoPreview } from '../utils/localDemoPreview';
 import { resetProgrammeAnalyticsSession, trackProgrammeSessionStarted } from '../utils/programmeAnalytics';
 
@@ -65,7 +65,9 @@ interface AuthContextValue {
    *  fallback data is intentionally not authoritative for rank baselines. */
   loadedDataStatus: 'pending' | 'loaded' | 'failed';
   handleLoginSuccess: (user: SessionUser, options?: LoginSuccessOptions) => void;
-  handleLogout: () => Promise<void>;
+  /** Signs out. With coursework on this device it asks about that first (CourseworkLogout); `ask: false` for a screen
+   *  that cannot show the question, where the work stays as it is. */
+  handleLogout: (options?: { ask?: boolean }) => Promise<void>;
   /** Called by App.tsx after the onboarding flow saves a subject profile, so
    *  the redirect at App.tsx:252 doesn't fire again on the next render. */
   markOnboardingComplete: () => void;
@@ -133,6 +135,8 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
    * been replaced by another, can still be loading: its result must never be shown to whoever is here now.
    */
   const authRun = useRef(0);
+  /** The account this tab was last told of. */
+  const signedInUid = useRef<string | null>(null);
   const [loadedData, setLoadedData] = useState<AuthLoadedData>(defaultLoadedData);
   const [loadedDataUid, setLoadedDataUid] = useState<string | null>(null);
   const [loadedDataStatus, setLoadedDataStatus] = useState<'pending' | 'loaded' | 'failed'>('pending');
@@ -167,6 +171,13 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       authRun.current += 1;
       const run = authRun.current;
       const overtaken = () => run !== authRun.current;
+      if (firebaseUser && signedInUid.current && signedInUid.current !== firebaseUser.uid) {
+        // From one account straight to another. The first student goes off the screen now, not when the second has loaded.
+        clearTabSessionData();
+        setUser(null);
+        setUserResolved(false);
+      }
+      signedInUid.current = firebaseUser?.uid ?? null;
       setLoadedDataUid(null);
       setLoadedDataStatus('pending');
 

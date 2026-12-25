@@ -33,3 +33,13 @@ export const courseworkStore: CourseworkStore = {
     });
   },
 };
+
+/** Take this account's coursework off this device, but only the version the student was given a copy of. */
+export async function removeCoursework(owner: string, revision: number): Promise<void> {
+  const db = await openDatabase();
+  return new Promise((resolve, reject) => { const tx = db.transaction(STORE, 'readwrite'); const store = tx.objectStore(STORE); const request = store.get(owner); let changed = false;
+    request.onsuccess = () => { if (!request.result) return; if (request.result.revision !== revision) { changed = true; tx.abort(); } else store.delete(owner); };
+    tx.oncomplete = () => { db.close(); resolve(); };
+    tx.onabort = tx.onerror = () => { db.close(); reject(new Error(changed ? 'Your coursework changed after you took this copy. Close this and log out again to take a new one.' : 'Your coursework could not be removed. It is still on this device.')); };
+  });
+}

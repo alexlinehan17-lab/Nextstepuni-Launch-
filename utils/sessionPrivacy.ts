@@ -8,6 +8,16 @@ const isPublicGameKey = (key: string): boolean =>
 /** The longest start-up or sign-out waits for the browser to delete the oral practice recordings. */
 export const ORAL_TAKES_CLEAR_WAIT_MS = 1500;
 
+/**
+ * The sign-in passed from one account to another with no moment signed out between (it changed in another tab, which
+ * emptied the device as it did). Only this tab still holds the first account's things. The device's own storage may
+ * already be the second account's, and is left alone.
+ */
+export function clearTabSessionData(): void {
+  window.dispatchEvent(new Event('nextstepuni:session-cleared'));
+  try { window.sessionStorage.clear(); } catch { /* Storage may be unavailable. */ }
+}
+
 /** Clear account-linked browser state when a person leaves a shared device. */
 export async function clearLocalSessionData(
   { preservePublicGames = false }: { preservePublicGames?: boolean } = {},

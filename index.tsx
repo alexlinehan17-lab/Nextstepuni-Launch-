@@ -11,6 +11,8 @@ import { StatusBar, Style } from '@capacitor/status-bar';
 import './index.css';
 import { MotionConfig } from 'framer-motion';
 import App from './App';
+import { AccountBoundary } from './components/AccountBoundary';
+import { CourseworkLogout } from './components/CourseworkStudio/CourseworkLogout';
 import IllustrationTheme from './components/IllustrationTheme';
 import ErrorBoundary from './components/ErrorBoundary';
 import { ToastProvider } from './components/Toast';
@@ -88,7 +90,11 @@ root.render(
           <ProgressProvider>
             <NavigationProvider>
               <MotionConfig reducedMotion="user">
-                <App />
+                <AccountBoundary>
+                  <CourseworkLogout>
+                    <App />
+                  </CourseworkLogout>
+                </AccountBoundary>
               </MotionConfig>
             </NavigationProvider>
           </ProgressProvider>
