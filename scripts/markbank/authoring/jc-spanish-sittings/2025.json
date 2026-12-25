@@ -1,6 +1,24 @@
 {
  "year": 2025,
+ "listening": {
+  "recording": "JC012CLP017EV.mp3",
+  "title": [
+   "Section A",
+   "Listening"
+  ]
+ },
  "sources": {
+  "l1a": {
+   "kind": "question-figure",
+   "p": 3,
+   "box": [
+    83.2,
+    182.9,
+    512.1,
+    318.3
+   ],
+   "alt": "The three pictures printed in a row for Question 1(a), from left to right, each with a box to tick: a round bullring among city buildings; a green bowling ball rolling towards pins; children skating on ice."
+  },
   "q9": {
    "kind": "source-illustration",
    "label": "Section B",
@@ -104,6 +122,922 @@
   }
  },
  "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Vicente and María are making plans for Saturday. Tick (✓) one box only in each question.",
+   "source": "l1a",
+   "question": [
+    "Vicente y sus amigos van a:"
+   ],
+   "topic": "0-0",
+   "marks": 5,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "bolera",
+     "m": 5
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Vicente and María are making plans for Saturday. Tick (✓) one box only in each question.",
+   "question": [
+    "Vicente va a viajar:"
+   ],
+   "choices": [
+    "a pie",
+    "en bicicleta",
+    "en coche",
+    "en metro"
+   ],
+   "topic": "0-0",
+   "marks": 5,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "en coche",
+     "m": 5
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Vicente and María are making plans for Saturday. Tick (✓) one box only in each question.",
+   "question": [
+    "Vicente quiere ver un partido de:"
+   ],
+   "choices": [
+    "baloncesto",
+    "fútbol",
+    "tenis",
+    "vóleibol"
+   ],
+   "topic": "0-0",
+   "marks": 5,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "tenis",
+     "m": 5
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Vicente and María are making plans for Saturday. Tick (✓) one box only in each question.",
+   "question": [
+    "Vicente y María quedarán enfrente de la farmacia:"
+   ],
+   "choices": [
+    "verdadero",
+    "falso"
+   ],
+   "topic": "0-0",
+   "marks": 5,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "verdadero",
+     "m": 5
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Andrés and Olivia are chatting. Tick (✓) one box only in each question.",
+   "question": [
+    "Andrés vive en:"
+   ],
+   "choices": [
+    "una caravana",
+    "una casa",
+    "un chalet",
+    "un piso"
+   ],
+   "topic": "0-0",
+   "marks": 5,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "piso",
+     "m": 5
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Andrés and Olivia are chatting. Tick (✓) one box only in each question.",
+   "question": [
+    "Las hermanas de Andrés son:"
+   ],
+   "choices": [
+    "antipáticas",
+    "simpáticas",
+    "inteligentes",
+    "sensibles"
+   ],
+   "topic": "0-0",
+   "marks": 5,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "simpáticas",
+     "m": 5
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Andrés and Olivia are chatting. Tick (✓) one box only in each question.",
+   "question": [
+    "Ellas tienen los ojos:"
+   ],
+   "choices": [
+    "azules",
+    "grises",
+    "marrones",
+    "verdes"
+   ],
+   "topic": "0-0",
+   "marks": 5,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "verdes",
+     "m": 5
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Andrés and Olivia are chatting. Tick (✓) one box only in each question.",
+   "question": [
+    "A ellas les gusta mucho:"
+   ],
+   "choices": [
+    "hablar irlandés",
+    "ir de compras",
+    "jugar al fútbol",
+    "tocar música"
+   ],
+   "topic": "0-0",
+   "marks": 5,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "tocar música",
+     "m": 5
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "You will hear an airport announcement. Tick (✓) one box only in each question.",
+   "question": [
+    "¿Cuál es el destino del vuelo?"
+   ],
+   "choices": [
+    "La Coruña",
+    "Oviedo",
+    "Santiago de Compostela",
+    "Vigo"
+   ],
+   "topic": "0-3",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Santiago de Compostela",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "You will hear an airport announcement. Tick (✓) one box only in each question.",
+   "question": [
+    "El retraso es de:"
+   ],
+   "choices": [
+    "dos horas",
+    "dos horas y media",
+    "tres horas",
+    "tres horas y media"
+   ],
+   "topic": "0-3",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "tres horas y media",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "You will hear an airport announcement. Tick (✓) one box only in each question.",
+   "question": [
+    "¿Hay un problema técnico?"
+   ],
+   "choices": [
+    "verdadero",
+    "falso"
+   ],
+   "topic": "0-3",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "verdadero",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "You will hear an airport announcement. Tick (✓) one box only in each question.",
+   "question": [
+    "El restaurante está en:"
+   ],
+   "choices": [
+    "la planta baja",
+    "la primera planta",
+    "la segunda planta",
+    "la tercera plata"
+   ],
+   "topic": "0-3",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "la segunda planta",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Manolo is feeling unwell and talks to his mom. Answer the questions in ENGLISH.",
+   "question": [
+    "What are Manolo’s symptoms?"
+   ],
+   "topic": "0-1",
+   "marks": 3,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "One of:",
+     "claim": 1,
+     "per": 3,
+     "options": [
+      "headache",
+      "temperature"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Manolo is feeling unwell and talks to his mom. Answer the questions in ENGLISH.",
+   "question": [
+    "What exam does Manolo have today?"
+   ],
+   "topic": "0-1",
+   "marks": 3,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Maths",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Manolo is feeling unwell and talks to his mom. Answer the questions in ENGLISH.",
+   "question": [
+    "What does Manolo say about the teacher?"
+   ],
+   "topic": "0-1",
+   "marks": 6,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "strict",
+     "m": 3
+    },
+    {
+     "t": "step",
+     "v": "(he gives) too much homework",
+     "m": 3,
+     "steps": [
+      0,
+      2,
+      3
+     ],
+     "schemeNote": [
+      "[homework=2m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "You will hear an announcement in a shop. Answer the questions in ENGLISH.",
+   "question": [
+    "When do schools reopen?"
+   ],
+   "topic": "0-3",
+   "marks": 5,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 3,
+     "per": 3,
+     "options": [
+      "Wednesday",
+      "15th",
+      "September"
+     ],
+     "steps": [
+      3,
+      1,
+      1
+     ],
+     "schemeNote": [
+      "[First correct answer = 3m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "You will hear an announcement in a shop. Answer the questions in ENGLISH.",
+   "question": [
+    "What can you buy at a 30% discount?"
+   ],
+   "topic": "0-3",
+   "marks": 1,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "One of:",
+     "claim": 1,
+     "per": 1,
+     "options": [
+      "bag",
+      "rucksack/ backpack"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "You will hear an announcement in a shop. Answer the questions in ENGLISH.",
+   "question": [
+    "What school material is on offer?"
+   ],
+   "topic": "0-3",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Three of:",
+     "claim": 3,
+     "per": 2,
+     "options": [
+      "pens",
+      "pencils",
+      "pencil cases",
+      "markers"
+     ],
+     "steps": [
+      2,
+      1,
+      1
+     ],
+     "schemeNote": [
+      "[First correct answer = 2m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "You will hear an announcement in a shop. Answer the questions in ENGLISH.",
+   "question": [
+    "When do these offers end?"
+   ],
+   "topic": "0-3",
+   "marks": 3,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(The) end of this month",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "You will hear a weather announcement. Answer the questions in ENGLISH.",
+   "question": [
+    "For what part of Spain is the weather forecast?"
+   ],
+   "topic": "0-3",
+   "marks": 2,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "West",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "You will hear a weather announcement. Answer the questions in ENGLISH.",
+   "question": [
+    "What weather is forecast for Friday?"
+   ],
+   "topic": "0-3",
+   "marks": 6,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "step",
+     "v": "weak/light winds",
+     "m": 3,
+     "steps": [
+      0,
+      2,
+      3
+     ],
+     "schemeNote": [
+      "[winds/windy=2m]"
+     ]
+    },
+    {
+     "t": "step",
+     "v": "minimum/lowest (temperatures) 18 (degrees)",
+     "m": 3,
+     "steps": [
+      0,
+      2,
+      3
+     ],
+     "schemeNote": [
+      "[18 (degrees)=2m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "You will hear a weather announcement. Answer the questions in ENGLISH.",
+   "question": [
+    "What is the weather forecast for Sunday?"
+   ],
+   "topic": "0-3",
+   "marks": 6,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "clear skies",
+     "m": 3
+    },
+    {
+     "t": "step",
+     "v": "lots of sun",
+     "m": 3,
+     "steps": [
+      0,
+      2,
+      3
+     ],
+     "schemeNote": [
+      "[sun/sunny = 2m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "In the restaurant. Answer the questions in ENGLISH.",
+   "question": [
+    "Where does the lady want to sit?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 2,
+     "per": 3,
+     "options": [
+      "terrace/balcony",
+      "shade"
+     ],
+     "steps": [
+      3,
+      1
+     ],
+     "schemeNote": [
+      "[First correct answer = 3m]",
+      "[umbrella = 0m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "In the restaurant. Answer the questions in ENGLISH.",
+   "question": [
+    "What does she order for first course?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "step",
+     "v": "Mixed salad",
+     "m": 4,
+     "steps": [
+      0,
+      3,
+      4
+     ],
+     "schemeNote": [
+      "[salad = 3m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "In the restaurant. Answer the questions in ENGLISH.",
+   "question": [
+    "What does she order for the second course?"
+   ],
+   "topic": "0-1",
+   "marks": 6,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "step",
+     "v": "roast chicken",
+     "m": 3,
+     "steps": [
+      0,
+      2,
+      3
+     ],
+     "schemeNote": [
+      "[chicken=2m]"
+     ]
+    },
+    {
+     "t": "step",
+     "v": "chips",
+     "m": 3,
+     "steps": [
+      0,
+      2,
+      3
+     ],
+     "schemeNote": [
+      "[potatoes = 2m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "In the restaurant. Answer the questions in ENGLISH.",
+   "question": [
+    "What drink does the lady order?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "step",
+     "v": "Red wine",
+     "m": 4,
+     "steps": [
+      0,
+      3,
+      4
+     ],
+     "schemeNote": [
+      "[wine=3m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Spanish language and cultural immersion in Perú. Answer the questions in ENGLISH.",
+   "question": [
+    "When is the course?"
+   ],
+   "topic": "0-2",
+   "marks": 3,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(The) last week of July",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Spanish language and cultural immersion in Perú. Answer the questions in ENGLISH.",
+   "question": [
+    "Why will you get personalised attention?"
+   ],
+   "topic": "0-2",
+   "marks": 3,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "5 (students) per class",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Spanish language and cultural immersion in Perú. Answer the questions in ENGLISH.",
+   "question": [
+    "What is said about the Miraflores neighbourhood?"
+   ],
+   "topic": "0-2",
+   "marks": 5,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 3,
+     "per": 3,
+     "options": [
+      "(very) popular",
+      "safe",
+      "incredible views of the Pacific/ocean/sea"
+     ],
+     "steps": [
+      3,
+      1,
+      1
+     ],
+     "schemeNote": [
+      "[First correct answer = 3m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Spanish language and cultural immersion in Perú. Answer the questions in ENGLISH.",
+   "question": [
+    "Why would it be better to stay with a family?"
+   ],
+   "topic": "0-2",
+   "marks": 3,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(Get to) know the culture and practise Spanish",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Spanish language and cultural immersion in Perú. Answer the questions in ENGLISH.",
+   "question": [
+    "For whom is the trip to Machu Picchu recommended?"
+   ],
+   "topic": "0-2",
+   "marks": 3,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Those who like adventure",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "f"
+   ],
+   "kind": "question",
+   "stem": "Spanish language and cultural immersion in Perú. Answer the questions in ENGLISH.",
+   "question": [
+    "What extracurricular activities are mentioned?"
+   ],
+   "topic": "0-2",
+   "marks": 7,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 3,
+     "per": 3,
+     "options": [
+      "sport",
+      "chess",
+      "drama (workshops)"
+     ],
+     "steps": [
+      3,
+      2,
+      2
+     ],
+     "schemeNote": [
+      "[First correct answer = 3m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "g"
+   ],
+   "kind": "question",
+   "stem": "Spanish language and cultural immersion in Perú. Answer the questions in ENGLISH.",
+   "question": [
+    "Where can you find more information?"
+   ],
+   "topic": "0-2",
+   "marks": 3,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(On the) webpage/online",
+     "m": 3
+    }
+   ]
+  },
   {
    "q": 9,
    "parts": [],
