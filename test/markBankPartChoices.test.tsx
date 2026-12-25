@@ -185,3 +185,16 @@ describe('what the ticks are about comes before the ticks', () => {
     expect(follows(parts[parts.length - 1], pictures[0])).toBe(true);
   });
 });
+
+describe('a listening card with tick-box parts', () => {
+  it('draws the printed choices as buttons under the recording, not as lines of text', async () => {
+    // The card is a real listening card with a two-part question put on it, so the test needs no particular deck.
+    const listening = (await loadCards('jc-irish', 'ordinary')).find(one => one.audioMaterial && !one.questionChoices)!;
+    const card = { ...listening, stem: 'Answer the questions.', questionText: '(b) (i) When?\n(ii) How much?\n€95\n€159',
+      partChoices: [{ part: 'b-i', options: [] }, { part: 'b-ii', options: ['€95', '€159'] }] } as typeof listening;
+    render(<SessionScreen cards={[card]} subjectLabel="Irish" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
+    expect(screen.getByRole('group', { name: 'Part (b)(ii): select one answer' })).toBeTruthy();
+    expect(screen.getAllByRole('radio')).toHaveLength(2);
+    expect(document.querySelector('audio')).not.toBeNull();
+  });
+});

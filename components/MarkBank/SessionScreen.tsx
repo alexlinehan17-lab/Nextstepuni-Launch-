@@ -3507,7 +3507,10 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                     existing reader placement follows the question below. */}
                 {assessmentCard.subjectId === 'music' ? sourceReaders
                   : assessmentCard.subjectId !== 'french' && listeningQuestionReaders}
-                <QuestionText text={assessmentCard.questionChoices ? assessmentCard.questionText.split('\n')[0] : assessmentCard.questionText} />
+                {assessmentCard.partChoices
+                  ? <PartQuestionChoices key={assessmentCard.id} text={assessmentCard.questionText} parts={assessmentCard.partChoices}
+                    renderText={text => <QuestionText text={text} />} />
+                  : <QuestionText text={assessmentCard.questionChoices ? assessmentCard.questionText.split('\n')[0] : assessmentCard.questionText} />}
                 {assessmentCard.questionChoices && <FrenchQuestionChoices key={assessmentCard.id} options={assessmentCard.questionChoices} />}
               </>
             ) : audioMaterial ? (
