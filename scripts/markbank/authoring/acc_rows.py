@@ -582,7 +582,8 @@ def lifted(c, stretches):
             else: take(); near=[l]
         take()
         if len(ws)==ready: raise ValueError(f"{c['id']}: nothing printed at {p} {y0}-{y1}")
-    return ' '.join(t for *_,t in ws if not MARK.match(t) and not BOX.match(t))
+    # One mark is misprinted "[1[" and set against its figure.
+    return ' '.join(re.sub(r'\[\d\[$','',t) for *_,t in ws if not MARK.match(t) and not BOX.match(t))
 ROW_SPANS=json.load(open(os.path.join(HERE, 'acc_row_spans.json')))
 dropped={}
 for cid,spans in ROW_SPANS.items():

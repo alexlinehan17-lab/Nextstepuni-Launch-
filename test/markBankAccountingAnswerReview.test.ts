@@ -90,4 +90,20 @@ describe('Accounting source review, 28 October 2026', () => {
     const scraps = Object.entries(rows).filter(([, card]) => card.rows.length === 1 && (card.rows[0].text.length < 20 || /^[=×x:–+-]\s/.test(card.rows[0].text)));
     expect(scraps.map(([id]) => id)).toEqual([]);
   });
+
+  it('shows every mark in an account or grid its own printed figure', () => {
+    const row = (id: string, n: number) => rows[id].rows[n - 1].text;
+    // These rows named the account and left the figure out, or carried the next line's figure.
+    expect(row('acc-2022-ol-q4', 12)).toBe('Bank -2,400');
+    expect(row('acc-2020-hl-q4(a)', 8)).toBe('Bank 41,600');
+    expect(row('acc-2024-hl-q4(b)', 1)).toBe('01/09/2022 Disposal 54,900');
+    expect(row('acc-2021-hl-q9(b)(i)-option-2', 10)).toBe('Profit 326,681.25');
+    expect(row('acc-2023-hl-deferred-q9(a)', 7)).toBe('Credit Sales Receipts (1 month) 36,000');
+    // The Liabilities half was missing: a total was counted beside the two figures it is made of.
+    expect(row('acc-2022-hl-q7(a)', 16)).toBe('Accumulated Fund 01/01/2021 596,750');
+    // No row is a bare name whose figure sits on the same card's other rows.
+    const bare = Object.entries(rows).filter(([, card]) => card.rows.some(({ text }) => !/\d/.test(text)
+      && card.rows.some(other => other.text.startsWith(`${text} `) && /\d/.test(other.text.slice(text.length)))));
+    expect(bare.map(([id]) => id)).toEqual([]);
+  });
 });
