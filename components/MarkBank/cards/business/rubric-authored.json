@@ -41807,12 +41807,9 @@
        "id": "e4",
        "text": "They are used to bring different national laws into line with each other and are common in matters affecting the operation of the Single Market (e.g. product safety",
        "detail": [
-        "standards, WEEE (Waste, electrical, and electronic equipment Directive), Health and"
+        "standards, WEEE (Waste, electrical, and electronic equipment Directive), Health and",
+        "Safety at work Directive.)"
        ]
-      },
-      {
-       "id": "e5",
-       "text": "Safety at work Directive.)"
       },
       {
        "id": "e6",
@@ -72484,11 +72481,11 @@
       },
       {
        "id": "e2",
-       "text": "Motor Insurance – statutory insurance for all motor vehicles.  Covers against damage caused to others (third party cover) or others and (Name 3 own vehicle (comprehensive cover). Expl.  5)"
+       "text": "Motor Insurance – statutory insurance for all motor vehicles. Covers against damage caused to others (third party cover) or others and own vehicle (comprehensive cover)."
       },
       {
        "id": "e3",
-       "text": "House and Contents Insurance – covers against fire/theft/flood or accidental damage to home or any belongings at home +"
+       "text": "House and Contents Insurance – covers against fire/theft/flood or accidental damage to home or any belongings at home"
       },
       {
        "id": "e4",
@@ -72496,11 +72493,11 @@
       },
       {
        "id": "e5",
-       "text": "Health Insurance – covers cost of medical or hospital care (Name 3"
+       "text": "Health Insurance – covers cost of medical or hospital care"
       },
       {
        "id": "e6",
-       "text": "Travel Insurance. Expl.  4)"
+       "text": "Travel Insurance."
       },
       {
        "id": "e7",
@@ -72530,7 +72527,8 @@
        "id": "e13",
        "text": "Product Liability Insurance."
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    }
   },
@@ -103396,12 +103394,9 @@
        "id": "e15",
        "text": "Limits/restrictions placed on government budgetary decisions",
        "detail": [
-        "(e.g. The payment received for AIB shares to be used to pay down the"
+        "(e.g. The payment received for AIB shares to be used to pay down the",
+        "National Debt.)"
        ]
-      },
-      {
-       "id": "e16",
-       "text": "National Debt.)"
       },
       {
        "id": "e17",

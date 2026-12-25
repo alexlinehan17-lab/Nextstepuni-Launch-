@@ -1036,10 +1036,9 @@
     },
     {
      "id": "r12",
-     "text": "per month) 6,300",
+     "text": "Interest on loan (14 months @ 450 per month) 6,300",
      "marks": 2,
-     "page": 16,
-     "figure": "6,300"
+     "page": 16
     },
     {
      "id": "r13",
@@ -1069,10 +1068,9 @@
     },
     {
      "id": "r2",
-     "text": "– 1,500) 29,800",
+     "text": "Cost of goods sold (3,300 + 28,000 – 1,500) 29,800",
      "marks": 5,
-     "page": 16,
-     "figure": "29,800"
+     "page": 16
     },
     {
      "id": "r3",
@@ -1298,8 +1296,7 @@
      "id": "r9",
      "text": "– oil 300",
      "marks": 1,
-     "page": 18,
-     "figure": "300"
+     "page": 18
     },
     {
      "id": "r10",
@@ -2005,10 +2002,9 @@
     },
     {
      "id": "r12",
-     "text": "months 123,000",
+     "text": "Cr sales 2 months 123,000",
      "marks": 1,
-     "page": 23,
-     "figure": "123,000"
+     "page": 23
     },
     {
      "id": "r13",
@@ -2033,10 +2029,9 @@
     },
     {
      "id": "r16",
-     "text": "month 93,100",
+     "text": "Purchases 1 month 93,100",
      "marks": 1,
-     "page": 23,
-     "figure": "93,100"
+     "page": 23
     },
     {
      "id": "r17",
@@ -2068,10 +2063,9 @@
     },
     {
      "id": "r21",
-     "text": "months 95,000",
+     "text": "Purchases 2 months 95,000",
      "marks": 1,
-     "page": 23,
-     "figure": "95,000"
+     "page": 23
     },
     {
      "id": "r22",
@@ -2236,45 +2230,39 @@
     },
     {
      "id": "r45",
-     "text": "(79,230) (79,230)",
+     "text": "Net Cash (79,230)",
      "marks": 1,
-     "page": 23,
-     "figure": "(79,230)"
+     "page": 23
     },
     {
      "id": "r46",
-     "text": "(79,230) 1,270",
+     "text": "Net Cash 1,270",
      "marks": 1,
-     "page": 23,
-     "figure": "1,270"
+     "page": 23
     },
     {
      "id": "r47",
-     "text": "(79,230) 42,370",
+     "text": "Net Cash 42,370",
      "marks": 1,
-     "page": 23,
-     "figure": "42,370"
+     "page": 23
     },
     {
      "id": "r48",
-     "text": "(79,230) 65,270",
+     "text": "Net Cash 65,270",
      "marks": 1,
-     "page": 23,
-     "figure": "65,270"
+     "page": 23
     },
     {
      "id": "r49",
-     "text": "(79,230) 94,270",
+     "text": "Net Cash 94,270",
      "marks": 1,
-     "page": 23,
-     "figure": "94,270"
+     "page": 23
     },
     {
      "id": "r50",
-     "text": "(79,230) 67,670",
+     "text": "Net Cash 67,670",
      "marks": 1,
-     "page": 23,
-     "figure": "67,670"
+     "page": 23
     },
     {
      "id": "r51",
@@ -2950,10 +2938,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "7,455 7,455",
+     "text": "Adjusted Cash Book Balance 7,455",
      "marks": 3,
-     "page": 7,
-     "figure": "7,455"
+     "page": 7
     },
     {
      "id": "r2",
@@ -3065,10 +3052,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(220,400-1,200 +6,700) 225,900",
+     "text": "Private Patients (220,400-1,200 +6,700) 225,900",
      "marks": 6,
-     "page": 8,
-     "figure": "225,900"
+     "page": 8
     },
     {
      "id": "r2",
@@ -3616,10 +3602,9 @@
     },
     {
      "id": "r6",
-     "text": "86,000 86,000",
+     "text": "Net Cash inflow from operating activities 86,000",
      "marks": 3,
-     "page": 12,
-     "figure": "86,000"
+     "page": 12
     }
    ]
   },
@@ -3944,31 +3929,27 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Goldstar (1,430 x 2g) 2,860",
+     "text": "Goldstar (1,430 x 2g) 2,860 grams",
      "marks": 3,
-     "page": 14,
-     "figure": "2,860"
+     "page": 14
     },
     {
      "id": "r2",
-     "text": "(1,430 x 5",
+     "text": "Goldstar (1,430 x 5 grams) 7,150",
      "marks": 3,
-     "page": 14,
-     "figure": "5"
+     "page": 14
     },
     {
      "id": "r3",
-     "text": "Silverstar (1,740 x 3g) 5,220",
+     "text": "Silverstar (1,740 x 3g) 5,220 grams",
      "marks": 3,
-     "page": 14,
-     "figure": "5,220"
+     "page": 14
     },
     {
      "id": "r4",
-     "text": "grams) 4",
+     "text": "Silverstar (1,740 x 4 grams) 6,960",
      "marks": 3,
-     "page": 14,
-     "figure": "4"
+     "page": 14
     },
     {
      "id": "r5",
@@ -4432,10 +4413,9 @@
     },
     {
      "id": "r16",
-     "text": "each 400,000",
+     "text": "Ordinary shares @ €1 each 400,000",
      "marks": 1,
-     "page": 5,
-     "figure": "400,000"
+     "page": 5
     },
     {
      "id": "r17",
@@ -4446,10 +4426,9 @@
     },
     {
      "id": "r18",
-     "text": "each 300,000",
+     "text": "4% Preference shares @ €1 each 300,000",
      "marks": 1,
-     "page": 5,
-     "figure": "300,000"
+     "page": 5
     },
     {
      "id": "r19",
@@ -5469,10 +5448,9 @@
     },
     {
      "id": "r18",
-     "text": "July August 440",
+     "text": "Debtors 440",
      "marks": 2,
-     "page": 17,
-     "figure": "440"
+     "page": 17
     },
     {
      "id": "r19",
@@ -5574,31 +5552,27 @@
     },
     {
      "id": "r33",
-     "text": "(375) (375)",
+     "text": "P&L (375)",
      "marks": 2,
-     "page": 17,
-     "figure": "(375)"
+     "page": 17
     },
     {
      "id": "r34",
-     "text": "(25,000) (25,000)",
+     "text": "P&L (25,000)",
      "marks": 2,
-     "page": 17,
-     "figure": "(25,000)"
+     "page": 17
     },
     {
      "id": "r35",
-     "text": "(23,800) (23,800)",
+     "text": "P&L (23,800)",
      "marks": 2,
-     "page": 17,
-     "figure": "(23,800)"
+     "page": 17
     },
     {
      "id": "r36",
-     "text": "(23,800) 93,095",
+     "text": "P&L 93,095",
      "marks": 2,
-     "page": 17,
-     "figure": "93,095"
+     "page": 17
     },
     {
      "id": "r37",
@@ -5658,10 +5632,9 @@
     },
     {
      "id": "r45",
-     "text": "1,500 1,500",
+     "text": "Bank 1,500",
      "marks": 2,
-     "page": 17,
-     "figure": "1,500"
+     "page": 17
     },
     {
      "id": "r46",
@@ -5782,10 +5755,9 @@
     },
     {
      "id": "r2",
-     "text": "+ 272,400",
+     "text": "Fixed Costs + Target Profit = 272,400",
      "marks": 3,
-     "page": 18,
-     "figure": "272,400"
+     "page": 18
     },
     {
      "id": "r3",
@@ -5870,65 +5842,48 @@
    ]
   },
   "acc-2011-hl-q8(e)": {
-   "how": "grid",
+   "how": "span",
    "rows": [
     {
      "id": "r1",
-     "text": "16N",
+     "text": "Sales = Variable Costs + Fixed Costs + Profit 16N",
      "marks": 2,
      "page": 19
     },
     {
      "id": "r2",
-     "text": "Sales Variable Costs 225,700",
+     "text": "= 8.12N",
      "marks": 4,
-     "page": 19,
-     "figure": "225,700"
+     "page": 19
     },
     {
      "id": "r3",
-     "text": "Fixed Costs Profit 225,700",
+     "text": "+ 225,700",
      "marks": 2,
-     "page": 19,
-     "figure": "225,700"
+     "page": 19
     },
     {
      "id": "r4",
-     "text": "Profit 35,940",
+     "text": "+ 1.6N",
      "marks": 4,
-     "page": 19,
-     "figure": "35,940"
+     "page": 19
     },
     {
      "id": "r5",
-     "text": "N =",
+     "text": "N 35,940 units",
      "marks": 2,
      "page": 19
     }
    ]
   },
   "acc-2011-hl-q8(f)(i)": {
-   "how": "grid",
+   "how": "span",
    "rows": [
     {
      "id": "r1",
-     "text": "CPU 5.03",
-     "marks": 2,
-     "page": 18,
-     "figure": "5.03"
-    },
-    {
-     "id": "r2",
-     "text": "even point 272,400",
-     "marks": 3,
-     "page": 18,
-     "figure": "272,400"
-    },
-    {
-     "id": "r3",
-     "text": "Profit (d) The selling price to be charged Let S be the selling price Sales – Variable costs = Fixed costs + Profit",
-     "marks": 2,
-     "page": 18
+     "text": "Variable costs are assumed to be completely variable at all levels of output. However variable costs may decrease due to economies of scale or may increase because of increased costs. It is assumed that in marginal costing fixed costs remain the same although most fixed costs are step-fixed and are only fixed within a relevant range. It is assumed that all mixed costs are easily separated into fixed or variable. The High Lo method can be used for this purpose but it is not always possible to do this. It is assumed that the selling price per unit is constant and does not allow for discounts. Production in a period usually equals sales. Fixed costs are charged in total to a period and are not carried forward to next period.",
+     "marks": 7,
+     "page": 19
     }
    ]
   },
@@ -5953,29 +5908,25 @@
      "id": "r3",
      "text": "+ Closing Stock 585",
      "marks": 3,
-     "page": 20,
-     "figure": "585"
+     "page": 20
     },
     {
      "id": "r4",
      "text": "+ Closing Stock 450",
      "marks": 3,
-     "page": 20,
-     "figure": "450"
+     "page": 20
     },
     {
      "id": "r5",
      "text": "- Opening Stock (650)",
      "marks": 2,
-     "page": 20,
-     "figure": "(650)"
+     "page": 20
     },
     {
      "id": "r6",
      "text": "- Opening Stock (500)",
      "marks": 2,
-     "page": 20,
-     "figure": "(500)"
+     "page": 20
     }
    ]
   },
@@ -8238,10 +8189,9 @@
     },
     {
      "id": "r17",
-     "text": "each 1,100,000",
+     "text": "Ordinary shares @ €1 each 1,100,000",
      "marks": 1,
-     "page": 5,
-     "figure": "1,100,000"
+     "page": 5
     },
     {
      "id": "r18",
@@ -8252,10 +8202,9 @@
     },
     {
      "id": "r19",
-     "text": "each 500,000",
+     "text": "11% Preference shares @ €1 each 500,000",
      "marks": 1,
-     "page": 5,
-     "figure": "500,000"
+     "page": 5
     },
     {
      "id": "r20",
@@ -9332,10 +9281,9 @@
     },
     {
      "id": "r12",
-     "text": "per month) 4,800",
+     "text": "Interest on loan (12 months @ 400 per month) 4,800",
      "marks": 2,
-     "page": 15,
-     "figure": "4,800"
+     "page": 15
     },
     {
      "id": "r13",
@@ -9484,15 +9432,13 @@
      "id": "r12",
      "text": "– Equipment 9,500",
      "marks": 1,
-     "page": 16,
-     "figure": "9,500"
+     "page": 16
     },
     {
      "id": "r13",
      "text": "– Vehicles 10,800",
      "marks": 1,
-     "page": 16,
-     "figure": "10,800"
+     "page": 16
     },
     {
      "id": "r14",
@@ -9950,7 +9896,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Dep of equipment",
+     "text": "Dep of equipment Book value 20,000",
      "marks": 1,
      "page": 20
     },
@@ -9984,7 +9930,7 @@
     },
     {
      "id": "r6",
-     "text": "Dep of buildings",
+     "text": "Dep of buildings Floor area 24,000",
      "marks": 1,
      "page": 20
     },
@@ -10018,7 +9964,7 @@
     },
     {
      "id": "r11",
-     "text": "Factory heating",
+     "text": "Factory heating Volume 8,000",
      "marks": 1,
      "page": 20
     },
@@ -10052,7 +9998,7 @@
     },
     {
      "id": "r16",
-     "text": "Factory cleaning",
+     "text": "Factory cleaning Floor area 4,000",
      "marks": 1,
      "page": 20
     },
@@ -10086,7 +10032,7 @@
     },
     {
      "id": "r21",
-     "text": "Canteen",
+     "text": "Canteen No.Employees 5,400",
      "marks": 1,
      "page": 20
     },
@@ -10120,31 +10066,27 @@
     },
     {
      "id": "r26",
-     "text": "Dept Dept 20,300",
+     "text": "Dept 1 20,300",
      "marks": 1,
-     "page": 20,
-     "figure": "20,300"
+     "page": 20
     },
     {
      "id": "r27",
-     "text": "Dept Dept 21,400",
+     "text": "Dept 2 21,400",
      "marks": 1,
-     "page": 20,
-     "figure": "21,400"
+     "page": 20
     },
     {
      "id": "r28",
-     "text": "Dept Dept 12,350",
+     "text": "Dept X 12,350",
      "marks": 1,
-     "page": 20,
-     "figure": "12,350"
+     "page": 20
     },
     {
      "id": "r29",
-     "text": "Dept 7,350",
+     "text": "Dept Y 7,350",
      "marks": 1,
-     "page": 20,
-     "figure": "7,350"
+     "page": 20
     }
    ]
   },
@@ -10744,10 +10686,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "180,000 180,000",
+     "text": "Net Profit for year 180,000",
      "marks": 2,
-     "page": 6,
-     "figure": "180,000"
+     "page": 6
     },
     {
      "id": "r2",
@@ -11099,10 +11040,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "35,500 35,500",
+     "text": "Bar Sales 35,500",
      "marks": 2,
-     "page": 8,
-     "figure": "35,500"
+     "page": 8
     },
     {
      "id": "r2",
@@ -11390,10 +11330,9 @@
     },
     {
      "id": "r8",
-     "text": "424,570 424,570",
+     "text": "Capital 01/01/2011 424,570",
      "marks": 2,
-     "page": 10,
-     "figure": "424,570"
+     "page": 10
     }
    ]
   },
@@ -12110,10 +12049,9 @@
     },
     {
      "id": "r8",
-     "text": "x €4",
+     "text": "Budgeted Purchase Price x €4",
      "marks": 1,
-     "page": 14,
-     "figure": "€4"
+     "page": 14
     },
     {
      "id": "r9",
@@ -12185,10 +12123,9 @@
     },
     {
      "id": "r8",
-     "text": "hrs €7",
+     "text": "Labour Rate per hour x €7",
      "marks": 1,
-     "page": 14,
-     "figure": "€7"
+     "page": 14
     },
     {
      "id": "r9",
@@ -12534,10 +12471,9 @@
     },
     {
      "id": "r18",
-     "text": "each 1,000,000",
+     "text": "Ordinary shares @ €1 each 1,000,000",
      "marks": 1,
-     "page": 4,
-     "figure": "1,000,000"
+     "page": 4
     },
     {
      "id": "r19",
@@ -12548,10 +12484,9 @@
     },
     {
      "id": "r20",
-     "text": "each 800,000",
+     "text": "10% Preference shares @ €1 each 800,000",
      "marks": 1,
-     "page": 4,
-     "figure": "800,000"
+     "page": 4
     },
     {
      "id": "r21",
@@ -12700,273 +12635,235 @@
    ]
   },
   "acc-2013-hl-q3": {
-   "how": "partition",
+   "how": "span",
    "rows": [
     {
      "id": "r1",
-     "text": "due (8,900)",
+     "text": "Jan Creditors 30,000",
      "marks": 1,
-     "page": 8,
-     "figure": "(8,900)"
+     "page": 8
     },
     {
      "id": "r2",
-     "text": "(600)",
+     "text": "Jan Share Premium 76,000",
      "marks": 2,
-     "page": 8,
-     "figure": "(600)"
+     "page": 8
     },
     {
      "id": "r3",
-     "text": "486,000",
+     "text": "Jan Ord. shares 380,000",
      "marks": 1,
-     "page": 8,
-     "figure": "486,000"
+     "page": 8
     },
     {
      "id": "r4",
-     "text": "Vans (14,500)",
+     "text": "Jan Stock 25,000",
      "marks": 1,
-     "page": 8,
-     "figure": "(14,500)"
+     "page": 8
     },
     {
      "id": "r5",
-     "text": "Vans (14,500)",
+     "text": "Jan Delivery Vans 70,000",
      "marks": 1,
-     "page": 8,
-     "figure": "(14,500)"
+     "page": 8
     },
     {
      "id": "r6",
-     "text": "Jan (14,500)",
+     "text": "Jan Land & Buildings 350,000",
      "marks": 1,
-     "page": 8,
-     "figure": "(14,500)"
+     "page": 8
     },
     {
      "id": "r7",
-     "text": "Jan 41,000",
+     "text": "Jan Goodwill 41,000",
      "marks": 2,
-     "page": 8,
-     "figure": "41,000"
+     "page": 8
     },
     {
      "id": "r8",
-     "text": "(600)",
+     "text": "Feb Creditors (8,900)",
      "marks": 2,
-     "page": 8,
-     "figure": "(600)"
+     "page": 8
     },
     {
      "id": "r9",
-     "text": "(600)",
+     "text": "Feb P & L Balance (600)",
      "marks": 1,
-     "page": 8,
-     "figure": "(600)"
+     "page": 8
     },
     {
      "id": "r10",
-     "text": "54,000",
+     "text": "Feb Depreciation 5,000",
      "marks": 2,
-     "page": 8,
-     "figure": "54,000"
+     "page": 8
     },
     {
      "id": "r11",
-     "text": "123,000",
+     "text": "Feb Delivery Vans (14,500)",
      "marks": 2,
-     "page": 8,
-     "figure": "123,000"
+     "page": 8
     },
     {
      "id": "r12",
-     "text": "177,000",
+     "text": "Apr Revaluation Reserve 177,000",
      "marks": 2,
-     "page": 8,
-     "figure": "177,000"
+     "page": 8
     },
     {
      "id": "r13",
-     "text": "54,000",
+     "text": "Apr Depreciation 54,000",
      "marks": 2,
-     "page": 8,
-     "figure": "54,000"
+     "page": 8
     },
     {
      "id": "r14",
-     "text": "Apr 54,000",
+     "text": "Apr Land & Buildings 123,000",
      "marks": 2,
-     "page": 8,
-     "figure": "54,000"
+     "page": 8
     },
     {
      "id": "r15",
-     "text": "9,900",
+     "text": "May Rent Receivable 9,900",
      "marks": 2,
-     "page": 8,
-     "figure": "9,900"
+     "page": 8
     },
     {
      "id": "r16",
-     "text": "24,500",
+     "text": "May Expenses due (8,400)",
      "marks": 2,
-     "page": 8,
-     "figure": "24,500"
+     "page": 8
     },
     {
      "id": "r17",
-     "text": "24,500",
+     "text": "May Bank (9,900)",
      "marks": 1,
-     "page": 8,
-     "figure": "24,500"
+     "page": 8
     },
     {
      "id": "r18",
-     "text": "24,500",
+     "text": "May Bank 8,400",
      "marks": 1,
-     "page": 8,
-     "figure": "24,500"
+     "page": 8
     },
     {
      "id": "r19",
-     "text": "(2,400)",
+     "text": "June Bank 24,500",
      "marks": 2,
-     "page": 8,
-     "figure": "(2,400)"
+     "page": 8
     },
     {
      "id": "r20",
-     "text": "June 2,500",
+     "text": "June P & L Balance 2,500",
      "marks": 1,
-     "page": 8,
-     "figure": "2,500"
+     "page": 8
     },
     {
      "id": "r21",
-     "text": "(360)",
+     "text": "June Depreciation 17,000",
      "marks": 2,
-     "page": 8,
-     "figure": "(360)"
+     "page": 8
     },
     {
      "id": "r22",
-     "text": "(360)",
+     "text": "June Delivery Vans 10,000",
      "marks": 2,
-     "page": 8,
-     "figure": "(360)"
+     "page": 8
     },
     {
      "id": "r23",
-     "text": "(2,400)",
+     "text": "Aug Bank (2,400)",
      "marks": 2,
-     "page": 8,
-     "figure": "(2,400)"
+     "page": 8
     },
     {
      "id": "r24",
-     "text": "(43,300)",
+     "text": "Aug P & L Balance 3,090",
      "marks": 1,
-     "page": 8,
-     "figure": "(43,300)"
+     "page": 8
     },
     {
      "id": "r25",
-     "text": "690",
+     "text": "Aug Debtors 1,050",
      "marks": 2,
-     "page": 8,
-     "figure": "690"
+     "page": 8
     },
     {
      "id": "r26",
-     "text": "690",
+     "text": "Aug Stock (360)",
      "marks": 2,
-     "page": 8,
-     "figure": "690"
+     "page": 8
     },
     {
      "id": "r27",
-     "text": "(5,600)",
+     "text": "Dec P & L Balance (43,300)",
      "marks": 1,
-     "page": 8,
-     "figure": "(5,600)"
+     "page": 8
     },
     {
      "id": "r28",
-     "text": "(28,000)",
+     "text": "Dec Depreciation (28,000)",
      "marks": 1,
-     "page": 8,
-     "figure": "(28,000)"
+     "page": 8
     },
     {
      "id": "r29",
-     "text": "(15,300)",
+     "text": "Dec Depreciation (15,300)",
      "marks": 2,
-     "page": 8,
-     "figure": "(15,300)"
+     "page": 8
     },
     {
      "id": "r30",
-     "text": "5,600",
+     "text": "Dec Rent Receivable (9,000)",
      "marks": 2,
-     "page": 8,
-     "figure": "5,600"
+     "page": 8
     },
     {
      "id": "r31",
-     "text": "5,600",
+     "text": "Dec Expenses due 5,600",
      "marks": 2,
-     "page": 8,
-     "figure": "5,600"
+     "page": 8
     },
     {
      "id": "r32",
-     "text": "9,000",
+     "text": "Dec P & L Balance 9,000",
      "marks": 1,
-     "page": 8,
-     "figure": "9,000"
+     "page": 8
     },
     {
      "id": "r33",
-     "text": "9,000",
+     "text": "Dec P & L Balance (5,600)",
      "marks": 1,
-     "page": 8,
-     "figure": "9,000"
+     "page": 8
     },
     {
      "id": "r34",
-     "text": "900",
+     "text": "31/12/2012 Rent Receivable 900",
      "marks": 1,
-     "page": 8,
-     "figure": "900"
+     "page": 8
     },
     {
      "id": "r35",
-     "text": "900",
+     "text": "31/12/2012 Expenses due 1,400",
      "marks": 1,
-     "page": 8,
-     "figure": "900"
+     "page": 8
     },
     {
      "id": "r36",
-     "text": "96,500",
+     "text": "31/12/2012 Bank 36,400",
      "marks": 1,
-     "page": 8,
-     "figure": "96,500"
+     "page": 8
     },
     {
      "id": "r37",
-     "text": "96,500",
+     "text": "31/12/2012 P & L Balance 105,090",
      "marks": 4,
-     "page": 8,
-     "figure": "96,500"
+     "page": 8
     },
     {
      "id": "r38",
-     "text": "86,000",
+     "text": "31/12/2012 Depreciation (15,300)",
      "marks": 1,
-     "page": 8,
-     "figure": "86,000"
+     "page": 8
     }
    ]
   },
@@ -13824,10 +13721,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "= 5,100",
+     "text": "Closing Stock in Units = Opening Stock 4,500 + Purchases 8,200 – Sales 7,600 = 5,100",
      "marks": 6,
-     "page": 19,
-     "figure": "5,100"
+     "page": 19
     },
     {
      "id": "r2",
@@ -14133,50 +14029,43 @@
      "id": "r5",
      "text": "+ Closing Stock 5,600",
      "marks": 1,
-     "page": 21,
-     "figure": "5,600"
+     "page": 21
     },
     {
      "id": "r6",
      "text": "+ Closing Stock 7,000",
      "marks": 1,
-     "page": 21,
-     "figure": "7,000"
+     "page": 21
     },
     {
      "id": "r7",
      "text": "+ Closing Stock 6,300",
      "marks": 1,
-     "page": 21,
-     "figure": "6,300"
+     "page": 21
     },
     {
      "id": "r8",
      "text": "+ Closing Stock 7,350",
      "marks": 1,
-     "page": 21,
-     "figure": "7,350"
+     "page": 21
     },
     {
      "id": "r9",
-     "text": "- Opening Stock _____ (5,600)",
+     "text": "- Opening Stock (5,600)",
      "marks": 1,
-     "page": 21,
-     "figure": "(5,600)"
+     "page": 21
     },
     {
      "id": "r10",
-     "text": "- Opening Stock _____ (7,000)",
+     "text": "- Opening Stock (7,000)",
      "marks": 1,
-     "page": 21,
-     "figure": "(7,000)"
+     "page": 21
     },
     {
      "id": "r11",
-     "text": "- Opening Stock _____ (6,300)",
+     "text": "- Opening Stock (6,300)",
      "marks": 1,
-     "page": 21,
-     "figure": "(6,300)"
+     "page": 21
     }
    ]
   },
@@ -14423,24 +14312,21 @@
     },
     {
      "id": "r35",
-     "text": "_______ (48,500)",
+     "text": "Opening Balance (48,500)",
      "marks": 1,
-     "page": 21,
-     "figure": "(48,500)"
+     "page": 21
     },
     {
      "id": "r36",
-     "text": "_______ (135,800)",
+     "text": "Opening Balance (135,800)",
      "marks": 1,
-     "page": 21,
-     "figure": "(135,800)"
+     "page": 21
     },
     {
      "id": "r37",
-     "text": "_______ (75,600)",
+     "text": "Opening Balance (75,600)",
      "marks": 1,
-     "page": 21,
-     "figure": "(75,600)"
+     "page": 21
     }
    ]
   },
@@ -14725,10 +14611,9 @@
     },
     {
      "id": "r13",
-     "text": "9,000 9,000",
+     "text": "Advertising 9,000",
      "marks": 3,
-     "page": 4,
-     "figure": "9,000"
+     "page": 4
     },
     {
      "id": "r14",
@@ -17285,10 +17170,9 @@
     },
     {
      "id": "r12",
-     "text": "per month) 4,800",
+     "text": "Interest on loan (12 months @ 400 per month) 4,800",
      "marks": 2,
-     "page": 14,
-     "figure": "4,800"
+     "page": 14
     },
     {
      "id": "r13",
@@ -17318,10 +17202,9 @@
     },
     {
      "id": "r2",
-     "text": "– 1,400) (30,000)",
+     "text": "Less Cost of goods sold (3,400 + 28,000 – 1,400) (30,000)",
      "marks": 5,
-     "page": 14,
-     "figure": "(30,000)"
+     "page": 14
     },
     {
      "id": "r3",
@@ -17936,10 +17819,9 @@
     },
     {
      "id": "r5",
-     "text": "– 830) 36,300",
+     "text": "Debtors (36,300 + 830 – 830) 36,300",
      "marks": 1,
-     "page": 17,
-     "figure": "36,300"
+     "page": 17
     },
     {
      "id": "r6",
@@ -17957,24 +17839,21 @@
     },
     {
      "id": "r8",
-     "text": "– 3,250) 43,750",
+     "text": "Creditors (58,500 – 11,500 – 3,250) 43,750",
      "marks": 2,
-     "page": 17,
-     "figure": "43,750"
+     "page": 17
     },
     {
      "id": "r9",
-     "text": "– 83) 32,697",
+     "text": "Bank (32,000 + 780 – 83) 32,697",
      "marks": 2,
-     "page": 17,
-     "figure": "32,697"
+     "page": 17
     },
     {
      "id": "r10",
-     "text": "+ 6,000) 829,060",
+     "text": "Capital (810,000 + 4,260 + 8,800 + 6,000) 829,060",
      "marks": 3,
-     "page": 17,
-     "figure": "829,060"
+     "page": 17
     },
     {
      "id": "r11",
@@ -18126,10 +18005,9 @@
     },
     {
      "id": "r4",
-     "text": "– 5.2",
+     "text": "Contribution – 5.2",
      "marks": 4,
-     "page": 18,
-     "figure": "5.2"
+     "page": 18
     }
    ]
   },
@@ -18145,10 +18023,9 @@
     },
     {
      "id": "r2",
-     "text": "+1) (354,025)",
+     "text": "Less Variable costs (17,000 x 18.125 + 1.70 +1) (354,025)",
      "marks": 6,
-     "page": 19,
-     "figure": "(354,025)"
+     "page": 19
     },
     {
      "id": "r3",
@@ -18167,102 +18044,90 @@
    ]
   },
   "acc-2014-hl-q8(b)(i)-absorption": {
-   "how": "heading",
-   "rows": [
-    {
-     "id": "r1",
-     "text": "Direct Materials (10,000 x 0.60) 6,000",
-     "marks": 1,
-     "page": 19,
-     "figure": "6,000"
-    },
-    {
-     "id": "r2",
-     "text": "Direct Labour (10,000 x 0.50) 5,000",
-     "marks": 1,
-     "page": 19,
-     "figure": "5,000"
-    },
-    {
-     "id": "r3",
-     "text": "Variable Overhead (10,000 x 0.40) 4,000",
-     "marks": 1,
-     "page": 19,
-     "figure": "4,000"
-    },
-    {
-     "id": "r4",
-     "text": "Less Closing Stock (1/10 x 15,000) (1,500)",
-     "marks": 1,
-     "page": 19,
-     "figure": "(1,500)"
-    },
-    {
-     "id": "r5",
-     "text": "Contribution",
-     "marks": 1,
-     "page": 19
-    },
-    {
-     "id": "r6",
-     "text": "Less Fixed overheads (4,000)",
-     "marks": 1,
-     "page": 19,
-     "figure": "(4,000)"
-    }
-   ]
-  },
-  "acc-2014-hl-q8(b)(i)-marginal": {
-   "how": "heading",
+   "how": "span",
    "rows": [
     {
      "id": "r1",
      "text": "Sales (9,000 x 4) 36,000",
      "marks": 1,
-     "page": 19,
-     "figure": "36,000"
+     "page": 19
     },
     {
      "id": "r2",
      "text": "Direct Materials (10,000 x €0.60) 6,000",
      "marks": 1,
-     "page": 19,
-     "figure": "6,000"
+     "page": 19
     },
     {
      "id": "r3",
      "text": "Direct Labour (10,000 x €0.50) 5,000",
      "marks": 1,
-     "page": 19,
-     "figure": "5,000"
+     "page": 19
     },
     {
      "id": "r4",
      "text": "Variable Overhead (10,000 x €0.40) 4,000",
      "marks": 1,
-     "page": 19,
-     "figure": "4,000"
+     "page": 19
     },
     {
      "id": "r5",
      "text": "Fixed Overhead 4,000",
      "marks": 1,
-     "page": 19,
-     "figure": "4,000"
+     "page": 19
     },
     {
      "id": "r6",
      "text": "Less Closing Stock (1/10 x 19,000) (1,900)",
      "marks": 1,
-     "page": 19,
-     "figure": "(1,900)"
+     "page": 19
+    }
+   ]
+  },
+  "acc-2014-hl-q8(b)(i)-marginal": {
+   "how": "span",
+   "rows": [
+    {
+     "id": "r1",
+     "text": "Sales (9,000 x 4) 36,000",
+     "marks": 1,
+     "page": 19
+    },
+    {
+     "id": "r2",
+     "text": "Direct Materials (10,000 x 0.60) 6,000",
+     "marks": 1,
+     "page": 19
+    },
+    {
+     "id": "r3",
+     "text": "Direct Labour (10,000 x 0.50) 5,000",
+     "marks": 1,
+     "page": 19
+    },
+    {
+     "id": "r4",
+     "text": "Variable Overhead (10,000 x 0.40) 4,000",
+     "marks": 1,
+     "page": 19
+    },
+    {
+     "id": "r5",
+     "text": "Less Closing Stock (1/10 x 15,000) (1,500)",
+     "marks": 1,
+     "page": 19
+    },
+    {
+     "id": "r6",
+     "text": "Contribution 22,500",
+     "marks": 1,
+     "page": 19
     },
     {
      "id": "r7",
-     "text": "Sales (9,000 x 4) 36,000",
+     "text": "Less Fixed overheads (4,000)",
      "marks": 1,
-     "page": 19,
-     "figure": "36,000"
+     "page": 19
     }
    ]
   },
@@ -19564,17 +19429,15 @@
    "rows": [
     {
      "id": "r1",
-     "text": "year ending 1,600",
+     "text": "Bar Profit 1,600",
      "marks": 2,
-     "page": 10,
-     "figure": "1,600"
+     "page": 10
     },
     {
      "id": "r2",
-     "text": "year ending 35,400",
+     "text": "Subscriptions (33,900 + 900 +600) 35,400",
      "marks": 6,
-     "page": 10,
-     "figure": "35,400"
+     "page": 10
     },
     {
      "id": "r3",
@@ -19585,31 +19448,27 @@
     },
     {
      "id": "r4",
-     "text": "year ending 14,000",
+     "text": "Annual Sponsorship 14,000",
      "marks": 2,
-     "page": 10,
-     "figure": "14,000"
+     "page": 10
     },
     {
      "id": "r5",
-     "text": "year ending 36,200",
+     "text": "Lotto (58,200 – 22,000) 36,200",
      "marks": 5,
-     "page": 10,
-     "figure": "36,200"
+     "page": 10
     },
     {
      "id": "r6",
-     "text": "11,900 11,900",
+     "text": "General Expenses (11,200+700) 11,900",
      "marks": 4,
-     "page": 10,
-     "figure": "11,900"
+     "page": 10
     },
     {
      "id": "r7",
-     "text": "6,400 6,400",
+     "text": "Insurance 6,400",
      "marks": 2,
-     "page": 10,
-     "figure": "6,400"
+     "page": 10
     },
     {
      "id": "r8",
@@ -19620,17 +19479,15 @@
     },
     {
      "id": "r9",
-     "text": "10,275 10,275",
+     "text": "Dep. of Equipment 10,275",
      "marks": 3,
-     "page": 10,
-     "figure": "10,275"
+     "page": 10
     },
     {
      "id": "r10",
-     "text": "38,625",
+     "text": "Excess Income over Expenditure 38,625",
      "marks": 4,
-     "page": 10,
-     "figure": "38,625"
+     "page": 10
     }
    ]
   },
@@ -19653,10 +19510,9 @@
     },
     {
      "id": "r3",
-     "text": "430,000 408,500",
+     "text": "Clubhouse/Pitches 408,500",
      "marks": 2,
-     "page": 11,
-     "figure": "408,500"
+     "page": 11
     },
     {
      "id": "r4",
@@ -19674,17 +19530,15 @@
     },
     {
      "id": "r6",
-     "text": "41,100 30,825",
+     "text": "Equipment 30,825",
      "marks": 2,
-     "page": 11,
-     "figure": "30,825"
+     "page": 11
     },
     {
      "id": "r7",
-     "text": "15,000 15,000",
+     "text": "Investments 15,000",
      "marks": 2,
-     "page": 11,
-     "figure": "15,000"
+     "page": 11
     },
     {
      "id": "r8",
@@ -19695,10 +19549,9 @@
     },
     {
      "id": "r9",
-     "text": "3,600 3,600",
+     "text": "Bar Stock 3,600",
      "marks": 3,
-     "page": 11,
-     "figure": "3,600"
+     "page": 11
     },
     {
      "id": "r10",
@@ -19716,10 +19569,9 @@
     },
     {
      "id": "r12",
-     "text": "700 700",
+     "text": "General Expenses due 700",
      "marks": 3,
-     "page": 11,
-     "figure": "700"
+     "page": 11
     },
     {
      "id": "r13",
@@ -19730,10 +19582,9 @@
     },
     {
      "id": "r14",
-     "text": "38,625 38,625",
+     "text": "Excess Income 38,625",
      "marks": 1,
-     "page": 11,
-     "figure": "38,625"
+     "page": 11
     }
    ]
   },
@@ -20017,304 +19868,261 @@
    "rows": [
     {
      "id": "r1",
-     "text": "January February 76,400",
+     "text": "Debtors January 76,400",
      "marks": 2,
-     "page": 14,
-     "figure": "76,400"
+     "page": 14
     },
     {
      "id": "r2",
-     "text": "February March 54,300",
+     "text": "Debtors February 54,300",
      "marks": 2,
-     "page": 14,
-     "figure": "54,300"
+     "page": 14
     },
     {
      "id": "r3",
-     "text": "March April 91,100",
+     "text": "Debtors March 91,100",
      "marks": 2,
-     "page": 14,
-     "figure": "91,100"
+     "page": 14
     },
     {
      "id": "r4",
-     "text": "April May 78,200",
+     "text": "Debtors April 78,200",
      "marks": 2,
-     "page": 14,
-     "figure": "78,200"
+     "page": 14
     },
     {
      "id": "r5",
-     "text": "May Total 67,800",
+     "text": "Debtors May 67,800",
      "marks": 2,
-     "page": 14,
-     "figure": "67,800"
+     "page": 14
     },
     {
      "id": "r6",
-     "text": "Total 367,800",
+     "text": "Debtors Total 367,800",
      "marks": 1,
-     "page": 14,
-     "figure": "367,800"
+     "page": 14
     },
     {
      "id": "r7",
-     "text": "January February 33,700",
+     "text": "Cash for purchases January 33,700",
      "marks": 1,
-     "page": 14,
-     "figure": "33,700"
+     "page": 14
     },
     {
      "id": "r8",
-     "text": "February March 38,100",
+     "text": "Cash for purchases February 38,100",
      "marks": 1,
-     "page": 14,
-     "figure": "38,100"
+     "page": 14
     },
     {
      "id": "r9",
-     "text": "March April 82,300",
+     "text": "Cash for purchases March 82,300",
      "marks": 2,
-     "page": 14,
-     "figure": "82,300"
+     "page": 14
     },
     {
      "id": "r10",
-     "text": "April May 13,200",
+     "text": "Cash for purchases April 13,200",
      "marks": 2,
-     "page": 14,
-     "figure": "13,200"
+     "page": 14
     },
     {
      "id": "r11",
-     "text": "May Total 24,300",
+     "text": "Cash for purchases May 24,300",
      "marks": 1,
-     "page": 14,
-     "figure": "24,300"
+     "page": 14
     },
     {
      "id": "r12",
-     "text": "Total 191,600",
+     "text": "Cash for purchases Total 191,600",
      "marks": 1,
-     "page": 14,
-     "figure": "191,600"
+     "page": 14
     },
     {
      "id": "r13",
-     "text": "January February 18,600",
+     "text": "Wages January 18,600",
      "marks": 2,
-     "page": 14,
-     "figure": "18,600"
+     "page": 14
     },
     {
      "id": "r14",
-     "text": "February March 18,600",
+     "text": "Wages February 18,600",
      "marks": 2,
-     "page": 14,
-     "figure": "18,600"
+     "page": 14
     },
     {
      "id": "r15",
-     "text": "March April 18,600",
+     "text": "Wages March 18,600",
      "marks": 2,
-     "page": 14,
-     "figure": "18,600"
+     "page": 14
     },
     {
      "id": "r16",
-     "text": "April May 18,600",
+     "text": "Wages April 18,600",
      "marks": 2,
-     "page": 14,
-     "figure": "18,600"
+     "page": 14
     },
     {
      "id": "r17",
-     "text": "May Total 18,600",
+     "text": "Wages May 18,600",
      "marks": 1,
-     "page": 14,
-     "figure": "18,600"
+     "page": 14
     },
     {
      "id": "r18",
-     "text": "Total 93,000",
+     "text": "Wages Total 93,000",
      "marks": 1,
-     "page": 14,
-     "figure": "93,000"
+     "page": 14
     },
     {
      "id": "r19",
-     "text": "April May 9,000",
+     "text": "Equipment April 9,000",
      "marks": 2,
-     "page": 14,
-     "figure": "9,000"
+     "page": 14
     },
     {
      "id": "r20",
-     "text": "January February 3,000",
+     "text": "Rent January 3,000",
      "marks": 1,
-     "page": 14,
-     "figure": "3,000"
+     "page": 14
     },
     {
      "id": "r21",
-     "text": "February March 3,000",
+     "text": "Rent February 3,000",
      "marks": 1,
-     "page": 14,
-     "figure": "3,000"
+     "page": 14
     },
     {
      "id": "r22",
-     "text": "March April 3,000",
+     "text": "Rent March 3,000",
      "marks": 1,
-     "page": 14,
-     "figure": "3,000"
+     "page": 14
     },
     {
      "id": "r23",
-     "text": "April May 3,000",
+     "text": "Rent April 3,000",
      "marks": 1,
-     "page": 14,
-     "figure": "3,000"
+     "page": 14
     },
     {
      "id": "r24",
-     "text": "May Total 3,000",
+     "text": "Rent May 3,000",
      "marks": 1,
-     "page": 14,
-     "figure": "3,000"
+     "page": 14
     },
     {
      "id": "r25",
-     "text": "Total 15,000",
+     "text": "Rent Total 15,000",
      "marks": 1,
-     "page": 14,
-     "figure": "15,000"
+     "page": 14
     },
     {
      "id": "r26",
-     "text": "21,100 21,100",
+     "text": "Net Cash January 21,100",
      "marks": 1,
-     "page": 14,
-     "figure": "21,100"
+     "page": 14
     },
     {
      "id": "r27",
-     "text": "21,100 (5,400)",
+     "text": "Net Cash February (5,400)",
      "marks": 1,
-     "page": 14,
-     "figure": "(5,400)"
+     "page": 14
     },
     {
      "id": "r28",
-     "text": "21,100 (12,800)",
+     "text": "Net Cash March (12,800)",
      "marks": 1,
-     "page": 14,
-     "figure": "(12,800)"
+     "page": 14
     },
     {
      "id": "r29",
-     "text": "21,100 34,400",
+     "text": "Net Cash April 34,400",
      "marks": 1,
-     "page": 14,
-     "figure": "34,400"
+     "page": 14
     },
     {
      "id": "r30",
-     "text": "21,100 21,900",
+     "text": "Net Cash May 21,900",
      "marks": 1,
-     "page": 14,
-     "figure": "21,900"
+     "page": 14
     },
     {
      "id": "r31",
-     "text": "21,100 59,200",
+     "text": "Net Cash Total 59,200",
      "marks": 1,
-     "page": 14,
-     "figure": "59,200"
+     "page": 14
     },
     {
      "id": "r32",
-     "text": "28,300 28,300",
+     "text": "Opening Cash January 28,300",
      "marks": 2,
-     "page": 14,
-     "figure": "28,300"
+     "page": 14
     },
     {
      "id": "r33",
-     "text": "28,300 49,400",
+     "text": "Opening Cash February 49,400",
      "marks": 1,
-     "page": 14,
-     "figure": "49,400"
+     "page": 14
     },
     {
      "id": "r34",
-     "text": "28,300 44,000",
+     "text": "Opening Cash March 44,000",
      "marks": 1,
-     "page": 14,
-     "figure": "44,000"
+     "page": 14
     },
     {
      "id": "r35",
-     "text": "28,300 31,200",
+     "text": "Opening Cash April 31,200",
      "marks": 1,
-     "page": 14,
-     "figure": "31,200"
+     "page": 14
     },
     {
      "id": "r36",
-     "text": "28,300 65,600",
+     "text": "Opening Cash May 65,600",
      "marks": 1,
-     "page": 14,
-     "figure": "65,600"
+     "page": 14
     },
     {
      "id": "r37",
-     "text": "28,300 28,300",
+     "text": "Opening Cash Total 28,300",
      "marks": 2,
-     "page": 14,
-     "figure": "28,300"
+     "page": 14
     },
     {
      "id": "r38",
-     "text": "49,400 49,400",
+     "text": "Closing Cash January 49,400",
      "marks": 1,
-     "page": 14,
-     "figure": "49,400"
+     "page": 14
     },
     {
      "id": "r39",
-     "text": "49,400 44,000",
+     "text": "Closing Cash February 44,000",
      "marks": 1,
-     "page": 14,
-     "figure": "44,000"
+     "page": 14
     },
     {
      "id": "r40",
-     "text": "49,400 31,200",
+     "text": "Closing Cash March 31,200",
      "marks": 1,
-     "page": 14,
-     "figure": "31,200"
+     "page": 14
     },
     {
      "id": "r41",
-     "text": "49,400 65,600",
+     "text": "Closing Cash April 65,600",
      "marks": 1,
-     "page": 14,
-     "figure": "65,600"
+     "page": 14
     },
     {
      "id": "r42",
-     "text": "49,400 87,500",
+     "text": "Closing Cash May 87,500",
      "marks": 1,
-     "page": 14,
-     "figure": "87,500"
+     "page": 14
     },
     {
      "id": "r43",
-     "text": "49,400 87,500",
+     "text": "Closing Cash Total 87,500",
      "marks": 2,
-     "page": 14,
-     "figure": "87,500"
+     "page": 14
     }
    ]
   },
@@ -20323,10 +20131,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "304,000 304,000",
+     "text": "Fixed Assets (295,000 + 9,000) 304,000",
      "marks": 6,
-     "page": 15,
-     "figure": "304,000"
+     "page": 15
     },
     {
      "id": "r2",
@@ -20351,24 +20158,21 @@
     },
     {
      "id": "r5",
-     "text": "38,500 38,500",
+     "text": "Creditors 38,500",
      "marks": 1,
-     "page": 15,
-     "figure": "38,500"
+     "page": 15
     },
     {
      "id": "r6",
-     "text": "400,000 400,000",
+     "text": "Capital 400,000",
      "marks": 3,
-     "page": 15,
-     "figure": "400,000"
+     "page": 15
     },
     {
      "id": "r7",
-     "text": "64,400 64,400",
+     "text": "Add Net Profit 64,400",
      "marks": 3,
-     "page": 15,
-     "figure": "64,400"
+     "page": 15
     }
    ]
   },
@@ -20893,10 +20697,9 @@
     },
     {
      "id": "r11",
-     "text": "Dec Dec (26,500)",
+     "text": "Depreciation – Delivery Vans (26,500)",
      "marks": 2,
-     "page": 8,
-     "figure": "(26,500)"
+     "page": 8
     },
     {
      "id": "r12",
@@ -20949,66 +20752,57 @@
     },
     {
      "id": "r19",
-     "text": "6,880 6,880",
+     "text": "Profit & Loss Balance 6,880",
      "marks": 1,
-     "page": 8,
-     "figure": "6,880"
+     "page": 8
     },
     {
      "id": "r20",
-     "text": "236,000 300",
+     "text": "Profit & Loss Balance 300",
      "marks": 1,
-     "page": 8,
-     "figure": "300"
+     "page": 8
     },
     {
      "id": "r21",
-     "text": "236,000 1,500",
+     "text": "Profit & Loss Balance 1,500",
      "marks": 1,
-     "page": 8,
-     "figure": "1,500"
+     "page": 8
     },
     {
      "id": "r22",
-     "text": "236,000 1,520",
+     "text": "Profit & Loss Balance 1,520",
      "marks": 2,
-     "page": 8,
-     "figure": "1,520"
+     "page": 8
     },
     {
      "id": "r23",
-     "text": "236,000 (42,900)",
+     "text": "Profit & Loss Balance (42,900)",
      "marks": 1,
-     "page": 8,
-     "figure": "(42,900)"
+     "page": 8
     },
     {
      "id": "r24",
-     "text": "236,000 199,600",
+     "text": "Profit & Loss Balance 199,600",
      "marks": 4,
-     "page": 8,
-     "figure": "199,600"
+     "page": 8
     },
     {
      "id": "r25",
-     "text": "(3,700) (3,700)",
+     "text": "Profit & Loss Balance (3,700)",
      "marks": 1,
-     "page": 8,
-     "figure": "(3,700)"
+     "page": 8
     },
     {
      "id": "r26",
-     "text": "82,300 54,000",
+     "text": "Creditors 54,000",
      "marks": 1,
-     "page": 8,
-     "figure": "54,000"
+     "page": 8
     },
     {
      "id": "r27",
-     "text": "82,300 (2,500)",
+     "text": "Creditors (2,500)",
      "marks": 2,
-     "page": 8,
-     "figure": "(2,500)"
+     "page": 8
     },
     {
      "id": "r28",
@@ -21981,10 +21775,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "= 4,500",
+     "text": "Closing Stock in Units = Opening Stock 5,200 + Purchases 10,900 – Sales 11,600 = 4,500",
      "marks": 7,
-     "page": 19,
-     "figure": "4,500"
+     "page": 19
     },
     {
      "id": "r2",
@@ -22234,10 +22027,9 @@
     },
     {
      "id": "r7",
-     "text": "month 168,000",
+     "text": "Credit Sales 1 month 168,000",
      "marks": 1,
-     "page": 22,
-     "figure": "168,000"
+     "page": 22
     },
     {
      "id": "r8",
@@ -22269,10 +22061,9 @@
     },
     {
      "id": "r12",
-     "text": "months _____ _______ 168,000",
+     "text": "Credit sales 2 months 168,000",
      "marks": 1,
-     "page": 22,
-     "figure": "168,000"
+     "page": 22
     },
     {
      "id": "r13",
@@ -22297,10 +22088,9 @@
     },
     {
      "id": "r16",
-     "text": "month 88,200",
+     "text": "Purchases 1 month 88,200",
      "marks": 1,
-     "page": 22,
-     "figure": "88,200"
+     "page": 22
     },
     {
      "id": "r17",
@@ -22332,10 +22122,9 @@
     },
     {
      "id": "r21",
-     "text": "months 90,000",
+     "text": "Purchases 2 months 90,000",
      "marks": 1,
-     "page": 22,
-     "figure": "90,000"
+     "page": 22
     },
     {
      "id": "r22",
@@ -22589,10 +22378,9 @@
     },
     {
      "id": "r8",
-     "text": "× 2%] 12,650",
+     "text": "Add Discount received [1,635,000 - 370,000 ÷ 2 × 2%] 12,650",
      "marks": 2,
-     "page": 22,
-     "figure": "12,650"
+     "page": 22
     },
     {
      "id": "r9",
@@ -22793,24 +22581,21 @@
    "rows": [
     {
      "id": "r1",
-     "text": "310,000 310,000",
+     "text": "Buildings 310,000",
      "marks": 2,
-     "page": 6,
-     "figure": "310,000"
+     "page": 6
     },
     {
      "id": "r2",
-     "text": "21,700 21,700",
+     "text": "Furniture 21,700",
      "marks": 2,
-     "page": 6,
-     "figure": "21,700"
+     "page": 6
     },
     {
      "id": "r3",
-     "text": "28,000 28,000",
+     "text": "Motor Vehicles 28,000",
      "marks": 2,
-     "page": 6,
-     "figure": "28,000"
+     "page": 6
     },
     {
      "id": "r4",
@@ -22828,17 +22613,15 @@
     },
     {
      "id": "r6",
-     "text": "1,600 1,600",
+     "text": "Amounts due from Private Patients 1,600",
      "marks": 2,
-     "page": 6,
-     "figure": "1,600"
+     "page": 6
     },
     {
      "id": "r7",
-     "text": "3,900 3,900",
+     "text": "Amounts due from Medical Card Scheme 3,900",
      "marks": 2,
-     "page": 6,
-     "figure": "3,900"
+     "page": 6
     },
     {
      "id": "r8",
@@ -22856,10 +22639,9 @@
     },
     {
      "id": "r10",
-     "text": "415,800 415,800",
+     "text": "Capital 415,800",
      "marks": 2,
-     "page": 6,
-     "figure": "415,800"
+     "page": 6
     }
    ]
   },
@@ -23046,10 +22828,9 @@
     },
     {
      "id": "r6",
-     "text": "27,095 27,095",
+     "text": "27,095",
      "marks": 2,
-     "page": 7,
-     "figure": "27,095"
+     "page": 7
     }
    ]
   },
@@ -23957,10 +23738,9 @@
     },
     {
      "id": "r2",
-     "text": "(3970 x 5) 19,850",
+     "text": "Comfort (3970 x 5) 19,850",
      "marks": 3,
-     "page": 14,
-     "figure": "19,850"
+     "page": 14
     },
     {
      "id": "r3",
@@ -23971,24 +23751,21 @@
     },
     {
      "id": "r4",
-     "text": "(2720 x 4) 10,880",
+     "text": "Wraparound (2720 x 4) 10,880",
      "marks": 3,
-     "page": 14,
-     "figure": "10,880"
+     "page": 14
     },
     {
      "id": "r5",
-     "text": "Material Usage Budget 24,040",
+     "text": "Material A 24,040",
      "marks": 2,
-     "page": 14,
-     "figure": "24,040"
+     "page": 14
     },
     {
      "id": "r6",
-     "text": "24,040 30,730",
+     "text": "Material B 30,730",
      "marks": 2,
-     "page": 14,
-     "figure": "30,730"
+     "page": 14
     }
    ]
   },
@@ -24046,10 +23823,9 @@
     },
     {
      "id": "r8",
-     "text": "× €4",
+     "text": "Budgeted Purchase Price × €4",
      "marks": 1,
-     "page": 14,
-     "figure": "€4"
+     "page": 14
     },
     {
      "id": "r9",
@@ -24093,10 +23869,9 @@
     },
     {
      "id": "r4",
-     "text": "x 7",
+     "text": "No of hours per unit x 7",
      "marks": 1,
-     "page": 14,
-     "figure": "7"
+     "page": 14
     },
     {
      "id": "r5",
@@ -24107,10 +23882,9 @@
     },
     {
      "id": "r6",
-     "text": "x €8",
+     "text": "Labour Rate per hour x €8",
      "marks": 1,
-     "page": 14,
-     "figure": "€8"
+     "page": 14
     },
     {
      "id": "r7",
@@ -24472,10 +24246,9 @@
     },
     {
      "id": "r19",
-     "text": "each 600,000",
+     "text": "Ordinary shares @ €1 each 600,000",
      "marks": 1,
-     "page": 4,
-     "figure": "600,000"
+     "page": 4
     },
     {
      "id": "r20",
@@ -24486,10 +24259,9 @@
     },
     {
      "id": "r21",
-     "text": "each 250,000",
+     "text": "5% Preference shares @ €1 each 250,000",
      "marks": 1,
-     "page": 4,
-     "figure": "250,000"
+     "page": 4
     },
     {
      "id": "r22",
@@ -25350,10 +25122,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "--- 630,000",
+     "text": "Premises 630,000",
      "marks": 1,
-     "page": 14,
-     "figure": "630,000"
+     "page": 14
     },
     {
      "id": "r2",
@@ -25392,10 +25163,9 @@
     },
     {
      "id": "r7",
-     "text": "- 880] 42,250",
+     "text": "Debtors [41,600 + 1,530 - 880] 42,250",
      "marks": 3,
-     "page": 14,
-     "figure": "42,250"
+     "page": 14
     },
     {
      "id": "r8",
@@ -25406,10 +25176,9 @@
     },
     {
      "id": "r9",
-     "text": "- 16,000] 61,600",
+     "text": "Creditors [72,000 + 5,600 - 16,000] 61,600",
      "marks": 3,
-     "page": 14,
-     "figure": "61,600"
+     "page": 14
     },
     {
      "id": "r10",
@@ -25717,184 +25486,159 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Machine 12,000 7,200 4,800",
+     "text": "Machine maintenance Machine hours 12,000",
      "marks": 1,
-     "page": 18,
-     "figure": "12,000 7,200 4,800"
+     "page": 18
     },
     {
      "id": "r2",
-     "text": "Prod Prod 7,200",
+     "text": "Machine maintenance Machine hours 7,200",
      "marks": 1,
-     "page": 18,
-     "figure": "7,200"
+     "page": 18
     },
     {
      "id": "r3",
-     "text": "Prod Service 4,800",
+     "text": "Machine maintenance Machine hours 4,800",
      "marks": 1,
-     "page": 18,
-     "figure": "4,800"
+     "page": 18
     },
     {
      "id": "r4",
-     "text": "hours 30,000 15,000 7,500 5,000 2,500",
+     "text": "Dep. – buildings Book value 30,000",
      "marks": 1,
-     "page": 18,
-     "figure": "30,000 15,000 7,500 5,000 2,500"
+     "page": 18
     },
     {
      "id": "r5",
-     "text": "Prod Prod 15,000",
+     "text": "Dep. – buildings Book value 15,000",
      "marks": 1,
-     "page": 18,
-     "figure": "15,000"
+     "page": 18
     },
     {
      "id": "r6",
-     "text": "Prod Service 7,500",
+     "text": "Dep. – buildings Book value 7,500",
      "marks": 1,
-     "page": 18,
-     "figure": "7,500"
+     "page": 18
     },
     {
      "id": "r7",
-     "text": "Service Service 5,000",
+     "text": "Dep. – buildings Book value 5,000",
      "marks": 1,
-     "page": 18,
-     "figure": "5,000"
+     "page": 18
     },
     {
      "id": "r8",
-     "text": "Service 2,500",
+     "text": "Dep. – buildings Book value 2,500",
      "marks": 1,
-     "page": 18,
-     "figure": "2,500"
+     "page": 18
     },
     {
      "id": "r9",
-     "text": "Book value 18,000 9,000 4,500 3,000 1,500",
+     "text": "Factory L & H Volume 18,000",
      "marks": 1,
-     "page": 18,
-     "figure": "18,000 9,000 4,500 3,000 1,500"
+     "page": 18
     },
     {
      "id": "r10",
-     "text": "9,000",
+     "text": "Factory L & H Volume 9,000",
      "marks": 1,
-     "page": 18,
-     "figure": "9,000"
+     "page": 18
     },
     {
      "id": "r11",
-     "text": "4,500",
+     "text": "Factory L & H Volume 4,500",
      "marks": 1,
-     "page": 18,
-     "figure": "4,500"
+     "page": 18
     },
     {
      "id": "r12",
-     "text": "3,000",
+     "text": "Factory L & H Volume 3,000",
      "marks": 1,
-     "page": 18,
-     "figure": "3,000"
+     "page": 18
     },
     {
      "id": "r13",
-     "text": "1,500",
+     "text": "Factory L & H Volume 1,500",
      "marks": 1,
-     "page": 18,
-     "figure": "1,500"
+     "page": 18
     },
     {
      "id": "r14",
-     "text": "Volume 8,000 3,200 2,400 1,600 800",
+     "text": "Factory cleaning Floor area 8,000",
      "marks": 1,
-     "page": 18,
-     "figure": "8,000 3,200 2,400 1,600 800"
+     "page": 18
     },
     {
      "id": "r15",
-     "text": "3,200",
+     "text": "Factory cleaning Floor area 3,200",
      "marks": 1,
-     "page": 18,
-     "figure": "3,200"
+     "page": 18
     },
     {
      "id": "r16",
-     "text": "2,400",
+     "text": "Factory cleaning Floor area 2,400",
      "marks": 1,
-     "page": 18,
-     "figure": "2,400"
+     "page": 18
     },
     {
      "id": "r17",
-     "text": "1,600",
+     "text": "Factory cleaning Floor area 1,600",
      "marks": 1,
-     "page": 18,
-     "figure": "1,600"
+     "page": 18
     },
     {
      "id": "r18",
-     "text": "800",
+     "text": "Factory cleaning Floor area 800",
      "marks": 1,
-     "page": 18,
-     "figure": "800"
+     "page": 18
     },
     {
      "id": "r19",
-     "text": "Canteen",
+     "text": "Canteen No. of employees 5,600",
      "marks": 1,
      "page": 18
     },
     {
      "id": "r20",
-     "text": "Canteen 3,200",
+     "text": "Canteen No. of employees 3,200",
      "marks": 1,
-     "page": 18,
-     "figure": "3,200"
+     "page": 18
     },
     {
      "id": "r21",
-     "text": "Canteen 1,600",
+     "text": "Canteen No. of employees 1,600",
      "marks": 1,
-     "page": 18,
-     "figure": "1,600"
+     "page": 18
     },
     {
      "id": "r22",
-     "text": "Canteen 800",
+     "text": "Canteen No. of employees 800",
      "marks": 1,
-     "page": 18,
-     "figure": "800"
+     "page": 18
     },
     {
      "id": "r23",
-     "text": "853,600 562,600",
+     "text": "Prod 1 562,600",
      "marks": 1,
-     "page": 18,
-     "figure": "562,600"
+     "page": 18
     },
     {
      "id": "r24",
-     "text": "853,600 275,800",
+     "text": "Prod 2 275,800",
      "marks": 1,
-     "page": 18,
-     "figure": "275,800"
+     "page": 18
     },
     {
      "id": "r25",
-     "text": "853,600 10,400",
+     "text": "Service A 10,400",
      "marks": 1,
-     "page": 18,
-     "figure": "10,400"
+     "page": 18
     },
     {
      "id": "r26",
-     "text": "853,600 4,800",
+     "text": "Service B 4,800",
      "marks": 1,
-     "page": 18,
-     "figure": "4,800"
+     "page": 18
     }
    ]
   },
@@ -26120,8 +25864,7 @@
      "id": "r4",
      "text": "- raw materials (7,608 × €4) 30,432",
      "marks": 1,
-     "page": 21,
-     "figure": "30,432"
+     "page": 21
     },
     {
      "id": "r5",
@@ -26682,17 +26425,15 @@
     },
     {
      "id": "r2",
-     "text": "(18,000) (18,000)",
+     "text": "Less interest (18,000)",
      "marks": 6,
-     "page": 7,
-     "figure": "(18,000)"
+     "page": 7
     },
     {
      "id": "r3",
-     "text": "(54,000) (54,000)",
+     "text": "Less tax (54,000)",
      "marks": 6,
-     "page": 7,
-     "figure": "(54,000)"
+     "page": 7
     },
     {
      "id": "r4",
@@ -26710,10 +26451,9 @@
     },
     {
      "id": "r6",
-     "text": "ended 18,000",
+     "text": "Preference dividend 18,000",
      "marks": 5,
-     "page": 7,
-     "figure": "18,000"
+     "page": 7
     },
     {
      "id": "r7",
@@ -26736,10 +26476,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "18,000 18,000",
+     "text": "Interest due 18,000",
      "marks": 3,
-     "page": 7,
-     "figure": "18,000"
+     "page": 7
     },
     {
      "id": "r2",
@@ -27338,10 +27077,9 @@
     },
     {
      "id": "r7",
-     "text": "37,080 37,080",
+     "text": "37,080",
      "marks": 2,
-     "page": 11,
-     "figure": "37,080"
+     "page": 11
     }
    ]
   },
@@ -29025,10 +28763,9 @@
     },
     {
      "id": "r43",
-     "text": "23,200 23,200",
+     "text": "Net profit for year 23,200",
      "marks": 4,
-     "page": 10,
-     "figure": "23,200"
+     "page": 10
     }
    ]
   },
@@ -29286,10 +29023,9 @@
     },
     {
      "id": "r2",
-     "text": "– 1,800] (41,800)",
+     "text": "Less cost of goods sold [5,000 + 38,600 – 1,800] (41,800)",
      "marks": 5,
-     "page": 13,
-     "figure": "(41,800)"
+     "page": 13
     },
     {
      "id": "r3",
@@ -29419,15 +29155,13 @@
      "id": "r14",
      "text": "– Equipment 16,000",
      "marks": 1,
-     "page": 14,
-     "figure": "16,000"
+     "page": 14
     },
     {
      "id": "r15",
      "text": "– Furniture 6,400",
      "marks": 1,
-     "page": 14,
-     "figure": "6,400"
+     "page": 14
     },
     {
      "id": "r16",
@@ -29699,10 +29433,9 @@
     },
     {
      "id": "r16",
-     "text": "August Sept 369",
+     "text": "Debtors 369",
      "marks": 3,
-     "page": 16,
-     "figure": "369"
+     "page": 16
     },
     {
      "id": "r17",
@@ -29818,31 +29551,27 @@
     },
     {
      "id": "r33",
-     "text": "50 50",
+     "text": "Profit and loss 50",
      "marks": 2,
-     "page": 16,
-     "figure": "50"
+     "page": 16
     },
     {
      "id": "r34",
-     "text": "50 (8,000)",
+     "text": "Profit and loss (8,000)",
      "marks": 1,
-     "page": 16,
-     "figure": "(8,000)"
+     "page": 16
     },
     {
      "id": "r35",
-     "text": "6,300 6,300",
+     "text": "Profit and loss 6,300",
      "marks": 1,
-     "page": 16,
-     "figure": "6,300"
+     "page": 16
     },
     {
      "id": "r36",
-     "text": "(1,600) (1,600)",
+     "text": "Profit and loss (1,600)",
      "marks": 1,
-     "page": 16,
-     "figure": "(1,600)"
+     "page": 16
     },
     {
      "id": "r37",
@@ -29909,10 +29638,9 @@
     },
     {
      "id": "r46",
-     "text": "4,800 4,800",
+     "text": "Bank 4,800",
      "marks": 2,
-     "page": 16,
-     "figure": "4,800"
+     "page": 16
     },
     {
      "id": "r47",
@@ -30641,17 +30369,15 @@
     },
     {
      "id": "r2",
-     "text": "857,000 857,000",
+     "text": "Sales 857,000",
      "marks": 3,
-     "page": 5,
-     "figure": "857,000"
+     "page": 5
     },
     {
      "id": "r3",
-     "text": "(11,000) (11,000)",
+     "text": "Less sales returns (11,000)",
      "marks": 3,
-     "page": 5,
-     "figure": "(11,000)"
+     "page": 5
     },
     {
      "id": "r4",
@@ -30669,10 +30395,9 @@
     },
     {
      "id": "r6",
-     "text": "year ended (60,000)",
+     "text": "Closing stock (60,000)",
      "marks": 4,
-     "page": 5,
-     "figure": "(60,000)"
+     "page": 5
     },
     {
      "id": "r7",
@@ -30716,10 +30441,9 @@
     },
     {
      "id": "r13",
-     "text": "(12,000) (12,000)",
+     "text": "Less debenture interest (12,000)",
      "marks": 3,
-     "page": 5,
-     "figure": "(12,000)"
+     "page": 5
     },
     {
      "id": "r14",
@@ -30730,17 +30454,15 @@
     },
     {
      "id": "r15",
-     "text": "65,000 65,000",
+     "text": "Add profit and loss balance 01/01/2016 65,000",
      "marks": 2,
-     "page": 5,
-     "figure": "65,000"
+     "page": 5
     },
     {
      "id": "r16",
-     "text": "234,800 234,800",
+     "text": "Profit and loss balance at 31/12/2016 234,800",
      "marks": 3,
-     "page": 5,
-     "figure": "234,800"
+     "page": 5
     }
    ]
   },
@@ -31233,10 +30955,9 @@
     },
     {
      "id": "r10",
-     "text": "242,410 242,410",
+     "text": "Net profit for the year 242,410",
      "marks": 3,
-     "page": 8,
-     "figure": "242,410"
+     "page": 8
     }
    ]
   },
@@ -31823,10 +31544,9 @@
     },
     {
      "id": "r2",
-     "text": "+2,600) 66,500",
+     "text": "Subscriptions (62,400 + 1500 +2,600) 66,500",
      "marks": 7,
-     "page": 12,
-     "figure": "66,500"
+     "page": 12
     },
     {
      "id": "r3",
@@ -31919,10 +31639,9 @@
     },
     {
      "id": "r5",
-     "text": "‐‐‐‐‐‐‐‐ 290,000",
+     "text": "Land 290,000",
      "marks": 1,
-     "page": 13,
-     "figure": "290,000"
+     "page": 13
     },
     {
      "id": "r6",
@@ -32064,7 +31783,7 @@
     },
     {
      "id": "r4",
-     "text": "24,734",
+     "text": "Total cost of Job No 562 24,734",
      "marks": 1,
      "page": 14
     }
@@ -32096,7 +31815,7 @@
     },
     {
      "id": "r4",
-     "text": "24,134",
+     "text": "Total Cost of Job No 562 24,134",
      "marks": 1,
      "page": 14
     }
@@ -32257,10 +31976,9 @@
     },
     {
      "id": "r2",
-     "text": "(4,370 × 6) 26,220",
+     "text": "Game Boy Pocket (4,370 × 6) 26,220",
      "marks": 3,
-     "page": 15,
-     "figure": "26,220"
+     "page": 15
     },
     {
      "id": "r3",
@@ -32271,24 +31989,21 @@
     },
     {
      "id": "r4",
-     "text": "(2,330 × 3) 6,990",
+     "text": "Game Boy Light (2,330 × 3) 6,990",
      "marks": 3,
-     "page": 15,
-     "figure": "6,990"
+     "page": 15
     },
     {
      "id": "r5",
-     "text": "Material 26,510",
+     "text": "Material A 26,510 kg",
      "marks": 2,
-     "page": 15,
-     "figure": "26,510"
+     "page": 15
     },
     {
      "id": "r6",
-     "text": "26,510 kg 33,210",
+     "text": "Material B 33,210 kg",
      "marks": 2,
-     "page": 15,
-     "figure": "33,210"
+     "page": 15
     }
    ]
   },
@@ -32346,10 +32061,9 @@
     },
     {
      "id": "r8",
-     "text": "× €3",
+     "text": "Budgeted purchase price × €3",
      "marks": 1,
-     "page": 15,
-     "figure": "€3"
+     "page": 15
     },
     {
      "id": "r9",
@@ -32372,66 +32086,57 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Budgeted production 4,370",
+     "text": "Budgeted production Game Boy Pocket 4,370",
      "marks": 1,
-     "page": 15,
-     "figure": "4,370"
+     "page": 15
     },
     {
      "id": "r2",
-     "text": "Budgeted production 2,330",
+     "text": "Budgeted production Game Boy Light 2,330",
      "marks": 1,
-     "page": 15,
-     "figure": "2,330"
+     "page": 15
     },
     {
      "id": "r3",
-     "text": "No of hours per unit × 3",
+     "text": "No of hours per unit Game Boy Pocket × 3",
      "marks": 1,
-     "page": 15,
-     "figure": "3"
+     "page": 15
     },
     {
      "id": "r4",
-     "text": "Boy Light 4",
+     "text": "No of hours per unit Game Boy Light × 4",
      "marks": 1,
-     "page": 15,
-     "figure": "4"
+     "page": 15
     },
     {
      "id": "r5",
-     "text": "Labour rate per hour × €9",
+     "text": "Labour rate per hour Game Boy Pocket × €9",
      "marks": 1,
-     "page": 15,
-     "figure": "€9"
+     "page": 15
     },
     {
      "id": "r6",
-     "text": "Boy Light €9",
+     "text": "Labour rate per hour Game Boy Light × €9",
      "marks": 1,
-     "page": 15,
-     "figure": "€9"
+     "page": 15
     },
     {
      "id": "r7",
-     "text": "Pocket Game €117,990",
+     "text": "Game Boy Pocket €117,990",
      "marks": 1,
-     "page": 15,
-     "figure": "€117,990"
+     "page": 15
     },
     {
      "id": "r8",
-     "text": "Boy Light €83,880",
+     "text": "Game Boy Light €83,880",
      "marks": 1,
-     "page": 15,
-     "figure": "€83,880"
+     "page": 15
     },
     {
      "id": "r9",
      "text": "Total labour cost = €201,870",
      "marks": 2,
-     "page": 15,
-     "figure": "€201,870"
+     "page": 15
     }
    ]
   },
@@ -32786,10 +32491,9 @@
     },
     {
      "id": "r18",
-     "text": "each 600,000",
+     "text": "Ordinary shares @ €1 each 600,000",
      "marks": 1,
-     "page": 5,
-     "figure": "600,000"
+     "page": 5
     },
     {
      "id": "r19",
@@ -32800,10 +32504,9 @@
     },
     {
      "id": "r20",
-     "text": "each 300,000",
+     "text": "5% Preference shares @ €1 each 300,000",
      "marks": 1,
-     "page": 5,
-     "figure": "300,000"
+     "page": 5
     },
     {
      "id": "r21",
@@ -32865,10 +32568,9 @@
     },
     {
      "id": "r2",
-     "text": "16,650 88,425",
+     "text": "01/01/2016 Balance b/d 88,425",
      "marks": 6,
-     "page": 7,
-     "figure": "88,425"
+     "page": 7
     },
     {
      "id": "r3",
@@ -33186,24 +32888,21 @@
     },
     {
      "id": "r14",
-     "text": "3,200 3,200",
+     "text": "- Surgery 3,200",
      "marks": 1,
-     "page": 11,
-     "figure": "3,200"
+     "page": 11
     },
     {
      "id": "r15",
-     "text": "15,600 15,600",
+     "text": "- Equipment (N10) 15,600",
      "marks": 2,
-     "page": 11,
-     "figure": "15,600"
+     "page": 11
     },
     {
      "id": "r16",
      "text": "- Furniture 4,500",
      "marks": 1,
-     "page": 11,
-     "figure": "4,500"
+     "page": 11
     },
     {
      "id": "r17",
@@ -33979,10 +33678,9 @@
     },
     {
      "id": "r3",
-     "text": "– 3,405) 24,595",
+     "text": "Equipment (24,000 + 4,000 – 3,405) 24,595",
      "marks": 2,
-     "page": 23,
-     "figure": "24,595"
+     "page": 23
     },
     {
      "id": "r4",
@@ -35072,10 +34770,9 @@
     },
     {
      "id": "r6",
-     "text": "2,400 700",
+     "text": "Discount disallowed 700",
      "marks": 2,
-     "page": 6,
-     "figure": "700"
+     "page": 6
     },
     {
      "id": "r7",
@@ -35804,7 +35501,7 @@
     },
     {
      "id": "r8",
-     "text": "Capital",
+     "text": "Capital 630,900",
      "marks": 4,
      "page": 13
     }
@@ -37358,10 +37055,9 @@
     },
     {
      "id": "r9",
-     "text": "Nov. Dec. 360",
+     "text": "Debtors 360",
      "marks": 2,
-     "page": 10,
-     "figure": "360"
+     "page": 10
     },
     {
      "id": "r10",
@@ -37372,10 +37068,9 @@
     },
     {
      "id": "r11",
-     "text": "Nov. Dec. 780",
+     "text": "Debtors 780",
      "marks": 1,
-     "page": 10,
-     "figure": "780"
+     "page": 10
     },
     {
      "id": "r12",
@@ -37435,24 +37130,21 @@
     },
     {
      "id": "r20",
-     "text": "(15,600) (15,600)",
+     "text": "Profit and Loss (15,600)",
      "marks": 1,
-     "page": 10,
-     "figure": "(15,600)"
+     "page": 10
     },
     {
      "id": "r21",
-     "text": "1,200 1,200",
+     "text": "Profit and Loss 1,200",
      "marks": 2,
-     "page": 10,
-     "figure": "1,200"
+     "page": 10
     },
     {
      "id": "r22",
-     "text": "1,200 (21,000)",
+     "text": "Profit and Loss (21,000)",
      "marks": 1,
-     "page": 10,
-     "figure": "(21,000)"
+     "page": 10
     },
     {
      "id": "r23",
@@ -37477,24 +37169,21 @@
     },
     {
      "id": "r26",
-     "text": "130 130",
+     "text": "Profit and Loss 130",
      "marks": 2,
-     "page": 10,
-     "figure": "130"
+     "page": 10
     },
     {
      "id": "r27",
-     "text": "130 6,400",
+     "text": "Profit and Loss 6,400",
      "marks": 1,
-     "page": 10,
-     "figure": "6,400"
+     "page": 10
     },
     {
      "id": "r28",
-     "text": "(3,200) (3,200)",
+     "text": "Profit and Loss (3,200)",
      "marks": 1,
-     "page": 10,
-     "figure": "(3,200)"
+     "page": 10
     },
     {
      "id": "r29",
@@ -37505,10 +37194,9 @@
     },
     {
      "id": "r30",
-     "text": "(8,800) (8,800)",
+     "text": "Bank (8,800)",
      "marks": 1,
-     "page": 10,
-     "figure": "(8,800)"
+     "page": 10
     },
     {
      "id": "r31",
@@ -37533,10 +37221,9 @@
     },
     {
      "id": "r34",
-     "text": "4,800 4,800",
+     "text": "Bank 4,800",
      "marks": 1,
-     "page": 10,
-     "figure": "4,800"
+     "page": 10
     },
     {
      "id": "r35",
@@ -38230,17 +37917,15 @@
    "rows": [
     {
      "id": "r1",
-     "text": "13,150 13,150",
+     "text": "Increase in cash 13,150",
      "marks": 1,
-     "page": 19,
-     "figure": "13,150"
+     "page": 19
     },
     {
      "id": "r2",
-     "text": "(40,000) (40,000)",
+     "text": "Cash received from debentures (40,000)",
      "marks": 1,
-     "page": 19,
-     "figure": "(40,000)"
+     "page": 19
     },
     {
      "id": "r3",
@@ -38258,10 +37943,9 @@
     },
     {
      "id": "r5",
-     "text": "(104,000) (104,000)",
+     "text": "Net debt 31/12/2018 (104,000)",
      "marks": 1,
-     "page": 19,
-     "figure": "(104,000)"
+     "page": 19
     }
    ]
   },
@@ -38270,17 +37954,15 @@
    "rows": [
     {
      "id": "r1",
-     "text": "activities 79,750",
+     "text": "Operating profit 79,750",
      "marks": 1,
-     "page": 18,
-     "figure": "79,750"
+     "page": 18
     },
     {
      "id": "r2",
-     "text": "activities 72,000",
+     "text": "Depreciation charge for the year 72,000",
      "marks": 1,
-     "page": 18,
-     "figure": "72,000"
+     "page": 18
     },
     {
      "id": "r3",
@@ -38312,17 +37994,15 @@
     },
     {
      "id": "r7",
-     "text": "activities 2,000",
+     "text": "Decrease in debtors 2,000",
      "marks": 3,
-     "page": 18,
-     "figure": "2,000"
+     "page": 18
     },
     {
      "id": "r8",
-     "text": "activities (8,000)",
+     "text": "Decrease in creditors (8,000)",
      "marks": 3,
-     "page": 18,
-     "figure": "(8,000)"
+     "page": 18
     }
    ]
   },
@@ -38889,10 +38569,9 @@
     },
     {
      "id": "r11",
-     "text": "hrs €5",
+     "text": "Fixed Overhead = 681,630 = €5",
      "marks": 2,
-     "page": 26,
-     "figure": "€5"
+     "page": 26
     }
    ]
   },
@@ -40243,10 +39922,9 @@
     },
     {
      "id": "r2",
-     "text": "+ 2,100) 76,600",
+     "text": "Subscriptions (72,700 + 1,800 + 2,100) 76,600",
      "marks": 7,
-     "page": 14,
-     "figure": "76,600"
+     "page": 14
     },
     {
      "id": "r3",
@@ -40541,10 +40219,9 @@
     },
     {
      "id": "r4",
-     "text": "× €20",
+     "text": "Budgeted selling price × €20",
      "marks": 3,
-     "page": 17,
-     "figure": "€20"
+     "page": 17
     },
     {
      "id": "r5",
@@ -40633,10 +40310,9 @@
     },
     {
      "id": "r2",
-     "text": "(5,360 × 4) 21,440",
+     "text": "Superior Charger (5,360 × 4) 21,440",
      "marks": 3,
-     "page": 17,
-     "figure": "21,440"
+     "page": 17
     },
     {
      "id": "r3",
@@ -40647,24 +40323,21 @@
     },
     {
      "id": "r4",
-     "text": "(2,690 × 2) 5,380",
+     "text": "Standard Charger (2,690 × 2) 5,380",
      "marks": 3,
-     "page": 17,
-     "figure": "5,380"
+     "page": 17
     },
     {
      "id": "r5",
-     "text": "Material 34,870",
+     "text": "Material A 34,870 kg",
      "marks": 2,
-     "page": 17,
-     "figure": "34,870"
+     "page": 17
     },
     {
      "id": "r6",
-     "text": "34,870 kg 26,820",
+     "text": "Material B 26,820 kg",
      "marks": 2,
-     "page": 17,
-     "figure": "26,820"
+     "page": 17
     }
    ]
   },
@@ -40736,10 +40409,9 @@
     },
     {
      "id": "r10",
-     "text": "× €4",
+     "text": "Budgeted purchase price × €4",
      "marks": 1,
-     "page": 17,
-     "figure": "€4"
+     "page": 17
     },
     {
      "id": "r11",
@@ -40762,66 +40434,57 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Budgeted production 5,360",
+     "text": "Budgeted production Superior Charger 5,360",
      "marks": 1,
-     "page": 18,
-     "figure": "5,360"
+     "page": 18
     },
     {
      "id": "r2",
-     "text": "Budgeted production 2,690",
+     "text": "Budgeted production Standard Charger 2,690",
      "marks": 1,
-     "page": 18,
-     "figure": "2,690"
+     "page": 18
     },
     {
      "id": "r3",
-     "text": "No of hours per unit × 4",
+     "text": "No of hours per unit Superior Charger × 4",
      "marks": 1,
-     "page": 18,
-     "figure": "4"
+     "page": 18
     },
     {
      "id": "r4",
-     "text": "Charger 3",
+     "text": "No of hours per unit Standard Charger × 3",
      "marks": 1,
-     "page": 18,
-     "figure": "3"
+     "page": 18
     },
     {
      "id": "r5",
-     "text": "Labour rate per hour × €12",
+     "text": "Labour rate per hour Superior Charger × €12",
      "marks": 1,
-     "page": 18,
-     "figure": "€12"
+     "page": 18
     },
     {
      "id": "r6",
-     "text": "Charger €12",
+     "text": "Labour rate per hour Standard Charger × €12",
      "marks": 1,
-     "page": 18,
-     "figure": "€12"
+     "page": 18
     },
     {
      "id": "r7",
-     "text": "Charger Standard 257,280",
+     "text": "Superior Charger 257,280",
      "marks": 1,
-     "page": 18,
-     "figure": "257,280"
+     "page": 18
     },
     {
      "id": "r8",
-     "text": "Charger 96,840",
+     "text": "Standard Charger 96,840",
      "marks": 1,
-     "page": 18,
-     "figure": "96,840"
+     "page": 18
     },
     {
      "id": "r9",
      "text": "Total labour cost €354,120",
      "marks": 2,
-     "page": 18,
-     "figure": "€354,120"
+     "page": 18
     }
    ]
   },
@@ -42560,24 +42223,21 @@
     },
     {
      "id": "r2",
-     "text": "Materials 10,500",
+     "text": "Materials 15,000 × €0.70 10,500",
      "marks": 1,
-     "page": 28,
-     "figure": "10,500"
+     "page": 28
     },
     {
      "id": "r3",
-     "text": "Labour × 9,000",
+     "text": "Labour 15,000 × €0.60 9,000",
      "marks": 1,
-     "page": 28,
-     "figure": "9,000"
+     "page": 28
     },
     {
      "id": "r4",
-     "text": "× €0.55= 8,250",
+     "text": "Variable 15,000 × €0.55= 8,250",
      "marks": 1,
-     "page": 28,
-     "figure": "8,250"
+     "page": 28
     },
     {
      "id": "r5",
@@ -42602,31 +42262,27 @@
     },
     {
      "id": "r8",
-     "text": "= 10,500",
+     "text": "Materials 15,000 × €0.70 = 10,500",
      "marks": 1,
-     "page": 28,
-     "figure": "10,500"
+     "page": 28
     },
     {
      "id": "r9",
-     "text": "= 9,000",
+     "text": "Labour 15,000 × €0.60 = 9,000",
      "marks": 1,
-     "page": 28,
-     "figure": "9,000"
+     "page": 28
     },
     {
      "id": "r10",
-     "text": "= 8,250",
+     "text": "Variable 15,000 × €0.55 = 8,250",
      "marks": 1,
-     "page": 28,
-     "figure": "8,250"
+     "page": 28
     },
     {
      "id": "r11",
-     "text": "= (5,550)",
+     "text": "Less closing stock 3,000/15,000 = 20% of €27,750 = (5,550)",
      "marks": 1,
-     "page": 28,
-     "figure": "(5,550)"
+     "page": 28
     },
     {
      "id": "r12",
@@ -44405,8 +44061,7 @@
      "id": "r9",
      "text": "purchases 131,300",
      "marks": 1,
-     "page": 13,
-     "figure": "131,300"
+     "page": 13
     },
     {
      "id": "r10",
@@ -47329,10 +46984,9 @@
     },
     {
      "id": "r17",
-     "text": "1,000 1,000",
+     "text": "Increase in Bad Debt Provision 1,000",
      "marks": 4,
-     "page": 5,
-     "figure": "1,000"
+     "page": 5
     },
     {
      "id": "r18",
@@ -47933,16 +47587,15 @@
     },
     {
      "id": "r4",
-     "text": "Less: Sales returns",
+     "text": "Less: Sales returns 850",
      "marks": 4,
      "page": 9
     },
     {
      "id": "r5",
-     "text": "Purchases (1,750)",
+     "text": "Purchases 900 (1,750)",
      "marks": 4,
-     "page": 9,
-     "figure": "(1,750)"
+     "page": 9
     },
     {
      "id": "r6",
@@ -48734,7 +48387,7 @@
     },
     {
      "id": "r4",
-     "text": "33,775",
+     "text": "Total cost of Job No 330 33,775",
      "marks": 1,
      "page": 15
     }
@@ -48766,7 +48419,7 @@
     },
     {
      "id": "r4",
-     "text": "34,355",
+     "text": "Total Cost of Job No. 330 34,355",
      "marks": 1,
      "page": 15
     }
@@ -48926,10 +48579,9 @@
     },
     {
      "id": "r2",
-     "text": "(5,470 x 7) 38,290",
+     "text": "Comfort (5,470 x 7) 38,290",
      "marks": 3,
-     "page": 16,
-     "figure": "38,290"
+     "page": 16
     },
     {
      "id": "r3",
@@ -48940,20 +48592,19 @@
     },
     {
      "id": "r4",
-     "text": "(4,250 x 4) 17,000",
+     "text": "Standard (4,250 x 4) 17,000",
      "marks": 3,
-     "page": 16,
-     "figure": "17,000"
+     "page": 16
     },
     {
      "id": "r5",
-     "text": "74,730kg",
+     "text": "Material A 74,730kg",
      "marks": 2,
      "page": 16
     },
     {
      "id": "r6",
-     "text": "74,730kg",
+     "text": "Material B 55,290kg",
      "marks": 2,
      "page": 16
     }
@@ -49013,10 +48664,9 @@
     },
     {
      "id": "r8",
-     "text": "x €2",
+     "text": "Budgeted Purchase Price x €2",
      "marks": 1,
-     "page": 16,
-     "figure": "€2"
+     "page": 16
     },
     {
      "id": "r9",
@@ -49327,8 +48977,7 @@
      "id": "r11",
      "text": "advertising prepaid 25,000",
      "marks": 2,
-     "page": 4,
-     "figure": "25,000"
+     "page": 4
     },
     {
      "id": "r12",
@@ -49367,10 +49016,9 @@
     },
     {
      "id": "r17",
-     "text": "each 900,000",
+     "text": "Ordinary Shares at €1 each 900,000",
      "marks": 1,
-     "page": 4,
-     "figure": "900,000"
+     "page": 4
     },
     {
      "id": "r18",
@@ -49381,10 +49029,9 @@
     },
     {
      "id": "r19",
-     "text": "each 500,000",
+     "text": "8% Preference Shares at €1 each 500,000",
      "marks": 1,
-     "page": 4,
-     "figure": "500,000"
+     "page": 4
     },
     {
      "id": "r20",
@@ -49560,8 +49207,7 @@
      "id": "r8",
      "text": "dep on buildings 4,950",
      "marks": 2,
-     "page": 7,
-     "figure": "4,950"
+     "page": 7
     },
     {
      "id": "r9",
@@ -49676,8 +49322,7 @@
      "id": "r8",
      "text": "goods (iii) 74,600",
      "marks": 1,
-     "page": 8,
-     "figure": "74,600"
+     "page": 8
     },
     {
      "id": "r9",
@@ -49774,8 +49419,7 @@
      "id": "r22",
      "text": "& Loss Balance 31/12/20 372,004",
      "marks": 1,
-     "page": 8,
-     "figure": "372,004"
+     "page": 8
     }
    ]
   },
@@ -50498,17 +50142,15 @@
     },
     {
      "id": "r3",
-     "text": "for year ended 3,200",
+     "text": "Life membership w3 3,200",
      "marks": 3,
-     "page": 19,
-     "figure": "3,200"
+     "page": 19
     },
     {
      "id": "r4",
-     "text": "for year ended 1500",
+     "text": "Investment income w4 1500",
      "marks": 3,
-     "page": 19,
-     "figure": "1500"
+     "page": 19
     },
     {
      "id": "r5",
@@ -50533,10 +50175,9 @@
     },
     {
      "id": "r8",
-     "text": "900 900",
+     "text": "Loan interest w6 900",
      "marks": 3,
-     "page": 19,
-     "figure": "900"
+     "page": 19
     },
     {
      "id": "r9",
@@ -50660,17 +50301,15 @@
     },
     {
      "id": "r14",
-     "text": "329,320",
+     "text": "Accumulated fund 01/01/2021 329,320",
      "marks": 1,
-     "page": 20,
-     "figure": "329,320"
+     "page": 20
     },
     {
      "id": "r15",
-     "text": "84,330",
+     "text": "Surplus income over expenditure 84,330",
      "marks": 1,
-     "page": 20,
-     "figure": "84,330"
+     "page": 20
     },
     {
      "id": "r16",
@@ -50779,24 +50418,21 @@
     },
     {
      "id": "r7",
-     "text": "100 100",
+     "text": "Discount allowed 100",
      "marks": 1,
-     "page": 23,
-     "figure": "100"
+     "page": 23
     },
     {
      "id": "r8",
-     "text": "1,150 1,150",
+     "text": "Purchases 1,150",
      "marks": 1,
-     "page": 23,
-     "figure": "1,150"
+     "page": 23
     },
     {
      "id": "r9",
-     "text": "81,450 81,450",
+     "text": "Corrected net profit 81,450",
      "marks": 2,
-     "page": 23,
-     "figure": "81,450"
+     "page": 23
     }
    ]
   },
@@ -50875,10 +50511,9 @@
     },
     {
      "id": "r11",
-     "text": "24,800 24,800",
+     "text": "Drawings (23,000+1,800) 24,800",
      "marks": 2,
-     "page": 24,
-     "figure": "24,800"
+     "page": 24
     }
    ]
   },
@@ -51043,15 +50678,13 @@
      "id": "r23",
      "text": "purchases month 168,000",
      "marks": 1,
-     "page": 28,
-     "figure": "168,000"
+     "page": 28
     },
     {
      "id": "r24",
      "text": "purchases month 172,500",
      "marks": 1,
-     "page": 28,
-     "figure": "172,500"
+     "page": 28
     },
     {
      "id": "r25",
@@ -52006,10 +51639,9 @@
     },
     {
      "id": "r20",
-     "text": "each 1,500,000",
+     "text": "Ordinary shares @ €1 each 1,500,000",
      "marks": 1,
-     "page": 8,
-     "figure": "1,500,000"
+     "page": 8
     },
     {
      "id": "r21",
@@ -52020,10 +51652,9 @@
     },
     {
      "id": "r22",
-     "text": "each 1,000,000",
+     "text": "4% Preference shares @ €1 each 1,000,000",
      "marks": 1,
-     "page": 8,
-     "figure": "1,000,000"
+     "page": 8
     },
     {
      "id": "r23",
@@ -53674,10 +53305,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Production Production 74,370",
+     "text": "Apportion [60%/40%] Service A 74,370",
      "marks": 2,
-     "page": 34,
-     "figure": "74,370"
+     "page": 34
     },
     {
      "id": "r2",
@@ -53688,10 +53318,9 @@
     },
     {
      "id": "r3",
-     "text": "Production Production 34,195",
+     "text": "Apportion [35%/65%] Service B 34,195",
      "marks": 2,
-     "page": 34,
-     "figure": "34,195"
+     "page": 34
     },
     {
      "id": "r4",
@@ -53959,17 +53588,15 @@
     },
     {
      "id": "r7",
-     "text": "hours x €18.00) 1,631,880",
+     "text": "Cost of Labour Golden (15,110 x 6 hours x €18.00) 1,631,880",
      "marks": 2,
-     "page": 37,
-     "figure": "1,631,880"
+     "page": 37
     },
     {
      "id": "r8",
-     "text": "hours x €18.00) 1,348,650",
+     "text": "Cost of Labour Portland (8,325 x 9 hours x €18.00) 1,348,650",
      "marks": 2,
-     "page": 37,
-     "figure": "1,348,650"
+     "page": 37
     },
     {
      "id": "r9",
@@ -53980,10 +53607,9 @@
     },
     {
      "id": "r10",
-     "text": "hours x €12.00) 899,100",
+     "text": "Variable Overheads Portland (8,325 x 9 hours x €12.00) 899,100",
      "marks": 2,
-     "page": 37,
-     "figure": "899,100"
+     "page": 37
     },
     {
      "id": "r11",
@@ -55696,7 +55322,7 @@
     },
     {
      "id": "r3",
-     "text": "Buildings",
+     "text": "Buildings (16,000 )",
      "marks": 1,
      "page": 4
     },
@@ -56953,17 +56579,15 @@
     },
     {
      "id": "r12",
-     "text": "VAT W19 1,860",
+     "text": "Investment Income due W18 1,860",
      "marks": 2,
-     "page": 7,
-     "figure": "1,860"
+     "page": 7
     },
     {
      "id": "r13",
-     "text": "5,980 5,980",
+     "text": "VAT W19 5,980",
      "marks": 2,
-     "page": 7,
-     "figure": "5,980"
+     "page": 7
     },
     {
      "id": "r14",
@@ -57009,10 +56633,9 @@
     },
     {
      "id": "r20",
-     "text": "each 900,000",
+     "text": "Ordinary shares @ €1 each 900,000",
      "marks": 1,
-     "page": 7,
-     "figure": "900,000"
+     "page": 7
     },
     {
      "id": "r21",
@@ -57023,10 +56646,9 @@
     },
     {
      "id": "r22",
-     "text": "each 500,000",
+     "text": "4% Preference shares @ €1 each 500,000",
      "marks": 1,
-     "page": 7,
-     "figure": "500,000"
+     "page": 7
     },
     {
      "id": "r23",
@@ -57239,10 +56861,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "30,584 30,584",
+     "text": "Balance as per list of creditors 30,584",
      "marks": 3,
-     "page": 11,
-     "figure": "30,584"
+     "page": 11
     },
     {
      "id": "r2",
@@ -57466,10 +57087,9 @@
     },
     {
      "id": "r23",
-     "text": "6,000 6,000",
+     "text": "Bank 6,000",
      "marks": 2,
-     "page": 13,
-     "figure": "6,000"
+     "page": 13
     },
     {
      "id": "r24",
@@ -57543,24 +57163,21 @@
     },
     {
      "id": "r34",
-     "text": "(18,550) (18,550)",
+     "text": "Profit and loss bal (18,550)",
      "marks": 1,
-     "page": 13,
-     "figure": "(18,550)"
+     "page": 13
     },
     {
      "id": "r35",
-     "text": "(3,500) (3,500)",
+     "text": "Profit and loss bal (3,500)",
      "marks": 1,
-     "page": 13,
-     "figure": "(3,500)"
+     "page": 13
     },
     {
      "id": "r36",
-     "text": "2,800 2,800",
+     "text": "Profit and loss bal 2,800",
      "marks": 1,
-     "page": 13,
-     "figure": "2,800"
+     "page": 13
     }
    ]
   },
@@ -57711,10 +57328,9 @@
     },
     {
      "id": "r5",
-     "text": "268,750 268,750",
+     "text": "Debtors 268,750",
      "marks": 3,
-     "page": 20,
-     "figure": "268,750"
+     "page": 20
     },
     {
      "id": "r6",
@@ -59504,15 +59120,13 @@
      "id": "r12",
      "text": "- Medical equipment 3,600",
      "marks": 3,
-     "page": 9,
-     "figure": "3,600"
+     "page": 9
     },
     {
      "id": "r13",
      "text": "- Motor vehicles 7260",
      "marks": 3,
-     "page": 9,
-     "figure": "7260"
+     "page": 9
     },
     {
      "id": "r14",
@@ -60506,13 +60120,13 @@
     },
     {
      "id": "r5",
-     "text": "23,100",
+     "text": "Material X 23,100",
      "marks": 3,
      "page": 20
     },
     {
      "id": "r6",
-     "text": "25,900",
+     "text": "Material Y 25,900",
      "marks": 3,
      "page": 20
     }
@@ -60604,10 +60218,9 @@
     },
     {
      "id": "r11",
-     "text": "218,155 218,155",
+     "text": "Salaries & General Expenses N6 218,155",
      "marks": 7,
-     "page": 3,
-     "figure": "218,155"
+     "page": 3
     },
     {
      "id": "r12",
@@ -60639,10 +60252,9 @@
     },
     {
      "id": "r16",
-     "text": "N11 (8,800)",
+     "text": "Less Debenture N11 (8,800)",
      "marks": 4,
-     "page": 3,
-     "figure": "(8,800)"
+     "page": 3
     },
     {
      "id": "r17",
@@ -60667,10 +60279,9 @@
     },
     {
      "id": "r20",
-     "text": "108,092 108,092",
+     "text": "P&L balance 31/12/2023 108,092",
      "marks": 5,
-     "page": 3,
-     "figure": "108,092"
+     "page": 3
     }
    ]
   },
@@ -60784,10 +60395,9 @@
     },
     {
      "id": "r16",
-     "text": "each 1,000,000",
+     "text": "Ordinary shares @ €1 each 1,000,000",
      "marks": 1,
-     "page": 4,
-     "figure": "1,000,000"
+     "page": 4
     },
     {
      "id": "r17",
@@ -60798,10 +60408,9 @@
     },
     {
      "id": "r18",
-     "text": "each 600,000",
+     "text": "4% Preference shares @ €1 each 600,000",
      "marks": 1,
-     "page": 4,
-     "figure": "600,000"
+     "page": 4
     },
     {
      "id": "r19",
@@ -61185,10 +60794,9 @@
     },
     {
      "id": "r18",
-     "text": "2,157,912 2,157,912",
+     "text": "2,157,912",
      "marks": 2,
-     "page": 8,
-     "figure": "2,157,912"
+     "page": 8
     },
     {
      "id": "r19",
@@ -61241,10 +60849,9 @@
     },
     {
      "id": "r26",
-     "text": "2,157,912 2,157,912",
+     "text": "2,157,912",
      "marks": 2,
-     "page": 8,
-     "figure": "2,157,912"
+     "page": 8
     }
    ]
   },
@@ -62688,10 +62295,9 @@
     },
     {
      "id": "r12",
-     "text": "502,025 502,025",
+     "text": "502,025",
      "marks": 3,
-     "page": 27,
-     "figure": "502,025"
+     "page": 27
     }
    ]
   },
@@ -63396,17 +63002,15 @@
     },
     {
      "id": "r3",
-     "text": "for the months ended (29,720)",
+     "text": "RM:(7,430 x 4) (29,720)",
      "marks": 1,
-     "page": 33,
-     "figure": "(29,720)"
+     "page": 33
     },
     {
      "id": "r4",
-     "text": "for the months ended (174,000)",
+     "text": "FG: (5,800 x 30) (174,000)",
      "marks": 1,
-     "page": 33,
-     "figure": "(174,000)"
+     "page": 33
     },
     {
      "id": "r5",
@@ -63531,10 +63135,9 @@
     },
     {
      "id": "r9",
-     "text": "8,100 8,100",
+     "text": "Insurance 8,100",
      "marks": 5,
-     "page": 3,
-     "figure": "8,100"
+     "page": 3
     },
     {
      "id": "r10",
@@ -63920,7 +63523,7 @@
     },
     {
      "id": "r7",
-     "text": "Balance b/d {b) Bank Reconciliation Statement €",
+     "text": "Balance b/d 3,760",
      "marks": 1,
      "page": 10
     }
@@ -65563,10 +65166,9 @@
     },
     {
      "id": "r17",
-     "text": "10,400 10,400",
+     "text": "Bank 10,400",
      "marks": 3,
-     "page": 7,
-     "figure": "10,400"
+     "page": 7
     },
     {
      "id": "r18",
@@ -67719,38 +67321,33 @@
     },
     {
      "id": "r29",
-     "text": "Apr 106,500",
+     "text": "P&L 106,500",
      "marks": 1,
-     "page": 9,
-     "figure": "106,500"
+     "page": 9
     },
     {
      "id": "r30",
-     "text": "Apr Apr (400)",
+     "text": "P&L (400)",
      "marks": 2,
-     "page": 9,
-     "figure": "(400)"
+     "page": 9
     },
     {
      "id": "r31",
-     "text": "Apr Apr 160",
+     "text": "P&L 160",
      "marks": 2,
-     "page": 9,
-     "figure": "160"
+     "page": 9
     },
     {
      "id": "r32",
-     "text": "Apr Apr 2600",
+     "text": "P&L 2600",
      "marks": 2,
-     "page": 9,
-     "figure": "2600"
+     "page": 9
     },
     {
      "id": "r33",
-     "text": "Apr Total (640)",
+     "text": "P&L (640)",
      "marks": 2,
-     "page": 9,
-     "figure": "(640)"
+     "page": 9
     },
     {
      "id": "r34",
@@ -67775,10 +67372,9 @@
     },
     {
      "id": "r37",
-     "text": "813,800 852,070",
+     "text": "852,070",
      "marks": 2,
-     "page": 9,
-     "figure": "852,070"
+     "page": 9
     }
    ]
   },
@@ -68642,41 +68238,37 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Budgeted sales 8,800",
+     "text": "Budgeted sales Star 8,800",
      "marks": 3,
-     "page": 18,
-     "figure": "8,800"
+     "page": 18
     },
     {
      "id": "r2",
-     "text": "Budgeted sales 9,200",
+     "text": "Budgeted sales Moon 9,200",
      "marks": 3,
-     "page": 18,
-     "figure": "9,200"
+     "page": 18
     },
     {
      "id": "r3",
-     "text": "Budgeted selling price X €40",
+     "text": "Budgeted selling price Star X €40",
      "marks": 3,
-     "page": 18,
-     "figure": "€40"
+     "page": 18
     },
     {
      "id": "r4",
-     "text": "Moon €30",
+     "text": "Budgeted selling price Moon X €30",
      "marks": 3,
-     "page": 18,
-     "figure": "€30"
+     "page": 18
     },
     {
      "id": "r5",
-     "text": "352,000",
+     "text": "Star 352,000",
      "marks": 3,
      "page": 18
     },
     {
      "id": "r6",
-     "text": "276,000",
+     "text": "Moon 276,000",
      "marks": 3,
      "page": 18
     }
@@ -68950,10 +68542,9 @@
     },
     {
      "id": "r14",
-     "text": "16,000 16,000",
+     "text": "Depreciation - buildings N10 16,000",
      "marks": 2,
-     "page": 3,
-     "figure": "16,000"
+     "page": 3
     },
     {
      "id": "r15",
@@ -69274,10 +68865,9 @@
     },
     {
      "id": "r12",
-     "text": "25,320 25,320",
+     "text": "Add opening stock -work in progress 25,320",
      "marks": 2,
-     "page": 6,
-     "figure": "25,320"
+     "page": 6
     },
     {
      "id": "r13",
@@ -69827,17 +69417,15 @@
     },
     {
      "id": "r3",
-     "text": "club for 1,320",
+     "text": "N3 Investment income 1,320",
      "marks": 3,
-     "page": 14,
-     "figure": "1,320"
+     "page": 14
     },
     {
      "id": "r4",
-     "text": "club for 12,500",
+     "text": "Annual grant 12,500",
      "marks": 1,
-     "page": 14,
-     "figure": "12,500"
+     "page": 14
     },
     {
      "id": "r5",
@@ -70185,17 +69773,15 @@
     },
     {
      "id": "r2",
-     "text": "1,518,400 1,518,400",
+     "text": "Tangible 1,518,400",
      "marks": 2,
-     "page": 22,
-     "figure": "1,518,400"
+     "page": 22
     },
     {
      "id": "r3",
-     "text": "120,000 120,000",
+     "text": "Financial 120,000",
      "marks": 1,
-     "page": 22,
-     "figure": "120,000"
+     "page": 22
     },
     {
      "id": "r4",
@@ -70206,10 +69792,9 @@
     },
     {
      "id": "r5",
-     "text": "194,600 194,600",
+     "text": "Debtors 194,600",
      "marks": 4,
-     "page": 22,
-     "figure": "194,600"
+     "page": 22
     },
     {
      "id": "r6",
@@ -70937,10 +70522,9 @@
     },
     {
      "id": "r3",
-     "text": "Production Production 29,592",
+     "text": "Apportion Service B Labour hours 29,592",
      "marks": 2,
-     "page": 29,
-     "figure": "29,592"
+     "page": 29
     },
     {
      "id": "r4",
@@ -71520,10 +71104,9 @@
     },
     {
      "id": "r31",
-     "text": "35,000 35,000",
+     "text": "Opening cash 35,000",
      "marks": 1,
-     "page": 32,
-     "figure": "35,000"
+     "page": 32
     },
     {
      "id": "r32",
@@ -71588,10 +71171,9 @@
     },
     {
      "id": "r8",
-     "text": "x €950) 3,800",
+     "text": "Depreciation ( 4 x €950) 3,800",
      "marks": 1,
-     "page": 33,
-     "figure": "3,800"
+     "page": 33
     },
     {
      "id": "r9",
@@ -72050,10 +71632,9 @@
     },
     {
      "id": "r15",
-     "text": "3,800 3,800",
+     "text": "Depreciation - office equipment 3,800",
      "marks": 4,
-     "page": 6,
-     "figure": "3,800"
+     "page": 6
     },
     {
      "id": "r16",
@@ -72438,10 +72019,9 @@
     },
     {
      "id": "r6",
-     "text": "17,600 17,600",
+     "text": "Corrected Net Profit 17,600",
      "marks": 5,
-     "page": 9,
-     "figure": "17,600"
+     "page": 9
     }
    ]
   },
@@ -73230,10 +72810,9 @@
     },
     {
      "id": "r3",
-     "text": "+2,440) 23,890",
+     "text": "Purchases (24,900 – 3,450 +2,440) 23,890",
      "marks": 3,
-     "page": 16,
-     "figure": "23,890"
+     "page": 16
     },
     {
      "id": "r4",

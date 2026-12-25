@@ -101,9 +101,21 @@ describe('Accounting source review, 28 October 2026', () => {
     expect(row('acc-2023-hl-deferred-q9(a)', 7)).toBe('Credit Sales Receipts (1 month) 36,000');
     // The Liabilities half was missing: a total was counted beside the two figures it is made of.
     expect(row('acc-2022-hl-q7(a)', 16)).toBe('Accumulated Fund 01/01/2021 596,750');
-    // No row is a bare name whose figure sits on the same card's other rows.
+    // The two costings had each other's answers.
+    const said = (id: string) => rows[id].rows.map(r => r.text);
+    expect(said('acc-2014-hl-q8(b)(i)-marginal')).toContain('Contribution 22,500');
+    expect(said('acc-2014-hl-q8(b)(i)-absorption')).toContain('Fixed Overhead 4,000');
+    // Investment income due was given the VAT line's place.
+    expect(row('acc-2023-hl-q1B(b)', 12)).toBe('Investment Income due W18 1,860');
+    expect(row('acc-2023-hl-q1B(b)', 13)).toBe('VAT W19 5,980');
+    // These rows showed the figure and lost the item's name.
+    expect(row('acc-2013-hl-q3', 1)).toBe('Jan Creditors 30,000');
+    expect(said('acc-2014-ol-q9(a)')).toContain('Closing Cash 87,500');
+    // No row is a bare name whose figure sits on the same card's other rows, but where the scheme marks the name itself.
+    const nameItselfMarked = ['acc-2011-ol-q6(c)', 'acc-2014-hl-q6(d)', 'acc-2014-hl-q7(d)', 'acc-2016-hl-q7(a)-balance-sheet',
+      'acc-2021-hl-q7(a)(ii)-cash-flow', 'acc-2022-hl-q2(a)-cash-flow', 'acc-2024-hl-q6(a)(ii)-cash-flow'];
     const bare = Object.entries(rows).filter(([, card]) => card.rows.some(({ text }) => !/\d/.test(text)
       && card.rows.some(other => other.text.startsWith(`${text} `) && /\d/.test(other.text.slice(text.length)))));
-    expect(bare.map(([id]) => id)).toEqual([]);
+    expect(bare.map(([id]) => id).filter(id => !nameItselfMarked.includes(id))).toEqual([]);
   });
 });

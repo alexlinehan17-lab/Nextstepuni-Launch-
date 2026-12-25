@@ -1090,6 +1090,24 @@ def within_its_question(card):
     expected['items'] = out
 
 
+def close_brackets(card):
+    """A bracket the scheme's lines wrap inside is one response: "(… to be used to pay down the" / "National Debt.)"."""
+    expected = card['rubric'].get('expected')
+    if not expected or expected.get('presentation'): return
+    out = []
+    for item in expected['items']:
+        said = ' '.join([out[-1]['text'], *out[-1].get('detail', [])]) if out else ''
+        text = item['text']
+        if said.count('(') > said.count(')') and text.count(')') > text.count('('):
+            if out[-1].get('detail'):
+                out[-1] = {**out[-1], 'detail': [*out[-1]['detail'], text, *item.get('detail', [])]}
+            else:
+                out[-1] = {**out[-1], 'text': f"{out[-1]['text']} {text}", **({'detail': item['detail']} if item.get('detail') else {})}
+            continue
+        out.append(item)
+    expected['items'] = out
+
+
 def slice_excluded(cid):
     return json.load(open(SLICES, encoding='utf-8')).get(cid, {}).get('excluded') if os.path.exists(SLICES) else None
 
@@ -1193,7 +1211,7 @@ def main():
                     card['rubric']['expected'] = fresh[card['id']]['rubric']['expected']
         with open(REVIEW, encoding='utf-8') as fh:
             review = [r for r in json.load(fh) if r['id'] not in only] + [why[i] for i in only if i in why]
-    for card in data['cards']: within_its_question(card); without_furniture(card)
+    for card in data['cards']: within_its_question(card); without_furniture(card); close_brackets(card)
     if '--write' in sys.argv:
         with open(AUTHORED, 'w', encoding='utf-8') as fh:
             json.dump(data, fh, ensure_ascii=False, indent=1)

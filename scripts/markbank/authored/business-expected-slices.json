@@ -6682,5 +6682,36 @@
   "excluded": "the answer is a drawing, a table or a typeset fraction; the text layer holds only its labels, read across each other",
   "why": "the answer is a drawing, a table or a typeset fraction; the text layer holds only its labels, read across each other",
   "evidence": "paper-trail-corpus/markingschemes/2026/LC033ALP000EV.pdf p. 61"
+ },
+ "bus-2015-ol-s2-q5a": {
+  "mode": "column",
+  "regions": [
+   {
+    "page": 17,
+    "y": [
+     0.205,
+     0.38
+    ],
+    "x": [
+     0.17,
+     0.805
+    ],
+    "head": true
+   },
+   {
+    "page": 17,
+    "y": [
+     0.388,
+     0.545
+    ],
+    "x": [
+     0.17,
+     0.805
+    ],
+    "head": true
+   }
+  ],
+  "why": "The marks column's note, (Name 3 / Expl. 4), was read into two of the insurance types.",
+  "evidence": "paper-trail-corpus/markingschemes/2015/LC033GLP000EV.pdf p. 17"
  }
 }
