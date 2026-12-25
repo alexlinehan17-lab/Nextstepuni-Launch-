@@ -208,7 +208,7 @@ const SUBJECTS = {
   'jc-german': {
     title: 'Junior Cycle German',
     specVersion: 'jc-german-specification',
-    specNote: 'Cards are tagged to the strands of the Junior Cycle German specification.\n * One Common Level paper a sitting; the listening questions wait for their recordings.',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle German specification.\n * One Common Level paper a sitting, its listening questions (Section A) included.',
     figureDir: 'public/exam-figures/jc-german',
     blocked: new Set(),
   },

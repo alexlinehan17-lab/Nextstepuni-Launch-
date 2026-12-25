@@ -1,6 +1,123 @@
 {
  "year": 2026,
+ "listening": {
+  "recording": "JC011CLP000BV.mp3",
+  "title": [
+   "Section A",
+   "Listening"
+  ]
+ },
  "sources": {
+  "l1": {
+   "kind": "question-figure",
+   "p": 3,
+   "box": [
+    52,
+    190,
+    556,
+    556
+   ],
+   "alt": "Four numbered photographs for Question 1. 1: two pupils putting bags into blue school lockers. 2: a girl being handed an ice cream over a counter with pictures of ice creams. 3: a customer being served bread in a bakery. 4: a man pointing out the way to a couple who are holding a map beside a river. Under them, the grid to fill in, with a row for each of A, B and C under the column heads Dialog and Nummer.",
+   "more": [
+    {
+     "p": 3,
+     "box": [
+      222,
+      598,
+      374,
+      720
+     ]
+    }
+   ]
+  },
+  "l4Anna": {
+   "kind": "question-figure",
+   "p": 6,
+   "box": [
+    46,
+    99,
+    545,
+    147.6
+   ],
+   "alt": "The grid printed for Question 4: the column heads Favourite hobby, When and Further details, and the row for 1. Anna with three empty spaces.",
+   "more": [
+    {
+     "p": 6,
+     "box": [
+      46,
+      147.6,
+      545,
+      210.4
+     ]
+    }
+   ]
+  },
+  "l4Martin": {
+   "kind": "question-figure",
+   "p": 6,
+   "box": [
+    46,
+    99,
+    545,
+    147.6
+   ],
+   "alt": "The grid printed for Question 4: the column heads Favourite hobby, When and Further details, and the row for 2. Martin with three empty spaces.",
+   "more": [
+    {
+     "p": 6,
+     "box": [
+      46,
+      210.4,
+      545,
+      273
+     ]
+    }
+   ]
+  },
+  "l4Julia": {
+   "kind": "question-figure",
+   "p": 6,
+   "box": [
+    46,
+    99,
+    545,
+    147.6
+   ],
+   "alt": "The grid printed for Question 4: the column heads Favourite hobby, When and Further details, and the row for 3. Julia with three empty spaces.",
+   "more": [
+    {
+     "p": 6,
+     "box": [
+      46,
+      272.8,
+      545,
+      339
+     ]
+    }
+   ]
+  },
+  "l7d": {
+   "kind": "question-figure",
+   "p": 8,
+   "box": [
+    80,
+    420,
+    312,
+    530
+   ],
+   "alt": "A sign headed Museum Opening Hours, with two gaps: Tuesday to an empty space, and 9am to an empty space."
+  },
+  "l8c": {
+   "kind": "question-figure",
+   "p": 9,
+   "box": [
+    80,
+    365,
+    545,
+    438
+   ],
+   "alt": "The details the receptionist took down. Name: L, e, three empty spaces, i, z, then -Schule. Contact: 0170, 6, one empty space, 8, four empty spaces."
+  },
   "q10": {
    "kind": "source-illustration",
    "label": "Section B",
@@ -139,6 +256,1028 @@
   }
  },
  "cards": [
+  {
+   "q": 1,
+   "parts": [],
+   "kind": "question",
+   "question": [
+    "Listen to these three conversations. Then match the following pictures with the conversations. Write 1, 2, 3 or 4 in the boxes below. Beware of the extra picture!"
+   ],
+   "pairs": true,
+   "source": "l1",
+   "topic": "0-0",
+   "marks": 9,
+   "schemePage": 4,
+   "rows": [
+    {
+     "t": "match",
+     "s": "A",
+     "v": "4",
+     "m": 3
+    },
+    {
+     "t": "match",
+     "s": "B",
+     "v": "1",
+     "m": 3
+    },
+    {
+     "t": "match",
+     "s": "C",
+     "v": "2",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Listen to these five items. Tick (✓) the correct box. In each question, tick one box only.",
+   "question": [
+    "Wann beginnt das Spiel?"
+   ],
+   "choices": [
+    "um 15 Uhr",
+    "um 17 Uhr",
+    "um 19 Uhr",
+    "um 20 Uhr"
+   ],
+   "topic": "0-0",
+   "marks": 3,
+   "schemePage": 4,
+   "rows": [
+    {
+     "t": "point",
+     "v": "um 17 Uhr",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Listen to these five items. Tick (✓) the correct box. In each question, tick one box only.",
+   "question": [
+    "Was will Markus kaufen?"
+   ],
+   "choices": [
+    "ein neues Handy",
+    "neue Handschuhe",
+    "neue Schuhe",
+    "nichts"
+   ],
+   "topic": "0-0",
+   "marks": 3,
+   "schemePage": 4,
+   "rows": [
+    {
+     "t": "point",
+     "v": "neue Handschuhe",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Listen to these five items. Tick (✓) the correct box. In each question, tick one box only.",
+   "question": [
+    "Was gibt es im zweiten Stock zu kaufen?"
+   ],
+   "choices": [
+    "alles für den Campingurlaub",
+    "Bademoden",
+    "Schreibwaren",
+    "Spielwaren"
+   ],
+   "topic": "0-0",
+   "marks": 3,
+   "schemePage": 4,
+   "rows": [
+    {
+     "t": "point",
+     "v": "alles für den Campingurlaub",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Listen to these five items. Tick (✓) the correct box. In each question, tick one box only.",
+   "question": [
+    "Wie kommt Katja in die Stadt?"
+   ],
+   "choices": [
+    "mit dem Auto",
+    "mit dem Bus",
+    "mit dem Fahrrad",
+    "zu Fuß"
+   ],
+   "topic": "0-0",
+   "marks": 3,
+   "schemePage": 4,
+   "rows": [
+    {
+     "t": "point",
+     "v": "mit dem Bus",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Listen to these five items. Tick (✓) the correct box. In each question, tick one box only.",
+   "question": [
+    "Was macht Florian für seine Oma?"
+   ],
+   "choices": [
+    "das Essen",
+    "den Einkauf",
+    "den Garten",
+    "den Haushalt"
+   ],
+   "topic": "0-0",
+   "marks": 3,
+   "schemePage": 4,
+   "rows": [
+    {
+     "t": "point",
+     "v": "den Einkauf",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Amelie and her dad make dinner plans. Tick (✓) the correct box where boxes are given. Otherwise answer the questions in German.",
+   "question": [
+    "Was wollen sie kochen?"
+   ],
+   "choices": [
+    "Gemüseeintopf",
+    "Hähnchencurry",
+    "Nudelsuppe",
+    "Thunfischpizza"
+   ],
+   "topic": "0-1",
+   "marks": 2,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Hähnchencurry",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Amelie and her dad make dinner plans. Tick (✓) the correct box where boxes are given. Otherwise answer the questions in German.",
+   "question": [
+    "Was brauchen sie?"
+   ],
+   "topic": "0-1",
+   "marks": 6,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any two",
+     "claim": 2,
+     "per": 3,
+     "options": [
+      "Hähnchen",
+      "Reis",
+      "Zwiebel(n)",
+      "Paprika",
+      "Karotten"
+     ],
+     "schemeNote": [
+      "Allow phonetically correct spelling"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Amelie and her dad make dinner plans. Tick (✓) the correct box where boxes are given. Otherwise answer the questions in German.",
+   "question": [
+    "Das Abendessen ist um 18 Uhr. Richtig oder falsch?"
+   ],
+   "choices": [
+    "richtig",
+    "falsch"
+   ],
+   "topic": "0-1",
+   "marks": 2,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "falsch",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Amelie and her dad make dinner plans. Tick (✓) the correct box where boxes are given. Otherwise answer the questions in German.",
+   "question": [
+    "Wen trifft Amelie in einer Viertelstunde?"
+   ],
+   "choices": [
+    "die Schultheatergruppe",
+    "ihren Freund",
+    "ihre Kusine",
+    "ihre Mutter"
+   ],
+   "topic": "0-1",
+   "marks": 2,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "die Schultheatergruppe",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [],
+   "kind": "question",
+   "name": "Anna",
+   "question": [
+    "Three friends talk about their favourite hobbies. Fill in the grid in English."
+   ],
+   "source": "l4Anna",
+   "topic": "0-2",
+   "marks": 8,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(horse) riding / pony",
+     "m": 2,
+     "head": "Favourite hobby:"
+    },
+    {
+     "t": "anyN",
+     "label": "When:",
+     "claim": 1,
+     "per": 2,
+     "options": [
+      "Every evening",
+      "Evenings"
+     ],
+     "labelFrom": "paper"
+    },
+    {
+     "t": "anyN",
+     "label": "Further details:",
+     "claim": 2,
+     "per": 2,
+     "options": [
+      "trains in / goes to riding school",
+      "in nature/outside",
+      "pony /riding camp"
+     ],
+     "labelFrom": "paper"
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [],
+   "kind": "question",
+   "name": "Martin",
+   "question": [
+    "Three friends talk about their favourite hobbies. Fill in the grid in English."
+   ],
+   "source": "l4Martin",
+   "topic": "0-2",
+   "marks": 8,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Reading/books",
+     "m": 2,
+     "head": "Favourite hobby:"
+    },
+    {
+     "t": "anyN",
+     "label": "When:",
+     "claim": 1,
+     "per": 2,
+     "options": [
+      "every Wednesday",
+      "Wednesdays"
+     ],
+     "labelFrom": "paper"
+    },
+    {
+     "t": "anyN",
+     "label": "Further details:",
+     "claim": 2,
+     "per": 2,
+     "options": [
+      "library",
+      "free",
+      "sports magazines"
+     ],
+     "labelFrom": "paper"
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [],
+   "kind": "question",
+   "name": "Julia",
+   "question": [
+    "Three friends talk about their favourite hobbies. Fill in the grid in English."
+   ],
+   "source": "l4Julia",
+   "topic": "0-2",
+   "marks": 8,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "painting",
+     "m": 2,
+     "head": "Favourite hobby:"
+    },
+    {
+     "t": "anyN",
+     "label": "When:",
+     "claim": 1,
+     "per": 2,
+     "options": [
+      "every weekend",
+      "weekend(s)"
+     ],
+     "labelFrom": "paper"
+    },
+    {
+     "t": "anyN",
+     "label": "Further details:",
+     "claim": 2,
+     "per": 2,
+     "options": [
+      "likes colours/ blue",
+      "likes going /goes to art museums",
+      "likes going /goes to galleries"
+     ],
+     "labelFrom": "paper"
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Connie leaves a voicemail for Christian. Answer the questions in English.",
+   "question": [
+    "Where does Connie suggest they go tomorrow?"
+   ],
+   "topic": "0-2",
+   "marks": 2,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(Duisburg) zoo",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Connie leaves a voicemail for Christian. Answer the questions in English.",
+   "question": [
+    "How will they go there?"
+   ],
+   "topic": "0-2",
+   "marks": 2,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "train",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Connie leaves a voicemail for Christian. Answer the questions in English.",
+   "question": [
+    "How much do the tickets cost per person?"
+   ],
+   "topic": "0-2",
+   "marks": 2,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "8",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Connie leaves a voicemail for Christian. Answer the questions in English.",
+   "question": [
+    "What is Connie looking forward to seeing?"
+   ],
+   "topic": "0-2",
+   "marks": 6,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any two",
+     "claim": 2,
+     "per": 3,
+     "options": [
+      "elephants",
+      "tigers",
+      "giraffes",
+      "lions"
+     ],
+     "schemeNote": [
+      "Allow singular forms"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Connie leaves a voicemail for Christian. Answer the questions in English.",
+   "question": [
+    "Until what time can they stay there?"
+   ],
+   "topic": "0-2",
+   "marks": 2,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "7.00 (pm) / 19.00",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Herr Schulz has received a voice message. Answer the questions in English.",
+   "question": [
+    "Who left the voice message for Herr Schulz?"
+   ],
+   "topic": "0-2",
+   "marks": 1,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Frau/Ms Hubert // (his daughter’s/Anja’s) class teacher",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Herr Schulz has received a voice message. Answer the questions in English.",
+   "question": [
+    "What does the caller ask Herr Schulz to do?"
+   ],
+   "topic": "0-2",
+   "marks": 1,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "help at the (school) summer festival/fest / sell coffee and cake",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Herr Schulz has received a voice message. Answer the questions in English.",
+   "question": [
+    "When is the event?"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Friday",
+     "m": 2,
+     "head": "Day:"
+    },
+    {
+     "t": "point",
+     "v": "2 (pm) / 14.00",
+     "m": 1,
+     "head": "Time:"
+    },
+    {
+     "t": "point",
+     "v": "4 (pm) / 16.00",
+     "m": 1,
+     "head": "until"
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "You will hear an advertisement for a new museum. Answer the questions in English.",
+   "question": [
+    "What kind of museum is it?"
+   ],
+   "topic": "0-3",
+   "marks": 2,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "music / instruments",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "You will hear an advertisement for a new museum. Answer the questions in English.",
+   "question": [
+    "How much is one of the items on display worth?"
+   ],
+   "topic": "0-3",
+   "marks": 2,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "100,000",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "You will hear an advertisement for a new museum. Answer the questions in English.",
+   "question": [
+    "What can visitors try out for themselves? Give details."
+   ],
+   "topic": "0-3",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any two",
+     "claim": 2,
+     "per": 2,
+     "options": [
+      "clarinet",
+      "violin",
+      "guitar",
+      "drums"
+     ],
+     "route": "a"
+    },
+    {
+     "t": "point",
+     "v": "Instruments",
+     "m": 2,
+     "schemeNote": [
+      "Allow Instruments (2 marks), if only answer"
+     ],
+     "route": "b",
+     "alone": true
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "You will hear an advertisement for a new museum. Answer the questions in English.",
+   "question": [
+    "Fill in the missing day and time below."
+   ],
+   "source": "l7d",
+   "topic": "0-3",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Sunday",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "5.30 (pm)/17:30",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Frau Wagner makes a booking with a youth hostel. Answer the questions in English.",
+   "question": [
+    "For when and for how long is the booking? Give details."
+   ],
+   "topic": "0-1",
+   "marks": 3,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "next year",
+     "m": 1,
+     "head": "When:",
+     "schemeNote": [
+      "accept next June (2)"
+     ]
+    },
+    {
+     "t": "point",
+     "v": "in June",
+     "m": 1,
+     "head": "When:",
+     "schemeNote": [
+      "accept next June (2)"
+     ]
+    },
+    {
+     "t": "point",
+     "v": "one /first week",
+     "m": 1,
+     "head": "How long:"
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Frau Wagner makes a booking with a youth hostel. Answer the questions in English.",
+   "question": [
+    "For how many people is the booking?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "26",
+     "m": 2,
+     "head": "Number of students:"
+    },
+    {
+     "t": "point",
+     "v": "2",
+     "m": 2,
+     "head": "Number of teachers:"
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Frau Wagner makes a booking with a youth hostel. Answer the questions in English.",
+   "question": [
+    "Complete the name and contact number taken down by the youth hostel receptionist."
+   ],
+   "source": "l8c",
+   "topic": "0-1",
+   "marks": 8,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "step",
+     "v": "i (1) b (1) n (1)",
+     "m": 3,
+     "head": "Name:",
+     "schemeNote": [
+      "0 – 1 mistake: 3 marks; 2 mistakes: 1 mark"
+     ],
+     "steps": [
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "t": "point",
+     "v": "1",
+     "m": 1,
+     "head": "Contact:"
+    },
+    {
+     "t": "point",
+     "v": "5",
+     "m": 1,
+     "head": "Contact:"
+    },
+    {
+     "t": "point",
+     "v": "4",
+     "m": 1,
+     "head": "Contact:"
+    },
+    {
+     "t": "point",
+     "v": "2",
+     "m": 1,
+     "head": "Contact:"
+    },
+    {
+     "t": "point",
+     "v": "9",
+     "m": 1,
+     "head": "Contact:"
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Frau Wagner makes a booking with a youth hostel. Answer the questions in English.",
+   "question": [
+    "Where will breakfast be served? Give details."
+   ],
+   "topic": "0-1",
+   "marks": 1,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any one",
+     "claim": 1,
+     "per": 1,
+     "options": [
+      "patio / terrace",
+      "panoramic/panorama",
+      "view of lake",
+      "view of Alps"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Frau Wagner makes a booking with a youth hostel. Answer the questions in English.",
+   "question": [
+    "What activities does the youth hostel have to offer? Give details."
+   ],
+   "topic": "0-1",
+   "marks": 12,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any four",
+     "claim": 4,
+     "per": 3,
+     "options": [
+      "water sport(s)/surfing/stand-up-paddling/SUP/paddleboarding",
+      "team training (in nature)",
+      "forest/woods excursions/trips",
+      "mountain excursions/trips",
+      "(night) hiking",
+      "(cheese) workshop"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Sinan, a student in Cologne, introduces himself to Irish exchange students online. Answer the questions in English.",
+   "question": [
+    "What do we learn about Sinan? Give details."
+   ],
+   "topic": "0-2",
+   "marks": 9,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any 3",
+     "claim": 3,
+     "per": 3,
+     "options": [
+      "Turkish name",
+      "parents born in Turkey",
+      "parents came/moved to Germany",
+      "born in Germany",
+      "he / family lives in Cologne / Köln",
+      "he speaks / they speak Turkish and German (at home)",
+      "he speaks better German than his parents"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Sinan, a student in Cologne, introduces himself to Irish exchange students online. Answer the questions in English.",
+   "question": [
+    "Where do Sinan’s grandparents live and when did he last visit them?"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Istanbul/ Turkey",
+     "m": 2,
+     "head": "Where:"
+    },
+    {
+     "t": "point",
+     "v": "last year",
+     "m": 1,
+     "head": "When:",
+     "schemeNote": [
+      "or: last summer (2)"
+     ]
+    },
+    {
+     "t": "point",
+     "v": "in summer",
+     "m": 1,
+     "head": "When:",
+     "schemeNote": [
+      "or: last summer (2)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Sinan, a student in Cologne, introduces himself to Irish exchange students online. Answer the questions in English.",
+   "question": [
+    "Why does Sinan like his school? Give details."
+   ],
+   "topic": "0-2",
+   "marks": 3,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any 1",
+     "claim": 1,
+     "per": 3,
+     "options": [
+      "Turkish classes/lessons",
+      "mixed school",
+      "multicultural projects"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Sinan, a student in Cologne, introduces himself to Irish exchange students online. Answer the questions in English.",
+   "question": [
+    "What makes it fun for Sinan to learn a language? Give details."
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any 2",
+     "claim": 2,
+     "per": 2,
+     "options": [
+      "(listens to) music/songs /lyrics in Turkish/German/English (need two languages)",
+      "apps on mobile/phone",
+      "learning vocabulary (is easy) with apps"
+     ]
+    }
+   ]
+  },
   {
    "q": 10,
    "parts": [],
