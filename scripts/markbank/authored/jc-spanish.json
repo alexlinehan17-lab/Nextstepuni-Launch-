@@ -13091,6 +13091,1625 @@
   ]
  },
  {
+  "id": "jc-spanish-2023-cl-q1-a",
+  "subjectId": "jc-spanish",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q1(a)",
+  "topicId": "jc-spanish-0-0",
+  "conceptId": "jc-spanish-esta-manuel",
+  "questionText": "¿Dónde está Manuel?",
+  "stem": "Answer the questions by putting a tick (✓) in the correct box. Tick one box only in each question.",
+  "questionFigureKey": "jc-spanish-2023-cl-q1-a",
+  "questionFigureIncludesPrompt": false,
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 1",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "secFileid": "JC012CLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-a-1",
+    "kind": "point",
+    "verbatim": "biblioteca",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-spanish-2023-cl-q1-b",
+  "subjectId": "jc-spanish",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q1(b)",
+  "topicId": "jc-spanish-0-0",
+  "conceptId": "jc-spanish-ana",
+  "questionText": "Ana es su:",
+  "stem": "Answer the questions by putting a tick (✓) in the correct box. Tick one box only in each question.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 1",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "secFileid": "JC012CLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "amiga",
+   "hermana",
+   "prima",
+   "novia"
+  ],
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-b-1",
+    "kind": "point",
+    "verbatim": "prima",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-spanish-2023-cl-q1-c",
+  "subjectId": "jc-spanish",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q1(c)",
+  "topicId": "jc-spanish-0-0",
+  "conceptId": "jc-spanish-manuel-tiene-examen-historia",
+  "questionText": "Manuel tiene un examen de historia:",
+  "stem": "Answer the questions by putting a tick (✓) in the correct box. Tick one box only in each question.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 1",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "secFileid": "JC012CLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "verdadero",
+   "falso"
+  ],
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-c-1",
+    "kind": "point",
+    "verbatim": "verdadero",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-spanish-2023-cl-q1-d",
+  "subjectId": "jc-spanish",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q1(d)",
+  "topicId": "jc-spanish-0-0",
+  "conceptId": "jc-spanish-examen",
+  "questionText": "El examen es el:",
+  "stem": "Answer the questions by putting a tick (✓) in the correct box. Tick one box only in each question.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 1",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "secFileid": "JC012CLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "lunes",
+   "martes",
+   "miércoles",
+   "jueves"
+  ],
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-d-1",
+    "kind": "point",
+    "verbatim": "miércoles",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-spanish-2023-cl-q2-a",
+  "subjectId": "jc-spanish",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q2(a)",
+  "topicId": "jc-spanish-0-0",
+  "conceptId": "jc-spanish-maria-tiene-organizar",
+  "questionText": "María tiene que organizar su:",
+  "stem": "María is talking to Juana about clothes. Tick (✓) one box only in each question.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 2",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "secFileid": "JC012CLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "cocina",
+   "dormitorio",
+   "armario",
+   "salón"
+  ],
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-a-1",
+    "kind": "point",
+    "verbatim": "armario",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-spanish-2023-cl-q2-b",
+  "subjectId": "jc-spanish",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q2(b)",
+  "topicId": "jc-spanish-0-0",
+  "conceptId": "jc-spanish-color-uniforme",
+  "questionText": "¿De qué color es su uniforme?",
+  "stem": "María is talking to Juana about clothes. Tick (✓) one box only in each question.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 2",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "secFileid": "JC012CLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "azul marino",
+   "gris",
+   "negro",
+   "marrón"
+  ],
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-b-1",
+    "kind": "point",
+    "verbatim": "marrón",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-spanish-2023-cl-q2-c",
+  "subjectId": "jc-spanish",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q2(c)",
+  "topicId": "jc-spanish-0-0",
+  "conceptId": "jc-spanish-color-uniforme-2023-cl-q2-c",
+  "questionText": "El color del uniforme es:",
+  "stem": "María is talking to Juana about clothes. Tick (✓) one box only in each question.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 2",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "secFileid": "JC012CLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "bonito",
+   "feo"
+  ],
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-c-1",
+    "kind": "point",
+    "verbatim": "feo",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-spanish-2023-cl-q2-d",
+  "subjectId": "jc-spanish",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q2(d)",
+  "topicId": "jc-spanish-0-0",
+  "conceptId": "jc-spanish-deporte-practica-maria",
+  "questionText": "¿Qué deporte practica María?",
+  "stem": "María is talking to Juana about clothes. Tick (✓) one box only in each question.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 2",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "secFileid": "JC012CLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "fútbol",
+   "baloncesto",
+   "tenis",
+   "vóleibol"
+  ],
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-d-1",
+    "kind": "point",
+    "verbatim": "baloncesto",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-spanish-2023-cl-q3-a",
+  "subjectId": "jc-spanish",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q3(a)",
+  "topicId": "jc-spanish-0-3",
+  "conceptId": "jc-spanish-temperatura-hace-escribe-numero-correcto-ejemplo",
+  "questionText": "¿Qué temperatura hace? Escribe el número correcto como en el ejemplo:",
+  "stem": "You will hear a weather forecast. Answer the questions in SPANISH.",
+  "questionFigureKey": "jc-spanish-2023-cl-q3-a",
+  "questionFigureIncludesPrompt": false,
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 3",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "secFileid": "JC012CLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-a-1",
+    "kind": "point",
+    "verbatim": "12",
+    "marks": 3,
+    "contextNote": "León"
+   },
+   {
+    "id": "q3-a-2",
+    "kind": "point",
+    "verbatim": "18",
+    "marks": 3,
+    "contextNote": "Barcelona"
+   },
+   {
+    "id": "q3-a-3",
+    "kind": "point",
+    "verbatim": "20",
+    "marks": 3,
+    "contextNote": "Alicante"
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-spanish-2023-cl-q3-b",
+  "subjectId": "jc-spanish",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q3(b)",
+  "topicId": "jc-spanish-0-3",
+  "conceptId": "jc-spanish-cadiz-hace-mucho-sol-marca-uno",
+  "questionText": "En Cádiz hace mucho sol. Marca uno con un tick (✓)",
+  "stem": "You will hear a weather forecast. Answer the questions in SPANISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 3",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "secFileid": "JC012CLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "verdadero",
+   "falso"
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-b-1",
+    "kind": "point",
+    "verbatim": "verdadero",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-spanish-2023-cl-q3-c",
+  "subjectId": "jc-spanish",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q3(c)",
+  "topicId": "jc-spanish-0-3",
+  "conceptId": "jc-spanish-tiempo-hace-montanas-marca-uno-tick",
+  "questionText": "¿Qué tiempo hace en las montañas? Marca uno con un tick (✓)",
+  "stem": "You will hear a weather forecast. Answer the questions in SPANISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 3",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "secFileid": "JC012CLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "nieva",
+   "hace frío"
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-c-1",
+    "kind": "point",
+    "verbatim": "hace frío",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-spanish-2023-cl-q3-d",
+  "subjectId": "jc-spanish",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q3(d)",
+  "topicId": "jc-spanish-0-3",
+  "conceptId": "jc-spanish-esta-nublado-marca-uno-tick",
+  "questionText": "¿Dónde está nublado? Marca uno con un tick (✓)",
+  "stem": "You will hear a weather forecast. Answer the questions in SPANISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 3",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "secFileid": "JC012CLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "el norte",
+   "el sur",
+   "el este",
+   "el oeste"
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-d-1",
+    "kind": "point",
+    "verbatim": "el oeste",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-spanish-2023-cl-q4-a",
+  "subjectId": "jc-spanish",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q4(a)",
+  "topicId": "jc-spanish-0-1",
+  "conceptId": "jc-spanish-when-appointment",
+  "questionText": "When is the appointment for?",
+  "stem": "Marta telephones the hairdresser. Answer the questions in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 4",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "secFileid": "JC012CLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q4-a-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 5,
+     "options": [
+      "Friday",
+      "11 (am)"
+     ],
+     "perOptionSteps": [
+      5,
+      1
+     ]
+    },
+    "contextNote": "[First correct answer = 5m]"
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-spanish-2023-cl-q4-b",
+  "subjectId": "jc-spanish",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q4(b)",
+  "topicId": "jc-spanish-0-1",
+  "conceptId": "jc-spanish-can-marta-not-make-appointment",
+  "questionText": "Why can Marta not make the appointment?",
+  "stem": "Marta telephones the hairdresser. Answer the questions in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 4",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "secFileid": "JC012CLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q4-b-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 5,
+     "options": [
+      "She has to go to the doctor",
+      "she has a sore throat"
+     ],
+     "perOptionSteps": [
+      5,
+      1
+     ]
+    },
+    "contextNote": "[First correct answer = 5m]"
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-spanish-2023-cl-q4-c",
+  "subjectId": "jc-spanish",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q4(c)",
+  "topicId": "jc-spanish-0-1",
+  "conceptId": "jc-spanish-martas-telephone-number",
+  "questionText": "What is Marta’s telephone number?",
+  "stem": "Marta telephones the hairdresser. Answer the questions in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 4",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "secFileid": "JC012CLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q4-c-1",
+    "kind": "point",
+    "verbatim": "984 236 751",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-spanish-2023-cl-q5-a",
+  "subjectId": "jc-spanish",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q5(a)",
+  "topicId": "jc-spanish-0-1",
+  "conceptId": "jc-spanish-where-pablo-want",
+  "questionText": "Where does Pablo want to go?",
+  "stem": "Pablo asks for directions. Answer the questions in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 5",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "secFileid": "JC012CLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q5-a-1",
+    "kind": "point",
+    "verbatim": "Sports centre",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-spanish-2023-cl-q5-b",
+  "subjectId": "jc-spanish",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q5(b)",
+  "topicId": "jc-spanish-0-1",
+  "conceptId": "jc-spanish-directions-lady-him",
+  "questionText": "What directions does the lady give him?",
+  "stem": "Pablo asks for directions. Answer the questions in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 5",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "secFileid": "JC012CLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q5-b-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 3,
+     "perOption": 7,
+     "options": [
+      "Go straight",
+      "(to the) end of the street",
+      "(turn) right"
+     ],
+     "perOptionSteps": [
+      7,
+      1,
+      1
+     ]
+    },
+    "contextNote": "[First correct answer = 7m]"
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-spanish-2023-cl-q5-c",
+  "subjectId": "jc-spanish",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q5(c)",
+  "topicId": "jc-spanish-0-1",
+  "conceptId": "jc-spanish-long-should-take-him-get-there",
+  "questionText": "How long should it take him to get there?",
+  "stem": "Pablo asks for directions. Answer the questions in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 5",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "secFileid": "JC012CLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q5-c-1",
+    "kind": "point",
+    "verbatim": "10 minutes",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-spanish-2023-cl-q6-a",
+  "subjectId": "jc-spanish",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q6(a)",
+  "topicId": "jc-spanish-0-3",
+  "conceptId": "jc-spanish-name-vegetables-offer-today",
+  "questionText": "Name the vegetables on offer today.",
+  "stem": "You will hear an announcement in a shopping centre. Answer the questions in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 6",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "secFileid": "JC012CLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q6-a-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 3,
+     "perOption": 4,
+     "options": [
+      "Carrots",
+      "onions",
+      "peppers"
+     ],
+     "perOptionSteps": [
+      4,
+      1,
+      1
+     ]
+    },
+    "contextNote": "[First correct answer = 4m]"
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-spanish-2023-cl-q6-b",
+  "subjectId": "jc-spanish",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q6(b)",
+  "topicId": "jc-spanish-0-3",
+  "conceptId": "jc-spanish-types-books-mentioned",
+  "questionText": "What types of books are mentioned?",
+  "stem": "You will hear an announcement in a shopping centre. Answer the questions in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 6",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "secFileid": "JC012CLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q6-b-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 3,
+     "perOption": 4,
+     "options": [
+      "Adventure",
+      "science fiction",
+      "travel"
+     ],
+     "perOptionSteps": [
+      4,
+      1,
+      1
+     ]
+    },
+    "contextNote": "[First correct answer = 4m]; [fiction = 0m]"
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-spanish-2023-cl-q6-c",
+  "subjectId": "jc-spanish",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q6(c)",
+  "topicId": "jc-spanish-0-3",
+  "conceptId": "jc-spanish-until-when-these-offers-valid",
+  "questionText": "Until when are these offers valid?",
+  "stem": "You will hear an announcement in a shopping centre. Answer the questions in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 6",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "secFileid": "JC012CLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q6-c-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 3,
+     "perOption": 4,
+     "options": [
+      "Tuesday",
+      "18th",
+      "September"
+     ],
+     "perOptionSteps": [
+      4,
+      1,
+      1
+     ]
+    },
+    "contextNote": "[First correct answer = 4m]"
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-spanish-2023-cl-q7-a",
+  "subjectId": "jc-spanish",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q7(a)",
+  "topicId": "jc-spanish-0-3",
+  "conceptId": "jc-spanish-when-parentteacher-meeting",
+  "questionText": "When is the parent‐teacher meeting?",
+  "stem": "You will hear an announcement by a school principal. Answer the questions in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 7",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "secFileid": "JC012CLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q7-a-1",
+    "kind": "point",
+    "verbatim": "Monday, 15th January, 4 (pm)",
+    "marks": 8
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-spanish-2023-cl-q7-b",
+  "subjectId": "jc-spanish",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q7(b)",
+  "topicId": "jc-spanish-0-3",
+  "conceptId": "jc-spanish-sports-event-school-celebrating",
+  "questionText": "What sports event is the school celebrating?",
+  "stem": "You will hear an announcement by a school principal. Answer the questions in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 7",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "secFileid": "JC012CLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q7-b-1",
+    "kind": "point",
+    "verbatim": "The football team won the final",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-spanish-2023-cl-q7-c",
+  "subjectId": "jc-spanish",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q7(c)",
+  "topicId": "jc-spanish-0-3",
+  "conceptId": "jc-spanish-will-happen-friday",
+  "questionText": "What will happen on Friday?",
+  "stem": "You will hear an announcement by a school principal. Answer the questions in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 7",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "secFileid": "JC012CLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q7-c-1",
+    "kind": "point",
+    "verbatim": "(There will be) a party in the school gym",
+    "marks": 2
+   },
+   {
+    "id": "q7-c-2",
+    "kind": "point",
+    "verbatim": "no classes in the afternoon",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-spanish-2023-cl-q8-a",
+  "subjectId": "jc-spanish",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q8(a)",
+  "topicId": "jc-spanish-0-2",
+  "conceptId": "jc-spanish-long-flight-ireland-madrid",
+  "questionText": "How long is a flight from Ireland to Madrid?",
+  "stem": "Jack is giving a presentation on Madrid to his class. Answer the questions in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 8",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "secFileid": "JC012CLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q8-a-1",
+    "kind": "point",
+    "verbatim": "Two and a half hours",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-spanish-2023-cl-q8-b",
+  "subjectId": "jc-spanish",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q8(b)",
+  "topicId": "jc-spanish-0-2",
+  "conceptId": "jc-spanish-places-interest-tourists-mentioned",
+  "questionText": "What places of interest for tourists are mentioned?",
+  "stem": "Jack is giving a presentation on Madrid to his class. Answer the questions in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 8",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "secFileid": "JC012CLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q8-b-1",
+    "kind": "point",
+    "verbatim": "Royal Palace",
+    "marks": 2
+   },
+   {
+    "id": "q8-b-2",
+    "kind": "point",
+    "verbatim": "Cathedral",
+    "marks": 2
+   },
+   {
+    "id": "q8-b-3",
+    "kind": "point",
+    "verbatim": "Main Square",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-spanish-2023-cl-q8-c",
+  "subjectId": "jc-spanish",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q8(c)",
+  "topicId": "jc-spanish-0-2",
+  "conceptId": "jc-spanish-name-tapas-can-try-madrid",
+  "questionText": "Name the tapas you can try in Madrid.",
+  "stem": "Jack is giving a presentation on Madrid to his class. Answer the questions in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 8",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "secFileid": "JC012CLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q8-c-1",
+    "kind": "point",
+    "verbatim": "(Spanish) omelette",
+    "marks": 2
+   },
+   {
+    "id": "q8-c-2",
+    "kind": "point",
+    "verbatim": "(Manchego) cheese",
+    "marks": 2
+   },
+   {
+    "id": "q8-c-3",
+    "kind": "point",
+    "verbatim": "meatballs",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-spanish-2023-cl-q8-d",
+  "subjectId": "jc-spanish",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q8(d)",
+  "topicId": "jc-spanish-0-2",
+  "conceptId": "jc-spanish-said-about-art-museum-prado",
+  "questionText": "What is said about the art museum El Prado?",
+  "stem": "Jack is giving a presentation on Madrid to his class. Answer the questions in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 8",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "secFileid": "JC012CLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q8-d-1",
+    "kind": "point",
+    "verbatim": "Centre of the city",
+    "marks": 2
+   },
+   {
+    "id": "q8-d-2",
+    "kind": "point",
+    "verbatim": "worth visiting (it)",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-spanish-2023-cl-q8-e",
+  "subjectId": "jc-spanish",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q8(e)",
+  "topicId": "jc-spanish-0-2",
+  "conceptId": "jc-spanish-where-can-buy-tickets-art-museum",
+  "questionText": "Where can you buy tickets for the art museum?",
+  "stem": "Jack is giving a presentation on Madrid to his class. Answer the questions in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 8",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "secFileid": "JC012CLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q8-e-1",
+    "kind": "point",
+    "verbatim": "(On the) internet",
+    "marks": 2
+   },
+   {
+    "id": "q8-e-2",
+    "kind": "point",
+    "verbatim": "(ticket) desk",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-spanish-2023-cl-q8-f",
+  "subjectId": "jc-spanish",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q8(f)",
+  "topicId": "jc-spanish-0-2",
+  "conceptId": "jc-spanish-jack-decide-presentation-madrid",
+  "questionText": "Why did Jack decide to do a presentation on Madrid?",
+  "stem": "Jack is giving a presentation on Madrid to his class. Answer the questions in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 8",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "secFileid": "JC012CLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC012CLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q8-f-1",
+    "kind": "point",
+    "verbatim": "He would like to visit (this city) in the future",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
   "id": "jc-spanish-2023-cl-q9",
   "subjectId": "jc-spanish",
   "year": 2023,
