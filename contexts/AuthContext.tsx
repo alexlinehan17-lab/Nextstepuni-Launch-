@@ -128,6 +128,11 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   const [authResolved, setAuthResolved] = useState(false);
   const [userResolved, setUserResolved] = useState(false);
   const authResolvedRef = useRef(false);
+  /**
+   * Counts what the sign-in has told us. Each account's reads take time, so an account that has since signed out, or
+   * been replaced by another, can still be loading: its result must never be shown to whoever is here now.
+   */
+  const authRun = useRef(0);
   const [loadedData, setLoadedData] = useState<AuthLoadedData>(defaultLoadedData);
   const [loadedDataUid, setLoadedDataUid] = useState<string | null>(null);
   const [loadedDataStatus, setLoadedDataStatus] = useState<'pending' | 'loaded' | 'failed'>('pending');
@@ -159,6 +164,9 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       // A stale or school-only profile must not replace the chosen identity.
       // Role and school still come from the server-owned profile below.
       const revision = profileRevision.current;
+      authRun.current += 1;
+      const run = authRun.current;
+      const overtaken = () => run !== authRun.current;
       setLoadedDataUid(null);
       setLoadedDataStatus('pending');
 
@@ -170,6 +178,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
           console.error('Could not verify the current ID token:', err);
           return null;
         });
+        if (overtaken()) return;
         // Admin user
         if (initialToken && isVerifiedAdminSession(firebaseUser, initialToken.claims)) {
           setUser({ uid: firebaseUser.uid, name: 'Admin', avatar: 'Charlie', isAdmin: true });
@@ -192,6 +201,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
             waitForUserDocument(firebaseUser.uid),
             getProgressDocument(firebaseUser.uid),
           ]);
+          if (overtaken()) return;
           if (userData) {
 
             // ─── Junior Cycle Phase 1: backfill curriculumLevel ──────────
@@ -282,6 +292,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
             }
           }
         } catch (err) {
+          if (overtaken()) return;
           loadFailed = true;
           console.error('Error fetching user data:', err);
           // Not the email local-part: it is wrong for every account that has a
@@ -312,6 +323,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
           // CERTLE history belongs to the browser, not the previous account.
           // Later auth transitions and explicit logout still clear everything.
           await clearLocalSessionData({ preservePublicGames: !authResolvedRef.current });
+          if (overtaken()) return;
           setUser(null);
           setLoadedData({ ...defaultLoadedData });
         }
