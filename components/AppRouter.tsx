@@ -283,7 +283,7 @@ const AppRouter: React.FC<AppRouterProps> = (props) => {
   const avatar = registrationHeld ? getRegistrationLoadingAvatar() : undefined;
   const transitionKey = [user?.uid ?? 'guest', state.viewState, state.currentCategory, state.currentModuleId, state.activeTool].join(':');
   return <LoadingCrewProvider avatar={avatar ?? (userResolved && user ? props.settings.avatar || user.avatar : undefined)} transitionKey={transitionKey}>
-    <LegalAgreementGate user={user} ready={userResolved && !registrationHeld && !isAuthActionRequest()} onLogout={handleLogout}>
+    <LegalAgreementGate user={user} ready={userResolved && !registrationHeld && !isAuthActionRequest()} onLogout={() => handleLogout({ ask: false })}>
       <AppRouterContent {...props} />
     </LegalAgreementGate>
   </LoadingCrewProvider>;
@@ -448,7 +448,7 @@ const AppRouterContent: React.FC<AppRouterProps> = (props) => {
 
   // Force password change if flagged by GC reset
   if (user.needsPasswordChange) {
-    return <ChangePasswordModal user={user} onComplete={handleLogout} />;
+    return <ChangePasswordModal user={user} onComplete={() => handleLogout({ ask: false })} />;
   }
 
   if (user.isAdmin) {
