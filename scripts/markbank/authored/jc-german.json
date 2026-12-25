@@ -14657,6 +14657,1990 @@
   ]
  },
  {
+  "id": "jc-german-2023-cl-q1",
+  "subjectId": "jc-german",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q1",
+  "topicId": "jc-german-0-0",
+  "conceptId": "jc-german-listen-these-three-conversations-then-match",
+  "questionText": "Listen to these three conversations. Then match the following pictures with the conversations. Write 1, 2, 3 or 4 in the boxes below. Beware of the extra picture!",
+  "questionFigureKey": "jc-german-2023-cl-q1",
+  "questionFigureIncludesPrompt": false,
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 1",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "secFileid": "JC011CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-1",
+    "kind": "point",
+    "verbatim": "A — 3",
+    "marks": 2
+   },
+   {
+    "id": "q1-2",
+    "kind": "point",
+    "verbatim": "B — 1",
+    "marks": 2
+   },
+   {
+    "id": "q1-3",
+    "kind": "point",
+    "verbatim": "C — 4",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2023-cl-q2-a",
+  "subjectId": "jc-german",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q2(a)",
+  "topicId": "jc-german-0-0",
+  "conceptId": "jc-german-wann-hat-jochen-geburtstag",
+  "questionText": "Wann hat Jochen Geburtstag?",
+  "stem": "Tick (✓) the correct box. In each question tick one box only.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 2",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "secFileid": "JC011CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "am 4. Mai",
+   "am 5. Mai",
+   "am 14. Mai",
+   "am 15. Mai"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-a-1",
+    "kind": "point",
+    "verbatim": "am 4. Mai",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2023-cl-q2-b",
+  "subjectId": "jc-german",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q2(b)",
+  "topicId": "jc-german-0-0",
+  "conceptId": "jc-german-viel-taschengeld-bekommt-anja",
+  "questionText": "Wie viel Taschengeld bekommt Anja?",
+  "stem": "Tick (✓) the correct box. In each question tick one box only.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 2",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "secFileid": "JC011CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "12€ pro Tag",
+   "12€ pro Woche",
+   "20€ pro Monat",
+   "20€ pro Woche"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-b-1",
+    "kind": "point",
+    "verbatim": "20€ pro Woche",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2023-cl-q2-c",
+  "subjectId": "jc-german",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q2(c)",
+  "topicId": "jc-german-0-0",
+  "conceptId": "jc-german-wohin-fahrt-florian-nachsten-sommer",
+  "questionText": "Wohin fährt Florian nächsten Sommer?",
+  "stem": "Tick (✓) the correct box. In each question tick one box only.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 2",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "secFileid": "JC011CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "nach Belgien",
+   "nach Berlin",
+   "nach Brüssel",
+   "nach Bulgarien"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-c-1",
+    "kind": "point",
+    "verbatim": "nach Bulgarien",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2023-cl-q2-d",
+  "subjectId": "jc-german",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q2(d)",
+  "topicId": "jc-german-0-0",
+  "conceptId": "jc-german-kauft",
+  "questionText": "Was kauft sie?",
+  "stem": "Tick (✓) the correct box. In each question tick one box only.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 2",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "secFileid": "JC011CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Bananen",
+   "Bonbons",
+   "Brezeln",
+   "Brötchen"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-d-1",
+    "kind": "point",
+    "verbatim": "Brötchen",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2023-cl-q2-e",
+  "subjectId": "jc-german",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q2(e)",
+  "topicId": "jc-german-0-0",
+  "conceptId": "jc-german-macht-ida-winter",
+  "questionText": "Was macht Ida gern im Winter?",
+  "stem": "Tick (✓) the correct box. In each question tick one box only.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 2",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "secFileid": "JC011CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Rad fahren",
+   "Rollschuh laufen",
+   "Ski fahren",
+   "Wasserski fahren"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-e-1",
+    "kind": "point",
+    "verbatim": "Ski fahren",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2023-cl-q3-a",
+  "subjectId": "jc-german",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q3(a)",
+  "topicId": "jc-german-0-1",
+  "conceptId": "jc-german-woher-kommt-chloe",
+  "questionText": "Woher kommt Chloe?",
+  "stem": "Chloe goes to the Tourist Information Office in Munich. Tick (✓) the correct box where boxes are given. Otherwise answer the questions in German.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 3",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "secFileid": "JC011CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "aus Nordwestirland",
+   "aus Nordostirland",
+   "aus Südostirland",
+   "aus Südwestirland"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-a-1",
+    "kind": "point",
+    "verbatim": "aus Südostirland",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2023-cl-q3-b",
+  "subjectId": "jc-german",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q3(b)",
+  "topicId": "jc-german-0-1",
+  "conceptId": "jc-german-seit-wann-lernt-chloe-deutsch",
+  "questionText": "Seit wann lernt Chloe Deutsch?",
+  "stem": "Chloe goes to the Tourist Information Office in Munich. Tick (✓) the correct box where boxes are given. Otherwise answer the questions in German.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 3",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "secFileid": "JC011CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "seit 4 Jahren",
+   "seit 5 Jahren",
+   "seit 4 Monaten",
+   "seit 5 Monaten"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-b-1",
+    "kind": "point",
+    "verbatim": "seit 5 Jahren",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2023-cl-q3-c",
+  "subjectId": "jc-german",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q3(c)",
+  "topicId": "jc-german-0-1",
+  "conceptId": "jc-german-chloe-findet-deutsch-ziemlich-einfach-richtig",
+  "questionText": "Chloe findet Deutsch ziemlich einfach. Richtig oder falsch?",
+  "stem": "Chloe goes to the Tourist Information Office in Munich. Tick (✓) the correct box where boxes are given. Otherwise answer the questions in German.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 3",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "secFileid": "JC011CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "richtig",
+   "falsch"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-c-1",
+    "kind": "point",
+    "verbatim": "richtig",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2023-cl-q3-d",
+  "subjectId": "jc-german",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q3(d)",
+  "topicId": "jc-german-0-1",
+  "conceptId": "jc-german-welche-interessen-hat-chloe",
+  "questionText": "Welche Interessen hat Chloe?",
+  "stem": "Chloe goes to the Tourist Information Office in Munich. Tick (✓) the correct box where boxes are given. Otherwise answer the questions in German.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 3",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "secFileid": "JC011CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-d-1",
+    "kind": "criterion",
+    "verbatim": "Fußball",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "(Allow: Deutsch lernen); If (d) is answered in English/Irish: award half marks.; If some answers are given in English/Irish and German: award correct German answers only."
+   },
+   {
+    "id": "q3-d-2",
+    "kind": "criterion",
+    "verbatim": "Einkaufen",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "If (d) is answered in English/Irish: award half marks.; If some answers are given in English/Irish and German: award correct German answers only."
+   },
+   {
+    "id": "q3-d-3",
+    "kind": "criterion",
+    "verbatim": "Auto(s)",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "If (d) is answered in English/Irish: award half marks.; If some answers are given in English/Irish and German: award correct German answers only."
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2023-cl-q4-1",
+  "subjectId": "jc-german",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q4 (1)",
+  "topicId": "jc-german-0-2",
+  "conceptId": "jc-german-students-partner-school-talk-about-their",
+  "questionText": "Students from the partner school talk about their school day. Fill in the grid in German.",
+  "questionFigureKey": "jc-german-2023-cl-q4-1",
+  "questionFigureIncludesPrompt": false,
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 4",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "secFileid": "JC011CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q4-1-1",
+    "kind": "criterion",
+    "verbatim": "Wie kommt er/sie zur Schule? — (zu) Fuß",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "If entire question is answered in English/Irish: award half marks.; If some answers are given in English/Irish and German: award correct German answers only."
+   },
+   {
+    "id": "q4-1-2",
+    "kind": "criterion",
+    "verbatim": "Wann beginnt die Schule? — acht/8 (Uhr)",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "If entire question is answered in English/Irish: award half marks.; If some answers are given in English/Irish and German: award correct German answers only."
+   },
+   {
+    "id": "q4-1-3",
+    "kind": "anyN",
+    "verbatim": "Was macht er/sie nach der Schule?",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 4,
+     "options": [
+      "Fernsehen/sieht fern",
+      "Hausaufgaben"
+     ]
+    },
+    "contextNote": "If entire question is answered in English/Irish: award half marks.; If some answers are given in English/Irish and German: award correct German answers only."
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2023-cl-q4-2",
+  "subjectId": "jc-german",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q4 (2)",
+  "topicId": "jc-german-0-2",
+  "conceptId": "jc-german-students-partner-school-talk-about-their-2023-cl-q4-2",
+  "questionText": "Students from the partner school talk about their school day. Fill in the grid in German.",
+  "questionFigureKey": "jc-german-2023-cl-q4-2",
+  "questionFigureIncludesPrompt": false,
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 4",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "secFileid": "JC011CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q4-2-1",
+    "kind": "criterion",
+    "verbatim": "Wie kommt er/sie zur Schule? — (Mit dem) Rad",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "If entire question is answered in English/Irish: award half marks.; If some answers are given in English/Irish and German: award correct German answers only."
+   },
+   {
+    "id": "q4-2-2",
+    "kind": "anyN",
+    "verbatim": "Wann beginnt die Schule?",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Viertel vor acht",
+      "7:45 (Uhr)"
+     ]
+    },
+    "contextNote": "If entire question is answered in English/Irish: award half marks.; If some answers are given in English/Irish and German: award correct German answers only."
+   },
+   {
+    "id": "q4-2-3",
+    "kind": "anyN",
+    "verbatim": "Was macht er/sie nach der Schule?",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 4,
+     "options": [
+      "spielt (2) Karten (2)",
+      "Schach",
+      "spielt",
+      "Karten"
+     ],
+     "optionMarks": [
+      4,
+      4,
+      2,
+      2
+     ],
+     "optionOf": [
+      null,
+      null,
+      0,
+      0
+     ]
+    },
+    "contextNote": "If entire question is answered in English/Irish: award half marks.; If some answers are given in English/Irish and German: award correct German answers only."
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2023-cl-q4-3",
+  "subjectId": "jc-german",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q4 (3)",
+  "topicId": "jc-german-0-2",
+  "conceptId": "jc-german-students-partner-school-talk-about-their-2023-cl-q4-3",
+  "questionText": "Students from the partner school talk about their school day. Fill in the grid in German.",
+  "questionFigureKey": "jc-german-2023-cl-q4-3",
+  "questionFigureIncludesPrompt": false,
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 4",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "secFileid": "JC011CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q4-3-1",
+    "kind": "criterion",
+    "verbatim": "Wie kommt er/sie zur Schule? — (Mit dem) Zug",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "If entire question is answered in English/Irish: award half marks.; If some answers are given in English/Irish and German: award correct German answers only."
+   },
+   {
+    "id": "q4-3-2",
+    "kind": "anyN",
+    "verbatim": "Wann beginnt die Schule?",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "halb acht",
+      "7:30 (Uhr)"
+     ]
+    },
+    "contextNote": "If entire question is answered in English/Irish: award half marks.; If some answers are given in English/Irish and German: award correct German answers only."
+   },
+   {
+    "id": "q4-3-3",
+    "kind": "anyN",
+    "verbatim": "Was macht er/sie nach der Schule?",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 4,
+     "options": [
+      "Schwimmen/schwimmt",
+      "Reiten/reitet"
+     ]
+    },
+    "contextNote": "If entire question is answered in English/Irish: award half marks.; If some answers are given in English/Irish and German: award correct German answers only."
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2023-cl-q5-a",
+  "subjectId": "jc-german",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q5(a)",
+  "topicId": "jc-german-0-3",
+  "conceptId": "jc-german-school-celebrating-today",
+  "questionText": "What is the school celebrating today?",
+  "stem": "The principal makes an announcement over the school intercom. Listen carefully and answer the questions in English.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 5",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "secFileid": "JC011CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q5-a-1",
+    "kind": "point",
+    "verbatim": "European Day of Languages",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2023-cl-q5-b",
+  "subjectId": "jc-german",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q5(b)",
+  "topicId": "jc-german-0-3",
+  "conceptId": "jc-german-events-taking-place-celebration-day",
+  "questionText": "What events are taking place in celebration of this day?",
+  "stem": "The principal makes an announcement over the school intercom. Listen carefully and answer the questions in English.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 5",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "secFileid": "JC011CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q5-b-1",
+    "kind": "anyN",
+    "verbatim": "Any four",
+    "marks": null,
+    "group": {
+     "claimMax": 4,
+     "perOption": 2,
+     "options": [
+      "English (1) quiz (1)",
+      "Spanish (1) poster competition (1)",
+      "Italian (1) fashion show (1)",
+      "Irish (1) dancing (course) (1)",
+      "French (1) pancakes/crepes (1)",
+      "Belgian (1) waffles (1)",
+      "English",
+      "quiz",
+      "Spanish",
+      "poster competition",
+      "Italian",
+      "fashion show",
+      "Irish",
+      "dancing (course)",
+      "French",
+      "pancakes/crepes",
+      "Belgian",
+      "waffles"
+     ],
+     "optionMarks": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "optionOf": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0,
+      0,
+      1,
+      1,
+      2,
+      2,
+      3,
+      3,
+      4,
+      4,
+      5,
+      5
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2023-cl-q6-a",
+  "subjectId": "jc-german",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q6(a)",
+  "topicId": "jc-german-0-1",
+  "conceptId": "jc-german-day-date-michael-wish-book-room",
+  "questionText": "For what day and date does Michael wish to book a room in the youth hostel?",
+  "stem": "Michael phones a youth hostel in Cologne. Listen carefully and answer the questions in English.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 6",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "secFileid": "JC011CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q6-a-1",
+    "kind": "point",
+    "verbatim": "Day — Friday",
+    "marks": 2
+   },
+   {
+    "id": "q6-a-2",
+    "kind": "point",
+    "verbatim": "Date — 21st",
+    "marks": 2
+   },
+   {
+    "id": "q6-a-3",
+    "kind": "point",
+    "verbatim": "Date — August",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2023-cl-q6-b",
+  "subjectId": "jc-german",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q6(b)",
+  "topicId": "jc-german-0-1",
+  "conceptId": "jc-german-travelling-cologne-his-friends",
+  "questionText": "Why is he travelling to Cologne with his friends?",
+  "stem": "Michael phones a youth hostel in Cologne. Listen carefully and answer the questions in English.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 6",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "secFileid": "JC011CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q6-b-1",
+    "kind": "point",
+    "verbatim": "Michael’s/his/celebrate birthday",
+    "marks": 2
+   },
+   {
+    "id": "q6-b-2",
+    "kind": "point",
+    "verbatim": "Going to concert",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2023-cl-q6-c",
+  "subjectId": "jc-german",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q6(c)",
+  "topicId": "jc-german-0-1",
+  "conceptId": "jc-german-describe-room-offered",
+  "questionText": "Describe the room he is offered.",
+  "stem": "Michael phones a youth hostel in Cologne. Listen carefully and answer the questions in English.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 6",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "secFileid": "JC011CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q6-c-1",
+    "kind": "anyN",
+    "verbatim": "Any two",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 4,
+     "options": [
+      "great (room)",
+      "for three people",
+      "on second floor",
+      "big",
+      "bright (allow: light)",
+      "(newly) renovated",
+      "lovely/stunning/beautiful/wonderful view of the city/town"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2023-cl-q6-d",
+  "subjectId": "jc-german",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q6(d)",
+  "topicId": "jc-german-0-1",
+  "conceptId": "jc-german-cost-room-per-night",
+  "questionText": "What is the cost of the room per night?",
+  "stem": "Michael phones a youth hostel in Cologne. Listen carefully and answer the questions in English.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 6",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "secFileid": "JC011CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q6-d-1",
+    "kind": "point",
+    "verbatim": "(€)75",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2023-cl-q6-e",
+  "subjectId": "jc-german",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q6(e)",
+  "topicId": "jc-german-0-1",
+  "conceptId": "jc-german-complete-michaels-surname",
+  "questionText": "Complete Michael’s surname.",
+  "stem": "Michael phones a youth hostel in Cologne. Listen carefully and answer the questions in English.",
+  "questionFigureKey": "jc-german-2023-cl-q6-e",
+  "questionFigureIncludesPrompt": false,
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 6",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "secFileid": "JC011CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q6-e-1",
+    "kind": "point",
+    "verbatim": "H",
+    "marks": 1
+   },
+   {
+    "id": "q6-e-2",
+    "kind": "point",
+    "verbatim": "E",
+    "marks": 1
+   },
+   {
+    "id": "q6-e-3",
+    "kind": "point",
+    "verbatim": "I",
+    "marks": 1
+   },
+   {
+    "id": "q6-e-4",
+    "kind": "point",
+    "verbatim": "R",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2023-cl-q6-f",
+  "subjectId": "jc-german",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q6(f)",
+  "topicId": "jc-german-0-1",
+  "conceptId": "jc-german-complete-michaels-mobile-phone-number",
+  "questionText": "Complete Michael’s mobile phone number.",
+  "stem": "Michael phones a youth hostel in Cologne. Listen carefully and answer the questions in English.",
+  "questionFigureKey": "jc-german-2023-cl-q6-f",
+  "questionFigureIncludesPrompt": false,
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 6",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "secFileid": "JC011CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q6-f-1",
+    "kind": "point",
+    "verbatim": "23",
+    "marks": 1
+   },
+   {
+    "id": "q6-f-2",
+    "kind": "point",
+    "verbatim": "7",
+    "marks": 1
+   },
+   {
+    "id": "q6-f-3",
+    "kind": "point",
+    "verbatim": "9",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2023-cl-q7-a",
+  "subjectId": "jc-german",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q7(a)",
+  "topicId": "jc-german-0-1",
+  "conceptId": "jc-german-long-has-stefan-been-off-school",
+  "questionText": "How long has Stefan been off from school sick?",
+  "stem": "Monika talks to her friend Stefan. Listen carefully and answer the questions in English.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 7",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "secFileid": "JC011CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q7-a-1",
+    "kind": "point",
+    "verbatim": "(For) three days/since Monday",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2023-cl-q7-b",
+  "subjectId": "jc-german",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q7(b)",
+  "topicId": "jc-german-0-1",
+  "conceptId": "jc-german-symptoms-have",
+  "questionText": "What symptoms does he have?",
+  "stem": "Monika talks to her friend Stefan. Listen carefully and answer the questions in English.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 7",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "secFileid": "JC011CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q7-b-1",
+    "kind": "anyN",
+    "verbatim": "Any two",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 3,
+     "options": [
+      "Headache",
+      "Earache",
+      "Sniffles/ Runny nose/ (head) cold"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2023-cl-q7-c",
+  "subjectId": "jc-german",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q7(c)",
+  "topicId": "jc-german-0-1",
+  "conceptId": "jc-german-their-teacher-frau-ziegler-very-stressed",
+  "questionText": "Why is their teacher Frau Ziegler very stressed?",
+  "stem": "Monika talks to her friend Stefan. Listen carefully and answer the questions in English.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 7",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "secFileid": "JC011CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q7-c-1",
+    "kind": "anyN",
+    "verbatim": "Any one",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 4,
+     "options": [
+      "Students absent",
+      "(Christmas) concert next/on Friday",
+      "class is/will be singing song(s)/carols/Stille Nacht in English/Silent Night"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2023-cl-q7-d",
+  "subjectId": "jc-german",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q7(d)",
+  "topicId": "jc-german-0-1",
+  "conceptId": "jc-german-class-going-trip-christmas-market-when",
+  "questionText": "The class is going on a trip to a Christmas market. When and where are they going?",
+  "stem": "Monika talks to her friend Stefan. Listen carefully and answer the questions in English.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 7",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "secFileid": "JC011CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q7-d-1",
+    "kind": "point",
+    "verbatim": "When — Thursday",
+    "marks": 2
+   },
+   {
+    "id": "q7-d-2",
+    "kind": "point",
+    "verbatim": "When — 1st",
+    "marks": 2
+   },
+   {
+    "id": "q7-d-3",
+    "kind": "point",
+    "verbatim": "When — December",
+    "marks": 2
+   },
+   {
+    "id": "q7-d-4",
+    "kind": "point",
+    "verbatim": "Where — Stuttgart",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2023-cl-q7-e",
+  "subjectId": "jc-german",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q7(e)",
+  "topicId": "jc-german-0-1",
+  "conceptId": "jc-german-monika-planning-buy-christmas-market-her",
+  "questionText": "What is Monika planning to buy at the Christmas market with her pocket money?",
+  "stem": "Monika talks to her friend Stefan. Listen carefully and answer the questions in English.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 7",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "secFileid": "JC011CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q7-e-1",
+    "kind": "anyN",
+    "verbatim": "Any two",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 4,
+     "options": [
+      "Present(s)",
+      "Decoration(s)",
+      "Lebkuchen/ ginger bread/ spiced biscuits",
+      "children’s punch",
+      "chocolates",
+      "nuts",
+      "Stollen//German/Christmas cake"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2023-cl-q7-f",
+  "subjectId": "jc-german",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q7(f)",
+  "topicId": "jc-german-0-1",
+  "conceptId": "jc-german-whom-had-stefan-planned-buy-present",
+  "questionText": "For whom had Stefan planned to buy a present at the Christmas market and why?",
+  "stem": "Monika talks to her friend Stefan. Listen carefully and answer the questions in English.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 7",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "secFileid": "JC011CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q7-f-1",
+    "kind": "point",
+    "verbatim": "For whom — (his) brother",
+    "marks": 2
+   },
+   {
+    "id": "q7-f-2",
+    "kind": "point",
+    "verbatim": "Why — for (his) birthday",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2023-cl-q8-a",
+  "subjectId": "jc-german",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q8(a)",
+  "topicId": "jc-german-0-2",
+  "conceptId": "jc-german-country-dominika-originally",
+  "questionText": "What country is Dominika originally from?",
+  "stem": "Dominika gives an oral presentation on her favourite city in Germany: Trier. Listen carefully and answer the questions in English.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 8",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "secFileid": "JC011CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q8-a-1",
+    "kind": "point",
+    "verbatim": "Poland",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2023-cl-q8-b",
+  "subjectId": "jc-german",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q8(b)",
+  "topicId": "jc-german-0-2",
+  "conceptId": "jc-german-she-like-about-germany",
+  "questionText": "What does she like about Germany?",
+  "stem": "Dominika gives an oral presentation on her favourite city in Germany: Trier. Listen carefully and answer the questions in English.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 8",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "secFileid": "JC011CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q8-b-1",
+    "kind": "anyN",
+    "verbatim": "Any two",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 4,
+     "options": [
+      "food",
+      "weather",
+      "people",
+      "school"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2023-cl-q8-c",
+  "subjectId": "jc-german",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q8(c)",
+  "topicId": "jc-german-0-2",
+  "conceptId": "jc-german-dominika-tell-about-location-city-trier",
+  "questionText": "What does Dominika tell us about the location of the city of Trier?",
+  "stem": "Dominika gives an oral presentation on her favourite city in Germany: Trier. Listen carefully and answer the questions in English.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 8",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "secFileid": "JC011CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q8-c-1",
+    "kind": "anyN",
+    "verbatim": "Any one",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Western Germany (Allow: West Germany)",
+      "15 km from/ on border with Luxembourg",
+      "on a river/on Mosel"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2023-cl-q8-d",
+  "subjectId": "jc-german",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q8(d)",
+  "topicId": "jc-german-0-2",
+  "conceptId": "jc-german-trierer-dom-germanys-oldest-cathedral-true",
+  "questionText": "Trierer Dom is Germany’s oldest cathedral. True or false? Tick (✓) the correct box.",
+  "stem": "Dominika gives an oral presentation on her favourite city in Germany: Trier. Listen carefully and answer the questions in English.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 8",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "secFileid": "JC011CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "True",
+   "False"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q8-d-1",
+    "kind": "point",
+    "verbatim": "True",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2023-cl-q8-e",
+  "subjectId": "jc-german",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q8(e)",
+  "topicId": "jc-german-0-2",
+  "conceptId": "jc-german-activities-popular-along-river-mosel",
+  "questionText": "What two activities are popular along the river Mosel?",
+  "stem": "Dominika gives an oral presentation on her favourite city in Germany: Trier. Listen carefully and answer the questions in English.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 8",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "secFileid": "JC011CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q8-e-1",
+    "kind": "point",
+    "verbatim": "Cycling",
+    "marks": 2
+   },
+   {
+    "id": "q8-e-2",
+    "kind": "point",
+    "verbatim": "Walking",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2023-cl-q8-f",
+  "subjectId": "jc-german",
+  "year": 2023,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2023 CL Q8(f)",
+  "topicId": "jc-german-0-2",
+  "conceptId": "jc-german-day-week-toy-museum-closed",
+  "questionText": "On which day of the week is the Toy Museum closed?",
+  "stem": "Dominika gives an oral presentation on her favourite city in Germany: Trier. Listen carefully and answer the questions in English.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 8",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "secFileid": "JC011CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/JC011CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q8-f-1",
+    "kind": "point",
+    "verbatim": "Monday",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
   "id": "jc-german-2023-cl-q9",
   "subjectId": "jc-german",
   "year": 2023,
