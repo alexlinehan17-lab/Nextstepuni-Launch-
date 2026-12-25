@@ -441,19 +441,14 @@ def update_tags(year, question_tags):
             item['secondary'] = ranked[1]
         entry['q'].append(item)
     # Replace this paper's entry where it stands; a new one goes before the first English-version entry of an
-    # earlier year, and the file's order is kept, so the diff is this paper only.
+    # earlier year. The Irish-version (IV) entries and the file's order are kept, so the diff is this paper only;
+    # mirror-irish-edition.mjs files the Irish editions afterwards.
     same = [i for i, t in enumerate(tags) if (t['year'], t['fileid']) == (year, entry['fileid'])]
     if same:
         tags[same[0]] = entry
     else:
         later = [i for i, t in enumerate(tags) if t['lang'] == 'ev' and t['year'] < year]
         tags.insert(later[0] if later else len(tags), entry)
-    # The Irish edition prints the same questions under the same numbers and pages (checked against the answer anchors
-    # of all five years, 25 Dec 2026), so it is filed as this one: mirror-irish-edition.mjs would refuse it, because
-    # its entry was first made without the listening questions.
-    for t in tags:
-        if (t['year'], t['lang'], t['level'], t['paperKey']) == (year, 'iv', LEVEL, 'single'):
-            t['q'] = entry['q']
     return tags
 
 
