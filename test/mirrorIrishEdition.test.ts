@@ -5,7 +5,6 @@
  * The Irish edition of a Junior Cycle paper takes its topics from the English one, checked against the questions
  * its answer map lists.
  */
-import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { mirrorIrishEditions, questionsInAnswerMap } from '../scripts/paper-trail/topic-tags/mirror-irish-edition.mjs';
 
