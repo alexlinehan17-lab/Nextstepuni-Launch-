@@ -8,12 +8,13 @@
  * VoiceOver behaviour inside both Safari and the iOS WKWebView shell.
  * An SEC recording plays from the app's verified copy where one has been
  * uploaded (audioStorage.ts), because the SEC blocks other sites from
- * embedding its own address; the copy is credited to the SEC.
+ * embedding its own address; the copy is credited to the SEC. Where there is
+ * no copy yet, the card says so and links to the SEC's, with no player drawn.
  */
 
 import React, { useRef } from 'react';
 import type { CardAudioMaterial } from '../../types/markBank';
-import { audioPlaybackUrl, hostedAudioPath } from './audioStorage';
+import { audioPlaybackUrl, hostedAudioPath, playsInApp } from './audioStorage';
 import { useMediaAvailability, type MediaAvailability } from './useMediaAvailability';
 import { Button } from '../approved-ui-runtime';
 
@@ -34,6 +35,7 @@ const AudioSourcePlayer: React.FC<AudioSourcePlayerProps> = ({ source, onAvailab
   const player = useRef<HTMLAudioElement>(null);
   const { status, ...events } = useMediaAvailability(src, onAvailabilityChange);
   const hosted = hostedAudioPath(source.canonicalUrl) !== null;
+  const playable = playsInApp(src);
 
   return (
     <section
@@ -66,7 +68,7 @@ const AudioSourcePlayer: React.FC<AudioSourcePlayerProps> = ({ source, onAvailab
         </div>
       </div>
 
-      <audio
+      {playable && <audio
         key={src}
         ref={player}
         controls
@@ -76,16 +78,15 @@ const AudioSourcePlayer: React.FC<AudioSourcePlayerProps> = ({ source, onAvailab
         style={{ display: 'block', width: '100%', height: 40, marginTop: 11 }}
       >
         Your browser does not support audio playback.
-      </audio>
+      </audio>}
 
       {status === 'unavailable' ? (
         <p style={{ margin: '8px 0 0', font: '400 13px/18px var(--font-ui)', color: 'var(--ink-secondary)' }}>
-          The embedded recording could not be loaded.{' '}
+          {playable ? 'The embedded recording could not be loaded.' : 'This recording is not in the app yet.'}{' '}
           <a href={source.canonicalUrl} target="_blank" rel="noreferrer" style={{ color: 'var(--ink-primary)', textDecoration: 'underline', textUnderlineOffset: 3 }}>
             Open the SEC recording
           </a>
-          .{' '}
-          <Button type="button" variant="outline" onClick={() => player.current?.load()}>Retry recording</Button>
+          .{playable && <>{' '}<Button type="button" variant="outline" onClick={() => player.current?.load()}>Retry recording</Button></>}
         </p>
       ) : (
         <p style={{ margin: '7px 0 0', font: '400 13px/18px var(--font-ui)', color: 'var(--ink-muted)' }}>

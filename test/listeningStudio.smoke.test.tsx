@@ -90,6 +90,32 @@ describe('Music 2025 Higher, Question 5', () => {
     expect(play).not.toHaveBeenCalled();
   });
 
+  it('asks for no answer it could not save while the recording has no copy in the app', () => {
+    const onGrade = vi.fn(), onClose = vi.fn();
+    render(<StudioSitting subjectLabel="Music" sittingLabel={paper.title} section={unhosted(question)} onGrade={onGrade} onClose={onClose} />);
+    const dialog = screen.getByRole('dialog', { name: 'Listening Studio: Music 2025 Higher, Question 5' });
+    // Every question is there to read, with nowhere to answer it and no count of answers.
+    for (const next of ['Next: Excerpt 2', 'Next: Excerpt 3', 'Reveal the marking scheme']) {
+      expect(screen.getAllByTestId('listening-studio-part').length).toBeGreaterThan(0);
+      expect(within(dialog).queryByRole('textbox')).not.toBeInTheDocument();
+      expect(within(dialog).queryByRole('radio')).not.toBeInTheDocument();
+      expect(dialog).not.toHaveTextContent(/answered|answer here/);
+      fireEvent.click(screen.getByRole('button', { name: next }));
+    }
+    // The scheme can be read, not claimed, and no save is offered.
+    expect(screen.getByRole('heading', { name: 'Marking guidance' })).toBeInTheDocument();
+    expect(screen.getAllByTestId('listening-studio-marking-part')).toHaveLength(6);
+    expect(screen.getByText('Sean-nós').closest('button')).toBeDisabled();
+    // Read at full ink, with nothing to tick (listening-studio.css).
+    for (const part of screen.getAllByTestId('listening-studio-marking-part')) expect(part).toHaveAttribute('data-read-only');
+    expect(screen.queryByText('No answer written')).not.toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: /sav/i })).not.toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Back: Excerpt 3' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Leave this sitting' }));
+    expect(onClose).toHaveBeenCalledOnce();
+    expect(onGrade).not.toHaveBeenCalled();
+  });
+
   it('marks every part against its own scheme and saves only the parts that were sat', async () => {
     const { onGrade } = mount();
     fireEvent.change(screen.getByRole('textbox', { name: 'Your answer to part (a)' }), { target: { value: 'the old unaccompanied style' } });

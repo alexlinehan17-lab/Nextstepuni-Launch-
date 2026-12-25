@@ -8,6 +8,8 @@ import { vaultPdf } from '../components/PaperTrail/vaultDocs';
 import { type SecQuestionCard } from '../types/markBank';
 import evidence from '../scripts/markbank/audit-20261130/lcvp-own-questions-20261202.json';
 
+// These test the page around a recording or video that loaded, or failed to; one with no copy in the app has its own tests.
+vi.mock('../components/MarkBank/audioStorage', async original => ({ ...await original<object>(), playsInApp: () => true }));
 vi.mock('../components/PaperTrail/vaultDocs', () => ({ vaultPdf: vi.fn().mockResolvedValue({}) }));
 vi.mock('../components/PaperTrail/CropView', () => ({ default: ({ region }: { region: unknown }) => <div data-testid="own-source-region">{JSON.stringify(region)}</div> }));
 afterEach(() => { cleanup(); vi.mocked(vaultPdf).mockClear(); });

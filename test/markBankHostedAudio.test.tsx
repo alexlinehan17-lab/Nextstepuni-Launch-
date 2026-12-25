@@ -3,7 +3,8 @@
  * SPDX-License-Identifier: Apache-2.0
  *
  * Listening recordings play from a hosted, verified copy of the SEC's own
- * recording wherever one has been uploaded, and exactly as before elsewhere.
+ * recording wherever one has been uploaded; elsewhere the card says so from the
+ * start and links to the SEC's own copy, with no player that could only fail.
  *
  * The SEC blocks other sites from playing its mp3s, so the player loads a copy
  * kept in the app's Firebase Storage (components/MarkBank/audioStorage.ts).
@@ -21,7 +22,7 @@
 
 import { readFileSync } from 'node:fs';
 import { fireEvent, render, screen } from '@testing-library/react';
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import AudioSourcePlayer from '../components/MarkBank/AudioSourcePlayer';
 import VideoSourcePlayer from '../components/MarkBank/VideoSourcePlayer';
 import { audioPlaybackUrl, hostedAudioPath, secAudioStoragePath } from '../components/MarkBank/audioStorage';
@@ -144,17 +145,18 @@ describe('hosted SEC listening recordings and videos', () => {
     expect(screen.getByRole('link', { name: 'Open the SEC recording' })).toHaveAttribute('href', source.canonicalUrl);
   });
 
-  it('plays a recording without a copy exactly as before', () => {
+  it('says from the start that a recording has no copy, and links to the SEC recording', () => {
     const source = ATLAS_SOURCES.find(s => !hostedAudioPath(s.canonicalUrl))!;
-    const { container } = render(<AudioSourcePlayer source={source} />);
-    const player = container.querySelector('audio')!;
-    expect(player).toHaveAttribute('src', source.playbackUrl);
-    expect(container.querySelector('p')!.textContent).toBe(source.presentationNote);
-    fireEvent.error(player);
+    const onAvailabilityChange = vi.fn();
+    const { container } = render(<AudioSourcePlayer source={source} onAvailabilityChange={onAvailabilityChange} />);
+    expect(container.querySelector('audio')).toBeNull();
+    expect(screen.queryByRole('button')).not.toBeInTheDocument();
+    expect(onAvailabilityChange).toHaveBeenCalledExactlyOnceWith('unavailable');
+    expect(container.querySelector('p')!.textContent).toBe('This recording is not in the app yet. Open the SEC recording.');
     expect(screen.getByRole('link', { name: 'Open the SEC recording' })).toHaveAttribute('href', source.canonicalUrl);
   });
 
-  it('plays a video without a copy exactly as before, linking to the SEC video', () => {
+  it('says from the start that a video has no copy, and links to the SEC video', () => {
     const source: CardVideoMaterial = {
       kind: 'source-video', label: 'Link Modules', title: 'Video',
       playbackUrl: 'https://www.examinations.ie/archive/exampapers/2016/LC462CLP031EV.mp4',
@@ -162,8 +164,12 @@ describe('hosted SEC listening recordings and videos', () => {
       secFileid: 'LC462CLP031EV.mp4', attribution: '© State Examinations Commission.', presentationNote: 'Watch the video.',
     };
     expect(hostedAudioPath(source.canonicalUrl)).toBeNull();
-    const { container } = render(<VideoSourcePlayer source={source} />);
-    expect(container.querySelector('video')).toHaveAttribute('src', source.playbackUrl);
+    const onAvailabilityChange = vi.fn();
+    const { container } = render(<VideoSourcePlayer source={source} onAvailabilityChange={onAvailabilityChange} />);
+    expect(container.querySelector('video')).toBeNull();
+    expect(screen.queryByRole('button')).not.toBeInTheDocument();
+    expect(onAvailabilityChange).toHaveBeenCalledExactlyOnceWith('unavailable');
+    expect(screen.getByRole('status')).toHaveTextContent('This video could not be played here.');
     expect(screen.getByRole('link', { name: 'Open the official SEC video' })).toHaveAttribute('href', source.canonicalUrl);
   });
 

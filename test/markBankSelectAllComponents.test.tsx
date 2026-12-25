@@ -20,6 +20,8 @@ import { isPointCard, type MarkRow, type SecCard, type SecQuestionCard } from '@
 import { CARDS as CONSTRUCTION_HIGHER } from '@/components/MarkBank/cards/construction-studies/higher';
 import { CARDS as LCVP_COMMON } from '@/components/MarkBank/cards/lcvp/common';
 
+// These test the page around a recording or video that loaded, or failed to; one with no copy in the app has its own tests.
+vi.mock('@/components/MarkBank/audioStorage', async original => ({ ...await original<object>(), playsInApp: () => true }));
 vi.mock('@/components/PaperTrail/vaultDocs', () => ({ vaultPdf: vi.fn(() => new Promise(() => {})) }));
 
 const live = (cards: SecCard[], id: string) => {

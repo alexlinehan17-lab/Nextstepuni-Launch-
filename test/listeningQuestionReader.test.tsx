@@ -5,6 +5,8 @@ import { CARDS } from '../components/MarkBank/cards/russian/higher';
 import { vaultPdf } from '../components/PaperTrail/vaultDocs';
 import { paperStoragePath, paperUrl } from '../components/PaperTrail/storage';
 
+// These test the page around a recording or video that loaded, or failed to; one with no copy in the app has its own tests.
+vi.mock('../components/MarkBank/audioStorage', async original => ({ ...await original<object>(), playsInApp: () => true }));
 vi.mock('../components/PaperTrail/vaultDocs', () => ({ vaultPdf: vi.fn().mockResolvedValue({}) }));
 vi.mock('../components/PaperTrail/CropView', () => ({ default: () => <div>Original listening question</div> }));
 afterEach(() => { cleanup(); vi.clearAllMocks(); });
