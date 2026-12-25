@@ -236,7 +236,7 @@ const SUBJECTS = {
   'jc-italian': {
     title: 'Junior Cycle Italian',
     specVersion: 'jc-italian-specification',
-    specNote: 'Cards are tagged to the strands of the Junior Cycle Italian specification.\n * One Common Level paper a sitting; the listening questions wait for their recordings.',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle Italian specification.\n * One Common Level paper a sitting, its listening questions (Section A) included.',
     figureDir: 'public/exam-figures/jc-italian',
     blocked: new Set(),
   },

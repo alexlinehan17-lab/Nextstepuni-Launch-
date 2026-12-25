@@ -693,19 +693,19 @@
     "refsHash": "6a6c997724316808"
   },
   "jc-italian": {
-    "cards": 137,
-    "contentHash": "3aaedc28880c9b81",
-    "coveragePct": 56.2,
-    "covered": 199,
+    "cards": 165,
+    "contentHash": "5383c6c08d9803bc",
+    "coveragePct": 64.3,
+    "covered": 227,
     "excluded": 0,
-    "leaves": 354,
-    "open": 155,
+    "leaves": 353,
+    "open": 126,
     "orphans": 0,
     "papers": {
       "count": 5,
       "hash": "9d241eae3950cb87"
     },
-    "refsHash": "92eb573f96c365f9"
+    "refsHash": "e3ec57edcb7a6132"
   },
   "jc-jewish-studies": {
     "cards": 79,
