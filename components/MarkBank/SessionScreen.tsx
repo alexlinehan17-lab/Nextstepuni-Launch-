@@ -3511,7 +3511,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                   ? <PartQuestionChoices key={assessmentCard.id} text={assessmentCard.questionText} parts={assessmentCard.partChoices}
                     renderText={text => <QuestionText text={text} />} />
                   : <QuestionText text={assessmentCard.questionChoices ? assessmentCard.questionText.split('\n')[0] : assessmentCard.questionText} />}
-                {assessmentCard.questionChoices && <FrenchQuestionChoices key={assessmentCard.id} options={assessmentCard.questionChoices} />}
+                {assessmentCard.questionChoices && <FrenchQuestionChoices key={assessmentCard.id} options={assessmentCard.questionChoices} pick={assessmentCard.questionChoicesPick} />}
               </>
             ) : audioMaterial ? (
               <>
@@ -3528,7 +3528,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
             ) : (assessmentCard.subjectId === 'french' || assessmentCard.subjectId.startsWith('jc-')) && assessmentCard.questionChoices ? <>
               <QuestionText text={assessmentCard.subjectId === 'french' ? assessmentCard.questionText.split('\n')[0]
                 : textBeforeChoices(assessmentCard.questionText, assessmentCard.questionChoices)} />
-              <FrenchQuestionChoices key={assessmentCard.id} options={assessmentCard.questionChoices} />
+              <FrenchQuestionChoices key={assessmentCard.id} options={assessmentCard.questionChoices} pick={assessmentCard.questionChoicesPick} />
             </> : <QuestionText text={assessmentCard.questionText} />)}
 
             {assessmentCard.practiceFocus && <p style={{ marginTop: 12, color: INK, fontWeight: 700 }}>

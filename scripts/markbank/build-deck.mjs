@@ -1442,6 +1442,18 @@ function tableRowsFault(lines, parts) {
   return null;
 }
 
+/** A question that takes more than one tick says how many (`questionChoicesPick`): two or more, never more than the
+ *  options it prints, and the rows pay for more than one right answer. */
+function choicesPickFault(card) {
+  if (card.questionChoicesPick === undefined) return null;
+  if (!card.questionChoices) return 'questionChoicesPick without questionChoices';
+  if (!Number.isInteger(card.questionChoicesPick) || card.questionChoicesPick < 2 || card.questionChoicesPick > card.questionChoices.length) {
+    return `questionChoicesPick ${card.questionChoicesPick} is not 2 to the number of options`;
+  }
+  const answers = card.rows.reduce((n, row) => n + (row.kind === 'anyN' ? row.group.claimMax : 1), 0);
+  return answers >= 2 ? null : 'a question that takes several ticks has one answer to mark';
+}
+
 /** Tick-box parts that share one mark keep their own options (`partChoices`): every lettered part (or roman sub-part) of the
  *  question is named once, in order, and its options are exactly the last lines of that part. Junior Cycle decks only. */
 function partChoicesFault(card) {
@@ -2303,7 +2315,7 @@ for (const c of cards) {
     const fault = spanishGridFault(c, scheme, schemeFor(SUBJECT_ID, c, { cells: true }),
       schemeFor(SUBJECT_ID, c, { ranges: true }));
     if (fault) { dropped.push(`${c.id}: ${fault}`); continue; }
-    const badParts = partChoicesFault(c) ?? practiceNotesFault(c);
+    const badParts = partChoicesFault(c) ?? choicesPickFault(c) ?? practiceNotesFault(c);
     if (badParts) { dropped.push(`${c.id}: ${badParts}`); continue; }
     const source = c.sourceMaterial;
     if (source?.sourceLabel) {
@@ -2817,7 +2829,7 @@ for (const c of cards) {
     : `Marking points quoted from the SEC marking scheme, ${SUBJECT.title} ${year} ${levelWord} Level${deferredEntry || reviewedSource?.sitting === 'deferred' ? ', deferred examination' : ''} — © State Examinations Commission.`)},
     id: ${q(c.id)}, topicId: ${q(c.topicId)},${c.additionalTopicIds?.length ? ` additionalTopicIds: ${JSON.stringify(c.additionalTopicIds)},` : ''} conceptId: ${q(c.conceptId)},
     section: ${q(c.section)}, questionRef: ${q(c.questionRef)},${c.stem ? `\n    stem: ${q(c.stem)},` : ''}
-    questionText: ${q(c.questionText)},${c.answerPresentation ? `\n    answerPresentation: ${q(c.answerPresentation)},` : ''}${c.practiceFocus ? `\n    practiceFocus: ${q(c.practiceFocus)},` : ''}${c.questionChoices?.length ? `\n    questionChoices: ${JSON.stringify(c.questionChoices)},` : ''}${c.partChoices ? `\n    partChoices: ${JSON.stringify(c.partChoices)},` : ''}${c.practiceNotes ? `\n    practiceNotes: ${JSON.stringify(c.practiceNotes)},` : ''}
+    questionText: ${q(c.questionText)},${c.answerPresentation ? `\n    answerPresentation: ${q(c.answerPresentation)},` : ''}${c.practiceFocus ? `\n    practiceFocus: ${q(c.practiceFocus)},` : ''}${c.questionChoices?.length ? `\n    questionChoices: ${JSON.stringify(c.questionChoices)},` : ''}${c.questionChoicesPick ? `\n    questionChoicesPick: ${c.questionChoicesPick},` : ''}${c.partChoices ? `\n    partChoices: ${JSON.stringify(c.partChoices)},` : ''}${c.practiceNotes ? `\n    practiceNotes: ${JSON.stringify(c.practiceNotes)},` : ''}
     tariffModel: ${JSON.stringify(c.tariffModel)}, totalMarks: ${c.totalMarks},${c.conditionalMarks ? `\n    conditionalMarks: ${JSON.stringify(c.conditionalMarks)},` : ''}${c.noScheme ? '\n    noScheme: true,' : ''}${c.noAward ? `\n    noAward: ${JSON.stringify(c.noAward)},` : ''}${c.unpricedSection ? `\n    unpricedSection: ${JSON.stringify(c.unpricedSection)},` : ''}
     rows: [
 ${rows}

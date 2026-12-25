@@ -368,7 +368,22 @@ const StudioSitting: React.FC<StudioSittingProps> = ({
             <div className="ls-part-id">{partNumber(card)}</div>
             <div className="ls-part-body">
               <PartQuestion card={card} />
-              {card.questionChoices ? (
+              {card.questionChoices && (card.questionChoicesPick ?? 1) > 1 ? (
+                <div className="ls-choices" role="group" aria-label={answerLabel(card)}>
+                  {card.questionChoices.map((option, _, options) => {
+                    // The draft is the picked options, a line each, in the paper's order.
+                    const picked = draft.split('\n').filter(Boolean);
+                    const on = picked.includes(option);
+                    return (
+                      <button type="button" className="ls-choice" role="checkbox" key={option} aria-checked={on}
+                        disabled={!on && picked.length >= card.questionChoicesPick!}
+                        onClick={() => setDraft(options.filter(one => (one === option ? !on : picked.includes(one))).join('\n'))}>
+                        <i aria-hidden="true" /><span>{option}</span>
+                      </button>
+                    );
+                  })}
+                </div>
+              ) : card.questionChoices ? (
                 <div className="ls-choices" role="radiogroup" aria-label={answerLabel(card)}>
                   {card.questionChoices.map(option => (
                     <button type="button" className="ls-choice" role="radio" key={option} aria-checked={draft === option}
