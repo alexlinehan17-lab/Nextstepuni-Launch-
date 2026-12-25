@@ -117,6 +117,9 @@ describe('Accounting source review, 28 October 2026', () => {
     const byNeighbour = new RegExp(`^(?:${month} ${month} [(€]*\\d|${figure}(?: (?:grams|hrs|kg))? ${figure}$)`, 'i');
     const misnamed = Object.entries(rows).flatMap(([id, card]) => card.rows.filter(r => card.rows.length > 1 && byNeighbour.test(r.text)).map(r => `${id}: ${r.text}`));
     expect(misnamed).toEqual([]);
+    // A figure printed a hair above its name takes that name, not the column heading over it ("Net 900,000", "Cost Dep. 430,000").
+    const byHeading = /^(?:Net|NBV|Dep\.?|(?:Cost|Dep|Acc\.?) (?:Dep\.?|Acc\.?|NBV)|Purchases Sales|Sales units|Authorised Issued) [(€]*\d/;
+    expect(Object.entries(rows).flatMap(([id, card]) => card.rows.filter(r => byHeading.test(r.text)).map(r => `${id}: ${r.text}`))).toEqual([]);
     // "Creditors: amounts falling due within 1 year" keeps its last word.
     expect(Object.values(rows).flatMap(card => card.rows).filter(r => /within 1$/.test(r.text))).toEqual([]);
     // No row is a bare name whose figure sits on the same card's other rows, but where the scheme marks the name itself.

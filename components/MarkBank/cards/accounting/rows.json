@@ -1658,38 +1658,33 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Total sales 3,800",
+     "text": "Closing Stock in Units Opening Stock 4,000 + Purchases 6,700 – Sales 6,900 = 3,800 units",
      "marks": 6,
-     "page": 21,
-     "figure": "3,800"
+     "page": 21
     },
     {
      "id": "r2",
-     "text": "Purchases Sales 10,500",
+     "text": "Closing Stock in € 1,500 @ €7 = 10,500",
      "marks": 2,
-     "page": 21,
-     "figure": "10,500"
+     "page": 21
     },
     {
      "id": "r3",
-     "text": "Purchases Sales 13,200",
+     "text": "2,200 @ €6 = 13,200",
      "marks": 2,
-     "page": 21,
-     "figure": "13,200"
+     "page": 21
     },
     {
      "id": "r4",
-     "text": "Purchases Sales 400",
+     "text": "100 @ €4 = 400",
      "marks": 2,
-     "page": 21,
-     "figure": "400"
+     "page": 21
     },
     {
      "id": "r5",
-     "text": "Purchases Sales 24,100",
+     "text": "Closing Stock in € 3,800 24,100",
      "marks": 4,
-     "page": 21,
-     "figure": "24,100"
+     "page": 21
     }
    ]
   },
@@ -3460,10 +3455,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Net 430,000",
+     "text": "Premises Net 430,000",
      "marks": 3,
-     "page": 11,
-     "figure": "430,000"
+     "page": 11
     },
     {
      "id": "r2",
@@ -3488,10 +3482,9 @@
     },
     {
      "id": "r5",
-     "text": "Net 12,000",
+     "text": "Furniture Net 12,000",
      "marks": 4,
-     "page": 11,
-     "figure": "12,000"
+     "page": 11
     },
     {
      "id": "r6",
@@ -10559,10 +10552,9 @@
     },
     {
      "id": "r8",
-     "text": "Cost Dep. 456,000",
+     "text": "Cost 456,000",
      "marks": 1,
-     "page": 5,
-     "figure": "456,000"
+     "page": 5
     },
     {
      "id": "r9",
@@ -11096,10 +11088,9 @@
     },
     {
      "id": "r7",
-     "text": "Club for the year ended 16,600",
+     "text": "General Expenses (15,900 – 450 + 1,150) 16,600",
      "marks": 6,
-     "page": 8,
-     "figure": "16,600"
+     "page": 8
     },
     {
      "id": "r8",
@@ -13704,31 +13695,27 @@
     },
     {
      "id": "r2",
-     "text": "Sales units 13,600",
+     "text": "1,700 @ €8 = 13,600",
      "marks": 2,
-     "page": 19,
-     "figure": "13,600"
+     "page": 19
     },
     {
      "id": "r3",
-     "text": "Sales units 15,000",
+     "text": "2,500 @ €6 = 15,000",
      "marks": 2,
-     "page": 19,
-     "figure": "15,000"
+     "page": 19
     },
     {
      "id": "r4",
-     "text": "Sales units 4,500",
+     "text": "900 @ €5 = 4,500",
      "marks": 2,
-     "page": 19,
-     "figure": "4,500"
+     "page": 19
     },
     {
      "id": "r5",
-     "text": "Sales units 33,100",
+     "text": "Closing Stock Valuation: 5,100 33,100",
      "marks": 4,
-     "page": 19,
-     "figure": "33,100"
+     "page": 19
     }
    ]
   },
@@ -14969,10 +14956,9 @@
     },
     {
      "id": "r3",
-     "text": "Apr 140",
+     "text": "Interest Received 140",
      "marks": 6,
-     "page": 8,
-     "figure": "140"
+     "page": 8
     },
     {
      "id": "r4",
@@ -17335,10 +17321,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Net 900,000",
+     "text": "Buildings and grounds 900,000",
      "marks": 1,
-     "page": 15,
-     "figure": "900,000"
+     "page": 15
     },
     {
      "id": "r2",
@@ -19472,17 +19457,15 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Cost Dep. 430,000",
+     "text": "Clubhouse/Pitches Cost 430,000",
      "marks": 2,
-     "page": 11,
-     "figure": "430,000"
+     "page": 11
     },
     {
      "id": "r2",
-     "text": "Dep. 21,500",
+     "text": "Clubhouse/Pitches Dep. 21,500",
      "marks": 2,
-     "page": 11,
-     "figure": "21,500"
+     "page": 11
     },
     {
      "id": "r3",
@@ -19492,17 +19475,15 @@
     },
     {
      "id": "r4",
-     "text": "Cost Dep. 41,100",
+     "text": "Equipment Cost 41,100",
      "marks": 2,
-     "page": 11,
-     "figure": "41,100"
+     "page": 11
     },
     {
      "id": "r5",
-     "text": "Dep. 10,275",
+     "text": "Equipment Dep. 10,275",
      "marks": 2,
-     "page": 11,
-     "figure": "10,275"
+     "page": 11
     },
     {
      "id": "r6",
@@ -19518,10 +19499,9 @@
     },
     {
      "id": "r8",
-     "text": "Cost Dep. 87,400",
+     "text": "Bank 87,400",
      "marks": 2,
-     "page": 11,
-     "figure": "87,400"
+     "page": 11
     },
     {
      "id": "r9",
@@ -21753,31 +21733,27 @@
     },
     {
      "id": "r2",
-     "text": "Sales units 20,800",
+     "text": "2,600 @ €8 = 20,800",
      "marks": 3,
-     "page": 19,
-     "figure": "20,800"
+     "page": 19
     },
     {
      "id": "r3",
-     "text": "Sales units 8,400",
+     "text": "1,400 @ €6 = 8,400",
      "marks": 3,
-     "page": 19,
-     "figure": "8,400"
+     "page": 19
     },
     {
      "id": "r4",
-     "text": "Sales units 3,500",
+     "text": "500 @ €7 = 3,500",
      "marks": 3,
-     "page": 19,
-     "figure": "3,500"
+     "page": 19
     },
     {
      "id": "r5",
-     "text": "Sales units 32,700",
+     "text": "Closing Stock Valuation: 4,500 32,700",
      "marks": 4,
-     "page": 19,
-     "figure": "32,700"
+     "page": 19
     }
    ]
   },
@@ -26454,31 +26430,27 @@
     },
     {
      "id": "r3",
-     "text": "Issued 500,000",
+     "text": "Preference shares Authorised 500,000",
      "marks": 3,
-     "page": 7,
-     "figure": "500,000"
+     "page": 7
     },
     {
      "id": "r4",
-     "text": "Issued 300,000",
+     "text": "Preference shares Issued 300,000",
      "marks": 2,
-     "page": 7,
-     "figure": "300,000"
+     "page": 7
     },
     {
      "id": "r5",
-     "text": "Issued 800,000",
+     "text": "Ordinary shares Authorised 800,000",
      "marks": 3,
-     "page": 7,
-     "figure": "800,000"
+     "page": 7
     },
     {
      "id": "r6",
-     "text": "Issued 450,000",
+     "text": "Ordinary shares Issued 450,000",
      "marks": 2,
-     "page": 7,
-     "figure": "450,000"
+     "page": 7
     },
     {
      "id": "r7",
@@ -28504,10 +28476,9 @@
     },
     {
      "id": "r11",
-     "text": "Menswear Total (3,000)",
+     "text": "Returns out (3,000)",
      "marks": 1,
-     "page": 10,
-     "figure": "(3,000)"
+     "page": 10
     },
     {
      "id": "r12",
@@ -28532,10 +28503,9 @@
     },
     {
      "id": "r15",
-     "text": "Menswear Total 1,000",
+     "text": "Import duty 1,000",
      "marks": 1,
-     "page": 10,
-     "figure": "1,000"
+     "page": 10
     },
     {
      "id": "r16",
@@ -29770,23 +29740,21 @@
    "rows": [
     {
      "id": "r1",
-     "text": "60,000S",
+     "text": "Sales 60,000S",
      "marks": 1,
      "page": 18
     },
     {
      "id": "r2",
-     "text": "Fixed 60,000",
+     "text": "Variable costs 60,000 [10.95 + 0.05S]",
      "marks": 5,
-     "page": 18,
-     "figure": "60,000"
+     "page": 18
     },
     {
      "id": "r3",
-     "text": "Fixed costs Profit 199,080",
+     "text": "Fixed costs 199,080",
      "marks": 3,
-     "page": 18,
-     "figure": "199,080"
+     "page": 18
     },
     {
      "id": "r4",
@@ -31847,24 +31815,21 @@
     },
     {
      "id": "r4",
-     "text": "Boy Light €40",
+     "text": "Budgeted selling price × €40",
      "marks": 4,
-     "page": 15,
-     "figure": "€40"
+     "page": 15
     },
     {
      "id": "r5",
-     "text": "Pocket Game Boy €135,000",
+     "text": "Game Boy Pocket €135,000",
      "marks": 2,
-     "page": 15,
-     "figure": "€135,000"
+     "page": 15
     },
     {
      "id": "r6",
-     "text": "Boy Light €96,000",
+     "text": "Game Boy Light €96,000",
      "marks": 2,
-     "page": 15,
-     "figure": "€96,000"
+     "page": 15
     }
    ]
   },
@@ -32524,7 +32489,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "01/04/2016 Disposal",
+     "text": "01/04/2016 Disposal 16,650",
      "marks": 4,
      "page": 7
     },
@@ -33731,31 +33696,27 @@
     },
     {
      "id": "r2",
-     "text": "Value 7,500",
+     "text": "Units 1,500 Cost €5 Value 7,500",
      "marks": 3,
-     "page": 24,
-     "figure": "7,500"
+     "page": 24
     },
     {
      "id": "r3",
-     "text": "Value 18,000",
+     "text": "Units 3,000 Cost €6 Value 18,000",
      "marks": 3,
-     "page": 24,
-     "figure": "18,000"
+     "page": 24
     },
     {
      "id": "r4",
-     "text": "Value 6,300",
+     "text": "Units 900 Cost €7 Value 6,300",
      "marks": 3,
-     "page": 24,
-     "figure": "6,300"
+     "page": 24
     },
     {
      "id": "r5",
-     "text": "Value 31,800",
+     "text": "Units 5,400 Value 31,800",
      "marks": 4,
-     "page": 24,
-     "figure": "31,800"
+     "page": 24
     }
    ]
   },
@@ -38131,31 +38092,27 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Production 7,350",
+     "text": "Apportion Service 1 Production X 7,350",
      "marks": 2,
-     "page": 21,
-     "figure": "7,350"
+     "page": 21
     },
     {
      "id": "r2",
-     "text": "Apportion Service 4,900",
+     "text": "Apportion Service 1 Production Y 4,900",
      "marks": 2,
-     "page": 21,
-     "figure": "4,900"
+     "page": 21
     },
     {
      "id": "r3",
-     "text": "Production 3,300",
+     "text": "Apportion Service 2 Production X 3,300",
      "marks": 2,
-     "page": 21,
-     "figure": "3,300"
+     "page": 21
     },
     {
      "id": "r4",
-     "text": "Service 2,700",
+     "text": "Apportion Service 2 Production Y 2,700",
      "marks": 2,
-     "page": 21,
-     "figure": "2,700"
+     "page": 21
     }
    ]
   },
@@ -44956,10 +44913,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Total 57,000",
+     "text": "Patents 57,000",
      "marks": 1,
-     "page": 8,
-     "figure": "57,000"
+     "page": 8
     },
     {
      "id": "r2",
@@ -46102,38 +46058,33 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Units 7,050",
+     "text": "Closing Stock in Units = Opening Stock 4,700 + Purchases 10,700 – Sales 8,350 = 7,050 units",
      "marks": 6,
-     "page": 26,
-     "figure": "7,050"
+     "page": 26
     },
     {
      "id": "r2",
-     "text": "units 18,200",
+     "text": "Closing Stock Valuation: (fifo) 2,600 @ €7 = 18,200",
      "marks": 2,
-     "page": 26,
-     "figure": "18,200"
+     "page": 26
     },
     {
      "id": "r3",
-     "text": "units 28,800",
+     "text": "3,600 @ €8 = 28,800",
      "marks": 2,
-     "page": 26,
-     "figure": "28,800"
+     "page": 26
     },
     {
      "id": "r4",
-     "text": "units 4,250",
+     "text": "850 @ €5 = 4,250",
      "marks": 3,
-     "page": 26,
-     "figure": "4,250"
+     "page": 26
     },
     {
      "id": "r5",
-     "text": "units 51,250",
+     "text": "Closing Stock Valuation: 7,050 51,250",
      "marks": 3,
-     "page": 26,
-     "figure": "51,250"
+     "page": 26
     }
    ]
   },
@@ -48655,10 +48606,9 @@
     },
     {
      "id": "r4",
-     "text": "Standard 4",
+     "text": "No of hours per unit x 4",
      "marks": 1,
-     "page": 16,
-     "figure": "4"
+     "page": 16
     },
     {
      "id": "r5",
@@ -48669,17 +48619,15 @@
     },
     {
      "id": "r6",
-     "text": "Standard €10",
+     "text": "Labour Rate per hour x €10",
      "marks": 1,
-     "page": 16,
-     "figure": "€10"
+     "page": 16
     },
     {
      "id": "r7",
-     "text": "Comfort Standard 273,500",
+     "text": "Comfort 273,500",
      "marks": 1,
-     "page": 16,
-     "figure": "273,500"
+     "page": 16
     },
     {
      "id": "r8",
@@ -50383,10 +50331,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Cost Dep 450,000",
+     "text": "Premises 450,000",
      "marks": 1,
-     "page": 24,
-     "figure": "450,000"
+     "page": 24
     },
     {
      "id": "r2",
@@ -50418,10 +50365,9 @@
     },
     {
      "id": "r6",
-     "text": "Cost Dep 92,350",
+     "text": "Debtors (73,000-720-1,900+16,770+5,200) 92,350",
      "marks": 5,
-     "page": 24,
-     "figure": "92,350"
+     "page": 24
     },
     {
      "id": "r7",
@@ -56092,10 +56038,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "NBV 43,750",
+     "text": "Patent W12 43,750",
      "marks": 2,
-     "page": 4,
-     "figure": "43,750"
+     "page": 4
     },
     {
      "id": "r2",
@@ -59911,17 +59856,15 @@
     },
     {
      "id": "r4",
-     "text": "Wired €99",
+     "text": "Budgeted selling price X €99",
      "marks": 3,
-     "page": 20,
-     "figure": "€99"
+     "page": 20
     },
     {
      "id": "r5",
-     "text": "Wired 262,500",
+     "text": "Bluetooth 262,500",
      "marks": 4,
-     "page": 20,
-     "figure": "262,500"
+     "page": 20
     },
     {
      "id": "r6",
@@ -62145,10 +62088,9 @@
     },
     {
      "id": "r4",
-     "text": "Dep NBV 11,745",
+     "text": "Debtors(+225 - 2,000 +920) 11,745",
      "marks": 3,
-     "page": 27,
-     "figure": "11,745"
+     "page": 27
     },
     {
      "id": "r5",
@@ -64669,10 +64611,9 @@
     },
     {
      "id": "r2",
-     "text": "Cost Acc. 1,100,000",
+     "text": "Buildings N17 1,100,000",
      "marks": 1,
-     "page": 4,
-     "figure": "1,100,000"
+     "page": 4
     },
     {
      "id": "r3",
@@ -68291,10 +68232,9 @@
     },
     {
      "id": "r4",
-     "text": "Moon 4",
+     "text": "No of hours per unit x 4",
      "marks": 1,
-     "page": 18,
-     "figure": "4"
+     "page": 18
     },
     {
      "id": "r5",
@@ -68305,17 +68245,15 @@
     },
     {
      "id": "r6",
-     "text": "Moon €16",
+     "text": "Labour rate per hour x €16",
      "marks": 1,
-     "page": 18,
-     "figure": "€16"
+     "page": 18
     },
     {
      "id": "r7",
-     "text": "Moon 419,520",
+     "text": "Star 419,520",
      "marks": 1,
-     "page": 18,
-     "figure": "419,520"
+     "page": 18
     },
     {
      "id": "r8",
@@ -68397,10 +68335,9 @@
     },
     {
      "id": "r8",
-     "text": "Ltd for the year ended 505",
+     "text": "Increase in BDP N5 505",
      "marks": 4,
-     "page": 3,
-     "figure": "505"
+     "page": 3
     },
     {
      "id": "r9",
@@ -68520,10 +68457,9 @@
     },
     {
      "id": "r3",
-     "text": "Acc Dep 28,800",
+     "text": "Equipment N15 &N16 28,800",
      "marks": 3,
-     "page": 4,
-     "figure": "28,800"
+     "page": 4
     },
     {
      "id": "r4",
@@ -68646,10 +68582,9 @@
     },
     {
      "id": "r21",
-     "text": "Authorised Issued 1,750,000",
+     "text": "Authorised 1,750,000",
      "marks": 1,
-     "page": 4,
-     "figure": "1,750,000"
+     "page": 4
     },
     {
      "id": "r22",
@@ -68913,10 +68848,9 @@
     },
     {
      "id": "r2",
-     "text": "Acc Dep 7,000",
+     "text": "Factory land & buildings N17 & N18 7,000",
      "marks": 3,
-     "page": 8,
-     "figure": "7,000"
+     "page": 8
     },
     {
      "id": "r3",
@@ -69031,10 +68965,9 @@
     },
     {
      "id": "r19",
-     "text": "Authorised Issued 1,800,000",
+     "text": "Authorised 1,800,000",
      "marks": 1,
-     "page": 8,
-     "figure": "1,800,000"
+     "page": 8
     },
     {
      "id": "r20",
@@ -70187,17 +70120,15 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Cost 42,620",
+     "text": "Equipment Cost (60,000 – 10,000 -7,380) 42,620",
      "marks": 2,
-     "page": 28,
-     "figure": "42,620"
+     "page": 28
     },
     {
      "id": "r2",
-     "text": "Dep NBV 20,000",
+     "text": "Accumulated depreciation (24,000- 4,000) 20,000",
      "marks": 2,
-     "page": 28,
-     "figure": "20,000"
+     "page": 28
     },
     {
      "id": "r3",
@@ -72805,10 +72736,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Dep 36,800",
+     "text": "Clubhouse 36,800",
      "marks": 1,
-     "page": 17,
-     "figure": "36,800"
+     "page": 17
     },
     {
      "id": "r2",
