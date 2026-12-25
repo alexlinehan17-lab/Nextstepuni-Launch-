@@ -77,4 +77,17 @@ describe('Accounting source review, 28 October 2026', () => {
     const headed = Object.entries(rows).filter(([, card]) => card.rows.some(row => row.text.length > 60 && /(?:Performance|Prospects|State of Affairs)$/.test(row.text)));
     expect(headed.map(([id]) => id)).toEqual([]);
   });
+
+  it('shows a one-answer part its whole working, never a scrap of the formula', () => {
+    const text = (id: string) => rows[id].rows.map(row => row.text).join(' | ');
+    // These carried the next part's figures.
+    expect(text('acc-2026-hl-q5(a)(i)')).toMatch(/€392,000 = Cash purchases$/);
+    expect(text('acc-2015-ol-q8(a)-production-fixed')).toContain('€6 per hour');
+    expect(text('acc-2011-hl-q8(a)-margin-of-safety')).toContain('45,129 units');
+    // This stopped before its last printed line, the answer.
+    expect(text('acc-2025-hl-q8(a)')).toMatch(/24,565 units$/);
+    // "x 100" or "= 3.17" alone is the end of a formula, not an answer.
+    const scraps = Object.entries(rows).filter(([, card]) => card.rows.length === 1 && (card.rows[0].text.length < 20 || /^[=×x:–+-]\s/.test(card.rows[0].text)));
+    expect(scraps.map(([id]) => id)).toEqual([]);
+  });
 });

@@ -123,6 +123,7 @@ def page_lines(year,fid,p):
     if key in page_cache: return page_cache[key]
     page=doc_for(year,fid)[p-1]; W,H=page.rect.width,page.rect.height; bx=boxes(page)
     words=list(words_2022(page) if june_2022(year,fid) else page.get_text('words'))
+    if june_2022(year,fid): words=[(*w[:4], 'X') if w[4]=='y' else w for w in words]   # its printed multiplication sign, a lone X, is named "y"
     dirs=collections.Counter(tuple(round(v) for v in l['dir']) for b in page.get_text('dict')['blocks'] for l in b.get('lines',[]))
     if dirs and dirs.most_common(1)[0][0]==(0,-1):
         # the page is printed sideways, text running up the page: read it in its own frame (x along the text, y across it)
