@@ -158,7 +158,7 @@
       ],
       "questionText": "Use De Moivre’s theorem to write the following complex number in the form p + qi, where p,q ∈ ℝ and i² = −1: (3 − 3i)⁶.",
       "solutionQuotes": [
-        "polar form must be used",
+        "polar form must be used to achieve any credit",
         "Subs into de Moivre’s Theorem"
       ],
       "figureKey": "maths-2022-hl-p1-deferred-q1-b-solution",
@@ -442,7 +442,7 @@
       "questionText": "Find the co-ordinates of the points of intersection of l and c.",
       "solutionQuotes": [
         "Equation in one variable",
-        "Finds both"
+        "Finds both x values or both y values"
       ],
       "figureKey": "maths-2022-hl-p1-deferred-q4-a-solution",
       "questionFigureKey": "maths-2022-hl-p1-deferred-q4-a-question"
@@ -533,7 +533,7 @@
       "stem": "The function g(x)=2−1/eˣ is defined for x ∈ ℝ.",
       "questionText": "Find the value of g(4). Give your answer correct to 4 decimal places.",
       "solutionQuotes": [
-        "1∙9817"
+        "1∙9817 [4 DP]"
       ],
       "figureKey": "maths-2022-hl-p1-deferred-q5-a-solution",
       "questionFigureKey": "maths-2022-hl-p1-deferred-q5-a-question"
@@ -1142,7 +1142,7 @@
       "stem": "A third open box is made by removing x-cm squares from each corner of a rectangular sheet and folding. Its volume is U(x)=x(42−2x)(30−2x) cm³ for an appropriate range of x ∈ ℝ.",
       "questionText": "Sketch the graph of y=U(x) on the axes below. On your sketch, show all three roots of U(x)=0 and mark in the value of each root.",
       "solutionQuotes": [
-        "Correct graph, but roots not indicated"
+        "Correct graph, but roots not indicated on the graph"
       ],
       "figureKey": "maths-2022-hl-p1-deferred-q8-c-ii-solution",
       "questionFigureKey": "maths-2022-hl-p1-deferred-q8-c-ii-question"

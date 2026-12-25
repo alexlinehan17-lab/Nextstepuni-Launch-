@@ -1,6 +1,123 @@
 {
  "year": 2023,
+ "listening": {
+  "recording": "JC011CLP017BV.mp3",
+  "title": [
+   "Section A",
+   "Listening"
+  ]
+ },
  "sources": {
+  "l1": {
+   "kind": "question-figure",
+   "p": 3,
+   "box": [
+    52,
+    186,
+    546,
+    562
+   ],
+   "alt": "Headed Wo bin ich?: four numbered drawings for Question 1. 1: a teacher speaking to pupils at desks in a classroom. 2: customers at the counter of Meiers Konditorei, a cake shop. 3: a boy at the counter of a Deutsche Post office. 4: a butcher behind a counter of meat and sausages, serving a woman. Under them, the grid to fill in, with a row for each of A, B and C under the column heads Dialog and Nummer.",
+   "more": [
+    {
+     "p": 3,
+     "box": [
+      222,
+      599,
+      374,
+      720
+     ]
+    }
+   ]
+  },
+  "l41": {
+   "kind": "question-figure",
+   "p": 6,
+   "box": [
+    52,
+    99,
+    545,
+    146.8
+   ],
+   "alt": "The grid printed for Question 4: the column heads Wie kommt er/sie zur Schule?, Wann beginnt die Schule? and Was macht er/sie nach der Schule?, and row 1 with three empty spaces.",
+   "more": [
+    {
+     "p": 6,
+     "box": [
+      52,
+      146.8,
+      545,
+      209.6
+     ]
+    }
+   ]
+  },
+  "l42": {
+   "kind": "question-figure",
+   "p": 6,
+   "box": [
+    52,
+    99,
+    545,
+    146.8
+   ],
+   "alt": "The grid printed for Question 4: the column heads Wie kommt er/sie zur Schule?, Wann beginnt die Schule? and Was macht er/sie nach der Schule?, and row 2 with three empty spaces.",
+   "more": [
+    {
+     "p": 6,
+     "box": [
+      52,
+      209.6,
+      545,
+      271.8
+     ]
+    }
+   ]
+  },
+  "l43": {
+   "kind": "question-figure",
+   "p": 6,
+   "box": [
+    52,
+    99,
+    545,
+    146.8
+   ],
+   "alt": "The grid printed for Question 4: the column heads Wie kommt er/sie zur Schule?, Wann beginnt die Schule? and Was macht er/sie nach der Schule?, and row 3 with three empty spaces.",
+   "more": [
+    {
+     "p": 6,
+     "box": [
+      52,
+      271.6,
+      545,
+      338
+     ]
+    }
+   ]
+  },
+  "l6e": {
+   "kind": "question-figure",
+   "p": 7,
+   "box": [
+    80,
+    521,
+    516,
+    557
+   ],
+   "alt": "The surname in boxes: S, C, an empty box, N, two empty boxes, D, E, an empty box."
+  },
+  "l6f": {
+   "kind": "question-figure",
+   "p": 7,
+   "box": [
+    80,
+    590,
+    379,
+    626
+   ],
+   "alt": "The mobile phone number in boxes: (0151), 64, an empty box, 5, two empty boxes."
+  },
   "q9": {
    "kind": "source-illustration",
    "label": "Section B",
@@ -137,6 +254,1139 @@
   }
  },
  "cards": [
+  {
+   "q": 1,
+   "parts": [],
+   "kind": "question",
+   "question": [
+    "Listen to these three conversations. Then match the following pictures with the conversations. Write 1, 2, 3 or 4 in the boxes below. Beware of the extra picture!"
+   ],
+   "pairs": true,
+   "source": "l1",
+   "topic": "0-0",
+   "marks": 6,
+   "schemePage": 4,
+   "rows": [
+    {
+     "t": "match",
+     "s": "A",
+     "v": "3",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "B",
+     "v": "1",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "C",
+     "v": "4",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Tick (✓) the correct box. In each question tick one box only.",
+   "question": [
+    "Wann hat Jochen Geburtstag?"
+   ],
+   "choices": [
+    "am 4. Mai",
+    "am 5. Mai",
+    "am 14. Mai",
+    "am 15. Mai"
+   ],
+   "topic": "0-0",
+   "marks": 2,
+   "schemePage": 4,
+   "rows": [
+    {
+     "t": "point",
+     "v": "am 4. Mai",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Tick (✓) the correct box. In each question tick one box only.",
+   "question": [
+    "Wie viel Taschengeld bekommt Anja?"
+   ],
+   "choices": [
+    "12€ pro Tag",
+    "12€ pro Woche",
+    "20€ pro Monat",
+    "20€ pro Woche"
+   ],
+   "topic": "0-0",
+   "marks": 2,
+   "schemePage": 4,
+   "rows": [
+    {
+     "t": "point",
+     "v": "20€ pro Woche",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Tick (✓) the correct box. In each question tick one box only.",
+   "question": [
+    "Wohin fährt Florian nächsten Sommer?"
+   ],
+   "choices": [
+    "nach Belgien",
+    "nach Berlin",
+    "nach Brüssel",
+    "nach Bulgarien"
+   ],
+   "topic": "0-0",
+   "marks": 2,
+   "schemePage": 4,
+   "rows": [
+    {
+     "t": "point",
+     "v": "nach Bulgarien",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Tick (✓) the correct box. In each question tick one box only.",
+   "question": [
+    "Was kauft sie?"
+   ],
+   "choices": [
+    "Bananen",
+    "Bonbons",
+    "Brezeln",
+    "Brötchen"
+   ],
+   "topic": "0-0",
+   "marks": 2,
+   "schemePage": 4,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Brötchen",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Tick (✓) the correct box. In each question tick one box only.",
+   "question": [
+    "Was macht Ida gern im Winter?"
+   ],
+   "choices": [
+    "Rad fahren",
+    "Rollschuh laufen",
+    "Ski fahren",
+    "Wasserski fahren"
+   ],
+   "topic": "0-0",
+   "marks": 2,
+   "schemePage": 4,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Ski fahren",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Chloe goes to the Tourist Information Office in Munich. Tick (✓) the correct box where boxes are given. Otherwise answer the questions in German.",
+   "question": [
+    "Woher kommt Chloe?"
+   ],
+   "choices": [
+    "aus Nordwestirland",
+    "aus Nordostirland",
+    "aus Südostirland",
+    "aus Südwestirland"
+   ],
+   "topic": "0-1",
+   "marks": 2,
+   "schemePage": 4,
+   "rows": [
+    {
+     "t": "point",
+     "v": "aus Südostirland",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Chloe goes to the Tourist Information Office in Munich. Tick (✓) the correct box where boxes are given. Otherwise answer the questions in German.",
+   "question": [
+    "Seit wann lernt Chloe Deutsch?"
+   ],
+   "choices": [
+    "seit 4 Jahren",
+    "seit 5 Jahren",
+    "seit 4 Monaten",
+    "seit 5 Monaten"
+   ],
+   "topic": "0-1",
+   "marks": 2,
+   "schemePage": 4,
+   "rows": [
+    {
+     "t": "point",
+     "v": "seit 5 Jahren",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Chloe goes to the Tourist Information Office in Munich. Tick (✓) the correct box where boxes are given. Otherwise answer the questions in German.",
+   "question": [
+    "Chloe findet Deutsch ziemlich einfach. Richtig oder falsch?"
+   ],
+   "choices": [
+    "richtig",
+    "falsch"
+   ],
+   "topic": "0-1",
+   "marks": 2,
+   "schemePage": 4,
+   "rows": [
+    {
+     "t": "point",
+     "v": "richtig",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Chloe goes to the Tourist Information Office in Munich. Tick (✓) the correct box where boxes are given. Otherwise answer the questions in German.",
+   "question": [
+    "Welche Interessen hat Chloe?"
+   ],
+   "topic": "0-1",
+   "marks": 6,
+   "schemePage": 4,
+   "rows": [
+    {
+     "t": "step",
+     "v": "Fußball",
+     "m": 2,
+     "schemeNote": [
+      "(Allow: Deutsch lernen)",
+      "If (d) is answered in English/Irish: award half marks.",
+      "If some answers are given in English/Irish and German: award correct German answers only."
+     ],
+     "steps": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "t": "step",
+     "v": "Einkaufen",
+     "m": 2,
+     "schemeNote": [
+      "If (d) is answered in English/Irish: award half marks.",
+      "If some answers are given in English/Irish and German: award correct German answers only."
+     ],
+     "steps": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "t": "step",
+     "v": "Auto(s)",
+     "m": 2,
+     "schemeNote": [
+      "If (d) is answered in English/Irish: award half marks.",
+      "If some answers are given in English/Irish and German: award correct German answers only."
+     ],
+     "steps": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [],
+   "kind": "question",
+   "name": "1",
+   "question": [
+    "Students from the partner school talk about their school day. Fill in the grid in German."
+   ],
+   "source": "l41",
+   "topic": "0-2",
+   "marks": 8,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "step",
+     "v": "(zu) Fuß",
+     "m": 2,
+     "head": [
+      "Wie kommt er/sie zur",
+      "Schule?"
+     ],
+     "schemeNote": [
+      "If entire question is answered in English/Irish: award half marks.",
+      "If some answers are given in English/Irish and German: award correct German answers only."
+     ],
+     "steps": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "t": "step",
+     "v": "acht/8 (Uhr)",
+     "m": 2,
+     "head": [
+      "Wann beginnt die",
+      "Schule?"
+     ],
+     "schemeNote": [
+      "If entire question is answered in English/Irish: award half marks.",
+      "If some answers are given in English/Irish and German: award correct German answers only."
+     ],
+     "steps": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "t": "anyN",
+     "label": [
+      "Was macht er/sie nach der",
+      "Schule?"
+     ],
+     "claim": 1,
+     "per": 4,
+     "options": [
+      "Fernsehen/sieht fern",
+      "Hausaufgaben"
+     ],
+     "schemeNote": [
+      "If entire question is answered in English/Irish: award half marks.",
+      "If some answers are given in English/Irish and German: award correct German answers only."
+     ],
+     "labelFrom": "paper"
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [],
+   "kind": "question",
+   "name": "2",
+   "question": [
+    "Students from the partner school talk about their school day. Fill in the grid in German."
+   ],
+   "source": "l42",
+   "topic": "0-2",
+   "marks": 8,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "step",
+     "v": "(Mit dem) Rad",
+     "m": 2,
+     "head": [
+      "Wie kommt er/sie zur",
+      "Schule?"
+     ],
+     "schemeNote": [
+      "If entire question is answered in English/Irish: award half marks.",
+      "If some answers are given in English/Irish and German: award correct German answers only."
+     ],
+     "steps": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "t": "anyN",
+     "label": [
+      "Wann beginnt die",
+      "Schule?"
+     ],
+     "claim": 1,
+     "per": 2,
+     "options": [
+      "Viertel vor acht",
+      "7:45 (Uhr)"
+     ],
+     "schemeNote": [
+      "If entire question is answered in English/Irish: award half marks.",
+      "If some answers are given in English/Irish and German: award correct German answers only."
+     ],
+     "labelFrom": "paper"
+    },
+    {
+     "t": "anyN",
+     "label": [
+      "Was macht er/sie nach der",
+      "Schule?"
+     ],
+     "claim": 1,
+     "per": 4,
+     "options": [
+      "spielt (2) Karten (2)",
+      "Schach",
+      "spielt",
+      "Karten"
+     ],
+     "schemeNote": [
+      "If entire question is answered in English/Irish: award half marks.",
+      "If some answers are given in English/Irish and German: award correct German answers only."
+     ],
+     "optionMarks": [
+      4,
+      4,
+      2,
+      2
+     ],
+     "optionOf": [
+      null,
+      null,
+      0,
+      0
+     ],
+     "labelFrom": "paper"
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [],
+   "kind": "question",
+   "name": "3",
+   "question": [
+    "Students from the partner school talk about their school day. Fill in the grid in German."
+   ],
+   "source": "l43",
+   "topic": "0-2",
+   "marks": 8,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "step",
+     "v": "(Mit dem) Zug",
+     "m": 2,
+     "head": [
+      "Wie kommt er/sie zur",
+      "Schule?"
+     ],
+     "schemeNote": [
+      "If entire question is answered in English/Irish: award half marks.",
+      "If some answers are given in English/Irish and German: award correct German answers only."
+     ],
+     "steps": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "t": "anyN",
+     "label": [
+      "Wann beginnt die",
+      "Schule?"
+     ],
+     "claim": 1,
+     "per": 2,
+     "options": [
+      "halb acht",
+      "7:30 (Uhr)"
+     ],
+     "schemeNote": [
+      "If entire question is answered in English/Irish: award half marks.",
+      "If some answers are given in English/Irish and German: award correct German answers only."
+     ],
+     "labelFrom": "paper"
+    },
+    {
+     "t": "anyN",
+     "label": [
+      "Was macht er/sie nach der",
+      "Schule?"
+     ],
+     "claim": 1,
+     "per": 4,
+     "options": [
+      "Schwimmen/schwimmt",
+      "Reiten/reitet"
+     ],
+     "schemeNote": [
+      "If entire question is answered in English/Irish: award half marks.",
+      "If some answers are given in English/Irish and German: award correct German answers only."
+     ],
+     "labelFrom": "paper"
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "The principal makes an announcement over the school intercom. Listen carefully and answer the questions in English.",
+   "question": [
+    "What is the school celebrating today?"
+   ],
+   "topic": "0-3",
+   "marks": 1,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "European Day of Languages",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "The principal makes an announcement over the school intercom. Listen carefully and answer the questions in English.",
+   "question": [
+    "What events are taking place in celebration of this day?"
+   ],
+   "topic": "0-3",
+   "marks": 8,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any four",
+     "claim": 4,
+     "per": 2,
+     "options": [
+      "English (1) quiz (1)",
+      "Spanish (1) poster competition (1)",
+      "Italian (1) fashion show (1)",
+      "Irish (1) dancing (course) (1)",
+      "French (1) pancakes/crepes (1)",
+      "Belgian (1) waffles (1)",
+      "English",
+      "quiz",
+      "Spanish",
+      "poster competition",
+      "Italian",
+      "fashion show",
+      "Irish",
+      "dancing (course)",
+      "French",
+      "pancakes/crepes",
+      "Belgian",
+      "waffles"
+     ],
+     "optionMarks": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "optionOf": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0,
+      0,
+      1,
+      1,
+      2,
+      2,
+      3,
+      3,
+      4,
+      4,
+      5,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Michael phones a youth hostel in Cologne. Listen carefully and answer the questions in English.",
+   "question": [
+    "For what day and date does Michael wish to book a room in the youth hostel?"
+   ],
+   "topic": "0-1",
+   "marks": 6,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Friday",
+     "m": 2,
+     "head": "Day:"
+    },
+    {
+     "t": "point",
+     "v": "21st",
+     "m": 2,
+     "head": "Date:"
+    },
+    {
+     "t": "point",
+     "v": "August",
+     "m": 2,
+     "head": "Date:"
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Michael phones a youth hostel in Cologne. Listen carefully and answer the questions in English.",
+   "question": [
+    "Why is he travelling to Cologne with his friends?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Michael’s/his/celebrate birthday",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "Going to concert",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Michael phones a youth hostel in Cologne. Listen carefully and answer the questions in English.",
+   "question": [
+    "Describe the room he is offered."
+   ],
+   "topic": "0-1",
+   "marks": 8,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any two",
+     "claim": 2,
+     "per": 4,
+     "options": [
+      "great (room)",
+      "for three people",
+      "on second floor",
+      "big",
+      "bright (allow: light)",
+      "(newly) renovated",
+      "lovely/stunning/beautiful/wonderful view of the city/town"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Michael phones a youth hostel in Cologne. Listen carefully and answer the questions in English.",
+   "question": [
+    "What is the cost of the room per night?"
+   ],
+   "topic": "0-1",
+   "marks": 2,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(€)75",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Michael phones a youth hostel in Cologne. Listen carefully and answer the questions in English.",
+   "question": [
+    "Complete Michael’s surname."
+   ],
+   "source": "l6e",
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "H",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "E",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "I",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "R",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "f"
+   ],
+   "kind": "question",
+   "stem": "Michael phones a youth hostel in Cologne. Listen carefully and answer the questions in English.",
+   "question": [
+    "Complete Michael’s mobile phone number."
+   ],
+   "source": "l6f",
+   "topic": "0-1",
+   "marks": 3,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "23",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "7",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "9",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Monika talks to her friend Stefan. Listen carefully and answer the questions in English.",
+   "question": [
+    "How long has Stefan been off from school sick?"
+   ],
+   "topic": "0-1",
+   "marks": 2,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(For) three days/since Monday",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Monika talks to her friend Stefan. Listen carefully and answer the questions in English.",
+   "question": [
+    "What symptoms does he have?"
+   ],
+   "topic": "0-1",
+   "marks": 6,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any two",
+     "claim": 2,
+     "per": 3,
+     "options": [
+      "Headache",
+      "Earache",
+      "Sniffles/ Runny nose/ (head) cold"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Monika talks to her friend Stefan. Listen carefully and answer the questions in English.",
+   "question": [
+    "Why is their teacher Frau Ziegler very stressed?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any one",
+     "claim": 1,
+     "per": 4,
+     "options": [
+      "Students absent",
+      "(Christmas) concert next/on Friday",
+      "class is/will be singing song(s)/carols/Stille Nacht in English/Silent Night"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Monika talks to her friend Stefan. Listen carefully and answer the questions in English.",
+   "question": [
+    "The class is going on a trip to a Christmas market. When and where are they going?"
+   ],
+   "topic": "0-1",
+   "marks": 8,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Thursday",
+     "m": 2,
+     "head": "When:"
+    },
+    {
+     "t": "point",
+     "v": "1st",
+     "m": 2,
+     "head": "When:"
+    },
+    {
+     "t": "point",
+     "v": "December",
+     "m": 2,
+     "head": "When:"
+    },
+    {
+     "t": "point",
+     "v": "Stuttgart",
+     "m": 2,
+     "head": "Where:"
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Monika talks to her friend Stefan. Listen carefully and answer the questions in English.",
+   "question": [
+    "What is Monika planning to buy at the Christmas market with her pocket money?"
+   ],
+   "topic": "0-1",
+   "marks": 8,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any two",
+     "claim": 2,
+     "per": 4,
+     "options": [
+      "Present(s)",
+      "Decoration(s)",
+      "Lebkuchen/ ginger bread/ spiced biscuits",
+      "children’s punch",
+      "chocolates",
+      "nuts",
+      "Stollen//German/Christmas cake"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "f"
+   ],
+   "kind": "question",
+   "stem": "Monika talks to her friend Stefan. Listen carefully and answer the questions in English.",
+   "question": [
+    "For whom had Stefan planned to buy a present at the Christmas market and why?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(his) brother",
+     "m": 2,
+     "head": "For whom:"
+    },
+    {
+     "t": "point",
+     "v": "for (his) birthday",
+     "m": 2,
+     "head": "Why:"
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Dominika gives an oral presentation on her favourite city in Germany: Trier. Listen carefully and answer the questions in English.",
+   "question": [
+    "What country is Dominika originally from?"
+   ],
+   "topic": "0-2",
+   "marks": 2,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Poland",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Dominika gives an oral presentation on her favourite city in Germany: Trier. Listen carefully and answer the questions in English.",
+   "question": [
+    "What does she like about Germany?"
+   ],
+   "topic": "0-2",
+   "marks": 8,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any two",
+     "claim": 2,
+     "per": 4,
+     "options": [
+      "food",
+      "weather",
+      "people",
+      "school"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Dominika gives an oral presentation on her favourite city in Germany: Trier. Listen carefully and answer the questions in English.",
+   "question": [
+    "What does Dominika tell us about the location of the city of Trier?"
+   ],
+   "topic": "0-2",
+   "marks": 2,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any one",
+     "claim": 1,
+     "per": 2,
+     "options": [
+      "Western Germany (Allow: West Germany)",
+      "15 km from/ on border with Luxembourg",
+      "on a river/on Mosel"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Dominika gives an oral presentation on her favourite city in Germany: Trier. Listen carefully and answer the questions in English.",
+   "question": [
+    "Trierer Dom is Germany’s oldest cathedral. True or false? Tick (✓) the correct box."
+   ],
+   "choices": [
+    "True",
+    "False"
+   ],
+   "topic": "0-2",
+   "marks": 2,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "True",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Dominika gives an oral presentation on her favourite city in Germany: Trier. Listen carefully and answer the questions in English.",
+   "question": [
+    "What two activities are popular along the river Mosel?"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Cycling",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "Walking",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "f"
+   ],
+   "kind": "question",
+   "stem": "Dominika gives an oral presentation on her favourite city in Germany: Trier. Listen carefully and answer the questions in English.",
+   "question": [
+    "On which day of the week is the Toy Museum closed?"
+   ],
+   "topic": "0-2",
+   "marks": 2,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Monday",
+     "m": 2
+    }
+   ]
+  },
   {
    "q": 9,
    "parts": [],

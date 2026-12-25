@@ -81216,7 +81216,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2024-ol-deferred-p2-q1-a-iii-solution-1", kind: "point", verbatim: "Pilot Diagram", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
-    { id: "maths-2024-ol-deferred-p2-q1-a-iii-solution-2", kind: "point", verbatim: "Correct coordinates based on an", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2024-ol-deferred-p2-q1-a-iii-solution-2", kind: "point", verbatim: "Correct coordinates based on an incorrect plot.", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"5C","marks":[0,2,3,5],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[24],"generalNotesPages":[2,22,23]},
     sourceMaterial: {
@@ -81740,7 +81740,7 @@ export const CARDS: SecCard[] = [
     questionText: "A student is chosen at random. What is the probability that the student has neither an account on A nor B?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
-    { id: "maths-2024-ol-deferred-p2-q4-b-iii-solution-1", kind: "point", verbatim: "Either numerator or denominator", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2024-ol-deferred-p2-q4-b-iii-solution-1", kind: "point", verbatim: "Either numerator or denominator correct.", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"5B","marks":[0,2,5],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[28],"generalNotesPages":[2,22,23]},
     sourceMaterial: {
@@ -82041,8 +82041,8 @@ export const CARDS: SecCard[] = [
     questionText: "Show that triangles XYZ and XUV are similar. Give a reason for each statement you make.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
-    { id: "maths-2024-ol-deferred-p2-q6-b-ii-solution-1", kind: "point", verbatim: "One equal pair of angles", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
-    { id: "maths-2024-ol-deferred-p2-q6-b-ii-solution-2", kind: "point", verbatim: "Two equal pairs of angles", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2024-ol-deferred-p2-q6-b-ii-solution-1", kind: "point", verbatim: "One equal pair of angles identified", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2024-ol-deferred-p2-q6-b-ii-solution-2", kind: "point", verbatim: "Two equal pairs of angles identified", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     { id: "maths-2024-ol-deferred-p2-q6-b-ii-solution-3", kind: "point", verbatim: "Reasons ignored", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"10D","marks":[0,3,5,7,10],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[30],"generalNotesPages":[2,22,23]},
@@ -82131,7 +82131,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe the relationship between daily temperature and daily ice cream sales.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
-    { id: "maths-2024-ol-deferred-p2-q7-a-ii-solution-1", kind: "point", verbatim: "In general, as temperatures increase,", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2024-ol-deferred-p2-q7-a-ii-solution-1", kind: "point", verbatim: "In general, as temperatures increase, the daily ice cream sales increase.", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     { id: "maths-2024-ol-deferred-p2-q7-a-ii-solution-2", kind: "point", verbatim: "the daily ice cream sales increase.", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"10B","marks":[0,4,10],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[31],"generalNotesPages":[2,22,23]},
@@ -82177,7 +82177,7 @@ export const CARDS: SecCard[] = [
     questionText: "Estimate which correlation coefficient best describes the relationship. Tick one box only: 0.2 / −0.8 / 0.8 / −0.2.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
-    { id: "maths-2024-ol-deferred-p2-q7-a-iii-solution-1", kind: "point", verbatim: "Estimate of correlation coefficient:", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2024-ol-deferred-p2-q7-a-iii-solution-1", kind: "point", verbatim: "Estimate of correlation coefficient: 0 ∙8", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"5A","marks":[0,5],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[31],"generalNotesPages":[2,22,23]},
     sourceMaterial: {
@@ -82267,7 +82267,7 @@ export const CARDS: SecCard[] = [
     questionText: "Work out the mean and standard deviation for these 7 days. Give your answer in euro, correct to 2 decimal places where necessary.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
-    { id: "maths-2024-ol-deferred-p2-q7-b-i-solution-1", kind: "point", verbatim: "Either mean or standard deviation", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2024-ol-deferred-p2-q7-b-i-solution-1", kind: "point", verbatim: "Either mean or standard deviation correct.", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"5C","marks":[0,2,3,5],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[32],"generalNotesPages":[2,22,23]},
     sourceMaterial: {
@@ -82398,7 +82398,7 @@ export const CARDS: SecCard[] = [
     questionText: "In 2020 vanilla was the favourite flavour of 30% of customers. Use your answers to (c)(i) and (c)(ii) to test the claim that this percentage has changed since 2020, at the 5% level of significance. Show relevant calculations, state your conclusion and give a reason.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
-    { id: "maths-2024-ol-deferred-p2-q7-c-iii-solution-1", kind: "point", verbatim: "Conclusion from correct work not in", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2024-ol-deferred-p2-q7-c-iii-solution-1", kind: "point", verbatim: "Conclusion from correct work not in context.", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     { id: "maths-2024-ol-deferred-p2-q7-c-iii-solution-2", kind: "point", verbatim: "context.", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"5C","marks":[0,2,3,5],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[32],"generalNotesPages":[2,22,23]},
@@ -83006,7 +83006,7 @@ export const CARDS: SecCard[] = [
     questionText: "M is the median of P. Is M ∈ P or M ∈ P′? Tick one box only and use calculations to support your answer.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
-    { id: "maths-2024-ol-deferred-p2-q9-c-iii-solution-1", kind: "point", verbatim: "Correct answer and one correct", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2024-ol-deferred-p2-q9-c-iii-solution-1", kind: "point", verbatim: "Correct answer and one correct median.", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"5C","marks":[0,2,3,5],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[36],"generalNotesPages":[2,22,23]},
     sourceMaterial: {
@@ -83094,7 +83094,7 @@ export const CARDS: SecCard[] = [
     questionText: "Use triangle CEB to show that angle CEB = 77°, correct to the nearest degree.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
-    { id: "maths-2024-ol-deferred-p2-q10-a-ii-solution-1", kind: "point", verbatim: "Demonstrates some understanding of sin,", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2024-ol-deferred-p2-q10-a-ii-solution-1", kind: "point", verbatim: "Demonstrates some understanding of sin, cos, or tan.", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"5C","marks":[0,2,3,5],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[37],"generalNotesPages":[2,22,23]},
     sourceMaterial: {
@@ -83446,7 +83446,7 @@ export const CARDS: SecCard[] = [
     questionText: "The real numbers p and k are such that 2 − 3pi − 9 − ki = 4k + 1 − i. Find the value of p and the value of k.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
-    { id: "maths-2023-ol-deferred-p1-q1-c-solution-1", kind: "point", verbatim: "identifies reals or", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-ol-deferred-p1-q1-c-solution-1", kind: "point", verbatim: "identifies reals or imaginaries", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     { id: "maths-2023-ol-deferred-p1-q1-c-solution-2", kind: "point", verbatim: "Correctly finds", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"5C","marks":[0,2,3,5],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[7],"generalNotesPages":[2,4,5]},
@@ -83490,7 +83490,7 @@ export const CARDS: SecCard[] = [
     questionText: "Solve the inequality (2x − 5)/3 ≥ (x − 4)/2, where x ∈ ℝ, and show the solution set on a number line.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
-    { id: "maths-2023-ol-deferred-p1-q2-a-solution-1", kind: "point", verbatim: "Carries out some relevant correct", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-ol-deferred-p1-q2-a-solution-1", kind: "point", verbatim: "Carries out some relevant correct operation", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     { id: "maths-2023-ol-deferred-p1-q2-a-solution-2", kind: "point", verbatim: "transposing but finishes correctly", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"10C","marks":[0,3,7,10],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[8],"generalNotesPages":[2,4,5]},
@@ -83534,7 +83534,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write q in terms of p and t when 3(2p + q) = t.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
-    { id: "maths-2023-ol-deferred-p1-q2-b-solution-1", kind: "point", verbatim: "multiplying brackets but finishes", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-ol-deferred-p1-q2-b-solution-1", kind: "point", verbatim: "multiplying brackets but finishes correctly", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"5C","marks":[0,2,3,5],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[8],"generalNotesPages":[2,4,5]},
     sourceMaterial: {
@@ -83925,7 +83925,7 @@ export const CARDS: SecCard[] = [
     questionText: "Term k of the sequence is 101. Find the value of k.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
-    { id: "maths-2023-ol-deferred-p1-q5-a-ii-solution-1", kind: "point", verbatim: "Writes Tn formula", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-ol-deferred-p1-q5-a-ii-solution-1", kind: "point", verbatim: "Writes Tn formula or a = 5 or d =4", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"5C","marks":[0,2,3,5],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[12],"generalNotesPages":[2,4,5]},
     sourceMaterial: {
@@ -84100,7 +84100,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2023-ol-deferred-p1-q6-b-solution-1", kind: "point", verbatim: "4/5 points plotted correctly", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
-    { id: "maths-2023-ol-deferred-p1-q6-b-solution-2", kind: "point", verbatim: "failure to join or joined", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-ol-deferred-p1-q6-b-solution-2", kind: "point", verbatim: "failure to join or joined incorrectly.", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"5C","marks":[0,2,3,5],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[13],"generalNotesPages":[2,4,5]},
     sourceMaterial: {
@@ -84188,7 +84188,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2023-ol-deferred-p1-q6-c-ii-solution-1", kind: "point", verbatim: "Finds x values", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
-    { id: "maths-2023-ol-deferred-p1-q6-c-ii-solution-2", kind: "point", verbatim: "fails to identify Max and", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-ol-deferred-p1-q6-c-ii-solution-2", kind: "point", verbatim: "fails to identify Max and Min", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"5C","marks":[0,2,3,5],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[14],"generalNotesPages":[2,4,5]},
     sourceMaterial: {
@@ -84626,7 +84626,7 @@ export const CARDS: SecCard[] = [
     questionText: "John’s oil tank is in the shape of a cylinder. It is 2 m long and can hold 1500 litres of oil. Find the radius of the oil tank. Give your answer correct to the nearest cm. (Note: 1 Litre = 1000 cm³.)",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
-    { id: "maths-2023-ol-deferred-p1-q8-d-solution-1", kind: "point", verbatim: "correct formula for cylinder", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-ol-deferred-p1-q8-d-solution-1", kind: "point", verbatim: "correct formula for cylinder or some correct substitution in formula", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     { id: "maths-2023-ol-deferred-p1-q8-d-solution-2", kind: "point", verbatim: "correctly and fails to finish", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"10C","marks":[0,3,7,10],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[18],"generalNotesPages":[2,4,5]},
@@ -84889,7 +84889,7 @@ export const CARDS: SecCard[] = [
     questionText: "Florence bought a golf club online from a company in Britain. The cost was £138·75 sterling. The exchange rate was €1 = £0·8338. How much did the golf club cost in euro? Give your answer correct to the nearest cent.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
-    { id: "maths-2023-ol-deferred-p1-q9-b-i-solution-1", kind: "point", verbatim: "Sets up division correctly", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-ol-deferred-p1-q9-b-i-solution-1", kind: "point", verbatim: "Sets up division correctly but fails to finish", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"10C","marks":[0,3,7,10],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[20],"generalNotesPages":[2,4,5]},
     sourceMaterial: {
@@ -85109,7 +85109,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2023-ol-deferred-p1-q10-a-iv-solution-1", kind: "point", verbatim: "Finds new tax @ 40% after pay increase", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
-    { id: "maths-2023-ol-deferred-p1-q10-a-iv-solution-2", kind: "point", verbatim: "Finds new taxable income after pay", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-ol-deferred-p1-q10-a-iv-solution-2", kind: "point", verbatim: "Finds new taxable income after pay increase", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"5D","marks":[0,2,3,4,5],"markingNote":"The detailed task-specific allocation is 5D (0,2,3,4,5), including a 3-mark mid-partial band. The summary mistakenly lists 5C for this part and swaps it with part (iii).","fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[21],"generalNotesPages":[2,4,5]},
     sourceMaterial: {
@@ -85328,7 +85328,7 @@ export const CARDS: SecCard[] = [
     questionText: "The rule for winning the game is changed. The game is now won if the product of the numbers, recorded in the table, from one throw of the two dice is n, where n ∈ ℕ. The probability of winning the game is now 1/36. List the possible values of n.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
-    { id: "maths-2023-ol-deferred-p2-q1-a-iii-solution-1", kind: "point", verbatim: "Possible values of n are:", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-ol-deferred-p2-q1-a-iii-solution-1", kind: "point", verbatim: "Possible values of n are: 1, 9, 16, 25, 36", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     { id: "maths-2023-ol-deferred-p2-q1-a-iii-solution-2", kind: "point", verbatim: "One correct value of n", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"5C","marks":[0,3,4,5],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[27],"generalNotesPages":[2,25,26]},
@@ -85459,7 +85459,7 @@ export const CARDS: SecCard[] = [
     questionText: "In how many of these arrangements are the three vowels (A, I, and O) together?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
-    { id: "maths-2023-ol-deferred-p2-q2-a-ii-solution-1", kind: "point", verbatim: "Finds 24", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-ol-deferred-p2-q2-a-ii-solution-1", kind: "point", verbatim: "Finds 24 or (24 x 3!) but doesn’t finish", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"10C","marks":[0,4,6,10],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[29],"generalNotesPages":[2,25,26]},
     sourceMaterial: {
@@ -85503,7 +85503,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2023-ol-deferred-p2-q2-b-i-solution-1", kind: "point", verbatim: "finds 1007", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
-    { id: "maths-2023-ol-deferred-p2-q2-b-i-solution-2", kind: "point", verbatim: "Both numerator and denominator", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-ol-deferred-p2-q2-b-i-solution-2", kind: "point", verbatim: "Both numerator and denominator correct", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"10C","marks":[0,4,6,10],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[29],"generalNotesPages":[2,25,26]},
     sourceMaterial: {
@@ -85678,7 +85678,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2023-ol-deferred-p2-q3-a-iii-solution-1", kind: "point", verbatim: "Point of intersection is (1, 3)", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
-    { id: "maths-2023-ol-deferred-p2-q3-a-iii-solution-2", kind: "point", verbatim: "Answers not given as a pair of", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-ol-deferred-p2-q3-a-iii-solution-2", kind: "point", verbatim: "Answers not given as a pair of coordinates", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"10C","marks":[0,4,6,10],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[30],"generalNotesPages":[2,25,26]},
     sourceMaterial: {
@@ -86076,7 +86076,7 @@ export const CARDS: SecCard[] = [
     questionText: "Use your line of best fit to estimate the sales of units of ice cream on a day with a mean daily temperature of 18·5 degrees. Show your work clearly on the grid in part (a).",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
-    { id: "maths-2023-ol-deferred-p2-q5-d-solution-1", kind: "point", verbatim: "From the diagram, sales of 290", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-ol-deferred-p2-q5-d-solution-1", kind: "point", verbatim: "From the diagram, sales of 290 (or similar from candidates line)", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     { id: "maths-2023-ol-deferred-p2-q5-d-solution-2", kind: "point", verbatim: "or similar from candidates line", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"5B","marks":[0,3,5],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[34,35],"generalNotesPages":[2,25,26]},
@@ -86385,7 +86385,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
     { id: "maths-2023-ol-deferred-p2-q7-b-solution-1", kind: "point", verbatim: "235 found", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
-    { id: "maths-2023-ol-deferred-p2-q7-b-solution-2", kind: "point", verbatim: "Trapezoidal Rule formula with full", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-ol-deferred-p2-q7-b-solution-2", kind: "point", verbatim: "Trapezoidal Rule formula with full substitution", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"15D","marks":[0,5,8,12,15],"markingNote":"The detailed task-specific scale is 15D (0,5,8,12,15). It explicitly uses 5 marks for low partial credit, unlike the general table’s 4-mark band.","fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[38],"generalNotesPages":[2,25,26]},
     sourceMaterial: {
@@ -86517,7 +86517,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2023-ol-deferred-p2-q7-e-i-solution-1", kind: "point", verbatim: "Total volume", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
-    { id: "maths-2023-ol-deferred-p2-q7-e-i-solution-2", kind: "point", verbatim: "One error in substitution and finishes", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-ol-deferred-p2-q7-e-i-solution-2", kind: "point", verbatim: "One error in substitution and finishes correctly", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"5C","marks":[0,3,4,5],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[39],"generalNotesPages":[2,25,26]},
     sourceMaterial: {
@@ -86736,7 +86736,7 @@ export const CARDS: SecCard[] = [
     questionText: "The boat moves x metres closer to the lighthouse, so that the angle of elevation doubles in size (2A). Find the value of x, correct to the nearest whole number.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
-    { id: "maths-2023-ol-deferred-p2-q8-a-iii-solution-1", kind: "point", verbatim: "The boat moves 251 m closer", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-ol-deferred-p2-q8-a-iii-solution-1", kind: "point", verbatim: "The boat moves 251 m closer to the lighthouse.", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     { id: "maths-2023-ol-deferred-p2-q8-a-iii-solution-2", kind: "point", verbatim: "Sets up equation correctly", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"10C","marks":[0,4,6,10],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[41],"generalNotesPages":[2,25,26]},
@@ -87046,8 +87046,8 @@ export const CARDS: SecCard[] = [
     questionText: "Is the path from Brian’s house to Ciara’s house perpendicular to the path from Dave’s house to Ciara’s house? Justify your answer, using slopes or distances.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
-    { id: "maths-2023-ol-deferred-p2-q9-d-solution-1", kind: "point", verbatim: "Finds both slopes correctly", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
-    { id: "maths-2023-ol-deferred-p2-q9-d-solution-2", kind: "point", verbatim: "Slope Formula or relevant work on one", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-ol-deferred-p2-q9-d-solution-1", kind: "point", verbatim: "Finds both slopes correctly but no or incorrect conclusion.", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-ol-deferred-p2-q9-d-solution-2", kind: "point", verbatim: "Slope Formula or relevant work on one slope", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"5C","marks":[0,3,4,5],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[44],"generalNotesPages":[2,25,26]},
     sourceMaterial: {
@@ -87091,8 +87091,8 @@ export const CARDS: SecCard[] = [
     questionText: "Alice and Ciara both leave their houses and walk towards each other. Brian and Dave do the same. Write down the co-ordinates of the points where Brian and Dave will be when Alice and Ciara meet. (Assume they all leave their houses at the same time and walk at the same pace.)",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
-    { id: "maths-2023-ol-deferred-p2-q9-e-solution-1", kind: "point", verbatim: "Brian will be at (2, 3)", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
-    { id: "maths-2023-ol-deferred-p2-q9-e-solution-2", kind: "point", verbatim: "Dave will be at (2, 5)", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-ol-deferred-p2-q9-e-solution-1", kind: "point", verbatim: "Brian will be at (2, 3) at this time", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-ol-deferred-p2-q9-e-solution-2", kind: "point", verbatim: "Dave will be at (2, 5) at this time", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"5B","marks":[0,3,5],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[45],"generalNotesPages":[2,25,26]},
     sourceMaterial: {
@@ -87138,7 +87138,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2023-ol-deferred-p2-q9-f-solution-1", kind: "point", verbatim: "Answer: NO", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
-    { id: "maths-2023-ol-deferred-p2-q9-f-solution-2", kind: "point", verbatim: "Correct answer and some relevant work", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-ol-deferred-p2-q9-f-solution-2", kind: "point", verbatim: "Correct answer and some relevant work towards distance or slope", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"5C","marks":[0,3,4,5],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[45],"generalNotesPages":[2,25,26]},
     sourceMaterial: {
@@ -87226,8 +87226,8 @@ export const CARDS: SecCard[] = [
     questionText: "Find the angle between Dave’s house, the shop, and Ciara’s house (i.e. |∠DOC|). Give your answer correct to the nearest degree.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
-    { id: "maths-2023-ol-deferred-p2-q9-g-ii-solution-1", kind: "point", verbatim: "Drop perpendicular from D", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
-    { id: "maths-2023-ol-deferred-p2-q9-g-ii-solution-2", kind: "point", verbatim: "Drop perpendicular from C", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-ol-deferred-p2-q9-g-ii-solution-1", kind: "point", verbatim: "Drop perpendicular from D to x-axis to point K", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-ol-deferred-p2-q9-g-ii-solution-2", kind: "point", verbatim: "Drop perpendicular from C to x-axis to point L", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"5C","marks":[0,3,4,5],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[45],"generalNotesPages":[2,25,26]},
     sourceMaterial: {
@@ -87361,7 +87361,7 @@ export const CARDS: SecCard[] = [
     questionText: "Find the mean and the standard deviation of the price of diesel during the period. Give each answer correct to the nearest cent.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
-    { id: "maths-2023-ol-deferred-p2-q10-a-ii-solution-1", kind: "point", verbatim: "Finds Mean or Standard Deviation", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-ol-deferred-p2-q10-a-ii-solution-1", kind: "point", verbatim: "Finds Mean or Standard Deviation correctly", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"10C","marks":[0,4,6,10],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[47],"generalNotesPages":[2,25,26]},
     sourceMaterial: {
@@ -87405,7 +87405,7 @@ export const CARDS: SecCard[] = [
     questionText: "List the months in which the price of diesel was within one standard deviation of the mean price for diesel.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
-    { id: "maths-2023-ol-deferred-p2-q10-a-iii-solution-1", kind: "point", verbatim: "November, December, January, February,", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-ol-deferred-p2-q10-a-iii-solution-1", kind: "point", verbatim: "November, December, January, February, March, April, May, August", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     { id: "maths-2023-ol-deferred-p2-q10-a-iii-solution-2", kind: "point", verbatim: "March, April, May, August", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"5C","marks":[0,3,4,5],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[47],"generalNotesPages":[2,25,26]},
@@ -87450,8 +87450,8 @@ export const CARDS: SecCard[] = [
     questionText: "Which car was cheaper to fill after the 340 km of driving, and by how much? Give your second answer correct to the nearest cent.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
-    { id: "maths-2023-ol-deferred-p2-q10-a-iv-solution-1", kind: "point", verbatim: "Finds correct number of litres for both", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
-    { id: "maths-2023-ol-deferred-p2-q10-a-iv-solution-2", kind: "point", verbatim: "Finds total cost of fuel for both", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-ol-deferred-p2-q10-a-iv-solution-1", kind: "point", verbatim: "Finds correct number of litres for both Sean and Jenny", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2023-ol-deferred-p2-q10-a-iv-solution-2", kind: "point", verbatim: "Finds total cost of fuel for both Sean and Jenny", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"5D","marks":[0,2,3,4,5],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[48],"generalNotesPages":[2,25,26]},
     sourceMaterial: {
@@ -87840,7 +87840,7 @@ export const CARDS: SecCard[] = [
     questionText: "Given that a trillion is a million million, find out whether or not these two answers are consistent with each other.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
-    { id: "maths-2022-ol-deferred-p1-q2-b-solution-1", kind: "point", verbatim: "Effort at converting km to m", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2022-ol-deferred-p1-q2-b-solution-1", kind: "point", verbatim: "Effort at converting km to m (m to km)", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     { id: "maths-2022-ol-deferred-p1-q2-b-solution-2", kind: "point", verbatim: "Either expression fully formulated", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"10C","marks":[0,3,7,10],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[10],"generalNotesPages":[2,4,5]},
@@ -88062,7 +88062,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
     { id: "maths-2022-ol-deferred-p1-q4-a-i-ii-solution-1", kind: "point", verbatim: "Any relevant step towards solving inequality", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
-    { id: "maths-2022-ol-deferred-p1-q4-a-i-ii-solution-2", kind: "point", verbatim: "Treats as equation", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2022-ol-deferred-p1-q4-a-i-ii-solution-2", kind: "point", verbatim: "Treats as equation, x = ‐3 with or without plot", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"15D","marks":[0,4,8,12,15],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[13],"generalNotesPages":[2,4,5]},
     sourceMaterial: {
@@ -90210,7 +90210,7 @@ export const CARDS: SecCard[] = [
     questionText: "The standard deviation of the heights of the students is 7.3 cm, correct to 1 decimal place. Find the percentage of the students whose height is within 1 standard deviation of the mean height of the group.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
-    { id: "maths-2022-ol-deferred-p2-q4-e-solution-1", kind: "point", verbatim: "Both boundaries indicated", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2022-ol-deferred-p2-q4-e-solution-1", kind: "point", verbatim: "Both boundaries indicated e.g. 142 ∙2 and 156 ∙8", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"5C","marks":[0,2,3,5],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[35],"generalNotesPages":[2,26,27]},
     sourceMaterial: {
@@ -90515,7 +90515,7 @@ export const CARDS: SecCard[] = [
     questionText: "Find the value of α and the value of β.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
-    { id: "maths-2022-ol-deferred-p2-q6-b-ii-solution-1", kind: "point", verbatim: "Writes a correct relationship for either", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2022-ol-deferred-p2-q6-b-ii-solution-1", kind: "point", verbatim: "Writes a correct relationship for either α or β", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     { id: "maths-2022-ol-deferred-p2-q6-b-ii-solution-2", kind: "point", verbatim: "α or β calculated", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"10D","marks":[0,3,5,8,10],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[38],"generalNotesPages":[2,26,27]},
@@ -90953,7 +90953,7 @@ export const CARDS: SecCard[] = [
     questionText: "In the survey, 230 people said that they would buy a souvenir t-shirt at the festival. Using the margin of error from part (a)(i), create a 95% confidence interval for the percentage of people who will buy a t-shirt at the festival.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
-    { id: "maths-2022-ol-deferred-p2-q8-a-ii-solution-1", kind: "point", verbatim: "One boundary formed", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2022-ol-deferred-p2-q8-a-ii-solution-1", kind: "point", verbatim: "One boundary formed: (36∙8% −4% or 36∙8% + 4%)", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     { id: "maths-2022-ol-deferred-p2-q8-a-ii-solution-2", kind: "point", verbatim: "Answers in decimal or fraction form", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"5C","marks":[0,2,3,5],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[43],"generalNotesPages":[2,26,27]},
@@ -91086,7 +91086,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe the relationship between shoe size and height, based on the scatter plot.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
-    { id: "maths-2022-ol-deferred-p2-q8-b-ii-solution-1", kind: "point", verbatim: "There is a strong positive correlation", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2022-ol-deferred-p2-q8-b-ii-solution-1", kind: "point", verbatim: "There is a strong positive correlation between shoe size and height indicating that as the boys’ heights increase their shoe sizes tend to increase.", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"5B","marks":[0,3,5],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[44],"generalNotesPages":[2,26,27]},
     sourceMaterial: {
@@ -91480,7 +91480,7 @@ export const CARDS: SecCard[] = [
     questionText: "Find the value of a and the value of b. Give b correct to the nearest cm.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
-    { id: "maths-2022-ol-deferred-p2-q9-c-iii-solution-1", kind: "point", verbatim: "One correct dimension indicated", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2022-ol-deferred-p2-q9-c-iii-solution-1", kind: "point", verbatim: "One correct dimension indicated e.g. a= 170 cm", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"10C","marks":[0,3,7,10],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV-deferred.pdf","schemePages":[49],"generalNotesPages":[2,26,27]},
     sourceMaterial: {

@@ -68,6 +68,8 @@
 .mb-french-choice input { flex: 0 0 18px; width: 18px; height: 18px; margin: 0; accent-color: var(--ink-primary); }
 .mb-french-choice[data-selected="true"] { border-color: var(--ink-primary); box-shadow: inset 0 0 0 1px var(--ink-primary); }
 .mb-french-choice:focus-within { outline: 2px solid var(--outline-strong); outline-offset: 2px; }
+/* The rest of a full set of picks: they wait until one is taken off. */
+.mb-french-choice:has(input:disabled) { color: var(--ink-muted); cursor: default; }
 /* Tick-box parts that share one mark: one set under each part, hung on the part's own words. */
 .mb-part-choices + .mb-part-choices { margin-top: 22px; }
 .mb-french-choices--compact { margin: 0 0 0 46px; }

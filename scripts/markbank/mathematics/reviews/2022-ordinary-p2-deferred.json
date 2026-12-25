@@ -586,7 +586,7 @@
       "stem": "Below is a stem-and-leaf plot of the heights of a group of students, in centimetres. Split stems: 13|5 7; 14|0 1 3; 14|6 7 7 9; 15|0 1 2 3 3; 15|5 6 6 8; 16|0 1. Key: 13|5 means 135 cm. The mean height is 149.5 cm.",
       "questionText": "The standard deviation of the heights of the students is 7.3 cm, correct to 1 decimal place. Find the percentage of the students whose height is within 1 standard deviation of the mean height of the group.",
       "solutionQuotes": [
-        "Both boundaries indicated"
+        "Both boundaries indicated e.g. 142 ∙2 and 156 ∙8"
       ],
       "figureKey": "maths-2022-ol-p2-deferred-q4-e-solution",
       "questionFigureKey": "maths-2022-ol-p2-deferred-q4-e-question"
@@ -807,7 +807,7 @@
       "stem": "In the diagram below, O is the centre of the circle s. The points W, X, and Y lie on s, and α,β ∈ ℝ.",
       "questionText": "Find the value of α and the value of β.",
       "solutionQuotes": [
-        "Writes a correct relationship for either",
+        "Writes a correct relationship for either α or β",
         "α or β calculated"
       ],
       "figureKey": "maths-2022-ol-p2-deferred-q6-b-ii-solution",
@@ -1126,7 +1126,7 @@
       "stem": "A polling company carried out a survey on 625 people, selected at random from those who bought tickets for a music festival. Part (a)(i) asks for the margin of error 1/√n.",
       "questionText": "In the survey, 230 people said that they would buy a souvenir t-shirt at the festival. Using the margin of error from part (a)(i), create a 95% confidence interval for the percentage of people who will buy a t-shirt at the festival.",
       "solutionQuotes": [
-        "One boundary formed",
+        "One boundary formed: (36∙8% −4% or 36∙8% + 4%)",
         "Answers in decimal or fraction form"
       ],
       "figureKey": "maths-2022-ol-p2-deferred-q8-a-ii-solution",
@@ -1221,7 +1221,7 @@
       "stem": "A student asks 20 boys on a hurling panel to state their shoe size and their height (to the nearest centimetre). The table records heights under each shoe size: 6:161,163,165; 6.5:167,164,169; 7:168,169; 7.5:172,173,170; 8:174,172,173; 8.5:176,173,174,175; 9:175,177. A partially completed scatter plot is shown.",
       "questionText": "Describe the relationship between shoe size and height, based on the scatter plot.",
       "solutionQuotes": [
-        "There is a strong positive correlation"
+        "There is a strong positive correlation between shoe size and height indicating that as the boys’ heights increase their shoe sizes tend to increase."
       ],
       "figureKey": "maths-2022-ol-p2-deferred-q8-b-ii-solution",
       "questionFigureKey": "maths-2022-ol-p2-deferred-q8-b-ii-question"
@@ -1509,7 +1509,7 @@
       "stem": "Alan wants to make a scale model of the round tower. Excluding the roof, the model is a cylinder with diameter 28 centimetres and height 1.7 metres. Alan makes this from a rectangular sheet of card of length a cm and width b cm. An extra 3 cm of card along one edge overlaps the other edge when he makes the cylinder, as shown.",
       "questionText": "Find the value of a and the value of b. Give b correct to the nearest cm.",
       "solutionQuotes": [
-        "One correct dimension indicated"
+        "One correct dimension indicated e.g. a= 170 cm"
       ],
       "figureKey": "maths-2022-ol-p2-deferred-q9-c-iii-solution",
       "questionFigureKey": "maths-2022-ol-p2-deferred-q9-c-iii-question"

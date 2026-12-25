@@ -204,7 +204,7 @@
       "stem": "In a game, two fair standard six-sided dice are thrown. The numbers are multiplied and this product of the two numbers is recorded. Some of the possible outcomes are shown in the table below.",
       "questionText": "The rule for winning the game is changed. The game is now won if the product of the numbers, recorded in the table, from one throw of the two dice is n, where n ∈ ℕ. The probability of winning the game is now 1/36. List the possible values of n.",
       "solutionQuotes": [
-        "Possible values of n are:",
+        "Possible values of n are: 1, 9, 16, 25, 36",
         "One correct value of n"
       ],
       "figureKey": "maths-2023-ol-p2-deferred-q1-a-iii-solution",
@@ -296,7 +296,7 @@
       "stem": "The six letters of ACTION are arranged using all 6 letters.",
       "questionText": "In how many of these arrangements are the three vowels (A, I, and O) together?",
       "solutionQuotes": [
-        "Finds 24"
+        "Finds 24 or (24 x 3!) but doesn’t finish"
       ],
       "figureKey": "maths-2023-ol-p2-deferred-q2-a-ii-solution",
       "questionFigureKey": "maths-2023-ol-p2-deferred-q2-a-ii-question"
@@ -328,7 +328,7 @@
       "questionText": "the most popular male name or the most popular female name? Give your answer as a percentage correct to 1 decimal place.",
       "solutionQuotes": [
         "finds 1007",
-        "Both numerator and denominator"
+        "Both numerator and denominator correct"
       ],
       "figureKey": "maths-2023-ol-p2-deferred-q2-b-i-solution",
       "questionFigureKey": "maths-2023-ol-p2-deferred-q2-b-i-question"
@@ -454,7 +454,7 @@
       "questionText": "The equation of line w is: 3x + 2y − 9 = 0. Solve simultaneous equations to find the point of intersection of t and w.",
       "solutionQuotes": [
         "Point of intersection is (1, 3)",
-        "Answers not given as a pair of"
+        "Answers not given as a pair of coordinates"
       ],
       "figureKey": "maths-2023-ol-p2-deferred-q3-a-iii-solution",
       "questionFigureKey": "maths-2023-ol-p2-deferred-q3-a-iii-question"
@@ -742,7 +742,7 @@
       "stem": "The table below shows data on the mean daily temperature (°C) during nine days in the month of July and the sales of units of ice-cream on those days, in a local shop. Temperatures: 14,15,16,17,18,19,20,21,22. Sales (units): 50,90,160,240,260,320,340,380,140. Draw the line of best fit by eye, ignoring (22,140).",
       "questionText": "Use your line of best fit to estimate the sales of units of ice cream on a day with a mean daily temperature of 18·5 degrees. Show your work clearly on the grid in part (a).",
       "solutionQuotes": [
-        "From the diagram, sales of 290",
+        "From the diagram, sales of 290 (or similar from candidates line)",
         "or similar from candidates line"
       ],
       "figureKey": "maths-2023-ol-p2-deferred-q5-d-solution",
@@ -965,7 +965,7 @@
       "questionText": "Use the Trapezoidal Rule to estimate the area of this field in m².",
       "solutionQuotes": [
         "235 found",
-        "Trapezoidal Rule formula with full"
+        "Trapezoidal Rule formula with full substitution"
       ],
       "markingNote": "The detailed task-specific scale is 15D (0,5,8,12,15). It explicitly uses 5 marks for low partial credit, unlike the general table’s 4-mark band.",
       "figureKey": "maths-2023-ol-p2-deferred-q7-b-solution",
@@ -1059,7 +1059,7 @@
       "questionText": "Find the volume of this toy (in cm³) in terms of π.",
       "solutionQuotes": [
         "Total volume",
-        "One error in substitution and finishes"
+        "One error in substitution and finishes correctly"
       ],
       "figureKey": "maths-2023-ol-p2-deferred-q7-e-i-solution",
       "questionFigureKey": "maths-2023-ol-p2-deferred-q7-e-i-question"
@@ -1218,7 +1218,7 @@
       "stem": "A lighthouse is situated, with its base at sea level, on a small island. A boat is anchored at sea. The boat is 0·5 km from the centre of the base of the lighthouse. The height of the lighthouse is 31·7 m from its base to its top. The angle of elevation from the boat to the top of the lighthouse is A. The diagram below, showing this information, is not drawn to scale.",
       "questionText": "The boat moves x metres closer to the lighthouse, so that the angle of elevation doubles in size (2A). Find the value of x, correct to the nearest whole number.",
       "solutionQuotes": [
-        "The boat moves 251 m closer",
+        "The boat moves 251 m closer to the lighthouse.",
         "Sets up equation correctly"
       ],
       "figureKey": "maths-2023-ol-p2-deferred-q8-a-iii-solution",
@@ -1445,8 +1445,8 @@
       "stem": "Alice, Brian, Ciara, and Dave all live in the same town. Alice draws the co-ordinate diagram on the right to show the positions of each of their houses. The diagram is to scale. There are paths that connect each of the houses to each other by the shortest line segment. The side of each small square on her grid represents 1 km.",
       "questionText": "Is the path from Brian’s house to Ciara’s house perpendicular to the path from Dave’s house to Ciara’s house? Justify your answer, using slopes or distances.",
       "solutionQuotes": [
-        "Finds both slopes correctly",
-        "Slope Formula or relevant work on one"
+        "Finds both slopes correctly but no or incorrect conclusion.",
+        "Slope Formula or relevant work on one slope"
       ],
       "figureKey": "maths-2023-ol-p2-deferred-q9-d-solution",
       "questionFigureKey": "maths-2023-ol-p2-deferred-q9-d-question"
@@ -1477,8 +1477,8 @@
       "stem": "Alice, Brian, Ciara, and Dave all live in the same town. Alice draws the co-ordinate diagram on the right to show the positions of each of their houses. The diagram is to scale. There are paths that connect each of the houses to each other by the shortest line segment. The side of each small square on her grid represents 1 km.",
       "questionText": "Alice and Ciara both leave their houses and walk towards each other. Brian and Dave do the same. Write down the co-ordinates of the points where Brian and Dave will be when Alice and Ciara meet. (Assume they all leave their houses at the same time and walk at the same pace.)",
       "solutionQuotes": [
-        "Brian will be at (2, 3)",
-        "Dave will be at (2, 5)"
+        "Brian will be at (2, 3) at this time",
+        "Dave will be at (2, 5) at this time"
       ],
       "figureKey": "maths-2023-ol-p2-deferred-q9-e-solution",
       "questionFigureKey": "maths-2023-ol-p2-deferred-q9-e-question"
@@ -1512,7 +1512,7 @@
       "questionText": "Is ABCD a square? Justify your answer.",
       "solutionQuotes": [
         "Answer: NO",
-        "Correct answer and some relevant work"
+        "Correct answer and some relevant work towards distance or slope"
       ],
       "figureKey": "maths-2023-ol-p2-deferred-q9-f-solution",
       "questionFigureKey": "maths-2023-ol-p2-deferred-q9-f-question"
@@ -1577,8 +1577,8 @@
       "stem": "Alice, Brian, Ciara, and Dave all live in the same town. Alice draws the co-ordinate diagram on the right to show the positions of each of their houses. The diagram is to scale. There are paths that connect each of the houses to each other by the shortest line segment. The side of each small square on her grid represents 1 km. The local shop is situated at O(0,0).",
       "questionText": "Find the angle between Dave’s house, the shop, and Ciara’s house (i.e. |∠DOC|). Give your answer correct to the nearest degree.",
       "solutionQuotes": [
-        "Drop perpendicular from D",
-        "Drop perpendicular from C"
+        "Drop perpendicular from D to x-axis to point K",
+        "Drop perpendicular from C to x-axis to point L"
       ],
       "figureKey": "maths-2023-ol-p2-deferred-q9-g-ii-solution",
       "questionFigureKey": "maths-2023-ol-p2-deferred-q9-g-ii-question"
@@ -1674,7 +1674,7 @@
       "stem": "The table below shows the average monthly price of diesel and petrol (per litre) in Ireland during the period between September 2021 and August 2022 (source: AA Ireland). Months: Sept, Oct, Nov, Dec 2021; Jan, Feb, March, April, May, June, July, Aug 2022. Petrol (cent): 156,165,173,173,176,177,182,181,192,213,200,187. Diesel (cent): 145,157,163,162,166,168,191,191,195,205,202,190.",
       "questionText": "Find the mean and the standard deviation of the price of diesel during the period. Give each answer correct to the nearest cent.",
       "solutionQuotes": [
-        "Finds Mean or Standard Deviation"
+        "Finds Mean or Standard Deviation correctly"
       ],
       "figureKey": "maths-2023-ol-p2-deferred-q10-a-ii-solution",
       "questionFigureKey": "maths-2023-ol-p2-deferred-q10-a-ii-question"
@@ -1706,7 +1706,7 @@
       "stem": "The table below shows the average monthly price of diesel and petrol (per litre) in Ireland during the period between September 2021 and August 2022 (source: AA Ireland). Months: Sept, Oct, Nov, Dec 2021; Jan, Feb, March, April, May, June, July, Aug 2022. Petrol (cent): 156,165,173,173,176,177,182,181,192,213,200,187. Diesel (cent): 145,157,163,162,166,168,191,191,195,205,202,190.",
       "questionText": "List the months in which the price of diesel was within one standard deviation of the mean price for diesel.",
       "solutionQuotes": [
-        "November, December, January, February,",
+        "November, December, January, February, March, April, May, August",
         "March, April, May, August"
       ],
       "figureKey": "maths-2023-ol-p2-deferred-q10-a-iii-solution",
@@ -1739,8 +1739,8 @@
       "stem": "Sean drives a diesel car, Jenny drives a petrol car. At the start of one week in April 2022, both Sean and Jenny had a full tank of fuel. Both drove 340 km, and then filled their tank to capacity again. Sean’s car: diesel, 191 cent per litre, uses an average of 5·4 litres per 100 km driven. Jenny’s car: petrol, 181 cent per litre, uses an average of 6·2 litres per 100 km driven.",
       "questionText": "Which car was cheaper to fill after the 340 km of driving, and by how much? Give your second answer correct to the nearest cent.",
       "solutionQuotes": [
-        "Finds correct number of litres for both",
-        "Finds total cost of fuel for both"
+        "Finds correct number of litres for both Sean and Jenny",
+        "Finds total cost of fuel for both Sean and Jenny"
       ],
       "figureKey": "maths-2023-ol-p2-deferred-q10-a-iv-solution",
       "questionFigureKey": "maths-2023-ol-p2-deferred-q10-a-iv-question"

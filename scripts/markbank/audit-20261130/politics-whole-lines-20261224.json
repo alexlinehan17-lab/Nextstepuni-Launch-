@@ -1,0 +1,266 @@
+{
+ "reviewed": "2026-12-24",
+ "change": "Points the scheme prints over several lines are shown whole, and parts that share a printed block list only their own points (answers.ts). Marks, bands and questions are unchanged.",
+ "cards": [
+  {
+   "id": "politics-2018-hl-q1-b-i",
+   "before": "b0ed89677d37d823af79b6eddf5f5b8fc647854619eba34e067ffad4410eb387",
+   "after": "f0aae43b2e0455b049a2c4866ef38fa9d56864b2c033435f6f10fbfdf95227f9"
+  },
+  {
+   "id": "politics-2018-hl-q1-b-ii",
+   "before": "20f2baacb1ac559c01d18dec8900e3e8b0695f6ea4fcee603d1c1b4666c2efe7",
+   "after": "c7a0d4b1e1f8be6f6351ed7f8810b2487572c67dbe5683d63761f0304f7dd37c"
+  },
+  {
+   "id": "politics-2018-hl-q1-d",
+   "before": "7e47bdb3e35d4bbae53ed04d6b75a8c547712f61e92ef8ab475a93dae8ce698d",
+   "after": "6e1c282074a542f91e733d0bfec215dd15a654e1c89b9e6b1e15e45c0bc926ce"
+  },
+  {
+   "id": "politics-2018-hl-q1-f",
+   "before": "0a137661179388b7e8c882e79ac00c0f80a7535bfafd4add1d9ccb83995eda05",
+   "after": "492994f19346e02498bd952efa5820cddf1cb03f8681ba8b90832b0cad810662"
+  },
+  {
+   "id": "politics-2018-hl-q1-g-advantage",
+   "before": "3cde7fc1ac2f9bcbb4a5e576789dfe7b1c64b644746026c0bbcf6bbeee1c4af8",
+   "after": "0891bca04406a78ba78fb3c6a8abf5b8f01c162e330a6fdf1fcf127fa836f3dd"
+  },
+  {
+   "id": "politics-2018-hl-q1-g-disadvantage",
+   "before": "5108f9b1b2f94b238b14fbb9130150785850ea78c061b30ff0c87779d1556f5d",
+   "after": "80b4c05e2b51e50cf8a542a9eb40af82554fbaf2f0c8863070fa635ff2feeb3f"
+  },
+  {
+   "id": "politics-2018-hl-q1-h",
+   "before": "a0607e61167a47a79332587d6dbbf4a70957dfa731c24c0538c3d7903cb450b7",
+   "after": "b8ce770d97dd4e8459ada069eabd3cbe5539451ceea29513db06aa1eab3c8c95"
+  },
+  {
+   "id": "politics-2018-hl-q1-i-i",
+   "before": "31d24ffdc529abfe7c8669112704043fd719aae886835555f76796eaa596e8d8",
+   "after": "fb0bbb90ddefa5d2098fe07a49bd16f9a0b74e1fa919c0d7159f51e18a00676c"
+  },
+  {
+   "id": "politics-2018-hl-q1-i-ii",
+   "before": "006c4224f3d6120454a41b950abce3f64914532aa0aef3a7f8e5da89395a3415",
+   "after": "2c416c8e08e12443b01fb770a4b387966755fd13868f2dfda75e1f4d752560df"
+  },
+  {
+   "id": "politics-2018-hl-q1-j",
+   "before": "498db3121728ca82b3ae500b02471baa2f85908a07ae6d7be616a8308c3be77d",
+   "after": "e495da9f58b7640a267d35e7a325595615491381e4e70044f65ac49c6ba80927"
+  },
+  {
+   "id": "politics-2018-hl-q1-k",
+   "before": "6a43bbbfa15877ee9e5d32583d18aa4a9b997e2b82654eee29c0785d94f9389a",
+   "after": "f7b1518f2556a910780013ecb930f984c26fe1f291831f79830731c5f03bf01e"
+  },
+  {
+   "id": "politics-2018-hl-q1-l",
+   "before": "a8c7d5fc32c1d8380a1709ebb6845724aee3ac346c47c7378b577b13d00e7f1c",
+   "after": "b629f7b13a99698a28d5da1c7892a92dc9b2f26ba64a1750063c4f38fac57a89"
+  },
+  {
+   "id": "politics-2018-hl-q2-b",
+   "before": "0bfcc7662a159f46c01b41537e6b7cb67fb0fb5a909f5e2057b0fb6abba4c082",
+   "after": "c468172795efb88c9f57de865d7f59620d459132f5e8d6fbfd42b99077f36b89"
+  },
+  {
+   "id": "politics-2018-hl-q2-c-developed-country",
+   "before": "58a1df2ae1d136f32dd4a90e61cee3b2677bfd29ac78da48099374e0cbfa0110",
+   "after": "05c43038a633fc0369c9a1004f2ae29bcbc4bddb33886ae537d60fbe1ae0b027"
+  },
+  {
+   "id": "politics-2018-hl-q2-c-developing-country",
+   "before": "13e6e4071678a107bc93c1d73e3064420dca0e3b5530e22544213ad2c16bc3f9",
+   "after": "5389c8f0c290a02c7a4d2f66f1eabb8407a83e1d3622ccb2d489799f1ddc2c0d"
+  },
+  {
+   "id": "politics-2018-hl-q2-d-authorship",
+   "before": "b640cd1f2118d0074d53453a477b7828050c48ab7b299f88130eef0f0bac52cf",
+   "after": "f354633aa9c7bfc05eed575e2945df36bbab6e4c26e20bd969221e05bf713ebb"
+  },
+  {
+   "id": "politics-2018-hl-q2-d-bias",
+   "before": "2ac773958adf486bc8504bebf76c823e15de77a81431d3d5bd32679e96a5dbaa",
+   "after": "b97897e987044781e7c30a8370bf5fe35f07503ecedbf3202dbdfbf8b4028781"
+  },
+  {
+   "id": "politics-2018-hl-q2-d-policy-relevance",
+   "before": "55d6ff9e63c9b573bbfde5a80d759873041a8aa5e1b487f12594434b6fd1b17a",
+   "after": "6646fbded97f2a4058bfafebe56d0acef49c21a9001348d453d5fc75213dbd58"
+  },
+  {
+   "id": "politics-2018-hl-q2-e",
+   "before": "d8a9639b05c6acbf1da823ccfd4280cc50a381e2973e32d2c852787729d48bee",
+   "after": "8bcf5b17b151871f1dc9dd89816db4a0f6cac4accd998455fc2c11ddc639b404"
+  },
+  {
+   "id": "politics-2018-hl-q2-f",
+   "before": "27cff607871e69bb51628b9eeb5d8bf16c07de9ac1459f1ce384a3c3bf5623ea",
+   "after": "99c64578957c8b27ea678d23567d593eed07cdf5d932614d48c9970c40c9aa49"
+  },
+  {
+   "id": "politics-2018-ol-q3-e",
+   "before": "4abb63d5d403be72d4e6059f7c7918edd007d5969e8a4c2f629b70bb6e679ba8",
+   "after": "5a8fe192538051588bfc88ca43087c06daf00bd24c6bddb09c8028257409e3d5"
+  },
+  {
+   "id": "politics-2022-hl-q1-j",
+   "before": "eba6f6499ac0d1d99b7395c2fd22d02d0a7f7785e47d28820f23c9cadd89ee8e",
+   "after": "6c6c501f67100046fb526e46abbe2d49ee9f4d465411476951431653fd9311ce"
+  },
+  {
+   "id": "politics-2022-hl-q1-n",
+   "before": "f35462a5ce44e6b5ddaf3e6654c63dcb44d54e04fef8eb3e91b2e4dd9d8678ec",
+   "after": "6e266417b423580131446d1e76aab00c9fab7711f225b808348760ed652e5f32"
+  },
+  {
+   "id": "politics-2022-hl-q2-b",
+   "before": "3094a6ea1f536acb45db4a74b9d237311be5426ae62c92b91d0ff23d31be7749",
+   "after": "0fcf026ccfcf825dc1f153ca90846de1c8bf1c4339aa84bed6b107c8503a5a22"
+  },
+  {
+   "id": "politics-2022-ol-q1-a",
+   "before": "dffe693a6cc3a63e190b763264d232337d8d12e6f0334b2c9618f36b464b8a82",
+   "after": "e84c29e1f8f6640e7cb7d62f180f39914aa3e1f39e63ab0bc6eef6285b920a91"
+  },
+  {
+   "id": "politics-2022-ol-q1-g",
+   "before": "11eb1defa16f76728cc50a02ca6ed651c7af3c0e1355b3ab1a330d92cbc24628",
+   "after": "20e6f3f525747f0bb3d253d0d7e7909232a7fffb66d9268cb04a7856ec3a9420"
+  },
+  {
+   "id": "politics-2022-ol-q1-j",
+   "before": "40989244d6247b1957d0744e5902df23c4178e38e2ada7bf0d679c9127e4267f",
+   "after": "fc5e3fd421180b53c7e32ee04e8b5691d83247ccfa6dccbd7795c083deb08578"
+  },
+  {
+   "id": "politics-2022-ol-q1-n",
+   "before": "15ffe6d84c4fb0bf31be78dca76684e651ae9dc1e5494f62e0f0f4af8ac2248b",
+   "after": "5bafe02c4a719da6d90d80c201c6220e136ecc5083dafa14c3dae424f4bed056"
+  },
+  {
+   "id": "politics-2022-ol-q1-o",
+   "before": "02b21c1f9668e000dca472bafb832cc3790774c4774b3ad86f277e3ebefd3e8a",
+   "after": "05030a878e428f7b4985b36abcc4533f6d621c7da549d73a1755ed0134941f48"
+  },
+  {
+   "id": "politics-2022-ol-q1-p",
+   "before": "8311eeb3ef159479c29e6ad292a60666c2d5f695670c6f42b3d7ccd14031a317",
+   "after": "e985ba4002ac2ff307c86ade9d164b32a3bfe9ea405a1b2e392eb15167adb6d8"
+  },
+  {
+   "id": "politics-2022-ol-q1-q",
+   "before": "7ae5f6f1194b2e578037676ac0fd3ad46c1417b33f3809c5b6b109fee665bef5",
+   "after": "1c9419c83588c537e285be6be0662fbc3e95727e51362b1ad44851db26c85640"
+  },
+  {
+   "id": "politics-2022-ol-q1-r",
+   "before": "4c6b643508b2d38094c507b4df961d93ed8372e639bc6f947b491e4c7a8968af",
+   "after": "b8e5a0d2dce07bd8a7d8e4afb22568c079e9a4516c12eefee6d656bf172ac1ae"
+  },
+  {
+   "id": "politics-2022-ol-q1-s",
+   "before": "6fa51a095746a8ba7327c578c526a83452389e0e48d6de63a222d0d25d6c27ec",
+   "after": "f4f32c28b14e5bc03c3c7c664351fb9329bb1f2ce742a98d07616707a09be0cf"
+  },
+  {
+   "id": "politics-2022-ol-q1-t",
+   "before": "54210052e0f8449617e0efb2959fd1efcf628fabb57779bb515d39739d825e9a",
+   "after": "d5ef1730136955f7c84add73860ffe743a51e2b02b8c2f5dc44f6d44cf04c0e6"
+  },
+  {
+   "id": "politics-2022-ol-q2-d",
+   "before": "f05bab8773a4eaae52eb24bc7e79bdc36fdcbfe4ef679210e0de1ba331fd69b5",
+   "after": "21049befe3a7c15881218933b5d12e1806e04b57bcb23176d18a1e41a2f32b6c"
+  },
+  {
+   "id": "politics-2023-hl-q2-f",
+   "before": "ef7b517a56f8e3ab8c634ac22bf97c3ff32af312f61355543e4b6b693a84f496",
+   "after": "5b7b7b26983c6eafb3ce20f7e9f1868a4b7e44dd08b757e1c1f5fa18b3f48c27"
+  },
+  {
+   "id": "politics-2023-ol-q1-t",
+   "before": "090f0ea9c737e8814bddc4b4fdca654546533c42fbdc9de2e4e69ada3e4f6ff3",
+   "after": "562e8e0ef35a4cc90f6c00ff6d7bf3edbbfd77d1ef4cefa7e4b1d59c6cd83a2b"
+  },
+  {
+   "id": "politics-2024-hl-q1-a",
+   "before": "1822747b3bd8f619b42f7a587676fbcf0e9353d6fd83a7ec0de9d515f7fb8037",
+   "after": "0135b2e71c318926649ecdad1ef00eab605ab8ae21063f8cbcf17ca3aea5c267"
+  },
+  {
+   "id": "politics-2024-ol-q1-c",
+   "before": "4390889f5227f6ed9c6ce3659ef5ebd7d956c8f5185aa4312ae59417f4271396",
+   "after": "411f7c4ebc43633a728a93169f78eef8a69f2e96df219382a267c3268046effc"
+  },
+  {
+   "id": "politics-2024-ol-q1-h",
+   "before": "ef473299bd43b6c80936c66b126c7d3b9aa3b29a4cc47be9b821259a748eaff1",
+   "after": "332f3bb6e7eecb96a662b438ed68b76d34182ce10ad528c2b774e3337965f485"
+  },
+  {
+   "id": "politics-2024-ol-q1-k",
+   "before": "de954055f49eeb533a8af84661ccf454f012d948fa7f507e50b0ab1fdb68b456",
+   "after": "475795c4671fd3c900261158f6702a1f49e1f26cc1ab32e815f6c5e7335987f0"
+  },
+  {
+   "id": "politics-2024-ol-q1-p",
+   "before": "ad71a25520ae2796013522ba6f0f1f8ec82eb245f01a0c256a303e3393fd33e5",
+   "after": "75412a9e1fb4f5f70458d579952e6b94c54c1883f70d739f8657cff7519f1347"
+  },
+  {
+   "id": "politics-2025-hl-q1-b",
+   "before": "10ed1bb4ae5318997073d2e2f19602ad0e8e455fad8c346721d6a58b6c860fc7",
+   "after": "372bb09168967e8d92f1e4feb367260715e8d0b8b596ca562060cc364d79e8bc"
+  },
+  {
+   "id": "politics-2025-hl-q1-c",
+   "before": "0e0b84ea09da9a718f257c08e64f042207c431299fa6b396319c2f80232213da",
+   "after": "f19d6803a5e922bcfd5696d6e1d9f1efcfbfac1116dcd54ac39164500f278a04"
+  },
+  {
+   "id": "politics-2025-hl-q1-d",
+   "before": "5b0d370ec55c8b90c66561012e728d0a45cd7fc104cb35981de040b60fac25f0",
+   "after": "48107cc27f818b3ec32a14f6c27f23c19b1d2d568c4293c31103149b24c506d7"
+  },
+  {
+   "id": "politics-2025-hl-q1-f",
+   "before": "78b6703286e795bfcf3e3d0ad079722a7027f72aff5f10d18be6ef9a6229462a",
+   "after": "86fd2074e41ae1af54ab4688348624ac65c8a62f19793a0b34feeed5ecd7ae17"
+  },
+  {
+   "id": "politics-2025-hl-q1-k",
+   "before": "1639d3d0594227d2c2569e5ab09e6c630dbb75636307d92b4d3afe808ba9c1bb",
+   "after": "a4c6c27c0282a8175653cc367b52f7dab5de0f616851bacf118d915648807a68"
+  },
+  {
+   "id": "politics-2025-hl-q2-c",
+   "before": "e59b08e687cc96e2b787fa4e827b713e3271a6da0835dc2c4dc6d6a2735ba1cc",
+   "after": "5a679bdfca280189ff66638c887920cf59ad70f626c52bcf79fea0de814e9405"
+  },
+  {
+   "id": "politics-2026-hl-q1-e",
+   "before": "19c8fc123c4604dc83973388ce9a195d16b0d4fef017733aa5fa1cd8c72e9190",
+   "after": "40aba12eb95d572e6d9b5e160547901d2f7f2949db000b6c8f99485110774591"
+  },
+  {
+   "id": "politics-2026-hl-q1-j",
+   "before": "6d41cc842caf66651943bf761c9c9434ffba1d725d710373e175983d8d437c94",
+   "after": "b4165ec2b985263d0aa343ebc2cc3ab1fffbffe2790cfd79fd7dc67b4a082b14"
+  },
+  {
+   "id": "politics-2026-ol-q1-h",
+   "before": "d1f0eb41596d0b67f33fc55a0e9dcc74ae1471568ced4082f6124ac85b52eb68",
+   "after": "c9eb07ecdad6e7247432556cc7814f30bbb2da63efdaf464023972278ce5e9a6"
+  },
+  {
+   "id": "politics-2026-ol-q3-b",
+   "before": "c9fc465c9f82b4066b688575f66b9717cad8f0bb59b36af79fa3019ba7ef0a24",
+   "after": "da7f45c01a8ab065eb0fbf89913dea2f048fc19991e36d422a0b2f6897a2e07f"
+  }
+ ]
+}

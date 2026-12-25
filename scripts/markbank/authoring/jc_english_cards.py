@@ -662,6 +662,30 @@ def build(year, crops_dir=None):
             # Lane rule, 15 Dec 2026 (jc/JC-LANE.md, "Which parts go on one card"): a part that cannot be answered
             # without an earlier part goes on that part's card. Each part keeps its own marks and lines.
             join_parts(cards, leaves_out, n, year, tok, refusals, scheme_flat)
+        # The answer spaces ask for separately marked details absent from the prose.
+        # Keep the fields with the first ask on the joined card, before later parts.
+        fields = {
+            (2022, 10): (17, ['Title of novel:', 'Author:']),
+            (2022, 13): (21, ['Title of poem:', 'Name of poet:']),
+            (2023, 10): (16, ['Name of novel:', 'Author:']),
+            (2023, 14): (24, ['Title of film:', 'Director of film:']),
+            (2024, 7): (14, ['Title of novel:', 'Author:', 'Name of an important character in your chosen novel:']),
+            (2025, 10): (17, ['Play:', 'Playwright:']),
+            (2026, 6): (13, ['Name of novel or short story:', 'Name of author:']),
+        }
+        if level == 'ordinary':
+            for (sitting, number), (page, labels) in fields.items():
+                if year != sitting:
+                    continue
+                cid = f'jc-english-{year}-ol-q{number}'
+                card = next(c for c in cards if c['id'] == cid)
+                lines = [' '.join(line.split()) for line in doc[page - 1].get_text().splitlines()]
+                for label in labels:
+                    if label not in lines:
+                        refusals.append(f'{cid}: missing answer field on p{page}: {label}')
+                prompt = card['questionText'].splitlines()
+                prompt[1:1] = labels
+                card['questionText'] = '\n'.join(prompt)
         for q in questions:
             if marks_by_q.get(q['n']) != q['marks']:
                 refusals.append(f'{year} {level} Q{q["n"]}: asks add to {marks_by_q.get(q["n"])}, paper prints {q["marks"]}')

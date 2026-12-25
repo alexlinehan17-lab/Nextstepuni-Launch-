@@ -46,6 +46,26 @@ export type BusinessExpectedLayout =
 
 const compact = (value: string) => value.toLowerCase().replace(/[^a-z0-9]+/g, '');
 
+/** A printed row that names no response ("Government Revenue:" under "Benefits", a line of working above "Net pay")
+ *  still belongs to the answer: it reads on from the named row above it, or leads into the first one. */
+function withUnmatchedRows(printed: BusinessExpectedItem[], perResponse: Map<string, BusinessExpectedItem>): Map<string, BusinessExpectedItem> {
+  const named = new Set([...perResponse.values()].map(item => item.id));
+  if (printed.length === named.size) return perResponse;
+  const lines = (item: BusinessExpectedItem) => [item.text, ...(item.detail ?? [])];
+  const joined = new Map<string, BusinessExpectedItem>();
+  let lead: string[] = [];
+  let current: BusinessExpectedItem | undefined;
+  for (const item of printed) {
+    if (named.has(item.id)) {
+      current = { ...item, detail: [...lead, ...(item.detail ?? [])] };
+      lead = [];
+      joined.set(item.id, current);
+    } else if (current) current.detail!.push(...lines(item));
+    else lead.push(...lines(item));
+  }
+  return new Map([...perResponse].map(([response, item]) => [response, joined.get(item.id)!]));
+}
+
 /** How the scheme's printed responses map onto the card's responses. */
 export function businessExpectedLayout(rubric: BusinessRubric): BusinessExpectedLayout | null {
   const expected = rubric.expected;
@@ -66,7 +86,7 @@ export function businessExpectedLayout(rubric: BusinessRubric): BusinessExpected
     taken.add(hits[0].id);
     perResponse.set(response.id, hits[0]);
   }
-  if (perResponse.size === rubric.responses.length) return { kind: 'per-response', items: perResponse };
+  if (perResponse.size === rubric.responses.length) return { kind: 'per-response', items: withUnmatchedRows(expected.items, perResponse) };
   return { kind: 'pool', items: expected.items };
 }
 

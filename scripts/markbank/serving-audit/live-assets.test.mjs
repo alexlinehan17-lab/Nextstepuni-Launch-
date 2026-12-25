@@ -1,6 +1,12 @@
 import assert from 'node:assert/strict';
+import { spawnSync } from 'node:child_process';
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import test from 'node:test';
 import { discoverLiveChunks } from './live-assets.mjs';
+import { liveSubjects } from './live-subjects.mjs';
 
 test('follows a prefetch import when tool chunks move out of the entry', async () => {
   const files = {
@@ -19,4 +25,33 @@ test('rejects conflicting chunk versions instead of selecting the first', async 
 test('bounds traversal and handles cycles without silently omitting a role', async () => {
   const files = { '/assets/main-a.js': 'import "./other-b.js";', '/assets/other-b.js': 'import "./main-a.js";' };
   await assert.rejects(discoverLiveChunks(async path => ({ text: files[path] }), '/assets/main-a.js', ['atlasModel']), /Missing deployed chunks after 2 assets: atlasModel/);
+});
+
+test('the live capture walks the Junior Cycle subjects as well as the Leaving Cert ones', () => {
+  const senior = [{ id: 'japanese' }], junior = [{ id: 'jc-irish' }];
+  assert.deepEqual(liveSubjects({ SUBJECTS: senior, JUNIOR_SUBJECTS: junior }).map(s => s.id), ['japanese', 'jc-irish']);
+  assert.throws(() => liveSubjects({ SUBJECTS: senior }), /Junior Cycle subject list not found/);
+  const capture = readFileSync(fileURLToPath(new URL('./capture-live.mjs', import.meta.url)), 'utf8');
+  assert.match(capture, /for \(const subject of liveSubjects\(deckModule\)\)/);
+});
+
+test('a comparison that read no live Junior Cycle deck does not pass', () => {
+  const folder = mkdtempSync(join(tmpdir(), 'compare-runtime-'));
+  const deck = subjectId => ({ subjectId, level: 'higher', cards: [{ id: `${subjectId}-1`, hash: 'a' }],
+    fallbackMenu: false, missingFromMenu: [], missingFromStudio: [] });
+  const compare = liveIds => {
+    const [source, live, out] = ['source', 'live', 'out'].map(name => join(folder, `${name}.json`));
+    writeFileSync(source, JSON.stringify({ decks: [deck('japanese'), deck('jc-irish'), deck('jc-new')] }));
+    writeFileSync(live, JSON.stringify({ main: 'main', decks: liveIds.map(deck), failures: [] }));
+    return spawnSync(process.execPath, [fileURLToPath(new URL('./compare-runtime.mjs', import.meta.url)), source, live, out], { encoding: 'utf8' });
+  };
+  try {
+    const skipped = compare(['japanese']);
+    assert.equal(skipped.status, 1);
+    assert.match(skipped.stderr, /Junior Cycle: no live deck was read/);
+    // One new deck that is not live yet is an ordinary release.
+    assert.equal(compare(['japanese', 'jc-irish']).status, 0);
+  } finally {
+    rmSync(folder, { recursive: true });
+  }
 });

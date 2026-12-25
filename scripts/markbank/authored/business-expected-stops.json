@@ -1,0 +1,69 @@
+{
+ "bus-2014-hl-s1-q4": {
+  "stopAt": "5 a Explain the term interest rate"
+ },
+ "bus-2014-hl-s1-q6": {
+  "stopAt": "7 a Name one leadership style"
+ },
+ "bus-2014-hl-s3-q7a": {
+  "stopAt": "7 B i Describe two factors"
+ },
+ "bus-2015-hl-s2-abq-a": {
+  "stopAt": "B i Define the management activity"
+ },
+ "bus-2021-hl-s1-q6i": {
+  "stopAt": "Outline the impact of a decrease in invisible"
+ },
+ "bus-2022-hl-s3-q1ci": {
+  "stopAt": "List five grounds on which"
+ },
+ "bus-2022-hl-s3-q1cii": {
+  "stopAt": "Outline the role of the Workplace Relations"
+ },
+ "bus-2022-hl-s3-q2ci": {
+  "stopAt": "Outline the current trends affecting"
+ },
+ "bus-2024-hl-s3-q1ci": {
+  "stopAt": "Outline three procedures an employer"
+ },
+ "bus-2024-hl-s3-q3ai": {
+  "stopAt": "Calculate the Balance of Trade and"
+ },
+ "bus-2016-hl-s2-abq-a": {
+  "startAt": "YES",
+  "drops": "Ryan Cullen displays effective"
+ },
+ "bus-2014-hl-s1-q9": {
+  "stopAt": "Workings Answer"
+ },
+ "bus-2015-hl-s1-q3b": {
+  "stopAt": "4 1 True 2 True"
+ },
+ "bus-2017-hl-s1-q9b": {
+  "stopAt": "Inflation rate is a"
+ },
+ "bus-2017-hl-s2-abq-c-ii": {
+  "stopAt": "Answer Four questions from Section 3"
+ },
+ "bus-2018-hl-s2-abq-c": {
+  "stopAt": "Answer Four questions from Section 3"
+ },
+ "bus-2026-ol-s2-q9e": {
+  "stopAt": "Annotation Use"
+ },
+ "bus-2020-ol-s2-q6ai": {
+  "startAt": "Job Description: This",
+  "drops": "Job description (ii)",
+  "stopAt": "Person Specification: This"
+ },
+ "bus-2012-ol-s2-q1b": {
+  "startAt": "Offer:",
+  "drops": "Explain three"
+ },
+ "bus-2010-ol-s2-q8e": {
+  "stopAt": "Coimisiún na Scrúduithe Stáit"
+ },
+ "bus-2017-ol-s2-q8e": {
+  "stopAt": "400@10%"
+ }
+}

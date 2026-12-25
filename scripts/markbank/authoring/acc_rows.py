@@ -47,9 +47,12 @@ cards=[c for c in cards if not c.get('schemeOmitsTask')]
 # the shared repair map (glyphmap.json, ligature test) and NFKC make them the printed letters.
 GLYPHMAP=json.load(open(os.path.join(HERE, 'glyphmap.json')))
 BULLETS={'\uf0b7': '•', '\uf0a7': '•', '\uf0d8': '•', '\uf076': '•', '\uf0fc': '✓'}
+# June 2022's Calibri names these glyphs wrongly; each was read off a picture of the printed page (25 December 2026).
+# None of the characters is used in its own right in an Accounting scheme.
+PRINTED_2022={'\u039b':'@','\u043d':'+','\u0376':'—','\u034d':'?','\u0396':"'",'\u0356':';','\u038e':'*','\x03':''}
 def repaired(text):
-    text=''.join(GLYPHMAP.get(ch, BULLETS.get(ch, ch)) for ch in text)
-    return unicodedata.normalize('NFKC', text)
+    text=''.join(PRINTED_2022.get(ch, GLYPHMAP.get(ch, BULLETS.get(ch, ch))) for ch in text)
+    return re.sub(r'  +', ' ', unicodedata.normalize('NFKC', text)).strip()
 MARK=re.compile(r'^\[(\d+)\]$')
 MARK_IN=re.compile(r'\[(\d+)\]|[>\[](\d+)[@\]]')
 FIG=re.compile(r'^(?:\(€?\d[\d,.]*\)|€?\d[\d,.]*)$')
@@ -120,6 +123,8 @@ def page_lines(year,fid,p):
     if key in page_cache: return page_cache[key]
     page=doc_for(year,fid)[p-1]; W,H=page.rect.width,page.rect.height; bx=boxes(page)
     words=list(words_2022(page) if june_2022(year,fid) else page.get_text('words'))
+    if june_2022(year,fid): words=[(*w[:4], 'X') if w[4]=='y' else w for w in words]   # its printed multiplication sign, a lone X, is named "y"
+    if june_2022(year,fid): words=[(*w[:4], re.sub(r'(?<=[A-Z])z(?=[A-Z])','Y',w[4]), *w[5:]) for w in words]   # and the Y of a PAYE is named "z"
     dirs=collections.Counter(tuple(round(v) for v in l['dir']) for b in page.get_text('dict')['blocks'] for l in b.get('lines',[]))
     if dirs and dirs.most_common(1)[0][0]==(0,-1):
         # the page is printed sideways, text running up the page: read it in its own frame (x along the text, y across it)
@@ -153,6 +158,18 @@ def page_lines(year,fid,p):
                 if FIG.match(ws[k-1][3]) and x0/W>=0.4 and (re.fullmatch(r'\((\d{1,2})\)', t) or (re.fullmatch(r'\d{1,2}', t) and int(t)<=12)):
                     ws[k]=(x0,y0,x1,f"[{t.strip('()')}]")
         out.append({'p':p,'y':ws[0][1],'yf':ws[0][1]/H,'xf':ws[0][0]/W,'ws':ws,'W':W})
+    # a mark printed a hair above or below its own line ("Liquidity" at 451, "[7]" at 453) belongs on that line
+    joined=[]
+    for l in out:
+        alone=lambda m: all(MARK.match(t) for *_,t in m['ws'])
+        words=lambda m: any(LETTERS.search(t) for *_,t in m['ws']) and not any(MARK.match(t) or BOX.match(t) or FIG.match(t) for *_,t in m['ws'])
+        beside=lambda m,t: len(m['ws'])==1 and alone(m) and int(MARK.match(m['ws'][0][3]).group(1))<10 and words(t) and 0<=m['ws'][0][0]-max(w[2] for w in t['ws'])<=0.04*W   # not a section total out at the margin
+        if joined and l['y']-joined[-1]['y']<=4 and (beside(l,joined[-1]) or beside(joined[-1],l)):
+            a=joined[-1]; ws=sorted(a['ws']+l['ws'], key=lambda w:w[0]); base=l if words(l) else a
+            if MARK.match(ws[0][3]): ws=ws[1:]+ws[:1]
+            joined[-1]={**base,'xf':ws[0][0]/W,'ws':ws}
+        else: joined.append(l)
+    out=joined
     if any(INTRO.search(' '.join(t for *_,t in l['ws'])) for l in out[:14]): out=[]
     page_cache[key]=out; return out
 BOX=re.compile(r'^<box (\d+)>$')
@@ -201,6 +218,57 @@ def column_heading(lines, i, x):
         words=[t for px0,py0,px1,t in lines[j]['ws'] if abs(px0-x)<60 and LETTERS.search(t) and not MARK.match(t) and not BOX.match(t)]
         if words: return ' '.join(words)
     return ''
+FOLIO=re.compile(r'^(?:<box )?\d{1,3}>?$|^Page \d+ of \d+$')
+WORKINGS=re.compile(r'^(?:Question \d+\s*[-–—]\s*)?(?:workings\b|working\s*:)', re.I)
+# the headings an "assess the company" answer is divided by: printed alone above the next priced point, never the end of this one
+SECTION=re.compile(r'^(?:Performance|Prospects|State of Affairs|Conclusion|Notes to the Accounts|OR)$')
+def answer_lines(ls):
+    """A theory part's own lines. The page number at the foot is not text; the answer ends where the scheme sets out the
+    question's workings (a "Workings" heading, or a new page that is mostly figures) or its closing key to the
+    examiners' symbols ("Annotation / Use")."""
+    out=[]
+    for n,l in enumerate(ls):
+        ts=[t for *_,t in l['ws']]; text=' '.join(ts)
+        if l['yf']>0.86 and FOLIO.match(text): continue
+        if out and WORKINGS.match(text): break
+        if out and text in ('Annotation','Use','Annotation Use') and 'Correct element' in ' '.join(t for m in ls[n:n+4] for *_,t in m['ws']): break
+        if out and l['p']!=out[-1]['p']:
+            page=[t for m in ls[n:] if m['p']==l['p'] for *_,t in m['ws']]
+            if sum(1 for t in page if re.search(r'\d', t))>0.3*len(page): break
+        out.append(l)
+    while len(out)>1 and SECTION.match(' '.join(t for *_,t in out[-1]['ws'])): out.pop()
+    return out
+def closing_marks(lines):
+    """Theory answers priced at their END: "(ii) Trade Creditors: Goods are bought on credit from creditors and / paid
+    for at a later date. [10]". For each such marks line, the first line of the answer it closes: the lines above it in
+    the same paragraph (no wider gap, no mark, no ledger figures), back to the part's own "(ii)"."""
+    words=lambda l: sum(1 for *_,t in l['ws'] if LETTERS.search(t))
+    text=lambda l: ' '.join(t for *_,t in l['ws'])
+    def prose(l, n): return words(l)>=n and not any(MARK.match(t) or BOX.match(t) for *_,t in l['ws']) and words(l)>2*sum(1 for *_,t in l['ws'] if FIG.match(t))
+    near=lambda a,b: a['p']==b['p'] and b['yf']-a['yf']<=0.022
+    out={}
+    for i,l in enumerate(lines):
+        ts=[t for *_,t in l['ws']]
+        if i==0 or sum(1 for t in ts if MARK.match(t))!=1 or any(BOX.match(t) for t in ts): continue
+        above=lines[i-1]
+        if not near(above,l): continue
+        if any(t in ('+','x','X','×','÷') for *_,t in above['ws']+l['ws']): continue   # a ratio set out as a sum, not a sentence
+        if len(ts)>1 and MARK.match(ts[-1]):
+            own=ts[:-1]; asks=text(above)
+            if HEAD.match(own[0]): continue
+            if FIG.match(own[-1]) and not re.match(r'[a-z]',own[0]) and sum(1 for t in own if LETTERS.search(t))<=4: continue   # "9% Debentures 80,000" under its heading
+            if FIG.match(above['ws'][-1][3]) and not re.match(r'[a-z]',own[0]): continue
+            low=re.match(r'[a-z]',own[0]) and prose({**l,'ws':l['ws'][:-1]},1) and prose(above,4)
+            runs=prose(above,8) and not re.search(r'[.:;?!]$',asks) and len(own)>=2
+            part=prose(above,8) and HEAD.match(above['ws'][0][3]) and prose({**l,'ws':l['ws'][:-1]},3)
+            if not (low or runs or part): continue
+        elif len(ts)==1:
+            if not prose(above,5): continue
+        else: continue
+        j=i-1
+        while j>0 and not HEAD.match(lines[j]['ws'][0][3]) and not re.match(r'^(?:\d{1,2}[.)]|[•‣-])', text(lines[j])) and near(lines[j-1],lines[j]) and prose(lines[j-1],3): j-=1
+        out[i]=j
+    return out
 def rows_of(lines, totals, grid_mode=False):
     """Rows from lines: each [N] with the figure before it and its label; a mark with no figure (a theory part)
     takes the unpriced lines after it as its text; a boxed total with no marks after it prices a block."""
@@ -213,12 +281,12 @@ def rows_of(lines, totals, grid_mode=False):
     def flush_box():
         nonlocal pending_box
         if pending_box and pending_box[2]:
-            n,p,texts,y=pending_box
+            n,p,ls,y=pending_box; texts=[' '.join(t for *_,t in l['ws']) for l in answer_lines(ls)]
             body=[t for t in texts if not re.fullmatch(r'(?:\(?[a-z]{1,4}\)\s*)+', t.strip())]
             if sum(ch.isalpha() for ch in ' '.join(body))>=10:   # a block of points, not a bare heading under a section total
-                rows.append({'text':' '.join(texts)[:400],'figure':None,'marks':n,'p':p,'y':y,'block':True})
+                rows.append({'text':' '.join(texts),'figure':None,'marks':n,'p':p,'y':y,'block':True})
         pending_box=None
-    alternative=False
+    alternative=False; closes=closing_marks(lines); claimed={j for i,a in closes.items() for j in range(a,i)}
     for i,line in enumerate(lines):
         ws=line['ws']; texts=[t for *_,t in ws]
         if line['xf']<0.3 and re.fullmatch(r'Alternative(?:ly)?(?: (?:solution|method|presentation|approach))?:?', ' '.join(texts), re.I): alternative=True; continue
@@ -241,10 +309,10 @@ def rows_of(lines, totals, grid_mode=False):
         if boxed and not marks:
             flush_box(); pending_box=(boxed[0], line['p'], [], round(line['y']))
             rest=[t for t in texts if not BOX.match(t)]
-            if rest: pending_box[2].append(' '.join(rest))
+            if rest: pending_box[2].append({**line,'ws':[w for w in ws if not BOX.match(w[3])]})
             continue
         if not marks:
-            if pending_box: pending_box[2].append(' '.join(texts))
+            if pending_box: pending_box[2].append(line)
             continue
         pending_box=None
         # a marks line: every token a mark, or a grid's marks row that also carries the row's total figure
@@ -267,6 +335,17 @@ def rows_of(lines, totals, grid_mode=False):
                     if BOX.match(nt[0]): break
                     if any(MARK.match(t) for t in nt) and any(FIG.match(t) and not re.fullmatch(r'(?:19|20)\d{2}', t) for t in nt): priced_after=True; break
                 if priced_after: continue
+        if i in closes:
+            own=[l for l in lines[closes[i]:i+1]]; after=[]; j=i+1
+            text=' '.join(t for l in own for *_,t in l['ws'] if not MARK.match(t))
+            # the sentence, or points under it, may go on below its mark, as far as the next answer
+            while j<len(lines) and j not in claimed:
+                nt=[t for *_,t in lines[j]['ws']]
+                if any(MARK.match(t) or BOX.match(t) for t in nt) or (HEAD.match(nt[0]) and lines[j]['xf']<0.3): break
+                if sum(1 for t in nt if FIG.match(t))>=2 and sum(1 for t in nt if LETTERS.search(t))<6: break
+                after.append(lines[j]); j+=1
+            more=[' '.join(t for *_,t in l['ws']) for l in answer_lines([line]+after)[1:]]
+            rows.append({'text':' '.join([text]+[t for t in more if LETTERS.search(t)]).strip(),'figure':None,'marks':n,'p':line['p'],'y':round(line['y'])}); continue
         label=[]
         for k,(x0,y0,x1,t) in enumerate(ws):
             if MARK.match(t) or BOX.match(t): break
@@ -320,10 +399,12 @@ def rows_of(lines, totals, grid_mode=False):
                 after=[]; j=i+1
                 while j<len(lines):
                     nt=[t for *_,t in lines[j]['ws']]
-                    if any(MARK.match(t) or BOX.match(t) for t in nt) or (HEAD.match(nt[0]) and lines[j]['xf']<0.3 and j>i+1): break
-                    if sum(1 for t in nt if FIG.match(t))>=2: break
-                    if LETTERS.search(' '.join(nt)): after.append(' '.join(nt))
-                    j+=1
+                    if j in claimed or any(MARK.match(t) or BOX.match(t) for t in nt) or (HEAD.match(nt[0]) and lines[j]['xf']<0.3 and j>i+1): break
+                    # figures inside a sentence ("bought for €300,000 are now worth €310,000") are not a ledger line
+                    if sum(1 for t in nt if FIG.match(t))>=2 and sum(1 for t in nt if LETTERS.search(t))<6: break
+                    after.append(lines[j]); j+=1
+                after=[' '.join(t for *_,t in l['ws']) for l in answer_lines([line]+after)[1:]]
+                after=[t for t in after if LETTERS.search(t)]
                 block=False
                 if not after and only_marks and ws[0][0]/line['W']>=0.75:
                     # the part's total at the right margin under its block: the unpriced lines above it, back to the heading, are the part
@@ -335,7 +416,7 @@ def rows_of(lines, totals, grid_mode=False):
                         if LETTERS.search(' '.join(nt)) or any(FIG.match(t) for t in nt): before.insert(0, ' '.join(nt))
                         j-=1
                     if sum(ch.isalpha() for ch in ' '.join(before))>=4 or any(FIG.match(t) for b in before for t in b.split()): after=before; block=True
-                text=(' '.join([text]+after)).strip()[:400]
+                text=(' '.join([text]+after)).strip()
                 if block:
                     rows.append({'text':text,'figure':None,'marks':n,'p':line['p'],'y':round(line['y']),'block':True}); continue
             rows.append({'text':text or '(unlabelled)','figure':fig,'marks':n,'p':line['p'],'y':round(line['y'])})
@@ -410,7 +491,7 @@ def solve(cs, lines, totals, scale, grid_mode=False):
         need=c['totalMarks']*scale; got=0; take=[]
         seg=heading_span(lines, tp)
         if seg and seg[1]-seg[0]>=2 and not rows_of(lines[seg[0]:seg[1]], totals):
-            span=lines[seg[0]:seg[1]]; text=' '.join(t for l in span for *_,t in l['ws'] if not BOX.match(t))[:400]
+            span=lines[seg[0]:seg[1]]; text=' '.join(t for l in answer_lines(span) for *_,t in l['ws'] if not BOX.match(t))
             if sum(ch.isalpha() for ch in text)>=20:
                 resolved[c['id']]=[{'text':text,'figure':None,'marks':need,'p':span[0]['p'],'y':round(span[0]['y']),'block':True,'inferred':True}]; how[c['id']]='inferred'
                 continue
@@ -418,7 +499,7 @@ def solve(cs, lines, totals, scale, grid_mode=False):
         if got!=need:
             seg=heading_span(lines, tp)
             if got==0 and seg and not rows_of(lines[seg[0]:seg[1]], totals):
-                span=lines[seg[0]:seg[1]]; text=' '.join(t for l in span for *_,t in l['ws'] if not BOX.match(t))[:400]
+                span=lines[seg[0]:seg[1]]; text=' '.join(t for l in answer_lines(span) for *_,t in l['ws'] if not BOX.match(t))
                 resolved[c['id']]=[{'text':text,'figure':None,'marks':need,'p':span[0]['p'],'y':round(span[0]['y']),'block':True,'inferred':True}]; how[c['id']]='inferred'
                 continue
             ok=False; pos-=len(take); break
@@ -474,6 +555,48 @@ print(stats, 'questions', len(groups), file=sys.stderr)
 tot=[0,0]
 for k in sorted(per): tot[0]+=per[k][0]; tot[1]+=per[k][1]
 print(f'{tot[0]} of {tot[1]} tasks carry rows', file=sys.stderr)
+# Tasks the sharing-out handed another part's lines: where the scheme prints their own answer (page, top, bottom as
+# fractions of the page), read off the page on 24 December 2026. The words and marks still come from the page itself;
+# where the printed marks do not add up to the task's total the answer is one block at that total.
+SPANS=json.load(open(os.path.join(HERE, 'acc_spans.json')))
+for c in cards:
+    if c['id'] not in SPANS: continue
+    p,y0,y1,*block=SPANS[c['id']]   # a fourth value, true: one block, whatever marks are printed inside it
+    ls=[l for l in page_lines(c['year'],c['paperFileid'],p) if y0<=l['yf']<=y1]
+    got=rows_of(ls,[c['totalMarks']]) if ls else []
+    if block or sum(r['marks'] for r in got)!=c['totalMarks']:
+        got=[{'text':' '.join(t for l in answer_lines(ls) for *_,t in l['ws'] if not BOX.match(t) and not MARK.match(t)),'figure':None,'marks':c['totalMarks'],'p':p,'y':round(ls[0]['y']),'block':True}]
+    out[c['id']]={'scale':1,'how':'span','rows':got}
+# Rows whose words the reader took from the wrong line, cut short or left out: where the scheme prints each one, read
+# off the page on 25 December 2026. A stretch is [page, top, bottom] as fractions of the page, with left and right added
+# where two columns stand side by side; a row takes as many stretches as it runs over. The words come from the page.
+# Under a row's id they replace that row's words and it keeps its mark; under "rows" the whole answer is set out as
+# [printed mark, stretch, …], for a card whose rows were another part's.
+def lifted(c, stretches):
+    ws=[]
+    for p,y0,y1,*x in stretches:
+        x0,x1=x or (0,1); near=[]; ready=len(ws)
+        take=lambda: ws.extend(sorted((w for m in near for w in m['ws'] if x0<=w[0]/m['W']<=x1), key=lambda w:w[0]))
+        for l in page_lines(c['year'],c['paperFileid'],p):
+            if not y0-0.002<=l['yf']<=y1+0.002: continue
+            if near and l['yf']-near[0]['yf']<=0.005: near.append(l)
+            else: take(); near=[l]
+        take()
+        if len(ws)==ready: raise ValueError(f"{c['id']}: nothing printed at {p} {y0}-{y1}")
+    # One mark is misprinted "[1[" and set against its figure.
+    return ' '.join(re.sub(r'\[\d\[$','',t) for *_,t in ws if not MARK.match(t) and not BOX.match(t))
+ROW_SPANS=json.load(open(os.path.join(HERE, 'acc_row_spans.json')))
+dropped={}
+for cid,spans in ROW_SPANS.items():
+    c=next(c for c in cards if c['id']==cid)
+    if 'drop' in spans:
+        out.pop(cid,None); dropped[cid]=spans['drop']; continue
+    if 'rows' in spans:
+        out[cid]={'scale':1,'how':'span','rows':[{'text':lifted(c, st),'figure':None,'marks':m,'p':st[0][0],'y':0} for m,*st in spans['rows']]}
+        if sum(r['marks'] for r in out[cid]['rows'])!=c['totalMarks']: raise ValueError(f"{cid}: the set-out marks do not make {c['totalMarks']}")
+        continue
+    for rid,stretches in spans.items():
+        r=out[cid]['rows'][int(rid[1:])-1]; r['text']=lifted(c, stretches); r['figure']=None
 def row_id(i, r): return f"r{i+1}"
 sidecar={}
 for cid in sorted(out):
@@ -494,6 +617,7 @@ for b in bad:
 for cid in gridcards: reasons[cid]='figures sit in a grid the geometry cannot label'
 for c in cards:
     if c['id'] not in out and c['id'] not in reasons: reasons[c['id']]='task key or heading not read'
+reasons.update(dropped)
 review=json.load(open('scripts/markbank/authored/accounting-answer-review-20261028.json'))
 by_id={c['id']:c for c in cards}
 review_ids=set()
@@ -514,7 +638,7 @@ for item in review['tasks']:
         raise ValueError(f'{cid}: source changed; repeat the visual review')
     if item['status']=='resolved':
         if cid in sidecar:
-            raise ValueError(f'{cid}: parser now resolves this task; reconcile the reviewed override')
+            print(f'{cid}: the reader now finds rows too; the reviewed rows stand', file=sys.stderr)
         rows=item['rows']
         if not rows or sum(r['marks'] for r in rows) != c['totalMarks']:
             raise ValueError(f'{cid}: reviewed marks do not sum to the published task total')

@@ -167,6 +167,154 @@
   "subjectId": "jc-classics",
   "level": "common",
   "lang": "iv",
+  "year": 2026,
+  "fileid": "JC106CLP000IV.pdf",
+  "paperKey": "single",
+  "q": [
+   {
+    "n": "1",
+    "primary": "jc-classics-4-2",
+    "secondary": "jc-classics-5-6"
+   },
+   {
+    "n": "2",
+    "primary": "jc-classics-4-8",
+    "secondary": "jc-classics-4-7"
+   },
+   {
+    "n": "3",
+    "primary": "jc-classics-4-6",
+    "secondary": "jc-classics-4-2"
+   },
+   {
+    "n": "4",
+    "primary": "jc-classics-5-8",
+    "secondary": "jc-classics-5-5"
+   },
+   {
+    "n": "5",
+    "primary": "jc-classics-5-2",
+    "secondary": "jc-classics-5-5"
+   },
+   {
+    "n": "6",
+    "primary": "jc-classics-5-3",
+    "secondary": "jc-classics-5-5"
+   },
+   {
+    "n": "7",
+    "primary": "jc-classics-6-4",
+    "secondary": "jc-classics-6-10"
+   },
+   {
+    "n": "8",
+    "primary": "jc-classics-6-11",
+    "secondary": "jc-classics-6-7"
+   },
+   {
+    "n": "9",
+    "primary": "jc-classics-6-9",
+    "secondary": "jc-classics-6-5"
+   },
+   {
+    "n": "10",
+    "primary": "jc-classics-7-5",
+    "secondary": "jc-classics-7-1"
+   },
+   {
+    "n": "11",
+    "primary": "jc-classics-7-6",
+    "secondary": "jc-classics-7-2"
+   },
+   {
+    "n": "12",
+    "primary": "jc-classics-7-4",
+    "secondary": "jc-classics-7-9"
+   },
+   {
+    "n": "13",
+    "primary": "jc-classics-8-9",
+    "secondary": "jc-classics-8-1"
+   },
+   {
+    "n": "14",
+    "primary": "jc-classics-8-16",
+    "secondary": "jc-classics-8-15"
+   },
+   {
+    "n": "15",
+    "primary": "jc-classics-8-2",
+    "secondary": "jc-classics-8-3"
+   },
+   {
+    "n": "16",
+    "primary": "jc-classics-8-11",
+    "secondary": "jc-classics-8-8"
+   },
+   {
+    "n": "17",
+    "primary": "jc-classics-8-5",
+    "secondary": "jc-classics-8-1"
+   },
+   {
+    "n": "18",
+    "primary": "jc-classics-8-8",
+    "secondary": "jc-classics-8-11"
+   },
+   {
+    "n": "19",
+    "primary": "jc-classics-8-3",
+    "secondary": "jc-classics-8-4"
+   },
+   {
+    "n": "20",
+    "primary": "jc-classics-8-5"
+   },
+   {
+    "n": "21",
+    "primary": "jc-classics-8-1",
+    "secondary": "jc-classics-8-6"
+   },
+   {
+    "n": "22",
+    "primary": "jc-classics-8-16",
+    "secondary": "jc-classics-8-15"
+   },
+   {
+    "n": "23",
+    "primary": "jc-classics-8-2",
+    "secondary": "jc-classics-8-3"
+   },
+   {
+    "n": "24",
+    "primary": "jc-classics-8-11",
+    "secondary": "jc-classics-8-8"
+   },
+   {
+    "n": "25",
+    "primary": "jc-classics-8-5",
+    "secondary": "jc-classics-8-1"
+   },
+   {
+    "n": "26",
+    "primary": "jc-classics-8-8",
+    "secondary": "jc-classics-8-11"
+   },
+   {
+    "n": "27",
+    "primary": "jc-classics-8-5"
+   },
+   {
+    "n": "28",
+    "primary": "jc-classics-8-3",
+    "secondary": "jc-classics-8-11"
+   }
+  ]
+ },
+ {
+  "subjectId": "jc-classics",
+  "level": "common",
+  "lang": "iv",
   "year": 2022,
   "fileid": "JC106CLP000IV.pdf",
   "paperKey": "single",

@@ -362,6 +362,8 @@ const StudioSitting: React.FC<StudioSittingProps> = ({
       )}
       {extract.cards.map(card => {
         const draft = drafts[card.id] ?? '';
+        const pick = card.questionChoicesPick ?? 1;
+        const several = pick > 1;
         const setDraft = (value: string) => setDrafts(previous => ({ ...previous, [card.id]: value }));
         return (
           <div className="ls-part" key={card.id} data-testid="listening-studio-part">
@@ -369,13 +371,21 @@ const StudioSitting: React.FC<StudioSittingProps> = ({
             <div className="ls-part-body">
               <PartQuestion card={card} />
               {card.questionChoices ? (
-                <div className="ls-choices" role="radiogroup" aria-label={answerLabel(card)}>
-                  {card.questionChoices.map(option => (
-                    <button type="button" className="ls-choice" role="radio" key={option} aria-checked={draft === option}
-                      onClick={() => setDraft(draft === option ? '' : option)}>
-                      <i aria-hidden="true" /><span>{option}</span>
-                    </button>
-                  ))}
+                <div className="ls-choices" role={several ? 'group' : 'radiogroup'} aria-label={answerLabel(card)}>
+                  {card.questionChoices.map((option, _, options) => {
+                    // Where the paper takes more than one, the draft is the picked options, a line each, in its order.
+                    const picked = several ? draft.split('\n').filter(Boolean) : [draft];
+                    const on = picked.includes(option);
+                    const press = () => setDraft(several
+                      ? options.filter(one => (one === option ? !on : picked.includes(one))).join('\n')
+                      : on ? '' : option);
+                    return (
+                      <button type="button" className="ls-choice" role={several ? 'checkbox' : 'radio'} key={option} aria-checked={on}
+                        disabled={several && !on && picked.length >= pick} onClick={press}>
+                        <i aria-hidden="true" /><span>{option}</span>
+                      </button>
+                    );
+                  })}
                 </div>
               ) : (
                 <textarea

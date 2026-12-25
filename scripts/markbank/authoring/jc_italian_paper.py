@@ -258,6 +258,10 @@ def census(year, level=LEVEL):
                     # first words (2025 Q18: "(a)" over the form's fields "Nome", "Cognome" ...).
                     under = [l for l in lines if line.y1 < l.y0 < line.y1 + 40 and l.x0 > line.x0]
                     words = under[0].text if under else ''
+                # The same where the filled gap is on its own line under the letter: 2023 Q2(a), "One example is
+                # given.", "_________Alle sette_______" (the scheme: "a) ESEMPIO").
+                if re.fullmatch(r'_{3,}[^_]+_{3,}', words.strip()):
+                    q['examples'].append(m.group(1))
                 add_part(q, m.group(1), pno, line.y0, words, year)
     return doc, sections, questions
 

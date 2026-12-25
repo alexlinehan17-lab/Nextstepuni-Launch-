@@ -229,7 +229,7 @@
       "stem": "In this question, i² = −1.",
       "questionText": "The real numbers p and k are such that 2 − 3pi − 9 − ki = 4k + 1 − i. Find the value of p and the value of k.",
       "solutionQuotes": [
-        "identifies reals or",
+        "identifies reals or imaginaries",
         "Correctly finds"
       ],
       "figureKey": "maths-2023-ol-p1-deferred-q1-c-solution",
@@ -260,7 +260,7 @@
       ],
       "questionText": "Solve the inequality (2x − 5)/3 ≥ (x − 4)/2, where x ∈ ℝ, and show the solution set on a number line.",
       "solutionQuotes": [
-        "Carries out some relevant correct",
+        "Carries out some relevant correct operation",
         "transposing but finishes correctly"
       ],
       "figureKey": "maths-2023-ol-p1-deferred-q2-a-solution",
@@ -291,7 +291,7 @@
       ],
       "questionText": "Write q in terms of p and t when 3(2p + q) = t.",
       "solutionQuotes": [
-        "multiplying brackets but finishes"
+        "multiplying brackets but finishes correctly"
       ],
       "figureKey": "maths-2023-ol-p1-deferred-q2-b-solution",
       "questionFigureKey": "maths-2023-ol-p1-deferred-q2-b-question"
@@ -581,7 +581,7 @@
       "stem": "Term n of an arithmetic sequence is given by Tₙ = 4n + 1, for n ∈ ℕ.",
       "questionText": "Term k of the sequence is 101. Find the value of k.",
       "solutionQuotes": [
-        "Writes Tn formula"
+        "Writes Tn formula or a = 5 or d =4"
       ],
       "figureKey": "maths-2023-ol-p1-deferred-q5-a-ii-solution",
       "questionFigureKey": "maths-2023-ol-p1-deferred-q5-a-ii-question"
@@ -708,7 +708,7 @@
       "questionText": "Draw the graph of f(x) in the domain −2 ≤ x ≤ 4 where x ∈ ℝ, on the grid below.",
       "solutionQuotes": [
         "4/5 points plotted correctly",
-        "failure to join or joined"
+        "failure to join or joined incorrectly."
       ],
       "figureKey": "maths-2023-ol-p1-deferred-q6-b-solution",
       "questionFigureKey": "maths-2023-ol-p1-deferred-q6-b-question"
@@ -774,7 +774,7 @@
       "questionText": "Use your derivative to find the co-ordinates of the local maximum point and the local minimum point of f(x).",
       "solutionQuotes": [
         "Finds x values",
-        "fails to identify Max and"
+        "fails to identify Max and Min"
       ],
       "figureKey": "maths-2023-ol-p1-deferred-q6-c-ii-solution",
       "questionFigureKey": "maths-2023-ol-p1-deferred-q6-c-ii-question"
@@ -1092,7 +1092,7 @@
       ],
       "questionText": "John’s oil tank is in the shape of a cylinder. It is 2 m long and can hold 1500 litres of oil. Find the radius of the oil tank. Give your answer correct to the nearest cm. (Note: 1 Litre = 1000 cm³.)",
       "solutionQuotes": [
-        "correct formula for cylinder",
+        "correct formula for cylinder or some correct substitution in formula",
         "correctly and fails to finish"
       ],
       "figureKey": "maths-2023-ol-p1-deferred-q8-d-solution",
@@ -1283,7 +1283,7 @@
       ],
       "questionText": "Florence bought a golf club online from a company in Britain. The cost was £138·75 sterling. The exchange rate was €1 = £0·8338. How much did the golf club cost in euro? Give your answer correct to the nearest cent.",
       "solutionQuotes": [
-        "Sets up division correctly"
+        "Sets up division correctly but fails to finish"
       ],
       "figureKey": "maths-2023-ol-p1-deferred-q9-b-i-solution",
       "questionFigureKey": "maths-2023-ol-p1-deferred-q9-b-i-question"
@@ -1443,7 +1443,7 @@
       "questionText": "Mary gets a pay increase of €x per week. She continues to pay tax at the standard rate of 20% on the first €678·85 of her income and 40% on the remainder. She still had tax credits of €65·38 each week. She now pays €218·85 in tax each week. Find the value of x.",
       "solutionQuotes": [
         "Finds new tax @ 40% after pay increase",
-        "Finds new taxable income after pay"
+        "Finds new taxable income after pay increase"
       ],
       "markingNote": "The detailed task-specific allocation is 5D (0,2,3,4,5), including a 3-mark mid-partial band. The summary mistakenly lists 5C for this part and swaps it with part (iii).",
       "figureKey": "maths-2023-ol-p1-deferred-q10-a-iv-solution",

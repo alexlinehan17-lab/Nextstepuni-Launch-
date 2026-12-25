@@ -1,7 +1,7 @@
 {
   "accounting": {
     "cards": 1442,
-    "contentHash": "d70537129a79e4be",
+    "contentHash": "a0201cf328f2b495",
     "coveragePct": 100.0,
     "covered": 1442,
     "excluded": 0,
@@ -124,7 +124,7 @@
   },
   "business": {
     "cards": 2163,
-    "contentHash": "11ee3d403ff419d2",
+    "contentHash": "e0e68c71277f726e",
     "coveragePct": 100.0,
     "covered": 2366,
     "excluded": 0,
@@ -559,7 +559,7 @@
   },
   "jc-english": {
     "cards": 277,
-    "contentHash": "17e1b2262c29e1cc",
+    "contentHash": "297b225746587976",
     "coveragePct": 100.0,
     "covered": 372,
     "excluded": 0,
@@ -603,19 +603,19 @@
     "refsHash": "56a6dc773f30772f"
   },
   "jc-german": {
-    "cards": 167,
-    "contentHash": "e512a4ed14b343ec",
-    "coveragePct": 56.5,
-    "covered": 214,
+    "cards": 340,
+    "contentHash": "047058502c618d38",
+    "coveragePct": 100.0,
+    "covered": 379,
     "excluded": 0,
     "leaves": 379,
-    "open": 165,
+    "open": 0,
     "orphans": 0,
     "papers": {
       "count": 5,
       "hash": "edc396b315716a48"
     },
-    "refsHash": "00fde933213351b2"
+    "refsHash": "acea20e3bf0bc9cf"
   },
   "jc-graphics": {
     "cards": 127,
@@ -664,7 +664,7 @@
   },
   "jc-irish": {
     "cards": 338,
-    "contentHash": "61505ae55e5e1009",
+    "contentHash": "a84d8496430069d4",
     "coveragePct": 100.0,
     "covered": 342,
     "excluded": 0,
@@ -693,19 +693,19 @@
     "refsHash": "6a6c997724316808"
   },
   "jc-italian": {
-    "cards": 137,
-    "contentHash": "3aaedc28880c9b81",
-    "coveragePct": 56.2,
-    "covered": 199,
+    "cards": 292,
+    "contentHash": "92f3432b4939a5be",
+    "coveragePct": 100.0,
+    "covered": 353,
     "excluded": 0,
-    "leaves": 354,
-    "open": 155,
+    "leaves": 353,
+    "open": 0,
     "orphans": 0,
     "papers": {
       "count": 5,
       "hash": "9d241eae3950cb87"
     },
-    "refsHash": "92eb573f96c365f9"
+    "refsHash": "672532195596efc6"
   },
   "jc-jewish-studies": {
     "cards": 79,
@@ -904,7 +904,7 @@
   },
   "maths": {
     "cards": 5188,
-    "contentHash": "8f27e071a2a4e9b0",
+    "contentHash": "d030bf74ff4c1884",
     "coveragePct": 100.0,
     "covered": 5702,
     "excluded": 0,
@@ -934,7 +934,7 @@
   },
   "music": {
     "cards": 1795,
-    "contentHash": "a5f8a19292a7fb2f",
+    "contentHash": "fba1644eb88c40f5",
     "coveragePct": 100.0,
     "covered": 1873,
     "excluded": 0,
@@ -1009,7 +1009,7 @@
   },
   "politics-and-society": {
     "cards": 623,
-    "contentHash": "a6a317d1f82b9b96",
+    "contentHash": "95542b33012b9ab2",
     "coveragePct": 100.0,
     "covered": 623,
     "excluded": 0,
@@ -1024,7 +1024,7 @@
   },
   "portuguese": {
     "cards": 744,
-    "contentHash": "38934dd63d9156af",
+    "contentHash": "c462bfae3420e766",
     "coveragePct": 100.0,
     "covered": 744,
     "excluded": 0,

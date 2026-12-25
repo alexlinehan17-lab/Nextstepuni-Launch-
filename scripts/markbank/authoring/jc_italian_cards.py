@@ -16,10 +16,20 @@ Outputs:
 
 Gates (the build refuses, never repairs): every question word, choice, title, matching statement, row note and
 acknowledgement is the paper's text layer; every answer, option, guidance line, band descriptor, band range and
-note is the scheme's; a matching card's answers are the scheme's printed key in order; Reading and Writing add up
-to the marks the paper prints for each section; every census leaf outside Section A (Listening, which waits for
-its recordings) is on exactly one card.
+note is the scheme's; a matching card's answers are the scheme's printed key in order; Reading and Writing and, once
+a sitting names its recording, Listening add up to the marks the paper prints for each section; every census leaf is
+on exactly one card, or on one card a column where a card is named (2024 Q3's three tick tables).
+
+Listening (Section A), as French's, Spanish's and German's: a sitting whose spec has "listening": {"recording": <SEC
+file>, "title": [pieces]} gives each Section A card audioMaterial naming that one recording by its SEC address;
+nothing is fetched. The pictures, grids and gapped numbers a listening part prints are its question figure
+(figures-jc-italian.json and a PNG), because beside a recording the card screen draws no source-illustration; a
+figure may be several cuts set one under the other (a grid's column heads, then one person's row). A 'step' row is one
+answer the scheme marks on printed steps ("Partial = 3 marks", 2026 Q7(c)). `pick` is how many of the printed boxes
+the question lets the student tick. The listening script the scheme prints is never on a card.
 """
+import hashlib
+import io
 import json
 import os
 import re
@@ -46,7 +56,13 @@ SEP = ' — '
 # the deck's own blank, as 2024's and 2025's Q15 print it, marks where the options stand. Only a part line of a
 # card with partChoices may carry it.
 GAP = '_____________'
-LISTENING = 'A'   # Section A, Listening: no recording is hosted yet
+LISTENING = 'A'   # Section A, Listening: carded where the sitting's spec names its recording
+LISTENING_REVIEWED_AT = '2026-12-25'
+RECORDING = re.compile(r'JC013CLP017BV\.mp3')  # the one Italian recording a sitting has (jc/recordings/targets.json)
+AUDIO_NOTE = ('Official Common Level recording (one recording for the whole listening test). '
+              'Play the part named on the card.')
+FIGURES = os.path.join(ROOT, 'components/MarkBank/figures-jc-italian.json')
+FIGURE_DIR = os.path.join(ROOT, 'public/exam-figures/jc-italian/markbank')
 MANGLED = re.compile('[ƀ-ɏﬀ-ﬆ-�]')
 ATTRIBUTION = 'As printed in the SEC Junior Cycle Italian {year} Common Level paper — © State Examinations Commission.'
 PRESENT = {
@@ -149,6 +165,15 @@ def build(year):
         # off a phone: checked as printed above, it is shown as the deck's own blank, as every other gap is.
         return re.sub(r'_{14,}', GAP, ' '.join(flat(t) for t in pieces))
 
+    def heading(r, cid):
+        """A row's heading in front of its answer, "Lingua straniera — Inglese": the paper's word for what the answer
+        is, a closing colon dropped because the dash stands in its place. Build-deck traces the part after the dash."""
+        return lifted(r['head'], 'paper', f'{cid} row heading').rstrip(':').rstrip() + SEP if r.get('head') else ''
+
+    def scheme_note(r, cid):
+        """The scheme's own lines under an answer, one after another."""
+        return '; '.join(lifted(x, 'scheme', f'{cid} scheme note') for x in r['schemeNote']).replace('.; ', '. ')
+
     def source_material(key, label):
         s = spec['sources'][key]
         if not s.get('ownTitle'):
@@ -170,19 +195,32 @@ def build(year):
         # behind a button (italian.md: the reading text goes whole on the card).
         return {'kind': out['kind'], 'displayInline': True, **{k: v for k, v in out.items() if k != 'kind'}}
 
-    covered, marks_by_section, concepts = {}, {}, {}
+    listen = spec.get('listening')
+    audio_title = None
+    if listen:
+        if not RECORDING.fullmatch(listen['recording']):
+            refusals.append(f"{year}: {listen['recording']!r} is not a Italian listening recording")
+        audio_title = ' · '.join(lifted(t, 'paper', f'{year} recording title') for t in listen['title'])
+    covered, marks_by_section, concepts, named = {}, {}, {}, set()
     for c in spec['cards']:
         n, parts = c['q'], c['parts']
         address = f'q{n}' + (f"-{''.join(a + (r or '') for a, r in map(part_key, parts))}" if parts else '')
+        if c.get('name'):
+            address += '-' + c['name']
         cid = f'{SUBJECT}-{year}-cl-{address}'
         label_ref = part_ref(parts)
+        if c.get('name'):
+            label_ref += f" ({lifted(c['name'], 'paper', f'{cid} name')})"
         q = next((x for x in census['questions'] if x['n'] == n), None)
         if not q:
             refusals.append(f'{cid}: no question {n} in the census')
             continue
-        if q['section'] == LISTENING:
-            refusals.append(f'{cid}: Section A waits for its recordings')
+        heard = q['section'] == LISTENING
+        if heard and not listen:
+            refusals.append(f'{cid}: a listening card in a sitting that names no recording')
             continue
+        if c.get('name'):
+            named.add(cid)
         for p in parts or [None]:
             covered.setdefault((n, *(part_key(p) if p else (None, None))), []).append(cid)
         lines = [lifted(x, 'paper', cid, gap=bool(c.get('partChoices'))) for x in c['question']]
@@ -210,15 +248,24 @@ def build(year):
         card['questionText'] = question_text
         if stem:
             card['stem'] = stem
-        if c.get('source'):
+        if heard and c.get('source'):
+            card['questionFigureKey'] = f"{SUBJECT}-{year}-cl-{address}"
+            card['questionFigureIncludesPrompt'] = False
+        elif c.get('source'):
             card['sourceMaterial'] = source_material(c['source'], cid)
+        if heard:
+            url = f"https://www.examinations.ie/archive/exampapers/{year}/{listen['recording']}"
+            card['audioMaterial'] = {'kind': 'source-audio', 'label': lifted(f'Question {n}', 'paper', f'{cid} recording label'),
+                                     'title': audio_title, 'playbackUrl': url, 'secFileid': listen['recording'],
+                                     'canonicalUrl': url, 'attribution': '© State Examinations Commission.',
+                                     'presentationNote': AUDIO_NOTE}
         if c['kind'] == 'question':
             rows, answers = [], []
             for i, r in enumerate(c['rows'], 1):
                 rid = f'{address}-{i}'
                 if r['t'] in ('point', 'match'):
                     v = lifted(r['v'], 'scheme', f'{cid} row')
-                    verbatim = v
+                    verbatim = heading(r, cid) + v
                     if r['t'] == 'match':
                         # A matching row: the statement (or the picture's number) is the paper's, the answer the
                         # scheme's; build-deck traces the part after the dash.
@@ -255,8 +302,15 @@ def build(year):
                     if r.get('schemeNote'):
                         # The scheme's own line under an answer (2023 Q11(d) "[Award 1 mark for a full sentence or
                         # part thereof]"), lifted and shown under the row, never a mark to claim.
-                        row['contextNote'] = '; '.join(lifted(x, 'scheme', f'{cid} scheme note') for x in r['schemeNote'])
+                        row['contextNote'] = scheme_note(r, cid)
                     rows.append(row)
+                elif r['t'] == 'step':
+                    # One answer the scheme marks on printed steps: 0, the partial mark its note names, the full mark.
+                    steps = r['steps']
+                    if steps[0] != 0 or steps[-1] != r['m'] or steps != sorted(set(steps)) or len(steps) < 3:
+                        refusals.append(f'{cid}: steps {steps} are not 0 .. {r["m"]}')
+                    rows.append({'id': rid, 'kind': 'criterion', 'verbatim': heading(r, cid) + lifted(r['v'], 'scheme', f'{cid} row'),
+                                 'marks': r['m'], 'permittedMarks': steps, 'contextNote': scheme_note(r, cid)})
                 elif r['t'] == 'anyN':
                     # A key the scheme prints as a table, the question in one column and its answer in the next
                     # (2025 Q14 "Who plays in a band?" | "Daria"), is given as its two halves, each lifted, joined by
@@ -272,7 +326,7 @@ def build(year):
                         group['optionMarks'] = r['optionMarks']
                         group['optionOf'] = r.get('optionOf') or [None] * len(opts)
                     if r.get('label'):
-                        lifted(r['label'], 'scheme', f'{cid} group label')
+                        lifted(r['label'], r.get('labelFrom', 'scheme'), f'{cid} group label')
                     row = {'id': rid, 'kind': 'anyN', 'verbatim': r.get('label') or 'The answers the scheme accepts in full',
                            'marks': None, 'group': group}
                     if r.get('note'):
@@ -281,7 +335,7 @@ def build(year):
                     if r.get('schemeNote'):
                         # The scheme's own steps under a list (2025 Q12(c) "Three items 3 marks", "Two items 2
                         # marks", "One item 1 mark"), each lifted, shown under the row.
-                        row['contextNote'] = '; '.join(lifted(x, 'scheme', f'{cid} scheme note') for x in r['schemeNote'])
+                        row['contextNote'] = scheme_note(r, cid)
                     rows.append(row)
                 elif r['t'] == 'parts':
                     # More marked lines than a card's six fixed rows (2024 Q18's nine form fields): one criterion
@@ -316,11 +370,14 @@ def build(year):
             card['kind'] = 'question'
             if choices:
                 card['questionChoices'] = choices
+                if c.get('pick'):
+                    card['questionChoicesPick'] = c['pick']
             if part_choices:
                 card['partChoices'] = part_choices
             card.update(totalMarks=total, tariffModel={'kind': 'fixed'}, rows=rows,
                         schemePages=[c['schemePage']],
-                        qa={'gates': gates, 'humanReviewedBy': 'agent-verified', 'humanReviewedAt': REVIEWED_AT})
+                        qa={'gates': gates, 'humanReviewedBy': 'agent-verified',
+                            'humanReviewedAt': LISTENING_REVIEWED_AT if heard else REVIEWED_AT})
         else:
             criteria = []
             for k in c['criteria']:
@@ -356,10 +413,11 @@ def build(year):
         marks_by_section[q['section']] = marks_by_section.get(q['section'], 0) + total
         cards.append(card)
         qtags.setdefault(n, []).append((card['topicId'], (card.get('additionalTopicIds') or [None])[0]))
-    # --- census reconcile: every printed ask outside Section A on exactly one card; each section's printed marks
+    # --- census reconcile: every printed ask on exactly one card, or one card a column where they are named; each
+    # section's printed marks
     waiting = []
     for letter, sec in census['sections'].items():
-        if letter == LISTENING:
+        if letter == LISTENING and not listen:
             continue
         if marks_by_section.get(letter) != sec['marks']:
             refusals.append(f"Section {letter}: cards add to {marks_by_section.get(letter)}, the paper prints {sec['marks']}")
@@ -369,11 +427,11 @@ def build(year):
             # matter, not an ask, so no card holds it (paper_census.PRINTED_EXAMPLES).
             continue
         where = P.key(leaf)
-        if leaf['section'] == LISTENING:
+        if leaf['section'] == LISTENING and not listen:
             waiting.append(where)
             continue
         got = covered.pop(where, [])
-        if len(got) != 1:
+        if len(got) != 1 and not (len(got) > 1 and set(got) <= named):
             label = leaf['label'] and leaf['label'] + (f"({leaf['roman']})" if leaf['roman'] else '')
             refusals.append(f"Q{leaf['q']}{part_ref([label]) if label else ''}: on {len(got)} cards")
     for k, v in covered.items():
@@ -412,6 +470,37 @@ def placed_on(bands, top):
     if single and spans[:1] != [0]:
         spans = [0] + spans   # 0 unprinted (2022 Q17): placed all the same
     return spans if single and spans != list(range(0, top + 1)) else list(range(0, top + 1))
+
+
+def question_figures(year, cards):
+    """{key: (path, png, record)} for each listening card's picture: the paper cut at the sitting's boxes, one under the other."""
+    spec, made, by_id = json.load(open(os.path.join(SITTINGS, f'{year}.json'))), {}, {}
+    if not any(card.get('questionFigureKey') for card in cards):
+        return made
+    from PIL import Image
+    by_id = {card['id']: c for card, c in zip(cards, spec['cards'])}
+    for card in cards:
+        key = card.get('questionFigureKey')
+        if not key:
+            continue
+        s = spec['sources'][by_id[card['id']]['source']]
+        shots = []
+        for cut in [{'p': s['p'], 'box': s['box']}] + s.get('more', []):
+            shot = P.open_pdf(P.paper_path(year))[cut['p'] - 1].get_pixmap(clip=fitz.Rect(*cut['box']), dpi=150)
+            shots.append(Image.open(io.BytesIO(shot.tobytes('png'))).convert('RGB'))
+        sheet = Image.new('RGB', (max(i.width for i in shots), sum(i.height for i in shots) + (12 if s.get('more') else 0)), 'white')
+        top = 0
+        for i in shots:
+            sheet.paste(i, (0, top))
+            top += i.height
+        out = io.BytesIO()
+        sheet.quantize(256, method=Image.Quantize.MEDIANCUT).save(out, 'png', optimize=True)
+        png = out.getvalue()
+        made[key] = (os.path.join(FIGURE_DIR, f'{key}.png'), png, {
+            'src': f'/exam-figures/{SUBJECT}/markbank/{key}.png', 'md5': hashlib.md5(png).hexdigest(),
+            'alt': s['alt'], 'lettersVisible': [], 'labelMeanings': [], 'questionRef': card['questionRef'],
+            'year': year, 'level': LEVEL, 'attribution': ATTRIBUTION.format(year=year)})
+    return made
 
 
 def write_crops(year, cards, out_dir):
@@ -492,6 +581,12 @@ def main():
     keep = [c for c in old if c['year'] != year]
     deck = sorted(keep + cards, key=lambda c: (-c['year'], [int(x) if x.isdigit() else x for x in re.split(r'(\d+)', c['id'])]))
     outputs = {DECK: dump(deck), FILINGS: dump(update_filings(cards)), TAGS: dump(update_tags(year, qtags))}
+    figures = question_figures(year, cards)
+    if figures or os.path.exists(FIGURES):
+        records = json.load(open(FIGURES)) if os.path.exists(FIGURES) else {}
+        records = {k: v for k, v in records.items() if v['year'] != year}
+        records.update({k: rec for k, (_, _, rec) in figures.items()})
+        outputs[FIGURES] = dump(dict(sorted(records.items())))
     print(f'{year}: {len(cards)} cards, {sum(c["totalMarks"] for c in cards)} marks; joins {len(joins)}; '
           f'listening parts waiting {len(waiting)}; refusals {len(refusals)}')
     for r in refusals:
@@ -500,11 +595,15 @@ def main():
         sys.exit(1)
     if check:
         stale = [p for p, text in outputs.items() if not os.path.exists(p) or open(p).read() != text]
+        stale += [p for p, png, _ in figures.values() if not os.path.exists(p) or open(p, 'rb').read() != png]
         print('  stale:', [os.path.relpath(p, ROOT) for p in stale] or 'none')
         sys.exit(1 if stale else 0)
     for p, text in outputs.items():
         os.makedirs(os.path.dirname(p), exist_ok=True)
         open(p, 'w').write(text)
+    for p, png, _ in figures.values():
+        os.makedirs(os.path.dirname(p), exist_ok=True)
+        open(p, 'wb').write(png)
     if crops:
         write_crops(year, cards, crops)
 

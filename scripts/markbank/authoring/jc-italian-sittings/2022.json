@@ -1,6 +1,46 @@
 {
  "year": 2022,
+ "listening": {
+  "recording": "JC013CLP017BV.mp3",
+  "title": [
+   "Section A",
+   "Listening"
+  ]
+ },
  "sources": {
+  "l1a": {
+   "kind": "question-figure",
+   "p": 3,
+   "box": [
+    112,
+    214,
+    512,
+    328
+   ],
+   "alt": "Three numbered pictures of people. 1: a person with long fair hair in a dark woollen hat. 2: a woman with long curly black hair in a green top. 3: a man with dark hair and a beard, sitting outdoors."
+  },
+  "l2b": {
+   "kind": "question-figure",
+   "p": 4,
+   "box": [
+    88,
+    264,
+    545,
+    368
+   ],
+   "alt": "Three numbered pictures. 1: clouds. 2: a hot sun wearing sunglasses beside a fan. 3: a red umbrella in heavy rain."
+  },
+  "l8d": {
+   "kind": "question-figure",
+   "p": 9,
+   "box": [
+    80,
+    693,
+    354,
+    731
+   ],
+   "alt": "The phone number with its gaps: 33 and an empty space; three empty spaces; three empty spaces and 8."
+  },
   "q9": {
    "kind": "source-illustration",
    "label": "Section B",
@@ -160,6 +200,895 @@
   }
  },
  "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to the following person speak. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN."
+   ],
+   "question": [
+    "Chi è Luigi?"
+   ],
+   "choices": [
+    "1.",
+    "2.",
+    "3."
+   ],
+   "source": "l1a",
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "3.",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to the following person speak. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN."
+   ],
+   "question": [
+    "A Luigi piace leggere."
+   ],
+   "choices": [
+    "Vero",
+    "Falso"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Vero",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to the following person speak. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN."
+   ],
+   "question": [
+    "Qual è il suo luogo preferito?"
+   ],
+   "choices": [
+    "La biblioteca",
+    "Il parco",
+    "Lo stadio"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "La biblioteca",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": [
+    "You will hear a conversation between Luisa and Carla. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN."
+   ],
+   "question": [
+    "Lusia e Carla decidono di fare un picnic."
+   ],
+   "choices": [
+    "Vero",
+    "Falso"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Vero",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": [
+    "You will hear a conversation between Luisa and Carla. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN."
+   ],
+   "question": [
+    "Che tempo fa?"
+   ],
+   "choices": [
+    "1.",
+    "2.",
+    "3."
+   ],
+   "source": "l2b",
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "2.",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": [
+    "You will hear a conversation between Luisa and Carla. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN."
+   ],
+   "question": [
+    "Carla compra la frutta. Menzionate due frutti nella lista."
+   ],
+   "topic": "0-1",
+   "marks": 8,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any two of:",
+     "claim": 2,
+     "per": 4,
+     "options": [
+      "frutta fresca",
+      "mele",
+      "pere",
+      "uva",
+      "fragole",
+      "(pomodori)"
+     ],
+     "schemeNote": [
+      "(singular or plural acceptable)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": [
+    "You will hear a conversation between Luisa and Carla. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN."
+   ],
+   "question": [
+    "Cosa potrebbe portare Francesco?"
+   ],
+   "choices": [
+    "Da bere",
+    "Da mangiare"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Da bere",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": [
+    "You will hear a conversation between Mattia and Silvia. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN."
+   ],
+   "question": [
+    "Quanti anni compie Mattia?"
+   ],
+   "choices": [
+    "15",
+    "16",
+    "17",
+    "18"
+   ],
+   "topic": "0-0",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "18",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": [
+    "You will hear a conversation between Mattia and Silvia. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN."
+   ],
+   "question": [
+    "Mattia vuole andare"
+   ],
+   "choices": [
+    "a teatro",
+    "al cinema",
+    "al ristorante",
+    "in discoteca"
+   ],
+   "topic": "0-0",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Al cinema",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": [
+    "You will hear a conversation between Mattia and Silvia. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN."
+   ],
+   "question": [
+    "Che cosa gli piacerebbe ricevere come regalo?"
+   ],
+   "topic": "0-0",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(Una) bici/bicicletta",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "verde",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to the conversation between Marta and Sofia at the shopping centre. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "Marta and Sofia are in a"
+   ],
+   "choices": [
+    "bakery",
+    "clothes shop",
+    "grocery",
+    "shoe shop"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Clothes shop",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to the conversation between Marta and Sofia at the shopping centre. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "What is Marta’s favourite colour?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Yellow",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to the conversation between Marta and Sofia at the shopping centre. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "Marta says the item is perfect for"
+   ],
+   "choices": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+   ],
+   "topic": "0-1",
+   "marks": 2,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Summer",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to the conversation between Marta and Sofia at the shopping centre. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "Sofia suggests to"
+   ],
+   "choices": [
+    "buy a magazine",
+    "get an ice cream",
+    "go to the gym"
+   ],
+   "topic": "0-1",
+   "marks": 2,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Get an ice cream",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": [
+    "Paul is in a tourist office. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "What nationality is Paul?"
+   ],
+   "topic": "0-1",
+   "marks": 6,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Swiss",
+     "m": 6
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": [
+    "Paul is in a tourist office. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "Which city is Paul visiting?"
+   ],
+   "choices": [
+    "Genoa",
+    "Pisa",
+    "Turin"
+   ],
+   "topic": "0-1",
+   "marks": 2,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Turin",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": [
+    "Paul is in a tourist office. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "In which language would he like the city guide?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Italian",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": [
+    "Paul is in a tourist office. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "For how long will he stay in the city?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Weekend",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": [
+    "Paul is in a tourist office. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "What would Paul like to do? Give full details."
+   ],
+   "topic": "0-1",
+   "marks": 16,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 4,
+     "per": 4,
+     "options": [
+      "Visit the city",
+      "visit museums",
+      "visit (art) galleries",
+      "go to the cinema"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "f"
+   ],
+   "kind": "question",
+   "stem": [
+    "Paul is in a tourist office. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "The city is famous for its coffee shops."
+   ],
+   "choices": [
+    "True",
+    "False"
+   ],
+   "topic": "0-1",
+   "marks": 2,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "True",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to Olivia describing her school day. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "Which day of the week is Olivia talking about?"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Monday",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "b(i)"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to Olivia describing her school day. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "What is the first lesson of the day?"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Italian",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "b(ii)"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to Olivia describing her school day. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "At what time does the first lesson start?"
+   ],
+   "choices": [
+    "8.00",
+    "8:30",
+    "9:10"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "8:30",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "c(i)"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to Olivia describing her school day. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "How long is the break?"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "10 minutes",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "c(ii)"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to Olivia describing her school day. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "What do they do from 11:00?"
+   ],
+   "choices": [
+    "French",
+    "Mathematics",
+    "Physical Education"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Physical Education",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to Olivia describing her school day. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "Olivia loves to draw."
+   ],
+   "choices": [
+    "True",
+    "False"
+   ],
+   "topic": "0-2",
+   "marks": 2,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "True",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": [
+    "Aoife wrote a rap song for her Italian pen pal and sent her a recording on her phone. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "What is the song about?"
+   ],
+   "choices": [
+    "Education",
+    "Family",
+    "Friendship"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Friendship",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": [
+    "Aoife wrote a rap song for her Italian pen pal and sent her a recording on her phone. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "Aoife likes to"
+   ],
+   "choices": [
+    "write text messages",
+    "travel"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Write text messages",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": [
+    "Marco arrives late to school. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "What did Marco lose?"
+   ],
+   "topic": "0-1",
+   "marks": 6,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Mobile phone",
+     "m": 6
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": [
+    "Marco arrives late to school. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "Where does Marco need to go?"
+   ],
+   "choices": [
+    "The gym",
+    "The principal’s office",
+    "The secretary’s office"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Secretary’s office",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": [
+    "Marco arrives late to school. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "What directions is Marco given?"
+   ],
+   "choices": [
+    "Go straight ahead, take the second corridor on the right",
+    "Go straight ahead, take the first corridor on the left",
+    "Go straight ahead and it is next to the exit"
+   ],
+   "topic": "0-1",
+   "marks": 3,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Go straight ahead, take the first corridor on the left",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": [
+    "Marco arrives late to school. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "Pietro’s phone number is"
+   ],
+   "source": "l8d",
+   "topic": "0-1",
+   "marks": 7,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "parts",
+     "v": "33 0 564 798 8",
+     "parts": [
+      {
+       "v": "0",
+       "m": 1
+      },
+      {
+       "v": "5",
+       "m": 1
+      },
+      {
+       "v": "6",
+       "m": 1
+      },
+      {
+       "v": "4",
+       "m": 1
+      },
+      {
+       "v": "7",
+       "m": 1
+      },
+      {
+       "v": "9",
+       "m": 1
+      },
+      {
+       "v": "8",
+       "m": 1
+      }
+     ]
+    }
+   ]
+  },
   {
    "q": 9,
    "parts": [],

@@ -286,7 +286,7 @@
       "stem": "Two students are looking on the internet to find the value of the speed of light. One website gives it as 3×10⁸ metres per second. Another says that light travels approximately 9·5 trillion kilometres in a year.",
       "questionText": "Given that a trillion is a million million, find out whether or not these two answers are consistent with each other.",
       "solutionQuotes": [
-        "Effort at converting km to m",
+        "Effort at converting km to m (m to km)",
         "Either expression fully formulated"
       ],
       "figureKey": "maths-2022-ol-p1-deferred-q2-b-solution",
@@ -449,7 +449,7 @@
       "questionText": "(i) Solve the following inequality, for x ∈ ℝ: 5−2x≤11. (ii) Show the solution set on the number line below. Remember that x ∈ ℝ.",
       "solutionQuotes": [
         "Any relevant step towards solving inequality",
-        "Treats as equation"
+        "Treats as equation, x = ‐3 with or without plot"
       ],
       "figureKey": "maths-2022-ol-p1-deferred-q4-a-i-ii-solution",
       "questionFigureKey": "maths-2022-ol-p1-deferred-q4-a-i-ii-question"

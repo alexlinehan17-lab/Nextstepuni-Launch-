@@ -197,7 +197,7 @@
       "questionText": "O is the point (0,0). R is the point that makes OPQR a parallelogram. Draw the parallelogram OPQR on the diagram and write down the co-ordinates of the point R.",
       "solutionQuotes": [
         "Pilot Diagram",
-        "Correct coordinates based on an"
+        "Correct coordinates based on an incorrect plot."
       ],
       "figureKey": "maths-2024-ol-p2-deferred-q1-a-iii-solution",
       "questionFigureKey": "maths-2024-ol-p2-deferred-q1-a-iii-question"
@@ -578,7 +578,7 @@
       "stem": "Aoife surveyed 80 students: 21 have neither social media account A nor B, and 43 have B. In the Venn diagram, p is A only and q is both A and B.",
       "questionText": "A student is chosen at random. What is the probability that the student has neither an account on A nor B?",
       "solutionQuotes": [
-        "Either numerator or denominator"
+        "Either numerator or denominator correct."
       ],
       "figureKey": "maths-2024-ol-p2-deferred-q4-b-iii-solution",
       "questionFigureKey": "maths-2024-ol-p2-deferred-q4-b-iii-question"
@@ -798,8 +798,8 @@
       "stem": "In the triangle XYZ shown, [UV] is parallel to [YZ]. |XU| = 4, |UY| = 7 and |VZ| = 8.4.",
       "questionText": "Show that triangles XYZ and XUV are similar. Give a reason for each statement you make.",
       "solutionQuotes": [
-        "One equal pair of angles",
-        "Two equal pairs of angles",
+        "One equal pair of angles identified",
+        "Two equal pairs of angles identified",
         "Reasons ignored"
       ],
       "figureKey": "maths-2024-ol-p2-deferred-q6-b-ii-solution",
@@ -861,7 +861,7 @@
       "stem": "Liam and Ava sell ice cream. Ava records daily temperature (°C) and daily ice cream sales (€) for 14 days. The scatterplot shows 12 days.",
       "questionText": "Describe the relationship between daily temperature and daily ice cream sales.",
       "solutionQuotes": [
-        "In general, as temperatures increase,",
+        "In general, as temperatures increase, the daily ice cream sales increase.",
         "the daily ice cream sales increase."
       ],
       "figureKey": "maths-2024-ol-p2-deferred-q7-a-ii-solution",
@@ -892,7 +892,7 @@
       "stem": "Liam and Ava sell ice cream. Ava records daily temperature (°C) and daily ice cream sales (€) for 14 days. The scatterplot shows 12 days.",
       "questionText": "Estimate which correlation coefficient best describes the relationship. Tick one box only: 0.2 / −0.8 / 0.8 / −0.2.",
       "solutionQuotes": [
-        "Estimate of correlation coefficient:"
+        "Estimate of correlation coefficient: 0 ∙8"
       ],
       "figureKey": "maths-2024-ol-p2-deferred-q7-a-iii-solution",
       "questionFigureKey": "maths-2024-ol-p2-deferred-q7-a-iii-question"
@@ -956,7 +956,7 @@
       "stem": "Daily ice cream sales (€) for Monday to Sunday are 618, 530, 446, 500, 400, 369 and 147.",
       "questionText": "Work out the mean and standard deviation for these 7 days. Give your answer in euro, correct to 2 decimal places where necessary.",
       "solutionQuotes": [
-        "Either mean or standard deviation"
+        "Either mean or standard deviation correct."
       ],
       "figureKey": "maths-2024-ol-p2-deferred-q7-b-i-solution",
       "questionFigureKey": "maths-2024-ol-p2-deferred-q7-b-i-question"
@@ -1051,7 +1051,7 @@
       "stem": "An ice cream company surveyed 320 randomly selected customers in 2024. 74 said vanilla was their favourite flavour.",
       "questionText": "In 2020 vanilla was the favourite flavour of 30% of customers. Use your answers to (c)(i) and (c)(ii) to test the claim that this percentage has changed since 2020, at the 5% level of significance. Show relevant calculations, state your conclusion and give a reason.",
       "solutionQuotes": [
-        "Conclusion from correct work not in",
+        "Conclusion from correct work not in context.",
         "context."
       ],
       "figureKey": "maths-2024-ol-p2-deferred-q7-c-iii-solution",
@@ -1492,7 +1492,7 @@
       "stem": "U is the integers 1 to 20 on the dartboard. P is the set of prime numbers on the dartboard: P = {2, 3, 5, 7, 11, 13, 17, 19}.",
       "questionText": "M is the median of P. Is M ∈ P or M ∈ P′? Tick one box only and use calculations to support your answer.",
       "solutionQuotes": [
-        "Correct answer and one correct"
+        "Correct answer and one correct median."
       ],
       "figureKey": "maths-2024-ol-p2-deferred-q9-c-iii-solution",
       "questionFigureKey": "maths-2024-ol-p2-deferred-q9-c-iii-question"
@@ -1556,7 +1556,7 @@
       "stem": "The diagram (not to scale) shows a university campus ABCD. C, D and E are main doors; DC, DE and EC are pathways. DE = 80 m, EC = 41 m, EB = 9 m and angle DEC = 37°. A and B are right angles.",
       "questionText": "Use triangle CEB to show that angle CEB = 77°, correct to the nearest degree.",
       "solutionQuotes": [
-        "Demonstrates some understanding of sin,"
+        "Demonstrates some understanding of sin, cos, or tan."
       ],
       "figureKey": "maths-2024-ol-p2-deferred-q10-a-ii-solution",
       "questionFigureKey": "maths-2024-ol-p2-deferred-q10-a-ii-question"

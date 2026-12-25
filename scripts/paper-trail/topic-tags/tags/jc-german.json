@@ -8,6 +8,42 @@
   "paperKey": "single",
   "q": [
    {
+    "n": "1",
+    "primary": "jc-german-0-0"
+   },
+   {
+    "n": "2",
+    "primary": "jc-german-0-0"
+   },
+   {
+    "n": "3",
+    "primary": "jc-german-0-1"
+   },
+   {
+    "n": "4",
+    "primary": "jc-german-0-2"
+   },
+   {
+    "n": "5",
+    "primary": "jc-german-0-2"
+   },
+   {
+    "n": "6",
+    "primary": "jc-german-0-2"
+   },
+   {
+    "n": "7",
+    "primary": "jc-german-0-3"
+   },
+   {
+    "n": "8",
+    "primary": "jc-german-0-1"
+   },
+   {
+    "n": "9",
+    "primary": "jc-german-0-2"
+   },
+   {
     "n": "10",
     "primary": "jc-german-0-6"
    },
@@ -66,6 +102,46 @@
   "paperKey": "single",
   "q": [
    {
+    "n": "1",
+    "primary": "jc-german-0-0"
+   },
+   {
+    "n": "2",
+    "primary": "jc-german-0-1"
+   },
+   {
+    "n": "3",
+    "primary": "jc-german-0-1"
+   },
+   {
+    "n": "4",
+    "primary": "jc-german-0-2"
+   },
+   {
+    "n": "5",
+    "primary": "jc-german-0-3"
+   },
+   {
+    "n": "6",
+    "primary": "jc-german-0-1"
+   },
+   {
+    "n": "7",
+    "primary": "jc-german-0-3"
+   },
+   {
+    "n": "8",
+    "primary": "jc-german-0-2"
+   },
+   {
+    "n": "9",
+    "primary": "jc-german-0-1"
+   },
+   {
+    "n": "10",
+    "primary": "jc-german-0-2"
+   },
+   {
     "n": "11",
     "primary": "jc-german-0-6"
    },
@@ -122,10 +198,144 @@
   "subjectId": "jc-german",
   "level": "common",
   "lang": "iv",
+  "year": 2026,
+  "fileid": "JC011CLP000IV.pdf",
+  "paperKey": "single",
+  "q": [
+   {
+    "n": "1",
+    "primary": "jc-german-0-0"
+   },
+   {
+    "n": "2",
+    "primary": "jc-german-0-0"
+   },
+   {
+    "n": "3",
+    "primary": "jc-german-0-1"
+   },
+   {
+    "n": "4",
+    "primary": "jc-german-0-2"
+   },
+   {
+    "n": "5",
+    "primary": "jc-german-0-2"
+   },
+   {
+    "n": "6",
+    "primary": "jc-german-0-2"
+   },
+   {
+    "n": "7",
+    "primary": "jc-german-0-3"
+   },
+   {
+    "n": "8",
+    "primary": "jc-german-0-1"
+   },
+   {
+    "n": "9",
+    "primary": "jc-german-0-2"
+   },
+   {
+    "n": "10",
+    "primary": "jc-german-0-6"
+   },
+   {
+    "n": "11",
+    "primary": "jc-german-0-6"
+   },
+   {
+    "n": "12",
+    "primary": "jc-german-0-6"
+   },
+   {
+    "n": "13",
+    "primary": "jc-german-0-7"
+   },
+   {
+    "n": "14",
+    "primary": "jc-german-0-4",
+    "secondary": "jc-german-0-7"
+   },
+   {
+    "n": "15",
+    "primary": "jc-german-0-4",
+    "secondary": "jc-german-0-7"
+   },
+   {
+    "n": "16",
+    "primary": "jc-german-0-4"
+   },
+   {
+    "n": "17",
+    "primary": "jc-german-0-4"
+   },
+   {
+    "n": "18",
+    "primary": "jc-german-0-9",
+    "secondary": "jc-german-1-0"
+   },
+   {
+    "n": "19",
+    "primary": "jc-german-0-9",
+    "secondary": "jc-german-1-0"
+   },
+   {
+    "n": "20",
+    "primary": "jc-german-0-10"
+   }
+  ]
+ },
+ {
+  "subjectId": "jc-german",
+  "level": "common",
+  "lang": "iv",
   "year": 2025,
   "fileid": "JC011CLP000IV.pdf",
   "paperKey": "single",
   "q": [
+   {
+    "n": "1",
+    "primary": "jc-german-0-0"
+   },
+   {
+    "n": "2",
+    "primary": "jc-german-0-1"
+   },
+   {
+    "n": "3",
+    "primary": "jc-german-0-1"
+   },
+   {
+    "n": "4",
+    "primary": "jc-german-0-2"
+   },
+   {
+    "n": "5",
+    "primary": "jc-german-0-3"
+   },
+   {
+    "n": "6",
+    "primary": "jc-german-0-1"
+   },
+   {
+    "n": "7",
+    "primary": "jc-german-0-3"
+   },
+   {
+    "n": "8",
+    "primary": "jc-german-0-2"
+   },
+   {
+    "n": "9",
+    "primary": "jc-german-0-1"
+   },
+   {
+    "n": "10",
+    "primary": "jc-german-0-2"
+   },
    {
     "n": "11",
     "primary": "jc-german-0-6"
@@ -187,6 +397,50 @@
   "fileid": "JC011CLP000EV.pdf",
   "paperKey": "single",
   "q": [
+   {
+    "n": "1",
+    "primary": "jc-german-0-0"
+   },
+   {
+    "n": "2",
+    "primary": "jc-german-0-1"
+   },
+   {
+    "n": "3",
+    "primary": "jc-german-0-1"
+   },
+   {
+    "n": "4",
+    "primary": "jc-german-0-2"
+   },
+   {
+    "n": "5",
+    "primary": "jc-german-0-1"
+   },
+   {
+    "n": "6",
+    "primary": "jc-german-0-2"
+   },
+   {
+    "n": "7",
+    "primary": "jc-german-0-2"
+   },
+   {
+    "n": "8",
+    "primary": "jc-german-0-1"
+   },
+   {
+    "n": "9",
+    "primary": "jc-german-0-1"
+   },
+   {
+    "n": "10",
+    "primary": "jc-german-0-3"
+   },
+   {
+    "n": "11",
+    "primary": "jc-german-0-2"
+   },
    {
     "n": "12",
     "primary": "jc-german-0-6"
@@ -246,6 +500,50 @@
   "fileid": "JC011CLP000IV.pdf",
   "paperKey": "single",
   "q": [
+   {
+    "n": "1",
+    "primary": "jc-german-0-0"
+   },
+   {
+    "n": "2",
+    "primary": "jc-german-0-1"
+   },
+   {
+    "n": "3",
+    "primary": "jc-german-0-1"
+   },
+   {
+    "n": "4",
+    "primary": "jc-german-0-2"
+   },
+   {
+    "n": "5",
+    "primary": "jc-german-0-1"
+   },
+   {
+    "n": "6",
+    "primary": "jc-german-0-2"
+   },
+   {
+    "n": "7",
+    "primary": "jc-german-0-2"
+   },
+   {
+    "n": "8",
+    "primary": "jc-german-0-1"
+   },
+   {
+    "n": "9",
+    "primary": "jc-german-0-1"
+   },
+   {
+    "n": "10",
+    "primary": "jc-german-0-3"
+   },
+   {
+    "n": "11",
+    "primary": "jc-german-0-2"
+   },
    {
     "n": "12",
     "primary": "jc-german-0-6"
@@ -305,6 +603,38 @@
   "fileid": "JC011CLP000EV.pdf",
   "paperKey": "single",
   "q": [
+   {
+    "n": "1",
+    "primary": "jc-german-0-0"
+   },
+   {
+    "n": "2",
+    "primary": "jc-german-0-0"
+   },
+   {
+    "n": "3",
+    "primary": "jc-german-0-1"
+   },
+   {
+    "n": "4",
+    "primary": "jc-german-0-2"
+   },
+   {
+    "n": "5",
+    "primary": "jc-german-0-3"
+   },
+   {
+    "n": "6",
+    "primary": "jc-german-0-1"
+   },
+   {
+    "n": "7",
+    "primary": "jc-german-0-1"
+   },
+   {
+    "n": "8",
+    "primary": "jc-german-0-2"
+   },
    {
     "n": "9",
     "primary": "jc-german-0-6"
@@ -359,6 +689,38 @@
   "fileid": "JC011CLP000IV.pdf",
   "paperKey": "single",
   "q": [
+   {
+    "n": "1",
+    "primary": "jc-german-0-0"
+   },
+   {
+    "n": "2",
+    "primary": "jc-german-0-0"
+   },
+   {
+    "n": "3",
+    "primary": "jc-german-0-1"
+   },
+   {
+    "n": "4",
+    "primary": "jc-german-0-2"
+   },
+   {
+    "n": "5",
+    "primary": "jc-german-0-3"
+   },
+   {
+    "n": "6",
+    "primary": "jc-german-0-1"
+   },
+   {
+    "n": "7",
+    "primary": "jc-german-0-1"
+   },
+   {
+    "n": "8",
+    "primary": "jc-german-0-2"
+   },
    {
     "n": "9",
     "primary": "jc-german-0-6"
@@ -413,6 +775,46 @@
   "fileid": "JC011CLP000EV.pdf",
   "paperKey": "single",
   "q": [
+   {
+    "n": "1",
+    "primary": "jc-german-0-0"
+   },
+   {
+    "n": "2",
+    "primary": "jc-german-0-0"
+   },
+   {
+    "n": "3",
+    "primary": "jc-german-0-2"
+   },
+   {
+    "n": "4",
+    "primary": "jc-german-0-2"
+   },
+   {
+    "n": "5",
+    "primary": "jc-german-0-1"
+   },
+   {
+    "n": "6",
+    "primary": "jc-german-0-3"
+   },
+   {
+    "n": "7",
+    "primary": "jc-german-0-3"
+   },
+   {
+    "n": "8",
+    "primary": "jc-german-0-1"
+   },
+   {
+    "n": "9",
+    "primary": "jc-german-0-2"
+   },
+   {
+    "n": "10",
+    "primary": "jc-german-0-1"
+   },
    {
     "n": "11",
     "primary": "jc-german-0-6"
@@ -466,6 +868,46 @@
   "fileid": "JC011CLP000IV.pdf",
   "paperKey": "single",
   "q": [
+   {
+    "n": "1",
+    "primary": "jc-german-0-0"
+   },
+   {
+    "n": "2",
+    "primary": "jc-german-0-0"
+   },
+   {
+    "n": "3",
+    "primary": "jc-german-0-2"
+   },
+   {
+    "n": "4",
+    "primary": "jc-german-0-2"
+   },
+   {
+    "n": "5",
+    "primary": "jc-german-0-1"
+   },
+   {
+    "n": "6",
+    "primary": "jc-german-0-3"
+   },
+   {
+    "n": "7",
+    "primary": "jc-german-0-3"
+   },
+   {
+    "n": "8",
+    "primary": "jc-german-0-1"
+   },
+   {
+    "n": "9",
+    "primary": "jc-german-0-2"
+   },
+   {
+    "n": "10",
+    "primary": "jc-german-0-1"
+   },
    {
     "n": "11",
     "primary": "jc-german-0-6"

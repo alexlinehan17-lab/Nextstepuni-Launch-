@@ -131,8 +131,8 @@
       "stem": "The vertices of the triangle PQR are P(6, 5), Q(4, −3), and R(10, −3).",
       "questionText": "(i) Write down the midpoint of [PQ]. (ii) Hence, or otherwise, find the equation of the perpendicular bisector of [PQ].",
       "solutionQuotes": [
-        "Find the midpoint",
-        "Find slope of perpendicular bisector",
+        "Find the midpoint of PQ",
+        "Find slope of perpendicular bisector of PQ",
         "3 steps correct"
       ],
       "figureKey": "maths-2024-hl-p2-deferred-q1-a-i-ii-solution",
@@ -258,7 +258,7 @@
       ],
       "questionText": "The circle c has centre (9, −2). The point (3, −6) lies on the circle c. Using the diagram on the right, or otherwise, write down the co-ordinates of two other points that lie on the circle c.",
       "solutionQuotes": [
-        "Any 2 of the following points",
+        "Any 2 of the following points: (15, 2), (15, −6), (5, 4), (5, −8), (3, 2), (13, 4), or (13, −8)",
         "One correct point",
         "Finds the equation of the circle"
       ],
@@ -323,7 +323,7 @@
       "questionText": "The diagram below shows a circle. The centre is marked P. The point Q is on the circle. Construct the tangent to the circle at the point Q, using only a compass and straight edge. Show all of your construction lines clearly.",
       "solutionQuotes": [
         "Perpendicular line drawn without construction lines",
-        "equidistant"
+        "equidistant from Q marked on the line"
       ],
       "figureKey": "maths-2024-hl-p2-deferred-q3-a-solution",
       "questionFigureKey": "maths-2024-hl-p2-deferred-q3-a-question"
@@ -354,7 +354,7 @@
       ],
       "questionText": "Another circle has a circumference of 30 cm. Work out the area of this circle. Give your answer in cm², in terms of π.",
       "solutionQuotes": [
-        "Finds the radius",
+        "Finds the radius in terms of π",
         "Answer not in correct form"
       ],
       "figureKey": "maths-2024-hl-p2-deferred-q3-b-solution",
@@ -386,7 +386,7 @@
       ],
       "questionText": "O is the centre of a different circle. A and B are points on this circle, as shown in the diagram below. The chord [AB] is extended through B to C, so that |BC| is equal to the radius of the circle. CO intersects the circle at D and at E, with D ∈ [CO]. Let |∠BCO| = x. Write |∠AOE| in terms of x. Show your working out.",
       "solutionQuotes": [
-        "marks isosceles triangles"
+        "marks isosceles triangles or finds |∠BOC| in terms of x"
       ],
       "figureKey": "maths-2024-hl-p2-deferred-q3-c-solution",
       "questionFigureKey": "maths-2024-hl-p2-deferred-q3-c-question"

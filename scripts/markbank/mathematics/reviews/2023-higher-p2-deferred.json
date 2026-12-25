@@ -364,8 +364,8 @@
       "stem": "In the diagram below, ABCD is a square. ∆AFE is a right-angled triangle. The points E and F lie on [DC] and [BC], respectively. |AE| = 20 cm, |AF| = 25 cm and |∠FEA| = 90°.",
       "questionText": "Prove that ∆AED and ∆EFC are similar (equiangular). Give a reason for any statement you make use of in your proof.",
       "solutionQuotes": [
-        "3 correct statements for",
-        "3 correct steps with at least one"
+        "3 correct statements for similar triangles (with justifications) and a conclusion",
+        "3 correct steps with at least one justification"
       ],
       "figureKey": "maths-2023-hl-p2-deferred-q3-b-solution",
       "questionFigureKey": "maths-2023-hl-p2-deferred-q3-b-question"
@@ -713,7 +713,7 @@
       "stem": "The letters are E, D, U, C, A, T, I, O, N. Each letter is used exactly once in each arrangement.",
       "questionText": "In how many of these arrangements do all the vowels (A, E, I, O, and U) come together?",
       "solutionQuotes": [
-        "Vowels together",
+        "Vowels together (EUAIO)CTDN",
         "5! calculated"
       ],
       "figureKey": "maths-2023-hl-p2-deferred-q6-a-ii-solution",
@@ -902,7 +902,7 @@
       "stem": "The diagrams below show a triangular-based prism containing six identical cylindrical tubes, each of radius 4 cm. The cylinders all touch the sides of the prism and each other, as shown. The prism and the cylinders all have the same height. The cylinder with the centre of its base at O touches [AC] at X and [AB] at Y, where ABC is the base of the prism. Part (i) establishes |∠OAY| = 30°.",
       "questionText": "Find |AB|, correct to 1 decimal place.",
       "solutionQuotes": [
-        "some of the components of"
+        "some of the components of |AB|"
       ],
       "figureKey": "maths-2023-hl-p2-deferred-q7-a-iii-solution",
       "questionFigureKey": "maths-2023-hl-p2-deferred-q7-a-iii-question"
@@ -1329,7 +1329,7 @@
       "stem": "The probability that any player on a particular team will score a goal from a penalty is 2/3. In a penalty shoot-out, at the end of a game, 5 players from the team each take a penalty.",
       "questionText": "(i) Complete the table below to show the probability of scoring from 0 to 5 goals from these penalties. Give each answer in the form a/b, where a, b ∈ ℕ. Goals scored: 0, 1, 2, 3, 4, 5. Probability P(x): 1/243, blank, 40/243, blank, 80/243, blank. (ii) If this team were involved in a lot of 5 player penalty shoot-outs, on average, how many goals would you expect this team to score per penalty shoot-out.",
       "solutionQuotes": [
-        "Two correct new entries",
+        "Two correct new entries in (c )(i)",
         "One part correct"
       ],
       "markingNote": "Both printed parts share the detailed 20D allocation on scheme page 48. The summary’s extra 10C entry would incorrectly raise Q9 from 50 to 60 marks. Keep the table and expectation as one 20-mark task.",
@@ -1559,7 +1559,7 @@
       "questionText": "The machine used by the company to fill the bottles is serviced and adjusted. The company want to check if the mean amount of liquid in the bottles is still 10 ml. They take a random sample of 50 bottles and find the mean amount of liquid is 9·96 ml. Carry out a hypothesis test at the 5% level of significance to see if this shows a change in the mean amount of liquid in the bottles. State clearly your null hypothesis, your alternative hypothesis, your conclusion, and a reason for your conclusion.",
       "solutionQuotes": [
         "Hypotheses",
-        "Calculations correct and one other"
+        "Calculations correct and one other step"
       ],
       "markingNote": "At z≈−1.57, fail to reject H0 at 5%: there is insufficient evidence of a change. This does not prove that the mean has stayed at 10 ml. The original wording overstates the conclusion; NextStepUni supplies the precise interpretation.",
       "figureKey": "maths-2023-hl-p2-deferred-q10-c-solution",

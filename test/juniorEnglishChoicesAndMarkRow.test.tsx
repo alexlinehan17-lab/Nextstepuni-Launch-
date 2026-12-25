@@ -38,7 +38,7 @@ describe('tick-box options on Junior Cycle English cards', () => {
 });
 
 describe('tick-box options on Junior Cycle Irish cards', () => {
-  const ticks = [...JC_IRISH_HIGHER, ...JC_IRISH_ORDINARY].filter(card => card.questionChoices);
+  const ticks = [...JC_IRISH_HIGHER, ...JC_IRISH_ORDINARY].filter(card => card.questionChoices && !card.questionChoicesPick);
 
   it('draws the options of every tick question as choices, each printed once', () => {
     expect(ticks.length).toBeGreaterThanOrEqual(27);
