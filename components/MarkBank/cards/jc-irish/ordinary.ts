@@ -2573,6 +2573,8 @@ export const CARDS: SecCard[] = [
     id: "jc-irish-2024-ol-q1-b", topicId: "jc-irish-0-0", conceptId: "jc-irish-cuir-tic-dha-chineal-peata-thugann",
     section: "A", questionRef: "2024 OL Q1(b)",
     questionText: "Cuir tic (✓) le dhá chineál peata a thugann daoine chuig an gclinic.\nMadraí\nCapaill\nÉin\nCaoirigh",
+    questionChoices: ["Madraí","Capaill","Éin","Caoirigh"],
+    questionChoicesPick: 2,
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
     { id: "q1-b-1", kind: "point", verbatim: "Madraí", marks: 5 },

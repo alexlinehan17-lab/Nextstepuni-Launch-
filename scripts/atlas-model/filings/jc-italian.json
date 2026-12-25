@@ -27,6 +27,24 @@
   }
  ],
  "asks": {
+  "jc-italian-2022-cl-q1-a": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2022-cl-q1-b": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2022-cl-q1-c": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
   "jc-italian-2022-cl-q10-a": [
    [
     "jc-italian-0-5",
@@ -203,9 +221,207 @@
    ],
    "r1"
   ],
+  "jc-italian-2022-cl-q2-a": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2022-cl-q2-b": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2022-cl-q2-c": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2022-cl-q2-d": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2022-cl-q3-a": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2022-cl-q3-b": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2022-cl-q3-c": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2022-cl-q4-a": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2022-cl-q4-b": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2022-cl-q4-c": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2022-cl-q4-d": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2022-cl-q5-a": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2022-cl-q5-b": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2022-cl-q5-c": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2022-cl-q5-d": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2022-cl-q5-e": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2022-cl-q5-f": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2022-cl-q6-a": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2022-cl-q6-bi": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2022-cl-q6-bii": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2022-cl-q6-ci": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2022-cl-q6-cii": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2022-cl-q6-d": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2022-cl-q7-a": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2022-cl-q7-b": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2022-cl-q8-a": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2022-cl-q8-b": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2022-cl-q8-c": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2022-cl-q8-d": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
   "jc-italian-2022-cl-q9": [
    [
     "jc-italian-0-6"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q1-a": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q1-b": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q1-c": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q1-d": [
+   [
+    "jc-italian-0-0"
    ],
    "r1"
   ],
@@ -378,9 +594,183 @@
    ],
    "r1"
   ],
+  "jc-italian-2023-cl-q2-b": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q2-c": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q2-d": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q2-e": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q2-f": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q3-a": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q3-b": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q3-c": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q3-d": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q3-e": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q4-a": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q4-b": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q4-c": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q4-d": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q4-e": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q5-a": [
+   [
+    "jc-italian-0-3"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q5-b": [
+   [
+    "jc-italian-0-3"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q6-a": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q6-b": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q6-c": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q7-a": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q7-b": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q7-c": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q8-a": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q8-b": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q8-c": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
   "jc-italian-2023-cl-q9": [
    [
     "jc-italian-0-6"
+   ],
+   "r1"
+  ],
+  "jc-italian-2024-cl-q1-a": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2024-cl-q1-bi": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2024-cl-q1-bii": [
+   [
+    "jc-italian-0-0"
    ],
    "r1"
   ],
@@ -538,6 +928,192 @@
    ],
    "r1"
   ],
+  "jc-italian-2024-cl-q2-a": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2024-cl-q2-b": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2024-cl-q2-c": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2024-cl-q3-a": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2024-cl-q3-b": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2024-cl-q3-c": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2024-cl-q4-a": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2024-cl-q4-b": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2024-cl-q4-c": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2024-cl-q4-d": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2024-cl-q4-e": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2024-cl-q5-a": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2024-cl-q5-b": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2024-cl-q5-c": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2024-cl-q5-d": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2024-cl-q5-e": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2024-cl-q6-a": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2024-cl-q6-bi": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2024-cl-q6-bii": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2024-cl-q6-ci": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2024-cl-q6-cii": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2024-cl-q6-di": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2024-cl-q6-dii": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2024-cl-q7-a": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2024-cl-q7-b": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2024-cl-q7-c": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2024-cl-q7-d": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2024-cl-q7-e": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2024-cl-q8-a": [
+   [
+    "jc-italian-0-3"
+   ],
+   "r1"
+  ],
+  "jc-italian-2024-cl-q8-b": [
+   [
+    "jc-italian-0-3"
+   ],
+   "r1"
+  ],
+  "jc-italian-2024-cl-q8-c": [
+   [
+    "jc-italian-0-3"
+   ],
+   "r1"
+  ],
   "jc-italian-2024-cl-q9-a": [
    [
     "jc-italian-0-5",
@@ -561,6 +1137,24 @@
   "jc-italian-2024-cl-q9-d": [
    [
     "jc-italian-0-5"
+   ],
+   "r1"
+  ],
+  "jc-italian-2025-cl-q1-a": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2025-cl-q1-b": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2025-cl-q1-c": [
+   [
+    "jc-italian-0-0"
    ],
    "r1"
   ],
@@ -712,9 +1306,183 @@
    ],
    "r1"
   ],
+  "jc-italian-2025-cl-q2-a": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2025-cl-q2-b": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2025-cl-q2-c": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2025-cl-q3-a": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2025-cl-q3-bi": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2025-cl-q3-bii": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2025-cl-q3-c": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2025-cl-q4-a": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2025-cl-q4-bc": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2025-cl-q4-d": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2025-cl-q5-a": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2025-cl-q5-b": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2025-cl-q5-c": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2025-cl-q5-di": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2025-cl-q5-dii": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2025-cl-q5-e": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2025-cl-q6-a": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2025-cl-q6-bi": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2025-cl-q6-bii": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2025-cl-q6-c": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2025-cl-q6-d": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2025-cl-q7-a": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2025-cl-q7-b": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2025-cl-q7-c": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2025-cl-q7-d": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2025-cl-q8-a": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2025-cl-q8-b": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2025-cl-q8-c": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
   "jc-italian-2025-cl-q9-abcdf": [
    [
     "jc-italian-0-6"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q1": [
+   [
+    "jc-italian-0-0"
    ],
    "r1"
   ],
@@ -901,6 +1669,168 @@
    [
     "jc-italian-1-0",
     "jc-italian-0-9"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q2-a": [
+   [
+    "jc-italian-0-3"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q2-bi": [
+   [
+    "jc-italian-0-3"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q2-bii": [
+   [
+    "jc-italian-0-3"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q3-a": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q3-b": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q3-c": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q4-a": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q4-b": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q4-c": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q5-a": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q5-b": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q5-c": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q5-d": [
+   [
+    "jc-italian-0-2"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q6-ai": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q6-aii": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q6-bi": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q6-bii": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q6-c": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q6-d": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q7-ai": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q7-aii": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q7-aiii": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q7-b": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q7-c": [
+   [
+    "jc-italian-0-1"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q8-a": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q8-b": [
+   [
+    "jc-italian-0-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q8-c": [
+   [
+    "jc-italian-0-0"
    ],
    "r1"
   ],

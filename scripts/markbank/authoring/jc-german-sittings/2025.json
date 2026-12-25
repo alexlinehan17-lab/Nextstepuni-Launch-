@@ -1,6 +1,123 @@
 {
  "year": 2025,
+ "listening": {
+  "recording": "JC011CLP000BV.mp3",
+  "title": [
+   "Section A",
+   "Listening"
+  ]
+ },
  "sources": {
+  "l1": {
+   "kind": "question-figure",
+   "p": 3,
+   "box": [
+    52,
+    178,
+    556,
+    578
+   ],
+   "alt": "Headed Wegbeschreibung: four numbered street maps for Question 1. All four show the same streets, with a large building with a crowd in front of it, a railway station, a church, a hospital and a park, and two people starting at the bottom. 1: the route goes up and then left to the building with the crowd. 2: it goes up, right and round the back of the hospital. 3: it goes up and then right to the station. 4: it goes up, left and then down to the church. Under them, the grid to fill in, with a row for each of A, B and C under the column heads Wegbeschreibung and Nummer.",
+   "more": [
+    {
+     "p": 3,
+     "box": [
+      194,
+      578,
+      402,
+      702
+     ]
+    }
+   ]
+  },
+  "l4Linus": {
+   "kind": "question-figure",
+   "p": 6,
+   "box": [
+    46,
+    137,
+    533,
+    171.6
+   ],
+   "alt": "The grid printed for Question 4: the column heads Wie relaxt er/sie?, Wann macht er/sie das? and Wo ist sein/ihr Nebenjob?, and the row for 1. Linus with three empty spaces.",
+   "more": [
+    {
+     "p": 6,
+     "box": [
+      46,
+      171.6,
+      533,
+      234
+     ]
+    }
+   ]
+  },
+  "l4Tilda": {
+   "kind": "question-figure",
+   "p": 6,
+   "box": [
+    46,
+    137,
+    533,
+    171.6
+   ],
+   "alt": "The grid printed for Question 4: the column heads Wie relaxt er/sie?, Wann macht er/sie das? and Wo ist sein/ihr Nebenjob?, and the row for 2. Tilda with three empty spaces.",
+   "more": [
+    {
+     "p": 6,
+     "box": [
+      46,
+      233.8,
+      533,
+      296.6
+     ]
+    }
+   ]
+  },
+  "l4Frank": {
+   "kind": "question-figure",
+   "p": 6,
+   "box": [
+    46,
+    137,
+    533,
+    171.6
+   ],
+   "alt": "The grid printed for Question 4: the column heads Wie relaxt er/sie?, Wann macht er/sie das? and Wo ist sein/ihr Nebenjob?, and the row for 3. Frank with three empty spaces.",
+   "more": [
+    {
+     "p": 6,
+     "box": [
+      46,
+      296.6,
+      533,
+      363
+     ]
+    }
+   ]
+  },
+  "l6d": {
+   "kind": "question-figure",
+   "p": 7,
+   "box": [
+    80,
+    423,
+    417,
+    460
+   ],
+   "alt": "The surname with its gaps: W, Ä, four empty spaces, R."
+  },
+  "l6e": {
+   "kind": "question-figure",
+   "p": 7,
+   "box": [
+    80,
+    497,
+    461,
+    535
+   ],
+   "alt": "The mobile phone number with its gaps: (0173), 3, one empty space, 8, three empty spaces, 4."
+  },
   "q11": {
    "kind": "source-illustration",
    "label": "Section B",
@@ -131,6 +248,1030 @@
   }
  },
  "cards": [
+  {
+   "q": 1,
+   "parts": [],
+   "kind": "question",
+   "question": [
+    "Listen to these three short directions given. Then match the following street maps with the directions. Write 1, 2, 3 or 4 in the boxes below. Beware of the extra street map!"
+   ],
+   "pairs": true,
+   "source": "l1",
+   "topic": "0-0",
+   "marks": 9,
+   "schemePage": 4,
+   "rows": [
+    {
+     "t": "match",
+     "s": "A",
+     "v": "4",
+     "m": 3
+    },
+    {
+     "t": "match",
+     "s": "B",
+     "v": "2",
+     "m": 3
+    },
+    {
+     "t": "match",
+     "s": "C",
+     "v": "3",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Frau Berger is in a pastry shop. Listen carefully and answer the questions. Tick (✓) the correct box in each question. Tick one box only.",
+   "question": [
+    "Was möchte Frau Berger kaufen?"
+   ],
+   "choices": [
+    "Apfelkuchen",
+    "Butterkuchen",
+    "Nusskuchen",
+    "Torte"
+   ],
+   "topic": "0-1",
+   "marks": 3,
+   "schemePage": 4,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Torte",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Frau Berger is in a pastry shop. Listen carefully and answer the questions. Tick (✓) the correct box in each question. Tick one box only.",
+   "question": [
+    "Was mag sie am liebsten?"
+   ],
+   "choices": [
+    "Erdbeersahne",
+    "Himbeersahne",
+    "Käsesahne",
+    "Schokosahne"
+   ],
+   "topic": "0-1",
+   "marks": 3,
+   "schemePage": 4,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Käsesahne",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Frau Berger is in a pastry shop. Listen carefully and answer the questions. Tick (✓) the correct box in each question. Tick one box only.",
+   "question": [
+    "Sie möchte nicht mehr zahlen als ..."
+   ],
+   "choices": [
+    "15 Euro",
+    "30 Euro",
+    "35 Euro",
+    "40 Euro"
+   ],
+   "topic": "0-1",
+   "marks": 3,
+   "schemePage": 4,
+   "rows": [
+    {
+     "t": "point",
+     "v": "35 Euro",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Frau Berger is in a pastry shop. Listen carefully and answer the questions. Tick (✓) the correct box in each question. Tick one box only.",
+   "question": [
+    "Wann kann sie die Bestellung abholen?"
+   ],
+   "choices": [
+    "in einer Stunde",
+    "heute Nachmittag",
+    "morgen früh",
+    "übermorgen"
+   ],
+   "topic": "0-1",
+   "marks": 3,
+   "schemePage": 4,
+   "rows": [
+    {
+     "t": "point",
+     "v": "morgen früh",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Frau Berger is in a pastry shop. Listen carefully and answer the questions. Tick (✓) the correct box in each question. Tick one box only.",
+   "question": [
+    "Wer kommt Frau Berger besuchen?"
+   ],
+   "choices": [
+    "Arbeitskollegen",
+    "Freundinnen",
+    "Nachbarn",
+    "Sohn mit Familie"
+   ],
+   "topic": "0-1",
+   "marks": 3,
+   "schemePage": 4,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Sohn mit Familie",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Bianca is at an airline counter at the airport. Tick (✓) the correct box where boxes are given. Otherwise answer in German.",
+   "question": [
+    "Welches Gepäckstück ist nicht am Flughafen angekommen?"
+   ],
+   "choices": [
+    "Fahrrad",
+    "Koffer",
+    "Rucksack",
+    "Sporttasche"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 4,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Koffer",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Bianca is at an airline counter at the airport. Tick (✓) the correct box where boxes are given. Otherwise answer in German.",
+   "question": [
+    "Welche Farbe hat das Gepäckstück?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 4,
+   "rows": [
+    {
+     "t": "point",
+     "v": "rot",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Bianca is at an airline counter at the airport. Tick (✓) the correct box where boxes are given. Otherwise answer in German.",
+   "question": [
+    "Bianca muss ein Formular ausfüllen. Was schreibt sie auf?"
+   ],
+   "choices": [
+    "Farbe des Gepäckstücks",
+    "Fluglinie",
+    "Flugnummer",
+    "Adresse"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Flugnummer",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Bianca is at an airline counter at the airport. Tick (✓) the correct box where boxes are given. Otherwise answer in German.",
+   "question": [
+    "Wann kommt das Gepäckstück an?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any one",
+     "claim": 1,
+     "per": 4,
+     "options": [
+      "mit dem nächsten Flug",
+      "in einer Stunde / eine Stunde"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [],
+   "kind": "question",
+   "name": "Linus",
+   "question": [
+    "Linus and his friends talk about their weekend. Listen carefully and answer the questions in German. (Write key words. Full sentences are not needed.)"
+   ],
+   "source": "l4Linus",
+   "topic": "0-2",
+   "marks": 6,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Joggen",
+     "m": 1,
+     "head": "Wie relaxt er/sie?"
+    },
+    {
+     "t": "point",
+     "v": "(im) Park",
+     "m": 1,
+     "head": "Wie relaxt er/sie?"
+    },
+    {
+     "t": "point",
+     "v": "Sonntag(s)",
+     "m": 1,
+     "head": "Wann macht er/sie das?"
+    },
+    {
+     "t": "point",
+     "v": "morgen(s)",
+     "m": 1,
+     "head": "Wann macht er/sie das?"
+    },
+    {
+     "t": "point",
+     "v": "Surf",
+     "m": 1,
+     "head": "Wo ist sein/ihr Nebenjob?"
+    },
+    {
+     "t": "point",
+     "v": "schule",
+     "m": 1,
+     "head": "Wo ist sein/ihr Nebenjob?"
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [],
+   "kind": "question",
+   "name": "Tilda",
+   "question": [
+    "Linus and his friends talk about their weekend. Listen carefully and answer the questions in German. (Write key words. Full sentences are not needed.)"
+   ],
+   "source": "l4Tilda",
+   "topic": "0-2",
+   "marks": 6,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Yoga",
+     "m": 2,
+     "head": "Wie relaxt er/sie?"
+    },
+    {
+     "t": "point",
+     "v": "Freitag(s)",
+     "m": 1,
+     "head": "Wann macht er/sie das?"
+    },
+    {
+     "t": "point",
+     "v": "nach der Schule",
+     "m": 1,
+     "head": "Wann macht er/sie das?"
+    },
+    {
+     "t": "point",
+     "v": "Museum",
+     "m": 1,
+     "head": "Wo ist sein/ihr Nebenjob?"
+    },
+    {
+     "t": "point",
+     "v": "café",
+     "m": 1,
+     "head": "Wo ist sein/ihr Nebenjob?"
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [],
+   "kind": "question",
+   "name": "Frank",
+   "question": [
+    "Linus and his friends talk about their weekend. Listen carefully and answer the questions in German. (Write key words. Full sentences are not needed.)"
+   ],
+   "source": "l4Frank",
+   "topic": "0-2",
+   "marks": 6,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Lied / Text(e)",
+     "m": 1,
+     "head": "Wie relaxt er/sie?"
+    },
+    {
+     "t": "point",
+     "v": "schreiben/schreibt",
+     "m": 1,
+     "head": "Wie relaxt er/sie?"
+    },
+    {
+     "t": "point",
+     "v": "Samstag",
+     "m": 1,
+     "head": "Wann macht er/sie das?"
+    },
+    {
+     "t": "point",
+     "v": "nachmittag(s)",
+     "m": 1,
+     "head": "Wann macht er/sie das?"
+    },
+    {
+     "t": "point",
+     "v": "Fitnessstudio",
+     "m": 2,
+     "head": "Wo ist sein/ihr Nebenjob?"
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "An announcement is made in a library. Listen carefully and answer the questions in English.",
+   "question": [
+    "At what time does the library close today?"
+   ],
+   "topic": "0-3",
+   "marks": 3,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "4 (p.m.) / 16.00",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "An announcement is made in a library. Listen carefully and answer the questions in English.",
+   "question": [
+    "What is the reason for the changed closing time?"
+   ],
+   "topic": "0-3",
+   "marks": 3,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "New",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "(book) shelve(s)",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "An announcement is made in a library. Listen carefully and answer the questions in English.",
+   "question": [
+    "The library will stay closed tomorrow. True or false?"
+   ],
+   "choices": [
+    "True",
+    "False"
+   ],
+   "topic": "0-3",
+   "marks": 3,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "False",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Sandra is ringing the veterinary clinic. Listen carefully and answer the questions in English.",
+   "question": [
+    "What type of pet does Sandra have?"
+   ],
+   "topic": "0-1",
+   "marks": 2,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "rabbit",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Sandra is ringing the veterinary clinic. Listen carefully and answer the questions in English.",
+   "question": [
+    "Why is Sandra concerned about her pet? Give details."
+   ],
+   "topic": "0-1",
+   "marks": 6,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any two",
+     "claim": 2,
+     "per": 3,
+     "options": [
+      "it/rabbit is sick",
+      "doesn’t eat / carrots/ salad/lettuce",
+      "does not hop // go into the garden",
+      "sleeps a lot",
+      "red eyes",
+      "runny nose/sniffles",
+      "coughs"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Sandra is ringing the veterinary clinic. Listen carefully and answer the questions in English.",
+   "question": [
+    "What is Sandra advised to do?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "bring / take rabbit / go",
+     "m": 2,
+     "route": "a"
+    },
+    {
+     "t": "point",
+     "v": "to the vet/surgery/practice/clinic",
+     "m": 2,
+     "route": "a"
+    },
+    {
+     "t": "point",
+     "v": "secretary will give an appointment",
+     "m": 4,
+     "route": "b"
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Sandra is ringing the veterinary clinic. Listen carefully and answer the questions in English.",
+   "question": [
+    "Complete Sandra’s surname."
+   ],
+   "source": "l6d",
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "C",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "H",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "T",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "E",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Sandra is ringing the veterinary clinic. Listen carefully and answer the questions in English.",
+   "question": [
+    "Complete Sandra’s mobile phone number."
+   ],
+   "source": "l6e",
+   "topic": "0-1",
+   "marks": 8,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "7",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "1",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "9",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "2",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Customers are informed about a special offer. Listen carefully and answer the questions in English.",
+   "question": [
+    "What is on offer?"
+   ],
+   "topic": "0-3",
+   "marks": 1,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "cherries",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Customers are informed about a special offer. Listen carefully and answer the questions in English.",
+   "question": [
+    "Give details about the price."
+   ],
+   "topic": "0-3",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any one",
+     "claim": 1,
+     "per": 4,
+     "options": [
+      "1 kilo (2) for € 2.80 (2)",
+      "2 kilo (2) for € 5 (2)",
+      "1 kilo",
+      "for € 2.80",
+      "2 kilo",
+      "for € 5"
+     ],
+     "optionMarks": [
+      4,
+      4,
+      2,
+      2,
+      2,
+      2
+     ],
+     "optionOf": [
+      null,
+      null,
+      0,
+      0,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Arno leaves a voicemail for his grandmother. Listen carefully and answer the questions in English.",
+   "question": [
+    "What did Arno forget and where did he forget it?"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "key",
+     "m": 2,
+     "head": "what:"
+    },
+    {
+     "t": "point",
+     "v": "(kitchen) table",
+     "m": 2,
+     "head": "where:"
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Arno leaves a voicemail for his grandmother. Listen carefully and answer the questions in English.",
+   "question": [
+    "Why does he have a problem now? Give details."
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "can’t get into the apartment/his home",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "his mum comes home at 6 (p.m.) / mum not home / mum at work",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Arno leaves a voicemail for his grandmother. Listen carefully and answer the questions in English.",
+   "question": [
+    "How does he plan to solve this problem?"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "go to his granny",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "after school",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Arno leaves a voicemail for his grandmother. Listen carefully and answer the questions in English.",
+   "question": [
+    "What help does he offer to his grandmother?"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any ONE",
+     "claim": 1,
+     "per": 4,
+     "options": [
+      "go/do shopping",
+      "do garden work / help in the garden"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "A mother rings the music school. Answer the questions in English.",
+   "question": [
+    "What is the reason for the mother’s call?"
+   ],
+   "topic": "0-1",
+   "marks": 2,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "her daughter / Jana is interested in a music course/wants to learn an instrument",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "A mother rings the music school. Answer the questions in English.",
+   "question": [
+    "What do you learn about Jana? Give details."
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any two",
+     "claim": 2,
+     "per": 2,
+     "options": [
+      "(mother’s) daughter",
+      "Is 14",
+      "Will be 15 years old",
+      "(birthday) on August 12th",
+      "isn’t sure which instrument to learn",
+      "wants to learn/play clarinet/saxophone"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "A mother rings the music school. Answer the questions in English.",
+   "question": [
+    "What does the teacher suggest?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any two",
+     "claim": 2,
+     "per": 2,
+     "options": [
+      "come to / go to / have open day / come next week",
+      "with Jana / daughter",
+      "try/play instrument(s)",
+      "know / find out which one she wants to learn / suits her the best (accept: decide…)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Fatima presents an environmental project to her class. Tick (✓) the correct box where boxes are given. Otherwise answer the questions in English.",
+   "question": [
+    "(i) Who can participate in the project?",
+    "(ii) What is being collected? Give examples."
+   ],
+   "topic": "0-2",
+   "marks": 8,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(all) pupils /students in Germany",
+     "m": 2,
+     "part": "(i)"
+    },
+    {
+     "t": "anyN",
+     "label": "Any two",
+     "claim": 2,
+     "per": 3,
+     "options": [
+      "Electronic waste / litter / waste",
+      "(mobile) phones",
+      "laptops",
+      "TVs",
+      "cables",
+      "alarm clocks",
+      "(broken) toasters"
+     ],
+     "schemeNote": [
+      "(accept singular)",
+      "allow: electric(al)"
+     ],
+     "part": "(ii)",
+     "route": "a"
+    },
+    {
+     "t": "point",
+     "v": "e-waste",
+     "m": 2,
+     "schemeNote": [
+      "(e-waste = 2 marks if the only answer)"
+     ],
+     "part": "(ii)",
+     "route": "b",
+     "alone": true
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Fatima presents an environmental project to her class. Tick (✓) the correct box where boxes are given. Otherwise answer the questions in English.",
+   "question": [
+    "(i) How does the collection process work?",
+    "(ii) How can the general public contribute to the project?"
+   ],
+   "topic": "0-2",
+   "marks": 6,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any ONE",
+     "claim": 1,
+     "per": 3,
+     "options": [
+      "students ask their neighbours (for e-waste)",
+      "take e-waste from them (directly) / collect e-waste",
+      "bring e-waste / it / them to school(s)",
+      "email the school",
+      "school/pupils will collect"
+     ],
+     "part": "(i)"
+    },
+    {
+     "t": "anyN",
+     "label": "Any ONE",
+     "claim": 1,
+     "per": 3,
+     "options": [
+      "students ask their neighbours (for e-waste)",
+      "take e-waste from them (directly) / collect e-waste",
+      "bring e-waste / it / them to school(s)",
+      "email the school",
+      "school/pupils will collect"
+     ],
+     "schemeNote": [
+      "(award only if not awarded in b(i))"
+     ],
+     "part": "(ii)"
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Fatima presents an environmental project to her class. Tick (✓) the correct box where boxes are given. Otherwise answer the questions in English.",
+   "question": [
+    "What prize will the winning school receive?"
+   ],
+   "choices": [
+    "eine Woche schulfrei",
+    "eine neue Schulkantine",
+    "einen Schulausflug",
+    "iPads für die Schule"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "einen Schulausflug",
+     "m": 4
+    }
+   ]
+  },
   {
    "q": 11,
    "parts": [],

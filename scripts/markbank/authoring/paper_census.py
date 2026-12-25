@@ -1213,6 +1213,11 @@ PRINTED_EXAMPLES = {
         'Oggi è martedì, Valerio va _____a scuola________________________.',
         'paper p23: (a) prints "a scuola" written in its gap ("One example is given"); scheme p11 prices only the '
         'three gaps after it, 6 + 6 + 3 = 15 marks.'),
+    # Junior Cycle Italian 2023 (25 Dec 2026): Listening Q2, a table of Leo's day, "One example is given."
+    ('jc-italian', 2023, 'cl', 'Q2(a)'): (
+        '_________Alle sette_______',
+        'paper p4: row (a) prints "Alle sette" written in its gap; scheme p5 prints "a) ESEMPIO" and pays the five '
+        'rows after it 2 + 2 + 2 + 3 + 3 = 12 marks.'),
 }
 
 
@@ -4508,7 +4513,7 @@ def census_jc_italian(subject, year, level):
     for a question that prints no lettered part -- 2026: 18 questions, 79
     asks, checked by eye against the paper -- and the checksum is the total
     the paper prints on its own cover (360). Section A's asks are answered
-    from a recording and stay open until recordings are hosted. A part the
+    from the sitting's hosted recording. A part the
     paper answers for the candidate (2026 Q11(f)) stands down through
     PRINTED_EXAMPLES.
     """

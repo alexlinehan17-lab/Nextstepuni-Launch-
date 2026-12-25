@@ -350,6 +350,8 @@ def build(year):
             card.update(kind='question')
             if choices:
                 card['questionChoices'] = choices
+                if c.get('pick'):
+                    card['questionChoicesPick'] = c['pick']   # "le dhá": how many boxes the paper asks for
             card.update(totalMarks=total, tariffModel={'kind': 'fixed'}, rows=rows,
                         qa={'gates': gates, 'humanReviewedBy': 'agent-verified', 'humanReviewedAt': REVIEWED_AT})
         else:

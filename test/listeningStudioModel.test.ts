@@ -18,6 +18,8 @@ import { CARDS as IRISH_HIGHER } from '../components/MarkBank/cards/irish/higher
 import { CARDS as JUNIOR_IRISH_HIGHER } from '../components/MarkBank/cards/jc-irish/higher';
 import { CARDS as JUNIOR_FRENCH } from '../components/MarkBank/cards/jc-french/common';
 import { CARDS as JUNIOR_SPANISH } from '../components/MarkBank/cards/jc-spanish/common';
+import { CARDS as JUNIOR_GERMAN } from '../components/MarkBank/cards/jc-german/common';
+import { CARDS as JUNIOR_ITALIAN } from '../components/MarkBank/cards/jc-italian/common';
 import { CARDS as MUSIC_HIGHER } from '../components/MarkBank/cards/music/higher';
 import {
   LISTENING_SUBJECT_IDS, hostedRecordingCount, listeningSittings, partLabel, secFilePrefix, type StudioSitting,
@@ -164,6 +166,44 @@ describe('Junior Cycle Spanish', () => {
   });
 });
 
+describe('Junior Cycle German', () => {
+  it('is Section A\'s Questions, each sat on its own; a grid is a card a person, in the order the paper prints them', () => {
+    const papers = listeningSittings(JUNIOR_GERMAN);
+    expect(papers.map(paper => [paper.year, paper.sections.length])).toEqual([[2026, 9], [2025, 10], [2024, 11], [2023, 8], [2022, 10]]);
+    for (const paper of papers) {
+      expect(paper.sections.map(section => section.title)).toEqual(paper.sections.map((_, i) => `Question ${i + 1}`));
+      expect(paper.sections.reduce((sum, section) => sum + section.marks, 0), paper.title).toBe(140);
+      expect(paper.playsInApp, paper.title).toBe(true);
+    }
+    const labels = (paper: number, question: number) => papers[paper].sections[question - 1].cards.map(card => partLabel(card));
+    expect(labels(0, 1)).toEqual(['']);
+    expect(labels(0, 2)).toEqual(['(a)', '(b)', '(c)', '(d)', '(e)']);
+    expect(labels(0, 4)).toEqual(['(Anna)', '(Martin)', '(Julia)']);
+    expect(labels(1, 4)).toEqual(['(Linus)', '(Tilda)', '(Frank)']);
+    expect(labels(3, 4)).toEqual(['(1)', '(2)', '(3)']);
+    expect(labels(4, 3)).toEqual(['(Jörg)', '(Greta)', '(Paavo)']);
+  });
+});
+
+describe('Junior Cycle Italian', () => {
+  it('is Section A\'s eight Questions, each sat on its own', () => {
+    const papers = listeningSittings(JUNIOR_ITALIAN);
+    expect(papers.map(paper => [paper.year, paper.sections.length])).toEqual([[2026, 8], [2025, 8], [2024, 8], [2023, 8], [2022, 8]]);
+    for (const paper of papers) {
+      expect(paper.sections.map(section => section.title)).toEqual(paper.sections.map((_, i) => `Question ${i + 1}`));
+      expect(paper.sections.reduce((sum, section) => sum + section.marks, 0), paper.title).toBe(140);
+      expect(paper.playsInApp, paper.title).toBe(true);
+    }
+    const labels = (paper: number, question: number) => papers[paper].sections[question - 1].cards.map(card => partLabel(card));
+    expect(labels(0, 1)).toEqual(['']);
+    expect(labels(0, 6)).toEqual(['(a)(i)', '(a)(ii)', '(b)(i)', '(b)(ii)', '(c)', '(d)']);
+    expect(labels(1, 4)).toEqual(['(a)', '(b)–(c)', '(d)']);
+    expect(labels(2, 3)).toEqual(['(a)', '(b)', '(c)']);
+    // 2023 Question 2(a) is the paper's own example.
+    expect(labels(3, 2)).toEqual(['(b)', '(c)', '(d)', '(e)', '(f)']);
+  });
+});
+
 describe('every deck', () => {
   it('places each recording card once, in a subject the Studio lists', async () => {
     const withRecordings = new Set<string>();
@@ -229,6 +269,8 @@ describe('every deck', () => {
     expect(hostedRecordingCount('jc-irish')).toBe(5);
     expect(hostedRecordingCount('jc-french')).toBe(5);
     expect(hostedRecordingCount('jc-spanish')).toBe(5);
+    expect(hostedRecordingCount('jc-german')).toBe(5);
+    expect(hostedRecordingCount('jc-italian')).toBe(5);
     expect(hostedRecordingCount('biology')).toBe(0);
   }, 240_000);
 });

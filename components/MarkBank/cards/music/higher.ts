@@ -10761,6 +10761,8 @@ export const CARDS: SecCard[] = [
     section: "L", questionRef: "2023 HL Listening Q5 A(b)",
     stem: "Irish Music. Answer A and B. Note that B contains a choice of questions. A. You will hear three excerpts, each played three times.\n• Answer the questions on each excerpt.\nExcerpt 1.",
     questionText: "The music in this excerpt features (tick two)",
+    questionChoices: ["ornamentation","repeated last note","flattened 7th","gap scale"],
+    questionChoicesPick: 2,
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
     { id: "r-1", kind: "point", verbatim: "Ornamentation", marks: 1 },
@@ -16137,6 +16139,8 @@ export const CARDS: SecCard[] = [
     section: "L", questionRef: "2021 HL Listening Q1(a)(i)",
     stem: "Six excerpts from the fourth movement of Symphonie Fantastique by Berlioz.\n• Answer the questions on each excerpt.\nExcerpt 1, played three times.",
     questionText: "The instruments playing the melody in this excerpt are (tick two)",
+    questionChoices: ["violins","violas","cellos","double basses"],
+    questionChoicesPick: 2,
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
     { id: "r-1", kind: "point", verbatim: "cellos", marks: 1 },
@@ -25585,6 +25589,8 @@ export const CARDS: SecCard[] = [
     section: "L", questionRef: "2019 HL Listening Q6(h)",
     stem: "Aural Skills. This question is based on four excerpts of music.\n• Answer the questions on each excerpt.\nExcerpt 4, played twice. The lyrics are printed below. Line 1 Sailors fighting in the dance hall. Line 2 Oh man, look at those cavemen go, it’s the freakiest show. Line 3 Take a look at the lawman beating up the wrong guy Line 4 Oh man, wonder if he’ll ever know he’s in the best selling show. Line 5 Is there life on Mars?",
     questionText: "The accompaniment in lines 1–4 of this excerpt features (tick two):",
+    questionChoices: ["trills","descending scales","glissando","repeated notes","pedal notes","ascending scales"],
+    questionChoicesPick: 2,
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "Descending scales", marks: 1.5 },
@@ -32673,6 +32679,8 @@ export const CARDS: SecCard[] = [
     section: "L", questionRef: "2017 HL Listening Q6 Excerpt 1(iv)",
     stem: "Aural Skills. This question is based on excerpts of music from Scheherazade by Nikolai Rimsky-Korsakov.\n• Answer the questions on each excerpt.\nA later section from the same movement, played three times. Answer (iv).",
     questionText: "The music in this section features (tick two).",
+    questionChoices: ["syncopation","changes of key","changes of metre","sequences"],
+    questionChoicesPick: 2,
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r-1", kind: "point", verbatim: "changes of key", marks: 2 },

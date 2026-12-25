@@ -507,6 +507,93 @@
   "subjectId": "jc-science",
   "level": "common",
   "lang": "iv",
+  "year": 2026,
+  "fileid": "JC057CLP000IV.pdf",
+  "paperKey": "single",
+  "q": [
+   {
+    "n": "1",
+    "primary": "jc-science-3-3"
+   },
+   {
+    "n": "2",
+    "primary": "jc-science-4-3",
+    "secondary": "jc-science-2-0"
+   },
+   {
+    "n": "3",
+    "primary": "jc-science-1-2",
+    "secondary": "jc-science-1-0"
+   },
+   {
+    "n": "4",
+    "primary": "jc-science-4-6"
+   },
+   {
+    "n": "5",
+    "primary": "jc-science-3-4",
+    "secondary": "jc-science-3-6"
+   },
+   {
+    "n": "6",
+    "primary": "jc-science-1-0",
+    "secondary": "jc-science-0-3"
+   },
+   {
+    "n": "7",
+    "primary": "jc-science-4-0",
+    "secondary": "jc-science-4-1"
+   },
+   {
+    "n": "8",
+    "primary": "jc-science-1-5",
+    "secondary": "jc-science-1-6"
+   },
+   {
+    "n": "9",
+    "primary": "jc-science-2-4",
+    "secondary": "jc-science-0-3"
+   },
+   {
+    "n": "10",
+    "primary": "jc-science-4-2"
+   },
+   {
+    "n": "11",
+    "primary": "jc-science-2-5",
+    "secondary": "jc-science-2-7"
+   },
+   {
+    "n": "12",
+    "primary": "jc-science-3-7",
+    "secondary": "jc-science-3-0"
+   },
+   {
+    "n": "13",
+    "primary": "jc-science-4-2",
+    "secondary": "jc-science-4-0"
+   },
+   {
+    "n": "14",
+    "primary": "jc-science-3-2",
+    "secondary": "jc-science-3-4"
+   },
+   {
+    "n": "15",
+    "primary": "jc-science-1-1",
+    "secondary": "jc-science-0-4"
+   },
+   {
+    "n": "16",
+    "primary": "jc-science-2-2",
+    "secondary": "jc-science-2-6"
+   }
+  ]
+ },
+ {
+  "subjectId": "jc-science",
+  "level": "common",
+  "lang": "iv",
   "year": 2025,
   "fileid": "JC057CLP000IV.pdf",
   "paperKey": "single",

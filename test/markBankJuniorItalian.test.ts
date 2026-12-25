@@ -5,13 +5,16 @@
  * Junior Cycle Italian in Mark Bank (jc/terminals/italian.md, 16 Dec 2026).
  *
  * One Common Level paper a sitting, 360 marks: Section A Listening 140, Section B Reading 140, Section C Writing 80.
- * Listening waits for its recordings, so a sitting's cards carry Reading and Writing, 220 marks. The cards are
+ * Every printed part has a card, and a listening card carries its year's SEC recording (25 Dec 2026). The cards are
  * written by scripts/markbank/authoring/jc_italian_cards.py, which refuses any card whose words are not the paper's
  * or whose rows are not the scheme's; this pins what it wrote, so a sitting that loses a part or a mark fails here.
  */
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
+import { createHash } from 'node:crypto';
+import HOSTED from '../components/MarkBank/hostedAudio.json';
+import FIGURES from '../components/MarkBank/figures-jc-italian.json';
 import { JUNIOR_DECKS } from '../components/MarkBank/cards/juniorDecks';
 import { JUNIOR_SUBJECTS, loadCards } from '../components/MarkBank/deck';
 import { ladderGroupMarks, optionGroupMarks, tariffReconciles, type SecCard } from '../types/markBank';
@@ -22,20 +25,24 @@ type Group = { claimMax: number; perOption: number; options: string[]; perOption
   optionOf?: (number | null)[] };
 type Authored = {
   id: string; year: number; section: string; questionRef: string; totalMarks: number; topicId: string;
-  additionalTopicIds?: string[]; stem?: string; questionText: string; questionChoices?: string[];
-  rows?: { kind: string; verbatim: string; marks: number | null; contextNote?: string; group?: Group }[];
+  additionalTopicIds?: string[]; stem?: string; questionText: string; questionChoices?: string[]; questionChoicesPick?: number;
+  questionFigureKey?: string; questionFigureIncludesPrompt?: boolean;
+  audioMaterial?: { label: string; title: string; secFileid: string; canonicalUrl: string; playbackUrl: string };
+  rows?: { kind: string; verbatim: string; marks: number | null; contextNote?: string; permittedMarks?: number[]; group?: Group }[];
   rubric?: { criteria: { id: string; label: string; maxMarks: number; permittedMarks?: number[];
     bands?: { label: string; marks: number[] }[];
     lowerScale?: { maxMarks: number; contentAtMost: number; contentCriteria: string[]; bands: { marks: number[] }[];
       permittedMarks?: number[] } }[] };
   sourceMaterial?: { regions?: Region[]; displayInline?: boolean }; additionalSourceMaterials?: { regions?: Region[] }[];
 };
-const authored: Authored[] = JSON.parse(readFileSync(resolve(ROOT, 'scripts/markbank/authored/jc-italian.json'), 'utf8'));
+const every: Authored[] = JSON.parse(readFileSync(resolve(ROOT, 'scripts/markbank/authored/jc-italian.json'), 'utf8'));
+// Reading and Writing. Section A has its own tests, on `every`.
+const authored = every.filter(c => c.section !== 'A');
 const filings = JSON.parse(readFileSync(resolve(ROOT, 'scripts/atlas-model/filings/jc-italian.json'), 'utf8'));
-const card = (id: string) => authored.find(c => c.id === `jc-italian-${id}`)!;
+const card = (id: string) => every.find(c => c.id === `jc-italian-${id}`)!;
 const group = (id: string, row = 0) => card(id).rows![row].group!;
 
-// The marks the paper prints for each section, and the cards each sitting makes. Listening (Section A, 140) has no card.
+// The marks the paper prints for each section, and the cards each sitting makes for Reading and Writing. Listening is below.
 const SITTINGS: Record<number, { cards: number; B: number; C: number; questions: Record<string, number> }> = {
   2026: {
     cards: 30, B: 140, C: 80,
@@ -59,6 +66,78 @@ const SITTINGS: Record<number, { cards: number; B: number; C: number; questions:
   },
 };
 
+// Section A, 140 marks a sitting: the parts the paper prints under each question ('' is a question with no parts) and
+// the marks the scheme prints. 2025 Q4(b) and (c) share a card: "this class" is the one (b) asks for.
+const LISTENING: Record<number, { parts: string[]; marks: number[]; pictures: string }> = {
+  2026: { parts: ['', '(a) (b)(i) (b)(ii)', '(a) (b) (c)', '(a) (b) (c)', '(a) (b) (c) (d)', '(a)(i) (a)(ii) (b)(i) (b)(ii) (c) (d)', '(a)(i) (a)(ii) (a)(iii) (b) (c)', '(a) (b) (c)'],
+    marks: [9, 9, 24, 17, 16, 28, 25, 12], pictures: 'q1 q3-a q3-b q3-c' },
+  2025: { parts: ['(a) (b) (c)', '(a) (b) (c)', '(a) (b)(i) (b)(ii) (c)', '(a) (b)–(c) (d)', '(a) (b) (c) (d)(i) (d)(ii) (e)', '(a) (b)(i) (b)(ii) (c) (d)', '(a) (b) (c) (d)', '(a) (b) (c)'],
+    marks: [12, 14, 15, 14, 24, 17, 23, 21], pictures: 'q1-a q2-a q7-a q8-b q8-c' },
+  2024: { parts: ['(a) (b)(i) (b)(ii)', '(a) (b) (c)', ' (a)| (b)| (c)', '(a) (b) (c) (d) (e)', '(a) (b) (c) (d) (e)', '(a) (b)(i) (b)(ii) (c)(i) (c)(ii) (d)(i) (d)(ii)', '(a) (b) (c) (d) (e)', '(a) (b) (c)'],
+    marks: [9, 8, 6, 28, 27, 36, 13, 13], pictures: 'q8-c' },
+  2023: { parts: ['(a) (b) (c) (d)', '(b) (c) (d) (e) (f)', '(a) (b) (c) (d) (e)', '(a) (b) (c) (d) (e)', '(a) (b)', '(a) (b) (c)', '(a) (b) (c)', '(a) (b) (c)'],
+    marks: [12, 12, 24, 22, 6, 27, 23, 14], pictures: 'q1-a q1-d q2-b q2-c q2-d q2-e q2-f q4-a q5-a' },
+  2022: { parts: ['(a) (b) (c)', '(a) (b) (c) (d)', '(a) (b) (c)', '(a) (b) (c) (d)', '(a) (b) (c) (d) (e) (f)', '(a) (b)(i) (b)(ii) (c)(i) (c)(ii) (d)', '(a) (b)', '(a) (b) (c) (d)'],
+    marks: [12, 20, 12, 12, 34, 22, 8, 20], pictures: 'q1-a q2-b q8-d' },
+};
+
+describe('Junior Cycle Italian listening', () => {
+  it.each(Object.keys(LISTENING).map(Number))('%i: every printed listening part has a card, at the scheme\'s marks, with the hosted recording', year => {
+    const want = LISTENING[year];
+    const cards = every.filter(c => c.year === year && c.section === 'A');
+    expect(cards.map(c => c.questionRef)).toEqual(want.parts.flatMap((parts, i) => parts.split(parts.includes('|') ? '|' : ' ')
+      .map(part => `${year} CL Q${i + 1}${part}`)));
+    const question = (c: Authored) => Number(c.questionRef.match(/Q(\d+)/)![1]);
+    expect(want.marks.map((_, i) => cards.filter(c => question(c) === i + 1).reduce((sum, c) => sum + c.totalMarks, 0))).toEqual(want.marks);
+    expect(want.marks.reduce((a, b) => a + b)).toBe(140);
+    const recording = 'JC013CLP017BV.mp3';
+    expect(HOSTED).toContain(`audio/${year}/${recording}`);
+    const url = `https://www.examinations.ie/archive/exampapers/${year}/${recording}`;
+    for (const c of cards) {
+      const audio = c.audioMaterial!;
+      expect([audio.secFileid, audio.canonicalUrl, audio.playbackUrl], c.id).toEqual([recording, url, url]);
+      expect(audio.label, c.id).toBe(`Question ${question(c)}`);
+      expect(c.sourceMaterial, `${c.id}: beside a recording the card screen draws no source`).toBeUndefined();
+      // How the recording is played is the examination hall's business, not the question's.
+      expect(`${c.stem ?? ''} ${c.questionText}`, c.id).not.toMatch(/pauses during/);
+    }
+    expect(authored.filter(c => c.year === year && c.audioMaterial)).toEqual([]);
+    const drawn = cards.filter(c => c.questionFigureKey);
+    expect(drawn.map(c => c.id.replace(`jc-italian-${year}-cl-`, ''))).toEqual(want.pictures.split(' '));
+    for (const c of drawn) {
+      const figure = (FIGURES as Record<string, { src: string; md5: string }>)[c.questionFigureKey!];
+      expect(c.questionFigureIncludesPrompt, c.id).toBe(false);
+      expect(createHash('md5').update(readFileSync(resolve(ROOT, `public${figure.src}`))).digest('hex'), c.id).toBe(figure.md5);
+    }
+  });
+
+  it('a printed list of boxes is the card\'s choices, and the scheme\'s ticked answers are among them', () => {
+    const plain = (text: string) => text.toLowerCase().replace(/[–-]/g, ' ').replace(/\s+/g, ' ').replace('.', ':').replace(/^(the|a|0) ?(?=\w)/, '');
+    const other: string[] = [];
+    for (const c of every.filter(one => one.section === 'A' && one.questionChoices)) {
+      const choices = c.questionChoices!.map(plain);
+      const answers = c.rows!.flatMap(row => row.group?.options ?? [row.verbatim]);
+      if (!answers.every(answer => choices.includes(plain(answer)))) other.push(`${c.id.replace('jc-italian-', '')}: ${answers}`);
+    }
+    // The scheme names the picture's subject, or words its answer its own way: its option number stays on the row.
+    expect(other).toEqual(['2025-cl-q1-a: Cinema (Option 1)', '2025-cl-q2-a: Cameriera (Option 2)', '2023-cl-q8-c: No need to follow up (option 2)']);
+  });
+
+  it('a question that takes more than one tick says how many, and pays each right one as the scheme prints it', () => {
+    expect(every.filter(c => c.questionChoicesPick).map(c => [c.id.replace('jc-italian-', ''), c.questionChoicesPick, c.questionChoices!.length, c.totalMarks]))
+      .toEqual([['2024-cl-q4-b', 4, 4, 4], ['2024-cl-q6-ci', 2, 4, 4], ['2023-cl-q7-b', 2, 4, 8]]);
+    expect(card('2024-cl-q6-ci').rows![0]).toMatchObject({ contextNote: 'If three options ticked, max = 2 marks', group: { claimMax: 2, perOption: 2 } });
+  });
+
+  it('marks printed by count pay by count, and a lesser answer sits under the answer it is part of', () => {
+    expect(card('2026-cl-q1').rows![0].group).toMatchObject({ claimMax: 3, perOptionSteps: [6, 2, 1] });
+    expect(card('2025-cl-q7-c').rows!.map(row => row.group!.optionMarks)).toEqual([[4, 3], [6, 3]]);
+    expect(card('2025-cl-q8-a').rows![0].group).toMatchObject({ claimMax: 5, perOptionSteps: [1, 1, 1, 2, 5] });
+    expect(card('2026-cl-q5-b').rows![0].group).toMatchObject({ claimMax: 2, perOption: 3, optionOf: [null, null, null, 1, 2, 2, 2, 1, 2] });
+    expect(card('2026-cl-q7-c').rows!.map(row => [row.permittedMarks, row.contextNote])).toEqual([[[0, 3, 5], 'Partial = 3 marks'], [[0, 3, 5], 'Partial = 3 marks']]);
+  });
+});
+
 describe('Junior Cycle Italian deck', () => {
   it('is a Junior Cycle subject with one Common Level deck', () => {
     expect(JUNIOR_SUBJECTS.some(subject => subject.id === 'jc-italian')).toBe(true);
@@ -66,10 +145,9 @@ describe('Junior Cycle Italian deck', () => {
   });
 
   for (const [year, sitting] of Object.entries(SITTINGS)) {
-    it(`${year}: Reading and Writing carry the paper's marks, 220 in all; Listening has no card`, () => {
+    it(`${year}: Reading and Writing carry the paper's marks, 220 in all`, () => {
       const cards = authored.filter(c => c.year === Number(year));
       expect(cards).toHaveLength(sitting.cards);
-      expect(cards.filter(c => c.section === 'A')).toEqual([]);
       const sum = (section: string) => cards.filter(c => c.section === section).reduce((s, c) => s + c.totalMarks, 0);
       expect([sum('B'), sum('C')]).toEqual([sitting.B, sitting.C]);
       const perQuestion: Record<string, number> = {};
@@ -84,13 +162,14 @@ describe('Junior Cycle Italian deck', () => {
 
   // The census (paper_census.py, walker 'jit') reads 78 printed asks off the 2026 paper (28 Listening, 37 Reading,
   // 13 Writing), 73 off the 2025 paper (32 Listening, 41 Reading and Writing), 72 off the 2024 paper (32 Listening,
-  // 40 Reading and Writing), 63 off the 2023 paper (31 Listening, 32 Reading and Writing: its two matchings, Q9
+  // 40 Reading and Writing), 62 off the 2023 paper (30 Listening, 32 Reading and Writing: its two matchings, Q9
   // and Q11, print no lettered parts, so each is one ask) and 68 off the 2022 paper (32 Listening, 36 Reading and
   // Writing). A grid row the paper answers ("One example is given": 2026 Q11(f), 2025 Q9(e), Q11(f), Q12(a),
-  // 2024 Q10(g)) is no ask, nor is a gap the paper fills in bold (2022 Q18(a), "va _____a scuola_____").
-  it('the census counts 354 asks over 2022 to 2026; every Reading and Writing ask is on a card; 155 Listening asks wait', () => {
+  // 2024 Q10(g), 2023 Q2(a)) is no ask, nor is a gap the paper fills in bold (2022 Q18(a), "va _____a scuola_____").
+  it('the census counts 353 asks over 2022 to 2026, and every one is on a card', () => {
     const baseline = JSON.parse(readFileSync(resolve(ROOT, 'scripts/markbank/coverage-baseline.json'), 'utf8'))['jc-italian'];
-    expect([baseline.leaves, baseline.covered, baseline.open, baseline.orphans]).toEqual([354, 199, 155, 0]);
+    expect([baseline.leaves, baseline.covered, baseline.open, baseline.orphans]).toEqual([353, 353, 0, 0]);
+    expect(every.some(c => /^2023 .*Q2\(a\)/.test(c.questionRef))).toBe(false);
     expect(authored.some(c => /^2022 .*Q18\(a\)/.test(c.questionRef))).toBe(false);
     expect(card('2024-cl-q10-abcdef').questionRef).toBe('2024 CL Q10(a)–(f)');
     expect(authored.some(c => /^2024 .*Q10\(g\)/.test(c.questionRef))).toBe(false);
@@ -482,11 +561,12 @@ describe('Junior Cycle Italian deck', () => {
 
   it('every built card is the authored card, filed under Italian topics in the Topic Atlas', async () => {
     const built = await loadCards('jc-italian', 'common');
-    expect(built.map(c => c.id).sort()).toEqual(authored.map(c => c.id).sort());
-    for (const c of authored) {
+    expect(built.map(c => c.id).sort()).toEqual(every.map(c => c.id).sort());
+    for (const c of every) {
       const topics = [c.topicId, ...(c.additionalTopicIds ?? [])];
       expect(topics.every(topic => /^jc-italian-\d+-\d+$/.test(topic)), c.id).toBe(true);
       expect(topics, c.id).not.toContain('jc-italian-0-12');
+      expect(topics.some(topic => /^jc-italian-0-[0-3]$/.test(topic)), c.id).toBe(c.section === 'A');
       expect(filings.asks[c.id]?.[0], c.id).toEqual(topics);
     }
   });

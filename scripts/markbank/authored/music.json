@@ -11480,6 +11480,13 @@
   "conceptId": "mus-boxes-excerpt-features-heard",
   "questionRef": "2026 OL Listening Q4(e)",
   "questionText": "Identify two features of the music heard in this excerpt. (Tick two boxes)",
+  "questionChoices": [
+   "Drum kit back beat",
+   "Unison singing",
+   "Distortion",
+   "Sustained chords"
+  ],
+  "questionChoicesPick": 2,
   "totalMarks": 3,
   "sourceMaterial": {
    "kind": "source-text",
@@ -23564,6 +23571,13 @@
   "conceptId": "mus-excerpt-features-music-this",
   "questionRef": "2023 HL Listening Q5 A(b)",
   "questionText": "The music in this excerpt features (tick two)",
+  "questionChoices": [
+   "ornamentation",
+   "repeated last note",
+   "flattened 7th",
+   "gap scale"
+  ],
+  "questionChoicesPick": 2,
   "totalMarks": 2,
   "sourceMaterial": {
    "kind": "source-text",
@@ -43316,6 +43330,13 @@
   "conceptId": "mus-excerpt-instruments-melody-playing",
   "questionRef": "2021 HL Listening Q1(a)(i)",
   "questionText": "The instruments playing the melody in this excerpt are (tick two)",
+  "questionChoices": [
+   "violins",
+   "violas",
+   "cellos",
+   "double basses"
+  ],
+  "questionChoicesPick": 2,
   "totalMarks": 2,
   "sourceMaterial": {
    "kind": "source-text",
@@ -60752,6 +60773,15 @@
   "conceptId": "mus-accompaniment-excerpt-features-lines",
   "questionRef": "2019 HL Listening Q6(h)",
   "questionText": "The accompaniment in lines 1–4 of this excerpt features (tick two):",
+  "questionChoices": [
+   "trills",
+   "descending scales",
+   "glissando",
+   "repeated notes",
+   "pedal notes",
+   "ascending scales"
+  ],
+  "questionChoicesPick": 2,
   "totalMarks": 3,
   "sourceMaterial": {
    "kind": "source-text",
@@ -72689,6 +72719,13 @@
   "conceptId": "mus-excerpt-instruments-play-this",
   "questionRef": "2018 OL Listening Q3(i)",
   "questionText": "Which two instruments play in this excerpt? (Tick two).",
+  "questionChoices": [
+   "violin",
+   "viola",
+   "cello",
+   "piano"
+  ],
+  "questionChoicesPick": 2,
   "totalMarks": 2,
   "sourceMaterial": {
    "kind": "source-text",
@@ -73517,6 +73554,15 @@
   "conceptId": "mus-excerpt-features-heard-music",
   "questionRef": "2018 OL Listening Q5 Excerpt 2(ii)",
   "questionText": "The music heard in this excerpt features (tick two)",
+  "questionChoices": [
+   "a drone",
+   "ornamentation",
+   "free rhythm",
+   "minor tonality",
+   "flattened 7th",
+   "repeated last note"
+  ],
+  "questionChoicesPick": 2,
   "totalMarks": 4,
   "sourceMaterial": {
    "kind": "source-text",
@@ -73834,6 +73880,13 @@
   "conceptId": "mus-excerpt-features-heard-identify",
   "questionRef": "2018 OL Listening Q6 Excerpt 1(ii)",
   "questionText": "Identify two features of the music heard in this excerpt. (Tick two).",
+  "questionChoices": [
+   "dotted rhythm",
+   "woodwind scales",
+   "timpani rolls",
+   "repeated notes"
+  ],
+  "questionChoicesPick": 2,
   "totalMarks": 4,
   "sourceMaterial": {
    "kind": "source-text",
@@ -78791,6 +78844,13 @@
   "conceptId": "mus-features-music-section-this",
   "questionRef": "2017 HL Listening Q6 Excerpt 1(iv)",
   "questionText": "The music in this section features (tick two).",
+  "questionChoices": [
+   "syncopation",
+   "changes of key",
+   "changes of metre",
+   "sequences"
+  ],
+  "questionChoicesPick": 2,
   "totalMarks": 4,
   "sourceMaterial": {
    "kind": "source-text",
@@ -109294,6 +109354,13 @@
   "conceptId": "mus-consists-dance-excerpt-they",
   "questionRef": "2014 OL Listening Q5 Excerpt 2(i)",
   "questionText": "This excerpt consists of two dance tunes. They are (tick two)",
+  "questionChoices": [
+   "slip jig",
+   "reel",
+   "hornpipe",
+   "jig"
+  ],
+  "questionChoicesPick": 2,
   "totalMarks": 4,
   "sourceMaterial": {
    "kind": "source-text",

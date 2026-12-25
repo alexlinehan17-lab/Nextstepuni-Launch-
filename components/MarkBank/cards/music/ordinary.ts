@@ -1207,6 +1207,8 @@ export const CARDS: SecCard[] = [
     section: "L", questionRef: "2026 OL Listening Q4(e)",
     stem: "Three excerpts from Sgt. Pepper’s Lonely Hearts Club Band by The Beatles.\n• Answer the questions on each excerpt.\nExcerpt 3, played three times.",
     questionText: "Identify two features of the music heard in this excerpt. (Tick two boxes)",
+    questionChoices: ["Drum kit back beat","Unison singing","Distortion","Sustained chords"],
+    questionChoicesPick: 2,
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "criterion", verbatim: "Ans 1 = 2 marks", marks: 2, contextNote: "The scheme reads: “Up to 3 marks”", permittedMarks: [0,2] },
@@ -22937,6 +22939,8 @@ export const CARDS: SecCard[] = [
     section: "L", questionRef: "2018 OL Listening Q3(i)",
     stem: "An excerpt from Piano Quartet No.1 by Gerald Barry will be played three times.\n• Answer the following questions:",
     questionText: "Which two instruments play in this excerpt? (Tick two).",
+    questionChoices: ["violin","viola","cello","piano"],
+    questionChoicesPick: 2,
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
     { id: "r-1", kind: "point", verbatim: "viola", marks: 1 },
@@ -23592,6 +23596,8 @@ export const CARDS: SecCard[] = [
     section: "L", questionRef: "2018 OL Listening Q5 Excerpt 2(ii)",
     stem: "Irish Music You will hear three excerpts, each played three times.\n• Answer the questions on each excerpt.\nExcerpt 2 An excerpt from Carolan’s Concerto.",
     questionText: "The music heard in this excerpt features (tick two)",
+    questionChoices: ["a drone","ornamentation","free rhythm","minor tonality","flattened 7th","repeated last note"],
+    questionChoicesPick: 2,
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r-1", kind: "point", verbatim: "ornamentation", marks: 2 },
@@ -23880,6 +23886,8 @@ export const CARDS: SecCard[] = [
     section: "L", questionRef: "2018 OL Listening Q6 Excerpt 1(ii)",
     stem: "Aural Skills. This question is based on excerpts of music from E.T. Flying Theme by John Williams.\n• Answer the questions on each excerpt.\nExcerpt 1, played three times.",
     questionText: "Identify two features of the music heard in this excerpt. (Tick two).",
+    questionChoices: ["dotted rhythm","woodwind scales","timpani rolls","repeated notes"],
+    questionChoicesPick: 2,
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r-1", kind: "point", verbatim: "woodwind scales", marks: 2 },
@@ -35453,6 +35461,8 @@ export const CARDS: SecCard[] = [
     section: "L", questionRef: "2014 OL Listening Q5 Excerpt 2(i)",
     stem: "Irish Music You will hear THREE excerpts, each played THREE times. There is a twenty second gap between each playing of the music in this question.\n• Answer the questions on each excerpt.\nExcerpt 2",
     questionText: "This excerpt consists of two dance tunes. They are (tick two)",
+    questionChoices: ["slip jig","reel","hornpipe","jig"],
+    questionChoicesPick: 2,
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r-1", kind: "point", verbatim: "Reel", marks: 2 },

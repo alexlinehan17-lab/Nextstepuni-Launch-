@@ -1,6 +1,110 @@
 {
  "year": 2022,
+ "listening": {
+  "recording": "JC011CLP017BV.mp3",
+  "title": [
+   "Section A",
+   "Listening"
+  ]
+ },
  "sources": {
+  "l2": {
+   "kind": "question-figure",
+   "p": 4,
+   "box": [
+    52,
+    133,
+    518,
+    326.6
+   ],
+   "alt": "Headed Spaß unter Schülern!: four numbered photographs for Question 2. 1: young people holding sparklers and a small cake with a candle. 2: boys sitting in a train or tram, one of them looking at a phone. 3: a group of girls in a street, each holding an ice cream. 4: people on a roller coaster among trees. Under them, the grid to fill in, with a row for each of A, B and C under the column heads Dialog and Nummer.",
+   "more": [
+    {
+     "p": 4,
+     "box": [
+      52,
+      353,
+      518,
+      541
+     ]
+    },
+    {
+     "p": 4,
+     "box": [
+      201,
+      572,
+      395,
+      697
+     ]
+    }
+   ]
+  },
+  "l3Jörg": {
+   "kind": "question-figure",
+   "p": 5,
+   "box": [
+    52,
+    98,
+    545,
+    131.6
+   ],
+   "alt": "The grid printed for Question 3: the column heads Name, Fremdsprache, seit wann and Info über Lehrer/in, and the row for Jörg: an empty space, seit, an empty space, Jahren, and an empty space.",
+   "more": [
+    {
+     "p": 5,
+     "box": [
+      52,
+      131.6,
+      545,
+      190.6
+     ]
+    }
+   ]
+  },
+  "l3Greta": {
+   "kind": "question-figure",
+   "p": 5,
+   "box": [
+    52,
+    98,
+    545,
+    131.6
+   ],
+   "alt": "The grid printed for Question 3: the column heads Name, Fremdsprache, seit wann and Info über Lehrer/in, and the row for Greta: an empty space, seit, an empty space, Jahren, and an empty space.",
+   "more": [
+    {
+     "p": 5,
+     "box": [
+      52,
+      190.6,
+      545,
+      249.6
+     ]
+    }
+   ]
+  },
+  "l3Paavo": {
+   "kind": "question-figure",
+   "p": 5,
+   "box": [
+    52,
+    98,
+    545,
+    131.6
+   ],
+   "alt": "The grid printed for Question 3: the column heads Name, Fremdsprache, seit wann and Info über Lehrer/in, and the row for Paavo: an empty space, seit, an empty space, Jahren, and an empty space.",
+   "more": [
+    {
+     "p": 5,
+     "box": [
+      52,
+      249.6,
+      545,
+      313
+     ]
+    }
+   ]
+  },
   "q11": {
    "kind": "source-illustration",
    "label": "Section B",
@@ -163,6 +267,863 @@
   }
  },
  "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Listen to these three people. Answer the question below by ticking (✓) the correct box. Tick one box only. Welche Haustiere haben sie?",
+   "question": [
+    "Roman hat"
+   ],
+   "choices": [
+    "einen Goldhamster",
+    "zwei Kaninchen",
+    "eine kleine Maus",
+    "ein Meerschweinchen"
+   ],
+   "topic": "0-0",
+   "marks": 4,
+   "schemePage": 3,
+   "rows": [
+    {
+     "t": "point",
+     "v": "zwei Kaninchen",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Listen to these three people. Answer the question below by ticking (✓) the correct box. Tick one box only. Welche Haustiere haben sie?",
+   "question": [
+    "Britta hat"
+   ],
+   "choices": [
+    "ein Kamel",
+    "einen Kanarienvogel",
+    "eine Katze",
+    "ein Krokodil"
+   ],
+   "topic": "0-0",
+   "marks": 4,
+   "schemePage": 3,
+   "rows": [
+    {
+     "t": "point",
+     "v": "eine Katze",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Listen to these three people. Answer the question below by ticking (✓) the correct box. Tick one box only. Welche Haustiere haben sie?",
+   "question": [
+    "Herr Krause hat"
+   ],
+   "choices": [
+    "einen Wellensittich",
+    "eine Schildkröte",
+    "zehn Goldfische",
+    "einen Hund"
+   ],
+   "topic": "0-0",
+   "marks": 4,
+   "schemePage": 3,
+   "rows": [
+    {
+     "t": "point",
+     "v": "einen Hund",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [],
+   "kind": "question",
+   "question": [
+    "Listen to these three short conversations. Then match the following pictures with the conversations. Write 1, 2, 3 or 4 in the boxes below. Beware of the extra picture!"
+   ],
+   "pairs": true,
+   "source": "l2",
+   "topic": "0-0",
+   "marks": 12,
+   "schemePage": 3,
+   "rows": [
+    {
+     "t": "match",
+     "s": "A",
+     "v": "2",
+     "m": 4
+    },
+    {
+     "t": "match",
+     "s": "B",
+     "v": "3",
+     "m": 4
+    },
+    {
+     "t": "match",
+     "s": "C",
+     "v": "1",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [],
+   "kind": "question",
+   "name": "Jörg",
+   "question": [
+    "Three students talk about the foreign language they are learning in school. Fill in the grid in German."
+   ],
+   "source": "l3Jörg",
+   "topic": "0-2",
+   "marks": 9,
+   "schemePage": 3,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Irisch",
+     "m": 3,
+     "head": "Fremdsprache"
+    },
+    {
+     "t": "point",
+     "v": "zwei/2",
+     "m": 3,
+     "head": "seit wann"
+    },
+    {
+     "t": "point",
+     "v": "spricht (nur) Irisch",
+     "m": 3,
+     "head": "Info über Lehrer/in",
+     "schemeNote": [
+      "If entire question is answered in English/Irish: award half marks.",
+      "If some answers are given in English/Irish and German: award correct German answers only."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [],
+   "kind": "question",
+   "name": "Greta",
+   "question": [
+    "Three students talk about the foreign language they are learning in school. Fill in the grid in German."
+   ],
+   "source": "l3Greta",
+   "topic": "0-2",
+   "marks": 9,
+   "schemePage": 3,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Spanisch",
+     "m": 3,
+     "head": "Fremdsprache"
+    },
+    {
+     "t": "point",
+     "v": "drei/3",
+     "m": 3,
+     "head": "seit wann"
+    },
+    {
+     "t": "point",
+     "v": "kommt aus Spanien",
+     "m": 3,
+     "head": "Info über Lehrer/in",
+     "schemeNote": [
+      "If entire question is answered in English/Irish: award half marks.",
+      "If some answers are given in English/Irish and German: award correct German answers only."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [],
+   "kind": "question",
+   "name": "Paavo",
+   "question": [
+    "Three students talk about the foreign language they are learning in school. Fill in the grid in German."
+   ],
+   "source": "l3Paavo",
+   "topic": "0-2",
+   "marks": 9,
+   "schemePage": 3,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Englisch",
+     "m": 3,
+     "head": "Fremdsprache"
+    },
+    {
+     "t": "point",
+     "v": "sieben/7",
+     "m": 3,
+     "head": "seit wann"
+    },
+    {
+     "t": "point",
+     "v": "hat/organisiert einen Austausch",
+     "m": 3,
+     "head": "Info über Lehrer/in",
+     "schemeNote": [
+      "If entire question is answered in English/Irish: award half marks.",
+      "If some answers are given in English/Irish and German: award correct German answers only."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Antonia leaves a voicemail for Linus. Tick (✓) the correct box where boxes are given. Otherwise answer the questions in German!",
+   "question": [
+    "Wo ist das Feriencamp?"
+   ],
+   "choices": [
+    "in Griechenland",
+    "im Schwarzwald",
+    "in Spanien",
+    "in der Türkei"
+   ],
+   "topic": "0-2",
+   "marks": 2,
+   "schemePage": 4,
+   "rows": [
+    {
+     "t": "point",
+     "v": "im Schwarzwald",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Antonia leaves a voicemail for Linus. Tick (✓) the correct box where boxes are given. Otherwise answer the questions in German!",
+   "question": [
+    "Wo übernachten die Jugendlichen?"
+   ],
+   "topic": "0-2",
+   "marks": 2,
+   "schemePage": 4,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(auf dem) Campingplatz/ (in) Zelten",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Antonia leaves a voicemail for Linus. Tick (✓) the correct box where boxes are given. Otherwise answer the questions in German!",
+   "question": [
+    "Was ist im Ferienprogramm geplant?"
+   ],
+   "topic": "0-2",
+   "marks": 8,
+   "schemePage": 4,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any two",
+     "claim": 2,
+     "per": 4,
+     "options": [
+      "Spaß",
+      "Partys",
+      "Sport",
+      "Wandern",
+      "Schwimmen",
+      "Singen",
+      "Ausflug (nach Konstanz)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Antonia leaves a voicemail for Linus. Tick (✓) the correct box where boxes are given. Otherwise answer the questions in German!",
+   "question": [
+    "Wann beginnt das Feriencamp?"
+   ],
+   "topic": "0-2",
+   "marks": 2,
+   "schemePage": 4,
+   "rows": [
+    {
+     "t": "point",
+     "v": "8. August",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Nathalie phones her Granddad. Listen carefully and answer the questions in English.",
+   "question": [
+    "Where does Nathalie’s Granddad expect her to be?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 4,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any one",
+     "claim": 1,
+     "per": 4,
+     "options": [
+      "in Croatia",
+      "in the sun",
+      "at the beach/strand"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Nathalie phones her Granddad. Listen carefully and answer the questions in English.",
+   "question": [
+    "Where is she right now?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 4,
+   "rows": [
+    {
+     "t": "point",
+     "v": "at the airport /in Frankfurt/Germany",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Nathalie phones her Granddad. Listen carefully and answer the questions in English.",
+   "question": [
+    "Why is she there?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 4,
+   "rows": [
+    {
+     "t": "point",
+     "v": "plane didn’t take off/(technical) problem",
+     "m": 4,
+     "schemeNote": [
+      "(Allow: plane delayed/ did not start)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Nathalie phones her Granddad. Listen carefully and answer the questions in English.",
+   "question": [
+    "Where will Nathalie and her family spend the night?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 4,
+   "rows": [
+    {
+     "t": "point",
+     "v": "in a hotel/near the airport",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Nathalie phones her Granddad. Listen carefully and answer the questions in English.",
+   "question": [
+    "When will the bus come to collect them?"
+   ],
+   "topic": "0-1",
+   "marks": 2,
+   "schemePage": 4,
+   "rows": [
+    {
+     "t": "point",
+     "v": "in half an hour/30 minutes",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "The principal makes an announcement over the school intercom. Listen carefully and answer the questions in English.",
+   "question": [
+    "For which days is a heatwave expected?"
+   ],
+   "topic": "0-3",
+   "marks": 6,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Thursday",
+     "m": 3
+    },
+    {
+     "t": "point",
+     "v": "Friday",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "The principal makes an announcement over the school intercom. Listen carefully and answer the questions in English.",
+   "question": [
+    "How hot will it be in the shade?"
+   ],
+   "topic": "0-3",
+   "marks": 2,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "41 degrees",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "The principal makes an announcement over the school intercom. Listen carefully and answer the questions in English.",
+   "question": [
+    "What has been postponed until next week?"
+   ],
+   "topic": "0-3",
+   "marks": 2,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "tests",
+     "m": 2,
+     "schemeNote": [
+      "class work = 0"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [],
+   "kind": "question",
+   "stem": "The secretary makes an announcement over the school intercom. Listen carefully and answer the question in English.",
+   "question": [
+    "What are the class representatives told to do? Give details."
+   ],
+   "topic": "0-3",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any two",
+     "claim": 2,
+     "per": 2,
+     "options": [
+      "attend a meeting",
+      "in cafeteria/canteen",
+      "after break (Allow: after lunch)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Maya meets her friend Ruben. Answer the questions in English.",
+   "question": [
+    "What do Maya and Ruben want to do?"
+   ],
+   "topic": "0-1",
+   "marks": 2,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "visit/see/meet Irish friends/Emily, Jack & Harry",
+     "m": 2,
+     "schemeNote": [
+      "(Allow: any 2 correct names)",
+      "(Allow: go to Heidelberg/go on a trip)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Maya meets her friend Ruben. Answer the questions in English.",
+   "question": [
+    "Ruben mentions a special ticket. What is it called? Tick (✓) the correct box."
+   ],
+   "choices": [
+    "Deutschlandticket",
+    "Quer‐durchs‐Land‐Ticket",
+    "Schönes‐Wochenende‐Ticket",
+    "Sparticket"
+   ],
+   "topic": "0-1",
+   "marks": 2,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Quer-durchs-Land-Ticket",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Maya meets her friend Ruben. Answer the questions in English.",
+   "question": [
+    "(i) Why is Ruben convinced that this is the perfect ticket for them?",
+    "(ii) In a group of five, how much does each person pay for this ticket?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any one",
+     "claim": 1,
+     "per": 2,
+     "options": [
+      "travel through Germany (by train)",
+      "travel/go anywhere/the whole day long",
+      "can see a little bit/more of Germany"
+     ],
+     "part": "(i)"
+    },
+    {
+     "t": "point",
+     "v": "15.20 €",
+     "m": 2,
+     "part": "(ii)"
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Maya meets her friend Ruben. Answer the questions in English.",
+   "question": [
+    "Maya and Ruben decide to buy this ticket. True or false? Tick (✓) the correct box."
+   ],
+   "choices": [
+    "TRUE",
+    "FALSE"
+   ],
+   "topic": "0-1",
+   "marks": 3,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "TRUE",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "During her stay in Germany, Sophie has learnt some interesting facts. Listen carefully and answer the questions in English.",
+   "question": [
+    "What is the weather like in Germany in winter?"
+   ],
+   "topic": "0-2",
+   "marks": 6,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any two",
+     "claim": 2,
+     "per": 3,
+     "options": [
+      "very cold",
+      "minus/ – 15 degrees (or colder)",
+      "snow"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "During her stay in Germany, Sophie has learnt some interesting facts. Listen carefully and answer the questions in English.",
+   "question": [
+    "What do Germans do in winter?"
+   ],
+   "topic": "0-2",
+   "marks": 3,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "skiing/snowboarding",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "During her stay in Germany, Sophie has learnt some interesting facts. Listen carefully and answer the questions in English.",
+   "question": [
+    "Bavaria is the coldest state in Germany. True or false? Tick (✓) the correct box."
+   ],
+   "choices": [
+    "TRUE",
+    "FALSE"
+   ],
+   "topic": "0-2",
+   "marks": 3,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "TRUE",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "During her stay in Germany, Sophie has learnt some interesting facts. Listen carefully and answer the questions in English.",
+   "question": [
+    "(i) What does Sophie say about the Zugspitze mountain? Give details.",
+    "(ii) Where can people stay while there?"
+   ],
+   "topic": "0-2",
+   "marks": 9,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any two",
+     "claim": 2,
+     "per": 3,
+     "options": [
+      "in Bavaria",
+      "coldest place in Germany",
+      "it’s imposing/huge (Allow: big)",
+      "3000 m",
+      "a hotel (there)"
+     ],
+     "part": "(i)"
+    },
+    {
+     "t": "anyN",
+     "label": "Any one",
+     "claim": 1,
+     "per": 3,
+     "options": [
+      "a hotel",
+      "rooms made of ice/snow",
+      "in sleeping bags"
+     ],
+     "part": "(ii)"
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Judith has arrived in Regensburg. Listen carefully and answer the questions in English.",
+   "question": [
+    "Where does Judith want to go?"
+   ],
+   "topic": "0-1",
+   "marks": 2,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "youth hostel",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Judith has arrived in Regensburg. Listen carefully and answer the questions in English.",
+   "question": [
+    "Why is she having trouble getting there?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "no internet (on phone)/google maps not working",
+     "m": 4,
+     "schemeNote": [
+      "(Allow: no Google maps)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Judith has arrived in Regensburg. Listen carefully and answer the questions in English.",
+   "question": [
+    "The boy is able to help Judith. True or false? Tick (✓) the correct box."
+   ],
+   "choices": [
+    "TRUE",
+    "FALSE"
+   ],
+   "topic": "0-1",
+   "marks": 3,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "TRUE",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Judith has arrived in Regensburg. Listen carefully and answer the questions in English.",
+   "question": [
+    "Why is she looking forward to arriving at her destination?"
+   ],
+   "topic": "0-1",
+   "marks": 2,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "put down her rucksack//her rucksack is heavy",
+     "m": 2,
+     "schemeNote": [
+      "(Allow: bag)"
+     ]
+    }
+   ]
+  },
   {
    "q": 11,
    "parts": [],
