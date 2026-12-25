@@ -1,6 +1,90 @@
 {
  "year": 2024,
+ "listening": {
+  "recording": "JC010CLP017EV.mp3",
+  "title": [
+   "Section A",
+   "Listening"
+  ]
+ },
  "sources": {
+  "l1a": {
+   "kind": "question-figure",
+   "p": 3,
+   "box": [
+    51.7,
+    195.0,
+    543.6,
+    322.5
+   ],
+   "alt": "The four pictures printed in a row for Question 1(a), from left to right, each with a box to tick: ice hockey; table tennis; football; basketball."
+  },
+  "l1b": {
+   "kind": "question-figure",
+   "p": 3,
+   "box": [
+    51.7,
+    334.2,
+    543.5,
+    461.1
+   ],
+   "alt": "The four pictures printed in a row for Question 1(b), from left to right, each with a box to tick: a pile of books; video games and a controller; shopping bags and a trolley; a line of music."
+  },
+  "l1c": {
+   "kind": "question-figure",
+   "p": 3,
+   "box": [
+    51.7,
+    480.5,
+    543.6,
+    606.1
+   ],
+   "alt": "The four pictures printed in a row for Question 1(c), from left to right, each with a box to tick: a wallet; a mobile phone in a hand; a bunch of keys; a pair of glasses."
+  },
+  "l1d": {
+   "kind": "question-figure",
+   "p": 3,
+   "box": [
+    58.8,
+    624.3,
+    550.6,
+    750.9
+   ],
+   "alt": "The four pictures printed in a row for Question 1(d), from left to right, each with a box to tick: an airport waiting area; a classroom; a train station platform; a shopping centre with an escalator."
+  },
+  "l2d": {
+   "kind": "question-figure",
+   "p": 4,
+   "box": [
+    51.7,
+    532.1,
+    345.4,
+    572.5
+   ],
+   "alt": "The boxes printed for the website in Question 2(d): www and a dot, then empty boxes with one more dot printed among them."
+  },
+  "l3a": {
+   "kind": "question-figure",
+   "p": 5,
+   "box": [
+    51.7,
+    156.0,
+    543.6,
+    290.4
+   ],
+   "alt": "The four pictures printed in a row for Question 3(a), from left to right, each with a box to tick: green trousers, a white top and black high-heeled shoes; a green shirt, a white top and white runners; a green dress, a white jacket and brown sandals; a green dress, a white handbag and white runners."
+  },
+  "l3d": {
+   "kind": "question-figure",
+   "p": 5,
+   "box": [
+    51.7,
+    523.1,
+    543.6,
+    657.2
+   ],
+   "alt": "The four pictures printed in a row for Question 3(d), from left to right, each with a box to tick: a slice of chocolate cake; a slice of lemon tart; an ice-cream cone; a round sponge cake with berries on top."
+  },
   "q8": {
    "kind": "source-illustration",
    "label": "Section B",
@@ -182,6 +266,678 @@
   }
  },
  "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "You will hear four conversations. Listen carefully and give the answer to each question by putting a tick (✓) in the correct box.",
+   "question": [
+    "Théo et Amira parlent de"
+   ],
+   "source": "l1a",
+   "topic": "0-0",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "First picture",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "You will hear four conversations. Listen carefully and give the answer to each question by putting a tick (✓) in the correct box.",
+   "question": [
+    "Zoë et Jean parlent de"
+   ],
+   "source": "l1b",
+   "topic": "0-0",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Fourth picture",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "You will hear four conversations. Listen carefully and give the answer to each question by putting a tick (✓) in the correct box.",
+   "question": [
+    "Mia cherche"
+   ],
+   "source": "l1c",
+   "topic": "0-0",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Second picture",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "You will hear four conversations. Listen carefully and give the answer to each question by putting a tick (✓) in the correct box.",
+   "question": [
+    "Ils sont où ?"
+   ],
+   "source": "l1d",
+   "topic": "0-0",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Second picture",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the announcement and give the answer to each question in French. For multiple choice questions put a tick (✓) in the correct box.",
+   "question": [
+    "Le festival de musique de Québec commence"
+   ],
+   "choices": [
+    "le 5 juin",
+    "le 10 juin",
+    "le 5 juillet",
+    "le 15 juillet"
+   ],
+   "topic": "0-3",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "le 5 juillet",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the announcement and give the answer to each question in French. For multiple choice questions put a tick (✓) in the correct box.",
+   "question": [
+    "Le festival dure"
+   ],
+   "choices": [
+    "11 jours",
+    "12 jours",
+    "13 jours",
+    "14 jours"
+   ],
+   "topic": "0-3",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "12 jours",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the announcement and give the answer to each question in French. For multiple choice questions put a tick (✓) in the correct box.",
+   "question": [
+    "Il y aura des concerts de quel genre de musique ? (Deux détails)"
+   ],
+   "topic": "0-3",
+   "marks": 8,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "anyN",
+     "options": [
+      "Rock",
+      "Folk",
+      "Hip hop",
+      "Classique"
+     ],
+     "claim": 2,
+     "per": 4
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the announcement and give the answer to each question in French. For multiple choice questions put a tick (✓) in the correct box.",
+   "question": [
+    "Complétez les lettres du site web du festival."
+   ],
+   "source": "l2d",
+   "topic": "0-3",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "anyN",
+     "options": [
+      "f – e – q – . – c – a (all 5 letters correct)",
+      "3 or 4 correct",
+      "1 or 2 correct"
+     ],
+     "claim": 1,
+     "per": 4,
+     "optionMarks": [
+      4,
+      3,
+      2
+     ],
+     "optionOf": [
+      null,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Anaïs is discussing her upcoming birthday party. Listen carefully and give the answer to each question in French. For multiple choice questions put a tick (✓) in the correct box.",
+   "question": [
+    "Anaïs a acheté"
+   ],
+   "source": "l3a",
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Fourth picture",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Anaïs is discussing her upcoming birthday party. Listen carefully and give the answer to each question in French. For multiple choice questions put a tick (✓) in the correct box.",
+   "question": [
+    "Combien a coûté la nouvelle tenue au total ?"
+   ],
+   "choices": [
+    "45€",
+    "65€",
+    "85€"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "€45",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Anaïs is discussing her upcoming birthday party. Listen carefully and give the answer to each question in French. For multiple choice questions put a tick (✓) in the correct box.",
+   "question": [
+    "Qui a donné l’argent à Anaïs ?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(Ses) grands-parents",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Anaïs is discussing her upcoming birthday party. Listen carefully and give the answer to each question in French. For multiple choice questions put a tick (✓) in the correct box.",
+   "question": [
+    "Le gâteau préféré d’Anaïs est"
+   ],
+   "source": "l3d",
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "First picture",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Two teenagers are talking about the weekend. Listen carefully and answer the questions below in English.",
+   "question": [
+    "What does Claire have to do on Saturday morning?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Housework with (her) brother",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Two teenagers are talking about the weekend. Listen carefully and answer the questions below in English.",
+   "question": [
+    "Name the two activities that Enzo suggests doing in the park."
+   ],
+   "topic": "0-1",
+   "marks": 8,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Skating",
+     "m": 4
+    },
+    {
+     "t": "point",
+     "v": "Cycling",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Two teenagers are talking about the weekend. Listen carefully and answer the questions below in English.",
+   "question": [
+    "Why does Claire not want to go to the park?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "It is going to rain",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Two teenagers are talking about the weekend. Listen carefully and answer the questions below in English.",
+   "question": [
+    "When and where do they agree to meet?",
+    "When?",
+    "Where?"
+   ],
+   "topic": "0-1",
+   "marks": 8,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "2 p.m. / 14:00",
+     "m": 4,
+     "note": "When?"
+    },
+    {
+     "t": "point",
+     "v": "(Swimming) pool",
+     "m": 4,
+     "note": "Where?"
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following three voice messages and answer the questions in English.",
+   "question": [
+    "What exactly does Henri need? (Two details)"
+   ],
+   "topic": "0-2",
+   "marks": 8,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "1 kilo of tomatoes",
+     "m": 4
+    },
+    {
+     "t": "point",
+     "v": "3 onions",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following three voice messages and answer the questions in English.",
+   "question": [
+    "Where is Adèle now?"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "anyN",
+     "options": [
+      "In front of the library",
+      "library"
+     ],
+     "claim": 1,
+     "per": 4,
+     "optionMarks": [
+      4,
+      2
+     ],
+     "optionOf": [
+      null,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following three voice messages and answer the questions in English.",
+   "question": [
+    "How did Omar do in his French exam?"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "He did well/It was easy",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following conversation and answer the questions in English.",
+   "question": [
+    "Where did Noah go on holidays? Give two details."
+   ],
+   "topic": "0-1",
+   "marks": 8,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "anyN",
+     "options": [
+      "(The south-west of) Switzerland",
+      "To visit (his) cousins",
+      "Montreux",
+      "A town beside a lake"
+     ],
+     "claim": 2,
+     "per": 4
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following conversation and answer the questions in English.",
+   "question": [
+    "Name two nationalities he mentions."
+   ],
+   "topic": "0-1",
+   "marks": 8,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "anyN",
+     "options": [
+      "French",
+      "Spanish",
+      "German",
+      "Dutch"
+     ],
+     "claim": 2,
+     "per": 4
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following conversation and answer the questions in English.",
+   "question": [
+    "What does Noah say was annoying?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Sharing a room with (his) sister",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following conversation and answer the questions in English.",
+   "question": [
+    "Name two things that Louise did during the holidays."
+   ],
+   "topic": "0-1",
+   "marks": 8,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "anyN",
+     "options": [
+      "Stayed at home",
+      "Watched films",
+      "Played video games",
+      "Went to town with (her) friends"
+     ],
+     "claim": 2,
+     "per": 4
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to this announcement about the launch of a new app and answer the questions below in English.",
+   "question": [
+    "When was this app launched?"
+   ],
+   "topic": "0-3",
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Last Monday",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to this announcement about the launch of a new app and answer the questions below in English.",
+   "question": [
+    "What can you do with this app?"
+   ],
+   "topic": "0-3",
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "anyN",
+     "options": [
+      "Learn French",
+      "Watch videos",
+      "Vocabulary exercises",
+      "Grammar exercises"
+     ],
+     "claim": 1,
+     "per": 4
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to this announcement about the launch of a new app and answer the questions below in English.",
+   "question": [
+    "At whom is this app aimed?"
+   ],
+   "topic": "0-3",
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "People who want to learn French",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to this announcement about the launch of a new app and answer the questions below in English.",
+   "question": [
+    "Name two advantages of this app."
+   ],
+   "topic": "0-3",
+   "marks": 8,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "anyN",
+     "options": [
+      "It is free",
+      "Can be used at home",
+      "Can be used at school"
+     ],
+     "claim": 2,
+     "per": 4
+    }
+   ]
+  },
   {
    "q": 8,
    "parts": [],

@@ -573,19 +573,19 @@
     "refsHash": "ae3370b050edad68"
   },
   "jc-french": {
-    "cards": 125,
-    "contentHash": "e8284e14cccc3396",
-    "coveragePct": 59.3,
-    "covered": 204,
+    "cards": 259,
+    "contentHash": "f63f6c13b4decfe6",
+    "coveragePct": 100.0,
+    "covered": 344,
     "excluded": 0,
     "leaves": 344,
-    "open": 140,
+    "open": 0,
     "orphans": 0,
     "papers": {
       "count": 5,
       "hash": "691bb4312b196700"
     },
-    "refsHash": "74a2d723d9a2f239"
+    "refsHash": "c927c045b5213348"
   },
   "jc-geography": {
     "cards": 342,
@@ -783,19 +783,19 @@
     "refsHash": "30dd8250bd57560c"
   },
   "jc-spanish": {
-    "cards": 159,
-    "contentHash": "c98cd167b2835256",
-    "coveragePct": 57.2,
-    "covered": 215,
+    "cards": 320,
+    "contentHash": "b6ba0b4659dea367",
+    "coveragePct": 100.0,
+    "covered": 376,
     "excluded": 0,
     "leaves": 376,
-    "open": 161,
+    "open": 0,
     "orphans": 0,
     "papers": {
       "count": 5,
       "hash": "51f3643f710164cb"
     },
-    "refsHash": "64a35249e509efb6"
+    "refsHash": "91590a6ea3142db2"
   },
   "jc-wood-technology": {
     "cards": 163,

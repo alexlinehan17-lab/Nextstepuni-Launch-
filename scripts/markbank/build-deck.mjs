@@ -35,6 +35,7 @@ import { normalise, comparableScheme, comparableSchemeWithCells, comparableSchem
 import { askedText, businessStudiesRowTraces, businessStudiesSchemeForm } from './businessStudiesScheme.mjs';
 import { woodTechnologyTickRowTraces } from './woodTechnologyScheme.mjs';
 import { irishPictureTickTraces } from './jcIrishScheme.mjs';
+import { frenchTickedBoxTraces } from './jcFrenchScheme.mjs';
 import { bandsCoverFault } from './gridBands.mjs';
 import { optionCapFor, MAX_LONG_OPTION_ROWS } from './optionCap.mjs';
 import { isContentFreeRow } from './contentFree.mjs';
@@ -221,14 +222,14 @@ const SUBJECTS = {
   'jc-french': {
     title: 'Junior Cycle French',
     specVersion: 'jc-french-specification',
-    specNote: 'Cards are tagged to the strands of the Junior Cycle French specification.\n * One Common Level paper a sitting; the listening questions wait for their recordings.',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle French specification.\n * One Common Level paper a sitting, its listening questions (Section A) included.',
     figureDir: 'public/exam-figures/jc-french',
     blocked: new Set(),
   },
   'jc-spanish': {
     title: 'Junior Cycle Spanish',
     specVersion: 'jc-spanish-specification',
-    specNote: 'Cards are tagged to the strands of the Junior Cycle Spanish specification.\n * One Common Level paper a sitting; the listening questions wait for their recordings.',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle Spanish specification.\n * One Common Level paper a sitting, its listening questions (Section A) included.',
     figureDir: 'public/exam-figures/jc-spanish',
     blocked: new Set(),
   },
@@ -2669,10 +2670,12 @@ for (const c of cards) {
       // Technology tick answer the scheme prints only in its ticked picture
       // traces by that subject's own rule (woodTechnologyScheme.mjs). A Junior
       // Cycle Irish ticked picture the paper numbers nowhere traces by
-      // jcIrishScheme.mjs.
+      // jcIrishScheme.mjs, and the one ticked box Junior Cycle French prints
+      // without words (2023 Q4(c)) by jcFrenchScheme.mjs.
       if (!claimMatches(scheme, claim) && !businessStudiesRowTraces(SUBJECT_ID, scheme, c, r, claim)
         && !woodTechnologyTickRowTraces(SUBJECT_ID, c, r, claim, c.figureKey ? figureRecord(c.figureKey) : null)
         && !irishPictureTickTraces(SUBJECT_ID, scheme, c, r)
+        && !frenchTickedBoxTraces(SUBJECT_ID, scheme, c, r)
         && !(halves.length === 2 && halves.every(half => half.trim() && claimMatches(scheme, half)))
         && !(SUBJECT_ID === 'jc-irish' && claimMatches(scheme.replace(/\d+mh?arc/g, ''), claim))) {
         untraceable.push(claim);

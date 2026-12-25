@@ -1,6 +1,68 @@
 {
  "year": 2026,
+ "listening": {
+  "recording": "JC010CLP017BV.mp3",
+  "title": [
+   "Section A",
+   "Listening"
+  ]
+ },
  "sources": {
+  "l1a": {
+   "kind": "question-figure",
+   "p": 3,
+   "box": [
+    88.0,
+    228.6,
+    517.2,
+    361.9
+   ],
+   "alt": "The four pictures printed in a row for Question 1(a), from left to right, each with a box to tick: lasagne with chips; a burger with chips; a roast chicken with chips; a pizza with a basket of chips."
+  },
+  "l1b": {
+   "kind": "question-figure",
+   "p": 3,
+   "box": [
+    88.0,
+    414.9,
+    506.7,
+    547.6
+   ],
+   "alt": "The four pictures printed in a row for Question 1(b), from left to right, each with a box to tick: a bus; a car; a bicycle; a scooter."
+  },
+  "l1c": {
+   "kind": "question-figure",
+   "p": 3,
+   "box": [
+    86.6,
+    592.6,
+    509.0,
+    724.2
+   ],
+   "alt": "The four pictures printed in a row for Question 1(c), from left to right, each with a box to tick: a water bottle; a pair of sunglasses; a pair of gloves; a woolly hat."
+  },
+  "l3b": {
+   "kind": "question-figure",
+   "p": 5,
+   "box": [
+    89.4,
+    230.0,
+    506.1,
+    364.0
+   ],
+   "alt": "The four pictures printed in a row for Question 3(b), from left to right, each with a box to tick: a snowman; a tree bent over by the wind; a bright sun in a blue sky; an umbrella in the rain."
+  },
+  "l4a": {
+   "kind": "question-figure",
+   "p": 6,
+   "box": [
+    188.3,
+    149.4,
+    406.9,
+    193.8
+   ],
+   "alt": "The row of seven empty boxes printed for Question 4(a), one for each letter."
+  },
   "q8": {
    "kind": "source-illustration",
    "label": "Section B",
@@ -110,6 +172,697 @@
   }
  },
  "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "You will hear three conversations. Listen carefully and give the answer to each question by putting a tick (✓) in the correct box.",
+   "question": [
+    "Qu’est‐ce que l’homme prend comme plat principal ?"
+   ],
+   "source": "l1a",
+   "topic": "0-0",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Third picture",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "You will hear three conversations. Listen carefully and give the answer to each question by putting a tick (✓) in the correct box.",
+   "question": [
+    "Comment est‐ce que Marc va à l’école ?"
+   ],
+   "source": "l1b",
+   "topic": "0-0",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "First picture",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "You will hear three conversations. Listen carefully and give the answer to each question by putting a tick (✓) in the correct box.",
+   "question": [
+    "Qu’est‐ce que la dame a perdu ?"
+   ],
+   "source": "l1c",
+   "topic": "0-0",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Second picture",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [],
+   "kind": "question",
+   "question": [
+    "You will hear Karim introducing himself. Listen carefully and fill in the details about Karim in French.",
+    "Prénom Karim",
+    "Ville où il habite",
+    "Âge",
+    "Date d’anniversaire",
+    "Sport préféré",
+    "Animal domestique",
+    "Profession du frère"
+   ],
+   "topic": "0-2",
+   "marks": 24,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Marseille",
+     "m": 4,
+     "note": "Ville où il habite"
+    },
+    {
+     "t": "point",
+     "v": "Quinze (ans) / 15 (ans)",
+     "m": 4,
+     "note": "Âge"
+    },
+    {
+     "t": "point",
+     "v": "(le) vingt-neuf septembre / (le) 29 septembre",
+     "m": 4,
+     "note": "Date d’anniversaire"
+    },
+    {
+     "t": "point",
+     "v": "Tennis",
+     "m": 4,
+     "note": "Sport préféré"
+    },
+    {
+     "t": "point",
+     "v": "Chien",
+     "m": 4,
+     "note": "Animal domestique"
+    },
+    {
+     "t": "point",
+     "v": "Pilote",
+     "m": 4,
+     "note": "Profession du frère"
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the conversation and answer the questions in French. For multiple choice questions put a tick (✓) in the correct box.",
+   "question": [
+    "Qu’est‐ce que Jules veut faire ce soir ?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(Aller au) restaurant",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the conversation and answer the questions in French. For multiple choice questions put a tick (✓) in the correct box.",
+   "question": [
+    "Quel temps fait‐il ?"
+   ],
+   "source": "l3b",
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Third picture",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the conversation and answer the questions in French. For multiple choice questions put a tick (✓) in the correct box.",
+   "question": [
+    "Jules travaille dans"
+   ],
+   "choices": [
+    "un restaurant",
+    "un supermarché",
+    "un garage",
+    "un gymnase"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "un garage",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the conversation and answer the questions in French. For multiple choice questions put a tick (✓) in the correct box.",
+   "question": [
+    "Qu’est‐ce que Jules veut acheter ?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Billets de rugby / Billets pour un match",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the conversation and answer the questions in French. For multiple choice questions put a tick (✓) in the correct box.",
+   "question": [
+    "Samira va passer l’après‐midi"
+   ],
+   "choices": [
+    "au centre‐ville",
+    "à la plage",
+    "à la campagne",
+    "à l’hôtel"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "à la plage",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following conversation and answer the questions in English.",
+   "question": [
+    "Spell the woman’s surname. Write one letter in each box."
+   ],
+   "source": "l4a",
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "anyN",
+     "options": [
+      "B – O – U – R – D – I – N (all 7 letters correct)",
+      "5 - 6 correct",
+      "3 - 4 correct",
+      "1 - 2 correct"
+     ],
+     "claim": 1,
+     "per": 4,
+     "optionMarks": [
+      4,
+      3,
+      2,
+      1
+     ],
+     "optionOf": [
+      null,
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following conversation and answer the questions in English.",
+   "question": [
+    "What is the number of the woman’s room?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "312",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following conversation and answer the questions in English.",
+   "question": [
+    "Where is the woman’s room located?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "4th floor",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following conversation and answer the questions in English.",
+   "question": [
+    "At what time does breakfast start?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "7.30 (a.m.)",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following conversation and answer the questions in English.",
+   "question": [
+    "Why does the woman have to leave early tomorrow morning?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "To get the train / To go to Nantes",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following conversation and answer the questions in English.",
+   "question": [
+    "Name two instruments that Yveline plays."
+   ],
+   "topic": "0-1",
+   "marks": 8,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "anyN",
+     "options": [
+      "Guitar",
+      "Drums",
+      "Violin"
+     ],
+     "claim": 2,
+     "per": 4
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following conversation and answer the questions in English.",
+   "question": [
+    "When did Yveline start singing?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Last year",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following conversation and answer the questions in English.",
+   "question": [
+    "What does Yveline like about the group Aöme?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "anyN",
+     "options": [
+      "(It is made up of) 3 sisters",
+      "(They are / it is) exceptional"
+     ],
+     "claim": 1,
+     "per": 4
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following conversation and answer the questions in English.",
+   "question": [
+    "Why does Yveline say she will never forget the concert?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "anyN",
+     "options": [
+      "She met the group",
+      "They were nice",
+      "It was great"
+     ],
+     "claim": 1,
+     "per": 4
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following conversation and answer the questions in English.",
+   "question": [
+    "Who is coming to visit?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(Aubin’s) grandmother / (his) grandmother",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following conversation and answer the questions in English.",
+   "question": [
+    "Name two jobs that Aubin must do to help his mother."
+   ],
+   "topic": "0-1",
+   "marks": 8,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "anyN",
+     "options": [
+      "Empty the dishwasher",
+      "Hoover",
+      "Set the table"
+     ],
+     "claim": 2,
+     "per": 4
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following conversation and answer the questions in English.",
+   "question": [
+    "What is Aubin’s mother preparing for lunch?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Salmon",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "Green beans",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "Carrots",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "Rice",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following conversation and answer the questions in English.",
+   "question": [
+    "Why does Aubin need to borrow money?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "point",
+     "v": "To buy a present (for his grandmother)",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following conversation and answer the questions in English.",
+   "question": [
+    "How does Aubin’s mother describe him?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Disorganised / irresponsible",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following extract from a radio programme and answer the questions in English.",
+   "question": [
+    "Name two items that can be bought at the Christmas Market."
+   ],
+   "topic": "0-3",
+   "marks": 8,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "anyN",
+     "options": [
+      "(Christmas) decorations",
+      "(Christmas) cards",
+      "Toys"
+     ],
+     "claim": 2,
+     "per": 4
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following extract from a radio programme and answer the questions in English.",
+   "question": [
+    "Why is the atmosphere very festive at the ice‐skating rink?"
+   ],
+   "topic": "0-3",
+   "marks": 4,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "point",
+     "v": "The (good) music",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following extract from a radio programme and answer the questions in English.",
+   "question": [
+    "What advice is given about the event in Parc Saint‐Cloud?"
+   ],
+   "topic": "0-3",
+   "marks": 4,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Book (in advance)",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following extract from a radio programme and answer the questions in English.",
+   "question": [
+    "What are listeners told to wear?"
+   ],
+   "topic": "0-3",
+   "marks": 4,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "anyN",
+     "options": [
+      "A warm coat",
+      "Coat",
+      "Warm clothes"
+     ],
+     "claim": 1,
+     "per": 4,
+     "optionMarks": [
+      4,
+      2,
+      2
+     ],
+     "optionOf": [
+      null,
+      0,
+      0
+     ]
+    }
+   ]
+  },
   {
    "q": 8,
    "parts": [],

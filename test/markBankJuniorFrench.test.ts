@@ -5,13 +5,18 @@
  * Junior Cycle French in Mark Bank (jc/terminals/french.md, 16 Dec 2026).
  *
  * One Common Level paper a sitting, 360 marks: Section A Listening 140, Section B Reading 140, Section C Writing 80.
- * Listening waits for its recordings, so a sitting's cards carry Reading and Writing, 220 marks. The cards are
+ * Every printed part has a card, and a listening card carries its year's SEC recording (25 Dec 2026). The cards are
  * written by scripts/markbank/authoring/jc_french_cards.py, which refuses any card whose words are not the paper's
  * or whose rows are not the scheme's; this pins what it wrote, so a sitting that loses a part or a mark fails here.
  */
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
+import { createHash } from 'node:crypto';
+import HOSTED from '../components/MarkBank/hostedAudio.json';
+import FIGURES from '../components/MarkBank/figures-jc-french.json';
+import { frenchTickedBoxTraces } from '../scripts/markbank/jcFrenchScheme.mjs';
+import { comparableScheme } from '../scripts/markbank/schemeText.mjs';
 import { JUNIOR_DECKS } from '../components/MarkBank/cards/juniorDecks';
 import { JUNIOR_SUBJECTS, loadCards } from '../components/MarkBank/deck';
 
@@ -21,16 +26,19 @@ type Authored = {
   id: string; year: number; section: string; questionRef: string; totalMarks: number; topicId: string;
   additionalTopicIds?: string[]; stem?: string; questionText: string; questionChoices?: string[];
   partChoices?: { part: string; options: string[] }[];
-  rows?: { kind: string; verbatim: string; marks: number | null; permittedMarks?: number[]; contextNote?: string; group?: { claimMax: number; perOption: number };
+  rows?: { kind: string; verbatim: string; marks: number | null; permittedMarks?: number[]; contextNote?: string;
+    group?: { claimMax: number; perOption: number; options?: string[]; perOptionSteps?: number[]; optionMarks?: number[]; optionOf?: (number | null)[] };
     parts?: { verbatim: string; marks: number; permittedMarks: number[] }[] }[];
   rubric?: { criteria: { id: string; maxMarks: number; bands?: { marks: number[] }[];
     lowerScale?: { maxMarks: number; contentAtMost: number; contentCriteria: string[]; bands: { marks: number[] }[] } }[] };
+  questionFigureKey?: string; questionFigureIncludesPrompt?: boolean; qa?: { gates: string[] };
+  audioMaterial?: { label: string; title: string; secFileid: string; canonicalUrl: string; playbackUrl: string };
   sourceMaterial?: { regions?: Region[]; displayInline?: boolean }; additionalSourceMaterials?: { regions?: Region[] }[];
 };
 const authored: Authored[] = JSON.parse(readFileSync(resolve(ROOT, 'scripts/markbank/authored/jc-french.json'), 'utf8'));
 const filings = JSON.parse(readFileSync(resolve(ROOT, 'scripts/atlas-model/filings/jc-french.json'), 'utf8'));
 
-// The marks the paper prints for each section, and the cards each sitting makes. Listening (Section A, 140) has no card.
+// The marks the paper prints for Reading and Writing, and the cards they make in each sitting. Listening is below.
 const SITTINGS: Record<number, { cards: number; B: number; C: number; questions: Record<string, number> }> = {
   2026: {
     cards: 27, B: 140, C: 80,
@@ -56,6 +64,93 @@ const SITTINGS: Record<number, { cards: number; B: number; C: number; questions:
   },
 };
 
+// Section A, 140 marks a sitting: the parts the paper prints under each question ('' is a question with no lettered
+// part), the marks the scheme prints for each question, and the parts the paper sets as one table or one task, joined.
+const LISTENING: Record<number, { recording: string; parts: string[]; marks: number[]; joined?: number; pictures: string }> = {
+  2026: { recording: 'JC010CLP017BV.mp3', parts: ['abc', '', 'abcde', 'abcde', 'abcd', 'abcde', 'abcd'], marks: [12, 24, 20, 20, 20, 24, 20],
+    pictures: 'q1-a q1-b q1-c q3-b q4-a' },
+  2025: { recording: 'JC010CLP017BV.mp3', parts: ['abcd', 'abcde', 'abcdef', 'abcde', 'abcd', 'abcd', 'abcd'], marks: [16, 20, 24, 20, 16, 20, 24],
+    joined: 2, pictures: 'q1-a q1-b q1-c q1-d q2-abcde q3-f q6-d' },
+  2024: { recording: 'JC010CLP017EV.mp3', parts: ['abcd', 'abcd', 'abcd', 'abcd', 'abc', 'abcd', 'abcd'], marks: [16, 20, 16, 24, 16, 28, 20],
+    pictures: 'q1-a q1-b q1-c q1-d q2-d q3-a q3-d' },
+  2023: { recording: 'JC010CLP017BV.mp3', parts: ['abc', '', 'abcdef', 'abcdef', 'abcd', 'abc', 'abcde', ''], marks: [12, 12, 24, 27, 13, 12, 20, 20],
+    pictures: 'q1-a q1-b q1-c q2 q3-a q4-c q6-a q8' },
+  2022: { recording: 'JC010CLP017BV.mp3', parts: ['abc', 'abc', 'abcd', 'abcd', 'abc', 'abcde', 'abc'], marks: [15, 15, 8, 22, 30, 32, 18],
+    joined: 2, pictures: 'q1-a q1-b q1-c q2-abc q4-d q5-a q6-a' },
+};
+const heard = (id: string) => authored.find(card => card.id === `jc-french-${id}`)!;
+const answers = (id: string) => heard(id).rows!.map(row => [row.verbatim, row.marks]);
+
+describe('Junior Cycle French listening', () => {
+  it.each(Object.keys(LISTENING).map(Number))('%i: every printed listening part has a card, at the scheme\'s marks, with the hosted recording', year => {
+    const want = LISTENING[year];
+    const cards = authored.filter(card => card.year === year && card.section === 'A');
+    const refs = want.parts.flatMap((parts, i) => !parts ? [`Q${i + 1}`]
+      : want.joined === i + 1 ? [`Q${i + 1}(a)–(${parts.at(-1)})`] : [...parts].map(part => `Q${i + 1}(${part})`));
+    expect(cards.map(card => card.questionRef)).toEqual(refs.map(ref => `${year} CL ${ref}`));
+    expect(want.marks.map((_, i) => cards.filter(card => new RegExp(` Q${i + 1}(?!\\d)`).test(card.questionRef))
+      .reduce((sum, card) => sum + card.totalMarks, 0))).toEqual(want.marks);
+    expect(want.marks.reduce((a, b) => a + b)).toBe(140);
+    expect(HOSTED).toContain(`audio/${year}/${want.recording}`);
+    for (const card of cards) {
+      const audio = card.audioMaterial!;
+      const url = `https://www.examinations.ie/archive/exampapers/${year}/${want.recording}`;
+      expect([audio.secFileid, audio.canonicalUrl, audio.playbackUrl], card.id).toEqual([want.recording, url, url]);
+      expect(audio.label, card.id).toBe(card.questionRef.match(/Q\d+/)![0].replace('Q', 'Question '));
+      expect(card.topicId, card.id).toMatch(/^jc-french-0-[0-3]$/);
+      expect(card.sourceMaterial, `${card.id}: beside a recording the card screen draws no source`).toBeUndefined();
+    }
+    expect(authored.filter(card => card.year === year && card.section !== 'A' && card.audioMaterial)).toEqual([]);
+    // Pictures, tick tables and letter boxes are cut onto the card as its question figure, above the typed question.
+    const drawn = cards.filter(card => card.questionFigureKey);
+    expect(drawn.map(card => card.id.replace(`jc-french-${year}-cl-`, ''))).toEqual(want.pictures.split(' '));
+    for (const card of drawn) {
+      const figure = (FIGURES as Record<string, { src: string; md5: string; alt: string }>)[card.questionFigureKey!];
+      expect(card.questionFigureIncludesPrompt, card.id).toBe(false);
+      expect(createHash('md5').update(readFileSync(resolve(ROOT, `public${figure.src}`))).digest('hex'), card.id).toBe(figure.md5);
+      expect(figure.alt, card.id).not.toMatch(/correct|answer/i);
+    }
+  });
+
+  it('a spelling pays one step of the scheme\'s scale; a list of details pays by how many are right', () => {
+    const [spelling] = heard('2023-cl-q3-a').rows!;
+    expect(spelling.group).toEqual({ claimMax: 1, perOption: 4, optionMarks: [4, 3, 2, 1], optionOf: [null, 0, 0, 0],
+      options: ['T H I B A U D (all 6 letters correct)', '4 or 5 correct', '2 or 3 correct', '1 correct'] });
+    // "Two or three details correct 3 marks", "One detail correct 2 marks", all four 4.
+    expect(heard('2023-cl-q7-c').rows![0].group).toEqual({ claimMax: 4, perOption: 2, perOptionSteps: [2, 1, 0, 1],
+      options: ['Kitchen', 'living room', 'dining room', 'utility / laundry room'] });
+    // "Two correct award 12 marks", "One correct award 4 marks".
+    expect(heard('2022-cl-q5-b').rows![0].group!.perOptionSteps).toEqual([4, 8]);
+    // "A warm coat" 4; "- Coat 2 marks" and "- Warm clothes 2 marks" are lesser forms of it, never added together.
+    expect(heard('2026-cl-q7-d').rows![0].group).toEqual({ claimMax: 1, perOption: 4, optionMarks: [4, 2, 2], optionOf: [null, 0, 0],
+      options: ['A warm coat', 'Coat', 'Warm clothes'] });
+  });
+
+  it('tables and drawings answer row by row, read from the scheme\'s ticks', () => {
+    expect(answers('2025-cl-q2-abcde')).toEqual([['(a) Lucie — Le cyclisme', 4], ['(b) Abdel — Les jeux vidéo', 4],
+      ['(c) Chloé — La danse', 4], ['(d) Rémy — La lecture', 4], ['(e) Yvette — L’équitation', 4]]);
+    expect(answers('2023-cl-q2')).toEqual([['Virginie — Positif', 4], ['Océanie — Positif', 4], ['Nadia — Négatif', 4]]);
+    expect(answers('2023-cl-q8')).toEqual([['France — 88 million', 2], ['73 million — Spain', 4], ['Italy — 56 million', 2],
+      ['49 million — United Kingdom', 10], ['Germany — 45 million', 2]]);
+    expect(answers('2022-cl-q5-a')).toEqual([['shorts', 4], ['dresses', 4], ['t-shirts', 4]]);
+    expect(heard('2022-cl-q2-abc').rows!.map(row => [row.contextNote, row.verbatim])).toEqual(
+      [['First picture', 'Karine'], ['Second picture', 'Malik'], ['Third picture', 'Sophie']]);
+  });
+
+  it('the one answer that is only a tick is named by its place, on its own card and nowhere else', () => {
+    const card = heard('2023-cl-q4-c');
+    expect(answers('2023-cl-q4-c')).toEqual([['Third box from the top', 4]]);
+    const scheme = comparableScheme(readFileSync(resolve(ROOT, 'examiner-reports/jc-french/schemes/2023-cl.md'), 'utf8'));
+    const row = card.rows![0];
+    expect(frenchTickedBoxTraces('jc-french', scheme, card, row)).toBe(true);
+    expect(frenchTickedBoxTraces('jc-german', scheme, card, row)).toBe(false);
+    expect(frenchTickedBoxTraces('jc-french', scheme, { ...card, id: 'jc-french-2023-cl-q4-a' }, row)).toBe(false);
+    expect(frenchTickedBoxTraces('jc-french', scheme, card, { ...row, verbatim: 'First box from the top' })).toBe(false);
+    expect(frenchTickedBoxTraces('jc-french', '', card, row)).toBe(false);
+    expect(authored.filter(c => JSON.stringify(c.rows ?? []).includes('from the top')).map(c => c.id)).toEqual([card.id]);
+  });
+});
+
 describe('Junior Cycle French deck', () => {
   it('is a Junior Cycle subject with one Common Level deck', () => {
     expect(JUNIOR_SUBJECTS.some(subject => subject.id === 'jc-french')).toBe(true);
@@ -63,10 +158,9 @@ describe('Junior Cycle French deck', () => {
   });
 
   for (const [year, sitting] of Object.entries(SITTINGS)) {
-    it(`${year}: Reading and Writing carry the paper's marks, 220 in all; Listening has no card`, () => {
-      const cards = authored.filter(card => card.year === Number(year));
+    it(`${year}: Reading and Writing carry the paper's marks, 220 in all`, () => {
+      const cards = authored.filter(card => card.year === Number(year) && card.section !== 'A');
       expect(cards).toHaveLength(sitting.cards);
-      expect(cards.filter(card => card.section === 'A')).toEqual([]);
       const sum = (section: string) => cards.filter(card => card.section === section).reduce((s, card) => s + card.totalMarks, 0);
       expect([sum('B'), sum('C')]).toEqual([sitting.B, sitting.C]);
       const perQuestion: Record<string, number> = {};
@@ -337,7 +431,8 @@ describe('Junior Cycle French deck', () => {
     expect(POINTS_AT.test('fill in the blanks using the words provided in the box below.')).toBe(true);
     expect(POINTS_AT.test('Match the comments below with the name of the corresponding subject in French.')).toBe(true);
     const pointing = authored
-      .filter(card => !card.sourceMaterial)
+      // A listening card's source is its recording ("the following extract"), or its own cut ("the table below").
+      .filter(card => !card.sourceMaterial && !card.audioMaterial)
       .filter(card => [card.stem ?? '', card.questionText].join('\n').split(/(?<=[.?!])\s+|\n/).some(sentence => POINTS_AT.test(sentence)))
       .map(card => card.id);
     expect(pointing).toEqual([]);

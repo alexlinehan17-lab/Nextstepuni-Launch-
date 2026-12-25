@@ -17,9 +17,18 @@ Outputs:
 Gates (the build refuses, never repairs): every question word, choice, title, matching statement, row note and
 acknowledgement is the paper's text layer; every answer, option, guidance line, band descriptor, band range and
 note is the scheme's; a matching card's answers are the scheme's printed key in order; Reading and Writing add up
-to the marks the paper prints for each section; every census leaf outside Section A (Listening, which waits for
-its recordings) is on exactly one card.
+and, once a sitting names its recording, Listening add up to the marks the paper prints for each section; every census
+leaf is on exactly one card (Section A's wait only in a sitting that names no recording).
+
+Listening (Section A: LISTENING.md in the lanes folder): a sitting whose spec has "listening": {"recording": <SEC file>,
+"title": [pieces]} gives each Section A card audioMaterial naming that one recording by its SEC address; nothing is
+fetched. The pictures, tick tables and letter boxes a listening part prints are its question figure (figures-jc-french.json
+and a PNG), because beside a recording the card screen draws no source-illustration. The listening script the scheme
+prints is never on a card. One answer is only a tick on a drawing (2023 Q4(c)): it is named by its place, "Third box from
+the top", the only answer words on a card that are ours (jcFrenchScheme.mjs traces it).
 """
+import hashlib
+import io
 import json
 import os
 import re
@@ -41,12 +50,19 @@ TAGS = os.path.join(ROOT, 'scripts/paper-trail/topic-tags/tags/jc-french.json')
 BUILT = os.path.join(ROOT, 'components/MarkBank/cards/jc-french/common.ts')
 SITTINGS = os.path.join(HERE, 'jc-french-sittings')
 REVIEWED_AT = '2026-12-16'
+LISTENING_REVIEWED_AT = '2026-12-25'
 SEP = ' — '
 # Where a sentence prints its options stacked in the gap, not a blank (2023 Q16: "Il a grandi à / en / au Paris."):
 # the deck's own blank, as 2024's and 2025's Q15 print it, marks where the options stand. Only a part line of a
 # card with partChoices may carry it.
 GAP = '_____________'
-LISTENING = 'A'   # Section A, Listening: no recording is hosted yet
+LISTENING = 'A'   # Section A, Listening: carded where the sitting's spec names its recording
+RECORDING = re.compile(r'JC010CLP017[BE]V\.mp3')  # the one French recording a sitting has (jc/recordings/targets.json)
+AUDIO_NOTE = ('Official Common Level recording (one recording for the whole listening test). '
+              'Play the part named on the card.')
+OWN_PLACE = re.compile(r'(First|Second|Third) box from the top')  # 2023 Q4(c): the paper labels no box
+FIGURES = os.path.join(ROOT, 'components/MarkBank/figures-jc-french.json')
+FIGURE_DIR = os.path.join(ROOT, 'public/exam-figures/jc-french/markbank')
 MANGLED = re.compile('[ƀ-ɏﬀ-ﬆ-�]')
 ATTRIBUTION = 'As printed in the SEC Junior Cycle French {year} Common Level paper — © State Examinations Commission.'
 PRESENT = {
@@ -134,6 +150,12 @@ def build(year):
         # behind a button (french.md: "Reading parts need their text on the card").
         return {'kind': out['kind'], 'displayInline': True, **{k: v for k, v in out.items() if k != 'kind'}}
 
+    listen = spec.get('listening')
+    audio_title = None
+    if listen:
+        if not RECORDING.fullmatch(listen['recording']):
+            refusals.append(f"{year}: {listen['recording']!r} is not a French listening recording")
+        audio_title = ' · '.join(lifted(t, 'paper', f'{year} recording title') for t in listen['title'])
     covered, marks_by_section, concepts = {}, {}, {}
     for c in spec['cards']:
         n, parts = c['q'], c['parts']
@@ -144,8 +166,9 @@ def build(year):
         if not q:
             refusals.append(f'{cid}: no question {n} in the census')
             continue
-        if q['section'] == LISTENING:
-            refusals.append(f'{cid}: Section A waits for its recordings')
+        heard = q['section'] == LISTENING
+        if heard and not listen:
+            refusals.append(f'{cid}: a listening card in a sitting that names no recording')
             continue
         for p in parts or [None]:
             covered.setdefault((n, p), []).append(cid)
@@ -174,13 +197,28 @@ def build(year):
         card['questionText'] = question_text
         if stem:
             card['stem'] = stem
-        if c.get('source'):
+        if heard and c.get('source'):
+            card['questionFigureKey'] = f"{SUBJECT}-{year}-cl-{address}"
+            card['questionFigureIncludesPrompt'] = False
+        elif c.get('source'):
             card['sourceMaterial'] = source_material(c['source'], cid)
+        if heard:
+            url = f"https://www.examinations.ie/archive/exampapers/{year}/{listen['recording']}"
+            card['audioMaterial'] = {'kind': 'source-audio', 'label': lifted(f'Question {n}', 'paper', f'{cid} recording label'),
+                                     'title': audio_title, 'playbackUrl': url, 'secFileid': listen['recording'],
+                                     'canonicalUrl': url, 'attribution': '© State Examinations Commission.',
+                                     'presentationNote': AUDIO_NOTE}
         if c['kind'] == 'question':
             rows, answers = [], []
             for i, r in enumerate(c['rows'], 1):
                 rid = f'{address}-{i}'
-                if r['t'] in ('point', 'match'):
+                if r['t'] == 'point' and r.get('place'):
+                    # The scheme ticks one of three unlabelled boxes on a drawing and prints no word (2023 Q4(c)):
+                    # the box is named by its place, in the fixed wording, and the tick is read from the page.
+                    if not OWN_PLACE.fullmatch(r['place']) or not c.get('ticks') or not c.get('source'):
+                        refusals.append(f"{cid}: {r['place']!r} is not the fixed wording for a ticked box on a cut drawing")
+                    rows.append({'id': rid, 'kind': 'point', 'verbatim': r['place'], 'marks': r['m']})
+                elif r['t'] in ('point', 'match'):
                     v = lifted(r['v'], 'scheme', f'{cid} row')
                     verbatim = v
                     if r['t'] == 'match':
@@ -276,7 +314,8 @@ def build(year):
                 card['partChoices'] = part_choices
             card.update(totalMarks=total, tariffModel={'kind': 'fixed'}, rows=rows,
                         schemePages=[c['schemePage']],
-                        qa={'gates': gates, 'humanReviewedBy': 'agent-verified', 'humanReviewedAt': REVIEWED_AT})
+                        qa={'gates': gates, 'humanReviewedBy': 'agent-verified',
+                            'humanReviewedAt': LISTENING_REVIEWED_AT if heard else REVIEWED_AT})
         else:
             criteria = []
             for k in c['criteria']:
@@ -311,15 +350,16 @@ def build(year):
         marks_by_section[q['section']] = marks_by_section.get(q['section'], 0) + total
         cards.append(card)
         qtags.setdefault(n, []).append((card['topicId'], (card.get('additionalTopicIds') or [None])[0]))
-    # --- census reconcile: every printed ask outside Section A on exactly one card; each section's printed marks
+    # --- census reconcile: every printed ask on exactly one card (listening once its recording is named); each
+    # section's printed marks
     waiting = []
     for letter, sec in census['sections'].items():
-        if letter == LISTENING:
+        if letter == LISTENING and not listen:
             continue
         if marks_by_section.get(letter) != sec['marks']:
             refusals.append(f"Section {letter}: cards add to {marks_by_section.get(letter)}, the paper prints {sec['marks']}")
     for leaf in census['leaves']:
-        if leaf['section'] == LISTENING:
+        if leaf['section'] == LISTENING and not listen:
             waiting.append((leaf['q'], leaf['label']))
             continue
         got = covered.pop((leaf['q'], leaf['label']), [])
@@ -344,6 +384,27 @@ def bands_of(spec_bands, top, cid, which, lifted, refusals):
     if spans != list(range(0, top + 1)):
         refusals.append(f'{cid}: {which} bands cover {spans}, not 0 to {top} once')
     return sorted(bands, key=lambda b: -b['marks'][0])
+
+
+def question_figures(year, cards):
+    """{key: (path, png, record)} for each listening card's pictures, cut from the paper at the sitting's box."""
+    spec, made = json.load(open(os.path.join(SITTINGS, f'{year}.json'))), {}
+    boxes = {f"{SUBJECT}-{year}-cl-q{c['q']}" + (f"-{''.join(c['parts'])}" if c['parts'] else ''): c.get('source') for c in spec['cards']}
+    for card in cards:
+        key = card.get('questionFigureKey')
+        if not key:
+            continue
+        from PIL import Image
+        s = spec['sources'][boxes[key]]
+        shot = P.open_pdf(P.paper_path(year))[s['p'] - 1].get_pixmap(clip=fitz.Rect(*s['box']), dpi=150)
+        out = io.BytesIO()
+        Image.open(io.BytesIO(shot.tobytes('png'))).quantize(256, method=Image.Quantize.MEDIANCUT).save(out, 'png', optimize=True)
+        png = out.getvalue()
+        made[key] = (os.path.join(FIGURE_DIR, f'{key}.png'), png, {
+            'src': f'/exam-figures/{SUBJECT}/markbank/{key}.png', 'md5': hashlib.md5(png).hexdigest(),
+            'alt': s['alt'], 'lettersVisible': [], 'labelMeanings': [], 'questionRef': card['questionRef'],
+            'year': year, 'level': LEVEL, 'attribution': ATTRIBUTION.format(year=year)})
+    return made
 
 
 def write_crops(year, cards, out_dir):
@@ -380,7 +441,8 @@ def update_tags(year, question_tags):
             item['secondary'] = ranked[1]
         entry['q'].append(item)
     # Replace this paper's entry where it stands; a new one goes before the first English-version entry of an
-    # earlier year. The Irish-version (IV) entries and the file's order are kept, so the diff is this paper only.
+    # earlier year. The Irish-version (IV) entries and the file's order are kept, so the diff is this paper only;
+    # mirror-irish-edition.mjs files the Irish editions afterwards.
     same = [i for i, t in enumerate(tags) if (t['year'], t['fileid']) == (year, entry['fileid'])]
     if same:
         tags[same[0]] = entry
@@ -424,6 +486,12 @@ def main():
     keep = [c for c in old if c['year'] != year]
     deck = sorted(keep + cards, key=lambda c: (-c['year'], [int(x) if x.isdigit() else x for x in re.split(r'(\d+)', c['id'])]))
     outputs = {DECK: dump(deck), FILINGS: dump(update_filings(cards)), TAGS: dump(update_tags(year, qtags))}
+    figures = question_figures(year, cards)
+    if figures or os.path.exists(FIGURES):
+        records = json.load(open(FIGURES)) if os.path.exists(FIGURES) else {}
+        records = {k: v for k, v in records.items() if v['year'] != year}
+        records.update({k: rec for k, (_, _, rec) in figures.items()})
+        outputs[FIGURES] = dump(dict(sorted(records.items())))
     print(f'{year}: {len(cards)} cards, {sum(c["totalMarks"] for c in cards)} marks; joins {len(joins)}; '
           f'listening parts waiting {len(waiting)}; refusals {len(refusals)}')
     for r in refusals:
@@ -432,11 +500,15 @@ def main():
         sys.exit(1)
     if check:
         stale = [p for p, text in outputs.items() if not os.path.exists(p) or open(p).read() != text]
+        stale += [p for p, png, _ in figures.values() if not os.path.exists(p) or open(p, 'rb').read() != png]
         print('  stale:', [os.path.relpath(p, ROOT) for p in stale] or 'none')
         sys.exit(1 if stale else 0)
     for p, text in outputs.items():
         os.makedirs(os.path.dirname(p), exist_ok=True)
         open(p, 'w').write(text)
+    for p, png, _ in figures.values():
+        os.makedirs(os.path.dirname(p), exist_ok=True)
+        open(p, 'wb').write(png)
     if crops:
         write_crops(year, cards, crops)
 
