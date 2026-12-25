@@ -603,19 +603,19 @@
     "refsHash": "56a6dc773f30772f"
   },
   "jc-german": {
-    "cards": 201,
-    "contentHash": "00619ae513b7d38b",
-    "coveragePct": 64.9,
-    "covered": 246,
+    "cards": 234,
+    "contentHash": "305d97b1ab4a0518",
+    "coveragePct": 73.1,
+    "covered": 277,
     "excluded": 0,
     "leaves": 379,
-    "open": 133,
+    "open": 102,
     "orphans": 0,
     "papers": {
       "count": 5,
       "hash": "edc396b315716a48"
     },
-    "refsHash": "fb3de7ab30b45dca"
+    "refsHash": "5cb7e819283c7902"
   },
   "jc-graphics": {
     "cards": 127,

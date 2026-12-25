@@ -4979,6 +4979,1929 @@
   ]
  },
  {
+  "id": "jc-german-2025-cl-q1",
+  "subjectId": "jc-german",
+  "year": 2025,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2025 CL Q1",
+  "topicId": "jc-german-0-0",
+  "conceptId": "jc-german-listen-these-three-short-directions-given",
+  "questionText": "Listen to these three short directions given. Then match the following street maps with the directions. Write 1, 2, 3 or 4 in the boxes below. Beware of the extra street map!",
+  "questionFigureKey": "jc-german-2025-cl-q1",
+  "questionFigureIncludesPrompt": false,
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 1",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "secFileid": "JC011CLP000BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-1",
+    "kind": "point",
+    "verbatim": "A — 4",
+    "marks": 3
+   },
+   {
+    "id": "q1-2",
+    "kind": "point",
+    "verbatim": "B — 2",
+    "marks": 3
+   },
+   {
+    "id": "q1-3",
+    "kind": "point",
+    "verbatim": "C — 3",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2025-cl-q2-a",
+  "subjectId": "jc-german",
+  "year": 2025,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2025 CL Q2(a)",
+  "topicId": "jc-german-0-1",
+  "conceptId": "jc-german-mochte-frau-berger-kaufen",
+  "questionText": "Was möchte Frau Berger kaufen?",
+  "stem": "Frau Berger is in a pastry shop. Listen carefully and answer the questions. Tick (✓) the correct box in each question. Tick one box only.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 2",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "secFileid": "JC011CLP000BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Apfelkuchen",
+   "Butterkuchen",
+   "Nusskuchen",
+   "Torte"
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-a-1",
+    "kind": "point",
+    "verbatim": "Torte",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2025-cl-q2-b",
+  "subjectId": "jc-german",
+  "year": 2025,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2025 CL Q2(b)",
+  "topicId": "jc-german-0-1",
+  "conceptId": "jc-german-mag-liebsten",
+  "questionText": "Was mag sie am liebsten?",
+  "stem": "Frau Berger is in a pastry shop. Listen carefully and answer the questions. Tick (✓) the correct box in each question. Tick one box only.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 2",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "secFileid": "JC011CLP000BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Erdbeersahne",
+   "Himbeersahne",
+   "Käsesahne",
+   "Schokosahne"
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-b-1",
+    "kind": "point",
+    "verbatim": "Käsesahne",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2025-cl-q2-c",
+  "subjectId": "jc-german",
+  "year": 2025,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2025 CL Q2(c)",
+  "topicId": "jc-german-0-1",
+  "conceptId": "jc-german-mochte-nicht-mehr-zahlen-als",
+  "questionText": "Sie möchte nicht mehr zahlen als ...",
+  "stem": "Frau Berger is in a pastry shop. Listen carefully and answer the questions. Tick (✓) the correct box in each question. Tick one box only.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 2",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "secFileid": "JC011CLP000BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "15 Euro",
+   "30 Euro",
+   "35 Euro",
+   "40 Euro"
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-c-1",
+    "kind": "point",
+    "verbatim": "35 Euro",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2025-cl-q2-d",
+  "subjectId": "jc-german",
+  "year": 2025,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2025 CL Q2(d)",
+  "topicId": "jc-german-0-1",
+  "conceptId": "jc-german-wann-kann-bestellung-abholen",
+  "questionText": "Wann kann sie die Bestellung abholen?",
+  "stem": "Frau Berger is in a pastry shop. Listen carefully and answer the questions. Tick (✓) the correct box in each question. Tick one box only.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 2",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "secFileid": "JC011CLP000BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "in einer Stunde",
+   "heute Nachmittag",
+   "morgen früh",
+   "übermorgen"
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-d-1",
+    "kind": "point",
+    "verbatim": "morgen früh",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2025-cl-q2-e",
+  "subjectId": "jc-german",
+  "year": 2025,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2025 CL Q2(e)",
+  "topicId": "jc-german-0-1",
+  "conceptId": "jc-german-kommt-frau-berger-besuchen",
+  "questionText": "Wer kommt Frau Berger besuchen?",
+  "stem": "Frau Berger is in a pastry shop. Listen carefully and answer the questions. Tick (✓) the correct box in each question. Tick one box only.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 2",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "secFileid": "JC011CLP000BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Arbeitskollegen",
+   "Freundinnen",
+   "Nachbarn",
+   "Sohn mit Familie"
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-e-1",
+    "kind": "point",
+    "verbatim": "Sohn mit Familie",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2025-cl-q3-a",
+  "subjectId": "jc-german",
+  "year": 2025,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2025 CL Q3(a)",
+  "topicId": "jc-german-0-1",
+  "conceptId": "jc-german-welches-gepackstuck-nicht-flughafen-angekommen",
+  "questionText": "Welches Gepäckstück ist nicht am Flughafen angekommen?",
+  "stem": "Bianca is at an airline counter at the airport. Tick (✓) the correct box where boxes are given. Otherwise answer in German.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 3",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "secFileid": "JC011CLP000BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Fahrrad",
+   "Koffer",
+   "Rucksack",
+   "Sporttasche"
+  ],
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-a-1",
+    "kind": "point",
+    "verbatim": "Koffer",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2025-cl-q3-b",
+  "subjectId": "jc-german",
+  "year": 2025,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2025 CL Q3(b)",
+  "topicId": "jc-german-0-1",
+  "conceptId": "jc-german-welche-farbe-hat-gepackstuck",
+  "questionText": "Welche Farbe hat das Gepäckstück?",
+  "stem": "Bianca is at an airline counter at the airport. Tick (✓) the correct box where boxes are given. Otherwise answer in German.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 3",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "secFileid": "JC011CLP000BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-b-1",
+    "kind": "point",
+    "verbatim": "rot",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2025-cl-q3-c",
+  "subjectId": "jc-german",
+  "year": 2025,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2025 CL Q3(c)",
+  "topicId": "jc-german-0-1",
+  "conceptId": "jc-german-bianca-muss-formular-ausfullen-schreibt",
+  "questionText": "Bianca muss ein Formular ausfüllen. Was schreibt sie auf?",
+  "stem": "Bianca is at an airline counter at the airport. Tick (✓) the correct box where boxes are given. Otherwise answer in German.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 3",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "secFileid": "JC011CLP000BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Farbe des Gepäckstücks",
+   "Fluglinie",
+   "Flugnummer",
+   "Adresse"
+  ],
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-c-1",
+    "kind": "point",
+    "verbatim": "Flugnummer",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2025-cl-q3-d",
+  "subjectId": "jc-german",
+  "year": 2025,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2025 CL Q3(d)",
+  "topicId": "jc-german-0-1",
+  "conceptId": "jc-german-wann-kommt-gepackstuck",
+  "questionText": "Wann kommt das Gepäckstück an?",
+  "stem": "Bianca is at an airline counter at the airport. Tick (✓) the correct box where boxes are given. Otherwise answer in German.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 3",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "secFileid": "JC011CLP000BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-d-1",
+    "kind": "anyN",
+    "verbatim": "Any one",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 4,
+     "options": [
+      "mit dem nächsten Flug",
+      "in einer Stunde / eine Stunde"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2025-cl-q4-linus",
+  "subjectId": "jc-german",
+  "year": 2025,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2025 CL Q4 (Linus)",
+  "topicId": "jc-german-0-2",
+  "conceptId": "jc-german-linus-his-friends-talk-about-their",
+  "questionText": "Linus and his friends talk about their weekend. Listen carefully and answer the questions in German. (Write key words. Full sentences are not needed.)",
+  "questionFigureKey": "jc-german-2025-cl-q4-linus",
+  "questionFigureIncludesPrompt": false,
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 4",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "secFileid": "JC011CLP000BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q4-linus-1",
+    "kind": "point",
+    "verbatim": "Wie relaxt er/sie? — Joggen",
+    "marks": 1
+   },
+   {
+    "id": "q4-linus-2",
+    "kind": "point",
+    "verbatim": "Wie relaxt er/sie? — (im) Park",
+    "marks": 1
+   },
+   {
+    "id": "q4-linus-3",
+    "kind": "point",
+    "verbatim": "Wann macht er/sie das? — Sonntag(s)",
+    "marks": 1
+   },
+   {
+    "id": "q4-linus-4",
+    "kind": "point",
+    "verbatim": "Wann macht er/sie das? — morgen(s)",
+    "marks": 1
+   },
+   {
+    "id": "q4-linus-5",
+    "kind": "point",
+    "verbatim": "Wo ist sein/ihr Nebenjob? — Surf",
+    "marks": 1
+   },
+   {
+    "id": "q4-linus-6",
+    "kind": "point",
+    "verbatim": "Wo ist sein/ihr Nebenjob? — schule",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2025-cl-q4-tilda",
+  "subjectId": "jc-german",
+  "year": 2025,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2025 CL Q4 (Tilda)",
+  "topicId": "jc-german-0-2",
+  "conceptId": "jc-german-linus-his-friends-talk-about-their-2025-cl-q4-tilda",
+  "questionText": "Linus and his friends talk about their weekend. Listen carefully and answer the questions in German. (Write key words. Full sentences are not needed.)",
+  "questionFigureKey": "jc-german-2025-cl-q4-tilda",
+  "questionFigureIncludesPrompt": false,
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 4",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "secFileid": "JC011CLP000BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q4-tilda-1",
+    "kind": "point",
+    "verbatim": "Wie relaxt er/sie? — Yoga",
+    "marks": 2
+   },
+   {
+    "id": "q4-tilda-2",
+    "kind": "point",
+    "verbatim": "Wann macht er/sie das? — Freitag(s)",
+    "marks": 1
+   },
+   {
+    "id": "q4-tilda-3",
+    "kind": "point",
+    "verbatim": "Wann macht er/sie das? — nach der Schule",
+    "marks": 1
+   },
+   {
+    "id": "q4-tilda-4",
+    "kind": "point",
+    "verbatim": "Wo ist sein/ihr Nebenjob? — Museum",
+    "marks": 1
+   },
+   {
+    "id": "q4-tilda-5",
+    "kind": "point",
+    "verbatim": "Wo ist sein/ihr Nebenjob? — café",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2025-cl-q4-frank",
+  "subjectId": "jc-german",
+  "year": 2025,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2025 CL Q4 (Frank)",
+  "topicId": "jc-german-0-2",
+  "conceptId": "jc-german-linus-his-friends-talk-about-their-2025-cl-q4-frank",
+  "questionText": "Linus and his friends talk about their weekend. Listen carefully and answer the questions in German. (Write key words. Full sentences are not needed.)",
+  "questionFigureKey": "jc-german-2025-cl-q4-frank",
+  "questionFigureIncludesPrompt": false,
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 4",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "secFileid": "JC011CLP000BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q4-frank-1",
+    "kind": "point",
+    "verbatim": "Wie relaxt er/sie? — Lied / Text(e)",
+    "marks": 1
+   },
+   {
+    "id": "q4-frank-2",
+    "kind": "point",
+    "verbatim": "Wie relaxt er/sie? — schreiben/schreibt",
+    "marks": 1
+   },
+   {
+    "id": "q4-frank-3",
+    "kind": "point",
+    "verbatim": "Wann macht er/sie das? — Samstag",
+    "marks": 1
+   },
+   {
+    "id": "q4-frank-4",
+    "kind": "point",
+    "verbatim": "Wann macht er/sie das? — nachmittag(s)",
+    "marks": 1
+   },
+   {
+    "id": "q4-frank-5",
+    "kind": "point",
+    "verbatim": "Wo ist sein/ihr Nebenjob? — Fitnessstudio",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2025-cl-q5-a",
+  "subjectId": "jc-german",
+  "year": 2025,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2025 CL Q5(a)",
+  "topicId": "jc-german-0-3",
+  "conceptId": "jc-german-time-library-close-today",
+  "questionText": "At what time does the library close today?",
+  "stem": "An announcement is made in a library. Listen carefully and answer the questions in English.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 5",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "secFileid": "JC011CLP000BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q5-a-1",
+    "kind": "point",
+    "verbatim": "4 (p.m.) / 16.00",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2025-cl-q5-b",
+  "subjectId": "jc-german",
+  "year": 2025,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2025 CL Q5(b)",
+  "topicId": "jc-german-0-3",
+  "conceptId": "jc-german-reason-changed-closing-time",
+  "questionText": "What is the reason for the changed closing time?",
+  "stem": "An announcement is made in a library. Listen carefully and answer the questions in English.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 5",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "secFileid": "JC011CLP000BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q5-b-1",
+    "kind": "point",
+    "verbatim": "New",
+    "marks": 1
+   },
+   {
+    "id": "q5-b-2",
+    "kind": "point",
+    "verbatim": "(book) shelve(s)",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2025-cl-q5-c",
+  "subjectId": "jc-german",
+  "year": 2025,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2025 CL Q5(c)",
+  "topicId": "jc-german-0-3",
+  "conceptId": "jc-german-library-will-stay-closed-tomorrow-true",
+  "questionText": "The library will stay closed tomorrow. True or false?",
+  "stem": "An announcement is made in a library. Listen carefully and answer the questions in English.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 5",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "secFileid": "JC011CLP000BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "True",
+   "False"
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q5-c-1",
+    "kind": "point",
+    "verbatim": "False",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2025-cl-q6-a",
+  "subjectId": "jc-german",
+  "year": 2025,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2025 CL Q6(a)",
+  "topicId": "jc-german-0-1",
+  "conceptId": "jc-german-type-pet-sandra-have",
+  "questionText": "What type of pet does Sandra have?",
+  "stem": "Sandra is ringing the veterinary clinic. Listen carefully and answer the questions in English.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 6",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "secFileid": "JC011CLP000BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q6-a-1",
+    "kind": "point",
+    "verbatim": "rabbit",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2025-cl-q6-b",
+  "subjectId": "jc-german",
+  "year": 2025,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2025 CL Q6(b)",
+  "topicId": "jc-german-0-1",
+  "conceptId": "jc-german-sandra-concerned-about-her-pet",
+  "questionText": "Why is Sandra concerned about her pet? Give details.",
+  "stem": "Sandra is ringing the veterinary clinic. Listen carefully and answer the questions in English.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 6",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "secFileid": "JC011CLP000BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q6-b-1",
+    "kind": "anyN",
+    "verbatim": "Any two",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 3,
+     "options": [
+      "it/rabbit is sick",
+      "doesn’t eat / carrots/ salad/lettuce",
+      "does not hop // go into the garden",
+      "sleeps a lot",
+      "red eyes",
+      "runny nose/sniffles",
+      "coughs"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2025-cl-q6-c",
+  "subjectId": "jc-german",
+  "year": 2025,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2025 CL Q6(c)",
+  "topicId": "jc-german-0-1",
+  "conceptId": "jc-german-sandra-advised",
+  "questionText": "What is Sandra advised to do?",
+  "stem": "Sandra is ringing the veterinary clinic. Listen carefully and answer the questions in English.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 6",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "secFileid": "JC011CLP000BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q6-c-1",
+    "kind": "point",
+    "verbatim": "bring / take rabbit / go",
+    "marks": 2,
+    "route": "a"
+   },
+   {
+    "id": "q6-c-2",
+    "kind": "point",
+    "verbatim": "to the vet/surgery/practice/clinic",
+    "marks": 2,
+    "route": "a"
+   },
+   {
+    "id": "q6-c-3",
+    "kind": "point",
+    "verbatim": "secretary will give an appointment",
+    "marks": 4,
+    "route": "b"
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2025-cl-q6-d",
+  "subjectId": "jc-german",
+  "year": 2025,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2025 CL Q6(d)",
+  "topicId": "jc-german-0-1",
+  "conceptId": "jc-german-complete-sandras-surname",
+  "questionText": "Complete Sandra’s surname.",
+  "stem": "Sandra is ringing the veterinary clinic. Listen carefully and answer the questions in English.",
+  "questionFigureKey": "jc-german-2025-cl-q6-d",
+  "questionFigureIncludesPrompt": false,
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 6",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "secFileid": "JC011CLP000BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q6-d-1",
+    "kind": "point",
+    "verbatim": "C",
+    "marks": 1
+   },
+   {
+    "id": "q6-d-2",
+    "kind": "point",
+    "verbatim": "H",
+    "marks": 1
+   },
+   {
+    "id": "q6-d-3",
+    "kind": "point",
+    "verbatim": "T",
+    "marks": 1
+   },
+   {
+    "id": "q6-d-4",
+    "kind": "point",
+    "verbatim": "E",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2025-cl-q6-e",
+  "subjectId": "jc-german",
+  "year": 2025,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2025 CL Q6(e)",
+  "topicId": "jc-german-0-1",
+  "conceptId": "jc-german-complete-sandras-mobile-phone-number",
+  "questionText": "Complete Sandra’s mobile phone number.",
+  "stem": "Sandra is ringing the veterinary clinic. Listen carefully and answer the questions in English.",
+  "questionFigureKey": "jc-german-2025-cl-q6-e",
+  "questionFigureIncludesPrompt": false,
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 6",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "secFileid": "JC011CLP000BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q6-e-1",
+    "kind": "point",
+    "verbatim": "7",
+    "marks": 2
+   },
+   {
+    "id": "q6-e-2",
+    "kind": "point",
+    "verbatim": "1",
+    "marks": 2
+   },
+   {
+    "id": "q6-e-3",
+    "kind": "point",
+    "verbatim": "9",
+    "marks": 2
+   },
+   {
+    "id": "q6-e-4",
+    "kind": "point",
+    "verbatim": "2",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2025-cl-q7-a",
+  "subjectId": "jc-german",
+  "year": 2025,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2025 CL Q7(a)",
+  "topicId": "jc-german-0-3",
+  "conceptId": "jc-german-offer",
+  "questionText": "What is on offer?",
+  "stem": "Customers are informed about a special offer. Listen carefully and answer the questions in English.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 7",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "secFileid": "JC011CLP000BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q7-a-1",
+    "kind": "point",
+    "verbatim": "cherries",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2025-cl-q7-b",
+  "subjectId": "jc-german",
+  "year": 2025,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2025 CL Q7(b)",
+  "topicId": "jc-german-0-3",
+  "conceptId": "jc-german-about-price",
+  "questionText": "Give details about the price.",
+  "stem": "Customers are informed about a special offer. Listen carefully and answer the questions in English.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 7",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "secFileid": "JC011CLP000BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q7-b-1",
+    "kind": "anyN",
+    "verbatim": "Any one",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 4,
+     "options": [
+      "1 kilo (2) for € 2.80 (2)",
+      "2 kilo (2) for € 5 (2)",
+      "1 kilo",
+      "for € 2.80",
+      "2 kilo",
+      "for € 5"
+     ],
+     "optionMarks": [
+      4,
+      4,
+      2,
+      2,
+      2,
+      2
+     ],
+     "optionOf": [
+      null,
+      null,
+      0,
+      0,
+      1,
+      1
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2025-cl-q8-a",
+  "subjectId": "jc-german",
+  "year": 2025,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2025 CL Q8(a)",
+  "topicId": "jc-german-0-2",
+  "conceptId": "jc-german-arno-forget-where-forget",
+  "questionText": "What did Arno forget and where did he forget it?",
+  "stem": "Arno leaves a voicemail for his grandmother. Listen carefully and answer the questions in English.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 8",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "secFileid": "JC011CLP000BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q8-a-1",
+    "kind": "point",
+    "verbatim": "what — key",
+    "marks": 2
+   },
+   {
+    "id": "q8-a-2",
+    "kind": "point",
+    "verbatim": "where — (kitchen) table",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2025-cl-q8-b",
+  "subjectId": "jc-german",
+  "year": 2025,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2025 CL Q8(b)",
+  "topicId": "jc-german-0-2",
+  "conceptId": "jc-german-have-problem-now",
+  "questionText": "Why does he have a problem now? Give details.",
+  "stem": "Arno leaves a voicemail for his grandmother. Listen carefully and answer the questions in English.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 8",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "secFileid": "JC011CLP000BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q8-b-1",
+    "kind": "point",
+    "verbatim": "can’t get into the apartment/his home",
+    "marks": 2
+   },
+   {
+    "id": "q8-b-2",
+    "kind": "point",
+    "verbatim": "his mum comes home at 6 (p.m.) / mum not home / mum at work",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2025-cl-q8-c",
+  "subjectId": "jc-german",
+  "year": 2025,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2025 CL Q8(c)",
+  "topicId": "jc-german-0-2",
+  "conceptId": "jc-german-plan-solve-problem",
+  "questionText": "How does he plan to solve this problem?",
+  "stem": "Arno leaves a voicemail for his grandmother. Listen carefully and answer the questions in English.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 8",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "secFileid": "JC011CLP000BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q8-c-1",
+    "kind": "point",
+    "verbatim": "go to his granny",
+    "marks": 2
+   },
+   {
+    "id": "q8-c-2",
+    "kind": "point",
+    "verbatim": "after school",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2025-cl-q8-d",
+  "subjectId": "jc-german",
+  "year": 2025,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2025 CL Q8(d)",
+  "topicId": "jc-german-0-2",
+  "conceptId": "jc-german-help-offer-his-grandmother",
+  "questionText": "What help does he offer to his grandmother?",
+  "stem": "Arno leaves a voicemail for his grandmother. Listen carefully and answer the questions in English.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 8",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "secFileid": "JC011CLP000BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q8-d-1",
+    "kind": "anyN",
+    "verbatim": "Any ONE",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 4,
+     "options": [
+      "go/do shopping",
+      "do garden work / help in the garden"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2025-cl-q9-a",
+  "subjectId": "jc-german",
+  "year": 2025,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2025 CL Q9(a)",
+  "topicId": "jc-german-0-1",
+  "conceptId": "jc-german-reason-mothers-call",
+  "questionText": "What is the reason for the mother’s call?",
+  "stem": "A mother rings the music school. Answer the questions in English.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 9",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "secFileid": "JC011CLP000BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q9-a-1",
+    "kind": "point",
+    "verbatim": "her daughter / Jana is interested in a music course/wants to learn an instrument",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2025-cl-q9-b",
+  "subjectId": "jc-german",
+  "year": 2025,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2025 CL Q9(b)",
+  "topicId": "jc-german-0-1",
+  "conceptId": "jc-german-learn-about-jana",
+  "questionText": "What do you learn about Jana? Give details.",
+  "stem": "A mother rings the music school. Answer the questions in English.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 9",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "secFileid": "JC011CLP000BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q9-b-1",
+    "kind": "anyN",
+    "verbatim": "Any two",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [
+      "(mother’s) daughter",
+      "Is 14",
+      "Will be 15 years old",
+      "(birthday) on August 12th",
+      "isn’t sure which instrument to learn",
+      "wants to learn/play clarinet/saxophone"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2025-cl-q9-c",
+  "subjectId": "jc-german",
+  "year": 2025,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2025 CL Q9(c)",
+  "topicId": "jc-german-0-1",
+  "conceptId": "jc-german-teacher-suggest",
+  "questionText": "What does the teacher suggest?",
+  "stem": "A mother rings the music school. Answer the questions in English.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 9",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "secFileid": "JC011CLP000BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q9-c-1",
+    "kind": "anyN",
+    "verbatim": "Any two",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [
+      "come to / go to / have open day / come next week",
+      "with Jana / daughter",
+      "try/play instrument(s)",
+      "know / find out which one she wants to learn / suits her the best (accept: decide…)"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2025-cl-q10-a",
+  "subjectId": "jc-german",
+  "year": 2025,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2025 CL Q10(a)",
+  "topicId": "jc-german-0-2",
+  "conceptId": "jc-german-who-can-participate-project-being-collected",
+  "questionText": "(i) Who can participate in the project?\n(ii) What is being collected? Give examples.",
+  "stem": "Fatima presents an environmental project to her class. Tick (✓) the correct box where boxes are given. Otherwise answer the questions in English.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 10",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "secFileid": "JC011CLP000BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q10-a-1",
+    "kind": "point",
+    "verbatim": "(i) — (all) pupils /students in Germany",
+    "marks": 2
+   },
+   {
+    "id": "q10-a-2",
+    "kind": "anyN",
+    "verbatim": "(ii) Any two",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 3,
+     "options": [
+      "Electronic waste / litter / waste",
+      "(mobile) phones",
+      "laptops",
+      "TVs",
+      "cables",
+      "alarm clocks",
+      "(broken) toasters"
+     ]
+    },
+    "contextNote": "(accept singular); allow: electric(al)",
+    "route": "a"
+   },
+   {
+    "id": "q10-a-3",
+    "kind": "point",
+    "verbatim": "(ii) — e-waste",
+    "marks": 2,
+    "contextNote": "(e-waste = 2 marks if the only answer)",
+    "route": "b",
+    "alone": true
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2025-cl-q10-b",
+  "subjectId": "jc-german",
+  "year": 2025,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2025 CL Q10(b)",
+  "topicId": "jc-german-0-2",
+  "conceptId": "jc-german-collection-process-work-can-general-public",
+  "questionText": "(i) How does the collection process work?\n(ii) How can the general public contribute to the project?",
+  "stem": "Fatima presents an environmental project to her class. Tick (✓) the correct box where boxes are given. Otherwise answer the questions in English.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 10",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "secFileid": "JC011CLP000BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q10-b-1",
+    "kind": "anyN",
+    "verbatim": "(i) Any ONE",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [
+      "students ask their neighbours (for e-waste)",
+      "take e-waste from them (directly) / collect e-waste",
+      "bring e-waste / it / them to school(s)",
+      "email the school",
+      "school/pupils will collect"
+     ]
+    }
+   },
+   {
+    "id": "q10-b-2",
+    "kind": "anyN",
+    "verbatim": "(ii) Any ONE",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [
+      "students ask their neighbours (for e-waste)",
+      "take e-waste from them (directly) / collect e-waste",
+      "bring e-waste / it / them to school(s)",
+      "email the school",
+      "school/pupils will collect"
+     ]
+    },
+    "contextNote": "(award only if not awarded in b(i))"
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-german-2025-cl-q10-c",
+  "subjectId": "jc-german",
+  "year": 2025,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2025 CL Q10(c)",
+  "topicId": "jc-german-0-2",
+  "conceptId": "jc-german-prize-will-winning-school-receive",
+  "questionText": "What prize will the winning school receive?",
+  "stem": "Fatima presents an environmental project to her class. Tick (✓) the correct box where boxes are given. Otherwise answer the questions in English.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 10",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "secFileid": "JC011CLP000BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/JC011CLP000BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "eine Woche schulfrei",
+   "eine neue Schulkantine",
+   "einen Schulausflug",
+   "iPads für die Schule"
+  ],
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q10-c-1",
+    "kind": "point",
+    "verbatim": "einen Schulausflug",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
   "id": "jc-german-2025-cl-q11",
   "subjectId": "jc-german",
   "year": 2025,

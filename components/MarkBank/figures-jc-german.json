@@ -1,4 +1,70 @@
 {
+ "jc-german-2025-cl-q1": {
+  "src": "/exam-figures/jc-german/markbank/jc-german-2025-cl-q1.png",
+  "md5": "34228339652a6e04b9c2e164e7092f90",
+  "alt": "Headed Wegbeschreibung: four numbered street maps for Question 1. All four show the same streets, with a large building with a crowd in front of it, a railway station, a church, a hospital and a park, and two people starting at the bottom. 1: the route goes up and then left to the building with the crowd. 2: it goes up, right and round the back of the hospital. 3: it goes up and then right to the station. 4: it goes up, left and then down to the church. Under them, the grid to fill in, with a row for each of A, B and C under the column heads Wegbeschreibung and Nummer.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2025 CL Q1",
+  "year": 2025,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission."
+ },
+ "jc-german-2025-cl-q4-frank": {
+  "src": "/exam-figures/jc-german/markbank/jc-german-2025-cl-q4-frank.png",
+  "md5": "ab515c6fea0f8615285ed7cf188faca2",
+  "alt": "The grid printed for Question 4: the column heads Wie relaxt er/sie?, Wann macht er/sie das? and Wo ist sein/ihr Nebenjob?, and the row for 3. Frank with three empty spaces.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2025 CL Q4 (Frank)",
+  "year": 2025,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission."
+ },
+ "jc-german-2025-cl-q4-linus": {
+  "src": "/exam-figures/jc-german/markbank/jc-german-2025-cl-q4-linus.png",
+  "md5": "5a8cdfd51945a7e6644825d44b271493",
+  "alt": "The grid printed for Question 4: the column heads Wie relaxt er/sie?, Wann macht er/sie das? and Wo ist sein/ihr Nebenjob?, and the row for 1. Linus with three empty spaces.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2025 CL Q4 (Linus)",
+  "year": 2025,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission."
+ },
+ "jc-german-2025-cl-q4-tilda": {
+  "src": "/exam-figures/jc-german/markbank/jc-german-2025-cl-q4-tilda.png",
+  "md5": "f79f30f3e12d31e718b6173dc04a97b5",
+  "alt": "The grid printed for Question 4: the column heads Wie relaxt er/sie?, Wann macht er/sie das? and Wo ist sein/ihr Nebenjob?, and the row for 2. Tilda with three empty spaces.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2025 CL Q4 (Tilda)",
+  "year": 2025,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission."
+ },
+ "jc-german-2025-cl-q6-d": {
+  "src": "/exam-figures/jc-german/markbank/jc-german-2025-cl-q6-d.png",
+  "md5": "4f7f27b27402f6fb3bc7eff270974e1c",
+  "alt": "The surname with its gaps: W, Ä, four empty spaces, R.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2025 CL Q6(d)",
+  "year": 2025,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission."
+ },
+ "jc-german-2025-cl-q6-e": {
+  "src": "/exam-figures/jc-german/markbank/jc-german-2025-cl-q6-e.png",
+  "md5": "48556efec3f6b4d7fa744fa9e8f4704b",
+  "alt": "The mobile phone number with its gaps: (0173), 3, one empty space, 8, three empty spaces, 4.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2025 CL Q6(e)",
+  "year": 2025,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission."
+ },
  "jc-german-2026-cl-q1": {
   "src": "/exam-figures/jc-german/markbank/jc-german-2026-cl-q1.png",
   "md5": "7f7abf073817e11bdc77eeba5cb4bb6a",
