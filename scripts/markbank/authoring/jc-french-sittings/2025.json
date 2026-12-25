@@ -1,6 +1,90 @@
 {
  "year": 2025,
+ "listening": {
+  "recording": "JC010CLP017BV.mp3",
+  "title": [
+   "Section A",
+   "Listening"
+  ]
+ },
  "sources": {
+  "l1a": {
+   "kind": "question-figure",
+   "p": 3,
+   "box": [
+    92.5,
+    193.1,
+    495.2,
+    315.8
+   ],
+   "alt": "The four pictures printed in a row for Question 1(a), from left to right, each with a box to tick: a library; a beach; a disco; a park."
+  },
+  "l1b": {
+   "kind": "question-figure",
+   "p": 3,
+   "box": [
+    87.7,
+    339.9,
+    490.5,
+    464.2
+   ],
+   "alt": "The four pictures printed in a row for Question 1(b), from left to right, each with a box to tick: three ice-cream cones; a bar of chocolate; a bowl of strawberries; an éclair."
+  },
+  "l1c": {
+   "kind": "question-figure",
+   "p": 3,
+   "box": [
+    87.7,
+    483.0,
+    490.4,
+    609.3
+   ],
+   "alt": "The four pictures printed in a row for Question 1(c), from left to right, each with a box to tick: a girl in a green top and black trousers; a girl in a blue top and white trousers; a girl in a pink top and blue trousers; a girl in a yellow top and blue trousers."
+  },
+  "l1d": {
+   "kind": "question-figure",
+   "p": 3,
+   "box": [
+    88.0,
+    625.7,
+    496.6,
+    754.1
+   ],
+   "alt": "The four pictures printed in a row for Question 1(d), from left to right, each with a box to tick: a boy holding his stomach; a boy holding his head; a boy holding his jaw; a boy holding his leg."
+  },
+  "l2": {
+   "kind": "question-figure",
+   "p": 4,
+   "box": [
+    51.7,
+    150.0,
+    543.6,
+    394.3
+   ],
+   "alt": "The tick table printed for Question 2: a row for each of Lucie, Abdel, Chloé, Rémy and Yvette, and five columns headed La danse, Le cyclisme, L’équitation, Les jeux vidéo and La lecture. Every box is empty."
+  },
+  "l3f": {
+   "kind": "question-figure",
+   "p": 5,
+   "box": [
+    136.6,
+    620.8,
+    458.7,
+    670.3
+   ],
+   "alt": "The five boxes printed for the phone number in Question 3(f). The first holds 06; the other four are empty."
+  },
+  "l6d": {
+   "kind": "question-figure",
+   "p": 8,
+   "box": [
+    51.7,
+    471.6,
+    543.6,
+    516.1
+   ],
+   "alt": "The row of boxes printed for the website in Question 6(d): www and a dot, nine empty boxes, then a dot and fr."
+  },
   "q8": {
    "kind": "source-illustration",
    "label": "Section B",
@@ -110,6 +194,715 @@
   }
  },
  "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "You will hear four conversations. Listen carefully and complete each sentence by putting a tick (✓) in the correct box.",
+   "question": [
+    "Hélène veut aller"
+   ],
+   "source": "l1a",
+   "topic": "0-0",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Second picture",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "You will hear four conversations. Listen carefully and complete each sentence by putting a tick (✓) in the correct box.",
+   "question": [
+    "Ils vont acheter"
+   ],
+   "source": "l1b",
+   "topic": "0-0",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "First picture",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "You will hear four conversations. Listen carefully and complete each sentence by putting a tick (✓) in the correct box.",
+   "question": [
+    "Claudette porte"
+   ],
+   "source": "l1c",
+   "topic": "0-0",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Third picture",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "You will hear four conversations. Listen carefully and complete each sentence by putting a tick (✓) in the correct box.",
+   "question": [
+    "Pierre a mal"
+   ],
+   "source": "l1d",
+   "topic": "0-0",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Second picture",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "kind": "question",
+   "question": [
+    "Listen carefully to these young people talking about their hobbies. Tick (✓) the correct box to identify their favourite pastime."
+   ],
+   "source": "l2",
+   "topic": "0-2",
+   "ticks": true,
+   "joinReason": "The paper prints the five names as the rows of one tick table with one instruction above it.",
+   "marks": 20,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "match",
+     "s": "(a) Lucie",
+     "v": "Le cyclisme",
+     "m": 4
+    },
+    {
+     "t": "match",
+     "s": "(b) Abdel",
+     "v": "Les jeux vidéo",
+     "m": 4
+    },
+    {
+     "t": "match",
+     "s": "(c) Chloé",
+     "v": "La danse",
+     "m": 4
+    },
+    {
+     "t": "match",
+     "s": "(d) Rémy",
+     "v": "La lecture",
+     "m": 4
+    },
+    {
+     "t": "match",
+     "s": "(e) Yvette",
+     "v": "L’équitation",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following conversation. Tick (✓) the correct box to complete the sentences in parts (a) to (e).",
+   "question": [
+    "Pour le petit déjeuner Robert a mangé"
+   ],
+   "choices": [
+    "du pain grillé",
+    "des céréales",
+    "des fruits"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "des céréales",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following conversation. Tick (✓) the correct box to complete the sentences in parts (a) to (e).",
+   "question": [
+    "L’ingrédient le plus important de la recette est"
+   ],
+   "choices": [
+    "le lait",
+    "le sucre",
+    "le citron"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "le lait",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following conversation. Tick (✓) the correct box to complete the sentences in parts (a) to (e).",
+   "question": [
+    "Les gaufres au café ont coûté"
+   ],
+   "choices": [
+    "4€50",
+    "6€50",
+    "7€50"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "6€50",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following conversation. Tick (✓) the correct box to complete the sentences in parts (a) to (e).",
+   "question": [
+    "Farida invite Robert chez elle"
+   ],
+   "choices": [
+    "jeudi prochain",
+    "vendredi prochain",
+    "samedi prochain"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "samedi prochain",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following conversation. Tick (✓) the correct box to complete the sentences in parts (a) to (e).",
+   "question": [
+    "Ils vont"
+   ],
+   "choices": [
+    "étudier pour un examen",
+    "regarder un film",
+    "aller en ville"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "étudier pour un examen",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "f"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following conversation. Tick (✓) the correct box to complete the sentences in parts (a) to (e).",
+   "question": [
+    "Le numéro de téléphone de Luc est le"
+   ],
+   "source": "l3f",
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "06 83 75 24 11",
+     "m": 4,
+     "schemeNote": [
+      "Telephone number must be fully correct"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following conversation and answer the questions in English.",
+   "question": [
+    "Where does the tourist want to go?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(art) gallery",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following conversation and answer the questions in English.",
+   "question": [
+    "According to the man, the tourist will have to"
+   ],
+   "choices": [
+    "take the third street on the right",
+    "go past the traffic lights",
+    "take the second street on the left",
+    "go straight at the roundabout"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "take the second street on the left",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following conversation and answer the questions in English.",
+   "question": [
+    "What landmark is opposite the destination?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "fountain",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following conversation and answer the questions in English.",
+   "question": [
+    "How long will it take to walk there?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "fifteen minutes",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following conversation and answer the questions in English.",
+   "question": [
+    "What is the woman late for?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(guided) tour / visit",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the pilot’s announcement on a flight and answer the questions in English.",
+   "question": [
+    "When will the flight arrive in Nice?"
+   ],
+   "topic": "0-3",
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "half an hour",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the pilot’s announcement on a flight and answer the questions in English.",
+   "question": [
+    "What is the weather like in Nice? Give details."
+   ],
+   "topic": "0-3",
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "It is raining and it is cold",
+     "options": [
+      "Raining",
+      "Cold"
+     ],
+     "claim": 2,
+     "per": 2
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the pilot’s announcement on a flight and answer the questions in English.",
+   "question": [
+    "What is the weather like in the mountains? Give details."
+   ],
+   "topic": "0-3",
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "It is snowing and it is (around) 2 degrees",
+     "options": [
+      "Snowing",
+      "(Around) 2 degrees"
+     ],
+     "claim": 2,
+     "per": 2
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the pilot’s announcement on a flight and answer the questions in English.",
+   "question": [
+    "What item has been found on the airplane?"
+   ],
+   "topic": "0-3",
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "A wallet",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully and answer the questions in English.",
+   "question": [
+    "At what age group is this competition aimed?"
+   ],
+   "topic": "0-3",
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "13 to 16 (year olds)",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully and answer the questions in English.",
+   "question": [
+    "How long will the summer camp last?"
+   ],
+   "topic": "0-3",
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "two weeks",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully and answer the questions in English.",
+   "question": [
+    "Name two sports mentioned."
+   ],
+   "topic": "0-3",
+   "marks": 8,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "anyN",
+     "options": [
+      "Wind surfing",
+      "Swimming",
+      "Rugby"
+     ],
+     "claim": 2,
+     "per": 4
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully and answer the questions in English.",
+   "question": [
+    "Complete the name of the website where you can get further information."
+   ],
+   "source": "l6d",
+   "topic": "0-3",
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "anyN",
+     "options": [
+      "n-o-s-t-a-l-g-i-e (all 9 letters correct)",
+      "7 to 8 correct",
+      "4 to 6 correct",
+      "1 to 3 correct"
+     ],
+     "claim": 1,
+     "per": 4,
+     "optionMarks": [
+      4,
+      3,
+      2,
+      1
+     ],
+     "optionOf": [
+      null,
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "You will hear four intercom announcements in a school. Listen carefully and answer the questions in English.",
+   "question": [
+    "On what date will the parent-teacher meeting be held?"
+   ],
+   "topic": "0-3",
+   "marks": 4,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "point",
+     "v": "26th March",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "You will hear four intercom announcements in a school. Listen carefully and answer the questions in English.",
+   "question": [
+    "At what time will the match be played?"
+   ],
+   "topic": "0-3",
+   "marks": 4,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Midday / noon / 12 p.m. / 12",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "You will hear four intercom announcements in a school. Listen carefully and answer the questions in English.",
+   "question": [
+    "Where and when will supervised study take place each evening?",
+    "(i) Where:",
+    "(ii) When:"
+   ],
+   "topic": "0-3",
+   "marks": 8,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "point",
+     "v": "library",
+     "m": 4,
+     "note": "(i) Where:"
+    },
+    {
+     "t": "point",
+     "v": "4 p.m. to 6 p.m.",
+     "m": 4,
+     "note": "(ii) When:"
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "You will hear four intercom announcements in a school. Listen carefully and answer the questions in English.",
+   "question": [
+    "(i) To what country are the students travelling on their school tour?",
+    "(ii) On what day will the group depart?"
+   ],
+   "topic": "0-3",
+   "marks": 8,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Greece",
+     "m": 4,
+     "note": "(i) To what country are the students travelling on their school tour?"
+    },
+    {
+     "t": "point",
+     "v": "Thursday",
+     "m": 4,
+     "note": "(ii) On what day will the group depart?"
+    }
+   ]
+  },
   {
    "q": 8,
    "parts": [],

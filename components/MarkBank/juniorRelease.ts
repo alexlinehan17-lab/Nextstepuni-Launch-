@@ -16,8 +16,8 @@
  * the desk has reviewed it. Mathematics (2022 to 2026), English (2017 to 2026),
  * History (2022 to 2026), Irish (2022 to 2026, its listening included),
  * Home Economics (2022 to 2026), Science (2019 to 2026), Business Studies (2019
- * to 2026), French, German, Spanish and Italian (2022 to 2026, listening still
- * to come in all four), Geography, Graphics, Engineering and Religious
+ * to 2026), French (2022 to 2026, its listening included), German, Spanish and
+ * Italian (2022 to 2026, listening still to come in all three), Geography, Graphics, Engineering and Religious
  * Education (2022 to 2026), Music (2022 to 2026, listening still to come),
  * Wood Technology and Applied Technology (2022 to 2026), Irish T1 (2022 to 2026,
  * its listening still to come), Jewish Studies (2022 and 2023, the years it has
@@ -38,7 +38,6 @@ export const JUNIOR_LISTENING_TO_COME: Readonly<Record<string, { parts: number; 
   // Irish T1's listening parts (Questions 1 to 3) sit under the specification's own listening outcomes. These two are the
   // ones they ask for: what a piece is about (1.1) and particular details in it (1.2).
   'jc-irish-t1': { parts: 123, topicIds: ['jc-irish-t1-5-1', 'jc-irish-t1-5-2'] },
-  'jc-french': { parts: 140, topicIds: ['jc-french-0-0', 'jc-french-0-1', 'jc-french-0-2', 'jc-french-0-3'] },
   'jc-german': { parts: 165, topicIds: ['jc-german-0-0', 'jc-german-0-1', 'jc-german-0-2', 'jc-german-0-3'] },
   'jc-spanish': { parts: 161, topicIds: ['jc-spanish-0-0', 'jc-spanish-0-1', 'jc-spanish-0-2', 'jc-spanish-0-3'] },
   'jc-italian': { parts: 155, topicIds: ['jc-italian-0-0', 'jc-italian-0-1', 'jc-italian-0-2', 'jc-italian-0-3'] },
@@ -54,9 +53,9 @@ export const isTopicToCome = (topicId: string): boolean =>
 /**
  * Junior Cycle subjects whose decks carry listening cards (cards with
  * `audioMaterial`, sat in Listening Studio). An id goes here and into
- * LISTENING_SUBJECT_IDS (components/ListeningStudio/model.ts) together. Irish (2022 to 2026).
+ * LISTENING_SUBJECT_IDS (components/ListeningStudio/model.ts) together. Irish and French (2022 to 2026).
  */
-export const JUNIOR_LISTENING_SUBJECT_IDS: readonly string[] = ['jc-irish'];
+export const JUNIOR_LISTENING_SUBJECT_IDS: readonly string[] = ['jc-irish', 'jc-french'];
 
 /**
  * Whether a junior student's Launchpad shows a cycle-gated practice tool: Mark

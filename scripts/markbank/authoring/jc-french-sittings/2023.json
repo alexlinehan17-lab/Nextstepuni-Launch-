@@ -1,6 +1,101 @@
 {
  "year": 2023,
+ "listening": {
+  "recording": "JC010CLP017BV.mp3",
+  "title": [
+   "Section A",
+   "Listening"
+  ]
+ },
  "sources": {
+  "l1a": {
+   "kind": "question-figure",
+   "p": 3,
+   "box": [
+    50.7,
+    224.7,
+    535.4,
+    371.1
+   ],
+   "alt": "The four pictures printed in a row for Question 1(a), from left to right, each with a box to tick: a men’s clothes department; shelves of food in fridges; a women’s clothes department; fruit and vegetables."
+  },
+  "l1b": {
+   "kind": "question-figure",
+   "p": 3,
+   "box": [
+    51.3,
+    409.3,
+    533.7,
+    558.2
+   ],
+   "alt": "The four pictures printed in a row for Question 1(b), from left to right, each with a box to tick: blouses and skirts; football boots and runners; a T-shirt and shorts; sunglasses and sandals."
+  },
+  "l1c": {
+   "kind": "question-figure",
+   "p": 3,
+   "box": [
+    51.3,
+    601.0,
+    533.7,
+    750.6
+   ],
+   "alt": "The four pictures printed in a row for Question 1(c), from left to right, each with a box to tick: a girl in a pink dress and white shoes; a girl in a yellow dress and red shoes; a girl in a blue dress and red shoes; a girl in a red dress and blue shoes."
+  },
+  "l2": {
+   "kind": "question-figure",
+   "p": 4,
+   "box": [
+    94.2,
+    130.6,
+    416.6,
+    248.7
+   ],
+   "alt": "The tick table printed for Question 2: a row for each of Virginie, Océanie and Nadia, and two columns headed Positif and Négatif. Every box is empty."
+  },
+  "l3a": {
+   "kind": "question-figure",
+   "p": 4,
+   "box": [
+    79.8,
+    344.5,
+    374.1,
+    384.5
+   ],
+   "alt": "The row of seven boxes printed for the name in Question 3(a). The first holds the letter T; the other six are empty."
+  },
+  "l4c": {
+   "kind": "question-figure",
+   "p": 5,
+   "box": [
+    56.9,
+    323.8,
+    332.4,
+    503.2
+   ],
+   "alt": "A drawing of a boy with a schoolbag, printed for Question 4(c). Three arrows point to his body, each from a box to tick: the top one to his head, the middle one to his arm, the bottom one to his leg."
+  },
+  "l6a": {
+   "kind": "question-figure",
+   "p": 7,
+   "box": [
+    57.8,
+    174.0,
+    526.3,
+    343.9
+   ],
+   "alt": "The three pictures printed in a row for Question 6(a), from left to right, each with a box to tick: white clouds; a bright sun; an umbrella in heavy rain."
+  },
+  "l8": {
+   "kind": "question-figure",
+   "p": 9,
+   "box": [
+    117.4,
+    202.5,
+    478.2,
+    533.6
+   ],
+   "alt": "The table printed for Question 8, with two columns headed Country and Number of Visitors. Row one: France, number empty. Row two: country empty, 73 million. Row three: Italy, number empty. Row four: country empty, 49 million. Row five: Germany, number empty."
+  },
   "q9": {
    "kind": "source-illustration",
    "label": "Section B",
@@ -143,6 +238,798 @@
   }
  },
  "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "You will hear three announcements. Listen carefully and give the answer to each question by putting a tick (✓) in the correct box.",
+   "question": [
+    "Monsieur Laurent doit aller"
+   ],
+   "source": "l1a",
+   "topic": "0-3",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "First picture",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "You will hear three announcements. Listen carefully and give the answer to each question by putting a tick (✓) in the correct box.",
+   "question": [
+    "Qu’est‐ce qui est en promotion aujourd’hui ?"
+   ],
+   "source": "l1b",
+   "topic": "0-3",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Second picture",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "You will hear three announcements. Listen carefully and give the answer to each question by putting a tick (✓) in the correct box.",
+   "question": [
+    "Que porte l’enfant perdu ?"
+   ],
+   "source": "l1c",
+   "topic": "0-3",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Third picture",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [],
+   "kind": "question",
+   "question": [
+    "Listen carefully to the following three teenagers being interviewed about returning to school after the summer holidays. Say whether their opinion is positive or negative by ticking (✓) the correct box."
+   ],
+   "source": "l2",
+   "topic": "0-0",
+   "ticks": true,
+   "marks": 12,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "match",
+     "s": "Virginie",
+     "v": "Positif",
+     "m": 4
+    },
+    {
+     "t": "match",
+     "s": "Océanie",
+     "v": "Positif",
+     "m": 4
+    },
+    {
+     "t": "match",
+     "s": "Nadia",
+     "v": "Négatif",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to this young French person describe his morning routine for his local radio station. Tick the correct box (✓) to complete the sentences in parts (b) to (f).",
+   "question": [
+    "Il s’appelle"
+   ],
+   "source": "l3a",
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "anyN",
+     "options": [
+      "T H I B A U D (all 6 letters correct)",
+      "4 or 5 correct",
+      "2 or 3 correct",
+      "1 correct"
+     ],
+     "claim": 1,
+     "per": 4,
+     "optionMarks": [
+      4,
+      3,
+      2,
+      1
+     ],
+     "optionOf": [
+      null,
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to this young French person describe his morning routine for his local radio station. Tick the correct box (✓) to complete the sentences in parts (b) to (f).",
+   "question": [
+    "Il est en"
+   ],
+   "choices": [
+    "4ème",
+    "5ème",
+    "6ème"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "6ème",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to this young French person describe his morning routine for his local radio station. Tick the correct box (✓) to complete the sentences in parts (b) to (f).",
+   "question": [
+    "Il se réveille à"
+   ],
+   "choices": [
+    "06h45",
+    "07h30",
+    "07h45"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "06h45",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to this young French person describe his morning routine for his local radio station. Tick the correct box (✓) to complete the sentences in parts (b) to (f).",
+   "question": [
+    "Au petit déjeuner, sa sœur mange"
+   ],
+   "choices": [
+    "des céréales",
+    "des œufs",
+    "des tartines"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "des œufs",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to this young French person describe his morning routine for his local radio station. Tick the correct box (✓) to complete the sentences in parts (b) to (f).",
+   "question": [
+    "Il préfère la musique"
+   ],
+   "choices": [
+    "classique",
+    "pop",
+    "hip hop"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "pop",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "f"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to this young French person describe his morning routine for his local radio station. Tick the correct box (✓) to complete the sentences in parts (b) to (f).",
+   "question": [
+    "Il va à l’école"
+   ],
+   "choices": [
+    "à vélo",
+    "en bus",
+    "en train"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "en train",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to this telephone conversation and answer the questions below in English.",
+   "question": [
+    "Who was Paul in town with yesterday? Tick (✓) the correct box."
+   ],
+   "choices": [
+    "his grandmother",
+    "his mother",
+    "his aunt"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "his aunt",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to this telephone conversation and answer the questions below in English.",
+   "question": [
+    "What activity was Paul doing in town?"
+   ],
+   "topic": "0-1",
+   "marks": 7,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Skating",
+     "m": 7
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to this telephone conversation and answer the questions below in English.",
+   "question": [
+    "What part of his body did he injure? Tick (✓) the correct box."
+   ],
+   "source": "l4c",
+   "topic": "0-1",
+   "ticks": true,
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "place": "Third box from the top",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to this telephone conversation and answer the questions below in English.",
+   "question": [
+    "On what day did Mathilde want to go to the disco?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Saturday",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to this telephone conversation and answer the questions below in English.",
+   "question": [
+    "Whose birthday is it next weekend?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Her sister",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "f"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to this telephone conversation and answer the questions below in English.",
+   "question": [
+    "What are Mathilde’s plans for next weekend?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "anyN",
+     "options": [
+      "Visit (her) sister in Lyon",
+      "Visit (her) sister",
+      "Visit Lyon"
+     ],
+     "claim": 1,
+     "per": 4,
+     "optionMarks": [
+      4,
+      1,
+      1
+     ],
+     "optionOf": [
+      null,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "It is Sam’s first day in his new school and he is lost. Listen carefully to the following conversation and answer the questions in English.",
+   "question": [
+    "What classroom is Sam looking for? Tick (✓) the correct box."
+   ],
+   "choices": [
+    "computer room",
+    "science lab",
+    "music room"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "computer room",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "It is Sam’s first day in his new school and he is lost. Listen carefully to the following conversation and answer the questions in English.",
+   "question": [
+    "What directions does the student give to Sam?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "anyN",
+     "options": [
+      "Go straight ahead",
+      "take the second stairs on the left",
+      "it is room number 48"
+     ],
+     "claim": 3,
+     "per": 2,
+     "steps": [
+      2,
+      1,
+      1
+     ],
+     "schemeNote": [
+      "Two directions 3 marks",
+      "One direction 2 marks"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "It is Sam’s first day in his new school and he is lost. Listen carefully to the following conversation and answer the questions in English.",
+   "question": [
+    "What subject does Sam have just after break?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Geography",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "It is Sam’s first day in his new school and he is lost. Listen carefully to the following conversation and answer the questions in English.",
+   "question": [
+    "How does the student suggest that Sam gets to the school canteen?"
+   ],
+   "topic": "0-1",
+   "marks": 1,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Go with her / She will show him",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following weather forecast and answer the questions in English.",
+   "question": [
+    "Which picture best describes the weather forecast for the south of France? Tick (✓) the correct box."
+   ],
+   "source": "l6a",
+   "topic": "0-3",
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Second picture",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following weather forecast and answer the questions in English.",
+   "question": [
+    "What will the range of temperature for the south of France be?"
+   ],
+   "topic": "0-3",
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "30 – 34 (degrees)",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following weather forecast and answer the questions in English.",
+   "question": [
+    "What will the weather be like in the North of France? Give details."
+   ],
+   "topic": "0-3",
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "anyN",
+     "options": [
+      "Cold(er)",
+      "rain (during the day)",
+      "(maximum temperature of) 23 degrees"
+     ],
+     "claim": 3,
+     "per": 2,
+     "steps": [
+      2,
+      1,
+      1
+     ],
+     "schemeNote": [
+      "Two details 3 marks",
+      "One detail 2 marks"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Sandrine wrote a blog about her recent house move. Listen carefully to her reading the blog and answer the questions below in English.",
+   "question": [
+    "Why did Sandrine move house?"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Her mother got a new job",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Sandrine wrote a blog about her recent house move. Listen carefully to her reading the blog and answer the questions below in English.",
+   "question": [
+    "What is her mother’s job?"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "anyN",
+     "options": [
+      "Doctor",
+      "Works in a hospital"
+     ],
+     "claim": 1,
+     "per": 4,
+     "optionMarks": [
+      4,
+      2
+     ],
+     "optionOf": [
+      null,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Sandrine wrote a blog about her recent house move. Listen carefully to her reading the blog and answer the questions below in English.",
+   "question": [
+    "What rooms are downstairs?"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "anyN",
+     "options": [
+      "Kitchen",
+      "living room",
+      "dining room",
+      "utility / laundry room"
+     ],
+     "claim": 4,
+     "per": 2,
+     "steps": [
+      2,
+      1,
+      0,
+      1
+     ],
+     "schemeNote": [
+      "Two or three details correct 3 marks",
+      "One detail correct 2 marks"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Sandrine wrote a blog about her recent house move. Listen carefully to her reading the blog and answer the questions below in English.",
+   "question": [
+    "Where is her father’s office?"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(In the) attic",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Sandrine wrote a blog about her recent house move. Listen carefully to her reading the blog and answer the questions below in English.",
+   "question": [
+    "Name the items of furniture that Sandrine has in her bedroom."
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "anyN",
+     "options": [
+      "Bed",
+      "wardrobe",
+      "shelves",
+      "desk"
+     ],
+     "claim": 4,
+     "per": 2,
+     "steps": [
+      2,
+      1,
+      0,
+      1
+     ],
+     "schemeNote": [
+      "Two or three details correct 3 marks",
+      "One detail correct 2 marks"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [],
+   "kind": "question",
+   "question": [
+    "Listen carefully and answer the following question in English. This survey ranked the countries most visited by tourists in Europe. Complete the table below by writing the country or number of visitors in the spaces provided."
+   ],
+   "source": "l8",
+   "topic": "0-3",
+   "pairs": true,
+   "marks": 20,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "match",
+     "s": "France",
+     "v": "88 million",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "73 million",
+     "v": "Spain",
+     "m": 4
+    },
+    {
+     "t": "match",
+     "s": "Italy",
+     "v": "56 million",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "49 million",
+     "v": "United Kingdom",
+     "m": 10
+    },
+    {
+     "t": "match",
+     "s": "Germany",
+     "v": "45 million",
+     "m": 2
+    }
+   ]
+  },
   {
    "q": 9,
    "parts": [],

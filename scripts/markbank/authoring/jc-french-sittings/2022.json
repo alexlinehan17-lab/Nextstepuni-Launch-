@@ -1,6 +1,90 @@
 {
  "year": 2022,
+ "listening": {
+  "recording": "JC010CLP017BV.mp3",
+  "title": [
+   "Section A",
+   "Listening"
+  ]
+ },
  "sources": {
+  "l1a": {
+   "kind": "question-figure",
+   "p": 3,
+   "box": [
+    53.7,
+    212.7,
+    535.8,
+    361.1
+   ],
+   "alt": "The four pictures printed in a row for Question 1(a), from left to right, each with a box to tick: taking clothes out of a washing machine; washing dishes at a sink; ironing; vacuuming."
+  },
+  "l1b": {
+   "kind": "question-figure",
+   "p": 3,
+   "box": [
+    57.8,
+    408.4,
+    544.3,
+    556.9
+   ],
+   "alt": "The four pictures printed in a row for Question 1(b), from left to right, each with a box to tick: a red folder; three copybooks; a set of coloured pencils; an open pencil case."
+  },
+  "l1c": {
+   "kind": "question-figure",
+   "p": 3,
+   "box": [
+    57.8,
+    590.7,
+    541.8,
+    739.3
+   ],
+   "alt": "The four pictures printed in a row for Question 1(c), from left to right, each with a box to tick: a woman in medical clothes with a stethoscope; a police officer; a teacher at a blackboard; a postwoman with a bicycle and parcels."
+  },
+  "l2": {
+   "kind": "question-figure",
+   "p": 4,
+   "box": [
+    51.7,
+    182.6,
+    528.9,
+    718.7
+   ],
+   "alt": "The three bedrooms printed for Question 2, one above the other, each with an empty box beside it. Top: red curtains, a television and clothes thrown on the floor beside the bed. Middle: a guitar, a chest of drawers and shelves full of books. Bottom: pink walls, a desk with a computer, a clock and a large bed."
+  },
+  "l4d": {
+   "kind": "question-figure",
+   "p": 6,
+   "box": [
+    80.2,
+    551.8,
+    426.2,
+    592.2
+   ],
+   "alt": "The boxes printed for the website in Question 4(d): nine empty boxes, then a dot and fr."
+  },
+  "l5a": {
+   "kind": "question-figure",
+   "p": 7,
+   "box": [
+    79.8,
+    179.2,
+    253.3,
+    378.8
+   ],
+   "alt": "The tick table printed for Question 5(a), with a box beside each of shirts, coats, shorts, dresses, skirts and t-shirts. Every box is empty."
+  },
+  "l6a": {
+   "kind": "question-figure",
+   "p": 8,
+   "box": [
+    51.7,
+    164.6,
+    373.8,
+    214.1
+   ],
+   "alt": "The five boxes printed for the phone number in Question 6(a). The first holds 06; the other four are empty."
+  },
   "q8": {
    "kind": "source-illustration",
    "label": "Section B",
@@ -86,6 +170,660 @@
   }
  },
  "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "You will hear three conversations. Listen carefully and complete each sentence by putting a tick (✓) in the correct box.",
+   "question": [
+    "Le père demande à sa fille Saïda de"
+   ],
+   "source": "l1a",
+   "topic": "0-0",
+   "marks": 5,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Second picture",
+     "m": 5
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "You will hear three conversations. Listen carefully and complete each sentence by putting a tick (✓) in the correct box.",
+   "question": [
+    "Stéphane veut acheter"
+   ],
+   "source": "l1b",
+   "topic": "0-0",
+   "marks": 5,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Third picture",
+     "m": 5
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "You will hear three conversations. Listen carefully and complete each sentence by putting a tick (✓) in the correct box.",
+   "question": [
+    "Cette jeune fille voudrait être"
+   ],
+   "source": "l1c",
+   "topic": "0-0",
+   "marks": 5,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "First picture",
+     "m": 5
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a",
+    "b",
+    "c"
+   ],
+   "kind": "question",
+   "question": [
+    "Listen carefully to three people describe their bedrooms. Write the name of the person beside his/her bedroom.",
+    "(a) Sophie",
+    "(b) Malik",
+    "(c) Karine"
+   ],
+   "source": "l2",
+   "topic": "0-2",
+   "joinReason": "The paper gives the three names one task: write each beside one of the three bedrooms.",
+   "marks": 15,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Karine",
+     "m": 5,
+     "schemeNote": [
+      "First picture"
+     ]
+    },
+    {
+     "t": "point",
+     "v": "Malik",
+     "m": 5,
+     "schemeNote": [
+      "Second picture"
+     ]
+    },
+    {
+     "t": "point",
+     "v": "Sophie",
+     "m": 5,
+     "schemeNote": [
+      "Third picture"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following conversation and answer the questions in English.",
+   "question": [
+    "Which number bus should the tourist take in order to reach the museum?"
+   ],
+   "topic": "0-1",
+   "marks": 2,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(The number) 30 (bus)",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following conversation and answer the questions in English.",
+   "question": [
+    "To get to the bus stop, the man will have to"
+   ],
+   "choices": [
+    "cross the bridge",
+    "take the first street on the left",
+    "continue straight ahead",
+    "take the second street on the right"
+   ],
+   "topic": "0-1",
+   "marks": 2,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Take the first street to the left (second answer)",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following conversation and answer the questions in English.",
+   "question": [
+    "What building is next to the bus stop?"
+   ],
+   "topic": "0-1",
+   "marks": 2,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Hospital",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following conversation and answer the questions in English.",
+   "question": [
+    "What further information does the man want?"
+   ],
+   "topic": "0-1",
+   "marks": 2,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "anyN",
+     "options": [
+      "Closing time (of museum)",
+      "Opening hours"
+     ],
+     "claim": 1,
+     "per": 2,
+     "optionMarks": [
+      2,
+      1
+     ],
+     "optionOf": [
+      null,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully and answer the questions below in English.",
+   "question": [
+    "When will the event take place?"
+   ],
+   "topic": "0-3",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(next) Sunday",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully and answer the questions below in English.",
+   "question": [
+    "In what year was the initiative first introduced?"
+   ],
+   "choices": [
+    "2005",
+    "2010",
+    "2015",
+    "2020"
+   ],
+   "topic": "0-3",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "2015",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully and answer the questions below in English.",
+   "question": [
+    "Name two modes of transport that will operate as normal that day."
+   ],
+   "topic": "0-3",
+   "marks": 8,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "anyN",
+     "options": [
+      "bus",
+      "underground",
+      "train"
+     ],
+     "claim": 2,
+     "per": 4
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully and answer the questions below in English.",
+   "question": [
+    "Spell the address of the website where you can get further information."
+   ],
+   "source": "l4d",
+   "topic": "0-3",
+   "marks": 6,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "anyN",
+     "options": [
+      "p-a-r-i-s-v-e-r-t (all 9 letters correct)",
+      "5 to 8 correct",
+      "1 to 4 correct"
+     ],
+     "claim": 1,
+     "per": 6,
+     "optionMarks": [
+      6,
+      4,
+      2
+     ],
+     "optionOf": [
+      null,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following announcements and answer the questions below in English.",
+   "question": [
+    "What three items of clothing are mentioned in this advertisement? Tick the appropriate boxes."
+   ],
+   "source": "l5a",
+   "topic": "0-3",
+   "ticks": true,
+   "marks": 12,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "shorts",
+     "m": 4
+    },
+    {
+     "t": "point",
+     "v": "dresses",
+     "m": 4
+    },
+    {
+     "t": "point",
+     "v": "t-shirts",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following announcements and answer the questions below in English.",
+   "question": [
+    "Name two items which have a reduction of 10%?"
+   ],
+   "topic": "0-3",
+   "marks": 12,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "anyN",
+     "options": [
+      "Shampoo",
+      "Shower gel",
+      "Sun cream"
+     ],
+     "claim": 2,
+     "per": 4,
+     "steps": [
+      4,
+      8
+     ],
+     "schemeNote": [
+      "Two correct award 12 marks",
+      "One correct award 4 marks"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following announcements and answer the questions below in English.",
+   "question": [
+    "The new mobile phones come from what country?"
+   ],
+   "topic": "0-3",
+   "marks": 6,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "China",
+     "m": 6
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following conversation and answer the questions in English.",
+   "question": [
+    "Complete the man’s phone number."
+   ],
+   "source": "l6a",
+   "topic": "0-1",
+   "marks": 10,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "06 63 22 56 90",
+     "m": 10,
+     "schemeNote": [
+      "All numbers must be correct"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following conversation and answer the questions in English.",
+   "question": [
+    "What pizza does the man order?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Large pizza with ham, onion(s) and mushroom(s)",
+     "options": [
+      "Large",
+      "Ham",
+      "Onion(s)",
+      "Mushroom(s)"
+     ],
+     "claim": 4,
+     "per": 1
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following conversation and answer the questions in English.",
+   "question": [
+    "How much does the special offer cost?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "€16",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following conversation and answer the questions in English.",
+   "question": [
+    "What does the man choose",
+    "(i) for dessert?",
+    "(ii) to drink?"
+   ],
+   "topic": "0-1",
+   "marks": 10,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "anyN",
+     "options": [
+      "Vanilla ice-cream",
+      "Ice-cream"
+     ],
+     "claim": 1,
+     "per": 5,
+     "optionMarks": [
+      5,
+      1
+     ],
+     "optionOf": [
+      null,
+      0
+     ],
+     "label": "(i)"
+    },
+    {
+     "t": "anyN",
+     "options": [
+      "Sparkling/fizzy water",
+      "Water"
+     ],
+     "claim": 1,
+     "per": 5,
+     "optionMarks": [
+      5,
+      1
+     ],
+     "optionOf": [
+      null,
+      0
+     ],
+     "label": "(ii)"
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following conversation and answer the questions in English.",
+   "question": [
+    "How long will the delivery take?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "45 minutes",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following and answer the questions in English. Eric",
+   "question": [
+    "Eric",
+    "What is the weather like in January in Montréal?"
+   ],
+   "topic": "0-2",
+   "marks": 6,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "anyN",
+     "options": [
+      "Very cold",
+      "Cold",
+      "Lots of snow",
+      "Snow",
+      "(Average temperature of) minus 8 (degrees)"
+     ],
+     "claim": 2,
+     "per": 3,
+     "optionMarks": [
+      3,
+      2,
+      3,
+      2,
+      3
+     ],
+     "optionOf": [
+      null,
+      0,
+      null,
+      2,
+      null
+     ]
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following and answer the questions in English. Eric",
+   "question": [
+    "Djamila",
+    "What is the weather like in summer in Casablanca?"
+   ],
+   "topic": "0-2",
+   "marks": 6,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "anyN",
+     "options": [
+      "Warm / hot",
+      "Dry",
+      "(Average temperature of) 27 degrees"
+     ],
+     "claim": 2,
+     "per": 3
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Listen carefully to the following and answer the questions in English. Eric",
+   "question": [
+    "Pierre",
+    "In what season does it rain a lot in Cayenne?"
+   ],
+   "topic": "0-2",
+   "marks": 6,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Spring",
+     "m": 6
+    }
+   ]
+  },
   {
    "q": 8,
    "parts": [

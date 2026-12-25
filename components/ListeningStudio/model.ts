@@ -35,7 +35,7 @@ import HOSTED_AUDIO from '../MarkBank/hostedAudio.json';
 export const LISTENING_SUBJECT_IDS = [
   'irish', 'french', 'german', 'spanish', 'italian', 'music',
   'japanese', 'russian', 'polish', 'portuguese', 'lithuanian',
-  'jc-irish',
+  'jc-irish', 'jc-french',
 ] as const;
 
 /**
@@ -48,7 +48,7 @@ export const LISTENING_SUBJECT_IDS = [
 export const SEC_SUBJECT_CODES: Record<(typeof LISTENING_SUBJECT_IDS)[number], string> = {
   irish: '001', french: '010', german: '011', spanish: '012', italian: '013',
   music: '067', japanese: '058', russian: '099', polish: '548', portuguese: '018',
-  lithuanian: '550', 'jc-irish': '001',
+  lithuanian: '550', 'jc-irish': '001', 'jc-french': '010',
 };
 
 /** How a subject's recordings' file ids begin: "LC067" for Music, "JC001" for Junior Cycle Irish. */
@@ -233,6 +233,9 @@ const place = (card: ListeningCard): Placement => {
         extractKey: mir?.[1] ?? 'all', extractTitle: mir?.[1] ?? null, extractOrder: Number(mir?.[2] ?? 0), lead: [],
       };
     }
+    case 'jc-french':
+      // Section A is seven or eight Questions, each heard on its own and sat on its own.
+      return { ...whole, sectionKey: `Q${question}`, sectionTitle: `Question ${question}`, sectionOrder: question };
     case 'german':
     case 'polish':
       return {
@@ -384,7 +387,7 @@ export function listeningSittings(cards: SecCard[]): StudioSitting[] {
 
 /**
  * What the sheet prints beside a part: "(a)", "(e)(i)", "2(b)", "3". Where the
- * section is itself the question (Music, Spanish, Junior Cycle Irish) the number is left off.
+ * section is itself the question (Music, Spanish, Junior Cycle Irish and French) the number is left off.
  */
 export function partLabel(card: SecCard): string {
   const ref = refOf(card);
@@ -400,6 +403,6 @@ export function partLabel(card: SecCard): string {
   const tail = ref.slice(question.index + question[0].length);
   const bracket = tail.indexOf('(');
   const parts = bracket >= 0 ? tail.slice(bracket).trim() : '';
-  const sectionIsQuestion = ['music', 'spanish', 'jc-irish'].includes(card.subjectId);
+  const sectionIsQuestion = ['music', 'spanish', 'jc-irish', 'jc-french'].includes(card.subjectId);
   return sectionIsQuestion ? parts : `${question[1]}${parts}`;
 }

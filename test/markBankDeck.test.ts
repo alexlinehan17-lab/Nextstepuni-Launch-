@@ -28,6 +28,7 @@ import { comparableScheme, claimMatches, normalise } from '../scripts/markbank/s
 import { askedText, businessStudiesRowTraces, businessStudiesSchemeForm } from '../scripts/markbank/businessStudiesScheme.mjs';
 import { woodTechnologyTickRowTraces } from '../scripts/markbank/woodTechnologyScheme.mjs';
 import { irishPictureTickTraces } from '../scripts/markbank/jcIrishScheme.mjs';
+import { frenchTickedBoxTraces } from '../scripts/markbank/jcFrenchScheme.mjs';
 import { japaneseBoundBankAnswers } from '../scripts/markbank/japanese-source-answers.mjs';
 import { questionStandsAlone } from '../scripts/markbank/questionText.mjs';
 import { reviewedPhysicsSourceMetadata } from '../scripts/markbank/physicsSources.mjs';
@@ -412,6 +413,8 @@ describe('every card traces to the marking scheme on disk', () => {
             && !woodTechnologyTickRowTraces(card.subjectId, card, row, claim, 'figure' in card ? card.figure : null)
             // As the build: a Junior Cycle Irish ticked picture the paper numbers nowhere (jcIrishScheme.mjs).
             && !irishPictureTickTraces(card.subjectId, scheme, card, row)
+            // As the build: the one ticked box Junior Cycle French prints without words (jcFrenchScheme.mjs).
+            && !frenchTickedBoxTraces(card.subjectId, scheme, card, row)
             && !(halves.length === 2 && halves.every(half => half.trim() && claimMatches(scheme, half)))
             && !(card.subjectId === 'jc-irish' && claimMatches(scheme.replace(/\d+mh?arc/g, ''), claim))) {
             bad.push(`${card.questionRef}: "${claim}"`);
