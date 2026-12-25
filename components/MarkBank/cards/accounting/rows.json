@@ -479,7 +479,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(b) It shows the cash inflows and outflows during the past year It shows that profits do not always equal cash It aids financial planning/ it is used to predict future cash flows It provides information to assess current liquidity",
+     "text": "It shows the cash inflows and outflows during the past year It shows that profits do not always equal cash It aids financial planning/ it is used to predict future cash flows It provides information to assess current liquidity",
      "marks": 6,
      "page": 9
     }
@@ -490,7 +490,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "provides information assess current liquidity",
+     "text": "Cash expense – reduces both profit and cash e.g. wages Non-cash expense – reduces profit but not cash e.g. depreciation, provision for bad debts",
      "marks": 6,
      "page": 9
     }
@@ -685,7 +685,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) Depreciation is an expense. Failure to include depreciation in the final accounts will result in the profits being overstated and the net assets in the balance sheet will not show a true value. Number Cost Dep to B.V. on Dep for BV. on Dep for Total",
+     "text": "(ii) Depreciation is an expense. Failure to include depreciation in the final accounts will result in the profits being overstated and the net assets in the balance sheet will not show a true value.",
      "marks": 4,
      "page": 10
     }
@@ -1423,10 +1423,9 @@
     },
     {
      "id": "r6",
-     "text": "McCarthy and payment on account of €300",
+     "text": "Being recording of dishonoured cheque issued by McCarthy and payment on account of €300 in cash",
      "marks": 1,
-     "page": 19,
-     "figure": "€300"
+     "page": 19
     },
     {
      "id": "r7",
@@ -1485,7 +1484,7 @@
     },
     {
      "id": "r15",
-     "text": "account",
+     "text": "Being Capital introduced in the form of a motor van and the cancellation of an incorrect entry in the bank account",
      "marks": 1,
      "page": 19
     },
@@ -1926,7 +1925,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "expected.",
+     "text": "Costs incurred were €5,000 less than expected/budgeted and therefore profits are €5,000 greater than expected. Costs incurred were €400 more than expected/budgeted and therefore profits are €400 less than expected Costs incurred were €5,000 less than expected/budgeted and therefore profits are €5,000 greater than expected Overall costs incurred were €9,600 less than expected/budgeted and therefore profits are €9,600 greater than expected.",
      "marks": 2,
      "page": 22
     }
@@ -3256,7 +3255,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Reserves.",
+     "text": "(i) Shareholders Funds: The amount owed to the shareholders by the Company. It consists of the Issued Capital and Reserves.",
      "marks": 10,
      "page": 9
     }
@@ -4656,38 +4655,33 @@
    "rows": [
     {
      "id": "r1",
-     "text": "1. Accounting policy notes. 1.",
+     "text": "1. Accounting policy notes. Tangible Fixed Assets Buildings were re-valued at the end of 2010 and have been included in the accounts at their re-valued amount. Vehicles are shown at cost. Depreciation is calculated in order to write off the value or cost of tangible fixed assets over their estimated useful economic life as follows: Buildings 2% per annum straight line Vehicles 20% of cost Stocks - Stocks are valued on a first in first out basis at the lower of cost or net realisable value.",
      "marks": 4,
-     "page": 8,
-     "figure": "1."
+     "page": 8
     },
     {
      "id": "r2",
-     "text": "2 Operating Profit 2",
+     "text": "2 Operating Profit The operating profit is arrived at after charging: Depreciation on tangible fixed assets 58,000 Patent amortised 10,000 Directors remuneration 60,000 Auditors fees 10,000",
      "marks": 2,
-     "page": 9,
-     "figure": "2"
+     "page": 9
     },
     {
      "id": "r3",
-     "text": "3 Financial Fixed Assets 3",
+     "text": "3 Financial Fixed Assets 01/01/2010 31/12/2010 Quoted investments 300,000 300,000 Unquoted Investments 80,000 80,000 380,000 380,000 The market value of the quoted investments on 31/12/2010 was €160,000. The director’s valuation of the unquoted investments on 31/12/2010 was €50,000",
      "marks": 2,
-     "page": 9,
-     "figure": "3"
+     "page": 9
     },
     {
      "id": "r4",
-     "text": "4 Dividends 4",
+     "text": "4 Dividends Ordinary dividends Paid 2.89c per share 13,000 Preference dividends Paid 5.0c per share 10,000",
      "marks": 2,
-     "page": 9,
-     "figure": "4"
+     "page": 9
     },
     {
      "id": "r5",
-     "text": "5 Tangible Fixed Assets 5",
+     "text": "5 Tangible Fixed Assets Land & Buildings Vehicles cost Total € € € 01/01/2010 820,000 220,000 1,040,000 Disposal (120,000) (120,000) Revaluation surplus 150,000 ______ 150,000 Value at 31/12/2010 850,000 220,000 1,070,000 Depreciation 01/01/2010 91,000 8,000 99,000 Depreciation charge for the year 14,000 44,000 58,000 105,000 52,000 157,000 Transfer on revaluation (105,000) (105,000) Depreciation 31/12/2010 Nil 52,000 52,000 Net book value 01/01/2010 729,000 212,000 941,000 Net book value 31/12/2010 850,000 168,000 1,018,000",
      "marks": 4,
-     "page": 9,
-     "figure": "5"
+     "page": 9
     }
    ]
   },
@@ -5027,7 +5021,7 @@
     },
     {
      "id": "r6",
-     "text": "Sector Sully plc is involved in the construction industry. There is grave concern about the industry in the current climate and prospects in not encouraging in medium term Further questions about current value of fixed assets and serious question about the ability of Sully plc to generate any/enough profits to pay back/service loan as the construction industry has declined significantly in recent times due to the slow down in economic growth. Property developers are finding it hard to sell properties and this in turn has a knock on effect for companies in the construction industry as building has almost come to a standstill. The overall worsening state of the economy is having a very negative effect on the construction industry. Purpose for which loan is required The loan is required for future expansion. Future expansion should be more specific. It is questionable whether Sully plc could generate extra income to service the loan. Conclusion",
+     "text": "Sector Sully plc is involved in the construction industry. There is grave concern about the industry in the current climate and prospects in not encouraging in medium term Further questions about current value of fixed assets and serious question about the ability of Sully plc to generate any/enough profits to pay back/service loan as the construction industry has declined significantly in recent times due to the slow down in economic growth. Property developers are finding it hard to sell properties and this in turn has a knock on effect for companies in the construction industry as building has almost come to a standstill. The overall worsening state of the economy is having a very negative effect on the construction industry. Purpose for which loan is required The loan is required for future expansion. Future expansion should be more specific. It is questionable whether Sully plc could generate extra income to service the loan.",
      "marks": 5,
      "page": 13
     },
@@ -7486,10 +7480,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Surplus Income/Expenditure 57,550",
+     "text": "(e) x The balance in the Receipts and Payments Account merely shows the amount of cash left over on the last day of the period covered by the account. x The balance in the Income and Expenditure Account represents the surplus of income or excess of expenditure for the period covered by the account. x The balance of the Income and Expenditure Account has been arrived at after accounting for such items as prepayments, accruals and depreciation.",
      "marks": 8,
-     "page": 12,
-     "figure": "57,550"
+     "page": 12
     }
    ]
   },
@@ -8067,10 +8060,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Capital Employed €322,500",
+     "text": "(c) It shows L. Tarpey’s monthly surplus/deficit It can predict overdraft requirements for the period. It helps with planning/control of cash",
      "marks": 8,
-     "page": 15,
-     "figure": "€322,500"
+     "page": 15
     }
    ]
   },
@@ -8485,7 +8477,7 @@
     },
     {
      "id": "r16",
-     "text": "accounts.",
+     "text": "Being recording of payments of repairs and drawings and cancellation of incorrect entries in buildings and insurance accounts.",
      "marks": 1,
      "page": 7
     },
@@ -9908,7 +9900,7 @@
     },
     {
      "id": "r13",
-     "text": "Management liquid resources",
+     "text": "Management of liquid resources",
      "marks": 1,
      "page": 18
     },
@@ -11421,7 +11413,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Company. It consists of Issued Share Capital and Reserves.",
+     "text": "(iv) Shareholders Funds: This is the amount of money owed to the shareholders by a Company. It consists of Issued Share Capital and Reserves.",
      "marks": 10,
      "page": 9
     }
@@ -13397,10 +13389,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "I would advise my friend not to borrow money to purchase 200,000",
+     "text": "I would advise my friend not to borrow money to purchase 200,000 shares in Dantzig plc.",
      "marks": 3,
-     "page": 12,
-     "figure": "200,000"
+     "page": 12
     },
     {
      "id": "r2",
@@ -13560,31 +13551,27 @@
    "rows": [
     {
      "id": "r1",
-     "text": "1. Accounting policy notes for tangible fixed assets and stocks 1.",
+     "text": "1. Accounting policy notes for tangible fixed assets and stocks Tangible fixed assets Buildings were revalued at the end of 2012 and have been included in the accounts at their revalued amount. Vehicles are shown at cost. Depreciation is calculated in order to write off the value or cost of tangible fixed assets over their estimated useful economic life as follows: Buildings 2% per annum straight line Delivery vans 15% of cost Stocks - Stocks are valued on a First in First out basis (fifo) at the lower of cost and net realisable value.",
      "marks": 5,
-     "page": 15,
-     "figure": "1."
+     "page": 15
     },
     {
      "id": "r2",
-     "text": "2. Operating Profit 2.",
+     "text": "2. Operating Profit The operating profit is arrived at after charging: Depreciation on tangible fixed assets 56,600 Patent amortised 6,000 Directors remuneration 35,000 Auditors fees 6,500",
      "marks": 5,
-     "page": 15,
-     "figure": "2."
+     "page": 15
     },
     {
      "id": "r3",
-     "text": "payable 3.",
+     "text": "3. Interest payable Interest payable on Debentures [Repayable during years 2017/2018] 10,000",
      "marks": 2,
-     "page": 15,
-     "figure": "3."
+     "page": 15
     },
     {
      "id": "r4",
-     "text": "4. Tangible fixed Assets 4.",
+     "text": "4. Tangible fixed Assets Assets Land & Buildings Vehicles Total Value 1/1/2012 950,000 260,000 1,210,000 Disposal (70,000) (70,000) Revaluation surplus 90,000 ______ 90,000 Value 31/12/2012 970,000 260,000 1,230,000 Depreciation: Balance 1/1/2012 50,500 105,000 155,500 Depreciation charge for year 17,600 39,000 56,600 68,100 144,000 212,100 Transfer on revaluation (68,100) ______ (68,100) Depreciation 31/12/2012 Nil 144,000 144,000 Net Book Value 1/1/2012 899,500 155,000 1,054,500 Net Book Value 31/12/2012 970,000 116,000 1,086,000",
      "marks": 7,
-     "page": 15,
-     "figure": "4."
+     "page": 15
     }
    ]
   },
@@ -14229,10 +14216,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "greater than expected. €10,000",
+     "text": "In department A, the costs incurred were €10,000 less than expected/budgeted and therefore profits are €10,000 greater than expected. In department B, the costs incurred were €1,000 more than expected/budgeted and therefore profits are €1,000 less than expected. In department C, the costs incurred were €6,700 less than expected/budgeted and therefore profits are €6,700 greater than expected. Overall, the costs incurred were €15,700 less than expected/budgeted and therefore profits are €15,700 greater than expected.",
      "marks": 2,
-     "page": 20,
-     "figure": "€10,000"
+     "page": 20
     }
    ]
   },
@@ -14662,7 +14648,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(e) Murray Ltd will be able to see in which months there will be a deficit of cash which will enable it to make arrangements for a loan or overdraft. It will see which months will have a surplus of cash and will be able to arrange short term investments. There was a surplus of cash in March and April. The trend of cash shortages is getting smaller- [normal for new business]. Overdraft facilities will be required each month up to a maximum of €135,800 in any month Closing cash shortage is €4,850.",
+     "text": "(i) Murray Ltd will be able to see in which months there will be a deficit of cash which will enable it to make arrangements for a loan or overdraft. It will see which months will have a surplus of cash and will be able to arrange short term investments. There was a surplus of cash in March and April. The trend of cash shortages is getting smaller- [normal for new business]. Overdraft facilities will be required each month up to a maximum of €135,800 in any month Closing cash shortage is €4,850. (ii) The Capital Budget deals with planned capital expenditure for example the purchase of a fixed asset and planned capital receipts for example the sale of a fixed asset. Decisions regarding capital items are the responsibility of the Board of Directors. Carrying out of the capital budget is the responsibility of the Financial Controller.",
      "marks": 4,
      "page": 22
     }
@@ -16938,31 +16924,30 @@
    ]
   },
   "acc-2014-hl-q3(a)-notes": {
-   "how": "grid",
+   "how": "span",
    "rows": [
     {
      "id": "r1",
-     "text": "Dep. Vehicles 7.",
-     "marks": 3,
-     "page": 9,
-     "figure": "7."
-    },
-    {
-     "id": "r2",
-     "text": "(ii) Exceptional Item: This is a material item of significant size. It is a profit or loss that must be shown separately in the profit and loss account because of size. Example: Profit or loss on sale of fixed asset or large bad debt. Notes to the Accounts",
-     "marks": 6,
-     "page": 9
-    },
-    {
-     "id": "r3",
      "text": "1. Accounting policy notes. Tangible Fixed Assets Buildings were re-valued at the end of 2013 and have been included in the accounts at their re- valued amount. Depreciation is calculated in order to write off the value or cost of tangible fixed assets over their estimated useful economic life as follows: Buildings 2% per annum straight line Delivery vans 20% of cost Stocks - Stocks are valued on a first in first out basis at the lower of cost and net realisable value.",
      "marks": 4,
      "page": 10
     },
     {
-     "id": "r4",
+     "id": "r2",
      "text": "2. Operating Profit The operating profit is arrived at after charging: Depreciation on tangible fixed assets 63,000 Patent amortised 12,000 Directors remuneration 50,000 Auditors fees 15,000",
      "marks": 2,
+     "page": 10
+    },
+    {
+     "id": "r3",
+     "text": "3 Financial Fixed Assets 1/1/2013 31/12/2013 Quoted investments 250,000 250,000 Unquoted Investments 70,000 70,000 280,000 280,000 The market value of the quoted investments on 31/12/2013 was €110,000. The director’s valuation of the unquoted investments on 31/12/2013 was €60,000.",
+     "marks": 2,
+     "page": 10
+    },
+    {
+     "id": "r4",
+     "text": "4 Tangible Fixed Assets Land & Buildings Vehicles cost Total Assets Value 1/1/2013 860,000 240,000 1,100,000 Disposal (110,000) ---- (110,000) Revaluation surplus 150,000 ---- 150,000 Value at 31/12/2013 900,000 240,000 1,140,000 Depreciation Balance 1/1/2013 81,000 25,000 106,000 Depreciation charge for the year 15,000 48,000 63,000 96,000 73,000 169,000 Transfer on revaluation (96,000) ---- (96,000) Depreciation ---- 73,000 73,000 Net book value 1/1/2013 779,000 215,000 994,000 Net book value 31/12/2013 900,000 167,000 1,067,000",
+     "marks": 7,
      "page": 10
     }
    ]
@@ -17223,10 +17208,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) Opening Balance €490",
+     "text": "(ii) Opening Balance €490 could arise as a result of: • A full payment of a debt followed by a credit note (returns or reduction) or full payment followed by discount. • Over payment of a debt.",
      "marks": 4,
-     "page": 11,
-     "figure": "€490"
+     "page": 11
     }
    ]
   },
@@ -17348,13 +17332,13 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(c) Liquidity and Solvency Liquidity measures the ability of the company to pay its short term debts as they fall due. The acid test ratio is a good indicator of liquidity as it includes only liquid assets i.e. cash and debtors. Solvency is the ability of a company to pay all of its debts as they fall due for payment (long term). Solvency is the most important indicator of a business’s ability to survive in the long term. A business is solvent if its total assets exceed its outside liabilities. Debt to equity or total debt to total assets are good",
+     "text": "(c) Liquidity and Solvency Liquidity measures the ability of the company to pay its short term debts as they fall due. The acid test ratio is a good indicator of liquidity as it includes only liquid assets i.e. cash and debtors.",
      "marks": 5,
      "page": 13
     },
     {
      "id": "r2",
-     "text": "guides.",
+     "text": "Solvency is the ability of a company to pay all of its debts as they fall due for payment (long term). Solvency is the most important indicator of a business’s ability to survive in the long term. A business is solvent if its total assets exceed its outside liabilities. Debt to equity or total debt to total assets are good guides.",
      "marks": 5,
      "page": 13
     }
@@ -18657,7 +18641,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "day day needs the business.",
+     "text": "Principal Budget Factor: Apart from sales demand the principal budget factor could also be: Availability of materials Availability of labour Capacity of the plant Availability of capital",
      "marks": 2,
      "page": 21
     }
@@ -19588,10 +19572,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Issued Share Capital 400,000",
+     "text": "(ii) Shareholders Funds: The amount of money that belongs to the shareholders in the business made up of: Issued Share Capital 400,000 Retained Profits of 80,000 Total 480,000",
      "marks": 10,
-     "page": 8,
-     "figure": "400,000"
+     "page": 8
     }
    ]
   },
@@ -22166,7 +22149,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Items sold on credit must be treated as income immediately and not when the money is actually received.",
+     "text": "The accruals Concept – The accruals concept matches expenses and gains to a specific period. All expenses incurred and income gained in a particular period must be included in the accounts of that period regardless of whether they are paid/received or not e.g electricity due for the current year must be included in the accounts, although the bill may not be paid until the following year as the expense refers to the current year. Advertising prepaid should not be included in the current year’s accounts as the payment refers to the following year. Similarly, all revenue income must be included in the accounts of that period whether received or not. Items sold on credit must be treated as income immediately and not when the money is actually received.",
      "marks": 4,
      "page": 18
     }
@@ -22837,7 +22820,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "longer periods credit bank overdraft accommodation cover such deficits.",
+     "text": "(ii) Advice There are serious cash shortages in both July and August. Retro Ltd should change the credit terms for debtors to encourage more prompt payment for example 6% discount for cash payment in month of sale Hire equipment instead of buying it to reduce cash expenditure or delay the start date for repayment of loan/repay loan over longer period of time Agree better credit terms with creditors Examine variable overheads to see if they can be reduced. Examine wage bill to see if it can be reduced",
      "marks": 4,
      "page": 23
     }
@@ -23303,7 +23286,7 @@
     },
     {
      "id": "r6",
-     "text": "understating purchases the accounts.",
+     "text": "Being correction of an error of understating purchases in the accounts.",
      "marks": 1,
      "page": 8
     },
@@ -23330,7 +23313,7 @@
     },
     {
      "id": "r10",
-     "text": "Interest Received in Interest Paid.",
+     "text": "Being correction of an error of entering Interest Received in Interest Paid.",
      "marks": 1,
      "page": 8
     },
@@ -23350,7 +23333,7 @@
     },
     {
      "id": "r13",
-     "text": "drawings.",
+     "text": "Being correction of an error of omitting drawings.",
      "marks": 1,
      "page": 8
     },
@@ -23370,7 +23353,7 @@
     },
     {
      "id": "r16",
-     "text": "account.",
+     "text": "Being correction of an error of entering goods sold on credit in Michelle Ryans account instead of Michael Ryans account.",
      "marks": 1,
      "page": 8
     }
@@ -23478,10 +23461,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(c) Acid Test Ratio - (74,000 – 16,000) : 46,000",
+     "text": "(c) Acid Test Ratio - (74,000 – 16,000) : 46,000 = 1.26 : 1 This ratio tells us that for every €1 they owe they have liquid assets of €1.26. This is better than the recommended ratio of 1 : 1.",
      "marks": 10,
-     "page": 9,
-     "figure": "46,000"
+     "page": 9
     }
    ]
   },
@@ -23886,13 +23868,98 @@
    ]
   },
   "acc-2015-ol-q7(d)": {
-   "how": "partition",
+   "how": "span",
    "rows": [
     {
      "id": "r1",
-     "text": "Balance Sheet of Mary Henderson as at 31/12/2014 Fixed Assets Cost Dep. NBV",
-     "marks": 40,
-     "page": 12
+     "text": "Premises 490,000",
+     "marks": 3,
+     "page": 12,
+     "figure": "490,000"
+    },
+    {
+     "id": "r2",
+     "text": "Equipment 21,000",
+     "marks": 2,
+     "page": 12,
+     "figure": "21,000"
+    },
+    {
+     "id": "r3",
+     "text": "Equipment 5,250",
+     "marks": 2,
+     "page": 12,
+     "figure": "5,250"
+    },
+    {
+     "id": "r4",
+     "text": "Equipment 15,750",
+     "marks": 3,
+     "page": 12,
+     "figure": "15,750"
+    },
+    {
+     "id": "r5",
+     "text": "Motor Vans 13,900",
+     "marks": 4,
+     "page": 12,
+     "figure": "13,900"
+    },
+    {
+     "id": "r6",
+     "text": "Closing Stock 13,200",
+     "marks": 4,
+     "page": 12,
+     "figure": "13,200"
+    },
+    {
+     "id": "r7",
+     "text": "Debtors 5,200",
+     "marks": 4,
+     "page": 12,
+     "figure": "5,200"
+    },
+    {
+     "id": "r8",
+     "text": "Bank 17,600",
+     "marks": 6,
+     "page": 12,
+     "figure": "17,600"
+    },
+    {
+     "id": "r9",
+     "text": "Expenses prepaid 700",
+     "marks": 4,
+     "page": 12,
+     "figure": "700"
+    },
+    {
+     "id": "r10",
+     "text": "Creditors 5,700",
+     "marks": 4,
+     "page": 12,
+     "figure": "5,700"
+    },
+    {
+     "id": "r11",
+     "text": "Capital 546,500",
+     "marks": 1,
+     "page": 12,
+     "figure": "546,500"
+    },
+    {
+     "id": "r12",
+     "text": "Add Net Profit 7,750",
+     "marks": 1,
+     "page": 12,
+     "figure": "7,750"
+    },
+    {
+     "id": "r13",
+     "text": "Less Drawings 3,600",
+     "marks": 2,
+     "page": 12,
+     "figure": "3,600"
     }
    ]
   },
@@ -23961,7 +24028,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(d) Two reasons (i) To be able to calculate a selling price.",
+     "text": "(d) Two reasons (i) To be able to calculate a selling price. (ii) To see if it will be possible to make a profit producing the product.",
      "marks": 6,
      "page": 13
     }
@@ -25213,7 +25280,7 @@
     },
     {
      "id": "r6",
-     "text": "paying its interest charges.",
+     "text": "Sector The company is in the tourist sector. This is a growing industry at the moment. As economies around the world recover, people have more disposable income to spend on holidays. The weakness of the euro against sterling and the dollar also makes Ireland a cheaper destination for foreign visitors. If there is continued economic growth and the euro remains weak, then future prospects are good.",
      "marks": 5,
      "page": 12
     },
@@ -25708,38 +25775,33 @@
    "rows": [
     {
      "id": "r1",
-     "text": "1. Accounting policy notes on Tangible Fixed Assets and Stock 1.",
+     "text": "1. Accounting policy notes on Tangible Fixed Assets and Stock Buildings were re-valued at the end of 2015 and were included in the accounts at their re-valued amount. Vehicles are shown at cost. Depreciation is calculated in order to write off the value/cost of the tangible assets over their estimated useful economic life, as follows: Buildings - 2% per annum - straight line basis. Vehicles - 20% of cost. Stocks - Stocks are valued on a first in first out basis at the lower of cost and net realisable value.",
      "marks": 5,
-     "page": 16,
-     "figure": "1."
+     "page": 16
     },
     {
      "id": "r2",
-     "text": "2. Operating Profit 2.",
+     "text": "2. Operating Profit Operating profit is arrived at after charging: Depreciation on tangible assets 72,000 Patent amortised 11,000 Directors’ remuneration 26,000 Auditors’ fees 18,000",
      "marks": 5,
-     "page": 16,
-     "figure": "2."
+     "page": 16
     },
     {
      "id": "r3",
-     "text": "3. Dividends 3.",
+     "text": "3. Dividends Ordinary dividend Paid 6.96c per share 33,400 Preference dividend Paid 8c per share 9,600",
      "marks": 2,
-     "page": 16,
-     "figure": "3."
+     "page": 16
     },
     {
      "id": "r4",
-     "text": "4. Tangible Fixed Assets 4.",
+     "text": "4. Tangible Fixed Assets Land/Buildings Vehicles Total Value 01/01/2015 785,000 290,000 1,075,000 Disposal (85,000) (85,000) Revaluation surplus 31/12/2015 100,000 _______ 100,000 Value at 31/12/2015 800,000 290,000 1,090,000 Depreciation 01/01/2015 121,300 104,000 225,300 Charge for the year 14,000 58,000 72,000 135,300 162,000 297,300 Transfer on revaluation (135,300) - (135,300) Depreciation 31/12/2015 ------ 162,000 162,000 Net book value 01/01/2015 663,700 186,000 849,700 Net book value 31/12/2015 800,000 128,000 928,000",
      "marks": 7,
-     "page": 16,
-     "figure": "4."
+     "page": 16
     },
     {
      "id": "r5",
-     "text": "5. Contingent Liability 5.",
+     "text": "5. Contingent Liability The company has provided €60,000 for a claim made by an employee for unfair dismissal. The company’s legal advisers have advised that the company will probably be liable for the full €60,000 of the claim.",
      "marks": 3,
-     "page": 16,
-     "figure": "5."
+     "page": 16
     }
    ]
   },
@@ -26146,7 +26208,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(e) (i) Re apportionment of costs This is the term used where service department costs are reapportioned/divided between production departments because overheads can only be recovered by being included in the cost of production.",
+     "text": "(i) Re apportionment of costs This is the term used where service department costs are reapportioned/divided between production departments because overheads can only be recovered by being included in the cost of production. (ii) Absorption rates Per labour hour Per machine hour Per unit Percentage of prime cost Overhead absorption rates are based on budgeted rather than actual costs because actual costs may not be known until the end of the year and the business cannot wait until then to decide the cost of the product as they need to decide on the selling price to charge for tendering purposes.",
      "marks": 10,
      "page": 19
     }
@@ -26234,336 +26296,6 @@
     }
    ]
   },
-  "acc-2016-hl-q9(b)": {
-   "how": "grid",
-   "rows": [
-    {
-     "id": "r1",
-     "text": "Add Closing stock 7,680",
-     "marks": 1,
-     "page": 20,
-     "figure": "7,680"
-    },
-    {
-     "id": "r2",
-     "text": "Less Opening stock 20,180",
-     "marks": 1,
-     "page": 20,
-     "figure": "20,180"
-    },
-    {
-     "id": "r3",
-     "text": "Oct Nov 7,608",
-     "marks": 1,
-     "page": 20,
-     "figure": "7,608"
-    },
-    {
-     "id": "r4",
-     "text": "Credit sales month 102,375",
-     "marks": 1,
-     "page": 20,
-     "figure": "102,375"
-    },
-    {
-     "id": "r5",
-     "text": "Payments 295,875",
-     "marks": 1,
-     "page": 20,
-     "figure": "295,875"
-    },
-    {
-     "id": "r6",
-     "text": "Credit sales month 102,375",
-     "marks": 1,
-     "page": 20,
-     "figure": "102,375"
-    },
-    {
-     "id": "r7",
-     "text": "Wages 28,000",
-     "marks": 1,
-     "page": 20,
-     "figure": "28,000"
-    },
-    {
-     "id": "r8",
-     "text": "Payments 295,875",
-     "marks": 1,
-     "page": 20,
-     "figure": "295,875"
-    },
-    {
-     "id": "r9",
-     "text": "Wages 28,000",
-     "marks": 1,
-     "page": 20,
-     "figure": "28,000"
-    },
-    {
-     "id": "r10",
-     "text": "Wages 28,000",
-     "marks": 1,
-     "page": 20,
-     "figure": "28,000"
-    },
-    {
-     "id": "r11",
-     "text": "Purchases 128,640",
-     "marks": 1,
-     "page": 20,
-     "figure": "128,640"
-    },
-    {
-     "id": "r12",
-     "text": "Purchases 128,640",
-     "marks": 1,
-     "page": 20,
-     "figure": "128,640"
-    },
-    {
-     "id": "r13",
-     "text": "Loan 48,000",
-     "marks": 1,
-     "page": 20,
-     "figure": "48,000"
-    }
-   ]
-  },
-  "acc-2016-hl-q9(c)": {
-   "how": "grid",
-   "rows": [
-    {
-     "id": "r1",
-     "text": "Cash sales 81,000",
-     "marks": 1,
-     "page": 20,
-     "figure": "81,000"
-    },
-    {
-     "id": "r2",
-     "text": "Credit sales month Cash Budget August 102,375",
-     "marks": 1,
-     "page": 20,
-     "figure": "102,375"
-    },
-    {
-     "id": "r3",
-     "text": "Cash sales 99,000",
-     "marks": 1,
-     "page": 20,
-     "figure": "99,000"
-    },
-    {
-     "id": "r4",
-     "text": "Cash sales",
-     "marks": 1,
-     "page": 20
-    },
-    {
-     "id": "r5",
-     "text": "Payments Cash Budget August 295,875",
-     "marks": 1,
-     "page": 20,
-     "figure": "295,875"
-    },
-    {
-     "id": "r6",
-     "text": "Credit sales month September 102,375",
-     "marks": 1,
-     "page": 20,
-     "figure": "102,375"
-    },
-    {
-     "id": "r7",
-     "text": "Credit sales",
-     "marks": 1,
-     "page": 20
-    },
-    {
-     "id": "r8",
-     "text": "month _____ ______ 94,500",
-     "marks": 1,
-     "page": 20,
-     "figure": "94,500"
-    },
-    {
-     "id": "r9",
-     "text": "Wages October 28,000",
-     "marks": 1,
-     "page": 20,
-     "figure": "28,000"
-    },
-    {
-     "id": "r10",
-     "text": "Payments Cash Budget August 295,875",
-     "marks": 1,
-     "page": 20,
-     "figure": "295,875"
-    },
-    {
-     "id": "r11",
-     "text": "Wages September 28,000",
-     "marks": 1,
-     "page": 20,
-     "figure": "28,000"
-    },
-    {
-     "id": "r12",
-     "text": "Wages October 28,000",
-     "marks": 1,
-     "page": 20,
-     "figure": "28,000"
-    },
-    {
-     "id": "r13",
-     "text": "Wages 23,500",
-     "marks": 1,
-     "page": 20,
-     "figure": "23,500"
-    },
-    {
-     "id": "r14",
-     "text": "Purchases Cash Budget August 128,640",
-     "marks": 1,
-     "page": 20,
-     "figure": "128,640"
-    },
-    {
-     "id": "r15",
-     "text": "Wages 26,500",
-     "marks": 1,
-     "page": 20,
-     "figure": "26,500"
-    },
-    {
-     "id": "r16",
-     "text": "Wages 28,000",
-     "marks": 1,
-     "page": 20,
-     "figure": "28,000"
-    },
-    {
-     "id": "r17",
-     "text": "Variable overheads 59,400",
-     "marks": 1,
-     "page": 20,
-     "figure": "59,400"
-    },
-    {
-     "id": "r18",
-     "text": "Purchases Cash Budget August 128,640",
-     "marks": 1,
-     "page": 20,
-     "figure": "128,640"
-    },
-    {
-     "id": "r19",
-     "text": "Variable overheads 46,400",
-     "marks": 1,
-     "page": 20,
-     "figure": "46,400"
-    },
-    {
-     "id": "r20",
-     "text": "Variable overheads 49,200",
-     "marks": 1,
-     "page": 20,
-     "figure": "49,200"
-    },
-    {
-     "id": "r21",
-     "text": "Fixed overheads 27,000",
-     "marks": 1,
-     "page": 20,
-     "figure": "27,000"
-    },
-    {
-     "id": "r22",
-     "text": "Equipment 60,000",
-     "marks": 1,
-     "page": 20,
-     "figure": "60,000"
-    },
-    {
-     "id": "r23",
-     "text": "Loan repayments 1,000",
-     "marks": 1,
-     "page": 20,
-     "figure": "1,000"
-    },
-    {
-     "id": "r24",
-     "text": "Interest ______ 400",
-     "marks": 1,
-     "page": 20,
-     "figure": "400"
-    },
-    {
-     "id": "r25",
-     "text": "Loan July 48,000",
-     "marks": 1,
-     "page": 20,
-     "figure": "48,000"
-    },
-    {
-     "id": "r26",
-     "text": "Net monthly cash Cash Budget August 229,940",
-     "marks": 1,
-     "page": 20,
-     "figure": "229,940"
-    },
-    {
-     "id": "r27",
-     "text": "Net monthly cash flow 65,935",
-     "marks": 1,
-     "page": 20,
-     "figure": "65,935"
-    },
-    {
-     "id": "r28",
-     "text": "Net monthly cash flow 79,395",
-     "marks": 1,
-     "page": 20,
-     "figure": "79,395"
-    },
-    {
-     "id": "r29",
-     "text": "Loan July 48,000",
-     "marks": 1,
-     "page": 20,
-     "figure": "48,000"
-    },
-    {
-     "id": "r30",
-     "text": "Closing cash balance Cash Budget August (91,140)",
-     "marks": 1,
-     "page": 20,
-     "figure": "(91,140)"
-    },
-    {
-     "id": "r31",
-     "text": "Closing cash balance September (11,745)",
-     "marks": 1,
-     "page": 20,
-     "figure": "(11,745)"
-    },
-    {
-     "id": "r32",
-     "text": "Net monthly cash October 79,395",
-     "marks": 1,
-     "page": 20,
-     "figure": "79,395"
-    },
-    {
-     "id": "r33",
-     "text": "Net monthly cash October 79,395",
-     "marks": 2,
-     "page": 20,
-     "figure": "79,395"
-    }
-   ]
-  },
   "acc-2016-hl-q9(d)": {
    "how": "grid",
    "rows": [
@@ -26643,10 +26375,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Reduce 1.",
+     "text": "(i) Recommendations 1. Reduce requirement for closing stock of finished goods, particularly in earlier months to reduce the costs of production. 2. Negotiate a lower price than the €4 per kg, from suppliers when buying raw materials and this will reduce cash expenditure. 3. Encourage debtors to pay earlier by offering discounts for early payment/reduce the period of credit allowed from 2 months to one month, which will increase receipts. 4. Postpone the purchase of equipment in July and instead lease the equipment. This will reduce the deficit in July by €12,000 (€60,000 – €48,000) and by the interest and loan repayments €1,400 thereafter. (ii) 1. Market research and trends/opinion of sales representatives may be a reliable indicator of potential sales. 2. What is the price to be charged for the product or service? 3. Is the level of competition in the market place intense or not? 4. Is the economy expected to grow over the coming months?",
      "marks": 9,
-     "page": 21,
-     "figure": "1."
+     "page": 21
     }
    ]
   },
@@ -27543,10 +27274,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Depreciation in the above balance sheet is €50,000.",
+     "text": "(b) (i) Depreciation: This is the loss in value of a fixed asset during the year due to wear and tear or the passage of time. A business will decide a suitable percentage for the yearly charge. Depreciation in the above balance sheet is €50,000.",
      "marks": 10,
-     "page": 9,
-     "figure": "€50,000."
+     "page": 9
     }
    ]
   },
@@ -27566,10 +27296,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "the 422,000",
+     "text": "(iii) Shareholders’ Funds: The amount of money that belongs to the shareholders in the business made up of: Issued share capital 342,000 Retained profit 80,000 422,000",
      "marks": 10,
-     "page": 9,
-     "figure": "422,000"
+     "page": 9
     }
    ]
   },
@@ -27589,7 +27318,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Authorised Share Capital: The amount shares that McBreen Ltd can issue",
+     "text": "(c) Acid Test Ratio: (210,000 – 58,000) : 88,000 = 1.73 : 1 This ratio tells us that for every €1 they owe they have liquid assets of €1.73. This is better than the recommended ratio of 1 : 1.",
      "marks": 10,
      "page": 9
     }
@@ -28396,7 +28125,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "surplus/deficit the end each month.",
+     "text": "(b) A cash budget will show Sean all his inflows/outflows of cash during the period and his cash surplus/deficit at the end of each month. It will indicate to him when a bank overdraft may be required.",
      "marks": 6,
      "page": 14
     }
@@ -30708,10 +30437,9 @@
     },
     {
      "id": "r2",
-     "text": "greater than option 1",
+     "text": "Choose Option 2 Option 2 would generate a profit of €141,080 greater than option 1",
      "marks": 1,
-     "page": 19,
-     "figure": "1"
+     "page": 19
     }
    ]
   },
@@ -31986,10 +31714,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "quickly. €78,000.",
+     "text": "(iii) Liquid Assets: These are current assets that can be turned into cash quickly. They are current assets less closing stock. In this question they are €94,000 ‐ €16,000 = €78,000.",
      "marks": 10,
-     "page": 10,
-     "figure": "€78,000."
+     "page": 10
     }
    ]
   },
@@ -32009,7 +31736,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) This ratio tells us that for every €1 they owe they have liquid assets of €1.47. This is better than the recommended ratio of 1 : 1.",
+     "text": "(i) Acid test ratio = current assets – closing stock : current liabilities (94,000 – 16,000) : 53,000 = 1.47 : 1 (ii) This ratio tells us that for every €1 they owe they have liquid assets of €1.47. This is better than the recommended ratio of 1 : 1.",
      "marks": 10,
      "page": 10
     }
@@ -32563,19 +32290,7 @@
    ]
   },
   "acc-2017-ol-q8(b)": {
-   "how": "partition",
-   "rows": [
-    {
-     "id": "r1",
-     "text": "(b) Total cost of Job No 562",
-     "marks": 16,
-     "page": 14,
-     "figure": "562"
-    }
-   ]
-  },
-  "acc-2017-ol-q8(c)": {
-   "how": "partition",
+   "how": "span",
    "rows": [
     {
      "id": "r1",
@@ -32600,10 +32315,41 @@
     },
     {
      "id": "r4",
-     "text": "hrs 24,734",
+     "text": "24,734",
      "marks": 1,
+     "page": 14
+    }
+   ]
+  },
+  "acc-2017-ol-q8(c)": {
+   "how": "span",
+   "rows": [
+    {
+     "id": "r1",
+     "text": "Direct materials 20,000",
+     "marks": 5,
      "page": 14,
-     "figure": "24,734"
+     "figure": "20,000"
+    },
+    {
+     "id": "r2",
+     "text": "Direct labour (260 × €8.40) 2,184",
+     "marks": 5,
+     "page": 14,
+     "figure": "2,184"
+    },
+    {
+     "id": "r3",
+     "text": "Factory overheads (260 × €7.50) 1,950",
+     "marks": 5,
+     "page": 14,
+     "figure": "1,950"
+    },
+    {
+     "id": "r4",
+     "text": "24,134",
+     "marks": 1,
+     "page": 14
     }
    ]
   },
@@ -32873,42 +32619,70 @@
    ]
   },
   "acc-2017-ol-q9(e)": {
-   "how": "partition",
+   "how": "span",
    "rows": [
     {
      "id": "r1",
-     "text": "Boy Light 26,220",
-     "marks": 3,
-     "page": 15,
-     "figure": "26,220"
-    },
-    {
-     "id": "r2",
-     "text": "Boy Light 6,990",
-     "marks": 3,
-     "page": 15,
-     "figure": "6,990"
-    },
-    {
-     "id": "r3",
-     "text": "Boy Light 33,210",
-     "marks": 2,
-     "page": 15,
-     "figure": "33,210"
-    },
-    {
-     "id": "r4",
      "text": "Budgeted production 4,370",
      "marks": 1,
      "page": 15,
      "figure": "4,370"
     },
     {
-     "id": "r5",
+     "id": "r2",
      "text": "Budgeted production 2,330",
      "marks": 1,
      "page": 15,
      "figure": "2,330"
+    },
+    {
+     "id": "r3",
+     "text": "No of hours per unit × 3",
+     "marks": 1,
+     "page": 15,
+     "figure": "3"
+    },
+    {
+     "id": "r4",
+     "text": "Boy Light 4",
+     "marks": 1,
+     "page": 15,
+     "figure": "4"
+    },
+    {
+     "id": "r5",
+     "text": "Labour rate per hour × €9",
+     "marks": 1,
+     "page": 15,
+     "figure": "€9"
+    },
+    {
+     "id": "r6",
+     "text": "Boy Light €9",
+     "marks": 1,
+     "page": 15,
+     "figure": "€9"
+    },
+    {
+     "id": "r7",
+     "text": "Pocket Game €117,990",
+     "marks": 1,
+     "page": 15,
+     "figure": "€117,990"
+    },
+    {
+     "id": "r8",
+     "text": "Boy Light €83,880",
+     "marks": 1,
+     "page": 15,
+     "figure": "€83,880"
+    },
+    {
+     "id": "r9",
+     "text": "Total labour cost = €201,870",
+     "marks": 2,
+     "page": 15,
+     "figure": "€201,870"
     }
    ]
   },
@@ -33900,7 +33674,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "The debenture holders would not be satisfied with the performance, state of affairs and prospects of the company for the following reasons: Performance",
+     "text": "The debenture holders would not be satisfied with the performance, state of affairs and prospects of the company for the following reasons:",
      "marks": 4,
      "page": 15
     },
@@ -33912,7 +33686,7 @@
     },
     {
      "id": "r3",
-     "text": "Dividend Policy The dividend cover is 2.28 times and this is an improvement on last year’s dividend cover of 1.3 times (2 times). Debenture holders would be happy that Born2Run plc is retaining more of its profits for expansion and future repayments of loans. The percentage of the profits distributed to shareholders is 43.96% which is an improvement on the 50% distributed in 2016. If there is any evidence that candidates’ dividend cover figure has been affected by the incorrect dividend cover figure in 2016 accept candidates own figure for dividend cover. State of Affairs",
+     "text": "Dividend Policy The dividend cover is 2.28 times and this is an improvement on last year’s dividend cover of 1.3 times (2 times). Debenture holders would be happy that Born2Run plc is retaining more of its profits for expansion and future repayments of loans. The percentage of the profits distributed to shareholders is 43.96% which is an improvement on the 50% distributed in 2016. If there is any evidence that candidates’ dividend cover figure has been affected by the incorrect dividend cover figure in 2016 accept candidates own figure for dividend cover.",
      "marks": 4,
      "page": 15
     },
@@ -33930,7 +33704,7 @@
     },
     {
      "id": "r6",
-     "text": "Security Fixed assets are valued at €650,000. Debenture holders would like to know does this reflect their true value and has depreciation been accounted for. However, as the debentures are €300,000, it would appear that there is more than adequate security to cover the loans. Born2Runplc also has investments which cost €200,000 but the debenture holders would be disappointed at the fact that the investments now have a market value of €150,000. This would indicate poor investment decisions by management. Prospects",
+     "text": "Security Fixed assets are valued at €650,000. Debenture holders would like to know does this reflect their true value and has depreciation been accounted for. However, as the debentures are €300,000, it would appear that there is more than adequate security to cover the loans. Born2Runplc also has investments which cost €200,000 but the debenture holders would be disappointed at the fact that the investments now have a market value of €150,000. This would indicate poor investment decisions by management.",
      "marks": 6,
      "page": 16
     },
@@ -34063,37 +33837,33 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Tangible Fixed Assets Buildings were revalued at the end of this year and have been included in the accounts at their revalued amount. Depreciation is calculated in order to write off the value or cost of tangible fixed assets over their estimated useful economic life, as follows: Buildings 2% per annum straight line basis Delivery vans 20% per annum reducing balance basis Stocks are valued on a first in first out basis at the lower of cost or net realisable value.",
+     "text": "1. Accounting Policy Notes Tangible Fixed Assets Buildings were revalued at the end of this year and have been included in the accounts at their revalued amount. Depreciation is calculated in order to write off the value or cost of tangible fixed assets over their estimated useful economic life, as follows: Buildings 2% per annum straight line basis Delivery vans 20% per annum reducing balance basis Stocks are valued on a first in first out basis at the lower of cost or net realisable value.",
      "marks": 6,
      "page": 19
     },
     {
      "id": "r2",
-     "text": "2. Operating Profit 2.",
+     "text": "2. Operating Profit The operating profit is arrived at after charging: Depreciation on tangible fixed assets €48,000 Patent amortised €7,000 Directors’ fees €22,000 Auditors’ fees €16,000 Legal fees €5,000",
      "marks": 5,
-     "page": 19,
-     "figure": "2."
+     "page": 19
     },
     {
      "id": "r3",
-     "text": "3. Dividends 3.",
+     "text": "3. Dividends Ordinary Dividend Paid 7.57 cent per share €45,400 Preference Dividends Paid 8 cent per share €9,600",
      "marks": 4,
-     "page": 19,
-     "figure": "3."
+     "page": 19
     },
     {
      "id": "r4",
-     "text": "4. Capital expenditure commitments note 4.",
+     "text": "4. Capital expenditure commitments note The company has entered into a preliminary contract with Stewart Ltd for the building of an extension to its premises for the sum of €400,000. They also intend to carry out further capital improvements to existing premises at a cost of €120,000.",
      "marks": 2,
-     "page": 20,
-     "figure": "4."
+     "page": 20
     },
     {
      "id": "r5",
-     "text": "5. Tangible Fixed Assets 5.",
+     "text": "5. Tangible Fixed Assets Land and Buildings Delivery Vans Total Cost 01/01/2017 840,000 280,000 1,120,000 Disposal (80,000) (80,000) Revaluation surplus 90,000 _______ 90,000 850,000 280,000 1,130,000 Accumulated depreciation 01/01/2017 81,300 116,000 197,300 Charge for year 31/12/2017 15,200 32,800 48,000 Transfer to revaluation (96,500) _______ (96,500) ‐‐‐‐‐‐‐‐‐‐ 148,800 148,800 Net book value 01/01/2017 758,700 164,000 922,700 Net book value 31/12/2017 850,000 131,200 981,200",
      "marks": 7,
-     "page": 20,
-     "figure": "5."
+     "page": 20
     }
    ]
   },
@@ -34272,7 +34042,7 @@
     },
     {
      "id": "r10",
-     "text": "Being recording of capital introduced and correction of credit sale treated as a cash sale (iii)",
+     "text": "Being recording of capital introduced and correction of credit sale treated as a cash sale",
      "marks": 1,
      "page": 21
     },
@@ -36009,10 +35779,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "It is the cost of borrowing money. Larchfield pay €5,400",
+     "text": "(ii) Interest Paid This is the extra money paid to the lender for the use of money borrowed from a bank. It is the cost of borrowing money. Larchfield pay €5,400 interest.",
      "marks": 10,
-     "page": 9,
-     "figure": "€5,400"
+     "page": 9
     }
    ]
   },
@@ -38125,7 +37894,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "The shareholders would be very satisfied with the performance, state of affairs and prospects of the company for the following reasons: Performance",
+     "text": "The shareholders would be very satisfied with the performance, state of affairs and prospects of the company for the following reasons:",
      "marks": 2,
      "page": 12
     },
@@ -38137,7 +37906,7 @@
     },
     {
      "id": "r3",
-     "text": "Dividend Policy The dividend cover is 2 times. Last year’s dividend cover was also 2 times. Shareholders would like to see slightly more profits being retained for expansion purposes and the repayment of loans. The dividend per share has risen from 5c in 2017 to 7c in 2018. Shareholders would be happy with this improvement, based on current performance this trend is likely to continue. Dividend yield has improved from 4% to 5.19%. Shareholders would be happy that the dividend yield is above the return from risk free investments of 1 – 2%. State of Affairs",
+     "text": "Dividend Policy The dividend cover is 2 times. Last year’s dividend cover was also 2 times. Shareholders would like to see slightly more profits being retained for expansion purposes and the repayment of loans. The dividend per share has risen from 5c in 2017 to 7c in 2018. Shareholders would be happy with this improvement, based on current performance this trend is likely to continue. Dividend yield has improved from 4% to 5.19%. Shareholders would be happy that the dividend yield is above the return from risk free investments of 1 – 2%.",
      "marks": 7,
      "page": 12
     },
@@ -38149,7 +37918,7 @@
     },
     {
      "id": "r5",
-     "text": "Gearing The gearing has improved. It has gone from being highly geared in 2017 at 56% to being lowly geared in 2018 at 46%/85.18%. The firm is now financed more by equity than debt. Interest cover has improved from 4.3 times in 2017 to 7 times in 2018. This improving trend would please shareholders as it will make the payment of interest easier. Investment Policy Investments which cost €210,000 now have a market value of €250,000, which represents an increase of €40,000 (19%). This indicates efficient use of resources by management and would please shareholders. Prospects",
+     "text": "Gearing The gearing has improved. It has gone from being highly geared in 2017 at 56% to being lowly geared in 2018 at 46%/85.18%. The firm is now financed more by equity than debt. Interest cover has improved from 4.3 times in 2017 to 7 times in 2018. This improving trend would please shareholders as it will make the payment of interest easier. Investment Policy Investments which cost €210,000 now have a market value of €250,000, which represents an increase of €40,000 (19%). This indicates efficient use of resources by management and would please shareholders.",
      "marks": 7,
      "page": 12
     },
@@ -38570,10 +38339,9 @@
     },
     {
      "id": "r4",
-     "text": "5. Taxation 5.",
+     "text": "5. Taxation (51,000)",
      "marks": 2,
-     "page": 18,
-     "figure": "5."
+     "page": 18
     },
     {
      "id": "r5",
@@ -38591,10 +38359,9 @@
     },
     {
      "id": "r7",
-     "text": "10. Profit and loss balance 31/12/2018 10.",
+     "text": "10. Profit and loss balance 31/12/2018 35,600",
      "marks": 3,
-     "page": 18,
-     "figure": "10."
+     "page": 18
     }
    ]
   },
@@ -39072,49 +38839,49 @@
    ]
   },
   "acc-2019-hl-q8(d)": {
-   "how": "partition",
+   "how": "span",
    "rows": [
     {
      "id": "r1",
-     "text": "Production €12.61",
-     "marks": 6,
-     "page": 22,
-     "figure": "€12.61"
-    },
-    {
-     "id": "r2",
      "text": "Direct materials (8,500 + 3,800) 12,300.00",
      "marks": 3,
      "page": 22,
      "figure": "12,300.00"
     },
     {
-     "id": "r3",
+     "id": "r2",
      "text": "Direct labour (3,000 + 4,900) 7,900.00",
      "marks": 3,
      "page": 22,
      "figure": "7,900.00"
     },
     {
-     "id": "r4",
+     "id": "r3",
      "text": "Production X (100 machine hours × €12.61) 1,261.00",
      "marks": 4,
      "page": 22,
      "figure": "1,261.00"
     },
     {
-     "id": "r5",
+     "id": "r4",
      "text": "Production Y (200 labour hours × €13.05) 2,610.00",
      "marks": 4,
      "page": 22,
      "figure": "2,610.00"
     },
     {
-     "id": "r6",
+     "id": "r5",
      "text": "Margin of 20% 6,017.75",
      "marks": 2,
      "page": 22,
      "figure": "6,017.75"
+    },
+    {
+     "id": "r6",
+     "text": "Selling price of job no. 30,088.75",
+     "marks": 6,
+     "page": 22,
+     "figure": "30,088.75"
     }
    ]
   },
@@ -40418,7 +40185,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "touch. Examples are goodwill and patents.",
+     "text": "(iii) Intangible Assets: These are fixed assets that have a value but you cannot see or touch. Examples are goodwill and patents.",
      "marks": 10,
      "page": 10
     }
@@ -40429,7 +40196,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "full during the years They carry fixed annual rate interest",
+     "text": "(iv) 7% Debenture 2023/2024: Debentures are long term loans. They will be repaid in full during the years 2023/2024. They carry a fixed annual rate of interest of 7%. Kennedy Ltd has a debenture of €100,000.",
      "marks": 10,
      "page": 10
     }
@@ -40440,10 +40207,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "greater than which €1",
+     "text": "(c) No, Kennedy Ltd would not have difficulty as the acid test ratio is 1.76:1 which is greater than the ideal of 1:1. This means they have €1.76 available for every €1 they owe in the short term.",
      "marks": 10,
-     "page": 10,
-     "figure": "€1"
+     "page": 10
     }
    ]
   },
@@ -40452,10 +40218,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Return 2018.",
+     "text": "(d) (i) Return on Capital Employed: Net profit + interest × 100 = 155,000 + 7,000 × 100 = 16.62% Capital employed 1 975,000 1 (ii) Return on capital employed has increased from 12% in 2017 to 16.62% in 2018. This is an increase of 4.62%. This is a good return, the business is profitable, and you would only get a return of about 2/3% from a bank or risk free investment.",
      "marks": 10,
-     "page": 10,
-     "figure": "2018."
+     "page": 10
     }
    ]
   },
@@ -41295,77 +41060,70 @@
    ]
   },
   "acc-2019-ol-q9(e)": {
-   "how": "partition",
+   "how": "span",
    "rows": [
     {
      "id": "r1",
-     "text": "Material €4",
-     "marks": 1,
-     "page": 17,
-     "figure": "€4"
-    },
-    {
-     "id": "r2",
-     "text": "Material 107,080",
-     "marks": 1,
-     "page": 17,
-     "figure": "107,080"
-    },
-    {
-     "id": "r3",
      "text": "Budgeted production 5,360",
      "marks": 1,
      "page": 18,
      "figure": "5,360"
     },
     {
-     "id": "r4",
+     "id": "r2",
      "text": "Budgeted production 2,690",
      "marks": 1,
      "page": 18,
      "figure": "2,690"
     },
     {
-     "id": "r5",
+     "id": "r3",
      "text": "No of hours per unit × 4",
      "marks": 1,
      "page": 18,
      "figure": "4"
     },
     {
-     "id": "r6",
+     "id": "r4",
      "text": "Charger 3",
      "marks": 1,
      "page": 18,
      "figure": "3"
     },
     {
-     "id": "r7",
+     "id": "r5",
      "text": "Labour rate per hour × €12",
      "marks": 1,
      "page": 18,
      "figure": "€12"
     },
     {
-     "id": "r8",
+     "id": "r6",
      "text": "Charger €12",
      "marks": 1,
      "page": 18,
      "figure": "€12"
     },
     {
-     "id": "r9",
+     "id": "r7",
      "text": "Charger Standard 257,280",
      "marks": 1,
      "page": 18,
      "figure": "257,280"
     },
     {
-     "id": "r10",
+     "id": "r8",
      "text": "Charger 96,840",
      "marks": 1,
      "page": 18,
      "figure": "96,840"
+    },
+    {
+     "id": "r9",
+     "text": "Total labour cost €354,120",
+     "marks": 2,
+     "page": 18,
+     "figure": "€354,120"
     }
    ]
   },
@@ -41633,30 +41391,27 @@
    "rows": [
     {
      "id": "r1",
-     "text": "1. Accounting Policy Notes 1.",
+     "text": "1. Accounting Policy Notes Tangible Fixed Assets Buildings were re-valued at the end of 2019 and have been included in the accounts at their re-valued amount. Vehicles are shown at cost. Depreciation is calculated in order to write off the value or cost of tangible fixed assets over their estimated useful economic life as follows: Buildings 2% per annum straight line Vehicles 20% of cost Stock is valued on a first in first out basis at the lower of cost and net realisable value",
      "marks": 4,
-     "page": 7,
-     "figure": "1."
+     "page": 7
     },
     {
      "id": "r2",
-     "text": "2. Operating Profit 2.",
+     "text": "2. Operating Profit The operating profit is arrived at after charging: Depreciation on tangible fixed assets 100,000 Patent amortised 13,000 Director’s remuneration 50,000 Auditors’ fees 14,000",
      "marks": 3,
-     "page": 7,
-     "figure": "2."
+     "page": 7
     },
     {
      "id": "r3",
-     "text": "Financial Fixed Assets Quoted Investments cost 250,000 with a market value of 290,000 Unquoted Investments cost 85,000 with a directors’ value of 98,000",
+     "text": "3. Financial Fixed Assets Quoted Investments cost 250,000 with a market value of 290,000 Unquoted Investments cost 85,000 with a directors’ value of 98,000",
      "marks": 2,
      "page": 7
     },
     {
      "id": "r4",
-     "text": "4. Tangible Fixed Assets 4.",
+     "text": "4. Tangible Fixed Assets Land and Buildings Vehicles Total Cost as at 01/01/2019 940,000 420,000 1,360,000 Disposal (140,000) (140,000) Revaluation surplus 200,000 200,000 1,000,000 420,000 1,420,000 Depreciation Depreciation 01/01/2019 74,000 134,000 208,000 Depreciation charge for year 16,000 84,000 100,000 Revaluation (90,000) (90,000) 218,000 218,000 Net book value 01/01/2019 866,000 286,000 1,152,000 Net book value 31/12/2019 1,000,000 202,000 1,202,000",
      "marks": 7,
-     "page": 7,
-     "figure": "4."
+     "page": 7
     }
    ]
   },
@@ -42243,19 +41998,19 @@
    "rows": [
     {
      "id": "r1",
-     "text": "The Shareholders would be/not be satisfied with the performance, state of affairs and prospects of the company for the following reasons: Performance",
+     "text": "The Shareholders would be/not be satisfied with the performance, state of affairs and prospects of the company for the following reasons:",
      "marks": 2,
      "page": 16
     },
     {
      "id": "r2",
-     "text": "Profitability • The return on capital employed for 2019 is 10.15%. In 2018 the return was 9.8%. It has improved very slightly by 0.35%. • The return on shareholder’s funds is also very good at 15.81%. • The company is in a profitable position as the return of 10.15% is better than the return from risk free investments of 1-2% maximum and is above the debenture interest rate of 4% and the preference share capital rate of 6%. • The company is making efficient use of its resources this year. • The earnings per share have improved by 1.5c per share from 18.5c in 2018 to 20c in",
+     "text": "Profitability • The return on capital employed for 2019 is 10.15%. In 2018 the return was 9.8%. It has improved very slightly by 0.35%. • The return on shareholder’s funds is also very good at 15.81%. • The company is in a profitable position as the return of 10.15% is better than the return from risk free investments of 1-2% maximum and is above the debenture interest rate of 4% and the preference share capital rate of 6%. • The company is making efficient use of its resources this year. • The earnings per share have improved by 1.5c per share from 18.5c in 2018 to 20c in 2019.",
      "marks": 7,
      "page": 16
     },
     {
      "id": "r3",
-     "text": "Dividend Policy • The dividend per share has disimproved, falling slightly from 8.33c in 2018 to 7.83 cent • The dividend cover is 2.56 times, the firm is paying out 39.06% of its available profits in dividends. Last year’s dividend cover was 2.22 times meaning the firm was paying out 45.03% of available profits to shareholders. This is a small improvement, as slightly more is being retained for expansion purposes and the repayments of loans. • The yield is 6.53%, a slight disimprovement from last year’s 6.72% but is higher than the return from risk free investments of 1-2% and 4% debentures, but similar to the 6% return on preference shares. State of Affairs",
+     "text": "Dividend Policy • The dividend per share has disimproved, falling slightly from 8.33c in 2018 to 7.83 cent • The dividend cover is 2.56 times, the firm is paying out 39.06% of its available profits in dividends. Last year’s dividend cover was 2.22 times meaning the firm was paying out 45.03% of available profits to shareholders. This is a small improvement, as slightly more is being retained for expansion purposes and the repayments of loans. • The yield is 6.53%, a slight disimprovement from last year’s 6.72% but is higher than the return from risk free investments of 1-2% and 4% debentures, but similar to the 6% return on preference shares.",
      "marks": 7,
      "page": 16
     },
@@ -42267,7 +42022,7 @@
     },
     {
      "id": "r5",
-     "text": "Gearing • Gearing has improved. It has gone from being highly geared in 2018 at 55.76% down to 50.76% in 2019, still technically highly geared, but only just. The debt to equity ratio has disimproved from 55.76% to 103.1%. • This is a positive trend, Robinson plc are now less dependent on outside borrowing and would appear to be less of a risk from outside investors. If using the debt to equity ratio it is a negative trend etc. • Interest cover has risen slightly from 7 times in 2018 to 7.5 times in 2019. The firm should not have any difficulty making interest payments. • These figures should mean that the firm has more money available for paying dividends, or reinvesting, or paying off debt. However, the debentures are listed for repayment in 2023/2024. Robinson plc has not put aside sufficient resources to be able to repay these when the time comes. • Selling the investments is not going to raise enough to pay off the debentures, and if the firm delays, the investments may fall further in value. Investment Policy • The firm has investments currently valued at €130,000 which is a fall in value from €200,000. Shareholders would be disappointed with this. This would indicate poor management of those resources by management. Prospects",
+     "text": "Gearing • Gearing has improved. It has gone from being highly geared in 2018 at 55.76% down to 50.76% in 2019, still technically highly geared, but only just. The debt to equity ratio has disimproved from 55.76% to 103.1%. • This is a positive trend, Robinson plc are now less dependent on outside borrowing and would appear to be less of a risk from outside investors. If using the debt to equity ratio it is a negative trend etc. • Interest cover has risen slightly from 7 times in 2018 to 7.5 times in 2019. The firm should not have any difficulty making interest payments. • These figures should mean that the firm has more money available for paying dividends, or reinvesting, or paying off debt. However, the debentures are listed for repayment in 2023/2024. Robinson plc has not put aside sufficient resources to be able to repay these when the time comes. • Selling the investments is not going to raise enough to pay off the debentures, and if the firm delays, the investments may fall further in value. Investment Policy • The firm has investments currently valued at €130,000 which is a fall in value from €200,000. Shareholders would be disappointed with this. This would indicate poor management of those resources by management.",
      "marks": 7,
      "page": 17
     },
@@ -42398,7 +42153,7 @@
     },
     {
      "id": "r15",
-     "text": "Beglin (iv) [12 marks] € €",
+     "text": "Being omission of a private debt owed to Beglin, offset against a business debt owed by Beglin",
      "marks": 1,
      "page": 19
     },
@@ -43254,7 +43009,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) Marginal v Absorption Costing There is a different profit figure because closing stock is valued differently. Marginal costing does not include fixed costs when costing a product whereas absorption costing does include the fixed costs. Therefore, closing stock under marginal costing is valued lower than under absorption costing because a share of fixed costs is included in the value of stock under absorption costing but not included under marginal costing. Under absorption costing, closing stock is valued at 20% of the production cost of Under marginal costing, closing stock is valued at 20% of the production cost of Closing stock under absorption costing is €7,230. Closing stock under marginal costing is €5,550. This is a difference of €1,680.",
+     "text": "(ii) Marginal v Absorption Costing There is a different profit figure because closing stock is valued differently. Marginal costing does not include fixed costs when costing a product whereas absorption costing does include the fixed costs. Therefore, closing stock under marginal costing is valued lower than under absorption costing because a share of fixed costs is included in the value of stock under absorption costing but not included under marginal costing. Under absorption costing, closing stock is valued at 20% of the production cost of €36,150. Under marginal costing, closing stock is valued at 20% of the production cost of €27,750. Closing stock under absorption costing is €7,230. Closing stock under marginal costing is €5,550. This is a difference of €1,680. The profit difference is €21,480 – €19,800 = €1,680 Absorption costing should be used as it agrees with standard accounting practice and concepts and matches costs with revenues.",
      "marks": 8,
      "page": 29
     }
@@ -44683,10 +44438,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "and book value of €790,000.",
+     "text": "(ii) Tangible Fixed Assets: These are items of value that you can see or touch. Examples are buildings or office equipment. Logan Ltd has fixed assets of cost €860,000 and book value of €790,000.",
      "marks": 10,
-     "page": 9,
-     "figure": "€790,000."
+     "page": 9
     }
    ]
   },
@@ -44695,10 +44449,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "the 649,500",
+     "text": "(iii) Shareholders’ Funds: The amount of money that belongs to the shareholders in the business made up of: Issued share capital 596,000 Retained profit 53,500 649,500",
      "marks": 10,
-     "page": 9,
-     "figure": "649,500"
+     "page": 9
     }
    ]
   },
@@ -44718,10 +44471,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": ": 1",
+     "text": "(c) Acid Test Ratio: 1.64 : 1 No. This ratio tells us that for every €1 they owe they have liquid assets of €1.64. This is better than the recommended ratio of 1 : 1.",
      "marks": 10,
-     "page": 10,
-     "figure": "1"
+     "page": 10
     }
    ]
   },
@@ -44730,7 +44482,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(d) Return on Capital Employed:",
+     "text": "(d) Return on Capital Employed: Return on capital employed has decreased from 10% in 2018 to 7.71% in 2019. This is a decrease of 2.29%. This is a good return, the business is profitable, and you would only get a return of about 1%/2% from a bank or risk free investment.",
      "marks": 10,
      "page": 10
     }
@@ -46727,7 +46479,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "The Shareholders would be broadly satisfied with the performance, state of affairs and prospects of the company, for the following reasons: Performance",
+     "text": "The Shareholders would be broadly satisfied with the performance, state of affairs and prospects of the company, for the following reasons:",
      "marks": 2,
      "page": 15
     },
@@ -46739,7 +46491,7 @@
     },
     {
      "id": "r3",
-     "text": "Dividend Policy The dividend cover is 7.5 times, the firm is paying out 13.33% of its available profits in dividends. Last year’s dividend cover was 2.5 times meaning the firm was paying out 40% of available profits to shareholders. This is an improvement, as much more profit is being retained for expansion purposes and the repayment of loans. The dividend per share has fallen from 6.4 cent in 2019 to 2 cent in 2020 which will make shareholders unhappy. The dividend yield has disimproved from 4% last year to 1.1% this year and is only marginally above the return on risk free investments of 0‐2%. State of Affairs",
+     "text": "Dividend Policy The dividend cover is 7.5 times, the firm is paying out 13.33% of its available profits in dividends. Last year’s dividend cover was 2.5 times meaning the firm was paying out 40% of available profits to shareholders. This is an improvement, as much more profit is being retained for expansion purposes and the repayment of loans. The dividend per share has fallen from 6.4 cent in 2019 to 2 cent in 2020 which will make shareholders unhappy. The dividend yield has disimproved from 4% last year to 1.1% this year and is only marginally above the return on risk free investments of 0‐2%.",
      "marks": 7,
      "page": 15
     },
@@ -46751,7 +46503,7 @@
     },
     {
      "id": "r5",
-     "text": "Gearing Gearing has improved from 62% in 2019 to 56.36% in 2020, but it is still highly geared. This is a positive trend, Fauci plc are now less dependent on outside borrowing than before but there would appear to be significant risk to the firm from outside investors. They are less financed by debt this year than last year but are still financed more by debt than equity. If using the debt to equity ratio the gearing position has disimproved from 62% to 129.15% which is a negative trend. The company is now more dependent on outside borrowing than before and there is significant risk to the firm from outside investors. The business is highly geared and is financed more by debt than by equity. Interest cover has worsened from 3.2 times in 2019 to 2.95 times in 2020. The firm could have trouble making their interest payments in the future. These figures mean that the firm may not have extra funds available for paying dividends, or reinvesting for expansion purposes, or paying off debt. However, the Debentures are not listed for repayment until 2030. Fauci plc has enough time to put aside resources to be able to repay these when the time comes. The bank account is overdrawn yet Debtors owe €174,000. Fauci should follow up on this. Prospects",
+     "text": "Gearing Gearing has improved from 62% in 2019 to 56.36% in 2020, but it is still highly geared. This is a positive trend, Fauci plc are now less dependent on outside borrowing than before but there would appear to be significant risk to the firm from outside investors. They are less financed by debt this year than last year but are still financed more by debt than equity. If using the debt to equity ratio the gearing position has disimproved from 62% to 129.15% which is a negative trend. The company is now more dependent on outside borrowing than before and there is significant risk to the firm from outside investors. The business is highly geared and is financed more by debt than by equity. Interest cover has worsened from 3.2 times in 2019 to 2.95 times in 2020. The firm could have trouble making their interest payments in the future. These figures mean that the firm may not have extra funds available for paying dividends, or reinvesting for expansion purposes, or paying off debt. However, the Debentures are not listed for repayment until 2030. Fauci plc has enough time to put aside resources to be able to repay these when the time comes. The bank account is overdrawn yet Debtors owe €174,000. Fauci should follow up on this.",
      "marks": 7,
      "page": 16
     },
@@ -48882,10 +48634,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Buildings. O’Connell has fixed assets which cost €840,000.",
+     "text": "(iii) Tangible Assets These are assets that have real value and can be seen and touched, e.g. Buildings. O’Connell has fixed assets which cost €840,000.",
      "marks": 10,
-     "page": 11,
-     "figure": "€840,000."
+     "page": 11
     }
    ]
   },
@@ -49402,19 +49153,7 @@
    ]
   },
   "acc-2021-ol-q8(b)": {
-   "how": "partition",
-   "rows": [
-    {
-     "id": "r1",
-     "text": "(b) Total cost of Job No 330",
-     "marks": 16,
-     "page": 15,
-     "figure": "330"
-    }
-   ]
-  },
-  "acc-2021-ol-q8(c)": {
-   "how": "partition",
+   "how": "span",
    "rows": [
     {
      "id": "r1",
@@ -49439,10 +49178,41 @@
     },
     {
      "id": "r4",
-     "text": "Rate 33,775",
+     "text": "33,775",
      "marks": 1,
+     "page": 15
+    }
+   ]
+  },
+  "acc-2021-ol-q8(c)": {
+   "how": "span",
+   "rows": [
+    {
+     "id": "r1",
+     "text": "Direct Materials 28,000",
+     "marks": 3,
      "page": 15,
-     "figure": "33,775"
+     "figure": "28,000"
+    },
+    {
+     "id": "r2",
+     "text": "Direct Labour (310 x €12.50) 3,875",
+     "marks": 6,
+     "page": 15,
+     "figure": "3,875"
+    },
+    {
+     "id": "r3",
+     "text": "Factory overheads (310 x €8) 2,480",
+     "marks": 6,
+     "page": 15,
+     "figure": "2,480"
+    },
+    {
+     "id": "r4",
+     "text": "34,355",
+     "marks": 1,
+     "page": 15
     }
    ]
   },
@@ -50638,7 +50408,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Method of depreciation",
+     "text": "(ii) The factors to be considered when accounting for depreciation are: Type of asset Estimated life of asset Cost of asset Scrap value of asset at end of life Method of depreciation",
      "marks": 4,
      "page": 11
     }
@@ -50791,37 +50561,33 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Tangible Fixed Assets Buildings were revalued at the end of this year and have been included in the accounts at their revalued amount. Depreciation is calculated in order to write off the value or cost of tangible fixed assets over their estimated useful economic life, as follows: Buildings 2% per annum straight line basis o Delivery vans 20% per annum straight line basis Stocks are valued on a first in first out basis at the lower of cost and net realisable value.",
+     "text": "1. Accounting Policy Notes Tangible Fixed Assets Buildings were revalued at the end of this year and have been included in the accounts at their revalued amount. Depreciation is calculated in order to write off the value or cost of tangible fixed assets over their estimated useful economic life, as follows: o Buildings 2% per annum straight line basis o Delivery vans 20% per annum straight line basis Stocks are valued on a first in first out basis at the lower of cost and net realisable value.",
      "marks": 4,
      "page": 14
     },
     {
      "id": "r2",
-     "text": "2. Operating Profit 2.",
+     "text": "2. Operating Profit The operating profit is arrived at after charging: € Depreciation on tangible fixed assets 49,000 Patent amortised 5,000 Directors fees 60,000 Auditors fees 6,500",
      "marks": 3,
-     "page": 14,
-     "figure": "2."
+     "page": 14
     },
     {
      "id": "r3",
-     "text": "3. Interest payable 3.",
+     "text": "3. Interest payable Interest payable on 8% debentures €160,000 (Repayable by 2026) €10,400",
      "marks": 2,
-     "page": 14,
-     "figure": "3."
+     "page": 14
     },
     {
      "id": "r4",
-     "text": "4. Tangible Fixed Assets 4.",
+     "text": "4. Tangible Fixed Assets Tangible Fixed Assets Buildings Vehicles Total Cost or valuation 01/01/2021 900,000 180,000 1,080,000 Disposal (100,000) (100,000) Value at 31/12/2021 800,000 180,000 980,000 Depreciation at 01/01/2021 70,000 70,000 Depreciation charge for year 13,000 36,000 49,000 13,000 106,000 119,000 Net book value 01/01/2021 900,000 110,000 1,010,000 Net book value 31/12/2021 787,000 74,000 861,000",
      "marks": 5,
-     "page": 14,
-     "figure": "4."
+     "page": 14
     },
     {
      "id": "r5",
-     "text": "5. Dividends 5.",
+     "text": "5. Dividends Ordinary dividends 5c per share €18,000 Preference dividends 6c per share €6,000",
      "marks": 2,
-     "page": 14,
-     "figure": "5."
+     "page": 14
     }
    ]
   },
@@ -51004,7 +50770,7 @@
     },
     {
      "id": "r3",
-     "text": "Dividend Policy The dividend per share is 9.86c in 2021, disimproved from last year’s 12c. The dividend yield 6.16% is slightly down on last year's 6.32% but still higher than risk-free investment of 0-1%. The dividend cover is 1.15 times, the firm is paying out 86.96% of its available profits in Dividends. Last year’s dividend cover was 2.5 times meaning the firm was paying out 40% of available profits to shareholders. This would worry shareholders that not enough is being retained for expansion and repayment of loans. State of Affairs",
+     "text": "Dividend Policy The dividend per share is 9.86c in 2021, disimproved from last year’s 12c. The dividend yield 6.16% is slightly down on last year's 6.32% but still higher than risk-free investment of 0-1%. The dividend cover is 1.15 times, the firm is paying out 86.96% of its available profits in Dividends. Last year’s dividend cover was 2.5 times meaning the firm was paying out 40% of available profits to shareholders. This would worry shareholders that not enough is being retained for expansion and repayment of loans.",
      "marks": 7,
      "page": 17
     },
@@ -51016,7 +50782,7 @@
     },
     {
      "id": "r5",
-     "text": "Gearing Gearing has dis-improved. It has gone from being low geared in 2019 at 45% up to 51.14% in 2020, which is highly geared. This is a negative trend, Ash plc are now more dependent on outside borrowing than before but there would appear to be a significant risk to the firm from outside investors. They are more financed by debt than equity this year. Interest cover has worsened from 8 times in 2019 to 2.67 times in 2020. The firm could have trouble making their interest payments in the future if this trend continues. These figures mean that the firm may not have more money available for paying dividends, or reinvesting for expansion purposes, or paying off debt. The Debentures are not listed for repayment until 2026. Ash Ltd has enough time to put aside resources to be able to repay these when the time comes. The bank account is overdrawn yet Debtors owe €100,000. Ash should follow up on this. Prospects",
+     "text": "Gearing Gearing has dis-improved. It has gone from being low geared in 2019 at 45% up to 51.14% in 2020, which is highly geared. This is a negative trend, Ash plc are now more dependent on outside borrowing than before but there would appear to be a significant risk to the firm from outside investors. They are more financed by debt than equity this year. Interest cover has worsened from 8 times in 2019 to 2.67 times in 2020. The firm could have trouble making their interest payments in the future if this trend continues. These figures mean that the firm may not have more money available for paying dividends, or reinvesting for expansion purposes, or paying off debt. The Debentures are not listed for repayment until 2026. Ash Ltd has enough time to put aside resources to be able to repay these when the time comes. The bank account is overdrawn yet Debtors owe €100,000. Ash should follow up on this.",
      "marks": 7,
      "page": 17
     },
@@ -51992,7 +51758,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Other examples include: • The output capacity of the machinery. • The amount of the raw-materials available. • The availability of skilled labour. • The ability to dispose of by-product. • The carbon emission of the firm may become important limiting factors in the future I would advise the business to arrange an overdraft facility, to a maximum of €63,690 for the months where they will have a deficit . I would advise them to hire rather than buy the equipment until cashflow builds up. I would advise the firm to attempt to encourage more cash sales, greater than 30%, and debtors to pay within 1 month to increase cashflow in July and August. I would examine my fixed and variable overheads along with wages to see if they can be reduced further.",
+     "text": "(c) The principal budget factor is that aspect of the business that limits or constraints the activity of the firm. Sales volume is the most common principal budget factor and is usually the starting point in the budgeting process. Other examples include: • The output capacity of the machinery. • The amount of the raw-materials available. • The availability of skilled labour. • The ability to dispose of by-product. • The carbon emission of the firm may become important limiting factors in the future I would advise the business to arrange an overdraft facility, to a maximum of €63,690 for the months where they will have a deficit . I would advise them to hire rather than buy the equipment until cashflow builds up. I would advise the firm to attempt to encourage more cash sales, greater than 30%, and debtors to pay within 1 month to increase cashflow in July and August. I would examine my fixed and variable overheads along with wages to see if they can be reduced further.",
      "marks": 6,
      "page": 29,
      "block": true
@@ -52696,7 +52462,7 @@
     },
     {
      "id": "r21",
-     "text": "Ordinary shares Λ 1,000,000",
+     "text": "Ordinary shares @ 1,000,000",
      "marks": 1,
      "page": 8,
      "figure": "1,000,000"
@@ -52710,7 +52476,7 @@
     },
     {
      "id": "r23",
-     "text": "4% Preference shares Λ 350,000",
+     "text": "4% Preference shares @ 350,000",
      "marks": 1,
      "page": 8,
      "figure": "350,000"
@@ -52955,7 +52721,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "A Financial Reporting Standard is a rule that must be applied to all financial statements in order to give a true and fair view of the company’s financial position. It sets out best practice in accounting that allows accounts to be compared from year to year and from company to company . (ii) Distinguish between a cash gain and a non cash gain. A Cash gain Ͷ increases profit and cash , e.g., investment income €3,700 . A Non-cash gain Ͷ increases profits but not cash, e.g. profit on sale of fixed asset €1,000 .",
+     "text": "A Financial Reporting Standard is a rule that must be applied to all financial statements in order to give a true and fair view of the company’s financial position. It sets out best practice in accounting that allows accounts to be compared from year to year and from company to company . (ii) Distinguish between a cash gain and a non cash gain. A Cash gain — increases profit and cash , e.g., investment income €3,700 . A Non-cash gain — increases profits but not cash, e.g. profit on sale of fixed asset €1,000 .",
      "marks": 8,
      "page": 12,
      "block": true
@@ -53210,7 +52976,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(c) (i) What is the purpose of preparing a trial balance͍ • \u0003 A Trial Balance is prepared in order to test/check the accuracy of double entry bookkeeping before preparing the Income Statement, (Final Accounts) and the Statement of Financial position. (Balance Sheet). • \u0003 A Trial Balance should have the same total of debits and credits because under double entry bookkeeping every debit entry should have a corresponding credit entry . (ii) Outline different types of errors that may affect the balancing of the trial balance \u0003 1. Entering one figure on one side of a ledger account, but entering a different figure on the other side of another ledger account \u0003 2. Entering one figure on one side of a ledger account, but entering any figure on the same side of another ledger account 3. \u0003 Entering one figure on one side of a ledger account but entering nothing on the other side of another ledger account \u0003 4. Mathematical Errors/errors of calculation, addition, subtraction in totalling or closing off.",
+     "text": "(c) (i) What is the purpose of preparing a trial balance? • A Trial Balance is prepared in order to test/check the accuracy of double entry bookkeeping before preparing the Income Statement, (Final Accounts) and the Statement of Financial position. (Balance Sheet). • A Trial Balance should have the same total of debits and credits because under double entry bookkeeping every debit entry should have a corresponding credit entry . (ii) Outline different types of errors that may affect the balancing of the trial balance 1. Entering one figure on one side of a ledger account, but entering a different figure on the other side of another ledger account 2. Entering one figure on one side of a ledger account, but entering any figure on the same side of another ledger account 3. Entering one figure on one side of a ledger account but entering nothing on the other side of another ledger account 4. Mathematical Errors/errors of calculation, addition, subtraction in totalling or closing off.",
      "marks": 8,
      "page": 14,
      "block": true,
@@ -53540,7 +53306,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "\u0003 (i) Distinguish between the straight line method and reducing balance method of depreciation . Straight Line Method The straight line method is where the same amount of the cost of the asset is written off each year . It is appropriate in the case of an asset that remains in the business over a long period of time and loses value slowly , for example assets such as buildings that generate profit over many years. The straight-line method involves spreading the depreciable amount evenly over the estimated useful life of the asset. Using this method, the depreciation is the same figure each year, which suggests that the asset is being used up at an even rate. Diminishing Balance Method The reducing balance applies a constant percentage to the gradually reducing carrying amount balance so that the amount of depreciation expense diminishes over the useful life of the asset . The amount written off is high in early years and reduces each year until written off . This method is appropriate in the case of an asset which loses most of its value in the years immediately after purchase e.g. vehicles, computer, equipment etc., (assets that become obsolete quickly because of changes in technology). It should be noted that relatively few businesses use the reducing balance method and, where it is used, the percentage figure is often an approximation. \u0003 (ii) Why would a company choose one method over another͍ A method of depreciation is chosen by a company depending on the type of the asset and its policy on depreciation and ensuring that the consistency concept is applied when preparing accounts.",
+     "text": "(i) Distinguish between the straight line method and reducing balance method of depreciation . Straight Line Method The straight line method is where the same amount of the cost of the asset is written off each year . It is appropriate in the case of an asset that remains in the business over a long period of time and loses value slowly , for example assets such as buildings that generate profit over many years. The straight-line method involves spreading the depreciable amount evenly over the estimated useful life of the asset. Using this method, the depreciation is the same figure each year, which suggests that the asset is being used up at an even rate. Diminishing Balance Method The reducing balance applies a constant percentage to the gradually reducing carrying amount balance so that the amount of depreciation expense diminishes over the useful life of the asset . The amount written off is high in early years and reduces each year until written off . This method is appropriate in the case of an asset which loses most of its value in the years immediately after purchase e.g. vehicles, computer, equipment etc., (assets that become obsolete quickly because of changes in technology). It should be noted that relatively few businesses use the reducing balance method and, where it is used, the percentage figure is often an approximation. (ii) Why would a company choose one method over another? A method of depreciation is chosen by a company depending on the type of the asset and its policy on depreciation and ensuring that the consistency concept is applied when preparing accounts.",
      "marks": 8,
      "page": 18,
      "block": true
@@ -53614,17 +53380,15 @@
     },
     {
      "id": "r2",
-     "text": "The dividend Debt 3.56",
+     "text": "Dividend Policy The dividend cover is 3.56 times , the firm is paying out 28.16% of its available profits in dividends. Last year’s dividend cover was 4.2 times meaning the firm was paying out 23.81% of available profits to shareholders. The firm is paying out a higher proportion of profits this year than was paid out last year . An adequate proportion of the earnings are being retained for repayment of loan and future expansion . However given that the profit is low the company should consider increasing the dividend cover.",
      "marks": 5,
-     "page": 20,
-     "figure": "3.56"
+     "page": 20
     },
     {
      "id": "r3",
-     "text": "paying their Debt 2020",
+     "text": "Liquidity Watson Plc does not have liquidity problems . The Acid Test (Quick Ratio) has improved from 2.3:1 in 2020 to 2.97:1 in 2021, well above the ideal of 1:1. They should have no problems in paying their interest and other bills as they fall due. They have 297 cent available in Liquid Assets for every Euro they owe in the short run . Watson PLC’s liquidity figures are very conservative . Too much capital may be tied up in Debtors and is unavailable for other purposes. The Current Ratio is also an extremely safe 3.43 to 1.",
      "marks": 7,
-     "page": 20,
-     "figure": "2020"
+     "page": 20
     },
     {
      "id": "r4",
@@ -53634,10 +53398,9 @@
     },
     {
      "id": "r5",
-     "text": "the new loan €40,000.",
+     "text": "Security Tangible Fixed assets, including Investments are valued at €737,000/€787,000/487,000/1,037,000 . The lender should question the depreciation policy to ascertain the real value of the tangible assets . The investments cost €250,000 but now have a market value of €270,000 which shows efficient use of resources on the part of Management . As the existing debenture debt is €500,000 , it would appear the firm is already barely solvent. The security for a new loan is not adequate . The lender should question the nature of the Intangible Assets, they seem excessively large relative to the other assets, yet do not seem to be generating any income. This situation will get much worse if the loan is granted.",
      "marks": 6,
-     "page": 21,
-     "figure": "€40,000."
+     "page": 21
     },
     {
      "id": "r6",
@@ -53653,7 +53416,7 @@
     },
     {
      "id": "r8",
-     "text": "Recommendation • \u0003 The company is not very profitable, yet it has a generous dividend policy and not enough profits are being retained in the business. • The company is highly geared making it vulnerable to outside investors as a small change in profitability could mean it cannot make interest payments. • \u0003 The firm is barely solvent, it would be insolvent if the loan is granted. (c)(i) The gross profit percentage is 28.21 % a disimprovement of 7.79% from last year.",
+     "text": "Recommendation The bank manager should not grant the loan based on the above figures. • The company is not very profitable, yet it has a generous dividend policy and not enough profits are being retained in the business. • The company is highly geared making it vulnerable to outside investors as a small change in profitability could mean it cannot make interest payments. • The firm is barely solvent, it would be insolvent if the loan is granted.",
      "marks": 2,
      "page": 22
     }
@@ -53946,236 +53709,234 @@
    ]
   },
   "acc-2022-hl-q7(b)": {
-   "how": "partition",
+   "how": "span",
    "rows": [
     {
      "id": "r1",
-     "text": "Loan due W8 258,000",
-     "marks": 2,
-     "page": 28,
-     "figure": "258,000"
-    },
-    {
-     "id": "r2",
-     "text": "Loan Interest due W8 5,160",
-     "marks": 2,
-     "page": 28,
-     "figure": "5,160"
-    },
-    {
-     "id": "r3",
-     "text": "Subscriptions prepaid 1,000",
-     "marks": 1,
-     "page": 28,
-     "figure": "1,000"
-    },
-    {
-     "id": "r4",
-     "text": "Expenses due 440",
-     "marks": 1,
-     "page": 28,
-     "figure": "440"
-    },
-    {
-     "id": "r5",
-     "text": "Bar Creditors 700",
-     "marks": 1,
-     "page": 28,
-     "figure": "700"
-    },
-    {
-     "id": "r6",
-     "text": "Accumulated Fund 01/01/2021 596,750",
-     "marks": 1,
-     "page": 28,
-     "figure": "596,750"
-    },
-    {
-     "id": "r7",
      "text": "Catering Profit W7 40,860",
      "marks": 3,
      "page": 30,
      "figure": "40,860"
     },
     {
-     "id": "r8",
+     "id": "r2",
      "text": "Bar Profit W9 38,040",
      "marks": 6,
      "page": 30,
      "figure": "38,040"
     },
     {
-     "id": "r9",
+     "id": "r3",
      "text": "Subscriptions W6 355,340",
      "marks": 6,
      "page": 30,
      "figure": "355,340"
     },
     {
-     "id": "r10",
+     "id": "r4",
      "text": "Life Memberships written off W11 6,000",
      "marks": 2,
      "page": 30,
      "figure": "6,000"
     },
     {
-     "id": "r11",
+     "id": "r5",
      "text": "Hockey Ireland Grant 13,500",
      "marks": 1,
      "page": 30,
      "figure": "13,500"
     },
     {
-     "id": "r12",
+     "id": "r6",
      "text": "Investment Income W5 1,260",
      "marks": 3,
      "page": 30,
      "figure": "1,260"
     },
     {
-     "id": "r13",
+     "id": "r7",
      "text": "Competition profit 3,500",
      "marks": 1,
      "page": 30,
      "figure": "3,500"
     },
     {
-     "id": "r14",
+     "id": "r8",
      "text": "Loan Interest W8 10,320",
      "marks": 3,
      "page": 30,
      "figure": "10,320"
     },
     {
-     "id": "r15",
+     "id": "r9",
      "text": "Coaching W10 15,850",
      "marks": 2,
      "page": 30,
      "figure": "15,850"
-    }
-   ]
-  },
-  "acc-2022-hl-q7(c)": {
-   "how": "partition",
-   "rows": [
+    },
     {
-     "id": "r1",
+     "id": "r10",
      "text": "Sundry Expenses 64,360",
      "marks": 1,
      "page": 30,
      "figure": "64,360"
     },
     {
-     "id": "r2",
+     "id": "r11",
      "text": "Loss on sale of equipment W3 11,750",
      "marks": 3,
      "page": 30,
      "figure": "11,750"
     },
     {
-     "id": "r3",
+     "id": "r12",
      "text": "Depreciation equipment W1 7,375",
      "marks": 1,
      "page": 30,
      "figure": "7,375"
     },
     {
-     "id": "r4",
+     "id": "r13",
      "text": "Depreciation clubhouse W1 19,000",
      "marks": 1,
      "page": 30,
      "figure": "19,000"
     },
     {
-     "id": "r5",
+     "id": "r14",
      "text": "Excess of Income over Expenditure 329,845",
      "marks": 2,
      "page": 30,
      "figure": "329,845"
-    },
+    }
+   ]
+  },
+  "acc-2022-hl-q7(c)": {
+   "how": "span",
+   "rows": [
     {
-     "id": "r6",
+     "id": "r1",
      "text": "Clubhouse 950,000",
      "marks": 1,
      "page": 31,
      "figure": "950,000"
     },
     {
-     "id": "r7",
+     "id": "r2",
      "text": "Clubhouse 76,000",
      "marks": 2,
      "page": 31,
      "figure": "76,000"
     },
     {
-     "id": "r8",
+     "id": "r3",
      "text": "Equipment W2 W4 59,000",
      "marks": 2,
      "page": 31,
      "figure": "59,000"
     },
     {
-     "id": "r9",
+     "id": "r4",
      "text": "Equipment W2 W4 11,875",
      "marks": 3,
      "page": 31,
      "figure": "11,875"
     },
     {
-     "id": "r10",
+     "id": "r5",
      "text": "Investments W5 25,200",
      "marks": 2,
      "page": 31,
      "figure": "25,200"
     },
     {
-     "id": "r11",
+     "id": "r6",
      "text": "Closing stock Bar 10,240",
      "marks": 1,
      "page": 31,
      "figure": "10,240"
     },
     {
-     "id": "r12",
+     "id": "r7",
      "text": "Closing Stock Catering 11,460",
      "marks": 1,
      "page": 31,
      "figure": "11,460"
     },
     {
-     "id": "r13",
+     "id": "r8",
      "text": "Bank 239,170",
      "marks": 1,
      "page": 31,
      "figure": "239,170"
     },
     {
-     "id": "r14",
+     "id": "r9",
      "text": "Debtors 780",
      "marks": 1,
      "page": 31,
      "figure": "780"
     },
     {
-     "id": "r15",
+     "id": "r10",
      "text": "Investment income due 630",
      "marks": 1,
      "page": 31,
      "figure": "630"
     },
     {
-     "id": "r16",
+     "id": "r11",
      "text": "Bar Creditors 1,100",
      "marks": 1,
      "page": 31,
      "figure": "1,100"
     },
     {
-     "id": "r17",
+     "id": "r12",
      "text": "Coaching wages due 750",
      "marks": 1,
      "page": 31,
      "figure": "750"
+    },
+    {
+     "id": "r13",
+     "text": "Subscriptions prepaid 3,160",
+     "marks": 1,
+     "page": 31,
+     "figure": "3,160"
+    },
+    {
+     "id": "r14",
+     "text": "Life Membership 42,000",
+     "marks": 2,
+     "page": 31,
+     "figure": "42,000"
+    },
+    {
+     "id": "r15",
+     "text": "Accumulated Fund/Capital 596,750",
+     "marks": 1,
+     "page": 31,
+     "figure": "596,750"
+    },
+    {
+     "id": "r16",
+     "text": "Levy 115,000",
+     "marks": 2,
+     "page": 31
+    },
+    {
+     "id": "r17",
+     "text": "Lotto Grant 120,000",
+     "marks": 1,
+     "page": 31,
+     "figure": "120,000"
+    },
+    {
+     "id": "r18",
+     "text": "Surplus of Income over Expenditure 329,845",
+     "marks": 1,
+     "page": 31
     }
    ]
   },
@@ -54184,7 +53945,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Many not-for-profit organisations run activities to raise funds for the organisation . These activities are intended to generate profits to invest in the organisation. The expenses and revenues relating to that particular activity are entered in a Ζspecial profit and loss accountΖ and the profit is then transferred to the income and expenditure account . Examples Running a bar, a restaurant, a lotto, a dance . (ii) Proposal to reduce subscriptions by 10% for the next three years - The proposal to reduce subscriptions by 10% will reduce income by €35,534 per year based on current subscriptions. Points in favour The club is in a healthy financial position with a bank balance of €239,170 which is considerably higher than the bank balance at the beginning of the year €9,800. Excluding the once off grant of €120,000 this is still very healthy. They have investments of €25,200 They have paid back a loan with interest of €273,480 in total. The club has current surplus income of €329,845 which will reduce to €294,291 with the reduction of €35,534 in subscriptions which is a very healthy surplus. This may bring in extra members which may counteract the reduction in the subs rate and result in revenue remaining the same . The club has net expenditure on fixed assets of €40,000 which it may not have in the coming years . The club well able to financially sustain a reduction in the subscription fee of 10% .",
+     "text": "Many not-for-profit organisations run activities to raise funds for the organisation . These activities are intended to generate profits to invest in the organisation. The expenses and revenues relating to that particular activity are entered in a 'special profit and loss account' and the profit is then transferred to the income and expenditure account . Examples Running a bar, a restaurant, a lotto, a dance . (ii) Proposal to reduce subscriptions by 10% for the next three years - The proposal to reduce subscriptions by 10% will reduce income by €35,534 per year based on current subscriptions. Points in favour The club is in a healthy financial position with a bank balance of €239,170 which is considerably higher than the bank balance at the beginning of the year €9,800. Excluding the once off grant of €120,000 this is still very healthy. They have investments of €25,200 They have paid back a loan with interest of €273,480 in total. The club has current surplus income of €329,845 which will reduce to €294,291 with the reduction of €35,534 in subscriptions which is a very healthy surplus. This may bring in extra members which may counteract the reduction in the subs rate and result in revenue remaining the same . The club has net expenditure on fixed assets of €40,000 which it may not have in the coming years . The club well able to financially sustain a reduction in the subscription fee of 10% .",
      "marks": 10,
      "page": 32,
      "block": true
@@ -54497,7 +54258,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(e) (i) Explain why overhead absorption rates are based on budgeted costs rather than actual costs Overhead absorption rates are based on budgeted costs rather than actual costs because͖ The product needs to be costed at the time of order but actual costs may often not be known until the end of the year . A business cannot wait till then to set the selling price of a product for a customer . (ii) Explain, Ζunder-absorptionΖ of overheads and how it might arise in a manufacturing firm. -Under-absorption is when costs are under-recovered. Budgeted costs are less than actual costs . This may be due to - 1- Actual labour hours used in the manufacturing process could be higher than budgeted for. 2-There could have been errors in estimating overheads. 3-Overhead Expenses are higher due to unforeseen events e.g. oil prices higher on world markets or depreciation of assets higher than estimated. 4-There could have been unexpected changes in method of production causing higher than expected prices e.g. more fuel required to power machines. 5- Cleaning costs have increased due to the wages of the staff increasing because of inflation. 6- Light and heat costs have increased due to oil and gas prices rising. 7 - Insurance cost have increased due to higher premiums as a result of higher risks. 8- Transport costs have increased due to diesel prices increasing. 9- Depreciation expenses have increased due to higher expenditure on fixed assets.",
+     "text": "(e) (i) Explain why overhead absorption rates are based on budgeted costs rather than actual costs Overhead absorption rates are based on budgeted costs rather than actual costs because; The product needs to be costed at the time of order but actual costs may often not be known until the end of the year . A business cannot wait till then to set the selling price of a product for a customer . (ii) Explain, 'under-absorption' of overheads and how it might arise in a manufacturing firm. -Under-absorption is when costs are under-recovered. Budgeted costs are less than actual costs . This may be due to - 1- Actual labour hours used in the manufacturing process could be higher than budgeted for. 2-There could have been errors in estimating overheads. 3-Overhead Expenses are higher due to unforeseen events e.g. oil prices higher on world markets or depreciation of assets higher than estimated. 4-There could have been unexpected changes in method of production causing higher than expected prices e.g. more fuel required to power machines. 5- Cleaning costs have increased due to the wages of the staff increasing because of inflation. 6- Light and heat costs have increased due to oil and gas prices rising. 7 - Insurance cost have increased due to higher premiums as a result of higher risks. 8- Transport costs have increased due to diesel prices increasing. 9- Depreciation expenses have increased due to higher expenditure on fixed assets.",
      "marks": 10,
      "page": 35,
      "block": true
@@ -54718,14 +54479,14 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Sales (15,200 Ύ €360) н (8,400 Ύ €410) 8,916,000",
+     "text": "Sales (15,200 * €360) + (8,400 * €410) 8,916,000",
      "marks": 2,
      "page": 38,
      "figure": "8,916,000"
     },
     {
      "id": "r2",
-     "text": "Opening stock (900 Ύ €210) н (750 Ύ €290) 406,,500",
+     "text": "Opening stock (900 * €210) + (750 * €290) 406,,500",
      "marks": 2,
      "page": 38,
      "figure": "406,,500"
@@ -54739,7 +54500,7 @@
     },
     {
      "id": "r4",
-     "text": "Less closing stock (810 Ύ €297) н (675 Ύ €429.50) (530,482.50)",
+     "text": "Less closing stock (810 * €297) + (675 * €429.50) (530,482.50)",
      "marks": 2,
      "page": 38,
      "figure": "(530,482.50)"
@@ -54840,7 +54601,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "\u0003 (i) Outline why budget control is necessary in an organisation. Budgetary control is necessary to 1 Draw up a plan of performance – budgets are a roadmap for the business . 2 Identify areas of responsibility to provide direction and motivation to staff to achieve targets . 3 To identify future costs and revenues in order to plan cash inflows and outflows and control costs . 4 Plan raw material requirements to ensure production levels can be achieved . 5 Plan labour requirements to ensure adequate staffing levels in all areas . 6 To ensure resources are used efficiently and to be capable of adapting to changing circumstances . 7 To compare budgeted figures with actual figures and to identify variances . (ii) \u0003 Explain what is meant by a favourable variance A favourable variance occurs when actual costs are less than budgeted costs . Explain how it might arise in a manufacturing firm A favourable variance might arise if -The purchase price of raw materials is less than expected because of economies of scale or lower import charges/Discount on early payments. -Less labour hours(lower wage costs) were required due to improved productivity from employees. - Hire costs of special equipment is less than expected due to a surplus of equipment on the on the rental market. - Patent royalty costs are less than anticipated due to the patents coming close to their retirement date.",
+     "text": "(i) Outline why budget control is necessary in an organisation. Budgetary control is necessary to 1 Draw up a plan of performance – budgets are a roadmap for the business . 2 Identify areas of responsibility to provide direction and motivation to staff to achieve targets . 3 To identify future costs and revenues in order to plan cash inflows and outflows and control costs . 4 Plan raw material requirements to ensure production levels can be achieved . 5 Plan labour requirements to ensure adequate staffing levels in all areas . 6 To ensure resources are used efficiently and to be capable of adapting to changing circumstances . 7 To compare budgeted figures with actual figures and to identify variances . (ii) Explain what is meant by a favourable variance A favourable variance occurs when actual costs are less than budgeted costs . Explain how it might arise in a manufacturing firm A favourable variance might arise if -The purchase price of raw materials is less than expected because of economies of scale or lower import charges/Discount on early payments. -Less labour hours(lower wage costs) were required due to improved productivity from employees. - Hire costs of special equipment is less than expected due to a surplus of equipment on the on the rental market. - Patent royalty costs are less than anticipated due to the patents coming close to their retirement date.",
      "marks": 10,
      "page": 38,
      "block": true
@@ -55609,7 +55370,7 @@
     },
     {
      "id": "r32",
-     "text": "Low Cost н56,000 Loans Ltd",
+     "text": "Low Cost +56,000 Loans Ltd",
      "marks": 2,
      "page": 10
     }
@@ -55669,10 +55430,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "The depreciation in the above Balance Sheet is €40,000",
+     "text": "(i) Depreciation This is the loss in value of a Fixed Asset during the year due to wear and tear or of the passage of time. A business must decide a suitable percentage for the yearly charge. The depreciation in the above Balance Sheet is €40,000",
      "marks": 10,
-     "page": 12,
-     "figure": "€40,000"
+     "page": 12
     }
    ]
   },
@@ -55692,10 +55452,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "There is a carriage in of €5000",
+     "text": "(iii) Carriage Inwards This is the delivery charge that is added to the cost of purchases in the Trading account. There is a carriage in of €5000 in this question.",
      "marks": 10,
-     "page": 12,
-     "figure": "€5000"
+     "page": 12
     }
    ]
   },
@@ -55716,7 +55475,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Summer Ltd has liquid assets of €1.23 for every €1 that it owes in the short term. This is better than the accepted norm of 1:1 and maybe summer Ltd should look at investing some of the idle cash.",
+     "text": "(c) No, Summer Ltd will not have difficulty paying its bills as they fall due. The Acid test ratio is 1.23:1 which is above the ideal of 1:1 Summer Ltd has liquid assets of €1.23 for every €1 that it owes in the short term. This is better than the accepted norm of 1:1 and maybe summer Ltd should look at investing some of the idle cash.",
      "marks": 10,
      "page": 12
     }
@@ -55727,7 +55486,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "This is a good return, the business is profitable. The trend is encouraging and it is much greater than the return of approximately 1% from a bank or risk free investments. 11.56% higher than cost of borrowing for summer ltd indicates an efficient use of resources.",
+     "text": "The ROCE has increased by 5.56% from 14% to 19.56% This is a good return, the business is profitable. The trend is encouraging and it is much greater than the return of approximately 1% from a bank or risk free investments. 11.56% higher than cost of borrowing for summer ltd indicates an efficient use of resources.",
      "marks": 10,
      "page": 12
     }
@@ -55919,70 +55678,61 @@
    ]
   },
   "acc-2022-ol-q7(a)": {
-   "how": "partition",
+   "how": "span",
    "rows": [
     {
      "id": "r1",
      "text": "Boathouse 680,000",
      "marks": 3,
-     "page": 14,
-     "figure": "680,000"
+     "page": 14
     },
     {
      "id": "r2",
      "text": "Land 200,000",
      "marks": 3,
-     "page": 14,
-     "figure": "200,000"
+     "page": 14
     },
     {
      "id": "r3",
      "text": "Investments 60,000",
      "marks": 2,
-     "page": 14,
-     "figure": "60,000"
+     "page": 14
     },
     {
      "id": "r4",
      "text": "Equipment 36,000",
      "marks": 2,
-     "page": 14,
-     "figure": "36,000"
+     "page": 14
     },
     {
      "id": "r5",
      "text": "Bar stock 10,100",
      "marks": 2,
-     "page": 14,
-     "figure": "10,100"
+     "page": 14
     },
     {
      "id": "r6",
      "text": "Cash in hand 3,200",
      "marks": 2,
-     "page": 14,
-     "figure": "3,200"
+     "page": 14
     },
     {
      "id": "r7",
      "text": "Bar creditors 4,200",
      "marks": 2,
-     "page": 14,
-     "figure": "4,200"
+     "page": 14
     },
     {
      "id": "r8",
      "text": "Subscriptions prepaid 2,100",
      "marks": 2,
-     "page": 14,
-     "figure": "2,100"
+     "page": 14
     },
     {
      "id": "r9",
-     "text": "Bar profit 19,400",
+     "text": "Capital/Accumulated Fund 01/01/2021 983,000 ( 2 )",
      "marks": 2,
-     "page": 14,
-     "figure": "19,400"
+     "page": 14
     }
    ]
   },
@@ -56041,70 +55791,67 @@
    ]
   },
   "acc-2022-ol-q7(c)": {
-   "how": "partition",
+   "how": "span",
    "rows": [
     {
      "id": "r1",
-     "text": "Subscriptions (64,200н2,100-3,600) 62,700",
-     "marks": 7,
-     "page": 14,
-     "figure": "62,700"
+     "text": "Bar profit 19,400",
+     "marks": 2,
+     "page": 14
     },
     {
      "id": "r2",
-     "text": "Investment interest 1,200",
-     "marks": 3,
-     "page": 14,
-     "figure": "1,200"
+     "text": "Subscriptions (64,200+2,100-3,600) 62,700",
+     "marks": 7,
+     "page": 14
     },
     {
      "id": "r3",
-     "text": "Annual sponsorship 18,000",
+     "text": "Investment interest 1,200",
      "marks": 3,
-     "page": 14,
-     "figure": "18,000"
+     "page": 14
     },
     {
      "id": "r4",
-     "text": "Lotto (42,000 – 25,000) 17,000",
-     "marks": 4,
-     "page": 14,
-     "figure": "17,000"
+     "text": "Annual sponsorship 18,000",
+     "marks": 3,
+     "page": 14
     },
     {
      "id": "r5",
-     "text": "General expense 26,200",
-     "marks": 2,
-     "page": 14,
-     "figure": "26,200"
+     "text": "Lotto (42,000 – 25,000) 17,000 118,300",
+     "marks": 4,
+     "page": 14
     },
     {
      "id": "r6",
-     "text": "Insurance (4,800 - 1,200) 3,600",
-     "marks": 4,
-     "page": 14,
-     "figure": "3,600"
+     "text": "General expense 26,200",
+     "marks": 2,
+     "page": 14
     },
     {
      "id": "r7",
-     "text": "Depreciation of boathouse 13,600",
+     "text": "Insurance (4,800 - 1,200) 3,600",
      "marks": 4,
-     "page": 14,
-     "figure": "13,600"
+     "page": 14
     },
     {
      "id": "r8",
-     "text": "Depreciation of equipment 8,000",
+     "text": "Depreciation of boathouse 13,600",
      "marks": 4,
-     "page": 14,
-     "figure": "8,000"
+     "page": 14
     },
     {
      "id": "r9",
-     "text": "Boathouse 680,000",
-     "marks": 3,
-     "page": 15,
-     "figure": "680,000"
+     "text": "Depreciation of equipment 8,000 (51,400)",
+     "marks": 4,
+     "page": 14
+    },
+    {
+     "id": "r10",
+     "text": "Excess Income over Expenditure 66,900 [ 1 ]",
+     "marks": 1,
+     "page": 14
     }
    ]
   },
@@ -56113,7 +55860,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(e) • \u0003 The closing balance in the receipts and payments account is the amount of money the club has at the end of the year, while the balance in the income and expenditure account is the profit or loss for the year. • \u0003 The balance can be different because expenses due/prepaid are included in the income/expenditure account even though they are not yet paid and therefore not in the receipts and payments account. • Purchase/sale of fixed assets are included in the receipts and payments account but are not entered in the income/expenditure account as they are not regular or day to day income/expenditure.",
+     "text": "(e) • The closing balance in the receipts and payments account is the amount of money the club has at the end of the year, while the balance in the income and expenditure account is the profit or loss for the year. • The balance can be different because expenses due/prepaid are included in the income/expenditure account even though they are not yet paid and therefore not in the receipts and payments account. • Purchase/sale of fixed assets are included in the receipts and payments account but are not entered in the income/expenditure account as they are not regular or day to day income/expenditure.",
      "marks": 8,
      "page": 15
     }
@@ -56264,7 +56011,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "• \u0003 It can help Joan to decide how to invest the surplus • \u0003 A cash budget can show the inflows and outflows for a period of time",
+     "text": "(c) Two benefits • It shows the surplus/deficit at the end of each month • It can help Joan to decide when a bank overdraft is needed • It can help Joan to decide how to invest the surplus • A cash budget can show the inflows and outflows for a period of time",
      "marks": 4,
      "page": 17
     }
@@ -56640,25 +56387,25 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Profitability. Desmond is a profitable business. The Return on Capital Employed (roce) in 2022 is",
+     "text": "Profitability. Desmond is a profitable business. The Return on Capital Employed (roce) in 2022 is 9.31%. In 2021, it was also 9.13% in 2021 with no improvement. However, the ROCE is still well above the return on risk-free investments of 1-2%, the debenture rate of 8% and the preference share capital rate of 4%. The company is making less efficient use of resources this year. Based on this negative trend, the debentures might not be repaid in 2029 without having to sell the secured assets. The Earnings per Share (eps) in 2022 is 12.42 cent (€87,500 – €6,800 / 650,000 x 100). In 2021, it was 16 cent, which is a negative trend. The Return on Shareholders/Equity Funds (ROSF/ROEF) is 11.05% in 2022 (€87,500 – €6,800 / €650,000 + €80,500 x 100).",
      "marks": 7,
      "page": 7
     },
     {
      "id": "r2",
-     "text": "Dividend Policy. The Dividend per Share (dps) in 2022 is 4.34 cent (€35,000 – €6,800 / 650,000 x 100). In",
+     "text": "Dividend Policy. The Dividend per Share (dps) in 2022 is 4.34 cent (€35,000 – €6,800 / 650,000 x 100). In 2021, it was 4.5 cent, which is a negative trend. The Dividend Yield in 2022 is 3.21% (4.34 cent / 135 cent x 100). In 2021, it was 3.65%, which is a negative trend. Potential shareholders should be concerned that the dividend yield is just above the return from risk-free investments of 1-2% and well below the 8% debentures and 4% return on preference shares. The Dividend Cover in 2022 is 2.86 times (12.42 cent / 4.34 cent). In 2021, it was 3.56 times (16 cent / 4.5 cent), which is a negative trend. Potential shareholders should like for more profits to be retained for expansion purposes and the repayment of loans as dividend cover has disimproved. The percentage profits paid to shareholders in 2022 was 34.97% (1/2.86 x 100), compared to 28.09% (1/3.56 x 100). Both are reasonable.",
      "marks": 6,
      "page": 7
     },
     {
      "id": "r3",
-     "text": "Liquidity. The current ratio is 0.92:1 (€110,000 : €120,000).",
+     "text": "Liquidity. The current ratio is 0.92:1 (€110,000 : €120,000). The acid test ratio in 2022 is 0.65:1 (€110,000 – €32,000: €120,000). In 2021, it was 0.96:1, which is a negative trend. The company has a serious liquidity problem, meaning they have problems paying short term debts as they fall due. The acid test ratio is well below the ideal of 1:1. For every euro the business owes in the short term, it only has 65 cent available in liquid assets. The business will have difficulty in paying shareholders a reasonable dividend as well as paying interest and having funds available for investment.",
      "marks": 7,
      "page": 7
     },
     {
      "id": "r4",
-     "text": "Gearing.",
+     "text": "Gearing. The gearing percentage in 2022 is 38.12% (€280,000 + €170,000 / €1,180,500 x 100), which is lowly geared. In 2021, it was 35%, also lowly geared. However, this is a negative trend. A company being lowly geared means that it is not at risk from outside investors as it is financed more by equity than debt in the long term and has low interest payments. The interest cover in 2022 is 4.91 times (€87,500 + €22,400 / €22,400). In 2021, it was 6 times. This is a negative trend. This disimproving interest cover trend would make the payment of interest more difficult. These figures mean that the business will not have as much extra funds as last year available for paying dividends, or reinvesting for expansion purposes or paying off debt. The debentures are not listed for repayment until 2029. The business might not have enough time to put aside resources to be able to repay these when the time comes. Investment Policy Investments, which cost €220,000, now have a market value of €180,000, which is a decrease of €40,000. This indicates inefficient use of resources by management and would not please shareholders. These investments can be used to repay debentures in 2029. This will require further borrowing or sale of fixed assets. Selling the investments is not going to raise enough money to pay off the debentures, and if the firm delays, the investments may fall further in value.",
      "marks": 6,
      "page": 8
     },
@@ -56670,13 +56417,13 @@
     },
     {
      "id": "r6",
-     "text": "Market Value of a Share. The price earnings ratio (per) in 2022 is 10.87 years (135 cent / 12.42 cent). In 2021, it was 8.75 years (140 cent / 16 cent), which is a negative trend. This means the share is becoming relatively more expensive to buy as it will take a longer time period for a shareholder to recover their investment in one ordinary share. The price dividend ratio (pdr) in 2022 is 31.11 years (135 cent / 4.34 cent). In 2021, it was",
+     "text": "Market Value of a Share. The price earnings ratio (per) in 2022 is 10.87 years (135 cent / 12.42 cent). In 2021, it was 8.75 years (140 cent / 16 cent), which is a negative trend. This means the share is becoming relatively more expensive to buy as it will take a longer time period for a shareholder to recover their investment in one ordinary share. The price dividend ratio (pdr) in 2022 is 31.11 years (135 cent / 4.34 cent). In 2021, it was 31.11 years (140 cent / 4.5 cent). There was no change. The share price has dropped from €1.40 in 2021 to €1.35 in 2022, which is concerning. This decrease in share price does not indicate stock market confidence in the company.",
      "marks": 6,
      "page": 8
     },
     {
      "id": "r7",
-     "text": "31.11 years (140 cent / 4.5 cent). There was no change. The share price has dropped from €1.40 in 2021 to €1.35 in 2022, which is concerning. This decrease in share price does not indicate stock market confidence in the company. Overall, profitability, dividend policy, liquidity, gearing and the investment policy are all showing worrying trends this year. Recommendations: I would recommend that you would NOT invest your money to buy 150,000 ordinary shares in Desmond PLC Signature: Sarah Murphy Title of Report Writer: Financial Consultant",
+     "text": "Overall, profitability, dividend policy, liquidity, gearing and the investment policy are all showing worrying trends this year. Recommendations: I would recommend that you would NOT invest your money to buy 150,000 ordinary shares in Desmond PLC",
      "marks": 3,
      "page": 8
     }
@@ -56687,7 +56434,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "would be of interest to these stakeholders. Employees Employees will be mainly interested to know whether the company is profitable enough for their jobs to be secure. Is the business making sufficient profits to maintain their jobs? Could the business afford to pay their pensions? They will also be interested in how much of the profits is being paid to shareholders in the form of dividends as they might prefer for it to go towards wage increases or bonuses instead. Trade Creditors will want to know if there is enough liquid capital to repay amount creditors sowed to them, if their credit terms will be met and if they will have priority for payment. Customers. Customers will want to know if the business will continue to be able to supply them with the goods that they require into the future, the credit terms they will have and information on likely price rises. Competitors Competitors will want to compare their own performance and see if a takeover is possible.",
+     "text": "Employees Employees will be mainly interested to know whether the company is profitable enough for their jobs to be secure. Is the business making sufficient profits to maintain their jobs? Could the business afford to pay their pensions? They will also be interested in how much of the profits is being paid to shareholders in the form of dividends as they might prefer for it to go towards wage increases or bonuses instead. Trade Creditors will want to know if there is enough liquid capital to repay amount creditors sowed to them, if their credit terms will be met and if they will have priority for payment. Customers. Customers will want to know if the business will continue to be able to supply them with the goods that they require into the future, the credit terms they will have and information on likely price rises. Competitors Competitors will want to compare their own performance and see if a takeover is possible.",
      "marks": 10,
      "page": 9,
      "block": true
@@ -58424,45 +58171,43 @@
    "rows": [
     {
      "id": "r1",
-     "text": "from The return much better than the return from risk free investments 2021.",
+     "text": "Profitability O’Malley PLC is a profitable company. Its ROCE in 2022 is 13.23%. This has disimproved from 14.28% in 2021. The return is much better than the return from risk free investments of 0-2%. It is also higher than the 8% being paid to debenture holders and the 4% to preference shareholders. The company is making less efficient use of resources this year than last year. The EPS has disimproved slightly from 23c to 22.22c.",
      "marks": 7,
-     "page": 16,
-     "figure": "2021."
+     "page": 16
     },
     {
      "id": "r2",
-     "text": "Dividend Policy The Dividend Cover has improved from 2.57 times to 2.78 times in 2022. In 2021 38.9% of the company’s profits was paid out in dividends. In 2022 35.97% is being paid out. This shows that more money is being retained in the company for repayment of the loan, loan interest and expansion purposes. The Dividend per share has disimproved from 8.95 cent to 8 cent. State of Affairs Liquidity",
+     "text": "Dividend Policy The Dividend Cover has improved from 2.57 times to 2.78 times in 2022. In 2021 38.9% of the company’s profits was paid out in dividends. In 2022 35.97% is being paid out. This shows that more money is being retained in the company for repayment of the loan, loan interest and expansion purposes. The Dividend per share has disimproved from 8.95 cent to 8 cent.",
      "marks": 4,
      "page": 16
     },
     {
      "id": "r3",
-     "text": "when was still greater than the ideal ratio The company has 2021",
+     "text": "Liquidity O’Malley PLC is a liquid company. The acid test ratio is 1.2:1. This has disimproved since 2021 when it was 1.5:1. It is still greater than the ideal ratio of 1:1. The company has €1.20 in liquid assets to repay every €1 owed in short-term debt. The company should have no problem making interest payments but would be concerned about the disimproving trend. If this trend continues, the ability to pay interest would come under pressure and funds would not be available to invest for the purpose of repaying the loan",
      "marks": 7,
-     "page": 16,
-     "figure": "2021"
+     "page": 16
     },
     {
      "id": "r4",
-     "text": "Gearing",
+     "text": "Gearing O’Malley plc is a lowly geared company. The gearing has disimproved from 35% in 2021 to 48.64% in 2022(students can use the debt to equity ratio here which is 94.7%. The company is financed more by equity than debt but is becoming more reliant on debt. The Debenture is due for repayment in 2026. There is nothing in the accounts to show that provision is being made for this repayment. The Interest cover has disimproved from 7.12 times in 2021 to 4.25 times in 2022. This is a cause for concern as the company is becoming less capable of repaying its loan interest.",
      "marks": 7,
      "page": 16
     },
     {
      "id": "r5",
-     "text": "Security Debentures are secured on Fixed Assets. Debenture holders would like to question the depreciation policy to ascertain the real value of assets. The value of Fixed Assets is €670,000/€970,000. There is adequate security for the loan of €400,000 due for repayment in 2026. Debenture holders would be satisfied that the investments which were bought for €300,000 are now worth €310,000 . This shows good management of investments by the management of the company. Prospects Sector",
+     "text": "Security Debentures are secured on Fixed Assets. Debenture holders would like to question the depreciation policy to ascertain the real value of assets. The value of Fixed Assets is €670,000/€970,000. There is adequate security for the loan of €400,000 due for repayment in 2026. Debenture holders would be satisfied that the investments which were bought for €300,000 are now worth €310,000 . This shows good management of investments by the management of the company.",
      "marks": 7,
      "page": 16
     },
     {
      "id": "r6",
-     "text": "Sector",
+     "text": "Sector O’Malley is a retailer in the fast food industry. Short term prospects in this industry are not good as people become more health conscious and move away to healthier foods. Long term prospects are not good as it is a highly competitive industry with many well known brands to compete against.",
      "marks": 5,
      "page": 17
     },
     {
      "id": "r7",
-     "text": "would be concerned with the disimproving trends in certain parts of the company such as in profitability, liquidity and gearing.",
+     "text": "Overall the debentures holders would be satisfied with the company. However they would be concerned with the disimproving trends in certain parts of the company such as in profitability, liquidity and gearing.",
      "marks": 3,
      "page": 17
     }
@@ -58594,37 +58339,33 @@
    "rows": [
     {
      "id": "r1",
-     "text": "1. Tangible Fixed Assets and stock. 1.",
+     "text": "1. Tangible Fixed Assets and stock. Buildings were revalued at the end of this year and have been included in the accounts at their revalued amount. Depreciation is calculated in order to write off the value or cost of tangible fixed assets over their estimated useful economic life, as follows. Buildings - 2% per annum straight line basis Delivery vans - 20% per annum on a reducing balance basis Stocks are valued on a first in first out basis at the lower of cost and net realisable value.",
      "marks": 5,
-     "page": 21,
-     "figure": "1."
+     "page": 21
     },
     {
      "id": "r2",
-     "text": "2. Operating Profit 2.",
+     "text": "2. Operating Profit The operating profit is arrived at after charging: € Depreciation on tangible fixed assets 76,200 Patent amortised 19,000 Directors fees 45,000 Auditors fees 16,000 Legal fees 9,000",
      "marks": 6,
-     "page": 21,
-     "figure": "2."
+     "page": 21
     },
     {
      "id": "r3",
-     "text": "3. Tangible Fixed Assets 3.",
+     "text": "3. Tangible Fixed Assets Land & Buildings Delivery Vans Total Cost 01/01/2022 915,000 510,000 1,425,000 Disposal (165,000) (165,000) Revaluation Surplus 180,000 180,000 930,000 510,000 1,440,000 Accumulated depreciation 01/01/2022 60,000 204,000 264,000 Charge for year 31/12/2022 15,000 61,200 76,200 75,000 265,200 340,200 Transfer to revaluation (75,000) (75,000) - 265,200 265,200 Net book value 01/01/2022 855,000 306,000 1,161,000 Net book value 31/12/2022 930,000 244,800 1,174,800",
      "marks": 7,
-     "page": 21,
-     "figure": "3."
+     "page": 21
     },
     {
      "id": "r4",
-     "text": "Dividends Ordinary dividend Paid 5.67c per share Preference dividend Paid 4c per share",
+     "text": "4. Dividends Ordinary dividend Paid 5.67c per share 17,000 Preference dividend Paid 4c per share 10,000",
      "marks": 4,
      "page": 22
     },
     {
      "id": "r5",
-     "text": "5. Contingent Liability 5.",
+     "text": "5. Contingent Liability The company is being sued by a former employee who is claiming unfair dismissal and is seeking compensation for €72,000. The company’s legal team have advised that as all proper procedures were followed it is unlikely compensation will have to be paid to the former employee. The company has legal fees to pay of €9,000.",
      "marks": 2,
-     "page": 22,
-     "figure": "5."
+     "page": 22
     }
    ]
   },
@@ -59211,103 +58952,24 @@
    ]
   },
   "acc-2023-hl-q8(a)(iii)": {
-   "how": "partition",
+   "how": "span",
    "rows": [
     {
      "id": "r1",
-     "text": "the 688,750",
+     "text": "(iii) Let X = the number of units 30X - (13.95X +1.50X) - 247,250 = 3X 30X - 13.95X - 1.5X – 3X = 247,250 11.55X = 247,250 X = 21,407 units",
      "marks": 14,
-     "page": 28,
-     "figure": "688,750"
+     "page": 28
     }
    ]
   },
   "acc-2023-hl-q8(a)(iv)": {
-   "how": "partition",
+   "how": "span",
    "rows": [
     {
      "id": "r1",
-     "text": "Sales 54,000",
-     "marks": 1,
-     "page": 29,
-     "figure": "54,000"
-    },
-    {
-     "id": "r2",
-     "text": "Direct materials (12,000*0.80) 9,600",
-     "marks": 1,
-     "page": 29,
-     "figure": "9,600"
-    },
-    {
-     "id": "r3",
-     "text": "Direct labour (12,000*1.75) 21,000",
-     "marks": 1,
-     "page": 29,
-     "figure": "21,000"
-    },
-    {
-     "id": "r4",
-     "text": "Variable overheads 7,200",
-     "marks": 1,
-     "page": 29,
-     "figure": "7,200"
-    },
-    {
-     "id": "r5",
-     "text": "Fixed overheads 4,000",
-     "marks": 1,
-     "page": 29,
-     "figure": "4,000"
-    },
-    {
-     "id": "r6",
-     "text": "Less closing stock (10,450)",
-     "marks": 2,
-     "page": 29,
-     "figure": "(10,450)"
-    },
-    {
-     "id": "r7",
-     "text": "Net Profit 22,650",
-     "marks": 2,
-     "page": 29,
-     "figure": "22,650"
-    },
-    {
-     "id": "r8",
-     "text": "Sales 54,000",
-     "marks": 1,
-     "page": 29,
-     "figure": "54,000"
-    },
-    {
-     "id": "r9",
-     "text": "Direct materials (12,000*0.80) 9,600",
-     "marks": 1,
-     "page": 29,
-     "figure": "9,600"
-    },
-    {
-     "id": "r10",
-     "text": "Direct labour (12,000*1.75) 21,000",
-     "marks": 1,
-     "page": 29,
-     "figure": "21,000"
-    },
-    {
-     "id": "r11",
-     "text": "Variable overheads 7,200",
-     "marks": 1,
-     "page": 29,
-     "figure": "7,200"
-    },
-    {
-     "id": "r12",
-     "text": "Less closing stock (9450)",
-     "marks": 1,
-     "page": 29,
-     "figure": "(9450)"
+     "text": "(iv) Let S = Selling price 80,000S - 80,000(13.95 + 0.06S) - 271,975 = 688,750 80000S - 1,116,000 - 4,800S - 271,975 = 688,750 80,000S - 4,800S = 1,116,000 + 271,975 + 688,750 75,200S = 2,076,725 S = €27.62",
+     "marks": 14,
+     "page": 28
     }
    ]
   },
@@ -59791,13 +59453,158 @@
    ]
   },
   "acc-2023-ol-q1A(a)": {
-   "how": "partition",
+   "how": "span",
    "rows": [
     {
      "id": "r1",
-     "text": "1(A) Final Accounts of a Sole Trader",
-     "marks": 80,
+     "text": "(a) Trading, Profit and Loss Account of Emma Cronin for the year ended 31/12/2022",
+     "marks": 1,
      "page": 3
+    },
+    {
+     "id": "r2",
+     "text": "Sales 574,000",
+     "marks": 4,
+     "page": 3,
+     "figure": "574,000"
+    },
+    {
+     "id": "r3",
+     "text": "Less sales returns 19,500",
+     "marks": 4,
+     "page": 3,
+     "figure": "19,500"
+    },
+    {
+     "id": "r4",
+     "text": "Opening stock 31,700",
+     "marks": 4,
+     "page": 3,
+     "figure": "31,700"
+    },
+    {
+     "id": "r5",
+     "text": "Purchases 191,000",
+     "marks": 3,
+     "page": 3,
+     "figure": "191,000"
+    },
+    {
+     "id": "r6",
+     "text": "Less purchases returns 12,700",
+     "marks": 3,
+     "page": 3,
+     "figure": "12,700"
+    },
+    {
+     "id": "r7",
+     "text": "Less closing stock 22,000",
+     "marks": 4,
+     "page": 3,
+     "figure": "22,000"
+    },
+    {
+     "id": "r8",
+     "text": "Administration",
+     "marks": 1,
+     "page": 3
+    },
+    {
+     "id": "r9",
+     "text": "Wages and salaries 122,000",
+     "marks": 4,
+     "page": 3,
+     "figure": "122,000"
+    },
+    {
+     "id": "r10",
+     "text": "General expenses 3,600",
+     "marks": 4,
+     "page": 3,
+     "figure": "3,600"
+    },
+    {
+     "id": "r11",
+     "text": "Stationery 3,100",
+     "marks": 6,
+     "page": 3,
+     "figure": "3,100"
+    },
+    {
+     "id": "r12",
+     "text": "Insurance 9,300",
+     "marks": 6,
+     "page": 3,
+     "figure": "9,300"
+    },
+    {
+     "id": "r13",
+     "text": "Dep - Buildings 11,000",
+     "marks": 4,
+     "page": 3,
+     "figure": "11,000"
+    },
+    {
+     "id": "r14",
+     "text": "Dep - Office Equip 5,250",
+     "marks": 4,
+     "page": 3,
+     "figure": "5,250"
+    },
+    {
+     "id": "r15",
+     "text": "Selling and Distribution",
+     "marks": 1,
+     "page": 3
+    },
+    {
+     "id": "r16",
+     "text": "Advertising 11,300",
+     "marks": 6,
+     "page": 3,
+     "figure": "11,300"
+    },
+    {
+     "id": "r17",
+     "text": "Dep - Delivery Vans 4,600",
+     "marks": 4,
+     "page": 3,
+     "figure": "4,600"
+    },
+    {
+     "id": "r18",
+     "text": "Discount received 3,900",
+     "marks": 3,
+     "page": 3,
+     "figure": "3,900"
+    },
+    {
+     "id": "r19",
+     "text": "Decrease in BDP 2,380",
+     "marks": 4,
+     "page": 3,
+     "figure": "2,380"
+    },
+    {
+     "id": "r20",
+     "text": "Interest payable 7,200",
+     "marks": 6,
+     "page": 3,
+     "figure": "7,200"
+    },
+    {
+     "id": "r21",
+     "text": "Add profit and loss balance 01/01/2022 76,300",
+     "marks": 2,
+     "page": 3,
+     "figure": "76,300"
+    },
+    {
+     "id": "r22",
+     "text": "Profit and loss balance 31/12/2022 271,730",
+     "marks": 2,
+     "page": 3,
+     "figure": "271,730"
     }
    ]
   },
@@ -60316,13 +60123,55 @@
    ]
   },
   "acc-2023-ol-q3(a)": {
-   "how": "partition",
+   "how": "span",
    "rows": [
     {
      "id": "r1",
-     "text": "Buildings Account",
-     "marks": 15,
+     "text": "01/01/21",
+     "marks": 1,
      "page": 11
+    },
+    {
+     "id": "r2",
+     "text": "Balance b/d 750,000",
+     "marks": 2,
+     "page": 11,
+     "figure": "750,000"
+    },
+    {
+     "id": "r3",
+     "text": "01/07/21 Disposal 175,000",
+     "marks": 2,
+     "page": 11,
+     "figure": "175,000"
+    },
+    {
+     "id": "r4",
+     "text": "01/06/21 Bank 335,000",
+     "marks": 4,
+     "page": 11,
+     "figure": "335,000"
+    },
+    {
+     "id": "r5",
+     "text": "01/01/22 Revaluation 290,000",
+     "marks": 4,
+     "page": 11,
+     "figure": "290,000"
+    },
+    {
+     "id": "r6",
+     "text": "31/12/22 Balance c/d 1,200,000",
+     "marks": 1,
+     "page": 11,
+     "figure": "1,200,000"
+    },
+    {
+     "id": "r7",
+     "text": "01/01/23 Balance b/d 1,200,000",
+     "marks": 1,
+     "page": 11,
+     "figure": "1,200,000"
     }
    ]
   },
@@ -60373,18 +60222,7 @@
    ]
   },
   "acc-2023-ol-q4(a)": {
-   "how": "partition",
-   "rows": [
-    {
-     "id": "r1",
-     "text": "Debtors Ledger Control Account:",
-     "marks": 30,
-     "page": 12
-    }
-   ]
-  },
-  "acc-2023-ol-q4(b)": {
-   "how": "partition",
+   "how": "span",
    "rows": [
     {
      "id": "r1",
@@ -60479,6 +60317,102 @@
     }
    ]
   },
+  "acc-2023-ol-q4(b)": {
+   "how": "span",
+   "rows": [
+    {
+     "id": "r1",
+     "text": "01/01/23 Balance b/d 680",
+     "marks": 3,
+     "page": 12,
+     "figure": "680"
+    },
+    {
+     "id": "r2",
+     "text": "01/01/23 Balance b/d 51,100",
+     "marks": 3,
+     "page": 12,
+     "figure": "51,100"
+    },
+    {
+     "id": "r3",
+     "text": "Purchase returns 2,400",
+     "marks": 3,
+     "page": 12,
+     "figure": "2,400"
+    },
+    {
+     "id": "r4",
+     "text": "Purchases 160,000",
+     "marks": 5,
+     "page": 12,
+     "figure": "160,000"
+    },
+    {
+     "id": "r5",
+     "text": "Discount received 2,200",
+     "marks": 2,
+     "page": 12,
+     "figure": "2,200"
+    },
+    {
+     "id": "r6",
+     "text": "Dis. 900",
+     "marks": 2,
+     "page": 12,
+     "figure": "900"
+    },
+    {
+     "id": "r7",
+     "text": "Cheque paid to 65,900",
+     "marks": 2,
+     "page": 12,
+     "figure": "65,900"
+    },
+    {
+     "id": "r8",
+     "text": "31//01/23 Balance c/d 760",
+     "marks": 2,
+     "page": 12,
+     "figure": "760"
+    },
+    {
+     "id": "r9",
+     "text": "Contra 2,700",
+     "marks": 3,
+     "page": 12,
+     "figure": "2,700"
+    },
+    {
+     "id": "r10",
+     "text": "Bills payable 8,800",
+     "marks": 2,
+     "page": 12,
+     "figure": "8,800"
+    },
+    {
+     "id": "r11",
+     "text": "31/01/23 Balance c/d 130,080",
+     "marks": 1,
+     "page": 12,
+     "figure": "130,080"
+    },
+    {
+     "id": "r12",
+     "text": "01/02/23 Balance b/d 760",
+     "marks": 1,
+     "page": 12,
+     "figure": "760"
+    },
+    {
+     "id": "r13",
+     "text": "01/02/23 Balance b/d 130,080",
+     "marks": 1,
+     "page": 12,
+     "figure": "130,080"
+    }
+   ]
+  },
   "acc-2023-ol-q5(a)(i)": {
    "how": "heading",
    "rows": [
@@ -60565,10 +60499,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Ryan Ltd has shareholders’ funds of €415,000",
+     "text": "(iv) Shareholders’ funds This is the amount of money that belongs to the shareholders in the business. It is made up of issued ordinary share capital and retained profit. Ryan Ltd has shareholders’ funds of €415,000 (€320,000 + €95,000).",
      "marks": 10,
-     "page": 14,
-     "figure": "€415,000"
+     "page": 14
     }
    ]
   },
@@ -60577,7 +60510,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(c) Acid test ratio (i) Current assets – closing stock: current liabilities",
+     "text": "(i) Current assets – closing stock: current liabilities 175,000 – 85,000 : 95,000 90,000 : 95,000 .95 : 1 (ii) Ryan Ltd has an acid test ratio of .95:1 which is slightly less than the ideal ratio of 1:1 but is still good. This means the Ryan Ltd is liquid, for every €1 owed in the short term they have €.95 available in liquid assets. Ryan Ltd will have no problem paying his short term debts as they fall due.",
      "marks": 10,
      "page": 14
     }
@@ -60869,13 +60802,63 @@
    ]
   },
   "acc-2023-ol-q7(a)(ii)": {
-   "how": "partition",
+   "how": "span",
    "rows": [
     {
      "id": "r1",
-     "text": "Analysis Account “Grain” for the year ended 31/12/2022 Income € €",
-     "marks": 20,
-     "page": 16
+     "text": "Sale of grain 34,800",
+     "marks": 3,
+     "page": 16,
+     "figure": "34,800"
+    },
+    {
+     "id": "r2",
+     "text": "Single farm payment 21,100",
+     "marks": 3,
+     "page": 16,
+     "figure": "21,100"
+    },
+    {
+     "id": "r3",
+     "text": "Fertilizer 15,480",
+     "marks": 3,
+     "page": 16,
+     "figure": "15,480"
+    },
+    {
+     "id": "r4",
+     "text": "Decrease in stock 1,200",
+     "marks": 3,
+     "page": 16,
+     "figure": "1,200"
+    },
+    {
+     "id": "r5",
+     "text": "Seed 12,100",
+     "marks": 2,
+     "page": 16,
+     "figure": "12,100"
+    },
+    {
+     "id": "r6",
+     "text": "Repairs 3,000",
+     "marks": 2,
+     "page": 16,
+     "figure": "3,000"
+    },
+    {
+     "id": "r7",
+     "text": "Wages 19,280",
+     "marks": 2,
+     "page": 16,
+     "figure": "19,280"
+    },
+    {
+     "id": "r8",
+     "text": "Gross profit Grain’ 4,840",
+     "marks": 2,
+     "page": 16,
+     "figure": "4,840"
     }
    ]
   },
@@ -61032,18 +61015,7 @@
    ]
   },
   "acc-2023-ol-q9(b)": {
-   "how": "partition",
-   "rows": [
-    {
-     "id": "r1",
-     "text": "Production Budget Bluetooth Wired",
-     "marks": 16,
-     "page": 20
-    }
-   ]
-  },
-  "acc-2023-ol-q9(c)": {
-   "how": "partition",
+   "how": "span",
    "rows": [
     {
      "id": "r1",
@@ -61100,6 +61072,51 @@
      "marks": 3,
      "page": 20,
      "figure": "4,060"
+    }
+   ]
+  },
+  "acc-2023-ol-q9(c)": {
+   "how": "span",
+   "rows": [
+    {
+     "id": "r1",
+     "text": "Bluetooth (3,430 x 2) 6,860",
+     "marks": 3,
+     "page": 20,
+     "figure": "6,860"
+    },
+    {
+     "id": "r2",
+     "text": "Bluetooth (3,430 x 4) 13,720",
+     "marks": 3,
+     "page": 20,
+     "figure": "13,720"
+    },
+    {
+     "id": "r3",
+     "text": "Wired (4,060 x 4) 16,240",
+     "marks": 2,
+     "page": 20,
+     "figure": "16,240"
+    },
+    {
+     "id": "r4",
+     "text": "Wired (4,060 x 3) 12,180",
+     "marks": 2,
+     "page": 20,
+     "figure": "12,180"
+    },
+    {
+     "id": "r5",
+     "text": "23,100",
+     "marks": 3,
+     "page": 20
+    },
+    {
+     "id": "r6",
+     "text": "25,900",
+     "marks": 3,
+     "page": 20
     }
    ]
   },
@@ -61838,28 +61855,25 @@
    "rows": [
     {
      "id": "r1",
-     "text": "1 Accounting Policy Notes 1",
+     "text": "1 Accounting Policy Notes Tangible Fixed Assets Buildings were re-valued at the end of 2023 and have been included in the accounts at their re-valued amount. Vehicles are shown at cost. Depreciation is calculated in order to write off the value or cost of tangible fixed assets over their estimated useful economic life as follows: Buildings 2% per annum straight line Vehicles 20% of cost per annum straight line Stock is valued on a FIFO basis at the lower of cost and net realisable value",
      "marks": 4,
-     "page": 11,
-     "figure": "1"
+     "page": 11
     },
     {
      "id": "r2",
-     "text": "2 Operating Profit 2",
+     "text": "2 Operating Profit The operating profit is arrived at after charging Depreciation on tangible fixed assets 101,000 Patent amortised 7,500 Director’s remuneration 35,000 Auditors fees 8,500",
      "marks": 4,
-     "page": 11,
-     "figure": "2"
+     "page": 11
     },
     {
      "id": "r3",
-     "text": "3 Dividends 3",
+     "text": "3 Dividends Ordinary Dividends Paid 5.8 cent per share 29,000 Preference Dividends Paid 4.0 cent per share 6,000",
      "marks": 2,
-     "page": 11,
-     "figure": "3"
+     "page": 11
     },
     {
      "id": "r4",
-     "text": "Tangible Fixed Assets Land & Buildings Vehicles Total",
+     "text": "4 Tangible Fixed Assets Land & Buildings Vehicles Total Cost/Value at 01/01/2023 1,060,000 440,000 1,500,000 Disposal (210,000) (210,000) Revaluation Surplus 100,000 100,000 Cost/Value at 31/12/2023 950,000 440,000 1,390,000 Acc Depreciation 01/01/2023 55,000 75,000 130,000 Depreciation charge for year 13,000 88,000 101,000 68,000 231,000 163,000 Transfer on Revaluation (68,000) - (68,000) Acc.Depreciation 31/12/2023 - 163,000 163,000 Net book value 01/01/2023 1,005,000 365,000 1,370,000 Net book value 31/12/2023 950,000 277,000 1,227,000",
      "marks": 7,
      "page": 11
     }
@@ -62528,7 +62542,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Purpose The bank manager would want to know the reason for the loan which is for upgrading the manufacturing equipmentof the company. This seems like a good reason for granting the loan as it will improve the efficiency of the business, lower cost per unit and increase long- term profitability. Performance",
+     "text": "Purpose The bank manager would want to know the reason for the loan which is for upgrading the manufacturing equipmentof the company. This seems like a good reason for granting the loan as it will improve the efficiency of the business, lower cost per unit and increase long- term profitability.",
      "marks": 2,
      "page": 19
     },
@@ -62540,7 +62554,7 @@
     },
     {
      "id": "r3",
-     "text": "Dividend Policy • In 2023 the dividend cover is 5.89 times. (16.98% of the profits are paid out to the ordinary shareholders). • In 2022 the dividend cover was 2.5 times. (40% of the profits are paid out to the ordinary shareholders).This is an improving trend. • Bank Manager would be happy that Kelly plc is retaining profits for expansion and future repayments of loans and interest. State of Affairs",
+     "text": "Dividend Policy • In 2023 the dividend cover is 5.89 times. (16.98% of the profits are paid out to the ordinary shareholders). • In 2022 the dividend cover was 2.5 times. (40% of the profits are paid out to the ordinary shareholders).This is an improving trend. • Bank Manager would be happy that Kelly plc is retaining profits for expansion and future repayments of loans and interest.",
      "marks": 4,
      "page": 19
     },
@@ -62552,13 +62566,13 @@
     },
     {
      "id": "r5",
-     "text": "Gearing • Gearing ratio in 2023 is 26.95%(Debt to Capital Employed)/36.89%(Debt to Equity) • The company is lowly geared as this is below 50%/100%(Debt to Equity). • This means it is financed more by equity than debt and is not reliant on outside investors. • Gearing in 2022 was 15%, the trend is dis-improving. Goodwin plc is becoming more reliant on debt but the company is still considerably lowly geared. • If the new loan was granted gearing would increase to 43.1%(Debt to Capital Employed) or 75.73%(Debt to Equity). The company would still be lowly geared so there is no cause for concern.",
+     "text": "Gearing • Gearing ratio in 2023 is 26.95%(Debt to Capital Employed)/36.89%(Debt to Equity) • The company is lowly geared as this is below 50%/100%(Debt to Equity). • This means it is financed more by equity than debt and is not reliant on outside investors. • Gearing in 2022 was 15%, the trend is dis-improving. Goodwin plc is becoming more reliant on debt but the company is still considerably lowly geared. • If the new loan was granted gearing would increase to 43.1%(Debt to Capital Employed) or 75.73%(Debt to Equity). The company would still be lowly geared so there is no cause for concern. • Interest cover in 2023 is 10.17 times. • This indicates that the company has sufficient profits to pay interest payments. • The interest cover in 2022 was 5 times, so this is an improving trend. • With the new loan the interest cover would dis-improve to 4.06 times which is still a very healthy cover and would indicate that the interest payments on the new loan would be more than covered from profits.",
      "marks": 9,
      "page": 20
     },
     {
      "id": "r6",
-     "text": "Security • Debentures are €150,000 are secured against the fixed assets and and due for repayment in 2027. • Tangible Fixed assets are valued at €480,000/€530,000/€630,000. • There is sufficient security to cover the existing debentures, however the bank manager would like to question the depreciation policy of the business to ascertain the real value of the fixed assets. • The existing Tangible Fixed Assets if valued correctly could also be used as security for the new loan (480,000 – 150,000 = 330,000) with €330,000(adequate security) available, this more than covers the new loan of €200,000. • Kelly plc also has investments which cost €100,000 and are now worth €120,000. This would indicate good investment decisions by management. Prospects",
+     "text": "Security • Debentures are €150,000 are secured against the fixed assets and and due for repayment in 2027. • Tangible Fixed assets are valued at €480,000/€530,000/€630,000. • There is sufficient security to cover the existing debentures, however the bank manager would like to question the depreciation policy of the business to ascertain the real value of the fixed assets. • The existing Tangible Fixed Assets if valued correctly could also be used as security for the new loan (480,000 – 150,000 = 330,000) with €330,000(adequate security) available, this more than covers the new loan of €200,000. • Kelly plc also has investments which cost €100,000 and are now worth €120,000. This would indicate good investment decisions by management.",
      "marks": 7,
      "page": 20
     },
@@ -62933,7 +62947,7 @@
     },
     {
      "id": "r4",
-     "text": "accounts",
+     "text": "Being the posting of a bad debt recovered which had been omitted from the accounts",
      "marks": 1,
      "page": 25
     },
@@ -63022,7 +63036,7 @@
     },
     {
      "id": "r17",
-     "text": "books",
+     "text": "Being correction of error Advertising due and Rent prepaid not recorded in the books",
      "marks": 1,
      "page": 25
     },
@@ -63063,7 +63077,7 @@
     },
     {
      "id": "r23",
-     "text": "books",
+     "text": "Being the correction of incorrect entry of goods sold on credit in the books",
      "marks": 1,
      "page": 25
     },
@@ -63810,14 +63824,14 @@
     },
     {
      "id": "r8",
-     "text": "Purchases     377,880",
+     "text": "Purchases 377,880",
      "marks": 1,
      "page": 32,
      "figure": "377,880"
     },
     {
      "id": "r9",
-     "text": "Purchases     265,000",
+     "text": "Purchases 265,000",
      "marks": 1,
      "page": 32,
      "figure": "265,000"
@@ -63894,21 +63908,21 @@
     },
     {
      "id": "r20",
-     "text": "Loan Instalment   1,000",
+     "text": "Loan Instalment 1,000",
      "marks": 1,
      "page": 32,
      "figure": "1,000"
     },
     {
      "id": "r21",
-     "text": "Loan Instalment   1,000",
+     "text": "Loan Instalment 1,000",
      "marks": 1,
      "page": 32,
      "figure": "1,000"
     },
     {
      "id": "r22",
-     "text": "Loan Instalment   1,000",
+     "text": "Loan Instalment 1,000",
      "marks": 1,
      "page": 32,
      "figure": "1,000"
@@ -64800,10 +64814,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "There is a carriage in of €4,000",
+     "text": "(iii) Carriage Inwards This is a charge for delivery that is added to the cost of purchases in the Trading account. There is a carriage in of €4,000 in this question.",
      "marks": 10,
-     "page": 13,
-     "figure": "€4,000"
+     "page": 13
     }
    ]
   },
@@ -64812,10 +64825,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "It is a % of the issued share capital. In this question it will be a % of €650,000.",
+     "text": "(iv) Ordinary Dividend This is the amount of money paid to ordinary shareholders out of the profit. It is a % of the issued share capital. In this question it will be a % of €650,000.",
      "marks": 10,
-     "page": 13,
-     "figure": "€650,000."
+     "page": 13
     }
    ]
   },
@@ -64837,7 +64849,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "resources.",
+     "text": "The ROCE has increased by 4.72% from 9.5% to 14.22%. This is a good return & the business is profitable. The trend is encouraging and it is much greater than the return of approx. .0-4 % from a bank or risk free investment. It is 6.22% higher than the cost of borrowing for O’Neill Ltd. which is an efficient use of resources.",
      "marks": 10,
      "page": 13
     }
@@ -67242,7 +67254,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(f) (i) Sensitivity analysis is also known as ‘what if’ analysis. It is a technique used by management to show the effect on profit brought about by changes in the following: i. Selling price ii. Sales volume iii. Variable costs iv. Fixed costs Part (c) is an example of sensitivity analysis.",
+     "text": "(i) Sensitivity analysis is also known as ‘what if’ analysis. It is a technique used by management to show the effect on profit brought about by changes in the following: i. Selling price ii. Sales volume iii. Variable costs iv. Fixed costs Part (c) is an example of sensitivity analysis. (ii) Step fixed costs are costs that are fixed within a certain range of activity but changes outside of that range. Rent could be fixed up to a certain level of production, but if production increases and results in the rental of more factory space, then the rent would increase to a new level. (iii) Step fixed cost graph of Kells Ltd.",
      "marks": 12,
      "page": 27
     }
@@ -67308,7 +67320,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(e) (i) The principal budget factor is that aspect of the business that limits or constrains the activity of the firm and prevents the continuous growth of the business. Sales volume is the most common principal budget factor and is usually the starting point in the budgeting process. Other examples include: The output capacity of the machinery – if the machinery is limited in its output this can limit the amount of production that can take place in the business. The amount of raw materials available- if a firm has difficulty sourcing raw materials this can affect the firm’s ability to produce goods. The availability of skilled labour. This can affect the firm’s ability to produce goods.",
+     "text": "(i) The principal budget factor is that aspect of the business that limits or constrains the activity of the firm and prevents the continuous growth of the business. Sales volume is the most common principal budget factor and is usually the starting point in the budgeting process. Other examples include: The output capacity of the machinery – if the machinery is limited in its output this can limit the amount of production that can take place in the business. The amount of raw materials available- if a firm has difficulty sourcing raw materials this can affect the firm’s ability to produce goods. The availability of skilled labour. This can affect the firm’s ability to produce goods. (ii) Uncontrollable costs are costs over which the manager of a cost centre has no control and therefore, cannot be held responsible for variances in these costs e.g. rates to the local authority are uncontrollable.",
      "marks": 12,
      "page": 30
     }
@@ -67929,18 +67941,7 @@
    ]
   },
   "acc-2025-ol-q2(a)": {
-   "how": "partition",
-   "rows": [
-    {
-     "id": "r1",
-     "text": "Debtors Ledger Control Account:",
-     "marks": 30,
-     "page": 8
-    }
-   ]
-  },
-  "acc-2025-ol-q2(b)": {
-   "how": "partition",
+   "how": "span",
    "rows": [
     {
      "id": "r1",
@@ -68046,6 +68047,101 @@
      "marks": 1,
      "page": 8,
      "figure": "180"
+    }
+   ]
+  },
+  "acc-2025-ol-q2(b)": {
+   "how": "span",
+   "rows": [
+    {
+     "id": "r1",
+     "text": "01/01/2025 Balance b/d 670",
+     "marks": 2,
+     "page": 8,
+     "figure": "670"
+    },
+    {
+     "id": "r2",
+     "text": "01/01/2025 Balance b/d 51,500",
+     "marks": 3,
+     "page": 8,
+     "figure": "51,500"
+    },
+    {
+     "id": "r3",
+     "text": "Purchases 224,400",
+     "marks": 5,
+     "page": 8
+    },
+    {
+     "id": "r4",
+     "text": "Purchase returns 1,230",
+     "marks": 3,
+     "page": 8,
+     "figure": "1,230"
+    },
+    {
+     "id": "r5",
+     "text": "Discount received 575",
+     "marks": 2,
+     "page": 8,
+     "figure": "575"
+    },
+    {
+     "id": "r6",
+     "text": "Dis. disallowed 120",
+     "marks": 2,
+     "page": 8,
+     "figure": "120"
+    },
+    {
+     "id": "r7",
+     "text": "Cheque paid to suppliers 195,000",
+     "marks": 2,
+     "page": 8,
+     "figure": "195,000"
+    },
+    {
+     "id": "r8",
+     "text": "31//01/2025 Balance c/d 910",
+     "marks": 2,
+     "page": 8,
+     "figure": "910"
+    },
+    {
+     "id": "r9",
+     "text": "Contra 3,000",
+     "marks": 3,
+     "page": 8,
+     "figure": "3,000"
+    },
+    {
+     "id": "r10",
+     "text": "Bills payable 4,100",
+     "marks": 2,
+     "page": 8,
+     "figure": "4,100"
+    },
+    {
+     "id": "r11",
+     "text": "31/01/2025 Balance c/d 72,355",
+     "marks": 2,
+     "page": 8,
+     "figure": "72,355"
+    },
+    {
+     "id": "r12",
+     "text": "01/02/2025 Balance b/d 910",
+     "marks": 1,
+     "page": 8,
+     "figure": "910"
+    },
+    {
+     "id": "r13",
+     "text": "01/02/2025 Balance b/d 72,355",
+     "marks": 1,
+     "page": 8,
+     "figure": "72,355"
     }
    ]
   },
@@ -68408,13 +68504,70 @@
    ]
   },
   "acc-2025-ol-q4(c)": {
-   "how": "partition",
+   "how": "span",
    "rows": [
     {
      "id": "r1",
-     "text": "Income and Expenditure Account for year ended 31/12/2024 Income € €",
-     "marks": 30,
-     "page": 11
+     "text": "Subscriptions 22,760",
+     "marks": 6,
+     "page": 11,
+     "figure": "22,760"
+    },
+    {
+     "id": "r2",
+     "text": "Bar Profit 18,910",
+     "marks": 2,
+     "page": 11,
+     "figure": "18,910"
+    },
+    {
+     "id": "r3",
+     "text": "Interest received 750",
+     "marks": 2,
+     "page": 11,
+     "figure": "750"
+    },
+    {
+     "id": "r4",
+     "text": "Annual sponsorship 10,000",
+     "marks": 2,
+     "page": 11,
+     "figure": "10,000"
+    },
+    {
+     "id": "r5",
+     "text": "General expenses 22,520",
+     "marks": 6,
+     "page": 11,
+     "figure": "22,520"
+    },
+    {
+     "id": "r6",
+     "text": "Competition loss 700",
+     "marks": 4,
+     "page": 11,
+     "figure": "700"
+    },
+    {
+     "id": "r7",
+     "text": "Depreciation of equipment 3,320",
+     "marks": 3,
+     "page": 11,
+     "figure": "3,320"
+    },
+    {
+     "id": "r8",
+     "text": "Depreciation of clubhouse 13,600",
+     "marks": 2,
+     "page": 11,
+     "figure": "13,600"
+    },
+    {
+     "id": "r9",
+     "text": "Excess income over expenditure 31/12/2024 12,280",
+     "marks": 3,
+     "page": 11,
+     "figure": "12,280"
     }
    ]
   },
@@ -68478,10 +68631,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "this instance €120,000.",
+     "text": "(i) 8% Debentures 2029 Debentures are a long term loan. They carry a fixed annual rate of interest, in this instance 8%. They will be repaid in full in the year 2029. In this question 8% Debentures 2029 of €120,000.",
      "marks": 10,
-     "page": 12,
-     "figure": "€120,000."
+     "page": 12
     }
    ]
   },
@@ -68490,7 +68642,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "the question.",
+     "text": "(ii) Intangible Fixed Assets These are assets that cannot be seen or touched but they carry a value in the business. Examples include patents and goodwill. There is no patents or goodwill in the question.",
      "marks": 10,
      "page": 12
     }
@@ -68512,10 +68664,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "loan which €9,600.",
+     "text": "(iv) Interest Paid This is the extra money that is paid back on a loan. It is a % of the loan and is paid each year. Dunphy Ltd has to pay back 8% interest on the 120,000 loan which is €9,600.",
      "marks": 10,
-     "page": 12,
-     "figure": "€9,600."
+     "page": 12
     }
    ]
   },
@@ -68524,7 +68675,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(c) (i) Acid test ratio Current assets – closing stock: current liabilities",
+     "text": "(i) Acid test ratio Current assets – closing stock: current liabilities 186,000 – 112,700 : 67,000 73,300 : 67,000 1.09 : 1 (ii) Dunphy has an acid test ratio of 1.09:1 which is slightly above the ideal ratio of 1:1. This means the Dunphy Ltd is liquid, for every €1 owed in the short term they have €1.09 available in liquid assets. Dunphy Ltd will have no problem paying his short term debts as they fall due.",
      "marks": 10,
      "page": 13
     }
@@ -69014,19 +69165,7 @@
    ]
   },
   "acc-2025-ol-q8(b)": {
-   "how": "partition",
-   "rows": [
-    {
-     "id": "r1",
-     "text": "(b) Total cost of Job No 168",
-     "marks": 16,
-     "page": 17,
-     "figure": "168"
-    }
-   ]
-  },
-  "acc-2025-ol-q8(c)": {
-   "how": "partition",
+   "how": "span",
    "rows": [
     {
      "id": "r1",
@@ -69055,6 +69194,39 @@
      "marks": 1,
      "page": 17,
      "figure": "17,012.50"
+    }
+   ]
+  },
+  "acc-2025-ol-q8(c)": {
+   "how": "span",
+   "rows": [
+    {
+     "id": "r1",
+     "text": "Direct materials 14,500.00",
+     "marks": 3,
+     "page": 17,
+     "figure": "14,500.00"
+    },
+    {
+     "id": "r2",
+     "text": "Direct labour (80 x 15) 1,200.00",
+     "marks": 6,
+     "page": 17,
+     "figure": "1,200.00"
+    },
+    {
+     "id": "r3",
+     "text": "Fixed overhead (80 x 17.50) 1,400.00",
+     "marks": 6,
+     "page": 17,
+     "figure": "1,400.00"
+    },
+    {
+     "id": "r4",
+     "text": "Total cost 17,100.00",
+     "marks": 1,
+     "page": 17,
+     "figure": "17,100.00"
     }
    ]
   },
@@ -69093,12 +69265,46 @@
    ]
   },
   "acc-2025-ol-q9(a)": {
-   "how": "partition",
+   "how": "span",
    "rows": [
     {
      "id": "r1",
-     "text": "Sales Budget Star Moon",
-     "marks": 18,
+     "text": "Budgeted sales 8,800",
+     "marks": 3,
+     "page": 18,
+     "figure": "8,800"
+    },
+    {
+     "id": "r2",
+     "text": "Budgeted sales 9,200",
+     "marks": 3,
+     "page": 18,
+     "figure": "9,200"
+    },
+    {
+     "id": "r3",
+     "text": "Budgeted selling price X €40",
+     "marks": 3,
+     "page": 18,
+     "figure": "€40"
+    },
+    {
+     "id": "r4",
+     "text": "Moon €30",
+     "marks": 3,
+     "page": 18,
+     "figure": "€30"
+    },
+    {
+     "id": "r5",
+     "text": "352,000",
+     "marks": 3,
+     "page": 18
+    },
+    {
+     "id": "r6",
+     "text": "276,000",
+     "marks": 3,
      "page": 18
     }
    ]
@@ -70002,13 +70208,42 @@
    ]
   },
   "acc-2026-hl-q2(a)-net-debt-reconciliation": {
-   "how": "partition",
+   "how": "span",
    "rows": [
     {
      "id": "r1",
-     "text": "Reconciliation of Net Cash to Movement in Net Debt",
-     "marks": 5,
-     "page": 10
+     "text": "Increase in cash 6,400",
+     "marks": 1,
+     "page": 10,
+     "figure": "6,400"
+    },
+    {
+     "id": "r2",
+     "text": "Cash used to purchase liquid resources 15,000",
+     "marks": 1,
+     "page": 10,
+     "figure": "15,000"
+    },
+    {
+     "id": "r3",
+     "text": "Repayment of debentures 40,000",
+     "marks": 1,
+     "page": 10,
+     "figure": "40,000"
+    },
+    {
+     "id": "r4",
+     "text": "Net debt 01/01/2025 (224,000)",
+     "marks": 1,
+     "page": 10,
+     "figure": "(224,000)"
+    },
+    {
+     "id": "r5",
+     "text": "Change net debt 61,400",
+     "marks": 1,
+     "page": 10,
+     "figure": "61,400"
     }
    ]
   },
@@ -70523,7 +70758,7 @@
     },
     {
      "id": "r2",
-     "text": "Dividend Policy In 2025 the dividend cover is 3.24 times. (30.89% of the profits are paid out to the ordinary shareholders). In 2024 the dividend cover was 3.14 times. (31.82% of the profits are paid out to the ordinary shareholders). This is an improving trend. Debenture holders would be happy that Power plc is retaining more of the profits for future expansion and repayment of loans. State of Affairs",
+     "text": "Dividend Policy In 2025 the dividend cover is 3.24 times. (30.89% of the profits are paid out to the ordinary shareholders). In 2024 the dividend cover was 3.14 times. (31.82% of the profits are paid out to the ordinary shareholders). This is an improving trend. Debenture holders would be happy that Power plc is retaining more of the profits for future expansion and repayment of loans.",
      "marks": 5,
      "page": 18
     },
@@ -70541,7 +70776,7 @@
     },
     {
      "id": "r5",
-     "text": "Security Debentures are €250,000 and are secured against the fixed assets and are due for repayment in 2028. There is no evidence of any fund to repay debenture due to be repaid in full in three years. Tangible fixed assets are valued at €602,000/€652,000/€752,000. There is sufficient security to cover the existing debentures. The debenture holders should question the depreciation policy of the business to ascertain the real value of the fixed assets. Power plc also has investments which cost €100,000 and are now worth €115,000. This would indicate good investment decisions/efficient management. Investments are generating €6,000 in interest every year. Prospects",
+     "text": "Security Debentures are €250,000 and are secured against the fixed assets and are due for repayment in 2028. There is no evidence of any fund to repay debenture due to be repaid in full in three years. Tangible fixed assets are valued at €602,000/€652,000/€752,000. There is sufficient security to cover the existing debentures. The debenture holders should question the depreciation policy of the business to ascertain the real value of the fixed assets. Power plc also has investments which cost €100,000 and are now worth €115,000. This would indicate good investment decisions/efficient management. Investments are generating €6,000 in interest every year.",
      "marks": 6,
      "page": 19
     },
@@ -70679,38 +70914,33 @@
    "rows": [
     {
      "id": "r1",
-     "text": "1. Tangible fixed assets and stock 1.",
+     "text": "1. Tangible fixed assets and stock Buildings were revalued at the end of the year and have been included in the accounts at their revalued amount. Depreciation is calculated in order to write off the value or cost of tangible fixed assets over their estimated useful economic life as follows: Buildings: 2% per annum straight line basis; Vehicles: 20% per annum on a reducing balance basis. Stocks are valued on a first in first out basis at the lower of cost or net realizable value.",
      "marks": 5,
-     "page": 24,
-     "figure": "1."
+     "page": 24
     },
     {
      "id": "r2",
-     "text": "2. Operating Profit 2.",
+     "text": "2. Operating Profit The operating profit of €269,900 is arrived at after charging • Depreciation €93,600 • Patent amortised €8,500 • Auditors fees €16,000 • Legal fees €25,000",
      "marks": 5,
-     "page": 24,
-     "figure": "2."
+     "page": 24
     },
     {
      "id": "r3",
-     "text": "3. Dividends 3.",
+     "text": "3. Dividends Preference dividend €10,000 (5 cent per share) Ordinary dividend €25,000 (4.17 cent per share)",
      "marks": 4,
-     "page": 24,
-     "figure": "3."
+     "page": 24
     },
     {
      "id": "r4",
-     "text": "4. Contingent Liability 4.",
+     "text": "4. Contingent Liability The company is being sued by a former employee who is claiming unfair dismissal and is seeking compensation for €95,000 and legal fees. The company’s legal team have advised that the company is unlikely to be liable for the full amount of compensation. The company has legal fees to pay of €25,000.",
      "marks": 3,
-     "page": 24,
-     "figure": "4."
+     "page": 24
     },
     {
      "id": "r5",
-     "text": "5. Tangible Fixed assets 5.",
+     "text": "5. Tangible Fixed assets Land & Buildings Vehicles Total Cost/ value 01/01/2025 1,050,000 490,000 1,540,000 Disposal (100,000) (100,000) Revaluation Surplus 250,000 250,000 Cost/value at 31/12/2025 1,200,000 490,000 1,690,000 Acc. depreciation 01/01/2025 70,000 92,000 162,000 Depreciation charge for year 14,000 79,600 93,600 84,000 171,600 255,600 Transfer on revaluation (84,000) (84,000) Acc. depreciation 31/12/2025 0 171,600 171,600 Net book value 01/01/2025 980,000 398,000 1,378,000 Net book value 31/12/2025 1,200,000 318,400 1,518,400",
      "marks": 7,
-     "page": 25,
-     "figure": "5."
+     "page": 25
     }
    ]
   },
@@ -71419,63 +71649,49 @@
    ]
   },
   "acc-2026-hl-q8(d)": {
-   "how": "partition",
+   "how": "span",
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) Explain why it is necessary to transfer the service department overheads to the production departments. Service departments cannot recover costs because no production takes place in these departments. They are secondary to production departments. As a result, service departments costs must be transferred to production departments using machine hour/ labour hour/per unit etc. Overheads can only be recovered through production so they are included as a cost of production.",
+     "text": "Materials 18,000 (1) + 3,900 (1) 21,900.00",
      "marks": 2,
-     "page": 29,
-     "block": true
+     "page": 30
     },
     {
      "id": "r2",
-     "text": "Production department 380.40",
-     "marks": 3,
-     "page": 30,
-     "figure": "380.40"
+     "text": "Labour 4,000 (1) + 10,500 (1) 14,500.00",
+     "marks": 2,
+     "page": 30
     },
     {
      "id": "r3",
-     "text": "Production department 580.80",
+     "text": "Production department 1 60 mh x €6.34 380.40",
      "marks": 3,
-     "page": 30,
-     "figure": "580.80"
+     "page": 30
     },
     {
      "id": "r4",
-     "text": "Production Cost 80% 37,361.20",
+     "text": "Production department 2 120lh x €4.84 580.80",
      "marks": 3,
-     "page": 30,
-     "figure": "37,361.20"
+     "page": 30
     },
     {
      "id": "r5",
-     "text": "Profit 20% 9,340.30",
-     "marks": 2,
-     "page": 30,
-     "figure": "9,340.30"
+     "text": "Production Cost 80% 37,361.20",
+     "marks": 3,
+     "page": 30
     },
     {
      "id": "r6",
-     "text": "Selling Price 100% 46,701.50",
-     "marks": 3,
-     "page": 30,
-     "figure": "46,701.50"
+     "text": "Profit 20% 9,340.30",
+     "marks": 2,
+     "page": 30
     },
     {
      "id": "r7",
-     "text": "Actual overhead incurred €599,320",
-     "marks": 1,
-     "page": 30,
-     "figure": "€599,320"
-    },
-    {
-     "id": "r8",
-     "text": "Actual overhead incurred €489,200",
-     "marks": 1,
-     "page": 30,
-     "figure": "€489,200"
+     "text": "Selling Price 100% 46,701.50",
+     "marks": 3,
+     "page": 30
     }
    ]
   },
@@ -72056,7 +72272,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Production Budget • Reduce closing stocks requirements from 30%. Purchases Budget • Reduce closing stocks requirements from 20%. • Shop around and reduce the purchase price for material X to lower than €3 Cash Budget • Need to arrange an overdraft of €43,915 to cover deficit in January and February • Defer payment of purchases in February of €250,704 to March and eliminate need for overdraft in February • Arrange short term investments for some of surplus in March €92,025 and April €230,765. • Shop around for lower fixed overheads like rent and buildings insurance to get better value. • Reduce commission on sales revenue from 5%. • Rent rather than buy equipment. (ii) Differences between Management and Financial Accounting Management Accounting Financial Accounting 1. Internal: used by managers to 1. External and Internal: used by Users help in future planning and decision managers, shareholders and making. creditors to assess past performance. 2. Forward Looking: Concerned with 2. Records past Events: concerned planning for the future and provides with recording past events. Focus Information is in the form of Profit information for planning and and Loss account, Balance sheet budgeting. and Cashflow statement. 3. Micro – Accounting: providing 3. Macro-Accounting: providing information to various departments. information about the Depth Information is for cost performance of the whole centers/departments. business. 4. Prepared regularly, whenever Frequency 4. Prepared on an annual basis. required by managers. 5. Governed by Companies Acts 5. Not governed by any government Regulation and Accounting Standard such as regulations. FRS’s.",
+     "text": "(e) (i) Recommendations to Clarke Ltd: Production Budget • Reduce closing stocks requirements from 30%. Purchases Budget • Reduce closing stocks requirements from 20%. • Shop around and reduce the purchase price for material X to lower than €3 Cash Budget • Need to arrange an overdraft of €43,915 to cover deficit in January and February • Defer payment of purchases in February of €250,704 to March and eliminate need for overdraft in February • Arrange short term investments for some of surplus in March €92,025 and April €230,765. • Shop around for lower fixed overheads like rent and buildings insurance to get better value. • Reduce commission on sales revenue from 5%. • Rent rather than buy equipment. (ii) Differences between Management and Financial Accounting Management Accounting Financial Accounting Users 1. Internal: used by managers to help in future planning and decision making. 1. External and Internal: used by managers, shareholders and creditors to assess past performance. Focus 2. Forward Looking: Concerned with planning for the future and provides information for planning and budgeting. 2. Records past Events: concerned with recording past events. Information is in the form of Profit and Loss account, Balance sheet and Cashflow statement. Depth 3. Micro – Accounting: providing information to various departments. Information is for cost centers/departments. 3. Macro-Accounting: providing information about the performance of the whole business. Frequency 4. Prepared regularly, whenever required by managers. 4. Prepared on an annual basis. Regulation 5. Not governed by any government regulations. 5. Governed by Companies Acts and Accounting Standard such as FRS’s.",
      "marks": 10,
      "page": 34,
      "block": true
@@ -72789,7 +73005,7 @@
     },
     {
      "id": "r9",
-     "text": "received.",
+     "text": "Being correction of an error of omitting interest received.",
      "marks": 1,
      "page": 9
     },
@@ -73334,10 +73550,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "interest, €120,000.",
+     "text": "(i) 9% Debentures 2031 Debentures are a long term loan. They carry a fixed annual rate of interest, in this instance 9%. They will be repaid in full in the year 2031. In this question 9% Debentures 2031 of €120,000.",
      "marks": 10,
-     "page": 13,
-     "figure": "€120,000."
+     "page": 13
     }
    ]
   },
@@ -73346,10 +73561,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Ltd, carriage €6,000.",
+     "text": "(ii) Carriage inwards This is the delivery charge on goods purchased for resale by the business. It is added to the purchases/cost of sales. In this question, Kenny Ltd, carriage in is €6,000.",
      "marks": 10,
-     "page": 13,
-     "figure": "€6,000."
+     "page": 13
     }
    ]
   },
@@ -73369,10 +73583,9 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Ltd has capital employed of €970,000.",
+     "text": "(iv) Capital Employed This is the total amount of money that is invested in the business. It is made up of debentures, issued ordinary share capital and retained profit. Kenny Ltd has capital employed of €970,000.",
      "marks": 10,
-     "page": 13,
-     "figure": "€970,000."
+     "page": 13
     }
    ]
   },
@@ -73392,7 +73605,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "8.58% from 8% in 2024. This is a very good return and indicates a healthy trend. Kenny Ltd is making efficient use of their resources. The current return available from the banks or risk free investments is approx. 1/3%. Overall, Kenny Ltd is performing well and is profitable.",
+     "text": "Return on capital employed for Kenny Ltd in 2025 is 16.58% which is an increase of 8.58% from 8% in 2024. This is a very good return and indicates a healthy trend. Kenny Ltd is making efficient use of their resources. The current return available from the banks or risk free investments is approx. 1/3%. Overall, Kenny Ltd is performing well and is profitable.",
      "marks": 10,
      "page": 14
     }
@@ -73975,156 +74188,133 @@
    ]
   },
   "acc-2026-ol-q9(a)": {
-   "how": "partition",
+   "how": "span",
    "rows": [
     {
      "id": "r1",
-     "text": "Cash Budget Receipts June July Aug Sept Oct Total",
-     "marks": 58,
+     "text": "Debtors 103,400 75,600 113,200 107,800 96,400 496,400",
+     "marks": 7,
+     "page": 19
+    },
+    {
+     "id": "r2",
+     "text": "Creditors 73,400 55,400 71,500 53,600 58,900 312,800",
+     "marks": 7,
+     "page": 19
+    },
+    {
+     "id": "r3",
+     "text": "Cash 24,000 24,000 purchases",
+     "marks": 3,
+     "page": 19
+    },
+    {
+     "id": "r4",
+     "text": "Rent 6,000 6,000 6,000 6,000 6,000 30,000",
+     "marks": 7,
+     "page": 19
+    },
+    {
+     "id": "r5",
+     "text": "Motor van 29,000 29,000",
+     "marks": 4,
+     "page": 19
+    },
+    {
+     "id": "r6",
+     "text": "Wages 23,400 23,400 23,400 23,400 23,400 117,000",
+     "marks": 7,
+     "page": 19
+    },
+    {
+     "id": "r7",
+     "text": "Net cash 600 (9,200) (40,700) 24,800 8,100 (16,400)",
+     "marks": 7,
+     "page": 19
+    },
+    {
+     "id": "r8",
+     "text": "Opening cash 42,000 42,600 33,400 (7,300) 17,500 42,000",
+     "marks": 8,
+     "page": 19
+    },
+    {
+     "id": "r9",
+     "text": "Closing cash 42,600 33,400 (7,300) 17,500 25,600 25,600",
+     "marks": 8,
      "page": 19
     }
    ]
   },
   "acc-2026-ol-q9(b)": {
-   "how": "partition",
+   "how": "span",
    "rows": [
     {
      "id": "r1",
-     "text": "Debtors 103,400",
-     "marks": 1,
-     "page": 19,
-     "figure": "103,400"
+     "text": "Fixed assets 490,000",
+     "marks": 4,
+     "page": 20,
+     "figure": "490,000"
     },
     {
      "id": "r2",
-     "text": "Debtors 75,600",
-     "marks": 1,
-     "page": 19,
-     "figure": "75,600"
+     "text": "Motor van 29,000",
+     "marks": 2,
+     "page": 20,
+     "figure": "29,000"
     },
     {
      "id": "r3",
-     "text": "Debtors 113,200",
-     "marks": 1,
-     "page": 19,
-     "figure": "113,200"
+     "text": "Closing stock 79,000",
+     "marks": 2,
+     "page": 20,
+     "figure": "79,000"
     },
     {
      "id": "r4",
-     "text": "Debtors 107,800",
+     "text": "Debtors 89,800",
      "marks": 1,
-     "page": 19,
-     "figure": "107,800"
+     "page": 20,
+     "figure": "89,800"
     },
     {
      "id": "r5",
-     "text": "Debtors 96,400",
-     "marks": 1,
-     "page": 19,
-     "figure": "96,400"
+     "text": "Cash 25,600",
+     "marks": 2,
+     "page": 20,
+     "figure": "25,600"
     },
     {
      "id": "r6",
-     "text": "Debtors 496,400",
+     "text": "Creditors 61,700",
      "marks": 2,
-     "page": 19,
-     "figure": "496,400"
+     "page": 20,
+     "figure": "61,700"
     },
     {
      "id": "r7",
-     "text": "Creditors 73,400",
-     "marks": 1,
-     "page": 19,
-     "figure": "73,400"
+     "text": "Capital 650,000",
+     "marks": 2,
+     "page": 20,
+     "figure": "650,000"
     },
     {
      "id": "r8",
-     "text": "Creditors 55,400",
-     "marks": 1,
-     "page": 19,
-     "figure": "55,400"
-    },
-    {
-     "id": "r9",
-     "text": "Creditors 71,500",
-     "marks": 1,
-     "page": 19,
-     "figure": "71,500"
-    },
-    {
-     "id": "r10",
-     "text": "Creditors 53,600",
-     "marks": 1,
-     "page": 19,
-     "figure": "53,600"
-    },
-    {
-     "id": "r11",
-     "text": "Creditors 58,900",
-     "marks": 1,
-     "page": 19,
-     "figure": "58,900"
-    },
-    {
-     "id": "r12",
-     "text": "Creditors 312,800",
+     "text": "Net profit 1,700",
      "marks": 2,
-     "page": 19,
-     "figure": "312,800"
-    },
-    {
-     "id": "r13",
-     "text": "Aug Sept 24,000",
-     "marks": 1,
-     "page": 19,
-     "figure": "24,000"
-    },
-    {
-     "id": "r14",
-     "text": "Total 24,000",
-     "marks": 2,
-     "page": 19,
-     "figure": "24,000"
+     "page": 20,
+     "figure": "1,700"
     }
    ]
   },
   "acc-2026-ol-q9(c)": {
-   "how": "partition",
+   "how": "span",
    "rows": [
     {
      "id": "r1",
-     "text": "Rent 6,000",
-     "marks": 1,
-     "page": 19,
-     "figure": "6,000"
-    },
-    {
-     "id": "r2",
-     "text": "Rent 6,000",
-     "marks": 1,
-     "page": 19,
-     "figure": "6,000"
-    },
-    {
-     "id": "r3",
-     "text": "Rent 6,000",
-     "marks": 1,
-     "page": 19,
-     "figure": "6,000"
-    },
-    {
-     "id": "r4",
-     "text": "Rent 6,000",
-     "marks": 1,
-     "page": 19,
-     "figure": "6,000"
-    },
-    {
-     "id": "r5",
-     "text": "Rent 6,000",
-     "marks": 1,
-     "page": 19,
-     "figure": "6,000"
+     "text": "(b) Two benefits • It shows the surplus/deficit at the end of each month • It can help Kelly to decide when a bank overdraft is needed • It can help Kelly to decide how to invest the surplus • A cash budget can show the inflows and outflows for a period of time",
+     "marks": 5,
+     "page": 20
     }
    ]
   }

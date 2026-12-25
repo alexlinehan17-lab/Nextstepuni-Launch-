@@ -13,7 +13,9 @@ describe('Accounting source review, 28 October 2026', () => {
     const retained = review.tasks.filter(task => task.status === 'retained-source');
     // June's residue; a deferred sitting's residue (accounting/build.py) is its own, each with its reason.
     const deferredResidue = residue.tasks.filter(task => task.id.includes('-deferred-'));
-    expect(retained.map(task => task.id).sort())
+    // Two 2016 Higher budgets read as another part's figures and were withdrawn on 25 December 2026 (acc_row_spans.json).
+    const withdrawn = ['acc-2016-hl-q9(b)', 'acc-2016-hl-q9(c)'];
+    expect([...retained.map(task => task.id), ...withdrawn].sort())
       .toEqual(residue.tasks.filter(task => !deferredResidue.includes(task)).map(task => task.id).sort());
     expect(deferredResidue.map(task => task.id).sort()).toEqual([
       'acc-2022-hl-deferred-q7(a)', 'acc-2022-hl-deferred-q7(e)', 'acc-2022-hl-deferred-q8(a)(i)-break-even',
@@ -58,5 +60,21 @@ describe('Accounting source review, 28 October 2026', () => {
     // Explanations retain all source alternatives; they are not truncated to the parser's 400 characters.
     expect(rows['acc-2021-hl-q6(b)'].rows[0].text).toContain('The report will state the elements');
     expect(rows['acc-2023-hl-q8(b)(ii)'].rows[0].text).toContain('Profit is higher under absorption costing');
+  });
+
+  it('shows each part its own printed answer, whole', () => {
+    const text = (id: string) => rows[id].rows.map(row => row.text).join(' | ');
+    // These parts carried another part's figures: the scheme prints the marks on the account's title as well.
+    expect(text('acc-2023-ol-q4(b)')).toContain('Purchases 160,000');
+    expect(text('acc-2025-ol-q8(c)')).toContain('(80 x 17.50)');
+    expect(text('acc-2026-ol-q9(b)')).toContain('Fixed assets 490,000');
+    expect(text('acc-2026-ol-q9(c)')).toMatch(/surplus\/deficit at the end of each month/);
+    // These carried only the last printed line, or a heading in place of the note.
+    expect(text('acc-2010-ol-q5(b)(i)')).toMatch(/The amount owed to the shareholders by the Company/);
+    expect(text('acc-2018-hl-q6(a)-notes')).toMatch(/The operating profit is arrived at after charging/);
+    expect(text('acc-2025-hl-q9(e)')).toMatch(/Uncontrollable costs are costs over which/);
+    // No row ends on the next section's heading.
+    const headed = Object.entries(rows).filter(([, card]) => card.rows.some(row => row.text.length > 60 && /(?:Performance|Prospects|State of Affairs)$/.test(row.text)));
+    expect(headed.map(([id]) => id)).toEqual([]);
   });
 });

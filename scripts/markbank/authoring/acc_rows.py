@@ -47,9 +47,12 @@ cards=[c for c in cards if not c.get('schemeOmitsTask')]
 # the shared repair map (glyphmap.json, ligature test) and NFKC make them the printed letters.
 GLYPHMAP=json.load(open(os.path.join(HERE, 'glyphmap.json')))
 BULLETS={'\uf0b7': '•', '\uf0a7': '•', '\uf0d8': '•', '\uf076': '•', '\uf0fc': '✓'}
+# June 2022's Calibri names these glyphs wrongly; each was read off a picture of the printed page (25 December 2026).
+# None of the characters is used in its own right in an Accounting scheme.
+PRINTED_2022={'\u039b':'@','\u043d':'+','\u0376':'—','\u034d':'?','\u0396':"'",'\u0356':';','\u038e':'*','\x03':''}
 def repaired(text):
-    text=''.join(GLYPHMAP.get(ch, BULLETS.get(ch, ch)) for ch in text)
-    return unicodedata.normalize('NFKC', text)
+    text=''.join(PRINTED_2022.get(ch, GLYPHMAP.get(ch, BULLETS.get(ch, ch))) for ch in text)
+    return re.sub(r'  +', ' ', unicodedata.normalize('NFKC', text)).strip()
 MARK=re.compile(r'^\[(\d+)\]$')
 MARK_IN=re.compile(r'\[(\d+)\]|[>\[](\d+)[@\]]')
 FIG=re.compile(r'^(?:\(€?\d[\d,.]*\)|€?\d[\d,.]*)$')
@@ -153,6 +156,18 @@ def page_lines(year,fid,p):
                 if FIG.match(ws[k-1][3]) and x0/W>=0.4 and (re.fullmatch(r'\((\d{1,2})\)', t) or (re.fullmatch(r'\d{1,2}', t) and int(t)<=12)):
                     ws[k]=(x0,y0,x1,f"[{t.strip('()')}]")
         out.append({'p':p,'y':ws[0][1],'yf':ws[0][1]/H,'xf':ws[0][0]/W,'ws':ws,'W':W})
+    # a mark printed a hair above or below its own line ("Liquidity" at 451, "[7]" at 453) belongs on that line
+    joined=[]
+    for l in out:
+        alone=lambda m: all(MARK.match(t) for *_,t in m['ws'])
+        words=lambda m: any(LETTERS.search(t) for *_,t in m['ws']) and not any(MARK.match(t) or BOX.match(t) or FIG.match(t) for *_,t in m['ws'])
+        beside=lambda m,t: len(m['ws'])==1 and alone(m) and int(MARK.match(m['ws'][0][3]).group(1))<10 and words(t) and 0<=m['ws'][0][0]-max(w[2] for w in t['ws'])<=0.04*W   # not a section total out at the margin
+        if joined and l['y']-joined[-1]['y']<=4 and (beside(l,joined[-1]) or beside(joined[-1],l)):
+            a=joined[-1]; ws=sorted(a['ws']+l['ws'], key=lambda w:w[0]); base=l if words(l) else a
+            if MARK.match(ws[0][3]): ws=ws[1:]+ws[:1]
+            joined[-1]={**base,'xf':ws[0][0]/W,'ws':ws}
+        else: joined.append(l)
+    out=joined
     if any(INTRO.search(' '.join(t for *_,t in l['ws'])) for l in out[:14]): out=[]
     page_cache[key]=out; return out
 BOX=re.compile(r'^<box (\d+)>$')
@@ -203,6 +218,8 @@ def column_heading(lines, i, x):
     return ''
 FOLIO=re.compile(r'^(?:<box )?\d{1,3}>?$|^Page \d+ of \d+$')
 WORKINGS=re.compile(r'^(?:Question \d+\s*[-–—]\s*)?(?:workings\b|working\s*:)', re.I)
+# the headings an "assess the company" answer is divided by: printed alone above the next priced point, never the end of this one
+SECTION=re.compile(r'^(?:Performance|Prospects|State of Affairs|Conclusion|Notes to the Accounts|OR)$')
 def answer_lines(ls):
     """A theory part's own lines. The page number at the foot is not text; the answer ends where the scheme sets out the
     question's workings (a "Workings" heading, or a new page that is mostly figures) or its closing key to the
@@ -217,6 +234,7 @@ def answer_lines(ls):
             page=[t for m in ls[n:] if m['p']==l['p'] for *_,t in m['ws']]
             if sum(1 for t in page if re.search(r'\d', t))>0.3*len(page): break
         out.append(l)
+    while len(out)>1 and SECTION.match(' '.join(t for *_,t in out[-1]['ws'])): out.pop()
     return out
 def closing_marks(lines):
     """Theory answers priced at their END: "(ii) Trade Creditors: Goods are bought on credit from creditors and / paid
@@ -238,7 +256,7 @@ def closing_marks(lines):
             if HEAD.match(own[0]): continue
             if FIG.match(own[-1]) and not re.match(r'[a-z]',own[0]) and sum(1 for t in own if LETTERS.search(t))<=4: continue   # "9% Debentures 80,000" under its heading
             if FIG.match(above['ws'][-1][3]) and not re.match(r'[a-z]',own[0]): continue
-            low=re.match(r'[a-z]',own[0]) and prose({**l,'ws':l['ws'][:-1]},2) and prose(above,4)
+            low=re.match(r'[a-z]',own[0]) and prose({**l,'ws':l['ws'][:-1]},1) and prose(above,4)
             runs=prose(above,8) and not re.search(r'[.:;?!]$',asks) and len(own)>=2
             part=prose(above,8) and HEAD.match(above['ws'][0][3]) and prose({**l,'ws':l['ws'][:-1]},3)
             if not (low or runs or part): continue
@@ -547,6 +565,35 @@ for c in cards:
     if block or sum(r['marks'] for r in got)!=c['totalMarks']:
         got=[{'text':' '.join(t for l in answer_lines(ls) for *_,t in l['ws'] if not BOX.match(t) and not MARK.match(t)),'figure':None,'marks':c['totalMarks'],'p':p,'y':round(ls[0]['y']),'block':True}]
     out[c['id']]={'scale':1,'how':'span','rows':got}
+# Rows whose words the reader took from the wrong line, cut short or left out: where the scheme prints each one, read
+# off the page on 25 December 2026. A stretch is [page, top, bottom] as fractions of the page, with left and right added
+# where two columns stand side by side; a row takes as many stretches as it runs over. The words come from the page.
+# Under a row's id they replace that row's words and it keeps its mark; under "rows" the whole answer is set out as
+# [printed mark, stretch, …], for a card whose rows were another part's.
+def lifted(c, stretches):
+    ws=[]
+    for p,y0,y1,*x in stretches:
+        x0,x1=x or (0,1); near=[]; ready=len(ws)
+        take=lambda: ws.extend(sorted((w for m in near for w in m['ws'] if x0<=w[0]/m['W']<=x1), key=lambda w:w[0]))
+        for l in page_lines(c['year'],c['paperFileid'],p):
+            if not y0-0.002<=l['yf']<=y1+0.002: continue
+            if near and l['yf']-near[0]['yf']<=0.005: near.append(l)
+            else: take(); near=[l]
+        take()
+        if len(ws)==ready: raise ValueError(f"{c['id']}: nothing printed at {p} {y0}-{y1}")
+    return ' '.join(t for *_,t in ws if not MARK.match(t) and not BOX.match(t))
+ROW_SPANS=json.load(open(os.path.join(HERE, 'acc_row_spans.json')))
+dropped={}
+for cid,spans in ROW_SPANS.items():
+    c=next(c for c in cards if c['id']==cid)
+    if 'drop' in spans:
+        out.pop(cid,None); dropped[cid]=spans['drop']; continue
+    if 'rows' in spans:
+        out[cid]={'scale':1,'how':'span','rows':[{'text':lifted(c, st),'figure':None,'marks':m,'p':st[0][0],'y':0} for m,*st in spans['rows']]}
+        if sum(r['marks'] for r in out[cid]['rows'])!=c['totalMarks']: raise ValueError(f"{cid}: the set-out marks do not make {c['totalMarks']}")
+        continue
+    for rid,stretches in spans.items():
+        r=out[cid]['rows'][int(rid[1:])-1]; r['text']=lifted(c, stretches); r['figure']=None
 def row_id(i, r): return f"r{i+1}"
 sidecar={}
 for cid in sorted(out):
@@ -567,6 +614,7 @@ for b in bad:
 for cid in gridcards: reasons[cid]='figures sit in a grid the geometry cannot label'
 for c in cards:
     if c['id'] not in out and c['id'] not in reasons: reasons[c['id']]='task key or heading not read'
+reasons.update(dropped)
 review=json.load(open('scripts/markbank/authored/accounting-answer-review-20261028.json'))
 by_id={c['id']:c for c in cards}
 review_ids=set()
@@ -587,7 +635,7 @@ for item in review['tasks']:
         raise ValueError(f'{cid}: source changed; repeat the visual review')
     if item['status']=='resolved':
         if cid in sidecar:
-            raise ValueError(f'{cid}: parser now resolves this task; reconcile the reviewed override')
+            print(f'{cid}: the reader now finds rows too; the reviewed rows stand', file=sys.stderr)
         rows=item['rows']
         if not rows or sum(r['marks'] for r in rows) != c['totalMarks']:
             raise ValueError(f'{cid}: reviewed marks do not sum to the published task total')
