@@ -17,6 +17,7 @@ import { CARDS as GERMAN_HIGHER } from '../components/MarkBank/cards/german/high
 import { CARDS as IRISH_HIGHER } from '../components/MarkBank/cards/irish/higher';
 import { CARDS as JUNIOR_IRISH_HIGHER } from '../components/MarkBank/cards/jc-irish/higher';
 import { CARDS as JUNIOR_FRENCH } from '../components/MarkBank/cards/jc-french/common';
+import { CARDS as JUNIOR_SPANISH } from '../components/MarkBank/cards/jc-spanish/common';
 import { CARDS as MUSIC_HIGHER } from '../components/MarkBank/cards/music/higher';
 import {
   LISTENING_SUBJECT_IDS, hostedRecordingCount, listeningSittings, partLabel, secFilePrefix, type StudioSitting,
@@ -150,6 +151,19 @@ describe('Junior Cycle French', () => {
   });
 });
 
+describe('Junior Cycle Spanish', () => {
+  it('is the eight Questions of Section A, each sat on its own, with its parts by letter', () => {
+    const papers = listeningSittings(JUNIOR_SPANISH);
+    expect(papers.map(paper => [paper.year, paper.sections.length])).toEqual([2026, 2025, 2024, 2023, 2022].map(year => [year, 8]));
+    for (const paper of papers) {
+      expect(paper.sections.map(section => section.title)).toEqual(paper.sections.map((_, i) => `Question ${i + 1}`));
+      expect(paper.sections.reduce((sum, section) => sum + section.marks, 0), paper.title).toBe(140);
+      expect(paper.playsInApp, paper.title).toBe(true);
+    }
+    expect(papers[0].sections[0].cards.map(card => partLabel(card))).toEqual(['(a)', '(b)', '(c)', '(d)']);
+  });
+});
+
 describe('every deck', () => {
   it('places each recording card once, in a subject the Studio lists', async () => {
     const withRecordings = new Set<string>();
@@ -214,6 +228,7 @@ describe('every deck', () => {
     // The two Irish exams share the subject code 001 and never each other's recordings.
     expect(hostedRecordingCount('jc-irish')).toBe(5);
     expect(hostedRecordingCount('jc-french')).toBe(5);
+    expect(hostedRecordingCount('jc-spanish')).toBe(5);
     expect(hostedRecordingCount('biology')).toBe(0);
   }, 240_000);
 });
