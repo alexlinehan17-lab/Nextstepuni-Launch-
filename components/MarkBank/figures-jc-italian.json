@@ -1,4 +1,103 @@
 {
+ "jc-italian-2023-cl-q1-a": {
+  "src": "/exam-figures/jc-italian/markbank/jc-italian-2023-cl-q1-a.png",
+  "md5": "d4525ac920d9a11a565e96141e423bb4",
+  "alt": "Four pictures, each with a box to tick under it. From left to right: a fruit and vegetable stall; shelves of books with a globe; a shoe shop; a café table with two chairs under a parasol.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q1(a)",
+  "year": 2023,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Italian 2023 Common Level paper — © State Examinations Commission."
+ },
+ "jc-italian-2023-cl-q1-d": {
+  "src": "/exam-figures/jc-italian/markbank/jc-italian-2023-cl-q1-d.png",
+  "md5": "c284e058cb6c39a5dc4cecb7297eba7b",
+  "alt": "Four pictures, each with a box to tick under it. From left to right: a classroom with a blackboard and desks; an airport with a plane overhead; a supermarket trolley full of shopping; a theatre stage with red curtains.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q1(d)",
+  "year": 2023,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Italian 2023 Common Level paper — © State Examinations Commission."
+ },
+ "jc-italian-2023-cl-q2-b": {
+  "src": "/exam-figures/jc-italian/markbank/jc-italian-2023-cl-q2-b.png",
+  "md5": "673eefe70462fa0f97f7c7e8dfd94abe",
+  "alt": "Two rows of the printed table of Leo’s day. The example, row (a): Alle sette, beside a boy waking in bed under a clock reading 07:00. Row (b): boxes for 07:30, 07:45 and 08:30, beside a steaming cup and a croissant.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q2(b)",
+  "year": 2023,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Italian 2023 Common Level paper — © State Examinations Commission."
+ },
+ "jc-italian-2023-cl-q2-c": {
+  "src": "/exam-figures/jc-italian/markbank/jc-italian-2023-cl-q2-c.png",
+  "md5": "c375152c49cec2e8d59acc732eceebac",
+  "alt": "Two rows of the printed table of Leo’s day. The example, row (a): Alle sette, beside a boy waking in bed under a clock reading 07:00. Row (c): Alle 8.20, beside boxes for Va a scuola and Va a prendere l’autobus.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q2(c)",
+  "year": 2023,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Italian 2023 Common Level paper — © State Examinations Commission."
+ },
+ "jc-italian-2023-cl-q2-d": {
+  "src": "/exam-figures/jc-italian/markbank/jc-italian-2023-cl-q2-d.png",
+  "md5": "caf55cc805b4f29d15fda9d9479fb904",
+  "alt": "Two rows of the printed table of Leo’s day. The example, row (a): Alle sette, beside a boy waking in bed under a clock reading 07:00. Row (d): boxes for 12:30, 12:45 and 13:00, beside a plate, a fork, a knife and a spoon.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q2(d)",
+  "year": 2023,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Italian 2023 Common Level paper — © State Examinations Commission."
+ },
+ "jc-italian-2023-cl-q2-e": {
+  "src": "/exam-figures/jc-italian/markbank/jc-italian-2023-cl-q2-e.png",
+  "md5": "83a52f03ed182c345afcdc67c564135a",
+  "alt": "Two rows of the printed table of Leo’s day. The example, row (a): Alle sette, beside a boy waking in bed under a clock reading 07:00. Row (e): Dove va dalle 5 alle 6 e mezza di sera?, beside two lines to write on.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q2(e)",
+  "year": 2023,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Italian 2023 Common Level paper — © State Examinations Commission."
+ },
+ "jc-italian-2023-cl-q2-f": {
+  "src": "/exam-figures/jc-italian/markbank/jc-italian-2023-cl-q2-f.png",
+  "md5": "87f8af5e5ffa1e180f7bb80826d69ad2",
+  "alt": "Two rows of the printed table of Leo’s day. The example, row (a): Alle sette, beside a boy waking in bed under a clock reading 07:00. Row (f): Prima di dormire, beside boxes for legge and ascolta la musica.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q2(f)",
+  "year": 2023,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Italian 2023 Common Level paper — © State Examinations Commission."
+ },
+ "jc-italian-2023-cl-q4-a": {
+  "src": "/exam-figures/jc-italian/markbank/jc-italian-2023-cl-q4-a.png",
+  "md5": "b51170ee82ee6019f33a673bc644b84b",
+  "alt": "Three pictures, each with a box to tick under it. From left to right: a dentist treating a patient in a chair; a doctor in a white coat holding up an X-ray; a barber with scissors beside a man in a chair.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q4(a)",
+  "year": 2023,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Italian 2023 Common Level paper — © State Examinations Commission."
+ },
+ "jc-italian-2023-cl-q5-a": {
+  "src": "/exam-figures/jc-italian/markbank/jc-italian-2023-cl-q5-a.png",
+  "md5": "d52152ada55a3cedf88bdf7a8e36e906",
+  "alt": "Four pictures, each with a box to tick under it. From left to right: a yellow sun; blue clouds with snow falling; a cloud with a face, blowing wind; a grey cloud with rain falling.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q5(a)",
+  "year": 2023,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Italian 2023 Common Level paper — © State Examinations Commission."
+ },
  "jc-italian-2024-cl-q8-c": {
   "src": "/exam-figures/jc-italian/markbank/jc-italian-2024-cl-q8-c.png",
   "md5": "f7e946f090d245740321de842ae7a7a9",
