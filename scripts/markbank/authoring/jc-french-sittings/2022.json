@@ -738,7 +738,7 @@
     "a"
    ],
    "kind": "question",
-   "stem": "Listen carefully to the following and answer the questions in English. Eric",
+   "stem": "Listen carefully to the following and answer the questions in English.",
    "question": [
     "Eric",
     "What is the weather like in January in Montréal?"
@@ -781,7 +781,7 @@
     "b"
    ],
    "kind": "question",
-   "stem": "Listen carefully to the following and answer the questions in English. Eric",
+   "stem": "Listen carefully to the following and answer the questions in English.",
    "question": [
     "Djamila",
     "What is the weather like in summer in Casablanca?"
@@ -808,7 +808,7 @@
     "c"
    ],
    "kind": "question",
-   "stem": "Listen carefully to the following and answer the questions in English. Eric",
+   "stem": "Listen carefully to the following and answer the questions in English.",
    "question": [
     "Pierre",
     "In what season does it rain a lot in Cayenne?"

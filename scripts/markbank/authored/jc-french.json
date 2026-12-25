@@ -16222,7 +16222,7 @@
   "topicId": "jc-french-0-2",
   "conceptId": "jc-french-eric-weather-like-january-montreal",
   "questionText": "Eric\nWhat is the weather like in January in Montréal?",
-  "stem": "Listen carefully to the following and answer the questions in English. Eric",
+  "stem": "Listen carefully to the following and answer the questions in English.",
   "audioMaterial": {
    "kind": "source-audio",
    "label": "Question 7",
@@ -16294,7 +16294,7 @@
   "topicId": "jc-french-0-2",
   "conceptId": "jc-french-djamila-weather-like-summer-casablanca",
   "questionText": "Djamila\nWhat is the weather like in summer in Casablanca?",
-  "stem": "Listen carefully to the following and answer the questions in English. Eric",
+  "stem": "Listen carefully to the following and answer the questions in English.",
   "audioMaterial": {
    "kind": "source-audio",
    "label": "Question 7",
@@ -16350,7 +16350,7 @@
   "topicId": "jc-french-0-2",
   "conceptId": "jc-french-pierre-season-rain-lot-cayenne",
   "questionText": "Pierre\nIn what season does it rain a lot in Cayenne?",
-  "stem": "Listen carefully to the following and answer the questions in English. Eric",
+  "stem": "Listen carefully to the following and answer the questions in English.",
   "audioMaterial": {
    "kind": "source-audio",
    "label": "Question 7",

@@ -8589,7 +8589,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2022 Common Level — © State Examinations Commission.",
     id: "jc-french-2022-cl-q7-a", topicId: "jc-french-0-2", conceptId: "jc-french-eric-weather-like-january-montreal",
     section: "A", questionRef: "2022 CL Q7(a)",
-    stem: "Listen carefully to the following and answer the questions in English. Eric",
+    stem: "Listen carefully to the following and answer the questions in English.",
     questionText: "Eric\nWhat is the weather like in January in Montréal?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -8613,7 +8613,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2022 Common Level — © State Examinations Commission.",
     id: "jc-french-2022-cl-q7-b", topicId: "jc-french-0-2", conceptId: "jc-french-djamila-weather-like-summer-casablanca",
     section: "A", questionRef: "2022 CL Q7(b)",
-    stem: "Listen carefully to the following and answer the questions in English. Eric",
+    stem: "Listen carefully to the following and answer the questions in English.",
     questionText: "Djamila\nWhat is the weather like in summer in Casablanca?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -8637,7 +8637,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2022 Common Level — © State Examinations Commission.",
     id: "jc-french-2022-cl-q7-c", topicId: "jc-french-0-2", conceptId: "jc-french-pierre-season-rain-lot-cayenne",
     section: "A", questionRef: "2022 CL Q7(c)",
-    stem: "Listen carefully to the following and answer the questions in English. Eric",
+    stem: "Listen carefully to the following and answer the questions in English.",
     questionText: "Pierre\nIn what season does it rain a lot in Cayenne?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
