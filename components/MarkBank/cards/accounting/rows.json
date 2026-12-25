@@ -51118,7 +51118,7 @@
     },
     {
      "id": "r14",
-     "text": "PAzE 1,850",
+     "text": "PAYE 1,850",
      "marks": 1,
      "page": 5,
      "figure": "1,850"
@@ -51484,7 +51484,7 @@
     },
     {
      "id": "r17",
-     "text": "PAzE & PRSI 27,700",
+     "text": "PAYE & PRSI 27,700",
      "marks": 1,
      "page": 8,
      "figure": "27,700"
@@ -53171,29 +53171,27 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Apportion [60%/40%] Service A 74,370",
+     "text": "Apportion Service A Production 1 74,370",
      "marks": 2,
      "page": 34
     },
     {
      "id": "r2",
-     "text": "Production Service 49,580",
+     "text": "Apportion Service A Production 2 49,580",
      "marks": 2,
-     "page": 34,
-     "figure": "49,580"
+     "page": 34
     },
     {
      "id": "r3",
-     "text": "Apportion [35%/65%] Service B 34,195",
+     "text": "Apportion Service B Production 1 34,195",
      "marks": 2,
      "page": 34
     },
     {
      "id": "r4",
-     "text": "Production Service 63,505",
+     "text": "Apportion Service B Production 2 63,505",
      "marks": 2,
-     "page": 34,
-     "figure": "63,505"
+     "page": 34
     }
    ]
   },
@@ -60538,10 +60536,9 @@
     },
     {
      "id": "r3",
-     "text": "Plant and Machinery N17 & N18 000",
+     "text": "Plant and Machinery N17 & N18 740, 000",
      "marks": 2,
-     "page": 8,
-     "figure": "000"
+     "page": 8
     },
     {
      "id": "r4",
@@ -70335,30 +70332,27 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Labour hours 39,438",
+     "text": "Apportion Service A Production 1 39,438",
      "marks": 2,
-     "page": 29,
-     "figure": "39,438"
+     "page": 29
     },
     {
      "id": "r2",
-     "text": "Labour hours 92,022",
+     "text": "Apportion Service A Production 2 92,022",
      "marks": 2,
-     "page": 29,
-     "figure": "92,022"
+     "page": 29
     },
     {
      "id": "r3",
-     "text": "Apportion Service B Labour hours 29,592",
+     "text": "Apportion Service B Production 1 29,592",
      "marks": 2,
      "page": 29
     },
     {
      "id": "r4",
-     "text": "Production Service 69,048",
+     "text": "Apportion Service B Production 2 69,048",
      "marks": 2,
-     "page": 29,
-     "figure": "69,048"
+     "page": 29
     }
    ]
   },
