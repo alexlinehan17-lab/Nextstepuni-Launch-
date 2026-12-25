@@ -118,6 +118,8 @@ describe('Junior Cycle German listening', () => {
   it('half marks for an answer in English are a step of the answer; spelling is marked by the scheme\'s count of mistakes', () => {
     expect(card('2024-cl-q4-a').rows!.map(row => [row.verbatim, row.permittedMarks])).toEqual([['(mit dem) Rad', [0, 1, 2]]]);
     expect(card('2024-cl-q4-a').rows![0].contextNote).toMatch(/^If entire question answered in English\/Irish: award half marks\./);
+    // Two of the scheme's own sentences follow each other as sentences, never "marks.; If".
+    expect(authored.flatMap(c => c.rows ?? []).filter(row => row.contextNote?.includes('.;'))).toEqual([]);
     expect(card('2026-cl-q8-c').rows![0]).toMatchObject({ permittedMarks: [0, 1, 3], contextNote: '0 – 1 mistake: 3 marks; 2 mistakes: 1 mark' });
   });
 });

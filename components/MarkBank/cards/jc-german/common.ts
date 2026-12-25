@@ -5139,7 +5139,7 @@ export const CARDS: SecCard[] = [
     questionText: "Wie kommt er zur Schule?",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "q4-a-1", kind: "criterion", verbatim: "(mit dem) Rad", marks: 2, contextNote: "If entire question answered in English/Irish: award half marks.; If some answers are given in English/Irish and German: award correct German answers only.", permittedMarks: [0,1,2] },
+    { id: "q4-a-1", kind: "criterion", verbatim: "(mit dem) Rad", marks: 2, contextNote: "If entire question answered in English/Irish: award half marks. If some answers are given in English/Irish and German: award correct German answers only.", permittedMarks: [0,1,2] },
     ],
     audioMaterial: {
           "kind": "source-audio",
@@ -5172,7 +5172,7 @@ export const CARDS: SecCard[] = [
     questionText: "Wie viele Stunden Unterricht hat er pro Tag?",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "q4-b-1", kind: "criterion", verbatim: "sechs/6", marks: 2, contextNote: "If entire question answered in English/Irish: award half marks.; If some answers are given in English/Irish and German: award correct German answers only.", permittedMarks: [0,1,2] },
+    { id: "q4-b-1", kind: "criterion", verbatim: "sechs/6", marks: 2, contextNote: "If entire question answered in English/Irish: award half marks. If some answers are given in English/Irish and German: award correct German answers only.", permittedMarks: [0,1,2] },
     ],
     audioMaterial: {
           "kind": "source-audio",
@@ -5205,7 +5205,7 @@ export const CARDS: SecCard[] = [
     questionText: "Wo isst er zu Mittag?",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "q4-c-1", kind: "criterion", verbatim: "(in der) Kantine", marks: 2, contextNote: "If entire question answered in English/Irish: award half marks.; If some answers are given in English/Irish and German: award correct German answers only.", permittedMarks: [0,1,2] },
+    { id: "q4-c-1", kind: "criterion", verbatim: "(in der) Kantine", marks: 2, contextNote: "If entire question answered in English/Irish: award half marks. If some answers are given in English/Irish and German: award correct German answers only.", permittedMarks: [0,1,2] },
     ],
     audioMaterial: {
           "kind": "source-audio",
@@ -5238,7 +5238,7 @@ export const CARDS: SecCard[] = [
     questionText: "Was spielt er unter der Woche?",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "q4-d-1", kind: "criterion", verbatim: "Gitarre", marks: 2, contextNote: "If entire question answered in English/Irish: award half marks.; If some answers are given in English/Irish and German: award correct German answers only.", permittedMarks: [0,1,2] },
+    { id: "q4-d-1", kind: "criterion", verbatim: "Gitarre", marks: 2, contextNote: "If entire question answered in English/Irish: award half marks. If some answers are given in English/Irish and German: award correct German answers only.", permittedMarks: [0,1,2] },
     ],
     audioMaterial: {
           "kind": "source-audio",
@@ -5253,7 +5253,7 @@ export const CARDS: SecCard[] = [
     questionFigure: {
           "candId": "jc-german-2024-cl-q4-d",
           "src": "/exam-figures/jc-german/markbank/jc-german-2024-cl-q4-d.png",
-          "srcHash": "4577d3f04d672969421d8299f2a4ac75",
+          "srcHash": "101d1b417c3e93e0b175febfda3fc390",
           "alt": "Two rows of the table headed Alban. The example: a red alarm clock, Wann steht er auf?, with the answer um halb sieben written in. Under it, row (d): the word HOBBY in a ring of small pictures, Was spielt er unter der Woche? and an empty space for the answer.",
           "lettersVisible": [],
           "attribution": "As printed in the SEC Junior Cycle German 2024 Common Level paper — © State Examinations Commission.",
@@ -5271,7 +5271,7 @@ export const CARDS: SecCard[] = [
     questionText: "Wen besucht er samstags?",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "q4-e-1", kind: "criterion", verbatim: "Oma/Großmutter", marks: 2, contextNote: "If entire question answered in English/Irish: award half marks.; If some answers are given in English/Irish and German: award correct German answers only.", permittedMarks: [0,1,2] },
+    { id: "q4-e-1", kind: "criterion", verbatim: "Oma/Großmutter", marks: 2, contextNote: "If entire question answered in English/Irish: award half marks. If some answers are given in English/Irish and German: award correct German answers only.", permittedMarks: [0,1,2] },
     ],
     audioMaterial: {
           "kind": "source-audio",
@@ -5304,7 +5304,7 @@ export const CARDS: SecCard[] = [
     questionText: "Was macht er sonntags?",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "q4-f-1", kind: "criterion", verbatim: "Ist faul/faul sein / bleibt zu Hause/zu Hause bleiben / (macht) nichts", marks: 2, contextNote: "If entire question answered in English/Irish: award half marks.; If some answers are given in English/Irish and German: award correct German answers only.", permittedMarks: [0,1,2] },
+    { id: "q4-f-1", kind: "criterion", verbatim: "Ist faul/faul sein / bleibt zu Hause/zu Hause bleiben / (macht) nichts", marks: 2, contextNote: "If entire question answered in English/Irish: award half marks. If some answers are given in English/Irish and German: award correct German answers only.", permittedMarks: [0,1,2] },
     ],
     audioMaterial: {
           "kind": "source-audio",
@@ -7404,9 +7404,9 @@ export const CARDS: SecCard[] = [
     questionText: "Welche Interessen hat Chloe?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "q3-d-1", kind: "criterion", verbatim: "Fußball", marks: 2, contextNote: "(Allow: Deutsch lernen); If (d) is answered in English/Irish: award half marks.; If some answers are given in English/Irish and German: award correct German answers only.", permittedMarks: [0,1,2] },
-    { id: "q3-d-2", kind: "criterion", verbatim: "Einkaufen", marks: 2, contextNote: "If (d) is answered in English/Irish: award half marks.; If some answers are given in English/Irish and German: award correct German answers only.", permittedMarks: [0,1,2] },
-    { id: "q3-d-3", kind: "criterion", verbatim: "Auto(s)", marks: 2, contextNote: "If (d) is answered in English/Irish: award half marks.; If some answers are given in English/Irish and German: award correct German answers only.", permittedMarks: [0,1,2] },
+    { id: "q3-d-1", kind: "criterion", verbatim: "Fußball", marks: 2, contextNote: "(Allow: Deutsch lernen); If (d) is answered in English/Irish: award half marks. If some answers are given in English/Irish and German: award correct German answers only.", permittedMarks: [0,1,2] },
+    { id: "q3-d-2", kind: "criterion", verbatim: "Einkaufen", marks: 2, contextNote: "If (d) is answered in English/Irish: award half marks. If some answers are given in English/Irish and German: award correct German answers only.", permittedMarks: [0,1,2] },
+    { id: "q3-d-3", kind: "criterion", verbatim: "Auto(s)", marks: 2, contextNote: "If (d) is answered in English/Irish: award half marks. If some answers are given in English/Irish and German: award correct German answers only.", permittedMarks: [0,1,2] },
     ],
     audioMaterial: {
           "kind": "source-audio",
@@ -7429,9 +7429,9 @@ export const CARDS: SecCard[] = [
     questionText: "Students from the partner school talk about their school day. Fill in the grid in German.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "q4-1-1", kind: "criterion", verbatim: "Wie kommt er/sie zur Schule? — (zu) Fuß", marks: 2, contextNote: "If entire question is answered in English/Irish: award half marks.; If some answers are given in English/Irish and German: award correct German answers only.", permittedMarks: [0,1,2] },
-    { id: "q4-1-2", kind: "criterion", verbatim: "Wann beginnt die Schule? — acht/8 (Uhr)", marks: 2, contextNote: "If entire question is answered in English/Irish: award half marks.; If some answers are given in English/Irish and German: award correct German answers only.", permittedMarks: [0,1,2] },
-    { id: "q4-1-3", kind: "anyN", verbatim: "Was macht er/sie nach der Schule?", marks: null, contextNote: "If entire question is answered in English/Irish: award half marks.; If some answers are given in English/Irish and German: award correct German answers only.", group: {"claimMax":1,"perOption":4,"options":["Fernsehen/sieht fern","Hausaufgaben"]} },
+    { id: "q4-1-1", kind: "criterion", verbatim: "Wie kommt er/sie zur Schule? — (zu) Fuß", marks: 2, contextNote: "If entire question is answered in English/Irish: award half marks. If some answers are given in English/Irish and German: award correct German answers only.", permittedMarks: [0,1,2] },
+    { id: "q4-1-2", kind: "criterion", verbatim: "Wann beginnt die Schule? — acht/8 (Uhr)", marks: 2, contextNote: "If entire question is answered in English/Irish: award half marks. If some answers are given in English/Irish and German: award correct German answers only.", permittedMarks: [0,1,2] },
+    { id: "q4-1-3", kind: "anyN", verbatim: "Was macht er/sie nach der Schule?", marks: null, contextNote: "If entire question is answered in English/Irish: award half marks. If some answers are given in English/Irish and German: award correct German answers only.", group: {"claimMax":1,"perOption":4,"options":["Fernsehen/sieht fern","Hausaufgaben"]} },
     ],
     audioMaterial: {
           "kind": "source-audio",
@@ -7463,9 +7463,9 @@ export const CARDS: SecCard[] = [
     questionText: "Students from the partner school talk about their school day. Fill in the grid in German.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "q4-2-1", kind: "criterion", verbatim: "Wie kommt er/sie zur Schule? — (Mit dem) Rad", marks: 2, contextNote: "If entire question is answered in English/Irish: award half marks.; If some answers are given in English/Irish and German: award correct German answers only.", permittedMarks: [0,1,2] },
-    { id: "q4-2-2", kind: "anyN", verbatim: "Wann beginnt die Schule?", marks: null, contextNote: "If entire question is answered in English/Irish: award half marks.; If some answers are given in English/Irish and German: award correct German answers only.", group: {"claimMax":1,"perOption":2,"options":["Viertel vor acht","7:45 (Uhr)"]} },
-    { id: "q4-2-3", kind: "anyN", verbatim: "Was macht er/sie nach der Schule?", marks: null, contextNote: "If entire question is answered in English/Irish: award half marks.; If some answers are given in English/Irish and German: award correct German answers only.", group: {"claimMax":1,"perOption":4,"options":["spielt (2) Karten (2)","Schach","spielt","Karten"],"optionMarks":[4,4,2,2],"optionOf":[null,null,0,0]} },
+    { id: "q4-2-1", kind: "criterion", verbatim: "Wie kommt er/sie zur Schule? — (Mit dem) Rad", marks: 2, contextNote: "If entire question is answered in English/Irish: award half marks. If some answers are given in English/Irish and German: award correct German answers only.", permittedMarks: [0,1,2] },
+    { id: "q4-2-2", kind: "anyN", verbatim: "Wann beginnt die Schule?", marks: null, contextNote: "If entire question is answered in English/Irish: award half marks. If some answers are given in English/Irish and German: award correct German answers only.", group: {"claimMax":1,"perOption":2,"options":["Viertel vor acht","7:45 (Uhr)"]} },
+    { id: "q4-2-3", kind: "anyN", verbatim: "Was macht er/sie nach der Schule?", marks: null, contextNote: "If entire question is answered in English/Irish: award half marks. If some answers are given in English/Irish and German: award correct German answers only.", group: {"claimMax":1,"perOption":4,"options":["spielt (2) Karten (2)","Schach","spielt","Karten"],"optionMarks":[4,4,2,2],"optionOf":[null,null,0,0]} },
     ],
     audioMaterial: {
           "kind": "source-audio",
@@ -7497,9 +7497,9 @@ export const CARDS: SecCard[] = [
     questionText: "Students from the partner school talk about their school day. Fill in the grid in German.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "q4-3-1", kind: "criterion", verbatim: "Wie kommt er/sie zur Schule? — (Mit dem) Zug", marks: 2, contextNote: "If entire question is answered in English/Irish: award half marks.; If some answers are given in English/Irish and German: award correct German answers only.", permittedMarks: [0,1,2] },
-    { id: "q4-3-2", kind: "anyN", verbatim: "Wann beginnt die Schule?", marks: null, contextNote: "If entire question is answered in English/Irish: award half marks.; If some answers are given in English/Irish and German: award correct German answers only.", group: {"claimMax":1,"perOption":2,"options":["halb acht","7:30 (Uhr)"]} },
-    { id: "q4-3-3", kind: "anyN", verbatim: "Was macht er/sie nach der Schule?", marks: null, contextNote: "If entire question is answered in English/Irish: award half marks.; If some answers are given in English/Irish and German: award correct German answers only.", group: {"claimMax":1,"perOption":4,"options":["Schwimmen/schwimmt","Reiten/reitet"]} },
+    { id: "q4-3-1", kind: "criterion", verbatim: "Wie kommt er/sie zur Schule? — (Mit dem) Zug", marks: 2, contextNote: "If entire question is answered in English/Irish: award half marks. If some answers are given in English/Irish and German: award correct German answers only.", permittedMarks: [0,1,2] },
+    { id: "q4-3-2", kind: "anyN", verbatim: "Wann beginnt die Schule?", marks: null, contextNote: "If entire question is answered in English/Irish: award half marks. If some answers are given in English/Irish and German: award correct German answers only.", group: {"claimMax":1,"perOption":2,"options":["halb acht","7:30 (Uhr)"]} },
+    { id: "q4-3-3", kind: "anyN", verbatim: "Was macht er/sie nach der Schule?", marks: null, contextNote: "If entire question is answered in English/Irish: award half marks. If some answers are given in English/Irish and German: award correct German answers only.", group: {"claimMax":1,"perOption":4,"options":["Schwimmen/schwimmt","Reiten/reitet"]} },
     ],
     audioMaterial: {
           "kind": "source-audio",
@@ -9573,7 +9573,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "q3-jorg-1", kind: "point", verbatim: "Fremdsprache — Irisch", marks: 3 },
     { id: "q3-jorg-2", kind: "point", verbatim: "seit wann — zwei/2", marks: 3 },
-    { id: "q3-jorg-3", kind: "point", verbatim: "Info über Lehrer/in — spricht (nur) Irisch", marks: 3, contextNote: "If entire question is answered in English/Irish: award half marks.; If some answers are given in English/Irish and German: award correct German answers only." },
+    { id: "q3-jorg-3", kind: "point", verbatim: "Info über Lehrer/in — spricht (nur) Irisch", marks: 3, contextNote: "If entire question is answered in English/Irish: award half marks. If some answers are given in English/Irish and German: award correct German answers only." },
     ],
     audioMaterial: {
           "kind": "source-audio",
@@ -9607,7 +9607,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "q3-greta-1", kind: "point", verbatim: "Fremdsprache — Spanisch", marks: 3 },
     { id: "q3-greta-2", kind: "point", verbatim: "seit wann — drei/3", marks: 3 },
-    { id: "q3-greta-3", kind: "point", verbatim: "Info über Lehrer/in — kommt aus Spanien", marks: 3, contextNote: "If entire question is answered in English/Irish: award half marks.; If some answers are given in English/Irish and German: award correct German answers only." },
+    { id: "q3-greta-3", kind: "point", verbatim: "Info über Lehrer/in — kommt aus Spanien", marks: 3, contextNote: "If entire question is answered in English/Irish: award half marks. If some answers are given in English/Irish and German: award correct German answers only." },
     ],
     audioMaterial: {
           "kind": "source-audio",
@@ -9641,7 +9641,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "q3-paavo-1", kind: "point", verbatim: "Fremdsprache — Englisch", marks: 3 },
     { id: "q3-paavo-2", kind: "point", verbatim: "seit wann — sieben/7", marks: 3 },
-    { id: "q3-paavo-3", kind: "point", verbatim: "Info über Lehrer/in — hat/organisiert einen Austausch", marks: 3, contextNote: "If entire question is answered in English/Irish: award half marks.; If some answers are given in English/Irish and German: award correct German answers only." },
+    { id: "q3-paavo-3", kind: "point", verbatim: "Info über Lehrer/in — hat/organisiert einen Austausch", marks: 3, contextNote: "If entire question is answered in English/Irish: award half marks. If some answers are given in English/Irish and German: award correct German answers only." },
     ],
     audioMaterial: {
           "kind": "source-audio",
