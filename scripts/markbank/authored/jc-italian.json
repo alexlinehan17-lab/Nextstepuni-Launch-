@@ -8989,6 +8989,1978 @@
   }
  },
  {
+  "id": "jc-italian-2024-cl-q1-a",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2024 CL Q1(a)",
+  "topicId": "jc-italian-0-0",
+  "conceptId": "jc-italian-quale-sport-parla-pietro",
+  "questionText": "Di quale sport parla Pietro?",
+  "stem": "You will hear two people talking about the sport they practice. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 1",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "secFileid": "JC013CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Calcio",
+   "Corsa",
+   "Pallacanestro",
+   "Rugby"
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-a-1",
+    "kind": "point",
+    "verbatim": "Pallacanestro",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q1-bi",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2024 CL Q1(b)(i)",
+  "topicId": "jc-italian-0-0",
+  "conceptId": "jc-italian-quale-sport-alessia",
+  "questionText": "Quale sport fa Alessia?",
+  "stem": "You will hear two people talking about the sport they practice. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 1",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "secFileid": "JC013CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-bi-1",
+    "kind": "point",
+    "verbatim": "Tennis",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q1-bii",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2024 CL Q1(b)(ii)",
+  "topicId": "jc-italian-0-0",
+  "conceptId": "jc-italian-alessia-iniziato-giocare-questo-sport",
+  "questionText": "Alessia ha iniziato a giocare a questo sport a",
+  "stem": "You will hear two people talking about the sport they practice. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 1",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "secFileid": "JC013CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "10 anni",
+   "12 anni",
+   "14 anni"
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-bii-1",
+    "kind": "point",
+    "verbatim": "10 anni",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q2-a",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2024 CL Q2(a)",
+  "topicId": "jc-italian-0-2",
+  "conceptId": "jc-italian-lucia-paziente",
+  "questionText": "Lucia è paziente.",
+  "stem": "Listen to Chiara speaking about her sister Lucia. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 2",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "secFileid": "JC013CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Vero",
+   "Falso"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-a-1",
+    "kind": "point",
+    "verbatim": "Vero",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q2-b",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2024 CL Q2(b)",
+  "topicId": "jc-italian-0-2",
+  "conceptId": "jc-italian-lucia-suona",
+  "questionText": "Lucia suona:",
+  "stem": "Listen to Chiara speaking about her sister Lucia. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 2",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "secFileid": "JC013CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "la chitarra elettrica",
+   "il pianoforte",
+   "il violino"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-b-1",
+    "kind": "point",
+    "verbatim": "La chitarra elettrica",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q2-c",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2024 CL Q2(c)",
+  "topicId": "jc-italian-0-2",
+  "conceptId": "jc-italian-quali-colori-vengono-menzionati",
+  "questionText": "Quali colori vengono menzionati?",
+  "stem": "Listen to Chiara speaking about her sister Lucia. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 2",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "secFileid": "JC013CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-c-1",
+    "kind": "anyN",
+    "verbatim": "All of:",
+    "marks": null,
+    "group": {
+     "claimMax": 3,
+     "perOption": 2,
+     "options": [
+      "nero",
+      "rosa",
+      "verde"
+     ],
+     "perOptionSteps": [
+      1,
+      1,
+      2
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q3-a",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2024 CL Q3 (a)",
+  "topicId": "jc-italian-0-0",
+  "conceptId": "jc-italian-will-hear-conversations-match-each-conversation",
+  "questionText": "You will hear 3 conversations. Match each conversation (a, b, c) to the correct school subject. Tick (✓) the correct box for each subject.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 3",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "secFileid": "JC013CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Biologia",
+   "Matematica",
+   "Educazione Fisica"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-a-1",
+    "kind": "point",
+    "verbatim": "Educazione Fisica",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q3-b",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2024 CL Q3 (b)",
+  "topicId": "jc-italian-0-0",
+  "conceptId": "jc-italian-will-hear-conversations-match-each-conversation-2024-cl-q3-b",
+  "questionText": "You will hear 3 conversations. Match each conversation (a, b, c) to the correct school subject. Tick (✓) the correct box for each subject.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 3",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "secFileid": "JC013CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Italiano",
+   "Scienze",
+   "Storia"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-b-1",
+    "kind": "point",
+    "verbatim": "Scienze",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q3-c",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2024 CL Q3 (c)",
+  "topicId": "jc-italian-0-0",
+  "conceptId": "jc-italian-will-hear-conversations-match-each-conversation-2024-cl-q3-c",
+  "questionText": "You will hear 3 conversations. Match each conversation (a, b, c) to the correct school subject. Tick (✓) the correct box for each subject.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 3",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "secFileid": "JC013CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Geografia",
+   "Geometria",
+   "Inglese"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-c-1",
+    "kind": "point",
+    "verbatim": "Geografia",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q4-a",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2024 CL Q4(a)",
+  "topicId": "jc-italian-0-1",
+  "conceptId": "jc-italian-when-corrado-leaving-give-full-details",
+  "questionText": "When is Corrado leaving? Give full details.",
+  "stem": "Corrado speaks with Alessandra about his trip to Dublin. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 4",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "secFileid": "JC013CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q4-a-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 3,
+     "perOption": 3,
+     "options": [
+      "Tuesday",
+      "2nd",
+      "July"
+     ],
+     "perOptionSteps": [
+      2,
+      3,
+      3
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q4-b",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2024 CL Q4(b)",
+  "topicId": "jc-italian-0-1",
+  "conceptId": "jc-italian-items-corrado-mention",
+  "questionText": "Which of the following items does Corrado mention?",
+  "stem": "Corrado speaks with Alessandra about his trip to Dublin. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 4",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "secFileid": "JC013CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Hat",
+   "Raincoat",
+   "Runners",
+   "Trousers"
+  ],
+  "questionChoicesPick": 4,
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q4-b-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [
+      "Raincoat",
+      "Runners"
+     ]
+    },
+    "contextNote": "If three options ticked, max = 2 marks"
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q4-c",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2024 CL Q4(c)",
+  "topicId": "jc-italian-0-1",
+  "conceptId": "jc-italian-will-corrado-mornings",
+  "questionText": "What will Corrado do in the mornings?",
+  "stem": "Corrado speaks with Alessandra about his trip to Dublin. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 4",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "secFileid": "JC013CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q4-c-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 3,
+     "perOption": 2,
+     "options": [
+      "4",
+      "hours",
+      "English (lessons / classes)"
+     ],
+     "perOptionSteps": [
+      1,
+      1,
+      2
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q4-d",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2024 CL Q4(d)",
+  "topicId": "jc-italian-0-1",
+  "conceptId": "jc-italian-planned-saturday-give-full-details",
+  "questionText": "What is planned for Saturday? Give full details.",
+  "stem": "Corrado speaks with Alessandra about his trip to Dublin. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 4",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "secFileid": "JC013CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 10,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q4-d-1",
+    "kind": "anyN",
+    "verbatim": "All of:",
+    "marks": null,
+    "group": {
+     "claimMax": 3,
+     "perOption": 4,
+     "options": [
+      "(Saturday is organised) by the school / class",
+      "Visits / goes to",
+      "Galway / Cork / Wexford"
+     ],
+     "perOptionSteps": [
+      3,
+      3,
+      4
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q4-e",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2024 CL Q4(e)",
+  "topicId": "jc-italian-0-1",
+  "conceptId": "jc-italian-sunday-extra-language-lessons-offered",
+  "questionText": "On Sunday extra language lessons are offered.",
+  "stem": "Corrado speaks with Alessandra about his trip to Dublin. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 4",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "secFileid": "JC013CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "True",
+   "False"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q4-e-1",
+    "kind": "point",
+    "verbatim": "False",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q5-a",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2024 CL Q5(a)",
+  "topicId": "jc-italian-0-1",
+  "conceptId": "jc-italian-who-alberto-going-meet",
+  "questionText": "Who is Alberto going to meet?",
+  "stem": "Listen to Alberto and his mother. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 5",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "secFileid": "JC013CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "His best friend",
+   "His cousin",
+   "His grandfather"
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q5-a-1",
+    "kind": "point",
+    "verbatim": "His cousin",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q5-b",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2024 CL Q5(b)",
+  "topicId": "jc-italian-0-1",
+  "conceptId": "jc-italian-where-chemist-situated",
+  "questionText": "Where is the chemist situated?",
+  "stem": "Listen to Alberto and his mother. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 5",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "secFileid": "JC013CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q5-b-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 3,
+     "options": [
+      "main / principal street / road",
+      "city centre / town"
+     ],
+     "perOptionSteps": [
+      2,
+      3
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q5-c",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2024 CL Q5(c)",
+  "topicId": "jc-italian-0-1",
+  "conceptId": "jc-italian-albertos-mother-needs-medicine",
+  "questionText": "Alberto’s mother needs medicine for",
+  "stem": "Listen to Alberto and his mother. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 5",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "secFileid": "JC013CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "A headache",
+   "A stomach ache",
+   "An earache"
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q5-c-1",
+    "kind": "point",
+    "verbatim": "Stomach ache",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q5-d",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2024 CL Q5(d)",
+  "topicId": "jc-italian-0-1",
+  "conceptId": "jc-italian-where-bag",
+  "questionText": "Where is the bag?",
+  "stem": "Listen to Alberto and his mother. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 5",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "secFileid": "JC013CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q5-d-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 3,
+     "options": [
+      "In the kitchen",
+      "on the table",
+      "Kitchen",
+      "Table"
+     ],
+     "optionMarks": [
+      3,
+      3,
+      1,
+      1
+     ],
+     "optionOf": [
+      null,
+      null,
+      0,
+      1
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q5-e",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2024 CL Q5(e)",
+  "topicId": "jc-italian-0-1",
+  "conceptId": "jc-italian-alberto-plan-afternoon-give-full-details",
+  "questionText": "What does Alberto plan to do this afternoon? Give full details.",
+  "stem": "Listen to Alberto and his mother. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 5",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "secFileid": "JC013CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 10,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q5-e-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 4,
+     "perOption": 4,
+     "options": [
+      "study",
+      "history",
+      "test",
+      "tomorrow / following day"
+     ],
+     "perOptionSteps": [
+      2,
+      2,
+      2,
+      4
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q6-a",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2024 CL Q6(a)",
+  "topicId": "jc-italian-0-0",
+  "conceptId": "jc-italian-customer-order-eat",
+  "questionText": "What does this customer order?\nTo eat:",
+  "stem": "What are the people ordering in the Bar Pasticceria “TORTA PARADISO”? Tick (✓) all the correct boxes where boxes are given, otherwise write the answer in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 6",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "secFileid": "JC013CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 13,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q6-a-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 4,
+     "perOption": 6,
+     "options": [
+      "slice",
+      "pizza",
+      "grilled",
+      "vegetables"
+     ],
+     "perOptionSteps": [
+      6,
+      1,
+      2,
+      4
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q6-bi",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2024 CL Q6(b)(i)",
+  "topicId": "jc-italian-0-0",
+  "conceptId": "jc-italian-rossi-order",
+  "questionText": "What does Mr Rossi order?",
+  "stem": "What are the people ordering in the Bar Pasticceria “TORTA PARADISO”? Tick (✓) all the correct boxes where boxes are given, otherwise write the answer in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 6",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "secFileid": "JC013CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Ice-cream cone",
+   "Ice-cream cup"
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q6-bi-1",
+    "kind": "point",
+    "verbatim": "Ice cream cup",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q6-bii",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2024 CL Q6(b)(ii)",
+  "topicId": "jc-italian-0-0",
+  "conceptId": "jc-italian-rossis-favourite-flavours",
+  "questionText": "What are Mr Rossi’s favourite flavours?",
+  "stem": "What are the people ordering in the Bar Pasticceria “TORTA PARADISO”? Tick (✓) all the correct boxes where boxes are given, otherwise write the answer in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 6",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "secFileid": "JC013CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q6-bii-1",
+    "kind": "anyN",
+    "verbatim": "Both of:",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [
+      "Lemon",
+      "Chocolate"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q6-ci",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2024 CL Q6(c)(i)",
+  "topicId": "jc-italian-0-0",
+  "conceptId": "jc-italian-rossella-wish-order-both-answers",
+  "questionText": "What does Rossella wish to order? Tick both correct answers.",
+  "stem": "What are the people ordering in the Bar Pasticceria “TORTA PARADISO”? Tick (✓) all the correct boxes where boxes are given, otherwise write the answer in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 6",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "secFileid": "JC013CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Ham sandwich",
+   "Lasagne",
+   "Green Salad",
+   "Spaghetti"
+  ],
+  "questionChoicesPick": 2,
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q6-ci-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [
+      "Ham sandwich",
+      "Green salad"
+     ]
+    },
+    "contextNote": "If three options ticked, max = 2 marks"
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q6-cii",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2024 CL Q6(c)(ii)",
+  "topicId": "jc-italian-0-0",
+  "conceptId": "jc-italian-gianni-order",
+  "questionText": "What does Gianni order?",
+  "stem": "What are the people ordering in the Bar Pasticceria “TORTA PARADISO”? Tick (✓) all the correct boxes where boxes are given, otherwise write the answer in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 6",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "secFileid": "JC013CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q6-cii-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 3,
+     "options": [
+      "Sparkling / fizzy / bubbly",
+      "water"
+     ],
+     "perOptionSteps": [
+      2,
+      3
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q6-di",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2024 CL Q6(d)(i)",
+  "topicId": "jc-italian-0-0",
+  "conceptId": "jc-italian-cake-saras-birthday",
+  "questionText": "The cake is for Sara’s 16th birthday.",
+  "stem": "What are the people ordering in the Bar Pasticceria “TORTA PARADISO”? Tick (✓) all the correct boxes where boxes are given, otherwise write the answer in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 6",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "secFileid": "JC013CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "True",
+   "False"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q6-di-1",
+    "kind": "point",
+    "verbatim": "False",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q6-dii",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2024 CL Q6(d)(ii)",
+  "topicId": "jc-italian-0-0",
+  "conceptId": "jc-italian-type-cake-customer-wish-buy",
+  "questionText": "What type of cake does the customer wish to buy?",
+  "stem": "What are the people ordering in the Bar Pasticceria “TORTA PARADISO”? Tick (✓) all the correct boxes where boxes are given, otherwise write the answer in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 6",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "secFileid": "JC013CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q6-dii-1",
+    "kind": "anyN",
+    "verbatim": "Both of:",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 3,
+     "options": [
+      "Strawberry",
+      "Cream"
+     ],
+     "perOptionSteps": [
+      2,
+      3
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q7-a",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2024 CL Q7(a)",
+  "topicId": "jc-italian-0-2",
+  "conceptId": "jc-italian-gomitolo-lazy",
+  "questionText": "Gomitolo is lazy.",
+  "stem": "Listen to Luca talk about his cat. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 7",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "secFileid": "JC013CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "True",
+   "False"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q7-a-1",
+    "kind": "point",
+    "verbatim": "False",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q7-b",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2024 CL Q7(b)",
+  "topicId": "jc-italian-0-2",
+  "conceptId": "jc-italian-colour-his-fur",
+  "questionText": "What colour is his fur?",
+  "stem": "Listen to Luca talk about his cat. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 7",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "secFileid": "JC013CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q7-b-1",
+    "kind": "point",
+    "verbatim": "Grey / White",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q7-c",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2024 CL Q7(c)",
+  "topicId": "jc-italian-0-2",
+  "conceptId": "jc-italian-gomitolos-tail",
+  "questionText": "Gomitolo’s tail is:",
+  "stem": "Listen to Luca talk about his cat. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 7",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "secFileid": "JC013CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Short",
+   "Long"
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q7-c-1",
+    "kind": "point",
+    "verbatim": "Long",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q7-d",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2024 CL Q7(d)",
+  "topicId": "jc-italian-0-2",
+  "conceptId": "jc-italian-his-favourite-toy",
+  "questionText": "What is his favourite toy?",
+  "stem": "Listen to Luca talk about his cat. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 7",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "secFileid": "JC013CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Green teddy",
+   "Red ball"
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q7-d-1",
+    "kind": "point",
+    "verbatim": "Red ball",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q7-e",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2024 CL Q7(e)",
+  "topicId": "jc-italian-0-2",
+  "conceptId": "jc-italian-where-sleep",
+  "questionText": "Where does he sleep?",
+  "stem": "Listen to Luca talk about his cat. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 7",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "secFileid": "JC013CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q7-e-1",
+    "kind": "point",
+    "verbatim": "On / in",
+    "marks": 1
+   },
+   {
+    "id": "q7-e-2",
+    "kind": "point",
+    "verbatim": "lucas’s / his",
+    "marks": 1
+   },
+   {
+    "id": "q7-e-3",
+    "kind": "point",
+    "verbatim": "bed",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q8-a",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2024 CL Q8(a)",
+  "topicId": "jc-italian-0-3",
+  "conceptId": "jc-italian-many-callers-will-win-prizes",
+  "questionText": "How many callers will win the prizes?",
+  "stem": "Listen to this radio show piece.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 8",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "secFileid": "JC013CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q8-a-1",
+    "kind": "point",
+    "verbatim": "Five",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q8-b",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2024 CL Q8(b)",
+  "topicId": "jc-italian-0-3",
+  "conceptId": "jc-italian-name-three-prizes-mentioned",
+  "questionText": "Name three of the prizes mentioned.",
+  "stem": "Listen to this radio show piece.",
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 8",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "secFileid": "JC013CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q8-b-1",
+    "kind": "anyN",
+    "verbatim": "Any three of:",
+    "marks": null,
+    "group": {
+     "claimMax": 3,
+     "perOption": 3,
+     "options": [
+      "school backpack / rucksack / school bag",
+      "pencils",
+      "markers",
+      "(pencil) sharpeners",
+      "(lots of) notebooks / copies / copybooks (for all subjects)"
+     ],
+     "perOptionSteps": [
+      1,
+      1,
+      3
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q8-c",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "A",
+  "questionRef": "2024 CL Q8(c)",
+  "topicId": "jc-italian-0-3",
+  "conceptId": "jc-italian-stations-telephone-number",
+  "questionText": "What is the station’s telephone number?",
+  "stem": "Listen to this radio show piece.",
+  "questionFigureKey": "jc-italian-2024-cl-q8-c",
+  "questionFigureIncludesPrompt": false,
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Question 8",
+   "title": "Section A · Listening",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "secFileid": "JC013CLP017BV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/JC013CLP017BV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Official Common Level recording (one recording for the whole listening test). Play the part named on the card."
+  },
+  "kind": "question",
+  "totalMarks": 7,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q8-c-1",
+    "kind": "criterion",
+    "verbatim": "399 557 762349",
+    "marks": 7,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "parts": [
+     {
+      "id": "p1",
+      "verbatim": "9",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "p2",
+      "verbatim": "5",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "p3",
+      "verbatim": "7",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "p4",
+      "verbatim": "6",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "p5",
+      "verbatim": "2",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "p6",
+      "verbatim": "3",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "p7",
+      "verbatim": "4",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-25"
+  }
+ },
+ {
   "id": "jc-italian-2024-cl-q9-a",
   "subjectId": "jc-italian",
   "year": 2024,

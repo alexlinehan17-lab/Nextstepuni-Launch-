@@ -181,6 +181,38 @@
   "paperKey": "single",
   "q": [
    {
+    "n": "1",
+    "primary": "jc-italian-0-0"
+   },
+   {
+    "n": "2",
+    "primary": "jc-italian-0-2"
+   },
+   {
+    "n": "3",
+    "primary": "jc-italian-0-0"
+   },
+   {
+    "n": "4",
+    "primary": "jc-italian-0-1"
+   },
+   {
+    "n": "5",
+    "primary": "jc-italian-0-1"
+   },
+   {
+    "n": "6",
+    "primary": "jc-italian-0-0"
+   },
+   {
+    "n": "7",
+    "primary": "jc-italian-0-2"
+   },
+   {
+    "n": "8",
+    "primary": "jc-italian-0-3"
+   },
+   {
     "n": "9",
     "primary": "jc-italian-0-5",
     "secondary": "jc-italian-0-7"
@@ -519,6 +551,38 @@
   "fileid": "JC013CLP000IV.pdf",
   "paperKey": "single",
   "q": [
+   {
+    "n": "1",
+    "primary": "jc-italian-0-0"
+   },
+   {
+    "n": "2",
+    "primary": "jc-italian-0-2"
+   },
+   {
+    "n": "3",
+    "primary": "jc-italian-0-0"
+   },
+   {
+    "n": "4",
+    "primary": "jc-italian-0-1"
+   },
+   {
+    "n": "5",
+    "primary": "jc-italian-0-1"
+   },
+   {
+    "n": "6",
+    "primary": "jc-italian-0-0"
+   },
+   {
+    "n": "7",
+    "primary": "jc-italian-0-2"
+   },
+   {
+    "n": "8",
+    "primary": "jc-italian-0-3"
+   },
    {
     "n": "9",
     "primary": "jc-italian-0-5",
