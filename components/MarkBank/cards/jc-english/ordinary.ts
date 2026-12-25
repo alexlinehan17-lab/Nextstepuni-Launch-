@@ -4132,7 +4132,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2024 Ordinary Level, p.11 — © State Examinations Commission.",
     id: "jc-english-2024-ol-q6", topicId: "jc-english-2-0", additionalTopicIds: ["jc-english-1-6"], conceptId: "jc-english-inspired-pictures-write-short-article-school-title",
     section: "B", questionRef: "2024 OL Q6",
-    questionText: "Inspired by one of the pictures below, write a short article for your school website to persuade young people that:\n“If you have the will and the determination, you can make things happen.”\nGive your article a title. You may not use the line given above.",
+    questionText: "Inspired by one of the pictures below, write a short article for your school website to persuade young people that:\n“If you have the will and the determination, you can make things happen.”\nGive your article a title. You may not use the line given above.\nChosen picture:\nTitle:\nArticle:",
     totalMarks: 20,
     rubric: {
           "system": "french",
@@ -4614,7 +4614,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2024 Ordinary Level, p.16 — © State Examinations Commission.",
     id: "jc-english-2024-ol-q10", topicId: "jc-english-2-1", conceptId: "jc-english-entering-competition-win-trip-destination-dreams",
     section: "C", questionRef: "2024 OL Q10",
-    questionText: "You are entering a competition to win a trip to the destination of your dreams. To enter, you are required to write a short paragraph explaining why the place you name is the destination of your dreams. Write the text of your paragraph below.",
+    questionText: "You are entering a competition to win a trip to the destination of your dreams. To enter, you are required to write a short paragraph explaining why the place you name is the destination of your dreams. Write the text of your paragraph below.\nChosen destination:",
     totalMarks: 10,
     rubric: {
           "system": "french",
@@ -5239,7 +5239,7 @@ export const CARDS: SecCard[] = [
     id: "jc-english-2023-ol-q4", topicId: "jc-english-1-3", conceptId: "jc-english-choose-poem-studied-describes-either-memory",
     section: "A", questionRef: "2023 OL Q4(a)–(d)",
     stem: "Read all parts of this question carefully before starting your answer. You may not choose the poem printed on this paper.",
-    questionText: "(a) Choose a poem you have studied that describes either a memory or an event that is important for the poet.\n(b) State in one sentence what the important memory or event was.\n(c) Why was the memory or event important for the poet? Use the poem you have chosen to support your answer.\n(d) Identify two images from your chosen poem and explain why you think the poet used these images.",
+    questionText: "(a) Choose a poem you have studied that describes either a memory or an event that is important for the poet.\nTitle of Poem:\nName of Poet:\n(b) State in one sentence what the important memory or event was.\n(c) Why was the memory or event important for the poet? Use the poem you have chosen to support your answer.\n(d) Identify two images from your chosen poem and explain why you think the poet used these images.",
     totalMarks: 25,
     rubric: {
           "system": "french",
@@ -5745,7 +5745,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2023 Ordinary Level, p.13 — © State Examinations Commission.",
     id: "jc-english-2023-ol-q8", topicId: "jc-english-2-1", additionalTopicIds: ["jc-english-1-6"], conceptId: "jc-english-aisling-says-grandmother-thank-always-encouraging",
     section: "B", questionRef: "2023 OL Q8",
-    questionText: "Aisling says to her grandmother,\n“Thank you for always encouraging me to follow my dreams and achieve my goals.”\nUsing one of the images A, B or C below, write a conversation where one of the people encourages the other to follow their dreams and to achieve their goals.",
+    questionText: "Aisling says to her grandmother,\n“Thank you for always encouraging me to follow my dreams and achieve my goals.”\nUsing one of the images A, B or C below, write a conversation where one of the people encourages the other to follow their dreams and to achieve their goals.\nThe picture I have chosen is:",
     totalMarks: 15,
     rubric: {
           "system": "french",
@@ -5895,7 +5895,7 @@ export const CARDS: SecCard[] = [
     id: "jc-english-2023-ol-q10", topicId: "jc-english-1-1", conceptId: "jc-english-choose-novel-studied",
     section: "B", questionRef: "2023 OL Q10(a)–(d)",
     stem: "Read all parts of this question carefully before starting your answer.",
-    questionText: "(a) Choose a novel you have studied.\nName of novel:\nAuthor:\n(b) Write a description of the place where the novel was set.\n(c) Choose a character from the novel. Explain how living in the place you have described affected your chosen character.\n(d) Would you like to live in this place with this character? Explain your answer.",
+    questionText: "(a) Choose a novel you have studied.\nName of novel:\nAuthor:\n(b) Write a description of the place where the novel was set.\n(c) Choose a character from the novel. Explain how living in the place you have described affected your chosen character.\nCharacter's name:\n(d) Would you like to live in this place with this character? Explain your answer.",
     totalMarks: 25,
     rubric: {
           "system": "french",
@@ -7623,7 +7623,7 @@ export const CARDS: SecCard[] = [
     id: "jc-english-2022-ol-q8", topicId: "jc-english-1-2", additionalTopicIds: ["jc-english-1-4","jc-english-2-1"], conceptId: "jc-english-name-character-found-interesting-unusual-play",
     section: "B", questionRef: "2022 OL Q8(a)–(c)",
     stem: "Read all parts of this question carefully before starting your answer.",
-    questionText: "(a) Name a character that you found interesting or unusual, from a play or film you studied.\n(b) Explain what made this character interesting or unusual for you. Use a key moment from the text to support your response.\n(c) Write a conversation between yourself and your chosen character. In this conversation you should share your views with him or her on something that he or she did in the play or film.",
+    questionText: "(a) Name a character that you found interesting or unusual, from a play or film you studied.\nTitle of play or film:\nName of character:\n(b) Explain what made this character interesting or unusual for you. Use a key moment from the text to support your response.\n(c) Write a conversation between yourself and your chosen character. In this conversation you should share your views with him or her on something that he or she did in the play or film.",
     totalMarks: 20,
     rubric: {
           "system": "french",
@@ -7918,7 +7918,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2022 Ordinary Level, pp.17-18 — © State Examinations Commission.",
     id: "jc-english-2022-ol-q11", topicId: "jc-english-1-1", additionalTopicIds: ["jc-english-1-2","jc-english-1-4"], conceptId: "jc-english-choose-novel-film-play-studied-explain-title",
     section: "C", questionRef: "2022 OL Q11",
-    questionText: "Choose a novel or film or play that you have studied and explain two things that you found interesting about the world your chosen text was set in. You may reuse a novel or film or play that you have already answered on in an earlier question.",
+    questionText: "Choose a novel or film or play that you have studied and explain two things that you found interesting about the world your chosen text was set in. You may reuse a novel or film or play that you have already answered on in an earlier question.\nTitle of novel or film or play:",
     totalMarks: 10,
     rubric: {
           "system": "french",
@@ -9227,7 +9227,7 @@ export const CARDS: SecCard[] = [
     id: "jc-english-2019-ol-q10", topicId: "jc-english-1-2", additionalTopicIds: ["jc-english-1-1"], conceptId: "jc-english-name-character-liked-novel-play-studied",
     section: "B", questionRef: "2019 OL Q10(a)–(f)",
     stem: "Read all parts of the question carefully before starting your answer.",
-    questionText: "(a) Name a character you liked from a novel or a play that you have studied.\n(b) Explain why you liked your chosen character. Use a key moment from the text to support your response.\n(c) Name a character you disliked from a novel or a play that you have studied. You may choose this character from the same text or from a different text to the one you used in part (a) and part (b).\n(d) Explain why you disliked your chosen character. Use a key moment from the text to support your response.\n(e) If one of your chosen characters, in either part (b) or part (d), could make a wish at the time of the key moment, what do you think he or she would wish for and why?\n(f) Choose either of the key moments you have referred to in part (b) or part (d) and explain how reading or watching this key moment made you feel.",
+    questionText: "(a) Name a character you liked from a novel or a play that you have studied.\nTitle of novel or play:\nName of character:\n(b) Explain why you liked your chosen character. Use a key moment from the text to support your response.\n(c) Name a character you disliked from a novel or a play that you have studied. You may choose this character from the same text or from a different text to the one you used in part (a) and part (b).\nTitle of novel or play:\nName of character:\n(d) Explain why you disliked your chosen character. Use a key moment from the text to support your response.\n(e) If one of your chosen characters, in either part (b) or part (d), could make a wish at the time of the key moment, what do you think he or she would wish for and why?\n(f) Choose either of the key moments you have referred to in part (b) or part (d) and explain how reading or watching this key moment made you feel.",
     totalMarks: 40,
     rubric: {
           "system": "french",
@@ -9654,7 +9654,7 @@ export const CARDS: SecCard[] = [
     id: "jc-english-2019-ol-q13", topicId: "jc-english-1-3", conceptId: "jc-english-been-asked-choose-poem-studied-good",
     section: "C", questionRef: "2019 OL Q13(a)–(d)",
     stem: "Read all parts of the question carefully before starting your answer.",
-    questionText: "(a) You have been asked to choose a poem you have studied that would be good to read out loud on a radio programme.\n(b) Explain what your chosen poem is about.\n(c) Why do you think your chosen poem would be good to read out loud on a radio programme? Explain your answer.\n(d) Would you like to meet the poet who wrote the poem you have chosen? Give reasons for your answer.",
+    questionText: "(a) You have been asked to choose a poem you have studied that would be good to read out loud on a radio programme.\nTitle of poem:\nName of poet:\n(b) Explain what your chosen poem is about.\n(c) Why do you think your chosen poem would be good to read out loud on a radio programme? Explain your answer.\n(d) Would you like to meet the poet who wrote the poem you have chosen? Give reasons for your answer.",
     totalMarks: 30,
     rubric: {
           "system": "french",
