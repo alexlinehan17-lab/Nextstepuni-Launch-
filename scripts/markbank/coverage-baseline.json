@@ -1,7 +1,7 @@
 {
   "accounting": {
     "cards": 1442,
-    "contentHash": "d70537129a79e4be",
+    "contentHash": "a0201cf328f2b495",
     "coveragePct": 100.0,
     "covered": 1442,
     "excluded": 0,
@@ -124,7 +124,7 @@
   },
   "business": {
     "cards": 2163,
-    "contentHash": "11ee3d403ff419d2",
+    "contentHash": "e0e68c71277f726e",
     "coveragePct": 100.0,
     "covered": 2366,
     "excluded": 0,
@@ -559,7 +559,7 @@
   },
   "jc-english": {
     "cards": 277,
-    "contentHash": "17e1b2262c29e1cc",
+    "contentHash": "297b225746587976",
     "coveragePct": 100.0,
     "covered": 372,
     "excluded": 0,
@@ -1009,7 +1009,7 @@
   },
   "politics-and-society": {
     "cards": 623,
-    "contentHash": "a6a317d1f82b9b96",
+    "contentHash": "95542b33012b9ab2",
     "coveragePct": 100.0,
     "covered": 623,
     "excluded": 0,
