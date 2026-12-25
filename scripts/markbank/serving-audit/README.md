@@ -80,6 +80,8 @@ check here is described as a completed production deployment.
 `node --experimental-vm-modules scripts/markbank/serving-audit/capture-live.mjs /tmp/serving-live.json`
 
 The live capture executes public JavaScript in memory with a minimal DOM bootstrap.
+It reads the Leaving Cert and the Junior Cycle subject lists, and
+`compare-runtime.mjs` fails when either group was not read at all.
 It fails if its inspected export bindings change. It does not imitate an account
 or claim to reproduce the student's exact navigation. `--retry-failures` retries
 only failed decks after checking that the production entry/chunks are unchanged.
