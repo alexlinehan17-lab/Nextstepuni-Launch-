@@ -1,6 +1,178 @@
 {
  "year": 2024,
+ "listening": {
+  "recording": "JC011ZLP017BV.mp3",
+  "title": [
+   "Section A",
+   "Listening"
+  ]
+ },
  "sources": {
+  "l1": {
+   "kind": "question-figure",
+   "p": 3,
+   "box": [
+    52,
+    192,
+    536,
+    542
+   ],
+   "alt": "Four numbered photographs for Question 1. 1: a man in an apron arranging flowers in a flower shop. 2: a smiling woman in a red headscarf holding a tray of ice creams. 3: people at a Christmas market stall hung with lit stars. 4: a woman behind a glass screen at a counter, serving someone. Under them, the grid to fill in, with a row for each of A, B and C under the column heads Dialog and Nummer.",
+   "more": [
+    {
+     "p": 3,
+     "box": [
+      201,
+      562,
+      395,
+      688
+     ]
+    }
+   ]
+  },
+  "l4a": {
+   "kind": "question-figure",
+   "p": 6,
+   "box": [
+    46,
+    107,
+    523,
+    214.2
+   ],
+   "alt": "Two rows of the table headed Alban. The example: a red alarm clock, Wann steht er auf?, with the answer um halb sieben written in. Under it, row (a): a school building, Wie kommt er zur Schule? and an empty space for the answer.",
+   "more": [
+    {
+     "p": 6,
+     "box": [
+      46,
+      214.2,
+      523,
+      296.4
+     ]
+    }
+   ]
+  },
+  "l4b": {
+   "kind": "question-figure",
+   "p": 6,
+   "box": [
+    46,
+    107,
+    523,
+    214.2
+   ],
+   "alt": "Two rows of the table headed Alban. The example: a red alarm clock, Wann steht er auf?, with the answer um halb sieben written in. Under it, row (b): a weekly timetable, Wie viele Stunden Unterricht hat er pro Tag? and an empty space for the answer.",
+   "more": [
+    {
+     "p": 6,
+     "box": [
+      46,
+      296.4,
+      523,
+      382
+     ]
+    }
+   ]
+  },
+  "l4c": {
+   "kind": "question-figure",
+   "p": 6,
+   "box": [
+    46,
+    107,
+    523,
+    214.2
+   ],
+   "alt": "Two rows of the table headed Alban. The example: a red alarm clock, Wann steht er auf?, with the answer um halb sieben written in. Under it, row (c): a plate of food, Wo isst er zu Mittag? and an empty space for the answer.",
+   "more": [
+    {
+     "p": 6,
+     "box": [
+      46,
+      382,
+      523,
+      471
+     ]
+    }
+   ]
+  },
+  "l4d": {
+   "kind": "question-figure",
+   "p": 6,
+   "box": [
+    46,
+    107,
+    523,
+    214.2
+   ],
+   "alt": "Two rows of the table headed Alban. The example: a red alarm clock, Wann steht er auf?, with the answer um halb sieben written in. Under it, row (d): the word HOBBY in a ring of small pictures, Was spielt er unter der Woche? and an empty space for the answer.",
+   "more": [
+    {
+     "p": 6,
+     "box": [
+      46,
+      471.4,
+      523,
+      560.9
+     ]
+    }
+   ]
+  },
+  "l4e": {
+   "kind": "question-figure",
+   "p": 6,
+   "box": [
+    46,
+    107,
+    523,
+    214.2
+   ],
+   "alt": "Two rows of the table headed Alban. The example: a red alarm clock, Wann steht er auf?, with the answer um halb sieben written in. Under it, row (e): a cartoon sheep beside the words Schönes Wochenende, Wen besucht er samstags? and an empty space for the answer.",
+   "more": [
+    {
+     "p": 6,
+     "box": [
+      46,
+      561.4,
+      523,
+      650.9
+     ]
+    }
+   ]
+  },
+  "l4f": {
+   "kind": "question-figure",
+   "p": 6,
+   "box": [
+    46,
+    107,
+    523,
+    214.2
+   ],
+   "alt": "Two rows of the table headed Alban. The example: a red alarm clock, Wann steht er auf?, with the answer um halb sieben written in. Under it, row (f): a child lying in a hammock, Was macht er sonntags? and an empty space for the answer.",
+   "more": [
+    {
+     "p": 6,
+     "box": [
+      46,
+      650.9,
+      523,
+      744
+     ]
+    }
+   ]
+  },
+  "l6d": {
+   "kind": "question-figure",
+   "p": 8,
+   "box": [
+    80,
+    382,
+    545,
+    419
+   ],
+   "alt": "The mobile phone number with its gaps: 0171, 2, one empty space, 9, four empty spaces."
+  },
   "q12": {
    "kind": "source-illustration",
    "label": "Section B",
@@ -158,6 +330,1199 @@
   }
  },
  "cards": [
+  {
+   "q": 1,
+   "parts": [],
+   "kind": "question",
+   "question": [
+    "Listen to these three short conversations. Then match the following pictures with the conversations. Write 1, 2, 3 or 4 in the boxes below. Beware of the extra picture!"
+   ],
+   "pairs": true,
+   "source": "l1",
+   "topic": "0-0",
+   "marks": 9,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "match",
+     "s": "A",
+     "v": "4",
+     "m": 3
+    },
+    {
+     "t": "match",
+     "s": "B",
+     "v": "1",
+     "m": 3
+    },
+    {
+     "t": "match",
+     "s": "C",
+     "v": "3",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Herr Schulz is in a department store. Listen carefully and answer the questions. Tick (✓) the correct box in each question. Tick one box only.",
+   "question": [
+    "Was will Herr Schulz kaufen?"
+   ],
+   "choices": [
+    "Mantel",
+    "Maske",
+    "Motorradhelm",
+    "Mütze"
+   ],
+   "topic": "0-1",
+   "marks": 2,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Mütze",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Herr Schulz is in a department store. Listen carefully and answer the questions. Tick (✓) the correct box in each question. Tick one box only.",
+   "question": [
+    "Wo findet er das?"
+   ],
+   "choices": [
+    "im 1. Stock",
+    "im 2. Stock",
+    "im 3. Stock",
+    "im 4. Stock"
+   ],
+   "topic": "0-1",
+   "marks": 2,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "im 2. Stock",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Herr Schulz is in a department store. Listen carefully and answer the questions. Tick (✓) the correct box in each question. Tick one box only.",
+   "question": [
+    "Welche Farbe will er?"
+   ],
+   "choices": [
+    "blau",
+    "gelb",
+    "grau",
+    "weiß"
+   ],
+   "topic": "0-1",
+   "marks": 2,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "grau",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Herr Schulz is in a department store. Listen carefully and answer the questions. Tick (✓) the correct box in each question. Tick one box only.",
+   "question": [
+    "Was kostet das?"
+   ],
+   "choices": [
+    "5 Euro",
+    "15 Euro",
+    "25 Euro",
+    "50 Euro"
+   ],
+   "topic": "0-1",
+   "marks": 2,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "5 Euro",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Herr Schulz is in a department store. Listen carefully and answer the questions. Tick (✓) the correct box in each question. Tick one box only.",
+   "question": [
+    "Wie ist die Verkäuferin?"
+   ],
+   "choices": [
+    "arrogant",
+    "freundlich",
+    "nicht informiert",
+    "unfreundlich"
+   ],
+   "topic": "0-1",
+   "marks": 2,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "freundlich",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Frau Huber is in a restaurant. Tick (✓) the correct box where boxes are given. Otherwise answer in German.",
+   "question": [
+    "Welche Suppe ist Frau Hubers Lieblingssuppe?"
+   ],
+   "choices": [
+    "Gemüsesuppe",
+    "Kartoffelsuppe",
+    "Pilzsuppe",
+    "Rindfleischsuppe"
+   ],
+   "topic": "0-1",
+   "marks": 2,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Pilzsuppe",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Frau Huber is in a restaurant. Tick (✓) the correct box where boxes are given. Otherwise answer in German.",
+   "question": [
+    "Wann gab es ihre Lieblingssuppe im Restaurant als Tagessuppe?"
+   ],
+   "choices": [
+    "am Wochenende",
+    "gestern",
+    "vor drei Tagen",
+    "vorgestern"
+   ],
+   "topic": "0-1",
+   "marks": 2,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "gestern",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Frau Huber is in a restaurant. Tick (✓) the correct box where boxes are given. Otherwise answer in German.",
+   "question": [
+    "Welche Suppe nimmt sie heute?"
+   ],
+   "topic": "0-1",
+   "marks": 2,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "step",
+     "v": "Tomaten(suppe)",
+     "m": 2,
+     "schemeNote": [
+      "(Allow: Tomate)",
+      "If answered in English / Irish: award half marks."
+     ],
+     "steps": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Alban talks about his daily routine. Listen carefully and answer the questions in German. (Write key words as in the example below. Full sentences are not needed.)",
+   "question": [
+    "Wie kommt er zur Schule?"
+   ],
+   "source": "l4a",
+   "topic": "0-2",
+   "marks": 2,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "step",
+     "v": "(mit dem) Rad",
+     "m": 2,
+     "schemeNote": [
+      "If entire question answered in English/Irish: award half marks.",
+      "If some answers are given in English/Irish and German: award correct German answers only."
+     ],
+     "steps": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Alban talks about his daily routine. Listen carefully and answer the questions in German. (Write key words as in the example below. Full sentences are not needed.)",
+   "question": [
+    "Wie viele Stunden Unterricht hat er pro Tag?"
+   ],
+   "source": "l4b",
+   "topic": "0-2",
+   "marks": 2,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "step",
+     "v": "sechs/6",
+     "m": 2,
+     "schemeNote": [
+      "If entire question answered in English/Irish: award half marks.",
+      "If some answers are given in English/Irish and German: award correct German answers only."
+     ],
+     "steps": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Alban talks about his daily routine. Listen carefully and answer the questions in German. (Write key words as in the example below. Full sentences are not needed.)",
+   "question": [
+    "Wo isst er zu Mittag?"
+   ],
+   "source": "l4c",
+   "topic": "0-2",
+   "marks": 2,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "step",
+     "v": "(in der) Kantine",
+     "m": 2,
+     "schemeNote": [
+      "If entire question answered in English/Irish: award half marks.",
+      "If some answers are given in English/Irish and German: award correct German answers only."
+     ],
+     "steps": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Alban talks about his daily routine. Listen carefully and answer the questions in German. (Write key words as in the example below. Full sentences are not needed.)",
+   "question": [
+    "Was spielt er unter der Woche?"
+   ],
+   "source": "l4d",
+   "topic": "0-2",
+   "marks": 2,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "step",
+     "v": "Gitarre",
+     "m": 2,
+     "schemeNote": [
+      "If entire question answered in English/Irish: award half marks.",
+      "If some answers are given in English/Irish and German: award correct German answers only."
+     ],
+     "steps": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Alban talks about his daily routine. Listen carefully and answer the questions in German. (Write key words as in the example below. Full sentences are not needed.)",
+   "question": [
+    "Wen besucht er samstags?"
+   ],
+   "source": "l4e",
+   "topic": "0-2",
+   "marks": 2,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "step",
+     "v": "Oma/Großmutter",
+     "m": 2,
+     "schemeNote": [
+      "If entire question answered in English/Irish: award half marks.",
+      "If some answers are given in English/Irish and German: award correct German answers only."
+     ],
+     "steps": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "f"
+   ],
+   "kind": "question",
+   "stem": "Alban talks about his daily routine. Listen carefully and answer the questions in German. (Write key words as in the example below. Full sentences are not needed.)",
+   "question": [
+    "Was macht er sonntags?"
+   ],
+   "source": "l4f",
+   "topic": "0-2",
+   "marks": 2,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "step",
+     "v": "Ist faul/faul sein / bleibt zu Hause/zu Hause bleiben / (macht) nichts",
+     "m": 2,
+     "schemeNote": [
+      "If entire question answered in English/Irish: award half marks.",
+      "If some answers are given in English/Irish and German: award correct German answers only."
+     ],
+     "steps": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Dahlia and her Dad are planning a surprise party for her brother Tom. Listen carefully and answer the questions in English.",
+   "question": [
+    "Why are Dahlia and her Dad planning this party?"
+   ],
+   "topic": "0-1",
+   "marks": 2,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(Tom’s/her brother’s) birthday",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Dahlia and her Dad are planning a surprise party for her brother Tom. Listen carefully and answer the questions in English.",
+   "question": [
+    "What will Dahlia’s Mum do for the party?"
+   ],
+   "topic": "0-1",
+   "marks": 2,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "bake cake",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Dahlia and her Dad are planning a surprise party for her brother Tom. Listen carefully and answer the questions in English.",
+   "question": [
+    "At what time will Tom’s friends come to the party?"
+   ],
+   "topic": "0-1",
+   "marks": 2,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "7 (p.m.)",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Dahlia and her Dad are planning a surprise party for her brother Tom. Listen carefully and answer the questions in English.",
+   "question": [
+    "Who is preparing the food?"
+   ],
+   "topic": "0-1",
+   "marks": 2,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Dad/Father",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Dahlia and her Dad are planning a surprise party for her brother Tom. Listen carefully and answer the questions in English.",
+   "question": [
+    "What type of food will be available at the party?"
+   ],
+   "topic": "0-1",
+   "marks": 8,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any four",
+     "claim": 4,
+     "per": 2,
+     "options": [
+      "fish",
+      "meat",
+      "sausages",
+      "vegetables",
+      "cake"
+     ],
+     "route": "a"
+    },
+    {
+     "t": "point",
+     "v": "anything",
+     "m": 2,
+     "schemeNote": [
+      "Accept “anything” if no other option given for 2 marks."
+     ],
+     "route": "b",
+     "alone": true
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Pascal calls his doctor and leaves a voicemail. Listen carefully and answer the questions in English.",
+   "question": [
+    "When exactly is Pascal’s appointment?"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "tomorrow",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "11.25 (a.m.)",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Pascal calls his doctor and leaves a voicemail. Listen carefully and answer the questions in English.",
+   "question": [
+    "Why does he need to cancel this appointment?"
+   ],
+   "topic": "0-2",
+   "marks": 2,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "maths (class) test",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Pascal calls his doctor and leaves a voicemail. Listen carefully and answer the questions in English.",
+   "question": [
+    "Which days would suit him to see the doctor?"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Tuesday",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "Wednesday",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Pascal calls his doctor and leaves a voicemail. Listen carefully and answer the questions in English.",
+   "question": [
+    "Complete Pascal’s mobile phone number."
+   ],
+   "source": "l6d",
+   "topic": "0-2",
+   "marks": 5,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "7",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "4",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "6",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "3",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "0",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Moritz leaves a voicemail for Lars. Listen carefully and answer the questions in English.",
+   "question": [
+    "What had Moritz and Lars planned to do later today?"
+   ],
+   "topic": "0-2",
+   "marks": 2,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "go to gym/fitness centre",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Moritz leaves a voicemail for Lars. Listen carefully and answer the questions in English.",
+   "question": [
+    "Why does Moritz have to change their plan?"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any two",
+     "claim": 2,
+     "per": 2,
+     "options": [
+      "aunt visiting",
+      "from (South) Africa",
+      "at 8 (p.m.)/this evening"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Moritz leaves a voicemail for Lars. Listen carefully and answer the questions in English.",
+   "question": [
+    "What does Moritz suggest in the end?"
+   ],
+   "topic": "0-2",
+   "marks": 2,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "go (to gym) on Thursday",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Hannah and Sebastian talk about Mother’s Day in Germany. Answer the questions in English.",
+   "question": [
+    "On what date does Mother’s Day in Germany fall next year?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "11th",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "May",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Hannah and Sebastian talk about Mother’s Day in Germany. Answer the questions in English.",
+   "question": [
+    "What have Sebastian and Hannah planned for this special day?"
+   ],
+   "topic": "0-1",
+   "marks": 8,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "flowers",
+     "m": 2,
+     "head": "Sebastian:"
+    },
+    {
+     "t": "point",
+     "v": "chocolates",
+     "m": 2,
+     "head": "Sebastian:"
+    },
+    {
+     "t": "point",
+     "v": "breakfast",
+     "m": 2,
+     "head": "Hannah:",
+     "schemeNote": [
+      "or Any two of the following: orange juice/coffee/(banana) pancake"
+     ]
+    },
+    {
+     "t": "point",
+     "v": "in bed",
+     "m": 2,
+     "head": "Hannah:"
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Hannah and Sebastian talk about Mother’s Day in Germany. Answer the questions in English.",
+   "question": [
+    "What does Sebastian think would happen if he tried Hannah’s idea?"
+   ],
+   "topic": "0-1",
+   "marks": 2,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(pancake) burn(t)/black",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Kai’s Mum talks to him about a phone call she received. Answer the questions in English.",
+   "question": [
+    "Who rang Kai’s Mum and when?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "sister/Rebecca/ daughter",
+     "m": 2,
+     "head": "Who:"
+    },
+    {
+     "t": "point",
+     "v": "(this/during/in the) afternoon",
+     "m": 2,
+     "head": "When:"
+    }
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Kai’s Mum talks to him about a phone call she received. Answer the questions in English.",
+   "question": [
+    "What was she told on the phone?"
+   ],
+   "topic": "0-1",
+   "marks": 6,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "expecting/having",
+     "m": 2,
+     "schemeNote": [
+      "allow: pregnant (2+2 marks)"
+     ]
+    },
+    {
+     "t": "point",
+     "v": "baby",
+     "m": 2,
+     "schemeNote": [
+      "allow: pregnant (2+2 marks)"
+     ]
+    },
+    {
+     "t": "point",
+     "v": "in spring /first (baby)",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Kai’s Mum talks to him about a phone call she received. Answer the questions in English.",
+   "question": [
+    "What will this news mean for Kai?"
+   ],
+   "topic": "0-1",
+   "marks": 2,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "will be / becomes an uncle",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "School Radio News. Tick (✓) the correct box where boxes are given. Otherwise answer the questions in English.",
+   "question": [
+    "(i) Who will visit the school next month and for how long will they stay? Give details.",
+    "(ii) How will these visitors be welcomed?"
+   ],
+   "topic": "0-3",
+   "marks": 10,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "12",
+     "m": 2,
+     "head": "Who:",
+     "part": "(i)"
+    },
+    {
+     "t": "point",
+     "v": "(exchange) students",
+     "m": 2,
+     "head": "Who:",
+     "part": "(i)"
+    },
+    {
+     "t": "point",
+     "v": "from Ireland/Irish",
+     "m": 2,
+     "head": "Who:",
+     "part": "(i)"
+    },
+    {
+     "t": "point",
+     "v": "for 3 weeks",
+     "m": 2,
+     "head": "How long:",
+     "part": "(i)"
+    },
+    {
+     "t": "point",
+     "v": "a party",
+     "m": 2,
+     "part": "(ii)"
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "School Radio News. Tick (✓) the correct box where boxes are given. Otherwise answer the questions in English.",
+   "question": [
+    "(i) A special market will take place after school. Give details.",
+    "(ii) What are students asked to do?"
+   ],
+   "topic": "0-3",
+   "marks": 10,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Friday afternoon",
+     "m": 2,
+     "part": "(i)"
+    },
+    {
+     "t": "point",
+     "v": "In school yard",
+     "m": 2,
+     "part": "(i)"
+    },
+    {
+     "t": "point",
+     "v": "Clothes",
+     "m": 2,
+     "part": "(i)"
+    },
+    {
+     "t": "point",
+     "v": "bring clothes",
+     "m": 2,
+     "part": "(ii)"
+    },
+    {
+     "t": "point",
+     "v": "un-/not wanted / (clothes) that they don’t want/need/wear anymore",
+     "m": 2,
+     "part": "(ii)"
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "School Radio News. Tick (✓) the correct box where boxes are given. Otherwise answer the questions in English.",
+   "question": [
+    "What is the new school project called?"
+   ],
+   "choices": [
+    "Ein Herz für Hunde",
+    "Ein Herz für Katzen",
+    "Ein Herz für Kinder",
+    "Ein Herz für Tiere"
+   ],
+   "topic": "0-3",
+   "marks": 2,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Ein Herz für Tiere",
+     "m": 2,
+     "schemeNote": [
+      "Accept tick or ‘x’ in the correct box. If more than one box marked: 0 marks."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Antonia leaves a voicemail for her friend Nadine. Answer the questions in English.",
+   "question": [
+    "What type of camp will take place in Leverkusen?"
+   ],
+   "topic": "0-2",
+   "marks": 2,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Football/soccer",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Antonia leaves a voicemail for her friend Nadine. Answer the questions in English.",
+   "question": [
+    "(b) (i) When will this camp begin?",
+    "(ii) How much will it cost?",
+    "€95",
+    "€159",
+    "€195",
+    "€209"
+   ],
+   "partChoices": [
+    {
+     "part": "b-i",
+     "options": []
+    },
+    {
+     "part": "b-ii",
+     "options": [
+      "€95",
+      "€159",
+      "€195",
+      "€209"
+     ]
+    }
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "point",
+     "v": "16(th) July",
+     "m": 2,
+     "part": "(i)"
+    },
+    {
+     "t": "point",
+     "v": "€195",
+     "m": 2,
+     "part": "(ii)"
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Antonia leaves a voicemail for her friend Nadine. Answer the questions in English.",
+   "question": [
+    "How will the girls travel there?"
+   ],
+   "topic": "0-2",
+   "marks": 2,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "point",
+     "v": "train",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Antonia leaves a voicemail for her friend Nadine. Answer the questions in English.",
+   "question": [
+    "What will they do every morning?"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "point",
+     "v": "training",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "3 hours / professional trainers/coaches/footballers",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Antonia leaves a voicemail for her friend Nadine. Answer the questions in English.",
+   "question": [
+    "What other activities are on offer?"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any two",
+     "claim": 2,
+     "per": 2,
+     "options": [
+      "cinema",
+      "chess",
+      "play(ing) cards / card games"
+     ]
+    }
+   ]
+  },
   {
    "q": 12,
    "parts": [],
