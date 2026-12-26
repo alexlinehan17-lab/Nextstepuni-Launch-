@@ -9,6 +9,7 @@
  * written by scripts/markbank/authoring/jc_french_cards.py, which refuses any card whose words are not the paper's
  * or whose rows are not the scheme's; this pins what it wrote, so a sitting that loses a part or a mark fails here.
  */
+import { expectSavedTopics } from './helpers/authoredTopics';
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
@@ -461,7 +462,7 @@ describe('Junior Cycle French deck', () => {
       const topics = [card.topicId, ...(card.additionalTopicIds ?? [])];
       expect(topics.every(topic => /^jc-french-\d+-\d+$/.test(topic)), card.id).toBe(true);
       expect(topics, card.id).not.toContain('jc-french-0-12');
-      expect(filings.asks[card.id]?.[0], card.id).toEqual(topics);
+      expectSavedTopics(filings, card.id, topics);
     }
   });
 });

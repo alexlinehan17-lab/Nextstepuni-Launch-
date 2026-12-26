@@ -1,0 +1,134 @@
+{
+  "subjectId": "jc-applied-technology",
+  "specificationId": "jc-applied-technology:legacy-current",
+  "document": "Junior Cycle Applied Technology",
+  "source": "https://curriculumonline.ie/getmedia/2c3fc3c0-064c-4080-980e-a2738512b85b/Applied-Technology.pdf",
+  "date": "2018-10-26",
+  "fileSha256": "f139bacbdeca1a6fb6b5826445bd620e374a0567608544852571074a381c04f7",
+  "firstExamYear": 2022,
+  "levels": [
+    "common"
+  ],
+  "groups": [
+    {
+      "id": "jc-applied-technology-strand1",
+      "title": "Strand 1. Principles and practices",
+      "page": 14,
+      "pdfPage": 14,
+      "topics": [
+        {
+          "id": "jc-applied-technology-s1-e1",
+          "code": "",
+          "title": "Analysis and problem solving",
+          "page": 14,
+          "pdfPage": 14,
+          "printed": "Analysis and problem solving"
+        },
+        {
+          "id": "jc-applied-technology-s1-e2",
+          "code": "",
+          "title": "Design and innovation",
+          "page": 14,
+          "pdfPage": 14,
+          "printed": "Design and innovation"
+        },
+        {
+          "id": "jc-applied-technology-s1-e3",
+          "code": "",
+          "title": "Planning, managing, creating",
+          "page": 14,
+          "pdfPage": 14,
+          "printed": "Planning, managing, creating"
+        },
+        {
+          "id": "jc-applied-technology-s1-e4",
+          "code": "",
+          "title": "Communicating",
+          "page": 14,
+          "pdfPage": 14,
+          "printed": "Communicating"
+        }
+      ]
+    },
+    {
+      "id": "jc-applied-technology-strand2",
+      "title": "Strand 2: Energy and control",
+      "page": 15,
+      "pdfPage": 15,
+      "topics": [
+        {
+          "id": "jc-applied-technology-s2-e1",
+          "code": "",
+          "title": "Analysis and problem solving",
+          "page": 15,
+          "pdfPage": 15,
+          "printed": "Analysis and problem solving"
+        },
+        {
+          "id": "jc-applied-technology-s2-e2",
+          "code": "",
+          "title": "Design and innovation",
+          "page": 15,
+          "pdfPage": 15,
+          "printed": "Design and innovation"
+        },
+        {
+          "id": "jc-applied-technology-s2-e3",
+          "code": "",
+          "title": "Planning, managing, creating",
+          "page": 15,
+          "pdfPage": 15,
+          "printed": "Planning, managing, creating"
+        },
+        {
+          "id": "jc-applied-technology-s2-e4",
+          "code": "",
+          "title": "Communicating",
+          "page": 15,
+          "pdfPage": 15,
+          "printed": "Communicating"
+        }
+      ]
+    },
+    {
+      "id": "jc-applied-technology-strand3",
+      "title": "Strand 3: Technology and society",
+      "page": 16,
+      "pdfPage": 16,
+      "topics": [
+        {
+          "id": "jc-applied-technology-s3-e1",
+          "code": "",
+          "title": "Analysis and problem solving",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "Analysis and problem solving"
+        },
+        {
+          "id": "jc-applied-technology-s3-e2",
+          "code": "",
+          "title": "Design and innovation",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "Design and innovation"
+        },
+        {
+          "id": "jc-applied-technology-s3-e3",
+          "code": "",
+          "title": "Planning, managing, creating",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "Planning, managing, creating"
+        },
+        {
+          "id": "jc-applied-technology-s3-e4",
+          "code": "",
+          "title": "Communicating",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "Communicating"
+        }
+      ]
+    }
+  ]
+}

@@ -35,11 +35,13 @@ import './atlas.css';
 import { releaseVaultPdfs } from './vaultDocs';
 import { buildVaultLink, consumeInitialVaultLocation, initialVaultFocus, prioritiseVaultFocus } from './vaultDeepLink';
 import { examTopicTaxonomyFor } from '../../data/examTopics/registry';
-import { isModelLoaded, isModelSubject, loadAtlasModel } from './atlasModel';
+import { askInTopic, asksForQuestion, paperSections, hasPreviousTopic, isModelLoaded, isModelSubject, loadAtlasModel } from './atlasModel';
 import { defaultOrder, LEVEL_WORD, ORDER_WORD, topicMap, type TopicOrder } from './topicMap';
 import { PhoneAtlas } from './PhoneAtlas';
 import { isTopicToCome } from '../MarkBank/juniorRelease';
 import { usePhone } from '../../hooks/useNativePhone';
+
+const questionCountLabel = (n: number) => `${n.toLocaleString()} ${n === 1 ? 'question' : 'questions'}`;
 
 const PoliticsTopicFeed = React.lazy(() => import('./PoliticsTopicFeed'));
 
@@ -156,6 +158,7 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
   // question's year and level.
   const [focus] = useState(() => (boot ? initialVaultFocus() : null));
   const [levelFilter, setLevelFilter] = useState<'all' | string>(restore?.subjectId === subjectId ? restore.level ?? 'all' : focus?.level ?? 'all');
+  const [sectionFilter, setSectionFilter] = useState('all');
   const [yearFilter, setYearFilter] = useState<'all' | number>(focus?.year ?? 'all');
   const [topicQuery, setTopicQuery] = useState('');
   const [politicsView, setPoliticsView] = useState<'tasks' | 'papers'>('tasks');
@@ -208,6 +211,7 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
     const scope = JSON.stringify([subtopicId, subjectId, restore?.subjectId, restore?.subtopicId, restore?.level]);
     if (filterScope.current === scope) return;
     filterScope.current = scope;
+    setSectionFilter('all');
     if (!focusUsed.current && focus && boot?.subjectId === subjectId && boot?.subtopicId === subtopicId) {
       focusUsed.current = true;
       setLevelFilter(focus.level ?? 'all');
@@ -315,7 +319,7 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
   if (subjectId === 'politics-and-society' && subtopicId && politicsView === 'tasks') {
     return <div className="w-full max-w-2xl mx-auto pb-12">
       <p className="t-label">Politics and Society</p>
-      <h2 ref={headingRef} tabIndex={-1} className="mb-3 t-title outline-none">{topicLabel(subtopicId)}</h2>
+      <h2 ref={headingRef} tabIndex={-1} className="mb-3 t-title outline-none">{hasPreviousTopic(subjectId, subtopicId) ? 'Saved selection' : topicLabel(subtopicId)}</h2>
       <Button className="mb-5" onClick={() => setPoliticsView('papers')}>Browse full printed questions</Button>
       <React.Suspense fallback={<p role="status">Loading practice tasks…</p>}>
         <PoliticsTopicFeed key={subtopicId} topicId={subtopicId} />
@@ -334,7 +338,12 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
     const neverAsked = questions.length === 0;
     const levels = [...new Set(questions.map(q => q.level))];
     const yearList = [...years].sort((a, b) => b - a);
-    const inYear = yearFilter === 'all' ? questions : questions.filter(q => q.year === yearFilter);
+    const sectionsByQuestion = new Map(questions.map(q => [q,
+      asksForQuestion(q.subjectId, q.year, q.level, q.fileid, q.n).filter(a => askInTopic(a, subtopicId))]));
+    const names = paperSections([...sectionsByQuestion.values()].flat());
+    const section = names.includes(sectionFilter) ? sectionFilter : 'all';
+    const inSection = section === 'all' ? questions : questions.filter(q => sectionsByQuestion.get(q)?.some(a => a.paperSection === section));
+    const inYear = yearFilter === 'all' ? inSection : inSection.filter(q => q.year === yearFilter);
     const filtered = levelFilter === 'all' ? inYear : inYear.filter(q => q.level === levelFilter);
     const shown = prioritiseVaultFocus(filtered, boot?.subjectId === subjectId && boot?.subtopicId === subtopicId ? focus : null);
     const levelCount = (l: string) => (l === 'all' ? inYear.length : inYear.filter(q => q.level === l).length);
@@ -348,7 +357,7 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
         <header className="ta-top ta-topic-head">
           <div className="ta-topic-copy">
             <p className="t-label">{subjectLabel(subjectId)} · {eyebrowLevel ?? CATEGORY_LABEL[categoryOf(subjectId) as string] ?? 'Topic Atlas'}</p>
-            <h2 ref={headingRef} tabIndex={-1} className="t-title outline-none">{topicLabel(subtopicId)}</h2>
+            <h2 ref={headingRef} tabIndex={-1} className="t-title outline-none">{hasPreviousTopic(subjectId, subtopicId) ? 'Saved selection' : topicLabel(subtopicId)}</h2>
             {neverAsked ? (
               <p className="t-sub">{isTopicToCome(subtopicId) ? LISTENING_TO_COME : 'No past paper questions are filed under this topic.'}</p>
             ) : shown.length === questions.length ? (
@@ -358,7 +367,7 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
               </p>
             ) : (
               <p aria-live="polite" className="t-sub">
-                {shown.length} of {questions.length} questions{yearFilter !== 'all' ? ` · ${yearFilter}` : ''}{levelFilter !== 'all' ? ` · ${LVL[levelFilter] ?? levelFilter}` : ''}
+                {shown.length} of {questionCountLabel(questions.length)}{yearFilter !== 'all' ? ` · ${yearFilter}` : ''}{levelFilter !== 'all' ? ` · ${LVL[levelFilter] ?? levelFilter}` : ''}
               </p>
             )}
           </div>
@@ -377,6 +386,10 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
             <SelectionBar label="Language" size="md" className="ta-seg" value={langPref} onChange={pickLang}
               options={[{ value: 'ev' as const, label: 'English' }, { value: 'iv' as const, label: 'Gaeilge' }]} />
           )}
+          {names.length > 0 && (
+            <Menu label="Paper section" value={section} onChange={setSectionFilter}
+              options={[{ value: 'all', label: 'All sections' }, ...names.map(name => ({ value: name, label: name }))]} />
+          )}
           {yearList.length > 3 && (
             <Menu label="Year" value={yearFilter === 'all' ? 'all' : String(yearFilter)} onChange={v => setYearFilter(v === 'all' ? 'all' : Number(v))}
               options={[{ value: 'all', label: 'All years' }, ...yearList.map(y => ({ value: String(y), label: String(y) }))]} />
@@ -387,7 +400,7 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
             {questions.length > 0 && (
               <MenuAction plain title="Export" meta="Download this topic's questions" onPress={() => downloadPack({
                 subjectLabel: subjectLabel(subjectId),
-                topicLabel: topicLabel(subtopicId),
+                topicLabel: hasPreviousTopic(subjectId, subtopicId) ? 'Saved selection' : topicLabel(subtopicId),
                 questions: shown.length ? shown : questions,
                 dateIso: new Date(Date.now()).toISOString().slice(0, 10),
               })} />
@@ -401,7 +414,7 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
         <div className="ta-years-list">
           {neverAsked ? null : shown.length === 0 ? (
             <p className="t-meta ta-note">
-              No questions match that filter. <TextButton onClick={() => { setLevelFilter('all'); setYearFilter('all'); }}>Show all</TextButton>
+              No questions match that filter. <TextButton onClick={() => { setLevelFilter('all'); setYearFilter('all'); setSectionFilter('all'); }}>Show all</TextButton>
             </p>
           ) : shownYears.map(y => {
             const inThisYear = shown.filter(q => q.year === y);
@@ -425,6 +438,7 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
                         saved={saved}
                         onToggleReview={() => toggleReview(q)}
                         onOpenInPaper={() => onOpenQuestion(q, { subjectId, subtopicId, ...(levelFilter !== 'all' ? { level: levelFilter } : {}) })}
+                        paperSection={section === 'all' ? undefined : section}
                         topicId={subtopicId}
                         onOpenTopic={id => setSubtopicId(id)}
                         showLevel={levels.length > 1}
@@ -503,8 +517,9 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
           <section key={strand.id} className="ta-strand" aria-label={strand.name}>
             <div className="ta-listhead">
               <h3 className="t-label">{strand.name}</h3>
-              <span className="ui-readout ta-muted">{ordered.reduce((a, t) => a + t.count, 0).toLocaleString()} questions<span className="ta-wide-only"> · a mark per year</span></span>
+              <span className="ui-readout ta-muted">{questionCountLabel(ordered.reduce((a, t) => a + t.count, 0))}<span className="ta-wide-only"> · a mark per year</span></span>
             </div>
+            {strand.id === 'former' && <p className="t-sub">These questions cover material no longer examined. They are excluded from current course totals.</p>}
             <ul className="ta-topics">
               {ordered.map(t => {
                 const m = masteryMap.get(t.subtopicId);
@@ -518,7 +533,7 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
                       <span className="ui-readout ta-num" aria-hidden="true">{String(contentsNo.get(t.subtopicId) ?? 0).padStart(2, '0')}</span>
                       <span className="ta-topic-body">
                         <span className="ta-topic-title">{t.label}</span>
-                        <span className="t-meta">{toCome ? 'Still to come' : <><span className="ta-phone-only">{t.count} questions · </span>{t.years} of {totalYears} years{m ? ` · ${m.mastery}%` : ''}</>}</span>
+                        <span className="t-meta">{toCome ? 'Still to come' : <><span className="ta-phone-only">{questionCountLabel(t.count)} · </span>{t.years} of {totalYears} years{m ? ` · ${m.mastery}%` : ''}</>}</span>
                         <span className="ta-phone-only ta-topic-marks">{marks}</span>
                       </span>
                       <span className="ta-wide-only ta-topic-marks">{marks}</span>
@@ -537,7 +552,7 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
           <p className="t-label">Selected topic</p>
           <h2 className="t-title">{selected.label}</h2>
           {isTopicToCome(selected.subtopicId) ? <p className="t-sub ta-record">{LISTENING_TO_COME}</p>
-            : <p className="t-sub ta-record"><b>{selected.count} questions</b>, asked in <b>{selected.years} of the last {totalYears} years</b></p>}
+            : <p className="t-sub ta-record"><b>{questionCountLabel(selected.count)}</b>, asked in <b>{selected.years} of the last {totalYears} years</b></p>}
           {stats.years.length > 0 && !isTopicToCome(selected.subtopicId) && <div className="ta-head-years">
             <YearMarks large years={stats.years} asked={selectedYears} label={`Asked in ${selected.years} of the ${stats.years.length} years from ${stats.yearMin} to ${stats.yearMax}`} />
             <YearAxis years={stats.years} />
@@ -555,7 +570,7 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
   //    Structure and data carry the page; no decoration repeats per row. ──
   const shownSubjects = (scope === 'mine' ? subjects.filter(s => mineIds.includes(s.id)) : subjects);
   const totalQ = subjects.reduce((a, s) => a + subjectAtlasStats(s.id).questions, 0);
-  const totalTopics = subjects.reduce((a, s) => a + topicsForSubject(s.id).length, 0);
+  const totalTopics = subjects.reduce((a, s) => a + subjectAtlasStats(s.id).topics, 0);
   const span = subjects.reduce(
     (acc, s) => { const st = subjectAtlasStats(s.id); return { lo: Math.min(acc.lo, st.yearMin), hi: Math.max(acc.hi, st.yearMax) }; },
     { lo: Infinity, hi: 0 },
@@ -626,7 +641,7 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
                       key={s.id}
                       onClick={() => setSubjectId(s.id)}
                       disabled={!canSelectSubject(s.label)}
-                      aria-label={`${s.label} — ${st.questions.toLocaleString()} questions across ${topicsForSubject(s.id).length} topics, ${st.yearMin} to ${st.yearMax}`}
+                      aria-label={`${s.label} — ${st.questions.toLocaleString()} questions across ${subjectAtlasStats(s.id).topics} topics, ${st.yearMin} to ${st.yearMax}`}
                       className="group text-left rounded-2xl overflow-hidden bg-white dark:bg-surface-paper transition-transform duration-200 hover:-translate-y-0.5"
                       style={{ border: '1.5px solid #383838' }}
                     >
@@ -655,7 +670,7 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
                       <span className="block px-5 pt-3.5 pb-4">
                         <span className="block text-[19px] leading-snug" style={{ fontFamily: "'Source Serif 4', serif", color: INK }}>{s.label}</span>
                         <span className="mt-1 block text-[12.5px] tabular-nums" style={{ color: '#8d857c' }}>
-                          {topicsForSubject(s.id).length} topics mapped
+                          {subjectAtlasStats(s.id).topics} topics mapped
                         </span>
                       </span>
                     </button>

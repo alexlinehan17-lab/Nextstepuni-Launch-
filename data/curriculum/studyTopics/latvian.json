@@ -1,0 +1,47 @@
+{
+  "subjectId": "latvian",
+  "specificationId": "latvian:legacy-current",
+  "document": "Leaving Certificate Latvian, Higher Level, 2026",
+  "source": "papers/lc/latvian/2026/paper/LC549ALP000EV.pdf",
+  "date": "2026-06-19",
+  "fileSha256": "d8c878fe1678a9864f86a9048752b1ae8fff22d5eee4d4e2ea4d5e5f2b33b408",
+  "firstExamYear": 2026,
+  "levels": [
+    "higher"
+  ],
+  "groups": [
+    {
+      "id": "latvian-sections",
+      "title": "Paper sections",
+      "page": 1,
+      "pdfPage": 1,
+      "topics": [
+        {
+          "id": "latvian-section-1",
+          "code": "",
+          "title": "I daļa",
+          "page": 4,
+          "pdfPage": 4,
+          "printed": "I daļa"
+        },
+        {
+          "id": "latvian-section-2",
+          "code": "",
+          "title": "II daļa",
+          "page": 4,
+          "pdfPage": 4,
+          "printed": "II daļa"
+        },
+        {
+          "id": "latvian-section-3",
+          "code": "",
+          "title": "III daļa",
+          "page": 4,
+          "pdfPage": 4,
+          "printed": "III daļa"
+        }
+      ]
+    }
+  ],
+  "basis": "paper-sections"
+}

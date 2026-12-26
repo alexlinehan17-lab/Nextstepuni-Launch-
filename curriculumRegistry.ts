@@ -19,6 +19,7 @@ import {
   type CurriculumCategory,
   type CurriculumLevel,
 } from './curriculum';
+import type { StudyTopicSource } from './data/curriculum/studyTopics';
 import { INTRODUCED_2025_SPECIFICATIONS } from './data/curriculum/introduced2025';
 import { SUBJECTS as MARK_BANK_SUBJECTS } from './components/MarkBank/deck';
 
@@ -2451,6 +2452,24 @@ export function resolveCurriculumSpecification(
     .filter((spec) => (spec.firstExamYear ?? -Infinity) <= examYear && (spec.lastExamYear ?? Infinity) >= examYear)
     .sort((a, b) => (b.firstExamYear ?? -Infinity) - (a.firstExamYear ?? -Infinity));
   return candidates[0];
+}
+
+/**
+ * Check a published revision index against the same cohort selector used
+ * for planning. Keep page-level source material in the build, not in every
+ * student's initial bundle. A revision index does not upgrade the verification
+ * status of an underlying course or enable it for other cohorts.
+ */
+export function studyTopicsForCohort(
+  source: StudyTopicSource,
+  subject: string,
+  examYear: number,
+): StudyTopicSource | undefined {
+  const course = resolveCurriculumSpecification(subject, examYear);
+  return course?.id === source.specificationId && course.subjectId === source.subjectId &&
+    (source.basis === 'paper-sections') === (course.programme === 'recognised-non-curricular-language') &&
+    source.firstExamYear <= examYear && source.levels.every(level => course.levels.some(l => l === level))
+    ? source : undefined;
 }
 
 export interface CurriculumCohortNotice {

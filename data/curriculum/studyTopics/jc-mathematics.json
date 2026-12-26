@@ -1,0 +1,111 @@
+{
+  "subjectId": "jc-mathematics",
+  "specificationId": "jc-mathematics:legacy-current",
+  "document": "Junior Cycle Mathematics",
+  "source": "https://curriculumonline.ie/getmedia/6a7f1ff5-9b9e-4d71-8e1f-6d4f932191db/JC_Mathematics_Specification.pdf",
+  "date": "2018-02-19",
+  "fileSha256": "3f86fb709ab079667b45479cf5eafb94176dc281f550168abb311c1a3e40c5aa",
+  "firstExamYear": 2022,
+  "levels": [
+    "higher",
+    "ordinary"
+  ],
+  "groups": [
+    {
+      "id": "jc-mathematics-strand1",
+      "title": "Unifying strand",
+      "page": 14,
+      "pdfPage": 14,
+      "topics": [
+        {
+          "id": "jc-mathematics-0-0",
+          "code": "",
+          "title": "Building blocks",
+          "page": 14,
+          "pdfPage": 14,
+          "printed": "Building blocks"
+        },
+        {
+          "id": "jc-mathematics-0-1",
+          "code": "",
+          "title": "Representation",
+          "page": 14,
+          "pdfPage": 14,
+          "printed": "Representation"
+        },
+        {
+          "id": "jc-mathematics-0-2",
+          "code": "",
+          "title": "Connections",
+          "page": 14,
+          "pdfPage": 14,
+          "printed": "Connections"
+        },
+        {
+          "id": "jc-mathematics-0-3",
+          "code": "",
+          "title": "Problem solving",
+          "page": 14,
+          "pdfPage": 14,
+          "printed": "Problem solving"
+        },
+        {
+          "id": "jc-mathematics-0-4",
+          "code": "",
+          "title": "Generalisation and proof",
+          "page": 14,
+          "pdfPage": 14,
+          "printed": "Generalisation and proof"
+        },
+        {
+          "id": "jc-mathematics-0-5",
+          "code": "",
+          "title": "Communication",
+          "page": 14,
+          "pdfPage": 14,
+          "printed": "Communication"
+        }
+      ]
+    },
+    {
+      "id": "jc-mathematics-strand2",
+      "title": "contextual strands",
+      "page": 9,
+      "pdfPage": 9,
+      "topics": [
+        {
+          "id": "jc-mathematics-s2-e1",
+          "code": "",
+          "title": "Number strand",
+          "page": 15,
+          "pdfPage": 15,
+          "printed": "Number strand"
+        },
+        {
+          "id": "jc-mathematics-s2-e2",
+          "code": "",
+          "title": "Geometry and trigonometry strand",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "Geometry and trigonometry strand"
+        },
+        {
+          "id": "jc-mathematics-s2-e3",
+          "code": "",
+          "title": "Algebra and functions strand",
+          "page": 18,
+          "pdfPage": 18,
+          "printed": "Algebra and functions strand"
+        },
+        {
+          "id": "jc-mathematics-s2-e4",
+          "code": "",
+          "title": "Statistics and probability strand",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "Statistics and probability strand"
+        }
+      ]
+    }
+  ]
+}

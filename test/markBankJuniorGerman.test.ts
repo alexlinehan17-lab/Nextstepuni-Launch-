@@ -9,6 +9,7 @@
  * written by scripts/markbank/authoring/jc_german_cards.py, which refuses any card whose words are not the paper's
  * or whose rows are not the scheme's; this pins what it wrote, so a sitting that loses a part or a mark fails here.
  */
+import { expectSavedTopics } from './helpers/authoredTopics';
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
@@ -309,7 +310,7 @@ describe('Junior Cycle German deck', () => {
       for (const listeningOrSpoken of ['jc-german-0-0', 'jc-german-0-1', 'jc-german-0-2', 'jc-german-0-3', 'jc-german-0-12']) {
         expect(topics, c.id).not.toContain(listeningOrSpoken);
       }
-      expect(filings.asks[c.id]?.[0], c.id).toEqual(topics);
+      expectSavedTopics(filings, c.id, topics);
     }
   });
 });

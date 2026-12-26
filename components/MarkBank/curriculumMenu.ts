@@ -1,9 +1,10 @@
 import { examinationYearFromDate, resolveCurriculumSpecification, type CanonicalCurriculumSpecification } from '../../curriculumRegistry';
+import { strandHeading } from '../../data/curriculum/studyTopics';
 import { canonicalNodeIds } from '../../services/studyTopicHistory';
 import type { SecCard } from '../../types/markBank';
 import type { StrandRef, Level } from './deck';
 import { libraryGroups, libraryTopicIds } from './libraryGroups';
-import { askRecord, isModelSubject, modelHeadingGroups, modelHeadings } from '../PaperTrail/atlasModel';
+import { askRecord, isListeningHeading, previousTopicParts, isModelSubject, modelHeadingGroups, modelHeadings } from '../PaperTrail/atlasModel';
 
 /** The menus that group a level's headings by the paper that printed each question (Alex, 29 Nov 2026: Maths
  *  in Mark Bank as Paper 1 and Paper 2, as before-building shots/5-mb-*.png). Higher and Ordinary sit two
@@ -36,6 +37,8 @@ type Menu = { model?: boolean; papers?: boolean; spec?: CanonicalCurriculumSpeci
 function cardsForModelHeading(id: string, cards: SecCard[]): SecCard[] | null {
   const subjectId = cards[0]?.subjectId;
   const { headingId, paper } = splitPaperTopicId(id);
+  const previous = subjectId && previousTopicParts(subjectId, headingId);
+  if (previous) return cards.filter(c => previous.has(c.id) && (paper === null || printedPaper(c) === paper));
   if (!subjectId || !modelHeadings(subjectId)?.some(t => t.id === headingId)) return null;
   return cards.filter(card => askRecord(card.id)?.topics.some(t => t.id === headingId) && (paper === null || printedPaper(card) === paper));
 }
@@ -76,10 +79,10 @@ export function markBankCurriculumMenu(subjectId: string, level: Level, examDate
   if (isModelSubject(subjectId) && modelHeadingGroups(subjectId, level).length) {
     if (PAPER_LEVELS[subjectId]?.includes(level)) return { spec, strands: paperStrands(subjectId, level, cards), current: Boolean(spec), model: true as const, papers: true as const };
     const modelStrands: StrandRef[] = modelHeadingGroups(subjectId, level).map(group => {
-      const [label, ...rest] = group.label.split(': ');
-      return { id: group.id, label: rest.length ? label : '', title: rest.length ? rest.join(': ') : group.label,
-        topics: group.topics.map(topic => ({ id: topic.id, title: topic.title, code: topic.code })) };
-    });
+      return { id: group.id, ...strandHeading(group.label),
+        topics: group.topics.filter(topic => !isListeningHeading(subjectId, topic.id))
+          .map(topic => ({ id: topic.id, title: topic.title, code: topic.code })) };
+    }).filter(strand => strand.topics.length > 0);
     return { spec, strands: modelStrands, current: Boolean(spec), model: true as const, papers: false as const };
   }
   const strands: StrandRef[] = libraryGroups(subjectId, cards, examDate, level).map((group, index) => ({

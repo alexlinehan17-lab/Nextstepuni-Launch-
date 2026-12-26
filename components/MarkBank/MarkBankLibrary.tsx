@@ -28,6 +28,7 @@
  * MarkBank.tsx's props and session wiring are unchanged.
  */
 
+import { askRecord, isCurrentCard, isFormerTopic, paperSections } from '../PaperTrail/atlasModel';
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { Bookmark, ChevronDown } from 'lucide-react';
 import SubjectAvatar from '../SubjectAvatar';
@@ -35,7 +36,7 @@ import { Button, Glyph, TextButton } from '../ui/Button';
 import { ChoiceTile, SelectionBar, Switch } from '../ui/Choice';
 import { SearchField } from '../ui/Field';
 import { List, PressBox, Row } from '../ui/List';
-import { MenuLabel, MenuPanel, MenuRadioRows, MenuSegment } from '../ui/Menu';
+import { Menu, MenuLabel, MenuPanel, MenuRadioRows, MenuSegment } from '../ui/Menu';
 import { Sheet } from '../ui/Sheet';
 import { ErrorState, LoadingShape } from '../ui/States';
 import { useBackStep } from '../../contexts/NavigationContext';
@@ -110,6 +111,7 @@ interface Props {
  chooseSubject:(id:string)=>void; chooseLevel:(level:Level)=>void; canSelectSubject:(name:string)=>boolean;
  onStart:(topicId?:string,queue?:SecCard[])=>void; busy:boolean; ready:boolean; loading:boolean; error:boolean; onRetry:()=>void; online:boolean;
  onStartingPoint?:()=>void;
+ paperSection?: string; onPaperSectionChange?: (name: string) => void;
  /** Cards of this deck that carry a recording: they are sat in Listening Studio, not reviewed here. */
  listeningCount?:number; onOpenListeningStudio?:()=>void;
  /** The page the student is on, held by MarkBank so a practice run returns to it. */
@@ -126,9 +128,19 @@ interface Props {
 /** The starting-point check's door on the subject home (off: the approved boards have none). */
 const SHOW_STARTING_POINT_DOOR = false;
 
-export default function MarkBankLibrary({examDate,subjectId,level,cards,state,now,chooseSubject,chooseLevel,canSelectSubject,onStart,onStartingPoint,busy,ready,loading,error,onRetry,online,listeningCount=0,onOpenListeningStudio,pages:heldPages,onPagesChange,mySubjectIds,savedIds,subjects=SUBJECTS}:Props){
+export default function MarkBankLibrary({examDate,subjectId,level,cards:availableCards,paperSection,onPaperSectionChange,state,now,chooseSubject,chooseLevel,canSelectSubject,onStart,onStartingPoint,busy,ready,loading,error,onRetry,online,listeningCount=0,onOpenListeningStudio,pages:heldPages,onPagesChange,mySubjectIds,savedIds,subjects=SUBJECTS}:Props){
   const base = subjects.find(item => item.id === subjectId) ?? subjects[0];
   const wide = useWide();
+  const [picked, setPicked] = useState<{ subject: string; level: Level; name: string }>();
+  const names = useMemo(() => paperSections(availableCards.flatMap(card => askRecord(card.id) ?? [])), [availableCards]);
+  const selected = paperSection ?? (picked?.subject === subjectId && picked.level === level ? picked.name : 'all');
+  const sectionName = names.includes(selected) ? selected : 'all';
+  const cards = useMemo(() => sectionName === 'all' ? availableCards :
+    availableCards.filter(card => askRecord(card.id)?.paperSection === sectionName), [availableCards, sectionName]);
+  const sectionPicker = names.length > 1 && <div className="mb-sec">
+    <Menu block label="Paper section" value={sectionName} onChange={onPaperSectionChange ?? (name => setPicked({ subject: subjectId, level, name }))}
+      options={[{ value: 'all', label: 'All sections' }, ...names.map(name => ({ value: name, label: name }))]} />
+  </div>;
   const menu = useMemo(() => markBankCurriculumMenu(subjectId, level, examDate, cards), [subjectId, level, examDate, cards]);
   const strands = menu.strands;
   const cardsByTopic = useMemo(() => {
@@ -145,13 +157,14 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards,state,no
     return [topic.id, { count: list.length, tried, last, years: [...new Set(list.map(card => card.year))].sort((a, b) => a - b) }];
   })), [allTopics, cardsByTopic, memories]);
   const statsOf = (id: string) => topicStats.get(id) ?? { count: 0, tried: 0, last: 0, years: [] as number[] };
-  const triedTotal = useMemo(() => cards.filter(card => (memories[card.id]?.last ?? 0) > 0).length, [cards, memories]);
+  const current = useMemo(() => cards.filter(isCurrentCard), [cards]);
+  const triedTotal = useMemo(() => current.filter(card => (memories[card.id]?.last ?? 0) > 0).length, [current, memories]);
   const strandStats = useCallback((strand: typeof strands[number]) => {
     const ids = new Set<string>(); const tried = new Set<string>();
     for (const topic of strand.topics) for (const card of cardsByTopic.get(topic.id) ?? []) { ids.add(card.id); if ((memories[card.id]?.last ?? 0) > 0) tried.add(card.id); }
     return { count: ids.size, tried: tried.size };
   }, [cardsByTopic, memories]);
-  const bankYears = useMemo(() => { const years = cards.map(card => card.year); return years.length ? { from: Math.min(...years), to: Math.max(...years) } : null; }, [cards]);
+  const bankYears = useMemo(() => { const years = current.map(card => card.year); return years.length ? { from: Math.min(...years), to: Math.max(...years) } : null; }, [current]);
 
   /* ---- the pages and the one Back ---- */
   const [ownPages, setOwnPages] = useState<LibraryPage[]>(HOME);
@@ -222,12 +235,12 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards,state,no
   /* ---- what to practise now: the whole subject, as the session after a sitting builds it ---- */
   const home = useMemo(() => {
     const t = now();
-    const queue = resolveSessionQueue(cards, memories, t, state.examTs);
-    const plan = planSession(cards.map(card => card.id), memories, t, { examTs: state.examTs });
+    const queue = resolveSessionQueue(current, memories, t, state.examTs);
+    const plan = planSession(current.map(card => card.id), memories, t, { examTs: state.examTs });
     const due = plan.queue.slice(0, plan.dueCount);
-    const dueTopics = new Set(cards.filter(card => due.includes(card.id)).flatMap(card => menuTopicIds(card, menu))).size;
+    const dueTopics = new Set(current.filter(card => due.includes(card.id)).flatMap(card => menuTopicIds(card, menu))).size;
     return { queue, n: sessionExerciseCount(queue), due: plan.dueCount, fresh: plan.newCount, dueTopics };
-  }, [cards, memories, state.examTs, menu]);
+  }, [current, memories, state.examTs, menu]);
   const q = (n: number) => (n === 1 ? 'question' : 'questions');
   const homeLine = home.due > 0 && home.fresh === 0
     ? `${home.due} ${q(home.due)} ${home.due === 1 ? 'is' : 'are'} due, from the ${plural(home.dueTopics, 'topic')} you have practised.`
@@ -239,15 +252,15 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards,state,no
   const homeAction = home.due > 0 && home.fresh === 0 ? `Practise ${home.n} ${q(home.n)} due` : `Practise ${home.n} ${q(home.n)}`;
   // The saved questions this deck still holds, most recently saved first.
   const savedCards = useMemo(() => {
-    const byId = new Map(cards.map(card => [card.id, card]));
+    const byId = new Map(availableCards.map(card => [card.id, card]));
     return (savedIds ?? []).map(id => byId.get(id)).filter((card): card is SecCard => Boolean(card));
-  }, [cards, savedIds]);
+  }, [availableCards, savedIds]);
   function beginSaved(index: number) {
     if (!ready || busy || !savedCards[index]) return;
     onStart(undefined, completeListeningExercises([savedCards[index], ...savedCards], savedCards, savedCards.length));
   }
   const recent = useMemo(() => allTopics
-    .filter((topic, index, list) => statsOf(topic.id).last > 0 && list.findIndex(other => other.id === topic.id) === index)
+    .filter((topic, index, list) => !isFormerTopic(topic.id) && statsOf(topic.id).last > 0 && list.findIndex(other => other.id === topic.id) === index)
     .sort((a, b) => statsOf(b.id).last - statsOf(a.id).last)
     .slice(0, 3),
   [allTopics, topicStats]);
@@ -284,7 +297,7 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards,state,no
   const subjectButton = (
     <div className="mb-subject-slot" ref={subjectButtonRef}>
       <SubjectButton wide={wide} subject={base.title} subjectId={subjectId} level={level}
-        meta={`${LEVEL_LABEL[level]} level${settled ? ` · ${plural(cards.length, 'question')}` : ''}`}
+        meta={`${LEVEL_LABEL[level]} level${settled ? ` · ${plural(current.length, 'question')}` : ''}`}
         levels={levelOptions} subjects={pickerSubjects} mine={Boolean(mySubjectIds?.length)}
         onSubject={pickSubject} onLevel={pickLevel} />
     </div>
@@ -302,7 +315,7 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards,state,no
       ); })}</List>;
   const allTopicsSection = (
     <section className="mb-sec" aria-labelledby="mb-all-topics">
-      <div className="mb-sec-head"><h2 id="mb-all-topics" className="t-heading">All topics</h2>{settled && <span className="t-readout mb-ink3">{triedTotal.toLocaleString()} / {cards.length.toLocaleString()} tried</span>}</div>
+      <div className="mb-sec-head"><h2 id="mb-all-topics" className="t-heading">All topics</h2>{settled && <span className="t-readout mb-ink3">{triedTotal.toLocaleString()} / {current.length.toLocaleString()} tried</span>}</div>
       {settled ? strandRows : <LoadingShape label="Loading this question bank" rows={4} immediate />}
       {listeningCount > 0 && <p className="t-meta mb-note" data-testid="mark-bank-listening-moved">
         {listeningCount} listening {listeningCount === 1 ? 'question' : 'questions'} for {base.title} {listeningCount === 1 ? 'is' : 'are'} sat with the recording in Listening Studio.
@@ -350,7 +363,7 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards,state,no
     const sizes = [...new Set([3, 6, 12].map(n => Math.min(n, list.length)))];
     const Heading = headingLevel;
     const label = `${topic.strand.paper ? topic.strand.title : strands.length > 1 ? topic.strand.label || `Strand ${topic.strandIndex + 1}` : unitTitle(topic.strand.title)} · ${topicNumber(topic)}`;
-    const sections = [...list.reduce((map, card) => map.set(card.section, (map.get(card.section) ?? 0) + 1), new Map<string, number>())]
+    const sections = [...list.reduce((map, card) => map.set(askRecord(card.id)?.paperSection ?? `Section ${card.section}`, (map.get(askRecord(card.id)?.paperSection ?? `Section ${card.section}`) ?? 0) + 1), new Map<string, number>())]
       .sort((a, b) => a[0].localeCompare(b[0], undefined, { numeric: true }));
     const span = bankYears ? bankYears.to - bankYears.from + 1 : 0;
     const askedIn = new Set(s.years);
@@ -365,6 +378,8 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards,state,no
             <p className="t-meta">{s.tried ? `You have tried ${s.tried} of them.` : 'You have not tried any of them yet.'}</p>
           </> : null}
         </div>
+        {sectionPicker}
+        {isFormerTopic(topic.id) && <p className="t-sub">These questions are from a former syllabus. They stay out of daily review.</p>}
         {s.count > 0 ? <>
           <section className="mb-sec mb-acts" aria-label="Practise this topic">
             <p className="t-label mb-ink3" id={`mb-size-${topic.id}`}>How many questions</p>
@@ -376,7 +391,7 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards,state,no
           <section className="mb-sec" aria-labelledby={`mb-where-${topic.id}`}>
             <div className="mb-sec-head"><h2 id={`mb-where-${topic.id}`} className="t-heading">Where it comes up</h2></div>
             {sections.length > 0 && <dl className="mb-figures" style={{ '--n': Math.min(4, sections.length) } as CSSProperties}>
-              {sections.map(([section, n]) => <div key={section}><dt className="t-meta">Section {section}</dt><dd className="mb-figure">{n}</dd></div>)}
+              {sections.map(([section, n]) => <div key={section}><dt className="t-meta">{section}</dt><dd className="mb-figure">{n}</dd></div>)}
             </dl>}
             {bankYears && <div className="mb-years-block">
               <p className="t-sub mb-ink">Asked in <b>{s.years.length} of the {span}</b> exam years since {bankYears.from}.</p>
@@ -386,7 +401,7 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards,state,no
               <span className="mb-years-ends t-readout mb-ink3" aria-hidden="true"><span>{bankYears.from}</span><span>{bankYears.to}</span></span>
             </div>}
           </section>
-        </> : <div className="mb-sec mb-empty-topic t-sub"><p>No questions are available for this topic in the current corpus.</p><p>You can still explore the rest of the subject index.</p></div>}
+        </> : <div className="mb-sec mb-empty-topic t-sub"><p>{sectionName === 'all' ? 'No questions are available for this topic in the current corpus.' : `No questions on this topic in ${sectionName}. Choose another section to see more.`}</p></div>}
       </div>
     );
   };
@@ -402,6 +417,7 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards,state,no
         {subjectRow}
         {subjectButton}
         {offlineNote}
+        {sectionPicker}
         <section className="mb-sec mb-now" aria-labelledby="mb-now-title">
           <h1 id="mb-now-title" className="t-title">A little practice.</h1>
           {settled ? <>
@@ -494,6 +510,7 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards,state,no
           <p className="t-label mb-ink3">{strands.length > 1 ? `${strand.label || `Strand ${strandIndex + 1}`} · ${plural(strand.topics.length, 'topic')}` : `${unitTitle(strand.title)} · ${plural(strand.topics.length, 'topic')}`}</p>
           <h1 className="t-name">{strands.length > 1 ? unitTitle(strand.title) : 'All topics'}</h1>
           <p className="t-sub">{plural(s.count, 'question')}. {s.tried ? `You have tried ${s.tried.toLocaleString()}.` : 'You have not tried any yet.'}</p>
+          {strand.id === 'former' && <p className="t-sub">These questions cover material no longer examined. They are excluded from daily review.</p>}
           {availableFilter(strand.topics)}
         </div>
       );

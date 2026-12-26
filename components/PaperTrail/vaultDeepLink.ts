@@ -14,6 +14,7 @@
  */
 
 import { getLinkParam, linkGeneration } from '../../utils/inPlaceLink';
+import { hasPreviousTopic } from './atlasModel';
 import { topicsForSubject } from './topics';
 
 export interface VaultLocation {
@@ -24,7 +25,7 @@ export interface VaultLocation {
 /** Validate a (subject, topic) pair against the committed tags. */
 function validLocation(subjectId: string | null, topic: string | null): VaultLocation | null {
   if (!subjectId || !topic) return null;
-  return topicsForSubject(subjectId).some(t => t.subtopicId === topic)
+  return hasPreviousTopic(subjectId, topic) || topicsForSubject(subjectId).some(t => t.subtopicId === topic)
     ? { subjectId, subtopicId: topic }
     : null;
 }

@@ -1,0 +1,47 @@
+{
+  "subjectId": "swedish",
+  "specificationId": "swedish:legacy-current",
+  "document": "Leaving Certificate Swedish, Higher Level, 2026",
+  "source": "papers/lc/swedish/2026/paper/LC039ALP000EV.pdf",
+  "date": "2026-01-16",
+  "fileSha256": "706d48c27209cf6c68f388fc85b9ebc0aad16f916c9609aec72e5b7d976b414f",
+  "firstExamYear": 2026,
+  "levels": [
+    "higher"
+  ],
+  "groups": [
+    {
+      "id": "swedish-sections",
+      "title": "Paper sections",
+      "page": 1,
+      "pdfPage": 1,
+      "topics": [
+        {
+          "id": "swedish-section-1",
+          "code": "",
+          "title": "Del I",
+          "page": 3,
+          "pdfPage": 3,
+          "printed": "Del I"
+        },
+        {
+          "id": "swedish-section-2",
+          "code": "",
+          "title": "Del II",
+          "page": 4,
+          "pdfPage": 4,
+          "printed": "Del II"
+        },
+        {
+          "id": "swedish-section-3",
+          "code": "",
+          "title": "Del III",
+          "page": 4,
+          "pdfPage": 4,
+          "printed": "Del III"
+        }
+      ]
+    }
+  ],
+  "basis": "paper-sections"
+}

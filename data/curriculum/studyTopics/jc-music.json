@@ -1,0 +1,110 @@
+{
+  "subjectId": "jc-music",
+  "specificationId": "jc-music:legacy-current",
+  "document": "Junior Cycle Music",
+  "source": "https://curriculumonline.ie/getmedia/67981d9d-8b9d-44c9-8518-fa168c95163c/16226-NCCA-Specification-for-Junior-Cycle-Music_v3.pdf",
+  "date": "2025-12-02",
+  "fileSha256": "2f5933cc896299b440dcd1479f2257d27a35d0ddb8b9334830303a505bfa9fe6",
+  "firstExamYear": 2022,
+  "levels": [
+    "common"
+  ],
+  "groups": [
+    {
+      "id": "jc-music-strand1",
+      "title": "Strand one: Procedural knowledge",
+      "page": 16,
+      "pdfPage": 16,
+      "topics": [
+        {
+          "id": "jc-music-s1-e1",
+          "code": "",
+          "title": "Creating and exploring",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "ELEMENT: Creating and exploring"
+        },
+        {
+          "id": "jc-music-s1-e2",
+          "code": "",
+          "title": "Participating and music-making",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "ELEMENT: Participating and music-making"
+        },
+        {
+          "id": "jc-music-s1-e3",
+          "code": "",
+          "title": "Appraising and responding",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "ELEMENT: Appraising and responding"
+        }
+      ]
+    },
+    {
+      "id": "jc-music-strand2",
+      "title": "Strand two: Innovate and ideate",
+      "page": 17,
+      "pdfPage": 17,
+      "topics": [
+        {
+          "id": "jc-music-s2-e1",
+          "code": "",
+          "title": "Creating and exploring",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "ELEMENT: Creating and exploring"
+        },
+        {
+          "id": "jc-music-s2-e2",
+          "code": "",
+          "title": "Participating and music-making",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "ELEMENT: Participating and music-making"
+        },
+        {
+          "id": "jc-music-s2-e3",
+          "code": "",
+          "title": "Appraising and responding",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "ELEMENT: Appraising and responding"
+        }
+      ]
+    },
+    {
+      "id": "jc-music-strand3",
+      "title": "Strand three: Culture and context",
+      "page": 18,
+      "pdfPage": 18,
+      "topics": [
+        {
+          "id": "jc-music-s3-e1",
+          "code": "",
+          "title": "Creating and exploring",
+          "page": 18,
+          "pdfPage": 18,
+          "printed": "ELEMENT: Creating and exploring"
+        },
+        {
+          "id": "jc-music-s3-e2",
+          "code": "",
+          "title": "Participating and music-making",
+          "page": 18,
+          "pdfPage": 18,
+          "printed": "ELEMENT: Participating and music-making"
+        },
+        {
+          "id": "jc-music-s3-e3",
+          "code": "",
+          "title": "Appraising and responding",
+          "page": 18,
+          "pdfPage": 18,
+          "printed": "ELEMENT: Appraising and responding"
+        }
+      ]
+    }
+  ]
+}

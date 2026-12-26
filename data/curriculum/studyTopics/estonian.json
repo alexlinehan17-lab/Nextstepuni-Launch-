@@ -1,0 +1,47 @@
+{
+  "subjectId": "estonian",
+  "specificationId": "estonian:legacy-current",
+  "document": "Leaving Certificate Estonian, Higher Level, 2025",
+  "source": "papers/lc/estonian/2025/paper/LC552ALP000EV.pdf",
+  "date": "2025-05-16",
+  "fileSha256": "4ace687947ecb3d73e7b3ff60004d776a0bdd513705a8ceec0ba7ab82f2af62e",
+  "firstExamYear": 2025,
+  "levels": [
+    "higher"
+  ],
+  "groups": [
+    {
+      "id": "estonian-sections",
+      "title": "Paper sections",
+      "page": 1,
+      "pdfPage": 1,
+      "topics": [
+        {
+          "id": "estonian-section-1",
+          "code": "",
+          "title": "I ÜLESANNE",
+          "page": 2,
+          "pdfPage": 2,
+          "printed": "I ÜLESANNE"
+        },
+        {
+          "id": "estonian-section-2",
+          "code": "",
+          "title": "II ÜLESANNE",
+          "page": 4,
+          "pdfPage": 4,
+          "printed": "II ÜLESANNE"
+        },
+        {
+          "id": "estonian-section-3",
+          "code": "",
+          "title": "III ÜLESANNE",
+          "page": 4,
+          "pdfPage": 4,
+          "printed": "III ÜLESANNE"
+        }
+      ]
+    }
+  ],
+  "basis": "paper-sections"
+}

@@ -71,3 +71,19 @@ describe('topic practice launch', () => {
     expect(screen.getAllByRole('button', { name: /^Open \d/ }).every(card => card.dataset.paperLevel === 'ordinary')).toBe(true);
   });
 });
+
+it('can narrow the same reading skill to its one Section C question and then restore the other years', async () => {
+  boot.params = { subject: 'jc-french', topic: 'jc-french-s1-e2', level: 'common' };
+  render(<ReviseByTopic subjects={[{ id: 'jc-french', label: 'French' }]} mineIds={[]} subjectLabel={() => 'French'}
+    onOpenQuestion={vi.fn()} onBack={vi.fn()} />);
+  const list = () => screen.getAllByRole('button', { name: /^Open \d/ });
+  const all = list().length;
+  expect(all).toBeGreaterThan(1);
+  fireEvent.click(screen.getByRole('button', { name: /^Paper section/ }));
+  fireEvent.click(await screen.findByRole('menuitemradio', { name: 'Section C' }));
+  expect(list()).toHaveLength(1);
+  expect(list()[0]).toHaveTextContent('Open 2026 common 15');
+  fireEvent.click(screen.getByRole('button', { name: /^Paper section/ }));
+  fireEvent.click(await screen.findByRole('menuitemradio', { name: 'All sections' }));
+  expect(list()).toHaveLength(all);
+});

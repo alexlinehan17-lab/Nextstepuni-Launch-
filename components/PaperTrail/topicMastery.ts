@@ -12,6 +12,7 @@
  * is pure so it can be unit-tested.
  */
 
+import { askInTopic, asksForQuestion, currentTopicIds, hasPreviousTopic, isFormerTopic } from './atlasModel';
 import { allMarks } from './attemptStore';
 import { loadDeck } from './reviewStore';
 import { browseTopicIdsForQuestion, topicLabel, topicsForPaper } from './topics';
@@ -86,7 +87,13 @@ export function masteryForSubject(uid: string | undefined, subjectId: string): T
     if (c.subjectId !== subjectId || c.stability == null) continue;
     const tags = topicsForPaper(c.subjectId, c.year, c.level, c.lang, c.fileid);
     const question = tags?.q.find(q => q.n === c.n);
-    const ids = tags && question ? browseTopicIdsForQuestion(tags, question) : (c.topicId ? [c.topicId] : []);
+    // A legacy review without a question cannot establish mastery of every child of a split.
+    const selected = c.topicId ? asksForQuestion(c.subjectId, c.year, c.level, c.fileid, c.n)
+      .filter(ask => askInTopic(ask, c.topicId))
+      .flatMap(ask => ask.topics.map(topic => topic.id)) : [];
+    const fallback = c.topicId ? currentTopicIds(subjectId, c.topicId) : [];
+    const ids = selected.length ? selected : tags && question ? browseTopicIdsForQuestion(tags, question)
+      : fallback.length === 1 ? fallback : (c.topicId ? [c.topicId] : []);
     for (const id of new Set(ids)) bump(id, { stabSum: c.stability, stabN: 1 });
   }
 
@@ -121,6 +128,6 @@ export function masteredCount(uid: string | undefined, threshold = 80): number {
   for (const c of loadDeck(uid)) subjects.add(c.subjectId);
   for (const m of allMarks(uid)) subjects.add(m.subjectId);
   let n = 0;
-  for (const s of subjects) n += masteryForSubject(uid, s).filter(t => t.mastery >= threshold).length;
+  for (const s of subjects) n += masteryForSubject(uid, s).filter(t => t.mastery >= threshold && !isFormerTopic(t.subtopicId) && !hasPreviousTopic(s, t.subtopicId)).length;
   return n;
 }

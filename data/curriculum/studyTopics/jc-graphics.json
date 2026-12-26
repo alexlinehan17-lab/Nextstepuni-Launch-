@@ -1,0 +1,134 @@
+{
+  "subjectId": "jc-graphics",
+  "specificationId": "jc-graphics:legacy-current",
+  "document": "Junior Cycle Graphics",
+  "source": "https://curriculumonline.ie/getmedia/ca152005-ae74-4360-914e-67da18f67474/Graphics.pdf",
+  "date": "2021-03-14",
+  "fileSha256": "0bf08c9fa00ed9358a3e8ae4e521c43bbeb4c8c3a78a766920d896f86c8ad02d",
+  "firstExamYear": 2022,
+  "levels": [
+    "common"
+  ],
+  "groups": [
+    {
+      "id": "jc-graphics-strand1",
+      "title": "Strand 1: 2D Graphics",
+      "page": 14,
+      "pdfPage": 14,
+      "topics": [
+        {
+          "id": "jc-graphics-s1-e1",
+          "code": "",
+          "title": "Spatial Reasoning",
+          "page": 14,
+          "pdfPage": 14,
+          "printed": "Spatial Reasoning"
+        },
+        {
+          "id": "jc-graphics-s1-e2",
+          "code": "",
+          "title": "Design Thinking",
+          "page": 14,
+          "pdfPage": 14,
+          "printed": "Design Thinking"
+        },
+        {
+          "id": "jc-graphics-s1-e3",
+          "code": "",
+          "title": "Communicating",
+          "page": 14,
+          "pdfPage": 14,
+          "printed": "Communicating"
+        },
+        {
+          "id": "jc-graphics-s1-e4",
+          "code": "",
+          "title": "Geometric Principles and Constructions",
+          "page": 14,
+          "pdfPage": 14,
+          "printed": "Geometric Principles and Constructions"
+        }
+      ]
+    },
+    {
+      "id": "jc-graphics-strand2",
+      "title": "Strand 2: 3D Graphics",
+      "page": 15,
+      "pdfPage": 15,
+      "topics": [
+        {
+          "id": "jc-graphics-s2-e1",
+          "code": "",
+          "title": "Spatial Reasoning",
+          "page": 15,
+          "pdfPage": 15,
+          "printed": "Spatial Reasoning"
+        },
+        {
+          "id": "jc-graphics-s2-e2",
+          "code": "",
+          "title": "Design Thinking",
+          "page": 15,
+          "pdfPage": 15,
+          "printed": "Design Thinking"
+        },
+        {
+          "id": "jc-graphics-s2-e3",
+          "code": "",
+          "title": "Communicating",
+          "page": 15,
+          "pdfPage": 15,
+          "printed": "Communicating"
+        },
+        {
+          "id": "jc-graphics-s2-e4",
+          "code": "",
+          "title": "Geometric Principles and Constructions",
+          "page": 15,
+          "pdfPage": 15,
+          "printed": "Geometric Principles and Constructions"
+        }
+      ]
+    },
+    {
+      "id": "jc-graphics-strand3",
+      "title": "Strand 3: Applied Graphics",
+      "page": 16,
+      "pdfPage": 16,
+      "topics": [
+        {
+          "id": "jc-graphics-s3-e1",
+          "code": "",
+          "title": "Spatial Reasoning",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "Spatial Reasoning"
+        },
+        {
+          "id": "jc-graphics-s3-e2",
+          "code": "",
+          "title": "Design Thinking",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "Design Thinking"
+        },
+        {
+          "id": "jc-graphics-s3-e3",
+          "code": "",
+          "title": "Communicating",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "Communicating"
+        },
+        {
+          "id": "jc-graphics-s3-e4",
+          "code": "",
+          "title": "Geometric Principles and Constructions",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "Geometric Principles and Constructions"
+        }
+      ]
+    }
+  ]
+}

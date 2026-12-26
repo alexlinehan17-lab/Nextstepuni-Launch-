@@ -1,0 +1,47 @@
+{
+  "subjectId": "slovenian",
+  "specificationId": "slovenian:legacy-current",
+  "document": "Leaving Certificate Slovenian, Higher Level, 2024",
+  "source": "papers/lc/slovenian/2024/paper/LC558ALP000EV.pdf",
+  "date": "2024-06-17",
+  "fileSha256": "f1e8c7874c8707a77b5a44b144019ce8754f818add9f1c53313aa0182a79128e",
+  "firstExamYear": 2024,
+  "levels": [
+    "higher"
+  ],
+  "groups": [
+    {
+      "id": "slovenian-sections",
+      "title": "Paper sections",
+      "page": 1,
+      "pdfPage": 1,
+      "topics": [
+        {
+          "id": "slovenian-section-1",
+          "code": "",
+          "title": "1. DEL",
+          "page": 2,
+          "pdfPage": 2,
+          "printed": "1. DEL"
+        },
+        {
+          "id": "slovenian-section-2",
+          "code": "",
+          "title": "2. DEL",
+          "page": 4,
+          "pdfPage": 4,
+          "printed": "2. DEL"
+        },
+        {
+          "id": "slovenian-section-3",
+          "code": "",
+          "title": "3. DEL",
+          "page": 4,
+          "pdfPage": 4,
+          "printed": "3. DEL"
+        }
+      ]
+    }
+  ],
+  "basis": "paper-sections"
+}

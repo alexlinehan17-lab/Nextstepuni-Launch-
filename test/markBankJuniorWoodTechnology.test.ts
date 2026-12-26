@@ -9,6 +9,7 @@
  * whose rows are not the scheme's; this pins what it wrote, so a sitting that loses a part or a mark, shows the
  * scheme's sketch before the reveal, or cuts a picture through its own print fails here.
  */
+import { expectSavedTopics } from './helpers/authoredTopics';
 import { describe, expect, it } from 'vitest';
 import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
@@ -367,9 +368,9 @@ describe('Junior Cycle Wood Technology deck', () => {
     expect(byId.get('2023-cl-q3-c-iii')!.stem).toContain('The image shows a method of seasoning wood.');
   });
 
-  // The specification's 38 learning outcomes are the topics (desk, 22 Dec 2026): jc-wood-technology-<strand>-<outcome>,
+  // The specification's 38 learning outcomes are the original saved topics: jc-wood-technology-<strand>-<outcome>,
   // numbered as printed. Every card of every sitting is filed under exactly one of them; no placeholder is left.
-  it('every built card is the authored card, filed under one printed learning outcome in the Topic Atlas', async () => {
+  it('every built card is the authored card, preserving its printed outcome alongside the reviewed Atlas topic', async () => {
     const built = await loadCards(SUBJECT, 'common');
     expect(built.map(card => card.id).sort()).toEqual(authored.map(card => card.id).sort());
     const printed = [
@@ -377,13 +378,13 @@ describe('Junior Cycle Wood Technology deck', () => {
       ...Array.from({ length: 14 }, (_, i) => `jc-wood-technology-2-${i + 1}`),
       ...Array.from({ length: 12 }, (_, i) => `jc-wood-technology-3-${i + 1}`),
     ];
-    expect(filings.groups[0].topics).toEqual(printed);
+    expect(Object.keys(filings.previous)).toEqual(printed);
     expect(new Set(authored.map(card => card.year))).toEqual(new Set([2022, 2023, 2024, 2025, 2026]));
     for (const card of authored) {
       const topics = [card.topicId, ...(card.additionalTopicIds ?? [])];
       expect(topics.length, card.id).toBe(1);
       expect(printed.includes(topics[0]), card.id).toBe(true);
-      expect(filings.asks[card.id]?.[0], card.id).toEqual(topics);
+      expectSavedTopics(filings, card.id, topics);
     }
   });
 });

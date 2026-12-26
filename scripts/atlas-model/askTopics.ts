@@ -19,17 +19,25 @@ import type { PaperLang, PaperLevel } from '../../types/paperTrail';
 import type { SecCard } from '../../types/markBank';
 import { englishBooklet } from '../../components/PaperTrail/atlasModel';
 import { addressContext, atlasAddress } from './cardAtlasAddress';
+import { publishedStudyTopics } from './studyTopics';
 import { atlasSubjectFor } from './checks';
 
 /** How a filing was decided: x = the card's topic crosswalks to one heading; xa = to several, narrowed to one by the
  *  Atlas question; j = a one-to-one join of the subject's two topic lists; r2 = two independent readers agreed;
  *  r1 = one reader, whose heading agrees with both the card's topic and the Atlas listing (not sampled for a second);
- *  r3 = a third reader settled a difference; rs = settled by evidence and confirmed by a sampled second reading. */
-export type FilingHow = 'x' | 'xa' | 'j' | 'r1' | 'r2' | 'r3' | 'rs';
+ *  r3 = a third reader settled a difference; rs = settled by evidence and confirmed by a sampled second reading;
+ *  read = read against the published outcomes, including the full stem and marking points when needed. */
+export type FilingHow = 'x' | 'xa' | 'j' | 'r1' | 'r2' | 'r3' | 'rs' | 'read';
 
 export interface SubjectFiling {
   v: 1;
   subject: string;
+  examYear?: number;
+  /** Old links identify exactly their former parts, including when a heading split. */
+  previous?: Record<string, string[]>;
+  /** Printed sections, independent of the skills used to study the course. */
+  sections?: Record<string, string[]>;
+  listeningOnly?: string[];
   /** Where the heading list comes from, in words. */
   headingSource: string;
   groups: Array<{ id: string; level: string; label: string; topics: string[] }>;
@@ -40,6 +48,10 @@ export interface SubjectFiling {
 export interface AskTopicFile {
   v: 2;
   subjectId: string;
+  previous?: Record<string, string[]>;
+  /** Printed sections, independent of the skills used to study the course. */
+  sections?: Record<string, string[]>;
+  listeningOnly?: string[];
   headingSource: string;
   groups: Array<{ id: string; level: string; label: string; topics: number[] }>;
   topics: Array<{ id: string; level: string; code: string; title: string }>;
@@ -85,9 +97,13 @@ export async function deriveAskTopics(subjectId: string): Promise<AskDerivation>
   const filing = filingFor(subjectId);
   if (!filing) throw new Error(`${subjectId} has no filing (scripts/atlas-model/filings/${subjectId}.json)`);
   const problems: string[] = [];
+  const source = filing.examYear ? publishedStudyTopics(subjectId, filing.examYear) : undefined;
+  if (source && (JSON.stringify(source.groups) !== JSON.stringify(filing.groups) || source.headingSource !== filing.headingSource)) {
+    problems.push(`${subjectId}: filing does not match the cited specification and order`);
+  }
   const topicIds = [...new Set(filing.groups.flatMap(g => g.topics))];
   const index = new Map(topicIds.map((id, i) => [id, i]));
-  const topics = topicIds.map(id => {
+  const topics = source?.topics ?? topicIds.map(id => {
     const label = labelOf(id);
     if (!label) problems.push(`heading ${id} is neither an Atlas exam topic nor a curriculum topic`);
     const level = examTopicDefinition(id)?.level ?? 'all';
@@ -97,7 +113,33 @@ export async function deriveAskTopics(subjectId: string): Promise<AskDerivation>
   const cards: SecCard[] = [];
   for (const level of levelsFor(subjectId)) cards.push(...await loadCards(subjectId, level));
   const ids = new Set(cards.map(c => c.id));
+  for (const [old, parts] of Object.entries(filing.previous ?? {})) {
+    if (index.has(old) || parts.some(id => !ids.has(id))) problems.push(`${subjectId}: invalid previous topic ${old}`);
+  }
   for (const id of Object.keys(filing.asks)) if (!ids.has(id)) problems.push(`${id}: filed but not a card`);
+  if (filing.sections) {
+    const parts = Object.values(filing.sections).flat();
+    if (new Set(parts).size !== ids.size || parts.length !== ids.size || parts.some(id => !ids.has(id))
+      || Object.entries(filing.sections).some(([label, entries]) => !label.trim() || !entries.length)) {
+      problems.push(`${subjectId}: each part must have exactly one printed section`);
+    }
+  }
+  const listeningOnly = new Set(filing.listeningOnly ?? []);
+  for (const id of listeningOnly) {
+    if (!index.has(id)) problems.push(`${subjectId}: unknown listening heading ${id}`);
+  }
+  if (source) {
+    const modes = new Map<string, Set<boolean>>();
+    for (const card of cards) for (const id of filing.asks[card.id]?.[0] ?? []) {
+      const row = modes.get(id) ?? new Set<boolean>();
+      row.add(Boolean(card.audioMaterial));
+      modes.set(id, row);
+    }
+    for (const [id, row] of modes) {
+      if (!row.has(false)) listeningOnly.add(id);
+      if (row.has(false) && listeningOnly.has(id)) problems.push(`${id}: a written part cannot be hidden in Listening Studio`);
+    }
+  }
   const home = atlasSubjectFor(subjectId) ?? subjectId;
   const ctx = addressContext(cards);
   const byQuestion = new Map<string, AskTopicFile['questions'][number]>();
@@ -173,6 +215,9 @@ export async function deriveAskTopics(subjectId: string): Promise<AskDerivation>
       v: 2, subjectId, headingSource: filing.headingSource,
       groups: filing.groups.map(g => ({ id: g.id, level: g.level, label: g.label, topics: g.topics.map(id => index.get(id)!) })),
       topics, questions, unplaced,
+      ...(filing.sections ? { sections: filing.sections } : {}),
+      ...(listeningOnly.size ? { listeningOnly: [...listeningOnly] } : {}),
+      ...(filing.previous ? { previous: filing.previous } : {}),
       // Only a subject with aliases carries the field, so every other subject's record stays byte-identical.
       ...(aliases.length ? { aliases } : {}),
     },

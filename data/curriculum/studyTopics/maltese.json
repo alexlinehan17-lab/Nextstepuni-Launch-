@@ -1,0 +1,47 @@
+{
+  "subjectId": "maltese",
+  "specificationId": "maltese:legacy-current",
+  "document": "Leaving Certificate Maltese, Higher Level, 2025",
+  "source": "papers/lc/maltese/2025/paper/LC557ALP000EV.pdf",
+  "date": "2025-05-19",
+  "fileSha256": "547cca0418b2d700988a9bbf4d401d74576fb3150c76546519141ad439d954b2",
+  "firstExamYear": 2025,
+  "levels": [
+    "higher"
+  ],
+  "groups": [
+    {
+      "id": "maltese-sections",
+      "title": "Paper sections",
+      "page": 1,
+      "pdfPage": 1,
+      "topics": [
+        {
+          "id": "maltese-section-1",
+          "code": "",
+          "title": "L-Ewwel Taqsima",
+          "page": 3,
+          "pdfPage": 3,
+          "printed": "L-Ewwel Taqsima"
+        },
+        {
+          "id": "maltese-section-2",
+          "code": "",
+          "title": "Taqsima II",
+          "page": 4,
+          "pdfPage": 4,
+          "printed": "Taqsima II"
+        },
+        {
+          "id": "maltese-section-3",
+          "code": "",
+          "title": "Taqsima III",
+          "page": 4,
+          "pdfPage": 4,
+          "printed": "Taqsima III"
+        }
+      ]
+    }
+  ],
+  "basis": "paper-sections"
+}

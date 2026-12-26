@@ -10,6 +10,7 @@
  * words are not the paper's or whose bands and points are not the scheme's; this pins what it wrote, so a sitting
  * that loses a part or a mark fails here.
  */
+import { expectSavedTopics } from './helpers/authoredTopics';
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
@@ -259,7 +260,7 @@ describe('Junior Cycle Jewish Studies deck', () => {
     for (const c of authored) {
       const topics = [c.topicId, ...(c.additionalTopicIds ?? [])];
       expect(topics.every(topic => /^jc-jewish-studies-\d+-\d+$/.test(topic)), c.id).toBe(true);
-      expect(filings.asks[c.id]?.[0], c.id).toEqual(topics);
+      expectSavedTopics(filings, c.id, topics);
     }
   });
 

@@ -1,0 +1,110 @@
+{
+  "subjectId": "jc-business-studies",
+  "specificationId": "jc-business-studies:legacy-current",
+  "document": "Junior Cycle Business Studies Curriculum Specification",
+  "source": "https://curriculumonline.ie/getmedia/a00357e9-fa82-4f60-99f7-adae882eeb67/FINAL-NCCA-Specification-for-Jr-Cycle-Business-Studies-v5.pdf",
+  "date": "2016-01-28",
+  "fileSha256": "6edf67d151ed4738ede777e78bfa501ec8c4547f7c1f15b5ffcc1c9db09d2469",
+  "firstExamYear": 2019,
+  "levels": [
+    "common"
+  ],
+  "groups": [
+    {
+      "id": "jc-business-studies-strand1",
+      "title": "Strand one: Personal finance",
+      "page": 14,
+      "pdfPage": 14,
+      "topics": [
+        {
+          "id": "jc-business-studies-s1-e1",
+          "code": "",
+          "title": "Managing my resources",
+          "page": 14,
+          "pdfPage": 14,
+          "printed": "ELEMENT: Managing my resources"
+        },
+        {
+          "id": "jc-business-studies-s1-e2",
+          "code": "",
+          "title": "Exploring business",
+          "page": 14,
+          "pdfPage": 14,
+          "printed": "ELEMENT: Exploring business"
+        },
+        {
+          "id": "jc-business-studies-s1-e3",
+          "code": "",
+          "title": "Using skills for business",
+          "page": 14,
+          "pdfPage": 14,
+          "printed": "ELEMENT: Using skills for business"
+        }
+      ]
+    },
+    {
+      "id": "jc-business-studies-strand2",
+      "title": "Strand two: Enterprise",
+      "page": 15,
+      "pdfPage": 15,
+      "topics": [
+        {
+          "id": "jc-business-studies-s2-e1",
+          "code": "",
+          "title": "Managing my resources",
+          "page": 15,
+          "pdfPage": 15,
+          "printed": "ELEMENT: Managing my resources"
+        },
+        {
+          "id": "jc-business-studies-s2-e2",
+          "code": "",
+          "title": "Exploring business",
+          "page": 15,
+          "pdfPage": 15,
+          "printed": "ELEMENT: Exploring business"
+        },
+        {
+          "id": "jc-business-studies-s2-e3",
+          "code": "",
+          "title": "Using skills for business",
+          "page": 15,
+          "pdfPage": 15,
+          "printed": "ELEMENT: Using skills for business"
+        }
+      ]
+    },
+    {
+      "id": "jc-business-studies-strand3",
+      "title": "Strand three: Our economy",
+      "page": 16,
+      "pdfPage": 16,
+      "topics": [
+        {
+          "id": "jc-business-studies-s3-e1",
+          "code": "",
+          "title": "Managing my resources",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "ELEMENT: Managing my resources"
+        },
+        {
+          "id": "jc-business-studies-s3-e2",
+          "code": "",
+          "title": "Exploring business",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "ELEMENT: Exploring business"
+        },
+        {
+          "id": "jc-business-studies-s3-e3",
+          "code": "",
+          "title": "Using skills for business",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "ELEMENT: Using skills for business"
+        }
+      ]
+    }
+  ]
+}

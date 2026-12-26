@@ -3,7 +3,7 @@ import { consumeInitialPracticeLink, readInitialPracticeLink } from './markBankD
 import { linkOpenedInPlace } from '../../utils/inPlaceLink';
 import { listSavedQuestions, syncSavedQuestions, toggleSavedQuestion } from './savedQuestions';
 import { useOptionalNavigation } from '../../contexts/NavigationContext';
-import { loadAtlasModel } from '../PaperTrail/atlasModel';
+import { askRecord, isCurrentCard, loadAtlasModel } from '../PaperTrail/atlasModel';
 import { resolveSubjectId } from '../../curriculumRegistry';
 /**
  * @license
@@ -255,6 +255,8 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
   // The library's page (a strand, a topic), held here so a practice run returns
   // the student to where they started it; a new subject or level opens on its home.
   const [libraryPlace, setLibraryPlace] = useState<{ deckId: string; pages: LibraryPage[] }>({ deckId, pages: [{ at: 'home' }] });
+  // Keep the selected paper section when the library unmounts for practice.
+  const [pickedSection, setPickedSection] = useState<{ deckId: string; name: string }>();
   const libraryPages = libraryPlace.deckId === deckId ? libraryPlace.pages : undefined;
   const setLibraryPages = useCallback((pages: LibraryPage[]) => setLibraryPlace({ deckId, pages }), [deckId]);
   // Ready to schedule as soon as this device holds a copy of the deck (every open writes the
@@ -346,16 +348,23 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
   /* Cards with a recording are sat in Listening Studio, so they are not in
      the board's counts or in any review queue. They are still this deck's
      cards: the Studio records them through handleGrade below. */
-  const reviewCards = useMemo(() => cards.filter(card => !card.audioMaterial), [cards]);
-  const listeningCount = cards.length - reviewCards.length;
+  const writtenCards = useMemo(() => cards.filter(card => !card.audioMaterial), [cards]);
+  const listeningCount = cards.length - writtenCards.length;
+  // A former syllabus part can still open from the archive, a saved set or a shared link.
+  const reviewCards = useMemo(() => writtenCards.filter(isCurrentCard), [writtenCards]);
 
-  const cohortMenu = useMemo(() => markBankCurriculumMenu(subjectId, level, examDate, reviewCards), [subjectId, level, examDate, reviewCards]);
+  const selected = pickedSection?.deckId === deckId ? pickedSection.name : 'all';
+  const filtered = useMemo(() => selected === 'all' ? reviewCards :
+    reviewCards.filter(card => askRecord(card.id)?.paperSection === selected), [reviewCards, selected]);
+  const paperSection = filtered.length ? selected : 'all';
+  const practiceCards = filtered.length ? filtered : reviewCards;
+  const cohortMenu = useMemo(() => markBankCurriculumMenu(subjectId, level, examDate, writtenCards), [subjectId, level, examDate, writtenCards]);
   const topicCardsFor = (id: string, pool: SecCard[]) => cardsForMenuTopic(id, pool, cohortMenu);
 
   const startSession = (topicId?: string, preparedQueue?: SecCard[]) => {
     if (launchingTopicId !== null) return;
-    const pool = topicId ? topicCardsFor(topicId, reviewCards) : reviewCards;
-    if (!pool.length) return;
+    const pool = topicId ? topicCardsFor(topicId, writtenCards) : reviewCards;
+    if (!pool.length && !preparedQueue?.length) return;
     const queue = preparedQueue
       ?? resolveSessionQueue(pool, memories, now(), deck.examTs);
     if (!queue.length) return;
@@ -444,7 +453,7 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
   />;
 
   if (screen.name === 'session') {
-    const reviewPool = screen.topicId ? topicCardsFor(screen.topicId, reviewCards) : reviewCards;
+    const reviewPool = screen.topicId ? topicCardsFor(screen.topicId, practiceCards) : practiceCards;
     const reviewPoolLabel = screen.topicId
       ? cohortMenu.strands
         .flatMap(strand => strand.topics)
@@ -494,7 +503,7 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
       const resultCard = cards.find(card => card.id === result.cardId);
       return resultCard ? listeningExerciseKey(resultCard) ?? resultCard.id : result.cardId;
     })).size;
-    const nextPool = screen.topicId ? topicCardsFor(screen.topicId, reviewCards) : reviewCards;
+    const nextPool = screen.topicId ? topicCardsFor(screen.topicId, practiceCards) : practiceCards;
     const nextQueue = resolveSessionQueue(nextPool, memories, now(), deck.examTs);
     const nextAction = nextSessionActionLabel(
       sessionExerciseCount(nextQueue),
@@ -578,8 +587,9 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
     onRetry={() => setCardsAttempt(value => value + 1)} onGrade={handleGrade} onLeave={onLeaveStudio}
   />;
 
-  return <MarkBankLibrary key={deckId} examDate={examDate} subjectId={subjectId} level={level} cards={reviewCards} state={deck} now={now}
+  return <MarkBankLibrary key={deckId} examDate={examDate} subjectId={subjectId} level={level} cards={writtenCards} state={deck} now={now}
     listeningCount={listeningCount} onOpenListeningStudio={onOpenListeningStudio}
+    paperSection={paperSection} onPaperSectionChange={name => setPickedSection({ deckId, name })}
     pages={libraryPages} onPagesChange={setLibraryPages} mySubjectIds={mySubjectIds}
     chooseSubject={chooseSubject} chooseLevel={chooseLevel} canSelectSubject={canSelectSubject} subjects={subjects}
     onStartingPoint={() => setScreen({ name: 'starting-point' })}

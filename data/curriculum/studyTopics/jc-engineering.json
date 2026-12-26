@@ -1,0 +1,134 @@
+{
+  "subjectId": "jc-engineering",
+  "specificationId": "jc-engineering:legacy-current",
+  "document": "Junior Cycle Engineering",
+  "source": "https://curriculumonline.ie/getmedia/80a6f0c8-e5a1-439e-a6af-cde49336f735/Engineering-Specification.pdf",
+  "date": "2018-11-13",
+  "fileSha256": "be9b41e189ff8861522977270dc41023006aac177e38b61e1c02b6482322f535",
+  "firstExamYear": 2022,
+  "levels": [
+    "common"
+  ],
+  "groups": [
+    {
+      "id": "jc-engineering-strand1",
+      "title": "Strand 1: Processes and principles",
+      "page": 14,
+      "pdfPage": 14,
+      "topics": [
+        {
+          "id": "jc-engineering-s1-e1",
+          "code": "",
+          "title": "Engineering knowledge and awareness",
+          "page": 14,
+          "pdfPage": 14,
+          "printed": "Engineering knowledge and awareness"
+        },
+        {
+          "id": "jc-engineering-s1-e2",
+          "code": "",
+          "title": "Innovation and exploration",
+          "page": 14,
+          "pdfPage": 14,
+          "printed": "Innovation and exploration"
+        },
+        {
+          "id": "jc-engineering-s1-e3",
+          "code": "",
+          "title": "Developing and manufacturing",
+          "page": 14,
+          "pdfPage": 14,
+          "printed": "Developing and manufacturing"
+        },
+        {
+          "id": "jc-engineering-s1-e4",
+          "code": "",
+          "title": "Communicating",
+          "page": 14,
+          "pdfPage": 14,
+          "printed": "Communicating"
+        }
+      ]
+    },
+    {
+      "id": "jc-engineering-strand2",
+      "title": "Strand 2: Design application",
+      "page": 15,
+      "pdfPage": 15,
+      "topics": [
+        {
+          "id": "jc-engineering-s2-e1",
+          "code": "",
+          "title": "Engineering knowledge and awareness",
+          "page": 15,
+          "pdfPage": 15,
+          "printed": "Engineering knowledge and awareness"
+        },
+        {
+          "id": "jc-engineering-s2-e2",
+          "code": "",
+          "title": "Innovation and exploration",
+          "page": 15,
+          "pdfPage": 15,
+          "printed": "Innovation and exploration"
+        },
+        {
+          "id": "jc-engineering-s2-e3",
+          "code": "",
+          "title": "Developing and manufacturing",
+          "page": 15,
+          "pdfPage": 15,
+          "printed": "Developing and manufacturing"
+        },
+        {
+          "id": "jc-engineering-s2-e4",
+          "code": "",
+          "title": "Communicating",
+          "page": 15,
+          "pdfPage": 15,
+          "printed": "Communicating"
+        }
+      ]
+    },
+    {
+      "id": "jc-engineering-strand3",
+      "title": "Strand 3: Mechatronics",
+      "page": 16,
+      "pdfPage": 16,
+      "topics": [
+        {
+          "id": "jc-engineering-s3-e1",
+          "code": "",
+          "title": "Engineering knowledge and awareness",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "Engineering knowledge and awareness"
+        },
+        {
+          "id": "jc-engineering-s3-e2",
+          "code": "",
+          "title": "Innovation and exploration",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "Innovation and exploration"
+        },
+        {
+          "id": "jc-engineering-s3-e3",
+          "code": "",
+          "title": "Developing and manufacturing",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "Developing and manufacturing"
+        },
+        {
+          "id": "jc-engineering-s3-e4",
+          "code": "",
+          "title": "Communicating",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "Communicating"
+        }
+      ]
+    }
+  ]
+}

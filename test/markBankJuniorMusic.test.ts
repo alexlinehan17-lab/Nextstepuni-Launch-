@@ -11,6 +11,7 @@
  * whose words are not the paper's or whose rows are not the scheme's, and any printed part that is neither carded
  * nor named as waiting; this pins what it wrote.
  */
+import { expectSavedTopics } from './helpers/authoredTopics';
 import { describe, expect, it } from 'vitest';
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
@@ -328,7 +329,7 @@ describe('Junior Cycle Music deck', () => {
     const ids = new Set((subject?.strands ?? []).flatMap(strand => strand.subtopics.map(topic => topic.id)));
     for (const card of authored) {
       expect(ids.has(card.topicId), card.id).toBe(true);
-      expect(filings.asks[card.id]?.[0], card.id).toEqual([card.topicId]);
+      expectSavedTopics(filings, card.id, [card.topicId]);
     }
     for (const year of Object.keys(SITTINGS)) {
       for (const w of sitting(Number(year)).waiting) expect(ids.has(`jc-music-${w.topic}`), `${year} ${w.parts[0]}`).toBe(true);

@@ -1,7 +1,8 @@
 import React, { useState } from 'react';
 import { Sheet } from '../ui/Sheet';
 import { Button, TextButton } from '../ui/Button';
-import { evidenceForCurriculumNode } from '../PaperTrail/topicEvidence';
+import { useSubjectModel } from '../PaperTrail/useSubjectModel';
+import { evidenceForCurriculumNode, practiceSubjectFor } from '../PaperTrail/topicEvidence';
 import { recordedSubjectActivity, recordedTopicActivity, getStudyTopicOptions, unallocatedStudySeconds, studyTopicSelection } from '../../services/studyTopicHistory';
 import { examinationYearFromDate, resolveCurriculumSpecification } from '../../curriculumRegistry';
 import { formatStudyTime } from '../../utils/studyTime';
@@ -26,6 +27,7 @@ export default function TopicDetailCard({ uid, subject, nodeId, examDate, level,
   const [focusedNodeId, setFocusedNodeId] = useState(nodeId ?? '');
   const [recordLimit, setRecordLimit] = useState(10);
   const spec = resolveCurriculumSpecification(subject, examinationYearFromDate(examDate));
+  useSubjectModel(practiceSubjectFor(spec));
   if (!spec || spec.status !== 'verified') return null;
   const node = spec.groups.flatMap(group => [{ id: group.id, title: group.title }, ...group.topics]).find(item => item.id === focusedNodeId);
   const activity = focusedNodeId ? recordedTopicActivity(sessions, spec, focusedNodeId) : undefined;

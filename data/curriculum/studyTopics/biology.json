@@ -1,0 +1,263 @@
+{
+  "subjectId": "biology",
+  "specificationId": "biology:2027",
+  "document": "Curriculum Specification for Leaving Certificate Biology",
+  "source": "https://curriculumonline.ie/getmedia/04e86311-7225-4cf3-a723-675e33154daf/SC-BIOLOGY-Spec-ENG.pdf",
+  "date": "2025-05-12",
+  "fileSha256": "37ed8a62b22f5a3cdd804bcc9c7ba9073cd1a26578567cba8144fc222e621e7b",
+  "firstExamYear": 2027,
+  "levels": [
+    "higher",
+    "ordinary"
+  ],
+  "groups": [
+    {
+      "id": "u",
+      "title": "Unifying Strand: Nature of Science",
+      "page": 13,
+      "pdfPage": 14,
+      "topics": [
+        {
+          "id": "bio-u1",
+          "code": "U1",
+          "title": "Scientific knowledge",
+          "page": 13,
+          "pdfPage": 14,
+          "printed": "U1 Scientific knowledge"
+        },
+        {
+          "id": "bio-u2",
+          "code": "U2",
+          "title": "Investigating in Science",
+          "page": 14,
+          "pdfPage": 15,
+          "printed": "U2 Investigating in Science"
+        },
+        {
+          "id": "bio-u3",
+          "code": "U3",
+          "title": "Science in society",
+          "page": 14,
+          "pdfPage": 15,
+          "printed": "U3 Science in society"
+        },
+        {
+          "id": "bio-u4",
+          "code": "U4",
+          "title": "Biological reasoning",
+          "page": 14,
+          "pdfPage": 15,
+          "printed": "U4 Biological reasoning"
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "title": "Strand 1: Organisation of Life",
+      "page": 16,
+      "pdfPage": 17,
+      "topics": [
+        {
+          "id": "bio-1-1",
+          "code": "1.1",
+          "title": "Characteristics of life",
+          "page": 16,
+          "pdfPage": 17,
+          "printed": "1.1. Characteristics of life"
+        },
+        {
+          "id": "bio-1-2",
+          "code": "1.2",
+          "title": "Chemicals of life – biomolecules",
+          "page": 17,
+          "pdfPage": 18,
+          "printed": "1.2. Chemicals of life – biomolecules"
+        },
+        {
+          "id": "bio-1-3",
+          "code": "1.3",
+          "title": "Unit of life – cells",
+          "page": 18,
+          "pdfPage": 19,
+          "printed": "1.3. Unit of life – cells"
+        },
+        {
+          "id": "bio-1-4",
+          "code": "1.4",
+          "title": "Information of life – genetic inheritance",
+          "page": 19,
+          "pdfPage": 20,
+          "printed": "1.4. Information of life – genetic inheritance"
+        },
+        {
+          "id": "bio-1-5",
+          "code": "1.5",
+          "title": "Origins of life – evolution",
+          "page": 20,
+          "pdfPage": 21,
+          "printed": "1.5. Origins of life – evolution"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Strand 2: Structures and Processes of Life",
+      "page": 22,
+      "pdfPage": 23,
+      "topics": [
+        {
+          "id": "bio-2-1",
+          "code": "2.1",
+          "title": "Enzymes",
+          "page": 22,
+          "pdfPage": 23,
+          "printed": "2.1. Enzymes"
+        },
+        {
+          "id": "bio-2-2",
+          "code": "2.2",
+          "title": "Cellular processes – photosynthesis and respiration",
+          "page": 23,
+          "pdfPage": 24,
+          "printed": "2.2. Cellular processes – photosynthesis and respiration"
+        },
+        {
+          "id": "bio-2-3",
+          "code": "2.3",
+          "title": "Information of life - cell division, protein synthesis",
+          "page": 25,
+          "pdfPage": 26,
+          "printed": "2.3. Information of life - cell division, protein synthesis"
+        },
+        {
+          "id": "bio-2-4",
+          "code": "2.4",
+          "title": "Response",
+          "page": 26,
+          "pdfPage": 27,
+          "printed": "2.4. Response"
+        },
+        {
+          "id": "bio-2-5",
+          "code": "2.5",
+          "title": "Reproduction",
+          "page": 30,
+          "pdfPage": 31,
+          "printed": "2.5. Reproduction"
+        },
+        {
+          "id": "bio-2-6",
+          "code": "2.6",
+          "title": "Transport and transfer (physiological processes)",
+          "page": 32,
+          "pdfPage": 33,
+          "printed": "2.6. Transport and transfer (physiological processes)"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Strand 3: Interactions of Life",
+      "page": 36,
+      "pdfPage": 37,
+      "topics": [
+        {
+          "id": "bio-3-1",
+          "code": "3.1",
+          "title": "Ecology, ecosystems, biodiversity",
+          "page": 36,
+          "pdfPage": 37,
+          "printed": "3.1. Ecology, ecosystems, biodiversity"
+        },
+        {
+          "id": "bio-3-2",
+          "code": "3.2",
+          "title": "Microorganisms and nutrient cycling",
+          "page": 37,
+          "pdfPage": 38,
+          "printed": "3.2 Microorganisms and nutrient cycling"
+        },
+        {
+          "id": "bio-3-3",
+          "code": "3.3",
+          "title": "Information of life – genetic engineering",
+          "page": 39,
+          "pdfPage": 40,
+          "printed": "3.3. Information of life – genetic engineering"
+        }
+      ]
+    }
+  ],
+  "former": {
+    "document": "Leaving Certificate Biology Syllabus (Ordinary Level and Higher Level)",
+    "source": "https://curriculumonline.ie/getmedia/0cc3a7ac-fd8c-4612-8e4d-81cd82482abc/SCSEC07_Biology_Syllabus_Eng.pdf",
+    "date": "2002-11-20",
+    "fileSha256": "969068e1f08288efbeb3852a7cb6d479b9dff54086977374684615b3067fc0d8",
+    "topics": [
+      {
+        "id": "former-biology-14",
+        "code": "1.4",
+        "title": "GENERAL PRINCIPLES OF ECOLOGY",
+        "page": 11,
+        "pdfPage": 15,
+        "printed": "1.4 GENERAL PRINCIPLES OF ECOLOGY"
+      },
+      {
+        "id": "former-biology-24",
+        "code": "2.4",
+        "title": "CELL DIVERSITY",
+        "page": 22,
+        "pdfPage": 26,
+        "printed": "2.4 CELL DIVERSITY"
+      },
+      {
+        "id": "former-biology-31",
+        "code": "3.1",
+        "title": "DIVERSITY OF ORGANISMS",
+        "page": 29,
+        "pdfPage": 33,
+        "printed": "3.1 DIVERSITY OF ORGANISMS"
+      },
+      {
+        "id": "former-biology-32",
+        "code": "3.2",
+        "title": "ORGANISATION AND THE VASCULAR STRUCTURES",
+        "page": 31,
+        "pdfPage": 35,
+        "printed": "3.2 ORGANISATION AND THE VASCULAR STRUCTURES"
+      },
+      {
+        "id": "former-biology-33",
+        "code": "3.3",
+        "title": "TRANSPORT AND NUTRITION",
+        "page": 33,
+        "pdfPage": 37,
+        "printed": "3.3 TRANSPORT AND NUTRITION"
+      },
+      {
+        "id": "former-biology-34",
+        "code": "3.4",
+        "title": "BREATHING SYSTEM AND EXCRETION",
+        "page": 35,
+        "pdfPage": 39,
+        "printed": "3.4 BREATHING SYSTEM AND EXCRETION"
+      },
+      {
+        "id": "former-biology-35",
+        "code": "3.5",
+        "title": "RESPONSES TO STIMULI",
+        "page": 37,
+        "pdfPage": 41,
+        "printed": "3.5 RESPONSES TO STIMULI"
+      },
+      {
+        "id": "former-biology-36",
+        "code": "3.6",
+        "title": "REPRODUCTION AND GROWTH",
+        "page": 41,
+        "pdfPage": 45,
+        "printed": "3.6 REPRODUCTION AND GROWTH"
+      }
+    ]
+  }
+}
