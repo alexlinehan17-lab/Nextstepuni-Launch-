@@ -83,13 +83,13 @@ A('6-b', 'Q6(b)', '10D', [12], [14], '5-2', 'differentiation',
 A('6-c', 'Q6(c)', '5C', [12], [15], '5-2', 'differentiation,graphing-functions',
   'The diagram below shows the graph of the quadratic function k(x). The three diagrams below, A, B, and C, show the graphs of three linear functions. One of these is the graph of k′(x), that is, the derivative of k(x). Which of the graphs in the diagrams A, B, or C is the graph of k′(x)? Justify your answer. Tick one box only.',
   ['Box C ticked', 'Positive slope AND positive x intercept', 'Box C ticked and work of merit in explanation'])
-timetable = 'Part of the bus timetable from Dublin Airport to Waterford Bus Station is shown below. Use the timetable to answer parts (a)(i), (a)(ii), and (a)(iii). The timetable on the original page gives the times of routes A to F at each stop from Dublin Airport to Waterford Bus Station.'
+timetable = 'Part of the bus timetable from Dublin Airport to Waterford Bus Station is shown below. Use the timetable to answer parts (a)(i), (a)(ii), and (a)(iii).'
 A('7-a-i-ii', 'Q7(a)(i),Q7(a)(ii)', '10D', [13], [16], '3-3', 'number-systems',
   '(i) Cathal took one of the buses from the table above and arrived in Waterford Bus Station between 18:00 and 21:00. Which bus did he take? Tick one box only: A, B, C, D, E or F. (ii) Work out how long it takes Bus B to travel from Dublin Airport to Waterford Bus Station.',
-  ['Box D ticked', '14: 00 − 10: 50 = 3: 10', 'One part correct and work of merit in the other part'], stem=timetable)
+  ['Box D ticked', '14: 00 − 10: 50 = 3: 10', 'One part correct and work of merit in the other part'], stem=timetable, extra={'questionFigureKey': 'maths-2026-OL-ask-p1-q7-a-i'})
 A('7-a-iii', 'Q7(a)(iii)', '10C', [13], [16, 17], '3-3', 'number-systems,algebra-equations',
   'In the table, T represents the time that bus E arrives at Gowran. It takes bus E 3 minutes less to travel from Royal Oak to Gowran than it does to travel from Gowran to Thomastown. Find the time represented by T.',
-  ['= 21: 33', 'Finds 9 minutes'], stem=timetable)
+  ['= 21: 33', 'Finds 9 minutes'], stem=timetable, extra={'questionFigureKey': 'maths-2026-OL-ask-p1-q7-a-iii'})
 A('7-b', 'Q7(b)', '10D', [14], [17], '4-2', 'algebra-equations',
   'The cost of an adult ticket from Dublin Airport to Waterford Bus Station is €x and the cost of a child ticket is €y. 3 adult tickets and 4 child tickets cost €144. 2 adult tickets and 1 child ticket cost €71. Find the value of x and the value of y.',
   ['x = [€]28', 'y = [€]15', 'Two equations in terms of x and y written.'])

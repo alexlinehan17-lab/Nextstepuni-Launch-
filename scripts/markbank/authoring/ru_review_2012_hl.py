@@ -381,7 +381,7 @@ def listening(docs,source):
             c=source_card(r);c.pop('rows');c.pop('tariffModel');c['kind']='rubric'
             rule=body[:body.index('Starts at')].strip()
             c['rubric']={'system':'language-points','count':3,'groups':[
-                {'id':category,'label':category.title(),'answerCount':1,'rows':[{'id':'response','text':body,'marks':3,'steps':[0,1,2,3]}]} for category in ('venue','time','price')],
+                {'id':category,'label':category.title(),'answerCount':1,'rows':[{'id':'response','text':body[body.index('Starts at'):].strip(),'marks':3,'steps':[0,1,2,3]}]} for category in ('venue','time','price')],
                 'allocationCap':{'maxMarks':6,'sourceText':rule,'schemePages':[24],
                                  'categoryCompensation':{'normalMarks':2,'reducedMarks':1,'increasedMarks':3}},
                 'taskRequirements':[body],

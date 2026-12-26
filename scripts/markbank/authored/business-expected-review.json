@@ -217,5 +217,14 @@
    62
   ],
   "reason": "a drawing whose labels the text layer holds; slice: excluded: the answer is a drawing, a table or a typeset fraction; the text layer holds only its labels, read across each other"
+ },
+ {
+  "id": "bus-2021-hl-s3-q6cii",
+  "questionRef": "2021 HL Section 3 Q6(C)(ii)",
+  "schemePages": [
+   11,
+   50
+  ],
+  "reason": "a drawing whose labels the text layer holds; slice: excluded: The scheme prints no response here, only \"Accept relevant reward\"."
  }
 ]

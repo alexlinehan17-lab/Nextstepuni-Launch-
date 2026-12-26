@@ -35,6 +35,8 @@ DEFERRED_LEDGER = Path(__file__).with_name('french-reading-review-deferred.json'
 DEFERRED_SELECTION = Path(__file__).with_name('french-selection-review-deferred.json')
 DEFERRED_OUT = ROOT / 'components/MarkBank/cards/french/deferred-reading.json'
 
+PARTIAL_CREDIT_RULE = re.compile(r'Award (?:\d+|half) marks if (?:answer )?is partially correct\.')
+
 
 def pdf_text(path):
     with fitz.open(path) as doc:
@@ -360,6 +362,10 @@ def build(sitting=None):
                     choices = prompt.split('\n')[1:]
                     practice.append(f'The scheme’s answer ({chr(97 + choice_review["correctOption"])}) is this option on the paper: “{choices[choice_review["correctOption"]]}”')
                 guide, extra_pages = printed_guide(guide, scheme_path, scheme_pages, aliases, synthesized(record), cid, corrected(record))
+                # "Award 2 marks if answer is partially correct." closes the 2011 to 2019 Ordinary Q8 lists. It tells the
+                # examiner how to mark a point; it is a marking rule and never one of the accepted answers.
+                rules = [line for line in guide if PARTIAL_CREDIT_RULE.match(line)]
+                guide = [line for line in guide if line not in rules]
                 cited = sorted(set(scheme_pages) | set(extra_pages))
                 card = dict(id=cid, subjectId='french', level=level_name, source='sec', kind='rubric', year=year,
                             paperFileid=doc['doc']['f'].removesuffix('.pdf'), section='A',
@@ -368,7 +374,7 @@ def build(sitting=None):
                             sourceMaterial=source, specVersion='lc-french-syllabus',
                             schemeCitation=f'SEC French {year} {level_name.title()} Level marking scheme{", deferred examination" if sitting else ""}, pp.{", ".join(map(str, cited))}; general rules p.{record.get("generalRulesPage", 4 if level == "hl" else 3)} — © State Examinations Commission.',
                             schemeRegion=dict(schemeFileid=doc['scheme']['f'], p=cited[0], r=[0, 0, 1, 1]),
-                            rubric=dict(system='french', taskRequirements=requirements, answerGuide=guide,
+                            rubric=dict(system='french', taskRequirements=[*requirements, *rules], answerGuide=guide,
                                         criteria=[dict(id='response', label='Response', maxMarks=maximum, permittedMarks=allowed, guidance=[])],
                                         markingGuideNote='\n'.join(printed_rules.scheme_notes(year, fl(level))), practiceNotes=practice),
                             qa=dict(gates=['visual-paper-scheme-review', 'published-tariff-boundary', 'complete-partial-credit', 'selection-review'], humanReviewedBy='agent-verified', humanReviewedAt=review['reviewedAt']))

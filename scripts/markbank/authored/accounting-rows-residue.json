@@ -46,6 +46,10 @@
    "reason": "The enterprise account has a 20-mark priced income/expenditure table. Recover its row labels before replacing the source-table stepper. Implement and visually verify the source mapping described above; retain the complete original scheme and half-mark stepper until then."
   },
   {
+   "id": "acc-2014-hl-q8(a)(ii)",
+   "reason": "the scheme prints its answer as a drawn break-even chart; the printed chart stands on its own"
+  },
+  {
    "id": "acc-2015-hl-q2(b)",
    "reason": "The depreciation ledger spans accounting periods and uses marks beside dates and balances. Bind each to the correct year and ledger side; workings on the following page are context. Implement and visually verify the source mapping described above; retain the complete original scheme and half-mark stepper until then."
   },
@@ -188,6 +192,10 @@
   {
    "id": "acc-2023-hl-deferred-q6(a)",
    "reason": "marks 97 vs totals 100 over the question; resolved 1/2 scale 1"
+  },
+  {
+   "id": "acc-2023-hl-deferred-q8(a)(ii)",
+   "reason": "the scheme prints its answer as a drawn break-even graph; the printed graph stands on its own"
   },
   {
    "id": "acc-2023-hl-deferred-q9(b)",

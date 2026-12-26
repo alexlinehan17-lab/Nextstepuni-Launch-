@@ -221,7 +221,7 @@
       "examTopicIds": [
         "mathematics-ordinary-graphing-functions"
       ],
-      "stem": "The diagram shows the graph of f(x) = 6x − x² in the domain 0 ≤ x ≤ 6, x ∈ ℝ.",
+      "stem": "The diagram shows the graph of the function f(x) = 6x − x² in the domain 0 ≤ x ≤ 6, x ∈ ℝ.",
       "questionText": "Find f(0), f(1), f(2), f(3), f(4), f(5) and f(6). Hence, complete the table."
     },
     {
@@ -248,7 +248,7 @@
       "examTopicIds": [
         "mathematics-ordinary-area-volume"
       ],
-      "stem": "The diagram shows the graph of f(x) = 6x − x² in the domain 0 ≤ x ≤ 6, x ∈ ℝ. Part (a): evaluate the function at every integer from 0 to 6.",
+      "stem": "The diagram shows the graph of the function f(x) = 6x − x² in the domain 0 ≤ x ≤ 6, x ∈ ℝ.",
       "questionText": "Use the trapezoidal rule to estimate the area of the region enclosed between the curve and the x-axis in the given domain."
     },
     {
@@ -301,8 +301,7 @@
       "examTopicIds": [
         "mathematics-ordinary-number-systems"
       ],
-      "stem": "The table contains A: 2·1; B: √5; C: 243/85; D: tan 70°; E: 3π/4; F: 250%; G: (1 + 1/10)¹⁰. A is already written as 2·10.",
-      "questionText": "Write each number as a decimal correct to two decimal places. Complete the table."
+      "questionText": "Write each of the numbers below as a decimal correct to two decimal places."
     },
     {
       "id": "maths-2013-ol-p1-project-q3-b-ii-abcde",
@@ -328,7 +327,6 @@
       "examTopicIds": [
         "mathematics-ordinary-number-systems"
       ],
-      "stem": "The table contains A: 2·1; B: √5; C: 243/85; D: tan 70°; E: 3π/4; F: 250%; G: (1 + 1/10)¹⁰. A is already written as 2·10.",
       "questionText": "Mark 5 of the numbers in the table on the number line below and label each number clearly.",
       "selectionChoice": {
         "groupId": "q3-b-ii",
@@ -503,7 +501,7 @@
       "examTopicIds": [
         "mathematics-ordinary-co-ordinate-geometry-of-the-line"
       ],
-      "stem": "The diagram shows the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ, and line l₁. Line l₁ passes through (2, 0) and is a tangent to the curve at (−1, −3).",
+      "stem": "The diagram opposite shows graphs of the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ and the line l₁. The line l₁ passes through the point (2, 0) and is a tangent to the curve at the point (−1, −3).",
       "questionText": "Find the slope of l₁, using a slope formula."
     },
     {
@@ -530,7 +528,7 @@
       "examTopicIds": [
         "mathematics-ordinary-differentiation"
       ],
-      "stem": "The diagram shows the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ, and line l₁. Line l₁ passes through (2, 0) and is a tangent to the curve at (−1, −3).",
+      "stem": "The diagram opposite shows graphs of the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ and the line l₁. The line l₁ passes through the point (2, 0) and is a tangent to the curve at the point (−1, −3).",
       "questionText": "Find f′(x), the derivative of f(x)."
     },
     {
@@ -557,7 +555,7 @@
       "examTopicIds": [
         "mathematics-ordinary-differentiation"
       ],
-      "stem": "The diagram shows the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ, and line l₁. Line l₁ passes through (2, 0) and is a tangent to the curve at (−1, −3). Part (a): find the slope of l₁.",
+      "stem": "The diagram opposite shows graphs of the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ and the line l₁. The line l₁ passes through the point (2, 0) and is a tangent to the curve at the point (−1, −3).",
       "questionText": "Verify your answer to (a) above by finding the value of f′(x) at x = −1."
     },
     {
@@ -584,8 +582,8 @@
       "examTopicIds": [
         "mathematics-ordinary-differentiation"
       ],
-      "stem": "The diagram shows the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ, and line l₁. Line l₁ passes through (2, 0) and is a tangent to the curve at (−1, −3).",
-      "questionText": "Line l₂ is perpendicular to l₁ and is also a tangent to f(x). Find the co-ordinates of the point at which l₂ touches the curve."
+      "stem": "The diagram opposite shows graphs of the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ and the line l₁. The line l₁ passes through the point (2, 0) and is a tangent to the curve at the point (−1, −3). The line l₂ is perpendicular to l₁ and is also a tangent to the curve f(x).",
+      "questionText": "Find the co-ordinates of the point at which l₂ touches the curve."
     },
     {
       "id": "maths-2013-ol-p1-project-q7-a",
@@ -612,7 +610,7 @@
       "examTopicIds": [
         "mathematics-ordinary-sequences-series"
       ],
-      "stem": "Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in A is 25 cm deep and its depth increases steadily by 5 cm every 10 seconds. At the same time, the water in B is 10 cm deep and its depth increases steadily by 7·5 cm every 10 seconds.",
+      "stem": "Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in tank A is 25 cm deep and the depth of the water is increasing at a steady rate of 5 cm every 10 seconds. At the same time the water in tank B is 10 cm deep and the depth of the water is increasing at a steady rate of 7·5 cm every 10 seconds.",
       "questionText": "Draw up a table showing the depth of water in each tank at 10 second intervals over two minutes, beginning at the time mentioned above."
     },
     {
@@ -638,7 +636,7 @@
       "examTopicIds": [
         "mathematics-ordinary-algebra-equations"
       ],
-      "stem": "Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in A is 25 cm deep and its depth increases steadily by 5 cm every 10 seconds. At the same time, the water in B is 10 cm deep and its depth increases steadily by 7·5 cm every 10 seconds.",
+      "stem": "Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in tank A is 25 cm deep and the depth of the water is increasing at a steady rate of 5 cm every 10 seconds. At the same time the water in tank B is 10 cm deep and the depth of the water is increasing at a steady rate of 7·5 cm every 10 seconds.",
       "questionText": "Each tank is 1 m in height. Find how long it takes to fill each tank.",
       "fullCreditMinusOne": true
     },
@@ -665,7 +663,7 @@
       "examTopicIds": [
         "mathematics-ordinary-graphing-functions"
       ],
-      "stem": "Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in A is 25 cm deep and its depth increases steadily by 5 cm every 10 seconds. At the same time, the water in B is 10 cm deep and its depth increases steadily by 7·5 cm every 10 seconds.",
+      "stem": "Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in tank A is 25 cm deep and the depth of the water is increasing at a steady rate of 5 cm every 10 seconds. At the same time the water in tank B is 10 cm deep and the depth of the water is increasing at a steady rate of 7·5 cm every 10 seconds.",
       "questionText": "For each tank, write down a formula which gives the depth of water in the tank at any given time. State clearly the meaning of any letters used."
     },
     {
@@ -694,8 +692,8 @@
       "examTopicIds": [
         "mathematics-ordinary-graphing-functions"
       ],
-      "stem": "Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in A is 25 cm deep and its depth increases steadily by 5 cm every 10 seconds. At the same time, the water in B is 10 cm deep and its depth increases steadily by 7·5 cm every 10 seconds.",
-      "questionText": "For each tank, draw the graph to represent the depth of water over the 2 minutes. Use the supplied axes, time 0–120 seconds and depth 0–100 cm."
+      "stem": "Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in tank A is 25 cm deep and the depth of the water is increasing at a steady rate of 5 cm every 10 seconds. At the same time the water in tank B is 10 cm deep and the depth of the water is increasing at a steady rate of 7·5 cm every 10 seconds.",
+      "questionText": "For each tank, draw the graph to represent the depth of water in the tank over the 2 minutes."
     },
     {
       "id": "maths-2013-ol-p1-project-q7-e",
@@ -721,7 +719,7 @@
       "examTopicIds": [
         "mathematics-ordinary-graphing-functions"
       ],
-      "stem": "Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in A is 25 cm deep and its depth increases steadily by 5 cm every 10 seconds. At the same time, the water in B is 10 cm deep and its depth increases steadily by 7·5 cm every 10 seconds. Part (d): graph both depths over the first two minutes.",
+      "stem": "Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in tank A is 25 cm deep and the depth of the water is increasing at a steady rate of 5 cm every 10 seconds. At the same time the water in tank B is 10 cm deep and the depth of the water is increasing at a steady rate of 7·5 cm every 10 seconds.",
       "questionText": "Find, from your graphs, how much time passes before the depth of water is the same in each tank.",
       "fullCreditMinusOne": true
     },
@@ -750,7 +748,7 @@
       "examTopicIds": [
         "mathematics-ordinary-algebra-equations"
       ],
-      "stem": "Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in A is 25 cm deep and its depth increases steadily by 5 cm every 10 seconds. At the same time, the water in B is 10 cm deep and its depth increases steadily by 7·5 cm every 10 seconds. Part (c): write depth as a function of time for each tank. Part (e): find graphically when both depths are equal.",
+      "stem": "Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in tank A is 25 cm deep and the depth of the water is increasing at a steady rate of 5 cm every 10 seconds. At the same time the water in tank B is 10 cm deep and the depth of the water is increasing at a steady rate of 7·5 cm every 10 seconds.",
       "questionText": "Verify your answer to part (e) using your formulas from part (c)."
     },
     {
@@ -778,8 +776,8 @@
       "examTopicIds": [
         "mathematics-ordinary-sequences-series"
       ],
-      "stem": "Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005.",
-      "questionText": "Complete the table, showing the annual salary of each for the years 2005 to 2010."
+      "stem": "Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue.",
+      "questionText": "Complete the table, showing the annual salary of each brother for the years 2005 to 2010."
     },
     {
       "id": "maths-2013-ol-p1-project-q8-b",
@@ -803,7 +801,7 @@
       "examTopicIds": [
         "mathematics-ordinary-sequences-series"
       ],
-      "stem": "Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005.",
+      "stem": "Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue.",
       "questionText": "In what year will both brothers earn the same amount?"
     },
     {
@@ -829,7 +827,7 @@
       "examTopicIds": [
         "mathematics-ordinary-sequences-series"
       ],
-      "stem": "Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005. Eoin claims their salaries over the years can be represented by an arithmetic sequence.",
+      "stem": "Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue. Eoin claims that their salaries over the years can be represented by an arithmetic sequence.",
       "questionText": "Explain what an arithmetic sequence is."
     },
     {
@@ -855,7 +853,7 @@
       "examTopicIds": [
         "mathematics-ordinary-sequences-series"
       ],
-      "stem": "Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005. Eoin claims their salaries over the years can be represented by an arithmetic sequence.",
+      "stem": "Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue. Eoin claims that their salaries over the years can be represented by an arithmetic sequence.",
       "questionText": "Do you agree with Eoin? Explain your answer."
     },
     {
@@ -881,7 +879,7 @@
       "examTopicIds": [
         "mathematics-ordinary-sequences-series"
       ],
-      "stem": "Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005.",
+      "stem": "Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue.",
       "questionText": "Find, in terms of n, a formula that gives Eoin’s salary in the nth year of the pattern."
     },
     {
@@ -908,7 +906,7 @@
       "examTopicIds": [
         "mathematics-ordinary-sequences-series"
       ],
-      "stem": "Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005. Part (d): find Eoin’s salary in the nth year.",
+      "stem": "Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue.",
       "questionText": "Using your formula, or otherwise, find Eoin’s salary in 2015."
     },
     {
@@ -936,7 +934,7 @@
       "examTopicIds": [
         "mathematics-ordinary-sequences-series"
       ],
-      "stem": "Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005.",
+      "stem": "Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue.",
       "questionText": "Find, in terms of n, a formula that gives the total amount earned by Peter from the first to the nth year of the pattern."
     },
     {
@@ -964,8 +962,8 @@
       "examTopicIds": [
         "mathematics-ordinary-sequences-series"
       ],
-      "stem": "Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005. Part (f): find the sum of Peter’s first n annual salaries.",
-      "questionText": "Using your formula, or otherwise, find the total amount earned by Peter from the start of 2005 up to the end of 2015."
+      "stem": "Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue.",
+      "questionText": "Using your formula, or otherwise, find the total amount earned by Peter from the start of 2005 up to the end 2015."
     },
     {
       "id": "maths-2013-ol-p1-project-q8-h",
@@ -1018,7 +1016,7 @@
       "examTopicIds": [
         "mathematics-ordinary-graphing-functions"
       ],
-      "stem": "A company’s daily cost in euro to produce x items is C(x) = 5x² + 750x + 3000. Total daily income from selling x items is R(x) = 1200x. The company assumes it will sell all the items it produces.",
+      "stem": "A company has calculated that the daily cost (in euro) to produce x items is given by the production cost function C(x) = 5x² + 750x + 3000. The total daily income from the sale of x items is given by the revenue function R(x) = 1200x. The company assumes that it will sell all the items it produces.",
       "questionText": "The company produces 20 items in one day. Find the production cost and total income for the 20 items."
     },
     {
@@ -1044,7 +1042,7 @@
       "examTopicIds": [
         "mathematics-ordinary-financial-maths"
       ],
-      "stem": "A company’s daily cost in euro to produce x items is C(x) = 5x² + 750x + 3000. Total daily income from selling x items is R(x) = 1200x. The company assumes it will sell all the items it produces. It produces and sells 20 items that day.",
+      "stem": "A company has calculated that the daily cost (in euro) to produce x items is given by the production cost function C(x) = 5x² + 750x + 3000. The total daily income from the sale of x items is given by the revenue function R(x) = 1200x. The company assumes that it will sell all the items it produces.",
       "questionText": "Find the profit the company makes on that day."
     },
     {
@@ -1070,7 +1068,7 @@
       "examTopicIds": [
         "mathematics-ordinary-algebra"
       ],
-      "stem": "A company’s daily cost in euro to produce x items is C(x) = 5x² + 750x + 3000. Total daily income from selling x items is R(x) = 1200x. The company assumes it will sell all the items it produces.",
+      "stem": "A company has calculated that the daily cost (in euro) to produce x items is given by the production cost function C(x) = 5x² + 750x + 3000. The total daily income from the sale of x items is given by the revenue function R(x) = 1200x. The company assumes that it will sell all the items it produces.",
       "questionText": "Find a general expression for the profit the company makes from the production of x items."
     },
     {
@@ -1097,8 +1095,8 @@
       "examTopicIds": [
         "mathematics-ordinary-differentiation"
       ],
-      "stem": "A company’s daily cost in euro to produce x items is C(x) = 5x² + 750x + 3000. Total daily income from selling x items is R(x) = 1200x. The company assumes it will sell all the items it produces.",
-      "questionText": "How many items will the company have to produce and sell in order to make a maximum profit?"
+      "stem": "A company has calculated that the daily cost (in euro) to produce x items is given by the production cost function C(x) = 5x² + 750x + 3000. The total daily income from the sale of x items is given by the revenue function R(x) = 1200x. The company assumes that it will sell all the items it produces.",
+      "questionText": "How many of these items will the company have to produce and sell in order to make a maximum profit?"
     },
     {
       "id": "maths-2013-ol-p1-project-q9-e",
@@ -1123,8 +1121,8 @@
       "examTopicIds": [
         "mathematics-ordinary-differentiation"
       ],
-      "stem": "A company’s daily cost in euro to produce x items is C(x) = 5x² + 750x + 3000. Total daily income from selling x items is R(x) = 1200x. The company assumes it will sell all the items it produces.",
-      "questionText": "Find the maximum profit that the company can make."
+      "stem": "A company has calculated that the daily cost (in euro) to produce x items is given by the production cost function C(x) = 5x² + 750x + 3000. The total daily income from the sale of x items is given by the revenue function R(x) = 1200x. The company assumes that it will sell all the items it produces.",
+      "questionText": "Find the maximum profit the company can make."
     },
     {
       "id": "maths-2013-ol-p1-project-q9-f",
@@ -1152,7 +1150,7 @@
       "examTopicIds": [
         "mathematics-ordinary-algebra-equations"
       ],
-      "stem": "A company’s daily cost in euro to produce x items is C(x) = 5x² + 750x + 3000. Total daily income from selling x items is R(x) = 1200x. The company assumes it will sell all the items it produces.",
+      "stem": "A company has calculated that the daily cost (in euro) to produce x items is given by the production cost function C(x) = 5x² + 750x + 3000. The total daily income from the sale of x items is given by the revenue function R(x) = 1200x. The company assumes that it will sell all the items it produces.",
       "questionText": "The production costs on a particular day amount to €11 000. Find the number of items produced on that day."
     }
   ],

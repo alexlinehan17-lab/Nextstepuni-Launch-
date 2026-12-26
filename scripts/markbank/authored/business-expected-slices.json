@@ -6713,5 +6713,271 @@
   ],
   "why": "The marks column's note, (Name 3 / Expl. 4), was read into two of the insurance types.",
   "evidence": "paper-trail-corpus/markingschemes/2015/LC033GLP000EV.pdf p. 17"
+ },
+ "bus-2011-hl-s1-q8": {
+  "mode": "cells",
+  "regions": [
+   {
+    "page": 16,
+    "y": [
+     0.79,
+     0.84
+    ],
+    "x": [
+     0.23,
+     0.36
+    ]
+   },
+   {
+    "page": 16,
+    "y": [
+     0.79,
+     0.84
+    ],
+    "x": [
+     0.36,
+     0.49
+    ]
+   },
+   {
+    "page": 16,
+    "y": [
+     0.79,
+     0.84
+    ],
+    "x": [
+     0.49,
+     0.62
+    ]
+   },
+   {
+    "page": 16,
+    "y": [
+     0.79,
+     0.84
+    ],
+    "x": [
+     0.62,
+     0.76
+    ]
+   },
+   {
+    "page": 16,
+    "y": [
+     0.79,
+     0.84
+    ],
+    "x": [
+     0.76,
+     0.89
+    ]
+   }
+  ],
+  "why": "The scheme prints the answers as a numbered True/False table. Reading it line by line lost a statement's number or its answer.",
+  "evidence": "paper-trail-corpus/markingschemes/2011/LC033ALP000EV.pdf p. 16"
+ },
+ "bus-2018-hl-s1-q9": {
+  "mode": "cells",
+  "regions": [
+   {
+    "page": 20,
+    "y": [
+     0.625,
+     0.656
+    ],
+    "x": [
+     0.42,
+     0.6
+    ]
+   },
+   {
+    "page": 20,
+    "y": [
+     0.656,
+     0.689
+    ],
+    "x": [
+     0.42,
+     0.6
+    ]
+   },
+   {
+    "page": 20,
+    "y": [
+     0.689,
+     0.721
+    ],
+    "x": [
+     0.42,
+     0.6
+    ]
+   },
+   {
+    "page": 20,
+    "y": [
+     0.721,
+     0.754
+    ],
+    "x": [
+     0.42,
+     0.6
+    ]
+   },
+   {
+    "page": 20,
+    "y": [
+     0.754,
+     0.787
+    ],
+    "x": [
+     0.42,
+     0.6
+    ]
+   }
+  ],
+  "why": "The scheme prints the answers as a numbered True/False table. Reading it line by line lost a statement's number or its answer.",
+  "evidence": "paper-trail-corpus/markingschemes/2018/LC033ALP000EV.pdf p. 20"
+ },
+ "bus-2024-hl-s1-q7": {
+  "mode": "cells",
+  "regions": [
+   {
+    "page": 19,
+    "y": [
+     0.14,
+     0.159
+    ],
+    "x": [
+     0.34,
+     0.46
+    ]
+   },
+   {
+    "page": 19,
+    "y": [
+     0.159,
+     0.177
+    ],
+    "x": [
+     0.34,
+     0.46
+    ]
+   },
+   {
+    "page": 19,
+    "y": [
+     0.177,
+     0.195
+    ],
+    "x": [
+     0.34,
+     0.46
+    ]
+   },
+   {
+    "page": 19,
+    "y": [
+     0.195,
+     0.213
+    ],
+    "x": [
+     0.34,
+     0.46
+    ]
+   },
+   {
+    "page": 19,
+    "y": [
+     0.213,
+     0.232
+    ],
+    "x": [
+     0.34,
+     0.46
+    ]
+   }
+  ],
+  "why": "The scheme prints the answers as a numbered True/False table. Reading it line by line lost a statement's number or its answer.",
+  "evidence": "paper-trail-corpus/markingschemes/2024/LC033ALP000EV.pdf p. 19"
+ },
+ "bus-2026-ol-s1-q2": {
+  "mode": "cells",
+  "regions": [
+   {
+    "page": 9,
+    "y": [
+     0.336,
+     0.374
+    ],
+    "columns": [
+     [
+      0.18,
+      0.63
+     ],
+     [
+      0.63,
+      0.74
+     ]
+    ]
+   },
+   {
+    "page": 9,
+    "y": [
+     0.374,
+     0.405
+    ],
+    "columns": [
+     [
+      0.18,
+      0.63
+     ],
+     [
+      0.63,
+      0.74
+     ]
+    ]
+   },
+   {
+    "page": 9,
+    "y": [
+     0.405,
+     0.436
+    ],
+    "columns": [
+     [
+      0.18,
+      0.63
+     ],
+     [
+      0.63,
+      0.74
+     ]
+    ]
+   },
+   {
+    "page": 9,
+    "y": [
+     0.436,
+     0.478
+    ],
+    "columns": [
+     [
+      0.18,
+      0.63
+     ],
+     [
+      0.63,
+      0.74
+     ]
+    ]
+   }
+  ],
+  "why": "The four statements were read as one row under the table's own heading.",
+  "evidence": "paper-trail-corpus/markingschemes/2026/LC033GLP000EV.pdf p. 9"
+ },
+ "bus-2021-hl-s3-q6cii": {
+  "excluded": true,
+  "why": "The scheme prints no response here, only \"Accept relevant reward\".",
+  "evidence": "paper-trail-corpus/markingschemes/2021/LC033ALP000EV.pdf"
  }
 }

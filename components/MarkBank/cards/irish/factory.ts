@@ -285,6 +285,68 @@ const freagraiAllocation = (criterion: Criterion): IrishAllocation | undefined =
   return parts.length && parts.reduce((sum, part) => sum + part.tariff, 0) === criterion.maxMarks ? { parts, directions } : undefined;
 };
 
+/** What the scheme's answers to a sub-question are printed after: "Freagra: An tEarrach…", "Freagraí Samplacha: • …",
+ *  "Pointí eolais samplacha: …", "Fáthanna samplacha: …" (once "Freagaí", as printed). Its long "Nótaí tacaíochta" on an essay are not a list of answers and are not read here. */
+const PRINTED_ANSWERS = /(?:Freagra(?:í)?(?:\s+[Ss]amplach(?:a)?)?|Freagaí samplacha|Pointí eolais féideartha|(?:Pointí(?: [Ee]olais)?|Fáthanna|Cúiseanna|Téamaí) samplacha)\s*:\s*/;
+const squash = (text: string) => text.replace(/\s+/g, ' ').trim();
+
+/** A part whose rows only say what is asked ("Dhá rud", or the question again) shows the answers the scheme prints after
+ *  "Freagraí samplacha:" as its sample list. The readers leave them out where the price is printed before the heading
+ *  ("Dhá rud = 3 mharc + 2 mharc (5 mharc) Freagraí Samplacha: • …", "… sa dán seo? (2 mharc) Freagra: An tEarrach…"), so the
+ *  student was shown the question as the answer. The rows, their marks and the scoring stay as they are. */
+const withPrintedAnswers = (allocation: IrishAllocation, criterion: Criterion): IrishAllocation => {
+  const text = squash(ownGuidance(criterion).filter(line => !/^Nóta:/.test(line)).join(' '));
+  const shown = (piece: string) => {
+    const bare = piece.replace(/[.…\s]+$/, '');
+    return [...allocation.directions, ...allocation.parts.flatMap(part => [...part.rows.map(row => row.text), ...(part.samples ?? [])])]
+      .some(other => squash(other).includes(bare));
+  };
+  const starts: number[] = [];
+  for (const part of allocation.parts) {
+    const from = starts.length ? starts[starts.length - 1] : 0;
+    starts.push(part.prompt ? text.indexOf(squash(part.prompt), from) : from);
+  }
+  if (starts.some(start => start < 0)) return allocation;
+  return {
+    ...allocation,
+    parts: allocation.parts.map((part, index) => {
+      if (part.samples?.length) return part;
+      const segment = text.slice(starts[index], starts[index + 1] ?? text.length);
+      const heading = PRINTED_ANSWERS.exec(segment);
+      if (!heading) return part;
+      const pieces = segment.slice(heading.index + heading[0].length)
+        .replace(/\s*Nóta:.*$/, '')
+        .replace(/(?:(?:^|\s+)\(?(?:[a-f]|i{1,3}|iv|v)\))+\s*$/, '') // the next sub-question's own label, "(ii)", "(b)"
+        .split('•').map(squash).filter(Boolean);
+      // A row that is itself one of these answers ("Go moch ar maidin", 2 mharc) already shows them.
+      if (part.rows.some(row => pieces.some(piece => piece.includes(squash(row.text))))) return part;
+      return pieces.length && pieces.some(piece => !shown(piece)) ? { ...part, samples: pieces } : part;
+    }),
+  };
+};
+
+/** "Glac le gealltanas amháin bainteach le seirbhísí iompair farraige agus … aeir" (2024 Higher Léamhthuiscint A 5(a)) is the
+ *  rule for its list, and the two headings under it name the answers printed below them: the rule is a direction, and each
+ *  answer carries its own heading rather than the one that follows it. */
+const TRANSPORT_HEADING = /^(.*?)\s*(Seirbhísí iompair (?:farraige|aeir))$/;
+const withHeadedAnswers = (allocation: IrishAllocation): IrishAllocation => {
+  const directions = [...allocation.directions];
+  const parts = allocation.parts.map(part => {
+    if (!/^Glac le gealltanas amháin/.test(part.rows[0]?.text ?? '')) return part;
+    let heading = '';
+    const rows: typeof part.rows = [];
+    for (const row of part.rows) {
+      const headed = TRANSPORT_HEADING.exec(row.text);
+      const answer = headed ? headed[1] : row.text;
+      if (/^Glac le /.test(answer)) directions.push(answer);
+      else if (answer) rows.push({ ...row, id: `r${rows.length + 1}`, text: heading ? `${heading}: ${answer}` : answer });
+      if (headed) heading = headed[2];
+    }
+    return { ...part, rows };
+  });
+  return { ...allocation, parts, directions };
+};
+
 const cloneCriteria = (card: AuthoredIrishCard): IrishCriterion[] =>
   card.criteria.map(criterion => {
     const found = primaryAllocation(card, criterion) ?? derivedAllocation(card, criterion)
@@ -293,10 +355,11 @@ const cloneCriteria = (card: AuthoredIrishCard): IrishCriterion[] =>
         ? irishTariffsLastResort({ id: card.id, totalMarks: criterion.maxMarks, cardTotal: card.totalMarks, questionRef: card.questionRef,
           questionText: card.questionText, guidance: ownGuidance(criterion) })
         : undefined);
-    const allocation = found && printedOrder(card.id, criterion.id, criterion.guidance, splitSlashRows(card.id, criterion.id,
+    const placed = found && printedOrder(card.id, criterion.id, criterion.guidance, splitSlashRows(card.id, criterion.id,
       stepPrintedPartials(closeBrackets(stepPrintedScales(stepSingleAnswerLadders(found), criterion.guidance,
         card.criteria.flatMap(sibling => sibling.guidance)), criterion.guidance), criterion.guidance, criterion.permittedMarks,
       criterion.maxMarks)));
+    const allocation = placed && withHeadedAnswers(withPrintedAnswers(placed, criterion));
     return {
       ...criterion,
       permittedMarks: [...criterion.permittedMarks],
