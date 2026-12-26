@@ -1,0 +1,63 @@
+{
+  "subjectId": "ancient-greek",
+  "specificationId": "ancient-greek:2027",
+  "document": "Curriculum Specification for Leaving Certificate Ancient Greek",
+  "source": "https://curriculumonline.ie/getmedia/beade839-3da7-4e3d-8b32-8333a4f80ba0/SC-Ancient-Greek-Spec-ENG.pdf",
+  "date": "2024-08-29",
+  "fileSha256": "31b4eb7f234f553532800ad21987e3e00523ba12ac70cef2a10ecdd742e03115",
+  "firstExamYear": 2027,
+  "levels": [
+    "higher",
+    "ordinary"
+  ],
+  "groups": [
+    {
+      "id": "ancient-greek-0",
+      "title": "Strand 1: Ancient Greek Language",
+      "page": 12,
+      "pdfPage": 13,
+      "topics": [
+        {
+          "id": "ancient-greek-0-0",
+          "code": "",
+          "title": "Understanding Ancient Greek texts",
+          "page": 13,
+          "pdfPage": 14,
+          "printed": "Understanding Ancient Greek texts"
+        },
+        {
+          "id": "ancient-greek-0-11",
+          "code": "",
+          "title": "Developing language awareness and analytical skills",
+          "page": 14,
+          "pdfPage": 15,
+          "printed": "Developing language awareness and analytical skills"
+        }
+      ]
+    },
+    {
+      "id": "ancient-greek-1",
+      "title": "Strand 2: Literature in context",
+      "page": 16,
+      "pdfPage": 17,
+      "topics": [
+        {
+          "id": "ancient-greek-1-0",
+          "code": "",
+          "title": "Ancient Greek literature",
+          "page": 16,
+          "pdfPage": 17,
+          "printed": "Ancient Greek literature"
+        },
+        {
+          "id": "ancient-greek-1-8",
+          "code": "",
+          "title": "Hellenic culture explored through Ancient Greek texts",
+          "page": 17,
+          "pdfPage": 18,
+          "printed": "Hellenic culture explored through Ancient Greek texts"
+        }
+      ]
+    }
+  ]
+}

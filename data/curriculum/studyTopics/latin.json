@@ -1,0 +1,63 @@
+{
+  "subjectId": "latin",
+  "specificationId": "latin:2027",
+  "document": "Curriculum Specification for Leaving Certificate Latin",
+  "source": "https://curriculumonline.ie/getmedia/79ddb17e-6160-4045-b159-40899260c230/SC-Latin-Spec-EN.pdf",
+  "date": "2024-08-29",
+  "fileSha256": "1ff6ed5a1420c9fe56ac3d400d3b299e711915b2ec38cbc59c36ce56192ba66b",
+  "firstExamYear": 2027,
+  "levels": [
+    "higher",
+    "ordinary"
+  ],
+  "groups": [
+    {
+      "id": "latin-0",
+      "title": "Strand 1: Latin Language",
+      "page": 12,
+      "pdfPage": 13,
+      "topics": [
+        {
+          "id": "latin-0-0",
+          "code": "",
+          "title": "Understanding Latin texts",
+          "page": 13,
+          "pdfPage": 14,
+          "printed": "Understanding Latin texts"
+        },
+        {
+          "id": "latin-0-12",
+          "code": "",
+          "title": "Developing language awareness and analytical skills",
+          "page": 14,
+          "pdfPage": 15,
+          "printed": "Developing language awareness and analytical skills"
+        }
+      ]
+    },
+    {
+      "id": "latin-1",
+      "title": "Strand 2: Literature in context",
+      "page": 16,
+      "pdfPage": 17,
+      "topics": [
+        {
+          "id": "latin-1-0",
+          "code": "",
+          "title": "Latin literature",
+          "page": 16,
+          "pdfPage": 17,
+          "printed": "Latin literature"
+        },
+        {
+          "id": "latin-1-9",
+          "code": "",
+          "title": "Roman culture explored through Latin texts",
+          "page": 17,
+          "pdfPage": 18,
+          "printed": "Roman culture explored through Latin texts"
+        }
+      ]
+    }
+  ]
+}

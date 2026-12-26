@@ -1,0 +1,247 @@
+{
+  "subjectId": "italian",
+  "specificationId": "italian:current",
+  "document": "Leaving Certificate Italian Syllabus (Ordinary and Higher Levels)",
+  "source": "https://curriculumonline.ie/getmedia/7d37eb0c-821b-42b2-810c-fa81a9653ff1/SCSEC22_Italian_syllabus_eng.pdf",
+  "date": "2000-06-15",
+  "fileSha256": "f3f2e2a53963b0ba54cb6d65a42631569cdc71789259cf612c17f6ee21a0fcee",
+  "firstExamYear": 2010,
+  "levels": [
+    "higher",
+    "ordinary"
+  ],
+  "groups": [
+    {
+      "id": "italian-skills",
+      "title": "Assessment",
+      "page": 24,
+      "pdfPage": 25,
+      "topics": [
+        {
+          "id": "italian-oral-skill",
+          "code": "",
+          "title": "Oral Assessment",
+          "page": 26,
+          "pdfPage": 27,
+          "printed": "Oral Assessment"
+        },
+        {
+          "id": "italian-listening-skill",
+          "code": "",
+          "title": "Listening Comprehension",
+          "page": 26,
+          "pdfPage": 27,
+          "printed": "Listening Comprehension"
+        },
+        {
+          "id": "italian-reading-skill",
+          "code": "",
+          "title": "Reading Comprehension",
+          "page": 26,
+          "pdfPage": 27,
+          "printed": "Reading Comprehension"
+        },
+        {
+          "id": "italian-writing-skill",
+          "code": "",
+          "title": "Written Production",
+          "page": 26,
+          "pdfPage": 27,
+          "printed": "Written Production"
+        }
+      ]
+    },
+    {
+      "id": "italian-communication",
+      "title": "Basic Communicative Proficiency",
+      "page": 6,
+      "pdfPage": 7,
+      "topics": [
+        {
+          "id": "italian-communication-1",
+          "code": "I.1",
+          "title": "Meeting and getting to know people and maintaining social relations",
+          "page": 6,
+          "pdfPage": 7,
+          "printed": "Meeting and getting to know people and maintaining social relations"
+        },
+        {
+          "id": "italian-communication-2",
+          "code": "I.2",
+          "title": "Making plans and discussing future action",
+          "page": 8,
+          "pdfPage": 9,
+          "printed": "Making plans and discussing future action"
+        },
+        {
+          "id": "italian-communication-3",
+          "code": "I.3",
+          "title": "Understanding, seeking and giving information about climate and weather",
+          "page": 9,
+          "pdfPage": 10,
+          "printed": "Understanding, seeking and giving information about climate and weather"
+        },
+        {
+          "id": "italian-communication-4",
+          "code": "I.4",
+          "title": "Coping with travel and transport",
+          "page": 10,
+          "pdfPage": 11,
+          "printed": "Coping with travel and transport"
+        },
+        {
+          "id": "italian-communication-5",
+          "code": "I.5",
+          "title": "Buying goods and services",
+          "page": 11,
+          "pdfPage": 12,
+          "printed": "Buying goods and services"
+        },
+        {
+          "id": "italian-communication-6",
+          "code": "I.6",
+          "title": "Dealing with emergencies",
+          "page": 12,
+          "pdfPage": 13,
+          "printed": "Dealing with emergencies"
+        },
+        {
+          "id": "italian-communication-7",
+          "code": "I.7",
+          "title": "Facilitating, encouraging or impeding a course of action",
+          "page": 13,
+          "pdfPage": 14,
+          "printed": "Facilitating, encouraging or impeding a course of action"
+        },
+        {
+          "id": "italian-communication-8",
+          "code": "I.8",
+          "title": "Understanding and expressing feelings and attitudes",
+          "page": 14,
+          "pdfPage": 15,
+          "printed": "Understanding and expressing feelings and attitudes"
+        },
+        {
+          "id": "italian-communication-9",
+          "code": "I.9",
+          "title": "Managing a conversation",
+          "page": 16,
+          "pdfPage": 17,
+          "printed": "Managing a conversation"
+        },
+        {
+          "id": "italian-communication-10",
+          "code": "I.10",
+          "title": "Engaging in discussion",
+          "page": 17,
+          "pdfPage": 18,
+          "printed": "Engaging in discussion"
+        },
+        {
+          "id": "italian-communication-11",
+          "code": "I.11",
+          "title": "Passing on messages",
+          "page": 18,
+          "pdfPage": 19,
+          "printed": "Passing on messages"
+        }
+      ]
+    },
+    {
+      "id": "italian-language",
+      "title": "Language Awareness",
+      "page": 19,
+      "pdfPage": 20,
+      "topics": [
+        {
+          "id": "italian-language-1",
+          "code": "II.1",
+          "title": "Learning about language from target language material",
+          "page": 19,
+          "pdfPage": 20,
+          "printed": "Learning about language from target language material"
+        },
+        {
+          "id": "italian-language-2",
+          "code": "II.2",
+          "title": "Exploring meaning",
+          "page": 19,
+          "pdfPage": 20,
+          "printed": "Exploring meaning"
+        },
+        {
+          "id": "italian-language-3",
+          "code": "II.3",
+          "title": "Relating language to attitude",
+          "page": 20,
+          "pdfPage": 21,
+          "printed": "Relating language to attitude"
+        },
+        {
+          "id": "italian-language-4",
+          "code": "II.4",
+          "title": "Talking and writing about your experience of the target language",
+          "page": 20,
+          "pdfPage": 21,
+          "printed": "Talking and writing about your experience of the target language"
+        },
+        {
+          "id": "italian-language-5",
+          "code": "II.5",
+          "title": "Consulting reference materials (e.g. dictionaries and grammars), relating to the vocabulary and grammar of the target language",
+          "page": 20,
+          "pdfPage": 21,
+          "printed": "Consulting reference materials (e.g. dictionaries and grammars), relating to the vocabulary and grammar of the target language"
+        }
+      ]
+    },
+    {
+      "id": "italian-culture",
+      "title": "Cultural Awareness",
+      "page": 21,
+      "pdfPage": 22,
+      "topics": [
+        {
+          "id": "italian-culture-1",
+          "code": "III.1",
+          "title": "Learning in the target language about the present-day culture associated with the target language",
+          "page": 21,
+          "pdfPage": 22,
+          "printed": "Learning in the target language about the present-day culture associated with the target language"
+        },
+        {
+          "id": "italian-culture-2",
+          "code": "III.2",
+          "title": "Reading modern literary texts (notably novels, short stories, poems and plays, or extracts from these) in the target language",
+          "page": 21,
+          "pdfPage": 22,
+          "printed": "Reading modern literary texts (notably novels, short stories, poems and plays, or extracts from these) in the target language"
+        },
+        {
+          "id": "italian-culture-3",
+          "code": "III.3",
+          "title": "Describing and discussing everyday life in the target language community",
+          "page": 22,
+          "pdfPage": 23,
+          "printed": "Describing and discussing everyday life in the target language community"
+        },
+        {
+          "id": "italian-culture-4",
+          "code": "III.4",
+          "title": "Understanding, describing and discussing aspects of the relations between the target language community and Ireland",
+          "page": 23,
+          "pdfPage": 24,
+          "printed": "Understanding, describing and discussing aspects of the relations between the target language community and Ireland"
+        },
+        {
+          "id": "italian-culture-5",
+          "code": "III.5",
+          "title": "Understanding, describing and discussing in general terms issues that transcend cultural divisions",
+          "page": 23,
+          "pdfPage": 24,
+          "printed": "Understanding, describing and discussing in general terms issues that transcend cultural divisions"
+        }
+      ]
+    }
+  ]
+}

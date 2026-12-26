@@ -21,11 +21,11 @@ import { createHash } from 'node:crypto';
 import { sources } from '../scripts/atlas-model/studyTopics';
 import { levelsFor, loadAuthoredCards } from '../components/MarkBank/deck';
 import { markBankCurriculumMenu, menuTopicIds } from '../components/MarkBank/curriculumMenu';
-import { askRecord, asksForQuestion, isListeningHeading, hasFormerParts, hasPreviousTopic, isCurrentCard, isFormerTopic, loadAtlasModel, previousTopicParts } from '../components/PaperTrail/atlasModel';
+import { atlasOnlyQuestion, askRecord, asksForQuestion, isPageCounter, isListeningHeading, hasFormerParts, hasPreviousTopic, isCurrentCard, isFormerTopic, loadAtlasModel, previousTopicParts } from '../components/PaperTrail/atlasModel';
 import { subjectAtlasStats, topicsForSubject, questionsForTopics, taggedEditions, browseTopicIdsForQuestion } from '../components/PaperTrail/topics';
 import { defaultOrder, topicMap } from '../components/PaperTrail/topicMap';
 import { runAtlasModelChecks, type CheckResult } from '../scripts/atlas-model/checks';
-import { deriveAskTopics, MODEL_SUBJECTS } from '../scripts/atlas-model/askTopics';
+import { deriveAskTopics, MODEL_SUBJECTS, type AskTopicFile } from '../scripts/atlas-model/askTopics';
 import headings from '../data/atlasModel/headings.json';
 
 const FIXTURE = path.join(__dirname, 'fixtures', 'atlasModelKnownMisses.json');
@@ -182,18 +182,35 @@ describe('course headings and part assignments', () => {
       await loadAtlasModel(subject);
       const entry = headings.subjects.find(row => row.subjectId === subject)!;
       const errors: string[] = [];
+      const file: AskTopicFile = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'atlasModel', subject + '.json'), 'utf8'));
+      const unmatched = new Set([...(file.atlasOnly ?? []), ...(file.translations ?? [])].map(row => row.slice(0, 5).join('|')));
       for (const id of entry.atlasIds) {
         const editions = taggedEditions(id);
         expect(editions.length, id).toBeGreaterThan(0);
+        let counters = 0;
         for (const paper of editions) for (const question of paper.q) {
+          unmatched.delete([id, paper.year, paper.level, paper.fileid, question.n].join('|'));
           const parts = asksForQuestion(id, paper.year, paper.level, paper.fileid, question.n);
-          const expected = new Set(parts.flatMap(part => part.topics.map(topic => topic.id)));
+          const printed = atlasOnlyQuestion(id, paper.year, paper.level, paper.fileid, question.n);
+          if (printed) {
+            expect(parts).toHaveLength(0);
+            expect(printed.sections.every(s => s.topics.length > 0)).toBe(true);
+            expect(printed.previous.every(key => hasPreviousTopic(id, key))).toBe(true);
+          }
+          const expected = new Set((printed?.sections ?? parts).flatMap(part => part.topics.map(topic => topic.id)));
           const actual = browseTopicIdsForQuestion(paper, question);
+          if (isPageCounter(id, paper.year, paper.level, paper.fileid, question.n)) {
+            counters++;
+            expect([parts, actual]).toEqual([[], []]);
+            continue;
+          }
           if (!expected.size || actual.length !== expected.size || actual.some(topic => !expected.has(topic))) {
             errors.push(`${paper.year} ${paper.fileid} Q${question.n}`);
           }
         }
+        expect(counters, id).toBe(id === 'french' ? 33 : 0);
       }
+      expect([...unmatched], subject + ' edition or uncarded question no longer printed').toEqual([]);
       expect(errors, subject).toEqual([]);
     }
   }, 90_000);

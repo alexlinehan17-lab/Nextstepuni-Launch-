@@ -22,11 +22,11 @@ import SessionScreen from '../components/MarkBank/SessionScreen';
 afterEach(cleanup);
 const NOW = Date.UTC(2026, 10, 27, 12);
 let biology: SecCard[] = [];
-let mathsFoundation: SecCard[] = [];
+let dutch: SecCard[] = [];
 beforeAll(async () => {
-  await Promise.all([loadAtlasModel('biology'), loadAtlasModel('maths')]);
+  await Promise.all([loadAtlasModel('biology'), loadAtlasModel('dutch')]);
   biology = (await loadCards('biology', 'higher')).filter(card => !card.audioMaterial);
-  mathsFoundation = (await loadCards('maths', 'foundation')).filter(card => !card.audioMaterial);
+  dutch = (await loadCards('dutch', 'higher')).filter(card => !card.audioMaterial);
 }, 60000);
 
 function library(subjectId: string, cards: SecCard[], options: { state?: DeckState; pages?: LibraryPage[]; level?: 'higher' | 'foundation' } = {}) {
@@ -66,10 +66,8 @@ describe('the subject home', () => {
   });
 
   it('puts a subject with no strands under one row, with the real count of its topics', () => {
-    // Area 11 (piece 11): Higher Maths now has two rows, Paper 1 and Paper 2 (test/mathsPapers.test.tsx);
-    // Foundation Maths, one paper since 2015, is the subject with one row.
-    library('maths', mathsFoundation, { level: 'foundation' });
-    const menu = markBankCurriculumMenu('maths', 'foundation', undefined, mathsFoundation);
+    library('dutch', dutch);
+    const menu = markBankCurriculumMenu('dutch', 'higher', undefined, dutch);
     expect(menu.strands).toHaveLength(1);
     const count = menu.strands[0].topics.length;
     const row = within(screen.getByRole('list', { name: 'All topics' })).getByRole('button');

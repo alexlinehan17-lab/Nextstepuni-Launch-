@@ -1,0 +1,79 @@
+{
+  "subjectId": "mandarin-chinese",
+  "specificationId": "mandarin-chinese:current",
+  "document": "Leaving Certificate Mandarin Chinese Specification",
+  "source": "https://curriculumonline.ie/getmedia/91fc0a65-7922-453a-91dc-f5e0dae30c5b/Chinese-Specification-for-Leaving-Certificate_EN.pdf",
+  "date": "2020-07-02",
+  "fileSha256": "271604c3879779dcf78f60593914ec85888a7f4363b7f075c22eab626949ee5c",
+  "firstExamYear": 2022,
+  "levels": [
+    "higher",
+    "ordinary"
+  ],
+  "groups": [
+    {
+      "id": "mandarin-chinese-strand-1",
+      "title": "Communicative language competence strand",
+      "page": 20,
+      "pdfPage": 20,
+      "topics": [
+        {
+          "id": "mandarin-chinese-0-0",
+          "code": "",
+          "title": "Reception",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "Reception"
+        },
+        {
+          "id": "mandarin-chinese-0-7",
+          "code": "",
+          "title": "Interaction",
+          "page": 21,
+          "pdfPage": 21,
+          "printed": "Interaction"
+        },
+        {
+          "id": "mandarin-chinese-0-12",
+          "code": "",
+          "title": "Production",
+          "page": 21,
+          "pdfPage": 21,
+          "printed": "Production"
+        },
+        {
+          "id": "mandarin-chinese-0-19",
+          "code": "",
+          "title": "Mediation",
+          "page": 21,
+          "pdfPage": 21,
+          "printed": "Mediation"
+        }
+      ]
+    },
+    {
+      "id": "mandarin-chinese-strand-2",
+      "title": "Plurilingual and pluricultural competence strand",
+      "page": 22,
+      "pdfPage": 22,
+      "topics": [
+        {
+          "id": "mandarin-chinese-1-0",
+          "code": "",
+          "title": "Plurilingual competence",
+          "page": 22,
+          "pdfPage": 22,
+          "printed": "Plurilingual competence"
+        },
+        {
+          "id": "mandarin-chinese-1-9",
+          "code": "",
+          "title": "Pluricultural competence",
+          "page": 23,
+          "pdfPage": 23,
+          "printed": "Pluricultural competence"
+        }
+      ]
+    }
+  ]
+}

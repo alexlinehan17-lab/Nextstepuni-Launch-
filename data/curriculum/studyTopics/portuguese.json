@@ -1,0 +1,79 @@
+{
+  "subjectId": "portuguese",
+  "specificationId": "portuguese:current",
+  "document": "Leaving Certificate Portuguese Specification",
+  "source": "https://curriculumonline.ie/getmedia/12e72d1b-9990-4b9a-b0e3-d69c6f7c224a/Portuguese-Specification-for-Leaving-Certificate_EN.pdf",
+  "date": "2020-07-09",
+  "fileSha256": "3b826cb7501d9d128ba5ee6558395e24e04d0e979fd7a817a02ea5f54a647cc1",
+  "firstExamYear": 2022,
+  "levels": [
+    "higher",
+    "ordinary"
+  ],
+  "groups": [
+    {
+      "id": "portuguese-strand-1",
+      "title": "Communicative language competence strand",
+      "page": 19,
+      "pdfPage": 19,
+      "topics": [
+        {
+          "id": "portuguese-0-0",
+          "code": "",
+          "title": "Reception",
+          "page": 19,
+          "pdfPage": 19,
+          "printed": "Reception"
+        },
+        {
+          "id": "portuguese-0-1",
+          "code": "",
+          "title": "Interaction",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "Interaction"
+        },
+        {
+          "id": "portuguese-0-2",
+          "code": "",
+          "title": "Production",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "Production"
+        },
+        {
+          "id": "portuguese-0-3",
+          "code": "",
+          "title": "Mediation",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "Mediation"
+        }
+      ]
+    },
+    {
+      "id": "portuguese-strand-2",
+      "title": "Plurilingual and pluricultural competence strand",
+      "page": 21,
+      "pdfPage": 21,
+      "topics": [
+        {
+          "id": "portuguese-1-0",
+          "code": "",
+          "title": "Plurilingual competence",
+          "page": 21,
+          "pdfPage": 21,
+          "printed": "Plurilingual competence"
+        },
+        {
+          "id": "portuguese-1-1",
+          "code": "",
+          "title": "Pluricultural competence",
+          "page": 22,
+          "pdfPage": 22,
+          "printed": "Pluricultural competence"
+        }
+      ]
+    }
+  ]
+}

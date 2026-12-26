@@ -42,7 +42,7 @@
     "cycle": "lc",
     "markBankCards": 753,
     "atlasQuestions": 95,
-    "atlasTopics": 48,
+    "atlasTopics": 4,
     "paperCount": 90,
     "firstYear": 2001,
     "lastYear": 2024
@@ -150,7 +150,7 @@
     "cycle": "lc",
     "markBankCards": 750,
     "atlasQuestions": 618,
-    "atlasTopics": 39,
+    "atlasTopics": 6,
     "paperCount": 69,
     "firstYear": 1997,
     "lastYear": 2026
@@ -473,8 +473,8 @@
     "artworkSubject": "french",
     "cycle": "lc",
     "markBankCards": 2286,
-    "atlasQuestions": 3141,
-    "atlasTopics": 33,
+    "atlasQuestions": 3120,
+    "atlasTopics": 25,
     "paperCount": 182,
     "firstYear": 1996,
     "lastYear": 2026
@@ -618,7 +618,7 @@
     "cycle": "lc",
     "markBankCards": 288,
     "atlasQuestions": 96,
-    "atlasTopics": 25,
+    "atlasTopics": 8,
     "paperCount": 35,
     "firstYear": 1996,
     "lastYear": 2019
@@ -786,7 +786,7 @@
     "cycle": "lc",
     "markBankCards": 1941,
     "atlasQuestions": 1002,
-    "atlasTopics": 14,
+    "atlasTopics": 25,
     "paperCount": 129,
     "firstYear": 2005,
     "lastYear": 2026
@@ -810,7 +810,7 @@
     "cycle": "lc",
     "markBankCards": 293,
     "atlasQuestions": 148,
-    "atlasTopics": 54,
+    "atlasTopics": 4,
     "paperCount": 112,
     "firstYear": 1996,
     "lastYear": 2026
@@ -846,7 +846,7 @@
     "cycle": "lc",
     "markBankCards": 775,
     "atlasQuestions": 195,
-    "atlasTopics": 12,
+    "atlasTopics": 6,
     "paperCount": 56,
     "firstYear": 2006,
     "lastYear": 2026
@@ -870,7 +870,7 @@
     "cycle": "lc",
     "markBankCards": 327,
     "atlasQuestions": 60,
-    "atlasTopics": 57,
+    "atlasTopics": 6,
     "paperCount": 40,
     "firstYear": 2022,
     "lastYear": 2026
@@ -893,8 +893,8 @@
     "artworkSubject": "mathematics",
     "cycle": "lc",
     "markBankCards": 5188,
-    "atlasQuestions": 1218,
-    "atlasTopics": 56,
+    "atlasQuestions": 1209,
+    "atlasTopics": 65,
     "paperCount": 392,
     "firstYear": 1996,
     "lastYear": 2026
@@ -990,7 +990,7 @@
     "cycle": "lc",
     "markBankCards": 805,
     "atlasQuestions": 156,
-    "atlasTopics": 16,
+    "atlasTopics": 6,
     "paperCount": 56,
     "firstYear": 2005,
     "lastYear": 2026
@@ -1014,7 +1014,7 @@
     "cycle": "lc",
     "markBankCards": 744,
     "atlasQuestions": 187,
-    "atlasTopics": 13,
+    "atlasTopics": 6,
     "paperCount": 57,
     "firstYear": 2004,
     "lastYear": 2026
@@ -1062,7 +1062,7 @@
     "cycle": "lc",
     "markBankCards": 1495,
     "atlasQuestions": 1741,
-    "atlasTopics": 43,
+    "atlasTopics": 29,
     "paperCount": 115,
     "firstYear": 2004,
     "lastYear": 2026
@@ -1134,7 +1134,7 @@
     "cycle": "lc",
     "markBankCards": 2268,
     "atlasQuestions": 689,
-    "atlasTopics": 34,
+    "atlasTopics": 25,
     "paperCount": 270,
     "firstYear": 1996,
     "lastYear": 2026

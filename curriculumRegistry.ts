@@ -2466,7 +2466,7 @@ export function studyTopicsForCohort(
   examYear: number,
 ): StudyTopicSource | undefined {
   const course = resolveCurriculumSpecification(subject, examYear);
-  return course?.id === source.specificationId && course.subjectId === source.subjectId &&
+  return course?.id === source.specificationId && course.subjectId === resolveSubjectId(source.subjectId) &&
     (source.basis === 'paper-sections') === (course.programme === 'recognised-non-curricular-language') &&
     source.firstExamYear <= examYear && source.levels.every(level => course.levels.some(l => l === level))
     ? source : undefined;

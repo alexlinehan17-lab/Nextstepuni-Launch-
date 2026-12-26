@@ -22,7 +22,7 @@ import {
 import { PAPER_TRAIL_INDEX } from '../../paperTrailData';
 import { physicalEducationTask, withPhysicalEducationAtlasTasks } from './physicalEducationTasks';
 import { isDeferredFileid } from './sitting';
-import { isFormerQuestion, isFormerTopic, asksForQuestion, modelHeadingTitle, previousTopicParts, atlasHeadingGroups, atlasHeadings, atlasModelVersion, isModelSubject, modelHeadingGroupLabel, modelHeadingLabel, modelTopicsForQuestion } from './atlasModel';
+import { atlasOnlyQuestion, isPageCounter, isFormerQuestion, isFormerTopic, asksForQuestion, modelHeadingTitle, previousTopicParts, atlasHeadingGroups, atlasHeadings, atlasModelVersion, isModelSubject, modelHeadingGroupLabel, modelHeadingLabel, modelTopicsForQuestion } from './atlasModel';
 
 /** Normalise a paper label to a stable slot so P1 and P2 topic pools stay
  *  separate in the frequency counts. */
@@ -79,6 +79,7 @@ export function browseTopicIdsForQuestion(
   question: QuestionTopicTag,
 ): string[] {
   // The single model (atlasModel.ts): a printed question's headings are its parts' headings, each part filed once.
+  if (isPageCounter(paper.subjectId, paper.year, paper.level, paper.fileid, question.n)) return [];
   const modelled = modelTopicsForQuestion(paper.subjectId, paper.year, paper.level, paper.fileid, question.n);
   if (modelled) return modelled;
   const reviewedTask = physicalEducationTask({ ...paper, n: question.n });
@@ -101,7 +102,8 @@ export function browseTopicIdsForQuestion(
 
 export const questionHasTopic = (paper: PaperTopicTags, question: QuestionTopicTag, topicId: string): boolean => {
   const previous = previousTopicParts(paper.subjectId, topicId);
-  if (previous) return asksForQuestion(paper.subjectId, paper.year, paper.level, paper.fileid, question.n)
+  if (previous) return !!atlasOnlyQuestion(paper.subjectId, paper.year, paper.level, paper.fileid, question.n)?.previous.includes(topicId)
+    || asksForQuestion(paper.subjectId, paper.year, paper.level, paper.fileid, question.n)
     .some(ask => previous.has(ask.cardId));
   // A heading in the subject's own list holds the questions that list counts, so a topic never opens on a different number.
   if (examTopicDefinition(topicId) || atlasHeadings(paper.subjectId)?.some(topic => topic.id === topicId)) {
@@ -441,8 +443,10 @@ export function questionsForTopics(subjectId: string, subtopicIds: string[] | nu
   for (const p of ATLAS_TOPIC_TAGS) {
     if (p.subjectId !== subjectId) continue;
     for (const q of p.q) {
+      if (isPageCounter(subjectId, p.year, p.level, p.fileid, q.n)) continue;
       const match = !want || browseTopicIdsForQuestion(p, q).some(id => want.has(id)) ||
         (legacy.size > 0 && canonicalTopicIds(q).some(id => legacy.has(id))) ||
+        atlasOnlyQuestion(subjectId, p.year, p.level, p.fileid, q.n)?.previous.some(id => want.has(id)) ||
         (previous.size > 0 && asksForQuestion(subjectId, p.year, p.level, p.fileid, q.n).some(ask => previous.has(ask.cardId)));
       if (!match) continue;
       const k = logicalQuestionIdentity({ ...p, n: q.n });
@@ -481,6 +485,7 @@ export function subjectAtlasStats(subjectId: string): SubjectAtlasStats {
   for (const p of ATLAS_TOPIC_TAGS) {
     if (p.subjectId !== subjectId) continue;
     for (const q of p.q) {
+      if (isPageCounter(subjectId, p.year, p.level, p.fileid, q.n)) continue;
       if (isFormerQuestion(subjectId, p.year, p.level, p.fileid, q.n)) continue;
       const key = logicalQuestionIdentity({ ...p, n: q.n });
       questions.add(key);

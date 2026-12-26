@@ -1,0 +1,79 @@
+{
+  "subjectId": "arabic",
+  "specificationId": "arabic:2027",
+  "document": "Curriculum Specification for Leaving Certificate Arabic",
+  "source": "https://curriculumonline.ie/getmedia/ca3539e8-068d-4dda-9734-bccb04eb5144/SC_Arabic_Curriculum_Specification_EN.pdf",
+  "date": "2024-11-20",
+  "fileSha256": "576d3a954ba7c2ed5eefc165bd73169b2e7cfb296c719af7450a21ead4813c4c",
+  "firstExamYear": 2027,
+  "levels": [
+    "higher",
+    "ordinary"
+  ],
+  "groups": [
+    {
+      "id": "arabic-0",
+      "title": "Strand 1: Communicative Language Competence",
+      "page": 14,
+      "pdfPage": 15,
+      "topics": [
+        {
+          "id": "arabic-0-0",
+          "code": "",
+          "title": "Reception",
+          "page": 15,
+          "pdfPage": 16,
+          "printed": "Reception"
+        },
+        {
+          "id": "arabic-0-1",
+          "code": "",
+          "title": "Interaction",
+          "page": 16,
+          "pdfPage": 17,
+          "printed": "Interaction"
+        },
+        {
+          "id": "arabic-0-2",
+          "code": "",
+          "title": "Production",
+          "page": 16,
+          "pdfPage": 17,
+          "printed": "Production"
+        },
+        {
+          "id": "arabic-0-3",
+          "code": "",
+          "title": "Mediation",
+          "page": 17,
+          "pdfPage": 18,
+          "printed": "Mediation"
+        }
+      ]
+    },
+    {
+      "id": "arabic-1",
+      "title": "Strand 2: Plurilingual and Pluricultural Competence Strand",
+      "page": 18,
+      "pdfPage": 19,
+      "topics": [
+        {
+          "id": "arabic-1-0",
+          "code": "",
+          "title": "Plurilingual Competence",
+          "page": 19,
+          "pdfPage": 20,
+          "printed": "Plurilingual Competence"
+        },
+        {
+          "id": "arabic-1-1",
+          "code": "",
+          "title": "Pluricultural Competence",
+          "page": 20,
+          "pdfPage": 21,
+          "printed": "Pluricultural Competence"
+        }
+      ]
+    }
+  ]
+}

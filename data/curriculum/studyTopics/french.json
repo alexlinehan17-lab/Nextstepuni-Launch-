@@ -1,0 +1,247 @@
+{
+  "subjectId": "french",
+  "specificationId": "french:current",
+  "document": "Leaving Certificate French Syllabus (Ordinary and Higher Levels)",
+  "source": "https://curriculumonline.ie/getmedia/52ac0a4a-562b-410a-83f3-02fa2d666f9e/SCSEC15_French_syllabus_eng.pdf",
+  "date": "2003-05-15",
+  "fileSha256": "471da1ac84142666b47ef5fdf53c887695f01b057cd8910e970c7212de5358bb",
+  "firstExamYear": 2010,
+  "levels": [
+    "higher",
+    "ordinary"
+  ],
+  "groups": [
+    {
+      "id": "french-skills",
+      "title": "Assessment",
+      "page": 23,
+      "pdfPage": 24,
+      "topics": [
+        {
+          "id": "french-oral-skill",
+          "code": "",
+          "title": "Oral Assessment",
+          "page": 25,
+          "pdfPage": 26,
+          "printed": "Oral Assessment"
+        },
+        {
+          "id": "french-listening-skill",
+          "code": "",
+          "title": "Listening Comprehension",
+          "page": 25,
+          "pdfPage": 26,
+          "printed": "Listening Comprehension"
+        },
+        {
+          "id": "french-reading-skill",
+          "code": "",
+          "title": "Reading Comprehension",
+          "page": 25,
+          "pdfPage": 26,
+          "printed": "Reading Comprehension"
+        },
+        {
+          "id": "french-writing-skill",
+          "code": "",
+          "title": "Written Production",
+          "page": 25,
+          "pdfPage": 26,
+          "printed": "Written Production"
+        }
+      ]
+    },
+    {
+      "id": "french-communication",
+      "title": "Basic Communicative Proficiency",
+      "page": 6,
+      "pdfPage": 7,
+      "topics": [
+        {
+          "id": "french-communication-1",
+          "code": "I.1",
+          "title": "Meeting and getting to know people and maintaining social relations",
+          "page": 6,
+          "pdfPage": 7,
+          "printed": "Meeting and getting to know people and maintaining social relations"
+        },
+        {
+          "id": "french-communication-2",
+          "code": "I.2",
+          "title": "Making plans and discussing future action",
+          "page": 8,
+          "pdfPage": 9,
+          "printed": "Making plans and discussing future action"
+        },
+        {
+          "id": "french-communication-3",
+          "code": "I.3",
+          "title": "Understanding, seeking and giving information about climate and weather",
+          "page": 9,
+          "pdfPage": 10,
+          "printed": "Understanding, seeking and giving information about climate and weather"
+        },
+        {
+          "id": "french-communication-4",
+          "code": "I.4",
+          "title": "Coping with travel and transport",
+          "page": 10,
+          "pdfPage": 11,
+          "printed": "Coping with travel and transport"
+        },
+        {
+          "id": "french-communication-5",
+          "code": "I.5",
+          "title": "Buying goods and services",
+          "page": 11,
+          "pdfPage": 12,
+          "printed": "Buying goods and services"
+        },
+        {
+          "id": "french-communication-6",
+          "code": "I.6",
+          "title": "Dealing with emergencies",
+          "page": 12,
+          "pdfPage": 13,
+          "printed": "Dealing with emergencies"
+        },
+        {
+          "id": "french-communication-7",
+          "code": "I.7",
+          "title": "Facilitating, encouraging or impeding a course of action",
+          "page": 13,
+          "pdfPage": 14,
+          "printed": "Facilitating, encouraging or impeding a course of action"
+        },
+        {
+          "id": "french-communication-8",
+          "code": "I.8",
+          "title": "Understanding, expressing feelings and attitudes",
+          "page": 14,
+          "pdfPage": 15,
+          "printed": "Understanding, expressing feelings and attitudes"
+        },
+        {
+          "id": "french-communication-9",
+          "code": "I.9",
+          "title": "Managing a conversation",
+          "page": 15,
+          "pdfPage": 16,
+          "printed": "Managing a conversation"
+        },
+        {
+          "id": "french-communication-10",
+          "code": "I.10",
+          "title": "Engaging in discussion",
+          "page": 16,
+          "pdfPage": 17,
+          "printed": "Engaging in discussion"
+        },
+        {
+          "id": "french-communication-11",
+          "code": "I.11",
+          "title": "Passing on messages",
+          "page": 17,
+          "pdfPage": 18,
+          "printed": "Passing on messages"
+        }
+      ]
+    },
+    {
+      "id": "french-language",
+      "title": "Language Awareness",
+      "page": 18,
+      "pdfPage": 19,
+      "topics": [
+        {
+          "id": "french-language-1",
+          "code": "II.1",
+          "title": "Learning about language from target language material",
+          "page": 18,
+          "pdfPage": 19,
+          "printed": "Learning about language from target language material"
+        },
+        {
+          "id": "french-language-2",
+          "code": "II.2",
+          "title": "Exploring meaning",
+          "page": 18,
+          "pdfPage": 19,
+          "printed": "Exploring meaning"
+        },
+        {
+          "id": "french-language-3",
+          "code": "II.3",
+          "title": "Relating language to attitude",
+          "page": 19,
+          "pdfPage": 20,
+          "printed": "Relating language to attitude"
+        },
+        {
+          "id": "french-language-4",
+          "code": "II.4",
+          "title": "Talking and writing about your experience of the target language",
+          "page": 19,
+          "pdfPage": 20,
+          "printed": "Talking and writing about your experience of the target language"
+        },
+        {
+          "id": "french-language-5",
+          "code": "II.5",
+          "title": "Consulting reference materials (e.g. dictionaries and grammars) relating te the vocabulary and grammar of the target language",
+          "page": 19,
+          "pdfPage": 20,
+          "printed": "Consulting reference materials (e.g. dictionaries and grammars) relating te the vocabulary and grammar of the target language"
+        }
+      ]
+    },
+    {
+      "id": "french-culture",
+      "title": "Cultural Awareness",
+      "page": 20,
+      "pdfPage": 21,
+      "topics": [
+        {
+          "id": "french-culture-1",
+          "code": "III.1",
+          "title": "Learning in the target language about the present-day culture associated with the target language",
+          "page": 20,
+          "pdfPage": 21,
+          "printed": "Learning in the target language about the present-day culture associated with the target language"
+        },
+        {
+          "id": "french-culture-2",
+          "code": "III.2",
+          "title": "Reading modern literary texts (notably novels, short stories, poems and plays, or extracts from these) in the target language",
+          "page": 20,
+          "pdfPage": 21,
+          "printed": "Reading modern literary texts (notably novels, short stories, poems and plays, or extracts from these) in the target language"
+        },
+        {
+          "id": "french-culture-3",
+          "code": "III.3",
+          "title": "Describing and discussing everyday life in the target language community",
+          "page": 21,
+          "pdfPage": 22,
+          "printed": "Describing and discussing everyday life in the target language community"
+        },
+        {
+          "id": "french-culture-4",
+          "code": "III.4",
+          "title": "Understanding, describing and discussing aspects of the relations between the target language community and Ireland",
+          "page": 22,
+          "pdfPage": 23,
+          "printed": "Understanding, describing and discussing aspects of the relations between the target language community and Ireland"
+        },
+        {
+          "id": "french-culture-5",
+          "code": "III.5",
+          "title": "Understanding, describing and discussing in general terms issues that transcend cultural divisions",
+          "page": 22,
+          "pdfPage": 23,
+          "printed": "Understanding, describing and discussing in general terms issues that transcend cultural divisions"
+        }
+      ]
+    }
+  ]
+}

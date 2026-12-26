@@ -44,6 +44,38 @@ try {
       ]));
       const archived = i => file.topics[i].id.startsWith('former-');
       const rows = [...file.questions.map(q => [...q.slice(0, 5), q[5].map(([id]) => id)]), ...file.aliases ?? []];
+      // Keep old question links usable even in a year with no card deck. Use section
+      // indices directly so archive and mixed-page exclusions apply here too.
+      for (const [atlas, year, level, fileid, n, sections, previous] of file.atlasOnly ?? []) {
+        const indices = sections.flatMap(([, topics]) => topics);
+        for (const id of previous) extra.previous[id] = [...new Set([...extra.previous[id], ...indices])].sort((a, b) => a - b);
+        const key = [atlas, year, level, fileid, n].join('|');
+        byCard.set(key, indices);
+        rows.push([atlas, year, level, fileid, n, [key]]);
+      }
+      // If the course itself separates levels, only show archived topics that level sat.
+      if (new Set(groups.map(g => g.level).filter(l => l !== 'all')).size > 1) {
+        const levels = {};
+        for (const [, , level, , , ids] of rows) {
+          for (const i of ids.flatMap(id => byCard.get(id)).filter(archived)) {
+            const seen = levels[file.topics[i].id] ??= [];
+            if (!seen.includes(level)) seen.push(level);
+          }
+        }
+        if (Object.keys(levels).length) extra.formerLevels = levels;
+      }
+      if (file.translations && file.topics.some(t => t.id.startsWith('former-'))) {
+        const { englishBooklet } = await server.ssrLoadModule('/components/PaperTrail/atlasModel.ts');
+        const byNumber = new Map(rows.map(q => [q.slice(0, 5).join('|'), q[5]]));
+        const overrides = [];
+        for (const [atlas, year, level, fileid, n, ids] of file.translations) {
+          const shared = byNumber.get([atlas, year, level, englishBooklet(fileid), n].join('|')) || [];
+          if (![...shared, ...ids].some(id => byCard.get(id).some(archived))) continue;
+          overrides.push([atlas, year, level, fileid, n]);
+          rows.push([atlas, year, level, fileid, n, ids]);
+        }
+        if (overrides.length) extra.editionOverrides = overrides;
+      }
       // A mixed question still counts in the Atlas. Never draw the whole row for a random mock.
       for (const [name, test] of [['formerQuestions', ids => ids.every(archived)], ['mixedQuestions', ids => ids.some(archived) && !ids.every(archived)]]) {
         const addresses = rows.filter(q => test(q[5].flatMap(id => byCard.get(id)))).map(q => q.slice(0, 5));
