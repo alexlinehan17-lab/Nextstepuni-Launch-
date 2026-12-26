@@ -151,7 +151,7 @@ describe('Topic Atlas on a phone', () => {
     expect(screen.getByRole('button', { name: 'Choose topics: Accounting, Higher' })).toBeInTheDocument();
     const higher = asked('accounting', 'higher');
     expect(higher).toBeLessThan(asked('accounting', 'ordinary') + higher);
-    expect(screen.getByText(`${higher.toLocaleString()} questions, A to Z`)).toBeInTheDocument();
+    expect(screen.getByText(`${higher.toLocaleString()} questions, Course order`)).toBeInTheDocument();
   });
 
   test('the sheet offers the student’s own subjects first, the rest behind one tile', () => {

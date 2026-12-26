@@ -376,11 +376,17 @@ export function taggedSubjects(): string[] {
   return [...new Set(ATLAS_TOPIC_TAGS.map(p => p.subjectId))];
 }
 
+/** Keep every booklet here, including translated editions and alternate
+ * sittings. A saved link can name one that the revision list folds away. */
+export function taggedEditions(subjectId: string): readonly PaperTopicTags[] {
+  return ATLAS_TOPIC_TAGS.filter(paper => paper.subjectId === subjectId);
+}
+
 /** Distinct tagged years available for a subject — the honest denominator for a
  *  topic's "appears in N of M years" frequency. */
 export function taggedYearsForSubject(subjectId: string): number {
   const years = new Set<number>();
-  for (const p of ATLAS_TOPIC_TAGS) if (p.subjectId === subjectId) years.add(p.year);
+  for (const p of taggedEditions(subjectId)) years.add(p.year);
   return years.size;
 }
 

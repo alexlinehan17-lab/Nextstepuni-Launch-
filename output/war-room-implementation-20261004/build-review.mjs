@@ -9,6 +9,9 @@ const root = fileURLToPath(new URL('../../', import.meta.url));
 const folder = fileURLToPath(new URL('.', import.meta.url));
 const destination = resolve(root, 'dist/war-room-review');
 await build({ configFile: false, root, publicDir: false, plugins: [react()], define: { 'process.env.NODE_ENV': JSON.stringify('production') },
+  // This standalone IIFE includes every course. Keep JSON as a single string
+  // per file so Rollup needn't allocate a syntax tree for every exam part.
+  json: { stringify: true, namedExports: false },
   resolve: { alias: [
     { find: /^.*\/contexts\/(?:AuthContext|InnovationDataContext|ProgressContext)(?:\.tsx)?$/, replacement: resolve(folder, 'review-data.tsx') },
     { find: /^(?:.*\/)?firebase(?:\.ts)?$/, replacement: resolve(folder, 'firebase-review.ts') },

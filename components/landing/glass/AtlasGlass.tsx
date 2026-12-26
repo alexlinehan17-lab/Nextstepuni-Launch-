@@ -11,11 +11,11 @@ import PaperTrailGlass from './PaperTrailGlass';
 
 /** Biology's own topics, by the ids the Atlas files questions under. test/landingAtlas.test.ts fails if one stops holding any. */
 export const ATLAS_TOPICS_LIVE: { id: string; label: string }[] = [
-  { id: 'biology-higher-new-course-31-ecology-ecosystems-and-biodiversity', label: 'Ecology' },
-  { id: 'biology-higher-new-course-14-information-of-life-genetic-inheritance', label: 'Genetics' },
-  { id: 'biology-higher-new-course-12-dna-rna-and-the-genetic-code', label: 'DNA & RNA' },
-  { id: 'biology-higher-new-course-21-enzymes', label: 'Enzymes' },
-  { id: 'biology-higher-new-course-12-chemicals-of-life-biomolecules', label: 'Biomolecules' },
+  { id: 'bio-3-1', label: 'Ecology' },
+  { id: 'bio-1-4', label: 'Genetic inheritance' },
+  { id: 'bio-1-3', label: 'Cells' },
+  { id: 'bio-2-1', label: 'Enzymes' },
+  { id: 'bio-1-2', label: 'Biomolecules' },
 ];
 
 // Share the paper viewer so a visitor can open a whole paper and return to the same topic.

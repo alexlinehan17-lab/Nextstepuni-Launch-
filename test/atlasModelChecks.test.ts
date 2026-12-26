@@ -21,8 +21,8 @@ import { createHash } from 'node:crypto';
 import { sources } from '../scripts/atlas-model/studyTopics';
 import { levelsFor, loadAuthoredCards } from '../components/MarkBank/deck';
 import { markBankCurriculumMenu, menuTopicIds } from '../components/MarkBank/curriculumMenu';
-import { askRecord, isListeningHeading, hasFormerParts, hasPreviousTopic, isCurrentCard, isFormerTopic, loadAtlasModel, previousTopicParts } from '../components/PaperTrail/atlasModel';
-import { subjectAtlasStats, topicsForSubject, questionsForTopics } from '../components/PaperTrail/topics';
+import { askRecord, asksForQuestion, isListeningHeading, hasFormerParts, hasPreviousTopic, isCurrentCard, isFormerTopic, loadAtlasModel, previousTopicParts } from '../components/PaperTrail/atlasModel';
+import { subjectAtlasStats, topicsForSubject, questionsForTopics, taggedEditions, browseTopicIdsForQuestion } from '../components/PaperTrail/topics';
 import { defaultOrder, topicMap } from '../components/PaperTrail/topicMap';
 import { runAtlasModelChecks, type CheckResult } from '../scripts/atlas-model/checks';
 import { deriveAskTopics, MODEL_SUBJECTS } from '../scripts/atlas-model/askTopics';
@@ -176,6 +176,37 @@ describe('course headings and part assignments', () => {
       }
     }
   }, 180_000);
+
+  it('resolves every booklet, including direct links hidden by the combined question count', async () => {
+    for (const subject of Object.keys(reviewed)) {
+      await loadAtlasModel(subject);
+      const entry = headings.subjects.find(row => row.subjectId === subject)!;
+      const errors: string[] = [];
+      for (const id of entry.atlasIds) {
+        const editions = taggedEditions(id);
+        expect(editions.length, id).toBeGreaterThan(0);
+        for (const paper of editions) for (const question of paper.q) {
+          const parts = asksForQuestion(id, paper.year, paper.level, paper.fileid, question.n);
+          const expected = new Set(parts.flatMap(part => part.topics.map(topic => topic.id)));
+          const actual = browseTopicIdsForQuestion(paper, question);
+          if (!expected.size || actual.length !== expected.size || actual.some(topic => !expected.has(topic))) {
+            errors.push(`${paper.year} ${paper.fileid} Q${question.n}`);
+          }
+        }
+      }
+      expect(errors, subject).toEqual([]);
+    }
+  }, 90_000);
+
+  it('matches each question in the Irish edition of Junior Cycle Italian 2022, including listening', async () => {
+    await loadAtlasModel('jc-italian');
+    for (let n = 1; n <= 18; n++) {
+      const parts = (file: string) => asksForQuestion('jc-italian', 2022, 'common', file, String(n));
+      const original = parts('JC013CLP000EV.pdf');
+      expect(original.length).toBeGreaterThan(0);
+      expect(parts('JC013CLP000EIV.pdf')).toEqual(original);
+    }
+  });
 
   it('keeps the exact former selection behind a saved link and separates archived work from review', async () => {
     const key = 'biology-higher-new-course-11-viruses-classification-and-the-domains-of-life';

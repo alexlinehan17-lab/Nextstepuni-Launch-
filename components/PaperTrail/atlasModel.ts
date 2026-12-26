@@ -155,7 +155,11 @@ export function currentTopicIds(subject: string, topic: string): string[] {
 }
 
 /** An Irish-language edition is the same printed question as its English one. */
-export const englishBooklet = (fileid: string): string => fileid.replace(/IV(?=\.pdf$)/i, 'EV');
+export const englishBooklet = (fileid: string): string => {
+  // Junior Cycle Italian 2022 has an extra E in the Irish filename. Both editions number Q1–18 alike.
+  if (fileid === 'JC013CLP000EIV.pdf') return 'JC013CLP000EV.pdf';
+  return fileid.replace(/IV(?=\.pdf$)/i, 'EV');
+};
 const questionKey = (atlasId: string, year: number, level: string, fileid: string, n: string) =>
   `${atlasId}|${year}|${level}|${englishBooklet(fileid)}|${n}`;
 // A question alias names its own booklet only: an Irish-language edition may number its rows differently (Russian's
