@@ -67,6 +67,7 @@
 
 ## Design language
 
+- Before writing or editing anything under /research, read docs/RESEARCH-WRITING.md.
 - Do not use the generic "AI callout" composition: a softly tinted rounded
   rectangle, decorative coloured side rail, stock icon and heading/body copy.
   It reads as generated filler and is not part of the NextStepUni brand.
