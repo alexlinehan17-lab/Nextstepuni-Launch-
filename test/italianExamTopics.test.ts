@@ -7,7 +7,9 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
+import { archiveTopicIds, expectFiledQuestion } from './atlasFilingAssertions';
 import { CURRICULUM } from '../curriculum';
 import italianReference from '../data/examTopics/italian.json';
 import italianCrosswalk from '../data/examTopics/italian-local-crosswalk.json';
@@ -15,7 +17,6 @@ import curriculumCrosswalk from '../data/examTopics/italian-curriculum-crosswalk
 import preservationBaseline from './fixtures/italianTopicQuestionBaseline.json';
 import { PAPER_TOPIC_TAGS } from '../data/paperTrail/topicTags';
 import {
-  browseTopicIdsForQuestion,
   subjectAtlasStats,
   topicsForPaper,
   topicsForSubject,
@@ -44,6 +45,8 @@ const referenceTopics = Object.values(italianReference.variants).flatMap(variant
 const paperIdentity = (paper: { level: string; lang: string; year: number; fileid: string }) => (
   `${paper.level}|${paper.lang}|${paper.year}|${paper.fileid}`
 );
+
+beforeAll(() => loadAtlasModel('italian'));
 
 describe('Italian exam-topic registry', () => {
   const taxonomy = examTopicTaxonomyFor('italian')!;
@@ -173,15 +176,12 @@ describe('Italian exam-topic registry', () => {
     const papers = PAPER_TOPIC_TAGS.filter(paper => paper.subjectId === 'italian');
     for (const paper of papers) {
       for (const question of paper.q) {
-        const ids = browseTopicIdsForQuestion(paper, question);
+        expectFiledQuestion(paper, question);
+        const ids = archiveTopicIds(paper, question);
         expect(ids.length, `${paperIdentity(paper)} Q${question.n}`).toBeGreaterThan(0);
         expect(ids.every(id => topics.get(id)?.level === paper.level), (
           `${paperIdentity(paper)} Q${question.n}: ${ids.join(', ')}`
         )).toBe(true);
-        expect(examTopicIdsForQuestion(
-          'italian', paper.level, paper.year, 'main', question.n,
-          paper.paperKey, paper.lang, paper.fileid,
-        )).toEqual(ids);
       }
     }
   });
@@ -227,7 +227,7 @@ describe('Italian exam-topic registry', () => {
     }
   });
 
-  it('surfaces all 762 distinct cards and keeps only the unpublished Oral bucket empty', () => {
+  it('counts 762 printed questions once and files each examined skill', () => {
     expect(subjectAtlasStats('italian')).toMatchObject({
       questions: 762,
       topics: 25,
@@ -235,8 +235,22 @@ describe('Italian exam-topic registry', () => {
       yearMax: 2026,
     });
     const topics = topicsForSubject('italian');
+    expect(topics.find(topic => topic.subtopicId === 'italian-oral-skill')).toMatchObject({ count: 0, years: 0 });
+    for (const skill of ['reading', 'writing', 'listening']) {
+      expect(topics.find(topic => topic.subtopicId === 'italian-' + skill + '-skill')?.count).toBeGreaterThan(0);
+    }
+  });
+
+  it('preserves the original reference coverage independently of the course menu', () => {    // Unavailable source categories must remain identifiable on old links.
+    const counts = new Map<string, number>();
+    for (const paper of PAPER_TOPIC_TAGS.filter(item => item.subjectId === 'italian')) {
+      for (const question of paper.q) {
+        for (const id of archiveTopicIds(paper, question)) counts.set(id, (counts.get(id) ?? 0) + 1);
+      }
+    }
+    const topics = taxonomy.topics.map(({ id }) => ({ subtopicId: id, count: counts.get(id) ?? 0 }));
     const oral = topics.find(topic => topic.subtopicId === 'italian-higher-oral');
-    expect(oral).toMatchObject({ count: 0, years: 0 });
+    expect(oral).toMatchObject({ count: 0 });
     for (const id of italianCrosswalk.summary.emptyReferenceTopics.filter(id => id !== 'italian-higher-oral')) {
       expect(topics.find(topic => topic.subtopicId === id)?.count, id).toBeGreaterThan(0);
     }

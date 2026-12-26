@@ -35,7 +35,7 @@ import './atlas.css';
 import { releaseVaultPdfs } from './vaultDocs';
 import { buildVaultLink, consumeInitialVaultLocation, initialVaultFocus, prioritiseVaultFocus } from './vaultDeepLink';
 import { examTopicTaxonomyFor } from '../../data/examTopics/registry';
-import { askInTopic, asksForQuestion, paperSections, hasPreviousTopic, isModelLoaded, isModelSubject, loadAtlasModel } from './atlasModel';
+import { sectionsInTopic, paperSections, hasPreviousTopic, isModelLoaded, isModelSubject, loadAtlasModel } from './atlasModel';
 import { defaultOrder, LEVEL_WORD, ORDER_WORD, topicMap, type TopicOrder } from './topicMap';
 import { PhoneAtlas } from './PhoneAtlas';
 import { isTopicToCome } from '../MarkBank/juniorRelease';
@@ -339,7 +339,7 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
     const levels = [...new Set(questions.map(q => q.level))];
     const yearList = [...years].sort((a, b) => b - a);
     const sectionsByQuestion = new Map(questions.map(q => [q,
-      asksForQuestion(q.subjectId, q.year, q.level, q.fileid, q.n).filter(a => askInTopic(a, subtopicId))]));
+      sectionsInTopic(subtopicId, q.subjectId, q.year, q.level, q.fileid, q.n)]));
     const names = paperSections([...sectionsByQuestion.values()].flat());
     const section = names.includes(sectionFilter) ? sectionFilter : 'all';
     const inSection = section === 'all' ? questions : questions.filter(q => sectionsByQuestion.get(q)?.some(a => a.paperSection === section));

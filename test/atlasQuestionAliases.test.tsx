@@ -15,7 +15,7 @@ import path from 'node:path';
 import { fireEvent, render, screen, within } from '@testing-library/react';
 import {
   askRecord, asksForQuestion, atlasLinkForCard, isQuestionAlias, loadAllAtlasModels, markBankLinkForCards,
-  modelTopicsForQuestion,
+  englishBooklet, modelTopicsForQuestion,
 } from '../components/PaperTrail/atlasModel';
 import { browseTopicIdsForQuestion, questionsForTopics, topicsForPaper } from '../components/PaperTrail/topics';
 import VaultQuestionCard from '../components/PaperTrail/VaultQuestionCard';
@@ -27,7 +27,7 @@ import { PAPER_TRAIL_INDEX } from '../paperTrailData';
 type AliasRow = [string, number, string, string, string, string[]];
 const MODEL_DIR = path.join(__dirname, '..', 'data', 'atlasModel');
 const modelFiles = fs.readdirSync(MODEL_DIR).filter(f => f.endsWith('.json') && f !== 'headings.json')
-  .map(f => JSON.parse(fs.readFileSync(path.join(MODEL_DIR, f), 'utf8')) as { subjectId: string; aliases?: AliasRow[] });
+  .map(f => JSON.parse(fs.readFileSync(path.join(MODEL_DIR, f), 'utf8')) as { subjectId: string; aliases?: AliasRow[]; translations?: AliasRow[]; sections?: Record<string, string[]> });
 
 beforeAll(async () => {
   vi.stubGlobal('fetch', vi.fn(() => Promise.reject(new Error('no network in jsdom'))));
@@ -83,7 +83,7 @@ describe('question aliases', () => {
     const headings = [...new Set(text1.flatMap(id => askRecord(id)!.topics.map(t => t.id)))];
     expect(new Set(modelTopicsForQuestion('russian', 2018, 'ordinary', 'LC099GLP000EV.pdf', '1'))).toEqual(new Set(headings));
     const { paper, tag } = row('russian', 2018, 'ordinary', 'LC099GLP000EV.pdf', '1');
-    expect(new Set(browseTopicIdsForQuestion(paper, tag))).toEqual(new Set(['russian-3-4', 'russian-3-2']));
+    expect(new Set(browseTopicIdsForQuestion(paper, tag))).toEqual(new Set(['russian-reading-skill', 'russian-1-0']));
     // The part row it stands for is a question of its own, not an alias.
     expect(ids(asksForQuestion('russian', 2018, 'ordinary', 'LC099GLP000EV.pdf', 'ir1-i'))).toEqual(['ru-2018-ol-ir1-i']);
     expect(isQuestionAlias('russian', 2018, 'ordinary', 'LC099GLP000EV.pdf', 'ir1-i')).toBe(false);
@@ -140,11 +140,36 @@ describe('question aliases', () => {
     expect(isQuestionAlias('mathematics', 2010, 'higher', 'LC003ALP230EV.pdf', '9B')).toBe(false);
   });
 
-  it('Japanese: a part row inside a whole-section card shows that card, under the same heading as before', () => {
+  it('Japanese: a part row inside a whole-section card shows that card, under Listening Comprehension', () => {
     expect(ids(asksForQuestion('japanese', 2010, 'higher', 'LC058ALPA00EV.pdf', '1'))).toEqual(['ja-2010-hl-la']);
     const { paper, tag } = row('japanese', 2010, 'higher', 'LC058ALPA00EV.pdf', '1');
-    expect(browseTopicIdsForQuestion(paper, tag)).toEqual(['japanese-common-aural-interviewspeech']);
+    expect(browseTopicIdsForQuestion(paper, tag)).toEqual(['japanese-listening-skill']);
     expect(params(atlasLinkForCard('ja-2010-hl-la')!.href).get('q')).toBe('10');
+  });
+
+  it('preserves each reviewed translation, its paper section and the card’s own practice and paper links', () => {
+    const translated = modelFiles.filter(file => file.translations);
+    expect(translated.length).toBeGreaterThan(0);
+    for (const file of translated) {
+      for (const [atlas, year, level, fileid, n, cardIds] of file.translations!) {
+        const where = [atlas, year, level, fileid, n].join('|');
+        const record = PAPER_TRAIL_INDEX[atlas]?.find(entry => entry.year === year
+          && entry.level === level && entry.papers.some(paper => paper.doc.f === fileid));
+        expect(record, where).toBeDefined();
+        expect(topicsForPaper(atlas, year, level as never, record!.lang, fileid)?.q.some(q => q.n === n), where).toBe(true);
+        const asks = asksForQuestion(atlas, year, level, fileid, n);
+        expect(ids(asks), where).toEqual(cardIds);
+        expect(isQuestionAlias(atlas, year, level, fileid, n), where).toBe(true);
+        for (const ask of asks) {
+          expect([ask.subjectId, ask.atlasSubjectId, ask.year, ask.level, ask.fileid], where)
+            .toEqual([file.subjectId, atlas, year, level, englishBooklet(fileid)]);
+          expect(askRecord(ask.cardId), where).toBe(ask);
+          expect(params(atlasLinkForCard(ask.cardId)!.href).get('q'), where).toBe(ask.n);
+          expect(params(markBankLinkForCards([ask.cardId])).get('cards'), where).toBe(ask.cardId);
+          if (file.sections) expect(ask.paperSection, where).toBeTruthy();
+        }
+      }
+    }
   });
 
   it('every alias names an Atlas row with no card of its own, and resolves only to cards of the same subject, year, level and booklet', () => {
@@ -174,7 +199,7 @@ describe('question aliases', () => {
 describe('the Topic Atlas question card on a question alias', () => {
   it('leads with the cards filed under this heading, links them to the Mark Bank, and names the other heading', async () => {
     const { sibling } = row('russian', 2018, 'ordinary', 'LC099GLP000EV.pdf', '1');
-    render(<VaultQuestionCard sibling={sibling} saved={false} onToggleReview={() => {}} onOpenInPaper={() => {}} topicId="russian-3-4" onOpenTopic={() => {}} />);
+    render(<VaultQuestionCard sibling={sibling} saved={false} onToggleReview={() => {}} onOpenInPaper={() => {}} topicId="russian-reading-skill" onOpenTopic={() => {}} />);
     const parts = screen.getByTestId('atlas-parts-on-topic');
     expect(parts).toHaveTextContent('On this topic: 7 of 8 parts');
     const here = ['ru-2018-ol-ir1-i', 'ru-2018-ol-ir1-ii', 'ru-2018-ol-ir1-iii', 'ru-2018-ol-ir1-iv', 'ru-2018-ol-ir1-v', 'ru-2018-ol-ir1-vi', 'ru-2018-ol-ir1-vii'];
@@ -190,7 +215,7 @@ describe('the Topic Atlas question card on a question alias', () => {
 
   it('a duplicate row of one part shows that part and its Mark Bank link', () => {
     const { sibling } = row('russian', 2010, 'higher', 'LC099ALP000EV.pdf', '1');
-    render(<VaultQuestionCard sibling={sibling} saved={false} onToggleReview={() => {}} onOpenInPaper={() => {}} topicId="russian-3-0" onOpenTopic={() => {}} />);
+    render(<VaultQuestionCard sibling={sibling} saved={false} onToggleReview={() => {}} onOpenInPaper={() => {}} topicId="russian-reading-skill" onOpenTopic={() => {}} />);
     const parts = screen.getByTestId('atlas-parts-on-topic');
     expect(parts).toHaveTextContent('On this topic: 1 of 1 parts');
     expect(within(parts).getByRole('link', { name: /Practise this part in the Mark Bank/ })).toHaveAttribute('href', markBankLinkForCards(['ru-2010-hl-c1-1']));
@@ -198,7 +223,7 @@ describe('the Topic Atlas question card on a question alias', () => {
 
   it('a normal single-card question keeps its print and links back to exactly its own practice', () => {
     const { sibling } = row('russian', 2018, 'ordinary', 'LC099GLP000EV.pdf', 'ir1-i');
-    render(<VaultQuestionCard sibling={sibling} saved={false} onToggleReview={() => {}} onOpenInPaper={() => {}} topicId="russian-3-4" onOpenTopic={() => {}} />);
+    render(<VaultQuestionCard sibling={sibling} saved={false} onToggleReview={() => {}} onOpenInPaper={() => {}} topicId="russian-reading-skill" onOpenTopic={() => {}} />);
     expect(screen.queryByTestId('atlas-parts-on-topic')).toBeNull();
     expect(screen.getByRole('link', { name: /Practise this part in the Mark Bank/ }))
       .toHaveAttribute('href', markBankLinkForCards(['ru-2018-ol-ir1-i']));

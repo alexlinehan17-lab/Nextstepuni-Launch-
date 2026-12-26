@@ -14,7 +14,9 @@ it('Japanese shares its topic headings while retaining separate Higher and Ordin
     const cards = (await loadCards('japanese', level)).filter(card => !card.audioMaterial);
     const menu = markBankCurriculumMenu('japanese', level, '2027-06-09', cards);
     expect(menu.model).toBe(true);
-    expect(menu.strands.flatMap(group => group.topics).map(topic => topic.title)).toContain('Kanji');
+    expect(menu.strands.flatMap(group => group.topics).map(topic => topic.title)).toEqual(expect.arrayContaining([
+      'Reading Comprehension', 'Written Production', 'Learning about language from target language material', 'Exploring meaning',
+    ]));
     expect(menu.strands.some(group => /Common Level/.test(group.title + group.label))).toBe(false);
     expect(cards.every(card => card.level === level)).toBe(true);
   }

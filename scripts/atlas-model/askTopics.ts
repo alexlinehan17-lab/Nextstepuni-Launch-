@@ -29,7 +29,12 @@ import { atlasSubjectFor } from './checks';
  *  read = read against the published outcomes, including the full stem and marking points when needed. */
 export type FilingHow = 'x' | 'xa' | 'j' | 'r1' | 'r2' | 'r3' | 'rs' | 'read';
 
+// An older booklet or a practical brief can have a printed question but no authored
+// Mark Bank card. Keep its actual sections, topics and old link targets separate from cards.
+type AtlasOnlyRow<T> = [string, number, string, string, string, Array<[string, T[]]>, string[]];
+
 export interface SubjectFiling {
+  atlasOnly?: AtlasOnlyRow<string>[];
   v: 1;
   subject: string;
   examYear?: number;
@@ -38,6 +43,8 @@ export interface SubjectFiling {
   /** Printed sections, independent of the skills used to study the course. */
   sections?: Record<string, string[]>;
   listeningOnly?: string[];
+  /** Reviewed edition-specific rows. Numbering and granularity can differ between translations. */
+  translations?: Array<[string, number, string, string, string, string[]]>;
   /** Where the heading list comes from, in words. */
   headingSource: string;
   groups: Array<{ id: string; level: string; label: string; topics: string[] }>;
@@ -46,12 +53,15 @@ export interface SubjectFiling {
 }
 
 export interface AskTopicFile {
+  atlasOnly?: AtlasOnlyRow<number>[];
   v: 2;
   subjectId: string;
   previous?: Record<string, string[]>;
   /** Printed sections, independent of the skills used to study the course. */
   sections?: Record<string, string[]>;
   listeningOnly?: string[];
+  /** Reviewed edition-specific rows. Numbering and granularity can differ between translations. */
+  translations?: Array<[string, number, string, string, string, string[]]>;
   headingSource: string;
   groups: Array<{ id: string; level: string; label: string; topics: number[] }>;
   topics: Array<{ id: string; level: string; code: string; title: string }>;
@@ -209,6 +219,35 @@ export async function deriveAskTopics(subjectId: string): Promise<AskDerivation>
     }
   }
   const aliases = [...aliasRows.values()].sort(byPrinted);
+  const translations = [...(filing.translations ?? [])].sort(byPrinted);
+  if (translations.length) {
+    const source = new Map(questions.flatMap(([atlas, year, level, file, , parts]) =>
+      parts.map(([id]) => [id, [atlas, year, level, file].join('|')] as const)));
+    const seen = new Set(questions.map(q => q.slice(0, 5).join('|')));
+    for (const [atlas, year, level, file, n, ids] of translations) {
+      const row = [atlas, year, level, file, n].join('|');
+      const original = [atlas, year, level, englishBooklet(file)].join('|');
+      if (seen.has(row) || aliasRows.has(row) || file === englishBooklet(file) || !ids.length
+        || new Set(ids).size !== ids.length || ids.some(id => source.get(id) !== original)) {
+        problems.push(`${subjectId}: invalid translated question ${row}`);
+      }
+      seen.add(row);
+    }
+  }
+  const atlasOnly: AtlasOnlyRow<number>[] = [];
+  const occupied = new Set([...aliasRows.keys(), ...translations.map(q => q.slice(0, 5).join('|'))]);
+  for (const [atlas, year, level, file, n, sections, previous] of filing.atlasOnly ?? []) {
+    const row = [atlas, year, level, file, n].join('|');
+    const printed = [atlas, year, level, englishBooklet(file), n].join('|');
+    if (occupied.has(row) || ownQuestion.has(printed) || !sections.length ||
+        sections.some(([name, ids]) => (filing.sections && !name.trim()) || !ids.length ||
+          ids.some(id => !index.has(id) || !levelOk(id, level)) || new Set(ids).size !== ids.length) ||
+        previous.some(id => !Object.prototype.hasOwnProperty.call(filing.previous ?? {}, id))) {
+      problems.push(`${subjectId}: invalid or already carded Atlas question ${row}`);
+    }
+    occupied.add(row);
+    atlasOnly.push([atlas, year, level, file, n, sections.map(([name, ids]) => [name, ids.map(id => index.get(id)!)]), previous]);
+  }
   return {
     problems,
     file: {
@@ -220,6 +259,8 @@ export async function deriveAskTopics(subjectId: string): Promise<AskDerivation>
       ...(filing.previous ? { previous: filing.previous } : {}),
       // Only a subject with aliases carries the field, so every other subject's record stays byte-identical.
       ...(aliases.length ? { aliases } : {}),
+      ...(atlasOnly.length ? { atlasOnly: atlasOnly.sort(byPrinted) } : {}),
+      ...(translations.length ? { translations } : {}),
     },
   };
 }

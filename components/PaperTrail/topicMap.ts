@@ -6,7 +6,7 @@
  * for the laptop's map and the phone's, and for the phone's sheet, which counts a choice before it is made.
  */
 import { examTopicTaxonomyFor } from '../../data/examTopics/registry';
-import { atlasHeadings } from './atlasModel';
+import { atlasHeadings, offeredAtLevel } from './atlasModel';
 import { strandsFor, type SubjectTopic } from './topics';
 
 export type TopicOrder = 'reference' | 'busiest' | 'frequent';
@@ -34,6 +34,7 @@ export function topicMap(subjectId: string, topics: SubjectTopic[], level: strin
   const orderedByStrand = strands
     .map(strand => {
       const strandTopics = strand.subtopicIds
+        .filter(id => !activeLevel || offeredAtLevel(subjectId, id, activeLevel))
         .map(id => topicById.get(id))
         .filter((t): t is SubjectTopic => !!t);
       const ordered = [...strandTopics].sort((a, b) =>

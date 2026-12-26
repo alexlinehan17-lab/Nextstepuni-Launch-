@@ -39,8 +39,24 @@ describe('Topic Vault — ReviseByTopic', () => {
       onOpenQuestion={noop} onBack={noop}
     />);
     expect(screen.getByRole('button', { name: 'Choose a subject' })).toHaveTextContent('Japanese');
-    expect(screen.getByRole('heading', { name: 'Topics' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'Basic Communicative Proficiency' })).toBeInTheDocument();
     expect(screen.queryByRole('heading', { name: 'Common Level' })).not.toBeInTheDocument();
+  });
+
+  test.each(['latin-0-0', 'latin-3-4'])('keeps printed questions without practice cards available from %s', async subtopicId => {
+    const { container } = render(<ReviseByTopic
+      subjects={[{ id: 'latin', label: 'Latin' }]}
+      mineIds={[]} subjectLabel={label} restore={{ subjectId: 'latin', subtopicId }}
+      onOpenQuestion={noop} onBack={noop}
+    />);
+    fireEvent.click(screen.getByRole('button', { name: /Paper section.*All sections/ }));
+    fireEvent.click(await screen.findByRole('menuitemradio', { name: 'Question 2' }));
+    fireEvent.click(screen.getByRole('button', { name: /Year.*All years/ }));
+    fireEvent.click(await screen.findByRole('menuitemradio', { name: '2010' }));
+    expect(container.querySelector('.ta-topic-head')).toHaveTextContent(/2 of [0-9]+ questions/);
+    const years = container.querySelectorAll('.ta-year-head');
+    expect(years).toHaveLength(1);
+    expect(years[0]).toHaveTextContent('2010');
   });
 
   test('retains the saved subject when the handoff does not name an available subject', () => {

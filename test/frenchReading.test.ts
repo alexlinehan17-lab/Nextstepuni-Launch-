@@ -1,4 +1,6 @@
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
+import { expectFiledQuestion } from './atlasFilingAssertions';
 import fs from 'node:fs';
 import { FRENCH_READING_CARDS as cards } from '../components/MarkBank/cards/french/reading';
 import { CARDS as higher } from '../components/MarkBank/cards/french/higher';
@@ -8,7 +10,7 @@ import { FRENCH_DEFERRED_CARDS } from '../components/MarkBank/cards/french/defer
 import deferredReadingReview from '../scripts/markbank/authoring/french-reading-review-deferred.json';
 import { tariffReconciles } from '../types/markBank';
 import { examTopicIdsForQuestion, curriculumNodeIdsForExamTopic } from '../data/examTopics/registry';
-import { topicsForPaper, browseTopicIdsForQuestion } from '../components/PaperTrail/topics';
+import { topicsForPaper } from '../components/PaperTrail/topics';
 import { paperRegionFor } from '../components/PaperTrail/paperRegion';
 import { frenchMarks, frenchRowScoreId } from '../components/MarkBank/frenchRubric';
 
@@ -39,6 +41,8 @@ const strokeConvention = (card: ReadingCard) => (card.rubric.markingGuideNote ??
 const fullCredit = (card: ReadingCard) => card.rubric.answerGuide!.filter(line => line.startsWith(strokeConvention(card) ? '- ' : '•'));
 const partCredit = (card: ReadingCard) => card.rubric.answerGuide!.filter(line => line.startsWith(strokeConvention(card) ? '* ' : '–'));
 const practice = (card: ReadingCard) => (card.rubric.practiceNotes ?? []).join(' ');
+
+beforeAll(() => loadAtlasModel('french'));
 
 describe('visually reviewed French reading tasks', () => {
   it('retains every reviewed tariff boundary and all original cards', () => {
@@ -754,7 +758,7 @@ describe('visually reviewed French reading tasks', () => {
       const paper = topicsForPaper('french', card.year, card.level, 'ev', `${card.paperFileid}.pdf`)!;
       const question = paper.q.find(question => question.n === task.n)!;
       expect(tariffReconciles(card), card.id).toBe(true);
-      expect(browseTopicIdsForQuestion(paper, question), card.id).toEqual(task.topicIds);
+      expectFiledQuestion(paper, question, card.id);
       expect(examTopicIdsForQuestion('french', card.level, card.year, 'main', task.n, 'single', 'ev', task.fileid)).toEqual(task.topicIds);
       expect(task.topicIds.flatMap(curriculumNodeIdsForExamTopic), card.id).toContain(card.topicId);
       const map = JSON.parse(fs.readFileSync(`public/paper-anchors/${card.year}/${task.fileid}.json`, 'utf8'));

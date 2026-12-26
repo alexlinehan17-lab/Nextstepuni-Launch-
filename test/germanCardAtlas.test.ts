@@ -23,10 +23,12 @@
  * texts alone ("I", "II"): every question of a text is that Atlas question.
  */
 
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
+import { archiveTopicIds, expectFiledQuestion } from './atlasFilingAssertions';
 import { CARDS as GERMAN_HIGHER } from '../components/MarkBank/cards/german/higher';
 import { CARDS as GERMAN_ORDINARY } from '../components/MarkBank/cards/german/ordinary';
-import { browseTopicIdsForQuestion, topicsForPaper } from '../components/PaperTrail/topics';
+import { topicsForPaper } from '../components/PaperTrail/topics';
 import { examTopicDefinition } from '../data/examTopics/registry';
 
 const cards = [...GERMAN_HIGHER, ...GERMAN_ORDINARY];
@@ -75,6 +77,8 @@ function wholeText(questionRef: string): string | null {
   return m && TEXT[m[1]] ? TEXT[m[1]] : null;
 }
 
+beforeAll(() => loadAtlasModel('german'));
+
 describe('German cards in the Topic Atlas', () => {
   it('reads a straight-through Atlas paper only where its texts add up to it', () => {
     const wrong: string[] = [];
@@ -108,7 +112,8 @@ describe('German cards in the Topic Atlas', () => {
         missing.push(`${card.id}: ${fileid} has no question ${n}`);
         continue;
       }
-      const topics = browseTopicIdsForQuestion(paper, question);
+      expectFiledQuestion(paper, question, card.id);
+      const topics = archiveTopicIds(paper, question);
       if (!topics.some(id => examTopicDefinition(id)?.level === card.level)) {
         missing.push(`${card.id}: question ${n} has no ${card.level} topic`);
       }

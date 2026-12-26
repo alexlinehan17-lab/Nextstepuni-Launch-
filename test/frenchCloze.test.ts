@@ -1,9 +1,11 @@
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
+import { archiveTopicIds, expectFiledQuestion } from './atlasFilingAssertions';
 import fs from 'node:fs';
 import { FRENCH_CLOZE_CARDS as cards } from '../components/MarkBank/cards/french/cloze';
 import tasks from '../data/examTopics/french-reviewed-tasks.json';
 import { tariffReconciles } from '../types/markBank';
-import { topicsForPaper, browseTopicIdsForQuestion } from '../components/PaperTrail/topics';
+import { topicsForPaper } from '../components/PaperTrail/topics';
 import { curriculumNodeIdsForExamTopic } from '../data/examTopics/registry';
 import { paperRegionFor } from '../components/PaperTrail/paperRegion';
 import { frenchMarks } from '../components/MarkBank/frenchRubric';
@@ -27,6 +29,8 @@ const answers: Record<number, string[]> = {
   2025: ['à', 'visite', 'nationale', 'musique', 'amuse', 'magnifiques', 'moi', 'fait', 'irons', 'restaurant'],
   2026: ['bien', 'examens', 'commencé', 'je', 'sont', 'pas', 'pour', 'logement', 'tes', 'iras'],
 };
+
+beforeAll(() => loadAtlasModel('french'));
 
 describe('French gap-level practice', () => {
   it('retains all 170 separately priced gaps and the source word banks', () => {
@@ -120,7 +124,9 @@ describe('French gap-level practice', () => {
     for (const card of cards) {
       const task = tasks.find(task => task.cardId === card.id)!;
       const paper = topicsForPaper('french', card.year, 'ordinary', 'ev', task.fileid)!;
-      expect(browseTopicIdsForQuestion(paper, paper.q.find(q => q.n === task.n)!)).toEqual(task.topicIds);
+      const question = paper.q.find(q => q.n === task.n)!;
+      expectFiledQuestion(paper, question, card.id);
+      expect(archiveTopicIds(paper, question), card.id).toEqual(task.topicIds);
       expect(task.topicIds.flatMap(curriculumNodeIdsForExamTopic)).toContain(card.topicId);
       const map = JSON.parse(fs.readFileSync(`public/paper-anchors/${card.year}/${task.fileid}.json`, 'utf8'));
       expect(paperRegionFor(map.q, task.n, map.maxCropPages)?.map(region => region.p)).toEqual([card.year <= 2019 ? 10 : 12]);

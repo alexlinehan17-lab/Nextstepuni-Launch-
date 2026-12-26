@@ -23,8 +23,10 @@ type AtlasAddress = [string, number, string, string, string];
 interface ManifestSubject {
   listeningOnly?: string[];
   previous?: Record<string, number[]>;
+  formerLevels?: Record<string, string[]>;
   formerQuestions?: AtlasAddress[];
   mixedQuestions?: AtlasAddress[];
+  editionOverrides?: AtlasAddress[];
   subjectId: string;
   /** Atlas subjects that show this subject's questions (History: history and history-early-modern). */
   atlasIds: string[];
@@ -34,6 +36,7 @@ interface ManifestSubject {
 }
 
 interface AskTopicFile {
+  atlasOnly?: Array<[...AtlasAddress, Array<[string, number[]]>, string[]]>;
   sections?: Record<string, string[]>;
   v: 2;
   subjectId: string;
@@ -46,6 +49,8 @@ interface AskTopicFile {
   /** Question aliases (absent for most subjects): an older or duplicate row of a booklet that lists a printed question
    *  again, with the cards filed on the question(s) it stands for. [Atlas subject, year, level, booklet, printed
    *  number, [card id…]]; the cards' headings are their own records in `questions`. */
+  /** Reviewed edition-specific rows. Numbering and granularity can differ between translations. */
+  translations?: Array<[string, number, string, string, string, string[]]>;
   aliases?: Array<[string, number, string, string, string, string[]]>;
 }
 
@@ -134,6 +139,8 @@ const ready = new Set<string>();
 let version = 0;
 const askById = new Map<string, AskRecord>();
 const asksByQuestion = new Map<string, AskRecord[]>();
+type PrintedSection = { paperSection?: string; topics: ModelHeading[] };
+const printedOnly = new Map<string, { sections: PrintedSection[]; previous: string[] }>();
 const asksByAlias = new Map<string, AskRecord[]>();
 // Only loaded with the corresponding deck. Do not copy all of a student's
 // mastery to each child of a split: the printed part determines membership.
@@ -158,7 +165,7 @@ export function currentTopicIds(subject: string, topic: string): string[] {
 export const englishBooklet = (fileid: string): string => {
   // Junior Cycle Italian 2022 has an extra E in the Irish filename. Both editions number Q1–18 alike.
   if (fileid === 'JC013CLP000EIV.pdf') return 'JC013CLP000EV.pdf';
-  return fileid.replace(/IV(?=\.pdf$)/i, 'EV');
+  return fileid.replace(/IV(?=(?:-deferred)?\.pdf$)/i, 'EV');
 };
 const questionKey = (atlasId: string, year: number, level: string, fileid: string, n: string) =>
   `${atlasId}|${year}|${level}|${englishBooklet(fileid)}|${n}`;
@@ -173,13 +180,30 @@ export const isCurrentCard = (card: { id: string }): boolean =>
 
 const former = new Set<string>();
 const mixed = new Set<string>();
+const editionOverrides = new Set<string>();
+const archiveKey = (address: AtlasAddress) =>
+  editionOverrides.has(aliasKey(...address)) ? aliasKey(...address) : questionKey(...address);
 for (const entry of SUBJECTS) {
-  for (const address of entry.formerQuestions ?? []) former.add(questionKey(...address));
-  for (const address of entry.mixedQuestions ?? []) mixed.add(questionKey(...address));
+  for (const address of entry.editionOverrides ?? []) editionOverrides.add(aliasKey(...address));
+  for (const address of entry.formerQuestions ?? []) former.add(archiveKey(address));
+  for (const address of entry.mixedQuestions ?? []) mixed.add(archiveKey(address));
 }
-export const isFormerQuestion = (...address: AtlasAddress) => former.has(questionKey(...address));
+export const isFormerQuestion = (...address: AtlasAddress) => former.has(archiveKey(address));
 export const hasFormerParts = (...address: AtlasAddress) =>
-  isFormerQuestion(...address) || mixed.has(questionKey(...address));
+  isFormerQuestion(...address) || mixed.has(archiveKey(address));
+
+// These old French Ordinary page numbers sit beside the actual tasks (Section I Q1–4 and Section II options).
+// Keep their raw addresses and marks intact, but never borrow an English task with the same number for an Irish page.
+const pageCounters = new Set([
+  ...['1', '2', '3', '4', '5', '6', '7', '8', '9'].map(n => aliasKey('french', 2015, 'ordinary', 'LC010GLP000EV.pdf', n)),
+  ...['1', '2', '3', '4', '5', '6', '7', '8'].flatMap(n => [
+    aliasKey('french', 2017, 'ordinary', 'LC010GLP000EV.pdf', n),
+    aliasKey('french', 2016, 'ordinary', 'LC010GLP000IV.pdf', n),
+    aliasKey('french', 2017, 'ordinary', 'LC010GLP000IV.pdf', n),
+  ]),
+]);
+export const isPageCounter = (...address: AtlasAddress) =>
+  address[0] === 'french' && pageCounters.has(aliasKey(...address));
 
 function register(file: AskTopicFile) {
   const subject = bySubject.get(file.subjectId);
@@ -192,6 +216,12 @@ function register(file: AskTopicFile) {
   if (file.previous) previousParts.set(file.subjectId, new Map(
     Object.entries(file.previous).map(([id, parts]) => [id, new Set(parts)]),
   ));
+  for (const [atlas, year, level, fileid, n, sections, previous] of file.atlasOnly ?? []) {
+    printedOnly.set(aliasKey(atlas, year, level, fileid, n), {
+      sections: sections.map(([label, ids]) => ({ paperSection: label || undefined, topics: ids.map(i => headings[i]) })),
+      previous,
+    });
+  }
   for (const [atlasSubjectId, year, level, fileid, n, asks] of file.questions) {
     const group: AskRecord[] = [];
     for (const [cardId, topics] of asks) {
@@ -206,7 +236,7 @@ function register(file: AskTopicFile) {
   }
   // An alias row shows the records already registered for its cards: each keeps its own question and headings, and
   // askById (a card's own Atlas question, its deep link) is never touched.
-  for (const [atlasSubjectId, year, level, fileid, n, cardIds] of file.aliases ?? []) {
+  for (const [atlasSubjectId, year, level, fileid, n, cardIds] of [...(file.aliases ?? []), ...(file.translations ?? [])]) {
     const group = cardIds.map(id => askById.get(id)).filter((r): r is AskRecord => r?.subjectId === file.subjectId && Boolean(r.n));
     if (group.length) asksByAlias.set(aliasKey(atlasSubjectId, year, level, fileid, n), group);
   }
@@ -269,17 +299,27 @@ export const askRecord = (cardId: string): AskRecord | null => askById.get(cardI
  *  duplicate row that lists the question again) these are the cards of the question(s) it stands for, each record
  *  still naming its card's own question. */
 export const asksForQuestion = (atlasId: string, year: number, level: string, fileid: string, n: string): AskRecord[] =>
-  asksByQuestion.get(questionKey(atlasId, year, level, fileid, n)) ?? asksByAlias.get(aliasKey(atlasId, year, level, fileid, n)) ?? [];
+  // A reviewed address in this exact edition takes precedence over shared numbering.
+  isPageCounter(atlasId, year, level, fileid, n) ? [] : asksByAlias.get(aliasKey(atlasId, year, level, fileid, n)) ?? asksByQuestion.get(questionKey(atlasId, year, level, fileid, n)) ?? [];
 
 /** Is this Atlas row a question alias: it has no cards of its own and shows the cards filed elsewhere? */
 export const isQuestionAlias = (atlasId: string, year: number, level: string, fileid: string, n: string): boolean =>
-  !asksByQuestion.has(questionKey(atlasId, year, level, fileid, n)) && asksByAlias.has(aliasKey(atlasId, year, level, fileid, n));
+  asksByAlias.has(aliasKey(atlasId, year, level, fileid, n));
 
-/** A printed question's headings are its parts' headings; null when the question has no asks loaded. */
+/** These sections have no card to practise, score, or add to Mark Bank totals. */
+export const atlasOnlyQuestion = (...address: AtlasAddress) => printedOnly.get(aliasKey(...address));
+
+export function sectionsInTopic(topic: string, ...address: AtlasAddress): PrintedSection[] {
+  const printed = atlasOnlyQuestion(...address);
+  if (printed) return printed.sections.filter(s => s.topics.some(t => t.id === topic) || printed.previous.includes(topic));
+  return asksForQuestion(...address).filter(a => askInTopic(a, topic));
+}
+
+/** A printed question's headings are the union of its assessed parts. */
 export function modelTopicsForQuestion(atlasId: string, year: number, level: string, fileid: string, n: string): string[] | null {
   const asks = asksForQuestion(atlasId, year, level, fileid, n);
-  if (!asks.length) return null;
-  return [...new Set(asks.flatMap(ask => ask.topics.map(t => t.id)))];
+  const parts: PrintedSection[] | undefined = asks.length ? asks : atlasOnlyQuestion(atlasId, year, level, fileid, n)?.sections;
+  return parts ? [...new Set(parts.flatMap(part => part.topics.map(t => t.id)))] : null;
 }
 
 /** The Mark Bank subject's one heading list (every level). */
@@ -296,13 +336,20 @@ export function modelHeadingGroupLabel(group: Pick<ModelHeadingGroup, 'level' | 
     ? 'Topics' : group.label;
 }
 
+/** An archived topic may have existed only at some levels of a multi-level course. */
+export function offeredAtLevel(subject: string, topic: string, level: string): boolean {
+  const available = bySubject.get(modelSubjectOf(subject) ?? subject)?.entry.formerLevels?.[topic];
+  return !available || available.includes(level);
+}
+
 export function modelHeadingGroups(subjectId: string, level: string): ModelHeadingGroup[] {
   const id = modelSubjectOf(subjectId);
   if (!id) return [];
   return bySubject.get(id)!.groups.filter(g => g.level === level || g.level === 'all' || g.level === 'common')
     .map(g => ({ ...g,
       label: modelHeadingGroupLabel(g, [level]),
-      topics: g.topics.filter(t => t.level === level || t.level === 'all' || t.level === 'common' || level === 'common'),
+      topics: g.topics.filter(t => offeredAtLevel(subjectId, t.id, level) &&
+        (t.level === level || t.level === 'all' || t.level === 'common' || level === 'common')),
     }))
     .filter(g => g.topics.length);
 }

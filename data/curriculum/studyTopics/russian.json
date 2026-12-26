@@ -1,0 +1,279 @@
+{
+  "subjectId": "russian",
+  "specificationId": "russian:current",
+  "document": "Leaving Certificate Russian Syllabus (Ordinary and Higher Levels)",
+  "source": "https://curriculumonline.ie/getmedia/acc9679a-b9ed-42bd-9b4a-26ffa7b562db/SCSEC31_Russian_syllabus_eng.pdf",
+  "date": "2005-04-08",
+  "fileSha256": "ab933e37749fd666c54a118c16628bc75c04ccb2b109bcf46196ad495a7936a8",
+  "firstExamYear": 2010,
+  "levels": [
+    "higher",
+    "ordinary"
+  ],
+  "groups": [
+    {
+      "id": "russian-skills",
+      "title": "Assessment",
+      "page": 37,
+      "pdfPage": 41,
+      "topics": [
+        {
+          "id": "russian-oral-skill",
+          "code": "",
+          "title": "Oral Assessment",
+          "page": 38,
+          "pdfPage": 42,
+          "printed": "Oral Assessment"
+        },
+        {
+          "id": "russian-listening-skill",
+          "code": "",
+          "title": "Listening Comprehension",
+          "page": 38,
+          "pdfPage": 42,
+          "printed": "Listening Comprehension"
+        },
+        {
+          "id": "russian-reading-skill",
+          "code": "",
+          "title": "Reading Comprehension",
+          "page": 38,
+          "pdfPage": 42,
+          "printed": "Reading Comprehension"
+        },
+        {
+          "id": "russian-writing-skill",
+          "code": "",
+          "title": "Written Production",
+          "page": 39,
+          "pdfPage": 43,
+          "printed": "Written Production"
+        }
+      ]
+    },
+    {
+      "id": "russian-communication",
+      "title": "Basic Communicative Proficiency",
+      "page": 7,
+      "pdfPage": 11,
+      "topics": [
+        {
+          "id": "russian-0-0",
+          "code": "1.1",
+          "title": "Meeting and getting to know people and maintaining social relations",
+          "page": 8,
+          "pdfPage": 12,
+          "printed": "Meeting and getting to know people and maintaining social relations"
+        },
+        {
+          "id": "russian-0-1",
+          "code": "1.2",
+          "title": "Discussing family and home",
+          "page": 9,
+          "pdfPage": 13,
+          "printed": "Discussing family and home"
+        },
+        {
+          "id": "russian-0-2",
+          "code": "1.3",
+          "title": "Asking about and describing the general nature of the region or locality in which someone lives",
+          "page": 10,
+          "pdfPage": 14,
+          "printed": "Asking about and describing the general nature of the region or locality in which someone lives"
+        },
+        {
+          "id": "russian-0-3",
+          "code": "1.4",
+          "title": "Talking about learning",
+          "page": 11,
+          "pdfPage": 15,
+          "printed": "Talking about learning"
+        },
+        {
+          "id": "russian-0-4",
+          "code": "1.5",
+          "title": "Enquiring about and describing work",
+          "page": 12,
+          "pdfPage": 16,
+          "printed": "Enquiring about and describing work"
+        },
+        {
+          "id": "russian-0-5",
+          "code": "1.6",
+          "title": "Enquiring about and discussing leisure pursuits",
+          "page": 13,
+          "pdfPage": 17,
+          "printed": "Enquiring about and discussing leisure pursuits"
+        },
+        {
+          "id": "russian-0-6",
+          "code": "1.7",
+          "title": "Making plans and discussing future action",
+          "page": 14,
+          "pdfPage": 18,
+          "printed": "Making plans and discussing future action"
+        },
+        {
+          "id": "russian-0-7",
+          "code": "1.8",
+          "title": "Talking about events in people’s lives",
+          "page": 15,
+          "pdfPage": 19,
+          "printed": "Talking about events in people’s lives"
+        },
+        {
+          "id": "russian-0-8",
+          "code": "1.9",
+          "title": "Coping with travel and transport",
+          "page": 16,
+          "pdfPage": 20,
+          "printed": "Coping with travel and transport"
+        },
+        {
+          "id": "russian-0-9",
+          "code": "1.10",
+          "title": "Buying goods and services",
+          "page": 17,
+          "pdfPage": 21,
+          "printed": "Buying goods and services"
+        },
+        {
+          "id": "russian-0-10",
+          "code": "1.11",
+          "title": "Facilitating, encouraging or impeding a course of action",
+          "page": 18,
+          "pdfPage": 22,
+          "printed": "Facilitating, encouraging or impeding a course of action"
+        },
+        {
+          "id": "russian-0-11",
+          "code": "1.12",
+          "title": "Understanding, expressing feelings and attitudes",
+          "page": 19,
+          "pdfPage": 23,
+          "printed": "Understanding, expressing feelings and attitudes"
+        },
+        {
+          "id": "russian-0-12",
+          "code": "1.13",
+          "title": "Managing a conversation",
+          "page": 20,
+          "pdfPage": 24,
+          "printed": "Managing a conversation"
+        },
+        {
+          "id": "russian-0-13",
+          "code": "1.14",
+          "title": "Engaging in discussion",
+          "page": 21,
+          "pdfPage": 25,
+          "printed": "Engaging in discussion"
+        },
+        {
+          "id": "russian-0-14",
+          "code": "1.15",
+          "title": "Passing on messages",
+          "page": 22,
+          "pdfPage": 26,
+          "printed": "Passing on messages"
+        }
+      ]
+    },
+    {
+      "id": "russian-language",
+      "title": "Language Awareness",
+      "page": 23,
+      "pdfPage": 27,
+      "topics": [
+        {
+          "id": "russian-1-0",
+          "code": "2.1",
+          "title": "Learning about language from target language material",
+          "page": 24,
+          "pdfPage": 28,
+          "printed": "Learning about language from target language material"
+        },
+        {
+          "id": "russian-1-1",
+          "code": "2.2",
+          "title": "Exploring meaning",
+          "page": 25,
+          "pdfPage": 29,
+          "printed": "Exploring meaning"
+        },
+        {
+          "id": "russian-1-2",
+          "code": "2.3",
+          "title": "Relating language to attitude",
+          "page": 26,
+          "pdfPage": 30,
+          "printed": "Relating language to attitude"
+        },
+        {
+          "id": "russian-1-3",
+          "code": "2.4",
+          "title": "Talking and writing about your experience of the target language",
+          "page": 27,
+          "pdfPage": 31,
+          "printed": "Talking and writing about your experience of the target language"
+        },
+        {
+          "id": "russian-1-4",
+          "code": "2.5",
+          "title": "Consulting reference materials (e.g. dictionaries and grammars) relating to the vocabulary and grammar of the target language",
+          "page": 28,
+          "pdfPage": 32,
+          "printed": "Consulting reference materials (e.g. dictionaries and grammars) relating to the vocabulary and grammar of the target language"
+        }
+      ]
+    },
+    {
+      "id": "russian-culture",
+      "title": "Cultural Awareness",
+      "page": 29,
+      "pdfPage": 33,
+      "topics": [
+        {
+          "id": "russian-2-0",
+          "code": "3.1",
+          "title": "Learning in the target language about the present-day culture associated with the target language",
+          "page": 30,
+          "pdfPage": 34,
+          "printed": "Learning in the target language about the present-day culture associated with the target language"
+        },
+        {
+          "id": "russian-2-1",
+          "code": "3.2",
+          "title": "Reading extracts from modern literary texts (notably novels, short stories, poems and plays) in the target language",
+          "page": 31,
+          "pdfPage": 35,
+          "printed": "Reading extracts from modern literary texts (notably novels, short stories, poems and plays) in the target language"
+        },
+        {
+          "id": "russian-2-2",
+          "code": "3.3",
+          "title": "Describing and discussing everyday life in the target language community",
+          "page": 32,
+          "pdfPage": 36,
+          "printed": "Describing and discussing everyday life in the target language community"
+        },
+        {
+          "id": "russian-2-3",
+          "code": "3.4",
+          "title": "Understanding, describing and discussing aspects of the relations between the target language community and Ireland",
+          "page": 33,
+          "pdfPage": 37,
+          "printed": "Understanding, describing and discussing aspects of the relations between the target language community and Ireland"
+        },
+        {
+          "id": "russian-2-4",
+          "code": "3.5",
+          "title": "Understanding, describing and discussing in general terms issues that transcend cultural divisions",
+          "page": 34,
+          "pdfPage": 38,
+          "printed": "Understanding, describing and discussing in general terms issues that transcend cultural divisions"
+        }
+      ]
+    }
+  ]
+}

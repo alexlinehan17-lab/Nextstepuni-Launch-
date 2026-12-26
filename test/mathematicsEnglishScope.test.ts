@@ -1,9 +1,11 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
+import { archiveTopicIds, expectFiledQuestion } from './atlasFilingAssertions';
 import { CARDS as HIGHER } from '../components/MarkBank/cards/maths/higher';
 import { CARDS as ORDINARY } from '../components/MarkBank/cards/maths/ordinary';
 import { CARDS as FOUNDATION } from '../components/MarkBank/cards/maths/foundation';
-import { browseTopicIdsForQuestion, questionsForTopics, topicsForPaper } from '../components/PaperTrail/topics';
+import { questionsForTopics, topicsForPaper } from '../components/PaperTrail/topics';
 import { PAPER_TRAIL_INDEX } from '../paperTrailData';
 import { isAnswerMap, preferredAnswersUrl } from '../components/PaperTrail/vaultResolve';
 import { paperRegionFor, schemeRegionFor } from '../components/PaperTrail/paperRegion';
@@ -39,6 +41,8 @@ const reviews: Review[] = readdirSync(directory).filter(name => name.endsWith('.
 const cards = [...HIGHER, ...ORDINARY, ...FOUNDATION];
 const feeds = new Map<string, Set<string>>();
 const identity = (year: number, fileid: string, n = '') => `${year}|${fileid}|${n}`;
+
+beforeAll(() => loadAtlasModel('maths'));
 
 describe('2010–2026 English-language Mathematics scope', () => {
   it('reconciles every indexed English booklet and every published card exactly once', () => {
@@ -98,9 +102,10 @@ describe('2010–2026 English-language Mathematics scope', () => {
             .toEqual(expect.arrayContaining(task.schemePages));
         }
         expect(task.examTopicIds.length, task.id).toBeGreaterThan(0);
-        expect(browseTopicIdsForQuestion(paper, question), task.id)
+        const filedTopics = expectFiledQuestion(paper, question, task.id);
+        expect(archiveTopicIds(paper, question), task.id)
           .toEqual(expect.arrayContaining(task.examTopicIds));
-        for (const topic of task.examTopicIds) {
+        for (const topic of filedTopics) {
           if (!feeds.has(topic)) feeds.set(topic, new Set(questionsForTopics('mathematics', [topic])
             .filter(item => item.lang === 'ev')
             .map(item => identity(item.year, item.fileid, item.n))));

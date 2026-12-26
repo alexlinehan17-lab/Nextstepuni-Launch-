@@ -1,5 +1,7 @@
 import { fireEvent, render, screen, within } from '@testing-library/react';
-import { afterEach, describe, expect, it, vi } from 'vitest';
+import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
+import { archiveTopicIds, expectFiledQuestion } from './atlasFilingAssertions';
 import fs from 'node:fs';
 import { FRENCH_LISTENING_CARDS as cards } from '../components/MarkBank/cards/french/listening';
 import SessionScreen from '../components/MarkBank/SessionScreen';
@@ -8,7 +10,7 @@ import { frenchAudioForPaper } from '../components/PaperTrail/frenchAudio';
 import { audioPlaybackUrl } from '../components/MarkBank/audioStorage';
 import { listeningExerciseKey, visibleSessionExercises, resolveSessionQueue } from '../components/MarkBank/sessionPlanning';
 import { tariffReconciles } from '../types/markBank';
-import { topicsForPaper, browseTopicIdsForQuestion } from '../components/PaperTrail/topics';
+import { topicsForPaper } from '../components/PaperTrail/topics';
 import { curriculumNodeIdsForExamTopic } from '../data/examTopics/registry';
 import { paperRegionFor } from '../components/PaperTrail/paperRegion';
 import tasks from '../data/examTopics/french-reviewed-tasks.json';
@@ -25,6 +27,8 @@ const letterKeys = (year: number) => cards.filter(card => card.year === year && 
   return [card.rubric.answerGuide.join(' / '), option];
 });
 afterEach(() => vi.unstubAllGlobals());
+
+beforeAll(() => loadAtlasModel('french'));
 
 describe('reviewed French listening tasks', () => {
   it('preserves every priced boundary and the published section totals', () => {
@@ -431,7 +435,9 @@ describe('reviewed French listening tasks', () => {
       const task = tasks.find(task => task.cardId === card.id)!;
       expect(task.paperKey).toBe('aural');
       const paper = topicsForPaper('french', card.year, card.level, 'ev', task.fileid)!;
-      expect(browseTopicIdsForQuestion(paper, paper.q.find(q => q.n === task.n)!)).toEqual(task.topicIds);
+      const question = paper.q.find(q => q.n === task.n)!;
+      expectFiledQuestion(paper, question, card.id);
+      expect(archiveTopicIds(paper, question), card.id).toEqual(task.topicIds);
       expect(task.topicIds.flatMap(curriculumNodeIdsForExamTopic)).toContain(card.topicId);
       const map = JSON.parse(fs.readFileSync(`public/paper-anchors/${card.year}/${task.fileid}.json`, 'utf8'));
       expect(paperRegionFor(map.q, task.n, map.maxCropPages)?.map(region => region.p)).toEqual(task.pages);

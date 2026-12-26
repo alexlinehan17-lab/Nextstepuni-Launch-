@@ -1,3 +1,4 @@
+import { listeningSittings } from '../components/ListeningStudio/model';
 import { beforeAll, beforeEach, describe, expect, it } from 'vitest';
 import { PAPER_TOPIC_TAGS } from '../data/paperTrail/topicTags';
 import { attemptNs, allMarks, setMark } from '../components/PaperTrail/attemptStore';
@@ -50,13 +51,16 @@ describe('topic connections', () => {
   });
   // Keep the complete corpus sweep, with a timeout per subject rather than one
   // shared deadline for every deck as the published corpus grows.
-  it.each(SUBJECTS)('keeps all original $id card IDs reachable in old and current cohort menus', async subject => {
+  it.each(SUBJECTS)('keeps all original $id card IDs reachable in cohort menus or Listening Studio', async subject => {
     for (const level of levelsFor(subject.id)) {
       const cards = await loadCards(subject.id, level);
+      const written = cards.filter(card => !card.audioMaterial);
+      const studio = new Set(listeningSittings(cards).flatMap(sitting =>
+        sitting.sections.flatMap(section => section.cards.map(card => card.id))));
       for (const year of [2026, 2027, 2029]) {
-        const menu = markBankCurriculumMenu(subject.id, level, `${year}-06-02`, cards);
-        const reachable = new Set(menu.strands.flatMap(strand => strand.topics.flatMap(topic => cardsForMenuTopic(topic.id, cards, menu).map(card => card.id))));
-        expect(cards.filter(card => !reachable.has(card.id)).map(card => card.id), `${subject.id}/${level}/${year}`).toEqual([]);
+        const menu = markBankCurriculumMenu(subject.id, level, `${year}-06-02`, written);
+        const reachable = new Set(menu.strands.flatMap(strand => strand.topics.flatMap(topic => cardsForMenuTopic(topic.id, written, menu).map(card => card.id))));
+        expect(cards.filter(card => card.audioMaterial ? !studio.has(card.id) : !reachable.has(card.id)).map(card => card.id), `${subject.id}/${level}/${year}`).toEqual([]);
       }
     }
   }, 120000);

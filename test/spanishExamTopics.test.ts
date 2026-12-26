@@ -7,7 +7,9 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
+import { archiveTopicIds, expectFiledQuestion } from './atlasFilingAssertions';
 import { CURRICULUM } from '../curriculum';
 import spanishReference from '../data/examTopics/spanish.json';
 import spanishCrosswalk from '../data/examTopics/spanish-local-crosswalk.json';
@@ -15,7 +17,6 @@ import curriculumCrosswalk from '../data/examTopics/spanish-curriculum-crosswalk
 import preservationBaseline from './fixtures/spanishTopicQuestionBaseline.json';
 import { PAPER_TOPIC_TAGS } from '../data/paperTrail/topicTags';
 import {
-  browseTopicIdsForQuestion,
   strandsFor,
   subjectAtlasStats,
   topicsForPaper,
@@ -46,6 +47,8 @@ const historicLiteratureId = 'spanish-higher-prescribed-literature-historic-text
 const paperIdentity = (paper: { level: string; lang: string; year: number; fileid: string }) => (
   `${paper.level}|${paper.lang}|${paper.year}|${paper.fileid}`
 );
+
+beforeAll(() => loadAtlasModel('spanish'));
 
 describe('Spanish exam-topic registry', () => {
   const taxonomy = examTopicTaxonomyFor('spanish')!;
@@ -83,16 +86,9 @@ describe('Spanish exam-topic registry', () => {
       label: 'Prescribed Literature (Historic Texts)',
       level: 'higher',
     });
-    expect(topicsForSubject('spanish')).toHaveLength(34);
-    expect(strandsFor('spanish', taxonomy.topics.map(topic => topic.id)).map(group => group.name))
-      .toEqual([
-        'Higher Level · Aural',
-        'Higher Level · Oral',
-        'Higher Level · Written',
-        'Ordinary Level · Aural',
-        'Ordinary Level · Oral',
-        'Ordinary Level · Written',
-      ]);
+    expect(topicsForSubject('spanish')).toHaveLength(25);
+    expect(strandsFor('spanish', topicsForSubject('spanish').map(topic => topic.subtopicId)).map(group => group.name))
+      .toEqual(['Assessment', 'Basic Communicative Proficiency', 'Language Awareness', 'Cultural Awareness']);
   });
 
   it('bridges every practice topic to official Spanish curriculum nodes', () => {
@@ -217,15 +213,12 @@ describe('Spanish exam-topic registry', () => {
     const papers = PAPER_TOPIC_TAGS.filter(paper => paper.subjectId === 'spanish');
     for (const paper of papers) {
       for (const question of paper.q) {
-        const ids = browseTopicIdsForQuestion(paper, question);
+        expectFiledQuestion(paper, question);
+        const ids = archiveTopicIds(paper, question);
         expect(ids.length, `${paperIdentity(paper)} Q${question.n}`).toBeGreaterThan(0);
         expect(ids.every(id => topics.get(id)?.level === paper.level), (
           `${paperIdentity(paper)} Q${question.n}: ${ids.join(', ')}`
         )).toBe(true);
-        expect(examTopicIdsForQuestion(
-          'spanish', paper.level, paper.year, 'main', question.n,
-          paper.paperKey, paper.lang, paper.fileid,
-        )).toEqual(ids);
       }
     }
   });
@@ -275,14 +268,28 @@ describe('Spanish exam-topic registry', () => {
     }
   });
 
-  it('surfaces all 689 distinct questions and only leaves unavailable oral buckets empty', () => {
+  it('counts 689 printed questions once and files each examined skill', () => {
     expect(subjectAtlasStats('spanish')).toMatchObject({
       questions: 689,
-      topics: 34,
+      topics: 25,
       yearMin: 2010,
       yearMax: 2026,
     });
     const topics = topicsForSubject('spanish');
+    expect(topics.find(topic => topic.subtopicId === 'spanish-oral-skill')).toMatchObject({ count: 0, years: 0 });
+    for (const skill of ['reading', 'writing', 'listening']) {
+      expect(topics.find(topic => topic.subtopicId === 'spanish-' + skill + '-skill')?.count).toBeGreaterThan(0);
+    }
+  });
+
+  it('preserves the original reference coverage independently of the course menu', () => {    // Unavailable source categories must remain identifiable on old links.
+    const counts = new Map<string, number>();
+    for (const paper of PAPER_TOPIC_TAGS.filter(item => item.subjectId === 'spanish')) {
+      for (const question of paper.q) {
+        for (const id of archiveTopicIds(paper, question)) counts.set(id, (counts.get(id) ?? 0) + 1);
+      }
+    }
+    const topics = taxonomy.topics.map(({ id }) => ({ subtopicId: id, count: counts.get(id) ?? 0 }));
     const empty = topics.filter(topic => topic.count === 0).map(topic => topic.subtopicId).sort();
     expect(empty).toEqual([
       'spanish-higher-oral-exam',

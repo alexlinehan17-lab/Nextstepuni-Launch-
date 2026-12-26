@@ -30,7 +30,10 @@ export function publishedStudyTopics(subject: string, examYear: number) {
     const official = citation === record && record.basis === 'paper-sections'
       ? citation.source.startsWith(`papers/lc/${subject}/${record.firstExamYear}/paper/`) &&
         /^LC\w+\.pdf$/.test(citation.source.split('/').pop() ?? '')
-      : /^https:\/\/(?:[\w-]+\.)*(?:curriculumonline|ncca)\.ie\//i.test(citation.source);
+      : /^https:\/\/(?:[\w-]+\.)*(?:curriculumonline|ncca)\.ie\//i.test(citation.source) ||
+        // Maynooth's archive of the Department's pre-Project Maths syllabus.
+        (subject === 'maths' && citation === record.former &&
+          citation.source === 'https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/MathsSyllabus1993.pdf');
     if (!citation.document.trim() || !official ||
       !/^\d{4}-\d{2}-\d{2}$/.test(citation.date) || !/^[a-f0-9]{64}$/.test(citation.fileSha256)) {
       throw new Error(`${subject}: incomplete course citation`);
