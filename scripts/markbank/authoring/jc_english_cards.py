@@ -662,19 +662,29 @@ def build(year, crops_dir=None):
             # Lane rule, 15 Dec 2026 (jc/JC-LANE.md, "Which parts go on one card"): a part that cannot be answered
             # without an earlier part goes on that part's card. Each part keeps its own marks and lines.
             join_parts(cards, leaves_out, n, year, tok, refusals, scheme_flat)
-        # The answer spaces ask for separately marked details absent from the prose.
-        # Keep the fields with the first ask on the joined card, before later parts.
+        # Answer spaces can request details that are absent from the prose.
+        # An empty part key places the labels after the whole question.
         fields = {
-            (2022, 10): (17, ['Title of novel:', 'Author:']),
-            (2022, 13): (21, ['Title of poem:', 'Name of poet:']),
-            (2023, 10): (16, ['Name of novel:', 'Author:']),
-            (2023, 14): (24, ['Title of film:', 'Director of film:']),
-            (2024, 7): (14, ['Title of novel:', 'Author:', 'Name of an important character in your chosen novel:']),
-            (2025, 10): (17, ['Play:', 'Playwright:']),
-            (2026, 6): (13, ['Name of novel or short story:', 'Name of author:']),
+            (2019, 10, 'a'): (14, ['Title of novel or play:', 'Name of character:']),
+            (2019, 10, 'c'): (15, ['Title of novel or play:', 'Name of character:']),
+            (2019, 13, 'a'): (20, ['Title of poem:', 'Name of poet:']),
+            (2022, 8, 'a'): (13, ['Title of play or film:', 'Name of character:']),
+            (2022, 10, ''): (17, ['Title of novel:', 'Author:']),
+            (2022, 11, ''): (19, ['Title of novel or film or play:']),
+            (2022, 13, 'a'): (21, ['Title of poem:', 'Name of poet:']),
+            (2023, 4, 'a'): (7, ['Title of Poem:', 'Name of Poet:']),
+            (2023, 8, ''): (14, ['The picture I have chosen is:']),
+            (2023, 10, 'a'): (16, ['Name of novel:', 'Author:']),
+            (2023, 10, 'c'): (17, ["Character's name:"]),
+            (2023, 14, 'a'): (24, ['Title of film:', 'Director of film:']),
+            (2024, 6, ''): (13, ['Chosen picture:', 'Title:', 'Article:']),
+            (2024, 7, 'a'): (14, ['Title of novel:', 'Author:', 'Name of an important character in your chosen novel:']),
+            (2024, 10, ''): (21, ['Chosen destination:']),
+            (2025, 10, 'a'): (17, ['Play:', 'Playwright:']),
+            (2026, 6, 'a'): (13, ['Name of novel or short story:', 'Name of author:']),
         }
         if level == 'ordinary':
-            for (sitting, number), (page, labels) in fields.items():
+            for (sitting, number, part), (page, labels) in fields.items():
                 if year != sitting:
                     continue
                 cid = f'jc-english-{year}-ol-q{number}'
@@ -684,7 +694,10 @@ def build(year, crops_dir=None):
                     if label not in lines:
                         refusals.append(f'{cid}: missing answer field on p{page}: {label}')
                 prompt = card['questionText'].splitlines()
-                prompt[1:1] = labels
+                pos = len(prompt)
+                if part:
+                    pos = next(i + 1 for i, line in enumerate(prompt) if line.startswith(f'({part}) '))
+                prompt[pos:pos] = labels
                 card['questionText'] = '\n'.join(prompt)
         for q in questions:
             if marks_by_q.get(q['n']) != q['marks']:

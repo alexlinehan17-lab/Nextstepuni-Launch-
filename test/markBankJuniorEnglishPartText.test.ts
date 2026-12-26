@@ -44,3 +44,18 @@ it('keeps printed answer fields with the first request on Ordinary English cards
     expect(card?.questionText.split('\n(b)')[0].split('\n').slice(1), id).toEqual(labels);
   }
 });
+
+it('places each response label after its own part, including repeated requests', () => {
+  const prompt = (id: string) => ORDINARY.find((c) => c.id === 'jc-english-' + id)?.questionText;
+  const characters = prompt('2019-ol-q10');
+  expect(characters).toMatch(/\(a\) [^\n]+\nTitle of novel or play:\nName of character:\n\(b\)/);
+  expect(characters).toMatch(/\(c\) [^\n]+\nTitle of novel or play:\nName of character:\n\(d\)/);
+  expect(prompt('2019-ol-q13')).toContain('\nTitle of poem:\nName of poet:\n(b)');
+  expect(prompt('2022-ol-q8')).toContain('\nTitle of play or film:\nName of character:\n(b)');
+  expect(prompt('2022-ol-q11')).toMatch(/\nTitle of novel or film or play:$/);
+  expect(prompt('2023-ol-q4')).toContain('\nTitle of Poem:\nName of Poet:\n(b)');
+  expect(prompt('2023-ol-q8')).toMatch(/\nThe picture I have chosen is:$/);
+  expect(prompt('2023-ol-q10')).toContain("\nCharacter's name:\n(d)");
+  expect(prompt('2024-ol-q6')).toMatch(/\nChosen picture:\nTitle:\nArticle:$/);
+  expect(prompt('2024-ol-q10')).toMatch(/\nChosen destination:$/);
+});

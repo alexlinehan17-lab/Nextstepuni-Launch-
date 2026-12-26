@@ -85,6 +85,7 @@ Pilot reference implementation: **Mastering Active Recall** (`compliance/evidenc
 
 ## Conventions
 
+- Before writing or editing anything under /research, read docs/RESEARCH-WRITING.md.
 - All components are functional with hooks; no class components
 - Styling: the shared parts in `components/ui/` and the tokens in `index.css` (see "Visual Design System" below); Tailwind utility classes for layout, with `dark:` where a token does not already cover dark mode. No glass, no gradients
 - Animations: Framer Motion wrappers (`MotionDiv`, `MotionButton` with `as any` cast)
