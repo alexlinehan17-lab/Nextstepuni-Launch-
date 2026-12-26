@@ -17,9 +17,17 @@ Outputs:
 
 Gates (the build refuses, never repairs): every question word, choice, title and acknowledgement is the paper's
 text layer; every row, option, guidance line, band descriptor and note is the scheme's; each question's cards
-add up to the marks the paper prints for it; every census leaf outside Roinn A (listening, which waits for
-recordings) is on exactly one card.
+add up to the marks the paper prints for it; every census leaf is on exactly one card.
+
+Listening (Roinn A, Ceisteanna 1-3), as in the T2 builder: a sitting's "listening" names its one recording (Higher and
+Ordinary share it), its title and when each Ceist is first played ("starts", measured from our own hosted copy by
+jc/jc-irish-t1/listening-tools/starts.py). A sitting without that key leaves its listening parts waiting. A row of
+pictures the student picks from is cut as the card's question figure. Where the paper prints a name with each picture
+the names are the choices; where it does not, the ticked one is named by its place (OWN_PLACE), the only words on a
+card that are neither the paper's nor the scheme's.
 """
+import hashlib
+import io
 import json
 import os
 import re
@@ -41,7 +49,13 @@ SITTINGS = os.path.join(HERE, 'jc_irish_t1_sittings.json')
 LEVEL_WORD = {'higher': 'Higher', 'ordinary': 'Ordinary'}
 REVIEWED_AT = '2026-12-23'
 MANGLED = re.compile('[\u0180-\u024f\ufb00-\ufb06\uf000-\uf0ff\ufffd]')
-LISTENING = {1, 2, 3}  # Roinn A, Cluastuiscint: no recording is hosted yet
+LISTENING = {1, 2, 3}  # Roinn A, Cluastuiscint: carded where the sitting's spec names its recording
+RECORDING = re.compile(r'JC083ZLP\d{3}IV\.mp3')  # the one Irish T1 recording a sitting has
+OWN_PLACE = re.compile(r'(First|Second|Third|Fourth) picture from the left')
+# A listening part's own printed pictures are cut as the card's question figure: beside a recording the card screen
+# draws no source-illustration.
+FIGURES = os.path.join(ROOT, 'components/MarkBank/figures-jc-irish-t1.json')
+FIGURE_DIR = os.path.join(ROOT, 'public/exam-figures/jc-irish-t1/markbank')
 # A question whose scheme prints fewer marks than its heading: (year, level, question) -> what the scheme's own items
 # add to. 2023 Higher Q9 is headed 10 marks on the paper and the scheme, but the scheme lists six 1-mark items for (a)
 # and 1 + 1 + 1 for (b), so its cards carry the 9 the scheme prints and say why.
@@ -314,6 +328,8 @@ def build(year):
         acks = [lifted(a, level, 'paper', f'{label} acknowledgement') for a in s['ack']]
         page = P.open_pdf(P.paper_path(year, level))[s['page'] - 1]
         lw = LEVEL_WORD[level]
+        if s['kind'] == 'question-figure':
+            return None
         return {
             'kind': s['kind'], 'label': s['label'], 'title': s['title'], 'pages': [s['page']],
             'regions': [{'p': s['page'], 'r': region(s['box'], page.rect.width, page.rect.height)}],
@@ -321,6 +337,14 @@ def build(year):
             'presentationNote': PRESENT[s['kind']],
         }
 
+    listen = spec.get('listening')
+    waits = set() if listen else LISTENING
+    audio_title = None
+    if listen:
+        if not RECORDING.fullmatch(listen['recording']):
+            refusals.append(f"{year}: {listen['recording']!r} is not an Irish T1 listening recording")
+        for level in ('higher', 'ordinary'):
+            audio_title = ' · '.join(lifted(t, level, 'paper', f'{year} recording title') for t in listen['title'])
     covered = {}
     marks_by_q = {}
     concepts = {}
@@ -364,13 +388,35 @@ def build(year):
         card['questionText'] = question_text
         if stem:
             card['stem'] = stem
-        if c.get('source'):
+        if c.get('source') and spec['sources'][c['source']]['kind'] == 'question-figure':
+            source_material(c['source'], cid)                       # lifts its title and acknowledgements
+            card['questionFigureKey'] = f"{SUBJECT}-{year}-{c['source']}"
+            card['questionFigureIncludesPrompt'] = False
+        elif c.get('source'):
             card['sourceMaterial'] = source_material(c['source'], cid)
+        if n in LISTENING:
+            if not listen:
+                refusals.append(f'{cid}: a listening card in a sitting that names no recording')
+            else:
+                url = f"https://www.examinations.ie/archive/exampapers/{year}/{listen['recording']}"
+                card['audioMaterial'] = {
+                    'kind': 'source-audio', 'label': lifted(f'Ceist {n}', level, 'paper', f'{cid} recording label'),
+                    'title': audio_title, 'playbackUrl': url, 'secFileid': listen['recording'], 'canonicalUrl': url,
+                    'attribution': '© State Examinations Commission.',
+                    'presentationNote': 'Official Higher and Ordinary Level recording (one recording for the whole listening '
+                                        f"test). Ceist {n} starts at about {listen['starts'][str(n)]}. Play the part named on the card."}
         if c['kind'] == 'question':
             rows = []
             for i, r in enumerate(c['rows'], 1):
                 rid = f'{address}-{i}'
-                if r['t'] == 'point':
+                if r['t'] == 'point' and r.get('place'):
+                    # The scheme ticks one of a row of pictures the paper prints no typed name for: the picture is
+                    # named by its place, in the fixed wording, and the tick is read from the page.
+                    if not OWN_PLACE.fullmatch(r['place']) or not c.get('tick') or not c.get('source'):
+                        refusals.append(f"{cid}: {r['place']!r} is not the fixed wording for a ticked, cut picture")
+                    rows.append({'id': rid, 'kind': 'point', 'verbatim': r['place'], 'marks': r['m'],
+                                 **({'contextNote': r['note']} if r.get('note') else {})})
+                elif r['t'] == 'point':
                     # v is the scheme's answer as printed, or a list of its pieces when the scheme welds a
                     # mark note into the middle of it (2022 Higher Q4(a)); each piece is lifted on its own.
                     v = lifted(r['v'], level, 'scheme', f'{cid} row')
@@ -495,12 +541,12 @@ def build(year):
         cards.append(card)
         tagged = qtags.setdefault((level, n), [])
         tagged.append((card['topicId'], (card.get('additionalTopicIds') or [None])[0]))
-    # --- census reconcile: every printed ask outside the listening section on exactly one card
+    # --- census reconcile: every printed ask on exactly one card (listening too, once its recording is named)
     waiting = []
     for level in ('higher', 'ordinary'):
         census = texts[level]['census']
         for q in census['questions']:
-            if q['n'] in LISTENING:
+            if q['n'] in waits:
                 waiting += [(level, q['n'], p) for p in q['parts'] or [None]]
                 continue
             want = SCHEME_SHORT.get((str(year), level, q['n']), q['marks'])
@@ -508,7 +554,7 @@ def build(year):
                 refusals.append(f"{level} Q{q['n']}: cards add to {marks_by_q.get((level, q['n']))}, the paper prints {q['marks']}"
                                 + (f' and the scheme {want}' if want != q['marks'] else ''))
         for leaf in census['leaves']:
-            if leaf['q'] in LISTENING:
+            if leaf['q'] in waits:
                 continue
             got = covered.pop((level, leaf['q'], leaf['label']), [])
             if len(got) != 1:
@@ -516,6 +562,34 @@ def build(year):
     for k, v in covered.items():
         refusals.append(f'{v}: carded ask {k} is not a census leaf')
     return cards, refusals, qtags, joins, waiting
+
+
+def ack_text(ack):
+    return ' '.join(flat(t) for t in ack) if isinstance(ack, list) else ack
+
+
+def question_figures(year, cards):
+    """{key: (path, png, record)} for each card's question figure, cut from the paper at its sittings box."""
+    spec, made = json.load(open(SITTINGS))[str(year)], {}
+    for card in cards:
+        key = card.get('questionFigureKey')
+        if not key or key in made:
+            continue
+        s = spec['sources'][key.removeprefix(f'{SUBJECT}-{year}-')]
+        # Photographs: 150 dpi in 256 colours keeps the cut near 165 KB (1.2 MB at 200 dpi in full colour).
+        from PIL import Image
+        shot = P.open_pdf(P.paper_path(year, s['level']))[s['page'] - 1].get_pixmap(clip=fitz.Rect(*s['box']), dpi=150)
+        out = io.BytesIO()
+        Image.open(io.BytesIO(shot.tobytes('png'))).quantize(256, method=Image.Quantize.MEDIANCUT).save(out, 'png', optimize=True)
+        png = out.getvalue()
+        made[key] = (os.path.join(FIGURE_DIR, f'{key}.png'), png, {
+            'src': f'/exam-figures/{SUBJECT}/markbank/{key}.png', 'md5': hashlib.md5(png).hexdigest(),
+            'alt': s['alt'], 'lettersVisible': [], 'labelMeanings': [], 'questionRef': card['questionRef'],
+            'year': year, 'level': s['level'],
+            'attribution': f"{'. '.join(ack_text(a) for a in s['ack'])}. As printed in the SEC Junior Cycle Irish T1 {year} "
+                           f"{LEVEL_WORD[s['level']]} Level paper — © State Examinations Commission.",
+        })
+    return made
 
 
 def write_crops(year, cards, out_dir):
@@ -596,6 +670,11 @@ def main():
     keep = [c for c in old if c['year'] != year]
     deck = sorted(keep + cards, key=lambda c: (-c['year'], c['level'], [int(x) if x.isdigit() else x for x in re.split(r'(\d+)', c['id'])]))
     outputs = {DECK: dump(deck), FILINGS: dump(update_filings(cards)), TAGS: dump(update_tags(year, qtags))}
+    figures = question_figures(year, cards)
+    manifest = json.load(open(FIGURES)) if os.path.exists(FIGURES) else {}
+    manifest = {k: v for k, v in manifest.items() if v['year'] != year} | {k: rec for k, (_, _, rec) in figures.items()}
+    if manifest:
+        outputs[FIGURES] = dump(dict(sorted(manifest.items())))
     print(f'{year}: {len(cards)} cards ({sum(c["level"] == "higher" for c in cards)} HL, '
           f'{sum(c["level"] == "ordinary" for c in cards)} OL); joins {len(joins)}; listening parts waiting '
           f'{len(waiting)}; refusals {len(refusals)}')
@@ -605,11 +684,16 @@ def main():
         sys.exit(1)
     if check:
         stale = [p for p, text in outputs.items() if not os.path.exists(p) or open(p).read() != text]
+        stale += [p for p, png, _ in figures.values() if not os.path.exists(p) or open(p, 'rb').read() != png]
         print('  stale:', [os.path.relpath(p, ROOT) for p in stale] or 'none')
         sys.exit(1 if stale else 0)
     for p, text in outputs.items():
         os.makedirs(os.path.dirname(p), exist_ok=True)
         open(p, 'w').write(text)
+    for p, png, _ in figures.values():
+        if not os.path.exists(p) or open(p, 'rb').read() != png:
+            os.makedirs(os.path.dirname(p), exist_ok=True)
+            open(p, 'wb').write(png)
     if crops:
         write_crops(year, cards, crops)
 

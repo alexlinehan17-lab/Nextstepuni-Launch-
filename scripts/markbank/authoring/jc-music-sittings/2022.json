@@ -1,141 +1,2061 @@
 {
-  "year": 2022,
-  "about": "Every printed part of the 2022 paper is on a card below or waits in the lane's LISTENING.md. A part waits when any of its marks depend on what is heard; a part whose whole scheme answer can be read from what the paper prints (the score, a grid, a picture) is a card (desk ruling, 22 Dec 2026).",
-  "sources": {
-    "timesig": {"kind": "source-illustration", "label": "Score", "ownTitle": true, "title": "The score with its missing time signatures at X, Y and Z, and the table of time signatures to choose from, printed with Question 2(b)", "p": 8, "box": [40, 125, 560, 740], "more": [{"p": 9, "box": [55, 90, 545, 278]}]},
-    "birthday": {"kind": "source-illustration", "label": "Happy Birthday", "ownTitle": true, "title": "The Happy Birthday theme with its six empty chord boxes, and the chord bank grid, printed with Question 2(c)", "p": 10, "box": [50, 145, 560, 740], "more": [{"p": 11, "box": [55, 65, 545, 330]}]},
-    "notesX": {"kind": "source-illustration", "label": "Score", "ownTitle": true, "title": "The score with the four notes under X, printed with Question 3(b)", "p": 13, "box": [55, 95, 560, 205]},
-    "cadences": {"kind": "source-illustration", "label": "Score", "ownTitle": true, "title": "The score with the cadences at Y and Z, then the cadence table and the chord bank grid, printed with Question 3(c)", "p": 14, "box": [50, 95, 565, 715], "more": [{"p": 15, "box": [70, 165, 545, 615]}]},
-    "jingle": {"kind": "source-illustration", "label": "Score", "ownTitle": true, "title": "The given rhythm and opening of the hand hygiene jingle, in F major, printed with Question 4(b)", "p": 23, "box": [55, 255, 545, 590]},
-    "terms": {"kind": "source-illustration", "label": "Terms and symbols", "ownTitle": true, "title": "The key signature, the two symbols and the term printed for Question 5(a)(i)–(iv), each with its three choices", "p": 25, "box": [55, 75, 545, 665]}
-  },
-  "cards": [
-    {"q": 1, "parts": ["d-i", "d-ii", "d-iii", "d-iv"], "kind": "question", "topic": "3-1", "marks": 12, "schemePage": 6,
-     "about": "A playlist the student has made: the event, one song on it with its composer or performer, why it was chosen, and one way to share the playlist with a global audience.",
-     "joinReason": "(ii), (iii) and (iv) ask about the playlist named in (i): they cannot be answered without it.",
-     "question": ["(i) Name an event that you have created a playlist for.", "(ii) Name one song/piece, with its composer/performer, that you included in this playlist.", "(iii) State one reason why you chose this song/piece.", "(iv) Describe one way this playlist could be shared with a global audience."],
-     "rows": [
-       {"t": "criterion", "head": "Answer:", "m": 2, "steps": [0, 2], "openList": true, "v": "Chosen event"},
-       {"t": "criterion", "head": "Song/Piece:", "m": 2, "steps": [0, 2], "openList": true, "v": "Chosen song"},
-       {"t": "criterion", "head": "Composer/Performer:", "m": 2, "steps": [0, 2], "openList": true, "v": "Chosen composer/performer"},
-       {"t": "criterion", "head": "Answer:", "m": 2, "steps": [0, 1, 2], "openList": true, "v": "Reason supports the inclusion of the song for the event.", "schemeNote": ["Reference to music not required for 2m", "Mood, lyrics accepted for 2m"]},
-       {"t": "criterion", "head": "Answer:", "m": 4, "steps": [0, 1, 2, 3, 4], "openList": true, "v": ["Valid description of how the playlist could be shared.", "Naming a sharing process/platform"]}
-     ]},
-    {"q": 2, "parts": ["b"], "kind": "question", "topic": "1-9", "marks": 15, "schemePage": 9, "source": "timesig",
-     "about": "Reading the score: the time signature missing at X, Y and Z, found from the note values in each bar.",
-     "stem": "Identify the three missing time signatures at X, Y and Z on the score.",
-     "question": ["(i) X", "(ii) Y", "(iii) Z"],
-     "answerPicture": {"p": 9, "box": [45, 40, 560, 350], "alt": "The scheme's answers to Question 2(b): the time signature ticked for X, for Y and for Z."},
-     "practice": ["In the exam, Excerpt 5 is played twice for part (b). The answer here can be read from the printed score."],
-     "rows": [
-       {"t": "ask", "v": "(i) X", "m": 5},
-       {"t": "ask", "v": "(ii) Y", "m": 5},
-       {"t": "ask", "v": "(iii) Z", "m": 5}
-     ]},
-    {"q": 2, "parts": ["c"], "kind": "question", "topic": "1-4", "marks": 30, "schemePage": 10, "source": "birthday",
-     "about": "Composing: chord symbols for six empty boxes under the Happy Birthday theme in G major, with the chord bank grid.",
-     "question": ["Composing Task", "Insert suitable chord symbols in the six empty boxes provided to add harmony to the Happy Birthday theme."],
-     "answerPicture": {"p": 10, "box": [40, 40, 580, 760], "alt": "The scheme's chords for the six boxes of the Happy Birthday theme, with its notes on chords that partially harmonise."},
-     "practice": ["Box 1 to Box 6 are the six empty boxes in the order the score prints them, numbered as the scheme's picture of the answer numbers them."],
-     "rows": [
-       {"t": "anyN", "label": "Box 1", "options": ["D", "D7", "Where two of the notes are part of the named chord", "Where one note is part of the named chord"], "optionMarks": [5, 5, 3, 1], "claim": 1, "per": 5,
-        "schemeNote": ["5 marks per correct chord", "Chords that partially harmonise (apart from last two chords which must be D or D7 and G):", "Where root of a chord is correct but the suffix or accidental is missing: 0", "Allow 2 marks for each correct chord that is notated in Roman Numerals.", "Chords must be fully correct to be awarded this mark.", "Chords that are partially correct 0", "Roman Numeral notation must be completely accurate:", "Upper case for major chords (i.e. no dots on the “I”s)", "Lower case for minor chords (i.e. dots on the “i”s)"]},
-       {"t": "anyN", "label": "Box 2", "options": ["G", "Where two of the notes are part of the named chord", "Where one note is part of the named chord"], "optionMarks": [5, 3, 1], "claim": 1, "per": 5},
-       {"t": "anyN", "label": "Box 3", "options": ["C", "Am", "Where two of the notes are part of the named chord", "Where one note is part of the named chord"], "optionMarks": [5, 5, 3, 1], "claim": 1, "per": 5},
-       {"t": "anyN", "label": "Box 4", "options": ["G", "Em", "Where two of the notes are part of the named chord", "Where one note is part of the named chord"], "optionMarks": [5, 5, 3, 1], "claim": 1, "per": 5},
-       {"t": "anyN", "label": "Box 5", "options": ["D", "D7"], "claim": 1, "per": 5, "schemeNote": ["last two chords which must be D or D7 and G"]},
-       {"t": "point", "box": "Box 6", "v": "G", "m": 5}
-     ]},
-    {"q": 3, "parts": ["b-i", "b-ii", "b-iii"], "kind": "question", "topic": "1-5", "marks": 9, "schemePage": 13, "source": "notesX",
-     "about": "Reading the score: the four notes at X, the chord three of them form, and the note outside that chord.",
-     "joinReason": "(ii) asks which chord three of the notes named in (i) form, and (iii) asks for the note at X outside that chord.",
-     "question": ["(i) Name the four notes at X on the score.", "(ii) Three of these notes form the chord of:", "C major", "F major", "G minor", "(iii) Name one note at X which is not part of the chord you chose in part (ii)."],
-     "practice": ["In the exam, Excerpt 2 is played once only for part (b). The answer here can be read from the printed score."],
-     "rows": [
-       {"t": "point", "box": "Note 1", "v": "C", "m": 1},
-       {"t": "point", "box": "Note 2", "v": "F", "m": 1},
-       {"t": "point", "box": "Note 3", "v": "G", "m": 1},
-       {"t": "point", "box": "Note 4", "v": "A", "m": 1},
-       {"t": "point", "v": "F major", "m": 4},
-       {"t": "point", "box": "Note name", "v": "G", "m": 1}
-     ]},
-    {"q": 3, "parts": ["c-i", "c-ii"], "kind": "question", "topic": "2-8", "marks": 12, "schemePage": 15, "source": "cadences",
-     "about": "Cadences: the chord progression at Y and at Z in Roman numerals, from the printed chord symbols, and the cadence each forms.",
-     "joinReason": "(ii) asks for the cadence each chord progression written in (i) forms, in one printed table.",
-     "stem": "There are two cadences indicated on the score at Y and Z.",
-     "question": ["(i) Write the chord progression of each cadence in Roman Numerals.", "A chord bank grid is given at the bottom of the page to help you.", "(ii) Select the cadence that matches this chord progression.", "A sample is given below to guide you."],
-     "answerPicture": {"p": 15, "box": [40, 40, 580, 620], "alt": "The scheme's answers to Question 3(c): the chord progression at Y and at Z in Roman numerals, with the cadence ticked for each."},
-     "practice": ["In the exam, Excerpt 3 is played once only for part (c). The answer here can be read from the printed score."],
-     "rows": [
-       {"t": "criterion", "head": "Y", "m": 2, "steps": [0, 1, 2], "v": "I - V", "schemeNote": ["1 + 1 + 4"]},
-       {"t": "point", "box": "Y", "v": "Imperfect", "m": 4},
-       {"t": "criterion", "head": "Z", "m": 2, "steps": [0, 1, 2], "v": "V - I"},
-       {"t": "point", "box": "Z", "v": "Perfect", "m": 4}
-     ]},
-    {"q": 3, "parts": ["f-i"], "kind": "question", "topic": "3-11", "marks": 4, "schemePage": 19,
-     "about": "How the music of Irish performers is promoted on local or national Irish media.",
-     "question": ["(i) Describe one way in which the music of Irish performers is promoted on local or national Irish media."],
-     "rows": [{"t": "criterion", "head": "Answer:", "m": 4, "steps": [0, 1, 2, 3, 4], "openList": true, "v": "Valid description"}]},
-    {"q": 3, "parts": ["f-ii"], "kind": "question", "topic": "3-10", "marks": 4, "schemePage": 19,
-     "about": "One way Irish musicians benefit from royalties.",
-     "question": ["(ii) Explain one way in which Irish musicians benefit from royalties."],
-     "rows": [{"t": "criterion", "head": "Answer:", "m": 4, "steps": [0, 1, 2, 3, 4], "openList": true, "v": "Valid description"}]},
-    {"q": 3, "parts": ["f-iii"], "kind": "question", "topic": "3-10", "marks": 3, "schemePage": 19,
-     "about": "An organisation that collects royalties for Irish songwriters and performers.",
-     "question": ["(iii) Name one organisation responsible for collecting royalties on behalf of Irish songwriters and performers."],
-     "rows": [{"t": "criterion", "head": "Answer:", "m": 3, "steps": [0, 3], "openList": true, "v": "Valid organisation"}]},
-    {"q": 4, "parts": ["b-i", "b-ii"], "kind": "rubric", "topic": "2-2", "marks": 28, "schemePage": 22, "morePages": [23], "source": "jingle",
-     "about": "Composing: a jingle melody in F major to a given rhythm, ending on the keynote, with phrasing added.",
-     "joinReason": "(ii) adds phrasing to the melody composed in (i): the scheme marks both as one melody, up to 28, and takes 2 marks off where phrasing is omitted.",
-     "stem": ["Composing Task", "Your school is running a jingle competition to promote the message of hand hygiene. One of your classmates has written lyrics and asked you to compose a melody."],
-     "question": ["(i) Compose your own melody in the key of F major to the given rhythm to complete the tune. End on the keynote/doh.", "(ii) Add suitable phrasing."],
-     "criteria": [{"id": "melody", "label": "Quality of melody, including ending on doh", "max": 28,
-       "guidance": ["Clarifications", "Melodies must be excellent in all respects (shape, flow and sense of direction) to be considered in the top band.", "Following on from this:", "a. Melodies that do not end on doh cannot be considered as excellent (sense of direction not excellent) and cannot be in the top band", "b. Melodies that do not extend the range outside the given opening cannot be considered as excellent (sense of shape and sense of direction not excellent) and so cannot be in the top band", "c. Melodies that stay within the range of the given opening can possibly be considered to have a very good sense of direction, depending on the actual notes in the melody.", "d. Melodies that only use the same pitches as the given opening can possibly be considered to have very good shape, depending on the actual notes in the melody."],
-       "bands": [
-         {"label": "Excellent shape, flow and sense of direction in melody.", "range": "25-28"},
-         {"label": "Very good shape, flow and sense of direction in melody", "range": "20-24"},
-         {"label": "Good shape, flow and sense of direction in melody", "range": "15-19"},
-         {"label": "Fairly good shape, flow and sense of direction in melody, rhythm mostly accurate", "range": "10-14"},
-         {"label": "Some sense of shape, of melodic shape, little sense of key, rhythm somewhat accurate", "range": "5-9"},
-         {"label": "Little or no attempt, erratic melodic shape, given rhythm not used", "range": "0-4"}
-       ]}],
-     "notes": ["Deduct 2 marks where phrasing has been omitted", "(word slurring/phrase mark/comma/tick are acceptable forms of phrasing)"],
-     "practice": ["Play or sing your melody to the given rhythm, then place it in the band whose description fits it, and at a mark inside it. Take 2 marks off if you added no phrasing."]},
-    {"q": 5, "parts": ["a-i", "a-ii", "a-iii", "a-iv"], "kind": "question", "topic": "1-5", "marks": 16, "schemePage": 25, "source": "terms",
-     "about": "Reading the score's markings: a key signature, a dotted note, rall. and a pause sign.",
-     "joinReason": "The four parts are one printed panel under one instruction, each the meaning of a marking on the same score.",
-     "stem": "Identify the meaning of the following terms and symbols:",
-     "question": ["(i) This key signature indicates the key of:", "B-flat major", "F major", "D major", "(ii) The dot after the note:", "adds half of the value of the note", "staccato (short and detached)", "legato (smoothly)", "(iii) rall.", "gradually get quieter", "gradually speed up", "gradually slow down", "(iv) The symbol above the note:", "fermata (pause)", "trill (ornament)", "tenuto (hold the note for its full value)"],
-     "practice": ["In the exam, Excerpt 1 is played twice for part (a). Each answer is the meaning of a printed term or symbol, so it needs no recording."],
-     "rows": [
-       {"t": "point", "box": "(i)", "v": "F major", "m": 4},
-       {"t": "point", "box": "(ii)", "v": "adds half of the value of the note", "m": 4},
-       {"t": "point", "box": "(iii)", "v": "gradually slow down", "m": 4},
-       {"t": "point", "box": "(iv)", "v": "fermata (pause)", "m": 4}
-     ]},
-    {"q": 6, "parts": ["d-i"], "kind": "question", "topic": "3-5", "marks": 3, "schemePage": 30,
-     "about": "The term incidental music, explained.",
-     "question": ["(i) Explain the term incidental music."],
-     "rows": [{"t": "criterion", "head": "Answer:", "m": 3, "steps": [0, 1, 2, 3], "openList": true, "v": "Valid explanation."}]},
-    {"q": 6, "parts": ["d-ii"], "kind": "question", "topic": "3-5", "marks": 5, "schemePage": 30,
-     "about": "A piece of incidental music the student has created and performed, described.",
-     "question": ["(ii) Describe a piece of incidental music you have created and performed."],
-     "rows": [{"t": "criterion", "head": "Answer:", "m": 5, "steps": [0, 1, 2, 3, 4, 5], "openList": true, "v": "Valid description.", "schemeNote": ["NB: Allow up to 3 marks for a valid description of a piece of incidental music that the candidate themselves did not create."]}]}
+ "year": 2022,
+ "about": "Every printed part of the 2022 paper is on a card below. A card with `excerpt` is answered from the recording.",
+ "listening": {
+  "title": [
+   "Music",
+   "Common Level"
   ],
-  "waiting": [
-    {"parts": ["Q1(a)(i)", "Q1(a)(ii)", "Q1(a)(iii)"], "marks": 9, "why": "listening", "needs": "Excerpt 1, played three times; three sentences completed from the printed word bank: the voice, the instrument playing block chords, and what is on the backbeats", "topic": "2-9"},
-    {"parts": ["Q1(b)"], "marks": 9, "why": "listening", "needs": "Excerpt 2, played three times; the feature each of backing vocals, piano and bass guitar performs, ticked from block chords, ascending scales, descending scales", "topic": "1-8"},
-    {"parts": ["Q1(c)"], "marks": 12, "why": "listening", "needs": "Excerpt 3, played three times; one feature of the music performed by the lead guitar, the bass guitar and the vocals, described", "topic": "2-9"},
-    {"parts": ["Q2(a)(i)", "Q2(a)(ii)", "Q2(a)(iii)", "Q2(a)(iv)"], "marks": 12, "why": "listening", "needs": "Excerpts 1 to 4, each played once only; the family of instruments performing the theme in each", "topic": "2-9"},
-    {"parts": ["Q3(a)"], "marks": 12, "why": "listening", "needs": "Excerpt 1, played three times; boxes put around four words in line 3 where a chord change is heard", "topic": "1-12"},
-    {"parts": ["Q3(d)(i)"], "marks": 4, "why": "listening", "needs": "Excerpt 4, played three times; the printed graphic that best represents the melody of line 3, whose notes are not printed", "topic": "1-5"},
-    {"parts": ["Q3(d)(ii)", "Q3(d)(iii)"], "marks": 8, "why": "listening", "needs": "Excerpt 4, played three times; the form of the song from the printed choice ABAB, ABBA, ABAA, then its name from unitary, binary, ternary", "topic": "1-11"},
-    {"parts": ["Q3(e)(i)", "Q3(e)(ii)"], "marks": 8, "why": "listening", "needs": "Excerpt 5 and Excerpt 6, played twice; one similarity and one difference between them, with reference to musical features", "topic": "1-13"},
-    {"parts": ["Q4(a)(i)", "Q4(a)(ii)"], "marks": 18, "why": "listening", "needs": "Three excerpts, played twice; each matched to one of the printed descriptions, with a reason for each choice", "topic": "3-6"},
-    {"parts": ["Q5(b)"], "marks": 20, "why": "listening", "needs": "Excerpt 2, played three times; the five missing melody notes in bars 5 and 6, written to the given rhythm", "topic": "1-6"},
-    {"parts": ["Q5(c)"], "marks": 4, "why": "listening", "needs": "Excerpt 3, played three times; the texture of the music, described", "topic": "1-8"},
-    {"parts": ["Q6(a)(i)", "Q6(a)(ii)"], "marks": 7, "why": "listening", "needs": "Excerpt 1, played three times; the feature all instruments play at the beginning, and one other way the music represents a swarm of wasps", "topic": "3-6"},
-    {"parts": ["Q6(b)"], "marks": 8, "why": "listening", "needs": "Excerpt 2, played three times; two ways the performance could be refined with more rehearsal", "topic": "2-5"},
-    {"parts": ["Q6(c)"], "marks": 8, "why": "listening", "needs": "Excerpt 3, played three times; two ways the music reflects the panic of finding a bee in your car", "topic": "3-6"}
-  ]
+  "titleFromPage": true,
+  "starts": {
+   "1-1": "3:08",
+   "1-2": "6:22",
+   "1-3": "8:30",
+   "2-1": "17:30",
+   "2-2": "18:40",
+   "2-3": "19:28",
+   "2-4": "20:22",
+   "2-5": "21:19",
+   "3-1": "31:32",
+   "3-2": "34:53",
+   "3-3": "37:12",
+   "3-4": "39:54",
+   "3-5": "43:06",
+   "3-6": "44:01",
+   "4-1": "0:12",
+   "4-2": "1:10",
+   "4-3": "2:02",
+   "5-1": "14:00",
+   "5-2": "16:38",
+   "5-3": "19:36",
+   "6-1": "23:40",
+   "6-2": "27:30",
+   "6-3": "31:12"
+  }
+ },
+ "sources": {
+  "timesig": {
+   "kind": "source-illustration",
+   "label": "Score",
+   "ownTitle": true,
+   "title": "The score with its missing time signatures at X, Y and Z, and the table of time signatures to choose from, printed with Question 2(b)",
+   "p": 8,
+   "box": [
+    40,
+    125,
+    560,
+    740
+   ],
+   "more": [
+    {
+     "p": 9,
+     "box": [
+      55,
+      90,
+      545,
+      278
+     ]
+    }
+   ]
+  },
+  "birthday": {
+   "kind": "source-illustration",
+   "label": "Happy Birthday",
+   "ownTitle": true,
+   "title": "The Happy Birthday theme with its six empty chord boxes, and the chord bank grid, printed with Question 2(c)",
+   "p": 10,
+   "box": [
+    50,
+    145,
+    560,
+    740
+   ],
+   "more": [
+    {
+     "p": 11,
+     "box": [
+      55,
+      65,
+      545,
+      330
+     ]
+    }
+   ]
+  },
+  "notesX": {
+   "kind": "source-illustration",
+   "label": "Score",
+   "ownTitle": true,
+   "title": "The score with the four notes under X, printed with Question 3(b)",
+   "p": 13,
+   "box": [
+    55,
+    95,
+    560,
+    205
+   ]
+  },
+  "cadences": {
+   "kind": "source-illustration",
+   "label": "Score",
+   "ownTitle": true,
+   "title": "The score with the cadences at Y and Z, then the cadence table and the chord bank grid, printed with Question 3(c)",
+   "p": 14,
+   "box": [
+    50,
+    95,
+    565,
+    715
+   ],
+   "more": [
+    {
+     "p": 15,
+     "box": [
+      70,
+      165,
+      545,
+      615
+     ]
+    }
+   ]
+  },
+  "jingle": {
+   "kind": "source-illustration",
+   "label": "Score",
+   "ownTitle": true,
+   "title": "The given rhythm and opening of the hand hygiene jingle, in F major, printed with Question 4(b)",
+   "p": 23,
+   "box": [
+    55,
+    255,
+    545,
+    590
+   ]
+  },
+  "terms": {
+   "kind": "source-illustration",
+   "label": "Terms and symbols",
+   "ownTitle": true,
+   "title": "The key signature, the two symbols and the term printed for Question 5(a)(i)–(iv), each with its three choices",
+   "p": 25,
+   "box": [
+    55,
+    75,
+    545,
+    665
+   ]
+  },
+  "heard-boxes": {
+   "kind": "source-illustration",
+   "p": 12,
+   "box": [
+    70,
+    234,
+    530,
+    422
+   ],
+   "alt": "The printed lyrics. Line 1, By a lonely prison wall, I heard a young girl calling: boxes round lonely, heard, call and ing. Line 2, Michael they are taking you away: boxes round Michael, taking and away. Line 3, You stole Trevelyan’s corn, so the young might see the morn: no boxes. Line 4, Now the prison ship lies waiting in the bay: boxes round prison, waiting and bay."
+  },
+  "heard-shapes": {
+   "kind": "source-illustration",
+   "p": 16,
+   "box": [
+    54,
+    112,
+    528,
+    408
+   ],
+   "alt": "The four lines of the verse, with a graphic beside lines 1 and 2: dots and dashes that show the melody. Line 1 falls, then rises to end high. Line 2 starts high and falls, rises a little and falls again. Below are three graphics to choose from, each with an empty box: the first falls and then rises to end high; the second starts high and falls, twice; the third rises to a peak and then falls to end low.",
+   "more": [
+    {
+     "p": 16,
+     "box": [
+      150,
+      436,
+      440,
+      712
+     ]
+    }
+   ]
+  },
+  "heard-melody": {
+   "kind": "source-illustration",
+   "p": 26,
+   "box": [
+    58,
+    124,
+    540,
+    428
+   ],
+   "alt": "An eight-bar melody in C major, 4/4 time. Bars 1 to 4, 7 and 8 are given. After a crotchet rest in bar 5, a box marks the missing notes of bars 5 and 6, with their rhythm printed above: three crotchets, then two minims."
+  }
+ },
+ "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "a-i",
+    "a-ii",
+    "a-iii"
+   ],
+   "excerpt": [
+    1
+   ],
+   "kind": "question",
+   "topic": "2-9",
+   "marks": 9,
+   "schemePage": 4,
+   "about": "Excerpt 1, played three times; three sentences completed from the printed word bank: the voice, the instrument playing block chords, and what is on the backbeats.",
+   "question": [
+    "(i) The main melody is sung by a ____________ voice.",
+    "handclaps",
+    "soprano",
+    "guitar",
+    "tenor",
+    "piano",
+    "bass drums",
+    "(ii) The __________ plays block chords.",
+    "handclaps",
+    "soprano",
+    "guitar",
+    "tenor",
+    "piano",
+    "bass drums",
+    "(iii) There are _____________ on the backbeats (beats 2 and 4).",
+    "handclaps",
+    "soprano",
+    "guitar",
+    "tenor",
+    "piano",
+    "bass drums"
+   ],
+   "stem": "Listen to the music in this excerpt and complete the following sentences. Choose your answers from the word bank provided.",
+   "partChoices": [
+    {
+     "part": "a-i",
+     "options": [
+      "handclaps",
+      "soprano",
+      "guitar",
+      "tenor",
+      "piano",
+      "bass drums"
+     ]
+    },
+    {
+     "part": "a-ii",
+     "options": [
+      "handclaps",
+      "soprano",
+      "guitar",
+      "tenor",
+      "piano",
+      "bass drums"
+     ]
+    },
+    {
+     "part": "a-iii",
+     "options": [
+      "handclaps",
+      "soprano",
+      "guitar",
+      "tenor",
+      "piano",
+      "bass drums"
+     ]
+    }
+   ],
+   "joinReason": "One instruction and one printed word bank cover the three sentences.",
+   "ticks": true,
+   "rows": [
+    {
+     "t": "point",
+     "v": "tenor",
+     "m": 3,
+     "head": "(i)"
+    },
+    {
+     "t": "point",
+     "v": "piano",
+     "m": 3,
+     "head": "(ii)"
+    },
+    {
+     "t": "point",
+     "v": "handclaps",
+     "m": 3,
+     "head": "(iii)"
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b"
+   ],
+   "excerpt": [
+    2
+   ],
+   "kind": "question",
+   "topic": "1-8",
+   "marks": 9,
+   "schemePage": 4,
+   "about": "Excerpt 2, played three times; the feature each of backing vocals, piano and bass guitar performs, ticked from block chords, ascending scales, descending scales.",
+   "question": [
+    "(i) Backing vocals",
+    "Block chords",
+    "Ascending scales",
+    "Descending scales",
+    "(ii) Piano",
+    "Block chords",
+    "Ascending scales",
+    "Descending scales",
+    "(iii) Bass guitar",
+    "Block chords",
+    "Ascending scales",
+    "Descending scales"
+   ],
+   "stem": "Select the feature performed by each of the following in this excerpt:",
+   "partChoices": [
+    {
+     "part": "b-i",
+     "options": [
+      "Block chords",
+      "Ascending scales",
+      "Descending scales"
+     ]
+    },
+    {
+     "part": "b-ii",
+     "options": [
+      "Block chords",
+      "Ascending scales",
+      "Descending scales"
+     ]
+    },
+    {
+     "part": "b-iii",
+     "options": [
+      "Block chords",
+      "Ascending scales",
+      "Descending scales"
+     ]
+    }
+   ],
+   "ticks": true,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Ascending Scales",
+     "m": 3,
+     "head": "(i) Backing vocals"
+    },
+    {
+     "t": "point",
+     "v": "Block Chords",
+     "m": 3,
+     "head": "(ii) Piano"
+    },
+    {
+     "t": "point",
+     "v": "Descending Scales",
+     "m": 3,
+     "head": "(iii) Bass guitar"
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "c"
+   ],
+   "excerpt": [
+    3
+   ],
+   "kind": "question",
+   "topic": "2-9",
+   "marks": 12,
+   "schemePage": 5,
+   "about": "Excerpt 3, played three times; one feature of the music performed by the lead guitar, the bass guitar and the vocals, described.",
+   "question": [
+    "(i) Lead guitar:",
+    "(ii) Bass guitar:",
+    "(iii) Vocals:"
+   ],
+   "stem": "Describe one feature of the music performed by each of the following in this excerpt.",
+   "rows": [
+    {
+     "t": "criterion",
+     "head": "(i) Lead guitar:",
+     "v": "any valid answer",
+     "m": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "schemeNote": [
+      "(improvised) solo/motifs/riffs/licks",
+      "vibrato/note bends/slides",
+      "short melodic ideas",
+      "distortion/reverb/echo",
+      "(ornamented) melody",
+      "repeated notes",
+      "(block) chords"
+     ]
+    },
+    {
+     "t": "criterion",
+     "head": "(ii) Bass guitar:",
+     "v": "any valid answer",
+     "m": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "schemeNote": [
+      "repeated (pedal) notes",
+      "accented (notes/rhythm)",
+      "octave leaps/leaps",
+      "syncopated/off-beat rhythm",
+      "ostinato"
+     ]
+    },
+    {
+     "t": "criterion",
+     "head": "(iii) Vocals:",
+     "v": "any valid answer",
+     "m": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "schemeNote": [
+      "a repeated phrase/pattern (ostinato)",
+      "singing in harmony/parts",
+      "homophonic texture",
+      "falsetto/high pitch",
+      "syncopated rhythm",
+      "step movement",
+      "descending movement",
+      "legato",
+      "staccato",
+      "reverb/echo",
+      "reference to lyrics alone = 0"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "d-i",
+    "d-ii",
+    "d-iii",
+    "d-iv"
+   ],
+   "kind": "question",
+   "topic": "3-1",
+   "marks": 12,
+   "schemePage": 6,
+   "about": "A playlist the student has made: the event, one song on it with its composer or performer, why it was chosen, and one way to share the playlist with a global audience.",
+   "joinReason": "(ii), (iii) and (iv) ask about the playlist named in (i): they cannot be answered without it.",
+   "question": [
+    "(i) Name an event that you have created a playlist for.",
+    "(ii) Name one song/piece, with its composer/performer, that you included in this playlist.",
+    "(iii) State one reason why you chose this song/piece.",
+    "(iv) Describe one way this playlist could be shared with a global audience."
+   ],
+   "rows": [
+    {
+     "t": "criterion",
+     "head": "Answer:",
+     "m": 2,
+     "steps": [
+      0,
+      2
+     ],
+     "openList": true,
+     "v": "Chosen event"
+    },
+    {
+     "t": "criterion",
+     "head": "Song/Piece:",
+     "m": 2,
+     "steps": [
+      0,
+      2
+     ],
+     "openList": true,
+     "v": "Chosen song"
+    },
+    {
+     "t": "criterion",
+     "head": "Composer/Performer:",
+     "m": 2,
+     "steps": [
+      0,
+      2
+     ],
+     "openList": true,
+     "v": "Chosen composer/performer"
+    },
+    {
+     "t": "criterion",
+     "head": "Answer:",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "openList": true,
+     "v": "Reason supports the inclusion of the song for the event.",
+     "schemeNote": [
+      "Reference to music not required for 2m",
+      "Mood, lyrics accepted for 2m"
+     ]
+    },
+    {
+     "t": "criterion",
+     "head": "Answer:",
+     "m": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "openList": true,
+     "v": [
+      "Valid description of how the playlist could be shared.",
+      "Naming a sharing process/platform"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a-i"
+   ],
+   "excerpt": [
+    1
+   ],
+   "kind": "question",
+   "topic": "2-9",
+   "marks": 3,
+   "schemePage": 7,
+   "about": "Excerpts 1 to 4, each played once only; the family of instruments performing the theme in each.",
+   "question": [
+    "Identify the family of instruments performing the theme in each excerpt."
+   ],
+   "choices": [
+    "Woodwind",
+    "Brass",
+    "Percussion",
+    "Strings"
+   ],
+   "ticks": true,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Brass",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a-ii"
+   ],
+   "excerpt": [
+    2
+   ],
+   "kind": "question",
+   "topic": "2-9",
+   "marks": 3,
+   "schemePage": 7,
+   "about": "Excerpts 1 to 4, each played once only; the family of instruments performing the theme in each.",
+   "question": [
+    "Identify the family of instruments performing the theme in each excerpt."
+   ],
+   "choices": [
+    "Woodwind",
+    "Brass",
+    "Percussion",
+    "Strings"
+   ],
+   "ticks": true,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Percussion",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a-iii"
+   ],
+   "excerpt": [
+    3
+   ],
+   "kind": "question",
+   "topic": "2-9",
+   "marks": 3,
+   "schemePage": 7,
+   "about": "Excerpts 1 to 4, each played once only; the family of instruments performing the theme in each.",
+   "question": [
+    "Identify the family of instruments performing the theme in each excerpt."
+   ],
+   "choices": [
+    "Woodwind",
+    "Brass",
+    "Percussion",
+    "Strings"
+   ],
+   "ticks": true,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Woodwind",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a-iv"
+   ],
+   "excerpt": [
+    4
+   ],
+   "kind": "question",
+   "topic": "2-9",
+   "marks": 3,
+   "schemePage": 7,
+   "about": "Excerpts 1 to 4, each played once only; the family of instruments performing the theme in each.",
+   "question": [
+    "Identify the family of instruments performing the theme in each excerpt."
+   ],
+   "choices": [
+    "Woodwind",
+    "Brass",
+    "Percussion",
+    "Strings"
+   ],
+   "ticks": true,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Strings",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "topic": "1-9",
+   "marks": 15,
+   "schemePage": 9,
+   "source": "timesig",
+   "about": "Reading the score: the time signature missing at X, Y and Z, found from the note values in each bar.",
+   "stem": "Identify the three missing time signatures at X, Y and Z on the score.",
+   "question": [
+    "(i) X",
+    "(ii) Y",
+    "(iii) Z"
+   ],
+   "answerPicture": {
+    "p": 9,
+    "box": [
+     45,
+     40,
+     560,
+     350
+    ],
+    "alt": "The scheme's answers to Question 2(b): the time signature ticked for X, for Y and for Z."
+   },
+   "practice": [
+    "In the exam, Excerpt 5 is played twice for part (b). The answer here can be read from the printed score."
+   ],
+   "rows": [
+    {
+     "t": "ask",
+     "v": "(i) X",
+     "m": 5
+    },
+    {
+     "t": "ask",
+     "v": "(ii) Y",
+     "m": 5
+    },
+    {
+     "t": "ask",
+     "v": "(iii) Z",
+     "m": 5
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "topic": "1-4",
+   "marks": 30,
+   "schemePage": 10,
+   "source": "birthday",
+   "about": "Composing: chord symbols for six empty boxes under the Happy Birthday theme in G major, with the chord bank grid.",
+   "question": [
+    "Composing Task",
+    "Insert suitable chord symbols in the six empty boxes provided to add harmony to the Happy Birthday theme."
+   ],
+   "answerPicture": {
+    "p": 10,
+    "box": [
+     40,
+     40,
+     580,
+     760
+    ],
+    "alt": "The scheme's chords for the six boxes of the Happy Birthday theme, with its notes on chords that partially harmonise."
+   },
+   "practice": [
+    "Box 1 to Box 6 are the six empty boxes in the order the score prints them, numbered as the scheme's picture of the answer numbers them."
+   ],
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Box 1",
+     "options": [
+      "D",
+      "D7",
+      "Where two of the notes are part of the named chord",
+      "Where one note is part of the named chord"
+     ],
+     "optionMarks": [
+      5,
+      5,
+      3,
+      1
+     ],
+     "claim": 1,
+     "per": 5,
+     "schemeNote": [
+      "5 marks per correct chord",
+      "Chords that partially harmonise (apart from last two chords which must be D or D7 and G):",
+      "Where root of a chord is correct but the suffix or accidental is missing: 0",
+      "Allow 2 marks for each correct chord that is notated in Roman Numerals.",
+      "Chords must be fully correct to be awarded this mark.",
+      "Chords that are partially correct 0",
+      "Roman Numeral notation must be completely accurate:",
+      "Upper case for major chords (i.e. no dots on the “I”s)",
+      "Lower case for minor chords (i.e. dots on the “i”s)"
+     ]
+    },
+    {
+     "t": "anyN",
+     "label": "Box 2",
+     "options": [
+      "G",
+      "Where two of the notes are part of the named chord",
+      "Where one note is part of the named chord"
+     ],
+     "optionMarks": [
+      5,
+      3,
+      1
+     ],
+     "claim": 1,
+     "per": 5
+    },
+    {
+     "t": "anyN",
+     "label": "Box 3",
+     "options": [
+      "C",
+      "Am",
+      "Where two of the notes are part of the named chord",
+      "Where one note is part of the named chord"
+     ],
+     "optionMarks": [
+      5,
+      5,
+      3,
+      1
+     ],
+     "claim": 1,
+     "per": 5
+    },
+    {
+     "t": "anyN",
+     "label": "Box 4",
+     "options": [
+      "G",
+      "Em",
+      "Where two of the notes are part of the named chord",
+      "Where one note is part of the named chord"
+     ],
+     "optionMarks": [
+      5,
+      5,
+      3,
+      1
+     ],
+     "claim": 1,
+     "per": 5
+    },
+    {
+     "t": "anyN",
+     "label": "Box 5",
+     "options": [
+      "D",
+      "D7"
+     ],
+     "claim": 1,
+     "per": 5,
+     "schemeNote": [
+      "last two chords which must be D or D7 and G"
+     ]
+    },
+    {
+     "t": "point",
+     "box": "Box 6",
+     "v": "G",
+     "m": 5
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a"
+   ],
+   "excerpt": [
+    1
+   ],
+   "kind": "question",
+   "topic": "1-12",
+   "marks": 12,
+   "schemePage": 12,
+   "about": "Excerpt 1, played three times; boxes put around four words in line 3 where a chord change is heard.",
+   "question": [
+    "Insert boxes around four words in line 3 where you hear a chord change."
+   ],
+   "stem": "The boxes around the lyrics in lines 1, 2 and 4 show where the chords change.",
+   "source": "heard-boxes",
+   "answerPicture": {
+    "p": 12,
+    "box": [
+     70,
+     274,
+     545,
+     440
+    ],
+    "alt": "The scheme’s lyrics with red boxes round four words of line 3: stole, corn, young and morn."
+   },
+   "rows": [
+    {
+     "t": "criterion",
+     "v": "Insert boxes around four words in line 3 where you hear a chord change.",
+     "m": 12,
+     "steps": [
+      0,
+      3,
+      6,
+      9,
+      12
+     ],
+     "schemeNote": [
+      "(3 x 4) … 12"
+     ],
+     "picture": true
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b-i",
+    "b-ii",
+    "b-iii"
+   ],
+   "kind": "question",
+   "topic": "1-5",
+   "marks": 9,
+   "schemePage": 13,
+   "source": "notesX",
+   "about": "Reading the score: the four notes at X, the chord three of them form, and the note outside that chord.",
+   "joinReason": "(ii) asks which chord three of the notes named in (i) form, and (iii) asks for the note at X outside that chord.",
+   "question": [
+    "(i) Name the four notes at X on the score.",
+    "(ii) Three of these notes form the chord of:",
+    "C major",
+    "F major",
+    "G minor",
+    "(iii) Name one note at X which is not part of the chord you chose in part (ii)."
+   ],
+   "practice": [
+    "In the exam, Excerpt 2 is played once only for part (b). The answer here can be read from the printed score."
+   ],
+   "rows": [
+    {
+     "t": "point",
+     "box": "Note 1",
+     "v": "C",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "box": "Note 2",
+     "v": "F",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "box": "Note 3",
+     "v": "G",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "box": "Note 4",
+     "v": "A",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "F major",
+     "m": 4
+    },
+    {
+     "t": "point",
+     "box": "Note name",
+     "v": "G",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c-i",
+    "c-ii"
+   ],
+   "kind": "question",
+   "topic": "2-8",
+   "marks": 12,
+   "schemePage": 15,
+   "source": "cadences",
+   "about": "Cadences: the chord progression at Y and at Z in Roman numerals, from the printed chord symbols, and the cadence each forms.",
+   "joinReason": "(ii) asks for the cadence each chord progression written in (i) forms, in one printed table.",
+   "stem": "There are two cadences indicated on the score at Y and Z.",
+   "question": [
+    "(i) Write the chord progression of each cadence in Roman Numerals.",
+    "A chord bank grid is given at the bottom of the page to help you.",
+    "(ii) Select the cadence that matches this chord progression.",
+    "A sample is given below to guide you."
+   ],
+   "answerPicture": {
+    "p": 15,
+    "box": [
+     40,
+     40,
+     580,
+     620
+    ],
+    "alt": "The scheme's answers to Question 3(c): the chord progression at Y and at Z in Roman numerals, with the cadence ticked for each."
+   },
+   "practice": [
+    "In the exam, Excerpt 3 is played once only for part (c). The answer here can be read from the printed score."
+   ],
+   "rows": [
+    {
+     "t": "criterion",
+     "head": "Y",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "v": "I - V",
+     "schemeNote": [
+      "1 + 1 + 4"
+     ]
+    },
+    {
+     "t": "point",
+     "box": "Y",
+     "v": "Imperfect",
+     "m": 4
+    },
+    {
+     "t": "criterion",
+     "head": "Z",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "v": "V - I"
+    },
+    {
+     "t": "point",
+     "box": "Z",
+     "v": "Perfect",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "d-i"
+   ],
+   "excerpt": [
+    4
+   ],
+   "kind": "question",
+   "topic": "1-5",
+   "marks": 4,
+   "schemePage": 16,
+   "about": "Excerpt 4, played three times; the printed graphic that best represents the melody of line 3, whose notes are not printed.",
+   "question": [
+    "Select the graphic which best represents the melody in line 3."
+   ],
+   "stem": "The lyrics of the verse are shown below. The shape of the melody for lines 1 and 2 is represented by graphics.",
+   "ticks": true,
+   "source": "heard-shapes",
+   "answerPicture": {
+    "p": 16,
+    "box": [
+     100,
+     450,
+     352,
+     740
+    ],
+    "alt": "The scheme’s copy of the three graphics with the first one ticked: the one that falls and then rises to end high."
+   },
+   "rows": [
+    {
+     "t": "ask",
+     "v": "Select the graphic which best represents the melody in line 3.",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "d-ii",
+    "d-iii"
+   ],
+   "excerpt": [
+    4
+   ],
+   "kind": "question",
+   "topic": "1-11",
+   "marks": 8,
+   "schemePage": 17,
+   "about": "Excerpt 4, played three times; the form of the song from the printed choice ABAB, ABBA, ABAA, then its name from unitary, binary, ternary.",
+   "question": [
+    "(ii) The form of this song is:",
+    "ABAB",
+    "ABBA",
+    "ABAA",
+    "(iii) This form is known as:",
+    "unitary",
+    "binary",
+    "ternary"
+   ],
+   "stem": [
+    "Line 1 In Oranmore, the County Galway",
+    "Line 2 One pleasant evening in the month of May",
+    "Line 3 I spied a cailín, both rare and handsome,",
+    "Line 4 And her beauty fairly took my breath away."
+   ],
+   "partChoices": [
+    {
+     "part": "d-ii",
+     "options": [
+      "ABAB",
+      "ABBA",
+      "ABAA"
+     ]
+    },
+    {
+     "part": "d-iii",
+     "options": [
+      "unitary",
+      "binary",
+      "ternary"
+     ]
+    }
+   ],
+   "joinReason": "(iii) names the form chosen in (ii).",
+   "ticks": true,
+   "rows": [
+    {
+     "t": "point",
+     "v": "ABAB",
+     "m": 4,
+     "head": "(ii)"
+    },
+    {
+     "t": "point",
+     "v": "binary",
+     "m": 4,
+     "head": "(iii)"
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "e-i",
+    "e-ii"
+   ],
+   "excerpt": [
+    5,
+    6
+   ],
+   "kind": "question",
+   "topic": "1-13",
+   "marks": 8,
+   "schemePage": 18,
+   "about": "Excerpt 5 and Excerpt 6, played twice; one similarity and one difference between them, with reference to musical features.",
+   "question": [
+    "(i) Similarity:",
+    "(ii) Difference:"
+   ],
+   "stem": "With reference to musical features, describe one similarity and one difference between Excerpt 5 and Excerpt 6.",
+   "joinReason": "One question: a similarity and a difference between the same two excerpts.",
+   "rows": [
+    {
+     "t": "criterion",
+     "head": "(i) Similarity:",
+     "v": "Any valid answer.",
+     "m": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "schemeNote": [
+      "Both excerpts are (performed) in the same key.",
+      "Same tonality (major).",
+      "Vocals same pitch/register",
+      "Same melody/song",
+      "Percussion in both;",
+      "Both excerpts have a 4/4 metre.",
+      "Repeated notes",
+      "Long notes in accompaniment",
+      "Accept texture if relevant valid description included.",
+      "Reference to lyrics alone = 0 marks"
+     ]
+    },
+    {
+     "t": "criterion",
+     "head": "(ii) Difference:",
+     "v": "Any valid answer",
+     "m": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "schemeNote": [
+      "Excerpt 5",
+      "solo (male) voice with backing vocals",
+      "Guitar/bass guitar/drums/accordion/ mandolin/keyboard",
+      "Faster",
+      "Louder",
+      "Ends with voice",
+      "No ornamentation",
+      "Trad/popular style",
+      "Excerpt 6",
+      "solo (female) voice only",
+      "Orchestral instruments (Violins/strings/clarinet/harp/chimes etc)",
+      "Slower",
+      "Quieter",
+      "Ends with clarinet",
+      "ornamentation",
+      "Classical/popular style",
+      "Accept texture if relevant valid description included",
+      "Reference to mood must be backed up with musical features for full marks"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "f-i"
+   ],
+   "kind": "question",
+   "topic": "3-11",
+   "marks": 4,
+   "schemePage": 19,
+   "about": "How the music of Irish performers is promoted on local or national Irish media.",
+   "question": [
+    "(i) Describe one way in which the music of Irish performers is promoted on local or national Irish media."
+   ],
+   "rows": [
+    {
+     "t": "criterion",
+     "head": "Answer:",
+     "m": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "openList": true,
+     "v": "Valid description"
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "f-ii"
+   ],
+   "kind": "question",
+   "topic": "3-10",
+   "marks": 4,
+   "schemePage": 19,
+   "about": "One way Irish musicians benefit from royalties.",
+   "question": [
+    "(ii) Explain one way in which Irish musicians benefit from royalties."
+   ],
+   "rows": [
+    {
+     "t": "criterion",
+     "head": "Answer:",
+     "m": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "openList": true,
+     "v": "Valid description"
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "f-iii"
+   ],
+   "kind": "question",
+   "topic": "3-10",
+   "marks": 3,
+   "schemePage": 19,
+   "about": "An organisation that collects royalties for Irish songwriters and performers.",
+   "question": [
+    "(iii) Name one organisation responsible for collecting royalties on behalf of Irish songwriters and performers."
+   ],
+   "rows": [
+    {
+     "t": "criterion",
+     "head": "Answer:",
+     "m": 3,
+     "steps": [
+      0,
+      3
+     ],
+     "openList": true,
+     "v": "Valid organisation"
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a-i",
+    "a-ii"
+   ],
+   "excerpt": [
+    1
+   ],
+   "kind": "question",
+   "topic": "3-6",
+   "marks": 6,
+   "schemePage": 20,
+   "about": "Three excerpts, played twice; each matched to one of the printed descriptions, with a reason for each choice.",
+   "question": [
+    "(i) Match each excerpt to one of the descriptions below.",
+    "A: Holiday in Ireland",
+    "B: Dancing at a disco",
+    "C: A calm moment",
+    "(ii) Give a reason for your choice."
+   ],
+   "name": "Excerpt 1",
+   "partChoices": [
+    {
+     "part": "a-i",
+     "options": [
+      "A: Holiday in Ireland",
+      "B: Dancing at a disco",
+      "C: A calm moment"
+     ]
+    },
+    {
+     "part": "a-ii",
+     "options": []
+    }
+   ],
+   "joinReason": "(ii) gives the reason for the choice made in (i). One card for each of the three excerpts.",
+   "ticks": true,
+   "rows": [
+    {
+     "t": "point",
+     "v": "C: A calm moment",
+     "m": 2,
+     "head": "(i)"
+    },
+    {
+     "t": "criterion",
+     "head": "Reason:",
+     "v": [
+      "Slow tempo /quiet dynamics/legato suggest relaxation.",
+      "sparse texture/repetitive rocking 3/4 metre (lullaby)",
+      "High-pitched melody",
+      "Solo piano creates a calm mood.",
+      "Any valid response."
+     ],
+     "m": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a-i",
+    "a-ii"
+   ],
+   "excerpt": [
+    2
+   ],
+   "kind": "question",
+   "topic": "3-6",
+   "marks": 6,
+   "schemePage": 21,
+   "about": "Three excerpts, played twice; each matched to one of the printed descriptions, with a reason for each choice.",
+   "question": [
+    "(i) Match each excerpt to one of the descriptions below.",
+    "A: Holiday in Ireland",
+    "B: Dancing at a disco",
+    "C: A calm moment",
+    "(ii) Give a reason for your choice."
+   ],
+   "name": "Excerpt 2",
+   "partChoices": [
+    {
+     "part": "a-i",
+     "options": [
+      "A: Holiday in Ireland",
+      "B: Dancing at a disco",
+      "C: A calm moment"
+     ]
+    },
+    {
+     "part": "a-ii",
+     "options": []
+    }
+   ],
+   "joinReason": "(ii) gives the reason for the choice made in (i). One card for each of the three excerpts.",
+   "ticks": true,
+   "rows": [
+    {
+     "t": "point",
+     "v": "A: A Holiday in Ireland",
+     "m": 2,
+     "head": "(i)"
+    },
+    {
+     "t": "criterion",
+     "head": "Reason:",
+     "v": [
+      "Irish dance tune (reel)/Irish traditional music.",
+      "Fast tempo/lilting rhythm/",
+      "instruments commonly used in traditional Irish performances (trad flute, fiddle, bouzouki, guitar, accordion ).",
+      "ornamentation",
+      "Any valid response."
+     ],
+     "m": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a-i",
+    "a-ii"
+   ],
+   "excerpt": [
+    3
+   ],
+   "kind": "question",
+   "topic": "3-6",
+   "marks": 6,
+   "schemePage": 21,
+   "about": "Three excerpts, played twice; each matched to one of the printed descriptions, with a reason for each choice.",
+   "question": [
+    "(i) Match each excerpt to one of the descriptions below.",
+    "A: Holiday in Ireland",
+    "B: Dancing at a disco",
+    "C: A calm moment",
+    "(ii) Give a reason for your choice."
+   ],
+   "name": "Excerpt 3",
+   "partChoices": [
+    {
+     "part": "a-i",
+     "options": [
+      "A: Holiday in Ireland",
+      "B: Dancing at a disco",
+      "C: A calm moment"
+     ]
+    },
+    {
+     "part": "a-ii",
+     "options": []
+    }
+   ],
+   "joinReason": "(ii) gives the reason for the choice made in (i). One card for each of the three excerpts.",
+   "ticks": true,
+   "rows": [
+    {
+     "t": "point",
+     "v": "B: Dancing at the disco",
+     "m": 2,
+     "head": "(i)"
+    },
+    {
+     "t": "criterion",
+     "head": "Reason:",
+     "v": [
+      "instruments commonly used in popular/electronic music.",
+      "Rhythms in the percussion/handclaps and tempo suggest dancing.",
+      "Lively tempo",
+      "use of samples/processing effects.",
+      "Any valid response."
+     ],
+     "m": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "b-i",
+    "b-ii"
+   ],
+   "kind": "rubric",
+   "topic": "2-2",
+   "marks": 28,
+   "schemePage": 22,
+   "morePages": [
+    23
+   ],
+   "source": "jingle",
+   "about": "Composing: a jingle melody in F major to a given rhythm, ending on the keynote, with phrasing added.",
+   "joinReason": "(ii) adds phrasing to the melody composed in (i): the scheme marks both as one melody, up to 28, and takes 2 marks off where phrasing is omitted.",
+   "stem": [
+    "Composing Task",
+    "Your school is running a jingle competition to promote the message of hand hygiene. One of your classmates has written lyrics and asked you to compose a melody."
+   ],
+   "question": [
+    "(i) Compose your own melody in the key of F major to the given rhythm to complete the tune. End on the keynote/doh.",
+    "(ii) Add suitable phrasing."
+   ],
+   "criteria": [
+    {
+     "id": "melody",
+     "label": "Quality of melody, including ending on doh",
+     "max": 28,
+     "guidance": [
+      "Clarifications",
+      "Melodies must be excellent in all respects (shape, flow and sense of direction) to be considered in the top band.",
+      "Following on from this:",
+      "a. Melodies that do not end on doh cannot be considered as excellent (sense of direction not excellent) and cannot be in the top band",
+      "b. Melodies that do not extend the range outside the given opening cannot be considered as excellent (sense of shape and sense of direction not excellent) and so cannot be in the top band",
+      "c. Melodies that stay within the range of the given opening can possibly be considered to have a very good sense of direction, depending on the actual notes in the melody.",
+      "d. Melodies that only use the same pitches as the given opening can possibly be considered to have very good shape, depending on the actual notes in the melody."
+     ],
+     "bands": [
+      {
+       "label": "Excellent shape, flow and sense of direction in melody.",
+       "range": "25-28"
+      },
+      {
+       "label": "Very good shape, flow and sense of direction in melody",
+       "range": "20-24"
+      },
+      {
+       "label": "Good shape, flow and sense of direction in melody",
+       "range": "15-19"
+      },
+      {
+       "label": "Fairly good shape, flow and sense of direction in melody, rhythm mostly accurate",
+       "range": "10-14"
+      },
+      {
+       "label": "Some sense of shape, of melodic shape, little sense of key, rhythm somewhat accurate",
+       "range": "5-9"
+      },
+      {
+       "label": "Little or no attempt, erratic melodic shape, given rhythm not used",
+       "range": "0-4"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "Deduct 2 marks where phrasing has been omitted",
+    "(word slurring/phrase mark/comma/tick are acceptable forms of phrasing)"
+   ],
+   "practice": [
+    "Play or sing your melody to the given rhythm, then place it in the band whose description fits it, and at a mark inside it. Take 2 marks off if you added no phrasing."
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a-i",
+    "a-ii",
+    "a-iii",
+    "a-iv"
+   ],
+   "kind": "question",
+   "topic": "1-5",
+   "marks": 16,
+   "schemePage": 25,
+   "source": "terms",
+   "about": "Reading the score's markings: a key signature, a dotted note, rall. and a pause sign.",
+   "joinReason": "The four parts are one printed panel under one instruction, each the meaning of a marking on the same score.",
+   "stem": "Identify the meaning of the following terms and symbols:",
+   "question": [
+    "(i) This key signature indicates the key of:",
+    "B-flat major",
+    "F major",
+    "D major",
+    "(ii) The dot after the note:",
+    "adds half of the value of the note",
+    "staccato (short and detached)",
+    "legato (smoothly)",
+    "(iii) rall.",
+    "gradually get quieter",
+    "gradually speed up",
+    "gradually slow down",
+    "(iv) The symbol above the note:",
+    "fermata (pause)",
+    "trill (ornament)",
+    "tenuto (hold the note for its full value)"
+   ],
+   "practice": [
+    "In the exam, Excerpt 1 is played twice for part (a). Each answer is the meaning of a printed term or symbol, so it needs no recording."
+   ],
+   "rows": [
+    {
+     "t": "point",
+     "box": "(i)",
+     "v": "F major",
+     "m": 4
+    },
+    {
+     "t": "point",
+     "box": "(ii)",
+     "v": "adds half of the value of the note",
+     "m": 4
+    },
+    {
+     "t": "point",
+     "box": "(iii)",
+     "v": "gradually slow down",
+     "m": 4
+    },
+    {
+     "t": "point",
+     "box": "(iv)",
+     "v": "fermata (pause)",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "b"
+   ],
+   "excerpt": [
+    2
+   ],
+   "kind": "question",
+   "topic": "1-6",
+   "marks": 20,
+   "schemePage": 26,
+   "about": "Excerpt 2, played three times; the five missing melody notes in bars 5 and 6, written to the given rhythm.",
+   "question": [
+    "Fill in the five missing melody notes in bars 5 and 6 using the given rhythm."
+   ],
+   "source": "heard-melody",
+   "answerPicture": {
+    "p": 26,
+    "box": [
+     85,
+     116,
+     285,
+     168
+    ],
+    "alt": "The scheme’s bars 5 and 6 with the five missing notes: C, B, A, then G and E."
+   },
+   "rows": [
+    {
+     "t": "criterion",
+     "v": "Each correct pitch: 4",
+     "m": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      4
+     ],
+     "schemeNote": [
+      "Mark first five notes left to right",
+      "If pitch is incorrect:",
+      "Correct direction + correct interval 2",
+      "Correct direction + incorrect interval 1",
+      "Incorrect direction 0"
+     ],
+     "box": "Note 1"
+    },
+    {
+     "t": "criterion",
+     "v": "Each correct pitch: 4",
+     "m": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      4
+     ],
+     "box": "Note 2"
+    },
+    {
+     "t": "criterion",
+     "v": "Each correct pitch: 4",
+     "m": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      4
+     ],
+     "box": "Note 3"
+    },
+    {
+     "t": "criterion",
+     "v": "Each correct pitch: 4",
+     "m": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      4
+     ],
+     "box": "Note 4"
+    },
+    {
+     "t": "criterion",
+     "v": "Each correct pitch: 4",
+     "m": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      4
+     ],
+     "box": "Note 5"
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "c"
+   ],
+   "excerpt": [
+    3
+   ],
+   "kind": "question",
+   "topic": "1-8",
+   "marks": 4,
+   "schemePage": 26,
+   "about": "Excerpt 3, played three times; the texture of the music, described.",
+   "question": [
+    "Describe the texture of the music in this excerpt."
+   ],
+   "rows": [
+    {
+     "t": "criterion",
+     "head": "Answer:",
+     "v": [
+      "Solo(female) voice(s) in call-and-response with chorus/backing singers in harmony;",
+      "male and female soloists answer each other (in dialogue); gospel style;",
+      "Strong rhythm section backing; countermelody on clarinet;"
+     ],
+     "m": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "schemeNote": [
+      "Valid description of the texture of the music = up to 4 marks.",
+      "(Reference to the terms homophonic/polyphonic not necessary for full marks)",
+      "Homophonic/polyphonic/homophonic + polyphonic (without elaboration) = 1",
+      "Naming term + generic definition = 2",
+      "Fully correct = 4",
+      "Not fully accurate = 3",
+      "General statement / term + generic definition = 2",
+      "Some merit = 1"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "a-i",
+    "a-ii"
+   ],
+   "excerpt": [
+    1
+   ],
+   "kind": "question",
+   "topic": "3-6",
+   "marks": 7,
+   "schemePage": 27,
+   "about": "Excerpt 1, played three times; the feature all instruments play at the beginning, and one other way the music represents a swarm of wasps.",
+   "question": [
+    "(i) Identify the feature played by all instruments at the beginning.",
+    "tremolo",
+    "trills",
+    "pizzicato",
+    "(ii) Describe one other way in which the music represents a swarm of wasps in this excerpt."
+   ],
+   "stem": "An excerpt from Wasps by Ralph Vaughan Williams",
+   "partChoices": [
+    {
+     "part": "a-i",
+     "options": [
+      "tremolo",
+      "trills",
+      "pizzicato"
+     ]
+    },
+    {
+     "part": "a-ii",
+     "options": []
+    }
+   ],
+   "joinReason": "(ii) asks for one other way, besides the feature in (i).",
+   "ticks": true,
+   "rows": [
+    {
+     "t": "point",
+     "v": "trills",
+     "m": 3,
+     "head": "(i)"
+    },
+    {
+     "t": "criterion",
+     "head": "(ii)",
+     "v": [
+      "Very quick and frequent crescendos & diminuendos.",
+      "Fast scale passage/Pitch rises and falls rapidly like a swarm of wasp/",
+      "Ascending and descending(step) movement;",
+      "Chromatic movement; repetition; unison playing; sudden loud accents:",
+      "Any valid answer."
+     ],
+     "m": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "b"
+   ],
+   "excerpt": [
+    2
+   ],
+   "kind": "question",
+   "topic": "2-5",
+   "marks": 8,
+   "schemePage": 28,
+   "about": "Excerpt 2, played three times; two ways the performance could be refined with more rehearsal.",
+   "question": [
+    "The title of this music is Antz Marching Band. Describe two ways in which this performance could be refined with more rehearsal."
+   ],
+   "stem": "An excerpt from the soundtrack to the film Antz by John Powell",
+   "rows": [
+    {
+     "t": "criterion",
+     "head": "Answer 1:",
+     "v": [
+      "Balance",
+      "Dynamics",
+      "Intonation",
+      "Tuning",
+      "Tone",
+      "Incorrect pitches and or rhythm",
+      "Keeping in time",
+      "Fluency",
+      "Any valid answer"
+     ],
+     "m": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "t": "criterion",
+     "head": "Answer 2:",
+     "v": [
+      "Balance",
+      "Dynamics",
+      "Intonation",
+      "Tuning",
+      "Tone",
+      "Incorrect pitches and or rhythm",
+      "Keeping in time",
+      "Fluency",
+      "Any valid answer"
+     ],
+     "m": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "c"
+   ],
+   "excerpt": [
+    3
+   ],
+   "kind": "question",
+   "topic": "3-6",
+   "marks": 8,
+   "schemePage": 29,
+   "about": "Excerpt 3, played three times; two ways the music reflects the panic of finding a bee in your car.",
+   "question": [
+    "Describe two ways in which the music reflects the panic of finding a bee in your car."
+   ],
+   "stem": "An excerpt from There’s a bee in the car! by Rupert Gregson-Williams",
+   "rows": [
+    {
+     "t": "criterion",
+     "head": "Answer 1:",
+     "v": "Any valid answer.",
+     "m": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "schemeNote": [
+      "Dissonant/Clashing chords.",
+      "Rushing scales.",
+      "Sudden changes in dynamic.",
+      "Tremolo strings.",
+      "Cymbal crashes.",
+      "Sudden pauses.",
+      "Loud tutti accents",
+      "Accelerando",
+      "Repeated pattern/motif;",
+      "High pitch",
+      "Syncopation",
+      "Percussion",
+      "Sudden changes in pitch",
+      "Fast tempo",
+      "Reference to instrumental effects/how instruments are used",
+      "Reference to mood= 1",
+      "Reference to mood and musical feature = 2"
+     ]
+    },
+    {
+     "t": "criterion",
+     "head": "Answer 2:",
+     "v": "Any valid answer.",
+     "m": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "schemeNote": [
+      "Dissonant/Clashing chords.",
+      "Rushing scales.",
+      "Sudden changes in dynamic.",
+      "Tremolo strings.",
+      "Cymbal crashes.",
+      "Sudden pauses.",
+      "Loud tutti accents",
+      "Accelerando",
+      "Repeated pattern/motif;",
+      "High pitch",
+      "Syncopation",
+      "Percussion",
+      "Sudden changes in pitch",
+      "Fast tempo",
+      "Reference to instrumental effects/how instruments are used"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "d-i"
+   ],
+   "kind": "question",
+   "topic": "3-5",
+   "marks": 3,
+   "schemePage": 30,
+   "about": "The term incidental music, explained.",
+   "question": [
+    "(i) Explain the term incidental music."
+   ],
+   "rows": [
+    {
+     "t": "criterion",
+     "head": "Answer:",
+     "m": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "openList": true,
+     "v": "Valid explanation."
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "d-ii"
+   ],
+   "kind": "question",
+   "topic": "3-5",
+   "marks": 5,
+   "schemePage": 30,
+   "about": "A piece of incidental music the student has created and performed, described.",
+   "question": [
+    "(ii) Describe a piece of incidental music you have created and performed."
+   ],
+   "rows": [
+    {
+     "t": "criterion",
+     "head": "Answer:",
+     "m": 5,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "openList": true,
+     "v": "Valid description.",
+     "schemeNote": [
+      "NB: Allow up to 3 marks for a valid description of a piece of incidental music that the candidate themselves did not create."
+     ]
+    }
+   ]
+  }
+ ],
+ "waiting": []
 }

@@ -1,6 +1,29 @@
 {
  "year": 2023,
- "about": "Every printed part of the 2023 paper is on a card below or waits in the lane's LISTENING.md. A part waits when any of its marks depend on what is heard; a part whose whole scheme answer can be read from what the paper prints (the score, a grid, a picture) is a card (desk ruling, 22 Dec 2026).",
+ "about": "Every printed part of the 2023 paper is on a card below. A card with `excerpt` is answered from the recording.",
+ "listening": {
+  "title": [
+   "Music",
+   "Common Level"
+  ],
+  "starts": {
+   "1-1": "7:33",
+   "1-2": "8:58",
+   "1-3": "10:22",
+   "2-1": "22:16",
+   "2-2": "25:32",
+   "2-3": "30:42",
+   "3-1": "38:57",
+   "3-2": "41:18",
+   "4-1": "0:12",
+   "4-2": "4:32",
+   "4-3": "7:00",
+   "5-1": "11:38",
+   "5-2": "13:20",
+   "6-1": "25:42",
+   "6-2": "28:00"
+  }
+ },
  "sources": {
   "flute": {
    "kind": "source-illustration",
@@ -51,9 +74,311 @@
     545,
     355
    ]
+  },
+  "heard-stems": {
+   "kind": "source-illustration",
+   "p": 6,
+   "box": [
+    58,
+    162,
+    538,
+    372
+   ],
+   "alt": "Eight bars of melody in G major, 4/4 time. Bar 1 and bars 5 to 8 are complete. Over bars 2 to 4, marked X, the noteheads have no stems: bar 2 E, D and a minim notehead on D; bar 3 D, G, G, A; bar 4 B, C, B and a minim notehead on A."
+  },
+  "heard-melody": {
+   "kind": "source-illustration",
+   "p": 13,
+   "box": [
+    58,
+    172,
+    540,
+    354
+   ],
+   "alt": "An eight-bar melody with one flat, 4/4 time. Bars 1 and 2 are given, the last two notes of bar 2 marked d and r in tonic sol-fa. Bars 3 and 4 are empty, with their rhythm printed above: a minim and two crotchets, then four crotchets. Bars 5 to 8 are given."
+  },
+  "heard-words": {
+   "kind": "source-illustration",
+   "p": 13,
+   "box": [
+    120,
+    541,
+    445,
+    721
+   ],
+   "alt": "The printed lyrics. Line 1, The feeling that I’m losing her forever: feeling, losing and forever are circled. Line 2, And without really entering her world: without, entering and world are circled. Line 3, I’m glad whenever I can share her laughter, and line 4, That funny little girl, have no circles."
+  },
+  "heard-graphic": {
+   "kind": "source-illustration",
+   "p": 17,
+   "box": [
+    78,
+    167,
+    528,
+    410
+   ],
+   "alt": "Three graphics of a melody line, each a row of sixteen stars with an empty box beside it. First: eight level, four higher, then stepping down twice. Second: four high, two lower, two lower again, then eight level in the middle. Third: two in the middle, two lower, eight in the middle, then four higher."
+  },
+  "heard-ideas": {
+   "kind": "source-illustration",
+   "p": 17,
+   "box": [
+    78,
+    499,
+    530,
+    711
+   ],
+   "alt": "Three musical ideas, each with an empty box beside it. Three dots stepping down: 3 short falling notes. A shape that narrows, widens and narrows to a point: a loud chord that gets softer, louder, and softer. Eight level ovals: 8 repeated notes."
   }
  },
  "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "a-i",
+    "a-ii"
+   ],
+   "excerpt": [
+    1
+   ],
+   "kind": "question",
+   "topic": "3-6",
+   "marks": 8,
+   "schemePage": 4,
+   "about": "Three excerpts, played twice; each matched to one of three printed film titles, with a reason for each choice.",
+   "question": [
+    "(i) Match each excerpt to one of the film titles below. You may use each film title once only.",
+    "Haunted House",
+    "A Love Story",
+    "Keep On Marching!",
+    "(ii) Give a reason for your choice."
+   ],
+   "name": "Excerpt 1",
+   "partChoices": [
+    {
+     "part": "a-i",
+     "options": [
+      "Haunted House",
+      "A Love Story",
+      "Keep On Marching!"
+     ]
+    },
+    {
+     "part": "a-ii",
+     "options": []
+    }
+   ],
+   "joinReason": "(ii) gives the reason for the choice made in (i). One card for each of the three excerpts.",
+   "ticks": true,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Keep On Marching!",
+     "m": 4,
+     "head": "Film title:"
+    },
+    {
+     "t": "criterion",
+     "head": "Reason:",
+     "v": "Any other valid feature",
+     "m": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "schemeNote": [
+      "steady 4/4 time",
+      "brass instruments",
+      "fanfare-like introduction",
+      "percussion",
+      "woodwind instruments/piccolo",
+      "snare drum rolls",
+      "bass drum",
+      "major key",
+      "Correct reference to dynamics",
+      "repeated/repetition",
+      "Any 1 of the following (or similar) with qualifying link: up to 4",
+      "Musical feature = 2 + qualifying link up to 2. Accept mood as a link.",
+      "Correct statement with no reference to the music = 1",
+      "Fully correct = 4",
+      "Not fully correct = 3",
+      "General statement = 2",
+      "Some Merit = 1"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "a-i",
+    "a-ii"
+   ],
+   "excerpt": [
+    2
+   ],
+   "kind": "question",
+   "topic": "3-6",
+   "marks": 8,
+   "schemePage": 4,
+   "about": "Three excerpts, played twice; each matched to one of three printed film titles, with a reason for each choice.",
+   "question": [
+    "(i) Match each excerpt to one of the film titles below. You may use each film title once only.",
+    "Haunted House",
+    "A Love Story",
+    "Keep On Marching!",
+    "(ii) Give a reason for your choice."
+   ],
+   "name": "Excerpt 2",
+   "partChoices": [
+    {
+     "part": "a-i",
+     "options": [
+      "Haunted House",
+      "A Love Story",
+      "Keep On Marching!"
+     ]
+    },
+    {
+     "part": "a-ii",
+     "options": []
+    }
+   ],
+   "joinReason": "(ii) gives the reason for the choice made in (i). One card for each of the three excerpts.",
+   "ticks": true,
+   "rows": [
+    {
+     "t": "point",
+     "v": "A Love Story",
+     "m": 4,
+     "head": "Film title:"
+    },
+    {
+     "t": "criterion",
+     "head": "Reason:",
+     "v": "Any other valid feature",
+     "m": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "schemeNote": [
+      "melody on strings (violin)",
+      "slow-moderate tempo",
+      "expressive",
+      "rising and falling dynamics",
+      "long flowing melody",
+      "suspensions",
+      "pitch rises dramatically",
+      "sustained notes",
+      "played vibrato",
+      "dim and rit at the end",
+      "Any 1 of the following (or similar): up to 4",
+      "Mark as above",
+      "Musical feature = 2 + qualifying link up to 2. Accept mood as a link.",
+      "Correct statement with no reference to the music = 1",
+      "Fully correct = 4",
+      "Not fully correct = 3",
+      "General statement = 2",
+      "Some Merit = 1"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "a-i",
+    "a-ii"
+   ],
+   "excerpt": [
+    3
+   ],
+   "kind": "question",
+   "topic": "3-6",
+   "marks": 8,
+   "schemePage": 4,
+   "about": "Three excerpts, played twice; each matched to one of three printed film titles, with a reason for each choice.",
+   "question": [
+    "(i) Match each excerpt to one of the film titles below. You may use each film title once only.",
+    "Haunted House",
+    "A Love Story",
+    "Keep On Marching!",
+    "(ii) Give a reason for your choice."
+   ],
+   "name": "Excerpt 3",
+   "partChoices": [
+    {
+     "part": "a-i",
+     "options": [
+      "Haunted House",
+      "A Love Story",
+      "Keep On Marching!"
+     ]
+    },
+    {
+     "part": "a-ii",
+     "options": []
+    }
+   ],
+   "joinReason": "(ii) gives the reason for the choice made in (i). One card for each of the three excerpts.",
+   "ticks": true,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Haunted House",
+     "m": 4,
+     "head": "Film title:"
+    },
+    {
+     "t": "criterion",
+     "head": "Reason:",
+     "v": "Any other valid feature",
+     "m": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "schemeNote": [
+      "high pitched violin",
+      "repeated pattern of notes",
+      "more violins join in",
+      "pitch rises",
+      "dynamics get gradually louder",
+      "texture",
+      "chromaticism",
+      "dischords/dissonance",
+      "glissando",
+      "sudden loud chord",
+      "muted trumpet/Brass",
+      "pitch drops",
+      "rising chromatic tremolo scale;",
+      "sudden abrupt ending",
+      "tremolo",
+      "pizz on lower strings",
+      "Tonal ambiguity (minor = 1 mark)",
+      "Gets faster",
+      "Any 1 of the following (or similar): up to 4",
+      "Mark as above",
+      "Musical feature = 2 + qualifying link up to 2. Accept mood as a link.",
+      "Correct statement with no reference to the music = 1",
+      "Fully correct = 4",
+      "Not fully correct = 3",
+      "General statement = 2",
+      "Some Merit = 1"
+     ]
+    }
+   ]
+  },
   {
    "q": 1,
    "parts": [
@@ -149,6 +474,300 @@
   {
    "q": 2,
    "parts": [
+    "a"
+   ],
+   "excerpt": [
+    1
+   ],
+   "kind": "question",
+   "topic": "1-6",
+   "marks": 22,
+   "schemePage": 6,
+   "about": "Excerpt 1, played three times; stems and beams added to the printed noteheads at X to complete the rhythm.",
+   "question": [
+    "Add stems and beams to the notes where appropriate to complete the rhythm at X."
+   ],
+   "source": "heard-stems",
+   "answerPicture": {
+    "p": 6,
+    "box": [
+     50,
+     214,
+     540,
+     388
+    ],
+    "alt": "The scheme’s score with the stems and beams written in at X. Bar 2: two crotchets and a minim. Bar 3: four crotchets. Bar 4: a crotchet, two beamed quavers and a minim."
+   },
+   "rows": [
+    {
+     "t": "criterion",
+     "v": "Add stems and beams to the notes where appropriate to complete the rhythm at X.",
+     "m": 22,
+     "steps": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22
+     ],
+     "schemeNote": [
+      "Mark left to right the first 11 notes",
+      "(2m x 11) … 22"
+     ],
+     "picture": true
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b-i"
+   ],
+   "excerpt": [
+    2
+   ],
+   "kind": "question",
+   "topic": "2-9",
+   "marks": 3,
+   "schemePage": 7,
+   "about": "Excerpt 2, played four times; the voice that sings the melody and the instrument in the background, chosen, and two new features of the music from line 5 on.",
+   "question": [
+    "In lines 1–3, the melody is sung by a"
+   ],
+   "stem": [
+    "The lyrics are printed below.",
+    "Line 1 Of all the comrades that e’er I had",
+    "Line 2 They’re sorry for my going away",
+    "Line 3 And all the sweethearts that e’er I had",
+    "Line 4 They wish me one more day to stay.",
+    "Line 5 But since it fell into my lot",
+    "Line 6 That I should rise and you should not",
+    "Line 7 I’ll gently rise and softly call",
+    "Line 8 Good night and joy be to you all."
+   ],
+   "choices": [
+    "soprano",
+    "tenor",
+    "bass"
+   ],
+   "ticks": true,
+   "rows": [
+    {
+     "t": "point",
+     "v": "tenor",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b-ii"
+   ],
+   "excerpt": [
+    2
+   ],
+   "kind": "question",
+   "topic": "2-9",
+   "marks": 3,
+   "schemePage": 7,
+   "about": "Excerpt 2, played four times; the voice that sings the melody and the instrument in the background, chosen, and two new features of the music from line 5 on.",
+   "question": [
+    "In the background of lines 1–3, we hear a"
+   ],
+   "stem": [
+    "The lyrics are printed below.",
+    "Line 1 Of all the comrades that e’er I had",
+    "Line 2 They’re sorry for my going away",
+    "Line 3 And all the sweethearts that e’er I had",
+    "Line 4 They wish me one more day to stay.",
+    "Line 5 But since it fell into my lot",
+    "Line 6 That I should rise and you should not",
+    "Line 7 I’ll gently rise and softly call",
+    "Line 8 Good night and joy be to you all."
+   ],
+   "choices": [
+    "harp",
+    "guitar",
+    "piano"
+   ],
+   "ticks": true,
+   "rows": [
+    {
+     "t": "point",
+     "v": "guitar",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b-iii"
+   ],
+   "excerpt": [
+    2
+   ],
+   "kind": "question",
+   "topic": "2-9",
+   "marks": 6,
+   "schemePage": 7,
+   "about": "Excerpt 2, played four times; the voice that sings the melody and the instrument in the background, chosen, and two new features of the music from line 5 on.",
+   "question": [
+    "Identify two new features of the music from line 5 on."
+   ],
+   "stem": [
+    "The lyrics are printed below.",
+    "Line 1 Of all the comrades that e’er I had",
+    "Line 2 They’re sorry for my going away",
+    "Line 3 And all the sweethearts that e’er I had",
+    "Line 4 They wish me one more day to stay.",
+    "Line 5 But since it fell into my lot",
+    "Line 6 That I should rise and you should not",
+    "Line 7 I’ll gently rise and softly call",
+    "Line 8 Good night and joy be to you all."
+   ],
+   "rows": [
+    {
+     "t": "criterion",
+     "head": "1st new feature:",
+     "v": [
+      "vocal harmony",
+      "more singers",
+      "new vocal melody",
+      "accordion added",
+      "drums added",
+      "bodhrán",
+      "violin",
+      "more instruments",
+      "stronger bass line",
+      "cymbal from line 5",
+      "louder dynamics",
+      "higher pitch",
+      "Any other valid Feature"
+     ],
+     "m": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "schemeNote": [
+      "Any 2 of the following (or similar):3+3",
+      "Fully correct = 3",
+      "Not fully correct/General statement = 2",
+      "Some Merit = 1"
+     ]
+    },
+    {
+     "t": "criterion",
+     "head": "2nd new feature:",
+     "v": [
+      "vocal harmony",
+      "more singers",
+      "new vocal melody",
+      "accordion added",
+      "drums added",
+      "bodhrán",
+      "violin",
+      "more instruments",
+      "stronger bass line",
+      "cymbal from line 5",
+      "louder dynamics",
+      "higher pitch",
+      "Any other valid Feature"
+     ],
+     "m": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c"
+   ],
+   "excerpt": [
+    3
+   ],
+   "kind": "question",
+   "topic": "1-13",
+   "marks": 6,
+   "schemePage": 8,
+   "about": "Excerpt 3, played twice; two ways its arrangement of the song differs from Excerpt 2's.",
+   "question": [
+    "Describe two ways in which this arrangement of the song is different to the arrangement you heard in Excerpt 2."
+   ],
+   "rows": [
+    {
+     "t": "criterion",
+     "head": "1st difference:",
+     "v": "Any other valid answer",
+     "m": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "schemeNote": [
+      "lower key/pitch",
+      "slower tempo",
+      "freer rhythm",
+      "solo vocal",
+      "piano accompaniment/keyboard",
+      "more ornamentation",
+      "modal/different tonality",
+      "Any 2 of the following (or similar): 3+3",
+      "Where only one excerpt is referenced = 2m",
+      "major to minor = 2m",
+      "bass / deeper voice = 1m",
+      "minor = 0",
+      "lyrics = 0m",
+      "Fully correct = 3",
+      "Not fully correct/General statement = 2",
+      "Some Merit = 1"
+     ]
+    },
+    {
+     "t": "criterion",
+     "head": "2nd difference:",
+     "v": "Any other valid answer",
+     "m": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "schemeNote": [
+      "lower key/pitch",
+      "slower tempo",
+      "freer rhythm",
+      "solo vocal",
+      "piano accompaniment/keyboard",
+      "more ornamentation",
+      "modal/different tonality"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
     "d"
    ],
    "kind": "question",
@@ -208,6 +827,196 @@
       "More opportunities to promote the artist - interviews.",
       "More work for the songwriters and musicians",
       "Any other valid answer"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a-i"
+   ],
+   "excerpt": [
+    1
+   ],
+   "kind": "question",
+   "topic": "1-9",
+   "marks": 4,
+   "schemePage": 9,
+   "about": "Excerpt 1, played twice; the pulse and the tonality, chosen.",
+   "question": [
+    "What is the pulse of the music?"
+   ],
+   "choices": [
+    "3",
+    "4"
+   ],
+   "ticks": true,
+   "rows": [
+    {
+     "t": "point",
+     "v": "4",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a-ii"
+   ],
+   "excerpt": [
+    1
+   ],
+   "kind": "question",
+   "topic": "1-9",
+   "marks": 4,
+   "schemePage": 9,
+   "about": "Excerpt 1, played twice; the pulse and the tonality, chosen.",
+   "question": [
+    "(ii) The tonality is",
+    "major",
+    "minor"
+   ],
+   "partChoices": [
+    {
+     "part": "a-ii",
+     "options": [
+      "major",
+      "minor"
+     ]
+    }
+   ],
+   "ticks": true,
+   "rows": [
+    {
+     "t": "point",
+     "v": "major",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b-i"
+   ],
+   "excerpt": [
+    2
+   ],
+   "kind": "question",
+   "topic": "1-8",
+   "marks": 4,
+   "schemePage": 9,
+   "about": "Excerpt 2, played three times; the texture of lines 1–4, chosen.",
+   "question": [
+    "In lines 1–4, the texture is"
+   ],
+   "stem": [
+    "The lyrics are printed below.",
+    "Line 1 This is the way you left me, I’m not pretending,",
+    "Line 2 No hope, no love, no glory, no happy ending.",
+    "Line 3 This is the way that we love, like it’s forever,",
+    "Line 4 Then live the rest of our lives, but not together.",
+    "Line 5 (Oh I...) This is the way you left me, I’m not pretending,",
+    "Line 6 (Feel like I’m wasted) No hope, no love, no glory, no happy ending.",
+    "Line 7 (And I’m…) This is the way that we love, like it’s forever,",
+    "Line 8 (Wasting every day) Then live the rest of our lives, but not together.",
+    "Line 9 A little bit of love."
+   ],
+   "choices": [
+    "monophonic",
+    "homophonic",
+    "polyphonic"
+   ],
+   "ticks": true,
+   "rows": [
+    {
+     "t": "point",
+     "v": "homophonic",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b-ii"
+   ],
+   "excerpt": [
+    2
+   ],
+   "kind": "question",
+   "topic": "2-9",
+   "marks": 6,
+   "schemePage": 9,
+   "about": "Excerpt 2, played three times; two features of the vocal music, described.",
+   "question": [
+    "Describe two features of the vocal music in this excerpt."
+   ],
+   "stem": [
+    "The lyrics are printed below.",
+    "Line 1 This is the way you left me, I’m not pretending,",
+    "Line 2 No hope, no love, no glory, no happy ending.",
+    "Line 3 This is the way that we love, like it’s forever,",
+    "Line 4 Then live the rest of our lives, but not together.",
+    "Line 5 (Oh I...) This is the way you left me, I’m not pretending,",
+    "Line 6 (Feel like I’m wasted) No hope, no love, no glory, no happy ending.",
+    "Line 7 (And I’m…) This is the way that we love, like it’s forever,",
+    "Line 8 (Wasting every day) Then live the rest of our lives, but not together.",
+    "Line 9 A little bit of love."
+   ],
+   "rows": [
+    {
+     "t": "criterion",
+     "head": "Feature 1:",
+     "v": "Any other valid feature",
+     "m": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "schemeNote": [
+      "begins with vocals in unison",
+      "repeated phrases/ ostinato",
+      "octave leap",
+      "higher harmony line added",
+      "falsetto",
+      "alto range (high pitch=2)",
+      "contrasting descant line or countermelody added",
+      "singing sustained notes",
+      "vocals are unison again and then harmony again",
+      "vibrato on longer notes",
+      "reference to male/female = 1m.",
+      "Fully correct = 3",
+      "Not fully correct/General statement = 2",
+      "Some Merit = 1"
+     ]
+    },
+    {
+     "t": "criterion",
+     "head": "Feature 2:",
+     "v": "Any other valid feature",
+     "m": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "schemeNote": [
+      "begins with vocals in unison",
+      "repeated phrases/ ostinato",
+      "octave leap",
+      "higher harmony line added",
+      "falsetto",
+      "alto range (high pitch=2)",
+      "contrasting descant line or countermelody added",
+      "singing sustained notes",
+      "vocals are unison again and then harmony again",
+      "vibrato on longer notes"
      ]
     }
    ]
@@ -417,6 +1226,204 @@
   {
    "q": 4,
    "parts": [
+    "a"
+   ],
+   "excerpt": [
+    1
+   ],
+   "kind": "question",
+   "topic": "1-6",
+   "marks": 28,
+   "schemePage": 12,
+   "about": "Excerpt 1, played four times; the seven missing melody notes in bars 3–4, written to the given rhythm.",
+   "question": [
+    "Fill in the seven missing melody notes in bars 3–4 using the given rhythm.",
+    "You may use staff notation or tonic sol-fa."
+   ],
+   "source": "heard-melody",
+   "answerPicture": {
+    "p": 12,
+    "box": [
+     52,
+     186,
+     543,
+     373
+    ],
+    "alt": "The scheme’s score with the seven missing notes written in: bar 3 A, A, B flat, and bar 4 A, G, F, E, with the tonic sol-fa m, m, f, m, r, d, t below the octave."
+   },
+   "rows": [
+    {
+     "t": "criterion",
+     "v": "Each correct pitch: 4m.",
+     "m": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      4
+     ],
+     "schemeNote": [
+      "Mark first 7 notes left to right.",
+      "If pitch is incorrect: Correct direction + correct diatonic interval = 2m",
+      "Correct direction + incorrect interval = 1 m",
+      "Incorrect direction = 0m"
+     ],
+     "box": "Note 1"
+    },
+    {
+     "t": "criterion",
+     "v": "Each correct pitch: 4m.",
+     "m": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      4
+     ],
+     "box": "Note 2"
+    },
+    {
+     "t": "criterion",
+     "v": "Each correct pitch: 4m.",
+     "m": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      4
+     ],
+     "box": "Note 3"
+    },
+    {
+     "t": "criterion",
+     "v": "Each correct pitch: 4m.",
+     "m": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      4
+     ],
+     "box": "Note 4"
+    },
+    {
+     "t": "criterion",
+     "v": "Each correct pitch: 4m.",
+     "m": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      4
+     ],
+     "box": "Note 5"
+    },
+    {
+     "t": "criterion",
+     "v": "Each correct pitch: 4m.",
+     "m": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      4
+     ],
+     "box": "Note 6"
+    },
+    {
+     "t": "criterion",
+     "v": "Each correct pitch: 4m.",
+     "m": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      4
+     ],
+     "box": "Note 7"
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "b"
+   ],
+   "excerpt": [
+    2
+   ],
+   "kind": "question",
+   "topic": "1-12",
+   "marks": 9,
+   "schemePage": 12,
+   "about": "Excerpt 2, played three times; three words circled in line 3 where a chord change is heard.",
+   "question": [
+    "Circle three words in line 3 where you hear a chord change."
+   ],
+   "stem": "The circles around the words in lines 1 and 2 show where the chords change.",
+   "source": "heard-words",
+   "answerPicture": {
+    "p": 12,
+    "box": [
+     120,
+     555,
+     545,
+     692
+    ],
+    "alt": "The scheme’s lyrics with red circles round three words of line 3: glad, I and laughter."
+   },
+   "rows": [
+    {
+     "t": "criterion",
+     "v": "Line 3 I’m glad whenever I can share her laughter,",
+     "m": 9,
+     "steps": [
+      0,
+      3,
+      6,
+      9
+     ],
+     "schemeNote": [
+      "(3 + 3 + 3) … 9"
+     ],
+     "picture": true
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "c-i"
+   ],
+   "excerpt": [
+    3
+   ],
+   "kind": "question",
+   "topic": "2-9",
+   "marks": 6,
+   "schemePage": 13,
+   "about": "Excerpt 3, played twice; the two families of instruments heard.",
+   "question": [
+    "Name the two families of instruments heard in this excerpt."
+   ],
+   "rows": [
+    {
+     "t": "point",
+     "v": "brass",
+     "m": 3,
+     "head": "Family 1:"
+    },
+    {
+     "t": "point",
+     "v": "percussion",
+     "m": 3,
+     "head": "Family 2:"
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
     "c-ii",
     "c-iii",
     "c-iv"
@@ -474,6 +1481,81 @@
      "t": "point",
      "v": "bar 6",
      "m": 4
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a"
+   ],
+   "excerpt": [
+    1
+   ],
+   "kind": "question",
+   "topic": "1-5",
+   "marks": 4,
+   "schemePage": 14,
+   "about": "Excerpt 1, played three times; which of three printed graphics best matches the melody line.",
+   "question": [
+    "Which of the graphics below best matches the melody line? Tick one."
+   ],
+   "ticks": true,
+   "source": "heard-graphic",
+   "answerPicture": {
+    "p": 14,
+    "box": [
+     84,
+     162,
+     495,
+     422
+    ],
+    "alt": "The scheme’s copy of the three graphics with the second one ticked: four high, stepping down twice, then eight level in the middle."
+   },
+   "rows": [
+    {
+     "t": "ask",
+     "v": "Which of the graphics below best matches the melody line? Tick one.",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "b"
+   ],
+   "excerpt": [
+    2
+   ],
+   "kind": "question",
+   "topic": "1-11",
+   "marks": 12,
+   "schemePage": 14,
+   "about": "Excerpt 2, played three times; the order in which three printed musical ideas are heard.",
+   "question": [
+    "Identify the order in which the following three musical ideas are heard in this excerpt. Write your answer in the boxes below using the numbers 1, 2, 3."
+   ],
+   "ticks": true,
+   "source": "heard-ideas",
+   "rows": [
+    {
+     "t": "point",
+     "v": "2",
+     "m": 4,
+     "head": "3 short falling notes"
+    },
+    {
+     "t": "point",
+     "v": "1",
+     "m": 4,
+     "head": "a loud chord that gets softer, louder, and softer"
+    },
+    {
+     "t": "point",
+     "v": "3",
+     "m": 4,
+     "head": "8 repeated notes"
     }
    ]
   },
@@ -648,6 +1730,170 @@
   {
    "q": 6,
    "parts": [
+    "a-i",
+    "a-ii"
+   ],
+   "excerpt": [
+    1
+   ],
+   "kind": "question",
+   "topic": "2-9",
+   "marks": 8,
+   "schemePage": 16,
+   "about": "Excerpt 1, played three times; the instruments that play the melody and how they play it, chosen, and one feature of the melody.",
+   "question": [
+    "(i) The melody is played by",
+    "bassoons",
+    "cellos",
+    "French horns",
+    "(ii) They play mainly",
+    "in unison",
+    "in harmony",
+    "in imitation"
+   ],
+   "partChoices": [
+    {
+     "part": "a-i",
+     "options": [
+      "bassoons",
+      "cellos",
+      "French horns"
+     ]
+    },
+    {
+     "part": "a-ii",
+     "options": [
+      "in unison",
+      "in harmony",
+      "in imitation"
+     ]
+    }
+   ],
+   "joinReason": "(ii) asks how the instruments chosen in (i) play.",
+   "ticks": true,
+   "rows": [
+    {
+     "t": "point",
+     "v": "French horns",
+     "m": 4,
+     "head": "(i)"
+    },
+    {
+     "t": "point",
+     "v": "in harmony",
+     "m": 4,
+     "head": "(ii)"
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "a-iii"
+   ],
+   "excerpt": [
+    1
+   ],
+   "kind": "question",
+   "topic": "2-9",
+   "marks": 4,
+   "schemePage": 16,
+   "about": "Excerpt 1, played three times; the instruments that play the melody and how they play it, chosen, and one feature of the melody.",
+   "question": [
+    "Identify one feature of the melody."
+   ],
+   "rows": [
+    {
+     "t": "criterion",
+     "head": "Answer:",
+     "v": [
+      "repeated notes; sequence; major tonality; ascending by step; descending by step;",
+      "triadic movement; moves by step and leap; syncopation; staccato;",
+      "Any other valid answer"
+     ],
+     "m": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "schemeNote": [
+      "Any one of the following: 4 marks",
+      "Repetition = 1m.",
+      "Texture not accepted",
+      "Fully correct = 4",
+      "Not fully correct = 3",
+      "General statement = 2",
+      "Some Merit = 1"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "b-i",
+    "b-ii"
+   ],
+   "excerpt": [
+    2
+   ],
+   "kind": "question",
+   "topic": "1-8",
+   "marks": 8,
+   "schemePage": 16,
+   "about": "Excerpt 2, played three times; the form of its four 8-bar phrases, and that form's name, chosen.",
+   "question": [
+    "(i) The form of the music in this excerpt is",
+    "AABA",
+    "AABB",
+    "ABBA",
+    "(ii) This form is known as",
+    "unitary",
+    "binary",
+    "ternary"
+   ],
+   "stem": "The music contains four 8-bar phrases.",
+   "partChoices": [
+    {
+     "part": "b-i",
+     "options": [
+      "AABA",
+      "AABB",
+      "ABBA"
+     ]
+    },
+    {
+     "part": "b-ii",
+     "options": [
+      "unitary",
+      "binary",
+      "ternary"
+     ]
+    }
+   ],
+   "joinReason": "(ii) names the form chosen in (i).",
+   "ticks": true,
+   "rows": [
+    {
+     "t": "point",
+     "v": "AABB",
+     "m": 4,
+     "head": "(i)"
+    },
+    {
+     "t": "point",
+     "v": "binary",
+     "m": 4,
+     "head": "(ii)"
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
     "c-i",
     "c-ii",
     "c-iii",
@@ -748,139 +1994,5 @@
    ]
   }
  ],
- "waiting": [
-  {
-   "parts": [
-    "Q1(a)(i)",
-    "Q1(a)(ii)"
-   ],
-   "marks": 24,
-   "why": "listening",
-   "needs": "Three excerpts, played twice; each matched to one of three printed film titles, with a reason for each choice",
-   "topic": "3-6"
-  },
-  {
-   "parts": [
-    "Q2(a)"
-   ],
-   "marks": 22,
-   "why": "listening",
-   "needs": "Excerpt 1, played three times; stems and beams added to the printed noteheads at X to complete the rhythm",
-   "topic": "1-6"
-  },
-  {
-   "parts": [
-    "Q2(b)(i)",
-    "Q2(b)(ii)",
-    "Q2(b)(iii)"
-   ],
-   "marks": 12,
-   "why": "listening",
-   "needs": "Excerpt 2, played four times; the voice that sings the melody and the instrument in the background, chosen, and two new features of the music from line 5 on",
-   "topic": "2-9"
-  },
-  {
-   "parts": [
-    "Q2(c)"
-   ],
-   "marks": 6,
-   "why": "listening",
-   "needs": "Excerpt 3, played twice; two ways its arrangement of the song differs from Excerpt 2's",
-   "topic": "1-13"
-  },
-  {
-   "parts": [
-    "Q3(a)(i)",
-    "Q3(a)(ii)"
-   ],
-   "marks": 8,
-   "why": "listening",
-   "needs": "Excerpt 1, played twice; the pulse and the tonality, chosen",
-   "topic": "1-9"
-  },
-  {
-   "parts": [
-    "Q3(b)(i)"
-   ],
-   "marks": 4,
-   "why": "listening",
-   "needs": "Excerpt 2, played three times; the texture of lines 1–4, chosen",
-   "topic": "1-8"
-  },
-  {
-   "parts": [
-    "Q3(b)(ii)"
-   ],
-   "marks": 6,
-   "why": "listening",
-   "needs": "Excerpt 2, played three times; two features of the vocal music, described",
-   "topic": "2-9"
-  },
-  {
-   "parts": [
-    "Q4(a)"
-   ],
-   "marks": 28,
-   "why": "listening",
-   "needs": "Excerpt 1, played four times; the seven missing melody notes in bars 3–4, written to the given rhythm",
-   "topic": "1-6"
-  },
-  {
-   "parts": [
-    "Q4(b)"
-   ],
-   "marks": 9,
-   "why": "listening",
-   "needs": "Excerpt 2, played three times; three words circled in line 3 where a chord change is heard",
-   "topic": "1-12"
-  },
-  {
-   "parts": [
-    "Q4(c)(i)"
-   ],
-   "marks": 6,
-   "why": "listening",
-   "needs": "Excerpt 3, played twice; the two families of instruments heard",
-   "topic": "2-9"
-  },
-  {
-   "parts": [
-    "Q5(a)"
-   ],
-   "marks": 4,
-   "why": "listening",
-   "needs": "Excerpt 1, played three times; which of three printed graphics best matches the melody line",
-   "topic": "1-5"
-  },
-  {
-   "parts": [
-    "Q5(b)"
-   ],
-   "marks": 12,
-   "why": "listening",
-   "needs": "Excerpt 2, played three times; the order in which three printed musical ideas are heard",
-   "topic": "1-11"
-  },
-  {
-   "parts": [
-    "Q6(a)(i)",
-    "Q6(a)(ii)",
-    "Q6(a)(iii)"
-   ],
-   "marks": 12,
-   "why": "listening",
-   "needs": "Excerpt 1, played three times; the instruments that play the melody and how they play it, chosen, and one feature of the melody",
-   "topic": "2-9"
-  },
-  {
-   "parts": [
-    "Q6(b)(i)",
-    "Q6(b)(ii)"
-   ],
-   "marks": 8,
-   "why": "listening",
-   "needs": "Excerpt 2, played three times; the form of its four 8-bar phrases, and that form's name, chosen",
-   "topic": "1-8"
-  }
- ]
+ "waiting": []
 }

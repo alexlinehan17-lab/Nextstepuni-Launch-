@@ -4,12 +4,11 @@
  *
  * Junior Cycle Music in Mark Bank (jc/terminals/music.md, 22 Dec 2026).
  *
- * One Common Level paper a sitting, 280 marks, most of it answered from recorded excerpts. A part whose whole scheme
- * answer can be reached from what the paper prints (a composing task, a printed score to read, a question on the
- * student's own work or knowledge) gets a card; a part with any mark that depends on what is heard waits for its
- * recording and is named in the sitting file (the desk's ruling, 22 Dec 2026). The cards are written by scripts/markbank/authoring/jc_music_cards.py, which refuses any card
- * whose words are not the paper's or whose rows are not the scheme's, and any printed part that is neither carded
- * nor named as waiting; this pins what it wrote.
+ * One Common Level paper a sitting, 280 marks, most of it answered from recorded excerpts. Every printed part has a
+ * card. A part with any mark that depends on what is heard carries the sitting's SEC recording (25 Dec 2026); the
+ * rest are answered from what the paper prints. The cards are written by scripts/markbank/authoring/jc_music_cards.py, which refuses any card
+ * whose words are not the paper's or whose rows are not the scheme's, and any printed part that has no card; this
+ * pins what it wrote.
  */
 import { describe, expect, it } from 'vitest';
 import { createHash } from 'node:crypto';
@@ -20,6 +19,7 @@ import { JUNIOR_SUBJECTS, loadCards } from '../components/MarkBank/deck';
 import { CURRICULUM } from '../curriculum';
 import { rubricLanguage } from '../components/MarkBank/frenchRubric';
 import { questionParts } from '../components/MarkBank/questionParts';
+import HOSTED from '../components/MarkBank/hostedAudio.json';
 import { stemKeepsPrintedBreaks, stemWithPrintedBreaks } from '../components/MarkBank/stemText';
 
 const ROOT = resolve(__dirname, '..');
@@ -30,21 +30,26 @@ type Region = { p: number; r: number[] };
 type Authored = {
   id: string; year: number; section: string; kind: string; totalMarks: number; topicId: string; questionText: string;
   stem?: string; rows?: AuthoredRow[]; rubric?: { system: string; criteria: Criterion[] }; figureKey?: string;
-  sourceMaterial?: { regions?: Region[] };
+  sourceMaterial?: { regions?: Region[] }; questionRef: string; schemePages?: number[];
+  questionFigureKey?: string; questionFigureIncludesPrompt?: boolean;
+  questionChoices?: string[]; partChoices?: { part: string; options: string[] }[];
+  audioMaterial?: { label: string; secFileid: string; canonicalUrl: string };
 };
-type Waiting = { parts: string[]; marks: number; why: 'listening' | 'doubt'; topic: string };
-const authored: Authored[] = JSON.parse(readFileSync(resolve(ROOT, 'scripts/markbank/authored/jc-music.json'), 'utf8'));
+const every: Authored[] = JSON.parse(readFileSync(resolve(ROOT, 'scripts/markbank/authored/jc-music.json'), 'utf8'));
+// The cards answered from what the paper prints. The ones with a recording have their own tests below.
+const authored = every.filter(card => !card.audioMaterial);
+const heard = every.filter(card => card.audioMaterial);
 const filings = JSON.parse(readFileSync(resolve(ROOT, 'scripts/atlas-model/filings/jc-music.json'), 'utf8'));
-const sitting = (year: number): { waiting: Waiting[] } => JSON.parse(
+const sitting = (year: number): { waiting: unknown[] } => JSON.parse(
   readFileSync(resolve(ROOT, `scripts/markbank/authoring/jc-music-sittings/${year}.json`), 'utf8'));
 
-// Marks carded per printed question (Q1 to Q6), and the marks of the parts that wait.
-const SITTINGS: Record<number, { cards: number; carded: number[]; listening: number; doubt: number }> = {
-  2022: { cards: 12, carded: [12, 45, 32, 28, 16, 8], listening: 139, doubt: 0 },
-  2023: { cards: 9, carded: [12, 6, 37, 11, 38, 15], listening: 161, doubt: 0 },
-  2026: { cards: 9, carded: [4, 30, 33, 0, 32, 8], listening: 173, doubt: 0 },
-  2025: { cards: 11, carded: [8, 19, 38, 37, 14, 0], listening: 164, doubt: 0 },
-  2024: { cards: 7, carded: [0, 16, 41, 0, 36, 8], listening: 179, doubt: 0 },
+// Marks per printed question (Q1 to Q6) on the cards without a recording, and the cards and marks with one.
+const SITTINGS: Record<number, { cards: number; carded: number[]; heard: number; listening: number }> = {
+  2022: { cards: 12, carded: [12, 45, 32, 28, 16, 8], heard: 19, listening: 139 },
+  2023: { cards: 9, carded: [12, 6, 37, 11, 38, 15], heard: 20, listening: 161 },
+  2026: { cards: 9, carded: [4, 30, 33, 0, 32, 8], heard: 27, listening: 173 },
+  2025: { cards: 11, carded: [8, 19, 38, 37, 14, 0], heard: 23, listening: 164 },
+  2024: { cards: 7, carded: [0, 16, 41, 0, 36, 8], heard: 29, listening: 179 },
 };
 
 describe('Junior Cycle Music deck', () => {
@@ -54,24 +59,72 @@ describe('Junior Cycle Music deck', () => {
   });
 
   for (const [year, expected] of Object.entries(SITTINGS)) {
-    it(`${year}: the cards and the parts that wait add to the 280 marks the paper prints`, () => {
+    it(`${year}: the cards add to the 280 marks the paper prints`, () => {
       const cards = authored.filter(card => card.year === Number(year));
       expect(cards).toHaveLength(expected.cards);
       const perQuestion = expected.carded.map((_, i) => cards
         .filter(card => card.section === `Q${i + 1}`)
         .reduce((sum, card) => sum + card.totalMarks, 0));
       expect(perQuestion).toEqual(expected.carded);
-      const waiting = sitting(Number(year)).waiting;
-      const marks = (why: string) => waiting.filter(w => w.why === why).reduce((sum, w) => sum + w.marks, 0);
-      expect([marks('listening'), marks('doubt')]).toEqual([expected.listening, expected.doubt]);
-      expect(perQuestion.reduce((a, b) => a + b, 0) + marks('listening') + marks('doubt')).toBe(280);
+      const listening = heard.filter(card => card.year === Number(year));
+      expect([listening.length, listening.reduce((sum, card) => sum + card.totalMarks, 0)]).toEqual([expected.heard, expected.listening]);
+      expect(sitting(Number(year)).waiting).toEqual([]);
+      expect(perQuestion.reduce((a, b) => a + b, 0) + expected.listening).toBe(280);
     });
   }
 
-  // Never a card that cannot be answered without hearing the music (music.md): no card's words send the student to
+  it("a listening card plays its year's own sound file, hosted, and names its excerpt", () => {
+    expect(heard).toHaveLength(118);
+    for (const card of heard) {
+      const file = Number(card.section.slice(1)) <= 3 ? 'JC046CLP045EV.mp3' : 'JC046CLP046EV.mp3';
+      expect(card.audioMaterial!.secFileid, card.id).toBe(file);
+      expect(card.audioMaterial!.canonicalUrl, card.id).toContain(`/${card.year}/${file}`);
+      expect(HOSTED, card.id).toContain(`audio/${card.year}/${file}`);
+      expect(card.audioMaterial!.label, card.id).toMatch(new RegExp(`^Question ${card.section.slice(1)} · Excerpt \\d+(?: and Excerpt \\d+)?$`));
+      // Beside a recording the screen draws no source picture, so the printed one is the question's figure.
+      expect(card.sourceMaterial, card.id).toBeUndefined();
+      if (card.questionFigureKey) expect(card.questionFigureIncludesPrompt, card.id).toBe(false);
+    }
+  });
+
+  // Marks for a note, a tick or a box: only the counts the scheme's own line can give.
+  it('a dictated melody, a rhythm or a set of chord changes pays by the marks the scheme prints', () => {
+    const steps = (id: string) => every.find(card => card.id === id)!.rows!.map(row => row.permittedMarks);
+    expect(steps('jc-music-2026-cl-q3-a')).toEqual(Array(8).fill([0, 2, 3, 4]));
+    expect(steps('jc-music-2025-cl-q3-c')).toEqual(Array(5).fill([0, 2, 3, 4]));
+    expect(steps('jc-music-2023-cl-q4-a')).toEqual(Array(7).fill([0, 1, 2, 4]));
+    expect(steps('jc-music-2022-cl-q5-b')).toEqual(Array(5).fill([0, 1, 2, 4]));
+    expect(steps('jc-music-2025-cl-q5-b')).toEqual([[0, 5, 9, 12, 14, 15]]);
+    expect(steps('jc-music-2024-cl-q6-b-iii')).toEqual([[0, 5, 8, 9]]);
+    expect(steps('jc-music-2026-cl-q3-e-i')).toEqual([[0, 3, 6, 9, 12]]);
+    expect(steps('jc-music-2025-cl-q2-d')).toEqual([[0, 2, 4, 6, 8, 10, 12, 14, 16]]);
+    expect(steps('jc-music-2024-cl-q2-e-ii')![0]).toHaveLength(20);
+    expect(steps('jc-music-2023-cl-q2-a')![0]).toHaveLength(12);
+  });
+
+  it('a row that reads "the scheme prints its answer as a picture" shows that picture', () => {
+    const pictured = heard.filter(card => JSON.stringify(card.rows).includes('The scheme prints its answer as a picture'));
+    expect(pictured).toHaveLength(15);
+    for (const card of pictured) expect(card.figureKey, card.id).toMatch(/^jc-music-\d{4}-CL-scheme-/);
+  });
+
+  // Every printed option of a tick question is a button, and the scheme's answer is one of them.
+  it('a tick question offers its printed options, the right one among them', () => {
+    const plain = (text: string) => text.toLowerCase().replace(/\ba (?=holiday)|(?<=dancing at )(?:a|the) /g, '');
+    for (const card of heard.filter(c => c.questionChoices)) {
+      expect(card.questionChoices!.map(plain), card.id).toContain(plain(card.rows![0].verbatim.split(' — ').at(-1)!));
+    }
+    for (const card of heard.filter(c => c.partChoices)) {
+      for (const [i, part] of card.partChoices!.entries()) {
+        if (part.options.length) expect(part.options.map(plain), `${card.id} ${part.part}`).toContain(plain(card.rows![i].verbatim.split(' — ').at(-1)!));
+      }
+    }
+  });
+
+  // Never a card that cannot be answered without hearing the music, unless it carries the recording: no other card's words send the student to
   // an excerpt, and a lead-in that only names the recordings ("All of the excerpts heard in this question ...") is
   // left out.
-  it('no card sends the student to a recording', () => {
+  it('no card without a recording sends the student to one', () => {
     const LISTEN = /\bexcerpts?\b|\blisten|\bplayed\b|\bheard\b/i;
     expect(authored.filter(card => LISTEN.test(`${card.questionText}\n${card.stem ?? ''}`)).map(card => card.id)).toEqual([]);
   });
@@ -204,7 +257,7 @@ describe('Junior Cycle Music deck', () => {
     const lines = authored.find(c => c.id === 'jc-music-2022-cl-q5-a-i-ii-iii-iv')!.questionText.split('\n');
     expect(lines).toContain('B-flat major');
     expect(lines).toContain('(ii) The dot after the note:');
-    expect(authored.every(card => !/[\uFFFD\uFB00-\uFB06]/.test(JSON.stringify(card)))).toBe(true);
+    expect(every.every(card => !/[\uFFFD\uFB00-\uFB06]/.test(JSON.stringify(card)))).toBe(true);
   });
 
   // 2023 Q5(c)(i): the scheme prints each band's number inside its descriptor ("... sense of direction in" over
@@ -235,7 +288,7 @@ describe('Junior Cycle Music deck', () => {
   // label and the screen hangs every part in its gutter (the desk, 22 Dec 21:45, on 2026 Q3(g)).
   it('every card with labelled parts opens its question text on a label', () => {
     const label = /^\((?:[ivx]+|[a-h])\)\s/;
-    const unhung = authored.filter(c => !label.test(c.questionText) && /\n\((?:[ivx]+|[a-h])\)\s/.test(c.questionText));
+    const unhung = every.filter(c => !label.test(c.questionText) && /\n\((?:[ivx]+|[a-h])\)\s/.test(c.questionText));
     expect(unhung.map(c => c.id)).toEqual([]);
     expect(authored.find(c => c.id === 'jc-music-2023-cl-q5-c-i')!.stem!.split('\n')[0]).toBe('Composing task');
     expect(stemKeepsPrintedBreaks('jc-music')).toBe(true);
@@ -251,8 +304,7 @@ describe('Junior Cycle Music deck', () => {
     expect([q6.slice(1, 5), q6.slice(6, 10)]).toEqual([cadences, cadences]);
   });
 
-  // Paper Trail tags each printed question with the topics that carry most of its marks, cards and waiting parts
-  // together: counted by parts alone, a tie went to the lowest topic id (2023 Q6's 8-mark form part over its 15-mark
+  // Paper Trail tags each printed question with the topics that carry most of its marks: counted by parts alone, a tie went to the lowest topic id (2023 Q6's 8-mark form part over its 15-mark
   // style card).
   it("each question's main tag is the topic that carries most of its marks", () => {
     const tags: { lang: string; year: number; q: { n: string; primary: string; secondary?: string }[] }[] = JSON.parse(
@@ -260,8 +312,7 @@ describe('Junior Cycle Music deck', () => {
     for (const year of Object.keys(SITTINGS).map(Number)) {
       const marks: Record<string, Record<string, number>> = {};
       const add = (n: string, topic: string, m: number) => { (marks[n] ??= {})[topic] = (marks[n][topic] ?? 0) + m; };
-      for (const card of authored.filter(c => c.year === year)) add(card.section.slice(1), card.topicId, card.totalMarks);
-      for (const w of sitting(year).waiting) add(w.parts[0].match(/^Q(\d+)/)![1], `jc-music-${w.topic}`, w.marks);
+      for (const card of every.filter(c => c.year === year)) add(card.section.slice(1), card.topicId, card.totalMarks);
       const entry = tags.find(t => t.lang === 'ev' && t.year === year)!;
       for (const q of entry.q) {
         const top = Math.max(...Object.values(marks[q.n]));
@@ -299,13 +350,16 @@ describe('Junior Cycle Music deck', () => {
     const built = await loadCards('jc-music', 'common');
     const figures: Record<string, { src: string; md5: string; solution?: boolean }> = JSON.parse(
       readFileSync(resolve(ROOT, 'components/MarkBank/figures-jc-music.json'), 'utf8'));
-    expect(built.filter(card => 'figure' in card && card.figure).map(card => card.id).sort()).toEqual([
+    expect(built.filter(card => 'figure' in card && card.figure && !card.audioMaterial).map(card => card.id).sort()).toEqual([
       'jc-music-2022-cl-q2-b', 'jc-music-2022-cl-q2-c', 'jc-music-2022-cl-q3-c-i-ii',
       'jc-music-2023-cl-q3-d', 'jc-music-2023-cl-q4-c-ii-iii-iv',
       'jc-music-2024-cl-q3-f', 'jc-music-2025-cl-q2-a-i-ii-iii-iv-v', 'jc-music-2025-cl-q3-e', 'jc-music-2026-cl-q2-c', 'jc-music-2026-cl-q3-b-i-ii-iii',
       'jc-music-2026-cl-q3-f', 'jc-music-2026-cl-q3-g-ii-iii-iv-v',
     ]);
-    expect(Object.keys(figures).sort()).toEqual([
+    const listening = new Set(heard.flatMap(card => [card.questionFigureKey, card.figureKey]));
+    expect(heard.filter(card => card.questionFigureKey)).toHaveLength(31);
+    for (const key of listening) if (key) expect(figures[key], key).toBeDefined();
+    expect(Object.keys(figures).filter(key => !listening.has(key)).sort()).toEqual([
       'jc-music-2022-CL-scheme-q2-b', 'jc-music-2022-CL-scheme-q2-c', 'jc-music-2022-CL-scheme-q3-c-i-c-ii',
       'jc-music-2023-CL-scheme-q3-d', 'jc-music-2023-CL-scheme-q4-c-ii-c-iii-c-iv',
       'jc-music-2024-CL-scheme-q3-f', 'jc-music-2025-CL-scheme-q2-a-i-a-ii-a-iii-a-iv-a-v', 'jc-music-2025-CL-scheme-q3-e',
@@ -313,25 +367,22 @@ describe('Junior Cycle Music deck', () => {
       'jc-music-2026-CL-scheme-q3-b-i-b-ii-b-iii', 'jc-music-2026-CL-scheme-q3-f', 'jc-music-2026-CL-scheme-q3-g-ii-g-iii-g-iv-g-v',
     ]);
     for (const [key, figure] of Object.entries(figures)) {
-      expect(figure.solution, key).toBe(true);
+      expect(Boolean(figure.solution), key).toBe(key.includes('-CL-scheme-'));
       const bytes = readFileSync(resolve(ROOT, 'public', figure.src.replace(/^\//, '')));
       expect(createHash('md5').update(bytes).digest('hex'), key).toBe(figure.md5);
     }
   });
 
   // Every card files under one of the specification's learning outcomes in curriculum.ts (three strands, 36
-  // outcomes), and so does every part that waits for its recording.
+  // outcomes).
   it('every built card is the authored card, filed under a Music topic in the Topic Atlas', async () => {
     const built = await loadCards('jc-music', 'common');
-    expect(built.map(card => card.id).sort()).toEqual(authored.map(card => card.id).sort());
+    expect(built.map(card => card.id).sort()).toEqual(every.map(card => card.id).sort());
     const subject = CURRICULUM.find(entry => entry.id === 'jc-music');
     const ids = new Set((subject?.strands ?? []).flatMap(strand => strand.subtopics.map(topic => topic.id)));
-    for (const card of authored) {
+    for (const card of every) {
       expect(ids.has(card.topicId), card.id).toBe(true);
       expect(filings.asks[card.id]?.[0], card.id).toEqual([card.topicId]);
-    }
-    for (const year of Object.keys(SITTINGS)) {
-      for (const w of sitting(Number(year)).waiting) expect(ids.has(`jc-music-${w.topic}`), `${year} ${w.parts[0]}`).toBe(true);
     }
   });
 

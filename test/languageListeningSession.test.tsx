@@ -5,6 +5,8 @@ import { audioPlaybackUrl } from '../components/MarkBank/audioStorage';
 import type { CardAudioMaterial, SecCard, SecQuestionCard } from '../types/markBank';
 import { REVIEWED_CARDS as JAPANESE } from '../components/MarkBank/cards/japanese/reviewed';
 
+// These test the page around a recording or video that loaded, or failed to; one with no copy in the app has its own tests.
+vi.mock('../components/MarkBank/audioStorage', async original => ({ ...await original<object>(), playsInApp: () => true }));
 afterEach(cleanup);
 
 // Synthetic UI fixtures, never authored examination data. Both tasks share

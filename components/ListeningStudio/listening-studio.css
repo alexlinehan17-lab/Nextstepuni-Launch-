@@ -323,3 +323,9 @@
 @media (hover: hover) and (pointer: fine) {
   .ls7-qsheet .mb-source-material-trigger:hover { background: var(--hover-tint); }
 }
+
+/* A part whose recording is not in the app: its scheme is there to read, so it keeps its full ink and
+   offers nothing to tick (StudioSitting.tsx, readOnly). */
+.ls-mpart[data-read-only] :disabled { opacity: 1; }
+.ls-mpart[data-read-only] :is(.mb-select-all, .mb-claim-row > .ui-mark) { display: none; }
+.ls-mpart[data-read-only] button.mb-claim-row { grid-template-columns: minmax(0, 1fr) auto; }

@@ -14,14 +14,19 @@ Outputs:
   scripts/markbank/authored/jc-music.json            every card of the sittings built so far (other years kept)
   scripts/atlas-model/filings/jc-music.json          card id -> [topic ids, how decided]
   scripts/paper-trail/topic-tags/tags/jc-music.json  the sitting's per-question topic tags (this year replaced)
-  components/MarkBank/figures-jc-music.json          the scheme's answer pictures, shown after the reveal
+  components/MarkBank/figures-jc-music.json          the scheme's answer pictures, shown after the reveal, and
+                                                     the pictures printed with the listening questions
+
+A listening card (jc-music-sittings/<year>.json `excerpt`) carries the sitting's own recording: the examination's
+music is on two sound files, Questions 1 to 3 on the first and Questions 4 to 6 on the second.
 
 Gates (the build refuses, never repairs): every question word, stem, label and title is the paper's text layer;
 every answer, option, guidance line, band descriptor, band range and note is the scheme's; every census leaf is
-on exactly one card or named once as waiting (answered from a recording); cards and waiting parts add to the
+on exactly one card (or one card an excerpt, where a part asks the same of three) or named once as waiting; cards and waiting parts add to the
 total the paper's cover prints.
 """
 import hashlib
+import io
 import json
 import os
 import re
@@ -41,9 +46,20 @@ DECK = os.path.join(ROOT, 'scripts/markbank/authored/jc-music.json')  # build-de
 FILINGS = os.path.join(ROOT, 'scripts/atlas-model/filings/jc-music.json')
 TAGS = os.path.join(ROOT, 'scripts/paper-trail/topic-tags/tags/jc-music.json')
 FIGURES = os.path.join(ROOT, 'components/MarkBank/figures-jc-music.json')
+FIGURE_DIR = os.path.join(ROOT, 'public/exam-figures/jc-music/markbank')
 BUILT = os.path.join(ROOT, 'components/MarkBank/cards/jc-music/common.ts')
 SITTINGS = os.path.join(HERE, 'jc-music-sittings')
 REVIEWED_AT = '2026-12-22'
+LISTENING_REVIEWED_AT = '2026-12-25'
+# The two sound files of every sitting, 2022 to 2026 (jc/recordings/targets.json). JC046ZLP024EV and ZLP025EV are
+# the practical examination's Aural Memory Tests, not this paper's.
+RECORDINGS = {1: 'JC046CLP045EV.mp3', 2: 'JC046CLP046EV.mp3'}
+
+
+def sound_file(n):
+    return 1 if n <= 3 else 2
+
+
 SEP = ' — '
 ASK_NOTE = 'The scheme prints its answer as a picture: its print is shown on this card.'
 MANGLED = re.compile('[\u0180-\u024f\ufb00-\ufb06\ufffd]')  # Latin Extended-B, ligatures, U+FFFD (a hyphen is not mangled)
@@ -170,11 +186,36 @@ def build(year):
                 'regions': [{'p': cut['p'], 'r': region(cut['box'], pw, ph)} for cut in cuts],
                 'attribution': ATTRIBUTION.format(year=year), 'presentationNote': PRESENT[s['kind']]}
 
-    covered, concepts, carded = {}, {}, 0
+    def recording(n, excerpts, label):
+        # "Question 4 · Excerpt 7 and Excerpt 8": the paper's own words, read by Listening Studio.
+        said = ' and '.join(lifted(f'Excerpt {x}', 'paper', f'{label} recording label') for x in excerpts)
+        half = sound_file(n)
+        url = f'https://www.examinations.ie/archive/exampapers/{year}/{RECORDINGS[half]}'
+        # When the excerpt is first played, measured from the file itself (jc/jc-music/listening-tools/starts.json).
+        start = spec['listening'].get('starts', {}).get(f'{n}-{excerpts[0]}')
+        at = f' Excerpt {excerpts[0]} starts at about {start}.' if start else ''
+        first, last = (1, 3) if half == 1 else (4, 6)
+        return {'kind': 'source-audio',
+                'label': f"{lifted(f'Question {n}', 'paper', f'{label} recording label')} · {said}",
+                # The 2022 cover is set in a font with no text layer, so its title is read from the page.
+                'title': ' · '.join(t if spec['listening'].get('titleFromPage') else lifted(t, 'paper', f'{year} recording title')
+                                    for t in spec['listening']['title']),
+                'playbackUrl': url, 'secFileid': RECORDINGS[half], 'canonicalUrl': url,
+                'attribution': '© State Examinations Commission.',
+                'presentationNote': f'Official recording, sound file {half} of 2: Questions {first} to {last}.{at} '
+                                    'Play the excerpt named on the card.'}
+
+    covered, concepts, carded, named = {}, {}, 0, set()
     for c in spec['cards']:
         n, parts = c['q'], c['parts']
         address = card_address(n, parts)
+        heard = c.get('excerpt')
+        if c.get('name'):
+            # A part that asks the same of three excerpts (2022 Q4(a), 2023 Q1(a)): one card an excerpt.
+            address += '-' + c['name'].lower().replace(' ', '-')
         cid = f'{SUBJECT}-{year}-cl-{address}'
+        if c.get('name'):
+            named.add(cid)
         for p in parts:
             covered.setdefault(part_key(n, p), []).append(cid)
         lines = [lifted(x, 'paper', cid) for x in c['question']]
@@ -187,12 +228,27 @@ def build(year):
             cpt = f'{cpt}-{year}-cl-{address}'
         concepts[cpt] = cid
         card = {'id': cid, 'subjectId': SUBJECT, 'year': year, 'level': LEVEL, 'section': f'Q{n}',
-                'questionRef': card_ref(year, n, parts), 'topicId': f"{SUBJECT}-{c['topic']}",
+                'questionRef': card_ref(year, n, parts) + (f" ({lifted(c['name'], 'paper', f'{cid} name')})" if c.get('name') else ''),
+                'topicId': f"{SUBJECT}-{c['topic']}",
                 'conceptId': cpt, 'questionText': question_text}
         if stem:
             card['stem'] = stem
-        if c.get('source'):
+        if heard and c.get('source'):
+            card['questionFigureKey'] = cid
+            card['questionFigureIncludesPrompt'] = False
+        elif c.get('source'):
             card['sourceMaterial'] = source_material(c['source'], cid)
+        if heard:
+            card['audioMaterial'] = recording(n, heard, cid)
+        choices = [lifted(x, 'paper', f'{cid} choice') for x in c.get('choices', [])]
+        part_choices = [{'part': pc['part'], 'options': [lifted(o, 'paper', f'{cid} part choice') for o in pc['options']]}
+                        for pc in c.get('partChoices', [])]
+        if choices:
+            card['questionChoices'] = choices
+            if c.get('pick'):
+                card['questionChoicesPick'] = c['pick']
+        if part_choices:
+            card['partChoices'] = part_choices
         if c['kind'] == 'question':
             rows = []
             for i, r in enumerate(c['rows'], 1):
@@ -201,13 +257,17 @@ def build(year):
                     # A box the scheme numbers (2026 Q2(c) "Box 1 — C"): the name is the scheme picture's
                     # numbering, the answer the scheme's; build-deck traces the part after the dash.
                     v = lifted(r['v'], 'scheme', f'{cid} row')
-                    row = {'id': rid, 'kind': 'point', 'verbatim': f"{r['box']}{SEP}{v}" if r.get('box') else v,
+                    # `head`: the paper's own label or statement, the answer the scheme's (a listening card's ticks).
+                    front = r.get('box') or (lifted(r['head'], 'paper', f'{cid} answer label') if r.get('head') else None)
+                    row = {'id': rid, 'kind': 'point', 'verbatim': f'{front}{SEP}{v}' if front else v,
                            'marks': r['m']}
                 elif r['t'] == 'criterion':
                     # A describe part the scheme marks out of its total by how full the answer is (2026 Q1(f)
                     # "Fully correct = 4 marks ... Some merit = 1 mark"): the answer line's label is the paper's,
                     # the answers the scheme lists are the scheme's, and the student places themself 0 to the top.
-                    head = lifted(r['head'], 'paper', f'{cid} answer label')
+                    # A dictated note or a chord box (`box`) is numbered left to right, as the scheme says to mark
+                    # it; a rhythm marked a mark a note has no label, only the scheme's own marking line.
+                    head = r.get('box') or (lifted(r['head'], 'paper', f'{cid} answer label') if r.get('head') else '')
                     # The marks a student may claim, rising from 0 to the top: every mark between, or only the
                     # marks the scheme prints (2025 Q2(a)(i) "If written as ¾ = 4 marks", "If only number 3
                     # written = 2 marks": 0, 2 or 4). build-deck's tariff check reads them the same way.
@@ -220,7 +280,7 @@ def build(year):
                         v = '\n'.join(lifted(x, 'scheme', f'{cid} criterion') for x in r['v'])
                         verbatim = f'{head}{SEP.rstrip()}\n{v}'
                     else:
-                        verbatim = f"{head}{SEP}{lifted(r['v'], 'scheme', f'{cid} criterion')}"
+                        verbatim = (head + SEP if head else '') + lifted(r['v'], 'scheme', f'{cid} criterion')
                     row = {'id': rid, 'kind': 'criterion', 'verbatim': verbatim, 'marks': r['m'],
                            'permittedMarks': r['steps']}
                 elif r['t'] == 'ask':
@@ -244,8 +304,11 @@ def build(year):
                 else:
                     refusals.append(f'{cid}: unknown row kind {r["t"]}')
                     continue
-                if r.get('schemeNote'):
-                    row['contextNote'] = notes(r['schemeNote'], f'{cid} scheme note')
+                if r.get('picture') and not c.get('answerPicture'):
+                    refusals.append(f'{cid}: a row answered in the scheme picture needs it')
+                if r.get('schemeNote') or r.get('picture'):
+                    row['contextNote'] = '\n'.join(([ASK_NOTE] if r.get('picture') else [])
+                                                   + ([notes(r['schemeNote'], f'{cid} scheme note')] if r.get('schemeNote') else []))
                 rows.append(row)
             total = sum(r['group']['perOption'] * r['group']['claimMax'] if r['kind'] == 'anyN' else r['marks']
                         for r in rows)
@@ -255,8 +318,11 @@ def build(year):
                 card['practiceNotes'] = c['practice']
             if c.get('answerPicture'):
                 card['figureKey'] = answer_key(year, n, parts)
-            card['qa'] = {'gates': ['paper-text-lift', 'scheme-text-lift', 'printed-tariff'],
-                          'humanReviewedBy': 'agent-verified', 'humanReviewedAt': REVIEWED_AT}
+            gates = ['paper-text-lift', 'scheme-text-lift', 'printed-tariff']
+            if c.get('ticks'):
+                gates.append('tick-read-from-page')
+            card['qa'] = {'gates': gates, 'humanReviewedBy': 'agent-verified',
+                          'humanReviewedAt': LISTENING_REVIEWED_AT if heard else REVIEWED_AT}
         else:
             criteria = []
             for k in c['criteria']:
@@ -303,7 +369,7 @@ def build(year):
         waiting_marks += w['marks']
     for k in leaves:
         got = covered.pop(k, [])
-        if len(got) != 1:
+        if len(got) != 1 and not (len(got) > 1 and set(got) <= named):
             refusals.append(f'{P.ref(leaves[k])}: on {got or "nothing"}')
     for k, v in covered.items():
         refusals.append(f'{v}: part {k} is not a census leaf')
@@ -355,7 +421,38 @@ def write_crops(year, spec, cards, out_dir):
                 pix.save(os.path.join(out_dir, f"source-{year}-{card['id'].split('-cl-')[1]}-{i}-p{r['p']}.png"))
 
 
-def answer_pictures(year, spec):
+def question_figures(year, spec, cards):
+    """Each listening card's printed picture, cut from the paper at the sitting's boxes, one under the other. Beside a
+    recording the card screen draws no sourceMaterial picture, so a listening card's print is its question figure."""
+    from PIL import Image
+    made = {}
+    with fitz.open(P.paper_path(year)) as doc:
+        for card, c in zip(cards, spec['cards']):
+            key = card.get('questionFigureKey')
+            if not key:
+                continue
+            s = spec['sources'][c['source']]
+            shots = []
+            for cut in [{'p': s['p'], 'box': s['box']}] + s.get('more', []):
+                shot = doc[cut['p'] - 1].get_pixmap(clip=fitz.Rect(*cut['box']), dpi=150)
+                shots.append(Image.open(io.BytesIO(shot.tobytes('png'))).convert('RGB'))
+            sheet = Image.new('RGB', (max(i.width for i in shots), sum(i.height for i in shots) + 12 * (len(shots) - 1)), 'white')
+            top = 0
+            for i in shots:
+                sheet.paste(i, (0, top))
+                top += i.height + 12
+            out = io.BytesIO()
+            sheet.quantize(256, method=Image.Quantize.MEDIANCUT).save(out, 'png', optimize=True)
+            os.makedirs(FIGURE_DIR, exist_ok=True)
+            with open(os.path.join(FIGURE_DIR, f'{key}.png'), 'wb') as f:
+                f.write(out.getvalue())
+            made[key] = {'src': f'/exam-figures/{SUBJECT}/markbank/{key}.png', 'md5': hashlib.md5(out.getvalue()).hexdigest(),
+                         'alt': s['alt'], 'lettersVisible': [], 'labelMeanings': [], 'questionRef': card['questionRef'],
+                         'year': year, 'level': LEVEL, 'attribution': ATTRIBUTION.format(year=year)}
+    return made
+
+
+def answer_pictures(year, spec, cards):
     """Crop each answer picture from the scheme page and record it in the subject's figure manifest."""
     manifest = json.load(open(FIGURES)) if os.path.exists(FIGURES) else {}
     manifest = {k: v for k, v in manifest.items() if v.get('year') != year}
@@ -373,6 +470,7 @@ def answer_pictures(year, spec):
                              'labelMeanings': [], 'questionRef': card_ref(year, c['q'], c['parts']), 'year': year,
                              'level': 'common', 'schemePage': pic['p'],
                              'attribution': f'SEC Junior Cycle Music {year} Common Level marking scheme — © State Examinations Commission'}
+    manifest.update(question_figures(year, spec, cards))
     return dict(sorted(manifest.items()))
 
 
@@ -450,7 +548,7 @@ def main():
     deck = sorted(keep + cards, key=lambda c: (-c['year'], [int(x) if x.isdigit() else x for x in re.split(r'(\d+)', c['id'])]))
     outputs = {DECK: dump(deck), FILINGS: dump(update_filings(cards)), TAGS: dump(update_tags(year, qtags))}
     if any(c.get('answerPicture') for c in spec['cards']) or os.path.exists(FIGURES):
-        outputs[FIGURES] = dump(answer_pictures(year, spec))
+        outputs[FIGURES] = dump(answer_pictures(year, spec, cards))
     print(f'{year}: {len(cards)} cards, {sum(c["totalMarks"] for c in cards)} marks; joins {len(joins)}; '
           f'parts waiting {len(waiting)} ({sum(1 for _, w in waiting if w == "listening")} listening, '
           f'{sum(1 for _, w in waiting if w != "listening")} doubt); refusals {len(refusals)}')

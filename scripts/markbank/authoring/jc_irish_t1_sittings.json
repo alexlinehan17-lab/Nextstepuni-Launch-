@@ -1,7 +1,40 @@
 {
- "about": "Junior Cycle Irish T1 (code 083): the cards of each sitting, built by jc_irish_t1_cards.py. Every line of a question is lifted from the paper and every answer, mark and band from the main marking scheme (never the Aguisín or SMM pages); the builder refuses any it cannot find. Roinn A (Cluastuiscint, Q1-3) waits for its recordings and is not carded here.",
+ "about": "Junior Cycle Irish T1 (code 083): the cards of each sitting, built by jc_irish_t1_cards.py. Every line of a question is lifted from the paper and every answer, mark and band from the main marking scheme (never the Aguisín or SMM pages); the builder refuses any it cannot find. Roinn A (Cluastuiscint, Q1-3) is carded in a sitting whose \"listening\" names its recording; its lines are written by jc/jc-irish-t1/listening-tools/make_listening.py in the lanes folder.",
  "2026": {
+  "listening": {
+   "recording": "JC083ZLP017IV.mp3",
+   "title": [
+    "Roinn A",
+    "Cluastuiscint"
+   ],
+   "starts": {
+    "1": "1:24",
+    "2": "5:11",
+    "3": "8:06"
+   }
+  },
   "sources": {
+   "ol-q3": {
+    "level": "ordinary",
+    "kind": "question-figure",
+    "label": "Roinn A",
+    "title": "Ceist 3",
+    "page": 5,
+    "box": [
+     55,
+     157,
+     541,
+     314
+    ],
+    "ack": [
+     [
+      "Na híomhánna ar leathanach 5:",
+      "www.universityrooms.ie, www.oriamscotland.com, www.gaelscoilnaduglaise.ie,",
+      "www.freepik.com"
+     ]
+    ],
+    "alt": "The four pictures printed in a row for Ceist 3(a), each with its name below it, from left to right: Ollscoil, a large stone building; Halla spóirt, an indoor sports hall; Gaelscoil, a school building with the sign of a Gaelscoil; Naíonra, a small building with brightly coloured walls."
+   },
    "hl-q4": {
     "level": "higher",
     "kind": "source-text",
@@ -120,6 +153,609 @@
    ]
   },
   "cards": [
+   {
+    "level": "higher",
+    "q": 1,
+    "parts": [
+     "a"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "tick": true,
+    "question": [
+     "Cad é an post nua atá faighte ag Deirdre Ní Choistín?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "Ceannasaí nuachta TG4",
+     "Ard-Stiúrthóir TG4",
+     "Bainisteoir cumarsáide"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Ard-Stiúrthóir TG4",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 1,
+    "parts": [
+     "b"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "tick": true,
+    "question": [
+     "Cén bhliain a thosaigh Deirdre Ní Choistín ag obair le TG4?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "1996",
+     "1999",
+     "2017"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "1999",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 1,
+    "parts": [
+     "c"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "stem": "Cloisfidh tú mír ó chlár raidió sa cheist seo.",
+    "question": [
+     "Cad é Molscéal?"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Ardán ar líne",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 1,
+    "parts": [
+     "d"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 6,
+    "question": [
+     "Luaigh dhá chlár ar bith ar chaith Deirdre blianta ag obair mar léiritheoir agus mar stiúrthóir orthu."
+    ],
+    "rows": [
+     {
+      "t": "anyN",
+      "options": [
+       "7 Lá",
+       "Comhrá",
+       "Róisín",
+       "Léirmheas Leabhar"
+      ],
+      "claim": 2,
+      "per": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 2,
+    "parts": [
+     "a"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "tick": true,
+    "question": [
+     "Cad a rinne tomhaltóirí i nDún na nGall anuraidh?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "Chaith siad an tsuim is mó airgid ar bhronntanais Nollag.",
+     "Chaith siad an tsuim is lú airgid ar bhronntanais Nollag.",
+     "Chaith siad fiche a dó milliún euro ar bhronntanais Nollag."
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Chaith siad an tsuim is lú airgid ar bhronntanais Nollag.",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 2,
+    "parts": [
+     "b"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "question": [
+     "Cé mhéad airgid ar an meán a caitheadh ar bhronntanais Nollag i nDún na nGall anuraidh?"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "€537 ar an mheán",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 2,
+    "parts": [
+     "c"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 6,
+    "question": [
+     "Luaigh dhá áit ar chaith tomhaltóirí i nDún na nGall airgead le linn Sheachtain na Nollag anuraidh."
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Siopaí",
+      "m": 3
+     },
+     {
+      "t": "point",
+      "v": "Ar líne",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 2,
+    "parts": [
+     "d"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "question": [
+     "Cén dáta anuraidh a caitheadh dhá mhilliún déag euro i siopaí na tíre?"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "22 de mhí na Nollag",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 3,
+    "parts": [
+     "a"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "question": [
+     "Cé a thug cuairt ar Ghaelscoil na Dúglaise ar maidin?"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "An Taoiseach",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 3,
+    "parts": [
+     "b"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "question": [
+     "Cá bhfuil Gaelscoil na Dúglaise suite?"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Corcaigh",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 3,
+    "parts": [
+     "c"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "question": [
+     "Cé mhéad dalta atá sa scoil anois?"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Breis agus 400 dalta",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 3,
+    "parts": [
+     "d"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "question": [
+     "Cén bhliain a tógadh foirgneamh nua don scoil?"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "1996",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 3,
+    "parts": [
+     "e"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "question": [
+     "Cad a osclaíodh sa scoil inniu?"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Ionad súgartha nua",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 1,
+    "parts": [
+     "a"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "practice": [
+     "The Ordinary Level scheme prints its tick beside “Bainisteoir ar RTÉ”. The Higher Level scheme for the same recording gives “Ard-Stiúrthóir TG4” (2026 HL Q1(a)). The two do not agree."
+    ],
+    "question": [
+     "Cad é an post nua atá ag Deirdre Ní Choistín?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "Ard-Stiúrthóir TG4",
+     "Bainisteoir ar RTÉ",
+     "Léiritheoir an chláir"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Bainisteoir ar RTÉ",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 1,
+    "parts": [
+     "b"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "practice": [
+     "The Ordinary Level scheme prints its tick beside “2017”. The Higher Level scheme asks the same question about the same recording and gives “1999” (2026 HL Q1(b)). The two do not agree."
+    ],
+    "question": [
+     "Cén bhliain a thosaigh Deirdre Ní Choistín ag obair le TG4?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "1996",
+     "1999",
+     "2017"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "2017",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 1,
+    "parts": [
+     "c"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cad is ainm don ardán ar líne a thosaigh Deirdre Ní Choistín?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "TG4",
+     "RTÉ",
+     "Molscéal"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Molscéal",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 1,
+    "parts": [
+     "d"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "question": [
+     "Luaigh clár amháin ar chaith Deirdre blianta ag obair mar léiritheoir agus mar stiúrthóir air."
+    ],
+    "rows": [
+     {
+      "t": "anyN",
+      "options": "7 Lá/ Comhrá / Róisín / Léirmheas Leabhar.",
+      "claim": 1,
+      "per": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 2,
+    "parts": [
+     "a"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cé mhéad airgid ar an meán a caitheadh ar bhronntanais Nollag i nDún na nGall anuraidh?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "€530",
+     "€537",
+     "€573"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "€537",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 2,
+    "parts": [
+     "b"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cén áit ar chaith tomhaltóirí airgead i nDún na nGall le linn sheachtain na Nollag anuraidh?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "I mbanc AIB",
+     "I ngach contae sa tír",
+     "I siopaí agus ar líne"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "I siopaí agus ar líne",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 2,
+    "parts": [
+     "c"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cé a rinne an anailís ar chúrsaí caiteachais ar chártaí bainc?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "Banc AIB",
+     "Tomhaltóirí",
+     "Siopaí"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Banc AIB",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 2,
+    "parts": [
+     "d"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "question": [
+     "Cén dáta anuraidh a caitheadh dhá mhilliún déag euro i siopaí na tíre?"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "22 de mhí na Nollag / 22/12/2025 / 22 Nollag",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 3,
+    "parts": [
+     "a"
+    ],
+    "topic": "5-1",
+    "source": "ol-q3",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cén pictiúr a théann leis an bpíosa seo? Cuir tic (✓) leis an bpictiúr ceart."
+    ],
+    "choices": [
+     "Ollscoil",
+     "Halla spóirt",
+     "Gaelscoil",
+     "Naíonra"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Gaelscoil",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 3,
+    "parts": [
+     "b"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cén bhliain a bunaíodh an scoil?"
+    ],
+    "choices": [
+     "1985",
+     "1996",
+     "2024"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "1996",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 3,
+    "parts": [
+     "c"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cé mhéad dalta atá sa scoil anois?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "30 dalta",
+     "200 dalta",
+     "400 dalta"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "400 dalta",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 3,
+    "parts": [
+     "d"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "question": [
+     "Cad a osclaíodh sa scoil inniu?"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Ionad súgartha nua",
+      "m": 5
+     }
+    ]
+   },
    {
     "level": "higher",
     "q": 4,
@@ -1485,7 +2121,59 @@
   ]
  },
  "2025": {
+  "listening": {
+   "recording": "JC083ZLP017IV.mp3",
+   "title": [
+    "Roinn A",
+    "Cluastuiscint"
+   ],
+   "starts": {
+    "1": "1:24",
+    "2": "4:13",
+    "3": "9:10"
+   }
+  },
   "sources": {
+   "ol-q1": {
+    "level": "ordinary",
+    "kind": "question-figure",
+    "label": "Roinn A",
+    "title": "Ceist 1",
+    "page": 3,
+    "box": [
+     55,
+     201,
+     541,
+     334
+    ],
+    "ack": [
+     [
+      "Na híomhánna ar leathanach 3:",
+      "www.donegallive.ie, www.charliebyrne.ie, www.vimeo.com, www.sportsdaz.com"
+     ]
+    ],
+    "alt": "The four pictures printed in a row for Ceist 1(a), each with a name on it, from left to right: Gaoth Dobhair, a boat on a beach below houses and a mountain; Conamara, a rainbow over a shore; Corca Dhuibhne, green cliffs and blue sea; Corcaigh, a red crest with a ship between two towers."
+   },
+   "ol-q3": {
+    "level": "ordinary",
+    "kind": "question-figure",
+    "label": "Roinn A",
+    "title": "Ceist 3",
+    "page": 5,
+    "box": [
+     54,
+     157,
+     541,
+     295
+    ],
+    "ack": [
+     [
+      "Na híomhánna ar leathanach 5:",
+      "www.wikipedia.org, www.outsideline.com, www.donegallive.ie, www.olympics.com"
+     ]
+    ],
+    "alt": "The four pictures printed in a row for Ceist 3(a), each with its name below it, from left to right: Rothaíocht, cyclists on a road; Rith, a crowd of runners; Railí, a red car on a gravel road; Snámh, swimmers in a pool."
+   },
    "hl-q4": {
     "level": "higher",
     "kind": "source-text",
@@ -1633,6 +2321,618 @@
    ]
   },
   "cards": [
+   {
+    "level": "higher",
+    "q": 1,
+    "parts": [
+     "a"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "tick": true,
+    "question": [
+     "Cé hiad na daoine atá ag glacadh páirte i Stáitse na nÓg?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "Múinteoirí bunscoile agus iar-bhunscoile",
+     "Leanaí bunscoile agus iar-bhunscoile",
+     "Daoine fásta ó Chorca Dhuibhne"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Leanaí bunscoile agus iar-bhunscoile",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 1,
+    "parts": [
+     "b"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "question": [
+     "Cé mhéad leanbh a bhí ar an stáitse aréir in Áras Bhréanainn?"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "(timpeall) 100 leanbh",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 1,
+    "parts": [
+     "c"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "question": [
+     "Cathain a bheidh an comórtas scéalaíochta ar siúl?"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Anocht",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 1,
+    "parts": [
+     "d"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 6,
+    "question": [
+     "Luaigh dhá chomórtas a bheidh ar siúl san oíche amárach."
+    ],
+    "rows": [
+     {
+      "t": "anyN",
+      "options": "Agallaimh beirte / lúibíní / amhránaíochta",
+      "claim": 2,
+      "per": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 2,
+    "parts": [
+     "a"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "tick": true,
+    "question": [
+     "Cuir tic (✓) le rud amháin úsáideach atá sa Teasáras Gaeilge-Béarla."
+    ],
+    "choices": [
+     "Nathanna cainte",
+     "Aistí",
+     "Filíocht"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Nathanna cainte",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 2,
+    "parts": [
+     "b"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "tick": true,
+    "question": [
+     "Cé mhéad bliain a chaith Garry Bannister ag obair ar an Teasáras Gaeilge-Béarla?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "20 bliain",
+     "40 bliain",
+     "70 bliain"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "40 bliain",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 2,
+    "parts": [
+     "c"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "tick": true,
+    "question": [
+     "Cé mhéad leathanach atá sa Teasáras Gaeilge-Béarla?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "Os cionn 40 leathanach",
+     "Os cionn 1,000 leathanach",
+     "Os cionn 7,000 leathanach"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Os cionn 1,000 leathanach",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 2,
+    "parts": [
+     "d"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "question": [
+     "Luaigh foinse amháin a d'úsáid Garry Bannister."
+    ],
+    "rows": [
+     {
+      "t": "anyN",
+      "options": "Ó gach canúint / ó gach údar / tá an oiread sin léite agamsa / ó gach uile áit / cainteoirí dúchais / litríocht.",
+      "claim": 1,
+      "per": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 2,
+    "parts": [
+     "e"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "question": [
+     "Luaigh úsáid amháin a d'fhéadfaí a bhaint as an Teasáras Gaeilge-Béarla."
+    ],
+    "rows": [
+     {
+      "t": "anyN",
+      "options": "Ag scríobh aiste / ag iarraidh píosa filíochta a scríobh / úrscéal a chur le chéile / tá gramadach nó treoir don ghramadach Gaeilge ann / scríobh",
+      "claim": 1,
+      "per": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 3,
+    "parts": [
+     "a"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "tick": true,
+    "question": [
+     "Cé mhéad carr atá ag glacadh páirte i Railí Idirnáisiúnta Dhún na nGall?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "20",
+     "200",
+     "279"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "200",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 3,
+    "parts": [
+     "b"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "tick": true,
+    "question": [
+     "Cén lá a chríochnóidh an railí?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "Inniu",
+     "Amárach",
+     "Dé Domhnaigh"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Dé Domhnaigh",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 3,
+    "parts": [
+     "c"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "question": [
+     "Cad a deirtear faoi na hóstáin agus faoi na tithe lóistín i Leitir Ceanainn?"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Lán don deireadh seachtaine",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 3,
+    "parts": [
+     "d"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 6,
+    "question": [
+     "Luaigh dhá phointe eolais ón mír faoi na Gardaí."
+    ],
+    "rows": [
+     {
+      "t": "anyN",
+      "options": [
+       "Beidh siad iontach feiceálach",
+       "Beidh os cionn 200 Garda ar dualgas",
+       "Beidh héileacaptar na nGardaí ar fáil chomh maith.",
+       "Beidh siad le feiceáil ar na bóithre an deireadh seachtaine seo."
+      ],
+      "claim": 2,
+      "per": 3
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 1,
+    "parts": [
+     "a"
+    ],
+    "topic": "5-2",
+    "source": "ol-q1",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cá háit a bhfuil Stáitse na nÓg ar siúl? Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "place": "Third picture from the left",
+      "m": 5,
+      "note": "This picture has “Corca Dhuibhne” printed on it."
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 1,
+    "parts": [
+     "b"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cé mhéad leanbh a bhí ar an stáitse in Áras Bhréanainn aréir?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "Fiche leanbh",
+     "Timpeall céad leanbh",
+     "Os cionn céad caoga leanbh"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Timpeall céad leanbh",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 1,
+    "parts": [
+     "c"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cathain a bheidh an comórtas scéalaíochta ar siúl?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "Anocht",
+     "Oíche amárach",
+     "Oíche arú amárach"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Anocht",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 1,
+    "parts": [
+     "d"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "question": [
+     "Luaigh comórtas amháin a bheidh ar siúl san oíche amárach."
+    ],
+    "rows": [
+     {
+      "t": "anyN",
+      "options": "Agallaimh beirte / lúibíní / amhránaíocht",
+      "claim": 1,
+      "per": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 2,
+    "parts": [
+     "a"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cad atá sa Teasáras Gaeilge-Béarla?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "Focail, nathanna cainte agus seanfhocail",
+     "Aistí agus scéalta",
+     "Prós agus filíocht"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Focail, nathanna cainte agus seanfhocail",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 2,
+    "parts": [
+     "b"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cé mhéad bliain a chaith Garry Bannister ag obair ar an Teasáras?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "30 bliain",
+     "40 bliain",
+     "70 bliain"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "40 bliain",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 2,
+    "parts": [
+     "c"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cé mhéad leathanach atá sa Teasáras Gaeilge-Béarla?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "Os cionn daichead leathanach",
+     "Os cionn míle leathanach",
+     "Os cionn seacht gcéad míle leathanach"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Os cionn míle leathanach",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 2,
+    "parts": [
+     "d"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "question": [
+     "Luaigh úsáid amháin ar féidir le daoine a bhaint as an Teasáras Gaeilge-Béarla."
+    ],
+    "rows": [
+     {
+      "t": "anyN",
+      "options": "Scríobh aiste / ag scríobh píosa filíochta / úrscéal a chur le chéile / tá gramadach nó treoir don ghramadach Gaeilge",
+      "claim": 1,
+      "per": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 3,
+    "parts": [
+     "a"
+    ],
+    "topic": "5-1",
+    "source": "ol-q3",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cén pictiúr a théann leis an mír seo? Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "Rothaíocht",
+     "Rith",
+     "Railí",
+     "Snámh"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Railí",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 3,
+    "parts": [
+     "b"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cén lá a cuireadh tús le Railí Idirnáisiúnta Dhún na nGall?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "Dé Domhnaigh",
+     "Inné",
+     "Inniu"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Inniu",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 3,
+    "parts": [
+     "c"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cé mhéad is fiú an railí do Dhún na nGall?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "Ar a laghad €25 milliún",
+     "Ar a laghad €100 milliún",
+     "Ar a laghad €279 milliún"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Ar a laghad €25 milliún",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 3,
+    "parts": [
+     "d"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "question": [
+     "Cé mhéad Garda a bheidh ar dualgas ag an deireadh seachtaine?"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "(níos mó ná) 200",
+      "m": 5
+     }
+    ]
+   },
    {
     "level": "higher",
     "q": 4,
@@ -2948,7 +4248,59 @@
   ]
  },
  "2024": {
+  "listening": {
+   "recording": "JC083ZLP017IV.mp3",
+   "title": [
+    "Roinn A",
+    "Cluastuiscint"
+   ],
+   "starts": {
+    "1": "1:24",
+    "2": "4:14",
+    "3": "6:51"
+   }
+  },
   "sources": {
+   "ol-q1": {
+    "level": "ordinary",
+    "kind": "question-figure",
+    "label": "Roinn A",
+    "title": "Ceist 1",
+    "page": 3,
+    "box": [
+     56,
+     336,
+     540,
+     457
+    ],
+    "ack": [
+     [
+      "Na híomhánna ar leathanach 3: www.needpix.com, www.hammacherschlemmer.com, www.electricskyline.com,",
+      "www.wordpress.com"
+     ]
+    ],
+    "alt": "The four pictures printed in a row for Ceist 1(b), from left to right: the headlight of a car; a hand holding a lit torch; street lights along a road at night; a crescent moon and stars."
+   },
+   "ol-q2": {
+    "level": "ordinary",
+    "kind": "question-figure",
+    "label": "Roinn A",
+    "title": "Ceist 2",
+    "page": 4,
+    "box": [
+     55,
+     163,
+     539,
+     294
+    ],
+    "ack": [
+     [
+      "An íomhá ar leathanach 4:",
+      "www.fibin.ie"
+     ]
+    ],
+    "alt": "The four pictures printed in a row for Ceist 2(a), each the same drawing of a television with the words Meangadh Fíbín, under a different day, from left to right: Déardaoin; Dé hAoine; Dé Sathairn; Dé Domhnaigh."
+   },
    "hl-q4": {
     "level": "higher",
     "kind": "source-text",
@@ -3065,6 +4417,618 @@
    ]
   },
   "cards": [
+   {
+    "level": "higher",
+    "q": 1,
+    "parts": [
+     "a"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "tick": true,
+    "question": [
+     "Cé mhéad a chosnóidh na soilse sráide nua?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "€4.1 milliún",
+     "€2.1 milliún",
+     "€780"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "€4.1 milliún",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 1,
+    "parts": [
+     "b"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "tick": true,
+    "question": [
+     "Cén difríocht atá idir na soilse sráide nua agus na seansoilse sráide?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "Úsáideann na soilse sráide nua níos mó leictreachais.",
+     "Úsáideann na soilse sráide nua níos lú leictreachais.",
+     "Úsáideann na soilse sráide nua solas na gréine."
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Úsáideann na soilse sráide nua níos lú leictreachais.",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 1,
+    "parts": [
+     "c"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "tick": true,
+    "question": [
+     "Cén post atá ag Uinsinn Finn? Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "Innealtóir",
+     "Leictreoir",
+     "Craoltóir"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Innealtóir",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 1,
+    "parts": [
+     "d"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "question": [
+     "Cén t-am den bhliain a bheidh na soilse sráide ar fad athraithe?"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Deireadh na bliana",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 1,
+    "parts": [
+     "e"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "question": [
+     "Cad é an costas atá luaite chun solas sráide amháin a athrú?"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Idir €420 agus €780",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 2,
+    "parts": [
+     "a"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "tick": true,
+    "question": [
+     "Cén lá a bheidh na héisteachtaí ar siúl?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "Dé Sathairn",
+     "Dé Domhnaigh",
+     "Dé Luain"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Dé Sathairn",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 2,
+    "parts": [
+     "b"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "tick": true,
+    "question": [
+     "Cén t-am a bheidh na héisteachtaí ar siúl?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "10.00 a.m. ─ 12.00 p.m.",
+     "12.00 p.m. ‒ 2.30 p.m.",
+     "10.00 a.m. ‒ 2.00 p.m."
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "10.00 a.m. ‒ 2.00 p.m.",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 2,
+    "parts": [
+     "c"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "question": [
+     "Cad a bheidh á thaifeadadh?"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Clár teilifíse",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 2,
+    "parts": [
+     "d"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 6,
+    "question": [
+     "Tabhair dhá phointe eolais faoi na daoine atá ag teastáil."
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Buachaillí",
+      "m": 3
+     },
+     {
+      "t": "anyN",
+      "options": "Cailíní / ocht mbliana d’aois / daoine fásta",
+      "claim": 1,
+      "per": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 3,
+    "parts": [
+     "a"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "tick": true,
+    "question": [
+     "Cá háit a bhfuil an bailiúchán ar siúl?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "I Scoil Náisiúnta Ghort an Choirce",
+     "I scoil náisiúnta i mBaile Átha Cliath",
+     "In ionad lae do dhaoine gan dídean"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "I Scoil Náisiúnta Ghort an Choirce",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 3,
+    "parts": [
+     "b"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "tick": true,
+    "question": [
+     "Cad atá á bhailiú ag an gcarthanacht?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "Airgead",
+     "Earraí Nollag",
+     "Éadaí"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Éadaí",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 3,
+    "parts": [
+     "c"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 6,
+    "question": [
+     "Tabhair dhá phointe eolais faoi Ionad Lae na gCaipisíneach."
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Do dhaoine gan dídean",
+      "m": 3
+     },
+     {
+      "t": "anyN",
+      "options": "I mBaile Átha Cliath / cúis iontach",
+      "claim": 1,
+      "per": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 3,
+    "parts": [
+     "d"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "question": [
+     "Cén uair a chríochnóidh an bailiúchán?"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "naoú lá déag de mhí na Nollag/ 19/12",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 1,
+    "parts": [
+     "a"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cén Chomhairle Cathrach a luaitear sa mhír seo?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "Comhairle Cathrach Bhaile Átha Cliath",
+     "Comhairle Cathrach na Gaillimhe",
+     "Comhairle Cathrach Luimnigh"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Comhairle Cathrach na Gaillimhe",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 1,
+    "parts": [
+     "b"
+    ],
+    "topic": "5-1",
+    "source": "ol-q1",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cén pictiúr a théann leis an mír seo?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "place": "Third picture from the left",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 1,
+    "parts": [
+     "c"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cén uair a bheidh na soilse ar fad athraithe? Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "Deireadh na seachtaine",
+     "Deireadh na míosa",
+     "Deireadh na bliana"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Deireadh na bliana",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 1,
+    "parts": [
+     "d"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cad é an costas is lú chun solas sráide amháin a athrú? Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "€4.1 milliún",
+     "€420",
+     "€780"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "€420",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 2,
+    "parts": [
+     "a"
+    ],
+    "topic": "5-2",
+    "source": "ol-q2",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cén lá a bheidh na héisteachtaí ar siúl?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "Déardaoin",
+     "Dé hAoine",
+     "Dé Sathairn",
+     "Dé Domhnaigh"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Dé Sathairn",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 2,
+    "parts": [
+     "b"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cén t-am a thosóidh na héisteachtaí?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "9.30 a.m.",
+     "10.00 a.m.",
+     "2.00 p.m."
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "10.00 a.m.",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 2,
+    "parts": [
+     "c"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "question": [
+     "Cá mbeidh an taifeadadh ar siúl sa bhliain nua?"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Ciarraí",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 2,
+    "parts": [
+     "d"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "question": [
+     "Cén uimhir theileafóin a luaitear?"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "091 50585",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 3,
+    "parts": [
+     "a"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cad atá á bhailiú ag an gcarthanacht?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "Milseáin",
+     "Éadaí",
+     "Airgead"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Éadaí",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 3,
+    "parts": [
+     "b"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cé dó a bhfuil an bailiúchán ar siúl?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "Do dhaltaí scoile",
+     "Don phríomhoide",
+     "Do dhaoine gan dídean"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Do dhaoine gan dídean",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 3,
+    "parts": [
+     "c"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "question": [
+     "Cén mhí a chríochnóidh an bailiúchán?"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Mí na Nollag",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 3,
+    "parts": [
+     "d"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "question": [
+     "Cén áit a bhfuil Ionad Lae na gCaipisíneach suite?"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Baile Átha Cliath.",
+      "m": 5
+     }
+    ]
+   },
    {
     "level": "higher",
     "q": 4,
@@ -4319,7 +6283,59 @@
   ]
  },
  "2023": {
+  "listening": {
+   "recording": "JC083ZLP017IV.mp3",
+   "title": [
+    "Roinn A",
+    "Cluastuiscint"
+   ],
+   "starts": {
+    "1": "1:25",
+    "2": "4:16",
+    "3": "7:00"
+   }
+  },
   "sources": {
+   "ol-q1": {
+    "level": "ordinary",
+    "kind": "question-figure",
+    "label": "Roinn A",
+    "title": "Ceist 1",
+    "page": 3,
+    "box": [
+     55,
+     208,
+     541,
+     341
+    ],
+    "ack": [
+     [
+      "Na híomhánna ar leathanach 3:",
+      "www.irishtech.ie, www.flyithaca.com, www.buseireann.ie, www.ticketmaster.com"
+     ]
+    ],
+    "alt": "The four pictures printed in a row for Ceist 1(a), from left to right: a train at a platform; a line of people running on a wide tarmac road beside grass; a red coach; a singer and a guitarist on a stage in red light."
+   },
+   "ol-q3": {
+    "level": "ordinary",
+    "kind": "question-figure",
+    "label": "Roinn A",
+    "title": "Ceist 3",
+    "page": 5,
+    "box": [
+     54,
+     180,
+     541,
+     317
+    ],
+    "ack": [
+     [
+      "Na híomhánna ar leathanach 5:",
+      "www.timeout.com, www.backstage.com, www.active.com, www.dreamstime.com"
+     ]
+    ],
+    "alt": "The four pictures printed in a row for Ceist 3(a), each with its name below it, from left to right: Ealaín, a hand painting on a canvas; Drámaíocht, a group of people in a rehearsal room; Rith, the legs of a runner on a track; Sacar, the legs of a player with footballs and cones."
+   },
    "hl-q4": {
     "level": "higher",
     "kind": "source-text",
@@ -4482,6 +6498,579 @@
    ]
   },
   "cards": [
+   {
+    "level": "higher",
+    "q": 1,
+    "parts": [
+     "a"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "question": [
+     "Cá háit a mbeidh an rith ar siúl amárach?"
+    ],
+    "rows": [
+     {
+      "t": "anyN",
+      "options": "Dún na nGall / Aerphort Dhún na nGall",
+      "claim": 1,
+      "per": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 1,
+    "parts": [
+     "b"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "question": [
+     "Cén t-am a thosóidh an clárú don rith?"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Leath uair tar éis a naoi / 9.30",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 1,
+    "parts": [
+     "c"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "tick": true,
+    "question": [
+     "Cá rachaidh an t-airgead a bhaileofar?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "Pieta House",
+     "Aerfort Dhún na nGall",
+     "Daoine fásta agus teaghlaigh"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Pieta House",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 1,
+    "parts": [
+     "d"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 6,
+    "question": [
+     "Cén costas atá luaite le duine fásta agus le teaghlach chun an rith a dhéanamh?",
+     "Duine fásta:",
+     "Teaghlach:"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": [
+       "Duine fásta:",
+       "€10 / Deich euro"
+      ],
+      "m": 3
+     },
+     {
+      "t": "point",
+      "v": "Teaghlach: €20 / scór euro",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 2,
+    "parts": [
+     "a"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "tick": true,
+    "question": [
+     "Cad air a mbeidh béim le linn na Féile Ealaíne, a bheidh ar siúl i nDún Garbhán?"
+    ],
+    "choices": [
+     "Ar Dhún Garbhán",
+     "Ar an nGaelainn",
+     "Ar an aos óg"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Ar an nGaelainn",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 2,
+    "parts": [
+     "b"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "question": [
+     "Cad é téama an Chomórtais Ealaíne?"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Athrú Aeráide",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 2,
+    "parts": [
+     "c"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "question": [
+     "Cad é an spriocdháta do chlárúchán?"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "23 / tríú lá fichead",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 2,
+    "parts": [
+     "d"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 6,
+    "question": [
+     "Luaigh dhá bhealach ar féidir clárú don fhéile."
+    ],
+    "rows": [
+     {
+      "t": "anyN",
+      "options": "Ar líne/ trí na meáin shóisialta / ríomhphost / feileealainepeacog@gmail.com",
+      "claim": 2,
+      "per": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 3,
+    "parts": [
+     "a"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "question": [
+     "Cé mhéad bliain as a chéile atá Sárscoil Fíbín ar siúl?"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Sé bliana / 6",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 3,
+    "parts": [
+     "b"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "tick": true,
+    "question": [
+     "Cén post atá ag Caitlín Nic Dhonncha le Fíbín?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "Láithreoir raidió",
+     "Stiúrthóir drámaíochta",
+     "Bainisteoir margaíochta"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Bainisteoir margaíochta",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 3,
+    "parts": [
+     "c"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "question": [
+     "Luaigh pointe amháin faoi na scoláirí a bhíonn ar an gcúrsa."
+    ],
+    "rows": [
+     {
+      "t": "anyN",
+      "options": "Idir 15 - 17 bliain d'aois / ó mhéanscoileanna timpeall na tíre / fanann siad i dtithe lóistín / fanann siad le mná tí / tagann siad ó cheantair Ghaeltachta agus Ghalltachta",
+      "claim": 1,
+      "per": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 3,
+    "parts": [
+     "d"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 6,
+    "question": [
+     "Scríobh síos dhá imeacht a bhíonn ar siúl ag na scoláirí le linn an chúrsa."
+    ],
+    "rows": [
+     {
+      "t": "anyN",
+      "options": "Ceardlann drámaíochta / ceardlann aisteoireachta / ceol / amhránaíocht",
+      "claim": 2,
+      "per": 3
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 1,
+    "parts": [
+     "a"
+    ],
+    "topic": "5-1",
+    "source": "ol-q1",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cén pictiúr a théann leis an mír seo?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "place": "Second picture from the left",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 1,
+    "parts": [
+     "b"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cén t-am a thosóidh an clárú?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "8.30 a.m.",
+     "9.30 a.m.",
+     "11.00 a.m."
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "9.30 a.m.",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 1,
+    "parts": [
+     "c"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cá rachaidh an t-airgead a bhaileofar?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "Pieta House",
+     "Aerfort Dhún na nGall",
+     "Daoine fásta agus teaghlaigh"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Pieta House",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 1,
+    "parts": [
+     "d"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "question": [
+     "Cén costas atá ar dhuine fásta?"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "€10 / deich euro",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 2,
+    "parts": [
+     "a"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "practice": [
+     "The Ordinary Level scheme prints its tick beside “I nDún Droma”. The Higher Level paper for the same recording says the festival will be “i nDún Garbhán” (2023 HL Q2(a)). The two do not agree."
+    ],
+    "question": [
+     "Cá háit a mbeidh an Fhéile Ealaíne ar siúl?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "I nDún Droma",
+     "I nDún Dealgan",
+     "I nDún Garbhán"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "I nDún Droma",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 2,
+    "parts": [
+     "b"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cé dó a bhfuil an Comórtas Ealaíne oscailte?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "Do dhaoine óga idir 10 – 12 bhliain d’aois",
+     "Do dhaoine óga idir 12 – 18 mbliana d’aois",
+     "Do dhaoine óga idir 18 – 21 bliain d’aois"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Do dhaoine óga idir 12 – 18 bliain d’aois",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 2,
+    "parts": [
+     "c"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "question": [
+     "Cé mhéad euro atá ar fáil i nduaiseanna?"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "€300 / trí chéad euro",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 2,
+    "parts": [
+     "d"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "question": [
+     "Luaigh bealach amháin ar féidir clárú don Fhéile Ealaíne."
+    ],
+    "rows": [
+     {
+      "t": "anyN",
+      "options": "Ar líne / trí na meáin shóisialta / ar ríomhphost / feileealainepeacog@gmail.com",
+      "claim": 1,
+      "per": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 3,
+    "parts": [
+     "a"
+    ],
+    "topic": "5-1",
+    "source": "ol-q3",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cén pictiúr a théann leis an mír seo?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "Ealaín",
+     "Drámaíocht",
+     "Rith",
+     "Sacar"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Drámaíocht",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 3,
+    "parts": [
+     "b"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cén post atá ag Caitlín Nic Dhonncha le Fíbín?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "Is bainisteoir margaíochta í.",
+     "Is láithreoir raidió í.",
+     "Is aisteoir í."
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Is bainisteoir margaíochta í.",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 3,
+    "parts": [
+     "c"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cá fhad a leanann an cúrsa aisteoireachta seo?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "Seachtain",
+     "Coicís",
+     "Mí"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Coicís",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 3,
+    "parts": [
+     "d"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "question": [
+     "Luaigh imeacht amháin a bhíonn ag na scoláirí um thráthnóna."
+    ],
+    "rows": [
+     {
+      "t": "anyN",
+      "options": "Ceol / amhránaíocht",
+      "claim": 1,
+      "per": 5
+     }
+    ]
+   },
    {
     "level": "higher",
     "q": 4,
@@ -5726,7 +8315,59 @@
   ]
  },
  "2022": {
+  "listening": {
+   "recording": "JC083ZLP017IV.mp3",
+   "title": [
+    "Roinn A",
+    "Cluastuiscint"
+   ],
+   "starts": {
+    "1": "1:28",
+    "2": "4:06",
+    "3": "8:35"
+   }
+  },
   "sources": {
+   "ol-q1": {
+    "level": "ordinary",
+    "kind": "question-figure",
+    "label": "Roinn A",
+    "title": "Ceist 1",
+    "page": 3,
+    "box": [
+     52,
+     199,
+     541,
+     335
+    ],
+    "ack": [
+     [
+      "Na híomhánna ar leathanach 3:",
+      "www.crokepark.ie, www.huffingtonpost.co.uk, www.ncffi.ie"
+     ]
+    ],
+    "alt": "The four pictures printed in a row for Ceist 1(a), each with its name above it, from left to right: Féile Spóirt, a football match in a stadium; Féile Cheoil, a crowd in front of a lit stage; Féile Liteartha, shelves full of books; Féile Iascaireachta, people fishing along a river."
+   },
+   "ol-q2": {
+    "level": "ordinary",
+    "kind": "question-figure",
+    "label": "Roinn A",
+    "title": "Ceist 2",
+    "page": 4,
+    "box": [
+     55,
+     161,
+     542,
+     295
+    ],
+    "ack": [
+     [
+      "Na híomhánna ar leathanach 4:",
+      "www.tg4.ie, www.rte.ie"
+     ]
+    ],
+    "alt": "The three pictures printed in a row for Ceist 2(a), from left to right: a pub front with the title Ros na Rún; a woman and a small picture of a man named Máirtín Tom Sheáinín, with the title Bladhaire, RTÉ Raidió na Gaeltachta; two newsreaders at a desk with the title Nuacht TG4."
+   },
    "hl-q4": {
     "level": "higher",
     "kind": "source-text",
@@ -5868,6 +8509,588 @@
    ]
   },
   "cards": [
+   {
+    "level": "higher",
+    "q": 1,
+    "parts": [
+     "a"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "tick": true,
+    "question": [
+     "Cén saghas féile atá luaite?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "Féile Scannán",
+     "Féile Liteartha",
+     "Féile Lúthchleasaíochta"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Féile Liteartha",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 1,
+    "parts": [
+     "b"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "tick": true,
+    "question": [
+     "Cathain a bheidh an fhéile ar siúl?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "20 – 22 Samhain",
+     "23 – 25 Samhain",
+     "26 – 28 Samhain"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "20 – 22 Samhain",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 1,
+    "parts": [
+     "c"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "question": [
+     "Cé mhéad bliain atá an fhéile ar siúl?"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Dhá (2) bhliain",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 1,
+    "parts": [
+     "d"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "question": [
+     "Cá mbeidh imeachtaí na féile ar siúl den chuid is mó?"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Ar líne",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 1,
+    "parts": [
+     "e"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "question": [
+     "Cad a deirtear faoi Gabriel Byrne agus faoi Mary Kennedy?"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Beidh siad ag glacadh páirt sa bhféile.",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 2,
+    "parts": [
+     "a"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "tick": true,
+    "question": [
+     "Cén fáth a raibh pobalbhreith ar siúl ar Instagram Bhladhaire le déanaí?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "Chun craoltóir a roghnú nó a mholadh don chlár.",
+     "Chun éisteoir a roghnú nó a mholadh don chlár.",
+     "Chun aoi a roghnú nó a mholadh don chlár."
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Chun aoi a roghnú nó a mholadh don chlár.",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 2,
+    "parts": [
+     "b"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 6,
+    "question": [
+     "Luaigh dhá phointe eolais faoi Mháirtín Tom Sheáinín Mac Donncha."
+    ],
+    "rows": [
+     {
+      "t": "anyN",
+      "options": [
+       "Bhí ainm Mháirtín i bhfad chun tosaigh ar phobalbhreith Instagram Bhladhaire",
+       "Is craoltóir raidió é",
+       "Is craoltóir teilifíse é",
+       "Is amhránaí sean-nóis é",
+       "tá Corn Uí Riada buaite aige",
+       "is pearsa mór i saol na Gaeilge é",
+       "is pearsa mór i saol an oireachtais é",
+       "tá scéalta meallta aige ó go leor leor daoine thar na mblianta anseo ar RTÉ Raidió na Gaeltachta",
+       "tá sé inniu sa chathaoir ar Bhladhaire",
+       "rugadh/d'fhás sé aníos sa Sruthán Buí."
+      ],
+      "claim": 2,
+      "per": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 2,
+    "parts": [
+     "c"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 6,
+    "question": [
+     "Luaigh dhá phointe eolais faoin Sruthán Buí."
+    ],
+    "rows": [
+     {
+      "t": "anyN",
+      "options": [
+       "Tá sé i Leitir Calaidh",
+       "tá sé i gConamara",
+       "áitín bheag bhídeach é an Sruthán Buí",
+       "tá céibh ann",
+       "tá droichead ann",
+       "tá sruthán ann",
+       "tá sé in aice na farraige",
+       "tá talamh portaigh suas uaidh",
+       "tá dath cineál dorcha donn nó buí mar sin air",
+       "tá cáil ar an Sruthán Buí",
+       "bhí an file Colm de Bhailís ann."
+      ],
+      "claim": 2,
+      "per": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 3,
+    "parts": [
+     "a"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "question": [
+     "Cé mhéad bliain atá Na Gaeil Óga ar an bhfód?"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "10 mbliana / 10",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 3,
+    "parts": [
+     "b"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "question": [
+     "Cén teanga a labhraíonn Na Gaeil Óga?"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Gaeilge",
+      "m": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 3,
+    "parts": [
+     "c"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 6,
+    "question": [
+     "Luaigh dhá chathair ina bhfuil club ag Na nGaeil Óga iontu."
+    ],
+    "rows": [
+     {
+      "t": "anyN",
+      "options": "Baile Átha Cliath / Béal Feirste / Gaillimh",
+      "claim": 2,
+      "per": 3
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 3,
+    "parts": [
+     "d"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 3,
+    "question": [
+     "Mínigh bealach amháin a bhfuil paindéim Covid-19 ag dul i bhfeidhm ar Na Gaeil Óga."
+    ],
+    "rows": [
+     {
+      "t": "anyN",
+      "options": "Imeachtaí ar siúl ar líne / ioga ar siúl ar líne / níl aon imeachtaí ar siúl / thuas seal, thíos seal / titim ar an méid airgead a bhailíonn siad.",
+      "claim": 1,
+      "per": 3
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 1,
+    "parts": [
+     "a"
+    ],
+    "topic": "5-1",
+    "source": "ol-q1",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cén pictiúr a théann leis an mír seo? Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "FÉILE SPÓIRT",
+     "FÉILE CHEOIL",
+     "FÉILE LITEARTHA",
+     "FÉILE IASCAIREACHTA"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "FÉILE LITEARTHA",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 1,
+    "parts": [
+     "b"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cathain a bheidh an fhéile ar siúl? Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "20 – 22 Samhain",
+     "23 – 25 Samhain",
+     "26 – 28 Samhain"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "20 – 22 Samhain",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 1,
+    "parts": [
+     "c"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cé mhéad bliain atá an fhéile ar siúl? Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "Bliain amháin",
+     "Dhá bhliain",
+     "Trí bliana"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Dhá bhliain",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 1,
+    "parts": [
+     "d"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cá mbeidh an fhéile ar siúl i mbliana den chuid is mó? Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "Ar líne",
+     "Amuigh faoin aer",
+     "I halla na scoile"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Ar líne",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 2,
+    "parts": [
+     "a"
+    ],
+    "topic": "5-1",
+    "source": "ol-q2",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cén pictiúr a théann leis an mír seo?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "place": "Second picture from the left",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 2,
+    "parts": [
+     "b"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cén fáth a raibh pobalbhreith ar siúl ag Bladhaire ar Instagram le déanaí?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "Chun aoi a roghnú nó a mholadh don chlár.",
+     "Chun éisteoir a roghnú nó a mholadh don chlár.",
+     "Chun craoltóir a roghnú nó a mholadh don chlár."
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Chun aoi a roghnú nó a mholadh don chlár.",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 2,
+    "parts": [
+     "c"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "question": [
+     "Scríobh síos pointe amháin eolais faoi Mháirtín Tom Sheáinín Mac Donncha."
+    ],
+    "rows": [
+     {
+      "t": "anyN",
+      "options": "Craoltóir raidió / craoltóir teilifíse / amhránaí sean-nóis / tá Corn Uí Riada buaite aige faoi dhó / pearsa mór i saol na Gaeilge / pearsa mór i saol an oireachtais / fear a bhfuil scéalta meallta aige ó go leor leor daoine thar na mblianta anseo ar RTÉ Raidió na Gaeltachta / tá sé ar Bhladhaire.",
+      "claim": 1,
+      "per": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 2,
+    "parts": [
+     "d"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "question": [
+     "Scríobh síos pointe amháin eolais faoin Sruthán Buí."
+    ],
+    "rows": [
+     {
+      "t": "anyN",
+      "options": "Tá sé i Leitir Calaidh / tá sé i gConamara / áitín bheag bhídeach é / tá céibh ann / tá droichead ann / tá sruthán ann / tá sé in aice leis an bhfarraige / tá cineál talamh portaigh suas uaidh / tá dath cineál dorcha donn nó buí mar sin air / tá cáil air / bhí an file Colm de Bhailís ann.",
+      "claim": 1,
+      "per": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 3,
+    "parts": [
+     "a"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cé mhéad bliain atá Na Gaeil Óga ar an bhfód?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "9 mbliana",
+     "10 mbliana",
+     "15 bliana"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "10 mbliana",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 3,
+    "parts": [
+     "b"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "question": [
+     "Cén teanga a labhraíonn Na Gaeil Óga?",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "Gaeilge",
+     "Béarla",
+     "Fraincis"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Gaeilge",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 3,
+    "parts": [
+     "c"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "question": [
+     "Luaigh cathair amháin in Éirinn ina bhfuil club ag na Gaeil Óga inti."
+    ],
+    "rows": [
+     {
+      "t": "anyN",
+      "options": "Baile Átha Cliath / Béal Feirste / Gaillimh",
+      "claim": 1,
+      "per": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 3,
+    "parts": [
+     "d"
+    ],
+    "topic": "5-2",
+    "kind": "question",
+    "marks": 5,
+    "question": [
+     "Conas atá paindéim Covid-19 ag dul i bhfeidhm ar Na Gaeil Óga? Is leor pointe amháin eolais."
+    ],
+    "rows": [
+     {
+      "t": "anyN",
+      "options": "Tá siad tar éis go leor a dhéanamh ar líne / bhí rang ióga seachtainiúil acu ar líne / Bhí rudaí éagsúla ar siúl againn acu mar chlub / tá cúrsaí deacair / níl aon ócáidí ar siúl dar ndóigh / thuas seal, thíos seal.",
+      "claim": 1,
+      "per": 5
+     }
+    ]
+   },
    {
     "level": "higher",
     "q": 4,
