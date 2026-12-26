@@ -50,6 +50,8 @@
   font-size: 17px !important; font-weight: 400 !important; line-height: 24px !important; letter-spacing: -0.01em;
 }
 .mb-practice [data-testid="mark-bank-question-text"] { margin: 0 !important; }
+/* What follows a recording's box (the question, its parts, its choices) stands one step below it. */
+.mb-practice section[aria-label$="official listening recording"]:not(:last-child) { margin-bottom: var(--space-4); }
 /* The command word's orange line was a mark only: the question reads exactly as printed. */
 .mb-practice [data-testid="mark-bank-question-text"] span { text-decoration: none !important; box-shadow: none !important; }
 .mb-practice .mb-question-sheet > div > p { font-family: var(--font-ui) !important; font-size: 16px !important; line-height: 24px !important; }
