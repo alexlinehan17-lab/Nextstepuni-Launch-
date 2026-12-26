@@ -79,7 +79,7 @@ export function PhoneAtlas({ subjectId, subjects, mineIds, subjectLabel, heading
 
       {strands.length ? <div onTouchMove={putKeyboardAway}>
         <div className="pat-head">
-          <p className="t-sub">{plural(level ? strands.reduce((sum, { ordered }) => sum + asked(ordered), 0) : stats.questions, 'question')}, {ORDER_WORD[order]}</p>
+          <p className="t-sub">{plural(level ? strands.reduce((sum, { strand, ordered }) => strand.id === 'former' ? sum : sum + asked(ordered), 0) : stats.questions, 'question')}, {ORDER_WORD[order]}</p>
           {years.length ? (
             <div className="pat-line t-meta" aria-hidden="true">
               <span className="pat-axis">
@@ -96,6 +96,7 @@ export function PhoneAtlas({ subjectId, subjects, mineIds, subjectLabel, heading
             {strands.length > 1 ? (
               <div className="pat-strand"><h3 className="t-label">{strand.name}</h3><span className="t-meta">{plural(asked(ordered), 'question')}</span></div>
             ) : null}
+            {strand.id === 'former' && <p className="t-sub">These questions cover material no longer examined. They are excluded from current course totals.</p>}
             <ul className="pat-topics">
               {ordered.map(topic => {
                 const mastery = masteryMap.get(topic.subtopicId);

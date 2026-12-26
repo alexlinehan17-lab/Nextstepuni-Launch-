@@ -1,0 +1,86 @@
+{
+  "subjectId": "jc-classics",
+  "specificationId": "jc-classics:legacy-current",
+  "document": "Junior Cycle Classics",
+  "source": "https://curriculumonline.ie/getmedia/b698c46c-c5d0-4de8-83b3-17307362ddbb/ClassicsJC_Spec.pdf",
+  "date": "2018-09-14",
+  "fileSha256": "0c450b18087fa63c1009c33d352760ba475cace655798222ad464b260d2cf0a0",
+  "firstExamYear": 2022,
+  "levels": [
+    "common"
+  ],
+  "groups": [
+    {
+      "id": "jc-classics-strand1",
+      "title": "Strand 1: Core component",
+      "page": 16,
+      "pdfPage": 16,
+      "topics": [
+        {
+          "id": "jc-classics-s1-e1",
+          "code": "",
+          "title": "Myth",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "Strand 1: Core component: Myth"
+        },
+        {
+          "id": "jc-classics-s1-e2",
+          "code": "",
+          "title": "Daily life",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "Strand 1: Core component: Daily life"
+        }
+      ]
+    },
+    {
+      "id": "jc-classics-strand2",
+      "title": "Strand 2: Classical studies component",
+      "page": 18,
+      "pdfPage": 18,
+      "topics": [
+        {
+          "id": "jc-classics-s2-e1",
+          "code": "",
+          "title": "The world of Achilles",
+          "page": 18,
+          "pdfPage": 18,
+          "printed": "Strand 2: Classical studies component: The world of Achilles"
+        },
+        {
+          "id": "jc-classics-s2-e2",
+          "code": "",
+          "title": "Rome, centre of an empire",
+          "page": 19,
+          "pdfPage": 19,
+          "printed": "Strand 2: Classical studies component: Rome, centre of an empire"
+        }
+      ]
+    },
+    {
+      "id": "jc-classics-strand3",
+      "title": "Strand 3: Classical language component",
+      "page": 20,
+      "pdfPage": 20,
+      "topics": [
+        {
+          "id": "jc-classics-s3-e1",
+          "code": "",
+          "title": "Reading narratives and exploring representations: understanding and appreciating texts in Latin or Ancient Greek",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "Reading narratives and exploring representations: understanding and appreciating texts in Latin or Ancient Greek"
+        },
+        {
+          "id": "jc-classics-s3-e2",
+          "code": "",
+          "title": "Analysing structures, patterns, values and ideologies: developing language awareness and analytical skills",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "Analysing structures, patterns, values and ideologies: developing language awareness and analytical skills"
+        }
+      ]
+    }
+  ]
+}

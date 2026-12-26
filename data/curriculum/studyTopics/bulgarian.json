@@ -1,0 +1,47 @@
+{
+  "subjectId": "bulgarian",
+  "specificationId": "bulgarian:legacy-current",
+  "document": "Leaving Certificate Bulgarian, Higher Level, 2026",
+  "source": "papers/lc/bulgarian/2026/paper/LC559ALP000EV.pdf",
+  "date": "2026-06-19",
+  "fileSha256": "a9dd8fd2b45a884e2f847eec98aea3f9c152da6e559c78b19a50a1995a852f57",
+  "firstExamYear": 2026,
+  "levels": [
+    "higher"
+  ],
+  "groups": [
+    {
+      "id": "bulgarian-sections",
+      "title": "Paper sections",
+      "page": 1,
+      "pdfPage": 1,
+      "topics": [
+        {
+          "id": "bulgarian-section-1",
+          "code": "",
+          "title": "Първа част",
+          "page": 4,
+          "pdfPage": 4,
+          "printed": "Първа част"
+        },
+        {
+          "id": "bulgarian-section-2",
+          "code": "",
+          "title": "Втора част",
+          "page": 4,
+          "pdfPage": 4,
+          "printed": "Втора част"
+        },
+        {
+          "id": "bulgarian-section-3",
+          "code": "",
+          "title": "Трета част",
+          "page": 4,
+          "pdfPage": 4,
+          "printed": "Трета част"
+        }
+      ]
+    }
+  ],
+  "basis": "paper-sections"
+}

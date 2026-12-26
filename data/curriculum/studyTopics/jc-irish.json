@@ -1,0 +1,135 @@
+{
+  "subjectId": "jc-irish",
+  "specificationId": "jc-irish:legacy-current",
+  "document": "Sonraíocht Ghaeilge na Sraithe Sóisearaí Scoileanna a fheidhmíonn trí mheán an Bhéarla (T2)",
+  "source": "https://curriculumonline.ie/getmedia/f4954bd3-c274-4a9a-8927-0d18d6c9b6af/Specification-for-Junior-Cycle-Irish-English_medium-schools_T2_Irish.pdf",
+  "date": "2017-06-08",
+  "fileSha256": "3a4d7a8fa3129f3344b3342d52f1a915731685836c47fbc36470bfed1bc58952",
+  "firstExamYear": 2022,
+  "levels": [
+    "higher",
+    "ordinary"
+  ],
+  "groups": [
+    {
+      "id": "jc-irish-strand1",
+      "title": "Snáithe 1: Cumas cumarsáide",
+      "page": 21,
+      "pdfPage": 21,
+      "topics": [
+        {
+          "id": "jc-irish-0-0",
+          "code": "",
+          "title": "Éisteacht",
+          "page": 21,
+          "pdfPage": 21,
+          "printed": "GNÉ: Éisteacht"
+        },
+        {
+          "id": "jc-irish-0-1",
+          "code": "",
+          "title": "Léamh",
+          "page": 21,
+          "pdfPage": 21,
+          "printed": "GNÉ: Léamh"
+        },
+        {
+          "id": "jc-irish-s1-e3",
+          "code": "",
+          "title": "Labhairt",
+          "page": 21,
+          "pdfPage": 21,
+          "printed": "GNÉ: Labhairt"
+        },
+        {
+          "id": "jc-irish-s1-e4",
+          "code": "",
+          "title": "Idirghníomhú cainte",
+          "page": 22,
+          "pdfPage": 22,
+          "printed": "GNÉ: Idirghníomhú cainte"
+        },
+        {
+          "id": "jc-irish-0-3",
+          "code": "",
+          "title": "Scríobh",
+          "page": 22,
+          "pdfPage": 22,
+          "printed": "GNÉ: Scríobh"
+        },
+        {
+          "id": "jc-irish-0-2",
+          "code": "",
+          "title": "Litríocht",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "Litríocht"
+        }
+      ]
+    },
+    {
+      "id": "jc-irish-strand2",
+      "title": "Snáithe 2: Feasacht teanga agus chultúrtha",
+      "page": 22,
+      "pdfPage": 22,
+      "topics": [
+        {
+          "id": "jc-irish-1-0",
+          "code": "",
+          "title": "Ag díriú ar theanga na Gaeilge mar chóras",
+          "page": 22,
+          "pdfPage": 22,
+          "printed": "GNÉ: Ag díriú ar theanga na Gaeilge mar chóras"
+        },
+        {
+          "id": "jc-irish-1-1",
+          "code": "",
+          "title": "Ag cothú feasachta i leith chultúr na teanga",
+          "page": 23,
+          "pdfPage": 23,
+          "printed": "GNÉ: Ag cothú feasachta i leith chultúr na teanga"
+        },
+        {
+          "id": "jc-irish-1-2",
+          "code": "",
+          "title": "Ag cothú feasachta i leith an dátheangachais",
+          "page": 23,
+          "pdfPage": 23,
+          "printed": "GNÉ: Ag cothú feasachta i leith an dátheangachais"
+        }
+      ]
+    },
+    {
+      "id": "jc-irish-strand3",
+      "title": "Snáithe 3: Féinfheasacht an fhoghlaimeora",
+      "page": 23,
+      "pdfPage": 23,
+      "topics": [
+        {
+          "id": "jc-irish-s3-e1",
+          "code": "",
+          "title": "Ag cothú féintuisceana mar fhoghlaimeoir teanga",
+          "page": 23,
+          "pdfPage": 23,
+          "printed": "GNÉ: Ag cothú féintuisceana mar fhoghlaimeoir teanga"
+        },
+        {
+          "id": "jc-irish-2-0",
+          "code": "",
+          "title": "Ag forbairt na foghlama féinriair",
+          "page": 23,
+          "pdfPage": 23,
+          "printed": "GNÉ: Ag forbairt na foghlama féinriair"
+        },
+        {
+          "id": "jc-irish-2-1",
+          "code": "",
+          "title": "Ag forbairt tuisceana ar spreagadh pearsanta i leith na teanga",
+          "page": 23,
+          "pdfPage": 23,
+          "printed": "GNÉ: Ag forbairt tuisceana ar spreagadh pearsanta i leith na teanga"
+        }
+      ]
+    }
+  ]
+}

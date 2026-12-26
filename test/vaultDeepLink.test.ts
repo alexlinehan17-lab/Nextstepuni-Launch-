@@ -30,6 +30,13 @@ beforeEach(() => {
 });
 
 describe('vault deep link', () => {
+  it('accepts a retired subject heading at boot before lazy question data arrives', () => {
+    const topic = 'biology-higher-new-course-11-viruses-classification-and-the-domains-of-life';
+    bootParams = { subject: 'biology', topic };
+    expect(hasInitialVaultTopic()).toBe(true);
+    expect(consumeInitialVaultLocation()).toEqual({ subjectId: 'biology', subtopicId: topic });
+  });
+
   it('distinguishes June and deferred questions with the same year, level and number', () => {
     const june = { year:2023, level:'common', n:'1', fileid:'LC462CLP000EV.pdf' };
     const deferred = { ...june, fileid:'LC462CLP000EV-deferred.pdf' };

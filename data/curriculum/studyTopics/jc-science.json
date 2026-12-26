@@ -1,0 +1,300 @@
+{
+  "subjectId": "jc-science",
+  "specificationId": "jc-science:legacy-current",
+  "document": "Junior Cycle Science Curriculum Specification",
+  "source": "https://curriculumonline.ie/getmedia/f668d804-6283-4d4a-84ab-c71e5b37d198/Specification-for-Junior-Cycle-Science.pdf",
+  "date": "2019-11-22",
+  "fileSha256": "37356f4d5f44ea232042536cf3e2a806a0a2ab64e867f6dc1b0df1093d08358a",
+  "firstExamYear": 2019,
+  "levels": [
+    "common"
+  ],
+  "groups": [
+    {
+      "id": "jc-science-0",
+      "title": "Strand one: The nature of science",
+      "page": 16,
+      "pdfPage": 16,
+      "topics": [
+        {
+          "id": "jc-science-0-0",
+          "code": "",
+          "title": "Understanding about science",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "ELEMENT: Understanding about science",
+          "outcomes": [
+            1
+          ]
+        },
+        {
+          "id": "jc-science-nature-investigating",
+          "code": "",
+          "title": "Investigating in science",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "ELEMENT: Investigating in science",
+          "outcomes": [
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "id": "jc-science-nature-communicating",
+          "code": "",
+          "title": "Communicating in science",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "ELEMENT: Communicating in science",
+          "outcomes": [
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "id": "jc-science-0-7",
+          "code": "",
+          "title": "Science in society",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "ELEMENT: Science in society",
+          "outcomes": [
+            9,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jc-science-4",
+      "title": "Strand two: Earth and space",
+      "page": 17,
+      "pdfPage": 17,
+      "topics": [
+        {
+          "id": "jc-science-earth-building",
+          "code": "",
+          "title": "Building blocks",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "ELEMENT: Building blocks",
+          "outcomes": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "id": "jc-science-earth-systems",
+          "code": "",
+          "title": "Systems and interactions",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "ELEMENT: Systems and interactions",
+          "outcomes": [
+            4,
+            5
+          ]
+        },
+        {
+          "id": "jc-science-4-4",
+          "code": "",
+          "title": "Energy",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "ELEMENT: Energy",
+          "outcomes": [
+            6
+          ]
+        },
+        {
+          "id": "jc-science-earth-sustainability",
+          "code": "",
+          "title": "Sustainability",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "ELEMENT: Sustainability",
+          "outcomes": [
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jc-science-2",
+      "title": "Strand three: Chemical world",
+      "page": 18,
+      "pdfPage": 18,
+      "topics": [
+        {
+          "id": "jc-science-chemical-building",
+          "code": "",
+          "title": "Building blocks",
+          "page": 18,
+          "pdfPage": 18,
+          "printed": "ELEMENT: Building blocks",
+          "outcomes": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "id": "jc-science-chemical-systems",
+          "code": "",
+          "title": "Systems and interactions",
+          "page": 18,
+          "pdfPage": 18,
+          "printed": "ELEMENT: Systems and interactions",
+          "outcomes": [
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "id": "jc-science-2-7",
+          "code": "",
+          "title": "Energy",
+          "page": 18,
+          "pdfPage": 18,
+          "printed": "ELEMENT: Energy",
+          "outcomes": [
+            9
+          ]
+        },
+        {
+          "id": "jc-science-2-8",
+          "code": "",
+          "title": "Sustainability",
+          "page": 18,
+          "pdfPage": 18,
+          "printed": "ELEMENT: Sustainability",
+          "outcomes": [
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jc-science-1",
+      "title": "Strand four: Physical world",
+      "page": 19,
+      "pdfPage": 19,
+      "topics": [
+        {
+          "id": "jc-science-physical-building",
+          "code": "",
+          "title": "Building blocks",
+          "page": 19,
+          "pdfPage": 19,
+          "printed": "ELEMENT: Building blocks",
+          "outcomes": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "jc-science-physical-systems",
+          "code": "",
+          "title": "Systems and interactions",
+          "page": 19,
+          "pdfPage": 19,
+          "printed": "ELEMENT: Systems and interactions",
+          "outcomes": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "id": "jc-science-1-5",
+          "code": "",
+          "title": "Energy",
+          "page": 19,
+          "pdfPage": 19,
+          "printed": "ELEMENT: Energy",
+          "outcomes": [
+            6,
+            7
+          ]
+        },
+        {
+          "id": "jc-science-1-7",
+          "code": "",
+          "title": "Sustainability",
+          "page": 19,
+          "pdfPage": 19,
+          "printed": "ELEMENT: Sustainability",
+          "outcomes": [
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jc-science-3",
+      "title": "Strand five: Biological world",
+      "page": 20,
+      "pdfPage": 20,
+      "topics": [
+        {
+          "id": "jc-science-biological-building",
+          "code": "",
+          "title": "Building blocks",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "ELEMENT: Building blocks",
+          "outcomes": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "id": "jc-science-biological-systems",
+          "code": "",
+          "title": "Systems and interactions",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "ELEMENT: Systems and interactions",
+          "outcomes": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "id": "jc-science-3-6",
+          "code": "",
+          "title": "Energy",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "ELEMENT: Energy",
+          "outcomes": [
+            7,
+            8
+          ]
+        },
+        {
+          "id": "jc-science-biological-sustainability",
+          "code": "",
+          "title": "Sustainability",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "ELEMENT: Sustainability",
+          "outcomes": [
+            9,
+            10
+          ]
+        }
+      ]
+    }
+  ]
+}

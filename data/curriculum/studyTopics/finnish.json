@@ -1,0 +1,47 @@
+{
+  "subjectId": "finnish",
+  "specificationId": "finnish:legacy-current",
+  "document": "Leaving Certificate Finnish, Higher Level, 2025",
+  "source": "papers/lc/finnish/2025/paper/LC049ALP000EV.pdf",
+  "date": "2025-05-19",
+  "fileSha256": "35116b289af0604dae2382cd6ffd893edc7ce425829e408c8c36cfc9cf66726b",
+  "firstExamYear": 2025,
+  "levels": [
+    "higher"
+  ],
+  "groups": [
+    {
+      "id": "finnish-sections",
+      "title": "Paper sections",
+      "page": 1,
+      "pdfPage": 1,
+      "topics": [
+        {
+          "id": "finnish-section-1",
+          "code": "",
+          "title": "I TEHTÄVÄ",
+          "page": 4,
+          "pdfPage": 4,
+          "printed": "I TEHTÄVÄ"
+        },
+        {
+          "id": "finnish-section-2",
+          "code": "",
+          "title": "II TEHTÄVÄ",
+          "page": 4,
+          "pdfPage": 4,
+          "printed": "II TEHTÄVÄ"
+        },
+        {
+          "id": "finnish-section-3",
+          "code": "",
+          "title": "III TEHTÄVÄ",
+          "page": 4,
+          "pdfPage": 4,
+          "printed": "III TEHTÄVÄ"
+        }
+      ]
+    }
+  ],
+  "basis": "paper-sections"
+}

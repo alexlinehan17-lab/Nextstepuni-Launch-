@@ -15,7 +15,9 @@ import curriculumCrosswalk from '../data/examTopics/biology-curriculum-crosswalk
 import reviewed2026 from '../data/examTopics/biology-2026-exam-topic-map.json';
 import reviewed2025 from '../data/examTopics/biology-2025-exam-topic-map.json';
 import { PAPER_TOPIC_TAGS } from '../data/paperTrail/topicTags';
+import { modelHeadings } from '../components/PaperTrail/atlasModel';
 import {
+  questionsForTopics,
   browseTopicIdsForQuestion,
   subjectAtlasStats,
   topicsForPaper,
@@ -96,9 +98,8 @@ describe('Biology exam-topic registry', () => {
       .toEqual(referenceTopics.map(topic => topic.id));
     expect(taxonomy.topics.map(topic => topic.label))
       .toEqual(referenceTopics.map(topic => topic.label));
-    // The registry keeps all 122 reference topics (above). Biology's Atlas now browses the single model's one list,
-    // the 66 new-course headings its cards are filed under (components/PaperTrail/atlasModel.ts).
-    expect(topicsForSubject('biology')).toHaveLength(66);
+    // Retain every reference id above for historic links. Students browse the official headings.
+    expect(topicsForSubject('biology')).toHaveLength(18 + 8);
   });
 
   it('bridges every practice bucket to the correct canonical specification', () => {
@@ -247,9 +248,9 @@ describe('Biology exam-topic registry', () => {
     }
   });
 
-  it('classifies every physical card into same-level reference topics', () => {
+  it('classifies every physical card into a heading available at that level', () => {
     const topicLevel = new Map(
-      taxonomy.topics.map(topic => [topic.id, topic.level]),
+      modelHeadings('biology')!.map(topic => [topic.id, topic.level]),
     );
     const papers = PAPER_TOPIC_TAGS.filter(paper => paper.subjectId === 'biology');
     for (const paper of papers) {
@@ -259,7 +260,7 @@ describe('Biology exam-topic registry', () => {
           ids.length,
           `${paper.level}|${paper.lang}|${paper.year}|${paper.fileid}|${question.n}`,
         ).toBeGreaterThan(0);
-        expect(ids.every(id => topicLevel.get(id) === paper.level)).toBe(true);
+        expect(ids.every(id => topicLevel.get(id) === 'all' || topicLevel.get(id) === paper.level)).toBe(true);
       }
     }
   });
@@ -320,12 +321,12 @@ describe('Biology exam-topic registry', () => {
     }
   });
 
-  it('surfaces all 534 entitled questions, and the carded deferred sittings\', through the single model\'s 66 headings', () => {
+  it('keeps all printed questions and counts current material separately', () => {
+    // All 534 questions and six deferred papers of 17 each remain accessible.
+    expect(questionsForTopics('biology', null)).toHaveLength(534 + 17 * 6);
     expect(subjectAtlasStats('biology')).toMatchObject({
-      // + the carded deferred sittings' printed questions (all six: 2022 and 2023 Higher and Ordinary, 2024 and
-      // 2025 Higher, 17 each).
-      questions: 534 + 17 * 6,
-      topics: 66,
+      questions: 534 + 17 * 6 - 12, // twelve questions only cover former content
+      topics: 18,
       yearMin: 2010,
       yearMax: 2026,
     });

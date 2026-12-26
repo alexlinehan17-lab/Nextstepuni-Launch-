@@ -1,0 +1,111 @@
+{
+  "subjectId": "jc-english",
+  "specificationId": "jc-english:legacy-current",
+  "document": "Junior Cycle English",
+  "source": "https://curriculumonline.ie/getmedia/d14fd46d-5a10-46fc-9002-83df0b4fc2ce/JuniorCycle_-English_-specification_amended_2018.pdf",
+  "date": "2018-08-24",
+  "fileSha256": "dd7da7768291b014db707cef4e8458e206da1fa4cd204c45d6977f7e89fc332d",
+  "firstExamYear": 2017,
+  "levels": [
+    "higher",
+    "ordinary"
+  ],
+  "groups": [
+    {
+      "id": "jc-english-strand1",
+      "title": "STRAND: ORAL LANGUAGE",
+      "page": 13,
+      "pdfPage": 13,
+      "topics": [
+        {
+          "id": "jc-english-s1-e1",
+          "code": "",
+          "title": "Communicating as a listener, speaker, reader, writer",
+          "page": 13,
+          "pdfPage": 13,
+          "printed": "ELEMENT: Communicating as a listener, speaker, reader, writer"
+        },
+        {
+          "id": "jc-english-s1-e2",
+          "code": "",
+          "title": "Exploring and using language",
+          "page": 13,
+          "pdfPage": 13,
+          "printed": "ELEMENT: Exploring and using language"
+        },
+        {
+          "id": "jc-english-s1-e3",
+          "code": "",
+          "title": "Understanding the content and structure of language",
+          "page": 13,
+          "pdfPage": 13,
+          "printed": "ELEMENT: Understanding the content and structure of language"
+        }
+      ]
+    },
+    {
+      "id": "jc-english-strand2",
+      "title": "STRAND: READING",
+      "page": 14,
+      "pdfPage": 14,
+      "topics": [
+        {
+          "id": "jc-english-s2-e1",
+          "code": "",
+          "title": "Communicating as a listener, speaker, reader, writer",
+          "page": 14,
+          "pdfPage": 14,
+          "printed": "ELEMENT: Communicating as a listener, speaker, reader, writer"
+        },
+        {
+          "id": "jc-english-s2-e2",
+          "code": "",
+          "title": "Exploring and using language",
+          "page": 14,
+          "pdfPage": 14,
+          "printed": "ELEMENT: Exploring and using language"
+        },
+        {
+          "id": "jc-english-s2-e3",
+          "code": "",
+          "title": "Understanding the content and structure of language",
+          "page": 14,
+          "pdfPage": 14,
+          "printed": "ELEMENT: Understanding the content and structure of language"
+        }
+      ]
+    },
+    {
+      "id": "jc-english-strand3",
+      "title": "STRAND: WRITING",
+      "page": 15,
+      "pdfPage": 15,
+      "topics": [
+        {
+          "id": "jc-english-s3-e1",
+          "code": "",
+          "title": "Communicating as a listener, speaker, reader, writer",
+          "page": 15,
+          "pdfPage": 15,
+          "printed": "ELEMENT: Communicating as a listener, speaker, reader, writer"
+        },
+        {
+          "id": "jc-english-s3-e2",
+          "code": "",
+          "title": "Exploring and using language",
+          "page": 15,
+          "pdfPage": 15,
+          "printed": "ELEMENT: Exploring and using language"
+        },
+        {
+          "id": "jc-english-s3-e3",
+          "code": "",
+          "title": "Understanding the content and structure of language",
+          "page": 15,
+          "pdfPage": 15,
+          "printed": "ELEMENT: Understanding the content and structure of language"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "subjectId": "jc-jewish-studies",
+  "specificationId": "jc-jewish-studies:legacy-current",
+  "document": "Junior Cycle Jewish Studies",
+  "source": "https://curriculumonline.ie/getmedia/0b15299a-a48f-40f0-921b-249f524ae0f2/Jewish-Studies.pdf",
+  "date": "2018-12-10",
+  "fileSha256": "b41fd833096ec285daf83daf17155bf40090b39bb323c480109eebada27abe1e",
+  "firstExamYear": 2022,
+  "levels": [
+    "common"
+  ],
+  "groups": [
+    {
+      "id": "jc-jewish-studies-strand1",
+      "title": "Strand 1: Defining moments in the history of the Jewish people",
+      "page": 13,
+      "pdfPage": 13,
+      "topics": [
+        {
+          "id": "jc-jewish-studies-s1-e1",
+          "code": "",
+          "title": "Foundations",
+          "page": 13,
+          "pdfPage": 13,
+          "printed": "Foundations"
+        },
+        {
+          "id": "jc-jewish-studies-s1-e2",
+          "code": "",
+          "title": "Exploring diversity",
+          "page": 13,
+          "pdfPage": 13,
+          "printed": "Exploring diversity"
+        },
+        {
+          "id": "jc-jewish-studies-s1-e3",
+          "code": "",
+          "title": "Exploring current contexts",
+          "page": 13,
+          "pdfPage": 13,
+          "printed": "Exploring current contexts"
+        }
+      ]
+    },
+    {
+      "id": "jc-jewish-studies-strand2",
+      "title": "Strand 2: Jewish life, culture and identity",
+      "page": 14,
+      "pdfPage": 14,
+      "topics": [
+        {
+          "id": "jc-jewish-studies-s2-e1",
+          "code": "",
+          "title": "Foundations",
+          "page": 14,
+          "pdfPage": 14,
+          "printed": "Foundations"
+        },
+        {
+          "id": "jc-jewish-studies-s2-e2",
+          "code": "",
+          "title": "Exploring diversity",
+          "page": 14,
+          "pdfPage": 14,
+          "printed": "Exploring diversity"
+        },
+        {
+          "id": "jc-jewish-studies-s2-e3",
+          "code": "",
+          "title": "Exploring current contexts",
+          "page": 14,
+          "pdfPage": 14,
+          "printed": "Exploring current contexts"
+        }
+      ]
+    },
+    {
+      "id": "jc-jewish-studies-strand3",
+      "title": "Strand 3: Sacred texts",
+      "page": 15,
+      "pdfPage": 15,
+      "topics": [
+        {
+          "id": "jc-jewish-studies-s3-e1",
+          "code": "",
+          "title": "Foundations",
+          "page": 15,
+          "pdfPage": 15,
+          "printed": "Foundations"
+        },
+        {
+          "id": "jc-jewish-studies-s3-e2",
+          "code": "",
+          "title": "Exploring diversity",
+          "page": 15,
+          "pdfPage": 15,
+          "printed": "Exploring diversity"
+        },
+        {
+          "id": "jc-jewish-studies-s3-e3",
+          "code": "",
+          "title": "Exploring current contexts",
+          "page": 15,
+          "pdfPage": 15,
+          "printed": "Exploring current contexts"
+        }
+      ]
+    }
+  ]
+}

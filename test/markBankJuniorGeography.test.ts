@@ -10,6 +10,7 @@
  * rows are not the scheme's; this pins what it wrote, so a sitting that loses a part or a mark fails here, and the
  * shared lines the subject added (deck.ts, paperIndex.mjs, build-deck.mjs) keep doing their one job.
  */
+import { expectSavedTopics } from './helpers/authoredTopics';
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
@@ -204,7 +205,7 @@ describe('Junior Cycle Geography deck', () => {
     for (const card of authored) {
       const topics = [card.topicId, ...(card.additionalTopicIds ?? [])];
       expect(topics.every(topic => /^jc-geography-\d+-\d+$/.test(topic)), card.id).toBe(true);
-      expect(filings.asks[card.id]?.[0], card.id).toEqual(topics);
+      expectSavedTopics(filings, card.id, topics);
     }
   });
 });

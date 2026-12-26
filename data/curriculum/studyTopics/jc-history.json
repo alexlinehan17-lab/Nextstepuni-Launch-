@@ -1,0 +1,110 @@
+{
+  "subjectId": "jc-history",
+  "specificationId": "jc-history:legacy-current",
+  "document": "Junior Cycle History",
+  "source": "https://curriculumonline.ie/getmedia/34acdfbe-fcbf-47c2-a7ea-1e430df58e06/Junior-Cycle-History-Specification.pdf",
+  "date": "2018-01-23",
+  "fileSha256": "933c375abe0f7658378595f929cdd10033f706ca277e9d757facd7cce0ec57c2",
+  "firstExamYear": 2022,
+  "levels": [
+    "common"
+  ],
+  "groups": [
+    {
+      "id": "jc-history-strand1",
+      "title": "Strand one: The nature of history",
+      "page": 16,
+      "pdfPage": 16,
+      "topics": [
+        {
+          "id": "jc-history-s1-e1",
+          "code": "",
+          "title": "Developing historical consciousness",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "Developing historical consciousness"
+        },
+        {
+          "id": "jc-history-s1-e2",
+          "code": "",
+          "title": "Working with evidence",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "Working with evidence"
+        },
+        {
+          "id": "jc-history-s1-e3",
+          "code": "",
+          "title": "Acquiring the ‘big picture’",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "Acquiring the ‘big picture’"
+        }
+      ]
+    },
+    {
+      "id": "jc-history-strand2",
+      "title": "Strand two: The history of Ireland",
+      "page": 17,
+      "pdfPage": 17,
+      "topics": [
+        {
+          "id": "jc-history-s2-e1",
+          "code": "",
+          "title": "Recognising key change",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "Recognising key change"
+        },
+        {
+          "id": "jc-history-s2-e2",
+          "code": "",
+          "title": "Exploring people, culture and ideas",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "Exploring people, culture and ideas"
+        },
+        {
+          "id": "jc-history-s2-e3",
+          "code": "",
+          "title": "Applying historical thinking",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "Applying historical thinking"
+        }
+      ]
+    },
+    {
+      "id": "jc-history-strand3",
+      "title": "Strand three: The history of Europe and the wider world",
+      "page": 18,
+      "pdfPage": 18,
+      "topics": [
+        {
+          "id": "jc-history-s3-e1",
+          "code": "",
+          "title": "Recognising key change",
+          "page": 18,
+          "pdfPage": 18,
+          "printed": "Recognising key change"
+        },
+        {
+          "id": "jc-history-s3-e2",
+          "code": "",
+          "title": "Exploring people, culture and ideas",
+          "page": 18,
+          "pdfPage": 18,
+          "printed": "Exploring people, culture and ideas"
+        },
+        {
+          "id": "jc-history-s3-e3",
+          "code": "",
+          "title": "Applying historical thinking",
+          "page": 18,
+          "pdfPage": 18,
+          "printed": "Applying historical thinking"
+        }
+      ]
+    }
+  ]
+}

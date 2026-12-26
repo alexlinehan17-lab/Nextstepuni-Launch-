@@ -1,0 +1,134 @@
+{
+  "subjectId": "jc-wood-technology",
+  "specificationId": "jc-wood-technology:legacy-current",
+  "document": "Junior Cycle Wood Technology",
+  "source": "https://curriculumonline.ie/getmedia/805eea5b-22b8-47d3-9849-6530e500fe1d/Wood-Technology.pdf",
+  "date": "2019-09-27",
+  "fileSha256": "6d3b72e2a234e2fd052c105862b21f630c6e25327a9a18e547cba5f39e5e7264",
+  "firstExamYear": 2022,
+  "levels": [
+    "common"
+  ],
+  "groups": [
+    {
+      "id": "jc-wood-technology-strand1",
+      "title": "Strand 1: Principles and practices",
+      "page": 14,
+      "pdfPage": 14,
+      "topics": [
+        {
+          "id": "jc-wood-technology-s1-e1",
+          "code": "",
+          "title": "Planning and managing",
+          "page": 14,
+          "pdfPage": 14,
+          "printed": "Planning and managing"
+        },
+        {
+          "id": "jc-wood-technology-s1-e2",
+          "code": "",
+          "title": "Communicating",
+          "page": 14,
+          "pdfPage": 14,
+          "printed": "Communicating"
+        },
+        {
+          "id": "jc-wood-technology-s1-e3",
+          "code": "",
+          "title": "Creating",
+          "page": 14,
+          "pdfPage": 14,
+          "printed": "Creating"
+        },
+        {
+          "id": "jc-wood-technology-s1-e4",
+          "code": "",
+          "title": "Environment and sustainability",
+          "page": 14,
+          "pdfPage": 14,
+          "printed": "Environment and sustainability"
+        }
+      ]
+    },
+    {
+      "id": "jc-wood-technology-strand2",
+      "title": "Strand 2: Design thinking",
+      "page": 15,
+      "pdfPage": 15,
+      "topics": [
+        {
+          "id": "jc-wood-technology-s2-e1",
+          "code": "",
+          "title": "Planning and managing",
+          "page": 15,
+          "pdfPage": 15,
+          "printed": "Planning and managing"
+        },
+        {
+          "id": "jc-wood-technology-s2-e2",
+          "code": "",
+          "title": "Communicating",
+          "page": 15,
+          "pdfPage": 15,
+          "printed": "Communicating"
+        },
+        {
+          "id": "jc-wood-technology-s2-e3",
+          "code": "",
+          "title": "Creating",
+          "page": 15,
+          "pdfPage": 15,
+          "printed": "Creating"
+        },
+        {
+          "id": "jc-wood-technology-s2-e4",
+          "code": "",
+          "title": "Environment and sustainability",
+          "page": 15,
+          "pdfPage": 15,
+          "printed": "Environment and sustainability"
+        }
+      ]
+    },
+    {
+      "id": "jc-wood-technology-strand3",
+      "title": "Strand 3: Wood science and materials",
+      "page": 16,
+      "pdfPage": 16,
+      "topics": [
+        {
+          "id": "jc-wood-technology-s3-e1",
+          "code": "",
+          "title": "Planning and managing",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "Planning and managing"
+        },
+        {
+          "id": "jc-wood-technology-s3-e2",
+          "code": "",
+          "title": "Communicating",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "Communicating"
+        },
+        {
+          "id": "jc-wood-technology-s3-e3",
+          "code": "",
+          "title": "Creating",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "Creating"
+        },
+        {
+          "id": "jc-wood-technology-s3-e4",
+          "code": "",
+          "title": "Environment and sustainability",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "Environment and sustainability"
+        }
+      ]
+    }
+  ]
+}

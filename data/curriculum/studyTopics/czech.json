@@ -1,0 +1,47 @@
+{
+  "subjectId": "czech",
+  "specificationId": "czech:legacy-current",
+  "document": "Leaving Certificate Czech, Higher Level, 2026",
+  "source": "papers/lc/czech/2026/paper/LC547ALP000EV.pdf",
+  "date": "2026-01-16",
+  "fileSha256": "23c20e26af71edaed9c929138420c44eadc71cbc3fe5e6d4adc2f1ba15753b2f",
+  "firstExamYear": 2026,
+  "levels": [
+    "higher"
+  ],
+  "groups": [
+    {
+      "id": "czech-sections",
+      "title": "Paper sections",
+      "page": 1,
+      "pdfPage": 1,
+      "topics": [
+        {
+          "id": "czech-section-1",
+          "code": "",
+          "title": "Část 1",
+          "page": 2,
+          "pdfPage": 2,
+          "printed": "Část 1"
+        },
+        {
+          "id": "czech-section-2",
+          "code": "",
+          "title": "Část 2",
+          "page": 4,
+          "pdfPage": 4,
+          "printed": "Část 2"
+        },
+        {
+          "id": "czech-section-3",
+          "code": "",
+          "title": "Část 3",
+          "page": 4,
+          "pdfPage": 4,
+          "printed": "Část 3"
+        }
+      ]
+    }
+  ],
+  "basis": "paper-sections"
+}

@@ -23,6 +23,8 @@
 import { MARK_BANK_LEVEL_LABELS, type MarkBankLevel, type SecCard, type SecDiagramCard } from '../../types/markBank';
 import { loadPictureCuts, withPictureCuts } from './pictureCuts';
 import { CURRICULUM } from '../../curriculum';
+import biologySource from '../../data/curriculum/studyTopics/biology.json';
+import { strandHeading } from '../../data/curriculum/studyTopics';
 import DECK_SIZES from './cards/sizes.json';
 import { JUNIOR_DECKS } from './cards/juniorDecks';
 import { JUNIOR_RELEASED_SUBJECT_IDS } from './juniorRelease';
@@ -241,47 +243,10 @@ export const POLITICS_STRANDS: StrandRef[] = politicsCurriculum.strands.map((str
 }));
 
 /** The redeveloped specification's own structure, verbatim from the spec. */
-export const STRANDS: StrandRef[] = [
-  {
-    id: 'u', label: 'Unifying strand', title: 'Nature of Science',
-    topics: [
-      { id: 'bio-u1', code: 'U1', title: 'Scientific knowledge' },
-      { id: 'bio-u2', code: 'U2', title: 'Investigating in Science' },
-      { id: 'bio-u3', code: 'U3', title: 'Science in society' },
-      { id: 'bio-u4', code: 'U4', title: 'Biological reasoning' },
-    ],
-  },
-  {
-    id: 's1', label: 'Strand 1', title: 'Organisation of Life',
-    topics: [
-      { id: 'bio-1-1', code: '1.1', title: 'Characteristics of life' },
-      { id: 'bio-1-2', code: '1.2', title: 'Chemicals of life — biomolecules' },
-      { id: 'bio-1-3', code: '1.3', title: 'Unit of life — cells' },
-      { id: 'bio-1-4', code: '1.4', title: 'Information of life — genetic inheritance' },
-      { id: 'bio-1-5', code: '1.5', title: 'Origins of life — evolution' },
-    ],
-  },
-  {
-    id: 's2', label: 'Strand 2', title: 'Structures and Processes of Life',
-    topics: [
-      { id: 'bio-2-1', code: '2.1', title: 'Enzymes' },
-      { id: 'bio-2-2', code: '2.2', title: 'Cellular processes — photosynthesis and respiration' },
-      { id: 'bio-2-3', code: '2.3', title: 'Information of life — cell division, protein synthesis' },
-      { id: 'bio-2-4', code: '2.4', title: 'Response' },
-      { id: 'bio-2-5', code: '2.5', title: 'Reproduction' },
-      { id: 'bio-2-6', code: '2.6', title: 'Transport and transfer (physiological processes)' },
-    ],
-  },
-  {
-    id: 's3', label: 'Strand 3', title: 'Interactions of Life',
-    topics: [
-      { id: 'bio-3-1', code: '3.1', title: 'Ecology, ecosystems, biodiversity' },
-      { id: 'bio-3-2', code: '3.2', title: 'Microorganisms and nutrient cycling' },
-      { id: 'bio-3-3', code: '3.3', title: 'Information of life — genetic engineering' },
-    ],
-  },
-];
-
+export const STRANDS: StrandRef[] = biologySource.groups.map(group => ({
+  id: group.id, ...strandHeading(group.title),
+  topics: group.topics.map(({ id, code, title }) => ({ id, code, title })),
+}));
 
 /** The redeveloped Leaving Certificate Chemistry specification (NCCA, introduced
  *  September 2025, first examined June 2027), read from the specification PDF.

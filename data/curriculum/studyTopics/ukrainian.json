@@ -1,0 +1,47 @@
+{
+  "subjectId": "ukrainian",
+  "specificationId": "ukrainian:legacy-current",
+  "document": "Leaving Certificate Ukrainian, Higher Level, 2026",
+  "source": "papers/lc/ukrainian/2026/paper/LC570ALP000EV.pdf",
+  "date": "2026-06-19",
+  "fileSha256": "0892cc8d7a08a24536cf36059fb8be05baf1b1a6ac10e29cc447c7ab6bee0399",
+  "firstExamYear": 2026,
+  "levels": [
+    "higher"
+  ],
+  "groups": [
+    {
+      "id": "ukrainian-sections",
+      "title": "Paper sections",
+      "page": 1,
+      "pdfPage": 1,
+      "topics": [
+        {
+          "id": "ukrainian-section-1",
+          "code": "",
+          "title": "ЧАСТИНА I",
+          "page": 4,
+          "pdfPage": 4,
+          "printed": "ЧАСТИНА I"
+        },
+        {
+          "id": "ukrainian-1-0",
+          "code": "",
+          "title": "ЧАСТИНА II",
+          "page": 4,
+          "pdfPage": 4,
+          "printed": "ЧАСТИНА II"
+        },
+        {
+          "id": "ukrainian-1-1",
+          "code": "",
+          "title": "ЧАСТИНА III",
+          "page": 4,
+          "pdfPage": 4,
+          "printed": "ЧАСТИНА III"
+        }
+      ]
+    }
+  ],
+  "basis": "paper-sections"
+}

@@ -17,6 +17,8 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { ArrowLeft, ChevronRight, Download, FileStack, Play, RefreshCw, Check, Clock3 } from 'lucide-react';
 import SubjectTilePicker from '../shared/SubjectTilePicker';
+import { useSubjectModel } from './useSubjectModel';
+import { hasFormerParts, isFormerTopic } from './atlasModel';
 import { questionLabel, questionsForTopics, topicsForSubject, type SubjectTopic, type TopicSibling } from './topics';
 import { sittingLabel } from './sitting';
 import { buildSet, clearSet, loadSet, saveSet, startWriting, toggleDone, type MockSet } from './mockSetStore';
@@ -83,10 +85,12 @@ const MockExamBuilder: React.FC<Props> = ({ uid, now, subjects, mineIds, subject
     return () => clearInterval(id);
   }, [set]);
 
-  const topics: SubjectTopic[] = useMemo(() => (subjectId ? topicsForSubject(subjectId) : []), [subjectId]);
+  const { ready, failed } = useSubjectModel(subjectId);
+  const topics: SubjectTopic[] = useMemo(() => (subjectId && ready ? topicsForSubject(subjectId).filter(t => !isFormerTopic(t.subtopicId)) : []), [subjectId, ready]);
   const pool = useMemo(
-    () => (subjectId ? questionsForTopics(subjectId, mode === 'topics' ? [...chosen] : null) : []),
-    [subjectId, mode, chosen],
+    () => (subjectId && ready ? questionsForTopics(subjectId, mode === 'topics' ? [...chosen] : null)
+      .filter(q => !hasFormerParts(subjectId, q.year, q.level, q.fileid, q.n)) : []),
+    [subjectId, ready, mode, chosen],
   );
 
   const build = () => {
@@ -263,7 +267,7 @@ const MockExamBuilder: React.FC<Props> = ({ uid, now, subjects, mineIds, subject
         ) : (
           <SubjectTilePicker
             headingLabel="Pick a subject"
-            subjects={subjects.map(s => ({ id: s.id, label: s.label, sublabel: `${topicsForSubject(s.id).length} topics` }))}
+            subjects={subjects.map(s => ({ id: s.id, label: s.label, sublabel: `${topicsForSubject(s.id).filter(t => !isFormerTopic(t.subtopicId)).length} topics` }))}
             mineIds={mineIds}
             scope={scope}
             onScopeChange={setScope}
@@ -275,6 +279,10 @@ const MockExamBuilder: React.FC<Props> = ({ uid, now, subjects, mineIds, subject
   }
 
   // ═══════════ BUILD: configure ═══════════
+  if (!ready) return <div className="w-full max-w-xl mx-auto pb-12">
+    {header('All subjects', () => setSubjectId(null))}
+    <p role="status">{failed ? 'Couldn’t load the topics. Open this subject again to retry.' : 'Loading topics…'}</p>
+  </div>;
   const maxCount = pool.length;
   return (
     <div className="w-full max-w-xl mx-auto pb-12">

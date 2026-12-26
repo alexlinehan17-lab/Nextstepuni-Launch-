@@ -1,0 +1,46 @@
+{
+  "subjectId": "jc-geography",
+  "specificationId": "jc-geography:legacy-current",
+  "document": "Junior Cycle Geography Specification",
+  "source": "https://curriculumonline.ie/getmedia/39c71b0c-5626-4928-ab7e-aa472d5909bf/Junior-Cycle-Geography-Spec_Final.pdf",
+  "date": "2017-10-19",
+  "fileSha256": "e33e51665c1c289f8d55f4d98727cb64608df3dd9938b7774c90b07c81370bde",
+  "firstExamYear": 2022,
+  "levels": [
+    "common"
+  ],
+  "groups": [
+    {
+      "id": "jc-geography-strands",
+      "title": "Learning outcomes",
+      "page": 18,
+      "pdfPage": 18,
+      "topics": [
+        {
+          "id": "jc-geography-study-1",
+          "code": "",
+          "title": "Exploring the physical world",
+          "printed": "Strand 1: Exploring the physical world",
+          "page": 19,
+          "pdfPage": 19
+        },
+        {
+          "id": "jc-geography-study-2",
+          "code": "",
+          "title": "Exploring how we interact with the physical world",
+          "printed": "Strand 2: Exploring how we interact with the physical world",
+          "page": 20,
+          "pdfPage": 20
+        },
+        {
+          "id": "jc-geography-study-3",
+          "code": "",
+          "title": "Exploring people, place and change",
+          "printed": "Strand 3: Exploring people, place and change",
+          "page": 21,
+          "pdfPage": 21
+        }
+      ]
+    }
+  ]
+}

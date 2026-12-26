@@ -10,6 +10,7 @@
  * any card whose words are not the paper's or whose rows are not the scheme's;
  * this pins what it wrote, so a sitting that loses a part or a mark fails here.
  */
+import { expectSavedTopics } from './helpers/authoredTopics';
 import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { readFileSync } from 'node:fs';
@@ -116,7 +117,7 @@ describe('Junior Cycle Science deck', () => {
     for (const card of authored) {
       const topics = [card.topicId, ...(card.additionalTopicIds ?? [])];
       expect(topics.every(topic => /^jc-science-\d+-\d+$/.test(topic)), card.id).toBe(true);
-      expect(filings.asks[card.id]?.[0], card.id).toEqual(topics);
+      expectSavedTopics(filings, card.id, topics);
     }
   });
 

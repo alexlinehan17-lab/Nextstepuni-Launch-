@@ -1,0 +1,126 @@
+{
+  "subjectId": "jc-italian",
+  "specificationId": "jc-italian:legacy-current",
+  "document": "Junior Cycle Modern Foreign Languages",
+  "source": "https://curriculumonline.ie/getmedia/bbb30195-a78a-4d66-9b80-04af66349905/JCMFLspec.pdf",
+  "date": "2017-01-16",
+  "fileSha256": "cda869843d168cb092eff3ff2aeab8d6f8a3ccb93edc1b0db5b036308cea88fa",
+  "firstExamYear": 2022,
+  "levels": [
+    "common"
+  ],
+  "groups": [
+    {
+      "id": "jc-italian-strand1",
+      "title": "Strand 1: Communicative competence",
+      "page": 15,
+      "pdfPage": 15,
+      "topics": [
+        {
+          "id": "jc-italian-s1-e1",
+          "code": "",
+          "title": "Listening",
+          "page": 15,
+          "pdfPage": 15,
+          "printed": "Listening"
+        },
+        {
+          "id": "jc-italian-s1-e2",
+          "code": "",
+          "title": "Reading",
+          "page": 15,
+          "pdfPage": 15,
+          "printed": "Reading"
+        },
+        {
+          "id": "jc-italian-s1-e3",
+          "code": "",
+          "title": "Spoken production",
+          "page": 15,
+          "pdfPage": 15,
+          "printed": "Spoken production"
+        },
+        {
+          "id": "jc-italian-s1-e4",
+          "code": "",
+          "title": "Spoken interaction",
+          "page": 15,
+          "pdfPage": 15,
+          "printed": "Spoken interaction"
+        },
+        {
+          "id": "jc-italian-s1-e5",
+          "code": "",
+          "title": "Writing",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "Writing"
+        }
+      ]
+    },
+    {
+      "id": "jc-italian-strand2",
+      "title": "Strand 2: Language awareness",
+      "page": 16,
+      "pdfPage": 16,
+      "topics": [
+        {
+          "id": "jc-italian-s2-e1",
+          "code": "",
+          "title": "Reflecting on how the target language works",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "Reflecting on how the target language works"
+        },
+        {
+          "id": "jc-italian-s2-e2",
+          "code": "",
+          "title": "Comparing the target language with other languages they know",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "Comparing the target language with other languages they know"
+        },
+        {
+          "id": "jc-italian-s2-e3",
+          "code": "",
+          "title": "Reflecting on how they learn languages",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "Reflecting on how they learn languages"
+        }
+      ]
+    },
+    {
+      "id": "jc-italian-strand3",
+      "title": "Strand 3: Socio-cultural knowledge and intercultural awareness",
+      "page": 17,
+      "pdfPage": 17,
+      "topics": [
+        {
+          "id": "jc-italian-s3-e1",
+          "code": "",
+          "title": "Learning about relevant facts, people, places and history about the country/countries related to the target language",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "Learning about relevant facts, people, places and history about the country/countries related to the target language"
+        },
+        {
+          "id": "jc-italian-s3-e2",
+          "code": "",
+          "title": "Learning about traditions, customs and behaviours",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "Learning about traditions, customs and behaviours"
+        },
+        {
+          "id": "jc-italian-s3-e3",
+          "code": "",
+          "title": "Comparing their culture with that of the country/countries related to the target language",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "Comparing their culture with that of the country/countries related to the target language"
+        }
+      ]
+    }
+  ]
+}

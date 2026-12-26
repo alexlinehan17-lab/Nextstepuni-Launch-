@@ -1,0 +1,47 @@
+{
+  "subjectId": "slovakian",
+  "specificationId": "slovakian:legacy-current",
+  "document": "Leaving Certificate Slovakian, Higher Level, 2026",
+  "source": "papers/lc/slovakian/2026/paper/LC554ALP000EV.pdf",
+  "date": "2026-06-19",
+  "fileSha256": "4d3d7f7860816ebaee648d9ad6b5833eaf369a3c3283e14b6bd89906c4e9aa8d",
+  "firstExamYear": 2026,
+  "levels": [
+    "higher"
+  ],
+  "groups": [
+    {
+      "id": "slovakian-sections",
+      "title": "Paper sections",
+      "page": 1,
+      "pdfPage": 1,
+      "topics": [
+        {
+          "id": "slovakian-section-1",
+          "code": "",
+          "title": "ČASŤ I:",
+          "page": 3,
+          "pdfPage": 3,
+          "printed": "ČASŤ I:"
+        },
+        {
+          "id": "slovakian-section-2",
+          "code": "",
+          "title": "ČASŤ II",
+          "page": 4,
+          "pdfPage": 4,
+          "printed": "ČASŤ II"
+        },
+        {
+          "id": "slovakian-section-3",
+          "code": "",
+          "title": "ČASŤ III",
+          "page": 4,
+          "pdfPage": 4,
+          "printed": "ČASŤ III"
+        }
+      ]
+    }
+  ],
+  "basis": "paper-sections"
+}

@@ -1,0 +1,46 @@
+{
+  "subjectId": "jc-religious-education",
+  "specificationId": "jc-religious-education:legacy-current",
+  "document": "Junior Cycle Religious Education",
+  "source": "https://curriculumonline.ie/getmedia/7dd9dc71-9adb-4cf2-aa36-a5200c4f68be/Religious-Education.pdf",
+  "date": "2018-12-17",
+  "fileSha256": "34c4e78daaa354d86ff9fd9c3c0bf66fa9db152c3140ef7195a8ad80132cd116",
+  "firstExamYear": 2022,
+  "levels": [
+    "common"
+  ],
+  "groups": [
+    {
+      "id": "jc-religious-education-strands",
+      "title": "Learning outcomes",
+      "page": 12,
+      "pdfPage": 12,
+      "topics": [
+        {
+          "id": "jc-religious-education-study-1",
+          "code": "",
+          "title": "Expressing beliefs",
+          "printed": "Strand 1: Expressing beliefs",
+          "page": 13,
+          "pdfPage": 13
+        },
+        {
+          "id": "jc-religious-education-study-2",
+          "code": "",
+          "title": "Exploring questions",
+          "printed": "Strand 2: Exploring questions",
+          "page": 14,
+          "pdfPage": 14
+        },
+        {
+          "id": "jc-religious-education-study-3",
+          "code": "",
+          "title": "Living our values",
+          "printed": "Strand 3: Living our values",
+          "page": 15,
+          "pdfPage": 15
+        }
+      ]
+    }
+  ]
+}

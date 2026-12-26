@@ -19,7 +19,12 @@
  */
 import manifest from '../../data/atlasModel/headings.json';
 
+type AtlasAddress = [string, number, string, string, string];
 interface ManifestSubject {
+  listeningOnly?: string[];
+  previous?: Record<string, number[]>;
+  formerQuestions?: AtlasAddress[];
+  mixedQuestions?: AtlasAddress[];
   subjectId: string;
   /** Atlas subjects that show this subject's questions (History: history and history-early-modern). */
   atlasIds: string[];
@@ -29,12 +34,15 @@ interface ManifestSubject {
 }
 
 interface AskTopicFile {
+  sections?: Record<string, string[]>;
   v: 2;
   subjectId: string;
   /** [Atlas subject, year, level, booklet, printed question number, [[card id, [topic index…]]…]] */
   questions: Array<[string, number, string, string, string, Array<[string, number[]]>]>;
   /** Asks whose printed question the Atlas does not list yet. */
   unplaced: Array<[string, number[]]>;
+  /** Pre-reconciliation links point at the parts they originally selected. */
+  previous?: Record<string, string[]>;
   /** Question aliases (absent for most subjects): an older or duplicate row of a booklet that lists a printed question
    *  again, with the cards filed on the question(s) it stands for. [Atlas subject, year, level, booklet, printed
    *  number, [card id…]]; the cards' headings are their own records in `questions`. */
@@ -45,6 +53,7 @@ export interface ModelHeading { id: string; level: string; code: string; title: 
 export interface ModelHeadingGroup { id: string; level: string; label: string; atlasId: string; topics: ModelHeading[] }
 
 export interface AskRecord {
+  paperSection?: string;
   cardId: string;
   subjectId: string;
   atlasSubjectId: string;
@@ -66,9 +75,26 @@ for (const entry of SUBJECTS) {
   bySubject.set(entry.subjectId, { entry, headings, groups });
   for (const atlasId of entry.atlasIds) subjectOfAtlas.set(atlasId, entry.subjectId);
 }
+// Some courses use the same element under several strands. A standalone
+// title (link, search result or practice page) needs the strand for context.
+for (const { headings, groups } of bySubject.values()) {
+  const seen = new Set<string>();
+  const repeated = new Set<string>();
+  for (const h of headings) {
+    if (seen.has(h.title)) repeated.add(h.title);
+    seen.add(h.title);
+  }
+  for (const group of groups) for (const h of group.topics) {
+    if (repeated.has(h.title) && group.label.includes(': ')) {
+      h.label = group.label.slice(group.label.indexOf(': ') + 2) + ' · ' + h.title;
+    }
+  }
+}
 const headingById = new Map<string, ModelHeading>();
 for (const { headings } of bySubject.values()) for (const h of headings) if (!headingById.has(h.id)) headingById.set(h.id, h);
-/** A heading's name from the one list, for a heading no question is tagged with yet. */
+/** A heading's exact title within its group. Printed codes have a field of their own. */
+export const modelHeadingTitle = (topicId: string): string | undefined => headingById.get(topicId)?.title;
+/** The full label when the strand or code is not otherwise visible. */
 export const modelHeadingLabel = (topicId: string): string | undefined => headingById.get(topicId)?.label;
 
 /**
@@ -109,9 +135,31 @@ let version = 0;
 const askById = new Map<string, AskRecord>();
 const asksByQuestion = new Map<string, AskRecord[]>();
 const asksByAlias = new Map<string, AskRecord[]>();
+// Only loaded with the corresponding deck. Do not copy all of a student's
+// mastery to each child of a split: the printed part determines membership.
+const previousParts = new Map<string, Map<string, Set<string>>>();
+export const previousTopicParts = (id: string, topic: string): ReadonlySet<string> | undefined =>
+  previousParts.get(modelSubjectOf(id) ?? id)?.get(topic);
+export const askInTopic = (ask: AskRecord, topic?: string | null) =>
+  Boolean(topic && (ask.topics.some(t => t.id === topic) || previousTopicParts(ask.subjectId, topic)?.has(ask.cardId)));
+
+/** Resolve an old link at boot, even before its subject's lazy file arrives. */
+export function hasPreviousTopic(subject: string, topic: string): boolean {
+  const prior = bySubject.get(modelSubjectOf(subject) ?? subject)?.entry.previous;
+  return !!prior && Object.prototype.hasOwnProperty.call(prior, topic);
+}
+export function currentTopicIds(subject: string, topic: string): string[] {
+  const model = bySubject.get(modelSubjectOf(subject) ?? subject);
+  if (!model || !hasPreviousTopic(subject, topic)) return [topic];
+  return model.entry.previous![topic].map(i => model.headings[i].id);
+}
 
 /** An Irish-language edition is the same printed question as its English one. */
-export const englishBooklet = (fileid: string): string => fileid.replace(/IV(?=\.pdf$)/i, 'EV');
+export const englishBooklet = (fileid: string): string => {
+  // Junior Cycle Italian 2022 has an extra E in the Irish filename. Both editions number Q1–18 alike.
+  if (fileid === 'JC013CLP000EIV.pdf') return 'JC013CLP000EV.pdf';
+  return fileid.replace(/IV(?=\.pdf$)/i, 'EV');
+};
 const questionKey = (atlasId: string, year: number, level: string, fileid: string, n: string) =>
   `${atlasId}|${year}|${level}|${englishBooklet(fileid)}|${n}`;
 // A question alias names its own booklet only: an Irish-language edition may number its rows differently (Russian's
@@ -119,21 +167,42 @@ const questionKey = (atlasId: string, year: number, level: string, fileid: strin
 const aliasKey = (atlasId: string, year: number, level: string, fileid: string, n: string) =>
   `${atlasId}|${year}|${level}|${fileid}|${n}`;
 
+export const isFormerTopic = (id: string): boolean => id.startsWith('former-');
+export const isCurrentCard = (card: { id: string }): boolean =>
+  !askById.get(card.id)?.topics.every(topic => isFormerTopic(topic.id));
+
+const former = new Set<string>();
+const mixed = new Set<string>();
+for (const entry of SUBJECTS) {
+  for (const address of entry.formerQuestions ?? []) former.add(questionKey(...address));
+  for (const address of entry.mixedQuestions ?? []) mixed.add(questionKey(...address));
+}
+export const isFormerQuestion = (...address: AtlasAddress) => former.has(questionKey(...address));
+export const hasFormerParts = (...address: AtlasAddress) =>
+  isFormerQuestion(...address) || mixed.has(questionKey(...address));
+
 function register(file: AskTopicFile) {
   const subject = bySubject.get(file.subjectId);
   if (!subject || file.v !== 2) return;
   const { headings } = subject;
+  const sections = new Map<string, string>();
+  for (const [name, ids] of Object.entries(file.sections ?? {})) {
+    for (const id of ids) sections.set(id, name);
+  }
+  if (file.previous) previousParts.set(file.subjectId, new Map(
+    Object.entries(file.previous).map(([id, parts]) => [id, new Set(parts)]),
+  ));
   for (const [atlasSubjectId, year, level, fileid, n, asks] of file.questions) {
     const group: AskRecord[] = [];
     for (const [cardId, topics] of asks) {
-      const record: AskRecord = { cardId, subjectId: file.subjectId, atlasSubjectId, year, level, fileid, n, topics: topics.map(i => headings[i]) };
+      const record: AskRecord = { cardId, paperSection: sections.get(cardId), subjectId: file.subjectId, atlasSubjectId, year, level, fileid, n, topics: topics.map(i => headings[i]) };
       askById.set(cardId, record);
       group.push(record);
     }
     asksByQuestion.set(questionKey(atlasSubjectId, year, level, fileid, n), group);
   }
   for (const [cardId, topics] of file.unplaced) {
-    askById.set(cardId, { cardId, subjectId: file.subjectId, atlasSubjectId: subject.entry.atlasIds[0], year: 0, level: '', fileid: '', n: '', topics: topics.map(i => headings[i]) });
+    askById.set(cardId, { cardId, paperSection: sections.get(cardId), subjectId: file.subjectId, atlasSubjectId: subject.entry.atlasIds[0], year: 0, level: '', fileid: '', n: '', topics: topics.map(i => headings[i]) });
   }
   // An alias row shows the records already registered for its cards: each keeps its own question and headings, and
   // askById (a card's own Atlas question, its deep link) is never touched.
@@ -173,6 +242,9 @@ export function loadAtlasModel(id: string): Promise<void> {
       if (file) register(file as AskTopicFile);
       ready.add(subjectId);
       version++;
+    }).catch(error => {
+      loaded.delete(subjectId);
+      throw error;
     });
     loaded.set(subjectId, promise);
   }
@@ -181,6 +253,14 @@ export function loadAtlasModel(id: string): Promise<void> {
 
 /** Every subject's asks: for build scripts and the automatic checks, never for a student's page. */
 export const loadAllAtlasModels = (): Promise<void> => Promise.all(SUBJECTS.map(s => loadAtlasModel(s.subjectId))).then(() => undefined);
+
+/** Audio practice belongs to Listening Studio. The Atlas still lists the printed parts. */
+export const isListeningHeading = (subject: string, id: string): boolean =>
+  Boolean(bySubject.get(modelSubjectOf(subject) ?? subject)?.entry.listeningOnly?.includes(id));
+
+export const paperSections = (parts: readonly { paperSection?: string }[]): string[] =>
+  [...new Set(parts.flatMap(p => p.paperSection ? [p.paperSection] : []))]
+    .sort((a, b) => a.localeCompare(b, 'en-IE', { numeric: true }));
 
 /** The record for one ask (card), or null outside the model or before its subject has loaded. */
 export const askRecord = (cardId: string): AskRecord | null => askById.get(cardId) ?? null;

@@ -10,7 +10,8 @@
  */
 
 import { allMarks, type GapKind } from './attemptStore';
-import { topicsForPaper } from './topics';
+import { isFormerTopic } from './atlasModel';
+import { browseTopicIdsForQuestion, topicsForPaper } from './topics';
 import { deckStats, type DeckStats } from './reviewStore';
 import { getStreak, type StreakSummary } from './streakStore';
 import { type PaperLang, type PaperLevel } from '../../types/paperTrail';
@@ -75,9 +76,11 @@ export function computeProgress(uid: string | undefined, now: number): ProgressS
 
     const tags = topicsForPaper(m.subjectId, m.year, m.level as PaperLevel, m.lang as PaperLang, m.fileid);
     const tag = tags?.q.find(q => q.n === m.n);
-    if (tag) {
-      const key = `${m.subjectId}|${tag.primary}`;
-      const t = byTopic.get(key) ?? { subjectId: m.subjectId, subtopicId: tag.primary, sum: 0, n: 0 };
+    if (!tags || !tag) continue;
+    for (const id of new Set(browseTopicIdsForQuestion(tags, tag))) {
+      if (isFormerTopic(id)) continue;
+      const key = `${m.subjectId}|${id}`;
+      const t = byTopic.get(key) ?? { subjectId: m.subjectId, subtopicId: id, sum: 0, n: 0 };
       t.sum += pct;
       t.n += 1;
       byTopic.set(key, t);

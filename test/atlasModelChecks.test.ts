@@ -17,6 +17,13 @@
 import { describe, expect, it } from 'vitest';
 import fs from 'node:fs';
 import path from 'node:path';
+import { createHash } from 'node:crypto';
+import { sources } from '../scripts/atlas-model/studyTopics';
+import { levelsFor, loadAuthoredCards } from '../components/MarkBank/deck';
+import { markBankCurriculumMenu, menuTopicIds } from '../components/MarkBank/curriculumMenu';
+import { askRecord, asksForQuestion, isListeningHeading, hasFormerParts, hasPreviousTopic, isCurrentCard, isFormerTopic, loadAtlasModel, previousTopicParts } from '../components/PaperTrail/atlasModel';
+import { subjectAtlasStats, topicsForSubject, questionsForTopics, taggedEditions, browseTopicIdsForQuestion } from '../components/PaperTrail/topics';
+import { defaultOrder, topicMap } from '../components/PaperTrail/topicMap';
 import { runAtlasModelChecks, type CheckResult } from '../scripts/atlas-model/checks';
 import { deriveAskTopics, MODEL_SUBJECTS } from '../scripts/atlas-model/askTopics';
 import headings from '../data/atlasModel/headings.json';
@@ -125,4 +132,93 @@ describe('the single model: Mark Bank and Topic Atlas, both ways', () => {
       expect(committed, `${subject}: run node scripts/atlas-model/build-ask-topics.mjs ${subject}`).toEqual(JSON.parse(JSON.stringify(file)));
     }
   }, 300_000);
+});
+
+// Independent review covers both the page citations and each part's assignment.
+// A change to either requires a new review, even if a rebuild is self-consistent.
+const reviewed: Record<string, string> = JSON.parse(fs.readFileSync(path.join(__dirname, 'fixtures', 'reviewedTopicLists.json'), 'utf8'));
+describe('course headings and part assignments', () => {
+  it('keeps the approved source and per-part decisions paired', () => {
+    expect(Object.values(sources).map(s => s.subjectId).sort()).toEqual(Object.keys(reviewed).sort());
+    for (const [subject, expected] of Object.entries(reviewed)) {
+      const digest = createHash('sha256');
+      for (const dir of ['data/curriculum/studyTopics', 'scripts/atlas-model/filings']) {
+        const record = JSON.parse(fs.readFileSync(path.join(__dirname, '..', dir, subject + '.json'), 'utf8'));
+        digest.update(JSON.stringify(record));
+      }
+      expect(digest.digest('hex'), subject + ': review the course and part filing before accepting changes').toBe(expected);
+    }
+  });
+
+  it('uses the same names, order and membership on the real menus at each level', async () => {
+    for (const subject of Object.keys(reviewed)) {
+      await loadAtlasModel(subject);
+      const entry = headings.subjects.find(row => row.subjectId === subject)!;
+      const all = entry.atlasIds.flatMap(id => topicsForSubject(id));
+      for (const level of levelsFor(subject)) {
+        const cards = await loadAuthoredCards(subject, level);
+        const written = cards.filter(c => !c.audioMaterial);
+        const menu = markBankCurriculumMenu(subject, level, '2027-06-01', written);
+        const mb = menu.strands.flatMap(s => s.topics.map(t => [t.id, t.title]));
+        const atlas = entry.atlasIds.flatMap(id => topicMap(id, all, level, defaultOrder(id)).orderedByStrand
+          .flatMap(row => row.ordered.map(t => [t.subtopicId, t.label])));
+        const labels = new Set(mb.map(([id]) => id));
+        const printed = atlas.filter(([id]) => !isListeningHeading(subject, id));
+        expect(mb, subject + ' ' + level).toEqual(printed);
+        const misplaced = written.filter(card => askRecord(card.id)?.topics.some(t => isListeningHeading(subject, t.id)));
+        expect(misplaced.map(c => c.id), subject).toEqual([]);
+        expect(labels.size).toBe(mb.length);
+        const missing = written.filter(card => {
+          const ids = menuTopicIds(card, menu);
+          return !ids.length || ids.some(id => !labels.has(id)) || !askRecord(card.id)?.n;
+        });
+        expect(missing.map(c => c.id), subject + ' ' + level).toEqual([]);
+      }
+    }
+  }, 180_000);
+
+  it('resolves every booklet, including direct links hidden by the combined question count', async () => {
+    for (const subject of Object.keys(reviewed)) {
+      await loadAtlasModel(subject);
+      const entry = headings.subjects.find(row => row.subjectId === subject)!;
+      const errors: string[] = [];
+      for (const id of entry.atlasIds) {
+        const editions = taggedEditions(id);
+        expect(editions.length, id).toBeGreaterThan(0);
+        for (const paper of editions) for (const question of paper.q) {
+          const parts = asksForQuestion(id, paper.year, paper.level, paper.fileid, question.n);
+          const expected = new Set(parts.flatMap(part => part.topics.map(topic => topic.id)));
+          const actual = browseTopicIdsForQuestion(paper, question);
+          if (!expected.size || actual.length !== expected.size || actual.some(topic => !expected.has(topic))) {
+            errors.push(`${paper.year} ${paper.fileid} Q${question.n}`);
+          }
+        }
+      }
+      expect(errors, subject).toEqual([]);
+    }
+  }, 90_000);
+
+  it('matches each question in the Irish edition of Junior Cycle Italian 2022, including listening', async () => {
+    await loadAtlasModel('jc-italian');
+    for (let n = 1; n <= 18; n++) {
+      const parts = (file: string) => asksForQuestion('jc-italian', 2022, 'common', file, String(n));
+      const original = parts('JC013CLP000EV.pdf');
+      expect(original.length).toBeGreaterThan(0);
+      expect(parts('JC013CLP000EIV.pdf')).toEqual(original);
+    }
+  });
+
+  it('keeps the exact former selection behind a saved link and separates archived work from review', async () => {
+    const key = 'biology-higher-new-course-11-viruses-classification-and-the-domains-of-life';
+    expect(hasPreviousTopic('biology', key)).toBe(true);
+    expect(hasPreviousTopic('jc-science', key)).toBe(false);
+    await loadAtlasModel('biology');
+    expect(previousTopicParts('biology', key)?.has('bio-2010-hl-q12-b-i')).toBe(true);
+    expect(questionsForTopics('biology', [key]).some(q => q.year === 2010 && q.n === '12')).toBe(true);
+    const card = askRecord('bio-2026-hl-q2-c')!;
+    expect(isCurrentCard({ id: card.cardId })).toBe(false);
+    expect(hasFormerParts(card.atlasSubjectId, card.year, card.level, card.fileid, card.n)).toBe(true);
+    expect(questionsForTopics('biology', [card.topics[0].id]).some(q => q.year === card.year && q.n === card.n)).toBe(true);
+    expect(subjectAtlasStats('biology').topics).toBe(topicsForSubject('biology').filter(t => !isFormerTopic(t.subtopicId)).length);
+  });
 });

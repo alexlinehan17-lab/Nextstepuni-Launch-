@@ -18,7 +18,7 @@ import AtlasGlass from './AtlasGlass';
 import PlannerGlass from './PlannerGlass';
 
 /** A topic with questions in every year (held by test/landingAtlas.test.ts). */
-export const ATLAS_GLIMPSE_TOPIC = 'biology-higher-new-course-31-ecology-ecosystems-and-biodiversity';
+export const ATLAS_GLIMPSE_TOPIC = 'bio-3-1';
 
 const GLIMPSE: Partial<Record<ChapterId, { Glass: React.FC<GlassProps>; sub: string; height: number }>> = {
   markbank: { Glass: MarkBankGlass, sub: 'Biology', height: 640 },

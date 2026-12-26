@@ -33,7 +33,24 @@ try {
     const levelName = level => (level === 'all' ? 'Topics' : `${level[0].toUpperCase()}${level.slice(1)} Level`);
     const clean = (label, level) => strip(strip(strip(label))) || levelName(level);
     const groups = file.groups.map((g, i) => ({ ...g, label: clean(g.label, g.level), atlasId: [...used[i]].sort()[0] ?? home }));
-    subjects.push({ subjectId, atlasIds: [...new Set([home, ...groups.map(g => g.atlasId)])], headingSource: file.headingSource, groups, topics: file.topics });
+    // The shelf and incoming links are available before a subject's asks have loaded.
+    // Keep only indices and printed addresses here. Part membership remains lazy.
+    const extra = {};
+    if (file.listeningOnly) extra.listeningOnly = file.listeningOnly;
+    if (file.previous || file.topics.some(t => t.id.startsWith('former-'))) {
+      const byCard = new Map([...file.questions.flatMap(q => q[5]), ...file.unplaced]);
+      if (file.previous) extra.previous = Object.fromEntries(Object.entries(file.previous).map(([id, parts]) => [
+        id, [...new Set(parts.flatMap(part => byCard.get(part) ?? []))].sort((a, b) => a - b),
+      ]));
+      const archived = i => file.topics[i].id.startsWith('former-');
+      const rows = [...file.questions.map(q => [...q.slice(0, 5), q[5].map(([id]) => id)]), ...file.aliases ?? []];
+      // A mixed question still counts in the Atlas. Never draw the whole row for a random mock.
+      for (const [name, test] of [['formerQuestions', ids => ids.every(archived)], ['mixedQuestions', ids => ids.some(archived) && !ids.every(archived)]]) {
+        const addresses = rows.filter(q => test(q[5].flatMap(id => byCard.get(id)))).map(q => q.slice(0, 5));
+        if (addresses.length) extra[name] = addresses;
+      }
+    }
+    subjects.push({ subjectId, atlasIds: [...new Set([home, ...groups.map(g => g.atlasId)])], headingSource: file.headingSource, groups, topics: file.topics, ...extra });
   }
   await writeFile(new URL('../../data/atlasModel/headings.json', import.meta.url), `${JSON.stringify({ v: 1, subjects })}\n`);
   console.log(`headings.json: ${subjects.length} subjects the app reads (${subjects.map(s => s.subjectId).join(', ')}).`);

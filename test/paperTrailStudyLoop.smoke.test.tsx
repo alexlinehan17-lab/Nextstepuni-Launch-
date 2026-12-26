@@ -24,7 +24,7 @@ const aTaggedSubject = () => taggedSubjects()[0];
 describe('Paper Trail — mock-set builder', () => {
   beforeEach(() => localStorage.clear());
 
-  test('builds a set from a subject and shows the run checklist', () => {
+  test('builds a set from a subject and shows the run checklist', async () => {
     const sid = aTaggedSubject();
     render(
       <MockExamBuilder
@@ -39,7 +39,7 @@ describe('Paper Trail — mock-set builder', () => {
     );
     // Pick the subject tile → configure screen.
     fireEvent.click(screen.getByRole('button', { name: new RegExp(`^${label(sid)}`) }));
-    expect(screen.getByText(/Coverage/i)).toBeInTheDocument();
+    expect(await screen.findByText(/Coverage/i)).toBeInTheDocument();
     // Build with the default (mixed) coverage.
     fireEvent.click(screen.getByRole('button', { name: /^Build set$/ }));
     // Run checklist: an export affordance and at least one numbered question.

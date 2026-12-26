@@ -9,6 +9,7 @@
  * or whose rows are not the scheme's; this pins what it wrote, so a sitting that loses a part or a mark, shows the
  * scheme's drawing before the reveal, or cuts a picture through its own print fails here.
  */
+import { expectSavedTopics } from './helpers/authoredTopics';
 import { describe, expect, it } from 'vitest';
 import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
@@ -271,7 +272,7 @@ describe('Junior Cycle Applied Technology deck', () => {
 
   // The specification's 32 learning outcomes are the topics: jc-applied-technology-<strand>-<outcome>, numbered as
   // printed. Every card is filed under one of them, never under the catalogue's placeholder.
-  it('every built card is the authored card, filed under a printed learning outcome in the Topic Atlas', async () => {
+  it('every built card is the authored card, preserving its printed outcome alongside the reviewed Atlas topic', async () => {
     const built = await loadCards(SUBJECT, 'common');
     expect(built.map(card => card.id).sort()).toEqual(authored.map(card => card.id).sort());
     const printed = new Set([
@@ -279,12 +280,12 @@ describe('Junior Cycle Applied Technology deck', () => {
       ...Array.from({ length: 10 }, (_, i) => `jc-applied-technology-2-${i + 1}`),
       ...Array.from({ length: 9 }, (_, i) => `jc-applied-technology-3-${i + 1}`),
     ]);
-    expect([...filings.groups[0].topics].sort()).toEqual(['jc-applied-technology-0-0', ...printed].sort());
+    expect(Object.keys(filings.previous).sort()).toEqual(['jc-applied-technology-0-0', ...printed].sort());
     for (const card of authored) {
       const topics = [card.topicId, ...(card.additionalTopicIds ?? [])];
       expect(topics.length, card.id).toBe(1);
       expect(printed.has(topics[0]), card.id).toBe(true);
-      expect(filings.asks[card.id]?.[0], card.id).toEqual(topics);
+      expectSavedTopics(filings, card.id, topics);
     }
   });
 

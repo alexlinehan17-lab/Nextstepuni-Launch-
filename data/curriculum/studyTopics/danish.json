@@ -1,0 +1,47 @@
+{
+  "subjectId": "danish",
+  "specificationId": "danish:legacy-current",
+  "document": "Leaving Certificate Danish, Higher Level, 2025",
+  "source": "papers/lc/danish/2025/paper/LC038ALP000EV.pdf",
+  "date": "2025-12-02",
+  "fileSha256": "c417fa432713fb7e9dada188311f92c5ffafb760cdbd3f594e4134e474d690c7",
+  "firstExamYear": 2025,
+  "levels": [
+    "higher"
+  ],
+  "groups": [
+    {
+      "id": "danish-sections",
+      "title": "Paper sections",
+      "page": 1,
+      "pdfPage": 1,
+      "topics": [
+        {
+          "id": "danish-section-1",
+          "code": "",
+          "title": "Opgave I",
+          "page": 3,
+          "pdfPage": 3,
+          "printed": "Opgave I"
+        },
+        {
+          "id": "danish-section-2",
+          "code": "",
+          "title": "Opgave II",
+          "page": 4,
+          "pdfPage": 4,
+          "printed": "Opgave II"
+        },
+        {
+          "id": "danish-section-3",
+          "code": "",
+          "title": "Opgave III",
+          "page": 4,
+          "pdfPage": 4,
+          "printed": "Opgave III"
+        }
+      ]
+    }
+  ],
+  "basis": "paper-sections"
+}

@@ -2,7 +2,7 @@ import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, beforeAll, expect, it, vi } from 'vitest';
 import MarkBankLibrary, { type LibraryPage } from '../components/MarkBank/MarkBankLibrary';
 import { markBankCurriculumMenu } from '../components/MarkBank/curriculumMenu';
-import { loadCards } from '../components/MarkBank/deck';
+import { JUNIOR_SUBJECTS, loadCards } from '../components/MarkBank/deck';
 import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
 import type { SecCard } from '../types/markBank';
 
@@ -43,4 +43,21 @@ it('opens a populated topic when questions arrive, while preserving later studen
   expect(screen.getByText(EMPTY)).toBeVisible();
   rerender(<MarkBankLibrary {...props} pages={pages} cards={[...cards]} ready loading={false} />);
   expect(screen.getByText(EMPTY)).toBeVisible();
+});
+
+it('keeps Junior Cycle French practice inside the selected written section', async () => {
+  window.matchMedia = ((query: string) => ({ matches: true, media: query, addEventListener: vi.fn(), removeEventListener: vi.fn() })) as unknown as typeof window.matchMedia;
+  await loadAtlasModel('jc-french');
+  const written = (await loadCards('jc-french', 'common')).filter(card => !card.audioMaterial);
+  const start = vi.fn();
+  render(<MarkBankLibrary subjectId="jc-french" subjects={JUNIOR_SUBJECTS} level="common" cards={written}
+    state={{ v: 1, cards: {}, updatedAt: 0 }} now={() => Date.UTC(2026, 11, 26)} chooseSubject={vi.fn()} chooseLevel={vi.fn()}
+    canSelectSubject={() => true} onStart={start} busy={false} error={false} onRetry={vi.fn()} online ready loading={false} />);
+  fireEvent.click(screen.getByRole('button', { name: /Paper section.*All sections/ }));
+  expect(screen.queryByRole('menuitemradio', { name: 'Section A' })).not.toBeInTheDocument();
+  fireEvent.click(await screen.findByRole('menuitemradio', { name: 'Section C' }));
+  fireEvent.click(screen.getByRole('button', { name: /^Practise \d/ }));
+  const queue: SecCard[] = start.mock.calls[0][1];
+  expect(queue.length).toBeGreaterThan(0);
+  expect(queue.every(card => card.section === 'C')).toBe(true);
 });

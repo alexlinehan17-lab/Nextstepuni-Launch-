@@ -1,0 +1,134 @@
+{
+  "subjectId": "jc-home-economics",
+  "specificationId": "jc-home-economics:legacy-current",
+  "document": "Junior Cycle Home Economics",
+  "source": "https://curriculumonline.ie/getmedia/6d9ca864-75a5-4f99-80bc-7a9c416e6f05/JCSpec_HomeEc.pdf",
+  "date": "2025-09-29",
+  "fileSha256": "a7ab97cc23acbd1ade7599cae78bb1d8173393732e11ca6411a9e00868db0e0b",
+  "firstExamYear": 2022,
+  "levels": [
+    "common"
+  ],
+  "groups": [
+    {
+      "id": "jc-home-economics-strand1",
+      "title": "Strand one: Food, health and culinary skills",
+      "page": 15,
+      "pdfPage": 15,
+      "topics": [
+        {
+          "id": "jc-home-economics-s1-e1",
+          "code": "",
+          "title": "Individual and family empowerment",
+          "page": 15,
+          "pdfPage": 15,
+          "printed": "ELEMENT: Individual and family empowerment"
+        },
+        {
+          "id": "jc-home-economics-s1-e2",
+          "code": "",
+          "title": "Health and wellbeing",
+          "page": 15,
+          "pdfPage": 15,
+          "printed": "ELEMENT: Health and wellbeing"
+        },
+        {
+          "id": "jc-home-economics-s1-e3",
+          "code": "",
+          "title": "Sustainable and responsible living",
+          "page": 15,
+          "pdfPage": 15,
+          "printed": "ELEMENT: Sustainable and responsible living"
+        },
+        {
+          "id": "jc-home-economics-s1-e4",
+          "code": "",
+          "title": "Consumer competence",
+          "page": 15,
+          "pdfPage": 15,
+          "printed": "ELEMENT: Consumer competence"
+        }
+      ]
+    },
+    {
+      "id": "jc-home-economics-strand2",
+      "title": "Strand two: Responsible family living",
+      "page": 16,
+      "pdfPage": 16,
+      "topics": [
+        {
+          "id": "jc-home-economics-s2-e1",
+          "code": "",
+          "title": "Individual and family empowerment",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "ELEMENT: Individual and family empowerment"
+        },
+        {
+          "id": "jc-home-economics-s2-e2",
+          "code": "",
+          "title": "Health and wellbeing",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "ELEMENT: Health and wellbeing"
+        },
+        {
+          "id": "jc-home-economics-s2-e3",
+          "code": "",
+          "title": "Sustainable and responsible living",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "ELEMENT: Sustainable and responsible living"
+        },
+        {
+          "id": "jc-home-economics-s2-e4",
+          "code": "",
+          "title": "Consumer competence",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "ELEMENT: Consumer competence"
+        }
+      ]
+    },
+    {
+      "id": "jc-home-economics-strand3",
+      "title": "Strand three: Textiles and craft",
+      "page": 17,
+      "pdfPage": 17,
+      "topics": [
+        {
+          "id": "jc-home-economics-s3-e1",
+          "code": "",
+          "title": "Individual and family empowerment",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "ELEMENT: Individual and family empowerment"
+        },
+        {
+          "id": "jc-home-economics-s3-e2",
+          "code": "",
+          "title": "Health and wellbeing",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "ELEMENT: Health and wellbeing"
+        },
+        {
+          "id": "jc-home-economics-s3-e3",
+          "code": "",
+          "title": "Sustainable and responsible living",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "ELEMENT: Sustainable and responsible living"
+        },
+        {
+          "id": "jc-home-economics-s3-e4",
+          "code": "",
+          "title": "Consumer competence",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "ELEMENT: Consumer competence"
+        }
+      ]
+    }
+  ]
+}

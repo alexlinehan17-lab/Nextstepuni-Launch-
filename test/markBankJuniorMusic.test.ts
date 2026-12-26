@@ -10,6 +10,7 @@
  * whose words are not the paper's or whose rows are not the scheme's, and any printed part that has no card; this
  * pins what it wrote.
  */
+import { expectSavedTopics } from './helpers/authoredTopics';
 import { describe, expect, it } from 'vitest';
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
@@ -382,7 +383,7 @@ describe('Junior Cycle Music deck', () => {
     const ids = new Set((subject?.strands ?? []).flatMap(strand => strand.subtopics.map(topic => topic.id)));
     for (const card of every) {
       expect(ids.has(card.topicId), card.id).toBe(true);
-      expect(filings.asks[card.id]?.[0], card.id).toEqual([card.topicId]);
+      expectSavedTopics(filings, card.id, [card.topicId]);
     }
   });
 

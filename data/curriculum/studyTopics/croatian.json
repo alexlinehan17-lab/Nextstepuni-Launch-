@@ -1,0 +1,47 @@
+{
+  "subjectId": "croatian",
+  "specificationId": "croatian:legacy-current",
+  "document": "Leaving Certificate Croatian, Higher Level, 2026",
+  "source": "papers/lc/croatian/2026/paper/LC567ALP000EV.pdf",
+  "date": "2026-06-19",
+  "fileSha256": "4c701a077c2f187c71b7f0757aac51c689ce716bb61d784339f429d95befac25",
+  "firstExamYear": 2026,
+  "levels": [
+    "higher"
+  ],
+  "groups": [
+    {
+      "id": "croatian-sections",
+      "title": "Paper sections",
+      "page": 1,
+      "pdfPage": 1,
+      "topics": [
+        {
+          "id": "croatian-section-1",
+          "code": "",
+          "title": "I. dio",
+          "page": 2,
+          "pdfPage": 2,
+          "printed": "I. dio"
+        },
+        {
+          "id": "croatian-section-2",
+          "code": "",
+          "title": "II. dio",
+          "page": 4,
+          "pdfPage": 4,
+          "printed": "II. dio"
+        },
+        {
+          "id": "croatian-section-3",
+          "code": "",
+          "title": "III. dio",
+          "page": 4,
+          "pdfPage": 4,
+          "printed": "III. dio"
+        }
+      ]
+    }
+  ],
+  "basis": "paper-sections"
+}

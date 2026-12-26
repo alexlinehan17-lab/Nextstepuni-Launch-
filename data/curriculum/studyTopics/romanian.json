@@ -1,0 +1,47 @@
+{
+  "subjectId": "romanian",
+  "specificationId": "romanian:legacy-current",
+  "document": "Leaving Certificate Romanian, Higher Level, 2026",
+  "source": "papers/lc/romanian/2026/paper/LC553ALP000EV.pdf",
+  "date": "2026-06-19",
+  "fileSha256": "b336c7ae366de68e7280a72494885ee43b0c6eb4bc439fab1d5a2913951552ca",
+  "firstExamYear": 2026,
+  "levels": [
+    "higher"
+  ],
+  "groups": [
+    {
+      "id": "romanian-sections",
+      "title": "Paper sections",
+      "page": 1,
+      "pdfPage": 1,
+      "topics": [
+        {
+          "id": "romanian-section-1",
+          "code": "",
+          "title": "PARTEA I",
+          "page": 3,
+          "pdfPage": 3,
+          "printed": "PARTEA I"
+        },
+        {
+          "id": "romanian-section-2",
+          "code": "",
+          "title": "PARTEA a II-a",
+          "page": 4,
+          "pdfPage": 4,
+          "printed": "PARTEA a II-a"
+        },
+        {
+          "id": "romanian-section-3",
+          "code": "",
+          "title": "PARTEA a III-a",
+          "page": 4,
+          "pdfPage": 4,
+          "printed": "PARTEA a III-a"
+        }
+      ]
+    }
+  ],
+  "basis": "paper-sections"
+}
