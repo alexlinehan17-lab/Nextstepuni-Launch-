@@ -718,7 +718,7 @@ def apply(P):
             trail = ',' if value.endswith(',') else ''
             assert json.loads(value.rstrip(',')) == figures[key]['alt'], key
             catalogue = (catalogue[:start] + '"description": '
-                         + json.dumps(L.PREFIX + text, ensure_ascii='\\u' not in value) + trail + catalogue[end:])
+                         + json.dumps(L.PREFIX + text, ensure_ascii='\\u' in value) + trail + catalogue[end:])
         figures[key]['alt'] = L.PREFIX + text
     json.loads(catalogue)
     L._save('components/MarkBank/figures.json', figures, 1, raw_f)

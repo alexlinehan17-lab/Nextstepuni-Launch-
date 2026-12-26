@@ -517,7 +517,7 @@ def apply(P, verdicts):
         value = catalogue[start + len('"description": '):end]
         trail = ',' if value.endswith(',') else ''
         new_desc = L._swap_lead(json.loads(value.rstrip(',')), p['old'], p['new'], L.PREFIX)
-        catalogue = (catalogue[:start] + '"description": ' + json.dumps(new_desc, ensure_ascii='\\u' not in value)
+        catalogue = (catalogue[:start] + '"description": ' + json.dumps(new_desc, ensure_ascii='\\u' in value)
                      + trail + catalogue[end:])
     json.loads(catalogue)
     L._save('components/MarkBank/figures.json', figures, 1, raw_f)
