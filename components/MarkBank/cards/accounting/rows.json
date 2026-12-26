@@ -17899,17 +17899,6 @@
     }
    ]
   },
-  "acc-2014-hl-q8(a)(ii)": {
-   "how": "heading",
-   "rows": [
-    {
-     "id": "r1",
-     "text": "(ii) Break even chart Revenue/Costs € Total Revenue Total Costs Break even Fixed Costs 8,843 Output (units)",
-     "marks": 8,
-     "page": 18
-    }
-   ]
-  },
   "acc-2014-hl-q8(a)(iii)": {
    "how": "heading",
    "rows": [
@@ -52470,14 +52459,13 @@
    ]
   },
   "acc-2022-hl-q5(c)": {
-   "how": "grid",
+   "how": "span",
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) This could be caused by - Reduction in selling price without a corresponding fall in cost of sales -Cost of sales increased without the increase being passed on to the consumer -Cash losses . Cash sales not recorded or theft of cash -Stock losses –theft of stock or obsolete stock -Change in sales mix –more low margin items being sold and less high margin items being sold -Incorrect valuation of stock overvaluing opening stock and/or undervaluing closing stock -Increased competition in the market reducing profit margins - Reduction in selling price to get rid of old stock. (iii) This could be improved by Changing the sales mix to sell more high margin items . Increasing selling price without an increase in purchase prices . Reducing cost of sales by shopping around to find cheaper more competitive suppliers . Avail of discounts from suppliers for bulk buying or paying more promptly . Avail of cash discount rather than relying on credit.",
+     "text": "(c)(i) The gross profit percentage is 28.21 % a disimprovement of 7.79% from last year. (ii) This could be caused by - Reduction in selling price without a corresponding fall in cost of sales -Cost of sales increased without the increase being passed on to the consumer -Cash losses . Cash sales not recorded or theft of cash -Stock losses –theft of stock or obsolete stock -Change in sales mix –more low margin items being sold and less high margin items being sold -Incorrect valuation of stock overvaluing opening stock and/or undervaluing closing stock -Increased competition in the market reducing profit margins - Reduction in selling price to get rid of old stock. (iii) This could be improved by Changing the sales mix to sell more high margin items . Increasing selling price without an increase in purchase prices . Reducing cost of sales by shopping around to find cheaper more competitive suppliers . Avail of discounts from suppliers for bulk buying or paying more promptly . Avail of cash discount rather than relying on credit.",
      "marks": 10,
-     "page": 22,
-     "block": true
+     "page": 22
     }
    ]
   },
@@ -55457,17 +55445,6 @@
      "text": "Margin of safety = Sales in units – break-even point= 90,000 – 44,445 = 45,555 units In €s = 45,555 units x €12 per unit = €546,660",
      "marks": 5,
      "page": 14
-    }
-   ]
-  },
-  "acc-2023-hl-deferred-q8(a)(ii)": {
-   "how": "heading",
-   "rows": [
-    {
-     "id": "r1",
-     "text": "(ii) Roughly sketch a graph, showing McDonagh’s breakeven point and margin of safety as calculated in part (i). Costs/ T R revenue Output (Units)",
-     "marks": 8,
-     "page": 15
     }
    ]
   },

@@ -15185,13 +15185,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "3. 4."
+       "text": "1. True"
       },
       {
        "id": "e2",
-       "text": "True False True True False"
+       "text": "2. False"
+      },
+      {
+       "id": "e3",
+       "text": "3. True"
+      },
+      {
+       "id": "e4",
+       "text": "4. True"
+      },
+      {
+       "id": "e5",
+       "text": "5. False"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "additionalTopicIds": [
@@ -44203,26 +44217,12 @@
         "Evaluation of any 2 of the 4 Ps separately or one evaluation of the overall global marketing",
         "mix."
        ]
-      },
-      {
-       "id": "e18",
-       "text": "NOTE"
-      },
-      {
-       "id": "e19",
-       "text": "In relation to the links given, they must be a direct relevant quote/statement or a phrase from the ABQ indicating that candidates clearly understand the point(s) of",
-       "detail": [
-        "theory presented."
-       ]
-      },
-      {
-       "id": "e20",
-       "text": "No marks for links given if business theory/relevant heading is not presented by the candidate."
-      },
-      {
-       "id": "e21",
-       "text": "No marks given for business theory unless theory is relevant to the ABQ."
       }
+     ],
+     "notes": [
+      "In relation to the links given, they must be a direct relevant quote/statement or a phrase from the ABQ indicating that candidates clearly understand the point(s) of theory presented.",
+      "No marks for links given if business theory/relevant heading is not presented by the candidate.",
+      "No marks given for business theory unless theory is relevant to the ABQ."
      ]
     }
    }
@@ -61927,10 +61927,6 @@
      "page": 27,
      "items": [
       {
-       "id": "e1",
-       "text": "[Note: Distinct advantage for each.  Advantages of each method may overlap.]"
-      },
-      {
        "id": "e2",
        "text": "Survey/ Questionnaire",
        "detail": [
@@ -61965,6 +61961,9 @@
         "their business.  Consumer reaction could also be observed."
        ]
       }
+     ],
+     "notes": [
+      "[Note: Distinct advantage for each.  Advantages of each method may overlap.]"
      ]
     }
    }
@@ -77522,47 +77521,29 @@
      "items": [
       {
        "id": "e1",
-       "text": "Example required:",
-       "detail": [
-        "Introduction: There is heavy expenditure on promoting the product and",
-        "the company has to decide on a suitable pricing strategy e.g. Apple went",
-        "for a high pricing strategy while Samsung went for a lower pricing",
-        "strategy in order to capture market share.",
-        "Slow Sales Growth / High Expenditure (Advertising, Sales promotion,",
-        "Distribution) / Negative cash flow/ No profits.",
-        "Growth: Investment in production capacity is needed to keep up with",
-        "demand. The company must be ready to improve the design of the",
-        "product, tweaking a feature such as internet access or the size of the",
-        "screen on the iPhone 6, in order to compete.",
-        "Rapid Sales Growth / Costs falling / Positive Cash Flow / Growing",
-        "profits/Expanded production requiring further investment.",
-        "Maturity: Sales and profits reach a peak/start to level off and the",
-        "product has reached most customers in the market. The focus may",
-        "be on how to extend its life and maintain its competitiveness.",
-        "Advertising may be reinforcing or reminding customers of the",
-        "product. Other markets may be sought (e.g. mobile phones in",
-        "China). Rival products may enter market.",
-        "Sales increasing but at decreasing rate / Profits reach a peak & start to",
-        "level off / If no further product development it may go into decline.",
-        "Saturation: Sales begin to slow down and intensive advertising and",
-        "promotion take place to maintain market share. Brand loyalty is vital at",
-        "this stage. The big mobile phone companies spend millions of dollars",
-        "each year on advertising and promotion. According to Reuters, Samsung",
-        "spent an estimated $14 billion on marketing in 2013.",
-        "Sales slowing down as market saturated / Costs up (Advertising & Sales",
-        "promotion)/ Prices may fall to encourage consumption.",
-        "Decline: Sales and profits begin to fall and there may be an effort made",
-        "to extent the product life or to re-launch the product in a new market. For",
-        "example Smartphone technology lead to the demise of the Nokia",
-        "handheld mobile phone.",
-        "Sales & Profits falling / Withdrawal of product from the market /",
-        "Product could be re-launched in a different market/",
-        "Product harvesting (selling a product in decline without any",
-        "expenditure on promotion for short-term gain."
-       ]
+       "text": "Introduction: There is heavy expenditure on promoting the product and the company has to decide on a suitable pricing strategy e.g. Apple went for a high pricing strategy while Samsung went for a lower pricing strategy in order to capture market share. Slow Sales Growth / High Expenditure (Advertising, Sales promotion, Distribution) / Negative cash flow/ No profits."
+      },
+      {
+       "id": "e1-2",
+       "text": "Growth: Investment in production capacity is needed to keep up with demand. The company must be ready to improve the design of the product, tweaking a feature such as internet access or the size of the screen on the iPhone 6, in order to compete. Rapid Sales Growth / Costs falling / Positive Cash Flow / Growing profits/Expanded production requiring further investment."
+      },
+      {
+       "id": "e1-3",
+       "text": "Maturity: Sales and profits reach a peak/start to level off and the product has reached most customers in the market. The focus may be on how to extend its life and maintain its competitiveness. Advertising may be reinforcing or reminding customers of the product. Other markets may be sought (e.g. mobile phones in China). Rival products may enter market. Sales increasing but at decreasing rate / Profits reach a peak & start to level off / If no further product development it may go into decline."
+      },
+      {
+       "id": "e1-4",
+       "text": "Saturation: Sales begin to slow down and intensive advertising and promotion take place to maintain market share. Brand loyalty is vital at this stage. The big mobile phone companies spend millions of dollars each year on advertising and promotion. According to Reuters, Samsung spent an estimated $14 billion on marketing in 2013. Sales slowing down as market saturated / Costs up (Advertising & Sales promotion)/ Prices may fall to encourage consumption."
+      },
+      {
+       "id": "e1-5",
+       "text": "Decline: Sales and profits begin to fall and there may be an effort made to extent the product life or to re-launch the product in a new market. For example Smartphone technology lead to the demise of the Nokia handheld mobile phone. Sales & Profits falling / Withdrawal of product from the market / Product could be re-launched in a different market/ Product harvesting (selling a product in decline without any expenditure on promotion for short-term gain."
       }
      ],
-     "lifted": "geometry"
+     "lifted": "geometry",
+     "notes": [
+      "Example required:"
+     ]
     }
    }
   },
@@ -82218,17 +82199,10 @@
         "business at this stage, so he held a meeting with Jane and Mark to",
         "find out their views on the offer.”"
        ]
-      },
-      {
-       "id": "e16",
-       "text": "Note:",
-       "detail": [
-        "You cannot repeat links within a section. Theory has to be relevant",
-        "to the ABQ. Links for leadership, motivation and communication",
-        "can overlap, but if a specific link is used to explain one management",
-        "skill it cannot be repeated for another management skill."
-       ]
       }
+     ],
+     "notes": [
+      "You cannot repeat links within a section. Theory has to be relevant to the ABQ. Links for leadership, motivation and communication can overlap, but if a specific link is used to explain one management skill it cannot be repeated for another management skill."
      ]
     }
    }
@@ -94360,21 +94334,16 @@
      "page": 9,
      "items": [
       {
-       "id": "e1",
-       "text": "Explain one use of the following computer software programs for a business."
-      },
-      {
        "id": "e2",
        "text": "Microsoft Word – To prepare reports, the agenda/minutes of a meeting, letters, business documents, invoices."
       },
       {
        "id": "e3",
        "text": "Microsoft Excel – To prepare financial accounts, budgets, customer databases, bar charts, spreadsheets, cash flow, sales records."
-      },
-      {
-       "id": "e4",
-       "text": "Accept all relevant answers"
       }
+     ],
+     "notes": [
+      "Accept all relevant answers"
      ]
     }
    }
@@ -95024,17 +94993,12 @@
         "grant under the Government’s ‘Town and Village Renewal",
         "Scheme.’"
        ]
-      },
-      {
-       "id": "e16",
-       "text": "Note:"
-      },
-      {
-       "id": "e17",
-       "text": "Other pieces of legislation on the course may be acceptable if an appropriate/relevant link is identified from the ABQ."
       }
      ],
-     "lifted": "slice"
+     "lifted": "slice",
+     "notes": [
+      "Other pieces of legislation on the course may be acceptable if an appropriate/relevant link is identified from the ABQ."
+     ]
     }
    }
   },
@@ -95786,10 +95750,6 @@
      "page": 12,
      "items": [
       {
-       "id": "e1",
-       "text": "[Accept a relevant explanation or a relevant example.]"
-      },
-      {
        "id": "e2",
        "text": "False or Misleading Adverting is against the law. It gives consumers wrong information about goods or services they intend to buy. e.g."
       },
@@ -95850,6 +95810,9 @@
        "id": "e13",
        "text": "An incorrect weight of product given."
       }
+     ],
+     "notes": [
+      "[Accept a relevant explanation or a relevant example.]"
      ]
     }
    }
@@ -107767,21 +107730,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "False"
+       "text": "1. False"
       },
       {
        "id": "e2",
-       "text": "False"
+       "text": "2. False"
       },
       {
        "id": "e3",
-       "text": "True"
+       "text": "3. False"
       },
       {
        "id": "e4",
-       "text": "True"
+       "text": "4. True"
+      },
+      {
+       "id": "e5",
+       "text": "5. True"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -114385,10 +114354,6 @@
      "page": 23,
      "items": [
       {
-       "id": "e1",
-       "text": "Any relevant example"
-      },
-      {
        "id": "e2",
        "text": "Environmentally conscious motorists/ eco-friendly customers/ “green” consumers."
       },
@@ -114400,6 +114365,9 @@
        "id": "e4",
        "text": "Urban dwellers with limited usage."
       }
+     ],
+     "notes": [
+      "Any relevant example"
      ]
     }
    }
@@ -116471,13 +116439,12 @@
       {
        "id": "e19",
        "text": "In times where the increase in employment takes place in large cities, rural communities can fall into decline as residents leave the area to take employment in urban areas."
-      },
-      {
-       "id": "e20",
-       "text": "Other relevant points are marked on their merits."
       }
      ],
-     "lifted": "slice"
+     "lifted": "slice",
+     "notes": [
+      "Other relevant points are marked on their merits."
+     ]
     }
    }
   },
@@ -133097,11 +133064,10 @@
      "items": [
       {
        "id": "e1",
-       "text": "A feature of the product/service which sets it apart from similar products/services and from its competitors. What you have that the competitors don’t. The USP is valued by a customer and attracts them to the product."
-      },
-      {
-       "id": "e2",
-       "text": "Example required"
+       "text": "A feature of the product/service which sets it apart from similar products/services and from its competitors. What you have that the competitors don’t. The USP is valued by a customer and attracts them to the product.",
+       "detail": [
+        "Example required"
+       ]
       }
      ],
      "lifted": "slice"
@@ -134852,10 +134818,6 @@
      "page": 15,
      "items": [
       {
-       "id": "e1",
-       "text": "* Accept points that would have been relevant prior to March 2020"
-      },
-      {
        "id": "e2",
        "text": "Decrease in Sales/Impact of coronavirus/covid19:",
        "detail": [
@@ -134961,6 +134923,9 @@
         "banking sector). Accept other appropriate answers."
        ]
       }
+     ],
+     "notes": [
+      "* Accept points that would have been relevant prior to March 2020"
      ]
     }
    }
@@ -135770,12 +135735,9 @@
        "id": "e3",
        "text": "Promotion: Advertising campaigns/sales promotion techniques can",
        "detail": [
-        "be used as gimmicks that incentivise the consumer."
+        "be used as gimmicks that incentivise the consumer.",
+        "Accept as separate valid points"
        ]
-      },
-      {
-       "id": "e4",
-       "text": "Accept as separate valid points"
       },
       {
        "id": "e5",
@@ -158905,12 +158867,9 @@
        "detail": [
         "of the",
         "offeror’s willingness to enter into an agreement under",
-        "specified terms."
+        "specified terms.",
+        "Example required for full marks"
        ]
-      },
-      {
-       "id": "e2",
-       "text": "Example required for full marks"
       },
       {
        "id": "e3",
@@ -158918,12 +158877,9 @@
        "detail": [
         "The second party must agree to the terms of the offer as it",
         "stands. The acceptance must be clear, complete and",
-        "unconditional."
+        "unconditional.",
+        "Example required for full marks"
        ]
-      },
-      {
-       "id": "e4",
-       "text": "Example required for full marks"
       },
       {
        "id": "e5",
@@ -158931,12 +158887,9 @@
        "detail": [
         "For agreement to exist there must be a clear, complete and",
         "unconditional offer and an acceptance of that offer by another",
-        "party"
+        "party",
+        "Example required for full marks"
        ]
-      },
-      {
-       "id": "e6",
-       "text": "Example required for full marks"
       },
       {
        "id": "e7",
@@ -158947,17 +158900,13 @@
        "text": "All-natural persons (human beings) and legal/corporate",
        "detail": [
         "persons, such as companies, have the legal right (able to)",
-        "(capable of) to enter freely into a contract."
+        "(capable of) to enter freely into a contract.",
+        "Example required for full marks"
        ]
       },
       {
        "id": "e9",
-       "text": "Example required for full marks",
-       "detail": [
-        "The following generally do not have the capacity to contract: -",
-        "Infants (those under 18 years of age) except in certain cases",
-        "e.g. necessities - Persons under the influence of drink or drugs"
-       ]
+       "text": "The following generally do not have the capacity to contract: - Infants (those under 18 years of age) except in certain cases e.g. necessities - Persons under the influence of drink or drugs"
       },
       {
        "id": "e10",
@@ -158972,12 +158921,9 @@
         "long as consideration exists, a court of law will not question its",
         "adequacy, provided it is of some value. Consideration is usually",
         "some monetary payment, but it could also be something",
-        "valuable exchanged as part of the contract."
+        "valuable exchanged as part of the contract.",
+        "Example required for full marks"
        ]
-      },
-      {
-       "id": "e12",
-       "text": "Example required for full marks"
       },
       {
        "id": "e13",
@@ -158985,12 +158931,9 @@
        "detail": [
         "Certain contracts, to be considered legal, must be drawn up in",
         "a particular manner. Some contracts must be in writing if they",
-        "are to be legally valid."
+        "are to be legally valid.",
+        "Example required for full marks"
        ]
-      },
-      {
-       "id": "e14",
-       "text": "Example required for full marks"
       },
       {
        "id": "e15",
@@ -158999,12 +158942,9 @@
         "Both parties must enter the contract on their own free will.",
         "They must agree to the contract without undue influence. If",
         "there is no choice, there is no consent. Consent must be honest",
-        "and voluntary."
+        "and voluntary.",
+        "Example required for full marks"
        ]
-      },
-      {
-       "id": "e16",
-       "text": "Example required for full marks"
       },
       {
        "id": "e17",
@@ -159014,24 +158954,18 @@
         "entering into a legally binding agreement that could see them",
         "in court if they fail to keep their side of the agreement. With",
         "domestic and social arrangements there is no intention to",
-        "create a legally binding contract."
+        "create a legally binding contract.",
+        "Example required for full marks"
        ]
-      },
-      {
-       "id": "e18",
-       "text": "Example required for full marks"
       },
       {
        "id": "e19",
        "text": "Legality of Purpose",
        "detail": [
         "The intention of the contract must be in full compliance with",
-        "all laws."
+        "all laws.",
+        "Example required for full marks"
        ]
-      },
-      {
-       "id": "e20",
-       "text": "Example required for full marks"
       }
      ]
     }
@@ -162905,16 +162839,7 @@
      11,
      50
     ],
-    "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
-    "expected": {
-     "page": 50,
-     "items": [
-      {
-       "id": "e1",
-       "text": "6 (C) (ii) Accept relevant reward"
-      }
-     ]
-    }
+    "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice."
    }
   },
   {
@@ -191099,12 +191024,9 @@
        "id": "e1",
        "text": "This refers to the exchange of value in a contract.",
        "detail": [
-        "Each party in a contract must give something of value to the other party. Consideration is usually some monetary payment, but it could also be something valuable exchanged as part of the contract."
+        "Each party in a contract must give something of value to the other party. Consideration is usually some monetary payment, but it could also be something valuable exchanged as part of the contract.",
+        "Example required for full marks"
        ]
-      },
-      {
-       "id": "e2",
-       "text": "Example required for full marks"
       },
       {
        "id": "e3",
@@ -196921,13 +196843,6 @@
        ]
       },
       {
-       "id": "e7",
-       "text": "Other relevant methods with",
-       "detail": [
-        "appropriate examples –"
-       ]
-      },
-      {
        "id": "e8",
        "text": "Public Service"
       },
@@ -196946,6 +196861,9 @@
        "id": "e11",
        "text": "Day"
       }
+     ],
+     "notes": [
+      "Other relevant methods with appropriate examples –"
      ]
     }
    },
@@ -197853,9 +197771,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "2 False 3 False 4 False 5 True"
+       "text": "1 True"
+      },
+      {
+       "id": "e2",
+       "text": "2 False"
+      },
+      {
+       "id": "e3",
+       "text": "3 False"
+      },
+      {
+       "id": "e4",
+       "text": "4 False"
+      },
+      {
+       "id": "e5",
+       "text": "5 True"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "additionalTopicIds": [
@@ -206651,36 +206587,27 @@
        "text": "Sue for Damages/Compensation:",
        "detail": [
         "The injured party can sue the party in breach of contract for any",
-        "loss suffered because of this breach."
+        "loss suffered because of this breach.",
+        "Example Required"
        ]
-      },
-      {
-       "id": "e2",
-       "text": "Example Required"
       },
       {
        "id": "e3",
        "text": "Specific Performance:",
        "detail": [
         "The court orders the party in breach of the contract to carry out the",
-        "original terms of the contract as agreed."
+        "original terms of the contract as agreed.",
+        "Example Required"
        ]
-      },
-      {
-       "id": "e4",
-       "text": "Example Required"
       },
       {
        "id": "e5",
        "text": "Rescind the Contract:",
        "detail": [
         "The contract is set aside/cancelled and both parties revert to the",
-        "position that had existed before the contract was signed."
+        "position that had existed before the contract was signed.",
+        "Example Required"
        ]
-      },
-      {
-       "id": "e6",
-       "text": "Example Required"
       }
      ]
     }
@@ -209969,24 +209896,18 @@
        "detail": [
         "Social/Esteem needs of employees at IKEA are satisfied working",
         "within a team. This can encourage the employees to contribute",
-        "their best efforts."
+        "their best efforts.",
+        "Example Required"
        ]
-      },
-      {
-       "id": "e2",
-       "text": "Example Required"
       },
       {
        "id": "e3",
        "text": "Better coordination",
        "detail": [
         "Mix of people from different departments at IKEA means people",
-        "will learn more about what goes on throughout the business."
+        "will learn more about what goes on throughout the business.",
+        "Example Required"
        ]
-      },
-      {
-       "id": "e4",
-       "text": "Example Required"
       },
       {
        "id": "e5",
@@ -209995,12 +209916,9 @@
         "More expertise when people of different departments at IKEA",
         "come together to discuss issues, problem solve and make",
         "decisions. Sharing opinions and the expertise of team members",
-        "from different disciplines can lead to better decisions."
+        "from different disciplines can lead to better decisions.",
+        "Example Required"
        ]
-      },
-      {
-       "id": "e6",
-       "text": "Example Required"
       },
       {
        "id": "e7",
@@ -210008,12 +209926,9 @@
        "detail": [
         "Greater productivity can be achieved when employees work",
         "together and therefor the output is greater than when",
-        "employees work separately."
+        "employees work separately.",
+        "Example Required"
        ]
-      },
-      {
-       "id": "e8",
-       "text": "Example Required"
       }
      ]
     }
@@ -210209,14 +210124,14 @@
       },
       {
        "id": "e3",
-       "text": "Improves the efficiency of automated tasks by using robotics, wider span of control."
+       "text": "Improves the efficiency of automated tasks by using robotics, wider span of control.",
+       "detail": [
+        "Example Required"
+       ]
       },
       {
        "id": "e4",
-       "text": "Example Required",
-       "detail": [
-        "(C) (ii) Manufacturing – CAM/CIM/AI/3D Printers"
-       ]
+       "text": "(C) (ii) Manufacturing – CAM/CIM/AI/3D Printers"
       },
       {
        "id": "e5",
@@ -210228,29 +210143,26 @@
       },
       {
        "id": "e7",
-       "text": "Large scale continuous production can take place in any location 365 days a year."
+       "text": "Large scale continuous production can take place in any location 365 days a year.",
+       "detail": [
+        "Example Required"
+       ]
       },
       {
        "id": "e8",
-       "text": "Example Required",
-       "detail": [
-        "(C) (iii) Impact on Marketing (Websites, social media, apps)"
-       ]
+       "text": "(C) (iii) Impact on Marketing (Websites, social media, apps)"
       },
       {
        "id": "e9",
        "text": "Use of internet for market research (desk research) and online questionnaires (field research).",
        "detail": [
-        "Use of social media for advertising and public relations."
+        "Use of social media for advertising and public relations.",
+        "Example Required"
        ]
       },
       {
        "id": "e10",
-       "text": "Example Required",
-       "detail": [
-        "(C) (iv) Impact on Human Resource Management (Spreadsheets, website,",
-        "zoom/video conferencing)"
-       ]
+       "text": "(C) (iv) Impact on Human Resource Management (Spreadsheets, website, zoom/video conferencing)"
       },
       {
        "id": "e11",
@@ -210266,11 +210178,10 @@
       },
       {
        "id": "e14",
-       "text": "Office 365/Microsoft Teams - Remote Working"
-      },
-      {
-       "id": "e15",
-       "text": "Example Required"
+       "text": "Office 365/Microsoft Teams - Remote Working",
+       "detail": [
+        "Example Required"
+       ]
       }
      ]
     }
@@ -210885,32 +210796,24 @@
      "items": [
       {
        "id": "e1",
-       "text": "A person must reveal all material facts when applying for insurance and be truthful in their application for insurance. Proposal forms must be completed accurately."
+       "text": "A person must reveal all material facts when applying for insurance and be truthful in their application for insurance. Proposal forms must be completed accurately.",
+       "detail": [
+        "Example required"
+       ]
       },
       {
        "id": "e2",
-       "text": "Example required",
+       "text": "Indemnity: An insured person cannot make a profit from an insurance claim i.e. insurance can at best put an insured person in the same financial position as they were prior to a loss occurring. If a car is written off in an accident the insured receives its replacement value and not the original sum paid for it.",
        "detail": [
-        "Indemnity: An insured person cannot make a profit from an insurance",
-        "claim i.e. insurance can at best put an insured person in the same",
-        "financial position as they were prior to a loss occurring. If a car is",
-        "written off in an accident the insured receives its replacement value",
-        "and not the original sum paid for it."
+        "Example required"
        ]
       },
       {
        "id": "e3",
-       "text": "Example required",
+       "text": "Insurable Interest: The insured must gain from the existence of the exposure unit and suffer from its loss. You can insure your own car but not your neighbours. In essence you can't insure something unless you have a vested interest in it.",
        "detail": [
-        "Insurable Interest: The insured must gain from the existence of the",
-        "exposure unit and suffer from its loss. You can insure your own car but",
-        "not your neighbours. In essence you can't insure something unless you",
-        "have a vested interest in it."
+        "Example required"
        ]
-      },
-      {
-       "id": "e4",
-       "text": "Example required"
       }
      ]
     }
@@ -210992,11 +210895,10 @@
       {
        "id": "e3",
        "text": "Motor insurance: if they have previous driving disqualifications the applicant might be deemed to great a risk."
-      },
-      {
-       "id": "e4",
-       "text": "Accept relevant explained example."
       }
+     ],
+     "notes": [
+      "Accept relevant explained example."
      ]
     }
    },
@@ -227968,11 +227870,10 @@
       },
       {
        "id": "e3",
-       "text": "For mass marketing demographic is one of the best ways as everyone has an age, gender and income."
-      },
-      {
-       "id": "e4",
-       "text": "Example Required."
+       "text": "For mass marketing demographic is one of the best ways as everyone has an age, gender and income.",
+       "detail": [
+        "Example Required."
+       ]
       },
       {
        "id": "e5",
@@ -227984,11 +227885,10 @@
       },
       {
        "id": "e7",
-       "text": "By using segments such as urban versus rural, north versus south, sea coasts versus interior, warm areas versus cold, the business can design a marketing strategy to satisfy the chosen target markets."
-      },
-      {
-       "id": "e8",
-       "text": "Example Required."
+       "text": "By using segments such as urban versus rural, north versus south, sea coasts versus interior, warm areas versus cold, the business can design a marketing strategy to satisfy the chosen target markets.",
+       "detail": [
+        "Example Required."
+       ]
       },
       {
        "id": "e9",
@@ -228004,11 +227904,10 @@
       },
       {
        "id": "e12",
-       "text": "Lifestyles – health conscious"
-      },
-      {
-       "id": "e13",
-       "text": "Example Required."
+       "text": "Lifestyles – health conscious",
+       "detail": [
+        "Example Required."
+       ]
       },
       {
        "id": "e14",
@@ -228016,11 +227915,10 @@
       },
       {
        "id": "e15",
-       "text": "Analyses consumer according to their knowledge of and attitude toward the use of the product, impulse buying/value for money (special prices), gift packs of him/her."
-      },
-      {
-       "id": "e16",
-       "text": "Example Required."
+       "text": "Analyses consumer according to their knowledge of and attitude toward the use of the product, impulse buying/value for money (special prices), gift packs of him/her.",
+       "detail": [
+        "Example Required."
+       ]
       }
      ],
      "lifted": "slice"
@@ -229244,19 +229142,17 @@
      "items": [
       {
        "id": "e1",
-       "text": "Organic growth happens when a business grows using its own internal resources, without joining with or buying other firms."
-      },
-      {
-       "id": "e2",
-       "text": "Example required",
+       "text": "Organic growth happens when a business grows using its own internal resources, without joining with or buying other firms.",
        "detail": [
-        "Inorganic growth occurs when a business expands by using",
-        "other businesses."
+        "Example required"
        ]
       },
       {
-       "id": "e3",
-       "text": "Example required"
+       "id": "e2",
+       "text": "Inorganic growth occurs when a business expands by using other businesses.",
+       "detail": [
+        "Example required"
+       ]
       }
      ]
     }
@@ -231111,18 +231007,23 @@
      "items": [
       {
        "id": "e1",
-       "text": "STATEMENT TRUE or FALSE",
-       "detail": [
-        "A strategic plan is a long-term plan of the overall goal",
-        "of the business. True",
-        "A contingency plan is a plan put in place should",
-        "something expected happen. False",
-        "A tactical plan is plan for 5 to10 years. False",
-        "A mission statement is a summary of the vison,",
-        "aims and values of a business. True"
-       ]
+       "text": "A strategic plan is a long-term plan of the overall goal of the business. — True"
+      },
+      {
+       "id": "e2",
+       "text": "A contingency plan is a plan put in place should something expected happen. — False"
+      },
+      {
+       "id": "e3",
+       "text": "A tactical plan is plan for 5 to10 years. — False"
+      },
+      {
+       "id": "e4",
+       "text": "A mission statement is a summary of the vison, aims and values of a business. — True"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -238960,11 +238861,10 @@
       },
       {
        "id": "e2",
-       "text": "A warranty is a minor part/secondary part/non-essential element of a contract. If it is broken, the contract is not terminated."
-      },
-      {
-       "id": "e3",
-       "text": "Example Required."
+       "text": "A warranty is a minor part/secondary part/non-essential element of a contract. If it is broken, the contract is not terminated.",
+       "detail": [
+        "Example Required."
+       ]
       }
      ],
      "lifted": "slice"

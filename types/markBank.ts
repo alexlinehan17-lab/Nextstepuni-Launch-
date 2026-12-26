@@ -1543,6 +1543,8 @@ export interface BusinessExpected {
   /** The scheme page the items were read from. */
   page: number;
   items: BusinessExpectedItem[];
+  /** What the scheme tells the examiner about the list ("Accept all relevant answers"): shown under the rows, never a row. */
+  notes?: string[];
   /** Source-reviewed examples or workings that do not each map to one full
    * response allocation. Read them alongside the published mark controls. */
   presentation?: 'reference';

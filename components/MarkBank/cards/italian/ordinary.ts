@@ -750,6 +750,30 @@ export const CARDS: SecCard[] = [
           "attribution": "SEC Italian 2021 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "SECTION B4",
+                "title": "Topics (a) to (d)",
+                "pages": [
+                      13
+                ],
+                "regions": [
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.476,
+                                  0.185,
+                                  0.928,
+                                  0.374
+                            ]
+                      }
+                ],
+                "attribution": "SEC Italian 2021 Ordinary Level examination paper — © State Examinations Commission.",
+                "presentationNote": "The topics this question asks you to match, as the examination printed them."
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",
@@ -776,6 +800,30 @@ export const CARDS: SecCard[] = [
           "attribution": "SEC Italian 2021 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "SECTION B4",
+                "title": "Topics (e) to (h)",
+                "pages": [
+                      13
+                ],
+                "regions": [
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.476,
+                                  0.401,
+                                  0.806,
+                                  0.59
+                            ]
+                      }
+                ],
+                "attribution": "SEC Italian 2021 Ordinary Level examination paper — © State Examinations Commission.",
+                "presentationNote": "The topics this question asks you to match, as the examination printed them."
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",
@@ -1715,6 +1763,30 @@ export const CARDS: SecCard[] = [
           "attribution": "SEC Italian 2022 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "SECTION B5",
+                "title": "Topics (a) to (d)",
+                "pages": [
+                      15
+                ],
+                "regions": [
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.535,
+                                  0.192,
+                                  0.866,
+                                  0.393
+                            ]
+                      }
+                ],
+                "attribution": "SEC Italian 2022 Ordinary Level examination paper — © State Examinations Commission.",
+                "presentationNote": "The topics this question asks you to match, as the examination printed them."
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",
@@ -1741,6 +1813,30 @@ export const CARDS: SecCard[] = [
           "attribution": "SEC Italian 2022 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "SECTION B5",
+                "title": "Topics (e) to (h)",
+                "pages": [
+                      15
+                ],
+                "regions": [
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.535,
+                                  0.418,
+                                  0.894,
+                                  0.637
+                            ]
+                      }
+                ],
+                "attribution": "SEC Italian 2022 Ordinary Level examination paper — © State Examinations Commission.",
+                "presentationNote": "The topics this question asks you to match, as the examination printed them."
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",
@@ -2443,6 +2539,30 @@ export const CARDS: SecCard[] = [
           "attribution": "SEC Italian 2023 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "SECTION B4",
+                "title": "Topics (a) to (d)",
+                "pages": [
+                      13
+                ],
+                "regions": [
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.562,
+                                  0.207,
+                                  0.867,
+                                  0.411
+                            ]
+                      }
+                ],
+                "attribution": "SEC Italian 2023 Ordinary Level examination paper — © State Examinations Commission.",
+                "presentationNote": "The topics this question asks you to match, as the examination printed them."
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",
@@ -2469,6 +2589,30 @@ export const CARDS: SecCard[] = [
           "attribution": "SEC Italian 2023 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "SECTION B4",
+                "title": "Topics (e) to (h)",
+                "pages": [
+                      13
+                ],
+                "regions": [
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.56,
+                                  0.437,
+                                  0.916,
+                                  0.641
+                            ]
+                      }
+                ],
+                "attribution": "SEC Italian 2023 Ordinary Level examination paper — © State Examinations Commission.",
+                "presentationNote": "The topics this question asks you to match, as the examination printed them."
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",
@@ -3369,6 +3513,30 @@ export const CARDS: SecCard[] = [
           "attribution": "SEC Italian 2024 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "SECTION B5",
+                "title": "Topics (a) to (d)",
+                "pages": [
+                      15
+                ],
+                "regions": [
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.521,
+                                  0.204,
+                                  0.93,
+                                  0.44
+                            ]
+                      }
+                ],
+                "attribution": "SEC Italian 2024 Ordinary Level examination paper — © State Examinations Commission.",
+                "presentationNote": "The topics this question asks you to match, as the examination printed them."
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",
@@ -3395,6 +3563,30 @@ export const CARDS: SecCard[] = [
           "attribution": "SEC Italian 2024 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "SECTION B5",
+                "title": "Topics (e) to (h)",
+                "pages": [
+                      15
+                ],
+                "regions": [
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.525,
+                                  0.448,
+                                  0.913,
+                                  0.701
+                            ]
+                      }
+                ],
+                "attribution": "SEC Italian 2024 Ordinary Level examination paper — © State Examinations Commission.",
+                "presentationNote": "The topics this question asks you to match, as the examination printed them."
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",
@@ -4159,6 +4351,30 @@ export const CARDS: SecCard[] = [
           "attribution": "SEC Italian 2025 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "SECTION B5",
+                "title": "Topics (a) to (d)",
+                "pages": [
+                      15
+                ],
+                "regions": [
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.514,
+                                  0.202,
+                                  0.861,
+                                  0.386
+                            ]
+                      }
+                ],
+                "attribution": "SEC Italian 2025 Ordinary Level examination paper — © State Examinations Commission.",
+                "presentationNote": "The topics this question asks you to match, as the examination printed them."
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",
@@ -4185,6 +4401,30 @@ export const CARDS: SecCard[] = [
           "attribution": "SEC Italian 2025 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "SECTION B5",
+                "title": "Topics (e) to (h)",
+                "pages": [
+                      15
+                ],
+                "regions": [
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.514,
+                                  0.411,
+                                  0.846,
+                                  0.612
+                            ]
+                      }
+                ],
+                "attribution": "SEC Italian 2025 Ordinary Level examination paper — © State Examinations Commission.",
+                "presentationNote": "The topics this question asks you to match, as the examination printed them."
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",
@@ -5001,6 +5241,30 @@ export const CARDS: SecCard[] = [
           "attribution": "SEC Italian 2026 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "SECTION B5",
+                "title": "Topics (a) to (d)",
+                "pages": [
+                      15
+                ],
+                "regions": [
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.521,
+                                  0.167,
+                                  0.908,
+                                  0.351
+                            ]
+                      }
+                ],
+                "attribution": "SEC Italian 2026 Ordinary Level examination paper — © State Examinations Commission.",
+                "presentationNote": "The topics this question asks you to match, as the examination printed them."
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",
@@ -5027,6 +5291,30 @@ export const CARDS: SecCard[] = [
           "attribution": "SEC Italian 2026 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "SECTION B5",
+                "title": "Topics (e) to (h)",
+                "pages": [
+                      15
+                ],
+                "regions": [
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.521,
+                                  0.363,
+                                  0.895,
+                                  0.564
+                            ]
+                      }
+                ],
+                "attribution": "SEC Italian 2026 Ordinary Level examination paper — © State Examinations Commission.",
+                "presentationNote": "The topics this question asks you to match, as the examination printed them."
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",
@@ -12528,6 +12816,30 @@ export const CARDS: SecCard[] = [
           "attribution": "SEC Italian 2019 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "SECTION B4",
+                "title": "Topics (a) to (d)",
+                "pages": [
+                      13
+                ],
+                "regions": [
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.476,
+                                  0.234,
+                                  0.769,
+                                  0.424
+                            ]
+                      }
+                ],
+                "attribution": "SEC Italian 2019 Ordinary Level examination paper — © State Examinations Commission.",
+                "presentationNote": "The topics this question asks you to match, as the examination printed them."
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",
@@ -12554,6 +12866,30 @@ export const CARDS: SecCard[] = [
           "attribution": "SEC Italian 2019 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "SECTION B4",
+                "title": "Topics (e) to (h)",
+                "pages": [
+                      13
+                ],
+                "regions": [
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.476,
+                                  0.45,
+                                  0.913,
+                                  0.657
+                            ]
+                      }
+                ],
+                "attribution": "SEC Italian 2019 Ordinary Level examination paper — © State Examinations Commission.",
+                "presentationNote": "The topics this question asks you to match, as the examination printed them."
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",
@@ -14665,6 +15001,30 @@ export const CARDS: SecCard[] = [
           "attribution": "SEC Italian 2018 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "SECTION B5",
+                "title": "Topics (a) to (d)",
+                "pages": [
+                      15
+                ],
+                "regions": [
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.527,
+                                  0.157,
+                                  0.884,
+                                  0.341
+                            ]
+                      }
+                ],
+                "attribution": "SEC Italian 2018 Ordinary Level examination paper — © State Examinations Commission.",
+                "presentationNote": "The topics this question asks you to match, as the examination printed them."
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",
@@ -14691,6 +15051,30 @@ export const CARDS: SecCard[] = [
           "attribution": "SEC Italian 2018 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "SECTION B5",
+                "title": "Topics (e) to (h)",
+                "pages": [
+                      15
+                ],
+                "regions": [
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.526,
+                                  0.366,
+                                  0.918,
+                                  0.602
+                            ]
+                      }
+                ],
+                "attribution": "SEC Italian 2018 Ordinary Level examination paper — © State Examinations Commission.",
+                "presentationNote": "The topics this question asks you to match, as the examination printed them."
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",
@@ -16643,6 +17027,30 @@ export const CARDS: SecCard[] = [
           "attribution": "SEC Italian 2017 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "SECTION B4",
+                "title": "Topics (a) to (d)",
+                "pages": [
+                      13
+                ],
+                "regions": [
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.57,
+                                  0.207,
+                                  0.894,
+                                  0.408
+                            ]
+                      }
+                ],
+                "attribution": "SEC Italian 2017 Ordinary Level examination paper — © State Examinations Commission.",
+                "presentationNote": "The topics this question asks you to match, as the examination printed them."
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",
@@ -16669,6 +17077,30 @@ export const CARDS: SecCard[] = [
           "attribution": "SEC Italian 2017 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "SECTION B4",
+                "title": "Topics (e) to (h)",
+                "pages": [
+                      13
+                ],
+                "regions": [
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.57,
+                                  0.416,
+                                  0.911,
+                                  0.6
+                            ]
+                      }
+                ],
+                "attribution": "SEC Italian 2017 Ordinary Level examination paper — © State Examinations Commission.",
+                "presentationNote": "The topics this question asks you to match, as the examination printed them."
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",
@@ -24958,6 +25390,30 @@ export const CARDS: SecCard[] = [
           "attribution": "SEC Italian 2013 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "SECTION B2",
+                "title": "Topics (a) to (d)",
+                "pages": [
+                      9
+                ],
+                "regions": [
+                      {
+                            "p": 9,
+                            "r": [
+                                  0.595,
+                                  0.536,
+                                  0.927,
+                                  0.663
+                            ]
+                      }
+                ],
+                "attribution": "SEC Italian 2013 Ordinary Level examination paper — © State Examinations Commission.",
+                "presentationNote": "The topics this question asks you to match, as the examination printed them."
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",
@@ -24984,6 +25440,30 @@ export const CARDS: SecCard[] = [
           "attribution": "SEC Italian 2013 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "SECTION B2",
+                "title": "Topics (e) to (h)",
+                "pages": [
+                      9
+                ],
+                "regions": [
+                      {
+                            "p": 9,
+                            "r": [
+                                  0.595,
+                                  0.667,
+                                  0.95,
+                                  0.794
+                            ]
+                      }
+                ],
+                "attribution": "SEC Italian 2013 Ordinary Level examination paper — © State Examinations Commission.",
+                "presentationNote": "The topics this question asks you to match, as the examination printed them."
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",

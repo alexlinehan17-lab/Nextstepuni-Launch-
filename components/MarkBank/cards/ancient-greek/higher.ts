@@ -348,8 +348,7 @@ export const CARDS: SecCard[] = [
     questionText: "You are Nicias being led to your execution. Review the events that have occurred since your departure from Athens for Sicily, and reflect on the decisions that have brought you to your present situation.",
     tariffModel: {"kind":"orderedSplit","notation":"8 + 8 + 7 + 7"}, totalMarks: 30,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Against expedition; indecisive on arrival in Sicily; fate of other commanders; siege walls; battle in harbour; not retreat at night; brave last stand.", marks: null },
-    { id: "r-2", kind: "point", verbatim: "Candidates must refer to decisions.", marks: null },
+    { id: "r-1", kind: "point", verbatim: "Against expedition; indecisive on arrival in Sicily; fate of other commanders; siege walls; battle in harbour; not retreat at night; brave last stand.", marks: null, contextNote: "The scheme adds: Candidates must refer to decisions." },
     ],
   } as SecCard,
   {
@@ -393,8 +392,7 @@ export const CARDS: SecCard[] = [
     questionText: "Cleisthenes is the true founder of the Athenian democracy. Comment on this statement, making reference in your answer to the reforms that Cleisthenes made in the Athenian political system.",
     tariffModel: {"kind":"orderedSplit","notation":"10 + 10 + 10"}, totalMarks: 30,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Broke up old order; Demes; Ten Tribes; Boule; Ecclesia; Archons still from 2 wealthiest classes.", marks: null },
-    { id: "r-2", kind: "point", verbatim: "Candidates must comment on statement.", marks: null },
+    { id: "r-1", kind: "point", verbatim: "Broke up old order; Demes; Ten Tribes; Boule; Ecclesia; Archons still from 2 wealthiest classes.", marks: null, contextNote: "The scheme adds: Candidates must comment on statement." },
     ],
   } as SecCard,
   {
@@ -1369,8 +1367,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give an account of the final phase of the Peloponnesian War, after the failure of the Athenians’ Sicilian Expedition. In your opinion, why did the Athenians lose the war?",
     tariffModel: {"kind":"orderedSplit","notation":"8 + 8 + 7 + 7"}, totalMarks: 30,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Oligarchical Revolution; Alkibiades; Persian intervention; Spartan fleet; naval battles.", marks: null },
-    { id: "r-2", kind: "point", verbatim: "Candidates must put forward reason for losing the war.", marks: null },
+    { id: "r-1", kind: "point", verbatim: "Oligarchical Revolution; Alkibiades; Persian intervention; Spartan fleet; naval battles.", marks: null, contextNote: "The scheme adds: Candidates must put forward reason for losing the war." },
     ],
   } as SecCard,
   {

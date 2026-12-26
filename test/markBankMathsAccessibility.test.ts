@@ -13,7 +13,11 @@ describe('Maths question presentation', () => {
         ? [[card, card.questionFigure] as const]
         : []);
     expect(figures.length).toBeGreaterThan(800);
-    expect(figures.filter(([, figure]) => figure.alt.length === 259)
+    // The old hard cut is 259 characters (the prefix and 220 characters, ending "…"). A printed prompt that is
+    // itself that long is whole when it ends with the card's question text, and build-deck leaves it alone
+    // (2011 Higher P2 Q5(c)(i), 2013 Ordinary P1 Q8(c)(ii)).
+    expect(figures.filter(([card, figure]) => figure.alt.length === 259
+      && (figure.alt.endsWith('…') || !figure.alt.endsWith(card.questionText)))
       .map(([card]) => card.id)).toEqual([]);
 
     const repairedLegacy = figures.filter(([, figure]) =>

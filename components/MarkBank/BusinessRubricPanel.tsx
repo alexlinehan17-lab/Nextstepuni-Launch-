@@ -81,9 +81,11 @@ export default function BusinessRubricPanel({ card, scores, onScore }: Props) {
           <ClaimRow text="Another valid response" tag={worth.marks === undefined ? worth.tag : undefined} marks={worth.marks}
             note="The scheme prints a sample of possible responses, never the only answers that score."
             claimed={claimed(BUSINESS_OTHER_RESPONSE)} onToggle={() => toggle(BUSINESS_OTHER_RESPONSE)} />
+          {rubric.expected!.notes?.map(note => <p key={note} className="mb-scheme-sub">{note}</p>)}
           <p style={MUTED}>A claimed response takes the full marks of the next response below; use its buttons for part marks.</p>
         </section>
       )}
+      {layout?.kind === 'per-response' && rubric.expected!.notes?.map(note => <p key={note} className="mb-scheme-sub">{note}</p>)}
       {rubric.responses.map(response => (
         <fieldset key={response.id} style={{
           margin: '14px 0', padding: '11px 0', border: 0,

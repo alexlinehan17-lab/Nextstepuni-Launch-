@@ -179,7 +179,9 @@ describe('visually reviewed French reading tasks', () => {
       expect(card.questionText).toContain('Answer in English, giving TWO points and referring to the text.');
       expect(practice(card)).toContain('Give one supported point');
       expect(fullCredit(card)).toHaveLength(5);
-      expect(card.rubric.answerGuide!.at(-1)).toBe('Award 2 marks if answer is partially correct.');
+      // A rule for the examiner, kept with the marking rules and off the list of accepted answers.
+      expect(card.rubric.taskRequirements.at(-1)).toBe('Award 2 marks if answer is partially correct.');
+      expect(card.rubric.answerGuide!.join(' ')).not.toContain('partially correct');
       expect(card.schemeRegion?.p).toBe(9);
     }
     expect(fullCredit(card2013('ol-reading-a3-q8'))).toHaveLength(9);
@@ -209,7 +211,9 @@ describe('visually reviewed French reading tasks', () => {
       expect(card.questionText).toContain('Answer in English, giving TWO points and referring to the text.');
       expect(practice(card)).toContain('Give one supported point');
       expect(fullCredit(card)).toHaveLength(examples);
-      expect(card.rubric.answerGuide!.at(-1)).toBe('Award 2 marks if answer is partially correct.');
+      // A rule for the examiner, kept with the marking rules and off the list of accepted answers.
+      expect(card.rubric.taskRequirements.at(-1)).toBe('Award 2 marks if answer is partially correct.');
+      expect(card.rubric.answerGuide!.join(' ')).not.toContain('partially correct');
       expect(card.schemeRegion?.p).toBe(9);
     }
     expect(card2014('ol-reading-a3-q2').totalMarks).toBe(8);
@@ -350,7 +354,7 @@ describe('visually reviewed French reading tasks', () => {
       expect(fullCredit(card2018(id))).toHaveLength(count);
     }
     for (const rc of [3, 4]) {
-      expect(card2018(`ol-reading-a${rc}-q8`).rubric.answerGuide!.join(' ')).toContain('Penalise incorrect gender');
+      expect(card2018(`ol-reading-a${rc}-q8`).rubric.taskRequirements.at(-1)).toContain('Penalise incorrect gender');
     }
     expect(cards.filter(card => card.year === 2018 && card.questionChoices)).toHaveLength(4);
   });

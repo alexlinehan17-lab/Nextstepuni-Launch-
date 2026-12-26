@@ -65,5 +65,9 @@
  },
  "bus-2017-ol-s2-q8e": {
   "stopAt": "400@10%"
+ },
+ "bus-2017-ol-s1-q5": {
+  "startAt": "Microsoft Word",
+  "drops": "Explain one use"
  }
 }

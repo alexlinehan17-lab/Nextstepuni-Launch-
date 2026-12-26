@@ -14,7 +14,8 @@ describe('Accounting source review, 28 October 2026', () => {
     // June's residue; a deferred sitting's residue (accounting/build.py) is its own, each with its reason.
     const deferredResidue = residue.tasks.filter(task => task.id.includes('-deferred-'));
     // Two 2016 Higher budgets read as another part's figures and were withdrawn on 25 December 2026 (acc_row_spans.json).
-    const withdrawn = ['acc-2016-hl-q9(b)', 'acc-2016-hl-q9(c)'];
+    // The 2014 Higher break-even graph gave only its axis labels as a row, withdrawn on 26 December 2026 with the 2023 deferred one.
+    const withdrawn = ['acc-2016-hl-q9(b)', 'acc-2016-hl-q9(c)', 'acc-2014-hl-q8(a)(ii)'];
     expect([...retained.map(task => task.id), ...withdrawn].sort())
       .toEqual(residue.tasks.filter(task => !deferredResidue.includes(task)).map(task => task.id).sort());
     expect(deferredResidue.map(task => task.id).sort()).toEqual([
@@ -24,7 +25,7 @@ describe('Accounting source review, 28 October 2026', () => {
       'acc-2022-hl-deferred-q8(b)(iii)',
       // 2023 Higher deferred: Q6(a)'s itemised credits total 89 of its boxed 90, and Q9(b)-(c) share a question whose
       // printed marks the parser reads as 72 of 80; each keeps the crop and the stepper.
-      'acc-2023-hl-deferred-q6(a)', 'acc-2023-hl-deferred-q9(b)', 'acc-2023-hl-deferred-q9(c)']);
+      'acc-2023-hl-deferred-q6(a)', 'acc-2023-hl-deferred-q8(a)(ii)', 'acc-2023-hl-deferred-q9(b)', 'acc-2023-hl-deferred-q9(c)']);
     expect(deferredResidue.every(task => task.reason.length > 0)).toBe(true);
     expect(retained).toHaveLength(49);
     for (const task of review.tasks) {

@@ -189,15 +189,10 @@
   "q13": {
    "kind": "source-illustration",
    "label": "Section B",
-   "title": "Question 13: the four pictures",
+   "title": "Question 13: the four pictures and the phrases",
    "ownTitle": true,
    "p": 13,
-   "box": [
-    60,
-    122,
-    533,
-    489
-   ]
+   "box": [60, 122, 533, 637]
   },
   "q14a": {
    "kind": "source-illustration",
@@ -279,15 +274,10 @@
   "q18": {
    "kind": "source-illustration",
    "label": "Section B",
-   "title": "Question 18: the six pictures",
+   "title": "Question 18: the six pictures and the sentences",
    "ownTitle": true,
    "p": 20,
-   "box": [
-    160,
-    112,
-    468,
-    532
-   ]
+   "box": [57, 112, 524, 705]
   },
   "q19": {
    "kind": "source-text",

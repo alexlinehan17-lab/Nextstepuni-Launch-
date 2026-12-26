@@ -12431,16 +12431,12 @@
               "detail": [
                 "Overhead projector, social media, charts."
               ]
-            },
-            {
-              "id": "e4",
-              "text": "Accept two types from:",
-              "detail": [
-                "Verbal, Written and Visual."
-              ]
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "notes": [
+            "Accept two types from: Verbal, Written and Visual."
+          ]
         }
       }
     },

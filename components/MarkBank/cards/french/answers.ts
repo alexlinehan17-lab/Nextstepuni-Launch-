@@ -80,6 +80,12 @@ const DEDUCTION_CUE = /(?:=\s*[-−–]|\bminus\b)/i;
 const CONDITION_TAIL = new RegExp(String.raw`^(.*?)\s*(?:=|,?\s*award)\s*(\d+)\s*${MARK}\s*(.*)$`, 'i');
 const CONDITION_HEAD = new RegExp(String.raw`^Award\s+(\d+)\s*${MARK}\s+\S`, 'i');
 const CONDITION_CUE = /\s=\s|\baward\b|^(?:if|note)\b/i;
+/** What the examiner is told, never something a student wrote: "Note: Award 5 marks or 0 marks.", "If candidate clearly
+ *  identifies / highlights correct answer, without using a tick = 5 Marks", "Candidates may not be rewarded for more than
+ *  one positive and one negative aspect". Printed whole with the rules, not offered as an answer to claim. */
+const EXAMINER_NOTE = /^(?:(?:Note\s*:\s*)?Award\s+\d+\s*marks?\s+or\s+0\s*marks?\b|If\s+(?:the\s+)?candidate\s+clearly\s+identifies\b|If\s+correct\s+answer\s+clearly\s+identified\b|Candidates\s+may\s+not\s+be\s+rewarded\b)/i;
+/** "Award 2 marks if answer is partially correct." (2016 to 2019 A4 drops "answer"; 2015 says "half marks"). */
+const PARTIAL_RULE = /\bAward (\d+|half) marks? if (?:answer )?is partially correct/i;
 /** A list header that prices the answers under it; its wording, then its price(s). */
 const HEADER = new RegExp(String.raw`^(.*?)\s*:?\s*(?:[—–-]\s*)?((?:\d+\s*\+\s*)*\d+)\s*${MARK}\s*$`);
 const HEADER_HEAD = /^(?:accept\b|(?:any|either|both|one|two|three|four)\s+(?:(?:one|two|three|four)\s+)?of\s+(?:the\s+)?following\b|(?:any|either|both)\s+(?:one|two|three|four)?\s*of\b)/i;
@@ -168,6 +174,15 @@ export function parseFrenchAnswers(source: FrenchAnswerSource): FrenchAnswerResu
     return true;
   };
 
+  // The rule that prices a partly right point sits with the marking rules on some cards (fr_reading.py) and in the
+  // list on others; either way it is a rule, and it lets each point be placed at its partial mark.
+  const partialRequirement = source.taskRequirements.find(line => PARTIAL_RULE.test(line));
+  const partialMark = (per: number): number | undefined => {
+    const rule = [...guide, ...(partialRequirement ? [partialRequirement] : [])].map(line => PARTIAL_RULE.exec(line)).find(Boolean);
+    const partial = rule ? (rule[1].toLowerCase() === 'half' ? per / 2 : Number(rule[1])) : undefined;
+    return partial !== undefined && partial < per && source.permittedMarks.includes(partial) ? partial : undefined;
+  };
+
   for (const line of guide) {
     const markerMatch = MARKER.exec(line);
     const marker = markerMatch?.[1];
@@ -220,6 +235,7 @@ export function parseFrenchAnswers(source: FrenchAnswerSource): FrenchAnswerResu
       }
     }
 
+    if (EXAMINER_NOTE.test(bare)) { directions.push(line); continue; }
     if (marker === '➢' || CONDITION_CUE.test(bare)) {
       const head = CONDITION_HEAD.exec(bare);
       const tail = CONDITION_TAIL.exec(bare);
@@ -263,6 +279,10 @@ export function parseFrenchAnswers(source: FrenchAnswerSource): FrenchAnswerResu
 
   // Price the rows the scheme lists without a price of their own.
   const unpriced = answers.filter(draft => draft.marks === undefined);
+  // "Both Diane and her mother … giving TWO points": the card for one of them ends its question on that name ("… / Mother:"),
+  // which also heads its list. It asks for one of the two points, at the card's whole mark.
+  const named = part;
+  const onePartOf = named !== undefined && source.questionText.trim().endsWith(named) && drafts.every(draft => draft.part === named);
   let ladder: number[] | undefined;
   if (ladderTerms || ladderEntries.size > 0) {
     if (answers.some(draft => draft.marks !== undefined)) return { ok: false, reason: 'ladder header over priced rows' };
@@ -283,23 +303,27 @@ export function parseFrenchAnswers(source: FrenchAnswerSource): FrenchAnswerResu
     unpriced.forEach(draft => { draft.marks = source.totalMarks; });
     headerCount = 1;
   } else if (unpriced.length > 0 && unpriced.length === answers.filter(draft => draft.kind !== 'condition').length && perRow === undefined && !stroke
-    && (headerCount ?? (TWO_ASKED.test(source.questionText) ? 2 : undefined)) !== undefined) {
+    && (headerCount ?? (onePartOf ? 1 : TWO_ASKED.test(source.questionText) ? 2 : undefined)) !== undefined) {
     // "Award 2 marks if answer is partially correct" beside an opinion list is the partial-credit rule, not a row.
     for (const condition of answers.filter(draft => draft.kind === 'condition')) { directions.push(condition.text); drafts.splice(drafts.indexOf(condition), 1); }
     // An opinion question ("Do you agree? … Two points"): the scheme lists the points it will accept
     // under "Any two of:" and prices them only in its general rule, so each point is the total shared
     // equally — taken only where the ledger permits that step, never typed otherwise. "Award 2 marks
     // if answer is partially correct" makes each point a row placed at 2 or at its full mark.
-    const asked = headerCount ?? 2;
+    const asked = headerCount ?? (onePartOf ? 1 : 2);
     const per = source.totalMarks / asked;
     if (!Number.isInteger(per) || !source.permittedMarks.includes(per)) return { ok: false, reason: `opinion points at ${per} each are not a permitted mark` };
-    const partialRule = directions.map(note => /\bAward (\d+) marks? if answer is partially correct/i.exec(note)).find(Boolean);
-    const partial = partialRule ? Number(partialRule[1]) : undefined;
+    const partial = partialMark(per);
     headerCount = asked;
-    unpriced.forEach(draft => { draft.marks = per; if (partial !== undefined && partial < per && source.permittedMarks.includes(partial)) draft.steps = [partial, per]; });
+    unpriced.forEach(draft => { draft.marks = per; if (partial !== undefined) draft.steps = [partial, per]; });
+    if (partialRequirement) directions.push(partialRequirement);
   } else if (unpriced.length > 0) {
     if (perRow !== undefined) {
-      unpriced.forEach(draft => { draft.marks = perRow; });
+      // "Accept any of the following correct points for: 4 + 4 marks", with "Award 2 marks if answer is partially
+      // correct": each point is placed at 2 or at 4.
+      const partial = partialMark(perRow);
+      unpriced.forEach(draft => { draft.marks = perRow; if (partial !== undefined) draft.steps = [partial, perRow!]; });
+      if (partialRequirement) directions.push(partialRequirement);
     } else if (stroke) {
       // Alternatives on consecutive stroke (or asterisk) lines share the price
       // printed against one of them; a card that prints none takes the paper's
@@ -327,9 +351,12 @@ export function parseFrenchAnswers(source: FrenchAnswerSource): FrenchAnswerResu
           if (answers.some(draft => draft.marks !== undefined)) return { ok: false, reason: 'rule ladder over priced rows' };
           still.forEach(draft => { draft.marks = 0; });
         } else {
-          const asked = headerCount ?? (TWO_ASKED.test(source.questionText) ? 2 : 1);
+          const asked = headerCount ?? (onePartOf ? 1 : TWO_ASKED.test(source.questionText) ? 2 : 1);
           if (source.totalMarks % asked !== 0) return { ok: false, reason: 'paper tariff does not split' };
-          still.forEach(draft => { draft.marks = source.totalMarks / asked; });
+          const per = source.totalMarks / asked;
+          const partial = partialMark(per);
+          still.forEach(draft => { draft.marks = per; if (partial !== undefined) draft.steps = [partial, per]; });
+          if (partial !== undefined && partialRequirement) directions.push(partialRequirement);
           headerCount = asked;
         }
       }

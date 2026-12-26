@@ -224,6 +224,14 @@ class Sitting:
         # 2014's indexed Project Maths papers use 130/230, not 100/200.
         if int(year) == 2014 and not os.path.exists(path):
             path = os.path.join(PAPERS, f'{year}-{level}-{component + 30}-paper.pdf')
+        # The Foundation papers are not in the examiner-reports folder. The Paper
+        # Trail corpus holds the SEC's own file under its SEC name (2014 FL P2:
+        # the same bytes as the paperSha256 its review ledger records).
+        if not os.path.exists(path):
+            sec = os.path.join(ROOT, 'paper-trail-corpus', 'exampapers', str(year),
+                               f"LC003{ {'hl': 'A', 'ol': 'G', 'fl': 'B'}[level] }LP{component:03d}EV.pdf")
+            if os.path.exists(sec):
+                path = sec
         self.path = path
         self.doc = pymupdf.open(path)
         self.legacy = int(year) <= 2020
@@ -1409,7 +1417,7 @@ def trim_rows(img):
 
 
 REF = re.compile(
-    r'^(\d{4}) (HL|OL|FL) Paper (\d) Q(\d{1,2}[A-Z]?)(?:\(([a-h])\))?(?:\(([ivx]{1,4})\))?(?:\((\d+)\))?')
+    r'^(\d{4}) (HL|OL|FL) Paper (\d)(?: \(Project Maths\))? Q(\d{1,2}[A-Z]?)(?:\(([a-h])\))?(?:\(([ivx]{1,4})\))?(?:\((\d+)\))?')
 # "Q1(a)(i), (ii)" — one scale marking two parts, so the crop must print both.
 SPAN = re.compile(r'\(([ivx]{1,4})\)(?:\s*[,–-]\s*\(([ivx]{1,4})\))+')
 LAST_ROMAN = re.compile(r'\(([ivx]{1,4})\)\s*$')

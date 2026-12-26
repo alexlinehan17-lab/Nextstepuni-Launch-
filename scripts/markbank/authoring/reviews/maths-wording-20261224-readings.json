@@ -1,0 +1,942 @@
+{
+ "note": "Second readings of the 2013 papers for the Maths wording lift of 24 Dec 2026 (batch 2). Each question was read by eye from the page rendered at 150 dpi from the SEC paper, and its words written out part by part, with the conventions of the batch-1 readings: indices and subscripts written inline (x2, l1), fractions as a/b, symbols in Unicode, answer lines written as ____, and table cells, answer-box labels and \"Answer either\" instructions left out. The lift is checked against these readings sentence by sentence; a question whose printed words are the same as another question here (a project paper reprinting the common question) is checked against that one reading. Caveat: these readings were made after the prototype lift had been printed for planning, so they are by eye from the page but not blind to the lift. Differences were settled from the paper.",
+ "jobs": [
+  {
+   "job": "maths-2013-hl-p1-q4",
+   "file": "LC003ALP100EV",
+   "pages": [
+    6
+   ],
+   "opening": "",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Niamh has saved to buy a car. She saved an equal amount at the beginning of each month in an account that earned an annual equivalent rate (AER) of 4%."
+    },
+    {
+     "label": "(a)(i)",
+     "text": "Show that the rate of interest, compounded monthly, which is equivalent to an AER of 4% is 0·327%, correct to 3 decimal places."
+    },
+    {
+     "label": "(a)(ii)",
+     "text": "Niamh has €15 000 in the account at the end of 36 months. How much has she saved each month, correct to the nearest euro?"
+    }
+   ]
+  },
+  {
+   "job": "maths-2013-hl-p1-q5",
+   "file": "LC003ALP100EV",
+   "pages": [
+    8
+   ],
+   "opening": "A stadium can hold 25 000 people. People attending a regular event at the stadium must purchase a ticket in advance. When the ticket price is €20, the expected attendance at an event is 12 000 people. The results of a survey carried out by the owners suggest that for every €1 reduction, from €20, in the ticket price, the expected attendance would increase by 1000 people.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "If the ticket price was €18, how many people would be expected to attend?"
+    },
+    {
+     "label": "(b)",
+     "text": "Let x be the ticket price, where x ≤ 20. Write down, in terms of x, the expected attendance at such an event."
+    },
+    {
+     "label": "(c)",
+     "text": "Write down a function f that gives the expected income from the sale of tickets for such an event."
+    },
+    {
+     "label": "(d)",
+     "text": "Find the price at which tickets should be sold to give the maximum expected income."
+    }
+   ]
+  },
+  {
+   "job": "maths-2013-hl-p1-q8",
+   "file": "LC003ALP100EV",
+   "pages": [
+    14,
+    15
+   ],
+   "opening": "",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Evaluate ∫ 12e3x dx and give your answer in the form a(eb − 1)."
+    },
+    {
+     "label": "(b)",
+     "text": "The function f(x) = x3 + ax2 + bx has turning points at x = 2 and x = −4/3."
+    },
+    {
+     "label": "(b)(i)",
+     "text": "Find the value of a and the value of b."
+    },
+    {
+     "label": "(b)(ii)",
+     "text": "Find the co-ordinates of the turning points and hence draw a sketch of the curve y = f(x)."
+    },
+    {
+     "label": "(c)(i)",
+     "text": "Draw the graphs of y = 4x and y = x3 in the domain −2 ≤ x ≤ 2, x ∈ ℝ."
+    },
+    {
+     "label": "(c)(ii)",
+     "text": "Find the area of the region in the first quadrant enclosed by the two graphs."
+    },
+    {
+     "label": "(c)(iii)",
+     "text": "Write down the total area enclosed between the two graphs and give a reason for your answer."
+    }
+   ]
+  },
+  {
+   "job": "maths-2013-hl-p1-project-q6",
+   "file": "LC003ALP130EV",
+   "pages": [
+    9
+   ],
+   "opening": "The diagram shows the graph of the function y = sin x in the domain 0 ≤ x ≤ π, x ∈ ℝ.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Complete the table below, correct to three decimal places."
+    },
+    {
+     "label": "(b)",
+     "text": "Use the trapezoidal rule to find the approximate area of the region enclosed between the curve and the x-axis in the given domain."
+    },
+    {
+     "label": "(c)",
+     "text": "Use integration to find the actual area of the region shown above."
+    },
+    {
+     "label": "(d)",
+     "text": "Find the percentage error in your answer to (b) above."
+    }
+   ]
+  },
+  {
+   "job": "maths-2013-hl-p1-project-q8",
+   "file": "LC003ALP130EV",
+   "pages": [
+    12
+   ],
+   "opening": "The speed at which a raindrop falls increases until a maximum speed, called its terminal velocity, is reached. The raindrop then continues to fall at this terminal velocity. The distance, s metres, it falls is given by s(t) = 6t + 0·3t2 − 0·01t3, 0 ≤ t ≤ 10; k(t − 10), t > 10 where t is the time in seconds from the instant the raindrop begins to fall and k is a constant.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "How far has this raindrop fallen after 10 seconds?"
+    },
+    {
+     "label": "(b)",
+     "text": "After how many seconds is the raindrop falling at a speed of 8·25 metres per second?"
+    },
+    {
+     "label": "(c)",
+     "text": "The acceleration of the raindrop is decreasing for the first 10 seconds of its fall. Find the value of t for which the acceleration is 0·006 m s−2."
+    }
+   ]
+  },
+  {
+   "job": "maths-2013-hl-p2-q1",
+   "file": "LC003ALP200EV",
+   "pages": [
+    3
+   ],
+   "opening": "",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain each of the following terms:"
+    },
+    {
+     "label": "(a)(i)",
+     "text": "Sample space"
+    },
+    {
+     "label": "(a)(ii)",
+     "text": "Mutually exclusive events"
+    },
+    {
+     "label": "(a)(iii)",
+     "text": "Independent events."
+    },
+    {
+     "label": "(b)",
+     "text": "In a class of 30 students, 20 study Physics, 6 study Biology and 4 study both Physics and Biology."
+    },
+    {
+     "label": "(b)(i)",
+     "text": "Represent the information on the Venn Diagram."
+    },
+    {
+     "label": "(b)(ii)",
+     "text": "A student is selected at random from this class. The events E and F are: E: The student studies Physics F: The student studies Biology. By calculating probabilities, investigate if the events E and F are independent."
+    }
+   ]
+  },
+  {
+   "job": "maths-2013-hl-p2-q2",
+   "file": "LC003ALP200EV",
+   "pages": [
+    4,
+    5
+   ],
+   "opening": "",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A random variable X follows a normal distribution with mean 60 and standard deviation 5."
+    },
+    {
+     "label": "(a)(i)",
+     "text": "Find P(X ≤ 68)."
+    },
+    {
+     "label": "(a)(ii)",
+     "text": "Find P(52 ≤ X ≤ 68)."
+    },
+    {
+     "label": "(b)",
+     "text": "The heights of a certain type of plant, when ready to harvest, are known to be normally distributed, with a mean of μ. A company tests the effects of three different growth hormones on this type of plant. The three hormones were used on a different large sample of the crop. After applying each hormone, it was found that the heights of the plants in the samples were still normally distributed at harvest time. The diagrams A, B and C, on the next page, show the expected distribution of the heights of the plants, at harvest time, without the use of the hormones. The effect, on plant growth, of each of the hormones is described on the next page. Sketch, on each diagram, a new distribution to show the effect of the hormone. Hormone A The effect of hormone A was to increase the height of all of the plants. Hormone B The effect of hormone B was to reduce the number of really small plants and the number of really tall plants. The mean was unchanged. Hormone C The effect of hormone C was to increase the number of small plants and the number of tall plants. The mean was unchanged."
+    }
+   ]
+  },
+  {
+   "job": "maths-2013-hl-p2-q3",
+   "file": "LC003ALP200EV",
+   "pages": [
+    6
+   ],
+   "opening": "The equations of six lines are given:",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Complete the table below by matching each description given to one or more of the lines."
+    },
+    {
+     "label": "(b)",
+     "text": "Find the acute angle between the lines m and n."
+    }
+   ]
+  },
+  {
+   "job": "maths-2013-hl-p2-q4",
+   "file": "LC003ALP200EV",
+   "pages": [
+    7
+   ],
+   "opening": "The circles c1 and c2 touch externally as shown.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Complete the following table:"
+    },
+    {
+     "label": "(b)(i)",
+     "text": "Find the co-ordinates of the point of contact of c1 and c2."
+    },
+    {
+     "label": "(b)(ii)",
+     "text": "Hence, or otherwise, find the equation of the tangent, t, common to c1 and c2."
+    }
+   ]
+  },
+  {
+   "job": "maths-2013-fl-p1-q1",
+   "file": "LC003BLP100EV",
+   "pages": [
+    3
+   ],
+   "opening": "Use your calculator to answer the following.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find ∛264·3, correct to two decimal places."
+    },
+    {
+     "label": "(b)",
+     "text": "Find the exact value of 1/(0·5)2 − (1·2)3."
+    },
+    {
+     "label": "(c)",
+     "text": "Write down the whole number closest to the value of √70 × tan 56°."
+    }
+   ]
+  },
+  {
+   "job": "maths-2013-fl-p1-q4",
+   "file": "LC003BLP100EV",
+   "pages": [
+    6
+   ],
+   "opening": "",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Mary buys a new car which costs €26 000. The garage gives her €8400 for her old car. She also has savings of €5600. She borrows the remainder of the cost. How much does she borrow?"
+    },
+    {
+     "label": "(b)",
+     "text": "Mary borrows the money for three years at an annual equivalent rate (AER) of 11%. She will repay all the money and interest in one repayment at the end of the three years. How much interest will she pay?"
+    }
+   ]
+  },
+  {
+   "job": "maths-2013-fl-p1-q6",
+   "file": "LC003BLP100EV",
+   "pages": [
+    8
+   ],
+   "opening": "",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the value of a2 + b2 when a = 20 and b = 21."
+    },
+    {
+     "label": "(b)",
+     "text": "Given that a2 + b2 = c2, find the value of c."
+    },
+    {
+     "label": "(c)",
+     "text": "Solve the equation x2 − 3x − 10 = 0."
+    }
+   ]
+  },
+  {
+   "job": "maths-2013-fl-p1-q8",
+   "file": "LC003BLP100EV",
+   "pages": [
+    10,
+    11
+   ],
+   "opening": "Mr. and Mrs. Murphy and their three children want to fly from Dublin to Arrecife for a weeks holiday. They look up the airline timetable below.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "The Murphys book the early flight outbound on Saturday and the latest return flight on the following Saturday afternoon."
+    },
+    {
+     "label": "(a)(i)",
+     "text": "The flight number for the outbound flight is ____. The flight number for the return flight is ____."
+    },
+    {
+     "label": "(a)(ii)",
+     "text": "The latest check-in time at Dublin is 1 hour 50 minutes before the flight departure time. What is the latest check-in time for their outbound flight?"
+    },
+    {
+     "label": "(a)(iii)",
+     "text": "How long does their flight from Dublin to Arrecife take?"
+    },
+    {
+     "label": "(a)(iv)",
+     "text": "Their return flight from Arrecife to Dublin was delayed by 1 hour 40 minutes. At what time did their flight arrive back in Dublin?"
+    },
+    {
+     "label": "(b)",
+     "text": "The following information was used to calculate the cost of their holiday. The return airfare is €360 for an adult and €270 for a child. The cost of hotel accommodation for a week is €420 for an adult and €210 for each of the first two children. The third child is free. Holiday insurance costs €18·75 per person."
+    },
+    {
+     "label": "(b)(i)",
+     "text": "Find the total cost of the airfares for the Murphy family."
+    },
+    {
+     "label": "(b)(ii)",
+     "text": "Find the total cost of the holiday for the Murphy family."
+    }
+   ]
+  },
+  {
+   "job": "maths-2013-fl-p1-q10",
+   "file": "LC003BLP100EV",
+   "pages": [
+    14,
+    15
+   ],
+   "opening": "",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Draw the graph of the function f : 2x2 − 3x − 6, for −2 ≤ x ≤ 3, x ∈ ℝ."
+    },
+    {
+     "label": "(b)",
+     "text": "Use your graph to estimate the following:"
+    },
+    {
+     "label": "(b)(i)",
+     "text": "the value of f(1·5)"
+    },
+    {
+     "label": "(b)(ii)",
+     "text": "the minimum value of f(x)"
+    },
+    {
+     "label": "(b)(iii)",
+     "text": "the values of x for which f(x) = 2"
+    },
+    {
+     "label": "(b)(iv)",
+     "text": "the range of values of x for which f(x) is decreasing."
+    }
+   ]
+  },
+  {
+   "job": "maths-2013-fl-p1-project-q8",
+   "file": "LC003BLP130EV",
+   "pages": [
+    10,
+    11
+   ],
+   "opening": "",
+   "parts": [
+    {
+     "label": "(a)(i)",
+     "text": "For each of the lines x − y = 1 and 3x + y = 7 complete the tables below."
+    },
+    {
+     "label": "(a)(ii)",
+     "text": "Draw the graph of each line, on the grid below."
+    },
+    {
+     "label": "(a)(iii)",
+     "text": "Write down the co-ordinates of the point at which the lines cross on your graph above."
+    },
+    {
+     "label": "(b)",
+     "text": "Solve the simultaneous equations; x − y = 1 3x + y = 7."
+    }
+   ]
+  },
+  {
+   "job": "maths-2013-fl-p1-project-q9",
+   "file": "LC003BLP130EV",
+   "pages": [
+    12,
+    13
+   ],
+   "opening": "Mr. and Mrs. Murphy and their three children want to fly from Dublin to Arrecife for a weeks holiday. They look up the airline timetable below.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "The Murphys book the early flight outbound on Saturday and the latest return flight on the following Saturday afternoon."
+    },
+    {
+     "label": "(a)(i)",
+     "text": "The flight number for the outbound flight is ____. The flight number for the return flight is ____."
+    },
+    {
+     "label": "(a)(ii)",
+     "text": "The latest check-in time at Dublin is 1 hour 50 minutes before the flight departure time. What is the latest check-in time for their outbound flight?"
+    },
+    {
+     "label": "(a)(iii)",
+     "text": "How long does their flight from Dublin to Arrecife take?"
+    },
+    {
+     "label": "(a)(iv)",
+     "text": "Their return flight from Arrecife to Dublin was delayed by 1 hour 40 minutes. At what time did their flight arrive back in Dublin?"
+    },
+    {
+     "label": "(b)",
+     "text": "The following information was used to calculate the cost of their holiday. The return airfare is €360 for an adult and €270 for a child. The cost of hotel accommodation for a week is €420 for an adult and €210 for each of the first two children. The third child is free. Holiday insurance costs €18·75 per person."
+    },
+    {
+     "label": "(b)(i)",
+     "text": "Find the total cost of the airfares for the Murphy family."
+    },
+    {
+     "label": "(b)(ii)",
+     "text": "Find the total cost of the holiday for the Murphy family."
+    },
+    {
+     "label": "(b)(iii)",
+     "text": "A discount of 5% of the total cost is given if the booking is made on the internet. How much money could the Murphys save by booking their holiday on the internet?"
+    }
+   ]
+  },
+  {
+   "job": "maths-2013-fl-p2-q1",
+   "file": "LC003BLP200EV",
+   "pages": [
+    3
+   ],
+   "opening": "",
+   "parts": [
+    {
+     "label": "(a)(i)",
+     "text": "Answer each of the following: What is the probability of an event that is certain to happen? ____. What is the probability of an event that will never happen? ____. What is the probability of an event that has a 50:50 chance of happening? ____."
+    },
+    {
+     "label": "(a)(ii)",
+     "text": "In an experiment a standard fair die is tossed. In the context of that experiment give one example of each of the following: an event that has a 50:50 chance of happening; an event that will never happen; an event that is certain to happen."
+    },
+    {
+     "label": "(b)",
+     "text": "The sets in the Venn diagram below represent the students in a class of 30 students who study German and French."
+    },
+    {
+     "label": "(b)(i)",
+     "text": "How many students study both German and French?"
+    },
+    {
+     "label": "(b)(ii)",
+     "text": "A student is picked at random from the class. Find the probability that the student studies both German and French."
+    },
+    {
+     "label": "(b)(iii)",
+     "text": "Find the probability that the student studies French but not German."
+    }
+   ]
+  },
+  {
+   "job": "maths-2013-fl-p2-q2",
+   "file": "LC003BLP200EV",
+   "pages": [
+    4,
+    5
+   ],
+   "opening": "There are four main blood groups: Group O, Group A, Group B and Group AB. The blood in each group is further classed as either rhesus positive (+) or rhesus negative (-). In Ireland the percentage of the population in each blood group is given in the following table:",
+   "parts": [
+    {
+     "label": "(a)(i)",
+     "text": "Find the percentage of the population in blood group O."
+    },
+    {
+     "label": "(a)(ii)",
+     "text": "Find the percentage of the population with rhesus positive blood."
+    },
+    {
+     "label": "(b)",
+     "text": "The table below has statements about a person’s blood group. A person is picked at random from the population. In each case, find the probability that the statement is true for that person."
+    },
+    {
+     "label": "(c)",
+     "text": "Over a period, 8000 people donate blood at a clinic. How many of these 8000 people would you expect to donate each of the following blood types?"
+    },
+    {
+     "label": "(c)(i)",
+     "text": "Type AB blood."
+    },
+    {
+     "label": "(c)(ii)",
+     "text": "Rhesus negative blood."
+    },
+    {
+     "label": "(c)(iii)",
+     "text": "Rhesus positive blood."
+    }
+   ]
+  },
+  {
+   "job": "maths-2013-fl-p2-q3",
+   "file": "LC003BLP200EV",
+   "pages": [
+    6
+   ],
+   "opening": "Sarah has a three-course lunch at a restaurant. She selects a starter, a main course and a dessert from the menu below.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write one three-course lunch that Sarah could select."
+    },
+    {
+     "label": "(b)",
+     "text": "How many possible different selections can Sarah make?"
+    },
+    {
+     "label": "(c)",
+     "text": "Assuming that each selection is equally likely, what is the probability that she selects: ▪ smoked salmon for her starter ▪ smoked salmon for her starter followed by roast beef for her main course ▪ smoked salmon for her starter followed by roast beef followed by fruit salad or ice cream for her dessert?"
+    }
+   ]
+  },
+  {
+   "job": "maths-2013-fl-p2-q4",
+   "file": "LC003BLP200EV",
+   "pages": [
+    7
+   ],
+   "opening": "The stem and leaf plot shows the age, in years, of each patient who visited the accident department in a hospital over a two hour period.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "How many patients visited the accident department during the two hour period?"
+    },
+    {
+     "label": "(b)",
+     "text": "What was the age of the oldest patient who visited the accident department?"
+    },
+    {
+     "label": "(c)",
+     "text": "What was the modal age of the patients who visited the accident department?"
+    },
+    {
+     "label": "(d)",
+     "text": "Find the median age of the patients who visited the accident department."
+    },
+    {
+     "label": "(e)",
+     "text": "List the ages of the patients, aged between 30 and 60, who visited the accident department."
+    }
+   ]
+  },
+  {
+   "job": "maths-2013-fl-p2-q6",
+   "file": "LC003BLP200EV",
+   "pages": [
+    9
+   ],
+   "opening": "The line l1 passes through the points P(1, 6) and Q(4, 2). The line l2 has equation 3x − 4y − 4 = 0.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Plot P and Q on the diagram and show the line l1."
+    },
+    {
+     "label": "(b)",
+     "text": "Find the slope of the line l1."
+    },
+    {
+     "label": "(c)",
+     "text": "State whether or not the two lines l1 and l2 are perpendicular to each other. Give a reason for your answer."
+    }
+   ]
+  },
+  {
+   "job": "maths-2013-fl-p2-q8a",
+   "file": "LC003BLP200EV",
+   "pages": [
+    12
+   ],
+   "opening": "",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Construct a triangle PQR in which |PQ| = 7 cm, |QR| = 5 cm and |∠PQR| = 80°. The point P is marked for you."
+    },
+    {
+     "label": "(b)",
+     "text": "On the diagram in part (a), construct the image of the triangle PQR under the central symmetry in the point P."
+    },
+    {
+     "label": "(c)",
+     "text": "Use your protractor to measure the angle RPQ."
+    }
+   ]
+  },
+  {
+   "job": "maths-2013-fl-p2-project-q10",
+   "file": "LC003BLP230EV",
+   "pages": [
+    16,
+    17
+   ],
+   "opening": "Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to the top of the balloon is 35°.",
+   "parts": [
+    {
+     "label": "(a)(i)",
+     "text": "Find tan 35°."
+    },
+    {
+     "label": "(a)(ii)",
+     "text": "Find the height, h, of the balloon."
+    },
+    {
+     "label": "(b)",
+     "text": "The balloon rises vertically until the highest point on the balloon is 70 m above the ground. Tom moves to a new position 50 m from the point vertically under the basket of the balloon, as shown."
+    },
+    {
+     "label": "(b)(i)",
+     "text": "Find the new angle of elevation to the top of the balloon."
+    },
+    {
+     "label": "(b)(ii)",
+     "text": "Use the Theorem of Pythagoras to find the distance d from Tom’s position to the top of the balloon."
+    },
+    {
+     "label": "(c)",
+     "text": "Tom estimates that the volume of air in the balloon is the same as the volume of a sphere of radius 11 m. Find Tom’s estimate of the volume of air in the balloon."
+    }
+   ]
+  },
+  {
+   "job": "maths-2013-ol-p1-q2",
+   "file": "LC003GLP100EV",
+   "pages": [
+    4
+   ],
+   "opening": "The diagram shows the graph of the function f(x) = 6x − x2 in the domain 0 ≤ x ≤ 6, x ∈ ℝ.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find f(0), f(1), f(2), f(3), f(4), f(5) and f(6). Hence, complete the table below."
+    },
+    {
+     "label": "(b)",
+     "text": "Use the trapezoidal rule to estimate the area of the region enclosed between the curve and the x-axis in the given domain."
+    }
+   ]
+  },
+  {
+   "job": "maths-2013-ol-p1-q3",
+   "file": "LC003GLP100EV",
+   "pages": [
+    5
+   ],
+   "opening": "",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "The mean distance from the earth to the sun is 149 597 871 km. Write this number in the form a × 10n, where 1 ≤ a < 10 and n ∈ ℤ, correct to two significant figures."
+    },
+    {
+     "label": "(b)(i)",
+     "text": "Write each of the numbers below as a decimal correct to two decimal places."
+    },
+    {
+     "label": "(b)(ii)",
+     "text": "Mark 5 of the numbers in the table on the number line below and label each number clearly."
+    },
+    {
+     "label": "(c)",
+     "text": "Solve the equation 272x = 3x+10."
+    }
+   ]
+  },
+  {
+   "job": "maths-2013-ol-p1-q5",
+   "file": "LC003GLP100EV",
+   "pages": [
+    8,
+    9
+   ],
+   "opening": "Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in tank A is 25 cm deep and the depth of the water is increasing at a steady rate of 5 cm every 10 seconds. At the same time the water in tank B is 10 cm deep and the depth of the water is increasing at a steady rate of 7·5 cm every 10 seconds.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Draw up a table showing the depth of water in each tank at 10 second intervals over two minutes, beginning at the time mentioned above."
+    },
+    {
+     "label": "(b)",
+     "text": "Each tank is 1 m in height. Find how long it takes to fill each tank."
+    },
+    {
+     "label": "(c)",
+     "text": "For each tank, write down a formula which gives the depth of water in the tank at any given time. State clearly the meaning of any letters used in your formulas."
+    },
+    {
+     "label": "(d)",
+     "text": "For each tank, draw the graph to represent the depth of water in the tank over the 2 minutes."
+    },
+    {
+     "label": "(e)",
+     "text": "Find, from your graphs, how much time passes before the depth of water is the same in each tank."
+    },
+    {
+     "label": "(f)",
+     "text": "Verify your answer to part (e) using your formulas from part (c)."
+    }
+   ]
+  },
+  {
+   "job": "maths-2013-ol-p1-q7",
+   "file": "LC003GLP100EV",
+   "pages": [
+    13
+   ],
+   "opening": "",
+   "parts": [
+    {
+     "label": "(c)",
+     "text": "The diagram opposite shows graphs of the quadratic function f(x) = x2 + 3x − 1, x ∈ ℝ and the line l1. The line l1 passes through the point (2, 0) and is a tangent to the curve at the point (−1, −3)."
+    },
+    {
+     "label": "(c)(i)",
+     "text": "Find the slope of l1, using a slope formula."
+    },
+    {
+     "label": "(c)(ii)",
+     "text": "Find f′(x), the derivative of f(x)."
+    },
+    {
+     "label": "(c)(iii)",
+     "text": "Verify your answer to (i) above by finding the value of f′(x) at x = −1."
+    },
+    {
+     "label": "(c)(iv)",
+     "text": "The line l2 is perpendicular to l1 and is also a tangent to the curve f(x). Find the co-ordinates of the point at which l2 touches the curve."
+    }
+   ]
+  },
+  {
+   "job": "maths-2013-ol-p1-q8",
+   "file": "LC003GLP100EV",
+   "pages": [
+    14,
+    15
+   ],
+   "opening": "",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Given that f(x) = 12 − x − x2, find the value of x for which f′(x) = 0, where f′(x) is the derivative of f(x)."
+    },
+    {
+     "label": "(b)",
+     "text": "Let g(x) = x3 − 9x2 + 24x − 20, where x ∈ ℝ."
+    },
+    {
+     "label": "(b)(i)",
+     "text": "Find the co-ordinates of the local maximum point and of the local minimum point of the function g."
+    },
+    {
+     "label": "(b)(ii)",
+     "text": "Hence, draw a sketch of the function g."
+    },
+    {
+     "label": "(c)",
+     "text": "A stone is thrown vertically upwards. The height s meters, of the stone after t seconds is given by: s = 5(4t − t2)."
+    },
+    {
+     "label": "(c)(i)",
+     "text": "Find the height of the stone after 1 second."
+    },
+    {
+     "label": "(c)(ii)",
+     "text": "Show that the stone momentarily stops two seconds after being thrown, and find its height at that time."
+    },
+    {
+     "label": "(c)(iii)",
+     "text": "Show that the acceleration of the stone is constant."
+    }
+   ]
+  },
+  {
+   "job": "maths-2013-ol-p1-project-q6",
+   "file": "LC003GLP130EV",
+   "pages": [
+    9
+   ],
+   "opening": "The diagram opposite shows graphs of the quadratic function f(x) = x2 + 3x − 1, x ∈ ℝ and the line l1. The line l1 passes through the point (2, 0) and is a tangent to the curve at the point (−1, −3).",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the slope of l1, using a slope formula."
+    },
+    {
+     "label": "(b)(i)",
+     "text": "Find f′(x), the derivative of f(x)."
+    },
+    {
+     "label": "(b)(ii)",
+     "text": "Verify your answer to (a) above by finding the value of f′(x) at x = −1."
+    },
+    {
+     "label": "(c)",
+     "text": "The line l2 is perpendicular to l1 and is also a tangent to the curve f(x). Find the co-ordinates of the point at which l2 touches the curve."
+    }
+   ]
+  },
+  {
+   "job": "maths-2013-ol-p1-project-q9",
+   "file": "LC003GLP130EV",
+   "pages": [
+    14
+   ],
+   "opening": "A company has calculated that the daily cost (in euro) to produce x items is given by the production cost function C(x) = 5x2 + 750x + 3000. The total daily income from the sale of x items is given by the revenue function R(x) = 1200x. The company assumes that it will sell all the items it produces.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "The company produces 20 items in one day. Find the production cost and total income for the 20 items."
+    },
+    {
+     "label": "(b)",
+     "text": "Find the profit the company makes on that day."
+    },
+    {
+     "label": "(c)",
+     "text": "Find a general expression for the profit the company makes from the production of x items."
+    },
+    {
+     "label": "(d)",
+     "text": "How many of these items will the company have to produce and sell in order to make a maximum profit?"
+    },
+    {
+     "label": "(e)",
+     "text": "Find the maximum profit the company can make."
+    }
+   ]
+  },
+  {
+   "job": "maths-2013-ol-p2-q2",
+   "file": "LC003GLP200EV",
+   "pages": [
+    4,
+    5
+   ],
+   "opening": "An unbiased circular spinner has a movable pointer and five equal sectors, two coloured green and three coloured red.",
+   "parts": [
+    {
+     "label": "(a)(i)",
+     "text": "Find the probability that the pointer stops on green for one spin of the spinner."
+    },
+    {
+     "label": "(a)(ii)",
+     "text": "List all the possible outcomes of 3 successive spins of the spinner."
+    },
+    {
+     "label": "(b)",
+     "text": "A game consists of spinning the spinner 3 times. Each time the spinner stops on green the player wins €1; otherwise the player wins nothing. For example, if the outcome of one game is “green, red, green” the player wins €2. Complete the following table:"
+    },
+    {
+     "label": "(c)",
+     "text": "Is one spin of the spinner above an example of a Bernoulli trial? Explain what a Bernoulli trial is."
+    }
+   ]
+  },
+  {
+   "job": "maths-2013-ol-p2-q4",
+   "file": "LC003GLP200EV",
+   "pages": [
+    7
+   ],
+   "opening": "The point A has co-ordinates (8, 6) and O is the origin. The diagram shows two circles c1 and c2. c1 has centre (0, 0) and radius |OA|. c2 has a diameter of [OA].",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the equation of c1."
+    },
+    {
+     "label": "(b)",
+     "text": "Find the equation of c2."
+    },
+    {
+     "label": "(c)",
+     "text": "The circle c2 cuts the x-axis at the point P. Find the co-ordinates of P."
+    }
+   ]
+  },
+  {
+   "job": "maths-2013-ol-p2-q6a",
+   "file": "LC003GLP200EV",
+   "pages": [
+    10
+   ],
+   "opening": "",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Construct the triangle ABC such that |AB| = 8 cm, |BC| = |AC| = 5 cm. The point A is given to you."
+    },
+    {
+     "label": "(b)",
+     "text": "On the same diagram, construct the image of the triangle ABC under the axial symmetry in AB."
+    },
+    {
+     "label": "(c)",
+     "text": "Justify the statement “ AC′BC is a parallelogram” where C′ is the image of C under the axial symmetry in AB."
+    }
+   ]
+  }
+ ]
+}

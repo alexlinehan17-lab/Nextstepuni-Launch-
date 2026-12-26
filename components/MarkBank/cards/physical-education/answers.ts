@@ -239,7 +239,10 @@ export function parsePhysicalEducationAnswers(criterion: Criterion): PhysicalEdu
     const others = sentences.filter((_, i) => i !== index).map(tidy).filter(Boolean);
     if (!head || GENERIC_HEAD.test(head)) {
       // "Relevant reasons suggested. Published descending allocation: 4 marks + 2 marks."
-      const previous = index > 0 ? tidy(sentences[index - 1].replace(/\.$/, '')) : '';
+      // "… implications for the athlete. Do NOT accept implications on sport. Published …" (2021 Higher Q15(c)): what the
+      // examiner refuses is a note; the row is the sentence before it.
+      const credited = sentences.slice(0, Math.max(index, 0)).filter(sentence => !/^Do not accept\b/i.test(sentence));
+      const previous = credited.length ? tidy(credited[credited.length - 1].replace(/\.$/, '')) : '';
       head = previous || criterion.label;
       allocation.rows = [{ id: 'r1', text: head, marks: terms.reduce((a, b) => a + b, 0), steps: cumulative(terms) }];
       notes.push(...others.filter(sentence => tidy(sentence.replace(/\.$/, '')) !== head));
