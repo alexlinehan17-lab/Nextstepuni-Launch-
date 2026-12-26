@@ -6430,7 +6430,9 @@ export const CARDS: SecCard[] = [
     id: "por-2024-ol-la-4", topicId: "portuguese-2-5", conceptId: "assinale-tick-dois-beneficios-exercicio-fisico",
     section: "LA", questionRef: "2024 OL Section LA Q4",
     stem: "Vai ouvir um diálogo. Haverá uma pausa na segunda vez que o áudio tocar. Responda a todas as questões em português de acordo com o áudio.",
-    questionText: "Assinale com um tick (✓) os dois benefícios do exercício físico, de acordo com a Marina. Aumenta a energia. Diminui o apetite. Melhora a forma física. Piora a saúde mental.",
+    questionText: "Assinale com um tick (✓) os dois benefícios do exercício físico, de acordo com a Marina.\nAumenta a energia.\nDiminui o apetite.\nMelhora a forma física.\nPiora a saúde mental.",
+    questionChoices: ["Aumenta a energia.","Diminui o apetite.","Melhora a forma física.","Piora a saúde mental."],
+    questionChoicesPick: 2,
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in Portuguese and it is answered in PORTUGUESE. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":2,"perOption":2,"options":["Aumenta a energia.","Melhora a forma física."]} },
@@ -12115,7 +12117,9 @@ export const CARDS: SecCard[] = [
     id: "por-2026-ol-lc-3", topicId: "portuguese-2-5", conceptId: "jobs-teresa-looking-tick-correct-answers",
     section: "LC", questionRef: "2026 OL Section LC Q3",
     stem: "You will hear a job interview. There will be one pause during the second playing. Answer all questions in English based on the audio.",
-    questionText: "What jobs is Teresa looking for? Tick (✓) the two correct answers: Childminder Sales assistant Customer service Waitress",
+    questionText: "What jobs is Teresa looking for? Tick (✓) the two correct answers:\nChildminder\nSales assistant\nCustomer service\nWaitress",
+    questionChoices: ["Childminder","Sales assistant","Customer service","Waitress"],
+    questionChoicesPick: 2,
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Portuguese. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":2,"perOption":3,"options":["Sales assistant","Customer Service"]} },
@@ -12360,7 +12364,9 @@ export const CARDS: SecCard[] = [
     id: "por-2026-ol-ld-5", topicId: "portuguese-2-5", conceptId: "tons-comedia-different-portugal-tick-correct",
     section: "LD", questionRef: "2026 OL Section LD Q5",
     stem: "You will hear a podcast. There will be one pause during the second playing. Answer all questions in English based on the audio.",
-    questionText: "Tons de Comédia was different in Portugal. Tick (✓) the two correct answers. The comedians were more relaxed. The show was boring. They invited a new team member. They made new jokes about the tour.",
+    questionText: "Tons de Comédia was different in Portugal. Tick (✓) the two correct answers.\nThe comedians were more relaxed.\nThe show was boring.\nThey invited a new team member.\nThey made new jokes about the tour.",
+    questionChoices: ["The comedians were more relaxed.","The show was boring.","They invited a new team member.","They made new jokes about the tour."],
+    questionChoicesPick: 2,
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Portuguese. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":2,"perOption":2,"options":["The comedians were more relaxed.","They made new jokes about the tour."]} },
@@ -12430,7 +12436,9 @@ export const CARDS: SecCard[] = [
     id: "por-2026-ol-le-2", topicId: "portuguese-2-5", conceptId: "items-jonas-bringing-tick-correct-answers",
     section: "LE", questionRef: "2026 OL Section LE Q2",
     stem: "You will hear a voice message. There will be one pause during the second playing. Answer all questions in English based on the audio.",
-    questionText: "What items is Jonas bringing? Tick (✓) the two correct answers. Toilet rolls Glass bottles Bottle caps Newspapers",
+    questionText: "What items is Jonas bringing? Tick (✓) the two correct answers.\nToilet rolls\nGlass bottles\nBottle caps\nNewspapers",
+    questionChoices: ["Toilet rolls","Glass bottles","Bottle caps","Newspapers"],
+    questionChoicesPick: 2,
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
     { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Portuguese. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":2,"perOption":1,"options":["Toilet rolls","Bottle caps"]} },

@@ -29177,7 +29177,14 @@
   "topicId": "portuguese-2-5",
   "conceptId": "assinale-tick-dois-beneficios-exercicio-fisico",
   "questionRef": "2024 OL Section LA Q4",
-  "questionText": "Assinale com um tick (✓) os dois benefícios do exercício físico, de acordo com a Marina. Aumenta a energia. Diminui o apetite. Melhora a forma física. Piora a saúde mental.",
+  "questionText": "Assinale com um tick (✓) os dois benefícios do exercício físico, de acordo com a Marina.\nAumenta a energia.\nDiminui o apetite.\nMelhora a forma física.\nPiora a saúde mental.",
+  "questionChoices": [
+   "Aumenta a energia.",
+   "Diminui o apetite.",
+   "Melhora a forma física.",
+   "Piora a saúde mental."
+  ],
+  "questionChoicesPick": 2,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -49109,7 +49116,14 @@
   "topicId": "portuguese-2-5",
   "conceptId": "jobs-teresa-looking-tick-correct-answers",
   "questionRef": "2026 OL Section LC Q3",
-  "questionText": "What jobs is Teresa looking for? Tick (✓) the two correct answers: Childminder Sales assistant Customer service Waitress",
+  "questionText": "What jobs is Teresa looking for? Tick (✓) the two correct answers:\nChildminder\nSales assistant\nCustomer service\nWaitress",
+  "questionChoices": [
+   "Childminder",
+   "Sales assistant",
+   "Customer service",
+   "Waitress"
+  ],
+  "questionChoicesPick": 2,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -49500,7 +49514,14 @@
   "topicId": "portuguese-2-5",
   "conceptId": "tons-comedia-different-portugal-tick-correct",
   "questionRef": "2026 OL Section LD Q5",
-  "questionText": "Tons de Comédia was different in Portugal. Tick (✓) the two correct answers. The comedians were more relaxed. The show was boring. They invited a new team member. They made new jokes about the tour.",
+  "questionText": "Tons de Comédia was different in Portugal. Tick (✓) the two correct answers.\nThe comedians were more relaxed.\nThe show was boring.\nThey invited a new team member.\nThey made new jokes about the tour.",
+  "questionChoices": [
+   "The comedians were more relaxed.",
+   "The show was boring.",
+   "They invited a new team member.",
+   "They made new jokes about the tour."
+  ],
+  "questionChoicesPick": 2,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -49612,7 +49633,14 @@
   "topicId": "portuguese-2-5",
   "conceptId": "items-jonas-bringing-tick-correct-answers",
   "questionRef": "2026 OL Section LE Q2",
-  "questionText": "What items is Jonas bringing? Tick (✓) the two correct answers. Toilet rolls Glass bottles Bottle caps Newspapers",
+  "questionText": "What items is Jonas bringing? Tick (✓) the two correct answers.\nToilet rolls\nGlass bottles\nBottle caps\nNewspapers",
+  "questionChoices": [
+   "Toilet rolls",
+   "Glass bottles",
+   "Bottle caps",
+   "Newspapers"
+  ],
+  "questionChoicesPick": 2,
   "tariffModel": {
    "kind": "fixed"
   },

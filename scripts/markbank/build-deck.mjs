@@ -201,14 +201,14 @@ const SUBJECTS = {
   'jc-irish-t1': {
     title: 'Junior Cycle Irish T1',
     specVersion: 'jc-irish-t1-specification',
-    specNote: 'Cards are tagged to the learning outcomes of the Junior Cycle Irish T1 specification, in Irish.\n * Higher and Ordinary each sit one paper (T1, code 083); the listening questions wait for their recordings.',
+    specNote: 'Cards are tagged to the learning outcomes of the Junior Cycle Irish T1 specification, in Irish.\n * Higher and Ordinary each sit one paper (T1, code 083), its listening questions (Roinn A) included.',
     figureDir: 'public/exam-figures/jc-irish-t1',
     blocked: new Set(),
   },
   'jc-german': {
     title: 'Junior Cycle German',
     specVersion: 'jc-german-specification',
-    specNote: 'Cards are tagged to the strands of the Junior Cycle German specification.\n * One Common Level paper a sitting; the listening questions wait for their recordings.',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle German specification.\n * One Common Level paper a sitting, its listening questions (Section A) included.',
     figureDir: 'public/exam-figures/jc-german',
     blocked: new Set(),
   },
@@ -236,7 +236,7 @@ const SUBJECTS = {
   'jc-italian': {
     title: 'Junior Cycle Italian',
     specVersion: 'jc-italian-specification',
-    specNote: 'Cards are tagged to the strands of the Junior Cycle Italian specification.\n * One Common Level paper a sitting; the listening questions wait for their recordings.',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle Italian specification.\n * One Common Level paper a sitting, its listening questions (Section A) included.',
     figureDir: 'public/exam-figures/jc-italian',
     blocked: new Set(),
   },
@@ -1442,6 +1442,18 @@ function tableRowsFault(lines, parts) {
   return null;
 }
 
+/** A question that takes more than one tick says how many (`questionChoicesPick`): two or more, never more than the
+ *  options it prints, and the rows pay for more than one right answer. */
+function choicesPickFault(card) {
+  if (card.questionChoicesPick === undefined) return null;
+  if (!card.questionChoices) return 'questionChoicesPick without questionChoices';
+  if (!Number.isInteger(card.questionChoicesPick) || card.questionChoicesPick < 2 || card.questionChoicesPick > card.questionChoices.length) {
+    return `questionChoicesPick ${card.questionChoicesPick} is not 2 to the number of options`;
+  }
+  const answers = card.rows.reduce((n, row) => n + (row.kind === 'anyN' ? row.group.claimMax : 1), 0);
+  return answers >= 2 ? null : 'a question that takes several ticks has one answer to mark';
+}
+
 /** Tick-box parts that share one mark keep their own options (`partChoices`): every lettered part (or roman sub-part) of the
  *  question is named once, in order, and its options are exactly the last lines of that part. Junior Cycle decks only. */
 function partChoicesFault(card) {
@@ -2303,7 +2315,7 @@ for (const c of cards) {
     const fault = spanishGridFault(c, scheme, schemeFor(SUBJECT_ID, c, { cells: true }),
       schemeFor(SUBJECT_ID, c, { ranges: true }));
     if (fault) { dropped.push(`${c.id}: ${fault}`); continue; }
-    const badParts = partChoicesFault(c) ?? practiceNotesFault(c);
+    const badParts = partChoicesFault(c) ?? choicesPickFault(c) ?? practiceNotesFault(c);
     if (badParts) { dropped.push(`${c.id}: ${badParts}`); continue; }
     const source = c.sourceMaterial;
     if (source?.sourceLabel) {
@@ -2669,7 +2681,7 @@ for (const c of cards) {
       // its printed mark notes ("6 mharc") lifted out. A Junior Cycle Wood
       // Technology tick answer the scheme prints only in its ticked picture
       // traces by that subject's own rule (woodTechnologyScheme.mjs). A Junior
-      // Cycle Irish ticked picture the paper numbers nowhere traces by
+      // Cycle Irish (T2 or T1) ticked picture the paper numbers nowhere traces by
       // jcIrishScheme.mjs, and the one ticked box Junior Cycle French prints
       // without words (2023 Q4(c)) by jcFrenchScheme.mjs.
       if (!claimMatches(scheme, claim) && !businessStudiesRowTraces(SUBJECT_ID, scheme, c, r, claim)
@@ -2817,7 +2829,7 @@ for (const c of cards) {
     : `Marking points quoted from the SEC marking scheme, ${SUBJECT.title} ${year} ${levelWord} Level${deferredEntry || reviewedSource?.sitting === 'deferred' ? ', deferred examination' : ''} — © State Examinations Commission.`)},
     id: ${q(c.id)}, topicId: ${q(c.topicId)},${c.additionalTopicIds?.length ? ` additionalTopicIds: ${JSON.stringify(c.additionalTopicIds)},` : ''} conceptId: ${q(c.conceptId)},
     section: ${q(c.section)}, questionRef: ${q(c.questionRef)},${c.stem ? `\n    stem: ${q(c.stem)},` : ''}
-    questionText: ${q(c.questionText)},${c.answerPresentation ? `\n    answerPresentation: ${q(c.answerPresentation)},` : ''}${c.practiceFocus ? `\n    practiceFocus: ${q(c.practiceFocus)},` : ''}${c.questionChoices?.length ? `\n    questionChoices: ${JSON.stringify(c.questionChoices)},` : ''}${c.partChoices ? `\n    partChoices: ${JSON.stringify(c.partChoices)},` : ''}${c.practiceNotes ? `\n    practiceNotes: ${JSON.stringify(c.practiceNotes)},` : ''}
+    questionText: ${q(c.questionText)},${c.answerPresentation ? `\n    answerPresentation: ${q(c.answerPresentation)},` : ''}${c.practiceFocus ? `\n    practiceFocus: ${q(c.practiceFocus)},` : ''}${c.questionChoices?.length ? `\n    questionChoices: ${JSON.stringify(c.questionChoices)},` : ''}${c.questionChoicesPick ? `\n    questionChoicesPick: ${c.questionChoicesPick},` : ''}${c.partChoices ? `\n    partChoices: ${JSON.stringify(c.partChoices)},` : ''}${c.practiceNotes ? `\n    practiceNotes: ${JSON.stringify(c.practiceNotes)},` : ''}
     tariffModel: ${JSON.stringify(c.tariffModel)}, totalMarks: ${c.totalMarks},${c.conditionalMarks ? `\n    conditionalMarks: ${JSON.stringify(c.conditionalMarks)},` : ''}${c.noScheme ? '\n    noScheme: true,' : ''}${c.noAward ? `\n    noAward: ${JSON.stringify(c.noAward)},` : ''}${c.unpricedSection ? `\n    unpricedSection: ${JSON.stringify(c.unpricedSection)},` : ''}
     rows: [
 ${rows}

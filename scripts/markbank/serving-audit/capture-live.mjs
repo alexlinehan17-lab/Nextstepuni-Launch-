@@ -4,6 +4,7 @@ import { createHash } from 'node:crypto';
 import assert from 'node:assert/strict';
 import { liveModules } from './live-modules.mjs';
 import { discoverLiveChunks } from './live-assets.mjs';
+import { liveSubjects } from './live-subjects.mjs';
 
 const base = 'https://nextstepuni-app.web.app/';
 const html = await (await fetch(base)).text();
@@ -71,7 +72,7 @@ if (process.argv.includes('--retry-failures')) {
   report.decks = previous.decks;
   previousSources = previous.sources;
 }
-for (const subject of subjects) {
+for (const subject of liveSubjects(deckModule)) {
   const subjectSizes = sizes[subject.id];
   if (!subjectSizes || !Object.values(subjectSizes).some(n => n > 0)) { report.subjectsWithoutDecks.push({ id: subject.id, title: subject.title }); continue; }
   for (const [level, advertisedCount] of Object.entries(subjectSizes)) {

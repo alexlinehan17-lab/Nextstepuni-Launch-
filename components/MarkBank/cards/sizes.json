@@ -240,13 +240,13 @@
   "common": 259
  },
  "jc-german": {
-  "common": 167
+  "common": 340
  },
  "jc-spanish": {
   "common": 320
  },
  "jc-italian": {
-  "common": 137
+  "common": 292
  },
  "jc-geography": {
   "common": 342
@@ -258,7 +258,7 @@
   "common": 252
  },
  "jc-music": {
-  "common": 48
+  "common": 166
  },
  "jc-religious-education": {
   "common": 140
@@ -270,8 +270,8 @@
   "common": 209
  },
  "jc-irish-t1": {
-  "higher": 72,
-  "ordinary": 90
+  "higher": 135,
+  "ordinary": 150
  },
  "jc-jewish-studies": {
   "common": 79

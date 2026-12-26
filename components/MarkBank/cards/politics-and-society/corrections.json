@@ -15,5 +15,21 @@
       { "nth": 1, "from": "One supranational body named", "to": "(f) One supranational body named 2 marks" },
       { "nth": 1, "from": "Valid explanation of the role", "to": "Valid explanation of the role 3 marks" }
     ]
+  },
+  "politics-2023-hl-q2-f": {
+    "scheme": "SEC Politics and Society 2023, Higher Level marking scheme, p. 10 (paper-trail-corpus/markingschemes/2023/LC568ALP000EV.pdf)",
+    "why": "The scheme prints its points in two columns and the text layer reads across them, so a point's wrapped line came after its neighbour in the other column. The two printed lines change places; no word changes.",
+    "lines": [
+      { "nth": 1, "from": "• Separation of families", "to": "camps" },
+      { "nth": 1, "from": "camps", "to": "• Separation of families" }
+    ]
+  },
+  "politics-2026-ol-q3-b": {
+    "scheme": "SEC Politics and Society 2026, Ordinary Level marking scheme, p. 13 (paper-trail-corpus/markingschemes/2026/LC568GLP000EV.pdf)",
+    "why": "The scheme prints its points in two columns and the text layer reads across them, so a point's wrapped line came after its neighbour in the other column. The two printed lines change places; no word changes.",
+    "lines": [
+      { "nth": 1, "from": "• The focus on summary statistics hides", "to": "scale manipulation" },
+      { "nth": 1, "from": "scale manipulation", "to": "• The focus on summary statistics hides" }
+    ]
   }
 }

@@ -49,6 +49,10 @@ describe('generated point-card recordings', () => {
     expect(audioMaterialFault(card('russian'), 'jc-irish')).toContain('JC file');
     expect(audioMaterialFault(jc, 'jc-french')).toBeNull();
     expect(audioMaterialFault(jc, 'jc-spanish')).toBeNull();
-    expect(audioMaterialFault(jc, 'jc-german')).toContain('LC file');
+    expect(audioMaterialFault(jc, 'jc-german')).toBeNull();
+    expect(audioMaterialFault(jc, 'jc-italian')).toBeNull();
+    expect(audioMaterialFault(jc, 'jc-music')).toBeNull();
+    expect(audioMaterialFault(jc, 'jc-irish-t1')).toBeNull();
+    expect(audioMaterialFault(jc, 'jc-history')).toContain('LC file');
   });
 });

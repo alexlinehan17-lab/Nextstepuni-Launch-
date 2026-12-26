@@ -2153,9 +2153,9 @@
     }
   ],
   "preservedFilesSha256": {
-    "scripts/markbank/authored/portuguese.json": "f3b8c2d8c4251b56ea540df1fcafb72088e8fab89313fc2fd7363cde1efc9f42",
+    "scripts/markbank/authored/portuguese.json": "f448f2f5bbbffe4d6de697ac157da127720bc4c5cbf51221e2553744685974f9",
     "components/MarkBank/cards/portuguese/higher.ts": "3ebcefadd39ab0c591a316d51877dbeb2f741229065faa878cfb5f4bf4559d25",
-    "components/MarkBank/cards/portuguese/ordinary.ts": "281d32071174d59015ec70a95d6fe61df18b58fad70b664b438973401d3637e0",
+    "components/MarkBank/cards/portuguese/ordinary.ts": "2722198acffd05e56b8dfcb06134bf1661ad779bd504bfd86fe645d6a24abd2e",
     "scripts/paper-trail/topic-tags/tags/portuguese.json": "ac35506146a021d1c5d7fd33ffa4553e7b8de678cac03175f04fe0d569601005"
   }
 }

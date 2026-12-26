@@ -25,6 +25,19 @@
   "schemePage": 10,
   "attribution": "SEC Junior Cycle Music 2022 Common Level marking scheme — © State Examinations Commission"
  },
+ "jc-music-2022-CL-scheme-q3-a": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2022-CL-scheme-q3-a.png",
+  "md5": "8efdc70084b7a2bba7b37e2910f361cc",
+  "alt": "The scheme’s lyrics with red boxes round four words of line 3: stole, corn, young and morn.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2022 CL Q3(a)",
+  "year": 2022,
+  "level": "common",
+  "schemePage": 12,
+  "attribution": "SEC Junior Cycle Music 2022 Common Level marking scheme — © State Examinations Commission"
+ },
  "jc-music-2022-CL-scheme-q3-c-i-c-ii": {
   "src": "/exam-figures/jc-music/markbank/jc-music-2022-CL-scheme-q3-c-i-c-ii.png",
   "md5": "b5ee64a1bbea8bb704e9d7988ebaf20c",
@@ -38,6 +51,78 @@
   "schemePage": 15,
   "attribution": "SEC Junior Cycle Music 2022 Common Level marking scheme — © State Examinations Commission"
  },
+ "jc-music-2022-CL-scheme-q3-d-i": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2022-CL-scheme-q3-d-i.png",
+  "md5": "b486dd6b4bfd21144aa6d7bc41392b37",
+  "alt": "The scheme’s copy of the three graphics with the first one ticked: the one that falls and then rises to end high.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2022 CL Q3(d)(i)",
+  "year": 2022,
+  "level": "common",
+  "schemePage": 16,
+  "attribution": "SEC Junior Cycle Music 2022 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-music-2022-CL-scheme-q5-b": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2022-CL-scheme-q5-b.png",
+  "md5": "06ed279bc677903b7dcbfd6c1773005c",
+  "alt": "The scheme’s bars 5 and 6 with the five missing notes: C, B, A, then G and E.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2022 CL Q5(b)",
+  "year": 2022,
+  "level": "common",
+  "schemePage": 26,
+  "attribution": "SEC Junior Cycle Music 2022 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-music-2022-cl-q3-a": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2022-cl-q3-a.png",
+  "md5": "e2284f229745feec8e7094a18dfb2e51",
+  "alt": "The printed lyrics. Line 1, By a lonely prison wall, I heard a young girl calling: boxes round lonely, heard, call and ing. Line 2, Michael they are taking you away: boxes round Michael, taking and away. Line 3, You stole Trevelyan’s corn, so the young might see the morn: no boxes. Line 4, Now the prison ship lies waiting in the bay: boxes round prison, waiting and bay.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2022 CL Q3(a)",
+  "year": 2022,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Music 2022 Common Level paper — © State Examinations Commission."
+ },
+ "jc-music-2022-cl-q3-d-i": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2022-cl-q3-d-i.png",
+  "md5": "50dead86785a066c599870ea5054dca4",
+  "alt": "The four lines of the verse, with a graphic beside lines 1 and 2: dots and dashes that show the melody. Line 1 falls, then rises to end high. Line 2 starts high and falls, rises a little and falls again. Below are three graphics to choose from, each with an empty box: the first falls and then rises to end high; the second starts high and falls, twice; the third rises to a peak and then falls to end low.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2022 CL Q3(d)(i)",
+  "year": 2022,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Music 2022 Common Level paper — © State Examinations Commission."
+ },
+ "jc-music-2022-cl-q5-b": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2022-cl-q5-b.png",
+  "md5": "1f70dc0488ef9ee0d5fcb7b4f1aa1f08",
+  "alt": "An eight-bar melody in C major, 4/4 time. Bars 1 to 4, 7 and 8 are given. After a crotchet rest in bar 5, a box marks the missing notes of bars 5 and 6, with their rhythm printed above: three crotchets, then two minims.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2022 CL Q5(b)",
+  "year": 2022,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Music 2022 Common Level paper — © State Examinations Commission."
+ },
+ "jc-music-2023-CL-scheme-q2-a": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2023-CL-scheme-q2-a.png",
+  "md5": "61a6aa9a80e0263645c786ec60623e83",
+  "alt": "The scheme’s score with the stems and beams written in at X. Bar 2: two crotchets and a minim. Bar 3: four crotchets. Bar 4: a crotchet, two beamed quavers and a minim.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q2(a)",
+  "year": 2023,
+  "level": "common",
+  "schemePage": 6,
+  "attribution": "SEC Junior Cycle Music 2023 Common Level marking scheme — © State Examinations Commission"
+ },
  "jc-music-2023-CL-scheme-q3-d": {
   "src": "/exam-figures/jc-music/markbank/jc-music-2023-CL-scheme-q3-d.png",
   "md5": "315018e9d7c1440bba7ce1b1bec6eaa6",
@@ -49,6 +134,32 @@
   "year": 2023,
   "level": "common",
   "schemePage": 11,
+  "attribution": "SEC Junior Cycle Music 2023 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-music-2023-CL-scheme-q4-a": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2023-CL-scheme-q4-a.png",
+  "md5": "01863d0d1e31eddf031c2870b30dd4db",
+  "alt": "The scheme’s score with the seven missing notes written in: bar 3 A, A, B flat, and bar 4 A, G, F, E, with the tonic sol-fa m, m, f, m, r, d, t below the octave.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q4(a)",
+  "year": 2023,
+  "level": "common",
+  "schemePage": 12,
+  "attribution": "SEC Junior Cycle Music 2023 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-music-2023-CL-scheme-q4-b": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2023-CL-scheme-q4-b.png",
+  "md5": "a12f0ed2ba1b71a87167a5e0b203bc6d",
+  "alt": "The scheme’s lyrics with red circles round three words of line 3: glad, I and laughter.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q4(b)",
+  "year": 2023,
+  "level": "common",
+  "schemePage": 12,
   "attribution": "SEC Junior Cycle Music 2023 Common Level marking scheme — © State Examinations Commission"
  },
  "jc-music-2023-CL-scheme-q4-c-ii-c-iii-c-iv": {
@@ -64,6 +175,100 @@
   "schemePage": 13,
   "attribution": "SEC Junior Cycle Music 2023 Common Level marking scheme — © State Examinations Commission"
  },
+ "jc-music-2023-CL-scheme-q5-a": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2023-CL-scheme-q5-a.png",
+  "md5": "d23cfcdd253dd53d2fec743feab2eade",
+  "alt": "The scheme’s copy of the three graphics with the second one ticked: four high, stepping down twice, then eight level in the middle.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q5(a)",
+  "year": 2023,
+  "level": "common",
+  "schemePage": 14,
+  "attribution": "SEC Junior Cycle Music 2023 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-music-2023-cl-q2-a": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2023-cl-q2-a.png",
+  "md5": "db7f9186c3673351962b29aa2dcb03b6",
+  "alt": "Eight bars of melody in G major, 4/4 time. Bar 1 and bars 5 to 8 are complete. Over bars 2 to 4, marked X, the noteheads have no stems: bar 2 E, D and a minim notehead on D; bar 3 D, G, G, A; bar 4 B, C, B and a minim notehead on A.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q2(a)",
+  "year": 2023,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Music 2023 Common Level paper — © State Examinations Commission."
+ },
+ "jc-music-2023-cl-q4-a": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2023-cl-q4-a.png",
+  "md5": "5fc1fe97302c8662b85022fad94be3f4",
+  "alt": "An eight-bar melody with one flat, 4/4 time. Bars 1 and 2 are given, the last two notes of bar 2 marked d and r in tonic sol-fa. Bars 3 and 4 are empty, with their rhythm printed above: a minim and two crotchets, then four crotchets. Bars 5 to 8 are given.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q4(a)",
+  "year": 2023,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Music 2023 Common Level paper — © State Examinations Commission."
+ },
+ "jc-music-2023-cl-q4-b": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2023-cl-q4-b.png",
+  "md5": "73657d260e05c2cb5295daf3af8fab21",
+  "alt": "The printed lyrics. Line 1, The feeling that I’m losing her forever: feeling, losing and forever are circled. Line 2, And without really entering her world: without, entering and world are circled. Line 3, I’m glad whenever I can share her laughter, and line 4, That funny little girl, have no circles.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q4(b)",
+  "year": 2023,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Music 2023 Common Level paper — © State Examinations Commission."
+ },
+ "jc-music-2023-cl-q5-a": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2023-cl-q5-a.png",
+  "md5": "71a9f6a1f077106166e6cfa06c0c9e16",
+  "alt": "Three graphics of a melody line, each a row of sixteen stars with an empty box beside it. First: eight level, four higher, then stepping down twice. Second: four high, two lower, two lower again, then eight level in the middle. Third: two in the middle, two lower, eight in the middle, then four higher.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q5(a)",
+  "year": 2023,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Music 2023 Common Level paper — © State Examinations Commission."
+ },
+ "jc-music-2023-cl-q5-b": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2023-cl-q5-b.png",
+  "md5": "1e99c27f5ec94d5f9fb7660a067d7dfa",
+  "alt": "Three musical ideas, each with an empty box beside it. Three dots stepping down: 3 short falling notes. A shape that narrows, widens and narrows to a point: a loud chord that gets softer, louder, and softer. Eight level ovals: 8 repeated notes.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q5(b)",
+  "year": 2023,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Music 2023 Common Level paper — © State Examinations Commission."
+ },
+ "jc-music-2024-CL-scheme-q2-e-i": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2024-CL-scheme-q2-e-i.png",
+  "md5": "58c55c2310157dc9021c988146c61899",
+  "alt": "The first two bars of the scheme’s score with the time signature 4 over 4 written in the box at X.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 CL Q2(e)(i)",
+  "year": 2024,
+  "level": "common",
+  "schemePage": 10,
+  "attribution": "SEC Junior Cycle Music 2024 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-music-2024-CL-scheme-q2-e-ii": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2024-CL-scheme-q2-e-ii.png",
+  "md5": "09834d0ea286b30de0fe8182a2296c9f",
+  "alt": "The scheme’s score with the stems and beams written in. Bar 1: two crotchets, two beamed quavers, a crotchet. Bar 2: a crotchet, two pairs of beamed quavers, a crotchet. Bar 3: as bar 1. Bar 4: a dotted crotchet, a quaver and a minim.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 CL Q2(e)(ii)",
+  "year": 2024,
+  "level": "common",
+  "schemePage": 10,
+  "attribution": "SEC Junior Cycle Music 2024 Common Level marking scheme — © State Examinations Commission"
+ },
  "jc-music-2024-CL-scheme-q3-f": {
   "src": "/exam-figures/jc-music/markbank/jc-music-2024-CL-scheme-q3-f.png",
   "md5": "03a79cd6ebc9d6c9e3cf47625f566b9b",
@@ -77,6 +282,142 @@
   "schemePage": 14,
   "attribution": "SEC Junior Cycle Music 2024 Common Level marking scheme — © State Examinations Commission"
  },
+ "jc-music-2024-CL-scheme-q6-b-iii": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2024-CL-scheme-q6-b-iii.png",
+  "md5": "360fb378fd8447e0c76211b9c51c9ab9",
+  "alt": "The scheme’s lyrics with red boxes round three words of line 3: word, without and say.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 CL Q6(b)(iii)",
+  "year": 2024,
+  "level": "common",
+  "schemePage": 23,
+  "attribution": "SEC Junior Cycle Music 2024 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-music-2024-cl-q1-b-i-ii-iii": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2024-cl-q1-b-i-ii-iii.png",
+  "md5": "e75c504bc749f8891e1f574a4d4ec7d8",
+  "alt": "Three printed motifs in A major, 4/4 time, each with a box for Beginning, Middle and End beside it. (i): semiquavers in groups of four that rise step by step. (ii): accented semiquavers in groups of three that leap down and back. (iii): two bars of a dotted, tied rhythm ending on a held note.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 CL Q1(b)(i)–(iii)",
+  "year": 2024,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Music 2024 Common Level paper — © State Examinations Commission."
+ },
+ "jc-music-2024-cl-q1-d-i": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2024-cl-q1-d-i.png",
+  "md5": "d438764ef3ee76359b0af2aa76b180ef",
+  "alt": "A row of boxes for the lead singer: two bars of pulse, each four strokes, then eight empty boxes numbered 1 to 8, one for each bar.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 CL Q1(d)(i)",
+  "year": 2024,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Music 2024 Common Level paper — © State Examinations Commission."
+ },
+ "jc-music-2024-cl-q1-d-ii": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2024-cl-q1-d-ii.png",
+  "md5": "965fd9b02758cf78a684dbba3b3ddc0b",
+  "alt": "A row of boxes for the backing singers: two bars of pulse, each four strokes, then eight empty boxes numbered 1 to 8, one for each bar.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 CL Q1(d)(ii)",
+  "year": 2024,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Music 2024 Common Level paper — © State Examinations Commission."
+ },
+ "jc-music-2024-cl-q1-d-iii": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2024-cl-q1-d-iii.png",
+  "md5": "70edb6578752065180323784c6248e50",
+  "alt": "A row of boxes for the trumpets: two bars of pulse, each four strokes, then eight empty boxes numbered 1 to 8, one for each bar.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 CL Q1(d)(iii)",
+  "year": 2024,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Music 2024 Common Level paper — © State Examinations Commission."
+ },
+ "jc-music-2024-cl-q2-a-v": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2024-cl-q2-a-v.png",
+  "md5": "c1af1a7948b0a38a5e6fcc50747700f0",
+  "alt": "The score of the theme, marked Andante, in 2/4 time and ten numbered bars: mostly detached quavers in pairs with a longer note ending each phrase. A first time ending, bars 7 and 8, is repeated; the second time ending, bars 9 and 10, finishes on one accented chord of three notes after a quaver rest.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 CL Q2(a)(v)",
+  "year": 2024,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Music 2024 Common Level paper — © State Examinations Commission."
+ },
+ "jc-music-2024-cl-q2-e-i": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2024-cl-q2-e-i.png",
+  "md5": "3f0374007c8224da39ea1f715d45beb9",
+  "alt": "Four bars of noteheads without stems on a treble stave, with an empty box marked X where the time signature belongs. Bar 1: A, A, C, B, A. Bar 2: E, E, E, G sharp, F sharp, E. Bar 3: A, A, C, B, A. Bar 4: a dotted E, E, and a minim notehead on E.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 CL Q2(e)(i)",
+  "year": 2024,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Music 2024 Common Level paper — © State Examinations Commission."
+ },
+ "jc-music-2024-cl-q2-e-ii": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2024-cl-q2-e-ii.png",
+  "md5": "3f0374007c8224da39ea1f715d45beb9",
+  "alt": "Four bars of noteheads without stems on a treble stave, with an empty box marked X where the time signature belongs. Bar 1: A, A, C, B, A. Bar 2: E, E, E, G sharp, F sharp, E. Bar 3: A, A, C, B, A. Bar 4: a dotted E, E, and a minim notehead on E.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 CL Q2(e)(ii)",
+  "year": 2024,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Music 2024 Common Level paper — © State Examinations Commission."
+ },
+ "jc-music-2024-cl-q3-a-i-ii-iii": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2024-cl-q3-a-i-ii-iii.png",
+  "md5": "6af0aea26754b9cb13ee9e69c73c9a24",
+  "alt": "Three printed rhythms in 4/4 time, each with a box for Bass Guitar, Keyboard and Percussion beside it. (i): crotchet rest, crotchet, crotchet rest, crotchet. (ii): eight quavers. (iii): a minim, a quaver rest, a quaver, a quaver rest and a quaver tied on.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 CL Q3(a)(i)–(iii)",
+  "year": 2024,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Music 2024 Common Level paper — © State Examinations Commission."
+ },
+ "jc-music-2024-cl-q3-d": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2024-cl-q3-d.png",
+  "md5": "8d6cb8ffe2ccffb6dff89468463fb6a2",
+  "alt": "The printed lyrics of lines 1 to 3. In line 3, Take a look at yourself then make that change, the last word, change, is underlined.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 CL Q3(d)",
+  "year": 2024,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Music 2024 Common Level paper — © State Examinations Commission."
+ },
+ "jc-music-2024-cl-q6-b-iii": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2024-cl-q6-b-iii.png",
+  "md5": "7672f20a189c24556adc5fef0cf8d3be",
+  "alt": "The printed lyrics. Line 1: I gave her gifts of the mind, I gave her the secret signs. Line 2: That’s known to the artists who have known, the true gods of sound and stone. Line 3: And word and tint without stint, I gave her poems to say. Line 4: With her own name there and her own dark hair, like clouds over fields of May.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 CL Q6(b)(iii)",
+  "year": 2024,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Music 2024 Common Level paper — © State Examinations Commission."
+ },
+ "jc-music-2025-CL-scheme-q1-d": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2025-CL-scheme-q1-d.png",
+  "md5": "ea944a940a88437446ef63390b076752",
+  "alt": "The scheme’s copy of the three lines with the first one ticked: the line that slopes down.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2025 CL Q1(d)",
+  "year": 2025,
+  "level": "common",
+  "schemePage": 6,
+  "attribution": "SEC Junior Cycle Music 2025 Common Level marking scheme — © State Examinations Commission"
+ },
  "jc-music-2025-CL-scheme-q2-a-i-a-ii-a-iii-a-iv-a-v": {
   "src": "/exam-figures/jc-music/markbank/jc-music-2025-CL-scheme-q2-a-i-a-ii-a-iii-a-iv-a-v.png",
   "md5": "daaf38de058e78506dafe63e86c40023",
@@ -88,6 +429,32 @@
   "year": 2025,
   "level": "common",
   "schemePage": 8,
+  "attribution": "SEC Junior Cycle Music 2025 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-music-2025-CL-scheme-q2-d": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2025-CL-scheme-q2-d.png",
+  "md5": "8ec7341aa409e47f4c02546a3b3d1f1a",
+  "alt": "The scheme’s score with the missing rhythm in red: bar 5, a crotchet and two pairs of quavers; bar 6, a dotted crotchet, a quaver and a crotchet.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2025 CL Q2(d)",
+  "year": 2025,
+  "level": "common",
+  "schemePage": 11,
+  "attribution": "SEC Junior Cycle Music 2025 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-music-2025-CL-scheme-q3-c": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2025-CL-scheme-q3-c.png",
+  "md5": "f2f24178ae9a5f2f66db1b1c2b30d080",
+  "alt": "The scheme’s score with the five missing notes written in, inside a red box: G and E to finish bar 1, then A, G and A in bar 2.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2025 CL Q3(c)",
+  "year": 2025,
+  "level": "common",
+  "schemePage": 13,
   "attribution": "SEC Junior Cycle Music 2025 Common Level marking scheme — © State Examinations Commission"
  },
  "jc-music-2025-CL-scheme-q3-e": {
@@ -103,6 +470,111 @@
   "schemePage": 15,
   "attribution": "SEC Junior Cycle Music 2025 Common Level marking scheme — © State Examinations Commission"
  },
+ "jc-music-2025-CL-scheme-q4-b-i": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2025-CL-scheme-q4-b-i.png",
+  "md5": "ad250b57eece2115615aa3b7aa980209",
+  "alt": "The scheme’s copy of the three rhythms with the second one ticked: crotchet rest, crotchet, crotchet rest, crotchet.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2025 CL Q4(b)(i)",
+  "year": 2025,
+  "level": "common",
+  "schemePage": 18,
+  "attribution": "SEC Junior Cycle Music 2025 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-music-2025-CL-scheme-q4-d": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2025-CL-scheme-q4-d.png",
+  "md5": "89fa8ca2feea08dc157a3a7fde1bdf62",
+  "alt": "The scheme’s copy of the three melodies with the first one ticked: the one that starts on a repeated B flat and moves down by step.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2025 CL Q4(d)",
+  "year": 2025,
+  "level": "common",
+  "schemePage": 19,
+  "attribution": "SEC Junior Cycle Music 2025 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-music-2025-CL-scheme-q5-b": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2025-CL-scheme-q5-b.png",
+  "md5": "b7c7e3166a77e7349b40b0403e438d2a",
+  "alt": "The scheme’s score with five red ticks: the first box of bar 5, the first box of bar 6, both boxes of bar 7 and the first box of bar 8.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2025 CL Q5(b)",
+  "year": 2025,
+  "level": "common",
+  "schemePage": 22,
+  "attribution": "SEC Junior Cycle Music 2025 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-music-2025-cl-q1-d": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2025-cl-q1-d.png",
+  "md5": "b66f9353a11e40fbb4f88bb4fbd70227",
+  "alt": "Three lines, each with an empty box beside it. The first slopes down from left to right, the second is level, the third slopes up.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2025 CL Q1(d)",
+  "year": 2025,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Music 2025 Common Level paper — © State Examinations Commission."
+ },
+ "jc-music-2025-cl-q2-d": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2025-cl-q2-d.png",
+  "md5": "4aa819eec8a3edb41d640f1b50c361fc",
+  "alt": "A rhythm of eight bars in 3/4 time on one line. Bars 1 and 2: two quavers and a minim. Bar 3: three crotchets. Bar 4: a crotchet and a minim. Bars 5 and 6 are empty. Bar 7: two quavers and two crotchets. Bar 8: a dotted minim.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2025 CL Q2(d)",
+  "year": 2025,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Music 2025 Common Level paper — © State Examinations Commission."
+ },
+ "jc-music-2025-cl-q3-c": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2025-cl-q3-c.png",
+  "md5": "14cb1cc65b5f15b4fa2646405671736e",
+  "alt": "A five-bar melody in G major, 4/4 time. In bar 1 the first two notes are given, B and A, marked m and r in tonic solfa; the rest of bar 1 and all of bar 2 are empty, with the rhythm printed above: crotchet, crotchet, then crotchet, crotchet, minim. Bars 3 to 5 are given.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2025 CL Q3(c)",
+  "year": 2025,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Music 2025 Common Level paper — © State Examinations Commission."
+ },
+ "jc-music-2025-cl-q4-b-i": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2025-cl-q4-b-i.png",
+  "md5": "88259cd544a4cb62f2a813fdec7b0feb",
+  "alt": "Three rhythms in 4/4 time, each with an empty box beside it. First: crotchet, crotchet rest, two quavers, crotchet rest. Second: crotchet rest, crotchet, crotchet rest, crotchet. Third: crotchet, crotchet rest, crotchet, crotchet rest.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2025 CL Q4(b)(i)",
+  "year": 2025,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Music 2025 Common Level paper — © State Examinations Commission."
+ },
+ "jc-music-2025-cl-q4-d": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2025-cl-q4-d.png",
+  "md5": "8e996c9e98134dd40beaa657ab03e5af",
+  "alt": "Three melodies in 4/4 time with two flats, each with an empty box beside it, all to the words Tommy used to work on the docks. The first starts on B flat, repeats it and moves down by step before falling at the end. The second starts on B flat, rises to a repeated D and then falls. The third starts low on a repeated D and rises before falling at the end.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2025 CL Q4(d)",
+  "year": 2025,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Music 2025 Common Level paper — © State Examinations Commission."
+ },
+ "jc-music-2025-cl-q5-b": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2025-cl-q5-b.png",
+  "md5": "e930be631a1df62d54c2c868ae1a219f",
+  "alt": "Eight bars of melody in A major, 4/4 time, with the words So far from the stars, And I wanna tell you everything, the words I never got to say the first time around. Boxes stand over the bars where a chord may change. In bars 1 to 4 the first box of bars 1, 2 and 3 is ticked. Bars 5, 6, 7 and 8 each have two empty boxes.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2025 CL Q5(b)",
+  "year": 2025,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Music 2025 Common Level paper — © State Examinations Commission."
+ },
  "jc-music-2026-CL-scheme-q2-c": {
   "src": "/exam-figures/jc-music/markbank/jc-music-2026-CL-scheme-q2-c.png",
   "md5": "4a373058cfd8296606130100b8865337",
@@ -116,6 +588,19 @@
   "schemePage": 9,
   "attribution": "SEC Junior Cycle Music 2026 Common Level marking scheme — © State Examinations Commission"
  },
+ "jc-music-2026-CL-scheme-q3-a": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2026-CL-scheme-q3-a.png",
+  "md5": "8e46fe34548f4ecee0fdcc2cd4c6b8cb",
+  "alt": "The scheme’s score with the eight missing notes written in, inside a red box: in bar 3 C, B flat, A, A, G, and in bar 4 F, F, E.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2026 CL Q3(a)",
+  "year": 2026,
+  "level": "common",
+  "schemePage": 11,
+  "attribution": "SEC Junior Cycle Music 2026 Common Level marking scheme — © State Examinations Commission"
+ },
  "jc-music-2026-CL-scheme-q3-b-i-b-ii-b-iii": {
   "src": "/exam-figures/jc-music/markbank/jc-music-2026-CL-scheme-q3-b-i-b-ii-b-iii.png",
   "md5": "a06fe142958a099112ee1892d5473af6",
@@ -127,6 +612,19 @@
   "year": 2026,
   "level": "common",
   "schemePage": 12,
+  "attribution": "SEC Junior Cycle Music 2026 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-music-2026-CL-scheme-q3-e-i": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2026-CL-scheme-q3-e-i.png",
+  "md5": "2581107a14ea2acd2d428c4b9e04abfc",
+  "alt": "The scheme’s score with four red ticks: the first box in each of bars 5, 6, 7 and 8.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2026 CL Q3(e)(i)",
+  "year": 2026,
+  "level": "common",
+  "schemePage": 14,
   "attribution": "SEC Junior Cycle Music 2026 Common Level marking scheme — © State Examinations Commission"
  },
  "jc-music-2026-CL-scheme-q3-f": {
@@ -154,5 +652,95 @@
   "level": "common",
   "schemePage": 17,
   "attribution": "SEC Junior Cycle Music 2026 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-music-2026-CL-scheme-q6-a-ii": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2026-CL-scheme-q6-a-ii.png",
+  "md5": "23c491d0331d2ebf61a4c9841a3ae57f",
+  "alt": "The scheme’s copy of the three rhythms with the first one ticked: three crotchets and two quavers.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2026 CL Q6(a)(ii)",
+  "year": 2026,
+  "level": "common",
+  "schemePage": 26,
+  "attribution": "SEC Junior Cycle Music 2026 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-music-2026-cl-q1-c": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2026-cl-q1-c.png",
+  "md5": "b3e4a679001cba9cc741dd1f0e1c62e2",
+  "alt": "Three printed rhythms, each two bars in 4/4 time, with an empty box beside each for its place in the order. (i): eight quavers in each bar. (ii): a minim rest, a quaver rest, a quaver and two joined quavers, the last tied over the bar line, then crotchets and single quavers. (iii): sixteen semiquavers in each bar.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2026 CL Q1(c)",
+  "year": 2026,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Music 2026 Common Level paper — © State Examinations Commission."
+ },
+ "jc-music-2026-cl-q1-d-i-ii-iii": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2026-cl-q1-d-i-ii-iii.png",
+  "md5": "4fbfce08cd2cc7b439058b2732922842",
+  "alt": "Three printed musical ideas, each four bars in 4/4 time, with an empty box headed Instrument beside each. (i): treble clef, one high note held across all four bars. (ii): treble clef, four low semibreves, C, D, A, B. (iii): bass clef, one short low crotchet at the start of each bar, A, D, F, G.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2026 CL Q1(d)(i)–(iii)",
+  "year": 2026,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Music 2026 Common Level paper — © State Examinations Commission."
+ },
+ "jc-music-2026-cl-q3-a": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2026-cl-q3-a.png",
+  "md5": "82a04be38c3705811aaadfac6d5b15d0",
+  "alt": "A four-bar score in F major, 4/4 time, with the rhythm printed above the stave. Bars 1 and 2 are given: F, A, C, D, E, then F, C, E, D. In bar 3 the first note, C, is given and the next five are missing; in bar 4 the first three are missing and the last note, F, is given. A box marks the eight missing notes.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2026 CL Q3(a)",
+  "year": 2026,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Music 2026 Common Level paper — © State Examinations Commission."
+ },
+ "jc-music-2026-cl-q3-e-i": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2026-cl-q3-e-i.png",
+  "md5": "083fe4f5bb99345b08e0b503de530c62",
+  "alt": "Ten bars of melody in 4/4 time with the words April showers bring May flowers, I have seen rain before, But if Sunday morning lets that sun in, What are we waiting for? ’Cause love leaves an open door. Boxes over bars 1 to 4 are ticked at the start of each bar; bar 4 has one more box, empty. Bars 5 to 8 each have two empty boxes, one at the start and one later in the bar. Bars 9 and 10 carry the chords F, G and C.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2026 CL Q3(e)(i)",
+  "year": 2026,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Music 2026 Common Level paper — © State Examinations Commission."
+ },
+ "jc-music-2026-cl-q3-e-ii": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2026-cl-q3-e-ii.png",
+  "md5": "4a9fdcf8439c87f39aa769e57806bd0d",
+  "alt": "Bars 9 and 10, with the words love leaves an open door and the chords F, G and C; X marks the last two chords, G and C. Below, the chord bank grid for C major: C is I, Dm is ii, Em is iii, F is IV, G is V, Am is vi, B diminished is vii diminished.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2026 CL Q3(e)(ii)",
+  "year": 2026,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Music 2026 Common Level paper — © State Examinations Commission."
+ },
+ "jc-music-2026-cl-q4-c-i": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2026-cl-q4-c-i.png",
+  "md5": "36afd706d48ed77bfa91ec32528ea8d0",
+  "alt": "A graphic score. A black line with arrows winds from Hills of Glenshee at the bottom left up to Away with at the top right. Along it are short blue horizontal lines at different heights with pairs of green strokes, a curved line and an exclamation mark; then three yellow zigzag lines with pink dots beside them and three large rounded blobs; then a rising yellow line with green dots, and a red and blue line of loops that ends straight.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2026 CL Q4(c)(i)",
+  "year": 2026,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Music 2026 Common Level paper — © State Examinations Commission."
+ },
+ "jc-music-2026-cl-q6-a-ii": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2026-cl-q6-a-ii.png",
+  "md5": "7e625e67a2d882bd477bd950125f7ad5",
+  "alt": "The rhythm of the opening line, The snow glows white on the mountain tonight, not a footprint to be seen, with bar 1 left empty. Three bars are offered for it, each in 4/4 time over the words snow glows white on the. First: three crotchets, two quavers. Second: two crotchets, a quaver, a crotchet, a quaver. Third: a crotchet, two quavers, two crotchets.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2026 CL Q6(a)(ii)",
+  "year": 2026,
+  "level": "common",
+  "attribution": "As printed in the SEC Junior Cycle Music 2026 Common Level paper — © State Examinations Commission."
  }
 }

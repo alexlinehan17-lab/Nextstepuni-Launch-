@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The expected responses a Business scheme prints for each card, lifted as rows.
 
-    python3 scripts/markbank/authoring/bus_expected.py [--write] [--report]
+    python3 scripts/markbank/authoring/bus_expected.py [--write] [--report] [--only=<card id>,...]
 
 Every Business rubric card cites the scheme pages its allocation was read from
 (`rubric.schemePages`: the tariff table first, then the "Possible Responses" or
@@ -61,6 +61,9 @@ def pages(year, level):
     key=(year,level)
     if key not in _pages:
         txt=open(os.path.join(SCHEMES, f'{year}-{"hl" if level == "higher" else "ol"}.md'), encoding='utf-8').read()
+        # what append-scheme-tables.py and append-scheme-blocks.py add after the last page repeats the whole booklet,
+        # its instructions to examiners first: a paper's last question has no marker after it and ran on into them
+        txt=re.split(r'^<!-- (?:markbank:|pdf-block-order:)', txt, maxsplit=1, flags=re.M)[0]
         parts=re.split(r'^## Page (\d+)\s*$', txt, flags=re.M)
         out={}
         for i in range(1,len(parts),2):
@@ -1023,6 +1026,94 @@ def _items_of(card, block, bounded):
 
 
 SLICES=os.path.join(ROOT, 'scripts/markbank/authored/business-expected-slices.json')
+GUIDANCE = 'Further relevant points of information presented by candidates'   # the note to examiners closing a section
+FURNITURE = re.compile(r'(?:AVAILABLE MARKS|Blank Page|(?:THE )?END|Leaving Certificate \d{4}\b.*Level)', re.I)
+
+
+def without_furniture(card):
+    """The page's own furniture is not an answer: "Blank Page", "AVAILABLE MARKS", a running footer, the year above a
+    blank page, the scheme's closing "END", the note to examiners that closes a section, and everything from the next
+    section's "(Support Notes)" on. Item ids stay as they were."""
+    expected = card['rubric'].get('expected')
+    if not expected or expected.get('presentation'): return
+    out, items = [], expected['items']
+    for n, item in enumerate(items):
+        if FURNITURE.fullmatch(item['text'].strip()): continue
+        if not item.get('detail') and re.fullmatch(r'Possible responses?(?: include)?:?', item['text'].strip(), re.I): continue   # the list's own lead-in
+        detail = [d for d in item.get('detail', []) if not FURNITURE.fullmatch(d.strip())]
+        if GUIDANCE in item['text']:
+            assert not detail, card['id']
+            text = item['text'][:item['text'].index(GUIDANCE)].strip()
+            if not text: continue
+            item = {**item, 'text': text}
+        noted = next((k for k, d in enumerate(detail) if d.startswith(GUIDANCE)), None)
+        if noted is not None: detail = detail[:noted]
+        ends = '(Support Notes)' in detail
+        if ends: detail = detail[:detail.index('(Support Notes)')]
+        if detail and detail[-1] == str(card['year']) and n + 1 < len(items) and FURNITURE.fullmatch(items[n + 1]['text'].strip()): detail = detail[:-1]
+        if detail != item.get('detail', []):
+            item = {k: v for k, v in item.items() if k != 'detail'}
+            if detail: item['detail'] = detail
+        out.append(item)
+        if ends: break
+    assert out, f"{card['id']}: nothing but page furniture"
+    expected['items'] = out
+
+
+STOPS = os.path.join(ROOT, 'scripts/markbank/authored/business-expected-stops.json')
+
+
+def within_its_question(card):
+    """An answer that ran on into the next question ends where that question is printed, and one that opened on its own
+    question starts at its first answer. The words that mark the place are named per card in business-expected-stops.json."""
+    spec = json.load(open(STOPS, encoding='utf-8')).get(card['id'])
+    expected = card['rubric'].get('expected')
+    if not spec or not expected: return
+    items = expected['items']
+    if 'startAt' in spec and items[0]['text'].startswith(spec['drops']):
+        first = next(n for n, item in enumerate(items) if item['text'].startswith(spec['startAt']))
+        items = items[first:]
+    out = []
+    for item in items:
+        pieces, cut = [item['text'], *item.get('detail', [])], False
+        if 'stopAt' in spec:
+            for n, piece in enumerate(pieces):
+                if spec['stopAt'] in piece:
+                    before = piece[:piece.index(spec['stopAt'])].strip()
+                    pieces, cut = pieces[:n] + ([before] if before else []), True
+                    break
+        if pieces:
+            item = {k: v for k, v in item.items() if k not in ('text', 'detail')} | {'text': pieces[0]} | ({'detail': pieces[1:]} if pieces[1:] else {})
+            out.append(item)
+        if cut: break
+    assert out, f"{card['id']}: nothing before the next question"
+    expected['items'] = out
+
+
+def close_brackets(card):
+    """A bracket the scheme's lines wrap inside is one response: "(… to be used to pay down the" / "National Debt.)"."""
+    expected = card['rubric'].get('expected')
+    if not expected or expected.get('presentation'): return
+    out = []
+    for item in expected['items']:
+        said = ' '.join([out[-1]['text'], *out[-1].get('detail', [])]) if out else ''
+        text = item['text']
+        if said.count('(') > said.count(')') and text.count(')') > text.count('('):
+            if out[-1].get('detail'):
+                out[-1] = {**out[-1], 'detail': [*out[-1]['detail'], text, *item.get('detail', [])]}
+            else:
+                out[-1] = {**out[-1], 'text': f"{out[-1]['text']} {text}", **({'detail': item['detail']} if item.get('detail') else {})}
+            continue
+        out.append(item)
+    expected['items'] = out
+
+
+def slice_excluded(cid):
+    return json.load(open(SLICES, encoding='utf-8')).get(cid, {}).get('excluded') if os.path.exists(SLICES) else None
+
+
+def slice_mode(cid):
+    return json.load(open(SLICES, encoding='utf-8')).get(cid, {}).get('mode') if os.path.exists(SLICES) else None
 def expected_slice(card):
     """(expected, None) or (None, reason) from a hand-checked slice of a cited page (business-expected-slices.json).
 
@@ -1035,6 +1126,12 @@ def expected_slice(card):
     if not spec: return None,'no slice'
     if spec.get('excluded'): return None, f"excluded: {spec['why']}"
     fid=card['rubric']['schemeFileid']; block=[]
+    if spec.get('mode')=='column':   # one column of a ruled table, read down, its bold headings and bullets as rows
+        import bus_column
+        return bus_column.read(doc(card['year'], fid), spec, page_words)
+    if spec.get('mode')=='chosen':   # circle the correct option: the scheme's bold words are the answer
+        import bus_column
+        return bus_column.chosen(doc(card['year'], fid), spec)
     for region in spec['regions']:
         p=region['page']; y0,y1=region['y']; x0,x1=region.get('x',[0,1])
         for l in lines_of(card['year'],fid,p):
@@ -1071,6 +1168,8 @@ def main():
     sliced = 0
     for card in data['cards']:
         expected, why = expected_for(card)
+        if slice_mode(card['id']) in ('column','chosen'): expected, why = None, 'read from its column'
+        if expected and slice_excluded(card['id']): expected, why = None, 'a drawing whose labels the text layer holds'
         card['rubric'].pop('expected', None)
         if not expected:
             sl, sl_why = expected_slice(card)
@@ -1096,6 +1195,23 @@ def main():
     if '--report' in sys.argv:
         import collections
         print(collections.Counter(r['reason'] for r in review), file=sys.stderr)
+    only = next((a.split('=', 1)[1].split(',') for a in sys.argv if a.startswith('--only=')), None)
+    if only is not None:   # a repair of named cards: every other card keeps the rows it has
+        fresh = {c['id']: c for c in data['cards']}
+        with open(AUTHORED, encoding='utf-8') as fh:
+            data = json.load(fh)
+        slices = json.load(open(SLICES, encoding='utf-8'))
+        why = {r['id']: r for r in review}
+        missing = [i for i in only if 'expected' not in fresh[i]['rubric'] and not slices.get(i, {}).get('excluded')]
+        assert not missing, f'no reading for {[why.get(i) for i in missing]}'
+        for card in data['cards']:
+            if card['id'] in only:
+                card['rubric'].pop('expected', None)
+                if 'expected' in fresh[card['id']]['rubric']:
+                    card['rubric']['expected'] = fresh[card['id']]['rubric']['expected']
+        with open(REVIEW, encoding='utf-8') as fh:
+            review = [r for r in json.load(fh) if r['id'] not in only] + [why[i] for i in only if i in why]
+    for card in data['cards']: within_its_question(card); without_furniture(card); close_brackets(card)
     if '--write' in sys.argv:
         with open(AUTHORED, 'w', encoding='utf-8') as fh:
             json.dump(data, fh, ensure_ascii=False, indent=1)

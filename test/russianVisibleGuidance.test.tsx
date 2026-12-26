@@ -4,6 +4,8 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import SessionScreen from '../components/MarkBank/SessionScreen';
 import { REVIEWED_CARDS } from '../components/MarkBank/cards/russian/reviewed';
 
+// These test the page around a recording or video that loaded, or failed to; one with no copy in the app has its own tests.
+vi.mock('../components/MarkBank/audioStorage', async original => ({ ...await original<object>(), playsInApp: () => true }));
 afterEach(cleanup);
 
 function reveal(suffix:string, level='hl', year=2026) {

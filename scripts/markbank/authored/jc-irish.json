@@ -11626,6 +11626,13 @@
    "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
   },
   "kind": "question",
+  "questionChoices": [
+   "Madraí",
+   "Capaill",
+   "Éin",
+   "Caoirigh"
+  ],
+  "questionChoicesPick": 2,
   "totalMarks": 10,
   "tariffModel": {
    "kind": "fixed"

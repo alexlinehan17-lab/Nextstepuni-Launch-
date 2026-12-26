@@ -109,6 +109,32 @@ type Token =
   | { kind: 'lead' }
   | { kind: 'text'; text: string };
 
+/**
+ * A point the scheme prints over several lines ("• This has the effect of promoting solidarity with" /
+ * "those in developing countries"): the lines after its first, as far as the point runs. A line that starts
+ * lower-case, with a dash or in brackets goes on with it; one that starts with a capital does only when the line
+ * before it is a full printed line that stopped mid-sentence ("…funding from the Irish" / "Government and…") or
+ * the new line is itself a sentence, and never when it is a heading, a count of what is asked, a band or a price.
+ */
+function wrappedLines(lines: string[], from: number, isLabel: (line: string) => boolean): string[] {
+  const wrapped: string[] = [];
+  let before = lines[from - 1].replace(BULLET, '$1');
+  for (let index = from; index < lines.length; index += 1) {
+    const line = lines[index];
+    const after = lines[index + 1];
+    if (!line || /^[•∗]/.test(line) || /^etc\.?/i.test(line) || LEAD.test(line) || isLabel(line)) break;
+    if (/\d\s*M\b|\d\s*marks?\b/i.test(line) || (after && (MARKS.test(after) || MARKS_DESCRIBED.test(after) || SPLIT_RANGE.test(after)))) break;
+    const runsOn = /^(?:[a-z]|[–—-]\s|\((?![a-z]{1,3}\)))/.test(line);
+    const count = line.split(/\s+/).length;
+    const capital = before.length >= 75 && !QUALITY.test(line) && !COUNT_PHRASE.test(line) && !/[:?]$/.test(line)
+      && (/[.!?:;]$/.test(before) ? count >= 6 : count >= 4 || /\.$/.test(line) || (count >= 2 && !/^Examples?\b/.test(line) && after !== undefined && /^[•∗]/.test(after)));
+    if (!runsOn && !capital) break;
+    wrapped.push(line);
+    before = line;
+  }
+  return wrapped;
+}
+
 /** Read the block line by line into tokens, joining a band label with the marks line under it. */
 function tokenise(lines: string[], labels: string[]): Token[] {
   const tokens: Token[] = [];
@@ -130,9 +156,19 @@ function tokenise(lines: string[], labels: string[]): Token[] {
     const next = lines[index + 1];
     if (/^etc\.?,?(?:\s*etc\.?)?$/i.test(line.replace(BULLET, '$1').trim())) continue; // "Etc" closes a list
     // A bullet glyph on a line of its own: the answer is the line under it.
-    if (/^[•∗]$/.test(line) && next) { tokens.push({ kind: 'bullet', text: tidy(next) }); index += 1; continue; }
+    if (/^[•∗]$/.test(line) && next) {
+      const wrapped = wrappedLines(lines, index + 2, candidate => labelOf(candidate) !== undefined);
+      tokens.push({ kind: 'bullet', text: tidy([next, ...wrapped].join(' ')) });
+      index += 1 + wrapped.length;
+      continue;
+    }
     const bullet = BULLET.exec(line);
-    if (bullet) { tokens.push({ kind: 'bullet', text: tidy(bullet[1]) }); continue; }
+    if (bullet) {
+      const wrapped = wrappedLines(lines, index + 1, candidate => labelOf(candidate) !== undefined);
+      tokens.push({ kind: 'bullet', text: tidy([bullet[1], ...wrapped].join(' ')) });
+      index += wrapped.length;
+      continue;
+    }
     if (NOTE.test(line)) { tokens.push({ kind: 'note', text: line }); continue; }
     if (LEAD.test(line)) { tokens.push({ kind: 'lead' }); continue; }
     const sub = SUB_ALLOC.exec(line);
@@ -328,8 +364,18 @@ export function parsePoliticsAnswers(source: PoliticsAnswerSource): PoliticsAnsw
     const shared = own.filter(word => asked.has(word));
     return own.length >= 3 && shared.length >= 3 && shared.length >= own.length * 0.6;
   };
+  // A block several cards share prints each one's points under its own heading ("Authorship:" … "Potential bias:" …).
+  // Where this card's heading has points under it, the points under another card's heading are not its own.
+  const opensPoints = (from: number) => { const next = tokens[from + 1]; return next?.kind === 'bullet' || (next?.kind === 'lead' && tokens[from + 2]?.kind === 'bullet'); };
+  // "Relevance to policy and decision-makers" is the Relevance criterion's heading.
+  const ownHeading = (token: Token) => token.kind === 'section' || (token.kind === 'text' && criteria.some(criterion => token.text.toLowerCase().startsWith(`${criterion.label.toLowerCase()} `)));
+  const ownPoints = tokens.some((token, at) => ownHeading(token) && opensPoints(at));
+  let foreignPoints = false;
   const empty = (r: Region) => !r.bands.length && !r.rows.length && !r.bullets.length;
   for (const [tokenIndex, token] of tokens.entries()) {
+    if (ownHeading(token)) foreignPoints = false;
+    else if (ownPoints && token.kind === 'text' && /^[A-Z][^.?•]{0,60}:?$/.test(token.text) && !/\b(?:may|must|reference|following)\b/i.test(token.text) && opensPoints(tokenIndex)) { foreignPoints = true; continue; }
+    if (foreignPoints && token.kind === 'bullet') continue;
     switch (token.kind) {
       case 'section':
         if (empty(region) && region.labels.length && region.max === undefined && token.max === undefined) {
@@ -445,7 +491,12 @@ export function parsePoliticsAnswers(source: PoliticsAnswerSource): PoliticsAnsw
       const byLabel = pending.filter(candidate => current.labels.some(label => matches(label, candidate)));
       const byMax = current.max !== undefined ? pending.filter(candidate => candidate.maxMarks === current.max) : [];
       scoped = byLabel.length ? byLabel : byMax.length === 1 ? byMax : [];
-      if (scoped.length === 0) { directions.push(...current.captions); continue; }
+      if (scoped.length === 0) {
+        directions.push(...current.captions);
+        // The card's own heading printed again over its points, after the ladders took its criteria.
+        if (criteria.some(criterion => current.labels.some(label => matches(label, criterion)))) examples.push(...current.bullets);
+        continue;
+      }
     }
     const later = claimedLater(regionIndex);
     const candidates = () => scoped ? scoped.filter(candidate => pending.includes(candidate)) : pending.filter(candidate => !later.has(normalise(candidate.label)));

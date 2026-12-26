@@ -21,10 +21,9 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState, type RefObject } from 'react';
 import type { CardAudioMaterial } from '../../types/markBank';
-import { audioPlaybackUrl } from '../MarkBank/audioStorage';
+import { audioPlaybackUrl, playsInApp } from '../MarkBank/audioStorage';
 import { useMediaAvailability, type MediaAvailability } from '../MarkBank/useMediaAvailability';
 
-const SEC_ADDRESS = /^https?:\/\/(www\.)?examinations\.ie\//i;
 const positionKey = (source: CardAudioMaterial) => `ls:position:${source.canonicalUrl}`;
 
 const readPosition = (source: CardAudioMaterial): number => {
@@ -80,7 +79,7 @@ export interface StudioAudio {
 export function useStudioAudio(source: CardAudioMaterial): StudioAudio {
   const ref = useRef<HTMLAudioElement | null>(null);
   const url = audioPlaybackUrl(source);
-  const playable = !SEC_ADDRESS.test(url);
+  const playable = playsInApp(url);
   const media = useMediaAvailability(url);
   const { onError: reportFailure, onCanPlay, onPlaying, onLoadStart } = media;
   const failed = media.status === 'unavailable';
@@ -171,7 +170,7 @@ export function useStudioAudio(source: CardAudioMaterial): StudioAudio {
     onCanPlay, onPlaying, onLoadStart,
   }), [playable, url, onLoadedMetadata, readDuration, onTimeUpdate, onPause, reportFailure, onCanPlay, onPlaying, onLoadStart]);
 
-  return { element, playable, failed, availability: playable ? media.status : 'unavailable', playing, time, duration, toggle, pause, seek, skip };
+  return { element, playable, failed, availability: media.status, playing, time, duration, toggle, pause, seek, skip };
 }
 
 /** 83 -> "1:23"; 3725 -> "1:02:05". */

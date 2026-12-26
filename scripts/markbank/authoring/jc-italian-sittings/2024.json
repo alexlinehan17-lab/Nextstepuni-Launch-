@@ -1,6 +1,24 @@
 {
  "year": 2024,
+ "listening": {
+  "recording": "JC013CLP017BV.mp3",
+  "title": [
+   "Section A",
+   "Listening"
+  ]
+ },
  "sources": {
+  "l8c": {
+   "kind": "question-figure",
+   "p": 8,
+   "box": [
+    88,
+    672,
+    312,
+    712
+   ],
+   "alt": "The telephone number with its gaps: 39, an empty space, 5, two empty spaces, 7, four empty spaces, 9."
+  },
   "q9": {
    "kind": "source-text",
    "label": "Section B",
@@ -130,6 +148,1044 @@
   }
  },
  "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": [
+    "You will hear two people talking about the sport they practice. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN."
+   ],
+   "question": [
+    "Di quale sport parla Pietro?"
+   ],
+   "choices": [
+    "Calcio",
+    "Corsa",
+    "Pallacanestro",
+    "Rugby"
+   ],
+   "topic": "0-0",
+   "marks": 3,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Pallacanestro",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b(i)"
+   ],
+   "kind": "question",
+   "stem": [
+    "You will hear two people talking about the sport they practice. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN."
+   ],
+   "question": [
+    "Quale sport fa Alessia?"
+   ],
+   "topic": "0-0",
+   "marks": 3,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Tennis",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b(ii)"
+   ],
+   "kind": "question",
+   "stem": [
+    "You will hear two people talking about the sport they practice. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN."
+   ],
+   "question": [
+    "Alessia ha iniziato a giocare a questo sport a"
+   ],
+   "choices": [
+    "10 anni",
+    "12 anni",
+    "14 anni"
+   ],
+   "topic": "0-0",
+   "marks": 3,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "10 anni",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to Chiara speaking about her sister Lucia. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN."
+   ],
+   "question": [
+    "Lucia è paziente."
+   ],
+   "choices": [
+    "Vero",
+    "Falso"
+   ],
+   "topic": "0-2",
+   "marks": 2,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Vero",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to Chiara speaking about her sister Lucia. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN."
+   ],
+   "question": [
+    "Lucia suona:"
+   ],
+   "choices": [
+    "la chitarra elettrica",
+    "il pianoforte",
+    "il violino"
+   ],
+   "topic": "0-2",
+   "marks": 2,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "La chitarra elettrica",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to Chiara speaking about her sister Lucia. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN."
+   ],
+   "question": [
+    "Quali colori vengono menzionati?"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "All of:",
+     "claim": 3,
+     "per": 2,
+     "options": [
+      "nero",
+      "rosa",
+      "verde"
+     ],
+     "steps": [
+      1,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [],
+   "kind": "question",
+   "name": "a",
+   "question": [
+    "You will hear 3 conversations. Match each conversation (a, b, c) to the correct school subject. Tick (✓) the correct box for each subject."
+   ],
+   "choices": [
+    "Biologia",
+    "Matematica",
+    [
+     "Educazione",
+     "Fisica"
+    ]
+   ],
+   "topic": "0-0",
+   "marks": 2,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Educazione Fisica",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [],
+   "kind": "question",
+   "name": "b",
+   "question": [
+    "You will hear 3 conversations. Match each conversation (a, b, c) to the correct school subject. Tick (✓) the correct box for each subject."
+   ],
+   "choices": [
+    "Italiano",
+    "Scienze",
+    "Storia"
+   ],
+   "topic": "0-0",
+   "marks": 2,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Scienze",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [],
+   "kind": "question",
+   "name": "c",
+   "question": [
+    "You will hear 3 conversations. Match each conversation (a, b, c) to the correct school subject. Tick (✓) the correct box for each subject."
+   ],
+   "choices": [
+    "Geografia",
+    "Geometria",
+    "Inglese"
+   ],
+   "topic": "0-0",
+   "marks": 2,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Geografia",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": [
+    "Corrado speaks with Alessandra about his trip to Dublin. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "When is Corrado leaving? Give full details."
+   ],
+   "topic": "0-1",
+   "marks": 8,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 3,
+     "per": 3,
+     "options": [
+      "Tuesday",
+      "2nd",
+      "July"
+     ],
+     "steps": [
+      2,
+      3,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": [
+    "Corrado speaks with Alessandra about his trip to Dublin. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "Which of the following items does Corrado mention?"
+   ],
+   "choices": [
+    "Hat",
+    "Raincoat",
+    "Runners",
+    "Trousers"
+   ],
+   "pick": 4,
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 2,
+     "per": 2,
+     "options": [
+      "Raincoat",
+      "Runners"
+     ],
+     "schemeNote": [
+      "If three options ticked, max = 2 marks"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": [
+    "Corrado speaks with Alessandra about his trip to Dublin. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "What will Corrado do in the mornings?"
+   ],
+   "topic": "0-1",
+   "marks": 4,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 3,
+     "per": 2,
+     "options": [
+      "4",
+      "hours",
+      "English (lessons / classes)"
+     ],
+     "steps": [
+      1,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": [
+    "Corrado speaks with Alessandra about his trip to Dublin. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "What is planned for Saturday? Give full details."
+   ],
+   "topic": "0-1",
+   "marks": 10,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "All of:",
+     "claim": 3,
+     "per": 4,
+     "options": [
+      "(Saturday is organised) by the school / class",
+      "Visits / goes to",
+      "Galway / Cork / Wexford"
+     ],
+     "steps": [
+      3,
+      3,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": [
+    "Corrado speaks with Alessandra about his trip to Dublin. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "On Sunday extra language lessons are offered."
+   ],
+   "choices": [
+    "True",
+    "False"
+   ],
+   "topic": "0-1",
+   "marks": 2,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "False",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to Alberto and his mother. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "Who is Alberto going to meet?"
+   ],
+   "choices": [
+    "His best friend",
+    "His cousin",
+    "His grandfather"
+   ],
+   "topic": "0-1",
+   "marks": 3,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "His cousin",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to Alberto and his mother. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "Where is the chemist situated?"
+   ],
+   "topic": "0-1",
+   "marks": 5,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 2,
+     "per": 3,
+     "options": [
+      "main / principal street / road",
+      "city centre / town"
+     ],
+     "steps": [
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to Alberto and his mother. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "Alberto’s mother needs medicine for"
+   ],
+   "choices": [
+    "A headache",
+    "A stomach ache",
+    "An earache"
+   ],
+   "topic": "0-1",
+   "marks": 3,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Stomach ache",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to Alberto and his mother. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "Where is the bag?"
+   ],
+   "topic": "0-1",
+   "marks": 6,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 2,
+     "per": 3,
+     "options": [
+      "In the kitchen",
+      "on the table",
+      "Kitchen",
+      "Table"
+     ],
+     "optionMarks": [
+      3,
+      3,
+      1,
+      1
+     ],
+     "optionOf": [
+      null,
+      null,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to Alberto and his mother. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "What does Alberto plan to do this afternoon? Give full details."
+   ],
+   "topic": "0-1",
+   "marks": 10,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 4,
+     "per": 4,
+     "options": [
+      "study",
+      "history",
+      "test",
+      "tomorrow / following day"
+     ],
+     "steps": [
+      2,
+      2,
+      2,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": [
+    "What are the people ordering in the Bar Pasticceria “TORTA PARADISO”? Tick (✓) all the correct boxes where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "What does this customer order?",
+    "To eat:"
+   ],
+   "topic": "0-0",
+   "marks": 13,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 4,
+     "per": 6,
+     "options": [
+      "slice",
+      "pizza",
+      "grilled",
+      "vegetables"
+     ],
+     "steps": [
+      6,
+      1,
+      2,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "b(i)"
+   ],
+   "kind": "question",
+   "stem": [
+    "What are the people ordering in the Bar Pasticceria “TORTA PARADISO”? Tick (✓) all the correct boxes where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "What does Mr Rossi order?"
+   ],
+   "choices": [
+    "Ice-cream cone",
+    "Ice-cream cup"
+   ],
+   "topic": "0-0",
+   "marks": 3,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Ice cream cup",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "b(ii)"
+   ],
+   "kind": "question",
+   "stem": [
+    "What are the people ordering in the Bar Pasticceria “TORTA PARADISO”? Tick (✓) all the correct boxes where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "What are Mr Rossi’s favourite flavours?"
+   ],
+   "topic": "0-0",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Both of:",
+     "claim": 2,
+     "per": 2,
+     "options": [
+      "Lemon",
+      "Chocolate"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "c(i)"
+   ],
+   "kind": "question",
+   "stem": [
+    "What are the people ordering in the Bar Pasticceria “TORTA PARADISO”? Tick (✓) all the correct boxes where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "What does Rossella wish to order? Tick both correct answers."
+   ],
+   "choices": [
+    "Ham sandwich",
+    "Lasagne",
+    "Green Salad",
+    "Spaghetti"
+   ],
+   "pick": 2,
+   "topic": "0-0",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 2,
+     "per": 2,
+     "options": [
+      "Ham sandwich",
+      "Green salad"
+     ],
+     "schemeNote": [
+      "If three options ticked, max = 2 marks"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "c(ii)"
+   ],
+   "kind": "question",
+   "stem": [
+    "What are the people ordering in the Bar Pasticceria “TORTA PARADISO”? Tick (✓) all the correct boxes where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "What does Gianni order?"
+   ],
+   "topic": "0-0",
+   "marks": 5,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 2,
+     "per": 3,
+     "options": [
+      "Sparkling / fizzy / bubbly",
+      "water"
+     ],
+     "steps": [
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "d(i)"
+   ],
+   "kind": "question",
+   "stem": [
+    "What are the people ordering in the Bar Pasticceria “TORTA PARADISO”? Tick (✓) all the correct boxes where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "The cake is for Sara’s 16th birthday."
+   ],
+   "choices": [
+    "True",
+    "False"
+   ],
+   "topic": "0-0",
+   "marks": 2,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "False",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "d(ii)"
+   ],
+   "kind": "question",
+   "stem": [
+    "What are the people ordering in the Bar Pasticceria “TORTA PARADISO”? Tick (✓) all the correct boxes where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "What type of cake does the customer wish to buy?"
+   ],
+   "topic": "0-0",
+   "marks": 5,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Both of:",
+     "claim": 2,
+     "per": 3,
+     "options": [
+      "Strawberry",
+      "Cream"
+     ],
+     "steps": [
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to Luca talk about his cat. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "Gomitolo is lazy."
+   ],
+   "choices": [
+    "True",
+    "False"
+   ],
+   "topic": "0-2",
+   "marks": 2,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "False",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to Luca talk about his cat. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "What colour is his fur?"
+   ],
+   "topic": "0-2",
+   "marks": 2,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Grey / White",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to Luca talk about his cat. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "Gomitolo’s tail is:"
+   ],
+   "choices": [
+    "Short",
+    "Long"
+   ],
+   "topic": "0-2",
+   "marks": 3,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Long",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to Luca talk about his cat. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "What is his favourite toy?"
+   ],
+   "choices": [
+    "Green teddy",
+    "Red ball"
+   ],
+   "topic": "0-2",
+   "marks": 3,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Red ball",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to Luca talk about his cat. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "Where does he sleep?"
+   ],
+   "topic": "0-2",
+   "marks": 3,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "On / in",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "lucas’s / his",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "bed",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to this radio show piece."
+   ],
+   "question": [
+    "How many callers will win the prizes?"
+   ],
+   "topic": "0-3",
+   "marks": 1,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Five",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to this radio show piece."
+   ],
+   "question": [
+    "Name three of the prizes mentioned."
+   ],
+   "topic": "0-3",
+   "marks": 5,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any three of:",
+     "claim": 3,
+     "per": 3,
+     "options": [
+      "school backpack / rucksack / school bag",
+      "pencils",
+      "markers",
+      "(pencil) sharpeners",
+      "(lots of) notebooks / copies / copybooks (for all subjects)"
+     ],
+     "steps": [
+      1,
+      1,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to this radio show piece."
+   ],
+   "question": [
+    "What is the station’s telephone number?"
+   ],
+   "source": "l8c",
+   "topic": "0-3",
+   "marks": 7,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "parts",
+     "v": "399 557 762349",
+     "parts": [
+      {
+       "v": "9",
+       "m": 1
+      },
+      {
+       "v": "5",
+       "m": 1
+      },
+      {
+       "v": "7",
+       "m": 1
+      },
+      {
+       "v": "6",
+       "m": 1
+      },
+      {
+       "v": "2",
+       "m": 1
+      },
+      {
+       "v": "3",
+       "m": 1
+      },
+      {
+       "v": "4",
+       "m": 1
+      }
+     ]
+    }
+   ]
+  },
   {
    "q": 9,
    "parts": [

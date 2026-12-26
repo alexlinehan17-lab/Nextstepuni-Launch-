@@ -257,6 +257,10 @@
 .ls-choice[aria-checked='true'] { border-color: var(--mb-ink); box-shadow: inset 0 0 0 1px var(--mb-ink); }
 .ls-choice[aria-checked='true'] i { border-color: var(--mb-ink); background: var(--mb-ink); }
 .ls-choice[aria-checked='true'] i::after { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--mb-paper); }
+/* Pick several: a square mark (Listening questions that take more than one tick). */
+.ls-choice[role='checkbox'] i { border-radius: 4px; }
+.ls-choice[role='checkbox'][aria-checked='true'] i::after { width: 9px; height: 5px; margin-top: -2px; border-left: 2px solid var(--mb-paper); border-bottom: 2px solid var(--mb-paper); border-radius: 0; background: transparent; transform: rotate(-45deg); }
+.ls-choice[role='checkbox']:disabled { color: var(--mb-muted); cursor: default; }
 .ls-note { margin-top: 14px !important; color: var(--mb-muted); font-size: 13px; line-height: 18px; }
 .ls-ex-h { margin-top: 34px !important; padding-bottom: 10px; border-bottom: 1px solid var(--mb-hairline); font-size: 17px; font-weight: 400; line-height: 22px; }
 .ls-mpart { display: grid; grid-template-columns: 28px minmax(0, 1fr); align-items: baseline; gap: 6px 8px; padding: 24px 0 22px; border-bottom: 1px solid var(--mb-hairline); }
@@ -319,3 +323,9 @@
 @media (hover: hover) and (pointer: fine) {
   .ls7-qsheet .mb-source-material-trigger:hover { background: var(--hover-tint); }
 }
+
+/* A part whose recording is not in the app: its scheme is there to read, so it keeps its full ink and
+   offers nothing to tick (StudioSitting.tsx, readOnly). */
+.ls-mpart[data-read-only] :disabled { opacity: 1; }
+.ls-mpart[data-read-only] :is(.mb-select-all, .mb-claim-row > .ui-mark) { display: none; }
+.ls-mpart[data-read-only] button.mb-claim-row { grid-template-columns: minmax(0, 1fr) auto; }

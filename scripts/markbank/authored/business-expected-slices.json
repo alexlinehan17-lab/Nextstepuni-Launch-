@@ -261,5 +261,6457 @@
   ],
   "why": "The response is a drawn bar chart; the scheme's marks column names the three components it credits, wrapped word by word.",
   "evidence": "paper-trail-corpus/markingschemes/2022/LC033GLP000EV.pdf p. 27, x ≥ 0.82, y 0.276–0.410: \"Title\", \"Labelled\" / \"Axis\", \"Bars\""
+ },
+ "bus-2024-hl-s3-q8c": {
+  "mode": "column",
+  "regions": [
+   {
+    "page": 58,
+    "y": [
+     0.17,
+     0.835
+    ],
+    "x": [
+     0.203,
+     0.803
+    ]
+   }
+  ],
+  "why": "The headings (\"Buy one get one free/Special Offers/2 for price of 1\", \"Loyalty Cards\") are bold lines the text layer runs into the sentence before.",
+  "evidence": "paper-trail-corpus/markingschemes/2024/LC033ALP000EV.pdf p. 58"
+ },
+ "bus-2025-ol-s2-q9e": {
+  "mode": "column",
+  "regions": [
+   {
+    "page": 43,
+    "y": [
+     0.135,
+     0.52
+    ],
+    "x": [
+     0.165,
+     0.802
+    ]
+   }
+  ],
+  "why": "\"Utmost good faith:\" is a printed heading the question also names; the text reading dropped it as an echo of the question.",
+  "evidence": "paper-trail-corpus/markingschemes/2025/LC033GLP000EV.pdf p. 43"
+ },
+ "bus-2025-hl-s3-q8c": {
+  "mode": "column",
+  "regions": [
+   {
+    "page": 51,
+    "y": [
+     0.58,
+     0.625
+    ],
+    "x": [
+     0.189,
+     0.75
+    ]
+   },
+   {
+    "page": 51,
+    "y": [
+     0.635,
+     0.675
+    ],
+    "x": [
+     0.189,
+     0.75
+    ]
+   },
+   {
+    "page": 51,
+    "y": [
+     0.68,
+     0.725
+    ],
+    "x": [
+     0.189,
+     0.75
+    ]
+   }
+  ],
+  "why": "The marks column prints \"Calculations only: BEP 4m, Profit at FO 4m, MoS 4m\" beside the workings; the text layer reads it across them.",
+  "evidence": "paper-trail-corpus/markingschemes/2025/LC033ALP000EV.pdf p. 51"
+ },
+ "bus-2025-hl-s3-q8c1": {
+  "excluded": true,
+  "why": "the answer is a drawn break-even chart; the workings printed under it answer other parts",
+  "evidence": "paper-trail-corpus/markingschemes/2025/LC033ALP000EV.pdf p. 51"
+ },
+ "bus-2025-hl-s3-q8c2": {
+  "excluded": true,
+  "why": "the answer is a drawn break-even chart; the workings printed under it answer other parts",
+  "evidence": "paper-trail-corpus/markingschemes/2025/LC033ALP000EV.pdf p. 51"
+ },
+ "bus-2022-ol-s2-q9-e": {
+  "mode": "column",
+  "regions": [
+   {
+    "page": 35,
+    "y": [
+     0.098,
+     0.338
+    ],
+    "x": [
+     0.2,
+     0.787
+    ]
+   }
+  ],
+  "why": "The paper's last question; its first response is long and the text reading broke it mid-sentence.",
+  "evidence": "paper-trail-corpus/markingschemes/2022/LC033GLP000EV.pdf p. 35"
+ },
+ "bus-2023-ol-s2-q9-e": {
+  "mode": "column",
+  "regions": [
+   {
+    "page": 34,
+    "y": [
+     0.112,
+     0.539
+    ],
+    "x": [
+     0.192,
+     0.811
+    ]
+   }
+  ],
+  "why": "The paper's last question; its first response is long and the text reading broke it mid-sentence.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033GLP000EV.pdf p. 34"
+ },
+ "bus-2017-hl-s3-q1c-i": {
+  "regions": [
+   {
+    "page": 30,
+    "y": [
+     0.1485,
+     0.1585
+    ],
+    "x": [
+     0.26,
+     0.84
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2017/LC033ALP000EV pp. 30"
+ },
+ "bus-2017-hl-s3-q6c-ii": {
+  "regions": [
+   {
+    "page": 49,
+    "y": [
+     0.6844,
+     0.8335
+    ],
+    "x": [
+     0.24,
+     0.84
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2017/LC033ALP000EV pp. 49"
+ },
+ "bus-2019-hl-s2-abq-c": {
+  "regions": [
+   {
+    "page": 22,
+    "y": [
+     0.1774,
+     0.6231
+    ],
+    "x": [
+     0.23,
+     0.76
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2019/LC033ALP000EV pp. 22"
+ },
+ "bus-2019-hl-s3-q1b-i": {
+  "regions": [
+   {
+    "page": 24,
+    "y": [
+     0.157,
+     0.5197
+    ],
+    "x": [
+     0.23,
+     0.76
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2019/LC033ALP000EV pp. 24"
+ },
+ "bus-2019-hl-s3-q1c": {
+  "regions": [
+   {
+    "page": 26,
+    "y": [
+     0.1251,
+     0.5707
+    ],
+    "x": [
+     0.23,
+     0.76
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2019/LC033ALP000EV pp. 26"
+ },
+ "bus-2019-hl-s3-q2b": {
+  "regions": [
+   {
+    "page": 30,
+    "y": [
+     0.1505,
+     0.6226
+    ],
+    "x": [
+     0.23,
+     0.76
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2019/LC033ALP000EV pp. 30"
+ },
+ "bus-2019-hl-s3-q2c": {
+  "regions": [
+   {
+    "page": 31,
+    "y": [
+     0.1251,
+     0.4727
+    ],
+    "x": [
+     0.23,
+     0.76
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2019/LC033ALP000EV pp. 31"
+ },
+ "bus-2019-hl-s3-q3a": {
+  "regions": [
+   {
+    "page": 32,
+    "y": [
+     0.1759,
+     0.5486
+    ],
+    "x": [
+     0.23,
+     0.76
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2019/LC033ALP000EV pp. 32"
+ },
+ "bus-2019-hl-s3-q3b": {
+  "regions": [
+   {
+    "page": 33,
+    "y": [
+     0.2106,
+     0.4156
+    ],
+    "x": [
+     0.23,
+     0.76
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2019/LC033ALP000EV pp. 33"
+ },
+ "bus-2019-hl-s3-q4a-i": {
+  "regions": [
+   {
+    "page": 35,
+    "y": [
+     0.1918,
+     0.5545
+    ],
+    "x": [
+     0.23,
+     0.76
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2019/LC033ALP000EV pp. 35"
+ },
+ "bus-2019-hl-s3-q4c-i": {
+  "regions": [
+   {
+    "page": 38,
+    "y": [
+     0.16,
+     0.8686
+    ],
+    "x": [
+     0.23,
+     0.76
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2019/LC033ALP000EV pp. 38"
+ },
+ "bus-2019-hl-s3-q5a": {
+  "regions": [
+   {
+    "page": 40,
+    "y": [
+     0.1542,
+     0.3088
+    ],
+    "x": [
+     0.23,
+     0.76
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2019/LC033ALP000EV pp. 40"
+ },
+ "bus-2019-hl-s3-q5b-i": {
+  "regions": [
+   {
+    "page": 41,
+    "y": [
+     0.2816,
+     0.3271
+    ],
+    "x": [
+     0.23,
+     0.76
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2019/LC033ALP000EV pp. 41"
+ },
+ "bus-2019-hl-s3-q5c": {
+  "regions": [
+   {
+    "page": 42,
+    "y": [
+     0.1623,
+     0.4535
+    ],
+    "x": [
+     0.23,
+     0.76
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2019/LC033ALP000EV pp. 42"
+ },
+ "bus-2019-hl-s3-q6a-i": {
+  "regions": [
+   {
+    "page": 43,
+    "y": [
+     0.1744,
+     0.2895
+    ],
+    "x": [
+     0.23,
+     0.76
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2019/LC033ALP000EV pp. 43"
+ },
+ "bus-2019-hl-s3-q6a-ii": {
+  "regions": [
+   {
+    "page": 43,
+    "y": [
+     0.3847,
+     0.8304
+    ],
+    "x": [
+     0.23,
+     0.76
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2019/LC033ALP000EV pp. 43"
+ },
+ "bus-2019-hl-s3-q6b-i": {
+  "regions": [
+   {
+    "page": 44,
+    "y": [
+     0.1741,
+     0.5229
+    ],
+    "x": [
+     0.23,
+     0.75
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2019/LC033ALP000EV pp. 44"
+ },
+ "bus-2019-hl-s3-q6c": {
+  "regions": [
+   {
+    "page": 46,
+    "y": [
+     0.1223,
+     0.4159
+    ],
+    "x": [
+     0.23,
+     0.76
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2019/LC033ALP000EV pp. 46"
+ },
+ "bus-2019-hl-s3-q7a-ii": {
+  "regions": [
+   {
+    "page": 47,
+    "y": [
+     0.5073,
+     0.6752
+    ],
+    "x": [
+     0.23,
+     0.76
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2019/LC033ALP000EV pp. 47"
+ },
+ "bus-2019-hl-s3-q7b-i": {
+  "regions": [
+   {
+    "page": 48,
+    "y": [
+     0.1542,
+     0.3039
+    ],
+    "x": [
+     0.23,
+     0.76
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2019/LC033ALP000EV pp. 48"
+ },
+ "bus-2019-hl-s3-q7b-ii": {
+  "regions": [
+   {
+    "page": 48,
+    "y": [
+     0.4834,
+     0.7753
+    ],
+    "x": [
+     0.23,
+     0.76
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2019/LC033ALP000EV pp. 48"
+ },
+ "bus-2020-hl-s3-q5c": {
+  "regions": [
+   {
+    "page": 51,
+    "y": [
+     0.1457,
+     0.9125
+    ],
+    "x": [
+     0.24,
+     0.85
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2020/LC033ALP000EV pp. 51"
+ },
+ "bus-2020-hl-s3-q7a": {
+  "regions": [
+   {
+    "page": 55,
+    "y": [
+     0.1904,
+     0.8241
+    ],
+    "x": [
+     0.26,
+     0.85
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2020/LC033ALP000EV pp. 55"
+ },
+ "bus-2021-hl-s2-abq-c": {
+  "regions": [
+   {
+    "page": 25,
+    "y": [
+     0.3196,
+     0.9571
+    ],
+    "x": [
+     0.24,
+     0.79
+    ]
+   },
+   {
+    "page": 26,
+    "y": [
+     0.0561,
+     0.2401
+    ],
+    "x": [
+     0.24,
+     0.79
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2021/LC033ALP000EV pp. 25, 26"
+ },
+ "bus-2021-hl-s3-q3c": {
+  "regions": [
+   {
+    "page": 40,
+    "y": [
+     0.2594,
+     0.9571
+    ],
+    "x": [
+     0.26,
+     0.79
+    ]
+   },
+   {
+    "page": 41,
+    "y": [
+     0.0561,
+     0.5309
+    ],
+    "x": [
+     0.26,
+     0.79
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2021/LC033ALP000EV pp. 40, 41"
+ },
+ "bus-2022-hl-s2-abq-b": {
+  "regions": [
+   {
+    "page": 24,
+    "y": [
+     0.2127,
+     0.7485
+    ],
+    "x": [
+     0.22,
+     0.82
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2022/LC033ALP000EV pp. 24"
+ },
+ "bus-2023-hl-s1-q3a": {
+  "regions": [
+   {
+    "page": 17,
+    "y": [
+     0.2286,
+     0.3057
+    ],
+    "x": [
+     0.23,
+     0.78
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033ALP000EV pp. 17"
+ },
+ "bus-2023-hl-s3-q1bi": {
+  "regions": [
+   {
+    "page": 32,
+    "y": [
+     0.1459,
+     0.7098
+    ],
+    "x": [
+     0.23,
+     0.78
+    ]
+   },
+   {
+    "page": 33,
+    "y": [
+     0.0536,
+     0.4652
+    ],
+    "x": [
+     0.23,
+     0.78
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033ALP000EV pp. 32, 33"
+ },
+ "bus-2023-hl-s3-q1c": {
+  "regions": [
+   {
+    "page": 34,
+    "y": [
+     0.1607,
+     0.5535
+    ],
+    "x": [
+     0.23,
+     0.78
+    ]
+   },
+   {
+    "page": 35,
+    "y": [
+     0.0558,
+     0.0658
+    ],
+    "x": [
+     0.23,
+     0.78
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033ALP000EV pp. 34, 35"
+ },
+ "bus-2023-hl-s3-q2ai": {
+  "regions": [
+   {
+    "page": 35,
+    "y": [
+     0.1259,
+     0.3039
+    ],
+    "x": [
+     0.23,
+     0.78
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033ALP000EV pp. 35"
+ },
+ "bus-2023-hl-s3-q2b": {
+  "regions": [
+   {
+    "page": 37,
+    "y": [
+     0.1434,
+     0.6735
+    ],
+    "x": [
+     0.23,
+     0.78
+    ]
+   },
+   {
+    "page": 38,
+    "y": [
+     0.0558,
+     0.0658
+    ],
+    "x": [
+     0.23,
+     0.78
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033ALP000EV pp. 37, 38"
+ },
+ "bus-2023-hl-s3-q2c": {
+  "regions": [
+   {
+    "page": 38,
+    "y": [
+     0.1491,
+     0.6339
+    ],
+    "x": [
+     0.23,
+     0.78
+    ]
+   },
+   {
+    "page": 39,
+    "y": [
+     0.0558,
+     0.0658
+    ],
+    "x": [
+     0.23,
+     0.78
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033ALP000EV pp. 38, 39"
+ },
+ "bus-2023-hl-s3-q3a": {
+  "regions": [
+   {
+    "page": 39,
+    "y": [
+     0.1233,
+     0.6905
+    ],
+    "x": [
+     0.23,
+     0.78
+    ]
+   },
+   {
+    "page": 40,
+    "y": [
+     0.0558,
+     0.0658
+    ],
+    "x": [
+     0.23,
+     0.78
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033ALP000EV pp. 39, 40"
+ },
+ "bus-2023-hl-s3-q3b": {
+  "regions": [
+   {
+    "page": 40,
+    "y": [
+     0.1434,
+     0.5766
+    ],
+    "x": [
+     0.23,
+     0.78
+    ]
+   },
+   {
+    "page": 41,
+    "y": [
+     0.0558,
+     0.0658
+    ],
+    "x": [
+     0.23,
+     0.78
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033ALP000EV pp. 40, 41"
+ },
+ "bus-2023-hl-s3-q4aii": {
+  "regions": [
+   {
+    "page": 43,
+    "y": [
+     0.2309,
+     0.902
+    ],
+    "x": [
+     0.23,
+     0.78
+    ]
+   },
+   {
+    "page": 44,
+    "y": [
+     0.0732,
+     0.2211
+    ],
+    "x": [
+     0.23,
+     0.78
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033ALP000EV pp. 43, 44"
+ },
+ "bus-2023-hl-s3-q5a": {
+  "regions": [
+   {
+    "page": 48,
+    "y": [
+     0.1739,
+     0.7755
+    ],
+    "x": [
+     0.23,
+     0.78
+    ]
+   },
+   {
+    "page": 49,
+    "y": [
+     0.0558,
+     0.0658
+    ],
+    "x": [
+     0.23,
+     0.78
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033ALP000EV pp. 48, 49"
+ },
+ "bus-2023-hl-s3-q5b": {
+  "regions": [
+   {
+    "page": 49,
+    "y": [
+     0.1256,
+     0.8141
+    ],
+    "x": [
+     0.23,
+     0.78
+    ]
+   },
+   {
+    "page": 50,
+    "y": [
+     0.0558,
+     0.0658
+    ],
+    "x": [
+     0.23,
+     0.78
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033ALP000EV pp. 49, 50"
+ },
+ "bus-2023-hl-s3-q5ci": {
+  "regions": [
+   {
+    "page": 50,
+    "y": [
+     0.1375,
+     0.3377
+    ],
+    "x": [
+     0.23,
+     0.78
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033ALP000EV pp. 50"
+ },
+ "bus-2023-hl-s3-q5cii": {
+  "regions": [
+   {
+    "page": 50,
+    "y": [
+     0.4071,
+     0.7003
+    ],
+    "x": [
+     0.23,
+     0.78
+    ]
+   },
+   {
+    "page": 51,
+    "y": [
+     0.0558,
+     0.0658
+    ],
+    "x": [
+     0.23,
+     0.78
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033ALP000EV pp. 50, 51"
+ },
+ "bus-2023-hl-s3-q6ai": {
+  "regions": [
+   {
+    "page": 51,
+    "y": [
+     0.1009,
+     0.3011
+    ],
+    "x": [
+     0.23,
+     0.78
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033ALP000EV pp. 51"
+ },
+ "bus-2023-hl-s3-q6aii": {
+  "regions": [
+   {
+    "page": 51,
+    "y": [
+     0.3613,
+     0.8409
+    ],
+    "x": [
+     0.23,
+     0.78
+    ]
+   },
+   {
+    "page": 52,
+    "y": [
+     0.0558,
+     0.0658
+    ],
+    "x": [
+     0.23,
+     0.78
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033ALP000EV pp. 51, 52"
+ },
+ "bus-2023-hl-s3-q6c": {
+  "regions": [
+   {
+    "page": 54,
+    "y": [
+     0.194,
+     0.8836
+    ],
+    "x": [
+     0.23,
+     0.78
+    ]
+   },
+   {
+    "page": 55,
+    "y": [
+     0.0558,
+     0.0658
+    ],
+    "x": [
+     0.23,
+     0.78
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033ALP000EV pp. 54, 55"
+ },
+ "bus-2023-hl-s3-q7a": {
+  "regions": [
+   {
+    "page": 55,
+    "y": [
+     0.1259,
+     0.5883
+    ],
+    "x": [
+     0.23,
+     0.78
+    ]
+   },
+   {
+    "page": 56,
+    "y": [
+     0.0558,
+     0.0658
+    ],
+    "x": [
+     0.23,
+     0.78
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033ALP000EV pp. 55, 56"
+ },
+ "bus-2023-hl-s3-q7ci": {
+  "regions": [
+   {
+    "page": 57,
+    "y": [
+     0.1085,
+     0.2349
+    ],
+    "x": [
+     0.23,
+     0.78
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033ALP000EV pp. 57"
+ },
+ "bus-2023-hl-s3-q7cii": {
+  "regions": [
+   {
+    "page": 57,
+    "y": [
+     0.267,
+     0.495
+    ],
+    "x": [
+     0.228,
+     0.78
+    ]
+   },
+   {
+    "page": 57,
+    "y": [
+     0.4955,
+     0.512
+    ],
+    "x": [
+     0.228,
+     0.78
+    ]
+   },
+   {
+    "page": 57,
+    "y": [
+     0.5135,
+     0.528
+    ],
+    "x": [
+     0.228,
+     0.338
+    ],
+    "continues": true
+   },
+   {
+    "page": 57,
+    "y": [
+     0.5135,
+     0.528
+    ],
+    "x": [
+     0.338,
+     0.78
+    ],
+    "continues": true
+   },
+   {
+    "page": 57,
+    "y": [
+     0.529,
+     0.6
+    ],
+    "x": [
+     0.228,
+     0.78
+    ],
+    "continues": true
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033ALP000EV.pdf pp. 57"
+ },
+ "bus-2023-hl-s3-q8ai": {
+  "regions": [
+   {
+    "page": 58,
+    "y": [
+     0.0983,
+     0.2558
+    ],
+    "x": [
+     0.23,
+     0.78
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033ALP000EV pp. 58"
+ },
+ "bus-2023-hl-s3-q8aii": {
+  "regions": [
+   {
+    "page": 58,
+    "y": [
+     0.308,
+     0.5809
+    ],
+    "x": [
+     0.23,
+     0.78
+    ]
+   },
+   {
+    "page": 59,
+    "y": [
+     0.0558,
+     0.0658
+    ],
+    "x": [
+     0.23,
+     0.78
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033ALP000EV pp. 58, 59"
+ },
+ "bus-2023-hl-s3-q8bi": {
+  "regions": [
+   {
+    "page": 59,
+    "y": [
+     0.1181,
+     0.3655
+    ],
+    "x": [
+     0.23,
+     0.78
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033ALP000EV pp. 59"
+ },
+ "bus-2023-hl-s3-q8bii": {
+  "regions": [
+   {
+    "page": 59,
+    "y": [
+     0.4253,
+     0.8742
+    ],
+    "x": [
+     0.23,
+     0.78
+    ]
+   },
+   {
+    "page": 60,
+    "y": [
+     0.0558,
+     0.0658
+    ],
+    "x": [
+     0.23,
+     0.78
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033ALP000EV pp. 59, 60"
+ },
+ "bus-2025-hl-s2-abq-a": {
+  "regions": [
+   {
+    "page": 18,
+    "y": [
+     0.2617,
+     0.7415
+    ],
+    "x": [
+     0.21,
+     0.82
+    ]
+   },
+   {
+    "page": 19,
+    "y": [
+     0.13,
+     0.2755
+    ],
+    "x": [
+     0.21,
+     0.82
+    ]
+   },
+   {
+    "page": 19,
+    "y": [
+     0.2755,
+     0.295
+    ],
+    "x": [
+     0.21,
+     0.62
+    ],
+    "continues": true
+   },
+   {
+    "page": 19,
+    "y": [
+     0.2755,
+     0.295
+    ],
+    "x": [
+     0.62,
+     0.82
+    ],
+    "head": true
+   },
+   {
+    "page": 19,
+    "y": [
+     0.295,
+     0.42
+    ],
+    "x": [
+     0.21,
+     0.82
+    ],
+    "continues": true
+   },
+   {
+    "page": 19,
+    "y": [
+     0.42,
+     0.573
+    ],
+    "x": [
+     0.21,
+     0.82
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2025/LC033ALP000EV.pdf pp. 18, 19"
+ },
+ "bus-2025-hl-s2-abq-c": {
+  "regions": [
+   {
+    "page": 23,
+    "y": [
+     0.1496,
+     0.7685
+    ],
+    "x": [
+     0.21,
+     0.82
+    ]
+   },
+   {
+    "page": 24,
+    "y": [
+     0.0911,
+     0.6226
+    ],
+    "x": [
+     0.21,
+     0.82
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2025/LC033ALP000EV pp. 23, 24"
+ },
+ "bus-2025-hl-s3-q1a": {
+  "regions": [
+   {
+    "page": 25,
+    "y": [
+     0.2269,
+     0.6718
+    ],
+    "x": [
+     0.21,
+     0.8
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2025/LC033ALP000EV pp. 25"
+ },
+ "bus-2025-hl-s3-q1b": {
+  "regions": [
+   {
+    "page": 26,
+    "y": [
+     0.1622,
+     0.7288
+    ],
+    "x": [
+     0.21,
+     0.8
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2025/LC033ALP000EV pp. 26"
+ },
+ "bus-2025-hl-s3-q2a": {
+  "regions": [
+   {
+    "page": 28,
+    "y": [
+     0.2541,
+     0.9079
+    ],
+    "x": [
+     0.21,
+     0.8
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2025/LC033ALP000EV pp. 28"
+ },
+ "bus-2025-hl-s3-q2c": {
+  "regions": [
+   {
+    "page": 31,
+    "y": [
+     0.1932,
+     0.8121
+    ],
+    "x": [
+     0.21,
+     0.8
+    ]
+   },
+   {
+    "page": 32,
+    "y": [
+     0.1074,
+     0.466
+    ],
+    "x": [
+     0.21,
+     0.8
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2025/LC033ALP000EV pp. 31, 32"
+ },
+ "bus-2025-hl-s3-q3b": {
+  "regions": [
+   {
+    "page": 34,
+    "y": [
+     0.1458,
+     0.6951
+    ],
+    "x": [
+     0.21,
+     0.82
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2025/LC033ALP000EV pp. 34"
+ },
+ "bus-2025-hl-s3-q3c": {
+  "regions": [
+   {
+    "page": 35,
+    "y": [
+     0.224,
+     0.7212
+    ],
+    "x": [
+     0.21,
+     0.82
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2025/LC033ALP000EV pp. 35"
+ },
+ "bus-2025-hl-s3-q4a": {
+  "regions": [
+   {
+    "page": 36,
+    "y": [
+     0.2485,
+     0.676
+    ],
+    "x": [
+     0.21,
+     0.82
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2025/LC033ALP000EV pp. 36"
+ },
+ "bus-2025-hl-s3-q4b": {
+  "regions": [
+   {
+    "page": 37,
+    "y": [
+     0.1769,
+     0.7958
+    ],
+    "x": [
+     0.21,
+     0.8
+    ]
+   },
+   {
+    "page": 38,
+    "y": [
+     0.0911,
+     0.5714
+    ],
+    "x": [
+     0.21,
+     0.8
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2025/LC033ALP000EV pp. 37, 38"
+ },
+ "bus-2025-hl-s3-q5b": {
+  "regions": [
+   {
+    "page": 41,
+    "y": [
+     0.1565,
+     0.619
+    ],
+    "x": [
+     0.21,
+     0.82
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2025/LC033ALP000EV pp. 41"
+ },
+ "bus-2025-hl-s3-q6a": {
+  "regions": [
+   {
+    "page": 43,
+    "y": [
+     0.224,
+     0.7942
+    ],
+    "x": [
+     0.21,
+     0.82
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2025/LC033ALP000EV pp. 43"
+ },
+ "bus-2025-hl-s3-q7b": {
+  "regions": [
+   {
+    "page": 47,
+    "y": [
+     0.1895,
+     0.7737
+    ],
+    "x": [
+     0.21,
+     0.82
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2025/LC033ALP000EV pp. 47"
+ },
+ "bus-2025-hl-s3-q8aii": {
+  "regions": [
+   {
+    "page": 49,
+    "y": [
+     0.3011,
+     0.7846
+    ],
+    "x": [
+     0.22,
+     0.82
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2025/LC033ALP000EV pp. 49"
+ },
+ "bus-2025-hl-s3-q8ci": {
+  "regions": [
+   {
+    "page": 51,
+    "y": [
+     0.5897,
+     0.6171
+    ],
+    "x": [
+     0.19,
+     0.82
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2025/LC033ALP000EV pp. 51"
+ },
+ "bus-2026-hl-s2-abq-b-i": {
+  "regions": [
+   {
+    "page": 23,
+    "y": [
+     0.5123,
+     0.5919
+    ],
+    "x": [
+     0.21,
+     0.78
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2026/LC033ALP000EV pp. 23"
+ },
+ "bus-2026-hl-s2-abq-b-ii": {
+  "regions": [
+   {
+    "page": 24,
+    "y": [
+     0.1614,
+     0.7026
+    ],
+    "x": [
+     0.21,
+     0.8
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2026/LC033ALP000EV pp. 24"
+ },
+ "bus-2026-hl-s3-q3b-i": {
+  "regions": [
+   {
+    "page": 41,
+    "y": [
+     0.2835,
+     0.4328
+    ],
+    "x": [
+     0.21,
+     0.82
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2026/LC033ALP000EV pp. 41"
+ },
+ "bus-2026-hl-s3-q3c": {
+  "regions": [
+   {
+    "page": 44,
+    "y": [
+     0.1777,
+     0.7445
+    ],
+    "x": [
+     0.21,
+     0.82
+    ]
+   },
+   {
+    "page": 45,
+    "y": [
+     0.0911,
+     0.4324
+    ],
+    "x": [
+     0.21,
+     0.82
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2026/LC033ALP000EV pp. 44, 45"
+ },
+ "bus-2026-hl-s3-q4c": {
+  "regions": [
+   {
+    "page": 49,
+    "y": [
+     0.1604,
+     0.7098
+    ],
+    "x": [
+     0.21,
+     0.82
+    ]
+   },
+   {
+    "page": 50,
+    "y": [
+     0.0911,
+     0.8004
+    ],
+    "x": [
+     0.21,
+     0.82
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2026/LC033ALP000EV pp. 49, 50"
+ },
+ "bus-2026-hl-s3-q5a-i": {
+  "regions": [
+   {
+    "page": 51,
+    "y": [
+     0.2289,
+     0.3607
+    ],
+    "x": [
+     0.21,
+     0.82
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2026/LC033ALP000EV pp. 51"
+ },
+ "bus-2026-hl-s3-q5a-ii": {
+  "regions": [
+   {
+    "page": 51,
+    "y": [
+     0.4446,
+     0.82
+    ],
+    "x": [
+     0.21,
+     0.82
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2026/LC033ALP000EV pp. 51"
+ },
+ "bus-2026-hl-s3-q7c": {
+  "regions": [
+   {
+    "page": 65,
+    "y": [
+     0.1787,
+     0.676
+    ],
+    "x": [
+     0.21,
+     0.78
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2026/LC033ALP000EV pp. 65"
+ },
+ "bus-2026-hl-s3-q8b-i": {
+  "regions": [
+   {
+    "page": 67,
+    "y": [
+     0.2148,
+     0.2597
+    ],
+    "x": [
+     0.22,
+     0.82
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2026/LC033ALP000EV pp. 67"
+ },
+ "bus-2026-hl-s3-q8b-ii": {
+  "regions": [
+   {
+    "page": 67,
+    "y": [
+     0.3526,
+     0.7715
+    ],
+    "x": [
+     0.22,
+     0.82
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2026/LC033ALP000EV pp. 67"
+ },
+ "bus-2016-hl-s2-abq-b-i": {
+  "regions": [
+   {
+    "page": 18,
+    "y": [
+     0.595,
+     0.825
+    ],
+    "x": [
+     0.205,
+     0.775
+    ]
+   },
+   {
+    "page": 19,
+    "y": [
+     0.1,
+     0.925
+    ],
+    "x": [
+     0.205,
+     0.775
+    ]
+   },
+   {
+    "page": 20,
+    "y": [
+     0.13,
+     0.495
+    ],
+    "x": [
+     0.205,
+     0.775
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The reader took the line \"A …\" under the last heading for the label of part (A) and stopped, so the answer ended on a heading with nothing under it. Read down the answer's own column to its printed end.",
+  "evidence": "paper-trail-corpus/markingschemes/2016/LC033ALP000EV pp. 18, 19, 20"
+ },
+ "bus-2016-hl-s3-q3c": {
+  "regions": [
+   {
+    "page": 32,
+    "y": [
+     0.543,
+     0.925
+    ],
+    "x": [
+     0.245,
+     0.795
+    ]
+   },
+   {
+    "page": 33,
+    "y": [
+     0.085,
+     0.315
+    ],
+    "x": [
+     0.245,
+     0.795
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The reader took the line \"A …\" under the last heading for the label of part (A) and stopped, so the answer ended on a heading with nothing under it. Read down the answer's own column to its printed end.",
+  "evidence": "paper-trail-corpus/markingschemes/2016/LC033ALP000EV pp. 32, 33"
+ },
+ "bus-2022-hl-s3-q4c": {
+  "regions": [
+   {
+    "page": 44,
+    "y": [
+     0.12,
+     0.37
+    ],
+    "x": [
+     0.225,
+     0.805
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The reader took the line \"A …\" under the last heading for the label of part (A) and stopped, so the answer ended on a heading with nothing under it. Read down the answer's own column to its printed end.",
+  "evidence": "paper-trail-corpus/markingschemes/2022/LC033ALP000EV pp. 44"
+ },
+ "bus-2026-hl-s3-q6b": {
+  "regions": [
+   {
+    "page": 57,
+    "y": [
+     0.168,
+     0.925
+    ],
+    "x": [
+     0.215,
+     0.815
+    ]
+   },
+   {
+    "page": 58,
+    "y": [
+     0.105,
+     0.925
+    ],
+    "x": [
+     0.215,
+     0.815
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The reader took the line \"A …\" under the last heading for the label of part (A) and stopped, so the answer ended on a heading with nothing under it. Read down the answer's own column to its printed end.",
+  "evidence": "paper-trail-corpus/markingschemes/2026/LC033ALP000EV pp. 57, 58"
+ },
+ "bus-2026-hl-s3-q1c": {
+  "regions": [
+   {
+    "page": 32,
+    "y": [
+     0.186,
+     0.925
+    ],
+    "x": [
+     0.215,
+     0.795
+    ]
+   },
+   {
+    "page": 33,
+    "y": [
+     0.121,
+     0.415
+    ],
+    "x": [
+     0.215,
+     0.795
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The reader took the line \"A …\" under the last heading for the label of part (A) and stopped, so the answer ended on a heading with nothing under it. Read down the answer's own column to its printed end.",
+  "evidence": "paper-trail-corpus/markingschemes/2026/LC033ALP000EV pp. 32, 33"
+ },
+ "bus-2025-hl-s3-q8cii": {
+  "regions": [
+   {
+    "page": 51,
+    "y": [
+     0.635,
+     0.675
+    ],
+    "x": [
+     0.189,
+     0.75
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) sits beside the answer, and reading straight across put its words inside the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2025/LC033ALP000EV pp. 51"
+ },
+ "bus-2016-hl-s3-q1c": {
+  "regions": [
+   {
+    "page": 24,
+    "y": [
+     0.4985,
+     0.8384
+    ],
+    "x": [
+     0.224,
+     0.766
+    ]
+   },
+   {
+    "page": 25,
+    "y": [
+     0.1045,
+     0.8217
+    ],
+    "x": [
+     0.224,
+     0.766
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) or its printed heading was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2016/LC033ALP000EV pp. 24, 25"
+ },
+ "bus-2016-hl-s3-q4c": {
+  "regions": [
+   {
+    "page": 35,
+    "y": [
+     0.7094,
+     0.8364
+    ],
+    "x": [
+     0.236,
+     0.799
+    ]
+   },
+   {
+    "page": 36,
+    "y": [
+     0.1045,
+     0.6083
+    ],
+    "x": [
+     0.236,
+     0.799
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) or its printed heading was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2016/LC033ALP000EV pp. 35, 36"
+ },
+ "bus-2016-hl-s3-q5c-ii": {
+  "regions": [
+   {
+    "page": 39,
+    "y": [
+     0.3013,
+     0.6465
+    ],
+    "x": [
+     0.236,
+     0.791
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) or its printed heading was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2016/LC033ALP000EV pp. 39"
+ },
+ "bus-2023-hl-s2-abq-c": {
+  "regions": [
+   {
+    "page": 28,
+    "y": [
+     0.1419,
+     0.7081
+    ],
+    "x": [
+     0.228,
+     0.78
+    ]
+   },
+   {
+    "page": 29,
+    "y": [
+     0.0548,
+     0.4754
+    ],
+    "x": [
+     0.231,
+     0.78
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) or its printed heading was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033ALP000EV pp. 28, 29"
+ },
+ "bus-2023-hl-s3-q1ai": {
+  "regions": [
+   {
+    "page": 30,
+    "y": [
+     0.2451,
+     0.5352
+    ],
+    "x": [
+     0.226,
+     0.786
+    ]
+   },
+   {
+    "page": 31,
+    "y": [
+     0.0722,
+     0.3973
+    ],
+    "x": [
+     0.226,
+     0.786
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) or its printed heading was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033ALP000EV pp. 30, 31"
+ },
+ "bus-2023-hl-s3-q1aii": {
+  "regions": [
+   {
+    "page": 30,
+    "y": [
+     0.2451,
+     0.5352
+    ],
+    "x": [
+     0.226,
+     0.786
+    ]
+   },
+   {
+    "page": 31,
+    "y": [
+     0.0722,
+     0.3973
+    ],
+    "x": [
+     0.226,
+     0.786
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) or its printed heading was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033ALP000EV pp. 30, 31"
+ },
+ "bus-2023-hl-s3-q2aii": {
+  "regions": [
+   {
+    "page": 35,
+    "y": [
+     0.363,
+     0.7926
+    ],
+    "x": [
+     0.228,
+     0.78
+    ]
+   },
+   {
+    "page": 36,
+    "y": [
+     0.0548,
+     0.5678
+    ],
+    "x": [
+     0.237,
+     0.781
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) or its printed heading was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033ALP000EV pp. 35, 36"
+ },
+ "bus-2023-hl-s3-q4b": {
+  "regions": [
+   {
+    "page": 44,
+    "y": [
+     0.2803,
+     0.73
+    ],
+    "x": [
+     0.228,
+     0.78
+    ]
+   },
+   {
+    "page": 45,
+    "y": [
+     0.083,
+     0.3004
+    ],
+    "x": [
+     0.228,
+     0.78
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) or its printed heading was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033ALP000EV pp. 44, 45"
+ },
+ "bus-2019-hl-s3-q2a-i": {
+  "regions": [
+   {
+    "page": 27,
+    "y": [
+     0.1589,
+     0.8675
+    ],
+    "x": [
+     0.226,
+     0.756
+    ]
+   },
+   {
+    "page": 28,
+    "y": [
+     0.0893,
+     0.1884
+    ],
+    "x": [
+     0.226,
+     0.756
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) or its printed heading was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2019/LC033ALP000EV pp. 27, 28"
+ },
+ "bus-2020-hl-s2-abq-c": {
+  "regions": [
+   {
+    "page": 25,
+    "y": [
+     0.2315,
+     0.9209
+    ],
+    "x": [
+     0.249,
+     0.856
+    ]
+   },
+   {
+    "page": 26,
+    "y": [
+     0.0706,
+     0.8912
+    ],
+    "x": [
+     0.25,
+     0.871
+    ]
+   },
+   {
+    "page": 27,
+    "y": [
+     0.0703,
+     0.1345
+    ],
+    "x": [
+     0.25,
+     0.871
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) or its printed heading was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2020/LC033ALP000EV pp. 25, 26, 27"
+ },
+ "bus-2022-hl-s3-q3bi": {
+  "regions": [
+   {
+    "page": 38,
+    "y": [
+     0.1659,
+     0.2719
+    ],
+    "x": [
+     0.235,
+     0.762
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) or its printed heading was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2022/LC033ALP000EV pp. 38"
+ },
+ "bus-2025-hl-s2-abq-b-i": {
+  "regions": [
+   {
+    "page": 20,
+    "y": [
+     0.1788,
+     0.7359
+    ],
+    "x": [
+     0.21,
+     0.797
+    ]
+   },
+   {
+    "page": 21,
+    "y": [
+     0.1173,
+     0.5996
+    ],
+    "x": [
+     0.21,
+     0.797
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) or its printed heading was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2025/LC033ALP000EV pp. 20, 21"
+ },
+ "bus-2025-hl-s3-q3ai": {
+  "regions": [
+   {
+    "page": 33,
+    "y": [
+     0.3116,
+     0.6715
+    ],
+    "x": [
+     0.217,
+     0.798
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) or its printed heading was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2025/LC033ALP000EV pp. 33"
+ },
+ "bus-2026-hl-s2-abq-c-i": {
+  "regions": [
+   {
+    "page": 25,
+    "y": [
+     0.2628,
+     0.6751
+    ],
+    "x": [
+     0.21,
+     0.797
+    ]
+   },
+   {
+    "page": 26,
+    "y": [
+     0.1216,
+     0.2559
+    ],
+    "x": [
+     0.21,
+     0.797
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) or its printed heading was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2026/LC033ALP000EV pp. 25, 26"
+ },
+ "bus-2026-hl-s3-q4a-i": {
+  "regions": [
+   {
+    "page": 46,
+    "y": [
+     0.2108,
+     0.2576
+    ],
+    "x": [
+     0.212,
+     0.818
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) or its printed heading was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2026/LC033ALP000EV pp. 46"
+ },
+ "bus-2026-hl-s3-q4a-ii": {
+  "regions": [
+   {
+    "page": 46,
+    "y": [
+     0.2986,
+     0.7586
+    ],
+    "x": [
+     0.212,
+     0.818
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) or its printed heading was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2026/LC033ALP000EV pp. 46"
+ },
+ "bus-2026-hl-s3-q5c": {
+  "regions": [
+   {
+    "page": 53,
+    "y": [
+     0.1604,
+     0.8922
+    ],
+    "x": [
+     0.21,
+     0.808
+    ]
+   },
+   {
+    "page": 54,
+    "y": [
+     0.1065,
+     0.2436
+    ],
+    "x": [
+     0.211,
+     0.818
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) or its printed heading was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2026/LC033ALP000EV pp. 53, 54"
+ },
+ "bus-2026-hl-s3-q6a": {
+  "regions": [
+   {
+    "page": 55,
+    "y": [
+     0.2218,
+     0.7384
+    ],
+    "x": [
+     0.212,
+     0.818
+    ]
+   },
+   {
+    "page": 56,
+    "y": [
+     0.1173,
+     0.6124
+    ],
+    "x": [
+     0.212,
+     0.818
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) or its printed heading was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2026/LC033ALP000EV pp. 55, 56"
+ },
+ "bus-2026-hl-s3-q6c": {
+  "regions": [
+   {
+    "page": 59,
+    "y": [
+     0.1678,
+     0.7715
+    ],
+    "x": [
+     0.211,
+     0.818
+    ]
+   },
+   {
+    "page": 60,
+    "y": [
+     0.1018,
+     0.6128
+    ],
+    "x": [
+     0.211,
+     0.818
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) or its printed heading was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2026/LC033ALP000EV pp. 59, 60"
+ },
+ "bus-2017-hl-s3-q7b-ii": {
+  "regions": [
+   {
+    "page": 54,
+    "y": [
+     0.6533,
+     0.8071
+    ],
+    "x": [
+     0.235,
+     0.844
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) or its printed heading was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2017/LC033ALP000EV pp. 54"
+ },
+ "bus-2016-hl-s3-q2c": {
+  "regions": [
+   {
+    "page": 28,
+    "y": [
+     0.35,
+     0.562
+    ],
+    "x": [
+     0.225,
+     0.8
+    ],
+    "head": true
+   },
+   {
+    "page": 28,
+    "y": [
+     0.58,
+     0.84
+    ],
+    "x": [
+     0.225,
+     0.8
+    ],
+    "head": true
+   },
+   {
+    "page": 29,
+    "y": [
+     0.1045,
+     0.348
+    ],
+    "x": [
+     0.225,
+     0.8
+    ],
+    "head": true
+   },
+   {
+    "page": 29,
+    "y": [
+     0.366,
+     0.495
+    ],
+    "x": [
+     0.225,
+     0.8
+    ],
+    "head": true
+   },
+   {
+    "page": 29,
+    "y": [
+     0.514,
+     0.6739
+    ],
+    "x": [
+     0.225,
+     0.8
+    ],
+    "head": true
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) or its printed heading was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2016/LC033ALP000EV pp. 28, 29"
+ },
+ "bus-2023-hl-s2-abq-b": {
+  "regions": [
+   {
+    "page": 26,
+    "y": [
+     0.126,
+     0.145
+    ],
+    "x": [
+     0.231,
+     0.771
+    ]
+   },
+   {
+    "page": 26,
+    "y": [
+     0.15,
+     0.8435
+    ],
+    "x": [
+     0.231,
+     0.771
+    ]
+   },
+   {
+    "page": 27,
+    "y": [
+     0.0619,
+     0.5456
+    ],
+    "x": [
+     0.231,
+     0.771
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) or its printed heading was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033ALP000EV pp. 26, 27"
+ },
+ "bus-2023-hl-s3-q6bii": {
+  "regions": [
+   {
+    "page": 52,
+    "y": [
+     0.2594,
+     0.7263
+    ],
+    "x": [
+     0.228,
+     0.78
+    ]
+   },
+   {
+    "page": 53,
+    "y": [
+     0.0548,
+     0.4327
+    ],
+    "x": [
+     0.237,
+     0.781
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) or its printed heading was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033ALP000EV pp. 52, 53"
+ },
+ "bus-2024-hl-s3-q3cii": {
+  "regions": [
+   {
+    "page": 41,
+    "y": [
+     0.272,
+     0.8659
+    ],
+    "x": [
+     0.235,
+     0.833
+    ]
+   },
+   {
+    "page": 42,
+    "y": [
+     0.1105,
+     0.7227
+    ],
+    "x": [
+     0.235,
+     0.833
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) or its printed heading was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2024/LC033ALP000EV pp. 41, 42"
+ },
+ "bus-2023-hl-s3-q3c": {
+  "regions": [
+   {
+    "page": 41,
+    "y": [
+     0.1424,
+     0.32
+    ],
+    "x": [
+     0.228,
+     0.78
+    ]
+   },
+   {
+    "page": 41,
+    "y": [
+     0.324,
+     0.415
+    ],
+    "x": [
+     0.228,
+     0.78
+    ]
+   },
+   {
+    "page": 41,
+    "y": [
+     0.43,
+     0.6923
+    ],
+    "x": [
+     0.228,
+     0.78
+    ]
+   },
+   {
+    "page": 42,
+    "y": [
+     0.0549,
+     0.2565
+    ],
+    "x": [
+     0.228,
+     0.78
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) or its printed heading was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033ALP000EV pp. 41, 41, 41, 42"
+ },
+ "bus-2023-hl-s3-q6bi": {
+  "regions": [
+   {
+    "page": 52,
+    "y": [
+     0.105,
+     0.215
+    ],
+    "x": [
+     0.228,
+     0.78
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) or its printed heading was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033ALP000EV pp. 52"
+ },
+ "bus-2019-hl-s3-q1a": {
+  "regions": [
+   {
+    "page": 23,
+    "y": [
+     0.23,
+     0.785
+    ],
+    "x": [
+     0.23,
+     0.757
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) or its printed heading was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2019/LC033ALP000EV pp. 23"
+ },
+ "bus-2019-hl-s3-q4b": {
+  "regions": [
+   {
+    "page": 37,
+    "y": [
+     0.297,
+     0.345
+    ],
+    "x": [
+     0.23,
+     0.757
+    ],
+    "head": true
+   },
+   {
+    "page": 37,
+    "y": [
+     0.365,
+     0.415
+    ],
+    "x": [
+     0.23,
+     0.757
+    ],
+    "head": true
+   },
+   {
+    "page": 37,
+    "y": [
+     0.435,
+     0.5
+    ],
+    "x": [
+     0.23,
+     0.757
+    ],
+    "head": true
+   },
+   {
+    "page": 37,
+    "y": [
+     0.522,
+     0.57
+    ],
+    "x": [
+     0.23,
+     0.757
+    ],
+    "head": true
+   },
+   {
+    "page": 37,
+    "y": [
+     0.592,
+     0.64
+    ],
+    "x": [
+     0.23,
+     0.757
+    ],
+    "head": true
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) or its printed heading was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2019/LC033ALP000EV pp. 37"
+ },
+ "bus-2019-hl-s3-q5b-iii": {
+  "regions": [
+   {
+    "page": 41,
+    "y": [
+     0.772,
+     0.9
+    ],
+    "x": [
+     0.23,
+     0.757
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) or its printed heading was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2019/LC033ALP000EV pp. 41"
+ },
+ "bus-2019-hl-s3-q7a-i": {
+  "regions": [
+   {
+    "page": 47,
+    "y": [
+     0.19,
+     0.35
+    ],
+    "x": [
+     0.23,
+     0.757
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) or its printed heading was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2019/LC033ALP000EV pp. 47"
+ },
+ "bus-2019-hl-s3-q7c": {
+  "regions": [
+   {
+    "page": 49,
+    "y": [
+     0.19,
+     0.525
+    ],
+    "x": [
+     0.23,
+     0.757
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) or its printed heading was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2019/LC033ALP000EV pp. 49"
+ },
+ "bus-2022-hl-s2-abq-a": {
+  "regions": [
+   {
+    "page": 21,
+    "y": [
+     0.27,
+     0.8275
+    ],
+    "x": [
+     0.204,
+     0.772
+    ]
+   },
+   {
+    "page": 22,
+    "y": [
+     0.0633,
+     0.7237
+    ],
+    "x": [
+     0.204,
+     0.772
+    ]
+   },
+   {
+    "page": 23,
+    "y": [
+     0.0633,
+     0.4088
+    ],
+    "x": [
+     0.204,
+     0.772
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) or its printed heading was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2022/LC033ALP000EV pp. 21, 22, 23"
+ },
+ "bus-2017-hl-s3-q2a": {
+  "regions": [
+   {
+    "page": 31,
+    "y": [
+     0.18,
+     0.8305
+    ],
+    "x": [
+     0.259,
+     0.817
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) or its printed heading was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2017/LC033ALP000EV pp. 31"
+ },
+ "bus-2015-ol-s2-q8a": {
+  "regions": [
+   {
+    "page": 23,
+    "y": [
+     0.195,
+     0.297
+    ],
+    "x": [
+     0.184,
+     0.79
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) or its printed heading was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2015/LC033GLP000EV pp. 23"
+ },
+ "bus-2024-hl-s1-q2": {
+  "regions": [
+   {
+    "page": 14,
+    "y": [
+     0.474,
+     0.498
+    ],
+    "x": [
+     0.197,
+     0.75
+    ]
+   },
+   {
+    "page": 14,
+    "y": [
+     0.504,
+     0.528
+    ],
+    "x": [
+     0.197,
+     0.75
+    ]
+   },
+   {
+    "page": 14,
+    "y": [
+     0.533,
+     0.557
+    ],
+    "x": [
+     0.197,
+     0.75
+    ]
+   },
+   {
+    "page": 14,
+    "y": [
+     0.5619999999999999,
+     0.586
+    ],
+    "x": [
+     0.197,
+     0.75
+    ]
+   },
+   {
+    "page": 14,
+    "y": [
+     0.59,
+     0.614
+    ],
+    "x": [
+     0.197,
+     0.75
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) or its printed heading was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2024/LC033ALP000EV pp. 14"
+ },
+ "bus-2024-hl-s1-q4": {
+  "regions": [
+   {
+    "page": 16,
+    "y": [
+     0.11,
+     0.46
+    ],
+    "x": [
+     0.19,
+     0.75
+    ]
+   }
+  ],
+  "mode": "chosen",
+  "why": "The scheme prints each statement with the correct option in bold. The card showed only the table's heading.",
+  "evidence": "paper-trail-corpus/markingschemes/2024/LC033ALP000EV pp. 16"
+ },
+ "bus-2014-hl-s3-q1c": {
+  "regions": [
+   {
+    "page": 22,
+    "y": [
+     0.46,
+     0.897
+    ],
+    "x": [
+     0.153,
+     0.856
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The question's own list of four terms was read as the first four answers. Read down the answer's own column from the first answer.",
+  "evidence": "paper-trail-corpus/markingschemes/2014/LC033ALP000EV p. 22"
+ },
+ "bus-2023-ol-s1-q7": {
+  "regions": [
+   {
+    "page": 11,
+    "y": [
+     0.088,
+     0.146
+    ],
+    "x": [
+     0.205,
+     0.355
+    ]
+   },
+   {
+    "page": 11,
+    "y": [
+     0.088,
+     0.146
+    ],
+    "x": [
+     0.37,
+     0.578
+    ]
+   },
+   {
+    "page": 11,
+    "y": [
+     0.088,
+     0.146
+    ],
+    "x": [
+     0.6,
+     0.76
+    ]
+   },
+   {
+    "page": 11,
+    "y": [
+     0.157,
+     0.212
+    ],
+    "x": [
+     0.205,
+     0.385
+    ]
+   },
+   {
+    "page": 11,
+    "y": [
+     0.157,
+     0.212
+    ],
+    "x": [
+     0.425,
+     0.565
+    ]
+   },
+   {
+    "page": 11,
+    "y": [
+     0.157,
+     0.212
+    ],
+    "x": [
+     0.59,
+     0.79
+    ]
+   },
+   {
+    "page": 11,
+    "y": [
+     0.222,
+     0.28
+    ],
+    "x": [
+     0.205,
+     0.425
+    ]
+   },
+   {
+    "page": 11,
+    "y": [
+     0.222,
+     0.28
+    ],
+    "x": [
+     0.44,
+     0.57
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "A flow chart of eight boxes; reading straight across mixed the boxes of one line together. Each region is one box, in the printed 1 to 8 order.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033GLP000EV p. 11"
+ },
+ "bus-2014-ol-s1-q13": {
+  "regions": [
+   {
+    "page": 11,
+    "y": [
+     0.587,
+     0.619
+    ],
+    "x": [
+     0.19,
+     0.457
+    ]
+   },
+   {
+    "page": 11,
+    "y": [
+     0.553,
+     0.587
+    ],
+    "x": [
+     0.562,
+     0.632
+    ],
+    "ticked": true
+   },
+   {
+    "page": 11,
+    "y": [
+     0.619,
+     0.651
+    ],
+    "x": [
+     0.19,
+     0.457
+    ]
+   },
+   {
+    "page": 11,
+    "y": [
+     0.553,
+     0.587
+    ],
+    "x": [
+     0.712,
+     0.796
+    ],
+    "ticked": true
+   },
+   {
+    "page": 11,
+    "y": [
+     0.651,
+     0.682
+    ],
+    "x": [
+     0.19,
+     0.457
+    ]
+   },
+   {
+    "page": 11,
+    "y": [
+     0.553,
+     0.587
+    ],
+    "x": [
+     0.632,
+     0.712
+    ],
+    "ticked": true
+   },
+   {
+    "page": 11,
+    "y": [
+     0.682,
+     0.716
+    ],
+    "x": [
+     0.19,
+     0.457
+    ]
+   },
+   {
+    "page": 11,
+    "y": [
+     0.553,
+     0.587
+    ],
+    "x": [
+     0.458,
+     0.562
+    ],
+    "ticked": true
+   }
+  ],
+  "mode": "column",
+  "why": "A tick table. Each row is the issue as printed, with the heading of the column its tick is printed in (ticks read off the page: rows 1 to 4 under 'Not fit for purpose', 'Does not match the sample', 'Not as described', 'Not of merchantable quality').",
+  "evidence": "paper-trail-corpus/markingschemes/2014/LC033GLP000EV p. 11"
+ },
+ "bus-2013-ol-s2-q8e": {
+  "regions": [
+   {
+    "page": 25,
+    "y": [
+     0.74,
+     0.845
+    ],
+    "x": [
+     0.159,
+     0.811
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The card showed only the page's \"AVAILABLE MARKS\" and two \"Blank Page\" lines. The answer is printed directly under the question.",
+  "evidence": "paper-trail-corpus/markingschemes/2013/ p. 25, y 0.748–0.835"
+ },
+ "bus-2010-hl-s3-q3c": {
+  "regions": [
+   {
+    "page": 29,
+    "y": [
+     0.139,
+     0.33
+    ],
+    "x": [
+     0.03,
+     0.97
+    ],
+    "head": true
+   },
+   {
+    "page": 29,
+    "y": [
+     0.354,
+     0.585
+    ],
+    "x": [
+     0.03,
+     0.97
+    ],
+    "head": true
+   },
+   {
+    "page": 29,
+    "y": [
+     0.628,
+     0.83
+    ],
+    "x": [
+     0.03,
+     0.97
+    ],
+    "head": true
+   }
+  ],
+  "mode": "column",
+  "why": "The card showed the answer to a different question on the same page. The regions are this question's own answer.",
+  "evidence": "paper-trail-corpus/markingschemes/2010/LC033ALP000EV pp. 29, 29, 29"
+ },
+ "bus-2018-ol-s2-q3ci": {
+  "regions": [
+   {
+    "page": 15,
+    "y": [
+     0.605,
+     0.618
+    ],
+    "x": [
+     0.168,
+     0.79
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The card showed the answer to a different question on the same page. The regions are this question's own answer.",
+  "evidence": "paper-trail-corpus/markingschemes/2018/LC033GLP000EV pp. 15"
+ },
+ "bus-2018-ol-s2-q7ai": {
+  "regions": [
+   {
+    "page": 23,
+    "y": [
+     0.181,
+     0.193
+    ],
+    "x": [
+     0.168,
+     0.78
+    ]
+   },
+   {
+    "page": 23,
+    "y": [
+     0.19799999999999998,
+     0.21
+    ],
+    "x": [
+     0.168,
+     0.78
+    ]
+   },
+   {
+    "page": 23,
+    "y": [
+     0.216,
+     0.228
+    ],
+    "x": [
+     0.168,
+     0.78
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The card showed the answer to a different question on the same page. The regions are this question's own answer.",
+  "evidence": "paper-trail-corpus/markingschemes/2018/LC033GLP000EV pp. 23, 23, 23"
+ },
+ "bus-2023-ol-s1-q3": {
+  "regions": [
+   {
+    "page": 9,
+    "y": [
+     0.518,
+     0.71
+    ],
+    "x": [
+     0.192,
+     0.79
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The card showed the answer to a different question on the same page. The regions are this question's own answer.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033GLP000EV pp. 9"
+ },
+ "bus-2018-hl-s3-q5b": {
+  "regions": [
+   {
+    "page": 50,
+    "y": [
+     0.2045,
+     0.8779
+    ],
+    "x": [
+     0.256,
+     0.797
+    ]
+   },
+   {
+    "page": 51,
+    "y": [
+     0.0894,
+     0.6234
+    ],
+    "x": [
+     0.256,
+     0.797
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2018/LC033ALP000EV pp. 50, 51"
+ },
+ "bus-2018-hl-s3-q6b": {
+  "regions": [
+   {
+    "page": 54,
+    "y": [
+     0.4085,
+     0.9061
+    ],
+    "x": [
+     0.264,
+     0.817
+    ]
+   },
+   {
+    "page": 55,
+    "y": [
+     0.1012,
+     0.6692
+    ],
+    "x": [
+     0.274,
+     0.821
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2018/LC033ALP000EV pp. 54, 55"
+ },
+ "bus-2022-hl-s1-q2": {
+  "regions": [
+   {
+    "page": 14,
+    "y": [
+     0.274,
+     0.287
+    ],
+    "x": [
+     0.197,
+     0.77
+    ]
+   },
+   {
+    "page": 14,
+    "y": [
+     0.291,
+     0.305
+    ],
+    "x": [
+     0.197,
+     0.77
+    ]
+   },
+   {
+    "page": 14,
+    "y": [
+     0.309,
+     0.34
+    ],
+    "x": [
+     0.197,
+     0.77
+    ]
+   },
+   {
+    "page": 14,
+    "y": [
+     0.345,
+     0.359
+    ],
+    "x": [
+     0.197,
+     0.77
+    ]
+   },
+   {
+    "page": 14,
+    "y": [
+     0.362,
+     0.377
+    ],
+    "x": [
+     0.197,
+     0.77
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The third answer is printed over two lines and was read as two answers; question 3 had run on into this one.",
+  "evidence": "paper-trail-corpus/markingschemes/2022/LC033ALP000EV.pdf p. 14, y 0.280–0.369"
+ },
+ "bus-2024-hl-s1-q9i": {
+  "excluded": true,
+  "why": "the answer is a typeset fraction whose digits the PDF's text layer holds wrongly (250,000 reads 222222, 000000)",
+  "evidence": "paper-trail-corpus/markingschemes/2024/LC033ALP000EV.pdf p. 20, y 0.15–0.20"
+ },
+ "bus-2014-hl-s3-q7c": {
+  "regions": [
+   {
+    "page": 38,
+    "y": [
+     0.565,
+     0.612
+    ],
+    "x": [
+     0.153,
+     0.856
+    ]
+   },
+   {
+    "page": 38,
+    "y": [
+     0.621,
+     0.652
+    ],
+    "x": [
+     0.153,
+     0.856
+    ]
+   },
+   {
+    "page": 38,
+    "y": [
+     0.657,
+     0.688
+    ],
+    "x": [
+     0.153,
+     0.856
+    ]
+   },
+   {
+    "page": 38,
+    "y": [
+     0.694,
+     0.724
+    ],
+    "x": [
+     0.153,
+     0.856
+    ]
+   },
+   {
+    "page": 38,
+    "y": [
+     0.727,
+     0.773
+    ],
+    "x": [
+     0.153,
+     0.856
+    ]
+   },
+   {
+    "page": 38,
+    "y": [
+     0.779,
+     0.793
+    ],
+    "x": [
+     0.153,
+     0.856
+    ]
+   },
+   {
+    "page": 38,
+    "y": [
+     0.796,
+     0.81
+    ],
+    "x": [
+     0.153,
+     0.856
+    ]
+   },
+   {
+    "page": 38,
+    "y": [
+     0.812,
+     0.826
+    ],
+    "x": [
+     0.153,
+     0.856
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "Every point was held in one row, with the scheme's closing word END offered as a second answer. One region per printed paragraph.",
+  "evidence": "paper-trail-corpus/markingschemes/2014/LC033ALP000EV.pdf pp. 38"
+ },
+ "bus-2016-hl-s3-q7c": {
+  "regions": [
+   {
+    "page": 45,
+    "y": [
+     0.415,
+     0.495
+    ],
+    "x": [
+     0.225,
+     0.823
+    ]
+   },
+   {
+    "page": 45,
+    "y": [
+     0.513,
+     0.577
+    ],
+    "x": [
+     0.225,
+     0.823
+    ]
+   },
+   {
+    "page": 45,
+    "y": [
+     0.595,
+     0.659
+    ],
+    "x": [
+     0.225,
+     0.823
+    ]
+   },
+   {
+    "page": 45,
+    "y": [
+     0.677,
+     0.691
+    ],
+    "x": [
+     0.225,
+     0.823
+    ]
+   },
+   {
+    "page": 45,
+    "y": [
+     0.71,
+     0.773
+    ],
+    "x": [
+     0.225,
+     0.823
+    ]
+   },
+   {
+    "page": 45,
+    "y": [
+     0.792,
+     0.888
+    ],
+    "x": [
+     0.225,
+     0.823
+    ]
+   },
+   {
+    "page": 46,
+    "y": [
+     0.087,
+     0.183
+    ],
+    "x": [
+     0.225,
+     0.823
+    ]
+   },
+   {
+    "page": 46,
+    "y": [
+     0.202,
+     0.232
+    ],
+    "x": [
+     0.225,
+     0.823
+    ]
+   },
+   {
+    "page": 46,
+    "y": [
+     0.251,
+     0.281
+    ],
+    "x": [
+     0.225,
+     0.823
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "Every point was held in one row, with the scheme's closing word END offered as a second answer. One region per printed paragraph.",
+  "evidence": "paper-trail-corpus/markingschemes/2016/LC033ALP000EV.pdf pp. 45, 46"
+ },
+ "bus-2017-ol-s2-q5bi": {
+  "regions": [
+   {
+    "page": 20,
+    "y": [
+     0.219,
+     0.231
+    ],
+    "x": [
+     0.175,
+     0.817
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The card showed the answer to a different part of the question. The regions are this part's own answer.",
+  "evidence": "paper-trail-corpus/markingschemes/2017/LC033GLP000EV.pdf pp. 20"
+ },
+ "bus-2019-ol-s2-q6ai": {
+  "regions": [
+   {
+    "page": 20,
+    "y": [
+     0.178,
+     0.21
+    ],
+    "x": [
+     0.168,
+     0.799
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The card showed the answer to a different part of the question. The regions are this part's own answer.",
+  "evidence": "paper-trail-corpus/markingschemes/2019/LC033GLP000EV.pdf pp. 20"
+ },
+ "bus-2018-hl-s1-q5i": {
+  "regions": [
+   {
+    "page": 18,
+    "y": [
+     0.13,
+     0.145
+    ],
+    "x": [
+     0.35,
+     0.6
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The card showed the answer to a different part of the question. The regions are this part's own answer.",
+  "evidence": "paper-trail-corpus/markingschemes/2018/LC033ALP000EV.pdf pp. 18"
+ },
+ "bus-2018-hl-s1-q5ii": {
+  "regions": [
+   {
+    "page": 18,
+    "y": [
+     0.158,
+     0.17
+    ],
+    "x": [
+     0.35,
+     0.6
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "Part (iii)'s answer had run on into this one.",
+  "evidence": "paper-trail-corpus/markingschemes/2018/LC033ALP000EV.pdf pp. 18"
+ },
+ "bus-2013-ol-s1-q4": {
+  "regions": [
+   {
+    "page": 9,
+    "y": [
+     0.53,
+     0.542
+    ],
+    "x": [
+     0.17,
+     0.28
+    ]
+   },
+   {
+    "page": 9,
+    "y": [
+     0.53,
+     0.542
+    ],
+    "x": [
+     0.285,
+     0.38
+    ]
+   },
+   {
+    "page": 9,
+    "y": [
+     0.53,
+     0.542
+    ],
+    "x": [
+     0.385,
+     0.475
+    ]
+   },
+   {
+    "page": 9,
+    "y": [
+     0.53,
+     0.542
+    ],
+    "x": [
+     0.476,
+     0.6
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The answers to questions 2 and 3 were read into this one.",
+  "evidence": "paper-trail-corpus/markingschemes/2013/LC033GLP000EV.pdf pp. 9"
+ },
+ "bus-2021-ol-s1-q5": {
+  "regions": [
+   {
+    "page": 5,
+    "y": [
+     0.172,
+     0.186
+    ],
+    "x": [
+     0.38,
+     0.8
+    ]
+   },
+   {
+    "page": 5,
+    "y": [
+     0.172,
+     0.186
+    ],
+    "x": [
+     0.3,
+     0.38
+    ],
+    "ticked": true
+   },
+   {
+    "page": 5,
+    "y": [
+     0.19999999999999998,
+     0.214
+    ],
+    "x": [
+     0.38,
+     0.8
+    ]
+   },
+   {
+    "page": 5,
+    "y": [
+     0.19999999999999998,
+     0.214
+    ],
+    "x": [
+     0.3,
+     0.38
+    ],
+    "ticked": true
+   },
+   {
+    "page": 5,
+    "y": [
+     0.227,
+     0.24100000000000002
+    ],
+    "x": [
+     0.38,
+     0.8
+    ]
+   },
+   {
+    "page": 5,
+    "y": [
+     0.227,
+     0.24100000000000002
+    ],
+    "x": [
+     0.3,
+     0.38
+    ],
+    "ticked": true
+   },
+   {
+    "page": 5,
+    "y": [
+     0.255,
+     0.269
+    ],
+    "x": [
+     0.38,
+     0.8
+    ]
+   },
+   {
+    "page": 5,
+    "y": [
+     0.255,
+     0.269
+    ],
+    "x": [
+     0.3,
+     0.38
+    ],
+    "ticked": true
+   }
+  ],
+  "mode": "column",
+  "why": "A small table the text layer reads across its cells. Each row's cells are read in turn.",
+  "evidence": "paper-trail-corpus/markingschemes/2021/LC033GLP000EV.pdf pp. 5"
+ },
+ "bus-2021-ol-s1-q7": {
+  "regions": [
+   {
+    "page": 5,
+    "y": [
+     0.487,
+     0.52
+    ],
+    "x": [
+     0.2,
+     0.43
+    ]
+   },
+   {
+    "page": 5,
+    "y": [
+     0.487,
+     0.52
+    ],
+    "x": [
+     0.455,
+     0.82
+    ],
+    "ticked": true
+   },
+   {
+    "page": 5,
+    "y": [
+     0.529,
+     0.561
+    ],
+    "x": [
+     0.2,
+     0.43
+    ]
+   },
+   {
+    "page": 5,
+    "y": [
+     0.529,
+     0.561
+    ],
+    "x": [
+     0.455,
+     0.82
+    ],
+    "ticked": true
+   },
+   {
+    "page": 5,
+    "y": [
+     0.57,
+     0.602
+    ],
+    "x": [
+     0.2,
+     0.43
+    ]
+   },
+   {
+    "page": 5,
+    "y": [
+     0.57,
+     0.602
+    ],
+    "x": [
+     0.455,
+     0.82
+    ],
+    "ticked": true
+   }
+  ],
+  "mode": "column",
+  "why": "A small table the text layer reads across its cells. Each row's cells are read in turn.",
+  "evidence": "paper-trail-corpus/markingschemes/2021/LC033GLP000EV.pdf pp. 5"
+ },
+ "bus-2022-hl-s1-q9": {
+  "regions": [
+   {
+    "page": 18,
+    "y": [
+     0.268,
+     0.316
+    ],
+    "x": [
+     0.3,
+     0.455
+    ]
+   },
+   {
+    "page": 18,
+    "y": [
+     0.268,
+     0.316
+    ],
+    "x": [
+     0.455,
+     0.65
+    ],
+    "ticked": true
+   },
+   {
+    "page": 18,
+    "y": [
+     0.268,
+     0.316
+    ],
+    "x": [
+     0.65,
+     0.79
+    ],
+    "ticked": true
+   },
+   {
+    "page": 18,
+    "y": [
+     0.334,
+     0.398
+    ],
+    "x": [
+     0.3,
+     0.455
+    ]
+   },
+   {
+    "page": 18,
+    "y": [
+     0.334,
+     0.398
+    ],
+    "x": [
+     0.455,
+     0.65
+    ],
+    "ticked": true
+   },
+   {
+    "page": 18,
+    "y": [
+     0.334,
+     0.398
+    ],
+    "x": [
+     0.65,
+     0.79
+    ],
+    "ticked": true
+   },
+   {
+    "page": 18,
+    "y": [
+     0.4,
+     0.448
+    ],
+    "x": [
+     0.3,
+     0.455
+    ]
+   },
+   {
+    "page": 18,
+    "y": [
+     0.4,
+     0.448
+    ],
+    "x": [
+     0.455,
+     0.65
+    ],
+    "ticked": true
+   },
+   {
+    "page": 18,
+    "y": [
+     0.4,
+     0.448
+    ],
+    "x": [
+     0.65,
+     0.79
+    ],
+    "ticked": true
+   },
+   {
+    "page": 18,
+    "y": [
+     0.466,
+     0.563
+    ],
+    "x": [
+     0.3,
+     0.455
+    ]
+   },
+   {
+    "page": 18,
+    "y": [
+     0.466,
+     0.563
+    ],
+    "x": [
+     0.455,
+     0.65
+    ],
+    "ticked": true
+   },
+   {
+    "page": 18,
+    "y": [
+     0.466,
+     0.563
+    ],
+    "x": [
+     0.65,
+     0.79
+    ],
+    "ticked": true
+   }
+  ],
+  "mode": "column",
+  "why": "A small table the text layer reads across its cells. Each row's cells are read in turn.",
+  "evidence": "paper-trail-corpus/markingschemes/2022/LC033ALP000EV.pdf pp. 18"
+ },
+ "bus-2023-ol-s1-q4": {
+  "regions": [
+   {
+    "page": 10,
+    "y": [
+     0.085,
+     0.1
+    ],
+    "x": [
+     0.25,
+     0.69
+    ]
+   },
+   {
+    "page": 10,
+    "y": [
+     0.085,
+     0.1
+    ],
+    "x": [
+     0.69,
+     0.8
+    ],
+    "ticked": true
+   },
+   {
+    "page": 10,
+    "y": [
+     0.11,
+     0.142
+    ],
+    "x": [
+     0.25,
+     0.69
+    ]
+   },
+   {
+    "page": 10,
+    "y": [
+     0.11,
+     0.142
+    ],
+    "x": [
+     0.69,
+     0.8
+    ],
+    "ticked": true
+   },
+   {
+    "page": 10,
+    "y": [
+     0.148,
+     0.18
+    ],
+    "x": [
+     0.25,
+     0.69
+    ]
+   },
+   {
+    "page": 10,
+    "y": [
+     0.148,
+     0.18
+    ],
+    "x": [
+     0.69,
+     0.8
+    ],
+    "ticked": true
+   },
+   {
+    "page": 10,
+    "y": [
+     0.19,
+     0.206
+    ],
+    "x": [
+     0.25,
+     0.69
+    ]
+   },
+   {
+    "page": 10,
+    "y": [
+     0.19,
+     0.206
+    ],
+    "x": [
+     0.69,
+     0.8
+    ],
+    "ticked": true
+   }
+  ],
+  "mode": "column",
+  "why": "A small table the text layer reads across its cells. Each row's cells are read in turn.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033GLP000EV.pdf pp. 10"
+ },
+ "bus-2023-ol-s1-q12": {
+  "regions": [
+   {
+    "page": 12,
+    "y": [
+     0.636,
+     0.669
+    ],
+    "x": [
+     0.52,
+     0.8
+    ]
+   },
+   {
+    "page": 12,
+    "y": [
+     0.636,
+     0.669
+    ],
+    "x": [
+     0.2,
+     0.52
+    ],
+    "ticked": true
+   },
+   {
+    "page": 12,
+    "y": [
+     0.671,
+     0.722
+    ],
+    "x": [
+     0.52,
+     0.8
+    ]
+   },
+   {
+    "page": 12,
+    "y": [
+     0.671,
+     0.722
+    ],
+    "x": [
+     0.2,
+     0.52
+    ],
+    "ticked": true
+   },
+   {
+    "page": 12,
+    "y": [
+     0.724,
+     0.774
+    ],
+    "x": [
+     0.52,
+     0.8
+    ]
+   },
+   {
+    "page": 12,
+    "y": [
+     0.724,
+     0.774
+    ],
+    "x": [
+     0.2,
+     0.52
+    ],
+    "ticked": true
+   }
+  ],
+  "mode": "column",
+  "why": "A small table the text layer reads across its cells. Each row's cells are read in turn.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033GLP000EV.pdf pp. 12"
+ },
+ "bus-2024-ol-s1-q13": {
+  "regions": [
+   {
+    "page": 10,
+    "y": [
+     0.75,
+     0.764
+    ],
+    "x": [
+     0.19,
+     0.32
+    ]
+   },
+   {
+    "page": 10,
+    "y": [
+     0.75,
+     0.764
+    ],
+    "x": [
+     0.325,
+     0.45
+    ]
+   },
+   {
+    "page": 10,
+    "y": [
+     0.75,
+     0.764
+    ],
+    "x": [
+     0.455,
+     0.58
+    ]
+   },
+   {
+    "page": 10,
+    "y": [
+     0.75,
+     0.764
+    ],
+    "x": [
+     0.59,
+     0.75
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "A small table the text layer reads across its cells. Each row's cells are read in turn.",
+  "evidence": "paper-trail-corpus/markingschemes/2024/LC033GLP000EV.pdf pp. 10"
+ },
+ "bus-2015-ol-s2-q1d": {
+  "regions": [
+   {
+    "page": 12,
+    "y": [
+     0.61,
+     0.64
+    ],
+    "x": [
+     0.2,
+     0.8
+    ]
+   },
+   {
+    "page": 12,
+    "y": [
+     0.643,
+     0.675
+    ],
+    "x": [
+     0.2,
+     0.8
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The two printed advertisements were read across each other into the answer.",
+  "evidence": "paper-trail-corpus/markingschemes/2015/LC033GLP000EV.pdf pp. 12"
+ },
+ "bus-2015-ol-s2-q1eii": {
+  "regions": [
+   {
+    "page": 12,
+    "y": [
+     0.821,
+     0.835
+    ],
+    "x": [
+     0.23,
+     0.34
+    ]
+   },
+   {
+    "page": 12,
+    "y": [
+     0.821,
+     0.835
+    ],
+    "x": [
+     0.345,
+     0.46
+    ]
+   },
+   {
+    "page": 12,
+    "y": [
+     0.821,
+     0.835
+    ],
+    "x": [
+     0.465,
+     0.6
+    ]
+   },
+   {
+    "page": 12,
+    "y": [
+     0.838,
+     0.852
+    ],
+    "x": [
+     0.23,
+     0.34
+    ]
+   },
+   {
+    "page": 12,
+    "y": [
+     0.838,
+     0.852
+    ],
+    "x": [
+     0.345,
+     0.46
+    ]
+   },
+   {
+    "page": 12,
+    "y": [
+     0.838,
+     0.852
+    ],
+    "x": [
+     0.465,
+     0.6
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "A small table the text layer reads across its cells. Each row's cells are read in turn.",
+  "evidence": "paper-trail-corpus/markingschemes/2015/LC033GLP000EV.pdf pp. 12"
+ },
+ "bus-2024-hl-s3-q4c": {
+  "regions": [
+   {
+    "page": 45,
+    "y": [
+     0.21,
+     0.835
+    ],
+    "x": [
+     0.233,
+     0.834
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2024/LC033ALP000EV.pdf pp. 45"
+ },
+ "bus-2025-hl-s3-q2b": {
+  "regions": [
+   {
+    "page": 29,
+    "y": [
+     0.178,
+     0.905
+    ],
+    "x": [
+     0.212,
+     0.797
+    ]
+   },
+   {
+    "page": 30,
+    "y": [
+     0.108,
+     0.33
+    ],
+    "x": [
+     0.212,
+     0.797
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2025/LC033ALP000EV.pdf pp. 29, 30"
+ },
+ "bus-2025-hl-s3-q7a": {
+  "regions": [
+   {
+    "page": 46,
+    "y": [
+     0.2,
+     0.79
+    ],
+    "x": [
+     0.211,
+     0.802
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The table's side column (the marks, the examiner's notes) was read into the answer. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2025/LC033ALP000EV.pdf pp. 46"
+ },
+ "bus-2018-hl-s2-abq-b-ii": {
+  "regions": [
+   {
+    "page": 25,
+    "y": [
+     0.372,
+     0.875
+    ],
+    "x": [
+     0.248,
+     0.823
+    ]
+   },
+   {
+    "page": 26,
+    "y": [
+     0.087,
+     0.557
+    ],
+    "x": [
+     0.248,
+     0.823
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2018/LC033ALP000EV.pdf pp. 25, 26"
+ },
+ "bus-2023-hl-s3-q8c1": {
+  "regions": [
+   {
+    "page": 60,
+    "y": [
+     0.32,
+     0.54
+    ],
+    "x": [
+     0.228,
+     0.78
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiners' key to annotations, printed after the scheme's last answer, was read into this one.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033ALP000EV.pdf pp. 60"
+ },
+ "bus-2023-hl-s3-q8c2": {
+  "regions": [
+   {
+    "page": 60,
+    "y": [
+     0.32,
+     0.54
+    ],
+    "x": [
+     0.228,
+     0.78
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiners' key to annotations, printed after the scheme's last answer, was read into this one.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033ALP000EV.pdf pp. 60"
+ },
+ "bus-2023-hl-s3-q8c3": {
+  "regions": [
+   {
+    "page": 60,
+    "y": [
+     0.32,
+     0.54
+    ],
+    "x": [
+     0.228,
+     0.78
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiners' key to annotations, printed after the scheme's last answer, was read into this one.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033ALP000EV.pdf pp. 60"
+ },
+ "bus-2011-hl-s3-q4b-ii": {
+  "regions": [
+   {
+    "page": 32,
+    "y": [
+     0.3,
+     0.33
+    ],
+    "x": [
+     0.385,
+     0.62
+    ]
+   },
+   {
+    "page": 32,
+    "y": [
+     0.3,
+     0.33
+    ],
+    "x": [
+     0.15,
+     0.385
+    ],
+    "ticked": true
+   },
+   {
+    "page": 32,
+    "y": [
+     0.396,
+     0.41
+    ],
+    "x": [
+     0.385,
+     0.62
+    ]
+   },
+   {
+    "page": 32,
+    "y": [
+     0.366,
+     0.398
+    ],
+    "x": [
+     0.15,
+     0.385
+    ],
+    "ticked": true
+   },
+   {
+    "page": 32,
+    "y": [
+     0.44,
+     0.453
+    ],
+    "x": [
+     0.385,
+     0.62
+    ]
+   },
+   {
+    "page": 32,
+    "y": [
+     0.416,
+     0.446
+    ],
+    "x": [
+     0.15,
+     0.385
+    ],
+    "ticked": true
+   },
+   {
+    "page": 32,
+    "y": [
+     0.481,
+     0.495
+    ],
+    "x": [
+     0.385,
+     0.62
+    ]
+   },
+   {
+    "page": 32,
+    "y": [
+     0.465,
+     0.512
+    ],
+    "x": [
+     0.15,
+     0.385
+    ],
+    "ticked": true
+   },
+   {
+    "page": 32,
+    "y": [
+     0.524,
+     0.538
+    ],
+    "x": [
+     0.385,
+     0.62
+    ]
+   },
+   {
+    "page": 32,
+    "y": [
+     0.53,
+     0.544
+    ],
+    "x": [
+     0.15,
+     0.385
+    ],
+    "ticked": true
+   },
+   {
+    "page": 32,
+    "y": [
+     0.642,
+     0.69
+    ],
+    "x": [
+     0.212,
+     0.97
+    ]
+   },
+   {
+    "page": 32,
+    "y": [
+     0.692,
+     0.804
+    ],
+    "x": [
+     0.212,
+     0.97
+    ]
+   },
+   {
+    "page": 32,
+    "y": [
+     0.82,
+     0.867
+    ],
+    "x": [
+     0.212,
+     0.97
+    ]
+   },
+   {
+    "page": 32,
+    "y": [
+     0.883,
+     0.913
+    ],
+    "x": [
+     0.212,
+     0.97
+    ]
+   },
+   {
+    "page": 33,
+    "y": [
+     0.07,
+     0.115
+    ],
+    "x": [
+     0.212,
+     0.97
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The labels of the drawn pyramid were read across each other. Each level is read with its own label, then the text below.",
+  "evidence": "paper-trail-corpus/markingschemes/2011/LC033ALP000EV.pdf pp. 32, 33"
+ },
+ "bus-2015-ol-s2-q8c": {
+  "excluded": true,
+  "why": "the answer is a drawn product life cycle; the text layer holds only its labels, read across each other",
+  "evidence": "paper-trail-corpus/markingschemes/2015/LC033GLP000EV.pdf p. 23"
+ },
+ "bus-2018-ol-s2-q7d": {
+  "excluded": true,
+  "why": "the answer is a drawn channel of distribution; the text layer holds only its labels, read across each other",
+  "evidence": "paper-trail-corpus/markingschemes/2018/LC033GLP000EV.pdf p. 24"
+ },
+ "bus-2024-ol-s2-q8bii": {
+  "excluded": true,
+  "why": "the answer is a drawn channel of distribution; the text layer holds only its labels, read across each other",
+  "evidence": "paper-trail-corpus/markingschemes/2024/LC033GLP000EV.pdf p. 32"
+ },
+ "bus-2019-ol-s2-q2a": {
+  "excluded": true,
+  "why": "the answer is a drawn chart, as bars or as a line; the text layer holds only its labels, read across each other",
+  "evidence": "paper-trail-corpus/markingschemes/2019/LC033GLP000EV.pdf p. 11"
+ },
+ "bus-2026-ol-s2-q3a": {
+  "excluded": true,
+  "why": "the answer is a drawn chart, as bars or as a line; the text layer holds only its labels, read across each other",
+  "evidence": "paper-trail-corpus/markingschemes/2026/LC033GLP000EV.pdf p. 19"
+ },
+ "bus-2013-ol-s2-q6e": {
+  "regions": [
+   {
+    "page": 21,
+    "y": [
+     0.662,
+     0.819
+    ],
+    "x": [
+     0.17,
+     0.52
+    ],
+    "head": true
+   },
+   {
+    "page": 21,
+    "y": [
+     0.662,
+     0.819
+    ],
+    "x": [
+     0.52,
+     0.83
+    ],
+    "head": true
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2013/LC033GLP000EV.pdf pp. 21"
+ },
+ "bus-2014-ol-s2-q6e": {
+  "regions": [
+   {
+    "page": 24,
+    "y": [
+     0.502,
+     0.732
+    ],
+    "x": [
+     0.193,
+     0.818
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2014/LC033GLP000EV.pdf pp. 24"
+ },
+ "bus-2015-ol-s2-q2a": {
+  "regions": [
+   {
+    "page": 13,
+    "y": [
+     0.183,
+     0.259
+    ],
+    "x": [
+     0.168,
+     0.805
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2015/LC033GLP000EV.pdf pp. 13"
+ },
+ "bus-2015-ol-s2-q2b": {
+  "regions": [
+   {
+    "page": 13,
+    "y": [
+     0.292,
+     0.469
+    ],
+    "x": [
+     0.168,
+     0.805
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2015/LC033GLP000EV.pdf pp. 13"
+ },
+ "bus-2015-ol-s2-q4d": {
+  "regions": [
+   {
+    "page": 16,
+    "y": [
+     0.193,
+     0.491
+    ],
+    "x": [
+     0.168,
+     0.816
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2015/LC033GLP000EV.pdf pp. 16"
+ },
+ "bus-2015-ol-s2-q5b": {
+  "regions": [
+   {
+    "page": 17,
+    "y": [
+     0.612,
+     0.831
+    ],
+    "x": [
+     0.168,
+     0.793
+    ]
+   },
+   {
+    "page": 18,
+    "y": [
+     0.142,
+     0.264
+    ],
+    "x": [
+     0.168,
+     0.793
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2015/LC033GLP000EV.pdf pp. 17, 18"
+ },
+ "bus-2015-ol-s2-q5e": {
+  "regions": [
+   {
+    "page": 18,
+    "y": [
+     0.618,
+     0.837
+    ],
+    "x": [
+     0.168,
+     0.793
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2015/LC033GLP000EV.pdf pp. 18"
+ },
+ "bus-2015-ol-s2-q7e": {
+  "regions": [
+   {
+    "page": 22,
+    "y": [
+     0.399,
+     0.707
+    ],
+    "x": [
+     0.168,
+     0.828
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2015/LC033GLP000EV.pdf pp. 22"
+ },
+ "bus-2016-ol-s2-q3ai": {
+  "regions": [
+   {
+    "page": 18,
+    "y": [
+     0.253,
+     0.269
+    ],
+    "x": [
+     0.175,
+     0.817
+    ]
+   },
+   {
+    "page": 18,
+    "y": [
+     0.282,
+     0.316
+    ],
+    "x": [
+     0.175,
+     0.817
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2016/LC033GLP000EV.pdf pp. 18"
+ },
+ "bus-2016-ol-s2-q3aii": {
+  "regions": [
+   {
+    "page": 18,
+    "y": [
+     0.329,
+     0.343
+    ],
+    "x": [
+     0.24,
+     0.817
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2016/LC033GLP000EV.pdf pp. 18"
+ },
+ "bus-2017-hl-s2-abq-a": {
+  "regions": [
+   {
+    "page": 19,
+    "y": [
+     0.317,
+     0.839
+    ],
+    "x": [
+     0.25,
+     0.807
+    ]
+   },
+   {
+    "page": 20,
+    "y": [
+     0.087,
+     0.416
+    ],
+    "x": [
+     0.25,
+     0.807
+    ]
+   },
+   {
+    "page": 21,
+    "y": [
+     0.128,
+     0.77
+    ],
+    "x": [
+     0.246,
+     0.759
+    ]
+   },
+   {
+    "page": 19,
+    "y": [
+     0.839,
+     0.906
+    ],
+    "x": [
+     0.25,
+     0.807
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2017/LC033ALP000EV.pdf pp. 19, 20, 21"
+ },
+ "bus-2017-hl-s2-abq-b": {
+  "regions": [
+   {
+    "page": 22,
+    "y": [
+     0.18,
+     0.77
+    ],
+    "x": [
+     0.248,
+     0.847
+    ]
+   },
+   {
+    "page": 23,
+    "y": [
+     0.07,
+     0.277
+    ],
+    "x": [
+     0.25,
+     0.847
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2017/LC033ALP000EV.pdf pp. 22, 23"
+ },
+ "bus-2017-hl-s2-abq-c-ii": {
+  "regions": [
+   {
+    "page": 24,
+    "y": [
+     0.148,
+     0.215
+    ],
+    "x": [
+     0.251,
+     0.811
+    ]
+   },
+   {
+    "page": 24,
+    "y": [
+     0.269,
+     0.898
+    ],
+    "x": [
+     0.251,
+     0.811
+    ]
+   },
+   {
+    "page": 25,
+    "y": [
+     0.07,
+     0.695
+    ],
+    "x": [
+     0.251,
+     0.811
+    ]
+   },
+   {
+    "page": 25,
+    "y": [
+     0.797,
+     0.868
+    ],
+    "x": [
+     0.2,
+     0.811
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2017/LC033ALP000EV.pdf pp. 24, 25"
+ },
+ "bus-2017-ol-s2-q4a": {
+  "regions": [
+   {
+    "page": 18,
+    "y": [
+     0.144,
+     0.431
+    ],
+    "x": [
+     0.175,
+     0.817
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2017/LC033GLP000EV.pdf pp. 18"
+ },
+ "bus-2017-ol-s2-q4e": {
+  "regions": [
+   {
+    "page": 19,
+    "y": [
+     0.282,
+     0.339
+    ],
+    "x": [
+     0.175,
+     0.817
+    ]
+   },
+   {
+    "page": 19,
+    "y": [
+     0.347,
+     0.379
+    ],
+    "x": [
+     0.175,
+     0.817
+    ]
+   },
+   {
+    "page": 19,
+    "y": [
+     0.387,
+     0.54
+    ],
+    "x": [
+     0.175,
+     0.817
+    ],
+    "head": true
+   },
+   {
+    "page": 19,
+    "y": [
+     0.555,
+     0.609
+    ],
+    "x": [
+     0.175,
+     0.817
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2017/LC033GLP000EV.pdf pp. 19"
+ },
+ "bus-2017-hl-s3-q1a-ii": {
+  "regions": [
+   {
+    "page": 26,
+    "y": [
+     0.559,
+     0.574
+    ],
+    "x": [
+     0.25,
+     0.848
+    ]
+   },
+   {
+    "page": 26,
+    "y": [
+     0.632,
+     0.682
+    ],
+    "x": [
+     0.25,
+     0.848
+    ]
+   },
+   {
+    "page": 26,
+    "y": [
+     0.701,
+     0.805
+    ],
+    "x": [
+     0.25,
+     0.848
+    ],
+    "head": true
+   },
+   {
+    "page": 27,
+    "y": [
+     0.105,
+     0.137
+    ],
+    "x": [
+     0.25,
+     0.848
+    ]
+   },
+   {
+    "page": 27,
+    "y": [
+     0.157,
+     0.297
+    ],
+    "x": [
+     0.25,
+     0.848
+    ]
+   },
+   {
+    "page": 27,
+    "y": [
+     0.315,
+     0.348
+    ],
+    "x": [
+     0.25,
+     0.848
+    ]
+   },
+   {
+    "page": 27,
+    "y": [
+     0.385,
+     0.489
+    ],
+    "x": [
+     0.25,
+     0.848
+    ],
+    "head": true
+   },
+   {
+    "page": 27,
+    "y": [
+     0.508,
+     0.577
+    ],
+    "x": [
+     0.25,
+     0.848
+    ],
+    "head": true
+   },
+   {
+    "page": 27,
+    "y": [
+     0.609,
+     0.625
+    ],
+    "x": [
+     0.25,
+     0.848
+    ]
+   },
+   {
+    "page": 27,
+    "y": [
+     0.647,
+     0.699
+    ],
+    "x": [
+     0.25,
+     0.848
+    ]
+   },
+   {
+    "page": 27,
+    "y": [
+     0.717,
+     0.839
+    ],
+    "x": [
+     0.25,
+     0.848
+    ],
+    "head": true
+   },
+   {
+    "page": 28,
+    "y": [
+     0.087,
+     0.155
+    ],
+    "x": [
+     0.25,
+     0.848
+    ]
+   },
+   {
+    "page": 28,
+    "y": [
+     0.171,
+     0.187
+    ],
+    "x": [
+     0.25,
+     0.848
+    ]
+   },
+   {
+    "page": 28,
+    "y": [
+     0.192,
+     0.277
+    ],
+    "x": [
+     0.25,
+     0.848
+    ],
+    "head": true
+   },
+   {
+    "page": 28,
+    "y": [
+     0.297,
+     0.368
+    ],
+    "x": [
+     0.25,
+     0.848
+    ],
+    "head": true
+   },
+   {
+    "page": 28,
+    "y": [
+     0.387,
+     0.42
+    ],
+    "x": [
+     0.25,
+     0.848
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2017/LC033ALP000EV.pdf pp. 26, 27, 28"
+ },
+ "bus-2017-hl-s3-q1c-ii": {
+  "regions": [
+   {
+    "page": 30,
+    "y": [
+     0.247,
+     0.821
+    ],
+    "x": [
+     0.258,
+     0.841
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2017/LC033ALP000EV.pdf pp. 30"
+ },
+ "bus-2017-hl-s3-q2b-ii": {
+  "regions": [
+   {
+    "page": 32,
+    "y": [
+     0.362,
+     0.378
+    ],
+    "x": [
+     0.264,
+     0.778
+    ]
+   },
+   {
+    "page": 32,
+    "y": [
+     0.397,
+     0.5
+    ],
+    "x": [
+     0.25,
+     0.72
+    ],
+    "head": true
+   },
+   {
+    "page": 32,
+    "y": [
+     0.519,
+     0.604
+    ],
+    "x": [
+     0.25,
+     0.778
+    ],
+    "head": true
+   },
+   {
+    "page": 32,
+    "y": [
+     0.623,
+     0.743
+    ],
+    "x": [
+     0.25,
+     0.778
+    ],
+    "head": true
+   },
+   {
+    "page": 32,
+    "y": [
+     0.762,
+     0.848
+    ],
+    "x": [
+     0.25,
+     0.778
+    ],
+    "head": true
+   },
+   {
+    "page": 33,
+    "y": [
+     0.087,
+     0.155
+    ],
+    "x": [
+     0.254,
+     0.778
+    ],
+    "head": true
+   },
+   {
+    "page": 33,
+    "y": [
+     0.174,
+     0.242
+    ],
+    "x": [
+     0.254,
+     0.778
+    ],
+    "head": true
+   },
+   {
+    "page": 33,
+    "y": [
+     0.261,
+     0.277
+    ],
+    "x": [
+     0.254,
+     0.778
+    ]
+   },
+   {
+    "page": 33,
+    "y": [
+     0.296,
+     0.538
+    ],
+    "x": [
+     0.254,
+     0.778
+    ],
+    "head": true
+   },
+   {
+    "page": 33,
+    "y": [
+     0.557,
+     0.695
+    ],
+    "x": [
+     0.254,
+     0.778
+    ],
+    "head": true
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2017/LC033ALP000EV.pdf pp. 32, 33"
+ },
+ "bus-2017-hl-s3-q2c-ii": {
+  "regions": [
+   {
+    "page": 34,
+    "y": [
+     0.24,
+     0.256
+    ],
+    "x": [
+     0.26,
+     0.873
+    ]
+   },
+   {
+    "page": 34,
+    "y": [
+     0.293,
+     0.744
+    ],
+    "x": [
+     0.26,
+     0.873
+    ]
+   },
+   {
+    "page": 35,
+    "y": [
+     0.106,
+     0.122
+    ],
+    "x": [
+     0.265,
+     0.873
+    ]
+   },
+   {
+    "page": 35,
+    "y": [
+     0.18,
+     0.631
+    ],
+    "x": [
+     0.265,
+     0.873
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2017/LC033ALP000EV.pdf pp. 34, 35"
+ },
+ "bus-2017-hl-s3-q4c": {
+  "regions": [
+   {
+    "page": 42,
+    "y": [
+     0.182,
+     0.894
+    ],
+    "x": [
+     0.259,
+     0.861
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2017/LC033ALP000EV.pdf pp. 42"
+ },
+ "bus-2017-hl-s3-q6c-i": {
+  "regions": [
+   {
+    "page": 49,
+    "y": [
+     0.137,
+     0.573
+    ],
+    "x": [
+     0.235,
+     0.844
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2017/LC033ALP000EV.pdf pp. 49"
+ },
+ "bus-2018-hl-s1-q7b": {
+  "regions": [
+   {
+    "page": 19,
+    "y": [
+     0.382,
+     0.788
+    ],
+    "x": [
+     0.238,
+     0.793
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2018/LC033ALP000EV.pdf pp. 19"
+ },
+ "bus-2018-hl-s3-q2b": {
+  "regions": [
+   {
+    "page": 35,
+    "y": [
+     0.187,
+     0.902
+    ],
+    "x": [
+     0.258,
+     0.8
+    ]
+   },
+   {
+    "page": 36,
+    "y": [
+     0.067,
+     0.458
+    ],
+    "x": [
+     0.258,
+     0.8
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2018/LC033ALP000EV.pdf pp. 35, 36"
+ },
+ "bus-2018-hl-s3-q3a": {
+  "regions": [
+   {
+    "page": 38,
+    "y": [
+     0.28,
+     0.908
+    ],
+    "x": [
+     0.261,
+     0.795
+    ]
+   },
+   {
+    "page": 39,
+    "y": [
+     0.07,
+     0.786
+    ],
+    "x": [
+     0.261,
+     0.795
+    ],
+    "continues": true
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2018/LC033ALP000EV.pdf pp. 38, 39"
+ },
+ "bus-2018-hl-s3-q5a": {
+  "regions": [
+   {
+    "page": 48,
+    "y": [
+     0.183,
+     0.853
+    ],
+    "x": [
+     0.261,
+     0.831
+    ]
+   },
+   {
+    "page": 49,
+    "y": [
+     0.098,
+     0.264
+    ],
+    "x": [
+     0.261,
+     0.831
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2018/LC033ALP000EV.pdf pp. 48, 49"
+ },
+ "bus-2018-hl-s3-q6a": {
+  "regions": [
+   {
+    "page": 53,
+    "y": [
+     0.217,
+     0.547
+    ],
+    "x": [
+     0.264,
+     0.817
+    ]
+   },
+   {
+    "page": 53,
+    "y": [
+     0.567,
+     0.787
+    ],
+    "x": [
+     0.264,
+     0.817
+    ],
+    "head": true
+   },
+   {
+    "page": 53,
+    "y": [
+     0.807,
+     0.864
+    ],
+    "x": [
+     0.264,
+     0.817
+    ]
+   },
+   {
+    "page": 54,
+    "y": [
+     0.087,
+     0.279
+    ],
+    "x": [
+     0.25,
+     0.817
+    ],
+    "head": true
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2018/LC033ALP000EV.pdf pp. 53, 54"
+ },
+ "bus-2018-hl-s3-q7a-i-stages": {
+  "regions": [
+   {
+    "page": 57,
+    "y": [
+     0.494,
+     0.816
+    ],
+    "x": [
+     0.204,
+     0.803
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2018/LC033ALP000EV.pdf pp. 57"
+ },
+ "bus-2018-hl-s3-q7a-ii": {
+  "regions": [
+   {
+    "page": 58,
+    "y": [
+     0.123,
+     0.382
+    ],
+    "x": [
+     0.24,
+     0.809
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2018/LC033ALP000EV.pdf pp. 58"
+ },
+ "bus-2020-hl-s2-abq-b-i": {
+  "regions": [
+   {
+    "page": 23,
+    "y": [
+     0.15,
+     0.407
+    ],
+    "x": [
+     0.254,
+     0.853
+    ]
+   },
+   {
+    "page": 23,
+    "y": [
+     0.415,
+     0.499
+    ],
+    "x": [
+     0.254,
+     0.853
+    ],
+    "head": true
+   },
+   {
+    "page": 23,
+    "y": [
+     0.518,
+     0.815
+    ],
+    "x": [
+     0.254,
+     0.853
+    ]
+   },
+   {
+    "page": 23,
+    "y": [
+     0.817,
+     0.902
+    ],
+    "x": [
+     0.254,
+     0.853
+    ],
+    "head": true
+   },
+   {
+    "page": 24,
+    "y": [
+     0.066,
+     0.397
+    ],
+    "x": [
+     0.254,
+     0.853
+    ]
+   },
+   {
+    "page": 24,
+    "y": [
+     0.407,
+     0.507
+    ],
+    "x": [
+     0.254,
+     0.853
+    ],
+    "head": true
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2020/LC033ALP000EV.pdf pp. 23, 24"
+ },
+ "bus-2021-ol-s1-q6": {
+  "regions": [
+   {
+    "page": 5,
+    "y": [
+     0.346,
+     0.435
+    ],
+    "x": [
+     0.204,
+     0.748
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2021/LC033GLP000EV.pdf pp. 5"
+ },
+ "bus-2021-ol-s2-q2dii": {
+  "regions": [
+   {
+    "page": 11,
+    "y": [
+     0.217,
+     0.425
+    ],
+    "x": [
+     0.152,
+     0.823
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2021/LC033GLP000EV.pdf pp. 11"
+ },
+ "bus-2021-hl-s3-q1b": {
+  "regions": [
+   {
+    "page": 29,
+    "y": [
+     0.155,
+     0.797
+    ],
+    "x": [
+     0.246,
+     0.786
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2021/LC033ALP000EV.pdf pp. 29"
+ },
+ "bus-2022-hl-s2-abq-c-i": {
+  "regions": [
+   {
+    "page": 25,
+    "y": [
+     0.133,
+     0.781
+    ],
+    "x": [
+     0.22,
+     0.813
+    ]
+   },
+   {
+    "page": 26,
+    "y": [
+     0.041,
+     0.372
+    ],
+    "x": [
+     0.22,
+     0.813
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2022/LC033ALP000EV.pdf pp. 25, 26"
+ },
+ "bus-2022-hl-s3-q2a": {
+  "regions": [
+   {
+    "page": 31,
+    "y": [
+     0.73,
+     0.917
+    ],
+    "x": [
+     0.211,
+     0.858
+    ]
+   },
+   {
+    "page": 32,
+    "y": [
+     0.06,
+     0.387
+    ],
+    "x": [
+     0.211,
+     0.858
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2022/LC033ALP000EV.pdf pp. 31, 32"
+ },
+ "bus-2022-hl-s3-q8b": {
+  "regions": [
+   {
+    "page": 56,
+    "y": [
+     0.097,
+     0.707
+    ],
+    "x": [
+     0.198,
+     0.862
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2022/LC033ALP000EV.pdf pp. 56"
+ },
+ "bus-2023-hl-s1-q3b": {
+  "regions": [
+   {
+    "page": 17,
+    "y": [
+     0.347,
+     0.362
+    ],
+    "x": [
+     0.236,
+     0.778
+    ]
+   },
+   {
+    "page": 17,
+    "y": [
+     0.377,
+     0.395
+    ],
+    "x": [
+     0.236,
+     0.778
+    ]
+   },
+   {
+    "page": 17,
+    "y": [
+     0.407,
+     0.421
+    ],
+    "x": [
+     0.236,
+     0.778
+    ]
+   },
+   {
+    "page": 17,
+    "y": [
+     0.433,
+     0.453
+    ],
+    "x": [
+     0.236,
+     0.778
+    ]
+   },
+   {
+    "page": 17,
+    "y": [
+     0.493,
+     0.507
+    ],
+    "x": [
+     0.236,
+     0.778
+    ]
+   },
+   {
+    "page": 17,
+    "y": [
+     0.519,
+     0.537
+    ],
+    "x": [
+     0.236,
+     0.778
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033ALP000EV.pdf pp. 17"
+ },
+ "bus-2024-hl-s3-q3aii": {
+  "regions": [
+   {
+    "page": 38,
+    "y": [
+     0.496,
+     0.848
+    ],
+    "x": [
+     0.236,
+     0.833
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2024/LC033ALP000EV.pdf pp. 38"
+ },
+ "bus-2025-hl-s3-q7c": {
+  "regions": [
+   {
+    "page": 48,
+    "y": [
+     0.159,
+     0.61
+    ],
+    "x": [
+     0.211,
+     0.817
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2025/LC033ALP000EV.pdf pp. 48"
+ },
+ "bus-2026-hl-s2-abq-a": {
+  "regions": [
+   {
+    "page": 22,
+    "y": [
+     0.287,
+     0.871
+    ],
+    "x": [
+     0.211,
+     0.807
+    ]
+   },
+   {
+    "page": 23,
+    "y": [
+     0.155,
+     0.278
+    ],
+    "x": [
+     0.218,
+     0.775
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2026/LC033ALP000EV.pdf pp. 22, 23"
+ },
+ "bus-2026-hl-s3-q1a-ii": {
+  "regions": [
+   {
+    "page": 29,
+    "y": [
+     0.503,
+     0.623
+    ],
+    "x": [
+     0.217,
+     0.798
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2026/LC033ALP000EV.pdf pp. 29"
+ },
+ "bus-2026-hl-s3-q2a": {
+  "regions": [
+   {
+    "page": 34,
+    "y": [
+     0.163,
+     0.875
+    ],
+    "x": [
+     0.213,
+     0.797
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2026/LC033ALP000EV.pdf pp. 34"
+ },
+ "bus-2026-hl-s3-q2b": {
+  "regions": [
+   {
+    "page": 35,
+    "y": [
+     0.161,
+     0.769
+    ],
+    "x": [
+     0.212,
+     0.797
+    ]
+   },
+   {
+    "page": 36,
+    "y": [
+     0.12,
+     0.901
+    ],
+    "x": [
+     0.212,
+     0.797
+    ]
+   },
+   {
+    "page": 37,
+    "y": [
+     0.122,
+     0.26
+    ],
+    "x": [
+     0.212,
+     0.797
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2026/LC033ALP000EV.pdf pp. 35, 36, 37"
+ },
+ "bus-2026-hl-s3-q3b-ii": {
+  "regions": [
+   {
+    "page": 42,
+    "y": [
+     0.139,
+     0.87
+    ],
+    "x": [
+     0.22,
+     0.818
+    ]
+   },
+   {
+    "page": 43,
+    "y": [
+     0.107,
+     0.782
+    ],
+    "x": [
+     0.216,
+     0.817
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2026/LC033ALP000EV.pdf pp. 42, 43"
+ },
+ "bus-2026-hl-s3-q5b": {
+  "regions": [
+   {
+    "page": 52,
+    "y": [
+     0.185,
+     0.897
+    ],
+    "x": [
+     0.211,
+     0.818
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2026/LC033ALP000EV.pdf pp. 52"
+ },
+ "bus-2026-hl-s1-q10iii": {
+  "regions": [
+   {
+    "page": 19,
+    "y": [
+     0.673,
+     0.689
+    ],
+    "x": [
+     0.2,
+     0.72
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2026/LC033ALP000EV.pdf pp. 19"
+ },
+ "bus-2026-hl-s3-q7b-ii": {
+  "regions": [
+   {
+    "page": 63,
+    "y": [
+     0.467,
+     0.483
+    ],
+    "x": [
+     0.2,
+     0.8
+    ]
+   },
+   {
+    "page": 63,
+    "y": [
+     0.507,
+     0.521
+    ],
+    "x": [
+     0.2,
+     0.8
+    ]
+   },
+   {
+    "page": 63,
+    "y": [
+     0.547,
+     0.563
+    ],
+    "x": [
+     0.2,
+     0.8
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The examiner's notes in the marks column, or a neighbouring column, had been read into the answer's sentences. Read down the answer's own column.",
+  "evidence": "paper-trail-corpus/markingschemes/2026/LC033ALP000EV.pdf pp. 63"
+ },
+ "bus-2014-hl-s1-q10d": {
+  "excluded": "the answer is a drawing, a table or a typeset fraction; the text layer holds only its labels, read across each other",
+  "why": "the answer is a drawing, a table or a typeset fraction; the text layer holds only its labels, read across each other",
+  "evidence": "paper-trail-corpus/markingschemes/2014/LC033ALP000EV.pdf p. 14"
+ },
+ "bus-2015-ol-s1-q6": {
+  "excluded": "the answer is a drawing, a table or a typeset fraction; the text layer holds only its labels, read across each other",
+  "why": "the answer is a drawing, a table or a typeset fraction; the text layer holds only its labels, read across each other",
+  "evidence": "paper-trail-corpus/markingschemes/2015/LC033GLP000EV.pdf p. 10"
+ },
+ "bus-2016-hl-s3-q6c-i": {
+  "excluded": "the answer is a drawing, a table or a typeset fraction; the text layer holds only its labels, read across each other",
+  "why": "the answer is a drawing, a table or a typeset fraction; the text layer holds only its labels, read across each other",
+  "evidence": "paper-trail-corpus/markingschemes/2016/LC033ALP000EV.pdf p. 42"
+ },
+ "bus-2017-ol-s2-q7bii": {
+  "excluded": "the answer is a drawing, a table or a typeset fraction; the text layer holds only its labels, read across each other",
+  "why": "the answer is a drawing, a table or a typeset fraction; the text layer holds only its labels, read across each other",
+  "evidence": "paper-trail-corpus/markingschemes/2017/LC033GLP000EV.pdf p. 25"
+ },
+ "bus-2018-hl-s3-q7a-i-diagram": {
+  "excluded": "the answer is a drawing, a table or a typeset fraction; the text layer holds only its labels, read across each other",
+  "why": "the answer is a drawing, a table or a typeset fraction; the text layer holds only its labels, read across each other",
+  "evidence": "paper-trail-corpus/markingschemes/2018/LC033ALP000EV.pdf p. 57"
+ },
+ "bus-2022-ol-s1-q5": {
+  "excluded": "the answer is a drawing, a table or a typeset fraction; the text layer holds only its labels, read across each other",
+  "why": "the answer is a drawing, a table or a typeset fraction; the text layer holds only its labels, read across each other",
+  "evidence": "paper-trail-corpus/markingschemes/2022/LC033GLP000EV.pdf p. 9"
+ },
+ "bus-2022-ol-s2-q9-a": {
+  "excluded": "the answer is a drawing, a table or a typeset fraction; the text layer holds only its labels, read across each other",
+  "why": "the answer is a drawing, a table or a typeset fraction; the text layer holds only its labels, read across each other",
+  "evidence": "paper-trail-corpus/markingschemes/2022/LC033GLP000EV.pdf p. 33"
+ },
+ "bus-2026-hl-s3-q7b-i": {
+  "excluded": "the answer is a drawing, a table or a typeset fraction; the text layer holds only its labels, read across each other",
+  "why": "the answer is a drawing, a table or a typeset fraction; the text layer holds only its labels, read across each other",
+  "evidence": "paper-trail-corpus/markingschemes/2026/LC033ALP000EV.pdf p. 63"
+ },
+ "bus-2026-hl-s3-q7b-iv": {
+  "excluded": "the answer is a drawing, a table or a typeset fraction; the text layer holds only its labels, read across each other",
+  "why": "the answer is a drawing, a table or a typeset fraction; the text layer holds only its labels, read across each other",
+  "evidence": "paper-trail-corpus/markingschemes/2026/LC033ALP000EV.pdf p. 64"
+ },
+ "bus-2026-hl-s3-q7a": {
+  "excluded": "the answer is a drawing, a table or a typeset fraction; the text layer holds only its labels, read across each other",
+  "why": "the answer is a drawing, a table or a typeset fraction; the text layer holds only its labels, read across each other",
+  "evidence": "paper-trail-corpus/markingschemes/2026/LC033ALP000EV.pdf p. 61"
+ },
+ "bus-2015-ol-s2-q5a": {
+  "mode": "column",
+  "regions": [
+   {
+    "page": 17,
+    "y": [
+     0.205,
+     0.38
+    ],
+    "x": [
+     0.17,
+     0.805
+    ],
+    "head": true
+   },
+   {
+    "page": 17,
+    "y": [
+     0.388,
+     0.545
+    ],
+    "x": [
+     0.17,
+     0.805
+    ],
+    "head": true
+   }
+  ],
+  "why": "The marks column's note, (Name 3 / Expl. 4), was read into two of the insurance types.",
+  "evidence": "paper-trail-corpus/markingschemes/2015/LC033GLP000EV.pdf p. 17"
  }
 }

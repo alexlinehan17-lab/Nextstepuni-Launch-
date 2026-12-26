@@ -1201,7 +1201,7 @@
       "stem": "A company makes candles in the shape of right circular cones. Each candle is made by pouring melted wax into a container. As it fills the container, the melted wax is always in the shape of a cone. This cone has a radius of r cm. Its height, h cm, is the same as its diameter. V = (2/3)πr³.",
       "questionText": "The volume of the cone of melted wax increases at a rate of 0·5 cm³ per second. Find the rate at which the radius of the cone of melted wax is increasing with respect to time when its radius is 4 cm. Give your answer in terms of π.",
       "solutionQuotes": [
-        "states a relevant derivative",
+        "states a relevant derivative or some correct differentiation",
         "Have all 3 from MPC list"
       ],
       "figureKey": "maths-2024-hl-p1-deferred-q9-e-ii-solution",

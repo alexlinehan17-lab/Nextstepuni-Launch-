@@ -194456,7 +194456,7 @@
    {
     "id": "maths-2025-hl-deferred-p1-q5-a-solution-1",
     "kind": "point",
-    "verbatim": "Binomial expanded correctly",
+    "verbatim": "Binomial expanded correctly (Method 2)",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    },
@@ -194823,7 +194823,7 @@
    {
     "id": "maths-2025-hl-deferred-p1-q7-e-ii-solution-1",
     "kind": "point",
-    "verbatim": "Equation with ℎ term to the power of 1",
+    "verbatim": "Equation with ℎ term to the power of 1 (3rd line of scheme)",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    },
@@ -195192,7 +195192,7 @@
    {
     "id": "maths-2025-hl-deferred-p1-q9-b-i-solution-2",
     "kind": "point",
-    "verbatim": "Equation with index removed",
+    "verbatim": "Equation with index removed (Line 3 of scheme)",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -195436,7 +195436,7 @@
    {
     "id": "maths-2025-hl-deferred-p1-q10-b-solution-1",
     "kind": "point",
-    "verbatim": "Work of merit, for example, return speed",
+    "verbatim": "Work of merit, for example, return speed = 0.9x",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -197961,7 +197961,7 @@
    {
     "id": "maths-2024-hl-deferred-p1-q9-e-ii-solution-1",
     "kind": "point",
-    "verbatim": "states a relevant derivative",
+    "verbatim": "states a relevant derivative or some correct differentiation",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    },
@@ -198191,14 +198191,14 @@
    {
     "id": "maths-2024-hl-deferred-p2-q1-a-i-ii-solution-1",
     "kind": "point",
-    "verbatim": "Find the midpoint",
+    "verbatim": "Find the midpoint of PQ",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    },
    {
     "id": "maths-2024-hl-deferred-p2-q1-a-i-ii-solution-2",
     "kind": "point",
-    "verbatim": "Find slope of perpendicular bisector",
+    "verbatim": "Find slope of perpendicular bisector of PQ",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    },
@@ -198321,7 +198321,7 @@
    {
     "id": "maths-2024-hl-deferred-p2-q2-b-solution-1",
     "kind": "point",
-    "verbatim": "Any 2 of the following points",
+    "verbatim": "Any 2 of the following points: (15, 2), (15, −6), (5, 4), (5, −8), (3, 2), (13, 4), or (13, −8)",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    },
@@ -198403,7 +198403,7 @@
    {
     "id": "maths-2024-hl-deferred-p2-q3-a-solution-2",
     "kind": "point",
-    "verbatim": "equidistant",
+    "verbatim": "equidistant from Q marked on the line",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -198430,7 +198430,7 @@
    {
     "id": "maths-2024-hl-deferred-p2-q3-b-solution-1",
     "kind": "point",
-    "verbatim": "Finds the radius",
+    "verbatim": "Finds the radius in terms of π",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    },
@@ -198464,7 +198464,7 @@
    {
     "id": "maths-2024-hl-deferred-p2-q3-c-solution-1",
     "kind": "point",
-    "verbatim": "marks isosceles triangles",
+    "verbatim": "marks isosceles triangles or finds |∠BOC| in terms of x",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -201015,7 +201015,7 @@
    {
     "id": "maths-2024-ol-deferred-p2-q1-a-iii-solution-2",
     "kind": "point",
-    "verbatim": "Correct coordinates based on an",
+    "verbatim": "Correct coordinates based on an incorrect plot.",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -201392,7 +201392,7 @@
    {
     "id": "maths-2024-ol-deferred-p2-q4-b-iii-solution-1",
     "kind": "point",
-    "verbatim": "Either numerator or denominator",
+    "verbatim": "Either numerator or denominator correct.",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -201606,14 +201606,14 @@
    {
     "id": "maths-2024-ol-deferred-p2-q6-b-ii-solution-1",
     "kind": "point",
-    "verbatim": "One equal pair of angles",
+    "verbatim": "One equal pair of angles identified",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    },
    {
     "id": "maths-2024-ol-deferred-p2-q6-b-ii-solution-2",
     "kind": "point",
-    "verbatim": "Two equal pairs of angles",
+    "verbatim": "Two equal pairs of angles identified",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    },
@@ -201676,7 +201676,7 @@
    {
     "id": "maths-2024-ol-deferred-p2-q7-a-ii-solution-1",
     "kind": "point",
-    "verbatim": "In general, as temperatures increase,",
+    "verbatim": "In general, as temperatures increase, the daily ice cream sales increase.",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    },
@@ -201711,7 +201711,7 @@
    {
     "id": "maths-2024-ol-deferred-p2-q7-a-iii-solution-1",
     "kind": "point",
-    "verbatim": "Estimate of correlation coefficient:",
+    "verbatim": "Estimate of correlation coefficient: 0 ∙8",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -201774,7 +201774,7 @@
    {
     "id": "maths-2024-ol-deferred-p2-q7-b-i-solution-1",
     "kind": "point",
-    "verbatim": "Either mean or standard deviation",
+    "verbatim": "Either mean or standard deviation correct.",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -201872,7 +201872,7 @@
    {
     "id": "maths-2024-ol-deferred-p2-q7-c-iii-solution-1",
     "kind": "point",
-    "verbatim": "Conclusion from correct work not in",
+    "verbatim": "Conclusion from correct work not in context.",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    },
@@ -202316,7 +202316,7 @@
    {
     "id": "maths-2024-ol-deferred-p2-q9-c-iii-solution-1",
     "kind": "point",
-    "verbatim": "Correct answer and one correct",
+    "verbatim": "Correct answer and one correct median.",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -202379,7 +202379,7 @@
    {
     "id": "maths-2024-ol-deferred-p2-q10-a-ii-solution-1",
     "kind": "point",
-    "verbatim": "Demonstrates some understanding of sin,",
+    "verbatim": "Demonstrates some understanding of sin, cos, or tan.",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -202787,7 +202787,7 @@
    {
     "id": "maths-2023-hl-deferred-p1-q3-b-solution-1",
     "kind": "point",
-    "verbatim": "Mention of sum of roots or product",
+    "verbatim": "Mention of sum of roots or product of roots",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    },
@@ -202863,7 +202863,7 @@
    {
     "id": "maths-2023-hl-deferred-p1-q4-a-solution-1",
     "kind": "point",
-    "verbatim": "Omits conclusion but otherwise",
+    "verbatim": "Omits conclusion but otherwise correct",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -202925,7 +202925,7 @@
    {
     "id": "maths-2023-hl-deferred-p1-q4-b-ii-solution-2",
     "kind": "point",
-    "verbatim": "Only 1 of the irrational roots listed",
+    "verbatim": "Only 1 of the irrational roots listed but otherwise correct",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -203035,7 +203035,7 @@
    {
     "id": "maths-2023-hl-deferred-p1-q6-a-solution-1",
     "kind": "point",
-    "verbatim": "Minimum Point or inflection point",
+    "verbatim": "Minimum Point or inflection point found",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -203327,14 +203327,14 @@
    {
     "id": "maths-2023-hl-deferred-p1-q8-a-i-solution-1",
     "kind": "point",
-    "verbatim": "Some correct substitution into a",
+    "verbatim": "Some correct substitution into a relevant formula",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    },
    {
     "id": "maths-2023-hl-deferred-p1-q8-a-i-solution-2",
     "kind": "point",
-    "verbatim": "Recognition of 90° angle in semi-",
+    "verbatim": "Recognition of 90° angle in semi-circle",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -203467,14 +203467,14 @@
    {
     "id": "maths-2023-hl-deferred-p1-q8-b-i-solution-1",
     "kind": "point",
-    "verbatim": "Relevant substitution into area of",
+    "verbatim": "Relevant substitution into area of sector formula",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    },
    {
     "id": "maths-2023-hl-deferred-p1-q8-b-i-solution-2",
     "kind": "point",
-    "verbatim": "Relevant substitution into perimeter",
+    "verbatim": "Relevant substitution into perimeter of sector formula",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    },
@@ -203544,7 +203544,7 @@
    {
     "id": "maths-2023-hl-deferred-p1-q9-a-i-ii-solution-1",
     "kind": "point",
-    "verbatim": "Some correct substitution into",
+    "verbatim": "Some correct substitution into function",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    },
@@ -203635,14 +203635,14 @@
    {
     "id": "maths-2023-hl-deferred-p1-q9-a-v-solution-1",
     "kind": "point",
-    "verbatim": "Quotient rule correctly applied",
+    "verbatim": "Quotient rule correctly applied but with one error",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    },
    {
     "id": "maths-2023-hl-deferred-p1-q9-a-v-solution-2",
     "kind": "point",
-    "verbatim": "Chain rule correctly applied but",
+    "verbatim": "Chain rule correctly applied but with one error",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -203803,7 +203803,7 @@
    {
     "id": "maths-2023-hl-deferred-p1-q10-a-ii-solution-1",
     "kind": "point",
-    "verbatim": "Some correct substitution into",
+    "verbatim": "Some correct substitution into Pythagoras",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -203929,7 +203929,7 @@
    {
     "id": "maths-2023-hl-deferred-p1-q10-c-ii-solution-1",
     "kind": "point",
-    "verbatim": "Some correct substitution into",
+    "verbatim": "Some correct substitution into volume of cylinder formula",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -204173,14 +204173,14 @@
    {
     "id": "maths-2023-hl-deferred-p2-q3-b-solution-1",
     "kind": "point",
-    "verbatim": "3 correct statements for",
+    "verbatim": "3 correct statements for similar triangles (with justifications) and a conclusion",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    },
    {
     "id": "maths-2023-hl-deferred-p2-q3-b-solution-2",
     "kind": "point",
-    "verbatim": "3 correct steps with at least one",
+    "verbatim": "3 correct steps with at least one justification",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -204499,7 +204499,7 @@
    {
     "id": "maths-2023-hl-deferred-p2-q6-a-ii-solution-1",
     "kind": "point",
-    "verbatim": "Vowels together",
+    "verbatim": "Vowels together (EUAIO)CTDN",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    },
@@ -204673,7 +204673,7 @@
    {
     "id": "maths-2023-hl-deferred-p2-q7-a-iii-solution-1",
     "kind": "point",
-    "verbatim": "some of the components of",
+    "verbatim": "some of the components of |AB|",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -205063,7 +205063,7 @@
    {
     "id": "maths-2023-hl-deferred-p2-q9-c-i-ii-solution-1",
     "kind": "point",
-    "verbatim": "Two correct new entries",
+    "verbatim": "Two correct new entries in (c )(i)",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    },
@@ -205286,7 +205286,7 @@
    {
     "id": "maths-2023-hl-deferred-p2-q10-c-solution-2",
     "kind": "point",
-    "verbatim": "Calculations correct and one other",
+    "verbatim": "Calculations correct and one other step",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -205412,7 +205412,7 @@
    {
     "id": "maths-2023-ol-deferred-p1-q1-c-solution-1",
     "kind": "point",
-    "verbatim": "identifies reals or",
+    "verbatim": "identifies reals or imaginaries",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    },
@@ -205446,7 +205446,7 @@
    {
     "id": "maths-2023-ol-deferred-p1-q2-a-solution-1",
     "kind": "point",
-    "verbatim": "Carries out some relevant correct",
+    "verbatim": "Carries out some relevant correct operation",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    },
@@ -205480,7 +205480,7 @@
    {
     "id": "maths-2023-ol-deferred-p1-q2-b-solution-1",
     "kind": "point",
-    "verbatim": "multiplying brackets but finishes",
+    "verbatim": "multiplying brackets but finishes correctly",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -205762,7 +205762,7 @@
    {
     "id": "maths-2023-ol-deferred-p1-q5-a-ii-solution-1",
     "kind": "point",
-    "verbatim": "Writes Tn formula",
+    "verbatim": "Writes Tn formula or a = 5 or d =4",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -205895,7 +205895,7 @@
    {
     "id": "maths-2023-ol-deferred-p1-q6-b-solution-2",
     "kind": "point",
-    "verbatim": "failure to join or joined",
+    "verbatim": "failure to join or joined incorrectly.",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -205958,7 +205958,7 @@
    {
     "id": "maths-2023-ol-deferred-p1-q6-c-ii-solution-2",
     "kind": "point",
-    "verbatim": "fails to identify Max and",
+    "verbatim": "fails to identify Max and Min",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -206258,7 +206258,7 @@
    {
     "id": "maths-2023-ol-deferred-p1-q8-d-solution-1",
     "kind": "point",
-    "verbatim": "correct formula for cylinder",
+    "verbatim": "correct formula for cylinder or some correct substitution in formula",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    },
@@ -206446,7 +206446,7 @@
    {
     "id": "maths-2023-ol-deferred-p1-q9-b-i-solution-1",
     "kind": "point",
-    "verbatim": "Sets up division correctly",
+    "verbatim": "Sets up division correctly but fails to finish",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -206606,7 +206606,7 @@
    {
     "id": "maths-2023-ol-deferred-p1-q10-a-iv-solution-2",
     "kind": "point",
-    "verbatim": "Finds new taxable income after pay",
+    "verbatim": "Finds new taxable income after pay increase",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -206753,7 +206753,7 @@
    {
     "id": "maths-2023-ol-deferred-p2-q1-a-iii-solution-1",
     "kind": "point",
-    "verbatim": "Possible values of n are:",
+    "verbatim": "Possible values of n are: 1, 9, 16, 25, 36",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    },
@@ -206849,7 +206849,7 @@
    {
     "id": "maths-2023-ol-deferred-p2-q2-a-ii-solution-1",
     "kind": "point",
-    "verbatim": "Finds 24",
+    "verbatim": "Finds 24 or (24 x 3!) but doesn’t finish",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -206884,7 +206884,7 @@
    {
     "id": "maths-2023-ol-deferred-p2-q2-b-i-solution-2",
     "kind": "point",
-    "verbatim": "Both numerator and denominator",
+    "verbatim": "Both numerator and denominator correct",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -207010,7 +207010,7 @@
    {
     "id": "maths-2023-ol-deferred-p2-q3-a-iii-solution-2",
     "kind": "point",
-    "verbatim": "Answers not given as a pair of",
+    "verbatim": "Answers not given as a pair of coordinates",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -207310,7 +207310,7 @@
    {
     "id": "maths-2023-ol-deferred-p2-q5-d-solution-1",
     "kind": "point",
-    "verbatim": "From the diagram, sales of 290",
+    "verbatim": "From the diagram, sales of 290 (or similar from candidates line)",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    },
@@ -207546,7 +207546,7 @@
    {
     "id": "maths-2023-ol-deferred-p2-q7-b-solution-2",
     "kind": "point",
-    "verbatim": "Trapezoidal Rule formula with full",
+    "verbatim": "Trapezoidal Rule formula with full substitution",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -207637,7 +207637,7 @@
    {
     "id": "maths-2023-ol-deferred-p2-q7-e-i-solution-2",
     "kind": "point",
-    "verbatim": "One error in substitution and finishes",
+    "verbatim": "One error in substitution and finishes correctly",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -207791,7 +207791,7 @@
    {
     "id": "maths-2023-ol-deferred-p2-q8-a-iii-solution-1",
     "kind": "point",
-    "verbatim": "The boat moves 251 m closer",
+    "verbatim": "The boat moves 251 m closer to the lighthouse.",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    },
@@ -208015,14 +208015,14 @@
    {
     "id": "maths-2023-ol-deferred-p2-q9-d-solution-1",
     "kind": "point",
-    "verbatim": "Finds both slopes correctly",
+    "verbatim": "Finds both slopes correctly but no or incorrect conclusion.",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    },
    {
     "id": "maths-2023-ol-deferred-p2-q9-d-solution-2",
     "kind": "point",
-    "verbatim": "Slope Formula or relevant work on one",
+    "verbatim": "Slope Formula or relevant work on one slope",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -208050,14 +208050,14 @@
    {
     "id": "maths-2023-ol-deferred-p2-q9-e-solution-1",
     "kind": "point",
-    "verbatim": "Brian will be at (2, 3)",
+    "verbatim": "Brian will be at (2, 3) at this time",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    },
    {
     "id": "maths-2023-ol-deferred-p2-q9-e-solution-2",
     "kind": "point",
-    "verbatim": "Dave will be at (2, 5)",
+    "verbatim": "Dave will be at (2, 5) at this time",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -208092,7 +208092,7 @@
    {
     "id": "maths-2023-ol-deferred-p2-q9-f-solution-2",
     "kind": "point",
-    "verbatim": "Correct answer and some relevant work",
+    "verbatim": "Correct answer and some relevant work towards distance or slope",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -208148,14 +208148,14 @@
    {
     "id": "maths-2023-ol-deferred-p2-q9-g-ii-solution-1",
     "kind": "point",
-    "verbatim": "Drop perpendicular from D",
+    "verbatim": "Drop perpendicular from D to x-axis to point K",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    },
    {
     "id": "maths-2023-ol-deferred-p2-q9-g-ii-solution-2",
     "kind": "point",
-    "verbatim": "Drop perpendicular from C",
+    "verbatim": "Drop perpendicular from C to x-axis to point L",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -208246,7 +208246,7 @@
    {
     "id": "maths-2023-ol-deferred-p2-q10-a-ii-solution-1",
     "kind": "point",
-    "verbatim": "Finds Mean or Standard Deviation",
+    "verbatim": "Finds Mean or Standard Deviation correctly",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -208274,7 +208274,7 @@
    {
     "id": "maths-2023-ol-deferred-p2-q10-a-iii-solution-1",
     "kind": "point",
-    "verbatim": "November, December, January, February,",
+    "verbatim": "November, December, January, February, March, April, May, August",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    },
@@ -208309,14 +208309,14 @@
    {
     "id": "maths-2023-ol-deferred-p2-q10-a-iv-solution-1",
     "kind": "point",
-    "verbatim": "Finds correct number of litres for both",
+    "verbatim": "Finds correct number of litres for both Sean and Jenny",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    },
    {
     "id": "maths-2023-ol-deferred-p2-q10-a-iv-solution-2",
     "kind": "point",
-    "verbatim": "Finds total cost of fuel for both",
+    "verbatim": "Finds total cost of fuel for both Sean and Jenny",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -208466,7 +208466,7 @@
    {
     "id": "maths-2022-hl-deferred-p1-q1-b-solution-1",
     "kind": "point",
-    "verbatim": "polar form must be used",
+    "verbatim": "polar form must be used to achieve any credit",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    },
@@ -208748,7 +208748,7 @@
    {
     "id": "maths-2022-hl-deferred-p1-q4-a-solution-2",
     "kind": "point",
-    "verbatim": "Finds both",
+    "verbatim": "Finds both x values or both y values",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -208832,7 +208832,7 @@
    {
     "id": "maths-2022-hl-deferred-p1-q5-a-solution-1",
     "kind": "point",
-    "verbatim": "1∙9817",
+    "verbatim": "1∙9817 [4 DP]",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -209398,7 +209398,7 @@
    {
     "id": "maths-2022-hl-deferred-p1-q8-c-ii-solution-1",
     "kind": "point",
-    "verbatim": "Correct graph, but roots not indicated",
+    "verbatim": "Correct graph, but roots not indicated on the graph",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -210202,7 +210202,7 @@
    {
     "id": "maths-2022-hl-deferred-p2-q4-a-ii-solution-1",
     "kind": "point",
-    "verbatim": "Finds radius and centre",
+    "verbatim": "Finds radius and centre or equivalent sufficient to form equation of circle (for example, g, f, c from simultaneous equations).",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -210340,7 +210340,7 @@
    {
     "id": "maths-2022-hl-deferred-p2-q6-a-solution-1",
     "kind": "point",
-    "verbatim": "Equilateral triangle of side length",
+    "verbatim": "Equilateral triangle of side length |XY| constructed",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -210431,7 +210431,7 @@
    {
     "id": "maths-2022-hl-deferred-p2-q7-a-b-solution-2",
     "kind": "point",
-    "verbatim": "Points and correlation correct",
+    "verbatim": "Points and correlation correct but no or incorrect labels on points",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -210661,7 +210661,7 @@
    {
     "id": "maths-2022-hl-deferred-p2-q8-b-solution-1",
     "kind": "point",
-    "verbatim": "A listing of 3 possible codes",
+    "verbatim": "A listing of 3 possible codes, other than the given example",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -211322,7 +211322,7 @@
    {
     "id": "maths-2022-ol-deferred-p1-q2-b-solution-1",
     "kind": "point",
-    "verbatim": "Effort at converting km to m",
+    "verbatim": "Effort at converting km to m (m to km)",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    },
@@ -211496,7 +211496,7 @@
    {
     "id": "maths-2022-ol-deferred-p1-q4-a-i-ii-solution-2",
     "kind": "point",
-    "verbatim": "Treats as equation",
+    "verbatim": "Treats as equation, x = ‐3 with or without plot",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -212979,7 +212979,7 @@
    {
     "id": "maths-2022-ol-deferred-p2-q4-e-solution-1",
     "kind": "point",
-    "verbatim": "Both boundaries indicated",
+    "verbatim": "Both boundaries indicated e.g. 142 ∙2 and 156 ∙8",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -213188,7 +213188,7 @@
    {
     "id": "maths-2022-ol-deferred-p2-q6-b-ii-solution-1",
     "kind": "point",
-    "verbatim": "Writes a correct relationship for either",
+    "verbatim": "Writes a correct relationship for either α or β",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    },
@@ -213510,7 +213510,7 @@
    {
     "id": "maths-2022-ol-deferred-p2-q8-a-ii-solution-1",
     "kind": "point",
-    "verbatim": "One boundary formed",
+    "verbatim": "One boundary formed: (36∙8% −4% or 36∙8% + 4%)",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    },
@@ -213615,7 +213615,7 @@
    {
     "id": "maths-2022-ol-deferred-p2-q8-b-ii-solution-1",
     "kind": "point",
-    "verbatim": "There is a strong positive correlation",
+    "verbatim": "There is a strong positive correlation between shoe size and height indicating that as the boys’ heights increase their shoe sizes tend to increase.",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -213880,7 +213880,7 @@
    {
     "id": "maths-2022-ol-deferred-p2-q9-c-iii-solution-1",
     "kind": "point",
-    "verbatim": "One correct dimension indicated",
+    "verbatim": "One correct dimension indicated e.g. a= 170 cm",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }

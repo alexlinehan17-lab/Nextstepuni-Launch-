@@ -30,7 +30,7 @@ import {
   isNoSchemeCard, isUnpricedSectionCard, type CardSourceMaterial, type SecCard,
 } from '../../types/markBank';
 import { clock, useStudioAudio } from './useStudioAudio';
-import { audioPlaybackUrl } from '../MarkBank/audioStorage';
+import { audioPlaybackUrl, playsInApp } from '../MarkBank/audioStorage';
 import type { MediaAvailability } from '../MarkBank/useMediaAvailability';
 import { partLabel, type StudioSection } from './model';
 import './listening-studio.css';
@@ -64,6 +64,10 @@ const printedQuestion = (card: SecCard) => {
   const figure = questionFigureOf(card);
   return figure && figure.includesPrompt !== false ? figure : null;
 };
+/** The app has no recording for this part, so nothing can be saved for it: it shows its question
+ *  and its scheme to read, and never asks for an answer (25 Dec 2026). */
+const readOnly = (card: SecCard) => !card.audioMaterial || !playsInApp(audioPlaybackUrl(card.audioMaterial))
+  || Boolean(card.sourceMaterial?.recordingUnpublished || card.additionalSourceMaterials?.some(source => source.recordingUnpublished));
 const showsMarks = (card: SecCard) =>
   card.totalMarks > 0 && !isNoSchemeCard(card) && !isUnpricedSectionCard(card);
 
@@ -166,8 +170,7 @@ const StudioSitting: React.FC<StudioSittingProps> = ({
       : { ...previous, [currentAudioUrl]: audio.availability });
   }, [currentAudioUrl, audio.availability]);
   const recordingReady = (card: SecCard) => {
-    if (!card.audioMaterial || card.sourceMaterial?.recordingUnpublished
-      || card.additionalSourceMaterials?.some(source => source.recordingUnpublished)) return false;
+    if (!card.audioMaterial || readOnly(card)) return false;
     const url = audioPlaybackUrl(card.audioMaterial);
     return (url === currentAudioUrl ? audio.availability : availability[url]) === 'ready';
   };
@@ -189,6 +192,8 @@ const StudioSitting: React.FC<StudioSittingProps> = ({
     });
   }, []);
   const embedded = useMemo(() => ({ onAssessment, locked: mode === 'saved' }), [onAssessment, mode]);
+  const reading = useMemo(() => ({ onAssessment, locked: true }), [onAssessment]);
+  const answerable = cards.filter(card => !readOnly(card)).length;
 
   // A new extract or a new view starts at the top of the sheet.
   useEffect(() => { sheetRef.current?.scrollTo?.({ top: 0 }); }, [index, mode]);
@@ -278,7 +283,7 @@ const StudioSitting: React.FC<StudioSittingProps> = ({
             <p className="ls7-norec-t">
               {audio.playable ? 'This recording could not be loaded.' : 'This recording is not in the app yet.'}
             </p>
-            <p className="t-sub">Open it on the SEC site in a new tab, then answer here.</p>
+            <p className="t-sub">Open it on the SEC site in a new tab.</p>
             <a className="ui-part ui-btn ui-btn--sm frame-hit ls7-out" href={extract.audio.canonicalUrl} target="_blank" rel="noreferrer">
               <span>Open the SEC recording</span><ArrowUpRight className="ui-icon" width={16} height={16} strokeWidth={2} aria-hidden="true" />
             </a>
@@ -289,7 +294,7 @@ const StudioSitting: React.FC<StudioSittingProps> = ({
           {readyCards.length > 0 && <span className="ls7-num" aria-label={`${claimed} of ${available} marks`}>{claimed}<small> / {available}</small></span>}
           <p className="t-sub">
             {readyCards.length ? `Your marks for ${section.title}.` : 'Marking guidance · no attempt saved.'}
-            {unscored > 0 && ` ${unscored} ${unscored === 1 ? 'part is' : 'parts are'} checked without marks and ${unscored === 1 ? 'is' : 'are'} not in this total.`}
+            {readyCards.length > 0 && unscored > 0 && ` ${unscored} ${unscored === 1 ? 'part is' : 'parts are'} checked without marks and ${unscored === 1 ? 'is' : 'are'} not in this total.`}
           </p>
         </div>
       )}
@@ -316,15 +321,15 @@ const StudioSitting: React.FC<StudioSittingProps> = ({
         {mode === 'sit' && <>
           {index < extracts.length - 1
             ? <Button kind="main" size="lg" block arrow="forward" onClick={() => goTo(index + 1)}>Next: {extracts[index + 1].title}</Button>
-            : <Button kind="main" size="lg" block arrow="forward" onClick={startMarking}>Mark my answers</Button>}
+            : <Button kind="main" size="lg" block arrow="forward" onClick={startMarking}>{answerable ? 'Mark my answers' : 'Reveal the marking scheme'}</Button>}
           {index > 0 && <TextButton tone="quiet" className="ls7-foot-back" onClick={() => goTo(index - 1)}>Back: {extracts[index - 1].title}</TextButton>}
         </>}
         {mode === 'mark' && <>
           {pending > 0 && <p className="ls7-saved">{pending} {pending === 1 ? 'part has' : 'parts have'} an unfinished assessment and will not be saved.</p>}
-          <Button kind="main" size="lg" block onClick={save} {...(recordable.length === 0 ? { 'aria-disabled': true as const, onClickCapture: (event: React.MouseEvent) => { event.preventDefault(); event.stopPropagation(); } } : {})}>
+          {answerable > 0 && <Button kind="main" size="lg" block onClick={save} {...(recordable.length === 0 ? { 'aria-disabled': true as const, onClickCapture: (event: React.MouseEvent) => { event.preventDefault(); event.stopPropagation(); } } : {})}>
             {readyCards.length ? `Save ${claimed} of ${available} to Mark Bank` : 'Recording needed before saving'}
-          </Button>
-          <TextButton tone="quiet" className="ls7-foot-back" onClick={() => setMode('sit')}>Back to my answers</TextButton>
+          </Button>}
+          <TextButton tone="quiet" className="ls7-foot-back" onClick={() => setMode('sit')}>{answerable ? 'Back to my answers' : `Back: ${extract.title}`}</TextButton>
         </>}
         {mode === 'saved' && <>
           <p className="ls7-saved" role="status">
@@ -349,7 +354,7 @@ const StudioSitting: React.FC<StudioSittingProps> = ({
           {extracts.length > 1 && `${index + 1} of ${extracts.length} · `}
           {extract.cards.length} {extract.cards.length === 1 ? 'part' : 'parts'}
           {extractMarks > 0 && ` · ${marksText(extractMarks)}`}
-          {` · ${answered} of ${cards.length} answered`}
+          {answerable > 0 && ` · ${answered} of ${answerable} answered`}
         </p>
       </header>
       {stems.map(stem => <p className="ls-stem" key={stem}>{stem}</p>)}
@@ -362,20 +367,30 @@ const StudioSitting: React.FC<StudioSittingProps> = ({
       )}
       {extract.cards.map(card => {
         const draft = drafts[card.id] ?? '';
+        const pick = card.questionChoicesPick ?? 1;
+        const several = pick > 1;
         const setDraft = (value: string) => setDrafts(previous => ({ ...previous, [card.id]: value }));
         return (
           <div className="ls-part" key={card.id} data-testid="listening-studio-part">
             <div className="ls-part-id">{partNumber(card)}</div>
             <div className="ls-part-body">
               <PartQuestion card={card} />
-              {card.questionChoices ? (
-                <div className="ls-choices" role="radiogroup" aria-label={answerLabel(card)}>
-                  {card.questionChoices.map(option => (
-                    <button type="button" className="ls-choice" role="radio" key={option} aria-checked={draft === option}
-                      onClick={() => setDraft(draft === option ? '' : option)}>
-                      <i aria-hidden="true" /><span>{option}</span>
-                    </button>
-                  ))}
+              {readOnly(card) ? null : card.questionChoices ? (
+                <div className="ls-choices" role={several ? 'group' : 'radiogroup'} aria-label={answerLabel(card)}>
+                  {card.questionChoices.map((option, _, options) => {
+                    // Where the paper takes more than one, the draft is the picked options, a line each, in its order.
+                    const picked = several ? draft.split('\n').filter(Boolean) : [draft];
+                    const on = picked.includes(option);
+                    const press = () => setDraft(several
+                      ? options.filter(one => (one === option ? !on : picked.includes(one))).join('\n')
+                      : on ? '' : option);
+                    return (
+                      <button type="button" className="ls-choice" role={several ? 'checkbox' : 'radio'} key={option} aria-checked={on}
+                        disabled={several && !on && picked.length >= pick} onClick={press}>
+                        <i aria-hidden="true" /><span>{option}</span>
+                      </button>
+                    );
+                  })}
                 </div>
               ) : (
                 <textarea
@@ -395,8 +410,8 @@ const StudioSitting: React.FC<StudioSittingProps> = ({
   const marking = (
     <>
       <header className="ls-sh-head">
-        <h2>Your marks, part by part</h2>
-        <p>Select what you got in each scheme. Each part saves to its own Mark Bank card.</p>
+        <h2>{answerable ? 'Your marks, part by part' : 'Marking guidance'}</h2>
+        {answerable > 0 && <p>Select what you got in each scheme. Each part saves to its own Mark Bank card.</p>}
       </header>
       {extracts.map(item => (
         <React.Fragment key={item.key}>
@@ -405,29 +420,29 @@ const StudioSitting: React.FC<StudioSittingProps> = ({
             const draft = (drafts[card.id] ?? '').trim();
             const result = assessments[card.id];
             return (
-              <div className="ls-mpart" key={card.id} data-testid="listening-studio-marking-part">
+              <div className="ls-mpart" key={card.id} data-testid="listening-studio-marking-part" data-read-only={readOnly(card) ? '' : undefined}>
                 <div className="ls-part-id">{partNumber(card)}</div>
                 <div className="ls-part-body">
                   <PartQuestion card={card} />
-                  <div className="ls-yours">
+                  {!readOnly(card) && <div className="ls-yours">
                     <span>Your answer</span>
                     <span className={draft ? undefined : 'is-empty'}>{draft || 'No answer written'}</span>
-                  </div>
+                  </div>}
                   <SessionScreen
-                    embedded={embedded} cards={singles.get(card.id) ?? [card]} subjectLabel={subjectLabel}
+                    embedded={readOnly(card) ? reading : embedded} cards={singles.get(card.id) ?? [card]} subjectLabel={subjectLabel}
                     onGrade={noop} onExit={noop} onFinish={noop}
                   />
-                  {result?.assessmentPending && <p className="ls-note">Assessment unfinished</p>}
+                  {!readOnly(card) && result?.assessmentPending && <p className="ls-note">Assessment unfinished</p>}
                 </div>
                 <div className="ls-part-m">
-                  {result && !result.assessmentPending && result.marksAvailable > 0 ? <><b>{result.marksClaimed}</b> / {result.marksAvailable}</> : ''}
+                  {readOnly(card) ? (showsMarks(card) ? marksText(card.totalMarks) : '') : result && !result.assessmentPending && result.marksAvailable > 0 ? <><b>{result.marksClaimed}</b> / {result.marksAvailable}</> : ''}
                 </div>
               </div>
             );
           })}
         </React.Fragment>
       ))}
-      {mode === 'mark' && readyCards.length < cards.length && (
+      {mode === 'mark' && answerable > 0 && readyCards.length < cards.length && (
         <p className="ls-note" role="status">A required recording has not loaded. You can read its marking guidance; those parts will not be saved as attempts.</p>
       )}
       {mode === 'mark' && readyCards.length > 0 && recordable.length === 0 && (

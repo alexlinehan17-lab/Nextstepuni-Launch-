@@ -102,7 +102,7 @@ describe('source-bound LCVP video', () => {
     expect(screen.getByRole('status')).toHaveTextContent('could not be played');
     expect(screen.getByText(official.presentationNote)).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'Open the official SEC video' })).toHaveAttribute('href', official.canonicalUrl);
-    const next = forFile(2020, 'LC462CLP031EV.mp4').videoMaterial!;
+    const next = { ...official, playbackUrl: 'https://example.test/next.mp4', canonicalUrl: 'https://example.test/next.mp4' };
     rerender(<VideoSourcePlayer source={next} />);
     expect(screen.queryByRole('status')).not.toBeInTheDocument();
     expect(container.querySelector('video')).toHaveAttribute('src', next.playbackUrl);

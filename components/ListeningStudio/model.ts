@@ -35,7 +35,7 @@ import HOSTED_AUDIO from '../MarkBank/hostedAudio.json';
 export const LISTENING_SUBJECT_IDS = [
   'irish', 'french', 'german', 'spanish', 'italian', 'music',
   'japanese', 'russian', 'polish', 'portuguese', 'lithuanian',
-  'jc-irish', 'jc-french', 'jc-spanish',
+  'jc-irish', 'jc-french', 'jc-spanish', 'jc-german', 'jc-italian', 'jc-music', 'jc-irish-t1',
 ] as const;
 
 /**
@@ -48,7 +48,8 @@ export const LISTENING_SUBJECT_IDS = [
 export const SEC_SUBJECT_CODES: Record<(typeof LISTENING_SUBJECT_IDS)[number], string> = {
   irish: '001', french: '010', german: '011', spanish: '012', italian: '013',
   music: '067', japanese: '058', russian: '099', polish: '548', portuguese: '018',
-  lithuanian: '550', 'jc-irish': '001', 'jc-french': '010', 'jc-spanish': '012',
+  lithuanian: '550', 'jc-irish': '001', 'jc-french': '010', 'jc-spanish': '012', 'jc-german': '011', 'jc-italian': '013',
+  'jc-music': '046', 'jc-irish-t1': '083',
 };
 
 /** How a subject's recordings' file ids begin: "LC067" for Music, "JC001" for Junior Cycle Irish. */
@@ -57,10 +58,14 @@ export const secFilePrefix = (subjectId: string): string | null => {
   return code ? `${subjectId.startsWith('jc-') ? 'JC' : 'LC'}${code}` : null;
 };
 
+/** Junior Cycle Music files that are hosted but sit under no question here: the Irish editions, and the practical
+ *  examination's Aural Memory Tests. They are not counted as recordings that play. */
+export const isUnusedRecording = (path: string): boolean => /\/JC046(?:CLP\d{3}I|ZLP\d{3}[EI])V\.mp3$/.test(path);
+
 /** How many of a subject's recordings have a copy the app can play. */
 export const hostedRecordingCount = (subjectId: string): number => {
   const prefix = secFilePrefix(subjectId);
-  return prefix ? (HOSTED_AUDIO as string[]).filter(path => path.startsWith('audio/') && path.includes(`/${prefix}`)).length : 0;
+  return prefix ? (HOSTED_AUDIO as string[]).filter(path => path.startsWith('audio/') && path.includes(`/${prefix}`) && !isUnusedRecording(path)).length : 0;
 };
 
 export type ListeningCard = SecCard & { audioMaterial: CardAudioMaterial };
@@ -172,7 +177,8 @@ const place = (card: ListeningCard): Placement => {
   const whole = { extractKey: 'all', extractTitle: null, extractOrder: 0, lead: [] };
 
   switch (card.subjectId) {
-    case 'music': {
+    case 'music':
+    case 'jc-music': {
       // "Excerpt 2" in the reference (to 2018) or in the recording's label
       // (from 2019). A part that compares two excerpts sits with the later one.
       const inRef = /\bExcerpt (\d+)/.exec(ref);
@@ -224,6 +230,9 @@ const place = (card: ListeningCard): Placement => {
         lead: [/Dara/.test(third) ? 2 : third ? 1 : 0, ceist ? Number(ceist[1]) : 0],
       };
     }
+    case 'jc-irish-t1':
+      // Roinn A is three Ceisteanna, each heard whole and sat on its own.
+      return { ...whole, sectionKey: `Ceist ${question}`, sectionTitle: `Ceist ${question}`, sectionOrder: question };
     case 'jc-irish': {
       // Roinn A is three Ceisteanna, each sat on its own. Ceist 3 is heard in
       // two parts, named in the recording's label: "Ceist 3 · Mír 2".
@@ -235,7 +244,9 @@ const place = (card: ListeningCard): Placement => {
     }
     case 'jc-french':
     case 'jc-spanish':
-      // Section A is seven or eight Questions, each heard on its own and sat on its own.
+    case 'jc-german':
+    case 'jc-italian':
+      // Section A is seven to eleven Questions, each heard on its own and sat on its own.
       return { ...whole, sectionKey: `Q${question}`, sectionTitle: `Question ${question}`, sectionOrder: question };
     case 'german':
     case 'polish':
@@ -388,7 +399,7 @@ export function listeningSittings(cards: SecCard[]): StudioSitting[] {
 
 /**
  * What the sheet prints beside a part: "(a)", "(e)(i)", "2(b)", "3". Where the
- * section is itself the question (Music, Spanish, Junior Cycle Irish, French and Spanish) the number is left off.
+ * section is itself the question (Music, Spanish, Junior Cycle Irish, French, Spanish, German and Italian) the number is left off.
  */
 export function partLabel(card: SecCard): string {
   const ref = refOf(card);
@@ -403,7 +414,9 @@ export function partLabel(card: SecCard): string {
   if (!question) return '';
   const tail = ref.slice(question.index + question[0].length);
   const bracket = tail.indexOf('(');
-  const parts = bracket >= 0 ? tail.slice(bracket).trim() : '';
-  const sectionIsQuestion = ['music', 'spanish', 'jc-irish', 'jc-french', 'jc-spanish'].includes(card.subjectId);
+  const printed = bracket >= 0 ? tail.slice(bracket).trim() : '';
+  // Junior Cycle Music: a card of several sub-parts prints each one's (i), (ii) in its question, so its label is the letter.
+  const parts = card.subjectId === 'jc-music' ? printed.replace(/^(\([a-h]\))\([ivx]+\)–\([ivx]+\).*$/, '$1') : printed;
+  const sectionIsQuestion = ['music', 'spanish', 'jc-irish', 'jc-irish-t1', 'jc-french', 'jc-spanish', 'jc-german', 'jc-italian', 'jc-music'].includes(card.subjectId);
   return sectionIsQuestion ? parts : `${question[1]}${parts}`;
 }

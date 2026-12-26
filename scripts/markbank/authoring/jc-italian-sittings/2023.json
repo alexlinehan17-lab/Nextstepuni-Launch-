@@ -1,6 +1,167 @@
 {
  "year": 2023,
+ "listening": {
+  "recording": "JC013CLP017BV.mp3",
+  "title": [
+   "Section A",
+   "Listening"
+  ]
+ },
  "sources": {
+  "l1a": {
+   "kind": "question-figure",
+   "p": 3,
+   "box": [
+    74,
+    174,
+    548,
+    332
+   ],
+   "alt": "Four pictures, each with a box to tick under it. From left to right: a fruit and vegetable stall; shelves of books with a globe; a shoe shop; a café table with two chairs under a parasol."
+  },
+  "l1d": {
+   "kind": "question-figure",
+   "p": 3,
+   "box": [
+    82,
+    556,
+    548,
+    708
+   ],
+   "alt": "Four pictures, each with a box to tick under it. From left to right: a classroom with a blackboard and desks; an airport with a plane overhead; a supermarket trolley full of shopping; a theatre stage with red curtains."
+  },
+  "l2b": {
+   "kind": "question-figure",
+   "p": 4,
+   "box": [
+    56,
+    135,
+    541,
+    214.3
+   ],
+   "alt": "Two rows of the printed table of Leo’s day. The example, row (a): Alle sette, beside a boy waking in bed under a clock reading 07:00. Row (b): boxes for 07:30, 07:45 and 08:30, beside a steaming cup and a croissant.",
+   "more": [
+    {
+     "p": 4,
+     "box": [
+      56,
+      214.3,
+      541,
+      304
+     ]
+    }
+   ]
+  },
+  "l2c": {
+   "kind": "question-figure",
+   "p": 4,
+   "box": [
+    56,
+    135,
+    541,
+    214.3
+   ],
+   "alt": "Two rows of the printed table of Leo’s day. The example, row (a): Alle sette, beside a boy waking in bed under a clock reading 07:00. Row (c): Alle 8.20, beside boxes for Va a scuola and Va a prendere l’autobus.",
+   "more": [
+    {
+     "p": 4,
+     "box": [
+      56,
+      302.7,
+      541,
+      379.1
+     ]
+    }
+   ]
+  },
+  "l2d": {
+   "kind": "question-figure",
+   "p": 4,
+   "box": [
+    56,
+    135,
+    541,
+    214.3
+   ],
+   "alt": "Two rows of the printed table of Leo’s day. The example, row (a): Alle sette, beside a boy waking in bed under a clock reading 07:00. Row (d): boxes for 12:30, 12:45 and 13:00, beside a plate, a fork, a knife and a spoon.",
+   "more": [
+    {
+     "p": 4,
+     "box": [
+      56,
+      377.8,
+      541,
+      467.4
+     ]
+    }
+   ]
+  },
+  "l2e": {
+   "kind": "question-figure",
+   "p": 4,
+   "box": [
+    56,
+    135,
+    541,
+    214.3
+   ],
+   "alt": "Two rows of the printed table of Leo’s day. The example, row (a): Alle sette, beside a boy waking in bed under a clock reading 07:00. Row (e): Dove va dalle 5 alle 6 e mezza di sera?, beside two lines to write on.",
+   "more": [
+    {
+     "p": 4,
+     "box": [
+      56,
+      466.2,
+      541,
+      545.9
+     ]
+    }
+   ]
+  },
+  "l2f": {
+   "kind": "question-figure",
+   "p": 4,
+   "box": [
+    56,
+    135,
+    541,
+    214.3
+   ],
+   "alt": "Two rows of the printed table of Leo’s day. The example, row (a): Alle sette, beside a boy waking in bed under a clock reading 07:00. Row (f): Prima di dormire, beside boxes for legge and ascolta la musica.",
+   "more": [
+    {
+     "p": 4,
+     "box": [
+      56,
+      544.6,
+      541,
+      624.3
+     ]
+    }
+   ]
+  },
+  "l4a": {
+   "kind": "question-figure",
+   "p": 6,
+   "box": [
+    80,
+    148,
+    545,
+    304
+   ],
+   "alt": "Three pictures, each with a box to tick under it. From left to right: a dentist treating a patient in a chair; a doctor in a white coat holding up an X-ray; a barber with scissors beside a man in a chair."
+  },
+  "l5a": {
+   "kind": "question-figure",
+   "p": 7,
+   "box": [
+    82,
+    145,
+    541,
+    320
+   ],
+   "alt": "Four pictures, each with a box to tick under it. From left to right: a yellow sun; blue clouds with snow falling; a cloud with a face, blowing wind; a grey cloud with rain falling."
+  },
   "q9": {
    "kind": "source-illustration",
    "label": "Section B",
@@ -129,6 +290,928 @@
   }
  },
  "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to the following four pieces and answer each question below. Tick (✓) the correct box."
+   ],
+   "question": [
+    "Dov’è la donna?"
+   ],
+   "source": "l1a",
+   "topic": "0-0",
+   "marks": 3,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Picture 3",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to the following four pieces and answer each question below. Tick (✓) the correct box."
+   ],
+   "question": [
+    "La signora è alla stazione del treno."
+   ],
+   "choices": [
+    "Vero",
+    "Falso"
+   ],
+   "topic": "0-0",
+   "marks": 3,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Vero",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to the following four pieces and answer each question below. Tick (✓) the correct box."
+   ],
+   "question": [
+    "Di che colore è il vestito?"
+   ],
+   "choices": [
+    "verde",
+    "giallo",
+    "rosso"
+   ],
+   "topic": "0-0",
+   "marks": 3,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Verde",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to the following four pieces and answer each question below. Tick (✓) the correct box."
+   ],
+   "question": [
+    "Dove siamo?"
+   ],
+   "source": "l1d",
+   "topic": "0-0",
+   "marks": 3,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Picture 2",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "question": [
+    "Listen to Leo’s daily routine. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN. One example is given."
+   ],
+   "choices": [
+    "07:30",
+    "07:45",
+    "08:30"
+   ],
+   "source": "l2b",
+   "topic": "0-2",
+   "marks": 2,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "7.45",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to Leo’s daily routine. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN. One example is given."
+   ],
+   "question": [
+    "Alle 8.20"
+   ],
+   "choices": [
+    "Va a scuola",
+    "Va a prendere l’autobus"
+   ],
+   "source": "l2c",
+   "topic": "0-2",
+   "marks": 2,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Va a prendere l’autobus",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "question": [
+    "Listen to Leo’s daily routine. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN. One example is given."
+   ],
+   "choices": [
+    "12:30",
+    "12:45",
+    "13:00"
+   ],
+   "source": "l2d",
+   "topic": "0-2",
+   "marks": 2,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "13:00",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to Leo’s daily routine. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN. One example is given."
+   ],
+   "question": [
+    "Dove va dalle 5 alle 6 e mezza di sera?"
+   ],
+   "source": "l2e",
+   "topic": "0-2",
+   "marks": 3,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 1,
+     "per": 3,
+     "options": [
+      "(Va) in piscina / (Va) a nuotare",
+      "Alternative linked answer"
+     ],
+     "optionMarks": [
+      3,
+      2
+     ],
+     "optionOf": [
+      null,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "f"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to Leo’s daily routine. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN. One example is given."
+   ],
+   "question": [
+    "Prima di dormire"
+   ],
+   "choices": [
+    "legge",
+    "ascolta la musica"
+   ],
+   "source": "l2f",
+   "topic": "0-2",
+   "marks": 3,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Legge",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": [
+    "Gaetano is describing his local area. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN."
+   ],
+   "question": [
+    "Gaetano abita a Milano."
+   ],
+   "choices": [
+    "Vero",
+    "Falso"
+   ],
+   "topic": "0-2",
+   "marks": 3,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Falso",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": [
+    "Gaetano is describing his local area. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN."
+   ],
+   "question": [
+    "Il cinema è molto caro."
+   ],
+   "choices": [
+    "Vero",
+    "Falso"
+   ],
+   "topic": "0-2",
+   "marks": 3,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Vero",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": [
+    "Gaetano is describing his local area. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN."
+   ],
+   "question": [
+    "La scuola è"
+   ],
+   "choices": [
+    "a sinistra di casa sua",
+    "a destra di casa sua",
+    "di fronte a casa sua"
+   ],
+   "topic": "0-2",
+   "marks": 3,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "A destra di casa sua",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": [
+    "Gaetano is describing his local area. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN."
+   ],
+   "question": [
+    "Cosa dice del parco?"
+   ],
+   "topic": "0-2",
+   "marks": 13,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 4,
+     "per": 5,
+     "options": [
+      "Davanti alla scuola",
+      "un bel parco",
+      "abbastanza grande",
+      "dove porta ogni giorno il suo cane Fido / fare una passeggiata ogni giorno / porta il suo cane Fido a fare una passegiata"
+     ],
+     "schemeNote": [
+      "Any single answer = 1 mark"
+     ],
+     "steps": [
+      2,
+      2,
+      4,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": [
+    "Gaetano is describing his local area. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN."
+   ],
+   "question": [
+    "Davanti a casa di Gaetano c’è"
+   ],
+   "choices": [
+    "una banca",
+    "un panettiere",
+    "un supermercato"
+   ],
+   "topic": "0-2",
+   "marks": 2,
+   "schemePage": 5,
+   "rows": [
+    {
+     "t": "point",
+     "v": "un supermercato",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": [
+    "Giulia is talking about her schedule for the upcoming week. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "Where will she go Monday afternoon?"
+   ],
+   "source": "l4a",
+   "topic": "0-2",
+   "marks": 3,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Picture 2",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": [
+    "Giulia is talking about her schedule for the upcoming week. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "What will Giulia do on Tuesday?"
+   ],
+   "choices": [
+    "Go to a coding class",
+    "Meet friends",
+    "Take an exam"
+   ],
+   "topic": "0-2",
+   "marks": 3,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Take an exam",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": [
+    "Giulia is talking about her schedule for the upcoming week. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "What instrument does Giulia play on Wednesdays?"
+   ],
+   "topic": "0-2",
+   "marks": 4,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 1,
+     "per": 4,
+     "options": [
+      "Guitar",
+      "Alternative linked answer"
+     ],
+     "optionMarks": [
+      4,
+      2
+     ],
+     "optionOf": [
+      null,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": [
+    "Giulia is talking about her schedule for the upcoming week. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "At 6 o’clock on Friday"
+   ],
+   "choices": [
+    "she will go to a concert",
+    "she has to buy concert tickets"
+   ],
+   "topic": "0-2",
+   "marks": 3,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "She has to buy concert tickets",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": [
+    "Giulia is talking about her schedule for the upcoming week. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "What does Giulia want to do on Saturday? Give full details."
+   ],
+   "topic": "0-2",
+   "marks": 9,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "All of:",
+     "claim": 3,
+     "per": 3,
+     "options": [
+      "She wants to stay at home",
+      "alone",
+      "watch tv"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to the following weather report. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "Which picture matches the weather forecast according to the report?"
+   ],
+   "source": "l5a",
+   "topic": "0-3",
+   "marks": 3,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Picture 4",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to the following weather report. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "What item should you not forget?"
+   ],
+   "topic": "0-3",
+   "marks": 3,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Umbrella",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": [
+    "Marco is talking about his house. Write the answers in ENGLISH."
+   ],
+   "question": [
+    "List three items Marco says are in his kitchen."
+   ],
+   "topic": "0-2",
+   "marks": 9,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Three of:",
+     "claim": 3,
+     "per": 3,
+     "options": [
+      "the oven",
+      "the fridge",
+      "a table",
+      "four chairs",
+      "chairs"
+     ],
+     "optionMarks": [
+      3,
+      3,
+      3,
+      3,
+      2
+     ],
+     "optionOf": [
+      null,
+      null,
+      null,
+      null,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": [
+    "Marco is talking about his house. Write the answers in ENGLISH."
+   ],
+   "question": [
+    "List two items that Marco says are in his sitting room."
+   ],
+   "topic": "0-2",
+   "marks": 6,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Two of:",
+     "claim": 2,
+     "per": 3,
+     "options": [
+      "television",
+      "sofa/couch",
+      "armchair"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": [
+    "Marco is talking about his house. Write the answers in ENGLISH."
+   ],
+   "question": [
+    "What does Marco say about the second bedroom?"
+   ],
+   "topic": "0-2",
+   "marks": 12,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 1,
+     "per": 3,
+     "options": [
+      "a single bed",
+      "bed"
+     ],
+     "optionMarks": [
+      3,
+      2
+     ],
+     "optionOf": [
+      null,
+      0
+     ]
+    },
+    {
+     "t": "point",
+     "v": "a desk",
+     "m": 3
+    },
+    {
+     "t": "anyN",
+     "claim": 1,
+     "per": 6,
+     "options": [
+      "it is a smaller room",
+      "small room"
+     ],
+     "optionMarks": [
+      6,
+      2
+     ],
+     "optionOf": [
+      null,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": [
+    "Tommaso is talking to Gaia about the shopping. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "What event is planned for Saturday?"
+   ],
+   "topic": "0-0",
+   "marks": 6,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 1,
+     "per": 3,
+     "options": [
+      "Dinner",
+      "Any meal / party"
+     ],
+     "optionMarks": [
+      3,
+      2
+     ],
+     "optionOf": [
+      null,
+      0
+     ]
+    },
+    {
+     "t": "point",
+     "v": "with parents",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": [
+    "Tommaso is talking to Gaia about the shopping. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "Which two items do they need to buy for lunch."
+   ],
+   "choices": [
+    "Bread",
+    "Milk",
+    "Salad",
+    "Tomatoes"
+   ],
+   "pick": 2,
+   "topic": "0-0",
+   "marks": 8,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 2,
+     "per": 4,
+     "options": [
+      "Bread",
+      "Salad"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": [
+    "Tommaso is talking to Gaia about the shopping. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "What did Gaia buy yesterday?"
+   ],
+   "topic": "0-0",
+   "marks": 9,
+   "schemePage": 6,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 3,
+     "per": 3,
+     "options": [
+      "Sugar",
+      "Oil",
+      "Salt"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to the following conversation. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "Mr. Rossi has a fever."
+   ],
+   "choices": [
+    "True",
+    "False"
+   ],
+   "topic": "0-0",
+   "marks": 3,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "False",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to the following conversation. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "What does the doctor advise him to do?"
+   ],
+   "topic": "0-0",
+   "marks": 8,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 1,
+     "per": 2,
+     "options": [
+      "Rest",
+      "Stay in bed/at home"
+     ],
+     "optionMarks": [
+      2,
+      1
+     ],
+     "optionOf": [
+      null,
+      0
+     ]
+    },
+    {
+     "t": "point",
+     "v": "for a few days",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "Drink",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "plenty of water",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": [
+    "Listen to the following conversation. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH."
+   ],
+   "question": [
+    "Mr. Rossi is told"
+   ],
+   "choices": [
+    "to return in a few days",
+    "that there is no need for a follow-up appointment"
+   ],
+   "topic": "0-0",
+   "marks": 3,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "No need to follow up (option 2)",
+     "m": 3
+    }
+   ]
+  },
   {
    "q": 9,
    "parts": [],

@@ -650,6 +650,10 @@ export interface SecCardBase extends CardBase {
   practiceFocus?: string;
   /** Printed MCQ options, in paper order; no answer key is included here. */
   questionChoices?: string[];
+  /** How many of `questionChoices` a student may select, where the paper lets them tick more than one
+   *  ("Tick both correct answers": 2). As many as there are options: the paper does not say how many.
+   *  Absent: one. It sets no marks; the rows pay each right answer as the scheme prints it. */
+  questionChoicesPick?: number;
   /** The printed options of each part, for one question whose tick-box parts share one mark
    *  (Junior Cycle English 2024 Ordinary Q1). In paper order; no answer key is included here.
    *  Each part's options are also the last lines of that part in `questionText`. A printed tick

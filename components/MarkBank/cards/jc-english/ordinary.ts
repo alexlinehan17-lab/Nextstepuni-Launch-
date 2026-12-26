@@ -793,7 +793,7 @@ export const CARDS: SecCard[] = [
     id: "jc-english-2026-ol-q6", topicId: "jc-english-1-1", conceptId: "jc-english-name-novel-short-story-studied-takes",
     section: "B", questionRef: "2026 OL Q6(a)–(c)",
     stem: "Read parts (a), (b) and (c) before starting your answer.",
-    questionText: "(a) Name a novel or short story you have studied that takes place in an interesting time and place.\n(b) Describe what is interesting about the time and place in which this novel or short story takes place.\n(c) Imagine you had to live in the world of your chosen novel or short story. Explain why you would or would not like living in this world. Give reasons for your answer.",
+    questionText: "(a) Name a novel or short story you have studied that takes place in an interesting time and place.\nName of novel or short story:\nName of author:\n(b) Describe what is interesting about the time and place in which this novel or short story takes place.\n(c) Imagine you had to live in the world of your chosen novel or short story. Explain why you would or would not like living in this world. Give reasons for your answer.",
     totalMarks: 20,
     rubric: {
           "system": "french",
@@ -3236,7 +3236,7 @@ export const CARDS: SecCard[] = [
     id: "jc-english-2025-ol-q10", topicId: "jc-english-1-2", conceptId: "jc-english-name-play-studied",
     section: "C", questionRef: "2025 OL Q10(a)–(c)",
     stem: "Read all parts of this question carefully before starting your answer.",
-    questionText: "(a) Name a play you have studied.\n(b) Describe a scene where a character had a difficult decision to make.\n(c) Do you think your chosen character made the right decision? Give reasons for your answer.",
+    questionText: "(a) Name a play you have studied.\nPlay:\nPlaywright:\n(b) Describe a scene where a character had a difficult decision to make.\n(c) Do you think your chosen character made the right decision? Give reasons for your answer.",
     totalMarks: 30,
     rubric: {
           "system": "french",
@@ -4226,7 +4226,7 @@ export const CARDS: SecCard[] = [
     id: "jc-english-2024-ol-q7", topicId: "jc-english-1-1", additionalTopicIds: ["jc-english-2-0"], conceptId: "jc-english-choose-novel-studied-name-important-character",
     section: "B", questionRef: "2024 OL Q7(a)–(d)",
     stem: "Read parts (a), (b), (c) and (d) before starting your answer.",
-    questionText: "(a) Choose a novel that you have studied and name an important character in the novel.\n(b) What did you think of your chosen character at the opening of the novel?\n(c) Describe how an important event in the novel affected your chosen character.\n(d) Write a short email to your chosen character telling them what you think about a decision this character made in the course of the novel.",
+    questionText: "(a) Choose a novel that you have studied and name an important character in the novel.\nTitle of novel:\nAuthor:\nName of an important character in your chosen novel:\n(b) What did you think of your chosen character at the opening of the novel?\n(c) Describe how an important event in the novel affected your chosen character.\n(d) Write a short email to your chosen character telling them what you think about a decision this character made in the course of the novel.",
     totalMarks: 30,
     rubric: {
           "system": "french",
@@ -5895,7 +5895,7 @@ export const CARDS: SecCard[] = [
     id: "jc-english-2023-ol-q10", topicId: "jc-english-1-1", conceptId: "jc-english-choose-novel-studied",
     section: "B", questionRef: "2023 OL Q10(a)–(d)",
     stem: "Read all parts of this question carefully before starting your answer.",
-    questionText: "(a) Choose a novel you have studied.\n(b) Write a description of the place where the novel was set.\n(c) Choose a character from the novel. Explain how living in the place you have described affected your chosen character.\n(d) Would you like to live in this place with this character? Explain your answer.",
+    questionText: "(a) Choose a novel you have studied.\nName of novel:\nAuthor:\n(b) Write a description of the place where the novel was set.\n(c) Choose a character from the novel. Explain how living in the place you have described affected your chosen character.\n(d) Would you like to live in this place with this character? Explain your answer.",
     totalMarks: 25,
     rubric: {
           "system": "french",
@@ -6586,7 +6586,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2023 Ordinary Level, p.21 — © State Examinations Commission.",
     id: "jc-english-2023-ol-q14", topicId: "jc-english-1-4", additionalTopicIds: ["jc-english-2-0"], conceptId: "jc-english-name-film-studied",
     section: "C", questionRef: "2023 OL Q14(a)–(b)",
-    questionText: "(a) Name a film you have studied.\n(b) You have been asked to create a radio advertisement for your studied film. Your advertisement should promote the film by referring to three things that you think would encourage people to watch the film. Write the text of a script for the advertisement.",
+    questionText: "(a) Name a film you have studied.\nTitle of film:\nDirector of film:\n(b) You have been asked to create a radio advertisement for your studied film. Your advertisement should promote the film by referring to three things that you think would encourage people to watch the film. Write the text of a script for the advertisement.",
     totalMarks: 15,
     rubric: {
           "system": "french",
@@ -7826,7 +7826,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2022 Ordinary Level, pp.16-17 — © State Examinations Commission.",
     id: "jc-english-2022-ol-q10", topicId: "jc-english-1-1", additionalTopicIds: ["jc-english-2-0"], conceptId: "jc-english-film-being-made-novel-studied-been-title-and-author",
     section: "C", questionRef: "2022 OL Q10",
-    questionText: "A film is being made of a novel you have studied and you have been asked to design a poster to advertise it. Describe in words the three images you would use for your poster for the film. Based on your reading of the novel, explain why you would use these images.",
+    questionText: "A film is being made of a novel you have studied and you have been asked to design a poster to advertise it. Describe in words the three images you would use for your poster for the film. Based on your reading of the novel, explain why you would use these images.\nTitle of novel:\nAuthor:",
     totalMarks: 15,
     rubric: {
           "system": "french",
@@ -8189,7 +8189,7 @@ export const CARDS: SecCard[] = [
     id: "jc-english-2022-ol-q13", topicId: "jc-english-1-3", conceptId: "jc-english-was-powerful-theme-message-explain-answer-name",
     section: "C", questionRef: "2022 OL Q13(a)–(b)",
     stem: "Choose a poem you have studied that had a powerful theme or message. You may not use the poem printed on this paper.",
-    questionText: "(a) What was the powerful theme or message? Explain your answer.\n(b) Choose an image from the poem that you think best helps you understand this theme or message. Explain why you have chosen this image.",
+    questionText: "(a) What was the powerful theme or message? Explain your answer.\nTitle of poem:\nName of poet:\n(b) Choose an image from the poem that you think best helps you understand this theme or message. Explain why you have chosen this image.",
     totalMarks: 15,
     rubric: {
           "system": "french",
