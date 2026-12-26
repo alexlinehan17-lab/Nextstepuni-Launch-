@@ -10,6 +10,24 @@ import { pathToFileURL } from 'node:url';
 const { chromium } = await import(pathToFileURL(process.env.PLAYWRIGHT_MODULE_PATH).href);
 const destination = resolve(process.env.SERVING_BROWSER_OUTPUT);
 const inventory = JSON.parse(await readFile(resolve(destination, 'source.json'), 'utf8'));
+// The inventory still accounts for every written part. The two practice
+// counters exclude only parts filed solely in the Former syllabus group.
+async function currentWrittenCount(deck) {
+  const model = JSON.parse(await readFile(resolve('data/atlasModel', deck.subjectId + '.json'), 'utf8'));
+  const former = new Set(model.groups.filter(group => group.id === 'former').flatMap(group => group.topics));
+  const archived = new Set();
+  if (former.size) {
+    for (const [, , , , , parts] of model.questions) {
+      for (const [id, topics] of parts) {
+        if (topics.length && topics.every(index => former.has(index))) archived.add(id);
+      }
+    }
+  }
+  const written = deck.cards.filter(card => !card.audio);
+  assert.equal(written.length, deck.writtenCount, deck.subjectId + '/' + deck.level + ' full written inventory');
+  return written.filter(card => !archived.has(card.id)).length;
+}
+
 const server = spawn(process.execPath, ['node_modules/vite/bin/vite.js', '--host', '127.0.0.1', '--port', '5271', '--strictPort'], { stdio: ['ignore', 'pipe', 'pipe'] });
 let serverOutput = '';
 for (const stream of [server.stdout, server.stderr]) stream.on('data', data => { serverOutput = (serverOutput + data).slice(-12000); });
@@ -93,10 +111,10 @@ try {
     if (theme) await frame.evaluate(dark => document.documentElement.classList.toggle('dark', dark), theme === 'dark');
     const subject = frame.locator('.mb-subject').first();
     const named = ((await subject.getAttribute('aria-label')) || (await subject.innerText())).replace(/\s+/g, ' ');
-    const count = deck.writtenCount.toLocaleString('en-US');
+    const count = (await currentWrittenCount(deck)).toLocaleString('en-US');
     assert.ok(named.includes(`${deck.title}, ${labels[deck.level]} level`), `${deck.subjectId}/${deck.level} opens its own deck (the subject button reads "${named}")`);
-    assert.ok(new RegExp(`· ${count} questions?$`).test(named), `${deck.subjectId}/${deck.level} reports the actual written count (the subject button reads "${named}")`);
-    assert.ok((await frame.locator('[aria-labelledby="mb-all-topics"] .mb-sec-head .t-readout').first().innerText()).includes(`/ ${count} tried`), `${deck.subjectId}/${deck.level} reports the actual written count beside All topics`);
+    assert.ok(new RegExp(`· ${count} questions?$`).test(named), `${deck.subjectId}/${deck.level} reports the current written count (the subject button reads "${named}")`);
+    assert.ok((await frame.locator('[aria-labelledby="mb-all-topics"] .mb-sec-head .t-readout').first().innerText()).includes(`/ ${count} tried`), `${deck.subjectId}/${deck.level} reports the current written count beside All topics`);
     // A populated topic opens: the first strand with questions, whose first populated topic shows beside the
     // list on a laptop; on a phone the topic is one press further in.
     await frame.locator('ul[aria-label="All topics"] button').filter({ hasNotText: /(^|\D)0 questions/ }).first().click();
