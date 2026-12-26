@@ -7,12 +7,12 @@
   "scripts/markbank/authoring/reviews/maths-wording-20261224-readings.json"
  ],
  "counts": {
-  "changed": 270,
-  "askChanged": 130,
-  "stemChanged": 219,
+  "changed": 276,
+  "askChanged": 136,
+  "stemChanged": 221,
   "noStemAfter": 36,
-  "glyphRepaired": 76,
-  "secondReadingAgrees": 270
+  "glyphRepaired": 82,
+  "secondReadingAgrees": 276
  },
  "settledFromThePaper": {
   "The blood in each group is further classed as either rhesus positive (+) or rhesus negative (₋).": "LC003BLP200EV page 4 (and LC003BLP230EV, which reprints the question): the text layer sets the sign in \"rhesus negative (₋)\" as U+208B SUBSCRIPT MINUS in LucidaSansUnicode, at the size and baseline of the words round it, in the sentence and in the table; the reading wrote a hyphen. The printed character stays.",
@@ -44,6 +44,36 @@
   "maths-2013-ol-p2-project-q2": "maths-2013-ol-p2-q2",
   "maths-2013-ol-p2-project-q4": "maths-2013-ol-p2-q4",
   "maths-2013-ol-p2-project-q6a": "maths-2013-ol-p2-q6a"
+ },
+ "shortLinesReadOnThePage": {
+  "Given |XY| = 2 cm, find |X′Y′|.": {
+   "class": "retold",
+   "page": "LC003BLP200EV and LC003BLP230EV page 11 print \"(b) (i) The length | XY | = 2cm. Find the length | X′Y′ |.\""
+  },
+  "Given |Z′Y′| = 8 cm, find |ZY|.": {
+   "class": "retold",
+   "page": "LC003BLP200EV and LC003BLP230EV page 11 print \"(ii) The length | Z′Y′| = 8cm. Find the length | ZY |.\""
+  },
+  "Find k.": {
+   "class": "retold",
+   "page": "LC003ALP200EV and LC003ALP230EV page 18 print \"|YP | = 4, | PZ | = 8 and |PX | = k. Find the value of k.\""
+  },
+  "Prove that |∠ABQ| + |∠BCR| + |∠CAP| = 90°.": {
+   "class": "printed",
+   "page": "LC003GLP200EV and LC003GLP230EV page 11 print these words; the text layer reads the diagram's label Q into the line (\"Prove that Q | ∠ABQ | ...\")."
+  },
+  "y = −¼(2x − 7);": {
+   "class": "printed",
+   "page": "LC003ALP200EV and LC003ALP230EV page 6: the table of six lines prints \"k  y = −1/4 (2x − 7)\", the fraction stacked; the card sets the table row by row."
+  },
+  "and Mrs.": {
+   "class": "printed",
+   "page": "LC003BLP100EV page 10 and LC003BLP130EV page 12: \"Mr. and Mrs. Murphy\", cut after \"Mr.\" by the measure's sentence splitter."
+  },
+  "Find tan 35°.": {
+   "class": "printed",
+   "page": "LC003BLP200EV and LC003BLP230EV page 16 print \"(a) (i) Find tan 35°.\"; the text layer draws each line in overlapping pieces and doubles a letter at a join (\"tan335°\")."
+  }
  },
  "pictureTextNotInTheUsualForm": [
   {
@@ -111,13 +141,17 @@
    "circles",
    "ages",
    "spend",
-   "arbelos"
+   "arbelos",
+   "air",
+   "data"
   ],
   "scripts/markbank/authoring/maths/review_2013_hl_p2_project.py": [
    "circles",
    "ages",
    "spend",
-   "arbelos"
+   "arbelos",
+   "air",
+   "data"
   ],
   "scripts/markbank/authoring/maths/review_2013_ol_p1.py": [
    "f",
@@ -142,6 +176,16 @@
   "scripts/markbank/authoring/maths/review_2013_ol_p2_project.py": [
    "circle",
    "data"
+  ]
+ },
+ "added": {
+  "2026-12-26": [
+   "maths-2013-fl-p2-project-q7-b-i",
+   "maths-2013-fl-p2-project-q7-b-ii",
+   "maths-2013-fl-p2-q7-b-i",
+   "maths-2013-fl-p2-q7-b-ii",
+   "maths-2013-hl-p2-project-q9-a",
+   "maths-2013-hl-p2-q9-a"
   ]
  },
  "cards": [
@@ -1773,6 +1817,62 @@
    ]
   },
   {
+   "id": "maths-2013-fl-p2-project-q7-b-i",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q7(b)(i)",
+   "paperFile": "LC003BLP230EV.pdf",
+   "paperPages": [
+    10,
+    11
+   ],
+   "retold": [
+    "ask"
+   ],
+   "stemBefore": "The diagram shows the point C and the right angled triangle XYZ. The length |XY| = 2 cm.",
+   "stemAfter": "The diagram shows the point C and the right angled triangle XYZ. The length |XY| = 2 cm.",
+   "askBefore": "Given |XY| = 2 cm, find |X′Y′|.",
+   "askAfter": "Find the length |X′Y′|.",
+   "glyphRepaired": true,
+   "repairs": [
+    "math-font glyph",
+    "space by position"
+   ],
+   "secondReading": "agrees",
+   "keptFromOld": [
+    "The diagram shows the point C and the right angled triangle XYZ.",
+    "The length |XY| = 2 cm."
+   ]
+  },
+  {
+   "id": "maths-2013-fl-p2-project-q7-b-ii",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q7(b)(ii)",
+   "paperFile": "LC003BLP230EV.pdf",
+   "paperPages": [
+    10,
+    11
+   ],
+   "retold": [
+    "ask"
+   ],
+   "stemBefore": "The diagram shows the point C and the right angled triangle XYZ. The length |Z′Y′| = 8 cm.",
+   "stemAfter": "The diagram shows the point C and the right angled triangle XYZ. The length |Z′Y′| = 8 cm.",
+   "askBefore": "Given |Z′Y′| = 8 cm, find |ZY|. Show your calculations.",
+   "askAfter": "Find the length |ZY|. Show your calculations below.",
+   "glyphRepaired": true,
+   "repairs": [
+    "math-font glyph",
+    "space by position"
+   ],
+   "secondReading": "agrees",
+   "keptFromOld": [
+    "The diagram shows the point C and the right angled triangle XYZ.",
+    "The length |Z′Y′| = 8 cm."
+   ]
+  },
+  {
    "id": "maths-2013-fl-p2-project-q7-b-iii",
    "year": 2013,
    "level": "foundation",
@@ -2665,6 +2765,62 @@
    "secondReading": "agrees",
    "keptFromOld": [
     "The diagram shows the point C and the right angled triangle XYZ."
+   ]
+  },
+  {
+   "id": "maths-2013-fl-p2-q7-b-i",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q7(b)(i)",
+   "paperFile": "LC003BLP200EV.pdf",
+   "paperPages": [
+    10,
+    11
+   ],
+   "retold": [
+    "ask"
+   ],
+   "stemBefore": "The diagram shows the point C and the right angled triangle XYZ. The length |XY| = 2 cm.",
+   "stemAfter": "The diagram shows the point C and the right angled triangle XYZ. The length |XY| = 2 cm.",
+   "askBefore": "Given |XY| = 2 cm, find |X′Y′|.",
+   "askAfter": "Find the length |X′Y′|.",
+   "glyphRepaired": true,
+   "repairs": [
+    "math-font glyph",
+    "space by position"
+   ],
+   "secondReading": "agrees",
+   "keptFromOld": [
+    "The diagram shows the point C and the right angled triangle XYZ.",
+    "The length |XY| = 2 cm."
+   ]
+  },
+  {
+   "id": "maths-2013-fl-p2-q7-b-ii",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q7(b)(ii)",
+   "paperFile": "LC003BLP200EV.pdf",
+   "paperPages": [
+    10,
+    11
+   ],
+   "retold": [
+    "ask"
+   ],
+   "stemBefore": "The diagram shows the point C and the right angled triangle XYZ. The length |Z′Y′| = 8 cm.",
+   "stemAfter": "The diagram shows the point C and the right angled triangle XYZ. The length |Z′Y′| = 8 cm.",
+   "askBefore": "Given |Z′Y′| = 8 cm, find |ZY|. Show your calculations.",
+   "askAfter": "Find the length |ZY|. Show your calculations below.",
+   "glyphRepaired": true,
+   "repairs": [
+    "math-font glyph",
+    "space by position"
+   ],
+   "secondReading": "agrees",
+   "keptFromOld": [
+    "The diagram shows the point C and the right angled triangle XYZ.",
+    "The length |Z′Y′| = 8 cm."
    ]
   },
   {
@@ -3921,6 +4077,29 @@
    "secondReading": "agrees"
   },
   {
+   "id": "maths-2013-hl-p2-project-q9-a",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q9(a)",
+   "paperFile": "LC003ALP230EV.pdf",
+   "paperPages": [
+    18
+   ],
+   "retold": [
+    "ask"
+   ],
+   "stemBefore": null,
+   "stemAfter": "The triangle XYZ is right-angled at X and XP is perpendicular to YZ. |YP| = 4, |PZ| = 8 and |PX| = k.",
+   "askBefore": "The triangle XYZ is right-angled at X and XP is perpendicular to YZ. |YP| = 4, |PZ| = 8 and |PX| = k. Find k.",
+   "askAfter": "Find the value of k.",
+   "glyphRepaired": true,
+   "repairs": [
+    "drawn bar",
+    "math-font glyph"
+   ],
+   "secondReading": "agrees"
+  },
+  {
    "id": "maths-2013-hl-p2-project-q9-c-i",
    "year": 2013,
    "level": "higher",
@@ -4473,6 +4652,29 @@
    "askAfter": "Sketch the line of best fit in the completed scatter plot above.",
    "glyphRepaired": false,
    "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-hl-p2-q9-a",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q9(a)",
+   "paperFile": "LC003ALP200EV.pdf",
+   "paperPages": [
+    18
+   ],
+   "retold": [
+    "ask"
+   ],
+   "stemBefore": null,
+   "stemAfter": "The triangle XYZ is right-angled at X and XP is perpendicular to YZ. |YP| = 4, |PZ| = 8 and |PX| = k.",
+   "askBefore": "The triangle XYZ is right-angled at X and XP is perpendicular to YZ. |YP| = 4, |PZ| = 8 and |PX| = k. Find k.",
+   "askAfter": "Find the value of k.",
+   "glyphRepaired": true,
+   "repairs": [
+    "drawn bar",
+    "math-font glyph"
+   ],
    "secondReading": "agrees"
   },
   {

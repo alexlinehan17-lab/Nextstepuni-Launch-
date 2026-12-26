@@ -8313,7 +8313,7 @@
     ]
   },
   "maths-2013-hl-p2-project-q9-a": {
-    "description": "The triangle XYZ is right-angled at X and XP is perpendicular to YZ. |YP| = 4, |PZ| = 8 and |PX| = k. Find k."
+    "description": "The triangle XYZ is right-angled at X and XP is perpendicular to YZ. |YP| = 4, |PZ| = 8 and |PX| = k. Find the value of k."
   },
   "maths-2013-hl-p2-project-q9-b-i": {
     "description": "The shaded region in the diagram below is called an arbelos. It is a plane semicircular region of radius r₁ from which semicircles of radius r₂ and r₃ are removed, as shown. In the diagram SC ⊥ AF and |SC| = k. Show that, for fixed r₁, the perimeter of the arbelos is independent of the values of r₂ and r₃."
@@ -12259,7 +12259,7 @@
     ]
   },
   "maths-2013-fl-p2-project-q7-b-i": {
-    "description": "The diagram shows the point C and the right angled triangle XYZ. The length |XY| = 2 cm. Given |XY| = 2 cm, find |X′Y′|.",
+    "description": "The diagram shows the point C and the right angled triangle XYZ. The length |XY| = 2 cm. Find the length |X′Y′|.",
     "regions": [
       {
         "page": 10,
@@ -12278,7 +12278,7 @@
     ]
   },
   "maths-2013-fl-p2-project-q7-b-ii": {
-    "description": "The diagram shows the point C and the right angled triangle XYZ. The length |Z′Y′| = 8 cm. Given |Z′Y′| = 8 cm, find |ZY|. Show your calculations.",
+    "description": "The diagram shows the point C and the right angled triangle XYZ. The length |Z′Y′| = 8 cm. Find the length |ZY|. Show your calculations below.",
     "regions": [
       {
         "page": 10,
@@ -13619,7 +13619,7 @@
     ]
   },
   "maths-2013-hl-p2-q9-a": {
-    "description": "The triangle XYZ is right-angled at X and XP is perpendicular to YZ. |YP| = 4, |PZ| = 8 and |PX| = k. Find k."
+    "description": "The triangle XYZ is right-angled at X and XP is perpendicular to YZ. |YP| = 4, |PZ| = 8 and |PX| = k. Find the value of k."
   },
   "maths-2013-hl-p2-q9-b-i": {
     "description": "The shaded region in the diagram below is called an arbelos. It is a plane semicircular region of radius r₁ from which semicircles of radius r₂ and r₃ are removed, as shown. In the diagram SC ⊥ AF and |SC| = k. Show that, for fixed r₁, the perimeter of the arbelos is independent of the values of r₂ and r₃."
@@ -17522,7 +17522,7 @@
     ]
   },
   "maths-2013-fl-p2-q7-b-i": {
-    "description": "The diagram shows the point C and the right angled triangle XYZ. The length |XY| = 2 cm. Given |XY| = 2 cm, find |X′Y′|.",
+    "description": "The diagram shows the point C and the right angled triangle XYZ. The length |XY| = 2 cm. Find the length |X′Y′|.",
     "regions": [
       {
         "page": 10,
@@ -17541,7 +17541,7 @@
     ]
   },
   "maths-2013-fl-p2-q7-b-ii": {
-    "description": "The diagram shows the point C and the right angled triangle XYZ. The length |Z′Y′| = 8 cm. Given |Z′Y′| = 8 cm, find |ZY|. Show your calculations.",
+    "description": "The diagram shows the point C and the right angled triangle XYZ. The length |Z′Y′| = 8 cm. Find the length |ZY|. Show your calculations below.",
     "regions": [
       {
         "page": 10,

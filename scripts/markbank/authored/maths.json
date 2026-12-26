@@ -129565,7 +129565,7 @@
   "subjectId": "maths",
   "section": "B",
   "questionRef": "2013 HL Paper 2 Q9(a) — Project Maths",
-  "questionText": "The triangle XYZ is right-angled at X and XP is perpendicular to YZ. |YP| = 4, |PZ| = 8 and |PX| = k. Find k.",
+  "questionText": "Find the value of k.",
   "tariffModel": {
    "kind": "questionTotal"
   },
@@ -129602,6 +129602,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p2-project-q9-a",
+  "stem": "The triangle XYZ is right-angled at X and XP is perpendicular to YZ. |YP| = 4, |PZ| = 8 and |PX| = k.",
   "figureKey": "maths-2013-HL-scheme-project-p059-i0"
  },
  {
@@ -135861,7 +135862,7 @@
   "subjectId": "maths",
   "section": "A",
   "questionRef": "2013 FL Paper 2 Q7(b)(i) — Project Maths",
-  "questionText": "Given |XY| = 2 cm, find |X′Y′|.",
+  "questionText": "Find the length |X′Y′|.",
   "tariffModel": {
    "kind": "questionTotal"
   },
@@ -135896,7 +135897,7 @@
   "subjectId": "maths",
   "section": "A",
   "questionRef": "2013 FL Paper 2 Q7(b)(ii) — Project Maths",
-  "questionText": "Given |Z′Y′| = 8 cm, find |ZY|. Show your calculations.",
+  "questionText": "Find the length |ZY|. Show your calculations below.",
   "tariffModel": {
    "kind": "questionTotal"
   },
@@ -139661,7 +139662,7 @@
   "subjectId": "maths",
   "section": "B",
   "questionRef": "2013 HL Paper 2 Q9(a)",
-  "questionText": "The triangle XYZ is right-angled at X and XP is perpendicular to YZ. |YP| = 4, |PZ| = 8 and |PX| = k. Find k.",
+  "questionText": "Find the value of k.",
   "tariffModel": {
    "kind": "questionTotal"
   },
@@ -139698,6 +139699,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p2-project-q9-a",
+  "stem": "The triangle XYZ is right-angled at X and XP is perpendicular to YZ. |YP| = 4, |PZ| = 8 and |PX| = k.",
   "figureKey": "maths-2013-HL-scheme-p059-i0"
  },
  {
@@ -146187,7 +146189,7 @@
   "subjectId": "maths",
   "section": "A",
   "questionRef": "2013 FL Paper 2 Q7(b)(i)",
-  "questionText": "Given |XY| = 2 cm, find |X′Y′|.",
+  "questionText": "Find the length |X′Y′|.",
   "tariffModel": {
    "kind": "questionTotal"
   },
@@ -146222,7 +146224,7 @@
   "subjectId": "maths",
   "section": "A",
   "questionRef": "2013 FL Paper 2 Q7(b)(ii)",
-  "questionText": "Given |Z′Y′| = 8 cm, find |ZY|. Show your calculations.",
+  "questionText": "Find the length |ZY|. Show your calculations below.",
   "tariffModel": {
    "kind": "questionTotal"
   },

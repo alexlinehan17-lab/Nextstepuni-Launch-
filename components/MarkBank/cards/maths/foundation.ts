@@ -17271,7 +17271,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-fl-p2-project-q7-b-i", topicId: "maths-2-4", conceptId: "p2-project-q7-b-i",
     section: "A", questionRef: "2013 FL Paper 2 Q7(b)(i) — Project Maths",
     stem: "The diagram shows the point C and the right angled triangle XYZ. The length |XY| = 2 cm.",
-    questionText: "Given |XY| = 2 cm, find |X′Y′|.",
+    questionText: "Find the length |X′Y′|.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p2-project-q7-b-i-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -17294,7 +17294,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q7-b-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q7-b-i.png",
           "srcHash": "9723fdf9efb68636e51fc45ee7200615",
-          "alt": "The question as printed on the paper — The diagram shows the point C and the right angled triangle XYZ. The length |XY| = 2 cm. Given |XY| = 2 cm, find |X′Y′|.",
+          "alt": "The question as printed on the paper — The diagram shows the point C and the right angled triangle XYZ. The length |XY| = 2 cm. Find the length |X′Y′|.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -17316,7 +17316,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-fl-p2-project-q7-b-ii", topicId: "maths-2-4", conceptId: "p2-project-q7-b-ii",
     section: "A", questionRef: "2013 FL Paper 2 Q7(b)(ii) — Project Maths",
     stem: "The diagram shows the point C and the right angled triangle XYZ. The length |Z′Y′| = 8 cm.",
-    questionText: "Given |Z′Y′| = 8 cm, find |ZY|. Show your calculations.",
+    questionText: "Find the length |ZY|. Show your calculations below.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p2-project-q7-b-ii-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -17339,7 +17339,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q7-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q7-b-ii.png",
           "srcHash": "8c7bc19ddfd7513bc379365df4ffcbed",
-          "alt": "The question as printed on the paper — The diagram shows the point C and the right angled triangle XYZ. The length |Z′Y′| = 8 cm. Given |Z′Y′| = 8 cm, find |ZY|. Show your calculations.",
+          "alt": "The question as printed on the paper — The diagram shows the point C and the right angled triangle XYZ. The length |Z′Y′| = 8 cm. Find the length |ZY|. Show your calculations below.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -20651,7 +20651,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-fl-p2-q7-b-i", topicId: "maths-2-4", conceptId: "p2-q7-b-i",
     section: "A", questionRef: "2013 FL Paper 2 Q7(b)(i)",
     stem: "The diagram shows the point C and the right angled triangle XYZ. The length |XY| = 2 cm.",
-    questionText: "Given |XY| = 2 cm, find |X′Y′|.",
+    questionText: "Find the length |X′Y′|.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p2-q7-b-i-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -20674,7 +20674,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q7-b-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q7-b-i.png",
           "srcHash": "9723fdf9efb68636e51fc45ee7200615",
-          "alt": "The question as printed on the paper — The diagram shows the point C and the right angled triangle XYZ. The length |XY| = 2 cm. Given |XY| = 2 cm, find |X′Y′|.",
+          "alt": "The question as printed on the paper — The diagram shows the point C and the right angled triangle XYZ. The length |XY| = 2 cm. Find the length |X′Y′|.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -20696,7 +20696,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-fl-p2-q7-b-ii", topicId: "maths-2-4", conceptId: "p2-q7-b-ii",
     section: "A", questionRef: "2013 FL Paper 2 Q7(b)(ii)",
     stem: "The diagram shows the point C and the right angled triangle XYZ. The length |Z′Y′| = 8 cm.",
-    questionText: "Given |Z′Y′| = 8 cm, find |ZY|. Show your calculations.",
+    questionText: "Find the length |ZY|. Show your calculations below.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p2-q7-b-ii-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -20719,7 +20719,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q7-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q7-b-ii.png",
           "srcHash": "8c7bc19ddfd7513bc379365df4ffcbed",
-          "alt": "The question as printed on the paper — The diagram shows the point C and the right angled triangle XYZ. The length |Z′Y′| = 8 cm. Given |Z′Y′| = 8 cm, find |ZY|. Show your calculations.",
+          "alt": "The question as printed on the paper — The diagram shows the point C and the right angled triangle XYZ. The length |Z′Y′| = 8 cm. Find the length |ZY|. Show your calculations below.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },

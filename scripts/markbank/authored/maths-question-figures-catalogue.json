@@ -13752,7 +13752,7 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 2 Q9(a) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The triangle XYZ is right-angled at X and XP is perpendicular to YZ. |YP| = 4, |PZ| = 8 and |PX| = k. Find k."
+  "description": "The question as printed on the paper — The triangle XYZ is right-angled at X and XP is perpendicular to YZ. |YP| = 4, |PZ| = 8 and |PX| = k. Find the value of k."
  },
  {
   "file": "maths-2013-HL-ask-p2-project-q9-b-i.png",
@@ -14767,14 +14767,14 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q7(b)(i) \u2014 Project Maths",
-  "description": "The question as printed on the paper — The diagram shows the point C and the right angled triangle XYZ. The length |XY| = 2 cm. Given |XY| = 2 cm, find |X′Y′|."
+  "description": "The question as printed on the paper \u2014 The diagram shows the point C and the right angled triangle XYZ. The length |XY| = 2 cm. Find the length |X\u2032Y\u2032|."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q7-b-ii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q7(b)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper — The diagram shows the point C and the right angled triangle XYZ. The length |Z′Y′| = 8 cm. Given |Z′Y′| = 8 cm, find |ZY|. Show your calculations."
+  "description": "The question as printed on the paper \u2014 The diagram shows the point C and the right angled triangle XYZ. The length |Z\u2032Y\u2032| = 8 cm. Find the length |ZY|. Show your calculations below."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q7-b-iii.png",

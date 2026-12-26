@@ -44419,7 +44419,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-project-q9-a", topicId: "maths-2-1", conceptId: "p2-project-q9-a",
     section: "B", questionRef: "2013 HL Paper 2 Q9(a) — Project Maths",
-    questionText: "The triangle XYZ is right-angled at X and XP is perpendicular to YZ. |YP| = 4, |PZ| = 8 and |PX| = k. Find k.",
+    stem: "The triangle XYZ is right-angled at X and XP is perpendicular to YZ. |YP| = 4, |PZ| = 8 and |PX| = k.",
+    questionText: "Find the value of k.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-hl-p2-project-q9-a-solution-1", kind: "point", verbatim: "Low Partial Credit — One correct ratio involving k", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -44443,7 +44444,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q9-a",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q9-a.png",
           "srcHash": "4f62dada695d32bada98a6dc5786438f",
-          "alt": "The question as printed on the paper — The triangle XYZ is right-angled at X and XP is perpendicular to YZ. |YP| = 4, |PZ| = 8 and |PX| = k. Find k.",
+          "alt": "The question as printed on the paper — The triangle XYZ is right-angled at X and XP is perpendicular to YZ. |YP| = 4, |PZ| = 8 and |PX| = k. Find the value of k.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -47946,7 +47947,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-q9-a", topicId: "maths-2-1", conceptId: "p2-q9-a",
     section: "B", questionRef: "2013 HL Paper 2 Q9(a)",
-    questionText: "The triangle XYZ is right-angled at X and XP is perpendicular to YZ. |YP| = 4, |PZ| = 8 and |PX| = k. Find k.",
+    stem: "The triangle XYZ is right-angled at X and XP is perpendicular to YZ. |YP| = 4, |PZ| = 8 and |PX| = k.",
+    questionText: "Find the value of k.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-hl-p2-q9-a-solution-1", kind: "point", verbatim: "Low Partial Credit — One correct ratio involving k", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -47970,7 +47972,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q9-a",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q9-a.png",
           "srcHash": "4f62dada695d32bada98a6dc5786438f",
-          "alt": "The question as printed on the paper — The triangle XYZ is right-angled at X and XP is perpendicular to YZ. |YP| = 4, |PZ| = 8 and |PX| = k. Find k.",
+          "alt": "The question as printed on the paper — The triangle XYZ is right-angled at X and XP is perpendicular to YZ. |YP| = 4, |PZ| = 8 and |PX| = k. Find the value of k.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },

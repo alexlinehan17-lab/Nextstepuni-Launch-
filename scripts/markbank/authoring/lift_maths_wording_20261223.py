@@ -555,6 +555,17 @@ def write_record(P, verdicts, removed):
         f.write(json.dumps(record, indent=1, ensure_ascii=False) + '\n')
 
 
+def later_records():
+    """Cards a later Maths wording record lifted again, by record: the tests layer the records by date in the same way."""
+    later = {}
+    for f in sorted(glob.glob(os.path.join(os.path.dirname(RECORD), 'maths-wording-*.json'))):
+        name = os.path.basename(f)
+        if re.fullmatch(r'maths-wording-(\d{4}-|pictured-)?\d{8}\.json', name) and name[-13:] > os.path.basename(RECORD)[-13:]:
+            for e in json.load(open(f, encoding='utf-8'))['cards']:
+                later[e['id']] = name
+    return later
+
+
 def main():
     P = plan()
     verdicts, problems = checks(P)
@@ -566,9 +577,13 @@ def main():
     print(len(P), 'cards;', 'second reading:', dict(tally), '; letters printed twice dropped:', dict(DROPPED))
     if '--check' in sys.argv:
         assert PINNED, 'no record to check against'
+        later = later_records()
         for cid, p in P.items():
+            if cid in later:  # a later record lifted this card again; that record's check holds the card's words now
+                continue
             assert (BY_ID[cid]['stem'] or None) == p['new'] == PINNED[cid], (cid, BY_ID[cid]['stem'], p['new'])
-        print('every listed card carries what its paper prints')
+        print('every listed card carries what its paper prints;',
+              sum(c in later for c in P), 'carry a later record\'s words:', dict(collections.Counter(later[c] for c in P if c in later)))
         return
     if '--show' in sys.argv:
         for cid, p in P.items():

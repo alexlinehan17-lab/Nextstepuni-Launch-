@@ -59142,15 +59142,17 @@
    }
   },
   "maths-2013-fl-p2-project-q7-b-i": {
-   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP230EV.pdf, page 10, 11): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP230EV.pdf, page 10, 11): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged. 26 Dec 2026: the question text retold the question in the app's words. Restored word for word from the paper (LC003BLP230EV.pdf, page 10, 11): the part's printed words, lifted from the text layer by lift_maths_wording_asks_20261224.py with glyphs repaired by font and position and checked against a second reading of the rendered page; tables and diagrams are in the printed question picture. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
    "set": {
-    "stem": "The diagram shows the point C and the right angled triangle XYZ. The length |XY| = 2 cm."
+    "stem": "The diagram shows the point C and the right angled triangle XYZ. The length |XY| = 2 cm.",
+    "questionText": "Find the length |X′Y′|."
    }
   },
   "maths-2013-fl-p2-project-q7-b-ii": {
-   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP230EV.pdf, page 10, 11): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP230EV.pdf, page 10, 11): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged. 26 Dec 2026: the question text retold the question in the app's words. Restored word for word from the paper (LC003BLP230EV.pdf, page 10, 11): the part's printed words, lifted from the text layer by lift_maths_wording_asks_20261224.py with glyphs repaired by font and position and checked against a second reading of the rendered page; tables and diagrams are in the printed question picture. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
    "set": {
-    "stem": "The diagram shows the point C and the right angled triangle XYZ. The length |Z′Y′| = 8 cm."
+    "stem": "The diagram shows the point C and the right angled triangle XYZ. The length |Z′Y′| = 8 cm.",
+    "questionText": "Find the length |ZY|. Show your calculations below."
    }
   },
   "maths-2013-fl-p2-project-q7-b-iii": {
@@ -59267,15 +59269,17 @@
    }
   },
   "maths-2013-fl-p2-q7-b-i": {
-   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP200EV.pdf, page 10, 11): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP200EV.pdf, page 10, 11): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged. 26 Dec 2026: the question text retold the question in the app's words. Restored word for word from the paper (LC003BLP200EV.pdf, page 10, 11): the part's printed words, lifted from the text layer by lift_maths_wording_asks_20261224.py with glyphs repaired by font and position and checked against a second reading of the rendered page; tables and diagrams are in the printed question picture. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
    "set": {
-    "stem": "The diagram shows the point C and the right angled triangle XYZ. The length |XY| = 2 cm."
+    "stem": "The diagram shows the point C and the right angled triangle XYZ. The length |XY| = 2 cm.",
+    "questionText": "Find the length |X′Y′|."
    }
   },
   "maths-2013-fl-p2-q7-b-ii": {
-   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP200EV.pdf, page 10, 11): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "reason": "23 Dec 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP200EV.pdf, page 10, 11): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_wording_20261223.py with glyphs repaired by font and position and checked against a second reading of the rendered page. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged. 26 Dec 2026: the question text retold the question in the app's words. Restored word for word from the paper (LC003BLP200EV.pdf, page 10, 11): the part's printed words, lifted from the text layer by lift_maths_wording_asks_20261224.py with glyphs repaired by font and position and checked against a second reading of the rendered page; tables and diagrams are in the printed question picture. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
    "set": {
-    "stem": "The diagram shows the point C and the right angled triangle XYZ. The length |Z′Y′| = 8 cm."
+    "stem": "The diagram shows the point C and the right angled triangle XYZ. The length |Z′Y′| = 8 cm.",
+    "questionText": "Find the length |ZY|. Show your calculations below."
    }
   },
   "maths-2013-fl-p2-q7-b-iii": {
@@ -61294,6 +61298,20 @@
    "reason": "24 Dec 2026: the stem retold the question in the app's words and the card had no picture of the printed question. The question is now shown as printed (2014 FL Paper 2 (Project Maths) Q8A(c)), cut by maths_question_figures.py, and the stem is no stem: the old one retold the diagram and the paper's choice \"Answer either 8A or 8B.\", which is not part of the question. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
    "set": {
     "stem": null
+   }
+  },
+  "maths-2013-hl-p2-project-q9-a": {
+   "reason": "26 Dec 2026: the question text and the stem retold the question in the app's words. Restored word for word from the paper (LC003ALP230EV.pdf, page 18): the part's printed words and the setup printed before it, lifted from the text layer by lift_maths_wording_asks_20261224.py with glyphs repaired by font and position and checked against a second reading of the rendered page; tables and diagrams are in the printed question picture. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "The triangle XYZ is right-angled at X and XP is perpendicular to YZ. |YP| = 4, |PZ| = 8 and |PX| = k.",
+    "questionText": "Find the value of k."
+   }
+  },
+  "maths-2013-hl-p2-q9-a": {
+   "reason": "26 Dec 2026: the question text and the stem retold the question in the app's words. Restored word for word from the paper (LC003ALP200EV.pdf, page 18): the part's printed words and the setup printed before it, lifted from the text layer by lift_maths_wording_asks_20261224.py with glyphs repaired by font and position and checked against a second reading of the rendered page; tables and diagrams are in the printed question picture. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "The triangle XYZ is right-angled at X and XP is perpendicular to YZ. |YP| = 4, |PZ| = 8 and |PX| = k.",
+    "questionText": "Find the value of k."
    }
   }
  },

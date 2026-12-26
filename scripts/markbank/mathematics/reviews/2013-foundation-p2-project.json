@@ -866,7 +866,7 @@
         "mathematics-foundation-geometry"
       ],
       "stem": "The diagram shows the point C and the right angled triangle XYZ. The length |XY| = 2 cm.",
-      "questionText": "Given |XY| = 2 cm, find |X′Y′|.",
+      "questionText": "Find the length |X′Y′|.",
       "fullCreditMinusOne": true
     },
     {
@@ -895,7 +895,7 @@
         "mathematics-foundation-geometry"
       ],
       "stem": "The diagram shows the point C and the right angled triangle XYZ. The length |Z′Y′| = 8 cm.",
-      "questionText": "Given |Z′Y′| = 8 cm, find |ZY|. Show your calculations.",
+      "questionText": "Find the length |ZY|. Show your calculations below.",
       "fullCreditMinusOne": true
     },
     {

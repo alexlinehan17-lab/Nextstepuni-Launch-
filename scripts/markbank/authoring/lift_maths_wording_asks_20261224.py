@@ -3,6 +3,7 @@
     python3 scripts/markbank/authoring/lift_maths_wording_asks_20261224.py 2013 --show    # old and new, card by card
     python3 scripts/markbank/authoring/lift_maths_wording_asks_20261224.py 2013 --write   # generators, ledgers, deck, record
     python3 scripts/markbank/authoring/lift_maths_wording_asks_20261224.py 2013 --check   # every listed card as recorded
+    python3 scripts/markbank/authoring/lift_maths_wording_asks_20261224.py 2013 --write-more   # add cards a later rule finds
 
 Alex, 23 December 2026: "We cannot write questions in our own words." maths_wording_measure_20261223.py
 puts every sentence of a card's stem and ask in a class: printed, words (its words printed in that order,
@@ -109,8 +110,35 @@ def classes(r, stem, ask):
     return {f: M.classify(t, hs) if t else [] for f, t in (('stem', stem), ('ask', ask))}
 
 
+# Lines too short for the measure to judge ("short": under three words it can compare), each read on the
+# page, 26 Dec 2026. The measure cannot tell a short retelling from notation, so the first run of this
+# lift (24 Dec) left them; a line the paper does not print is changed like a retold one (--write-more).
+# Each goes into the record with what the page shows.
+SHORT_LINES = {
+    'Given |XY| = 2 cm, find |X′Y′|.': ('retold',
+        'LC003BLP200EV and LC003BLP230EV page 11 print "(b) (i) The length | XY | = 2cm. Find the length | X′Y′ |."'),
+    'Given |Z′Y′| = 8 cm, find |ZY|.': ('retold',
+        'LC003BLP200EV and LC003BLP230EV page 11 print "(ii) The length | Z′Y′| = 8cm. Find the length | ZY |."'),
+    'Find k.': ('retold',
+        'LC003ALP200EV and LC003ALP230EV page 18 print "|YP | = 4, | PZ | = 8 and |PX | = k. Find the value of k."'),
+    'Prove that |∠ABQ| + |∠BCR| + |∠CAP| = 90°.': ('printed',
+        'LC003GLP200EV and LC003GLP230EV page 11 print these words; the text layer reads the diagram\'s label Q '
+        'into the line ("Prove that Q | ∠ABQ | ...").'),
+    'y = −¼(2x − 7);': ('printed',
+        'LC003ALP200EV and LC003ALP230EV page 6: the table of six lines prints "k  y = −1/4 (2x − 7)", the '
+        'fraction stacked; the card sets the table row by row.'),
+    'and Mrs.': ('printed',
+        'LC003BLP100EV page 10 and LC003BLP130EV page 12: "Mr. and Mrs. Murphy", cut after "Mr." by the '
+        'measure\'s sentence splitter.'),
+    'Find tan 35°.': ('printed',
+        'LC003BLP200EV and LC003BLP230EV page 16 print "(a) (i) Find tan 35°."; the text layer draws each line '
+        'in overlapping pieces and doubles a letter at a join ("tan335°").'),
+}
+
+
 def bad(cls):
-    return any(k in BAD or M.ORIGINAL.search(s) for s, k in cls)
+    return any(k in BAD or (k == 'short' and SHORT_LINES.get(s, ('',))[0] == 'retold') or M.ORIGINAL.search(s)
+               for s, k in cls)
 
 
 # --- The lift -----------------------------------------------------------------------------------
@@ -700,6 +728,9 @@ def apply(P):
     write_record(P, removed, odd)
 
 
+ADDED = '2026-12-26'   # --write-more: the day cards were added to a written record (SHORT_LINES)
+
+
 def write_record(P, removed, odd):
     jobs = readings()
     cards = []
@@ -714,6 +745,18 @@ def write_record(P, removed, odd):
                       **({'keptFromOld': p['kept']} if p['kept'] else {}),
                       **({'cutAsUnprintable': p['cut']} if p['cut'] else {}),
                       **({'linesPutBack': p['mended']} if p['mended'] else {})})
+    odd = [{'id': c, 'where': w, 'was': t} for c, w, t in odd]
+    removed = {k: v for k, v in removed.items() if v}
+    added = {}
+    if PINNED:   # --write-more: the cards already written stay as they were, the new ones join them
+        with open(RECORD, encoding='utf-8') as f:
+            old = json.load(f)
+        assert not set(P) & {e['id'] for e in old['cards']}
+        cards = sorted(old['cards'] + cards, key=lambda e: e['id'])
+        odd = old['pictureTextNotInTheUsualForm'] + odd
+        for k, v in old['generatorVariablesRemoved'].items():
+            removed[k] = v + [x for x in removed.get(k, []) if x not in v]
+        added = dict(old.get('added', {}), **{ADDED: sorted(P)})
     record = {
         'date': '2026-12-24',
         'rule': 'No question in our own words (23 Dec 2026): a retold question carries the printed words of the '
@@ -729,8 +772,10 @@ def write_record(P, removed, odd):
         'settledFromThePaper': SETTLED,
         'printedWithoutAStop': sorted(BARE),
         'projectQuestionsReadOnce': {k: v for k, v in sorted(TWINS.items())},
-        'pictureTextNotInTheUsualForm': [{'id': c, 'where': w, 'was': t} for c, w, t in odd],
-        'generatorVariablesRemoved': {k: v for k, v in removed.items() if v},
+        'shortLinesReadOnThePage': {k: {'class': v[0], 'page': v[1]} for k, v in SHORT_LINES.items()},
+        'pictureTextNotInTheUsualForm': odd,
+        'generatorVariablesRemoved': dict(sorted(removed.items())),
+        **({'added': added} if added else {}),
         'cards': cards}
     with open(RECORD, 'w', encoding='utf-8') as f:
         f.write(json.dumps(record, indent=1, ensure_ascii=False) + '\n')
@@ -769,6 +814,17 @@ def main():
         assert not PINNED, 'already written; use --check'
         apply(P)
         print('written')
+    if '--write-more' in sys.argv:
+        # cards a later rule finds (SHORT_LINES): the written ones must carry what the record gives
+        assert not problems, sorted(problems)
+        new = {c: p for c, p in P.items() if c not in PINNED}
+        assert PINNED and new and set(PINNED) <= set(P), 'nothing to add'
+        for cid in PINNED:
+            assert ((BY_ID[cid]['stem'] or None), BY_ID[cid]['qt']) == (P[cid]['stem'], P[cid]['ask']) == PINNED[cid], cid
+        global STAMP
+        STAMP = '26 Dec 2026'
+        apply(new)
+        print('written', len(new), 'more')
 
 
 if __name__ == '__main__':

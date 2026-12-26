@@ -1138,7 +1138,8 @@
       "examTopicIds": [
         "mathematics-higher-geometry-constructions-proofs"
       ],
-      "questionText": "The triangle XYZ is right-angled at X and XP is perpendicular to YZ. |YP| = 4, |PZ| = 8 and |PX| = k. Find k."
+      "stem": "The triangle XYZ is right-angled at X and XP is perpendicular to YZ. |YP| = 4, |PZ| = 8 and |PX| = k.",
+      "questionText": "Find the value of k."
     },
     {
       "id": "maths-2013-hl-p2-q9-b-i",
