@@ -16,10 +16,12 @@
  * card's. No Ordinary card and no 2026 card has either.
  */
 
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
+import { archiveTopicIds, expectFiledQuestion } from './atlasFilingAssertions';
 import { CARDS as SPANISH_HIGHER } from '../components/MarkBank/cards/spanish/higher';
 import { CARDS as SPANISH_ORDINARY } from '../components/MarkBank/cards/spanish/ordinary';
-import { browseTopicIdsForQuestion, topicsForPaper } from '../components/PaperTrail/topics';
+import { topicsForPaper } from '../components/PaperTrail/topics';
 import { examTopicDefinition } from '../data/examTopics/registry';
 import atlas from '../scripts/markbank/authoring/spanish-atlas.json';
 
@@ -29,6 +31,8 @@ const map = atlas as {
   gaps: Record<string, string>;
   topicResidue: string[];
 };
+
+beforeAll(() => loadAtlasModel('spanish'));
 
 describe('Spanish cards in the Topic Atlas', () => {
   it('files every card under an Atlas question, or names it as a known gap', () => {
@@ -64,7 +68,8 @@ describe('Spanish cards in the Topic Atlas', () => {
         missing.push(`${card.id}: ${entry.fileid} has no question ${entry.n}`);
         continue;
       }
-      const topics = browseTopicIdsForQuestion(paper, question);
+      expectFiledQuestion(paper, question, card.id);
+      const topics = archiveTopicIds(paper, question);
       if (!topics.some(id => examTopicDefinition(id)?.level === card.level)) {
         missing.push(`${card.id}: question ${entry.n} has no ${card.level} topic`);
       }

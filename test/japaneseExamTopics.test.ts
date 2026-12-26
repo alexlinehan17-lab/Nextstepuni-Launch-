@@ -7,7 +7,9 @@
 
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
+import { archiveTopicIds, expectFiledQuestion } from './atlasFilingAssertions';
 import { CURRICULUM } from '../curriculum';
 import { PAPER_TOPIC_TAGS } from '../data/paperTrail/topicTags';
 import japaneseCrosswalkJson from '../data/examTopics/japanese-local-crosswalk.json';
@@ -18,7 +20,6 @@ import ordinary2011Census from '../scripts/markbank/authoring/reviews/japanese-2
 import higher2010Census from '../scripts/markbank/authoring/reviews/japanese-2010-hl-census.json';
 import ordinary2010Census from '../scripts/markbank/authoring/reviews/japanese-2010-ol-census.json';
 import {
-  browseTopicIdsForQuestion,
   subjectAtlasStats,
   topicsForPaper,
   topicsForSubject,
@@ -88,6 +89,8 @@ const reviewedAtlasAdditions = [
 const paperIdentity = (paper: { year: number; level: string; lang: string; fileid: string }) => `${paper.year}|${paper.level}|${paper.lang}|${paper.fileid}`;
 
 
+beforeAll(() => loadAtlasModel('japanese'));
+
 describe('Japanese exam-topic registry', () => {
   const taxonomy = examTopicTaxonomyFor('japanese')!;
 
@@ -97,7 +100,7 @@ describe('Japanese exam-topic registry', () => {
     expect(taxonomy.groups[0].level).toBe('common');
     expect(taxonomy.topics.map(topic => topic.label)).toEqual(topicLabels);
     expect(taxonomy.topics.every(topic => topic.level === 'common')).toBe(true);
-    expect(topicsForSubject('japanese')).toHaveLength(14);
+    expect(topicsForSubject('japanese')).toHaveLength(25);
   });
 
   it('crosswalks every browse topic to official Japanese curriculum nodes', () => {
@@ -205,7 +208,8 @@ describe('Japanese exam-topic registry', () => {
     const validTopicIds = new Set(taxonomy.topics.map(topic => topic.id));
     for (const paper of papers) {
       for (const question of paper.q) {
-        const topicIds = browseTopicIdsForQuestion(paper, question);
+        expectFiledQuestion(paper, question);
+        const topicIds = archiveTopicIds(paper, question);
         expect(topicIds.length, `${paper.level}|${paper.lang}|${paper.year}|${paper.paperKey}|${question.n}`).toBeGreaterThan(0);
         expect(topicIds.filter(topicId => !validTopicIds.has(topicId))).toEqual([]);
       }
@@ -240,17 +244,18 @@ describe('Japanese exam-topic registry', () => {
     ]);
   });
 
-  it('surfaces all1,002 distinct local source groups without inflating translations', () => {
+  it('counts 1,002 printed questions once and files each examined skill', () => {
     expect(subjectAtlasStats('japanese')).toMatchObject({
       questions: 1002,
-      topics: 14,
+      topics: 25,
       yearMin: 2010,
       yearMax: 2026,
     });
-    expect(topicsForSubject('japanese').find(topic => topic.label === 'ORAL Exam')).toMatchObject({
-      count: 0,
-      years: 0,
-    });
+    const topics = topicsForSubject('japanese');
+    expect(topics.find(topic => topic.subtopicId === 'japanese-oral-skill')).toMatchObject({ count: 0, years: 0 });
+    for (const skill of ['reading', 'writing', 'listening']) {
+      expect(topics.find(topic => topic.subtopicId === 'japanese-' + skill + '-skill')?.count).toBeGreaterThan(0);
+    }
   });
 
   it('stores only zero mock counts, never commercial mock content', () => {

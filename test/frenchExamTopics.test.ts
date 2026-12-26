@@ -7,7 +7,9 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
+import { archiveTopicIds, expectFiledQuestion } from './atlasFilingAssertions';
 import { CURRICULUM } from '../curriculum';
 import frenchReference from '../data/examTopics/french.json';
 import frenchCrosswalk from '../data/examTopics/french-local-crosswalk.json';
@@ -15,7 +17,6 @@ import curriculumCrosswalk from '../data/examTopics/french-curriculum-crosswalk.
 import preservationBaseline from './fixtures/frenchTopicQuestionBaseline.json';
 import { PAPER_TOPIC_TAGS } from '../data/paperTrail/topicTags';
 import {
-  browseTopicIdsForQuestion,
   strandsFor,
   subjectAtlasStats,
   topicsForPaper,
@@ -46,6 +47,8 @@ const paperIdentity = (paper: { level: string; lang: string; year: number; filei
   `${paper.level}|${paper.lang}|${paper.year}|${paper.fileid}`
 );
 
+beforeAll(() => loadAtlasModel('french'));
+
 describe('French exam-topic registry', () => {
   const taxonomy = examTopicTaxonomyFor('french')!;
 
@@ -60,9 +63,9 @@ describe('French exam-topic registry', () => {
     expect(taxonomy.topics.map(topic => topic.id)).toEqual(referenceTopics.map(topic => topic.id));
     expect(taxonomy.topics.map(topic => topic.label)).toEqual(referenceTopics.map(topic => topic.label));
     expect(taxonomy.topics.map(topic => topic.sourcePath)).toEqual(referenceTopics.map(topic => topic.sourcePath));
-    expect(topicsForSubject('french')).toHaveLength(33);
-    expect(strandsFor('french', taxonomy.topics.map(topic => topic.id)).map(group => group.name))
-      .toEqual(['Higher Level', 'Ordinary Level']);
+    expect(topicsForSubject('french')).toHaveLength(25);
+    expect(strandsFor('french', topicsForSubject('french').map(topic => topic.subtopicId)).map(group => group.name))
+      .toEqual(['Assessment', 'Basic Communicative Proficiency', 'Language Awareness', 'Cultural Awareness']);
   });
 
   it('bridges every practice topic to official French curriculum nodes', () => {
@@ -181,15 +184,12 @@ describe('French exam-topic registry', () => {
     const papers = PAPER_TOPIC_TAGS.filter(paper => paper.subjectId === 'french');
     for (const paper of papers) {
       for (const question of paper.q) {
-        const ids = browseTopicIdsForQuestion(paper, question);
+        expectFiledQuestion(paper, question);
+        const ids = archiveTopicIds(paper, question);
         expect(ids.length, `${paperIdentity(paper)} Q${question.n}`).toBeGreaterThan(0);
         expect(ids.every(id => topics.get(id)?.level === paper.level), (
           `${paperIdentity(paper)} Q${question.n}: ${ids.join(', ')}`
         )).toBe(true);
-        expect(examTopicIdsForQuestion(
-          'french', paper.level, paper.year, 'main', question.n,
-          paper.paperKey, paper.lang, paper.fileid,
-        )).toEqual(ids);
       }
     }
   });
@@ -233,15 +233,29 @@ describe('French exam-topic registry', () => {
     }
   });
 
-  it('retains 1,003 archive questions and adds the reviewed task boundaries', () => {
+  it('counts 3,120 printed questions once and files each examined skill', () => {
     expect(subjectAtlasStats('french')).toMatchObject({
-      // + the carded deferred sittings' written-paper questions and tasks (31 + 60 + 32 + 59).
-      questions: 2959 + 182,
-      topics: 33,
+      // Deduplicate translations and drop 21 distinct page counters from the 3,141 source groups.
+      questions: 3120,
+      topics: 25,
       yearMin: 2010,
       yearMax: 2026,
     });
     const topics = topicsForSubject('french');
+    expect(topics.find(topic => topic.subtopicId === 'french-oral-skill')).toMatchObject({ count: 0, years: 0 });
+    for (const skill of ['reading', 'writing', 'listening']) {
+      expect(topics.find(topic => topic.subtopicId === 'french-' + skill + '-skill')?.count).toBeGreaterThan(0);
+    }
+  });
+
+  it('preserves the original reference coverage independently of the course menu', () => {    // Unavailable source categories must remain identifiable on old links.
+    const counts = new Map<string, number>();
+    for (const paper of PAPER_TOPIC_TAGS.filter(item => item.subjectId === 'french')) {
+      for (const question of paper.q) {
+        for (const id of archiveTopicIds(paper, question)) counts.set(id, (counts.get(id) ?? 0) + 1);
+      }
+    }
+    const topics = taxonomy.topics.map(({ id }) => ({ subtopicId: id, count: counts.get(id) ?? 0 }));
     expect(topics.filter(topic => topic.count === 0).map(topic => topic.subtopicId).sort())
       .toEqual(['french-higher-oral-exam', 'french-ordinary-oral-exam']);
     expect(topics.find(topic => (

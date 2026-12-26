@@ -1,4 +1,6 @@
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
+import { expectFiledQuestion } from './atlasFilingAssertions';
 import fs from 'node:fs';
 import { FRENCH_WRITING_CARDS as cards } from '../components/MarkBank/cards/french/writing';
 import { CARDS as higher } from '../components/MarkBank/cards/french/higher';
@@ -10,7 +12,7 @@ import sources from '../scripts/markbank/authoring/french-writing-sources.json';
 import readingReview from '../scripts/markbank/authoring/french-reading-review.json';
 import { tariffReconciles } from '../types/markBank';
 import { examTopicIdsForQuestion, curriculumNodeIdsForExamTopic } from '../data/examTopics/registry';
-import { topicsForPaper, browseTopicIdsForQuestion } from '../components/PaperTrail/topics';
+import { topicsForPaper } from '../components/PaperTrail/topics';
 import { paperRegionFor } from '../components/PaperTrail/paperRegion';
 import { frenchMarks, frenchScoreId, FRENCH_ATTEMPT_ID } from '../components/MarkBank/frenchRubric';
 
@@ -18,6 +20,8 @@ const deck = [...higher, ...ordinary];
 // June's reviewed tasks; the deferred sittings' (sitting 'deferred') are pinned in frenchReading.test.ts.
 const tasks = allTasks.filter(task => task.sitting !== 'deferred');
 const correctedReadingIds = new Set(readingReview.papers.flatMap(paper => Object.values(paper.preservedCardIds ?? {})));
+
+beforeAll(() => loadAtlasModel('french'));
 
 describe('reviewed 2010–2026 French writing tasks', () => {
   it('adds all 306 reviewed units while preserving the 260 existing identities', () => {
@@ -121,7 +125,7 @@ describe('reviewed 2010–2026 French writing tasks', () => {
       const paper = topicsForPaper('french', card.year, card.level, 'ev', `${card.paperFileid}.pdf`)!;
       const question = paper.q.find(q => q.n === task.n)!;
       expect(question, card.id).toBeDefined();
-      expect(browseTopicIdsForQuestion(paper, question), card.id).toEqual(task.topicIds);
+      expectFiledQuestion(paper, question, card.id);
       expect(examTopicIdsForQuestion('french', card.level, card.year, 'main', task.n, 'single', 'ev', task.fileid))
         .toEqual(task.topicIds);
       expect(task.topicIds.flatMap(curriculumNodeIdsForExamTopic), card.id).toContain(card.topicId);

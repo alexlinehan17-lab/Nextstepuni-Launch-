@@ -13,8 +13,8 @@ beforeAll(async () => {
   await loadAtlasModel('russian');
   // This unreleased compatibility fixture has no live filing. Register only
   // its reviewed heading in this test; the Arabic lane owns the real filing.
-  const heading = modelHeadings('arabic')!.findIndex(t => t.id === 'arabic-5-0');
-  if (heading < 0) throw new Error('Missing reviewed grammar heading');
+  const heading = modelHeadings('arabic')!.findIndex(t => t.id === 'arabic-0-2');
+  if (heading < 0) throw new Error('Missing reviewed production heading');
   registerAtlasModelFile({ v: 2, subjectId: 'arabic', questions: [],
     unplaced: [[noAwardFixture.card.id, [heading]]] });
 });

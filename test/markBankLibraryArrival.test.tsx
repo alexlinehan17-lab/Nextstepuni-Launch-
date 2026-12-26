@@ -23,7 +23,7 @@ const EMPTY = 'No questions are available for this topic in the current corpus.'
 it('opens a populated topic when questions arrive, while preserving later student choices', () => {
   window.matchMedia = ((query: string) => ({ matches: true, media: query, addEventListener: vi.fn(), removeEventListener: vi.fn() })) as unknown as typeof window.matchMedia;
   const menu = markBankCurriculumMenu('japanese', 'higher', undefined, cards);
-  const strand = menu.strands.find(item => item.topics.some(topic => /ORAL Exam/.test(topic.title)));
+  const strand = menu.strands.find(item => item.topics.some(topic => /Oral Assessment/.test(topic.title)));
   if (!strand) throw new Error('Japanese has no oral exam topic');
   let pages: LibraryPage[] = [{ at: 'home' }, { at: 'strand', strandId: strand.id }];
   const props = {
@@ -37,7 +37,7 @@ it('opens a populated topic when questions arrive, while preserving later studen
   rerender(<MarkBankLibrary {...props} pages={pages} cards={cards} ready loading={false} />);
   expect(screen.queryByText(EMPTY)).not.toBeInTheDocument();
   expect(screen.getByRole('button', { name: /^Practise \d+ questions?$/ })).toBeVisible();
-  fireEvent.click(screen.getByRole('button', { name: /ORAL Exam/ }));
+  fireEvent.click(screen.getByRole('button', { name: /Oral Assessment/ }));
   expect(pages.at(-1)).toMatchObject({ at: 'strand', strandId: strand.id });
   rerender(<MarkBankLibrary {...props} pages={pages} cards={cards} ready loading={false} />);
   expect(screen.getByText(EMPTY)).toBeVisible();

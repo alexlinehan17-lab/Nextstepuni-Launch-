@@ -1,3 +1,4 @@
+import { archiveTopicIds, expectFiledQuestion } from './atlasFilingAssertions';
 /**
  * @license
  * SPDX-License-Identifier: Apache-2.0
@@ -38,7 +39,8 @@ const expectEveryExistingCardMapped = (
   const taxonomyIds = new Set(taxonomy.topics.map(topic => topic.id));
   for (const paper of papers) {
     for (const question of paper.q) {
-      const ids = browseTopicIdsForQuestion(paper, question);
+      if (subjectId === 'mathematics') expectFiledQuestion(paper, question);
+      const ids = subjectId === 'mathematics' ? archiveTopicIds(paper, question) : browseTopicIdsForQuestion(paper, question);
       expect(ids.length, `${paper.year} ${paper.level} ${paper.lang} ${paper.paperKey} Q${question.n}`)
         .toBeGreaterThan(0);
       expect(ids.filter(id => !taxonomyIds.has(id))).toEqual([]);
@@ -129,7 +131,7 @@ describe('Mathematics exam-topic registry', () => {
       sourceLabelConflicts: 0,
     });
     expect(referenceTopics).toHaveLength(55);
-    expect(topicsForSubject('mathematics')).toHaveLength(56);
+    expect(topicsForSubject('mathematics')).toHaveLength(75);
   });
 
   it('bridges every shelf to Mathematics curriculum and preserves every card', () => {

@@ -1,10 +1,12 @@
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
+import { archiveTopicIds, expectFiledQuestion } from './atlasFilingAssertions';
 import { CARDS as ORDINARY_DECK } from '../components/MarkBank/cards/maths/ordinary';
 import { CARDS as HIGHER_DECK } from '../components/MarkBank/cards/maths/higher';
 import type { SecQuestionCard } from '../types/markBank';
-import { browseTopicIdsForQuestion, questionsForTopics, topicsForPaper } from '../components/PaperTrail/topics';
+import { questionsForTopics, topicsForPaper } from '../components/PaperTrail/topics';
 import { examTopicIdsForQuestion } from '../data/examTopics/registry';
 import { isAnswerMap, preferredAnswersUrl } from '../components/PaperTrail/vaultResolve';
 import { paperRegionFor, schemeRegionFor } from '../components/PaperTrail/paperRegion';
@@ -25,6 +27,8 @@ const HIGHER_CARDS = HIGHER_DECK as SecQuestionCard[];
 const prefix = 'maths-2025-ol-deferred-p1-q';
 const cards = CARDS.filter(c => c.id.startsWith(prefix));
 
+
+beforeAll(() => loadAtlasModel('maths'));
 
 describe('2024 Higher deferred Paper 2', () => {
   const prefix='maths-2024-hl-deferred-p2-q';
@@ -77,10 +81,11 @@ describe('2024 Higher deferred Paper 2', () => {
       }
       const n=task.printedParts[0].match(/^Q(\d+)/)![1];
       const q=paper.q.find(q=>q.n===n)!;
-      expect(browseTopicIdsForQuestion(paper,q),task.id).toEqual(expect.arrayContaining(task.examTopicIds));
+      const filedTopics = expectFiledQuestion(paper, q, task.id);
+      expect(archiveTopicIds(paper, q), task.id).toEqual(expect.arrayContaining(task.examTopicIds));
       expect(paperRegionFor(map.q,n)?.map(r=>r.p),task.id).toEqual(expect.arrayContaining(task.sourcePages));
       expect(schemeRegionFor(map.q.find(q=>q.n===n)!).map(r=>r.p),task.id).toEqual(expect.arrayContaining(task.schemePages));
-      for(const topic of task.examTopicIds) {
+      for (const topic of filedTopics) {
         if(!feeds.has(topic))feeds.set(topic,questionsForTopics('mathematics',[topic]));
         expect(feeds.get(topic),task.id).toContainEqual({subjectId:'mathematics',year:2024,level:'higher',lang:'ev',paperKey:'p2',fileid:review2024HL2.paperFileid,n});
       }
@@ -141,10 +146,11 @@ describe('2023 Higher deferred Paper 1', () => {
       }
       const n=task.printedParts[0].match(/^Q(\d+)/)![1];
       const q=paper.q.find(q=>q.n===n)!;
-      expect(browseTopicIdsForQuestion(paper,q),task.id).toEqual(expect.arrayContaining(task.examTopicIds));
+      const filedTopics = expectFiledQuestion(paper, q, task.id);
+      expect(archiveTopicIds(paper, q), task.id).toEqual(expect.arrayContaining(task.examTopicIds));
       expect(paperRegionFor(map.q,n)?.map(r=>r.p),task.id).toEqual(expect.arrayContaining(task.sourcePages));
       expect(schemeRegionFor(map.q.find(q=>q.n===n)!).map(r=>r.p),task.id).toEqual(expect.arrayContaining(task.schemePages));
-      for(const topic of task.examTopicIds) {
+      for (const topic of filedTopics) {
         if(!feeds.has(topic))feeds.set(topic,questionsForTopics('mathematics',[topic]));
         expect(feeds.get(topic),task.id).toContainEqual({subjectId:'mathematics',year:2023,level:'higher',lang:'ev',paperKey:'p1',fileid:review2023HL1.paperFileid,n});
       }
@@ -210,10 +216,11 @@ describe('2024 Higher deferred Paper 1', () => {
       }
       const n=task.printedParts[0].match(/^Q(\d+)/)![1];
       const q=paper.q.find(q=>q.n===n)!;
-      expect(browseTopicIdsForQuestion(paper,q),task.id).toEqual(expect.arrayContaining(task.examTopicIds));
+      const filedTopics = expectFiledQuestion(paper, q, task.id);
+      expect(archiveTopicIds(paper, q), task.id).toEqual(expect.arrayContaining(task.examTopicIds));
       expect(paperRegionFor(map.q,n)?.map(r=>r.p),task.id).toEqual(expect.arrayContaining(task.sourcePages));
       expect(schemeRegionFor(map.q.find(q=>q.n===n)!).map(r=>r.p),task.id).toEqual(expect.arrayContaining(task.schemePages));
-      for(const topic of task.examTopicIds) {
+      for (const topic of filedTopics) {
         if(!feeds.has(topic))feeds.set(topic,questionsForTopics('mathematics',[topic]));
         expect(feeds.get(topic),task.id).toContainEqual({subjectId:'mathematics',year:2024,level:'higher',lang:'ev',paperKey:'p1',fileid:review2024HL1.paperFileid,n});
       }
@@ -270,10 +277,11 @@ describe('2025 Higher deferred Paper 2', () => {
       }
       const n=task.printedParts[0].match(/^Q(\d+)/)![1];
       const q=paper.q.find(q=>q.n===n)!;
-      expect(browseTopicIdsForQuestion(paper,q),task.id).toEqual(expect.arrayContaining(task.examTopicIds));
+      const filedTopics = expectFiledQuestion(paper, q, task.id);
+      expect(archiveTopicIds(paper, q), task.id).toEqual(expect.arrayContaining(task.examTopicIds));
       expect(paperRegionFor(map.q,n)?.map(r=>r.p),task.id).toEqual(expect.arrayContaining(task.sourcePages));
       expect(schemeRegionFor(map.q.find(q=>q.n===n)!).map(r=>r.p),task.id).toEqual(expect.arrayContaining(task.schemePages));
-      for(const topic of task.examTopicIds) {
+      for (const topic of filedTopics) {
         if(!feeds.has(topic))feeds.set(topic,questionsForTopics('mathematics',[topic]));
         expect(feeds.get(topic),task.id).toContainEqual({subjectId:'mathematics',year:2025,level:'higher',lang:'ev',paperKey:'p2',fileid:reviewHL2.paperFileid,n});
       }
@@ -341,10 +349,11 @@ describe('2025 Higher deferred Paper 1', () => {
       }
       const n=task.printedParts[0].match(/^Q(\d+)/)![1];
       const q=paper.q.find(q=>q.n===n)!;
-      expect(browseTopicIdsForQuestion(paper,q),task.id).toEqual(expect.arrayContaining(task.examTopicIds));
+      const filedTopics = expectFiledQuestion(paper, q, task.id);
+      expect(archiveTopicIds(paper, q), task.id).toEqual(expect.arrayContaining(task.examTopicIds));
       expect(paperRegionFor(map.q,n)?.map(r=>r.p),task.id).toEqual(expect.arrayContaining(task.sourcePages));
       expect(schemeRegionFor(map.q.find(q=>q.n===n)!).map(r=>r.p),task.id).toEqual(expect.arrayContaining(task.schemePages));
-      for(const topic of task.examTopicIds) {
+      for (const topic of filedTopics) {
         if(!feeds.has(topic))feeds.set(topic,questionsForTopics('mathematics',[topic]));
         expect(feeds.get(topic),task.id).toContainEqual({subjectId:'mathematics',year:2025,level:'higher',lang:'ev',paperKey:'p1',fileid:reviewHL1.paperFileid,n});
       }
@@ -400,10 +409,11 @@ describe('2025 Ordinary deferred Paper 1', () => {
       const n=task.printedParts[0].match(/^Q(\d+)/)![1];
       const q=paper!.q.find(q => q.n === n);
       expect(q,task.id).toBeDefined();
-      expect(browseTopicIdsForQuestion(paper!,q!),task.id).toEqual(expect.arrayContaining(task.examTopicIds));
+      const filedTopics = expectFiledQuestion(paper!, q!, task.id);
+      expect(archiveTopicIds(paper!, q!), task.id).toEqual(expect.arrayContaining(task.examTopicIds));
       expect(examTopicIdsForQuestion('mathematics','ordinary',2025,'deferred',n,'p1','ev',review.paperFileid),task.id)
         .toEqual(expect.arrayContaining(task.examTopicIds));
-      for (const topic of task.examTopicIds) {
+      for (const topic of filedTopics) {
         if(!feeds.has(topic)) feeds.set(topic,questionsForTopics('mathematics',[topic]));
         expect(feeds.get(topic),task.id).toContainEqual({subjectId:'mathematics',year:2025,level:'ordinary',lang:'ev',paperKey:'p1',fileid:review.paperFileid,n});
       }
@@ -490,10 +500,11 @@ describe('2025 Ordinary deferred Paper 2', () => {
       }
       const n=task.printedParts[0].match(/^Q(\d+)/)![1];
       const q=paper.q.find(q=>q.n===n)!;
-      expect(browseTopicIdsForQuestion(paper,q),task.id).toEqual(expect.arrayContaining(task.examTopicIds));
+      const filedTopics = expectFiledQuestion(paper, q, task.id);
+      expect(archiveTopicIds(paper, q), task.id).toEqual(expect.arrayContaining(task.examTopicIds));
       expect(paperRegionFor(map.q,n)?.map(r=>r.p),task.id).toEqual(expect.arrayContaining(task.sourcePages));
       expect(schemeRegionFor(map.q.find(q=>q.n===n)!).map(r=>r.p),task.id).toEqual(expect.arrayContaining(task.schemePages));
-      for(const topic of task.examTopicIds) {
+      for (const topic of filedTopics) {
         if(!feeds.has(topic))feeds.set(topic,questionsForTopics('mathematics',[topic]));
         expect(feeds.get(topic),task.id).toContainEqual({subjectId:'mathematics',year:2025,level:'ordinary',lang:'ev',paperKey:'p2',fileid:reviewP2.paperFileid,n});
       }
@@ -561,12 +572,13 @@ describe('2024 Ordinary deferred Paper 1', () => {
       }
       const n=task.printedParts[0].match(/^Q(\d+)/)![1];
       const q=paper.q.find(q=>q.n===n)!;
-      expect(browseTopicIdsForQuestion(paper,q),task.id).toEqual(expect.arrayContaining(task.examTopicIds));
+      const filedTopics = expectFiledQuestion(paper, q, task.id);
+      expect(archiveTopicIds(paper, q), task.id).toEqual(expect.arrayContaining(task.examTopicIds));
       expect(examTopicIdsForQuestion('mathematics','ordinary',2024,'deferred',n,'p1','ev',review.paperFileid),task.id)
         .toEqual(expect.arrayContaining(task.examTopicIds));
       expect(paperRegionFor(map.q,n)?.map(r=>r.p),task.id).toEqual(expect.arrayContaining(task.sourcePages));
       expect(schemeRegionFor(map.q.find(q=>q.n===n)!).map(r=>r.p),task.id).toEqual(expect.arrayContaining(task.schemePages));
-      for(const topic of task.examTopicIds) {
+      for (const topic of filedTopics) {
         if(!feeds.has(topic))feeds.set(topic,questionsForTopics('mathematics',[topic]));
         expect(feeds.get(topic),task.id).toContainEqual({subjectId:'mathematics',year:2024,level:'ordinary',lang:'ev',paperKey:'p1',fileid:review.paperFileid,n});
       }
@@ -639,12 +651,13 @@ describe('2024 Ordinary deferred Paper 2', () => {
       }
       const n=task.printedParts[0].match(/^Q(\d+)/)![1];
       const q=paper.q.find(q=>q.n===n)!;
-      expect(browseTopicIdsForQuestion(paper,q),task.id).toEqual(expect.arrayContaining(task.examTopicIds));
+      const filedTopics = expectFiledQuestion(paper, q, task.id);
+      expect(archiveTopicIds(paper, q), task.id).toEqual(expect.arrayContaining(task.examTopicIds));
       expect(examTopicIdsForQuestion('mathematics','ordinary',2024,'deferred',n,'p2','ev',review.paperFileid),task.id)
         .toEqual(expect.arrayContaining(task.examTopicIds));
       expect(paperRegionFor(map.q,n)?.map(r=>r.p),task.id).toEqual(expect.arrayContaining(task.sourcePages));
       expect(schemeRegionFor(map.q.find(q=>q.n===n)!).map(r=>r.p),task.id).toEqual(expect.arrayContaining(task.schemePages));
-      for(const topic of task.examTopicIds) {
+      for (const topic of filedTopics) {
         if(!feeds.has(topic))feeds.set(topic,questionsForTopics('mathematics',[topic]));
         expect(feeds.get(topic),task.id).toContainEqual({subjectId:'mathematics',year:2024,level:'ordinary',lang:'ev',paperKey:'p2',fileid:review.paperFileid,n});
       }
