@@ -77,6 +77,24 @@ describe('Topic Vault — ReviseByTopic', () => {
     }
   });
 
+  test('distinguishes the two parts of the 2016 LCA English paper from the new sections', async () => {
+    const subjectId = 'lca-english-and-communications';
+    const { container } = render(<ReviseByTopic
+      subjects={[{ id: subjectId, label: 'English and Communications' }]}
+      mineIds={[]} subjectLabel={label} restore={{ subjectId, subtopicId: subjectId + '-1-0' }}
+      onOpenQuestion={noop} onBack={noop}
+    />);
+    fireEvent.click(screen.getByRole('button', { name: /Paper section.*All sections/ }));
+    fireEvent.click(await screen.findByRole('menuitemradio', { name: 'Part Two · Section 1' }));
+    expect(container.querySelector('.ta-topic-head')).toHaveTextContent('2 of 18 questions');
+    expect(container.querySelectorAll('.ta-year-head')).toHaveLength(1);
+    expect(container.querySelector('.ta-year-head')).toHaveTextContent('2016');
+    fireEvent.click(screen.getByRole('button', { name: /Paper section.*Part Two/ }));
+    fireEvent.click(await screen.findByRole('menuitemradio', { name: 'Section B' }));
+    expect(container.querySelector('.ta-topic-head')).toHaveTextContent('15 of 18 questions');
+    expect(container.querySelectorAll('.ta-year-head')).toHaveLength(3);
+  });
+
   test.each(['latin-0-0', 'latin-3-4'])('keeps printed questions without practice cards available from %s', async subtopicId => {
     const { container } = render(<ReviseByTopic
       subjects={[{ id: 'latin', label: 'Latin' }]}
