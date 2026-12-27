@@ -31,6 +31,8 @@ import { allMarks } from './attemptStore';
 import { computeProgress } from './progressStats';
 import { recordActivity } from './streakStore';
 import { topUpDaily } from './dailySet';
+import { isModelLoaded, isModelSubject, loadAtlasModel } from './atlasModel';
+import { LoadingState } from '../ui/SystemState';
 import { ArrowRight, Check } from 'lucide-react';
 import { AnimatePresence, MotionDiv, useReducedMotion } from '../Motion';
 import { type PaperLang, type PaperLevel } from '../../types/paperTrail';
@@ -75,7 +77,28 @@ interface Props {
   onBack: () => void;
 }
 
-const ReviewSession: React.FC<Props> = ({ uid, now, subjectLabel, onOpenQuestion, onBack }) => {
+// Direct entry can precede both the Atlas and Mark Bank. Resolve only the
+// student's marked subjects before the queue takes its one daily snapshot.
+const ReviewSession: React.FC<Props> = props => <PrepareReview key={props.uid} {...props} />;
+
+const PrepareReview: React.FC<Props> = props => {
+  const [missing, setMissing] = useState(() => {
+    const subjects = new Set(allMarks(props.uid).map(mark => mark.subjectId));
+    return [...subjects].filter(id => isModelSubject(id) && !isModelLoaded(id));
+  });
+  useEffect(() => {
+    if (!missing.length) return;
+    let active = true;
+    // A failed subject download must not lock students out of their saved deck.
+    void Promise.allSettled(missing.map(id => loadAtlasModel(id))).then(() => {
+      if (active) setMissing([]);
+    });
+    return () => { active = false; };
+  }, [missing]);
+  return missing.length ? <LoadingState label="Preparing your daily review" /> : <ReviewQueue {...props} />;
+};
+
+const ReviewQueue: React.FC<Props> = ({ uid, now, subjectLabel, onOpenQuestion, onBack }) => {
   // Snapshot the due queue once, at mount — after topping the daily set up to ~10
   // from the weakest topics. Grading reschedules cards out of the due set, so a
   // live query would shrink under us; `again` re-queues in-session.
