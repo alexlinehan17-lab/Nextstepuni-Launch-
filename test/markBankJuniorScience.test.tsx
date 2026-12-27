@@ -172,3 +172,18 @@ describe('Junior Cycle Science deck', () => {
     expect(notes).toHaveTextContent("(c): the scheme's answer is the drawing shown under the question.");
   });
 });
+
+it('keeps the two solar chains separate and the single Q7(c) instruction worth two responses', async () => {
+  const built = await loadCards('jc-science', 'common');
+  const tilt = built.find(c => c.id === 'jc-science-2025-cl-q14-d');
+  const life = built.find(c => c.id === 'jc-science-2025-cl-q7-a-b-c');
+  if (tilt?.kind !== 'question' || life?.kind !== 'question') throw new Error('Missing 2025 tasks');
+  expect(tilt.rows.map(r => [r.route, r.marks])).toEqual([
+    ['towards', 2], ['towards', 2], ['towards', 2], ['away', 2], ['away', 2], ['away', 2],
+  ]);
+  expect(tilt.rows[2].verbatim).toMatch(/^higher/);
+  expect(tilt.rows[5].verbatim).toMatch(/^lower/);
+  const [row] = life.rows;
+  expect(row.verbatim.match(/Two valid ways described/g)).toHaveLength(1);
+  expect(row.group).toMatchObject({ claimMax: 5, perOptionSteps: [4, 4, 4, 2, 1], responseSlotsOnly: true });
+});

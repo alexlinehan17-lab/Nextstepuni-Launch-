@@ -8153,7 +8153,7 @@ export const CARDS: SecCard[] = [
     questionText: "Beekeeping is Martynas’s family tradition. True False",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 4, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 4 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -8255,10 +8255,10 @@ export const CARDS: SecCard[] = [
     id: "lt-2023-hl-ld-2", topicId: "lithuanian-0-0", conceptId: "tomas-dirgela-not-big-reader",
     section: "LD", questionRef: "2023 HL Section LD Q2",
     stem: "You will hear Tomas Dirgėla, the author of childrens’ books, talk about his childhood summer Answer the questions in English.",
-    questionText: "Tomas Dirgėla was not a big reader.",
+    questionText: "Tomas Dirgėla was not a big reader. True False",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 3 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -8363,7 +8363,7 @@ export const CARDS: SecCard[] = [
     questionText: "Meda Surdokaitė is a researcher in physics. True False",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 3 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10693,7 +10693,7 @@ export const CARDS: SecCard[] = [
     questionText: "You can buy a cherry pie at the festival. True False",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 3 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -13326,7 +13326,7 @@ export const CARDS: SecCard[] = [
     questionText: "Šakotis is sweet. True False",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 3 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -13428,10 +13428,10 @@ export const CARDS: SecCard[] = [
     id: "lt-2025-hl-ld-1-b", topicId: "lithuanian-0-0", conceptId: "birute-galdikas-still-working-island-borneo",
     section: "LD", questionRef: "2025 HL Section LD Q1(b)",
     stem: "You will hear an interview with Birutė Marija Galdikas, a scientist researching orangutans. Answer the questions in English.",
-    questionText: "Birutė Galdikas is still working on the island of Borneo.",
+    questionText: "Birutė Galdikas is still working on the island of Borneo. True False",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 3 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -15887,7 +15887,7 @@ export const CARDS: SecCard[] = [
     questionText: "The students spent 8 weeks in preparation for the trip. True False",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 3 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -15957,7 +15957,7 @@ export const CARDS: SecCard[] = [
     questionText: "The students did the bulk of the work before the exams. True False",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 3 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -16094,10 +16094,10 @@ export const CARDS: SecCard[] = [
     id: "lt-2026-hl-ld-1-b", topicId: "lithuanian-0-0", conceptId: "dogs-developed-white-wolves",
     section: "LD", questionRef: "2026 HL Section LD Q1(b)",
     stem: "You will hear an interview about an exhibition at the Lithuanian National Museum. Answer the questions in English.",
-    questionText: "Dogs developed from white wolves.",
+    questionText: "Dogs developed from white wolves. True False",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 3 },
     ],
     sourceMaterial: {
           "kind": "source-text",

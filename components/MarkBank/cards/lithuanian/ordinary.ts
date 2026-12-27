@@ -1100,7 +1100,7 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2022, level: "ordinary",
     paperFileid: "LC550GLP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2022 Ordinary Level, pp.12-14 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2022 Ordinary Level, pp.12-13 — © State Examinations Commission.",
     id: "lt-2022-ol-b-5-a", topicId: "lithuanian-2-4", conceptId: "ciurlionio-mokykla-menu-mokykla-vaikams-jaunimui",
     section: "B", questionRef: "2022 OL Section B Q5(a)",
     stem: "Atsakykite į (a) arba (b), arba (c).",
@@ -1192,7 +1192,7 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2022, level: "ordinary",
     paperFileid: "LC550GLP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2022 Ordinary Level, pp.12-14 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2022 Ordinary Level, pp.12-13 — © State Examinations Commission.",
     id: "lt-2022-ol-b-5-b", topicId: "lithuanian-2-4", conceptId: "trumpa-matyto-filmo-apzvalga",
     section: "B", questionRef: "2022 OL Section B Q5(b)",
     stem: "Atsakykite į (a) arba (b), arba (c).",
@@ -1284,7 +1284,7 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2022, level: "ordinary",
     paperFileid: "LC550GLP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2022 Ordinary Level, pp.12-14 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2022 Ordinary Level, pp.12-13 — © State Examinations Commission.",
     id: "lt-2022-ol-b-5-c", topicId: "lithuanian-2-4", conceptId: "jusu-mokykla-atvaziuoja-karjeros-konsultantas-ruosiantis",
     section: "B", questionRef: "2022 OL Section B Q5(c)",
     stem: "Atsakykite į (a) arba (b), arba (c).",
@@ -1838,7 +1838,7 @@ export const CARDS: SecCard[] = [
     questionText: "Gintė doesn‘t take the temperature of the seawater. True False",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 5, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 5 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -1939,10 +1939,10 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2022 Ordinary Level — © State Examinations Commission.",
     id: "lt-2022-ol-ld-1-a", topicId: "lithuanian-0-0", conceptId: "ice-cream-first-appeared-lithuanian-cuisine",
     section: "LD", questionRef: "2022 OL Section LD Q1(a)",
-    questionText: "Ice cream first appeared in Lithuanian cuisine in the 8th century.",
+    questionText: "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. Ice cream first appeared in Lithuanian cuisine in the 8th century.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 5, contextNote: "For “Ice cream first appeared in Lithuanian cuisine in the 8th century.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 5, contextNote: "For “Ice cream first appeared in Lithuanian cuisine in the 8th century.”" },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -1973,10 +1973,10 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2022 Ordinary Level — © State Examinations Commission.",
     id: "lt-2022-ol-ld-1-b", topicId: "lithuanian-0-0", conceptId: "first-lithuanian-dessert-cucumbers-honey",
     section: "LD", questionRef: "2022 OL Section LD Q1(b)",
-    questionText: "The first Lithuanian dessert was cucumbers with honey.",
+    questionText: "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. The first Lithuanian dessert was cucumbers with honey.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 5, contextNote: "For “The first Lithuanian dessert was cucumbers with honey.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 5, contextNote: "For “The first Lithuanian dessert was cucumbers with honey.”" },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2007,10 +2007,10 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2022 Ordinary Level — © State Examinations Commission.",
     id: "lt-2022-ol-ld-2-a", topicId: "lithuanian-0-0", conceptId: "tourists-spend-almost-half-budget-food",
     section: "LD", questionRef: "2022 OL Section LD Q2(a)",
-    questionText: "The tourists spend almost half of their budget on food.",
+    questionText: "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. The tourists spend almost half of their budget on food.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 5, contextNote: "For “The tourists spend almost half of their budget on food.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 5, contextNote: "For “The tourists spend almost half of their budget on food.”" },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2041,10 +2041,10 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2022 Ordinary Level — © State Examinations Commission.",
     id: "lt-2022-ol-ld-2-b", topicId: "lithuanian-0-0", conceptId: "colour-cold-beetroot-soup-centre-communication",
     section: "LD", questionRef: "2022 OL Section LD Q2(b)",
-    questionText: "The colour of the cold beetroot soup is at the centre of a communication campaign in Lithuania.",
+    questionText: "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. The colour of the cold beetroot soup is at the centre of a communication campaign in Lithuania.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 5, contextNote: "For “The colour of the cold beetroot soup is at the centre of a communication campaign in Lithuania.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 5, contextNote: "For “The colour of the cold beetroot soup is at the centre of a communication campaign in Lithuania.”" },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2079,7 +2079,7 @@ export const CARDS: SecCard[] = [
     questionText: "The lowest temperature was in Varėna on Sunday. True False",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 5, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 5 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -3103,7 +3103,7 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2023, level: "ordinary",
     paperFileid: "LC550GLP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2023 Ordinary Level, pp.10-11 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2023 Ordinary Level, p.10 — © State Examinations Commission.",
     id: "lt-2023-ol-b-4-a", topicId: "lithuanian-2-4", conceptId: "pernai-tevais-keliavote-lietuva-kelione-jums",
     section: "B", questionRef: "2023 OL Section B Q4(a)",
     stem: "Atsakykite į (a) arba (b), arba (c).",
@@ -3222,7 +3222,7 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2023, level: "ordinary",
     paperFileid: "LC550GLP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2023 Ordinary Level, pp.10-11 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2023 Ordinary Level, p.10 — © State Examinations Commission.",
     id: "lt-2023-ol-b-4-b", topicId: "lithuanian-2-4", conceptId: "susiradote-darba-savaitgaliais-bet-nenorite-dirbti",
     section: "B", questionRef: "2023 OL Section B Q4(b)",
     stem: "Atsakykite į (a) arba (b), arba (c).",
@@ -3341,7 +3341,7 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2023, level: "ordinary",
     paperFileid: "LC550GLP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2023 Ordinary Level, pp.10-11 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2023 Ordinary Level, p.10 — © State Examinations Commission.",
     id: "lt-2023-ol-b-4-c", topicId: "lithuanian-2-4", conceptId: "vaikstinedami-radote-sena-apleista-nama-papasakokite",
     section: "B", questionRef: "2023 OL Section B Q4(c)",
     stem: "Atsakykite į (a) arba (b), arba (c).",
@@ -3460,7 +3460,7 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2023, level: "ordinary",
     paperFileid: "LC550GLP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2023 Ordinary Level, pp.11-12 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2023 Ordinary Level, p.11 — © State Examinations Commission.",
     id: "lt-2023-ol-b-5-a", topicId: "lithuanian-2-4", conceptId: "socialiniame-tinkle-radote-skelbima-kviecianti-talentus",
     section: "B", questionRef: "2023 OL Section B Q5(a)",
     stem: "Atsakykite į (a) arba (b), arba (c)",
@@ -3553,7 +3553,7 @@ export const CARDS: SecCard[] = [
                                   "guidance": [
                                         "most verb endings, tenses, agreements incorrect;",
                                         "most words misspelt;",
-                                        "no sense of register. (b) Įstojote į kolegiją / universitetą ir esate kviečiami atvykti užpildyti studento registracijos anketą. (c) Susitikote su drauge / -u pasikalbėti. Užpildykite pokalbį įrašydami atsakymus į tam skirtas vietas."
+                                        "no sense of register."
                                   ]
                             }
                       ]
@@ -3580,7 +3580,7 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2023, level: "ordinary",
     paperFileid: "LC550GLP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2023 Ordinary Level, pp.11-12 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2023 Ordinary Level, p.12 — © State Examinations Commission.",
     id: "lt-2023-ol-b-5-b", topicId: "lithuanian-2-4", conceptId: "istojote-kolegija-universiteta-esate-kvieciami-atvykti",
     section: "B", questionRef: "2023 OL Section B Q5(b)",
     stem: "Atsakykite į (a) arba (b), arba (c)",
@@ -3589,30 +3589,39 @@ export const CARDS: SecCard[] = [
     rubric: {
           "system": "french",
           "taskRequirements": [
-                "N.B. If the communicative task has not been carried out, no marks can be awarded for register, vocabulary or structures."
+                "N.B. If communicative task has not been carried out, no marks can be awarded for register, vocabulary or structures."
           ],
           "criteria": [
                 {
-                      "id": "communication",
-                      "label": "Communication",
-                      "maxMarks": 16,
-                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16],
+                      "id": "communication-first",
+                      "label": "Communication · first 3 tasks",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
                       "guidance": [
-                            "4 Communicative tasks @ 4 marks each = 16 marks.",
-                            "1st Category 0 – 2 message not clear.",
-                            "2nd Category 3 – 4 message clear."
+                            "First 3 tasks @ 2 marks each = 6 marks."
+                      ]
+                },
+                {
+                      "id": "communication-tasks",
+                      "label": "Communication · 4 communicative tasks",
+                      "maxMarks": 12,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12],
+                      "guidance": [
+                            "4 Communicative tasks @ 3 marks each = 12 marks.",
+                            "1st Category 0 – 1 message not clear",
+                            "2nd Category 2 – 3 message clear"
                       ]
                 },
                 {
                       "id": "language",
                       "label": "Language",
-                      "maxMarks": 14,
-                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14],
+                      "maxMarks": 12,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12],
                       "guidance": [],
                       "bands": [
                             {
                                   "label": "TOP",
-                                  "marks": [10,11,12,13,14],
+                                  "marks": [10,11,12],
                                   "guidance": [
                                         "verb endings, agreements, tenses nearly always correct;",
                                         "very good range of vocabulary;",
@@ -3636,7 +3645,7 @@ export const CARDS: SecCard[] = [
                                   "guidance": [
                                         "most verb endings, tenses, agreements incorrect;",
                                         "most words misspelt;",
-                                        "no sense of register. (b) Įstojote į kolegiją / universitetą ir esate kviečiami atvykti užpildyti studento registracijos anketą. (c) Susitikote su drauge / -u pasikalbėti. Užpildykite pokalbį įrašydami atsakymus į tam skirtas vietas."
+                                        "no sense of register."
                                   ]
                             }
                       ]
@@ -3663,7 +3672,7 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2023, level: "ordinary",
     paperFileid: "LC550GLP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2023 Ordinary Level, pp.11-12 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2023 Ordinary Level, p.12 — © State Examinations Commission.",
     id: "lt-2023-ol-b-5-c", topicId: "lithuanian-2-4", conceptId: "susitikote-drauge-pasikalbeti-uzpildykite-pokalbi-irasydami",
     section: "B", questionRef: "2023 OL Section B Q5(c)",
     stem: "Atsakykite į (a) arba (b), arba (c)",
@@ -3672,30 +3681,39 @@ export const CARDS: SecCard[] = [
     rubric: {
           "system": "french",
           "taskRequirements": [
-                "N.B. If the communicative task has not been carried out, no marks can be awarded for register, vocabulary or structures."
+                "N.B. If communicative task has not been carried out, no marks can be awarded for register, vocabulary or structures."
           ],
           "criteria": [
                 {
-                      "id": "communication",
-                      "label": "Communication",
-                      "maxMarks": 16,
-                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16],
+                      "id": "communication-first",
+                      "label": "Communication · first 3 tasks",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
                       "guidance": [
-                            "4 Communicative tasks @ 4 marks each = 16 marks.",
-                            "1st Category 0 – 2 message not clear.",
-                            "2nd Category 3 – 4 message clear."
+                            "First 3 tasks @ 2 marks each = 6 marks."
+                      ]
+                },
+                {
+                      "id": "communication-tasks",
+                      "label": "Communication · 4 communicative tasks",
+                      "maxMarks": 12,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12],
+                      "guidance": [
+                            "4 Communicative tasks @ 3 marks each = 12 marks.",
+                            "1st Category 0 – 1 message not clear",
+                            "2nd Category 2 – 3 message clear"
                       ]
                 },
                 {
                       "id": "language",
                       "label": "Language",
-                      "maxMarks": 14,
-                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14],
+                      "maxMarks": 12,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12],
                       "guidance": [],
                       "bands": [
                             {
                                   "label": "TOP",
-                                  "marks": [10,11,12,13,14],
+                                  "marks": [10,11,12],
                                   "guidance": [
                                         "verb endings, agreements, tenses nearly always correct;",
                                         "very good range of vocabulary;",
@@ -3719,7 +3737,7 @@ export const CARDS: SecCard[] = [
                                   "guidance": [
                                         "most verb endings, tenses, agreements incorrect;",
                                         "most words misspelt;",
-                                        "no sense of register. (b) Įstojote į kolegiją / universitetą ir esate kviečiami atvykti užpildyti studento registracijos anketą. (c) Susitikote su drauge / -u pasikalbėti. Užpildykite pokalbį įrašydami atsakymus į tam skirtas vietas."
+                                        "no sense of register."
                                   ]
                             }
                       ]
@@ -4276,10 +4294,10 @@ export const CARDS: SecCard[] = [
     id: "lt-2023-ol-lc-2", topicId: "lithuanian-0-0", conceptId: "indicate-whether-following-statements-true-false",
     section: "LC", questionRef: "2023 OL Section LC Q2",
     stem: "You will hear two people talk about their hobbies. Answer the questions in English.",
-    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the relevant boxes. Martynas",
+    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the relevant boxes. (a) Martynas works in a fish farm. (b) Martynas had his first experience with bees as a teenager. (c) Martynas received a beehive as a present from a beekeeper.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 4, contextNote: "For “Martynas works in a fish farm.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 4, contextNote: "For “Martynas works in a fish farm.”" },
     { id: "r-2", kind: "point", verbatim: "True", marks: 4, contextNote: "For “Martynas had his first experience with bees as a teenager.”" },
     { id: "r-3", kind: "point", verbatim: "False", marks: 4, contextNote: "For “Martynas received a beehive as a present from a beekeeper.”" },
     ],
@@ -4383,10 +4401,10 @@ export const CARDS: SecCard[] = [
     id: "lt-2023-ol-ld-3-a", topicId: "lithuanian-0-0", conceptId: "dirgela-developed-interest-everything-detectives",
     section: "LD", questionRef: "2023 OL Section LD Q3(a)",
     stem: "You will hear Tomas Dirgėla, an author of children’s books, talk about his childhood summer Answer the questions in English.",
-    questionText: "T. Dirgėla developed an interest in everything to do with detectives.",
+    questionText: "T. Dirgėla developed an interest in everything to do with detectives. True False",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 4, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 4 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4454,10 +4472,10 @@ export const CARDS: SecCard[] = [
     id: "lt-2023-ol-le-1-a", topicId: "lithuanian-0-0", conceptId: "meda-surdokaite-won-second-place",
     section: "LE", questionRef: "2023 OL Section LE Q1(a)",
     stem: "You will hear two news items. Each item will be played three times.",
-    questionText: "Meda Surdokaitė won second place.",
+    questionText: "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. Meda Surdokaitė won second place.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 4, contextNote: "For “Meda Surdokaitė won second place.”: The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 4, contextNote: "For “Meda Surdokaitė won second place.”" },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4489,10 +4507,10 @@ export const CARDS: SecCard[] = [
     id: "lt-2023-ol-le-1-b", topicId: "lithuanian-0-0", conceptId: "invention-help-treat-serious-illnesses",
     section: "LE", questionRef: "2023 OL Section LE Q1(b)",
     stem: "You will hear two news items. Each item will be played three times.",
-    questionText: "Her invention will help to treat serious illnesses.",
+    questionText: "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. Her invention will help to treat serious illnesses.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 4, contextNote: "For “Her invention will help to treat serious illnesses.”: The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 4, contextNote: "For “Her invention will help to treat serious illnesses.”" },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4524,10 +4542,10 @@ export const CARDS: SecCard[] = [
     id: "lt-2023-ol-le-2-a", topicId: "lithuanian-0-0", conceptId: "rimantas-picking-mushrooms-hours",
     section: "LE", questionRef: "2023 OL Section LE Q2(a)",
     stem: "You will hear two news items. Each item will be played three times.",
-    questionText: "Rimantas was picking mushrooms for two hours.",
+    questionText: "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. Rimantas was picking mushrooms for two hours.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 4, contextNote: "For “Rimantas was picking mushrooms for two hours.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 4, contextNote: "For “Rimantas was picking mushrooms for two hours.”" },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4559,10 +4577,10 @@ export const CARDS: SecCard[] = [
     id: "lt-2023-ol-le-2-b", topicId: "lithuanian-0-0", conceptId: "mushrooms-grow-beside-roads",
     section: "LE", questionRef: "2023 OL Section LE Q2(b)",
     stem: "You will hear two news items. Each item will be played three times.",
-    questionText: "Mushrooms grow beside the roads.",
+    questionText: "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. Mushrooms grow beside the roads.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 4, contextNote: "For “Mushrooms grow beside the roads.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 4, contextNote: "For “Mushrooms grow beside the roads.”" },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4594,10 +4612,10 @@ export const CARDS: SecCard[] = [
     id: "lt-2023-ol-le-2-c", topicId: "lithuanian-0-0", conceptId: "rimantas-picked-mushrooms-breakfast",
     section: "LE", questionRef: "2023 OL Section LE Q2(c)",
     stem: "You will hear two news items. Each item will be played three times.",
-    questionText: "Rimantas picked mushrooms for breakfast.",
+    questionText: "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. Rimantas picked mushrooms for breakfast.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 4, contextNote: "For “Rimantas picked mushrooms for breakfast.”: The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 4, contextNote: "For “Rimantas picked mushrooms for breakfast.”" },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -5521,7 +5539,7 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2024, level: "ordinary",
     paperFileid: "LC550GLP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2024 Ordinary Level, pp.11-12 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2024 Ordinary Level, p.11 — © State Examinations Commission.",
     id: "lt-2024-ol-b-4-a", topicId: "lithuanian-2-4", conceptId: "aprasykite-savo-hobi-kaip-kada-susidomejote",
     section: "B", questionRef: "2024 OL Section B Q4(a)",
     stem: "Atsakykite į (a) arba (b), arba (c).",
@@ -5640,7 +5658,7 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2024, level: "ordinary",
     paperFileid: "LC550GLP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2024 Ordinary Level, pp.11-12 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2024 Ordinary Level, p.11 — © State Examinations Commission.",
     id: "lt-2024-ol-b-4-b", topicId: "lithuanian-2-4", conceptId: "jusu-megstamiausias-patiekalas-koks-tai-patiekalas",
     section: "B", questionRef: "2024 OL Section B Q4(b)",
     stem: "Atsakykite į (a) arba (b), arba (c).",
@@ -5759,7 +5777,7 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2024, level: "ordinary",
     paperFileid: "LC550GLP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2024 Ordinary Level, pp.11-12 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2024 Ordinary Level, p.11 — © State Examinations Commission.",
     id: "lt-2024-ol-b-4-c", topicId: "lithuanian-2-4", conceptId: "aprasykite-jums-patinkanti-izymu-zmogu-pavyzdziui",
     section: "B", questionRef: "2024 OL Section B Q4(c)",
     stem: "Atsakykite į (a) arba (b), arba (c).",
@@ -5878,7 +5896,7 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2024, level: "ordinary",
     paperFileid: "LC550GLP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2024 Ordinary Level, pp.12-13 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2024 Ordinary Level, p.12 — © State Examinations Commission.",
     id: "lt-2024-ol-b-5-a", topicId: "lithuanian-2-4", conceptId: "organizuojate-talentu-sou-socialiniu-tinklu-paskyroje",
     section: "B", questionRef: "2024 OL Section B Q5(a)",
     stem: "Atsakykite į (a) arba (b), arba (c).",
@@ -5970,7 +5988,7 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2024, level: "ordinary",
     paperFileid: "LC550GLP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2024 Ordinary Level, pp.12-13 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2024 Ordinary Level, p.12 — © State Examinations Commission.",
     id: "lt-2024-ol-b-5-b", topicId: "lithuanian-2-4", conceptId: "sutikote-savo-seniai-matyta-drauga-uzpildykite",
     section: "B", questionRef: "2024 OL Section B Q5(b)",
     stem: "Atsakykite į (a) arba (b), arba (c).",
@@ -6062,7 +6080,7 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2024, level: "ordinary",
     paperFileid: "LC550GLP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2024 Ordinary Level, pp.12-13 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2024 Ordinary Level, p.12 — © State Examinations Commission.",
     id: "lt-2024-ol-b-5-c", topicId: "lithuanian-2-4", conceptId: "draugais-norite-ikurti-jaunimo-centra-paprasykite",
     section: "B", questionRef: "2024 OL Section B Q5(c)",
     stem: "Atsakykite į (a) arba (b), arba (c).",
@@ -6579,10 +6597,10 @@ export const CARDS: SecCard[] = [
     id: "lt-2024-ol-lc-1", topicId: "lithuanian-0-0", conceptId: "indicate-whether-following-statements-true-false",
     section: "LC", questionRef: "2024 OL Section LC Q1",
     stem: "You will hear an invitation to Lithuanian food festivals. Answer the questions in English.",
-    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the relevant boxes.",
+    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the relevant boxes. (a) The invitation is to the cake baking festival. (b) The festival takes place in Radviliškiai. (c) Rye bread additives are natural.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 4, contextNote: "For “The invitation is to the cake baking festival.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 4, contextNote: "For “The invitation is to the cake baking festival.”" },
     { id: "r-2", kind: "point", verbatim: "True", marks: 4, contextNote: "For “The festival takes place in Radviliškiai.”" },
     { id: "r-3", kind: "point", verbatim: "True", marks: 4, contextNote: "For “Rye bread additives are natural.”" },
     ],
@@ -6689,7 +6707,7 @@ export const CARDS: SecCard[] = [
     questionText: "The town was decorated with scarecrows (kaliausės). True False",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 4, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 4 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -6724,7 +6742,7 @@ export const CARDS: SecCard[] = [
     questionText: "Eskedar is from Ethiopia. True False",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 4, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 4 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -6899,7 +6917,7 @@ export const CARDS: SecCard[] = [
     questionText: "Eskedar swims in a river. True False",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 4, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 4 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -6931,10 +6949,10 @@ export const CARDS: SecCard[] = [
     id: "lt-2024-ol-le-1-a", topicId: "lithuanian-0-0", conceptId: "valujavicius-crossed-atlantic-ocean",
     section: "LE", questionRef: "2024 OL Section LE Q1(a)",
     stem: "You will hear two news items. Each item will be played three times.",
-    questionText: "A.Valujavičius crossed the Atlantic Ocean.",
+    questionText: "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. A.Valujavičius crossed the Atlantic Ocean.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 4, contextNote: "For “A.Valujavičius crossed the Atlantic Ocean.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 4, contextNote: "For “A.Valujavičius crossed the Atlantic Ocean.”" },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -6966,10 +6984,10 @@ export const CARDS: SecCard[] = [
     id: "lt-2024-ol-le-1-b", topicId: "lithuanian-0-0", conceptId: "valujavicius-final-destination-spain",
     section: "LE", questionRef: "2024 OL Section LE Q1(b)",
     stem: "You will hear two news items. Each item will be played three times.",
-    questionText: "A.Valujavičius‘s final destination was Spain.",
+    questionText: "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. A.Valujavičius‘s final destination was Spain.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 4, contextNote: "For “A.Valujavičius‘s final destination was Spain.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 4, contextNote: "For “A.Valujavičius‘s final destination was Spain.”" },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7001,10 +7019,10 @@ export const CARDS: SecCard[] = [
     id: "lt-2024-ol-le-2-a", topicId: "lithuanian-0-0", conceptId: "six-bisons-released",
     section: "LE", questionRef: "2024 OL Section LE Q2(a)",
     stem: "You will hear two news items. Each item will be played three times.",
-    questionText: "Six bisons were released.",
+    questionText: "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. Six bisons were released.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 4, contextNote: "For “Six bisons were released.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 4, contextNote: "For “Six bisons were released.”" },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7036,10 +7054,10 @@ export const CARDS: SecCard[] = [
     id: "lt-2024-ol-le-2-b", topicId: "lithuanian-0-0", conceptId: "bisons-leave-habitat-within-weeks",
     section: "LE", questionRef: "2024 OL Section LE Q2(b)",
     stem: "You will hear two news items. Each item will be played three times.",
-    questionText: "The bisons will leave their habitat within two weeks.",
+    questionText: "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. The bisons will leave their habitat within two weeks.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 4, contextNote: "For “The bisons will leave their habitat within two weeks.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 4, contextNote: "For “The bisons will leave their habitat within two weeks.”" },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7071,10 +7089,10 @@ export const CARDS: SecCard[] = [
     id: "lt-2024-ol-le-2-c", topicId: "lithuanian-0-0", conceptId: "bisons-should-not-frightened-away",
     section: "LE", questionRef: "2024 OL Section LE Q2(c)",
     stem: "You will hear two news items. Each item will be played three times.",
-    questionText: "Bisons should not be frightened away.",
+    questionText: "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. Bisons should not be frightened away.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 4, contextNote: "For “Bisons should not be frightened away.”: The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 4, contextNote: "For “Bisons should not be frightened away.”" },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7907,7 +7925,7 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2025, level: "ordinary",
     paperFileid: "LC550GLP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2025 Ordinary Level, pp.10-11 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2025 Ordinary Level, p.10 — © State Examinations Commission.",
     id: "lt-2025-ol-b-4-a", topicId: "lithuanian-2-4", conceptId: "rugsejo-menesi-vyks-svente-kurioje-zmones",
     section: "B", questionRef: "2025 OL Section B Q4(a)",
     stem: "Atsakykite į (a) arba (b), arba (c). Parašykite apie 100 žodžių.",
@@ -8026,7 +8044,7 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2025, level: "ordinary",
     paperFileid: "LC550GLP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2025 Ordinary Level, pp.10-11 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2025 Ordinary Level, p.10 — © State Examinations Commission.",
     id: "lt-2025-ol-b-4-b", topicId: "lithuanian-2-4", conceptId: "jaunimo-zurnalas-skelbia-rasiniu-konkursa-mano",
     section: "B", questionRef: "2025 OL Section B Q4(b)",
     stem: "Atsakykite į (a) arba (b), arba (c). Parašykite apie 100 žodžių.",
@@ -8145,7 +8163,7 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2025, level: "ordinary",
     paperFileid: "LC550GLP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2025 Ordinary Level, pp.10-11 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2025 Ordinary Level, p.10 — © State Examinations Commission.",
     id: "lt-2025-ol-b-4-c", topicId: "lithuanian-2-4", conceptId: "organizuojate-svaros-akcija-sutvarkykime-parka-laiska",
     section: "B", questionRef: "2025 OL Section B Q4(c)",
     stem: "Atsakykite į (a) arba (b), arba (c). Parašykite apie 100 žodžių.",
@@ -8264,7 +8282,7 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2025, level: "ordinary",
     paperFileid: "LC550GLP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2025 Ordinary Level, pp.11-12 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2025 Ordinary Level, p.11 — © State Examinations Commission.",
     id: "lt-2025-ol-b-5-a", topicId: "lithuanian-2-4", conceptId: "norite-vasara-dirbti-kavineje-uzpildykite-anketa",
     section: "B", questionRef: "2025 OL Section B Q5(a)",
     stem: "Atsakykite į (a) arba (b), arba (c).",
@@ -8356,7 +8374,7 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2025, level: "ordinary",
     paperFileid: "LC550GLP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2025 Ordinary Level, pp.11-12 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2025 Ordinary Level, p.11 — © State Examinations Commission.",
     id: "lt-2025-ol-b-5-b", topicId: "lithuanian-2-4", conceptId: "pirkote-nauja-kompiuterini-zaidima-papasakokite-zaidima",
     section: "B", questionRef: "2025 OL Section B Q5(b)",
     stem: "Atsakykite į (a) arba (b), arba (c).",
@@ -8448,7 +8466,7 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2025, level: "ordinary",
     paperFileid: "LC550GLP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2025 Ordinary Level, pp.11-12 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2025 Ordinary Level, p.11 — © State Examinations Commission.",
     id: "lt-2025-ol-b-5-c", topicId: "lithuanian-2-4", conceptId: "kalbasi-draugai-jurgita-tomas-tomas-atostogauja",
     section: "B", questionRef: "2025 OL Section B Q5(c)",
     stem: "Atsakykite į (a) arba (b), arba (c).",
@@ -9034,10 +9052,10 @@ export const CARDS: SecCard[] = [
     id: "lt-2025-ol-lc-1-a", topicId: "lithuanian-0-0", conceptId: "egle-spent-summers-grandmother-town",
     section: "LC", questionRef: "2025 OL Section LC Q1(a)",
     stem: "You will hear a conversation about people‘s favourite meals. Answer the questions in English.",
-    questionText: "Eglė spent her summers with her grandmother in the town.",
+    questionText: "Eglė spent her summers with her grandmother in the town. True False",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 3 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -9142,7 +9160,7 @@ export const CARDS: SecCard[] = [
     questionText: "Jonas eats the cheese with honey. True False",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 3 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -9174,10 +9192,10 @@ export const CARDS: SecCard[] = [
     id: "lt-2025-ol-lc-3", topicId: "lithuanian-0-0", conceptId: "indicate-whether-following-statements-true-false",
     section: "LC", questionRef: "2025 OL Section LC Q3",
     stem: "You will hear a conversation about people‘s favourite meals. Answer the questions in English.",
-    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the relevant boxes.",
+    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the relevant boxes. (a) The shape of the cake resembles a tree. (b) Elena inherited the baking tradition from her parents. (c) Elena eats the cake at Easter.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 4, contextNote: "For “The shape of the cake resembles a tree.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 4, contextNote: "For “The shape of the cake resembles a tree.”" },
     { id: "r-2", kind: "point", verbatim: "False", marks: 4, contextNote: "For “Elena inherited the baking tradition from her parents.”" },
     { id: "r-3", kind: "point", verbatim: "True", marks: 4, contextNote: "For “Elena eats the cake at Easter.”" },
     ],
@@ -9246,10 +9264,10 @@ export const CARDS: SecCard[] = [
     id: "lt-2025-ol-ld-1-b", topicId: "lithuanian-0-0", conceptId: "birute-galdikas-still-working-island-borneo",
     section: "LD", questionRef: "2025 OL Section LD Q1(b)",
     stem: "You will hear an interview with Birutė Marija Galdikas, a scientist researching orangutans. Answer the questions in English.",
-    questionText: "Birutė Galdikas is still working on the island of Borneo.",
+    questionText: "Birutė Galdikas is still working on the island of Borneo. True False",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 3 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -9389,7 +9407,7 @@ export const CARDS: SecCard[] = [
     questionText: "Orangutans do everything quickly. True False",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 3 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -9421,10 +9439,10 @@ export const CARDS: SecCard[] = [
     id: "lt-2025-ol-le-1-a", topicId: "lithuanian-0-0", conceptId: "train-leave-vilnius-afternoon",
     section: "LE", questionRef: "2025 OL Section LE Q1(a)",
     stem: "You will hear two news items. Each item will be played three times.",
-    questionText: "The train will leave Vilnius in the afternoon.",
+    questionText: "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. The train will leave Vilnius in the afternoon.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 4, contextNote: "For “The train will leave Vilnius in the afternoon.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 4, contextNote: "For “The train will leave Vilnius in the afternoon.”" },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -9456,10 +9474,10 @@ export const CARDS: SecCard[] = [
     id: "lt-2025-ol-le-1-b", topicId: "lithuanian-0-0", conceptId: "tickets-available-18th-september",
     section: "LE", questionRef: "2025 OL Section LE Q1(b)",
     stem: "You will hear two news items. Each item will be played three times.",
-    questionText: "Tickets are available from the 18th of September.",
+    questionText: "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. Tickets are available from the 18th of September.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 4, contextNote: "For “Tickets are available from the 18th of September.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 4, contextNote: "For “Tickets are available from the 18th of September.”" },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -9491,10 +9509,10 @@ export const CARDS: SecCard[] = [
     id: "lt-2025-ol-le-1-c", topicId: "lithuanian-0-0", conceptId: "ticket-cost-euro",
     section: "LE", questionRef: "2025 OL Section LE Q1(c)",
     stem: "You will hear two news items. Each item will be played three times.",
-    questionText: "The ticket will cost 24 euro.",
+    questionText: "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. The ticket will cost 24 euro.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 4, contextNote: "For “The ticket will cost 24 euro.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 4, contextNote: "For “The ticket will cost 24 euro.”" },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -9526,10 +9544,10 @@ export const CARDS: SecCard[] = [
     id: "lt-2025-ol-le-2-a", topicId: "lithuanian-0-0", conceptId: "less-than-1000-people-participated-night",
     section: "LE", questionRef: "2025 OL Section LE Q2(a)",
     stem: "You will hear two news items. Each item will be played three times.",
-    questionText: "Less than 1000 people participated in the night run.",
+    questionText: "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. Less than 1000 people participated in the night run.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 4, contextNote: "For “Less than 1000 people participated in the night run.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 4, contextNote: "For “Less than 1000 people participated in the night run.”" },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -9561,10 +9579,10 @@ export const CARDS: SecCard[] = [
     id: "lt-2025-ol-le-2-b", topicId: "lithuanian-0-0", conceptId: "pets-allowed-run-distance",
     section: "LE", questionRef: "2025 OL Section LE Q2(b)",
     stem: "You will hear two news items. Each item will be played three times.",
-    questionText: "Pets were allowed to run a 2 km distance.",
+    questionText: "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. Pets were allowed to run a 2 km distance.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 4, contextNote: "For “Pets were allowed to run a 2 km distance.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 4, contextNote: "For “Pets were allowed to run a 2 km distance.”" },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10485,7 +10503,7 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2026, level: "ordinary",
     paperFileid: "LC550GLP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2026 Ordinary Level, pp.10-11 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2026 Ordinary Level, p.10 — © State Examinations Commission.",
     id: "lt-2026-ol-b-4-a", topicId: "lithuanian-2-4", conceptId: "ruosiates-kelionei-kur-kuo-keliausite-transporto",
     section: "B", questionRef: "2026 OL Section B Q4(a)",
     stem: "Atsakykite į (a) arba (b), arba (c). Parašykite apie 100 žodžių.",
@@ -10604,7 +10622,7 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2026, level: "ordinary",
     paperFileid: "LC550GLP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2026 Ordinary Level, pp.10-11 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2026 Ordinary Level, p.10 — © State Examinations Commission.",
     id: "lt-2026-ol-b-4-b", topicId: "lithuanian-2-4", conceptId: "norite-pastatyti-savo-svajoniu-nama-kurioje",
     section: "B", questionRef: "2026 OL Section B Q4(b)",
     stem: "Atsakykite į (a) arba (b), arba (c). Parašykite apie 100 žodžių.",
@@ -10723,7 +10741,7 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2026, level: "ordinary",
     paperFileid: "LC550GLP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2026 Ordinary Level, pp.10-11 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2026 Ordinary Level, p.10 — © State Examinations Commission.",
     id: "lt-2026-ol-b-4-c", topicId: "lithuanian-2-4", conceptId: "aprasykite-jums-patinkancia-profesija-tai-profesija",
     section: "B", questionRef: "2026 OL Section B Q4(c)",
     stem: "Atsakykite į (a) arba (b), arba (c). Parašykite apie 100 žodžių.",
@@ -10842,7 +10860,7 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2026, level: "ordinary",
     paperFileid: "LC550GLP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2026 Ordinary Level, pp.11-12 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2026 Ordinary Level, p.11 — © State Examinations Commission.",
     id: "lt-2026-ol-b-5-a", topicId: "lithuanian-2-4", conceptId: "socialiniuose-tinkluose-perskaitete-kad-organizuojamas-zygis",
     section: "B", questionRef: "2026 OL Section B Q5(a)",
     stem: "Atsakykite į (a) arba (b), arba (c).",
@@ -10934,7 +10952,7 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2026, level: "ordinary",
     paperFileid: "LC550GLP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2026 Ordinary Level, pp.11-12 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2026 Ordinary Level, p.11 — © State Examinations Commission.",
     id: "lt-2026-ol-b-5-b", topicId: "lithuanian-2-4", conceptId: "dalyvaujate-apklausoje-internetas-jaunimo-gyvenime-uzpildykite",
     section: "B", questionRef: "2026 OL Section B Q5(b)",
     stem: "Atsakykite į (a) arba (b), arba (c).",
@@ -11026,7 +11044,7 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2026, level: "ordinary",
     paperFileid: "LC550GLP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2026 Ordinary Level, pp.11-12 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2026 Ordinary Level, p.11 — © State Examinations Commission.",
     id: "lt-2026-ol-b-5-c", topicId: "lithuanian-2-4", conceptId: "jums-paskambino-draugas-lietuvos-uzpildykite-pokalbi",
     section: "B", questionRef: "2026 OL Section B Q5(c)",
     stem: "Atsakykite į (a) arba (b), arba (c).",
@@ -11717,10 +11735,10 @@ export const CARDS: SecCard[] = [
     id: "lt-2026-ol-lc-2-a", topicId: "lithuanian-0-0", conceptId: "indicate-whether-following-statements-true-false",
     section: "LC", questionRef: "2026 OL Section LC Q2(a)",
     stem: "You will hear a story about a students’ end of school adventure. Answer the questions in English.",
-    questionText: "Indicate whether the following statements are True or False. Put a tick (✓) in the relevant boxes.",
+    questionText: "Indicate whether the following statements are True or False. Put a tick (✓) in the relevant boxes. (i) Work will interfere with the preparation of the exams. (ii) The students worked until 5:30 am. (iii) The raft was lifted by six people.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 4, contextNote: "For “Work will interfere with preparation for the exams.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 4, contextNote: "For “Work will interfere with preparation for the exams.”" },
     { id: "r-2", kind: "point", verbatim: "True", marks: 4, contextNote: "For “Worked until 5:30 a.m.”" },
     { id: "r-3", kind: "point", verbatim: "False", marks: 4, contextNote: "For “The raft was lifted by six people.”" },
     ],
@@ -11792,7 +11810,7 @@ export const CARDS: SecCard[] = [
     questionText: "The interview is with Sigita Mikštaite, the musician. True False",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 3 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -11862,7 +11880,7 @@ export const CARDS: SecCard[] = [
     questionText: "Wolves were intelligent and curious animals. True False",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 3 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -11999,10 +12017,10 @@ export const CARDS: SecCard[] = [
     id: "lt-2026-ol-le-1-a", topicId: "lithuanian-0-0", conceptId: "juneta-years-old",
     section: "LE", questionRef: "2026 OL Section LE Q1(a)",
     stem: "You will hear two news items. Each item will be played three times.",
-    questionText: "Juneta was 20 years old.",
+    questionText: "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. Juneta was 20 years old.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 4, contextNote: "For “Juneta was 20 years old.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 4, contextNote: "For “Juneta was 20 years old.”" },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -12034,10 +12052,10 @@ export const CARDS: SecCard[] = [
     id: "lt-2026-ol-le-1-b", topicId: "lithuanian-0-0", conceptId: "juneta-reached-shore-after-more-than",
     section: "LE", questionRef: "2026 OL Section LE Q1(b)",
     stem: "You will hear two news items. Each item will be played three times.",
-    questionText: "Juneta reached the shore after more than thirteen hours swimming.",
+    questionText: "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. Juneta reached the shore after more than thirteen hours swimming.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 4, contextNote: "For “Juneta reached the shore after more than thirteen hours”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 4, contextNote: "For “Juneta reached the shore after more than thirteen hours”" },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -12069,10 +12087,10 @@ export const CARDS: SecCard[] = [
     id: "lt-2026-ol-le-1-c", topicId: "lithuanian-0-0", conceptId: "juneta-collected-thousand-fifteen-euros-charity",
     section: "LE", questionRef: "2026 OL Section LE Q1(c)",
     stem: "You will hear two news items. Each item will be played three times.",
-    questionText: "Juneta collected two thousand and fifteen euros for charity.",
+    questionText: "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. Juneta collected two thousand and fifteen euros for charity.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 4, contextNote: "For “Juneta collected two thousand fifteen euros.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 4, contextNote: "For “Juneta collected two thousand fifteen euros.”" },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -12104,10 +12122,10 @@ export const CARDS: SecCard[] = [
     id: "lt-2026-ol-le-2-a", topicId: "lithuanian-0-0", conceptId: "bears-became-extinct-due-deforestation",
     section: "LE", questionRef: "2026 OL Section LE Q2(a)",
     stem: "You will hear two news items. Each item will be played three times.",
-    questionText: "Bears became extinct due to deforestation.",
+    questionText: "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. Bears became extinct due to deforestation.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 4, contextNote: "For “Bears became extinct due to deforestation.”: The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 4, contextNote: "For “Bears became extinct due to deforestation.”" },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -12139,10 +12157,10 @@ export const CARDS: SecCard[] = [
     id: "lt-2026-ol-le-2-b", topicId: "lithuanian-0-0", conceptId: "bears-afraid-cities",
     section: "LE", questionRef: "2026 OL Section LE Q2(b)",
     stem: "You will hear two news items. Each item will be played three times.",
-    questionText: "Bears are afraid to go to the cities.",
+    questionText: "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. Bears are afraid to go to the cities.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 4, contextNote: "For “Bears are afraid to go to cities.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 4, contextNote: "For “Bears are afraid to go to cities.”" },
     ],
     sourceMaterial: {
           "kind": "source-text",

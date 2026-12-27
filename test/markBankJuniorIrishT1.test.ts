@@ -349,3 +349,12 @@ describe('Junior Cycle Irish T1', () => {
     for (const card of all) expect(ids.has(String(card.topicId)), card.id).toBe(true);
   });
 });
+
+it('pays one example of each requested property of the tomb from the shared list', () => {
+  const card = byId('jc-irish-t1-2022-hl-q4-d');
+  if (card.kind !== 'question') throw new Error('Missing tomb task');
+  expect(card.rows.map(r => r.verbatim)).toEqual(['sampla den tábhacht', 'den tsofaisticiúlacht']);
+  expect(card.rows[0].group).toMatchObject({ claimMax: 1, perOption: 5 });
+  expect(card.rows[0].group?.options).toHaveLength(6);
+  expect(card.rows[1].group).toEqual(card.rows[0].group);
+});

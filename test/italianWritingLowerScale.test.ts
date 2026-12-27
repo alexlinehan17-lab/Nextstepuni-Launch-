@@ -25,6 +25,16 @@ const criteria = (c: SecRubricCard) => (c.rubric as FrenchRubric).criteria;
 const place = (entries: Record<string, number>): FrenchScores =>
   Object.fromEntries(Object.entries(entries).map(([id, mark]) => [frenchScoreId(id), mark]));
 
+test('the prescribed texts retain the paper title and the matching discussion points', () => {
+  const title = card(ITALIAN_HIGHER, 'it-2018-hl-b3a-1');
+  expect(title.questionText).toContain('A. Bianca come il latte, rossa come il sangue');
+  expect(title.sourceMaterial?.label).toBe('SECTION B');
+  const current = card(ITALIAN_HIGHER, 'it-2026-hl-b3a-1');
+  expect(criteria(current)[0].guidance?.join(' ')).toContain('the friendship between Pietro and Bruno');
+  expect(current.schemeCitation).toContain('pp.23-31');
+  expect(current.totalMarks).toBe(60);
+});
+
 describe('Italian writing: the scheme\'s printed language cap', () => {
   it('Higher C2 places language out of 5 while content is 7 or less', () => {
     const c = card(ITALIAN_HIGHER, 'it-2026-hl-c-2');

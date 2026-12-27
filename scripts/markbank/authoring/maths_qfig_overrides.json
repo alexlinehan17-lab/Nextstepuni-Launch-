@@ -44586,5 +44586,35 @@
       }
     ],
     "description": "A second tangent is drawn to the circle at the point D. This line is parallel to the tangent at A. Mark the point D on the circle."
+  },
+  "maths-2024-hl-p1-q9-b-i": {
+    "regions": [
+      {
+        "page": 22,
+        "top": 48,
+        "bottom": 176
+      },
+      {
+        "page": 22,
+        "top": 406,
+        "bottom": 513
+      },
+      {
+        "page": 23,
+        "top": 49,
+        "bottom": 82
+      }
+    ],
+    "description": "Question 9 (50 marks) A sphere has a radius of R units. The part of the sphere that is cut off by a flat surface is called a “cap”, and has a volume of: C = (π k²/3)(3R − k). Here, C is the volume of the cap and k is the height of the cap, with 0 < k ≤ R. (b) A different sphere has a radius of 8 units and a cap with a height of y units, with 0 < y ≤ 8. The volume of this cap is (36π y) units³. (i) Use this, and the expression for C above, to show that: (y/3)(24 − y) = 36. (ii) Multiply out and solve the equation (y/3)(24 − y) = 36 to find the height of this cap."
+  },
+  "maths-2025-hl-p1-q4-a": {
+    "regions": [
+      {
+        "page": 10,
+        "top": 49,
+        "bottom": 134
+      }
+    ],
+    "description": "Question 4 (30 marks) In this question, i² = −1. (a) Write the complex number (2 + 3i)/(4 − 5i) in the form a + bi, where a, b ∈ ℝ."
   }
 }

@@ -345,6 +345,50 @@ def source_material(P, token, region, language, level, year, sitting=None):
     }
 
 
+def _printed_tasks(cards):
+    """Retain the printed option, selection rule and source boundaries."""
+    for card in cards:
+        uid = card['id']
+        if uid == 'es-2014-hl-a1a-5':
+            # Scheme p7 gives ten examples and leaves the list open.
+            assert card['totalMarks'] == 12
+            card['rows'] = [{
+                'id': 'r-1', 'kind': 'anyN',
+                'verbatim': '3+3+3+3 = 12 marks for any 4 relevant points',
+                'marks': 12, 'openList': True,
+                'group': {'claimMax': 4, 'perOption': 3, 'options': [
+                    'There are lots of people',
+                    'It is jumbled and irrational in design',
+                    'The streets are dangerous',
+                    'They are always digging up the roads',
+                    'The density of the traffic is serious',
+                    'Barcelona is too hilly. He suggest a system of bicycles to ease the traffic',
+                    'It seems to be the fashion to build more downwards than upwards',
+                    'Full of varied specimens of the human race.',
+                    'Difference between rich and poor,',
+                    'Rushed lifestyle,',
+                ]},
+                'contextNote': 'Any other relevant point is admissible.',
+            }]
+        elif uid in ('es-2010-ol-b-1', 'es-2010-ol-b-2-a', 'es-2010-ol-b-2-b'):
+            # The shared Section B choice starts on the preceding page.
+            card['schemePages'] = [8, 9]
+        elif re.fullmatch(r'es-201[0-7]-hl-c-1-b', uid):
+            # The second letter heading repeats the dialogue's number.
+            req = card['rubric']['taskRequirements']
+            for i, line in enumerate(req):
+                if line in ('1a) Letter / Email:', '1a) Letter/Email:'):
+                    req[i] = line[4:]
+        elif re.fullmatch(r'es-201[0-6]-hl-c-2-[ab]', uid):
+            # Four points at up to five each. No stepped grid here.
+            card['rubric'].pop('practiceNotes', None)
+        elif uid == 'es-2025-hl-c-1-b':
+            # Only the first four directions are visible on the published p10.
+            req = card['rubric']['taskRequirements']
+            if len(req) > 4 and req[4] == '• Candidates can make their own relevant points and need not use the guidelines given.':
+                del req[4]
+
+
 def build():
     cards = []
     refused = collections.Counter()
@@ -362,6 +406,7 @@ def build():
                 _sitting(year, level, cards, refuse)
     for year, level in sorted(DEFERRED_CARDED):
         _sitting(year, level, cards, refuse, sitting='deferred')
+    _printed_tasks(cards)
     return cards, refused, examples, excluded
 
 

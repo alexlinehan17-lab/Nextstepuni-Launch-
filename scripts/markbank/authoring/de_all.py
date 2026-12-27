@@ -215,6 +215,17 @@ def question_ref(year, level, unit, q, letter, roman=None):
     return ref
 
 
+def reading_direction(year, level, unit, language):
+    # The qualification belongs to a TEXT heading. It is not a blanket
+    # instruction for every passage, even in the same examination.
+    if level == 'ol' and (unit == 'T1' or year in {*range(2010, 2019), 2021, 2026}):
+        return (language_note(language).partition(';')[0] + '. '
+                'Where all answers are in German: Award half marks only if manipulation of '
+                'relevant information is attempted. Evidence needed that candidates have '
+                'understood the text.')
+    return language_note(language)
+
+
 def reading_source(P, unit, language, level, year):
     """The TEXT's own printed pages, from the QUESTION paper."""
     pages = P.unit_pages.get(unit)
@@ -229,8 +240,27 @@ def reading_source(P, unit, language, level, year):
                         f'paper — © State Examinations Commission.'),
         'presentationNote': (
             'Read the passage exactly as the examination printed it, then answer. '
-            + language_note(language)),
+            + reading_direction(year, level, unit, language)),
     }
+
+
+def printed_task(task, fill=False):
+    """Keep the text on both sides of each gap, in paper reading order."""
+    if 'exercise' in task:
+        return task['exercise']
+    if 'paragraphs' in task:
+        return '\n\n'.join(filter(None, [task['intro'], task['rule'], *task['paragraphs']]))
+    # The paper gives the word bank in a different order from the answer key.
+    assert len(task['stem']) == len(task['bank']) + 1
+    account = '__________'.join(task['stem'])
+    body = '\n'.join(filter(None, [task['date'], account]))
+    parts = [task['fill' if fill else 'intro'], '\n'.join(task['bank']), body]
+    if not fill:
+        if isinstance(task['points'], list):
+            parts.extend([task['choice'], '\n'.join('• ' + s for s in task['points']), task['closing']])
+        else:
+            parts.append(task['points'])
+    return '\n\n'.join(filter(None, parts))
 
 
 def build():
@@ -285,7 +315,16 @@ def build():
     # holds the deck to this file and the file to its frozen hash.
     with open(CONCEPT_PINS, encoding='utf-8') as fh:
         pinned = json.load(fh)
+    # The two columns, lines of blanks and handwritten letters are interleaved
+    # in the extracted text. Read these verified transcriptions from the paper.
+    with open(os.path.join(DIR, 'de-printed-tasks.json'), encoding='utf-8') as fh:
+        printed = json.load(fh)
     for card in cards:
+        uid = card['id']
+        task = printed.get(uid.removesuffix('-fill'))
+        fill = uid.endswith('-fill')
+        if task and (not fill or 'fill' in task):
+            card['questionText'] = printed_task(task, fill)
         if card['id'] in pinned:
             card['conceptId'] = pinned[card['id']]
     return cards, refused, examples, excluded, pairs, by_address
@@ -423,7 +462,7 @@ def _reading(P, S, year, level, cards, refuse, pairs, by_address):
                 home['contextNote'] = ' '.join(x for x in (home.get('contextNote'), n) if x)
                 placed.append(n)
         rows[0]['contextNote'] = ' '.join(
-            [language_note(ask.language)]
+            [reading_direction(year, level, ask.unit, ask.language)]
             + ([rows[0]['contextNote']] if rows[0].get('contextNote') else [])
             + [n for n in ask.notes if n not in placed]).strip()
         if field_note:
@@ -865,7 +904,7 @@ def _grids(P, S, year, level, cards, keys):
         if isinstance(rows, str):
             continue
         language = _language_of(question, None)
-        rows[0]['contextNote'] = f"{language_note(language)} {rows[0]['contextNote']}"
+        rows[0]['contextNote'] = f"{reading_direction(year, level, unit, language)} {rows[0]['contextNote']}"
         card = {
             'id': card_id(year, level, unit, q, letter, roman),
             'subjectId': SUBJECT, 'level': LEVEL_WORD[level], 'year': year, 'section': unit,
@@ -916,7 +955,7 @@ def _grammar(P, S, year, level, cards, refuse):
              f'prices them together, "{ask.notation}". '
              if ask.by_rate else
              'Every gap is answered; the scheme prints the mark it pays on each. ')
-            + language_note('German'))
+            + (language_note('German') if level == 'hl' else '')).strip()
         # 2010 Higher numbers question 2's answers (2) to (6), counting the
         # worked example as (1); the paper numbers its sentences (1) to (5).
         opts = [o for r in rows for o in ((r.get('group') or {}).get('options') or [])]
@@ -934,7 +973,8 @@ def _grammar(P, S, year, level, cards, refuse):
             'attribution': (f'SEC German {year} {LEVEL_TITLE[level]} Level '
                             f'examination paper — © State Examinations Commission.'),
             'presentationNote': ('Work from the sentences exactly as the '
-                                 'examination printed them. ' + language_note('German')),
+                                 'examination printed them. '
+                                 + (language_note('German') if level == 'hl' else '')).strip(),
         }
         extra = P.unit_pages.get('T1')
         card = {

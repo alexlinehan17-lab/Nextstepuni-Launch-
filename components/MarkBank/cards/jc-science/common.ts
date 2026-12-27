@@ -3119,9 +3119,12 @@ export const CARDS: SecCard[] = [
     practiceNotes: ["(d): the scheme prints two columns, one for the Earth tilted towards the Sun and one for the Earth tilted away; each line pays 2 marks when your answer keeps to one column."],
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "when-earth-tilted-towards", kind: "point", verbatim: "When the Earth is tilted towards the Sun or When the Earth is tilted away from the Sun", marks: 2 },
-    { id: "more-light-received-less", kind: "point", verbatim: "more light received / less light received", marks: 2 },
-    { id: "higher-rate-photosynthesis-lower", kind: "point", verbatim: "higher (rate of) photosynthesis / lower (rate of) photosynthesis", marks: 2 },
+    { id: "when-earth-tilted-towards", kind: "point", verbatim: "When the Earth is tilted towards the Sun", marks: 2, route: "towards" },
+    { id: "more-light-received", kind: "point", verbatim: "more light received", marks: 2, route: "towards" },
+    { id: "higher-rate-photosynthesis", kind: "point", verbatim: "higher (rate of) photosynthesis", marks: 2, route: "towards" },
+    { id: "when-earth-tilted-away", kind: "point", verbatim: "When the Earth is tilted away from the Sun", marks: 2, route: "away" },
+    { id: "less-light-received", kind: "point", verbatim: "less light received", marks: 2, route: "away" },
+    { id: "lower-rate-photosynthesis", kind: "point", verbatim: "lower (rate of) photosynthesis", marks: 2, route: "away" },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3799,10 +3802,10 @@ export const CARDS: SecCard[] = [
     section: "Q7", questionRef: "2025 CL Q7(a)–(c)",
     stem: "Organisms live in ecosystems.",
     questionText: "(a) State one way in which humans can benefit from ecosystems.\nGlobal warming is threatening biodiversity (variety of life on Earth).\n(b) According to the chart, what is the relationship between global temperatures and the variety of life on Earth?\n(c) Other than reducing our use of fossil fuels, describe two ways in which humans can conserve biodiversity.",
-    practiceNotes: ["(c): the scheme counts each of the two ways as one point, so tick its line once for each valid way you described."],
+    practiceNotes: ["(c): Count each different way once, up to two points. The other three points come from (a) and (b)."],
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "4-4-4-2", kind: "anyN", verbatim: "4 + 4 + 4 + 2 + 1", marks: 15, group: {"claimMax":5,"perOption":4,"perOptionSteps":[4,4,4,2,1],"options":["(a) Valid benefit stated","(b) As (global) temperatures increase","Variety of life (biodiversity) decreases","(c) Two valid ways described","(c) Two valid ways described"]} },
+    { id: "4-4-4-2", kind: "anyN", verbatim: "4 + 4 + 4 + 2 + 1\n(a) Valid benefit stated\n(b) As (global) temperatures increase\nVariety of life (biodiversity) decreases\n(c) Two valid ways described", marks: 15, openList: true, group: {"claimMax":5,"perOption":4,"perOptionSteps":[4,4,4,2,1],"options":[],"responseSlotsOnly":true} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",

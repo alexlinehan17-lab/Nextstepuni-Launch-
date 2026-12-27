@@ -40,13 +40,14 @@
  *                                                   in the general rule: the total shared equally per
  *                                                   point, placed at "Award 2 marks if partially correct"
  *   ➢ Incorrect year = -1 Mark              a deduction the student can apply
- *   ➢ If more than one answer offered = 0 Marks      a priced condition
+ *   ➢ If more than one answer offered = 0 Marks      examiner guidance
  *   One correct day plus one incorrect day = 1 Mark  the same, unmarked
  *   (a) / (ii) Restaurant                   a sub-part heading
  *   1. ta · 10 gaps for 3 marks each · Careless transcription … deduct 1 mark   cloze
  */
 
 import type { FrenchAllocation, FrenchAnswerRow, FrenchRubric, SecRubricCard } from '../../../../types/markBank';
+import { printedRows } from './printedRows';
 
 export interface FrenchAnswerSource {
   id: string;
@@ -365,7 +366,7 @@ export function parseFrenchAnswers(source: FrenchAnswerSource): FrenchAnswerResu
     }
   }
 
-  const rows: FrenchAnswerRow[] = drafts.map((draft, index) => ({
+  const parsed: FrenchAnswerRow[] = drafts.map((draft, index) => ({
     id: `r${index + 1}`,
     text: draft.text,
     marks: draft.marks ?? 0,
@@ -374,7 +375,10 @@ export function parseFrenchAnswers(source: FrenchAnswerSource): FrenchAnswerResu
     ...(draft.part ? { part: draft.part } : {}),
   }));
   const seen = new Set<string>();
-  const notes = directions.filter(note => note && !seen.has(note) && seen.add(note));
+  // Keep the original row ids when a printed zero moves to the directions.
+  const placed = printedRows(source.id, source.totalMarks, guide, parsed, directions, !!ladder);
+  const rows = placed.rows;
+  const notes = placed.directions.filter(note => note && !seen.has(note) && seen.add(note));
 
   if (ladder) {
     const count = ladder.length;
@@ -383,6 +387,7 @@ export function parseFrenchAnswers(source: FrenchAnswerSource): FrenchAnswerResu
     return { ok: true, allocation: { count, rows, ladder, directions: notes } };
   }
 
+  if (rows.some(row => row.marks === 0)) return { ok: false, reason: 'unresolved zero-mark example' };
   const positive = rows.filter(row => row.marks > 0);
   const max = Math.max(0, ...positive.map(row => row.marks));
   if (max <= 0) return { ok: false, reason: 'no priced answer' };

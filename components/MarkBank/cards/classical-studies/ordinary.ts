@@ -1669,6 +1669,17 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "It is built in the Doric Order", marks: 10 },
     ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph A",
+          "title": "Paper X — the printed images",
+          "pages": [
+                1
+          ],
+          "attribution": "SEC Classical Studies 2021 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+          "sourceFileid": "LC008GLP004EV"
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -1692,6 +1703,17 @@ export const CARDS: SecCard[] = [
     { id: "r-10", kind: "point", verbatim: "The Olympian gods are seated and receiving the people of Athens: maidens; citizens; horsemen; musicians; tray bearers; pitcher bearers; warriors; charioteers; animal sacrifices", marks: null },
     { id: "r-11", kind: "point", verbatim: "A young person holds a folded cloth, probably the peplos to be presented to Athene", marks: null },
     ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph A",
+          "title": "Paper X — the printed images",
+          "pages": [
+                1
+          ],
+          "attribution": "SEC Classical Studies 2021 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+          "sourceFileid": "LC008GLP004EV"
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -1709,6 +1731,17 @@ export const CARDS: SecCard[] = [
     { id: "r-4", kind: "point", verbatim: "entasis", marks: null },
     { id: "r-5", kind: "point", verbatim: "beauty of the sculptural decoration)", marks: null },
     ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph A",
+          "title": "Paper X — the printed images",
+          "pages": [
+                1
+          ],
+          "attribution": "SEC Classical Studies 2021 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+          "sourceFileid": "LC008GLP004EV"
+    },
   } as SecCard,
   {
     ...base, kind: "question",

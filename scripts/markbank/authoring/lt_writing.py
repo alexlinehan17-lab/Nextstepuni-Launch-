@@ -116,7 +116,7 @@ def _block_end(S, start):
     for i in range(start, len(S.lines)):
         l = S.lines[i]
         if re.match(r'^(Q\. ?3 and 4|Language\b|Content and Communication|Communication:|Penkta užduotis|'
-                    r'Listening Comprehension|APPENDIX|Section [A-E] \()', l):
+                    r'Listening Comprehension|APPENDIX|Section [A-E] \(|\([a-c]\)\s)', l):
             return i
     return len(S.lines)
 
@@ -162,7 +162,12 @@ def _option_bullets(S, task_i, letter, stop_i):
 
 def ordinary_grid(S, q, letter, paper_bullets):
     task = S.find(r'^Ketvirta užduotis' if q == 4 else r'^Penkta užduotis')
-    comm = S.find(r'^Communication: ', task)
+    # In 2023 Q5, (a) has its own grid on p11 and (b) and (c) share
+    # a second grid on p12. Other years may print all options together.
+    stop = next((i for i in range(task + 1, len(S.lines))
+                 if S.lines[i].startswith(('Penkta užduotis', 'Listening Comprehension'))), len(S.lines))
+    choices = [i for i in range(task + 1, stop) if S.lines[i].startswith(f'({letter}) ')]
+    comm = S.find(r'^Communication: ', choices[0] if choices else task, stop)
     lang_head = S.find(r'^Language: \d+ marks', comm)
     nb = S.find(r'^N\.B\. ', comm, lang_head)
     # the N.B. as printed, without a page number it runs over (2022 Ordinary p11)
@@ -221,7 +226,8 @@ def ordinary_grid(S, q, letter, paper_bullets):
     if sum(c['maxMarks'] for c in comm_crits) != printed_comm:
         raise Refused(f'Q{q}: communication criteria sum to {sum(c["maxMarks"] for c in comm_crits)}, the head '
                       f'prints {printed_comm}')
-    pages = sorted({S.pages[i] for i in range(comm, _block_end(S, S.find(r'^BOTTOM$', lang_top) + 1))})
+    end = _block_end(S, S.find(r'^BOTTOM$', lang_top) + 1)
+    pages = sorted({S.pages[i] for i in range(comm, end) if S.lines[i].strip()})
     return comm_crits + [language], [nb_text], pages
 
 

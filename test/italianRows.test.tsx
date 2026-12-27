@@ -57,3 +57,38 @@ describe('an Italian answer priced in halves', () => {
     expect(within(criterion).getByText(/“Italy” 1 mark/)).toBeInTheDocument();
   });
 });
+
+describe('Italian grouped replies and shorter alternatives', () => {
+  test('a shorter answer to the whole response scores once and cannot be added twice', () => {
+    const card = byId('it-2023-hl-b2a-2-a');
+    expect(card.rows).toHaveLength(1);
+    expect(card.rows[0].permittedMarks).toEqual([0, 1, 2, 3, 5]);
+    expect(card.rows[0].contextNote).toContain('“Operazione” 1 mark');
+    expect(marksClaimed(card, { 'r-1-1': 1 }, {})).toBe(1);
+    expect(marksClaimed(card, { 'r-1-1': 4 }, {})).toBe(0);
+  });
+
+  test('each age limit has its own partial credit', () => {
+    const card = byId('it-2025-hl-lb3-4');
+    expect(card.rows.map(r => r.permittedMarks)).toEqual([[0, 2, 3], [0, 2, 3]]);
+    expect(card.rows[0].contextNote).toContain('Under/15 2m');
+    expect(card.rows[1].contextNote).toBe('Over/60 2m');
+    expect(marksClaimed(card, { 'r-1': 2, 'r-2': 3 }, {})).toBe(5);
+  });
+
+  test('the two activities and their reason share five marks', () => {
+    const card = byId('it-2018-hl-a-2-a');
+    expect(card.rows[0].group).toMatchObject({ claimMax: 2, perOption: 1 });
+    expect(card.rows[0].group?.options).toHaveLength(4);
+    expect(card.rows[1].permittedMarks).toEqual([0, 1, 2, 3]);
+    expect(tariffReconciles(card)).toBe(true);
+  });
+
+  test('the two names share one price and a detail about Venice cannot replace its people', () => {
+    const names = byId('it-2020-hl-b2b-3-a');
+    expect(names.rows[0].permittedMarks).toEqual([0, 3, 5]);
+    const places = byId('it-2012-hl-lb3-4');
+    expect(places.rows[0].group?.subsets?.[0]).toMatchObject({ claimMax: 2, options: [0, 1, 2, 3] });
+    expect(places.rows[0].group?.perOptionSteps).toEqual([2, 2, 1]);
+  });
+});

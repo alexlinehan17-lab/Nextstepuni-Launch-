@@ -145,9 +145,9 @@
     "Global warming is threatening biodiversity (variety of life on Earth).",
     "(b) According to the chart, what is the relationship between global temperatures and the variety of life on Earth?",
     "(c) Other than reducing our use of fossil fuels, describe two ways in which humans can conserve biodiversity."],
-   "practiceNotes": ["(c): the scheme counts each of the two ways as one point, so tick its line once for each valid way you described."],
-   "rows": [{"kind": "anyN", "verbatim": "4 + 4 + 4 + 2 + 1", "group": {"claimMax": 5, "perOptionSteps": [4, 4, 4, 2, 1], "options": [
-     "(a) Valid benefit stated", "(b) As (global) temperatures increase", "Variety of life (biodiversity) decreases", "(c) Two valid ways described", "(c) Two valid ways described"]}}]},
+   "practiceNotes": ["(c): Count each different way once, up to two points. The other three points come from (a) and (b)."],
+   "rows": [{"kind": "anyN", "verbatim": "4 + 4 + 4 + 2 + 1\n(a) Valid benefit stated\n(b) As (global) temperatures increase\nVariety of life (biodiversity) decreases\n(c) Two valid ways described", "openList": true,
+     "group": {"claimMax": 5, "perOptionSteps": [4, 4, 4, 2, 1], "options": [], "responseSlotsOnly": true}}]},
 
   {"q": 8, "parts": [""], "sources": ["d", "t"], "schemePages": [9], "topic": "jc-science-3-3",
    "text": ["Complete the table by matching the words in the list below to the letters in the diagram.", "Diaphragm", "Trachea", "Bronchus", "Lung", "Alveolus"],
@@ -329,9 +329,12 @@
    "text": ["Explain the pattern observed for either plant during this time frame.", "You should refer to the tilt of the Earth in your answer."],
    "practiceNotes": ["(d): the scheme prints two columns, one for the Earth tilted towards the Sun and one for the Earth tilted away; each line pays 2 marks when your answer keeps to one column."],
    "rows": [
-    {"kind": "point", "verbatim": "When the Earth is tilted towards the Sun or When the Earth is tilted away from the Sun", "marks": 2},
-    {"kind": "point", "verbatim": "more light received / less light received", "marks": 2},
-    {"kind": "point", "verbatim": "higher (rate of) photosynthesis / lower (rate of) photosynthesis", "marks": 2}]},
+    {"kind": "point", "verbatim": "When the Earth is tilted towards the Sun", "marks": 2, "route": "towards"},
+    {"kind": "point", "verbatim": "more light received", "marks": 2, "route": "towards"},
+    {"kind": "point", "verbatim": "higher (rate of) photosynthesis", "marks": 2, "route": "towards"},
+    {"kind": "point", "verbatim": "When the Earth is tilted away from the Sun", "marks": 2, "route": "away"},
+    {"kind": "point", "verbatim": "less light received", "marks": 2, "route": "away"},
+    {"kind": "point", "verbatim": "lower (rate of) photosynthesis", "marks": 2, "route": "away"}]},
   {"q": 14, "parts": ["e-i", "e-ii", "e-iii"], "sources": ["fl", "data", "grid"], "schemePages": [15], "topic": "jc-science-3-6", "also": ["jc-science-0-4"],
    "stem": ["Photosynthesis and respiration are biological processes.", "A student carried out an experiment to investigate the process of respiration in peas.", "They used the apparatus shown in the diagram."],
    "text": ["(i) Why is it important that the flasks do not allow heat in or out?", "The temperature in each flask was monitored over a period of 18 hours. The student recorded the results, as shown in the table below.", "(ii) In the space below, draw line graphs for both sets of results.", "(iii) What should the student conclude from the results?"],

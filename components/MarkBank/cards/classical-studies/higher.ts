@@ -1800,6 +1800,17 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "It was part of a monument commemorating a victory in the Pythian Games", marks: 5 },
     ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph D",
+          "title": "Paper X — the printed images",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Classical Studies 2021 Higher Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+          "sourceFileid": "LC008ALP004EV"
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -1813,6 +1824,17 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "It belongs to the Early Classical period (c.480-450 BC)", marks: 5 },
     ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph D",
+          "title": "Paper X — the printed images",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Classical Studies 2021 Higher Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+          "sourceFileid": "LC008ALP004EV"
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -1833,6 +1855,17 @@ export const CARDS: SecCard[] = [
     { id: "r-7", kind: "point", verbatim: "The fact that it is hollow-cast bronze is also typical of the period", marks: null },
     { id: "r-8", kind: "point", verbatim: "Three typical features", marks: null },
     ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph D",
+          "title": "Paper X — the printed images",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Classical Studies 2021 Higher Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+          "sourceFileid": "LC008ALP004EV"
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -1851,6 +1884,17 @@ export const CARDS: SecCard[] = [
     { id: "r-5", kind: "point", verbatim: "After it had cooled down, the outer layer of clay would be removed, and the bronze statue finished with extra details (engraved hair, eyes of precious stones)", marks: null },
     { id: "r-6", kind: "point", verbatim: "A sketch or sketches may be used as part of this answer", marks: null },
     ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph D",
+          "title": "Paper X — the printed images",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Classical Studies 2021 Higher Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+          "sourceFileid": "LC008ALP004EV"
+    },
   } as SecCard,
   {
     ...base, kind: "question",

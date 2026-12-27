@@ -40,7 +40,7 @@ export const CARDS: SecCard[] = [
     questionText: "The text starts with a short description of the narrator. List four details. (lines 1 – 6)",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":4,"perOption":2,"options":["His name is Bernd","He likes the name","The name doesn’t sound modern/his name isn’t modern","Sixteen","Blond","Pale","Fat","Not sporty","Interested in films/theatre"],"perOptionSteps":[2,1,1,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":4,"perOption":2,"options":["His name is Bernd","He likes the name","The name doesn’t sound modern/his name isn’t modern","Sixteen","Blond","Pale","Fat","Not sporty","Interested in films/theatre"],"perOptionSteps":[2,1,1,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -52,7 +52,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2010 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -65,7 +65,7 @@ export const CARDS: SecCard[] = [
     questionText: "The narrator writes about his time spent living at his aunt’s house. Give three details. (lines 7 - 13)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":2,"options":["He lived there until three months ago","His uncle lived there","It was in a city/town","There was a park","There were single family/detached houses there","There were terraced houses there","There were no high rise flats/buildings there","He attended a new/ modern school","The school had a cafeteria","The school had a library","The school had computer room(s)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":2,"options":["He lived there until three months ago","His uncle lived there","It was in a city/town","There was a park","There were single family/detached houses there","There were terraced houses there","There were no high rise flats/buildings there","He attended a new/ modern school","The school had a cafeteria","The school had a library","The school had computer room(s)"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -77,7 +77,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2010 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -90,7 +90,7 @@ export const CARDS: SecCard[] = [
     questionText: "The narrator talks about his friendship with Bora. Give details. (lines 14 – 33)",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. Accept singular in points 9 to 12", group: {"claimMax":4,"perOption":3,"options":["His best friend","Turkish","His name means “tornado” in Turkish","He was better than Bernd at school","He wrote songs","He spoke about theatre/cinema","He spoke about parts he would like to play","Bora wanted to be an actor, Bernd wanted to be a director","Both in the same theatre group/ Both liked theatre","They could practise in the group for what they wanted to do when finished school","Bora/ they often spent the afternoon watching his/their favourite films","A cinema was their favourite place/ they liked going to the cinema"],"perOptionSteps":[3,2,2,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. Accept singular in points 9 to 12", group: {"claimMax":4,"perOption":3,"options":["His best friend","Turkish","His name means “tornado” in Turkish","He was better than Bernd at school","He wrote songs","He spoke about theatre/cinema","He spoke about parts he would like to play","Bora wanted to be an actor, Bernd wanted to be a director","Both in the same theatre group/ Both liked theatre","They could practise in the group for what they wanted to do when finished school","Bora/ they often spent the afternoon watching his/their favourite films","A cinema was their favourite place/ they liked going to the cinema"],"perOptionSteps":[3,2,2,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -102,7 +102,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2010 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -115,7 +115,7 @@ export const CARDS: SecCard[] = [
     questionText: "The narrator moved back to live with his mother three months ago. Mention three details about his new situation. (lines 43 – 57)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":2,"options":["He/his mother lives in an apartment block","Twelve storeys high","The buildings were multicoloured/purple/orange/lemon","The residents often speak a language other than German","His/The school is big","His/The school is old","Most students are Arabs/Turks","His school marks/grades have improved","The lessons are easier","He misses the cinema/acting with Bora"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":2,"options":["He/his mother lives in an apartment block","Twelve storeys high","The buildings were multicoloured/purple/orange/lemon","The residents often speak a language other than German","His/The school is big","His/The school is old","Most students are Arabs/Turks","His school marks/grades have improved","The lessons are easier","He misses the cinema/acting with Bora"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -127,7 +127,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2010 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -140,7 +140,7 @@ export const CARDS: SecCard[] = [
     questionText: "Something dramatic happened last Monday. Give two details. (lines 58 – 63)",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":4,"options":["There were problems in the school yard","It happened during the big break","Halil/Vural’s group had a row/fight with Valentin and his friends","A knife was used","Valentin’s arm was bleeding"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":4,"options":["There were problems in the school yard","It happened during the big break","Halil/Vural’s group had a row/fight with Valentin and his friends","A knife was used","Valentin’s arm was bleeding"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -152,7 +152,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2010 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -165,7 +165,7 @@ export const CARDS: SecCard[] = [
     questionText: "The school principal finds an interesting solution to the problem. Give details. (lines 70 – 85)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":3,"options":["The boys had to do something creative together","The boys had to work on a project","They had to put on Romeo and Juliet","Bernd will direct the play","The play should/can/will reflect their situation/They should/can/will reflect on their situation"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":3,"options":["The boys had to do something creative together","The boys had to work on a project","They had to put on Romeo and Juliet","Bernd will direct the play","The play should/can/will reflect their situation/They should/can/will reflect on their situation"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -177,7 +177,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2010 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -190,7 +190,7 @@ export const CARDS: SecCard[] = [
     questionText: "Choose a suitable heading from the box for each\nnumbered paragraph of TEXT I. Explain briefly\nin English your reason for the choice of heading\nfor each paragraph.",
     tariffModel: {"kind":"fixed"}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":8,"perOption":2,"options":["Bei Onkel und Tante","At/with his aunt and uncle.","Gemeinsame Interessen","Common/same interests","Wieder zuhause","Back home/home again/living with his mother","Mit Shakespeare gegen Probleme","They had to put on a play by Shakespeare to solve their problems. With Shakespeare against problems"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":8,"perOption":2,"options":["Bei Onkel und Tante","At/with his aunt and uncle.","Gemeinsame Interessen","Common/same interests","Wieder zuhause","Back home/home again/living with his mother","Mit Shakespeare gegen Probleme","They had to put on a play by Shakespeare to solve their problems. With Shakespeare against problems"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -202,7 +202,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2010 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -215,7 +215,7 @@ export const CARDS: SecCard[] = [
     questionText: "What belongs together?\nIndicate your answer in all cases by\ninserting the letters which correspond to\nthe numbers in the box below. In case of\ndoubt, check with TEXT I.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":1,"options":["2 — E","3 — A","4 — C","5 — F","6 — D"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":1,"options":["2 — E","3 — A","4 — C","5 — F","6 — D"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -227,7 +227,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2010 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -240,7 +240,7 @@ export const CARDS: SecCard[] = [
     questionText: "According to the introductory paragraph, how did German students celebrate their graduation from school in the 1980s and 1990s? Give two details.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":4,"options":["Jeans","Jumpers","Beer","A party (2) in the gym/hall (2)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":4,"options":["Jeans","Jumpers","Beer","A party (2) in the gym/hall (2)"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -252,7 +252,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2010 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -265,7 +265,7 @@ export const CARDS: SecCard[] = [
     questionText: "In 2010, a school in Berlin is organising a different kind of graduation ball. Give four details about that ball. (Par. 1)",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":4,"perOption":3,"options":["In June","Glamorous","Limousines","Ballroom/ Park Hotel","15 waiters","Decorations","8 bar tenders","2 cooks","An ice sculpture","Chocolate fountain","Buffet","A dance group/a breakdance show","670 guests","Parents, teachers and students"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":4,"perOption":3,"options":["In June","Glamorous","Limousines","Ballroom/ Park Hotel","15 waiters","Decorations","8 bar tenders","2 cooks","An ice sculpture","Chocolate fountain","Buffet","A dance group/a breakdance show","670 guests","Parents, teachers and students"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -277,7 +277,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2010 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -290,7 +290,7 @@ export const CARDS: SecCard[] = [
     questionText: "According to the article, what can one expect at a graduation ball nowadays? Give three details. (Par. 2)",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":3,"options":["It is a big gala","A buffet","A DJ","A photographer","Red carpet","Flashing lights","Big ballroom","Decorations","Limousine","Selection of the ‘Miss Abi Ball’","Everything must be perfect"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":3,"options":["It is a big gala","A buffet","A DJ","A photographer","Red carpet","Flashing lights","Big ballroom","Decorations","Limousine","Selection of the ‘Miss Abi Ball’","Everything must be perfect"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -302,7 +302,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2010 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -315,7 +315,7 @@ export const CARDS: SecCard[] = [
     questionText: "Berlin-Event Manager, Olaf Schulz, speaks about graduation balls from his experience. Give two details. (Par. 3)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":3,"options":["German students got the idea from American ‘Highschool’ series/ Highschool(s)","Tickets cost 30 to 80 Euro","Drinks included","Organised 120 balls this year","Graduation ball is special"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":3,"options":["German students got the idea from American ‘Highschool’ series/ Highschool(s)","Tickets cost 30 to 80 Euro","Drinks included","Organised 120 balls this year","Graduation ball is special"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -327,7 +327,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2010 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -340,7 +340,7 @@ export const CARDS: SecCard[] = [
     questionText: "Cindy Morawetz has set up a business specifically for graduation balls. Give details about her business. (Par. 5)",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":4,"perOption":4,"options":["She sells/ makes dresses","On the internet","She started seven years ago","She has shops in Hamburg, Berlin and Cologne/She has three shops","Her turnover increased by 200%","High season is from January to July","Every three weeks she brings out a new collection/30 models","She sells/ makes imitation dresses/copies dresses worn by Angelina Jolie","Her dresses are not cheap","Students work to pay for the dresses","Parents/Grandparents give them money for the dresses/ for them"],"perOptionSteps":[4,4,4,3]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":4,"perOption":4,"options":["She sells/ makes dresses","On the internet","She started seven years ago","She has shops in Hamburg, Berlin and Cologne/She has three shops","Her turnover increased by 200%","High season is from January to July","Every three weeks she brings out a new collection/30 models","She sells/ makes imitation dresses/copies dresses worn by Angelina Jolie","Her dresses are not cheap","Students work to pay for the dresses","Parents/Grandparents give them money for the dresses/ for them"],"perOptionSteps":[4,4,4,3]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -352,7 +352,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2010 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -365,7 +365,7 @@ export const CARDS: SecCard[] = [
     questionText: "Read the following sentences arising from the\narticle (TEXT II). Indicate your answer in all\ncases by writing the correct letter (a), (b), (c)\nor (d) in the box provided.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":2,"options":["1 — C","2 — B","3 — D","4 — A","5 — C"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":2,"options":["1 — C","2 — B","3 — D","4 — A","5 — C"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -377,7 +377,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2010 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -390,7 +390,7 @@ export const CARDS: SecCard[] = [
     questionText: "According to the consultants, how might the\nstudents improve their jobs? Mention four points\nof advice in each case below. Comhairle Sven Wandres / Sven Wandres’ advice:",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Swen Wandres’ advice: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme heads this list “Swen Wandres’ advice”.", group: {"claimMax":4,"perOption":2,"options":["Check prices","7,50 Euro is very cheap for a half hour","Do better marketing","Distribute (1) business cards (1)","Set up internet homepage/website","Improve the product","Offer champagne tours","Work with hotels/restaurants/tourist organizations","Gather stories","Write a weblog"]} },
+    { id: "r-1", kind: "anyN", verbatim: "Swen Wandres’ advice: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme heads this list “Swen Wandres’ advice”.", group: {"claimMax":4,"perOption":2,"options":["Check prices","7,50 Euro is very cheap for a half hour","Do better marketing","Distribute (1) business cards (1)","Set up internet homepage/website","Improve the product","Offer champagne tours","Work with hotels/restaurants/tourist organizations","Gather stories","Write a weblog"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -403,7 +403,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2010 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -416,7 +416,7 @@ export const CARDS: SecCard[] = [
     questionText: "According to the consultants, how might the\nstudents improve their jobs? Mention four points\nof advice in each case below. Comhairle Fabian Kley / Fabian Kley’s advice:",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Fabian Kley’s advice: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme heads this list “Fabian Kley’s advice”.", group: {"claimMax":4,"perOption":2,"options":["Combine factors of time, place and music style N.B. Accept any two elements","Test different squares / streets /places","See how much money is earned per hour","See which music people like","Work with tourist organizations","Make flyers"]} },
+    { id: "r-1", kind: "anyN", verbatim: "Fabian Kley’s advice: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme heads this list “Fabian Kley’s advice”.", group: {"claimMax":4,"perOption":2,"options":["Combine factors of time, place and music style N.B. Accept any two elements","Test different squares / streets /places","See how much money is earned per hour","See which music people like","Work with tourist organizations","Make flyers"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -429,7 +429,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2010 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -442,7 +442,7 @@ export const CARDS: SecCard[] = [
     questionText: "Based on TEXT III, indicate whether the following statements are true or false. Put a tick ( ) in the appropriate boxes.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":5,"perOption":2,"options":["Für eine einstündige Stadtrundfahrt nimmt Marco Hedinger 7,50 Euro. — False","Er hat kein eigenes Fahrradtaxi. — True","Marco macht den Job zum ersten Mal. — False","Tobias Günnemann spielt in einer Band bei Familienfeiern. — True","Mit der Straßenmusik verdient er mehr Geld als in der Band. — False"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":5,"perOption":2,"options":["Für eine einstündige Stadtrundfahrt nimmt Marco Hedinger 7,50 Euro. — False","Er hat kein eigenes Fahrradtaxi. — True","Marco macht den Job zum ersten Mal. — False","Tobias Günnemann spielt in einer Band bei Familienfeiern. — True","Mit der Straßenmusik verdient er mehr Geld als in der Band. — False"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -455,7 +455,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2010 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -468,7 +468,7 @@ export const CARDS: SecCard[] = [
     questionText: "In TEXT III, two students get advice from two business consultants on how to improve their student jobs. Fill in the information required in the box below.",
     tariffModel: {"kind":"fixed"}, totalMarks: 14,
     rows: [
-    { id: "r-1", kind: "criterion", verbatim: "Marco Heding", marks: 5, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme answers this in a table, a column for each person and a row for each field; each column is a row here, each of its cells a part at its printed mark, and a cell that prints a choice of its own is a list.", permittedMarks: [0,1,2,3,4,5], parts: [{"id":"p1","verbatim":"Studies which subjects? — Media","marks":1,"permittedMarks":[0,1]},{"id":"p2","verbatim":"Studies which subjects? — and Communication","marks":1,"permittedMarks":[0,1]},{"id":"p3","verbatim":"Student job? — Bicycle taxi","marks":1,"permittedMarks":[0,1]},{"id":"p4","verbatim":"Favourite work location? — Harbour","marks":1,"permittedMarks":[0,1]},{"id":"p5","verbatim":"Favourite work location? — Fishmarket","marks":1,"permittedMarks":[0,1]}] },
+    { id: "r-1", kind: "criterion", verbatim: "Marco Heding", marks: 5, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme answers this in a table, a column for each person and a row for each field; each column is a row here, each of its cells a part at its printed mark, and a cell that prints a choice of its own is a list.", permittedMarks: [0,1,2,3,4,5], parts: [{"id":"p1","verbatim":"Studies which subjects? — Media","marks":1,"permittedMarks":[0,1]},{"id":"p2","verbatim":"Studies which subjects? — and Communication","marks":1,"permittedMarks":[0,1]},{"id":"p3","verbatim":"Student job? — Bicycle taxi","marks":1,"permittedMarks":[0,1]},{"id":"p4","verbatim":"Favourite work location? — Harbour","marks":1,"permittedMarks":[0,1]},{"id":"p5","verbatim":"Favourite work location? — Fishmarket","marks":1,"permittedMarks":[0,1]}] },
     { id: "r-2", kind: "anyN", verbatim: "Marco Heding — One positive aspect of the job the answers the scheme accepts", marks: null, contextNote: "The scheme prints, in Marco Heding’s column: “Any ONE of the following details: 2 marks”.", group: {"claimMax":1,"perOption":2,"options":["Can earn 100 Euro a day / Saturday/8 hours","Telling tourists about the history of Hamburg"]} },
     { id: "r-3", kind: "criterion", verbatim: "Tobias Günnemann", marks: 2, permittedMarks: [0,1,2], parts: [{"id":"p1","verbatim":"Studies which subjects? — English","marks":1,"permittedMarks":[0,1]},{"id":"p2","verbatim":"Studies which subjects? — and Music","marks":1,"permittedMarks":[0,1]}] },
     { id: "r-4", kind: "anyN", verbatim: "Tobias Günnemann — Student job? the answers the scheme accepts", marks: null, contextNote: "The scheme prints, in Tobias Günnemann’s column: “Any ONE of the following details: 1 mark”.", group: {"claimMax":1,"perOption":1,"options":["Street musician/busker","Plays with a band"]} },
@@ -486,7 +486,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2010 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -499,7 +499,7 @@ export const CARDS: SecCard[] = [
     questionText: "Look at the compound words below, which are underlined in TEXT I. Say which two words each compound is made up of and what the underlined words in the text mean. Wirbel + Sturm = tornádo = tornado (i) Wirbelsturm (Abschnitt 2) (ii) Stadtteil (Abschnitt 2) (iii) Schauspieler (Abschnitt 3) (iv) zitronengelb (Abschnitt 4) (v) Theaterspielen (Abschnitt 4) (vi) Lieblingslehrer (Abschnitt 5)",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":5,"perOption":2,"options":["(ii) Stadt + Teil (1) part/area/district of the city (1)","(iii) Schau + Spieler (1) actor (1)","(iv) zitrone(n) + gelb (1) lemon /yellow (1)","(v) Theater + spielen (1) acting/drama/play(s) (1)","(vi) Liebling(s) + Lehrer (1) favourite teacher (1)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each.", group: {"claimMax":5,"perOption":2,"options":["(ii) Stadt + Teil (1) part/area/district of the city (1)","(iii) Schau + Spieler (1) actor (1)","(iv) zitrone(n) + gelb (1) lemon /yellow (1)","(v) Theater + spielen (1) acting/drama/play(s) (1)","(vi) Liebling(s) + Lehrer (1) favourite teacher (1)"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -509,7 +509,7 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC German 2010 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Work from the sentences exactly as the examination printed them. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Work from the sentences exactly as the examination printed them."
     },
     additionalSourceMaterials: [
           {
@@ -536,7 +536,7 @@ export const CARDS: SecCard[] = [
     questionText: "The sentences below are based on the content of TEXT I. Each sentence requires a preposition. Four prepositions are given in each case. Circle the correct preposition. Er hat bis vor drei Monaten im / neben / in / bei einem anderen Stadtteil gewohnt. Sein bester Freund war Bora, ein Junge von / zu / nach / aus der Türkei. Oft gingen Bernd und Bora nachmittags ins / im / in die / zur Kino. Jetzt lebt Bernd in einem Hochhaus bei / mit / unter / hinter zwölf Stockwerken. An / vor / nach / am Montag gab es einen Konflikt in Bernds neuer Schule.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme reprints each sentence with the right preposition circled, prices them together, \"5 marks: 5 x 1 mark\", and each answer is shown here after its sentence's opening words. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":5,"perOption":1,"options":["Er hat bis vor drei Monaten — in","Sein bester Freund war Bora, ein Junge — aus","Oft gingen Bernd und Bora nachmittags — ins","Jetzt lebt Bernd in einem Hochhaus — mit","… Montag gab es einen Konflikt in Bernds neuer Schule. — am"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme reprints each sentence with the right preposition circled, prices them together, \"5 marks: 5 x 1 mark\", and each answer is shown here after its sentence's opening words.", group: {"claimMax":5,"perOption":1,"options":["Er hat bis vor drei Monaten — in","Sein bester Freund war Bora, ein Junge — aus","Oft gingen Bernd und Bora nachmittags — ins","Jetzt lebt Bernd in einem Hochhaus — mit","… Montag gab es einen Konflikt in Bernds neuer Schule. — am"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -546,7 +546,7 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC German 2010 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Work from the sentences exactly as the examination printed them. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Work from the sentences exactly as the examination printed them."
     },
     additionalSourceMaterials: [
           {
@@ -820,7 +820,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, German 2010 Ordinary Level, pp.20-22 — © State Examinations Commission.",
     id: "de-2010-ol-sp-a", topicId: "german-7-2", conceptId: "have-finished-leaving-certificate-examinations-looking",
     section: "SP", questionRef: "2010 OL Section SP Q(a)",
-    questionText: "You have finished your Leaving Certificate examinations and are looking forward to your graduation ball. Tell your Austrian pen pal about the forthcoming event. Firstly, complete the first paragraph of the letter by correctly inserting the sentence halves given in the box below. Then complete the second part of the letter following the guidelines below and writing 80 – 100 words.\nist das Wetter schrecklich Es regnet Carrick/ An Charraig, den 20. Juli 2010\n• Explain that you are having your graduation ball (when, where, how many students/teachers/ parents?)\n• Say whom you are bringing as a partner (name, age, what he/she looks like...)\n• Describe what people are planning to wear (you, your partner/friends, others... colours!)\n• Explain how the evening is organised (transport, food, music, dancing...) and by whom\n• Say you are looking forward to the evening and ask your pen pal if something similar is celebrated in Austria\n• Write a suitable closing sentence",
+    questionText: "You have finished your Leaving Certificate examinations and are looking forward to your graduation ball. Tell your Austrian pen pal about the forthcoming event. Firstly, complete the first paragraph of the letter by correctly inserting the sentence halves given in the box below. Then complete the second part of the letter following the guidelines below and writing 80 – 100 words.\n\nzu erzählen\nist das Wetter schrecklich\ndass man einen Pullover\nwaren die Prüfungen\nEs regnet\n\nCarrick/ An Charraig, den 20. Juli 2010\nLiebe(r) Alex, was für ein Sommer! Vor vier Wochen __________ zu Ende und seitdem__________! __________ fast jeden Tag, und es ist so kalt, __________anziehen muss. Gott sei Dank gibt es aber auch Gutes __________!\n\n• Explain that you are having your graduation ball (when, where, how many students/teachers/ parents?)\n• Say whom you are bringing as a partner (name, age, what he/she looks like...)\n• Describe what people are planning to wear (you, your partner/friends, others... colours!)\n• Explain how the evening is organised (transport, food, music, dancing...) and by whom\n• Say you are looking forward to the evening and ask your pen pal if something similar is celebrated in Austria\n\nWrite a suitable closing sentence",
     totalMarks: 25,
     rubric: {
           "system": "french",
@@ -1005,7 +1005,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, German 2010 Ordinary Level — © State Examinations Commission.",
     id: "de-2010-ol-sp-a-fill", topicId: "german-7-2", conceptId: "firstly-complete-first-paragraph-letter-correctly",
     section: "SP", questionRef: "2010 OL Section SP Q(a) — the phrases in the box",
-    questionText: "Firstly, complete the first paragraph of the letter by correctly inserting the sentence halves given in the box below.",
+    questionText: "Firstly, complete the first paragraph of the letter by correctly inserting the sentence halves given in the box below.\n\nzu erzählen\nist das Wetter schrecklich\ndass man einen Pullover\nwaren die Prüfungen\nEs regnet\n\nCarrick/ An Charraig, den 20. Juli 2010\nLiebe(r) Alex, was für ein Sommer! Vor vier Wochen __________ zu Ende und seitdem__________! __________ fast jeden Tag, und es ist so kalt, __________anziehen muss. Gott sei Dank gibt es aber auch Gutes __________!",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
     { id: "r-1", kind: "point", verbatim: "waren die Prüfungen", marks: 1, contextNote: "The scheme prices the phrases on their own line: “St. (5) Completing the first paragraph. Insertion of appropriate sentences. (5 x 1mark)”" },
@@ -1033,7 +1033,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, German 2010 Ordinary Level, pp.20-23 — © State Examinations Commission.",
     id: "de-2010-ol-sp-b", topicId: "german-7-4", conceptId: "story-german-describes-happens-pictures-below",
     section: "SP", questionRef: "2010 OL Section SP Q(b)",
-    questionText: "Write a story, in German, which describes what happens in the pictures below. Firstly, complete the account of the first picture by correctly inserting the sentence halves from the box on the facing page. Then give a short account of the remaining pictures in 80-100 words. You may use the present tense.",
+    questionText: "Write a story, in German, which describes what happens in the pictures below. Firstly, complete the account of the first picture by correctly inserting the sentence halves from the box on the facing page. Then give a short account of the remaining pictures in 80-100 words. You may use the present tense.\n\neine Informationswoche\nfür Deutsch und Sport\nplant ein Jahr in Magdeburg\nIm zweiten Jahr\nim Ausland machen\n\nSarah macht einen Kurs __________ an einer der Universitäten in Dublin. __________ möchte sie gern in Deutschland studieren. In DCU gibt es __________ für Studenten, die ein Erasmusjahr __________möchten. Sarah schreibt sich die Details auf und __________.",
     totalMarks: 25,
     rubric: {
           "system": "french",
@@ -1178,7 +1178,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, German 2010 Ordinary Level — © State Examinations Commission.",
     id: "de-2010-ol-sp-b-fill", topicId: "german-7-4", conceptId: "firstly-complete-account-first-picture-correctly",
     section: "SP", questionRef: "2010 OL Section SP Q(b) — the phrases in the box",
-    questionText: "Firstly, complete the account of the first picture by correctly inserting the sentence halves from the box on the facing page.",
+    questionText: "Firstly, complete the account of the first picture by correctly inserting the sentence halves from the box on the facing page.\n\neine Informationswoche\nfür Deutsch und Sport\nplant ein Jahr in Magdeburg\nIm zweiten Jahr\nim Ausland machen\n\nSarah macht einen Kurs __________ an einer der Universitäten in Dublin. __________ möchte sie gern in Deutschland studieren. In DCU gibt es __________ für Studenten, die ein Erasmusjahr __________möchten. Sarah schreibt sich die Details auf und __________.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
     { id: "r-1", kind: "point", verbatim: "für Deutsch und Sport", marks: 1, contextNote: "The scheme prices the phrases on their own line: “St. (5) Completing the first paragraph / Insertion of appropriate sentences. (5 x 1mark)”" },
@@ -1945,7 +1945,7 @@ export const CARDS: SecCard[] = [
     questionText: "The text starts with a self-description of Melda, the narrator. Give four details about her. (lines 1 – 19)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":4,"perOption":1,"options":["Melda is a strange name/ a Turkish name","The name means young/ fine/fresh","She thinks the name suits her","Mother wanted her to have a Turkish name","Her mother wanted her to have a name which was easy to say in German.","She is 18","She is Turkish","She wears a head scarf","She goes to the mosque","She could be/looks South American/ Spanish","She has dark eyes","She has black hair","She could be/looks like the daughter of Penelope Cruz","She is the daughter of/she has a Turkish mother/father"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":4,"perOption":1,"options":["Melda is a strange name/ a Turkish name","The name means young/ fine/fresh","She thinks the name suits her","Mother wanted her to have a Turkish name","Her mother wanted her to have a name which was easy to say in German.","She is 18","She is Turkish","She wears a head scarf","She goes to the mosque","She could be/looks South American/ Spanish","She has dark eyes","She has black hair","She could be/looks like the daughter of Penelope Cruz","She is the daughter of/she has a Turkish mother/father"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -1957,7 +1957,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2011 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -1970,7 +1970,7 @@ export const CARDS: SecCard[] = [
     questionText: "In paragraph 2, Melda gives more information about herself. Mention three details (lines 20 – 31)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":2,"options":["She is Turkish","She has a German passport / is a German citizen","She was born in Berlin","She lives in Berlin","She attends school in Berlin","She speaks German without an accent","She doesn’t have problems with German any different to her German classmates","She doesn’t speak Turkish well","Her English is better"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":2,"options":["She is Turkish","She has a German passport / is a German citizen","She was born in Berlin","She lives in Berlin","She attends school in Berlin","She speaks German without an accent","She doesn’t have problems with German any different to her German classmates","She doesn’t speak Turkish well","Her English is better"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -1982,7 +1982,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2011 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -1995,7 +1995,7 @@ export const CARDS: SecCard[] = [
     questionText: "Melda talks about school and her future plans. List four facts. (lines 32 – 42)",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":4,"options":["She attends a Gymnasium/ a secondary school","She gets good grades","She is the class representative/speaker","She writes for the school newspaper/ magazine","She hopes to do/she is doing the Abitur this year","She wants to study at third-level/university/ after Abitur","She wants to go abroad/ go to England /France","It would improve her French","She would like to study politics/sociology"],"perOptionSteps":[4,2,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":4,"options":["She attends a Gymnasium/ a secondary school","She gets good grades","She is the class representative/speaker","She writes for the school newspaper/ magazine","She hopes to do/she is doing the Abitur this year","She wants to study at third-level/university/ after Abitur","She wants to go abroad/ go to England /France","It would improve her French","She would like to study politics/sociology"],"perOptionSteps":[4,2,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2007,7 +2007,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2011 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -2020,7 +2020,7 @@ export const CARDS: SecCard[] = [
     questionText: "Melda describes a problem she has with her parents. Give three details. (lines 49 – 55)",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":5,"options":["She likes miniskirts/short dresses/sexy shorts/clothes that are in fashion","She is not allowed dress like German girls","German girls can wear what they like, but she can’t","She goes against Turkish values/traditions","Her parents are conservative"],"perOptionSteps":[5,4]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":5,"options":["She likes miniskirts/short dresses/sexy shorts/clothes that are in fashion","She is not allowed dress like German girls","German girls can wear what they like, but she can’t","She goes against Turkish values/traditions","Her parents are conservative"],"perOptionSteps":[5,4]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2032,7 +2032,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2011 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -2045,7 +2045,7 @@ export const CARDS: SecCard[] = [
     questionText: "In the last section, Melda has an argument with her father. Describe the opposing points of view which they have. (lines 56 – 82)",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Melda: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme heads this list “Melda”.", group: {"claimMax":1,"perOption":4,"options":["She wants to go out dressed in jeans/a short top/ a black jacket","She can’t see anything wrong with the way she is dressed","She is 18 and she can do what she wants/wear what she wants","It’s normal to dress the way she does / to dress/ wear clothes like everyone else","They are living in Germany, not Turkey"]} },
+    { id: "r-1", kind: "anyN", verbatim: "Melda: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme heads this list “Melda”.", group: {"claimMax":1,"perOption":4,"options":["She wants to go out dressed in jeans/a short top/ a black jacket","She can’t see anything wrong with the way she is dressed","She is 18 and she can do what she wants/wear what she wants","It’s normal to dress the way she does / to dress/ wear clothes like everyone else","They are living in Germany, not Turkey"]} },
     { id: "r-2", kind: "anyN", verbatim: "Father: the answers the scheme accepts", marks: null, contextNote: "The scheme heads this list “Father”.", group: {"claimMax":1,"perOption":4,"options":["He tells her she is not leaving the house dressed like that","He tells her to change","Her father tells her she looks like a hippie","He tells her girls don’t go out dressed like that","He has no interest in what other girls do/wear","He tells her that she is from a Turkish family/she is his daughter"]} },
     ],
     sourceMaterial: {
@@ -2058,7 +2058,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2011 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -2071,7 +2071,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe Melda’s feelings at the end. (lines 83 – 89)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":1,"perOption":4,"options":["She is furious/annoyed/cross/upset","She storms into her room","She throws herself on her bed","She cries","She hates fighting","It is always about old traditions/customs","They don’t live in Turkey/they are living in Germany"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":1,"perOption":4,"options":["She is furious/annoyed/cross/upset","She storms into her room","She throws herself on her bed","She cries","She hates fighting","It is always about old traditions/customs","They don’t live in Turkey/they are living in Germany"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2083,7 +2083,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2011 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -2096,7 +2096,7 @@ export const CARDS: SecCard[] = [
     questionText: "Choose a suitable heading from the box for each\nnumbered paragraph of TEXT I. Explain briefly\nin English your reason for the choice of heading\nfor each paragraph.",
     tariffModel: {"kind":"fixed"}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":8,"perOption":2,"options":["Offiziell deutsch","Melda gets a German passport/ officially German","Dieses Jahr und die Pläne für später","This year/in school/doing Abitur and her plans for the future/later","Zwischen Minirock und Tradition","Between mini skirt(s) and tradition OR Melda loves mini skirts but her parents favour tradition/ OR Melda describes the conflict between her clothes/miniskirts and tradition","Streit mit dem Vater","A row with her father"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":8,"perOption":2,"options":["Offiziell deutsch","Melda gets a German passport/ officially German","Dieses Jahr und die Pläne für später","This year/in school/doing Abitur and her plans for the future/later","Zwischen Minirock und Tradition","Between mini skirt(s) and tradition OR Melda loves mini skirts but her parents favour tradition/ OR Melda describes the conflict between her clothes/miniskirts and tradition","Streit mit dem Vater","A row with her father"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2108,7 +2108,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2011 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -2121,7 +2121,7 @@ export const CARDS: SecCard[] = [
     questionText: "What belongs together?\nIndicate your answer in all cases by\ninserting the letters which correspond to\nthe numbers in the box below. In case of\ndoubt, check with TEXT I.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":1,"options":["2 — D","3 — A","4 — B","5 — F","6 — C"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":1,"options":["2 — D","3 — A","4 — B","5 — F","6 — C"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2133,7 +2133,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2011 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -2146,7 +2146,7 @@ export const CARDS: SecCard[] = [
     questionText: "The introductory paragraph gives information about a special award. Give four details about it.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":4,"perOption":3,"options":["For the best school (in Germany)","It was given on Wednesday","Given in Berlin","Given for the fourth time","Won by Sophie-Scholl school","It was won by a school for ill children","162 schools applied","15 schools were nominated for the prize","Jury of 12 experts/ jury of scientists, school principals and teachers (two out of three required)","Prize was 100.000 Euro"],"perOptionSteps":[3,3,2,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":4,"perOption":3,"options":["For the best school (in Germany)","It was given on Wednesday","Given in Berlin","Given for the fourth time","Won by Sophie-Scholl school","It was won by a school for ill children","162 schools applied","15 schools were nominated for the prize","Jury of 12 experts/ jury of scientists, school principals and teachers (two out of three required)","Prize was 100.000 Euro"],"perOptionSteps":[3,3,2,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2158,7 +2158,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2011 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -2171,7 +2171,7 @@ export const CARDS: SecCard[] = [
     questionText: "Paragraph 1 describes the school in more detail. Mention three facts. (Par. 1)",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":4,"options":["Situated in the Alps/ 1200 meters high","Beside/near a hospital","It’s for children with asthma/skin problems/ allergies against eggs/nuts/pollen","Children from 1st year to year 13 attend the school","They come from all school types","They come from all/16 German states","They stay for 6 to 8 weeks"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":4,"options":["Situated in the Alps/ 1200 meters high","Beside/near a hospital","It’s for children with asthma/skin problems/ allergies against eggs/nuts/pollen","Children from 1st year to year 13 attend the school","They come from all school types","They come from all/16 German states","They stay for 6 to 8 weeks"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2183,7 +2183,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2011 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -2196,7 +2196,7 @@ export const CARDS: SecCard[] = [
     questionText: "In which way is the school similar to other schools? Give two details. (Par. 3)",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":4,"options":["Looks the same from outside","Grey building","Green windows","Same as other schools at break time","Pupils play in the corridor","Pupils (stand) in groups (2) in front of the students’ café (2)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":4,"options":["Looks the same from outside","Grey building","Green windows","Same as other schools at break time","Pupils play in the corridor","Pupils (stand) in groups (2) in front of the students’ café (2)"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2208,7 +2208,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2011 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -2221,7 +2221,7 @@ export const CARDS: SecCard[] = [
     questionText: "In which way is the school different? Give four details. (Par. 4)",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":4,"perOption":2,"options":["The lessons are different","No bell","Classroom doors open","The atmosphere is quiet/ concentrated","On Monday each pupil/ pupils get(s) a weekly plan/tasks for each subject","The students work on their own in the mornings","The students check the answers themselves","They help each other"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":4,"perOption":2,"options":["The lessons are different","No bell","Classroom doors open","The atmosphere is quiet/ concentrated","On Monday each pupil/ pupils get(s) a weekly plan/tasks for each subject","The students work on their own in the mornings","The students check the answers themselves","They help each other"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2233,7 +2233,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2011 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -2246,7 +2246,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is Arthur’s opinion about the school? Give details. (Par. 6)",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":5,"options":["The school is very modern","They do projects N.B. Mention of teacher involvement = 0","They work on their own/independently/ without teachers","This will help him later when he is a student/ in college"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":5,"options":["The school is very modern","They do projects N.B. Mention of teacher involvement = 0","They work on their own/independently/ without teachers","This will help him later when he is a student/ in college"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2258,7 +2258,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2011 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -2271,7 +2271,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do his parents think about it? (Par. 7)",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":1,"perOption":2,"options":["There should be more schools like the Sophie – Scholl school","This is what makes school fun for children"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":1,"perOption":2,"options":["There should be more schools like the Sophie – Scholl school","This is what makes school fun for children"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2283,7 +2283,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2011 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -2296,7 +2296,7 @@ export const CARDS: SecCard[] = [
     questionText: "Read the following sentences arising from the\narticle (TEXT II). Indicate your answer in all\ncases by writing the correct letter (a), (b), (c)\nor (d) in the box provided.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":2,"options":["1 — B","2 — C","3 — D","4 — A","5 — C"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":2,"options":["1 — B","2 — C","3 — D","4 — A","5 — C"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2308,7 +2308,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2011 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -2321,7 +2321,7 @@ export const CARDS: SecCard[] = [
     questionText: "Paragraph 2 describes Max’s new life in America. Give three details. (Par. 2)",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":3,"options":["He is there since the 24th August 2010","He is living in Fort Meyers/Florida","He has a lot of friends","His mother is with him","He goes to High School","His mother organized classes","She co-ordinates his appointments","He can see the baseball field/pitch from his classroom","He can be at training in one minute","He trains every day","He has four games a week"],"perOptionSteps":[3,3,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":3,"options":["He is there since the 24th August 2010","He is living in Fort Meyers/Florida","He has a lot of friends","His mother is with him","He goes to High School","His mother organized classes","She co-ordinates his appointments","He can see the baseball field/pitch from his classroom","He can be at training in one minute","He trains every day","He has four games a week"],"perOptionSteps":[3,3,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2334,7 +2334,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2011 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -2347,7 +2347,7 @@ export const CARDS: SecCard[] = [
     questionText: "Training conditions are tough in the USA. Give three details. (Par. 4)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":2,"options":["Military-style discipline","Long hair is forbidden","A beard is forbidden","In bed by/ at 11p.m.","Parties/ alcohol/ cigarettes are not allowed","Training camps are extremely hard/ like in the army","It is hot in Florida","He was often tired"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":2,"options":["Military-style discipline","Long hair is forbidden","A beard is forbidden","In bed by/ at 11p.m.","Parties/ alcohol/ cigarettes are not allowed","Training camps are extremely hard/ like in the army","It is hot in Florida","He was often tired"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2360,7 +2360,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2011 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -2373,7 +2373,7 @@ export const CARDS: SecCard[] = [
     questionText: "Things are going well for Max in Florida. Give details. (Par. 6)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":3,"options":["He has done/passed his driving test","He is doing his high school diploma","He is one of the best(1) under 18 players(2)","He gives interviews on television","Newspapers (1) write about him/ describe him as the German (1) baseball child prodigy (1)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":3,"options":["He has done/passed his driving test","He is doing his high school diploma","He is one of the best(1) under 18 players(2)","He gives interviews on television","Newspapers (1) write about him/ describe him as the German (1) baseball child prodigy (1)"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2386,7 +2386,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2011 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -2399,7 +2399,7 @@ export const CARDS: SecCard[] = [
     questionText: "Based on TEXT III, indicate whether the following statements are true or false. Put a tick ( ) in the appropriate boxes.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":5,"perOption":2,"options":["Max war früher ziemlich klein. — False","In den USA hat er Probleme, sich zu motivieren. — False","Baseball ist eine Kombination aus Fuβball und Basketball. — True","Die Eltern von Max sind Yogalehrer. — False","Die Zeitungen schreiben Artikel über Max. — True"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":5,"perOption":2,"options":["Max war früher ziemlich klein. — False","In den USA hat er Probleme, sich zu motivieren. — False","Baseball ist eine Kombination aus Fuβball und Basketball. — True","Die Eltern von Max sind Yogalehrer. — False","Die Zeitungen schreiben Artikel über Max. — True"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2412,7 +2412,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2011 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -2425,7 +2425,7 @@ export const CARDS: SecCard[] = [
     questionText: "TEXT III is a newspaper article, in which the career of a young German, Max Kepler- Rozycki, is described. Fill in the information required in the box below",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Why in the news?: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme answers this in a table, a row for each field; each field is one row here, at its printed mark. The scheme heads this list “Why in the news?” and prices it “Any TWO of the following details: 4 marks: 2, 2”.", group: {"claimMax":2,"perOption":2,"options":["He is a German/from Berlin/17year old (1) baseball talent/player (1)","He is Europe’s most expensive player","He plays with an American club/Minnesota Twins","He got 800.000 dollars"]} },
+    { id: "r-1", kind: "anyN", verbatim: "Why in the news?: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme answers this in a table, a row for each field; each field is one row here, at its printed mark. The scheme heads this list “Why in the news?” and prices it “Any TWO of the following details: 4 marks: 2, 2”.", group: {"claimMax":2,"perOption":2,"options":["He is a German/from Berlin/17year old (1) baseball talent/player (1)","He is Europe’s most expensive player","He plays with an American club/Minnesota Twins","He got 800.000 dollars"]} },
     { id: "r-2", kind: "point", verbatim: "Lived in…? — Berlin", marks: 1 },
     { id: "r-3", kind: "point", verbatim: "Name of school? — John F. Kennedy School/ Schule", marks: 1 },
     { id: "r-4", kind: "criterion", verbatim: "When young, he tried out which", marks: 3, permittedMarks: [0,1,2,3], parts: [{"id":"p1","verbatim":"Football","marks":1,"permittedMarks":[0,1]},{"id":"p2","verbatim":"Basketball","marks":1,"permittedMarks":[0,1]},{"id":"p3","verbatim":"Athletics","marks":1,"permittedMarks":[0,1]}] },
@@ -2442,7 +2442,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2011 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -2455,7 +2455,7 @@ export const CARDS: SecCard[] = [
     questionText: "Look at the compound words below, which are underlined in TEXT I. Say what two words each compound is made up of and what the underlined words in the text mean. urlabhraí ranga (i) Klassensprecherin (Abschnitt 3) Klasse(n) + Sprecherin; class representative/ (ii) Deutschunterricht (Abschnitt 2) (iii) Schülerzeitung (Abschnitt 3) (iv) Wohnungstür (Abschnitt 5) (v) hochrot (Abschnitt 5) (vi) Kopfkissen (Abschnitt 5)",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":5,"perOption":2,"options":["(ii) Deutsch + Unterricht (1) German class/lesson (1)","(iii) Schüler + Zeitung (1) school/ student/pupil newspaper/magazine/newsletter (1)","(iv) Wohnung (s) + Tür (1) apartment door (1)","(v) hoch + rot (1) bright/ highly red/scarlet (1)","(vi) Kopf + Kissen (1) pillow (1)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each.", group: {"claimMax":5,"perOption":2,"options":["(ii) Deutsch + Unterricht (1) German class/lesson (1)","(iii) Schüler + Zeitung (1) school/ student/pupil newspaper/magazine/newsletter (1)","(iv) Wohnung (s) + Tür (1) apartment door (1)","(v) hoch + rot (1) bright/ highly red/scarlet (1)","(vi) Kopf + Kissen (1) pillow (1)"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2465,7 +2465,7 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC German 2011 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Work from the sentences exactly as the examination printed them. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Work from the sentences exactly as the examination printed them."
     },
     additionalSourceMaterials: [
           {
@@ -2492,7 +2492,7 @@ export const CARDS: SecCard[] = [
     questionText: "The sentences below are based on the content of TEXT I. Each sentence requires a preposition. Four prepositions are given in each case. Circle the correct preposition. Sie ist aber die Tochter von Eltern, die zu/ aus/ bei/ in der Türkei nach Deutschland gekommen sind. Bis/ vor / nach / seit ihrer Geburt lebt sie in Berlin. Sie geht dort aufs/ im / in die / zur Gymnasium und ist so gut wie ihre deutschen Mitschüler. Sie wird oft bei / an / zu / zum Parties eingeladen. Sie hat oft Streit mit ihrem Vater, weil er sie nicht in Jeans von / durch / nach / aus dem Haus gehen lässt.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme reprints each sentence with the right preposition circled, prices them together, \"(5 marks: 1 x 5)\", and each answer is shown here after its sentence's opening words. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":5,"perOption":1,"options":["Sie ist aber die Tochter von Eltern, die — aus","… ihrer Geburt lebt sie in Berlin. — seit","Sie geht dort — aufs","Sie wird oft — zu","Sie hat oft Streit mit ihrem Vater, weil er sie nicht in Jeans — aus"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme reprints each sentence with the right preposition circled, prices them together, \"(5 marks: 1 x 5)\", and each answer is shown here after its sentence's opening words.", group: {"claimMax":5,"perOption":1,"options":["Sie ist aber die Tochter von Eltern, die — aus","… ihrer Geburt lebt sie in Berlin. — seit","Sie geht dort — aufs","Sie wird oft — zu","Sie hat oft Streit mit ihrem Vater, weil er sie nicht in Jeans — aus"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2502,7 +2502,7 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC German 2011 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Work from the sentences exactly as the examination printed them. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Work from the sentences exactly as the examination printed them."
     },
     additionalSourceMaterials: [
           {
@@ -2774,7 +2774,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, German 2011 Ordinary Level, pp.20-22 — © State Examinations Commission.",
     id: "de-2011-ol-sp-a", topicId: "german-7-2", conceptId: "after-leaving-cert-exams-have-got",
     section: "SP", questionRef: "2011 OL Section SP Q(a)",
-    questionText: "After your Leaving Cert exams, you have got a summer job in a Sports and Youth Centre near to where you live. You are writing a letter to Uli, your pen pal in Austria, to tell her/him about the experience. Firstly, complete the first paragraph of the letter by correctly inserting the sentence halves given in the box below.\nThen complete the second part of the letter following the guidelines below and writing 80 - 100 words.\nwas ich brauche Zum Glück Carrick, den 20. Juni 2011\n• Describe the location of the sports centre (how far away from you/near a lake/near the mountains…)\nand how you get there\n• Mention how long you are going to work there, your working conditions (eight hours per day/two breaks/two days off), how much you are earning per hour and your opinion on that\n• Explain who is staying in the centre (young people/boys and girls/age groups/from where…)\n• Explain that the centre runs training camps for different sports (football/basketball/athletics…)\n• Write about the strict rules at the centre (no alcohol/no smoking/in bed at 11 o’clock) and give your opinion on that\n• Write a suitable closing sentence.",
+    questionText: "After your Leaving Cert exams, you have got a summer job in a Sports and Youth Centre near to where you live. You are writing a letter to Uli, your pen pal in Austria, to tell her/him about the experience. Firstly, complete the first paragraph of the letter by correctly inserting the sentence halves given in the box below.\nThen complete the second part of the letter following the guidelines below and writing 80 - 100 words.\n\nauf die Arbeit\nwas ich brauche\nim Sport- und Jugendzentrum\nich endlich wieder Zeit\nZum Glück\n\nCarrick, den 20. Juni 2011\nLiebe(r) Uli, nun habe __________ , dir zu schreiben. __________sind die Examen zu Ende, und ich beginne nächste Woche meinen Job __________ hier in der Nähe. Ich freue mich__________ ! Nach den langen Wochen im Prüfungsstress ist der Job genau das, __________.\n\n• Describe the location of the sports centre (how far away from you/near a lake/near the mountains…) and how you get there\n• Mention how long you are going to work there, your working conditions (eight hours per day/two breaks/two days off), how much you are earning per hour and your opinion on that\n• Explain who is staying in the centre (young people/boys and girls/age groups/from where…)\n• Explain that the centre runs training camps for different sports (football/basketball/athletics…)\n• Write about the strict rules at the centre (no alcohol/no smoking/in bed at 11 o’clock) and give your opinion on that\n\nWrite a suitable closing sentence.",
     totalMarks: 25,
     rubric: {
           "system": "french",
@@ -2960,7 +2960,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, German 2011 Ordinary Level — © State Examinations Commission.",
     id: "de-2011-ol-sp-a-fill", topicId: "german-7-2", conceptId: "firstly-complete-first-paragraph-letter-correctly",
     section: "SP", questionRef: "2011 OL Section SP Q(a) — the phrases in the box",
-    questionText: "Firstly, complete the first paragraph of the letter by correctly inserting the sentence halves given in the box below.",
+    questionText: "Firstly, complete the first paragraph of the letter by correctly inserting the sentence halves given in the box below.\n\nauf die Arbeit\nwas ich brauche\nim Sport- und Jugendzentrum\nich endlich wieder Zeit\nZum Glück\n\nCarrick, den 20. Juni 2011\nLiebe(r) Uli, nun habe __________ , dir zu schreiben. __________sind die Examen zu Ende, und ich beginne nächste Woche meinen Job __________ hier in der Nähe. Ich freue mich__________ ! Nach den langen Wochen im Prüfungsstress ist der Job genau das, __________.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
     { id: "r-1", kind: "point", verbatim: "ich endlich wieder Zeit", marks: 1, contextNote: "The scheme prices the phrases on their own line: “St. (5) Completing the first paragraph. Insertion of appropriate sentences. (5 x 1mark)”" },
@@ -2988,7 +2988,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, German 2011 Ordinary Level, pp.20-23 — © State Examinations Commission.",
     id: "de-2011-ol-sp-b", topicId: "german-7-4", conceptId: "story-german-describes-happens-pictures-below",
     section: "SP", questionRef: "2011 OL Section SP Q(b)",
-    questionText: "Write a story, in German, which describes what happens in the pictures below. Firstly, complete the account of the first picture by correctly inserting the sentence halves from the box on the facing page. Then give a short account of the remaining pictures in 80-100 words. You may use the present tense.",
+    questionText: "Write a story, in German, which describes what happens in the pictures below. Firstly, complete the account of the first picture by correctly inserting the sentence halves from the box on the facing page. Then give a short account of the remaining pictures in 80-100 words. You may use the present tense.\n\ndie vielen Sehenswürdigkeiten\nDort wohnen sie\nihre Schultour nach Deutschland\naus Irland\nsind mitgefahren\n\nIn diesem Jahr machen Schüler der Seamus-Heaney-Schule __________. Die Mädchen und Jungen __________ fahren nach Berlin. __________ im Hotel am Zoo. Kelly, Shauna, Luke und Joe __________. Sie machen Deutsch als Wahlfach in der Schule und freuen sich auf Berlin, __________ und das deutsche Essen.",
     totalMarks: 25,
     rubric: {
           "system": "french",
@@ -3136,7 +3136,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, German 2011 Ordinary Level — © State Examinations Commission.",
     id: "de-2011-ol-sp-b-fill", topicId: "german-7-4", conceptId: "firstly-complete-account-first-picture-correctly",
     section: "SP", questionRef: "2011 OL Section SP Q(b) — the phrases in the box",
-    questionText: "Firstly, complete the account of the first picture by correctly inserting the sentence halves from the box on the facing page.",
+    questionText: "Firstly, complete the account of the first picture by correctly inserting the sentence halves from the box on the facing page.\n\ndie vielen Sehenswürdigkeiten\nDort wohnen sie\nihre Schultour nach Deutschland\naus Irland\nsind mitgefahren\n\nIn diesem Jahr machen Schüler der Seamus-Heaney-Schule __________. Die Mädchen und Jungen __________ fahren nach Berlin. __________ im Hotel am Zoo. Kelly, Shauna, Luke und Joe __________. Sie machen Deutsch als Wahlfach in der Schule und freuen sich auf Berlin, __________ und das deutsche Essen.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
     { id: "r-1", kind: "point", verbatim: "ihre Schultour nach Deutschland", marks: 1, contextNote: "The scheme prices the phrases on their own line: “St. (5) Completing the first paragraph / Insertion of appropriate sentences. (5 x 1mark)”" },
@@ -3868,7 +3868,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does Janna-Berta see from the classroom window? Give three details. (lines 1 – 11)",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":3,"options":["It was windy","Trees (2) in the school yard (1)","Flowers (2) in flower pots (1)","The sun (2) is shining (1)","It’s a beautiful day","A man/ dog","The caretaker (1) mowing the grass (2)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":3,"options":["It was windy","Trees (2) in the school yard (1)","Flowers (2) in flower pots (1)","The sun (2) is shining (1)","It’s a beautiful day","A man/ dog","The caretaker (1) mowing the grass (2)"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -3880,7 +3880,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2012 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -3893,7 +3893,7 @@ export const CARDS: SecCard[] = [
     questionText: "Janna-Berta learns Latin. Which problems does she have with it? Give three details. (lines 15 – 24)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. (lines 15-24)", group: {"claimMax":3,"perOption":2,"options":["She is good at everything else","She can’t understand the grammar","The verbs are difficult","She prefers English/English is spoken everywhere/all over the world","Nobody speaks Latin","It’s boring","It’s compulsory"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. (lines 15-24)", group: {"claimMax":3,"perOption":2,"options":["She is good at everything else","She can’t understand the grammar","The verbs are difficult","She prefers English/English is spoken everywhere/all over the world","Nobody speaks Latin","It’s boring","It’s compulsory"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -3905,7 +3905,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2012 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -3918,7 +3918,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe the Latin teacher, Herr Benzig. Give details. (lines 24 – 31)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":2,"options":["He’s over (1) 60 (1)","He wears glasses","He has grey hair","He looks/is strict","He’s the oldest teacher in the school","He gets angry when Janna-Berta hasn’t done her homework"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":2,"options":["He’s over (1) 60 (1)","He wears glasses","He has grey hair","He looks/is strict","He’s the oldest teacher in the school","He gets angry when Janna-Berta hasn’t done her homework"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -3930,7 +3930,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2012 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -3943,7 +3943,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe what happened after the nuclear accident alarm went off in the school. (lines 35 – 49)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":2,"options":["Elmar said “that’s the ABC alarm.”","The principal spoke over the intercom","Classes finish/sent home.","All students go home/ head for the door/ run to the exit.","Janna-Berta is delighted/thinks it’s her lucky day.","Janna-Berta packs her bag.","There is a lot of noise on the corridor.","There is chaos / panic.","Some students want to go to the office/to ring their parents."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":2,"options":["Elmar said “that’s the ABC alarm.”","The principal spoke over the intercom","Classes finish/sent home.","All students go home/ head for the door/ run to the exit.","Janna-Berta is delighted/thinks it’s her lucky day.","Janna-Berta packs her bag.","There is a lot of noise on the corridor.","There is chaos / panic.","Some students want to go to the office/to ring their parents."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -3955,7 +3955,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2012 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -3968,7 +3968,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does the reader find out about Janna- Berta’s family? Give details. (lines 50 – 65)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":2,"options":["She has a little/nine year old brother.","He is in primary school","She has an older brother.","The family/Janna Berta lives in Schlitz.","Her father is a doctor.","Her parents are not at home","Her father is at a conference/in Schweinfurt.","Her mother is gone to see the grandparents.","Janna-Berta and Uli/her small brother are alone at home.","Janna Berta has to look after her little brother.","Their parents will come back the next day."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":2,"options":["She has a little/nine year old brother.","He is in primary school","She has an older brother.","The family/Janna Berta lives in Schlitz.","Her father is a doctor.","Her parents are not at home","Her father is at a conference/in Schweinfurt.","Her mother is gone to see the grandparents.","Janna-Berta and Uli/her small brother are alone at home.","Janna Berta has to look after her little brother.","Their parents will come back the next day."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -3980,7 +3980,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2012 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -3993,7 +3993,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does Janna-Berta see on her way home with Lars? Give three details. (lines 80 – 89)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":2,"options":["There are many cars on the road/motorway","All the cars are heading to the motorway","People are carrying suitcases/bags to the cars.","A woman with two children (1) is running along the road (1).","The woman carries one child.","The other one walks behind her.","A man closes/locks his front door.","Fear on people’s faces.","There is panic."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":2,"options":["There are many cars on the road/motorway","All the cars are heading to the motorway","People are carrying suitcases/bags to the cars.","A woman with two children (1) is running along the road (1).","The woman carries one child.","The other one walks behind her.","A man closes/locks his front door.","Fear on people’s faces.","There is panic."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4005,7 +4005,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2012 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -4018,7 +4018,7 @@ export const CARDS: SecCard[] = [
     questionText: "Choose a suitable heading from the box for each\nnumbered paragraph of TEXT I. Explain briefly\nin English what the heading for each paragraph\nmeans.",
     tariffModel: {"kind":"fixed"}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":8,"perOption":2,"options":["Janna-Berta mag Latein nicht","Janna-Berta doesn’t like Latin","Der Unterricht endet sofort","Classes end immediately","Die Familie ist nicht zuhause","The family is not at home","Auf dem Weg nach Hause","On the way home"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":8,"perOption":2,"options":["Janna-Berta mag Latein nicht","Janna-Berta doesn’t like Latin","Der Unterricht endet sofort","Classes end immediately","Die Familie ist nicht zuhause","The family is not at home","Auf dem Weg nach Hause","On the way home"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4030,7 +4030,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2012 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -4043,7 +4043,7 @@ export const CARDS: SecCard[] = [
     questionText: "What belongs together?\nIndicate your answer in all cases by\ninserting the letters which correspond to\nthe numbers in the box below. In case of\ndoubt, check with TEXT I.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":1,"options":["2 — A","3 — B","4 — C","5 — F","6 — E"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":1,"options":["2 — A","3 — B","4 — C","5 — F","6 — E"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4055,7 +4055,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2012 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -4068,7 +4068,7 @@ export const CARDS: SecCard[] = [
     questionText: "Which changes did the Zimmendorf family make to help achieve their aim in life? Give details. (Par. 3)",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":5,"options":["They don’t buy/use plastic bags.","They use fabric/reusable bags.","They leave all packaging in the shop.","A recycling room.","They recycle paper/plastic/aluminium","They recycle kitchen waste.","They have a compost heap/bin.","They buy fruit/vegetables directly from the farmers."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":5,"options":["They don’t buy/use plastic bags.","They use fabric/reusable bags.","They leave all packaging in the shop.","A recycling room.","They recycle paper/plastic/aluminium","They recycle kitchen waste.","They have a compost heap/bin.","They buy fruit/vegetables directly from the farmers."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4081,7 +4081,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2012 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -4094,7 +4094,7 @@ export const CARDS: SecCard[] = [
     questionText: "Which items does the family find difficult to recycle? Give three examples. (Par. 4)",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":5,"options":["Toothbrushes.","Crisp bags.","Dolls.","Razors.","Chocolate wrappers."],"perOptionSteps":[5,4,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":5,"options":["Toothbrushes.","Crisp bags.","Dolls.","Razors.","Chocolate wrappers."],"perOptionSteps":[5,4,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4107,7 +4107,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2012 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -4120,7 +4120,7 @@ export const CARDS: SecCard[] = [
     questionText: "How was surfing the internet useful to the family? Give three details. (Par. 5 and 6)",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":5,"options":["They found like-minded people.","(They talked in) chat rooms about avoiding/reducing rubbish.","Old Cds can be used to frighten off birds.","Yoghurt cartons can be used for planting lettuce/salad","They did their shopping on the internet.","(They found) alternatives to shampoos/shower gel/ washing-up liquid","(They buy) ecologically correct clothing.","They became experts in rubbish/recycling."],"perOptionSteps":[5,4,3]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":5,"options":["They found like-minded people.","(They talked in) chat rooms about avoiding/reducing rubbish.","Old Cds can be used to frighten off birds.","Yoghurt cartons can be used for planting lettuce/salad","They did their shopping on the internet.","(They found) alternatives to shampoos/shower gel/ washing-up liquid","(They buy) ecologically correct clothing.","They became experts in rubbish/recycling."],"perOptionSteps":[5,4,3]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4133,7 +4133,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2012 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -4146,7 +4146,7 @@ export const CARDS: SecCard[] = [
     questionText: "What did Frau Zimmendorf do as a result of what she found on the internet? (Par. 6)",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "She started up her own web site", marks: 5, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified." },
+    { id: "r-1", kind: "point", verbatim: "She started up her own web site", marks: 5, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text." },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4159,7 +4159,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2012 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -4172,7 +4172,7 @@ export const CARDS: SecCard[] = [
     questionText: "What rubbish is the family still producing? (Par. 7)",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":1,"perOption":5,"options":["Plastic.","Toys.","Buckets."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":1,"perOption":5,"options":["Plastic.","Toys.","Buckets."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4185,7 +4185,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2012 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -4198,7 +4198,7 @@ export const CARDS: SecCard[] = [
     questionText: "What makes it easy to travel in Germany? Give two details. (Par. 1)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme allows “Good public transport” for 2 marks, in place of “Super network of buses/ super bus connections/super bus system.”, never beside it.", group: {"claimMax":2,"perOption":3,"options":["It’s safe","It’s cheap / has good offers","Good infrastructure / Good network/system of roads/ streets.","Super network of trains/ super train connections/super rail system.","Super network of buses/ super bus connections/super bus system.","Good public transport"],"optionMarks":[3,3,3,3,3,2],"optionOf":[null,null,null,null,null,4]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme allows “Good public transport” for 2 marks, in place of “Super network of buses/ super bus connections/super bus system.”, never beside it.", group: {"claimMax":2,"perOption":3,"options":["It’s safe","It’s cheap / has good offers","Good infrastructure / Good network/system of roads/ streets.","Super network of trains/ super train connections/super rail system.","Super network of buses/ super bus connections/super bus system.","Good public transport"],"optionMarks":[3,3,3,3,3,2],"optionOf":[null,null,null,null,null,4]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4211,7 +4211,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2012 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -4224,7 +4224,7 @@ export const CARDS: SecCard[] = [
     questionText: "Which accommodation options for young people are mentioned in the text? (Par. 1)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":3,"options":["Youth (1) hostels (2).","Cheap (1) hotels.(2)","First class (1) Campsites.(2)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":3,"options":["Youth (1) hostels (2).","Cheap (1) hotels.(2)","First class (1) Campsites.(2)"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4237,7 +4237,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2012 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -4250,7 +4250,7 @@ export const CARDS: SecCard[] = [
     questionText: "What are the special attractions of the following cities: (Par. 2)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":3,"perOption":2,"options":["Berlin: Music","Hamburg: Art","Munich: Night Life"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":3,"perOption":2,"options":["Berlin: Music","Hamburg: Art","Munich: Night Life"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4263,7 +4263,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2012 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -4276,7 +4276,7 @@ export const CARDS: SecCard[] = [
     questionText: "Which sports are on offer? Give details. (Par. 2)",
     tariffModel: {"kind":"fixed"}, totalMarks: 11,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":4,"perOption":3,"options":["Fun sports","Trend sports","Water sports.","Sports on land.","Air sports.","Kite surfing.","Sand boarding.","Inline skating.","Hang gliding."],"perOptionSteps":[3,3,3,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":4,"perOption":3,"options":["Fun sports","Trend sports","Water sports.","Sports on land.","Air sports.","Kite surfing.","Sand boarding.","Inline skating.","Hang gliding."],"perOptionSteps":[3,3,3,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4289,7 +4289,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2012 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -4302,7 +4302,7 @@ export const CARDS: SecCard[] = [
     questionText: "What information is available on the web page of the German tourism board? Give details. (Par. 4)",
     tariffModel: {"kind":"fixed"}, totalMarks: 1,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":1,"perOption":1,"options":["(Information on) events.","(Information on) special offers."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":1,"perOption":1,"options":["(Information on) events.","(Information on) special offers."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4315,7 +4315,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2012 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -4328,7 +4328,7 @@ export const CARDS: SecCard[] = [
     questionText: "Based on TEXT III, indicate whether the following statements are true or false. Put a tick ( ) in the appropriate boxes.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":2,"options":["Ein Urlaub in Deutschland ist sehr teuer. — False","Es gibt viele Übernachtungsmöglichkeiten für Jugendliche. — True","Niemand in Deutschland spricht Englisch. — False","Man braucht einen Pass und ein Visum für eine Reise nach Deutschland. — False","Die Flüge von Ryanair sind nicht teuer. — True"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":2,"options":["Ein Urlaub in Deutschland ist sehr teuer. — False","Es gibt viele Übernachtungsmöglichkeiten für Jugendliche. — True","Niemand in Deutschland spricht Englisch. — False","Man braucht einen Pass und ein Visum für eine Reise nach Deutschland. — False","Die Flüge von Ryanair sind nicht teuer. — True"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4341,7 +4341,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2012 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -4354,7 +4354,7 @@ export const CARDS: SecCard[] = [
     questionText: "Read through the article “Ein Leben für die Umwelt”. Then fill in the information required in the box below.",
     tariffModel: {"kind":"fixed"}, totalMarks: 13,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Name of the family — Zimmendorf", marks: 2, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme answers this in a table, a row for each field; each field is one row here, at its printed mark." },
+    { id: "r-1", kind: "point", verbatim: "Name of the family — Zimmendorf", marks: 2, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme answers this in a table, a row for each field; each field is one row here, at its printed mark." },
     { id: "r-2", kind: "criterion", verbatim: "Family", marks: 2, permittedMarks: [0,1,2], parts: [{"id":"p1","verbatim":"Father/Husband/ Richard","marks":1,"permittedMarks":[0,1]},{"id":"p2","verbatim":"Mother / Wife/ Helene","marks":1,"permittedMarks":[0,1]}], route: "a" },
     { id: "r-3", kind: "point", verbatim: "Family — Parents", marks: 2, contextNote: "The scheme prints “Mother / Wife/ Helene (1) OR Parents (2)”: “Parents” is paid 2 in place of “Father/Husband/ Richard” and “Mother / Wife/ Helene”, never beside them.", route: "b" },
     { id: "r-4", kind: "point", verbatim: "Family — Daughter", marks: 1, route: "a" },
@@ -4375,7 +4375,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2012 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -4388,7 +4388,7 @@ export const CARDS: SecCard[] = [
     questionText: "Look at the compound words below, which are underlined in TEXT I. Say which two words each compound is made up of and what the underlined words in the text mean. Klasse(n) + Zimmer = seomra ranga = class room (i) Klassenzimmer (Abschnitt 1) (ii) Hausmeister (Abschnitt 1) (iii) Lateinlehrer (Abschnitt 2) (iv) Pflichtfach (Abschnitt 2) (v) Autobahn (Abschnitt 5) (vi) Haustür (Abschnitt 5)",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":5,"perOption":2,"options":["(ii) Haus + Meister (1) Care taker (1)","(iii) Latein + Lehrer (1) Latin teacher (1)","(iv) Pflicht + Fach (1) compulsory subject (1)","(v) Auto + Bahn (1) motorway (1)","(vi) Haus + Tür (1) front door (1)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each.", group: {"claimMax":5,"perOption":2,"options":["(ii) Haus + Meister (1) Care taker (1)","(iii) Latein + Lehrer (1) Latin teacher (1)","(iv) Pflicht + Fach (1) compulsory subject (1)","(v) Auto + Bahn (1) motorway (1)","(vi) Haus + Tür (1) front door (1)"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4398,7 +4398,7 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC German 2012 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Work from the sentences exactly as the examination printed them. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Work from the sentences exactly as the examination printed them."
     },
     additionalSourceMaterials: [
           {
@@ -4425,7 +4425,7 @@ export const CARDS: SecCard[] = [
     questionText: "The sentences below are based on the content of TEXT I. Each sentence requires a preposition. Four prepositions are given in each case. Circle the correct preposition. Englisch wird auf / zwischen / neben / vor der ganzen Welt gesprochen. Janna-Berta steckt ihre Bücher vor / an / in / zu ihre Schultasche. Janna-Berta muss unter / über / auf / nach Uli aufpassen. Sie fährt mit Lars im Auto zu / unter / nach / ab Hause. Mit / auf / nach / bei der Straße nach Schlitz sind viele Autos.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme reprints each sentence with the right preposition circled, prices them together, \"5 marks: 5 x 1 mark\", and each answer is shown here after its sentence's opening words. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":5,"perOption":1,"options":["Englisch wird — auf","Janna-Berta steckt ihre Bücher — in","Janna-Berta muss — auf","Sie fährt mit Lars im Auto — nach","… der Straße nach Schlitz sind viele Autos. — auf"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme reprints each sentence with the right preposition circled, prices them together, \"5 marks: 5 x 1 mark\", and each answer is shown here after its sentence's opening words.", group: {"claimMax":5,"perOption":1,"options":["Englisch wird — auf","Janna-Berta steckt ihre Bücher — in","Janna-Berta muss — auf","Sie fährt mit Lars im Auto — nach","… der Straße nach Schlitz sind viele Autos. — auf"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4435,7 +4435,7 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC German 2012 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Work from the sentences exactly as the examination printed them. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Work from the sentences exactly as the examination printed them."
     },
     additionalSourceMaterials: [
           {
@@ -4718,7 +4718,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, German 2012 Ordinary Level, pp.19-21 — © State Examinations Commission.",
     id: "de-2012-ol-sp-a", topicId: "german-7-2", conceptId: "german-pen-pal-planning-holiday-together",
     section: "SP", questionRef: "2012 OL Section SP Q(a)",
-    questionText: "You and your German pen pal are planning a holiday together in Spain. You have done some research on the internet and have found a suitable offer. Now you tell your pen pal about it. Firstly, complete the first paragraph of the letter by correctly inserting the sentence halves given in the box below. Then complete the second part of the letter following the guidelines below and writing 80 – 100 words.\n• Tell Franzi that you have found a cheap holiday in Mallorca\n• Give him/her details about the flight (departure date and time, from Munich to Palma, staying for two weeks)\n• Describe for him/her the hotel where you can stay (name of hotel, close to the beach, swimming pool, breakfast and dinner included in price)\n• Give examples of activities you can undertake while there (trip to Palma, water park, shopping, …)\n• Tell him/her that you want to book soon and ask him/her to telephone you to let you know if he/she likes the offer\n• Write a suitable closing sentence.",
+    questionText: "You and your German pen pal are planning a holiday together in Spain. You have done some research on the internet and have found a suitable offer. Now you tell your pen pal about it. Firstly, complete the first paragraph of the letter by correctly inserting the sentence halves given in the box below. Then complete the second part of the letter following the guidelines below and writing 80 – 100 words.\n\nsind endlich Ferien\nein tolles Angebot gefunden\ndass ich lange nicht mehr geschrieben habe\nweil ich so viele Klassenarbeiten hatte\nauf unseren Urlaub\n\nGalway / Gaillimh, den 15. Juni 2012\nLiebe(r) Franzi, Es tut mir leid, __________. Ich hatte leider keine Zeit, dir zu schreiben, __________. Aber jetzt __________ und ich freue mich schon sehr __________. Ich habe im Internet gesurft und __________.\n\n• Tell Franzi that you have found a cheap holiday in Mallorca\n• Give him/her details about the flight (departure date and time, from Munich to Palma, staying for two weeks)\n• Describe for him/her the hotel where you can stay (name of hotel, close to the beach, swimming pool, breakfast and dinner included in price)\n• Give examples of activities you can undertake while there (trip to Palma, water park, shopping, …)\n• Tell him/her that you want to book soon and ask him/her to telephone you to let you know if he/she likes the offer\n\nWrite a suitable closing sentence.",
     totalMarks: 25,
     rubric: {
           "system": "french",
@@ -4928,7 +4928,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, German 2012 Ordinary Level, pp.19-22 — © State Examinations Commission.",
     id: "de-2012-ol-sp-b", topicId: "german-7-4", conceptId: "story-german-describes-happens-pictures-below",
     section: "SP", questionRef: "2012 OL Section SP Q(b)",
-    questionText: "Write a story, in German, which describes what happens in the pictures below. Firstly, complete the account of the first picture by correctly inserting the sentence halves from the box on the facing page. Then give a short account of the remaining pictures in 80-100 words. You may use the present tense.",
+    questionText: "Write a story, in German, which describes what happens in the pictures below. Firstly, complete the account of the first picture by correctly inserting the sentence halves from the box on the facing page. Then give a short account of the remaining pictures in 80-100 words. You may use the present tense.\n\nwollen heute abend zusammen ausgehen\nfragen, ob sie ausgehen darf\nauf den Abend\ndas Wochenende kann beginnen\nsich um acht Uhr vor der Cairo Disco zu treffen\n\nEs ist Freitag und __________. Tina und ihre Freundinnen __________. Sie beschlieβen, __________. Tina freut sich sehr __________. Sie muss jetzt nur noch ihre Eltern __________.",
     totalMarks: 25,
     rubric: {
           "system": "french",
@@ -5056,7 +5056,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, German 2012 Ordinary Level — © State Examinations Commission.",
     id: "de-2012-ol-sp-b-fill", topicId: "german-7-4", conceptId: "firstly-complete-account-first-picture-correctly",
     section: "SP", questionRef: "2012 OL Section SP Q(b) — the phrases in the box",
-    questionText: "Firstly, complete the account of the first picture by correctly inserting the sentence halves from the box on the facing page.",
+    questionText: "Firstly, complete the account of the first picture by correctly inserting the sentence halves from the box on the facing page.\n\nwollen heute abend zusammen ausgehen\nfragen, ob sie ausgehen darf\nauf den Abend\ndas Wochenende kann beginnen\nsich um acht Uhr vor der Cairo Disco zu treffen\n\nEs ist Freitag und __________. Tina und ihre Freundinnen __________. Sie beschlieβen, __________. Tina freut sich sehr __________. Sie muss jetzt nur noch ihre Eltern __________.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
     { id: "r-1", kind: "point", verbatim: "das Wochenende kann beginnen", marks: 1, contextNote: "The scheme prices the phrases on their own line: “START (5): Completing the first paragraph / Insertion of appropriate sentences. (5 x 1mark)”" },
@@ -5754,7 +5754,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe the house the father saw when he came to town. Give four details. (lines 1 – 7)",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":4,"perOption":4,"options":["New","On the market square","Four shops on the ground level/floor","Eight shop windows","Apartments over/above the shops/upstairs","Three storeys","Yellow","Balconies"],"perOptionSteps":[4,2,2,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":4,"perOption":4,"options":["New","On the market square","Four shops on the ground level/floor","Eight shop windows","Apartments over/above the shops/upstairs","Three storeys","Yellow","Balconies"],"perOptionSteps":[4,2,2,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -5766,7 +5766,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2013 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -5779,7 +5779,7 @@ export const CARDS: SecCard[] = [
     questionText: "What plan did the father have when he saw the house? Give details. (lines 8 – 12)",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "criterion", verbatim: "To have a shop (1) for/selling clothes.(1)", marks: 2, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", permittedMarks: [0,1,2], parts: [{"id":"p1","verbatim":"To have a shop","marks":1,"permittedMarks":[0,1]},{"id":"p2","verbatim":"for/selling clothes.","marks":1,"permittedMarks":[0,1]}] },
+    { id: "r-1", kind: "criterion", verbatim: "To have a shop (1) for/selling clothes.(1)", marks: 2, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", permittedMarks: [0,1,2], parts: [{"id":"p1","verbatim":"To have a shop","marks":1,"permittedMarks":[0,1]},{"id":"p2","verbatim":"for/selling clothes.","marks":1,"permittedMarks":[0,1]}] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -5791,7 +5791,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2013 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -5804,7 +5804,7 @@ export const CARDS: SecCard[] = [
     questionText: "The father was a model business man and tenant. Give details. (lines 13 – 27)",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":4,"perOption":4,"options":["Diligent / hard-working","Saves money","His business was profitable","At work at 8 a.m./ Punctual","He sold all kinds/lots of clothes","People liked him/ Friendly","Helpful","Had a good reputation/name","Polite","Paid his rent on time"],"perOptionSteps":[4,2,2,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":4,"perOption":4,"options":["Diligent / hard-working","Saves money","His business was profitable","At work at 8 a.m./ Punctual","He sold all kinds/lots of clothes","People liked him/ Friendly","Helpful","Had a good reputation/name","Polite","Paid his rent on time"],"perOptionSteps":[4,2,2,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -5816,7 +5816,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2013 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -5829,7 +5829,7 @@ export const CARDS: SecCard[] = [
     questionText: "After the landlord died, his son took over the ownership of the house. What changes did the son want to make and how did Herr Seldersen react? Give details. (lines 30 – 43)",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Changes: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme heads this list “Changes”.", group: {"claimMax":2,"perOption":2,"options":["To have/take over the shop for himself","To open/to convert it to a fruit and vegetable shop","He wants the father to move to a different/another shop. / He wants the father to take the corner shop"]} },
+    { id: "r-1", kind: "anyN", verbatim: "Changes: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme heads this list “Changes”.", group: {"claimMax":2,"perOption":2,"options":["To have/take over the shop for himself","To open/to convert it to a fruit and vegetable shop","He wants the father to move to a different/another shop. / He wants the father to take the corner shop"]} },
     { id: "r-2", kind: "anyN", verbatim: "Herr Seldersen’s reaction: the answers the scheme accepts", marks: null, contextNote: "The scheme heads this list “Herr Seldersen’s reaction”. N.B. Accept “around the corner” in points 2, 3 and 4.", group: {"claimMax":2,"perOption":2,"options":["Shocked","The new shop/the other shop/ the shop on the corner is much smaller.","The new shop/the other shop/the shop on the corner only has one window.","The new shop/the other shop/the shop on the corner is hard to see./ cannot be seen."]} },
     ],
     sourceMaterial: {
@@ -5842,7 +5842,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2013 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -5855,7 +5855,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give five details to describe Albrecht Seldersen. (lines 44 – 62)",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":5,"perOption":2,"options":["He is Herr Seldersen’s son.","Maths is his favourite subject.","He got a 2/B in maths.","Likes his Maths teacher.","Hungry","17 years old","Tall","Brown/curly hair","Freckles","Looked younger than he is","Sporty","Thin/slim","Good in school/Got good grades","His parents are proud of him."],"perOptionSteps":[2,2,2,2,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":5,"perOption":2,"options":["He is Herr Seldersen’s son.","Maths is his favourite subject.","He got a 2/B in maths.","Likes his Maths teacher.","Hungry","17 years old","Tall","Brown/curly hair","Freckles","Looked younger than he is","Sporty","Thin/slim","Good in school/Got good grades","His parents are proud of him."],"perOptionSteps":[2,2,2,2,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -5867,7 +5867,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2013 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -5880,7 +5880,7 @@ export const CARDS: SecCard[] = [
     questionText: "Choose a suitable heading from the box for each\nnumbered paragraph of TEXT I. Explain briefly\nin English what the heading for each paragraph\nmeans.",
     tariffModel: {"kind":"fixed"}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":8,"perOption":2,"options":["Gute Zeiten","(The family experiences/has) good times","Probleme mit dem neuen Vermieter","Problems with the new landlord/owner","Albrecht, der einzige Sohn","Albrecht (is) the only son","Der Vater hat Angst","The father is afraid/worried"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":8,"perOption":2,"options":["Gute Zeiten","(The family experiences/has) good times","Probleme mit dem neuen Vermieter","Problems with the new landlord/owner","Albrecht, der einzige Sohn","Albrecht (is) the only son","Der Vater hat Angst","The father is afraid/worried"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -5892,7 +5892,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2013 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -5905,7 +5905,7 @@ export const CARDS: SecCard[] = [
     questionText: "What belongs together?\nIndicate your answer in all cases by\ninserting the letters which correspond to\nthe numbers in the box below. In case of\ndoubt, check with TEXT I.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":1,"options":["2 — A","3 — F","4 — C","5 — B","6 — E"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":1,"options":["2 — A","3 — F","4 — C","5 — B","6 — E"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -5917,7 +5917,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2013 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -5930,7 +5930,7 @@ export const CARDS: SecCard[] = [
     questionText: "Read through the article “Unterwegs in Deutschland”. Then fill in the information required in the box below about Max. (Par. 1 and par. 2)",
     tariffModel: {"kind":"fixed"}, totalMarks: 11,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Means of transport — Train", marks: 1, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme answers this in a table, a row for each field; each field is one row here, at its printed mark." },
+    { id: "r-1", kind: "point", verbatim: "Means of transport — Train", marks: 1, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme answers this in a table, a row for each field; each field is one row here, at its printed mark." },
     { id: "r-2", kind: "point", verbatim: "Which part of Germany is Max visiting? — Hindelang/South Germany", marks: 1 },
     { id: "r-3", kind: "point", verbatim: "Max comes from — Han(n)over/North Germany", marks: 1 },
     { id: "r-4", kind: "anyN", verbatim: "Negative aspects of the journey for Max: the answers the scheme accepts", marks: null, contextNote: "The scheme heads this list “Negative aspects of the journey for Max” and prices it “Any TWO of the following details: 4 marks: 2, 2”.", group: {"claimMax":2,"perOption":2,"options":["Length of journey/It took six hours","Had to change train three times","It is tiring","The rucksack is big/annoying/heavy"]} },
@@ -5947,7 +5947,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2013 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -5960,7 +5960,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why do Yvonne and her friends go camping? Give reasons. (Par. 3)",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":4,"options":["They enjoy camping/Camping is cool.","They meet young people.","It is cheap."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":4,"options":["They enjoy camping/Camping is cool.","They meet young people.","It is cheap."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -5973,7 +5973,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2013 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -5986,7 +5986,7 @@ export const CARDS: SecCard[] = [
     questionText: "What equipment did the girls bring on their camping trip? Give details. (Par. 4)",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":4,"perOption":4,"options":["Tent","Sleeping bags","Blankets/Covers","Gas cooker","Pots","Plates","Cups"],"perOptionSteps":[4,4,2,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":4,"perOption":4,"options":["Tent","Sleeping bags","Blankets/Covers","Gas cooker","Pots","Plates","Cups"],"perOptionSteps":[4,4,2,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -5999,7 +5999,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2013 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -6012,7 +6012,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does Christian do during his cycling trip? Give three details. (Par. 6)",
     tariffModel: {"kind":"fixed"}, totalMarks: 11,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":4,"options":["Visits friends","Visits castles","Visits old churches","Visits small villages","Visits museums","Visits historic sites/attractions/places"],"perOptionSteps":[4,4,3]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":4,"options":["Visits friends","Visits castles","Visits old churches","Visits small villages","Visits museums","Visits historic sites/attractions/places"],"perOptionSteps":[4,4,3]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -6025,7 +6025,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2013 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -6038,7 +6038,7 @@ export const CARDS: SecCard[] = [
     questionText: "Christian likes to spend his holidays cycling in Germany. Mention two reasons why. (Par. 7 and par. 8)",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":4,"options":["Christian would like to get to know his own country.","Cycling is the best way to do this.","Germany has so many nice towns / villages.","Many of his friends don’t know about all the things there are to see here.","The list of the tourist attractions is endless/There are lots of tourist attractions.","Meets nice people.","Sees interesting things."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":4,"options":["Christian would like to get to know his own country.","Cycling is the best way to do this.","Germany has so many nice towns / villages.","Many of his friends don’t know about all the things there are to see here.","The list of the tourist attractions is endless/There are lots of tourist attractions.","Meets nice people.","Sees interesting things."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -6051,7 +6051,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2013 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -6064,7 +6064,7 @@ export const CARDS: SecCard[] = [
     questionText: "Based on TEXT II, indicate whether the following statements are true or false. Put a tick ( ) in the appropriate boxes.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":2,"options":["Max fährt mit seiner Familie zu Jörg. — False","Yvonne macht zum ersten Mal Campingurlaub mit ihren Freundinnen. — True","Yvonne möchte später nach Griechenland fahren. — True","Christian plant seine Reise lange im Voraus. — False","Christian ist zum ersten Mal mit dem Rad unterwegs. — False"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":2,"options":["Max fährt mit seiner Familie zu Jörg. — False","Yvonne macht zum ersten Mal Campingurlaub mit ihren Freundinnen. — True","Yvonne möchte später nach Griechenland fahren. — True","Christian plant seine Reise lange im Voraus. — False","Christian ist zum ersten Mal mit dem Rad unterwegs. — False"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -6077,7 +6077,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2013 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -6090,7 +6090,7 @@ export const CARDS: SecCard[] = [
     questionText: "Who is giving away a barbecue\nparty and for whom? (Introduction)",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Ja! Natürlich/Yes! Naturally!/A magazine", marks: 2, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. This part is the answer the paper asks for under “Who?”." },
+    { id: "r-1", kind: "point", verbatim: "Ja! Natürlich/Yes! Naturally!/A magazine", marks: 2, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. This part is the answer the paper asks for under “Who?”." },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -6103,7 +6103,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2013 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -6116,7 +6116,7 @@ export const CARDS: SecCard[] = [
     questionText: "Who is giving away a barbecue\nparty and for whom? (Introduction)",
     tariffModel: {"kind":"fixed"}, totalMarks: 1,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "for a class/classes", marks: 1, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. This part is the answer the paper asks for under “For whom?”." },
+    { id: "r-1", kind: "point", verbatim: "for a class/classes", marks: 1, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. This part is the answer the paper asks for under “For whom?”." },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -6129,7 +6129,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2013 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -6142,7 +6142,7 @@ export const CARDS: SecCard[] = [
     questionText: "What questions should those entering the competition answer?",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. N.B. Any mention of grilling/grill party: 0 marks for that point", group: {"claimMax":2,"perOption":1,"options":["What does one need for a proper barbecue?","What are the best barbecue recipes?","What do you have to watch out for when barbecuing?","What barbecue combinations do you like best?"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. N.B. Any mention of grilling/grill party: 0 marks for that point", group: {"claimMax":2,"perOption":1,"options":["What does one need for a proper barbecue?","What are the best barbecue recipes?","What do you have to watch out for when barbecuing?","What barbecue combinations do you like best?"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -6155,7 +6155,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2013 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -6168,7 +6168,7 @@ export const CARDS: SecCard[] = [
     questionText: "How can entries for the competition be presented? (Par. 2)",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":6,"options":["Video","Photo collage","Cook book","Picture story"],"perOptionSteps":[6,4,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":6,"options":["Video","Photo collage","Cook book","Picture story"],"perOptionSteps":[6,4,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -6181,7 +6181,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2013 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -6194,7 +6194,7 @@ export const CARDS: SecCard[] = [
     questionText: "What exactly does the prize entail? Give details. (Par. 3)",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. N.B. Any mention of grilling/grill party in points 1, 2 and 9: 0 Marks", group: {"claimMax":3,"perOption":4,"options":["A barbeque for the class","Professional barbeque chefs/cooks organize everything","Plates","Cutlery","Glasses","Tables","Benches","Food and drink(s)","All you need for a barbecue"],"perOptionSteps":[4,4,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. N.B. Any mention of grilling/grill party in points 1, 2 and 9: 0 Marks", group: {"claimMax":3,"perOption":4,"options":["A barbeque for the class","Professional barbeque chefs/cooks organize everything","Plates","Cutlery","Glasses","Tables","Benches","Food and drink(s)","All you need for a barbecue"],"perOptionSteps":[4,4,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -6207,7 +6207,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2013 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -6220,7 +6220,7 @@ export const CARDS: SecCard[] = [
     questionText: "When does the barbecue party take place? (Par. 4)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":1,"perOption":3,"options":["Between (1) June 25th (1) and July 6th (1)","OR From (1) June 25th (1) to July 6th (1)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":1,"perOption":3,"options":["Between (1) June 25th (1) and July 6th (1)","OR From (1) June 25th (1) to July 6th (1)"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -6233,7 +6233,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2013 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -6246,7 +6246,7 @@ export const CARDS: SecCard[] = [
     questionText: "Read the following sentences arising from the\narticle (TEXT III). Indicate your answer in\nall cases by writing the correct letter (a), (b),",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":2,"options":["1 — B","2 — A","3 — C","4 — B","5 — A"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":2,"options":["1 — B","2 — A","3 — C","4 — B","5 — A"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -6259,7 +6259,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2013 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -6272,7 +6272,7 @@ export const CARDS: SecCard[] = [
     questionText: "Look at the compound words below, which are underlined in TEXT I. Say which two words each compound is made up of and what the underlined words in the text mean. Schau + Fenster; fuinneog siopa / shop window (i) Schaufenster (Abschnitt 1) (ii) Marktplatz (Abschnitt 1) (iii) Stockwerk (Abschnitt 1) (iv) Unterwäsche (Abschnitt 2) (v) Klassenarbeit (Abschnitt 4) (vi) Sommersprossen (Abschnitt 4)",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":5,"perOption":2,"options":["(ii) Markt + platz (1) market square (1)","(iii) Stock + werk (1) floor/storey/level (1)","(iv) Unter + wäsche (1) underwear (1)","(v) Klassen + arbeit (1) test (1) N.B. Classwork: 0 mark","(vi) Sommer + sprossen (1) freckles (1)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each.", group: {"claimMax":5,"perOption":2,"options":["(ii) Markt + platz (1) market square (1)","(iii) Stock + werk (1) floor/storey/level (1)","(iv) Unter + wäsche (1) underwear (1)","(v) Klassen + arbeit (1) test (1) N.B. Classwork: 0 mark","(vi) Sommer + sprossen (1) freckles (1)"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -6282,7 +6282,7 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC German 2013 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Work from the sentences exactly as the examination printed them. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Work from the sentences exactly as the examination printed them."
     },
     additionalSourceMaterials: [
           {
@@ -6309,7 +6309,7 @@ export const CARDS: SecCard[] = [
     questionText: "The sentences below are based on the content of TEXT I. Each sentence requires a preposition. Four prepositions are given in each case. Circle the correct preposition. Herr Seldersen sparte all sein Geld durch / gegen / für / ohne die Miete. Er war jeden Morgen am / bei / um / in acht Uhr im Geschäft. Der Laden an / zu / auf / zwischen der Ecke war kleiner als der alte Laden. In der Wohnung roch es mit / nach / aus / über Essen. Der Vater hat keinen Hunger, als er aus / mit / an / über dem Laden zum Essen kommt.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme reprints each sentence with the right preposition circled, prices them together, \"5 marks: 5 x 1 mark\", and each answer is shown here after its sentence's opening words. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":5,"perOption":1,"options":["Herr Seldersen sparte all sein Geld — für","Er war jeden Morgen — um","Der Laden — an","In der Wohnung roch es — nach","Der Vater hat keinen Hunger, als er — aus"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme reprints each sentence with the right preposition circled, prices them together, \"5 marks: 5 x 1 mark\", and each answer is shown here after its sentence's opening words.", group: {"claimMax":5,"perOption":1,"options":["Herr Seldersen sparte all sein Geld — für","Er war jeden Morgen — um","Der Laden — an","In der Wohnung roch es — nach","Der Vater hat keinen Hunger, als er — aus"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -6319,7 +6319,7 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC German 2013 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Work from the sentences exactly as the examination printed them. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Work from the sentences exactly as the examination printed them."
     },
     additionalSourceMaterials: [
           {
@@ -6622,7 +6622,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, German 2013 Ordinary Level, pp.21-23 — © State Examinations Commission.",
     id: "de-2013-ol-sp-a", topicId: "german-7-2", conceptId: "had-planned-spend-weeks-with-pen",
     section: "SP", questionRef: "2013 OL Section SP Q(a)",
-    questionText: "You had planned to spend two weeks with your pen pal Uli in Germany during the summer. But unfortunately you have broken your arm while you were cycling. You are writing a letter of explanation to Uli. Firstly, complete the first paragraph of the letter by correctly inserting the sentence halves given in the box below. Then complete the second part of the letter following the guidelines below and writing 80 – 100 words.\nGalway / Gaillimh, den 14. Juni 2013\n• Say that you broke your arm while out cycling.\nExplain how it happened.\n• Tell Uli you have to stay in hospital for one week and describe your hospital room.\n• Tell him/her that you cannot travel to Germany now and that you are very sorry.\n• Mention your plans for the rest of the summer (going to the cinema, visiting friends, travelling to England to visit your uncle …).\n• Say that you would like to travel to Germany at Christmas to improve your German.\n• Ask if that would suit Uli and his/her family.\n• Write a suitable closing sentence.",
+    questionText: "You had planned to spend two weeks with your pen pal Uli in Germany during the summer. But unfortunately you have broken your arm while you were cycling. You are writing a letter of explanation to Uli. Firstly, complete the first paragraph of the letter by correctly inserting the sentence halves given in the box below. Then complete the second part of the letter following the guidelines below and writing 80 – 100 words.\n\nvor allem die Matheprüfung\nhabe ich erst einmal schlechte Nachrichten\ndas Wetter nicht gerade toll ist\nich kann mich endlich entspannen\nhaben wir Sommerferien hier in Irland\n\nGalway / Gaillimh, den 14. Juni 2013\nLiebe(r) Uli, Seit einer Woche __________. Die Prüfungen waren schwierig, __________. Aber jetzt ist der ganze Stress vorbei und __________. Ich habe viele Pläne für den Sommer, auch wenn __________. Aber leider __________.\n\n• Say that you broke your arm while out cycling. Explain how it happened.\n• Tell Uli you have to stay in hospital for one week and describe your hospital room.\n• Tell him/her that you cannot travel to Germany now and that you are very sorry.\n• Mention your plans for the rest of the summer (going to the cinema, visiting friends, travelling to England to visit your uncle …).\n• Say that you would like to travel to Germany at Christmas to improve your German.\n• Ask if that would suit Uli and his/her family.\n\nWrite a suitable closing sentence.",
     totalMarks: 25,
     rubric: {
           "system": "french",
@@ -6816,7 +6816,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, German 2013 Ordinary Level — © State Examinations Commission.",
     id: "de-2013-ol-sp-a-fill", topicId: "german-7-2", conceptId: "firstly-complete-first-paragraph-letter-correctly",
     section: "SP", questionRef: "2013 OL Section SP Q(a) — the phrases in the box",
-    questionText: "Firstly, complete the first paragraph of the letter by correctly inserting the sentence halves given in the box below.",
+    questionText: "Firstly, complete the first paragraph of the letter by correctly inserting the sentence halves given in the box below.\n\nvor allem die Matheprüfung\nhabe ich erst einmal schlechte Nachrichten\ndas Wetter nicht gerade toll ist\nich kann mich endlich entspannen\nhaben wir Sommerferien hier in Irland\n\nGalway / Gaillimh, den 14. Juni 2013\nLiebe(r) Uli, Seit einer Woche __________. Die Prüfungen waren schwierig, __________. Aber jetzt ist der ganze Stress vorbei und __________. Ich habe viele Pläne für den Sommer, auch wenn __________. Aber leider __________.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
     { id: "r-1", kind: "point", verbatim: "haben wir Sommerferien hier in Irland.", marks: 1, contextNote: "The scheme prices the phrases on their own line: “St. (5) Complete the first paragraph by inserting the appropriate sentence halves. (5 x 1 mark)”" },
@@ -6844,7 +6844,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, German 2013 Ordinary Level, pp.21-24 — © State Examinations Commission.",
     id: "de-2013-ol-sp-b", topicId: "german-7-4", conceptId: "story-german-describes-happens-pictures-below",
     section: "SP", questionRef: "2013 OL Section SP Q(b)",
-    questionText: "Write a story, in German, which describes what happens in the pictures below. Firstly, complete the account of the first picture by correctly inserting the sentence halves from the box on the facing page. Then give a short account of the remaining pictures in 80 – 100 words. You may use the present tense.",
+    questionText: "Write a story, in German, which describes what happens in the pictures below. Firstly, complete the account of the first picture by correctly inserting the sentence halves from the box on the facing page. Then give a short account of the remaining pictures in 80 – 100 words. You may use the present tense.\n\ndie Stadt besichtigen\nund seinen Rucksack auf dem Rücken\nauf das Bett gelegt\nweil das Zimmer billig ist\nam Flughafen Berlin-Schönefeld angekommen\n\nMark aus Irland ist gerade __________. Er hat seinen Koffer in der Hand __________. Mark übernachtet in einer Jugendherberge, __________. Er will am nächsten Tag __________. Er hat einen Stadtplan und ein Wörterbuch __________.",
     totalMarks: 25,
     rubric: {
           "system": "french",
@@ -6986,7 +6986,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, German 2013 Ordinary Level — © State Examinations Commission.",
     id: "de-2013-ol-sp-b-fill", topicId: "german-7-4", conceptId: "firstly-complete-account-first-picture-correctly",
     section: "SP", questionRef: "2013 OL Section SP Q(b) — the phrases in the box",
-    questionText: "Firstly, complete the account of the first picture by correctly inserting the sentence halves from the box on the facing page.",
+    questionText: "Firstly, complete the account of the first picture by correctly inserting the sentence halves from the box on the facing page.\n\ndie Stadt besichtigen\nund seinen Rucksack auf dem Rücken\nauf das Bett gelegt\nweil das Zimmer billig ist\nam Flughafen Berlin-Schönefeld angekommen\n\nMark aus Irland ist gerade __________. Er hat seinen Koffer in der Hand __________. Mark übernachtet in einer Jugendherberge, __________. Er will am nächsten Tag __________. Er hat einen Stadtplan und ein Wörterbuch __________.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
     { id: "r-1", kind: "point", verbatim: "am Flughafen Berlin-Schönefeld angekommen", marks: 1, contextNote: "The scheme prices the phrases on their own line: “St. (5) Complete the first paragraph by inserting the appropriate sentence halves. (5 x 1 mark)”" },
@@ -7753,7 +7753,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe the hotel manager. Give three details. (lines 1 – 8)",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":4,"options":["He greets Aschenbach like an old friend/he is friendly.","Small/short","Polite","Black beard","Black hair","Elegant/dark uniform /jacket"],"perOptionSteps":[4,3,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":4,"options":["He greets Aschenbach like an old friend/he is friendly.","Small/short","Polite","Black beard","Black hair","Elegant/dark uniform /jacket"],"perOptionSteps":[4,3,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7765,7 +7765,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2014 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -7778,7 +7778,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe Aschenbach’s room. Mention three details. (lines 8 – 16)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":3,"options":["On the second floor","Lovely/nice","Dark furniture","(It contained) a table","(It contained) flowers","Large/high window(s)","You could see the sea","Just right for his holiday"],"perOptionSteps":[3,2,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":3,"options":["On the second floor","Lovely/nice","Dark furniture","(It contained) a table","(It contained) flowers","Large/high window(s)","You could see the sea","Just right for his holiday"],"perOptionSteps":[3,2,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7790,7 +7790,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2014 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -7803,7 +7803,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does Aschenbach do after unpacking his suitcase? (lines 17 – 30)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":3,"options":["He takes the lift/he goes down in the lift.","He goes out on to the terrace.","He has tea.","He goes down the steps/on to the prom.","He goes for a walk.","He walks past/sees salesmen/stalls (for mussels/cakes/fruit).","He sees/observes/looks at/watches other people / tourists.","He goes back to the hotel.","He goes back to his room.","He changes/gets ready for dinner/the evening meal."],"perOptionSteps":[3,2,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":3,"options":["He takes the lift/he goes down in the lift.","He goes out on to the terrace.","He has tea.","He goes down the steps/on to the prom.","He goes for a walk.","He walks past/sees salesmen/stalls (for mussels/cakes/fruit).","He sees/observes/looks at/watches other people / tourists.","He goes back to the hotel.","He goes back to his room.","He changes/gets ready for dinner/the evening meal."],"perOptionSteps":[3,2,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7815,7 +7815,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2014 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -7828,7 +7828,7 @@ export const CARDS: SecCard[] = [
     questionText: "Aschenbach is waiting for dinner in the hotel lobby. Whom does he see there? Give details. (lines 31 – 49)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":3,"options":["Other hotel guests","People from all over the world/many nationalities/people speaking many languages","English lad ies","A Russian family","German children","A French nanny","An old American","Three Polish girls","A Polish boy"],"perOptionSteps":[3,2,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":3,"options":["Other hotel guests","People from all over the world/many nationalities/people speaking many languages","English lad ies","A Russian family","German children","A French nanny","An old American","Three Polish girls","A Polish boy"],"perOptionSteps":[3,2,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7840,7 +7840,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2014 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -7853,7 +7853,7 @@ export const CARDS: SecCard[] = [
     questionText: "How does Aschenbach spend his first evening? Give details. (lines 50 – 63)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":3,"options":["He has dinner.","He excuses himself.","He goes to the park.","He goes to his room.","He reads a book.","He goes to sleep."],"perOptionSteps":[3,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":3,"options":["He has dinner.","He excuses himself.","He goes to the park.","He goes to his room.","He reads a book.","He goes to sleep."],"perOptionSteps":[3,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7865,7 +7865,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2014 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -7878,7 +7878,7 @@ export const CARDS: SecCard[] = [
     questionText: "The following day the weather has changed. Give details and explain how this makes Aschenbach feel. (lines 64 – 80)",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Weather changes: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme heads this list “Weather changes”.", group: {"claimMax":2,"perOption":3,"options":["It was/got worse.","The sun was behind clouds //it was overcast/cloudy.","There was a cold wind.","The sea was grey.","The sky was grey."],"perOptionSteps":[3,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "Weather changes: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme heads this list “Weather changes”.", group: {"claimMax":2,"perOption":3,"options":["It was/got worse.","The sun was behind clouds //it was overcast/cloudy.","There was a cold wind.","The sea was grey.","The sky was grey."],"perOptionSteps":[3,1]} },
     { id: "r-2", kind: "anyN", verbatim: "How he feels: the answers the scheme accepts", marks: null, contextNote: "The scheme heads this list “How he feels”.", group: {"claimMax":2,"perOption":3,"options":["He felt lonely.","He had a headache.","His eyes hurt.","He felt sick.","He wondered why he came here/why he was here/what he was doing there.","He wondered should he return to Germany/go home.","He didn’t want to cut his holiday short.","He loved Venice.","He decided to stay."],"perOptionSteps":[3,1]} },
     ],
     sourceMaterial: {
@@ -7891,7 +7891,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2014 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -7904,7 +7904,7 @@ export const CARDS: SecCard[] = [
     questionText: "Choose a suitable heading from the box for each\nnumbered paragraph of TEXT I. Explain briefly\nin English what the heading for each paragraph\nmeans.",
     tariffModel: {"kind":"fixed"}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional. N.B. Guest from all over the world: 1 mark only.", group: {"claimMax":8,"perOption":2,"options":["Erster Spaziergang am Meer","First walk by the sea","Gäste aus aller Welt","Guests from all over the world","Das Abendessen dauert lange","Dinner takes a long time.","Bleiben oder nicht?","(He doesn’t know whether) to stay or not/to stay or to leave."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional. N.B. Guest from all over the world: 1 mark only.", group: {"claimMax":8,"perOption":2,"options":["Erster Spaziergang am Meer","First walk by the sea","Gäste aus aller Welt","Guests from all over the world","Das Abendessen dauert lange","Dinner takes a long time.","Bleiben oder nicht?","(He doesn’t know whether) to stay or not/to stay or to leave."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7916,7 +7916,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2014 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -7929,7 +7929,7 @@ export const CARDS: SecCard[] = [
     questionText: "What belongs together?\nIndicate your answer in all cases by\ninserting the letters which correspond to\nthe numbers in the box below. In case of\ndoubt, check with TEXT I.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":1,"options":["2 — E","3 — F","4 — B","5 — A","6 — C"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":1,"options":["2 — E","3 — F","4 — B","5 — A","6 — C"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7941,7 +7941,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2014 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -7954,7 +7954,7 @@ export const CARDS: SecCard[] = [
     questionText: "The article describes a mini-company developed by students. Give details. (Par. 1)",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":4,"options":["A school in Roding/Bayern.","They work before and after school.","It’s their own company.","It is a coffee shop/café for students.","It was developed by 21 girls and boys/ Class 10b.","They developed the company/it at the beginning of the school year.","Their class teacher helped.","Their maths teacher helped.","They started the mini-company/it two months ago.","It is called Essbar."],"perOptionSteps":[4,3,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":4,"options":["A school in Roding/Bayern.","They work before and after school.","It’s their own company.","It is a coffee shop/café for students.","It was developed by 21 girls and boys/ Class 10b.","They developed the company/it at the beginning of the school year.","Their class teacher helped.","Their maths teacher helped.","They started the mini-company/it two months ago.","It is called Essbar."],"perOptionSteps":[4,3,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7967,7 +7967,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2014 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -7980,7 +7980,7 @@ export const CARDS: SecCard[] = [
     questionText: "The mini-company requires a lot of organisation. Give three examples of the tasks involved. (Par. 2)",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":4,"options":["Business plan","Organisation","Capital","Contracts","Insurance","Two students were appointed managers.","They assign the duties.","Kitchen work","Waitressing","Decoration","Advertising","Marketing","Finances/money","A rotation system","Everyone in the class must work/ be involved."],"perOptionSteps":[4,3,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":4,"options":["Business plan","Organisation","Capital","Contracts","Insurance","Two students were appointed managers.","They assign the duties.","Kitchen work","Waitressing","Decoration","Advertising","Marketing","Finances/money","A rotation system","Everyone in the class must work/ be involved."],"perOptionSteps":[4,3,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7993,7 +7993,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2014 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -8006,7 +8006,7 @@ export const CARDS: SecCard[] = [
     questionText: "How were the students able to minimise the initial costs? (Par. 3)",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":4,"options":["Local companies/firms helped them.","Local/private people helped them.","They didn’t have to buy/were given chairs.","They didn’t have to buy/were given tables.","They didn’t have to buy/were given electrical appliances.","Parents gave them plates.","Parents gave them glasses .","Parents gave them cutlery.","Students/they made the logo in art class.","Students/they set/designed their menu in IT class."],"perOptionSteps":[4,3,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":4,"options":["Local companies/firms helped them.","Local/private people helped them.","They didn’t have to buy/were given chairs.","They didn’t have to buy/were given tables.","They didn’t have to buy/were given electrical appliances.","Parents gave them plates.","Parents gave them glasses .","Parents gave them cutlery.","Students/they made the logo in art class.","Students/they set/designed their menu in IT class."],"perOptionSteps":[4,3,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -8019,7 +8019,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2014 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -8032,7 +8032,7 @@ export const CARDS: SecCard[] = [
     questionText: "The EssBar has produced an interesting menu. Give examples of the food and drinks on offer. (Par. 4)",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Food: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme heads this list “Food”. Any SIX details: Any three food items: (4 marks: 2, 1, 1) and Any three drink items: (4 marks: 2, 1, 1)", group: {"claimMax":3,"perOption":2,"options":["Breakfast","Bread rolls","Butter","Jam","Fruit","Pretzels","Cake(s)","Biscuits"],"perOptionSteps":[2,1,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "Food: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme heads this list “Food”. Any SIX details: Any three food items: (4 marks: 2, 1, 1) and Any three drink items: (4 marks: 2, 1, 1)", group: {"claimMax":3,"perOption":2,"options":["Breakfast","Bread rolls","Butter","Jam","Fruit","Pretzels","Cake(s)","Biscuits"],"perOptionSteps":[2,1,1]} },
     { id: "r-2", kind: "anyN", verbatim: "Drinks: the answers the scheme accepts", marks: null, contextNote: "The scheme heads this list “Drinks”.", group: {"claimMax":3,"perOption":2,"options":["Tea","Coffee","Hot chocolate/cocoa","Water","Banana milk (shake)","Strawberry milk (shake)"],"perOptionSteps":[2,1,1]} },
     ],
     sourceMaterial: {
@@ -8046,7 +8046,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2014 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -8059,7 +8059,7 @@ export const CARDS: SecCard[] = [
     questionText: "What did the students do before they compiled the menu for the EssBar? (Par. 4)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "ONE of the following details: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme heads this list “ONE of the following details”.", group: {"claimMax":1,"perOption":4,"options":["Market analysis/research","A survey/questionnaire","They asked students/teachers what they would like to eat/drink."]} },
+    { id: "r-1", kind: "anyN", verbatim: "ONE of the following details: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme heads this list “ONE of the following details”.", group: {"claimMax":1,"perOption":4,"options":["Market analysis/research","A survey/questionnaire","They asked students/teachers what they would like to eat/drink."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -8072,7 +8072,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2014 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -8085,7 +8085,7 @@ export const CARDS: SecCard[] = [
     questionText: "The EssBar is not just an alternative to the canteen. Name two other ways in which it is successful. (Par. 5)",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme prints “N.B. If “during break” is missing: 2 marks only” after “They deliver/bring coffee to the staff room/teachers during break.”: “They deliver/bring coffee to the staff room/teachers” is paid 2 marks, in place of that answer, never beside it.", group: {"claimMax":2,"perOption":5,"options":["They deliver/bring coffee to the staff room/teachers during break.","Catering for parents’ evenings.","Catering for school concerts.","They had a Christmas market.","They deliver/bring coffee to the staff room/teachers"],"perOptionSteps":[5,3],"optionMarks":[5,5,5,5,2],"optionOf":[null,null,null,null,0]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme prints “N.B. If “during break” is missing: 2 marks only” after “They deliver/bring coffee to the staff room/teachers during break.”: “They deliver/bring coffee to the staff room/teachers” is paid 2 marks, in place of that answer, never beside it.", group: {"claimMax":2,"perOption":5,"options":["They deliver/bring coffee to the staff room/teachers during break.","Catering for parents’ evenings.","Catering for school concerts.","They had a Christmas market.","They deliver/bring coffee to the staff room/teachers"],"perOptionSteps":[5,3],"optionMarks":[5,5,5,5,2],"optionOf":[null,null,null,null,0]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -8098,7 +8098,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2014 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -8111,7 +8111,7 @@ export const CARDS: SecCard[] = [
     questionText: "How do the students intend to spend the profit they make? (Par. 6)",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "criterion", verbatim: "They will go on a school tour (5 marks) to Italy (3 marks)", marks: 8, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", permittedMarks: [0,1,2,3,4,5,6,7,8], parts: [{"id":"p1","verbatim":"They will go on a school tour","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"p2","verbatim":"to Italy","marks":3,"permittedMarks":[0,1,2,3]}] },
+    { id: "r-1", kind: "criterion", verbatim: "They will go on a school tour (5 marks) to Italy (3 marks)", marks: 8, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", permittedMarks: [0,1,2,3,4,5,6,7,8], parts: [{"id":"p1","verbatim":"They will go on a school tour","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"p2","verbatim":"to Italy","marks":3,"permittedMarks":[0,1,2,3]}] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -8124,7 +8124,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2014 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -8137,7 +8137,7 @@ export const CARDS: SecCard[] = [
     questionText: "Based on TEXT II, indicate whether the following statements are true or false. Put a tick ( ) in the appropriate boxes.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":1,"options":["23 Mädchen und Jungen hatten die Idee für die Mini-Firma. — False","Die EssBar wurde vor zwei Monaten geöffnet. — True","Die EssBar befindet sich im zweiten Stock der Schule. — False","Die Schüler mussten alle Möbel selber kaufen. — False","Mit dem Gewinn finanzieren sie eine Klassenreise. — True"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":1,"options":["23 Mädchen und Jungen hatten die Idee für die Mini-Firma. — False","Die EssBar wurde vor zwei Monaten geöffnet. — True","Die EssBar befindet sich im zweiten Stock der Schule. — False","Die Schüler mussten alle Möbel selber kaufen. — False","Mit dem Gewinn finanzieren sie eine Klassenreise. — True"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -8150,7 +8150,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2014 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -8163,7 +8163,7 @@ export const CARDS: SecCard[] = [
     questionText: "According to the introduction what can you do with a smartphone? Give three details.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":4,"options":["Make phonecalls","Text friends","Find out what’s new","Check status / update/go on Facebook/Twitter","Upload / share / post photos"],"perOptionSteps":[4,3,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":4,"options":["Make phonecalls","Text friends","Find out what’s new","Check status / update/go on Facebook/Twitter","Upload / share / post photos"],"perOptionSteps":[4,3,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -8176,7 +8176,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2014 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -8189,7 +8189,7 @@ export const CARDS: SecCard[] = [
     questionText: "What problems does David have on the first day without his phone? Give details. (Par. 1)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":3,"options":["He has no alarm (clock).","His mother has to wake him up.","He was nearly late for school.","He was nearly late for an English test.","It’s hard to find someone without texting .","He found it difficult to find his girlfriend in the disco."],"perOptionSteps":[3,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":3,"options":["He has no alarm (clock).","His mother has to wake him up.","He was nearly late for school.","He was nearly late for an English test.","It’s hard to find someone without texting .","He found it difficult to find his girlfriend in the disco."],"perOptionSteps":[3,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -8202,7 +8202,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2014 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -8215,7 +8215,7 @@ export const CARDS: SecCard[] = [
     questionText: "How is David’s evening different when he goes out without his phone? Give details. (Par. 2)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":1,"perOption":4,"options":["He doesn’t send text messages.","He doesn’t check his Facebook.","He talks to his friends.","He doesn’t type on his mobile."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":1,"perOption":4,"options":["He doesn’t send text messages.","He doesn’t check his Facebook.","He talks to his friends.","He doesn’t type on his mobile."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -8228,7 +8228,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2014 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -8241,7 +8241,7 @@ export const CARDS: SecCard[] = [
     questionText: "On the fifth day of the experiment David experiences some difficulties. Explain, giving three details. (Par. 3)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":3,"options":["It was snowing.","The road was icy/it was minus 3.","The car in front braked.","A car had skidded/went off the road/ into a field.","His mobile is at home/he doesn’t have his mobile/ he has no means of making contact.","Another driver has to contact the police."],"perOptionSteps":[3,2,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":3,"options":["It was snowing.","The road was icy/it was minus 3.","The car in front braked.","A car had skidded/went off the road/ into a field.","His mobile is at home/he doesn’t have his mobile/ he has no means of making contact.","Another driver has to contact the police."],"perOptionSteps":[3,2,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -8254,7 +8254,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2014 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -8267,7 +8267,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does David realise on the last day of his experiment? (Par. 4)",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":4,"options":["He is glad/looking forward to tomorrow.","He’ll be able to text.","He’ll be able to go on Twitter.","He can survive/manage without his mobile phone.","It is difficult without a mobile phone.","There is life without a mobile phone."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":4,"options":["He is glad/looking forward to tomorrow.","He’ll be able to text.","He’ll be able to go on Twitter.","He can survive/manage without his mobile phone.","It is difficult without a mobile phone.","There is life without a mobile phone."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -8280,7 +8280,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2014 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -8293,7 +8293,7 @@ export const CARDS: SecCard[] = [
     questionText: "Read the following sentences arising from the\narticle (Text III). Indicate your answer in all\ncases by writing the correct letter (a), (b), (c)\nor (d) in the box provided.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":2,"options":["1 — B","2 — A","3 — C","4 — D","5 — C"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":2,"options":["1 — B","2 — A","3 — C","4 — D","5 — C"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -8306,7 +8306,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2014 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -8319,7 +8319,7 @@ export const CARDS: SecCard[] = [
     questionText: "Look at the compound words below, which are underlined in TEXT I. Say which two words each compound is made up of and what the underlined words in the text mean. Garten + Terrasse = paitió gairdín = garden terrace/patio (i) Gartenterrasse (Abschnitt 1) (ii) Zimmerschlüssel (Abschnitt 1) (iii) Feriengäste (Abschnitt 2) (iv) langhaarig (Abschnitt 3) (v) Abendessen (Abschnitt 4) (vi) Kopfschmerzen (Abschnitt 5)",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":5,"perOption":2,"options":["(ii) Zimmer + Schlüssel (1) room key (1)","(iii) Ferien + Gäste (1) holiday maker(s)/guest(s)/tourist(s) (1)","(iv) lang + haarig (1) long hair(ed) (1)","(v) Abend + Essen (1) dinner/evening meal/supper (1)","(vi) Kopf + Schmerzen (1) headache (1)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each.", group: {"claimMax":5,"perOption":2,"options":["(ii) Zimmer + Schlüssel (1) room key (1)","(iii) Ferien + Gäste (1) holiday maker(s)/guest(s)/tourist(s) (1)","(iv) lang + haarig (1) long hair(ed) (1)","(v) Abend + Essen (1) dinner/evening meal/supper (1)","(vi) Kopf + Schmerzen (1) headache (1)"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -8329,7 +8329,7 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC German 2014 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Work from the sentences exactly as the examination printed them. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Work from the sentences exactly as the examination printed them."
     },
     additionalSourceMaterials: [
           {
@@ -8356,7 +8356,7 @@ export const CARDS: SecCard[] = [
     questionText: "The sentences below are based on the content of TEXT I. Each sentence requires a preposition. Four prepositions are given in each case. Circle the correct preposition. Er fuhr mit / zu / auf / nach dem Lift in den zweiten Stock. Viele Menschen gingen in / beim / am / um Abend spazieren. Die Leute in der Lobby kamen mit / zu / nach / aus verschiedenen Ländern. Die Hotelgäste warteten bei / nach / auf / zu ihr Abendessen. Beim Abendessen bleibt Aschenbach nicht lange auf dem / am / neben dem / zu dem Tisch sitzen.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme reprints each sentence with the right preposition circled, prices them together, \"(5 marks: 5 x 1 mark)\", and each answer is shown here after its sentence's opening words. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":5,"perOption":1,"options":["Er fuhr — mit","Viele Menschen gingen — am","Die Leute in der Lobby kamen — aus","Die Hotelgäste warteten — auf","Beim Abendessen bleibt Aschenbach nicht lange — am"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme reprints each sentence with the right preposition circled, prices them together, \"(5 marks: 5 x 1 mark)\", and each answer is shown here after its sentence's opening words.", group: {"claimMax":5,"perOption":1,"options":["Er fuhr — mit","Viele Menschen gingen — am","Die Leute in der Lobby kamen — aus","Die Hotelgäste warteten — auf","Beim Abendessen bleibt Aschenbach nicht lange — am"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -8366,7 +8366,7 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC German 2014 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Work from the sentences exactly as the examination printed them. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Work from the sentences exactly as the examination printed them."
     },
     additionalSourceMaterials: [
           {
@@ -8658,7 +8658,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, German 2014 Ordinary Level, pp.21-23 — © State Examinations Commission.",
     id: "de-2014-ol-sp-a", topicId: "german-7-2", conceptId: "writing-letter-robert-german-friend-who",
     section: "SP", questionRef: "2014 OL Section SP Q(a)",
-    questionText: "You are writing a letter to Robert/a, your German friend who sent you a present for your eighteenth birthday.\nFirstly, complete the first paragraph of the letter by correctly inserting the sentence halves given in the box below. Then complete the second part of the letter following the guidelines below and writing 80 – 100 words.\nzum Geburtstag bekommen Dún na nGall / Donegal, den 13. Juni 2014\n• Say that you have a summer job. Give details about it (pay, working hours, what you do…).\n• Tell your friend that you want to buy a car with the money from your summer job. Mention make/model/age and price of the car.\n• Give details about what you can do when you have your own car.\n• Tell your friend that you will post a picture of your new car on your Facebook page.\n• Say how much time you spend on the internet and ask Robert/a how many followers (Follower)\nhe/she has on Twitter.\n• Write a suitable closing sentence.",
+    questionText: "You are writing a letter to Robert/a, your German friend who sent you a present for your eighteenth birthday.\nFirstly, complete the first paragraph of the letter by correctly inserting the sentence halves given in the box below. Then complete the second part of the letter following the guidelines below and writing 80 – 100 words.\n\ndarüber gefreut\nzum Geburtstag bekommen\nfür ein Auto\ndas du mir geschickt hast\nMeine Eltern zahlen\n\nDún na nGall / Donegal, den 13. Juni 2014\nLiebe(r) Robert/Roberta, vielen Dank für das Geschenk, __________. Ich habe mich sehr __________. Ich habe viele Geschenke und Geld __________, weil ich __________ spare. __________ für die Fahrschule.\n\n• Say that you have a summer job. Give details about it (pay, working hours, what you do…).\n• Tell your friend that you want to buy a car with the money from your summer job. Mention make/model/age and price of the car.\n• Give details about what you can do when you have your own car.\n• Tell your friend that you will post a picture of your new car on your Facebook page.\n• Say how much time you spend on the internet and ask Robert/a how many followers (Follower) he/she has on Twitter.\n\nWrite a suitable closing sentence.",
     totalMarks: 25,
     rubric: {
           "system": "french",
@@ -8845,7 +8845,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, German 2014 Ordinary Level — © State Examinations Commission.",
     id: "de-2014-ol-sp-a-fill", topicId: "german-7-2", conceptId: "firstly-complete-first-paragraph-letter-correctly",
     section: "SP", questionRef: "2014 OL Section SP Q(a) — the phrases in the box",
-    questionText: "Firstly, complete the first paragraph of the letter by correctly inserting the sentence halves given in the box below.",
+    questionText: "Firstly, complete the first paragraph of the letter by correctly inserting the sentence halves given in the box below.\n\ndarüber gefreut\nzum Geburtstag bekommen\nfür ein Auto\ndas du mir geschickt hast\nMeine Eltern zahlen\n\nDún na nGall / Donegal, den 13. Juni 2014\nLiebe(r) Robert/Roberta, vielen Dank für das Geschenk, __________. Ich habe mich sehr __________. Ich habe viele Geschenke und Geld __________, weil ich __________ spare. __________ für die Fahrschule.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
     { id: "r-1", kind: "point", verbatim: "das du mir geschickt hast", marks: 1, contextNote: "The scheme prices the phrases on their own line: “St. (5) Complete the first paragraph by inserting the appropriate sentence halves. (5 x 1 mark)”" },
@@ -8873,7 +8873,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, German 2014 Ordinary Level, pp.21-24 — © State Examinations Commission.",
     id: "de-2014-ol-sp-b", topicId: "german-7-4", conceptId: "story-german-describes-happens-pictures-below",
     section: "SP", questionRef: "2014 OL Section SP Q(b)",
-    questionText: "Write a story, in German, which describes what happens in the pictures below. Firstly, complete the account of the first picture by correctly inserting the sentence halves from the box on the facing page. Then give a short account of the remaining pictures in 80 – 100 words. You may use the present tense.",
+    questionText: "Write a story, in German, which describes what happens in the pictures below. Firstly, complete the account of the first picture by correctly inserting the sentence halves from the box on the facing page. Then give a short account of the remaining pictures in 80 – 100 words. You may use the present tense.\n\ner eine gute Note bekommen will\ngerade die Englischprüfung\ndas Abitur begonnen\nder fünfte Mai\nziemlich schwer\n\nHeute ist__________. In Sebastians Schule hat __________. Sebastian macht __________. Die Prüfung ist __________. und Sebastian ist gestresst, weil __________ .",
     totalMarks: 25,
     rubric: {
           "system": "french",
@@ -9008,7 +9008,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, German 2014 Ordinary Level — © State Examinations Commission.",
     id: "de-2014-ol-sp-b-fill", topicId: "german-7-4", conceptId: "firstly-complete-account-first-picture-correctly",
     section: "SP", questionRef: "2014 OL Section SP Q(b) — the phrases in the box",
-    questionText: "Firstly, complete the account of the first picture by correctly inserting the sentence halves from the box on the facing page.",
+    questionText: "Firstly, complete the account of the first picture by correctly inserting the sentence halves from the box on the facing page.\n\ner eine gute Note bekommen will\ngerade die Englischprüfung\ndas Abitur begonnen\nder fünfte Mai\nziemlich schwer\n\nHeute ist__________. In Sebastians Schule hat __________. Sebastian macht __________. Die Prüfung ist __________. und Sebastian ist gestresst, weil __________ .",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
     { id: "r-1", kind: "point", verbatim: "der fünfte Mai", marks: 1, contextNote: "The scheme prices the phrases on their own line: “St. (5) Complete the first paragraph by inserting the appropriate sentence halves. (5 x 1 mark)”" },
@@ -9812,7 +9812,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do we learn about Conny from the form she has to complete? (lines 1 – 6)",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":4,"options":["Her second name/her surname / She is (Conny) Lebermann.","Her age/ She is 16.","The type of school she attends/ She attends a Hauptschule/a secondary school.","She would like to be a shop/sales assistant/ to work in a shop.","She likes listening to music / likes hanging around."],"perOptionSteps":[4,3,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":4,"options":["Her second name/her surname / She is (Conny) Lebermann.","Her age/ She is 16.","The type of school she attends/ She attends a Hauptschule/a secondary school.","She would like to be a shop/sales assistant/ to work in a shop.","She likes listening to music / likes hanging around."],"perOptionSteps":[4,3,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -9824,7 +9824,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2015 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -9837,7 +9837,7 @@ export const CARDS: SecCard[] = [
     questionText: "Conny’s visit to the state employment agency is a negative experience for her. Give details. (lines 13 – 27)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. N.B. Accept “racist attitude” as a global description of the woman’s comments/behaviour.", group: {"claimMax":2,"perOption":3,"options":["The woman there gets on her nerves.","The woman believes/people believe she is a foreigner.","The woman calls her neighbourhood/estate “Ameisensiedlung” / “Little Chicago” / the woman has a negative opinion about/insults her neighbourhood / estate.","The woman is arrogant.","She jumps up angrily/violently/abrubtly.","The woman’s coffee mug is knocked over.","Conny storms out of the room.","She (only) wants to go home.","She doesn’t want to go for pizza."],"perOptionSteps":[3,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. N.B. Accept “racist attitude” as a global description of the woman’s comments/behaviour.", group: {"claimMax":2,"perOption":3,"options":["The woman there gets on her nerves.","The woman believes/people believe she is a foreigner.","The woman calls her neighbourhood/estate “Ameisensiedlung” / “Little Chicago” / the woman has a negative opinion about/insults her neighbourhood / estate.","The woman is arrogant.","She jumps up angrily/violently/abrubtly.","The woman’s coffee mug is knocked over.","Conny storms out of the room.","She (only) wants to go home.","She doesn’t want to go for pizza."],"perOptionSteps":[3,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -9849,7 +9849,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2015 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -9862,7 +9862,7 @@ export const CARDS: SecCard[] = [
     questionText: "What details are given about Conny’s neighbourhood, the Ameisensiedlung? Mention four. (lines 28 – 40)",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":4,"perOption":4,"options":["It is half an hour (by tram) from the city centre.","It consists of high-rise buildings / apartment blocks/complex.","Poor people live there / people living here can’t afford to live in a better area.","It was planned/started/built twelve years ago/it is twelve years old.","It was planned as a modern neighbourhood/estate/part of the city.","There were supposed to be green fields/areas./There are no green areas.","There were supposed to be play grounds.","There are no play grounds.","Many children live there.","Nobody wants the people who live here./The people who live here are unwanted by anyone else."],"perOptionSteps":[4,3,2,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":4,"perOption":4,"options":["It is half an hour (by tram) from the city centre.","It consists of high-rise buildings / apartment blocks/complex.","Poor people live there / people living here can’t afford to live in a better area.","It was planned/started/built twelve years ago/it is twelve years old.","It was planned as a modern neighbourhood/estate/part of the city.","There were supposed to be green fields/areas./There are no green areas.","There were supposed to be play grounds.","There are no play grounds.","Many children live there.","Nobody wants the people who live here./The people who live here are unwanted by anyone else."],"perOptionSteps":[4,3,2,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -9874,7 +9874,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2015 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -9887,7 +9887,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe Conny’s building and flat.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Her building and flat: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme heads this list “Her building and flat”.", group: {"claimMax":2,"perOption":3,"options":["It’s grey","On the fifth floor","A two-roomed (apartment) (Allow: ‘two-bedroomed’)","The elevator/lift doesn’t work / never works.","The stairs/steps are dirty.","There is graffiti."],"perOptionSteps":[3,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "Her building and flat: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme heads this list “Her building and flat”.", group: {"claimMax":2,"perOption":3,"options":["It’s grey","On the fifth floor","A two-roomed (apartment) (Allow: ‘two-bedroomed’)","The elevator/lift doesn’t work / never works.","The stairs/steps are dirty.","There is graffiti."],"perOptionSteps":[3,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -9899,7 +9899,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2015 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -9912,7 +9912,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give details about her family.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Her family: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme heads this list “Her family”.", group: {"claimMax":2,"perOption":3,"options":["There are four in her family.","Her mother is thirty years old.","Her mother is unemployed.","She has two brothers.","Her brothers are in school / go to school."],"perOptionSteps":[3,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "Her family: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme heads this list “Her family”.", group: {"claimMax":2,"perOption":3,"options":["There are four in her family.","Her mother is thirty years old.","Her mother is unemployed.","She has two brothers.","Her brothers are in school / go to school."],"perOptionSteps":[3,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -9924,7 +9924,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2015 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -9937,7 +9937,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe Conny’s three closest friends. (lines 54 – 68)",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Andi: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme heads this list “Andi”.", group: {"claimMax":2,"perOption":2,"options":["He is cool/the coolest.","He is her best mate.","He does great graffiti.","The police greet him / call him by his name / know him well."],"perOptionSteps":[2,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "Andi: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme heads this list “Andi”.", group: {"claimMax":2,"perOption":2,"options":["He is cool/the coolest.","He is her best mate.","He does great graffiti.","The police greet him / call him by his name / know him well."],"perOptionSteps":[2,1]} },
     { id: "r-2", kind: "anyN", verbatim: "Benni: the answers the scheme accepts", marks: null, contextNote: "The scheme heads this list “Benni”.", group: {"claimMax":2,"perOption":2,"options":["Benni is tall/big.","He is strong.","He is a softie/sensitive.","He tries to help others/everyone.","He sees that she is hungry.","He gives her half of/some of /a piece of his pizza."],"perOptionSteps":[2,1]} },
     { id: "r-3", kind: "anyN", verbatim: "Michi: the answers the scheme accepts", marks: null, contextNote: "The scheme heads this list “Michi”.", group: {"claimMax":2,"perOption":2,"options":["He is intelligent.","He discusses politics.","He goes to the theatre.","He reads the papers.","He has dreadlocks.","He wears a Che Guevara T-Shirt."],"perOptionSteps":[2,1]} },
     ],
@@ -9951,7 +9951,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2015 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -9964,7 +9964,7 @@ export const CARDS: SecCard[] = [
     questionText: "Choose a suitable heading from the box for each\nnumbered paragraph of TEXT I. Explain briefly\nin English what the heading for each paragraph\nmeans.",
     tariffModel: {"kind":"fixed"}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":8,"perOption":2,"options":["Connys Stadtteil","Conny describes her neighbourhood/estate/part/area of the city/where she lives","Kein Essen im Haus","There is nothing to eat in the fridge/at home","Jungs – keine Mädchen","Only boys – no girls/She has just boys as friends/she doesn’t have any girls as friends","Gute Freunde teilen alles","Good friends share everything"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":8,"perOption":2,"options":["Connys Stadtteil","Conny describes her neighbourhood/estate/part/area of the city/where she lives","Kein Essen im Haus","There is nothing to eat in the fridge/at home","Jungs – keine Mädchen","Only boys – no girls/She has just boys as friends/she doesn’t have any girls as friends","Gute Freunde teilen alles","Good friends share everything"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -9976,7 +9976,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2015 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -9989,7 +9989,7 @@ export const CARDS: SecCard[] = [
     questionText: "What belongs together?\nIndicate your answer in all cases by\ninserting the letters which correspond to\nthe numbers in the box below. In case of\ndoubt, check with TEXT I.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":1,"options":["2 — E","3 — F","4 — C","5 — A","6 — D"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":1,"options":["2 — E","3 — F","4 — C","5 — A","6 — D"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10001,7 +10001,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2015 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -10014,7 +10014,7 @@ export const CARDS: SecCard[] = [
     questionText: "What information does the introduction give about the people leaving Germany?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. N.B. Two of the three countries must be correct for the available mark(s)", group: {"claimMax":3,"perOption":3,"options":["The number (of emigrants) has reached new records.","More Germans are going abroad.","(They are) young people","(They are) highly qualified people","(They are) looking for good / better paid jobs","They emigrate to: Switzerland, North America, Great Britain."],"perOptionSteps":[3,2,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. N.B. Two of the three countries must be correct for the available mark(s)", group: {"claimMax":3,"perOption":3,"options":["The number (of emigrants) has reached new records.","More Germans are going abroad.","(They are) young people","(They are) highly qualified people","(They are) looking for good / better paid jobs","They emigrate to: Switzerland, North America, Great Britain."],"perOptionSteps":[3,2,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10027,7 +10027,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2015 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -10040,7 +10040,7 @@ export const CARDS: SecCard[] = [
     questionText: "What type of person is choosing to emigrate? (Par. 1)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":3,"options":["People who want a university career in the US.","People who want a manager job in Switzerland.","Under 35","(Most of them are) childless","(65 % of them) have a university diploma","(60 % of them) are men","Doctors","Computer specialists","Scientists"],"perOptionSteps":[3,2,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":3,"options":["People who want a university career in the US.","People who want a manager job in Switzerland.","Under 35","(Most of them are) childless","(65 % of them) have a university diploma","(60 % of them) are men","Doctors","Computer specialists","Scientists"],"perOptionSteps":[3,2,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10053,7 +10053,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2015 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -10066,7 +10066,7 @@ export const CARDS: SecCard[] = [
     questionText: "What are their reasons for this decision? (Par. 2)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":3,"options":["They want to get/make/have a career.","They see/there are better chances abroad.","Taxes are high.","Too much bureaucracy","Working day is long.","They want to see new things/something new.","They want to earn a lot of money.","They want to take advantage of the global market."],"perOptionSteps":[3,2,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":3,"options":["They want to get/make/have a career.","They see/there are better chances abroad.","Taxes are high.","Too much bureaucracy","Working day is long.","They want to see new things/something new.","They want to earn a lot of money.","They want to take advantage of the global market."],"perOptionSteps":[3,2,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10079,7 +10079,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2015 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -10092,7 +10092,7 @@ export const CARDS: SecCard[] = [
     questionText: "What effect will ongoing emigration have on Germany’s job market? (Par. 3)",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":1,"perOption":2,"options":["By / In 2016, (1) 70 000 scientists / 85 000 engineers will be missing/be needed. (1)","German companies/Germany/ will recruit (1) from abroad / from Ireland. (1)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":1,"perOption":2,"options":["By / In 2016, (1) 70 000 scientists / 85 000 engineers will be missing/be needed. (1)","German companies/Germany/ will recruit (1) from abroad / from Ireland. (1)"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10105,7 +10105,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2015 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -10118,7 +10118,7 @@ export const CARDS: SecCard[] = [
     questionText: "Based on TEXT II, indicate whether the following statements are true or false.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1-1", kind: "point", verbatim: "True", marks: 2, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The answer to statement 1, in the order the examination prints them." },
+    { id: "r-1-1", kind: "point", verbatim: "True", marks: 2, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The answer to statement 1, in the order the examination prints them." },
     { id: "r-1-2", kind: "point", verbatim: "False", marks: 2, contextNote: "The answer to statement 2, in the order the examination prints them." },
     { id: "r-1-3", kind: "point", verbatim: "False", marks: 2, contextNote: "The answer to statement 3, in the order the examination prints them." },
     { id: "r-1-4", kind: "point", verbatim: "True", marks: 2, contextNote: "The answer to statement 4, in the order the examination prints them." },
@@ -10135,7 +10135,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2015 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -10148,7 +10148,7 @@ export const CARDS: SecCard[] = [
     questionText: "Benedikt wants to take time out before he starts college. What does he want to do? How does he prepare for this? (Par. 1)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "What: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme heads this list “What”.", group: {"claimMax":1,"perOption":2,"options":["To travel","A social project"]} },
+    { id: "r-1", kind: "anyN", verbatim: "What: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme heads this list “What”.", group: {"claimMax":1,"perOption":2,"options":["To travel","A social project"]} },
     { id: "r-2", kind: "anyN", verbatim: "How: the answers the scheme accepts", marks: null, contextNote: "The scheme heads this list “How”. The scheme prints “Allow global “he asks himself questions” = 1 mark”: “he asks himself questions” is one of these answers, paid 1 mark.", group: {"claimMax":2,"perOption":3,"options":["He searches the internet/on ausland.org.","(He wonders) where he should travel to.","(He wonders) what kind of a project he wants to do.","(He wonders) how long he wants to stay.","he asks himself questions"],"perOptionSteps":[3,1],"optionMarks":[3,3,3,3,1]} },
     ],
     sourceMaterial: {
@@ -10162,7 +10162,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2015 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -10175,7 +10175,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe the project he chooses. (Par. 2)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":2,"options":["Teaching (1) English (1)","From first class (1) up to eighth class (1)","At a primary (1) and secondary school (1)","In Mombasa/Kenya (1) for 8 weeks (1)","He has to pay/it costs (1) 400 Euro. (1)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":2,"options":["Teaching (1) English (1)","From first class (1) up to eighth class (1)","At a primary (1) and secondary school (1)","In Mombasa/Kenya (1) for 8 weeks (1)","He has to pay/it costs (1) 400 Euro. (1)"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10188,7 +10188,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2015 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -10201,7 +10201,7 @@ export const CARDS: SecCard[] = [
     questionText: "Upon arrival in Kenya he gets a surprise. Give details. (Par. 3)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":3,"options":["He stays with a German host.","At a beautiful beach.","His work/He starts in the second week.","He goes on trips.","He gets to know/sees a lot of Mombasa/the (surrounding) area."],"perOptionSteps":[3,2,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":3,"options":["He stays with a German host.","At a beautiful beach.","His work/He starts in the second week.","He goes on trips.","He gets to know/sees a lot of Mombasa/the (surrounding) area."],"perOptionSteps":[3,2,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10214,7 +10214,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2015 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -10227,7 +10227,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give details about the school and his first day there. (Par. 4)",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme prints these under the headings “(a) The school”, “(b) The first day”, in the order shown. N.B. The four details cannot all come from the same category (a) and (b) i.e. only a maximum of three details is allowed from one category, the fourth detail must come from the other category. N.B. Point 4 above can be accepted as a “first day” detail", group: {"claimMax":4,"perOption":3,"options":["The school consists of three buildings.","Eight classrooms / two buildings contain classrooms.","A room for teachers","37 in his class / his class is much bigger than in his school in Stuttgart.","He is shocked.","The students all smile at him/are friendly to him.","They want to know where he is from.","They sing a Kenyan song for him.","They say ‘welcome’ in German//he feels /is made welcome."],"perOptionSteps":[3,2,1,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme prints these under the headings “(a) The school”, “(b) The first day”, in the order shown. N.B. The four details cannot all come from the same category (a) and (b) i.e. only a maximum of three details is allowed from one category, the fourth detail must come from the other category. N.B. Point 4 above can be accepted as a “first day” detail", group: {"claimMax":4,"perOption":3,"options":["The school consists of three buildings.","Eight classrooms / two buildings contain classrooms.","A room for teachers","37 in his class / his class is much bigger than in his school in Stuttgart.","He is shocked.","The students all smile at him/are friendly to him.","They want to know where he is from.","They sing a Kenyan song for him.","They say ‘welcome’ in German//he feels /is made welcome."],"perOptionSteps":[3,2,1,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10240,7 +10240,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2015 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -10253,7 +10253,7 @@ export const CARDS: SecCard[] = [
     questionText: "During his time as a teacher, Benedikt learns a lot from his pupils. Give two examples. (Par. 6)",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme prints “N.B. Problem = 1 mark only” after “He learns about problems.”: “Problem” is paid 1 mark, in place of that answer, never beside it.", group: {"claimMax":2,"perOption":3,"options":["He learns about the country.","He learns about the people / the population.","He learns about the lifestyle of the Kenyans/the European immigrants.","He learns about problems.","He learns about the discrepancy between poverty and wealth.","He gets a new impression of Kenya.","He has learned to say ‘thank you’ in the local language.","Problem"],"perOptionSteps":[3,2],"optionMarks":[3,3,3,3,3,3,3,1],"optionOf":[null,null,null,null,null,null,null,3]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme prints “N.B. Problem = 1 mark only” after “He learns about problems.”: “Problem” is paid 1 mark, in place of that answer, never beside it.", group: {"claimMax":2,"perOption":3,"options":["He learns about the country.","He learns about the people / the population.","He learns about the lifestyle of the Kenyans/the European immigrants.","He learns about problems.","He learns about the discrepancy between poverty and wealth.","He gets a new impression of Kenya.","He has learned to say ‘thank you’ in the local language.","Problem"],"perOptionSteps":[3,2],"optionMarks":[3,3,3,3,3,3,3,1],"optionOf":[null,null,null,null,null,null,null,3]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10266,7 +10266,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2015 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -10279,7 +10279,7 @@ export const CARDS: SecCard[] = [
     questionText: "Complete the following sentences which are\nbased on the article (TEXT III). Indicate your\nanswer in all cases by writing the correct letter\n(a), (b), (c) or (d) in the box provided.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":2,"options":["1 — C","2 — C","3 — D","4 — D","5 — A"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":2,"options":["1 — C","2 — C","3 — D","4 — D","5 — A"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10292,7 +10292,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2015 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -10305,7 +10305,7 @@ export const CARDS: SecCard[] = [
     questionText: "Fill in the grid below, using the information from paragraphs 4, 5 and 6.",
     tariffModel: {"kind":"fixed"}, totalMarks: 30,
     rows: [
-    { id: "r-1", kind: "criterion", verbatim: "Julia Saathoff", marks: 4, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme answers this in a table, a column for each person and a row for each field; each column is a row here, each of its cells a part at its printed mark, and a cell that prints a choice of its own is a list.", permittedMarks: [0,1,2,3,4], parts: [{"id":"p1","verbatim":"Working where? — London","marks":2,"permittedMarks":[0,1,2]},{"id":"p2","verbatim":"Profession: — Project manager / architect","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "r-1", kind: "criterion", verbatim: "Julia Saathoff", marks: 4, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme answers this in a table, a column for each person and a row for each field; each column is a row here, each of its cells a part at its printed mark, and a cell that prints a choice of its own is a list.", permittedMarks: [0,1,2,3,4], parts: [{"id":"p1","verbatim":"Working where? — London","marks":2,"permittedMarks":[0,1,2]},{"id":"p2","verbatim":"Profession: — Project manager / architect","marks":2,"permittedMarks":[0,1,2]}] },
     { id: "r-2", kind: "anyN", verbatim: "Julia Saathoff — Reason for/ advantages of leaving Germany: the answers the scheme accepts", marks: null, contextNote: "The scheme prints, in Julia Saathoff’s column: “Any 1 detail: 6 marks”.", group: {"claimMax":1,"perOption":6,"options":["Couldn’t find a job where she is happy","Loves her work/job","Friendly atmosphere / lots of friends","Colleagues call each other by first name"]} },
     { id: "r-3", kind: "criterion", verbatim: "Hans Latta", marks: 4, permittedMarks: [0,1,2,3,4], parts: [{"id":"p1","verbatim":"Working where? — Austria / Graz","marks":2,"permittedMarks":[0,1,2]},{"id":"p2","verbatim":"Profession: — Business man / Started own business","marks":2,"permittedMarks":[0,1,2]}] },
     { id: "r-4", kind: "anyN", verbatim: "Hans Latta — Reason for/ advantages of leaving Germany: the answers the scheme accepts", marks: null, contextNote: "The scheme prints, in Hans Latta’s column: “Any 1 detail: 6 marks”.", group: {"claimMax":1,"perOption":6,"options":["Easy to start your own business/company","Got kindergarten places for children","Can go skiing /can go to the Alps"]} },
@@ -10323,7 +10323,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2015 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -10336,7 +10336,7 @@ export const CARDS: SecCard[] = [
     questionText: "Look at the compound words below, which are underlined in TEXT I. Say which two words each compound is made up of and what the underlined words in the text mean. Beruf(s) + Pläne; pleananna gairme / career plans (i) Kaffeetasse (Abschnitt 1) (ii) Innenstadt (Abschnitt 2) (iii) Spielplätze (Abschnitt 2) (iv) arbeitslos (Abschnitt 3) (v) Einkaufszentrum (Abschnitt 4)",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":5,"perOption":2,"options":["(i) Kaffee + Tasse (1) coffee cup / mug (1) N.B. Cup of coffee: 0 marks","(ii) Innen + Stadt (1) inner city (1)","(iii) Spiel + Plätze (1) play ground(s)/area/place (1)","(iv) arbeit(s) + los (1) unemployed (1)","(v) Einkauf(s) + Zentrum (1) shopping centre (1)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each.", group: {"claimMax":5,"perOption":2,"options":["(i) Kaffee + Tasse (1) coffee cup / mug (1) N.B. Cup of coffee: 0 marks","(ii) Innen + Stadt (1) inner city (1)","(iii) Spiel + Plätze (1) play ground(s)/area/place (1)","(iv) arbeit(s) + los (1) unemployed (1)","(v) Einkauf(s) + Zentrum (1) shopping centre (1)"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10346,7 +10346,7 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC German 2015 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Work from the sentences exactly as the examination printed them. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Work from the sentences exactly as the examination printed them."
     },
     additionalSourceMaterials: [
           {
@@ -10373,7 +10373,7 @@ export const CARDS: SecCard[] = [
     questionText: "The sentences below are based on the content of TEXT I. Each sentence requires a preposition. Four prepositions are given in each case. Circle the correct preposition. (i) Sie will lieber zu / in / nach / auf Hause gehen, als Pizza zu essen. (ii) In der Ameisensiedlung wohnen viele Menschen ohne / zu / für / an Geld oder Arbeit. (iii) Conny kann nicht bei / an / zu / mit dem Lift fahren, weil er kaputt ist. (iv) Sie trifft ihre Freunde aus / am / mit / über Einkaufszentrum. (v) Conny bekommt eine halbe Pizza neben / mit / von / gegenüber Benni.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme reprints each sentence with the right preposition in bold, prices them together, \"(5 marks: 5 x 1 mark)\", and each answer is shown here after its sentence's opening words. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":5,"perOption":1,"options":["Sie will lieber — nach","In der Ameisensiedlung wohnen viele Menschen — ohne","Conny kann nicht — mit","Sie trifft ihre Freunde — am","Conny bekommt eine halbe Pizza — von"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme reprints each sentence with the right preposition in bold, prices them together, \"(5 marks: 5 x 1 mark)\", and each answer is shown here after its sentence's opening words.", group: {"claimMax":5,"perOption":1,"options":["Sie will lieber — nach","In der Ameisensiedlung wohnen viele Menschen — ohne","Conny kann nicht — mit","Sie trifft ihre Freunde — am","Conny bekommt eine halbe Pizza — von"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10383,7 +10383,7 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC German 2015 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Work from the sentences exactly as the examination printed them. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Work from the sentences exactly as the examination printed them."
     },
     additionalSourceMaterials: [
           {
@@ -10666,7 +10666,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, German 2015 Ordinary Level, pp.20-22 — © State Examinations Commission.",
     id: "de-2015-ol-sp-a", topicId: "german-7-2", conceptId: "after-finish-leaving-certificate-want-take",
     section: "SP", questionRef: "2015 OL Section SP Q(a)",
-    questionText: "After you finish your Leaving Certificate, you want to take a year out. You have got a placement with a voluntary organisation working abroad. Write a letter to your friend Luis/Luise telling him/her about your job. Firstly, complete the first paragraph of the letter by correctly inserting the sentence halves given in the box below. Then complete the second part of the letter following the guidelines below.\nWrite 80 – 100 words.\nwas ich wollte nach dem Abi studieren Naas / An Nás, den 5. Juni 2015\n• Say that you want to start college/university next September and mention what you are going to study\n• Tell Luis/Luise why you want to take a year out (eine Auszeit): (you want to travel / see a new country / meet new people / learn a new language…)\n• Give two details about the job you found on the internet (what you are going to do / for how long? / where? /…)\n• Describe your parents’ reaction to your decision\n• Mention that you already did voluntary work and say how you liked it\n• Write a suitable closing sentence",
+    questionText: "After you finish your Leaving Certificate, you want to take a year out. You have got a placement with a voluntary organisation working abroad. Write a letter to your friend Luis/Luise telling him/her about your job. Firstly, complete the first paragraph of the letter by correctly inserting the sentence halves given in the box below. Then complete the second part of the letter following the guidelines below.\nWrite 80 – 100 words.\n\nfür Freiwilligenarbeit\nwas ich wollte\neinen tollen Job\neine fantastische Sache\nnach dem Abi studieren\n\nNaas / An Nás, den 5. Juni 2015\nLiebe(r) Luis/ Luise, juhuuh! Ich habe einen Job! Das Internet ist __________! Wenn man richtig sucht, findet man jede Menge Webseiten __________ im Ausland. Du weißt ja, ich will nicht sofort __________ und gestern habe ich __________über VoluNation gefunden. Der Job ist genau, __________!\n\n• Say that you want to start college/university next September and mention what you are going to study\n• Tell Luis/Luise why you want to take a year out (eine Auszeit): (you want to travel / see a new country / meet new people / learn a new language…)\n• Give two details about the job you found on the internet (what you are going to do / for how long? / where? /…)\n• Describe your parents’ reaction to your decision\n• Mention that you already did voluntary work and say how you liked it\n\nWrite a suitable closing sentence",
     totalMarks: 25,
     rubric: {
           "system": "french",
@@ -10844,7 +10844,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, German 2015 Ordinary Level — © State Examinations Commission.",
     id: "de-2015-ol-sp-a-fill", topicId: "german-7-2", conceptId: "firstly-complete-first-paragraph-letter-correctly",
     section: "SP", questionRef: "2015 OL Section SP Q(a) — the phrases in the box",
-    questionText: "Firstly, complete the first paragraph of the letter by correctly inserting the sentence halves given in the box below.",
+    questionText: "Firstly, complete the first paragraph of the letter by correctly inserting the sentence halves given in the box below.\n\nfür Freiwilligenarbeit\nwas ich wollte\neinen tollen Job\neine fantastische Sache\nnach dem Abi studieren\n\nNaas / An Nás, den 5. Juni 2015\nLiebe(r) Luis/ Luise, juhuuh! Ich habe einen Job! Das Internet ist __________! Wenn man richtig sucht, findet man jede Menge Webseiten __________ im Ausland. Du weißt ja, ich will nicht sofort __________ und gestern habe ich __________über VoluNation gefunden. Der Job ist genau, __________!",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
     { id: "r-1", kind: "point", verbatim: "eine fantastische Sache", marks: 1, contextNote: "The scheme prices the phrases on their own line: “St. (5) Completing the first paragraph. Insertion of appropriate sentences. (5 x 1mark)”" },
@@ -10872,7 +10872,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, German 2015 Ordinary Level, pp.20-23 — © State Examinations Commission.",
     id: "de-2015-ol-sp-b", topicId: "german-7-4", conceptId: "story-german-describes-happens-pictures-below",
     section: "SP", questionRef: "2015 OL Section SP Q(b)",
-    questionText: "Write a story, in German, which describes what happens in the pictures below. Firstly, complete the account of the first picture by correctly inserting the sentence halves from the box on the facing page. Then give a short account of the remaining pictures in 80 – 100 words. You may use the present tense.",
+    questionText: "Write a story, in German, which describes what happens in the pictures below. Firstly, complete the account of the first picture by correctly inserting the sentence halves from the box on the facing page. Then give a short account of the remaining pictures in 80 – 100 words. You may use the present tense.\n\nzu Hause im Wohnzimmer\nauf das Jahr im Ausland\nein Reiseführer und ihr iPad\nihr Flugticket in der Hand\nund in New York arbeiten\n\nTara will nach dem Abitur ein Jahr in Amerika verbringen __________. Sie sitzt mit ihren Eltern und ihrem Bruder __________. Sie freut sich __________. Tara hat __________. Auf ihrem Koffer liegen __________.",
     totalMarks: 25,
     rubric: {
           "system": "french",
@@ -11004,7 +11004,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, German 2015 Ordinary Level — © State Examinations Commission.",
     id: "de-2015-ol-sp-b-fill", topicId: "german-7-4", conceptId: "firstly-complete-account-first-picture-correctly",
     section: "SP", questionRef: "2015 OL Section SP Q(b) — the phrases in the box",
-    questionText: "Firstly, complete the account of the first picture by correctly inserting the sentence halves from the box on the facing page.",
+    questionText: "Firstly, complete the account of the first picture by correctly inserting the sentence halves from the box on the facing page.\n\nzu Hause im Wohnzimmer\nauf das Jahr im Ausland\nein Reiseführer und ihr iPad\nihr Flugticket in der Hand\nund in New York arbeiten\n\nTara will nach dem Abitur ein Jahr in Amerika verbringen __________. Sie sitzt mit ihren Eltern und ihrem Bruder __________. Sie freut sich __________. Tara hat __________. Auf ihrem Koffer liegen __________.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
     { id: "r-1", kind: "point", verbatim: "und in New York arbeiten", marks: 1, contextNote: "The scheme prices the phrases on their own line: “St. (5) Completing the first paragraph / Insertion of appropriate sentences. (5 x 1mark)”" },
@@ -11843,7 +11843,7 @@ export const CARDS: SecCard[] = [
     questionText: "The text begins with a self-description of Maik, the narrator. Give details. (lines 1 – 15)",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":4,"perOption":3,"options":["His (sur)name is Klingenberg/ His name is not Maiki / Klingi.","He has no nickname.","He is boring/ he describes himself as boring.","He has no friends.","He is in 8th class.","He attends a secondary school/ Gymnasium. (He goes to the gym = 0)","He is good at mathematics.","He is good at sports.","He is the high jump record holder.","He is not good at getting to know/meeting people.","He did not see that as a problem."],"perOptionSteps":[3,2,2,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":4,"perOption":3,"options":["His (sur)name is Klingenberg/ His name is not Maiki / Klingi.","He has no nickname.","He is boring/ he describes himself as boring.","He has no friends.","He is in 8th class.","He attends a secondary school/ Gymnasium. (He goes to the gym = 0)","He is good at mathematics.","He is good at sports.","He is the high jump record holder.","He is not good at getting to know/meeting people.","He did not see that as a problem."],"perOptionSteps":[3,2,2,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -11855,7 +11855,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2016 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -11868,7 +11868,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does the reader learn about Tatjana? Give details. (lines 16 – 28)",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":4,"perOption":3,"options":["She is in the narrator’s/Maik’s class.","He doesn’t know much about her.","She is good at English.","She is as tall as the narrator/him/Maik.","She has long hair/dark blonde hair.","She is fourteen years old.","Her second name is Cosic.","The name (Cosic) originates from Serbia or Croatia.","Her parents are from there/ from Serbia or Croatia.","Maik knows where she lives/ knows her address.","She looks gorgeous./ She is extremely good looking.","Her voice is lovely./ She has a super voice.","She is not interested in Maik./ Maik does not exist for Tatjana."],"perOptionSteps":[3,2,2,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":4,"perOption":3,"options":["She is in the narrator’s/Maik’s class.","He doesn’t know much about her.","She is good at English.","She is as tall as the narrator/him/Maik.","She has long hair/dark blonde hair.","She is fourteen years old.","Her second name is Cosic.","The name (Cosic) originates from Serbia or Croatia.","Her parents are from there/ from Serbia or Croatia.","Maik knows where she lives/ knows her address.","She looks gorgeous./ She is extremely good looking.","Her voice is lovely./ She has a super voice.","She is not interested in Maik./ Maik does not exist for Tatjana."],"perOptionSteps":[3,2,2,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -11880,7 +11880,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2016 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -11893,7 +11893,7 @@ export const CARDS: SecCard[] = [
     questionText: "Maik’s summer holidays bring a big disappointment. Give details. (lines 34 – 44)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme prints this answer as “He is not invited (3) to Tatjana’s (1) birthday (1) party (1)” and, under it, “N.B.: He is not going (1) to Tatjana’s (1) birthday (1) party (1)”: “He is not going” is paid in place of “He is not invited”, never beside it.", group: {"claimMax":4,"perOption":3,"options":["He is not invited","to Tatjana’s","birthday","party","He is not going"],"optionMarks":[3,1,1,1,1],"optionOf":[null,null,null,null,0]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme prints this answer as “He is not invited (3) to Tatjana’s (1) birthday (1) party (1)” and, under it, “N.B.: He is not going (1) to Tatjana’s (1) birthday (1) party (1)”: “He is not going” is paid in place of “He is not invited”, never beside it.", group: {"claimMax":4,"perOption":3,"options":["He is not invited","to Tatjana’s","birthday","party","He is not going"],"optionMarks":[3,1,1,1,1],"optionOf":[null,null,null,null,0]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -11905,7 +11905,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2016 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -11918,7 +11918,7 @@ export const CARDS: SecCard[] = [
     questionText: "How does Maik spend the second day of the holidays?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":3,"options":["He gets up/wakes up at 7 o’clock.","He is alone.","He brings/takes/carries his stereo and his CDs to the sitting room.","He turns on/plays the music/ White Stripes full volume/ loudly.","He opens the door to the terrace/patio.","He takes three bags of crisps.","He goes to the pool.","He puts his feet into the water.","He puts his sun glasses in his hair/on his head.","He gets a (bottle of) coke.","He looks out the window."],"perOptionSteps":[3,2,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":3,"options":["He gets up/wakes up at 7 o’clock.","He is alone.","He brings/takes/carries his stereo and his CDs to the sitting room.","He turns on/plays the music/ White Stripes full volume/ loudly.","He opens the door to the terrace/patio.","He takes three bags of crisps.","He goes to the pool.","He puts his feet into the water.","He puts his sun glasses in his hair/on his head.","He gets a (bottle of) coke.","He looks out the window."],"perOptionSteps":[3,2,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -11930,7 +11930,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2016 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -11943,7 +11943,7 @@ export const CARDS: SecCard[] = [
     questionText: "What takes him by surprise? (lines 51 – 67)",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":3,"options":["An old/(light)blue car/ banger/Lada comes up the road/approaches/stops at the house.","Tschick gets out of the car.","Nobody else is getting out of the car/ Tschick has been driving the car/ Tschick has a car.","Tschick is fourteen."],"perOptionSteps":[3,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":3,"options":["An old/(light)blue car/ banger/Lada comes up the road/approaches/stops at the house.","Tschick gets out of the car.","Nobody else is getting out of the car/ Tschick has been driving the car/ Tschick has a car.","Tschick is fourteen."],"perOptionSteps":[3,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -11955,7 +11955,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2016 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -11968,7 +11968,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does Tschick say to Maik?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":1,"perOption":3,"options":["He tells him to get in.","He asks where he should drive him.","He says he didn’t steal the car. / He says he only borrowed the car./ He says he’ll bring it back later.","He tells Maik they’ll go for a drive around the block."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":1,"perOption":3,"options":["He tells him to get in.","He asks where he should drive him.","He says he didn’t steal the car. / He says he only borrowed the car./ He says he’ll bring it back later.","He tells Maik they’ll go for a drive around the block."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -11980,7 +11980,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2016 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -11993,7 +11993,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is his plan for the following day?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "criterion", verbatim: "To visit (1) his grandfather (1) in the Walachei (1).", marks: 3, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", permittedMarks: [0,1,2,3], parts: [{"id":"p1","verbatim":"To visit","marks":1,"permittedMarks":[0,1]},{"id":"p2","verbatim":"his grandfather","marks":1,"permittedMarks":[0,1]},{"id":"p3","verbatim":"in the Walachei","marks":1,"permittedMarks":[0,1]}] },
+    { id: "r-1", kind: "criterion", verbatim: "To visit (1) his grandfather (1) in the Walachei (1).", marks: 3, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", permittedMarks: [0,1,2,3], parts: [{"id":"p1","verbatim":"To visit","marks":1,"permittedMarks":[0,1]},{"id":"p2","verbatim":"his grandfather","marks":1,"permittedMarks":[0,1]},{"id":"p3","verbatim":"in the Walachei","marks":1,"permittedMarks":[0,1]}] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -12005,7 +12005,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2016 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -12018,7 +12018,7 @@ export const CARDS: SecCard[] = [
     questionText: "Choose a suitable heading from the box for each\nnumbered paragraph of TEXT I. Explain briefly\nin English what the heading for each paragraph\nmeans.",
     tariffModel: {"kind":"fixed"}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":8,"perOption":2,"options":["Kein Interesse an Maik","No interest in Maik","Eine Party ohne Maik","Maik has not been invited to Tatjana’s party/A party without Maik","Ferientag bei 30 Grad","It’s 30 degrees during the holidays","Tschicks Plan","Tschick’s plan /Tschick is planning a trip to his grandfather"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":8,"perOption":2,"options":["Kein Interesse an Maik","No interest in Maik","Eine Party ohne Maik","Maik has not been invited to Tatjana’s party/A party without Maik","Ferientag bei 30 Grad","It’s 30 degrees during the holidays","Tschicks Plan","Tschick’s plan /Tschick is planning a trip to his grandfather"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -12030,7 +12030,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2016 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -12043,7 +12043,7 @@ export const CARDS: SecCard[] = [
     questionText: "What belongs together?\nIndicate your answer in all cases by\ninserting the letters which correspond to\nthe numbers in the box below.\nIn case of doubt, check with TEXT I.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":1,"options":["2 — F","3 — A","4 — B","5 — C","6 — D"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":1,"options":["2 — F","3 — A","4 — B","5 — C","6 — D"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -12055,7 +12055,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2016 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -12068,7 +12068,7 @@ export const CARDS: SecCard[] = [
     questionText: "What motivates Cynthia to embark on a professional career in Germany? Give details.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme prints “N.B. : Mother had no job = 1 mark only” after “Her mother wasn’t allowed to / couldn’t work in Syria.”: “Mother had no job” is paid 1 mark, in place of that answer, never beside it.", group: {"claimMax":2,"perOption":3,"options":["She always/as a child she wanted to be a doctor.","She likes a challenge.","She wants people to say: You did well, Cynthia!","In Syria it is not normal that women get the job they want.","There are rules for what women and men can do in Syria.","In Germany things are different than in Syria.","A woman has to be able to do everything in Germany.","Her mother wasn’t allowed to / couldn’t work in Syria.","Mother had no job"],"perOptionSteps":[3,2],"optionMarks":[3,3,3,3,3,3,3,3,1],"optionOf":[null,null,null,null,null,null,null,null,7]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme prints “N.B. : Mother had no job = 1 mark only” after “Her mother wasn’t allowed to / couldn’t work in Syria.”: “Mother had no job” is paid 1 mark, in place of that answer, never beside it.", group: {"claimMax":2,"perOption":3,"options":["She always/as a child she wanted to be a doctor.","She likes a challenge.","She wants people to say: You did well, Cynthia!","In Syria it is not normal that women get the job they want.","There are rules for what women and men can do in Syria.","In Germany things are different than in Syria.","A woman has to be able to do everything in Germany.","Her mother wasn’t allowed to / couldn’t work in Syria.","Mother had no job"],"perOptionSteps":[3,2],"optionMarks":[3,3,3,3,3,3,3,3,1],"optionOf":[null,null,null,null,null,null,null,null,7]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -12081,7 +12081,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2016 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -12094,7 +12094,7 @@ export const CARDS: SecCard[] = [
     questionText: "Cynthia has to learn new things in Germany. Mention two.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":3,"options":["To go to the bank.","To go to (the) office(s).","To go to the job centre.","She has to learn to take matters/things in her own hands/to be independent."],"perOptionSteps":[3,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":3,"options":["To go to the bank.","To go to (the) office(s).","To go to the job centre.","She has to learn to take matters/things in her own hands/to be independent."],"perOptionSteps":[3,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -12107,7 +12107,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2016 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -12120,7 +12120,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does Cynthia say about her mother’s situation in her home country? What might change for her mother in Germany? Give details.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Home country: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme heads this list “Home country”.", group: {"claimMax":1,"perOption":3,"options":["Her mother was not allowed to / couldn’t / didn’t work.","She stayed at home.","She looked after Cynthia and her brother/ after her children."]} },
+    { id: "r-1", kind: "anyN", verbatim: "Home country: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme heads this list “Home country”.", group: {"claimMax":1,"perOption":3,"options":["Her mother was not allowed to / couldn’t / didn’t work.","She stayed at home.","She looked after Cynthia and her brother/ after her children."]} },
     { id: "r-2", kind: "point", verbatim: "Her mother wants to get a job/ wants to work.", marks: 3, contextNote: "The scheme heads this answer “Germany”." },
     ],
     sourceMaterial: {
@@ -12134,7 +12134,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2016 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -12147,7 +12147,7 @@ export const CARDS: SecCard[] = [
     questionText: "Mahdi’s mother wanted the family to flee from Afghanistan. What were her reasons?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":2,"options":["She/ the parents wanted him to study.","Her husband had died.","She believed Mahdi and his brother would have a better life/ better chances (in Germany).","She herself never went to school."],"perOptionSteps":[2,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":2,"options":["She/ the parents wanted him to study.","Her husband had died.","She believed Mahdi and his brother would have a better life/ better chances (in Germany).","She herself never went to school."],"perOptionSteps":[2,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -12160,7 +12160,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2016 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -12173,7 +12173,7 @@ export const CARDS: SecCard[] = [
     questionText: "Mahdi describes the family’s escape to Germany. Give four details.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":4,"perOption":3,"options":["The distance was/they travelled/fled/went 3700 km","Through/to Iran","To(wards) Europe","To Turkey/Bulgaria","They got separated (at the border).","Mahdi and his (older) brother got through/ across (the border).","They waited five months/for their mother and brother.","Mahdi and his brother/they did not know where their mother and brother were/ how they were."],"perOptionSteps":[3,3,2,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":4,"perOption":3,"options":["The distance was/they travelled/fled/went 3700 km","Through/to Iran","To(wards) Europe","To Turkey/Bulgaria","They got separated (at the border).","Mahdi and his (older) brother got through/ across (the border).","They waited five months/for their mother and brother.","Mahdi and his brother/they did not know where their mother and brother were/ how they were."],"perOptionSteps":[3,3,2,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -12186,7 +12186,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2016 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -12199,7 +12199,7 @@ export const CARDS: SecCard[] = [
     questionText: "Complete the following sentences which are\nbased on the article (Text II). Indicate your\nanswer in all cases by writing the correct\nletter (a), (b), (c) or (d) in the box provided.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":2,"options":["1 — C","2 — B","3 — A","4 — A","5 — C"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":2,"options":["1 — C","2 — B","3 — A","4 — A","5 — C"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -12212,7 +12212,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2016 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -12225,7 +12225,7 @@ export const CARDS: SecCard[] = [
     questionText: "According to Text III, young people have to make big decisions when they start third level education. What did Antonia Mandel decide to do and what were her reasons? (Par. 1)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "She wanted to get away from home/ leave home/She moved out", marks: 2, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme heads this answer “Decision”." },
+    { id: "r-1", kind: "point", verbatim: "She wanted to get away from home/ leave home/She moved out", marks: 2, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme heads this answer “Decision”." },
     { id: "r-2", kind: "anyN", verbatim: "Reasons: the answers the scheme accepts", marks: null, contextNote: "The scheme heads this list “Reasons”.", group: {"claimMax":2,"perOption":2,"options":["She knows everybody/everything in her home town/in Mülheim","She did not want to be at home every weekend.","She did not want to see her old school friends.","She wanted to meet new people."]} },
     ],
     sourceMaterial: {
@@ -12239,7 +12239,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2016 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -12252,7 +12252,7 @@ export const CARDS: SecCard[] = [
     questionText: "How does she stay in contact with her old friends? Give two details. (Par. 2)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Two details: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme heads this list “Two details”. The scheme pays every one of these; none is optional.", group: {"claimMax":2,"perOption":2,"options":["She contacts them via WhatsApp/ Facebook.","They ring each other/ she rings them/by telephone."]} },
+    { id: "r-1", kind: "anyN", verbatim: "Two details: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme heads this list “Two details”. The scheme pays every one of these; none is optional.", group: {"claimMax":2,"perOption":2,"options":["She contacts them via WhatsApp/ Facebook.","They ring each other/ she rings them/by telephone."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -12265,7 +12265,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2016 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -12278,7 +12278,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe Antonia’s thoughts and feelings regarding the step she has just taken. (Par. 3)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme allows “It was not difficult” for 1 mark, in place of “It was not difficult to say ‘Goodbye’/ ‘Tschüss’ to her home/ her parents / leave home.”, never beside it.", group: {"claimMax":2,"perOption":2,"options":["It was not difficult to say ‘Goodbye’/ ‘Tschüss’ to her home/ her parents / leave home.","On the last night she felt/said/thought: I won’t live here anymore.","She would become only a visitor (in her parent’s house).","It was not difficult"],"optionMarks":[2,2,2,1],"optionOf":[null,null,null,0]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme allows “It was not difficult” for 1 mark, in place of “It was not difficult to say ‘Goodbye’/ ‘Tschüss’ to her home/ her parents / leave home.”, never beside it.", group: {"claimMax":2,"perOption":2,"options":["It was not difficult to say ‘Goodbye’/ ‘Tschüss’ to her home/ her parents / leave home.","On the last night she felt/said/thought: I won’t live here anymore.","She would become only a visitor (in her parent’s house).","It was not difficult"],"optionMarks":[2,2,2,1],"optionOf":[null,null,null,0]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -12291,7 +12291,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2016 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -12304,7 +12304,7 @@ export const CARDS: SecCard[] = [
     questionText: "How does Antonia’s mother feel about the decision Antonia has made? (Par. 3)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":2,"options":["Her mother misses her.","She misses Antonia’s singing.","She misses Sunday breakfast."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":2,"options":["Her mother misses her.","She misses Antonia’s singing.","She misses Sunday breakfast."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -12317,7 +12317,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2016 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -12330,7 +12330,7 @@ export const CARDS: SecCard[] = [
     questionText: "Where does Safak live? Mention reasons why he chooses to live there. (Par. 4)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Where: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme heads this list “Where”.", group: {"claimMax":1,"perOption":2,"options":["He lives in Bischofsheim.","He lives with his parents/ at home."]} },
+    { id: "r-1", kind: "anyN", verbatim: "Where: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme heads this list “Where”.", group: {"claimMax":1,"perOption":2,"options":["He lives in Bischofsheim.","He lives with his parents/ at home."]} },
     { id: "r-2", kind: "anyN", verbatim: "Reasons: the answers the scheme accepts", marks: null, contextNote: "The scheme heads this list “Reasons”.", group: {"claimMax":2,"perOption":2,"options":["He does not have to pay rent.","He can save 300 to 400 Euro (every month).","(After his Leaving Cert/ Abitur) he was not ready to do everything on his own.","He did not want to be stressed when starting university.","He did not want to look for a room.","He did not want to organize moving (to a new place)."]} },
     ],
     sourceMaterial: {
@@ -12344,7 +12344,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2016 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -12357,7 +12357,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe how Safak’s relationship with his parents has changed. Give details. (Par. 4 and 5)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme allows “he does/they do the shopping” for 1 mark, in place of “They share the shopping / His parents do the big shopping; Safak does the small shopping.”, never beside it.", group: {"claimMax":3,"perOption":2,"options":["He has a bigger say in things.","He can decide who is coming to visit.","He can decide when the visits take place.","He has the same rights as his parents.","He has the same duties as his parents.","They share the shopping / His parents do the big shopping; Safak does the small shopping.","They live like in a ‘WG’/ living community/ They share everything.","He lives a (relatively) independent life.","His parents respect him/treat him like an adult.","They give him space (when he is studying).","His parents accept that he sleeps longer (when he was out in the evening).","His parents see/accept/understand that he wants to take on responsibility.","He looks after his own affairs/ He looks after himself/ They used to do everything for him.","He has his own bank account.","He does his own washing.","He cooks.","he does/they do the shopping"],"optionMarks":[2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,1],"optionOf":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,5]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme allows “he does/they do the shopping” for 1 mark, in place of “They share the shopping / His parents do the big shopping; Safak does the small shopping.”, never beside it.", group: {"claimMax":3,"perOption":2,"options":["He has a bigger say in things.","He can decide who is coming to visit.","He can decide when the visits take place.","He has the same rights as his parents.","He has the same duties as his parents.","They share the shopping / His parents do the big shopping; Safak does the small shopping.","They live like in a ‘WG’/ living community/ They share everything.","He lives a (relatively) independent life.","His parents respect him/treat him like an adult.","They give him space (when he is studying).","His parents accept that he sleeps longer (when he was out in the evening).","His parents see/accept/understand that he wants to take on responsibility.","He looks after his own affairs/ He looks after himself/ They used to do everything for him.","He has his own bank account.","He does his own washing.","He cooks.","he does/they do the shopping"],"optionMarks":[2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,1],"optionOf":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,5]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -12370,7 +12370,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2016 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -12383,7 +12383,7 @@ export const CARDS: SecCard[] = [
     questionText: "Based on TEXT III, indicate whether the\nfollowing statements are true or false.\nPut a tick ( ) in the appropriate boxes.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":2,"options":["1 — True","2 — False","3 — False","4 — True","5 — False"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":2,"options":["1 — True","2 — False","3 — False","4 — True","5 — False"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -12396,7 +12396,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2016 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -12409,7 +12409,7 @@ export const CARDS: SecCard[] = [
     questionText: "Text II gives information about two young refugees. Fill in the information required in the box below.",
     tariffModel: {"kind":"fixed"}, totalMarks: 22,
     rows: [
-    { id: "r-1", kind: "criterion", verbatim: "Cynthia", marks: 7, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme answers this in a table, a column for each person and a row for each field; each column is a row here, each of its cells a part at its printed mark, and a cell that prints a choice of its own is a list.", permittedMarks: [0,1,2,3,4,5,6,7], parts: [{"id":"p1","verbatim":"Age? — 19","marks":1,"permittedMarks":[0,1]},{"id":"p2","verbatim":"Comes from? — Syria","marks":1,"permittedMarks":[0,1]},{"id":"p3","verbatim":"Currently lives where? — Hamburg","marks":1,"permittedMarks":[0,1]},{"id":"p4","verbatim":"Number of brothers and sisters? — one brother","marks":2,"permittedMarks":[0,1,2]},{"id":"p5","verbatim":"Father’s profession? — business man","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "r-1", kind: "criterion", verbatim: "Cynthia", marks: 7, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme answers this in a table, a column for each person and a row for each field; each column is a row here, each of its cells a part at its printed mark, and a cell that prints a choice of its own is a list.", permittedMarks: [0,1,2,3,4,5,6,7], parts: [{"id":"p1","verbatim":"Age? — 19","marks":1,"permittedMarks":[0,1]},{"id":"p2","verbatim":"Comes from? — Syria","marks":1,"permittedMarks":[0,1]},{"id":"p3","verbatim":"Currently lives where? — Hamburg","marks":1,"permittedMarks":[0,1]},{"id":"p4","verbatim":"Number of brothers and sisters? — one brother","marks":2,"permittedMarks":[0,1,2]},{"id":"p5","verbatim":"Father’s profession? — business man","marks":2,"permittedMarks":[0,1,2]}] },
     { id: "r-2", kind: "anyN", verbatim: "Cynthia — Future plans? the answers the scheme accepts", marks: null, contextNote: "The scheme prints, in Cynthia’s column: “Any ONE detail: 3 marks”.", group: {"claimMax":1,"perOption":3,"options":["She wants to be a doctor/to study medicine","To work (in Germany)"]} },
     { id: "r-3", kind: "criterion", verbatim: "Mahdi", marks: 7, permittedMarks: [0,1,2,3,4,5,6,7], parts: [{"id":"p1","verbatim":"Age? — 17","marks":1,"permittedMarks":[0,1]},{"id":"p2","verbatim":"Comes from? — Afghanistan","marks":1,"permittedMarks":[0,1]},{"id":"p3","verbatim":"Currently lives where? — Bremen","marks":1,"permittedMarks":[0,1]},{"id":"p4","verbatim":"Number of brothers and sisters? — two brothers","marks":2,"permittedMarks":[0,1,2]},{"id":"p5","verbatim":"Father’s profession? — electrician","marks":2,"permittedMarks":[0,1,2]}] },
     { id: "r-4", kind: "anyN", verbatim: "Mahdi — Future plans? the answers the scheme accepts", marks: null, contextNote: "The scheme prints, in Mahdi’s column: “Any TWO details: 5 marks: 3, 2”.", group: {"claimMax":2,"perOption":3,"options":["To do his (German) Leaving Certificate/Abitur","To study (IT)","To find work (in Bremen/in the city)","To live with his family","To start a new life","To stay (in Germany)"],"perOptionSteps":[3,2]} },
@@ -12425,7 +12425,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2016 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -12438,7 +12438,7 @@ export const CARDS: SecCard[] = [
     questionText: "Look at the compound words below, which are underlined in TEXT I. Say which two words each compound is made up of and what the underlined words in the text mean. Hoch + Sprung = léim ard = high jump (i) Telefonbuch (Abschnitt 2) (ii) Schlafsäcke (Abschnitt 3) (iii) Kühlschrank (Abschnitt 4) (iv) hellblau (Abschnitt 4) (v) Straβenkarte (Abschnitt 5)",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":5,"perOption":2,"options":["(i) Telefon + Buch (1) telephone directory/book (1)","(ii) Schlaf + Säcke (1) sleeping bag(s) (1)","(iii) Kühl + Schrank (1) fridge (1)","(iv) hell + blau (1) light/bright blue (1)","(v) Straßen + Karte (1) road/street map (1)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each.", group: {"claimMax":5,"perOption":2,"options":["(i) Telefon + Buch (1) telephone directory/book (1)","(ii) Schlaf + Säcke (1) sleeping bag(s) (1)","(iii) Kühl + Schrank (1) fridge (1)","(iv) hell + blau (1) light/bright blue (1)","(v) Straßen + Karte (1) road/street map (1)"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -12448,7 +12448,7 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC German 2016 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Work from the sentences exactly as the examination printed them. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Work from the sentences exactly as the examination printed them."
     },
     additionalSourceMaterials: [
           {
@@ -12475,7 +12475,7 @@ export const CARDS: SecCard[] = [
     questionText: "The sentences below are based on the content of TEXT I. Each sentence requires a preposition. Four prepositions are given in each case. Circle the correct preposition. (i) Maik ist für / in / zu / an Tatjana Cosic verliebt. (ii) Tatjana interessiert sich gar nicht an / mit / für / zu Maik. (iii) Maik und Tschick sind nicht zur / an die / mit der / für die Party eingeladen. (iv) Alle Schüler in der Klasse werden ab / ohne / zu / bei Tatjana übernachten. (v) Maik und Tschick fahren mit / bei / zu / ab dem Auto in die Walachei.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":5,"perOption":1,"options":["(i) in (1)","(ii) für (1)","(iii) zur (1)","(iv) bei (1)","(v) mit (1)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each.", group: {"claimMax":5,"perOption":1,"options":["(i) in (1)","(ii) für (1)","(iii) zur (1)","(iv) bei (1)","(v) mit (1)"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -12485,7 +12485,7 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC German 2016 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Work from the sentences exactly as the examination printed them. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Work from the sentences exactly as the examination printed them."
     },
     additionalSourceMaterials: [
           {
@@ -12772,7 +12772,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, German 2016 Ordinary Level, pp.19-21 — © State Examinations Commission.",
     id: "de-2016-ol-sp-a", topicId: "german-7-2", conceptId: "writing-letter-austrian-friend-stefan-stefanie",
     section: "SP", questionRef: "2016 OL Section SP Q(a)",
-    questionText: "You are writing a letter to your Austrian friend Stefan / Stefanie who has just come back from an exchange trip to Scotland. Firstly, complete the first paragraph of the letter by correctly inserting the sentence halves given in the box below. Then complete the second part of the letter following the guidelines below and writing 80 – 100 words.\n• Say you are flying from Dublin to Vienna (Wien). Give details about your booking (airline / date / time you are arriving)\n• Tell Stefan / Stefanie who is coming with you (two friends / their names / their ages …) and describe their personalities (funny / not boring / …)\n• Explain why they are your friends (same class / hobbies …/ live near you …)\n• Say that you have already booked accommodation (Airbnb room / hostel …) online and describe the location (city centre / near …)\n• Ask Stefan / Stefanie whether you can visit him / her and ask what you could do together (go sightseeing / shopping / to a concert …)\n• Write a suitable closing sentence",
+    questionText: "You are writing a letter to your Austrian friend Stefan / Stefanie who has just come back from an exchange trip to Scotland. Firstly, complete the first paragraph of the letter by correctly inserting the sentence halves given in the box below. Then complete the second part of the letter following the guidelines below and writing 80 – 100 words.\n\nkeinen Schüleraustausch\nSpaβ gemacht hat\nbin ich mit dem Abitur fertig\nmeine Freunde und ich\nschreibst immer so witzig\n\nMainistir na Búille / Boyle, 8. Juni 2016\nLiebe(r) Stefan / Stefanie, ich habe mich riesig über deinen letzten Brief gefreut. Du __________ ! Es ist toll, dass dein Schüleraustausch in Schottland dir so viel __________ . Leider gibt es __________ an meiner Schule. Und nun ist es sowieso zu spät – in drei Wochen __________. Aber stell dir vor: __________ haben für August einen Flug nach Österreich gebucht!\n\n• Say you are flying from Dublin to Vienna (Wien). Give details about your booking (airline / date / time you are arriving)\n• Tell Stefan / Stefanie who is coming with you (two friends / their names / their ages …) and describe their personalities (funny / not boring / …)\n• Explain why they are your friends (same class / hobbies …/ live near you …)\n• Say that you have already booked accommodation (Airbnb room / hostel …) online and describe the location (city centre / near …)\n• Ask Stefan / Stefanie whether you can visit him / her and ask what you could do together (go sightseeing / shopping / to a concert …)\n\nWrite a suitable closing sentence",
     totalMarks: 25,
     rubric: {
           "system": "french",
@@ -12955,7 +12955,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, German 2016 Ordinary Level — © State Examinations Commission.",
     id: "de-2016-ol-sp-a-fill", topicId: "german-7-2", conceptId: "firstly-complete-first-paragraph-letter-correctly",
     section: "SP", questionRef: "2016 OL Section SP Q(a) — the phrases in the box",
-    questionText: "Firstly, complete the first paragraph of the letter by correctly inserting the sentence halves given in the box below.",
+    questionText: "Firstly, complete the first paragraph of the letter by correctly inserting the sentence halves given in the box below.\n\nkeinen Schüleraustausch\nSpaβ gemacht hat\nbin ich mit dem Abitur fertig\nmeine Freunde und ich\nschreibst immer so witzig\n\nMainistir na Búille / Boyle, 8. Juni 2016\nLiebe(r) Stefan / Stefanie, ich habe mich riesig über deinen letzten Brief gefreut. Du __________ ! Es ist toll, dass dein Schüleraustausch in Schottland dir so viel __________ . Leider gibt es __________ an meiner Schule. Und nun ist es sowieso zu spät – in drei Wochen __________. Aber stell dir vor: __________ haben für August einen Flug nach Österreich gebucht!",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
     { id: "r-1", kind: "point", verbatim: "schreibst immer so witzig", marks: 1, contextNote: "The scheme prices the phrases on their own line: “St. (5) Completing the first paragraph. Insertion of appropriate sentences. (5 x 1 mark)”" },
@@ -12983,7 +12983,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, German 2016 Ordinary Level, pp.19-22 — © State Examinations Commission.",
     id: "de-2016-ol-sp-b", topicId: "german-7-4", conceptId: "story-german-describes-happens-pictures-below",
     section: "SP", questionRef: "2016 OL Section SP Q(b)",
-    questionText: "Write a story, in German, which describes what happens in the pictures below. Firstly, complete the account of the first picture by correctly inserting the sentence halves from the box on the facing page. Then give a short account of the remaining pictures in 80 – 100 words. You may use the present tense.",
+    questionText: "Write a story, in German, which describes what happens in the pictures below. Firstly, complete the account of the first picture by correctly inserting the sentence halves from the box on the facing page. Then give a short account of the remaining pictures in 80 – 100 words. You may use the present tense.\n\nbeginnt um 8 Uhr\nund Schülerinnen\nim Übergangsjahr\ntrifft er\ngern verbessern\n\nConor geht __________ in Deutschland zur Schule. Sein Deutsch ist ziemlich gut, aber er möchte es __________. Auf dem Weg zum Anne Frank Gymnasium __________ die anderen Schüler __________. Der Unterricht __________ . Das findet Conor sehr früh.",
     totalMarks: 25,
     rubric: {
           "system": "french",
@@ -13117,7 +13117,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, German 2016 Ordinary Level — © State Examinations Commission.",
     id: "de-2016-ol-sp-b-fill", topicId: "german-7-4", conceptId: "firstly-complete-account-first-picture-correctly",
     section: "SP", questionRef: "2016 OL Section SP Q(b) — the phrases in the box",
-    questionText: "Firstly, complete the account of the first picture by correctly inserting the sentence halves from the box on the facing page.",
+    questionText: "Firstly, complete the account of the first picture by correctly inserting the sentence halves from the box on the facing page.\n\nbeginnt um 8 Uhr\nund Schülerinnen\nim Übergangsjahr\ntrifft er\ngern verbessern\n\nConor geht __________ in Deutschland zur Schule. Sein Deutsch ist ziemlich gut, aber er möchte es __________. Auf dem Weg zum Anne Frank Gymnasium __________ die anderen Schüler __________. Der Unterricht __________ . Das findet Conor sehr früh.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
     { id: "r-1", kind: "point", verbatim: "im Übergangsjahr", marks: 1, contextNote: "The scheme prices the phrases on their own line: “St. (5) Completing the first paragraph / Insertion of appropriate sentences. (5 x 1mark)”" },
@@ -13920,7 +13920,7 @@ export const CARDS: SecCard[] = [
     questionText: "The narrator describes his last day in school. Give details. (lines 1 – 14)",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":3,"options":["(It is) cool (day).","(It is a) grey (day).","It is cloudy.","It is raining.","The younger pupils/students are collected by their parents / go home with parents.","The older pupils/students go home in groups.","The narrator/He stands alone.","The narrator/He does not know what to do.","His results/grades are not great/(are) middling/mediocre/nothing special.","He goes to a shop.","He buys ice cream.","He takes/gets on the tram.","He goes home in the evening."],"perOptionSteps":[3,3,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":3,"options":["(It is) cool (day).","(It is a) grey (day).","It is cloudy.","It is raining.","The younger pupils/students are collected by their parents / go home with parents.","The older pupils/students go home in groups.","The narrator/He stands alone.","The narrator/He does not know what to do.","His results/grades are not great/(are) middling/mediocre/nothing special.","He goes to a shop.","He buys ice cream.","He takes/gets on the tram.","He goes home in the evening."],"perOptionSteps":[3,3,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -13932,7 +13932,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2017 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -13945,7 +13945,7 @@ export const CARDS: SecCard[] = [
     questionText: "In the evening the narrator goes to his father’s hair dressing salon. What does he tell his father? (lines 15 – 24)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "(He tells him) he is not going to school anymore / “I’m not going to school anymore.”", marks: 3, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified." },
+    { id: "r-1", kind: "point", verbatim: "(He tells him) he is not going to school anymore / “I’m not going to school anymore.”", marks: 3, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text." },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -13957,7 +13957,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2017 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -13970,7 +13970,7 @@ export const CARDS: SecCard[] = [
     questionText: "How does his father react to this news? Give details. (lines 24 – 35)",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. Allow: “What will you do?”", group: {"claimMax":2,"perOption":3,"options":["The father/He nods.","He puts the magazine on the table.","He asks the narrator/him what he wants to do / “What do you want to do?”","He tells him that he can work with him / He offers him a job / an apprenticeship / “You can work here.”","He offers him a wage / 400 Euro.","Father and son shake hands."],"perOptionSteps":[3,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. Allow: “What will you do?”", group: {"claimMax":2,"perOption":3,"options":["The father/He nods.","He puts the magazine on the table.","He asks the narrator/him what he wants to do / “What do you want to do?”","He tells him that he can work with him / He offers him a job / an apprenticeship / “You can work here.”","He offers him a wage / 400 Euro.","Father and son shake hands."],"perOptionSteps":[3,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -13982,7 +13982,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2017 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -13995,7 +13995,7 @@ export const CARDS: SecCard[] = [
     questionText: "The narrator’s apprenticeship involves carrying out many tasks. Give details. (lines 36 – 50)",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme lists 1 further accepted answer(s) for this ask, in the order it prints them; a valid answer of your own counts.", openList: true, group: {"claimMax":3,"perOption":3,"options":["(The tasks were) not difficult/(The tasks were) easy.","Sweep (the floor).","Clean the window(s).","Open/Close the door for customers.","Say “Good day”/ “Hello” / Welcoming customers","Ask “how are you?”","Say “Goodbye”.","Make coffee.","Offer biscuits/cookies.","Brush hair off blouses and shirts.","Go to the bank.","(The tasks were) boring","Wash hair.","Put a towel around their necks.","Ask apple or peach shampoo? / which shampoo?","Get the water temperature right. /Ask if the water is warm enough/not too hot."],"perOptionSteps":[3,3,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme lists 1 further accepted answer(s) for this ask, in the order it prints them; a valid answer of your own counts.", openList: true, group: {"claimMax":3,"perOption":3,"options":["(The tasks were) not difficult/(The tasks were) easy.","Sweep (the floor).","Clean the window(s).","Open/Close the door for customers.","Say “Good day”/ “Hello” / Welcoming customers","Ask “how are you?”","Say “Goodbye”.","Make coffee.","Offer biscuits/cookies.","Brush hair off blouses and shirts.","Go to the bank.","(The tasks were) boring","Wash hair.","Put a towel around their necks.","Ask apple or peach shampoo? / which shampoo?","Get the water temperature right. /Ask if the water is warm enough/not too hot."],"perOptionSteps":[3,3,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -14007,7 +14007,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2017 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -14020,7 +14020,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the narrator’s real interest and how does he show this? Give details. (lines 51 – 65)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "The theatre / acting / drama", marks: 3, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme heads this answer “What”." },
+    { id: "r-1", kind: "point", verbatim: "The theatre / acting / drama", marks: 3, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme heads this answer “What”." },
     { id: "r-2", kind: "anyN", verbatim: "How: the answers the scheme accepts", marks: null, contextNote: "The scheme heads this list “How”.", group: {"claimMax":1,"perOption":3,"options":["He read/reads after work / for hours / five days a week.","He read/reads everything he can get from the library.","He read/reads Shakespeare/Goethe/Schiller/Ibsen/Miller."]} },
     ],
     sourceMaterial: {
@@ -14033,7 +14033,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2017 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -14046,7 +14046,7 @@ export const CARDS: SecCard[] = [
     questionText: "What incident happens at work? Describe the outcome. (lines 66 – 81)",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "criterion", verbatim: "He cut Mrs. Pawlik’s / a woman’s / a customer’s hair (2) AND he ruined/wrecked it/did a bad job. (3)", marks: 5, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme heads this answer “Incident”.", permittedMarks: [0,1,2,3,4,5], parts: [{"id":"p1","verbatim":"He cut Mrs. Pawlik’s / a woman’s / a customer’s hair","marks":2,"permittedMarks":[0,1,2]},{"id":"p2","verbatim":"AND he ruined/wrecked it/did a bad job.","marks":3,"permittedMarks":[0,1,2,3]}] },
+    { id: "r-1", kind: "criterion", verbatim: "He cut Mrs. Pawlik’s / a woman’s / a customer’s hair (2) AND he ruined/wrecked it/did a bad job. (3)", marks: 5, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme heads this answer “Incident”.", permittedMarks: [0,1,2,3,4,5], parts: [{"id":"p1","verbatim":"He cut Mrs. Pawlik’s / a woman’s / a customer’s hair","marks":2,"permittedMarks":[0,1,2]},{"id":"p2","verbatim":"AND he ruined/wrecked it/did a bad job.","marks":3,"permittedMarks":[0,1,2,3]}] },
     { id: "r-2", kind: "anyN", verbatim: "Outcome: the answers the scheme accepts", marks: null, contextNote: "The scheme heads this list “Outcome”. The scheme allows ““You are no/not a hairdresser” / “You will never be/become a hairdresser” for 1 mark, in place of “His father tells him/says (that) he is not a hair dresser.”, never beside it. The scheme allows ““What do you want to do?”” for 1 mark, in place of “His father asks the narrator what he wants to do. / His father asks: “What do you want to do?””, never beside it. The scheme allows ““I want to become an actor.”” for 1 mark, in place of “The narrator tells his father that he wants to become an actor/ The narrator says “I want to become an actor.””, never beside it.", group: {"claimMax":2,"perOption":2,"options":["He and his father / They drank beer.","Everything is different.","They sit together like two men.","His father tells him/says (that) he is not a hair dresser.","His father asks the narrator what he wants to do. / His father asks: “What do you want to do?”","The narrator tells his father that he wants to become an actor/ The narrator says “I want to become an actor.”","His father’s eyes widened / His father’s body slumped.","His father said/mumbled “Scheiβe”.","“You are no/not a hairdresser” / “You will never be/become a hairdresser","“What do you want to do?”","“I want to become an actor.”"],"optionMarks":[2,2,2,2,2,2,2,2,1,1,1],"optionOf":[null,null,null,null,null,null,null,null,3,4,5]} },
     ],
     sourceMaterial: {
@@ -14059,7 +14059,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2017 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -14072,7 +14072,7 @@ export const CARDS: SecCard[] = [
     questionText: "Choose a suitable heading from the box for\neach numbered paragraph of TEXT I. Explain\nbriefly in English what the heading for each\nparagraph means.",
     tariffModel: {"kind":"fixed"}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional. (Allow: main)", group: {"claimMax":8,"perOption":2,"options":["Vater hat Arbeit für mich","Father has got work for me/him/Father offers me/him a job","Die erste Zeit als Lehrling","The first time as an apprentice/ The start of his apprenticeship.","Mein echtes Interesse","My real interest","Gespräch zwischen Männern","Talk between men/ Father and son talk (as equals) /talk man to man"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional. (Allow: main)", group: {"claimMax":8,"perOption":2,"options":["Vater hat Arbeit für mich","Father has got work for me/him/Father offers me/him a job","Die erste Zeit als Lehrling","The first time as an apprentice/ The start of his apprenticeship.","Mein echtes Interesse","My real interest","Gespräch zwischen Männern","Talk between men/ Father and son talk (as equals) /talk man to man"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -14084,7 +14084,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2017 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -14097,7 +14097,7 @@ export const CARDS: SecCard[] = [
     questionText: "What belongs together?\nIndicate your answer in all cases by inserting\nthe letters which correspond to the numbers\nin the box below.\nIn case of doubt, check with TEXT I.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":1,"options":["2 — E","3 — F","4 — C","5 — D","6 — A"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":1,"options":["2 — E","3 — F","4 — C","5 — D","6 — A"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -14109,7 +14109,7 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC German 2017 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -14122,7 +14122,7 @@ export const CARDS: SecCard[] = [
     questionText: "What advice is given to festival goers? (Par. 1)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":4,"options":["Take/bring wellies/rubber boots.","Leave your flip-flops at home.","Take/bring sturdy/proper shoes.","Watch out for/beware of sharp objects on the ground."],"perOptionSteps":[4,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":4,"options":["Take/bring wellies/rubber boots.","Leave your flip-flops at home.","Take/bring sturdy/proper shoes.","Watch out for/beware of sharp objects on the ground."],"perOptionSteps":[4,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -14135,7 +14135,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2017 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -14148,7 +14148,7 @@ export const CARDS: SecCard[] = [
     questionText: "Which items of clothing are recommended and why? (Par. 2)",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":4,"options":["Warm clothing","Pullover(s)/Jumper(s)","Woolly hat","Rain jacket / raincoat","Sunglasses"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":4,"options":["Warm clothing","Pullover(s)/Jumper(s)","Woolly hat","Rain jacket / raincoat","Sunglasses"]} },
     { id: "r-2", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, group: {"claimMax":1,"perOption":4,"options":["It can get cold at night/early in the morning","In case it rains","You do not want to get a cold in summer.","To look “cool”/You would not be “cool” without them."]} },
     ],
     sourceMaterial: {
@@ -14162,7 +14162,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2017 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -14175,7 +14175,7 @@ export const CARDS: SecCard[] = [
     questionText: "What hygiene products should festival goers also bring and why? (Par. 3)",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":4,"options":["Deodorant","Shower gel","Toothpaste","Chewing gum","Toilet paper"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":4,"options":["Deodorant","Shower gel","Toothpaste","Chewing gum","Toilet paper"]} },
     { id: "r-2", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, group: {"claimMax":1,"perOption":4,"options":["You sweat/perspire when you dance.","You are sharing a tent.","Use chewing gum when there is no toothpaste.","There is never enough toilet paper."]} },
     ],
     sourceMaterial: {
@@ -14189,7 +14189,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2017 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -14202,7 +14202,7 @@ export const CARDS: SecCard[] = [
     questionText: "Bottled water is a must. Mention two reasons. (Par. 4)",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":4,"options":["It is important/one should / needs to drink (2) a lot / one and a half litres a day. (2)","It can be hot.","So you can brush your teeth.","So you can wash.","It is useful when the showers are occupied/busy / when there are queues for the showers."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":4,"options":["It is important/one should / needs to drink (2) a lot / one and a half litres a day. (2)","It can be hot.","So you can brush your teeth.","So you can wash.","It is useful when the showers are occupied/busy / when there are queues for the showers."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -14215,7 +14215,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2017 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -14228,7 +14228,7 @@ export const CARDS: SecCard[] = [
     questionText: "According to the text, how can sunburn be avoided? Give details. (Par. 5)",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":4,"options":["Bring/use sun screen / cream / protection.","Bring/wear a hat.","Bring/wear a shirt.","Sit in the shade."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":4,"options":["Bring/use sun screen / cream / protection.","Bring/wear a hat.","Bring/wear a shirt.","Sit in the shade."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -14241,7 +14241,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2017 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -14254,7 +14254,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why might earplugs be useful at festivals? (Par. 6)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":1,"perOption":4,"options":["They protect your ears.","Extremely loud music can be a problem.","Parties on the campsite can be very loud. /They help you sleep.","They are small / They are not immediately visible/obvious."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":1,"perOption":4,"options":["They protect your ears.","Extremely loud music can be a problem.","Parties on the campsite can be very loud. /They help you sleep.","They are small / They are not immediately visible/obvious."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -14267,7 +14267,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2017 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -14280,7 +14280,7 @@ export const CARDS: SecCard[] = [
     questionText: "Based on TEXT II, indicate whether the following statements are true or false.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1-1", kind: "point", verbatim: "False", marks: 2, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The answer to statement 1, in the order the examination prints them." },
+    { id: "r-1-1", kind: "point", verbatim: "False", marks: 2, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The answer to statement 1, in the order the examination prints them." },
     { id: "r-1-2", kind: "point", verbatim: "True", marks: 2, contextNote: "The answer to statement 2, in the order the examination prints them." },
     { id: "r-1-3", kind: "point", verbatim: "False", marks: 2, contextNote: "The answer to statement 3, in the order the examination prints them." },
     { id: "r-1-4", kind: "point", verbatim: "False", marks: 2, contextNote: "The answer to statement 4, in the order the examination prints them." },
@@ -14297,7 +14297,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2017 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -14310,7 +14310,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why, according to the introduction, is the summer after the Abitur special? Give details.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":2,"options":["It is the coolest time in your life.","(It is a time) for endless parties/lots of parties.","(It is a time for) travelling/travel.","(It is a time for) hanging around/hanging out/relaxing.","(Months of) freedom.","(Months of) excitement.","Decisions have to be made/ Does one go to college/do a training course/ take a gap year?"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":2,"options":["It is the coolest time in your life.","(It is a time) for endless parties/lots of parties.","(It is a time for) travelling/travel.","(It is a time for) hanging around/hanging out/relaxing.","(Months of) freedom.","(Months of) excitement.","Decisions have to be made/ Does one go to college/do a training course/ take a gap year?"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -14323,7 +14323,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2017 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -14336,7 +14336,7 @@ export const CARDS: SecCard[] = [
     questionText: "Nicolas, Merle and Björn are all involved in organising their graduation ball. Describe in detail what each of them is doing for it.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1-1", kind: "criterion", verbatim: "Food (1) and drink (1)", marks: 2, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme heads this answer “Nicolas”.", permittedMarks: [0,1,2], parts: [{"id":"p1","verbatim":"Food","marks":1,"permittedMarks":[0,1]},{"id":"p2","verbatim":"and drink","marks":1,"permittedMarks":[0,1]}] },
+    { id: "r-1-1", kind: "criterion", verbatim: "Food (1) and drink (1)", marks: 2, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme heads this answer “Nicolas”.", permittedMarks: [0,1,2], parts: [{"id":"p1","verbatim":"Food","marks":1,"permittedMarks":[0,1]},{"id":"p2","verbatim":"and drink","marks":1,"permittedMarks":[0,1]}] },
     { id: "r-1-2", kind: "criterion", verbatim: "Hotel (1) and financing (1)", marks: 2, contextNote: "The scheme heads this answer “Merle”.", permittedMarks: [0,1,2], parts: [{"id":"p1","verbatim":"Hotel","marks":1,"permittedMarks":[0,1]},{"id":"p2","verbatim":"and financing","marks":1,"permittedMarks":[0,1]}] },
     { id: "r-1-3", kind: "criterion", verbatim: "He is playing drums (1) in the (school) band. (1)", marks: 2, contextNote: "The scheme heads this answer “Björn”.", permittedMarks: [0,1,2], parts: [{"id":"p1","verbatim":"He is playing drums","marks":1,"permittedMarks":[0,1]},{"id":"p2","verbatim":"in the (school) band.","marks":1,"permittedMarks":[0,1]}] },
     ],
@@ -14351,7 +14351,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2017 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -14364,7 +14364,7 @@ export const CARDS: SecCard[] = [
     questionText: "What had Nicolas planned for the summer after his Abitur and what is he doing instead? Give details.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Planned for the summer: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme heads this list “Planned for the summer”.", group: {"claimMax":1,"perOption":2,"options":["(He wanted to have) a lot of free time.","(He wanted to) go abroad.","(He wanted to) go to New Zealand."]} },
+    { id: "r-1", kind: "anyN", verbatim: "Planned for the summer: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme heads this list “Planned for the summer”.", group: {"claimMax":1,"perOption":2,"options":["(He wanted to have) a lot of free time.","(He wanted to) go abroad.","(He wanted to) go to New Zealand."]} },
     { id: "r-2", kind: "anyN", verbatim: "Doing instead: the answers the scheme accepts", marks: null, contextNote: "The scheme heads this list “Doing instead”.", group: {"claimMax":1,"perOption":2,"options":["He is working in a restaurant. / He has to earn money.","He is going to the South of France /to Northern Italy.","He is going away with friends."]} },
     ],
     sourceMaterial: {
@@ -14378,7 +14378,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2017 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -14391,7 +14391,7 @@ export const CARDS: SecCard[] = [
     questionText: "Before Merle travels to Australia she wants to go on holidays. Describe her plans.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":2,"options":["She is going camping.","She is going to Denmark","She is travelling with friends.","She is travelling with her sports club / group.","She is going on a kayak trip/going kayaking.","She wants to spend twelve days in the wild/surrounded by nature.","She wants to relax.","She will leave her mobile phone at home."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":2,"options":["She is going camping.","She is going to Denmark","She is travelling with friends.","She is travelling with her sports club / group.","She is going on a kayak trip/going kayaking.","She wants to spend twelve days in the wild/surrounded by nature.","She wants to relax.","She will leave her mobile phone at home."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -14404,7 +14404,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2017 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -14417,7 +14417,7 @@ export const CARDS: SecCard[] = [
     questionText: "Björn is enjoying taking things easy after his Abitur. Give examples of how he spends his time.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":2,"options":["He does not know how to spend the day/he does not make any specific plans.","He does what he wants. /He can do nothing (if he feels like it).","He sleeps.","He meets his friends.","They go shopping in Munich."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":2,"options":["He does not know how to spend the day/he does not make any specific plans.","He does what he wants. /He can do nothing (if he feels like it).","He sleeps.","He meets his friends.","They go shopping in Munich."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -14430,7 +14430,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2017 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -14443,7 +14443,7 @@ export const CARDS: SecCard[] = [
     questionText: "What are his holiday plans? And what does he want to do after his holidays?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1-1", kind: "criterion", verbatim: "He is going to Croatia (1) for his LC trip/ Abi-tour (1) and he is going to Scotland (1)", marks: 3, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. N.B. Do practical work = 0 marks", permittedMarks: [0,1,2,3], parts: [{"id":"p1","verbatim":"He is going to Croatia","marks":1,"permittedMarks":[0,1]},{"id":"p2","verbatim":"for his LC trip/ Abi-tour","marks":1,"permittedMarks":[0,1]},{"id":"p3","verbatim":"and he is going to Scotland","marks":1,"permittedMarks":[0,1]}] },
+    { id: "r-1-1", kind: "criterion", verbatim: "He is going to Croatia (1) for his LC trip/ Abi-tour (1) and he is going to Scotland (1)", marks: 3, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. N.B. Do practical work = 0 marks", permittedMarks: [0,1,2,3], parts: [{"id":"p1","verbatim":"He is going to Croatia","marks":1,"permittedMarks":[0,1]},{"id":"p2","verbatim":"for his LC trip/ Abi-tour","marks":1,"permittedMarks":[0,1]},{"id":"p3","verbatim":"and he is going to Scotland","marks":1,"permittedMarks":[0,1]}] },
     { id: "r-1-2", kind: "point", verbatim: "with his family", marks: 1 },
     { id: "r-1-3", kind: "point", verbatim: "Work experience/an internship / become a journalist.", marks: 2 },
     ],
@@ -14458,7 +14458,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2017 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -14471,7 +14471,7 @@ export const CARDS: SecCard[] = [
     questionText: "Complete the following sentences which\nare based on the article (TEXT III). Indicate\nyour answer in all cases by writing the\ncorrect letter (a), (b), (c) or (d) in the box\nprovided.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":2,"options":["1 — C","2 — B","3 — D","4 — A","5 — B"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":2,"options":["1 — C","2 — B","3 — D","4 — A","5 — B"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -14484,7 +14484,7 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC German 2017 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -14497,7 +14497,7 @@ export const CARDS: SecCard[] = [
     questionText: "Look at the compound words below, which are underlined in TEXT I. Say which two words each compound is made up of and what the underlined words in the text mean. (i) Straßenbahn (Abschnitt 1) (ii) Friseursalon (Abschnitt 2) (iii) Hauptrolle(n) (Abschnitt 4) (iv) stundenlang (Abschnitt 4) (v) eiskalt (Abschnitt 5)",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":5,"perOption":2,"options":["(i) Straße(n) + Bahn (1) tram (1) street train = 0","(ii) Friseur + Salon (1) hairdressing salon / hairdresser’s (1)","(iii) Haupt + Rolle(n) (1) leading/main role / main character (1)","(iv) Stunden + lang (1) for hours / hours-long / long hours (1)","(v) Eis + kalt (1) ice cold (1)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each.", group: {"claimMax":5,"perOption":2,"options":["(i) Straße(n) + Bahn (1) tram (1) street train = 0","(ii) Friseur + Salon (1) hairdressing salon / hairdresser’s (1)","(iii) Haupt + Rolle(n) (1) leading/main role / main character (1)","(iv) Stunden + lang (1) for hours / hours-long / long hours (1)","(v) Eis + kalt (1) ice cold (1)"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -14507,7 +14507,7 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC German 2017 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Work from the sentences exactly as the examination printed them. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Work from the sentences exactly as the examination printed them."
     },
     additionalSourceMaterials: [
           {
@@ -14534,7 +14534,7 @@ export const CARDS: SecCard[] = [
     questionText: "The sentences below are based on the content of TEXT I. Each sentence requires a preposition. Four prepositions are given in each case. Circle the correct preposition. (i) Ich fuhr stundenlang aus / mit / durch / über die Stadt. (ii) Als es Abend wurde, ging ich nach / von / im / zu Hause. (iii) Vater gab mir einen Job ohne / in / für / aus seinem Friseursalon. (iv) In der Schule spielte ich bei / zu / ab / mit Nina Theater. (v) Nach / Am / Vor / Im Abend las ich Shakespeare in der Kneipe.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints no mark on these lines and prices them together, \"(5 marks: 5 x 1 mark)\". This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":5,"perOption":1,"options":["(i) durch","(ii) nach","(iii) in","(iv) mit","(v) Am"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints no mark on these lines and prices them together, \"(5 marks: 5 x 1 mark)\".", group: {"claimMax":5,"perOption":1,"options":["(i) durch","(ii) nach","(iii) in","(iv) mit","(v) Am"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -14544,7 +14544,7 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC German 2017 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Work from the sentences exactly as the examination printed them. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Work from the sentences exactly as the examination printed them."
     },
     additionalSourceMaterials: [
           {
@@ -14849,7 +14849,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, German 2017 Ordinary Level, pp.18-22 — © State Examinations Commission.",
     id: "de-2017-ol-sp-a", topicId: "german-7-2", conceptId: "classmates-planning-trip-after-leaving-certificate",
     section: "SP", questionRef: "2017 OL Section SP Q(a)",
-    questionText: "You and your classmates are planning to go on a trip after your Leaving Certificate. Write a letter to your German friend, Anton/Antonia, telling him/her about it. Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below. Then complete the second part of the letter following the guidelines below.\nWrite 80 – 100 words.\ndie letzten Prüfungen in zwei Wochen An Cóbh/Cobh, 25. Mai 2017\n• Say that you and your class mates are going on a trip (Abi‐Tour) after your Leaving Certificate.\nGive details about the trip (when you are going/ for how long)\n• Mention how many are going (boys/girls), where you are going (town/resort/country)\nand how you are getting there (bus/plane …)\n• Give two reasons why you decided to go there\n• Tell Anton/Antonia, that you have to organise the trip and what is involved (booking bus/plane tickets/hotel/hostel/…)\n• Ask Anton/Antonia what his/her plans are for the summer\n• Write a suitable closing sentence.",
+    questionText: "You and your classmates are planning to go on a trip after your Leaving Certificate. Write a letter to your German friend, Anton/Antonia, telling him/her about it. Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below. Then complete the second part of the letter following the guidelines below.\nWrite 80 – 100 words.\n\nder beste Sommer\ndie letzten Prüfungen\nPartys, Festivals und Urlaub\nSchule mehr\nin zwei Wochen\n\nAn Cóbh/Cobh, 25. Mai 2017\nLiebe(r) Anton/Antonia, __________ ist das Abi vorbei. Dann sind __________ zu Ende. Das heißt: keine __________! Im Juli beginnt __________ meines Lebens! Ein Sommer mit __________! Und ein Sommer mit Freunden. Weiβt du, was wir zuerst machen?\n\n• Say that you and your class mates are going on a trip (Abi‐Tour) after your Leaving Certificate. Give details about the trip (when you are going/ for how long)\n• Mention how many are going (boys/girls), where you are going (town/resort/country) and how you are getting there (bus/plane …)\n• Give two reasons why you decided to go there\n• Tell Anton/Antonia, that you have to organise the trip and what is involved (booking bus/plane tickets/hotel/hostel/…)\n• Ask Anton/Antonia what his/her plans are for the summer\n\nWrite a suitable closing sentence.",
     totalMarks: 25,
     rubric: {
           "system": "french",
@@ -15033,7 +15033,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, German 2017 Ordinary Level — © State Examinations Commission.",
     id: "de-2017-ol-sp-a-fill", topicId: "german-7-2", conceptId: "firstly-complete-first-paragraph-letter-correctly",
     section: "SP", questionRef: "2017 OL Section SP Q(a) — the phrases in the box",
-    questionText: "Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below.",
+    questionText: "Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below.\n\nder beste Sommer\ndie letzten Prüfungen\nPartys, Festivals und Urlaub\nSchule mehr\nin zwei Wochen\n\nAn Cóbh/Cobh, 25. Mai 2017\nLiebe(r) Anton/Antonia, __________ ist das Abi vorbei. Dann sind __________ zu Ende. Das heißt: keine __________! Im Juli beginnt __________ meines Lebens! Ein Sommer mit __________! Und ein Sommer mit Freunden. Weiβt du, was wir zuerst machen?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
     { id: "r-1", kind: "point", verbatim: "in zwei Wochen", marks: 1, contextNote: "The scheme prices the phrases on their own line: “St. (5) Completing the first paragraph. Insertion of appropriate sentences. (5 x 1 mark)”" },
@@ -15061,7 +15061,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, German 2017 Ordinary Level, pp.18-23 — © State Examinations Commission.",
     id: "de-2017-ol-sp-b", topicId: "german-7-4", conceptId: "story-german-describes-happens-pictures-below",
     section: "SP", questionRef: "2017 OL Section SP Q(b)",
-    questionText: "Write a story, in German, which describes what happens in the pictures below. Firstly, complete the account of the first picture by correctly inserting the phrases from the box on the facing page. Then give a short account of the remaining pictures in 80 – 100 words. You may use the present tense.",
+    questionText: "Write a story, in German, which describes what happens in the pictures below. Firstly, complete the account of the first picture by correctly inserting the phrases from the box on the facing page. Then give a short account of the remaining pictures in 80 – 100 words. You may use the present tense.\n\nfreuen sich\nsehen wollen\neine Irlandreise\nein großes Wohnmobil\ndie Fähre nach\n\nFamilie Neuer macht diesen Sommer __________. Die Eltern haben __________ Rosslare gebucht und alle __________ auf drei Wochen Ferien. Weil sie viel von Irland __________, haben sie __________ gemietet.",
     totalMarks: 25,
     rubric: {
           "system": "french",
@@ -15197,7 +15197,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, German 2017 Ordinary Level — © State Examinations Commission.",
     id: "de-2017-ol-sp-b-fill", topicId: "german-7-4", conceptId: "firstly-complete-account-first-picture-correctly",
     section: "SP", questionRef: "2017 OL Section SP Q(b) — the phrases in the box",
-    questionText: "Firstly, complete the account of the first picture by correctly inserting the phrases from the box on the facing page.",
+    questionText: "Firstly, complete the account of the first picture by correctly inserting the phrases from the box on the facing page.\n\nfreuen sich\nsehen wollen\neine Irlandreise\nein großes Wohnmobil\ndie Fähre nach\n\nFamilie Neuer macht diesen Sommer __________. Die Eltern haben __________ Rosslare gebucht und alle __________ auf drei Wochen Ferien. Weil sie viel von Irland __________, haben sie __________ gemietet.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
     { id: "r-1", kind: "point", verbatim: "eine Irlandreise", marks: 1, contextNote: "The scheme prices the phrases on their own line: “St. (5) Completing the first paragraph. Insertion of appropriate sentences. (5 x 1 mark)”" },
@@ -16001,7 +16001,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do you learn about Gilgi at the beginning of the text? (lines 1 – 9 and 27)",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":6,"perOption":2,"options":["She/Gilgi is a girl","She is in control of her life.","Her real/proper name is Gisela","She believes a name with two ‘I’s / the name Gilgi is more suitable","When she is 25 she will call herself Gisela","She has short hair","She has big eyes","She has dark eyes","She is 20 years old","She is pretty"],"perOptionSteps":[2,1,1,1,1,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":6,"perOption":2,"options":["She/Gilgi is a girl","She is in control of her life.","Her real/proper name is Gisela","She believes a name with two ‘I’s / the name Gilgi is more suitable","When she is 25 she will call herself Gisela","She has short hair","She has big eyes","She has dark eyes","She is 20 years old","She is pretty"],"perOptionSteps":[2,1,1,1,1,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -16014,7 +16014,7 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC German 2018 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -16027,7 +16027,7 @@ export const CARDS: SecCard[] = [
     questionText: "Gilgi follows a certain morning routine. Give details. (lines 10 – 27)",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":6,"perOption":2,"options":["She gets up at 7 am","She stands in front of/at the window","She exercises","She takes a towel","She runs/goes to the bathroom","She has a shower/ she doesn’t have a warm shower","She presses her lips together","She counts to 30","She goes to her room","She gets dressed.","She puts on a black belt","She puts on grey/woolen jumper","She puts on a red skirt","She puts cream on her face","She puts powder on her nose","She looks in the mirror"],"perOptionSteps":[2,1,1,1,1,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":6,"perOption":2,"options":["She gets up at 7 am","She stands in front of/at the window","She exercises","She takes a towel","She runs/goes to the bathroom","She has a shower/ she doesn’t have a warm shower","She presses her lips together","She counts to 30","She goes to her room","She gets dressed.","She puts on a black belt","She puts on grey/woolen jumper","She puts on a red skirt","She puts cream on her face","She puts powder on her nose","She looks in the mirror"],"perOptionSteps":[2,1,1,1,1,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -16040,7 +16040,7 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC German 2018 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -16053,7 +16053,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe Gilgi’s room. Give details. (lines 28 – 35)",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":6,"perOption":2,"options":["Her room is small","There isn’t much in her room","A white bed","A white wardrobe","A table","Two chairs","Books","No photos","No decorations","A picture","It is impersonal"],"perOptionSteps":[2,1,1,1,1,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":6,"perOption":2,"options":["Her room is small","There isn’t much in her room","A white bed","A white wardrobe","A table","Two chairs","Books","No photos","No decorations","A picture","It is impersonal"],"perOptionSteps":[2,1,1,1,1,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -16066,7 +16066,7 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC German 2018 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -16079,7 +16079,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe the breakfast scene in Gilgi’s home. Give details. (lines 45 – 54)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":4,"perOption":1,"options":["She / Gilgi, her father and mother","They have coffee","Her mother makes coffee","The coffee is thin/weak /The coffee is brown/The coffee is hot/The coffee tastes horrible","They eat a bread roll with butter","The father has an egg","No one says anything","The father reads the newspaper","Mother reads the ad section"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":4,"perOption":1,"options":["She / Gilgi, her father and mother","They have coffee","Her mother makes coffee","The coffee is thin/weak /The coffee is brown/The coffee is hot/The coffee tastes horrible","They eat a bread roll with butter","The father has an egg","No one says anything","The father reads the newspaper","Mother reads the ad section"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -16092,7 +16092,7 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC German 2018 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -16105,7 +16105,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does Gilgi do after leaving the breakfast table? Give details. (lines 55 – 67)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":4,"perOption":1,"options":["She drinks the coffee quickly","She eats the roll","She says ‘Bye’","She goes to the door","She says she has no time (for coffee in the afternoon/ with the Geißlers)","She closes the door","She goes to work/She needs to work/Her day is filled with work","She jumps onto the tram/she takes the tram","She leaves her parents’ boring life"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":4,"perOption":1,"options":["She drinks the coffee quickly","She eats the roll","She says ‘Bye’","She goes to the door","She says she has no time (for coffee in the afternoon/ with the Geißlers)","She closes the door","She goes to work/She needs to work/Her day is filled with work","She jumps onto the tram/she takes the tram","She leaves her parents’ boring life"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -16118,7 +16118,7 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC German 2018 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -16131,7 +16131,7 @@ export const CARDS: SecCard[] = [
     questionText: "Gilgi works at Reuter&Weber. What does she do there? (lines 68 – 71)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":2,"options":["She works as a secretary","She works quickly","She works properly/well","She doesn’t make mistakes"],"perOptionSteps":[2,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":2,"options":["She works as a secretary","She works quickly","She works properly/well","She doesn’t make mistakes"],"perOptionSteps":[2,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -16144,7 +16144,7 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC German 2018 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -16157,7 +16157,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does she do after work? Give details. (lines 74 – 79)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":2,"options":["She learns English/Spanish/French","She goes to a language school","She goes three times a week / to three hours / classes","She reads books in English","She translates them into German"],"perOptionSteps":[2,1,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":2,"options":["She learns English/Spanish/French","She goes to a language school","She goes three times a week / to three hours / classes","She reads books in English","She translates them into German"],"perOptionSteps":[2,1,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -16170,7 +16170,7 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC German 2018 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -16183,7 +16183,7 @@ export const CARDS: SecCard[] = [
     questionText: "What are her future plans? (lines 84 – 91)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":2,"options":["She wants to get out into the world/She wants to travel","She wants to go to London/Paris/Madrid","She wants to own/open/have a fashion salon in Berlin"],"perOptionSteps":[2,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":2,"options":["She wants to get out into the world/She wants to travel","She wants to go to London/Paris/Madrid","She wants to own/open/have a fashion salon in Berlin"],"perOptionSteps":[2,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -16196,7 +16196,7 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC German 2018 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -16209,7 +16209,7 @@ export const CARDS: SecCard[] = [
     questionText: "Choose a suitable heading from the box\nfor each numbered paragraph of TEXT I.\nExplain briefly in English what the\nheading for each paragraph means.",
     tariffModel: {"kind":"fixed"}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":8,"perOption":2,"options":["Ein einfaches Zimmer","Gilgi’s room is very simple/A simple/plain room","Ein wortloses Frühstück","No one says anything at breakfast / Breakfast in silence/A silent breakfast","Gilgi hat keine Zeit zu verlieren","Gilgi doesn’t want to lose any time /Gilgi is in a hurry/Gilgi has no time (to lose)","Hinaus in die Welt!","Gilgi wants to get out into the world / wants to explore the world"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":8,"perOption":2,"options":["Ein einfaches Zimmer","Gilgi’s room is very simple/A simple/plain room","Ein wortloses Frühstück","No one says anything at breakfast / Breakfast in silence/A silent breakfast","Gilgi hat keine Zeit zu verlieren","Gilgi doesn’t want to lose any time /Gilgi is in a hurry/Gilgi has no time (to lose)","Hinaus in die Welt!","Gilgi wants to get out into the world / wants to explore the world"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -16222,7 +16222,7 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC German 2018 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -16235,7 +16235,7 @@ export const CARDS: SecCard[] = [
     questionText: "What belongs together?\nIndicate your answer in all cases by\ninserting the letters which correspond\nto the numbers in the box below.\nIn case of doubt, check with TEXT I.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":1,"options":["2 — D","3 — A","4 — F","5 — C","6 — E"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":1,"options":["2 — D","3 — A","4 — F","5 — C","6 — E"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -16248,7 +16248,7 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC German 2018 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -16261,7 +16261,7 @@ export const CARDS: SecCard[] = [
     questionText: "This text gives information about four YouTubers. Fill in the information required in the box below.",
     tariffModel: {"kind":"fixed"}, totalMarks: 24,
     rows: [
-    { id: "r-1", kind: "criterion", verbatim: "Julien Bam", marks: 7, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme answers this in a table, a column for each person and a row for each field; each column is one row here, each of its cells a part at its printed mark.", permittedMarks: [0,1,2,3,4,5,6,7], parts: [{"id":"p1","verbatim":"Age? — 28","marks":1,"permittedMarks":[0,1]},{"id":"p2","verbatim":"Born in? — Singapore","marks":1,"permittedMarks":[0,1]},{"id":"p3","verbatim":"Lives in? — Köln / Cologne","marks":1,"permittedMarks":[0,1]},{"id":"p4","verbatim":"How long a YouTuber? — 6 years","marks":1,"permittedMarks":[0,1]},{"id":"p5","verbatim":"Details about his/her followers: — 4 million","marks":1,"permittedMarks":[0,1]},{"id":"p6","verbatim":"Details about his/her followers: — Europe","marks":1,"permittedMarks":[0,1]},{"id":"p7","verbatim":"Details about his/her followers: — 600 million views/clicks","marks":1,"permittedMarks":[0,1]}] },
+    { id: "r-1", kind: "criterion", verbatim: "Julien Bam", marks: 7, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme answers this in a table, a column for each person and a row for each field; each column is one row here, each of its cells a part at its printed mark.", permittedMarks: [0,1,2,3,4,5,6,7], parts: [{"id":"p1","verbatim":"Age? — 28","marks":1,"permittedMarks":[0,1]},{"id":"p2","verbatim":"Born in? — Singapore","marks":1,"permittedMarks":[0,1]},{"id":"p3","verbatim":"Lives in? — Köln / Cologne","marks":1,"permittedMarks":[0,1]},{"id":"p4","verbatim":"How long a YouTuber? — 6 years","marks":1,"permittedMarks":[0,1]},{"id":"p5","verbatim":"Details about his/her followers: — 4 million","marks":1,"permittedMarks":[0,1]},{"id":"p6","verbatim":"Details about his/her followers: — Europe","marks":1,"permittedMarks":[0,1]},{"id":"p7","verbatim":"Details about his/her followers: — 600 million views/clicks","marks":1,"permittedMarks":[0,1]}] },
     { id: "r-2", kind: "criterion", verbatim: "Dagi Bee", marks: 6, permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"p1","verbatim":"Age? — 23","marks":1,"permittedMarks":[0,1]},{"id":"p2","verbatim":"Born in? — Düsseldorf","marks":1,"permittedMarks":[0,1]},{"id":"p3","verbatim":"How long a YouTuber? — 5 years","marks":1,"permittedMarks":[0,1]},{"id":"p4","verbatim":"Details about his/her followers: — 3 ½ million","marks":1,"permittedMarks":[0,1]},{"id":"p5","verbatim":"Details about his/her followers: — aged 12 – 17","marks":1,"permittedMarks":[0,1]},{"id":"p6","verbatim":"Details about his/her followers: — 750 million views/clicks","marks":1,"permittedMarks":[0,1]}] },
     { id: "r-3", kind: "criterion", verbatim: "MrWissen2go", marks: 6, permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"p1","verbatim":"Age? — 31","marks":1,"permittedMarks":[0,1]},{"id":"p2","verbatim":"Born in? — Near","marks":1,"permittedMarks":[0,1]},{"id":"p3","verbatim":"Born in? — Karlsruhe","marks":1,"permittedMarks":[0,1]},{"id":"p4","verbatim":"How long a YouTuber? — Since 2012/ 6 years","marks":1,"permittedMarks":[0,1]},{"id":"p5","verbatim":"Details about his/her followers: — Half a million/ 500,000","marks":1,"permittedMarks":[0,1]},{"id":"p6","verbatim":"Details about his/her followers: — Students/pupils","marks":1,"permittedMarks":[0,1]}] },
     { id: "r-4", kind: "criterion", verbatim: "Lisa Sophie", marks: 5, permittedMarks: [0,1,2,3,4,5], parts: [{"id":"p1","verbatim":"Age? — 20","marks":1,"permittedMarks":[0,1]},{"id":"p2","verbatim":"Lives in? — Berlin","marks":1,"permittedMarks":[0,1]},{"id":"p3","verbatim":"How long a YouTuber? — 7 years","marks":1,"permittedMarks":[0,1]},{"id":"p4","verbatim":"Details about his/her followers: — 70% are girls/young women","marks":1,"permittedMarks":[0,1]},{"id":"p5","verbatim":"Details about his/her followers: — aged 18 to 24","marks":1,"permittedMarks":[0,1]}] },
@@ -16277,7 +16277,7 @@ export const CARDS: SecCard[] = [
                 11
           ],
           "attribution": "SEC German 2018 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -16290,7 +16290,7 @@ export const CARDS: SecCard[] = [
     questionText: "What type of video clips do these YouTubers produce? Give details.",
     tariffModel: {"kind":"fixed"}, totalMarks: 13,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Julien: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme heads this list “Julien”.", group: {"claimMax":4,"perOption":1,"options":["singing","dancing/breakdance","funny","well planned","music","acting","he answers questions","games/contests"]} },
+    { id: "r-1", kind: "anyN", verbatim: "Julien: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme heads this list “Julien”.", group: {"claimMax":4,"perOption":1,"options":["singing","dancing/breakdance","funny","well planned","music","acting","he answers questions","games/contests"]} },
     { id: "r-2", kind: "anyN", verbatim: "Dagi Bee: the answers the scheme accepts", marks: null, contextNote: "The scheme heads this list “Dagi Bee”.", group: {"claimMax":2,"perOption":1,"options":["Make up tutorials","Problems with siblings/brothers and sisters","Vlogs for 12 to 17 year olds","Travel vlogs /vlogs about trips (to Dubai/Bali)"]} },
     { id: "r-3", kind: "anyN", verbatim: "MrWissen2go: the answers the scheme accepts", marks: null, contextNote: "The scheme heads this list “MrWissen2go”.", group: {"claimMax":3,"perOption":2,"options":["11 minutes long","Answers questions","Political (videos/topics) / politics","‘Why is Africa so poor?’","‘Who is Donald Trump?’","‘Why are we sleepless?’","Interview with Angela Merkel"],"perOptionSteps":[2,1,1]} },
     { id: "r-4", kind: "anyN", verbatim: "Lisa Sophie: the answers the scheme accepts", marks: null, contextNote: "The scheme heads this list “Lisa Sophie”.", group: {"claimMax":2,"perOption":2,"options":["Personal stories","Tips for everyday life","How to deal with problems","Take your mistakes with humour/have a sense of humour","Nobody is perfect!"],"perOptionSteps":[2,1]} },
@@ -16306,7 +16306,7 @@ export const CARDS: SecCard[] = [
                 11
           ],
           "attribution": "SEC German 2018 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -16319,7 +16319,7 @@ export const CARDS: SecCard[] = [
     questionText: "What did Mirko do after his Abitur? Give one detail.",
     tariffModel: {"kind":"fixed"}, totalMarks: 1,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":1,"perOption":1,"options":["He studied history","He studied politics"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":1,"perOption":1,"options":["He studied history","He studied politics"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -16332,7 +16332,7 @@ export const CARDS: SecCard[] = [
                 11
           ],
           "attribution": "SEC German 2018 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -16345,7 +16345,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does he do apart from vlogging? Give details.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":1,"options":["He writes books Allow: wrote books","He works for television / is a TV presenter","Works as a journalist"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":1,"options":["He writes books Allow: wrote books","He works for television / is a TV presenter","Works as a journalist"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -16358,7 +16358,7 @@ export const CARDS: SecCard[] = [
                 11
           ],
           "attribution": "SEC German 2018 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -16371,7 +16371,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does Lisa Sophie study?",
     tariffModel: {"kind":"fixed"}, totalMarks: 1,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":1,"perOption":1,"options":["Sociology","Psychology"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":1,"perOption":1,"options":["Sociology","Psychology"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -16384,7 +16384,7 @@ export const CARDS: SecCard[] = [
                 11
           ],
           "attribution": "SEC German 2018 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -16397,7 +16397,7 @@ export const CARDS: SecCard[] = [
     questionText: "Which languages does she speak?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":4,"perOption":1,"options":["German","English","French","Arabic"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":4,"perOption":1,"options":["German","English","French","Arabic"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -16410,7 +16410,7 @@ export const CARDS: SecCard[] = [
                 11
           ],
           "attribution": "SEC German 2018 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -16423,7 +16423,7 @@ export const CARDS: SecCard[] = [
     questionText: "Based on TEXT II, indicate whether the following statements are true or false. Put a tick ( ) in the appropriate boxes.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "r-1-1", kind: "point", verbatim: "False", marks: 3, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The answer to statement 1, in the order the examination prints them." },
+    { id: "r-1-1", kind: "point", verbatim: "False", marks: 3, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The answer to statement 1, in the order the examination prints them." },
     { id: "r-1-2", kind: "point", verbatim: "True", marks: 3, contextNote: "The answer to statement 2, in the order the examination prints them." },
     { id: "r-1-3", kind: "point", verbatim: "False", marks: 3, contextNote: "The answer to statement 3, in the order the examination prints them." },
     { id: "r-1-4", kind: "point", verbatim: "False", marks: 3, contextNote: "The answer to statement 4, in the order the examination prints them." },
@@ -16440,7 +16440,7 @@ export const CARDS: SecCard[] = [
                 11
           ],
           "attribution": "SEC German 2018 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -16453,7 +16453,7 @@ export const CARDS: SecCard[] = [
     questionText: "The life of German phone boxes has changed dramatically in recent years. Give details. (Par. 1)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":2,"options":["They used to be in every village/town/on every street corner.","Not anymore/they cannot be found in every village/town anymore.","There used to be 110,000 (phone boxes). Past must be implied.","There are 30,000 (phone boxes). Present must be implied.","People have (mobile) phones.","They don’t need phone boxes."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":2,"options":["They used to be in every village/town/on every street corner.","Not anymore/they cannot be found in every village/town anymore.","There used to be 110,000 (phone boxes). Past must be implied.","There are 30,000 (phone boxes). Present must be implied.","People have (mobile) phones.","They don’t need phone boxes."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -16466,7 +16466,7 @@ export const CARDS: SecCard[] = [
                 17
           ],
           "attribution": "SEC German 2018 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -16479,7 +16479,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is Deutsche Telekom doing as a consequence? (Par. 1)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "criterion", verbatim: "It is selling (2) phone boxes/models/them (1)", marks: 3, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", permittedMarks: [0,1,2,3], parts: [{"id":"p1","verbatim":"It is selling","marks":2,"permittedMarks":[0,1,2]},{"id":"p2","verbatim":"phone boxes/models/them","marks":1,"permittedMarks":[0,1]}] },
+    { id: "r-1", kind: "criterion", verbatim: "It is selling (2) phone boxes/models/them (1)", marks: 3, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", permittedMarks: [0,1,2,3], parts: [{"id":"p1","verbatim":"It is selling","marks":2,"permittedMarks":[0,1,2]},{"id":"p2","verbatim":"phone boxes/models/them","marks":1,"permittedMarks":[0,1]}] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -16492,7 +16492,7 @@ export const CARDS: SecCard[] = [
                 17
           ],
           "attribution": "SEC German 2018 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -16505,7 +16505,7 @@ export const CARDS: SecCard[] = [
     questionText: "Many old phone boxes have begun a ‘second’ life. How are they used now? (Par. 2)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":1,"options":["In gardens as decoration/As garden decorations","As saunas.","As showers.","For film productions/ as props","Designers/DIY specialists use them","Artists use them/ Used in installations/performances"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":1,"options":["In gardens as decoration/As garden decorations","As saunas.","As showers.","For film productions/ as props","Designers/DIY specialists use them","Artists use them/ Used in installations/performances"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -16518,7 +16518,7 @@ export const CARDS: SecCard[] = [
                 17
           ],
           "attribution": "SEC German 2018 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -16531,7 +16531,7 @@ export const CARDS: SecCard[] = [
     questionText: "Paragraph 3 describes how phone boxes have been turned into mini‐libraries. Give details.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":4,"perOption":2,"options":["They can be found in the countryside.","They can be found in cities /in Stuttgart/Bremen/Hamburg/Heidelberg.","(Children can take out/borrow) books/games/DVDs.","A youth club has painted a phone box red.","Phone boxes can use solar energy.","Lamps are installed.","It is easy to find books.","It is easy to read books when it’s dark outside.","Vandalism is not a problem."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":4,"perOption":2,"options":["They can be found in the countryside.","They can be found in cities /in Stuttgart/Bremen/Hamburg/Heidelberg.","(Children can take out/borrow) books/games/DVDs.","A youth club has painted a phone box red.","Phone boxes can use solar energy.","Lamps are installed.","It is easy to find books.","It is easy to read books when it’s dark outside.","Vandalism is not a problem."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -16544,7 +16544,7 @@ export const CARDS: SecCard[] = [
                 17
           ],
           "attribution": "SEC German 2018 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -16557,7 +16557,7 @@ export const CARDS: SecCard[] = [
     questionText: "Nele and Benjamin are using phone boxes for their start‐up idea. Give details. (Par. 4)",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":5,"perOption":2,"options":["They use phone boxes as discos.","They invented the smallest disco in the world.","(Young people can) dance in them.","They measure only one square meter/ 1m2.","They have disco balls/dry ice machines. (Allow: fog machines)","One disco/dance costs 2 Euro.","For 4 Euro one gets a photo/video.","Their first mini-disco was in 2014.","They now have three mini discos.","Two mini discos are based in Berlin.","One mini disco is mobile/can be rented out.","A mini disco went on a world tour / to London / Vienna / Mexico City.","They are planning 100 more mini discos."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":5,"perOption":2,"options":["They use phone boxes as discos.","They invented the smallest disco in the world.","(Young people can) dance in them.","They measure only one square meter/ 1m2.","They have disco balls/dry ice machines. (Allow: fog machines)","One disco/dance costs 2 Euro.","For 4 Euro one gets a photo/video.","Their first mini-disco was in 2014.","They now have three mini discos.","Two mini discos are based in Berlin.","One mini disco is mobile/can be rented out.","A mini disco went on a world tour / to London / Vienna / Mexico City.","They are planning 100 more mini discos."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -16570,7 +16570,7 @@ export const CARDS: SecCard[] = [
                 17
           ],
           "attribution": "SEC German 2018 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -16583,7 +16583,7 @@ export const CARDS: SecCard[] = [
     questionText: "Complete the following sentences which are based on the article (TEXT III). Indicate your answer in all cases by writing the correct letter (a), (b), (c) or (d) in the box provided.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":2,"options":["1 — B","2 — D","3 — C","4 — D","5 — A"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":2,"options":["1 — B","2 — D","3 — C","4 — D","5 — A"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -16596,7 +16596,7 @@ export const CARDS: SecCard[] = [
                 17
           ],
           "attribution": "SEC German 2018 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -16609,7 +16609,7 @@ export const CARDS: SecCard[] = [
     questionText: "Look at the compound words below, which are underlined in TEXT I. Say which two words each compound is made up of and what the underlined words in the text mean. Hand + Tuch; tuáille láimhe/hand towel (i) winterkalt (Abschnitt 1) (ii) Badezimmer (Abschnitt 2) (iii) Viertelstunde (Abschnitt 3) (iv) Sprachschule (Abschnitt 5) (v) dreimal (Abschnitt 5)",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":5,"perOption":2,"options":["(i) Winter + kalt (1) bitterly cold (1) N.B. Allow: winter(y) cold","(ii) Bad(e) + Zimmer (1) bathroom (1)","(iii) Viertel + Stunde (1) quarter (of an) hour / 15 minutes (1)","(iv) Sprach + Schule (1) language school (1)","(v) drei + mal (1) three times (1)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each.", group: {"claimMax":5,"perOption":2,"options":["(i) Winter + kalt (1) bitterly cold (1) N.B. Allow: winter(y) cold","(ii) Bad(e) + Zimmer (1) bathroom (1)","(iii) Viertel + Stunde (1) quarter (of an) hour / 15 minutes (1)","(iv) Sprach + Schule (1) language school (1)","(v) drei + mal (1) three times (1)"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -16619,7 +16619,7 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC German 2018 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Work from the sentences exactly as the examination printed them. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Work from the sentences exactly as the examination printed them."
     },
     additionalSourceMaterials: [
           {
@@ -16647,7 +16647,7 @@ export const CARDS: SecCard[] = [
     questionText: "The sentences below are based on the content of TEXT I. Each sentence requires a preposition. Four prepositions are given in each case. Circle the correct preposition. (i) In ihrem Zimmer stehen zwei Stühle auf / in / vor / zwischen dem Tisch. (ii) Frau Kron liest den Anzeigenteil um / für / beim / in der Zeitung. (iii) Gilgi möchte am / an / im / aus Nachmittag nicht zu Geißlers gehen. (iv) Sie fährt bei / mit / zu / an der Straßenbahn zur Arbeit. (v) Sie will später einen Modesalon nach / auf / zu / in Berlin eröffnen.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints no mark on these lines and prices them together, \"(5 marks: 5 x 1 mark)\". This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":5,"perOption":1,"options":["(i) vor","(ii) in","(iii) am","(iv) mit","(v) in"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints no mark on these lines and prices them together, \"(5 marks: 5 x 1 mark)\".", group: {"claimMax":5,"perOption":1,"options":["(i) vor","(ii) in","(iii) am","(iv) mit","(v) in"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -16657,7 +16657,7 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC German 2018 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Work from the sentences exactly as the examination printed them. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Work from the sentences exactly as the examination printed them."
     },
     additionalSourceMaterials: [
           {
@@ -16946,7 +16946,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, German 2018 Ordinary Level, pp.18-22 — © State Examinations Commission.",
     id: "de-2018-ol-sp-a", topicId: "german-7-2", conceptId: "after-finish-leaving-certificate-want-take",
     section: "SP", questionRef: "2018 OL Section SP Q(a)",
-    questionText: "After you finish your Leaving Certificate, you want to take a year out. Write a letter to your friend Hannes/Hanna telling him/her about your plans. Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below. Then complete the second part of the letter following the guidelines below.\nWrite 80 – 100 words.\nbin mitten im meine Freunde vermissen An Nás/Naas, 5. Mai 2018\n• Tell Hannes/Hanna you are going to Dublin with your class to a jobs’ exhibition for young people\n• Say when you are going and how you are getting there\n• Say that your teacher is going with you and what you think of him/her\n• Mention you would like to do work experience with a German company (4 weeks in July…)\n• Give two reasons why you would like to work for that company (you like to speak German/have an interest in…)\n• Write a suitable closing sentence",
+    questionText: "After you finish your Leaving Certificate, you want to take a year out. Write a letter to your friend Hannes/Hanna telling him/her about your plans. Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below. Then complete the second part of the letter following the guidelines below.\nWrite 80 – 100 words.\n\nvierzehn Jahren Schulzeit\nbin mitten im\nnach den Prüfungen\nziemlich cool\nmeine Freunde vermissen\n\nAn Nás/Naas, 5. Mai 2018\nLiebe(r) Hannes/Hanna, ich __________ Stress – meine Prüfungen beginnen im Juni und dauern drei Wochen. Das ist dann das Ende von __________! Ich glaube, ich werde __________. Und auch die Lehrer. Sie waren nicht alle streng – die meisten waren freundlich und __________. Jetzt muss ich entscheiden, was ich __________ mache. Ich will in diesem Jahr noch nicht an die Uni.\n\n• Tell Hannes/Hanna you are going to Dublin with your class to a jobs’ exhibition for young people\n• Say when you are going and how you are getting there\n• Say that your teacher is going with you and what you think of him/her\n• Mention you would like to do work experience with a German company (4 weeks in July…)\n• Give two reasons why you would like to work for that company (you like to speak German/have an interest in…)\n\nWrite a suitable closing sentence",
     totalMarks: 25,
     rubric: {
           "system": "french",
@@ -17129,7 +17129,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, German 2018 Ordinary Level — © State Examinations Commission.",
     id: "de-2018-ol-sp-a-fill", topicId: "german-7-2", conceptId: "firstly-complete-first-paragraph-letter-correctly",
     section: "SP", questionRef: "2018 OL Section SP Q(a) — the phrases in the box",
-    questionText: "Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below.",
+    questionText: "Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below.\n\nvierzehn Jahren Schulzeit\nbin mitten im\nnach den Prüfungen\nziemlich cool\nmeine Freunde vermissen\n\nAn Nás/Naas, 5. Mai 2018\nLiebe(r) Hannes/Hanna, ich __________ Stress – meine Prüfungen beginnen im Juni und dauern drei Wochen. Das ist dann das Ende von __________! Ich glaube, ich werde __________. Und auch die Lehrer. Sie waren nicht alle streng – die meisten waren freundlich und __________. Jetzt muss ich entscheiden, was ich __________ mache. Ich will in diesem Jahr noch nicht an die Uni.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
     { id: "r-1", kind: "point", verbatim: "... bin mitten im", marks: 1, contextNote: "The scheme prices the phrases on their own line: “St. (5) Completing the first paragraph. Insertion of appropriate sentences. (5 x 1 mark)”" },
@@ -17157,7 +17157,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, German 2018 Ordinary Level, pp.18-23 — © State Examinations Commission.",
     id: "de-2018-ol-sp-b", topicId: "german-7-4", conceptId: "story-german-describes-happens-pictures-below",
     section: "SP", questionRef: "2018 OL Section SP Q(b)",
-    questionText: "Write a story, in German, which describes what happens in the pictures below.\nFirstly, complete the account of the first picture by correctly inserting the phrases from the box on the facing page. Then give a short account of the remaining pictures in 80 – 100 words. You may use the present tense.",
+    questionText: "Write a story, in German, which describes what happens in the pictures below. Firstly, complete the account of the first picture by correctly inserting the phrases from the box on the facing page. Then give a short account of the remaining pictures in 80 – 100 words. You may use the present tense.\n\nnach Lanzarote fliegen\nsehr sportlich sind\nmöchten Amy und Adam\nwollen in Jugendherbergen\neinen Aktivurlaub\n\nIn diesem Sommer __________ gern allein Urlaub machen und nicht mit ihren Freunden __________ . Sie haben __________ in der Schweiz gebucht. Weil sie beide __________ , haben sie zwei Mountainbikes gemietet und __________ übernachten.",
     totalMarks: 25,
     rubric: {
           "system": "french",
@@ -17291,7 +17291,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, German 2018 Ordinary Level — © State Examinations Commission.",
     id: "de-2018-ol-sp-b-fill", topicId: "german-7-4", conceptId: "firstly-complete-account-first-picture-correctly",
     section: "SP", questionRef: "2018 OL Section SP Q(b) — the phrases in the box",
-    questionText: "Firstly, complete the account of the first picture by correctly inserting the phrases from the box on the facing page.",
+    questionText: "Firstly, complete the account of the first picture by correctly inserting the phrases from the box on the facing page.\n\nnach Lanzarote fliegen\nsehr sportlich sind\nmöchten Amy und Adam\nwollen in Jugendherbergen\neinen Aktivurlaub\n\nIn diesem Sommer __________ gern allein Urlaub machen und nicht mit ihren Freunden __________ . Sie haben __________ in der Schweiz gebucht. Weil sie beide __________ , haben sie zwei Mountainbikes gemietet und __________ übernachten.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
     { id: "r-1", kind: "point", verbatim: "möchten Amy und Adam", marks: 1, contextNote: "The scheme prices the phrases on their own line: “St. (5) Completing the first paragraph / Insertion of appropriate sentences. (5 x 1 mark)”" },
@@ -18094,7 +18094,7 @@ export const CARDS: SecCard[] = [
     questionText: "At the beginning of the story the narrator describes his childhood holidays. Give details. (lines 1 – 14)",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":2,"options":["He spent the holidays with his grandfather / Karl.","He went there in spring, summer and autumn.","His grandfather had a nursery.","(For him) the nursery/it was a (big) playground.","(There was) a wooden shed.","(There was) a lot of machinery.","(There was) a greenhouse.","The greenhouse became a jungle (for him).","(There was) a small lake.","(There was) an old boat.","The boat became a pirate ship (for him).","Grandfather / Karl played (the role of) a soldier / a (jungle) monster / The Sheriff of Nottingham."],"perOptionSteps":[2,2,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":2,"options":["He spent the holidays with his grandfather / Karl.","He went there in spring, summer and autumn.","His grandfather had a nursery.","(For him) the nursery/it was a (big) playground.","(There was) a wooden shed.","(There was) a lot of machinery.","(There was) a greenhouse.","The greenhouse became a jungle (for him).","(There was) a small lake.","(There was) an old boat.","The boat became a pirate ship (for him).","Grandfather / Karl played (the role of) a soldier / a (jungle) monster / The Sheriff of Nottingham."],"perOptionSteps":[2,2,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -18108,7 +18108,7 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC German 2019 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -18121,7 +18121,7 @@ export const CARDS: SecCard[] = [
     questionText: "Who is Henriette? What did she do? Give details. (lines 15 – 28)",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "(Henriette is) grandfather’s / Karl’s sister.", marks: 2, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme heads this answer “Who”. N.B. Allow use of Present tense" },
+    { id: "r-1", kind: "point", verbatim: "(Henriette is) grandfather’s / Karl’s sister.", marks: 2, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme heads this answer “Who”. N.B. Allow use of Present tense" },
     { id: "r-2", kind: "anyN", verbatim: "What: the answers the scheme accepts", marks: null, contextNote: "The scheme heads this list “What”.", group: {"claimMax":3,"perOption":2,"options":["She helped him from April to October in the garden/house.","She lived with the grandfather/Karl (on the farm) in the winter.","She cooked for his grandfather / Karl / her brother.","She did his washing.","She treated the narrator like a prince /spoiled the narrator.","She made pancakes.","She made him a Robin Hood costume.","She made him astronaut’s helmet(s)."],"perOptionSteps":[2,2,1]} },
     ],
     sourceMaterial: {
@@ -18136,7 +18136,7 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC German 2019 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -18149,7 +18149,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do we learn about the narrator’s mother? Give details. (lines 29 – 38)",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":2,"options":["His mother does not bake cakes.","She is a jazz singer / She is in a jazz quartet/band.","She tours/plays in clubs/pubs all over Europe.","She wears a long black dress.","She wears black gloves.","Her real name is Bettina Passlack.","Her stage name is Betty Black. / She performs under the name Betty Black.","Her career has not been successful."],"perOptionSteps":[2,2,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":2,"options":["His mother does not bake cakes.","She is a jazz singer / She is in a jazz quartet/band.","She tours/plays in clubs/pubs all over Europe.","She wears a long black dress.","She wears black gloves.","Her real name is Bettina Passlack.","Her stage name is Betty Black. / She performs under the name Betty Black.","Her career has not been successful."],"perOptionSteps":[2,2,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -18163,7 +18163,7 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC German 2019 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -18176,7 +18176,7 @@ export const CARDS: SecCard[] = [
     questionText: "His mother’s career has not been very successful. What possible reasons does he give for this? (lines 38 – 43)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":2,"options":["She does not have the right / a good manager.","She plays the wrong music.","She should do/sing rap instead / rather than jazz."],"perOptionSteps":[2,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":2,"options":["She does not have the right / a good manager.","She plays the wrong music.","She should do/sing rap instead / rather than jazz."],"perOptionSteps":[2,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -18190,7 +18190,7 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC German 2019 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -18203,7 +18203,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why does the narrator return to his grandfather’s nursery? (lines 44 – 46)",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":1,"perOption":2,"options":["To begin an apprenticeship / to become a gardener / to learn about gardening","His mother thought it was a good idea."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":1,"perOption":2,"options":["To begin an apprenticeship / to become a gardener / to learn about gardening","His mother thought it was a good idea."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -18217,7 +18217,7 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC German 2019 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -18230,7 +18230,7 @@ export const CARDS: SecCard[] = [
     questionText: "The narrator stays with his grandfather. Why does the narrator stay and what does he do? (lines 47 – 54)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Why: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme heads this list “Why”.", group: {"claimMax":2,"perOption":2,"options":["Karl /his grandfather is 80.","He is not so good on his legs.","His head/mind is not good either.","Karl / the grandfather needs the narrator’s help / can’t look after himself.","He has forgotten a lot of things /He has problems remembering."],"perOptionSteps":[2,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "Why: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme heads this list “Why”.", group: {"claimMax":2,"perOption":2,"options":["Karl /his grandfather is 80.","He is not so good on his legs.","His head/mind is not good either.","Karl / the grandfather needs the narrator’s help / can’t look after himself.","He has forgotten a lot of things /He has problems remembering."],"perOptionSteps":[2,1]} },
     { id: "r-2", kind: "anyN", verbatim: "What: the answers the scheme accepts", marks: null, contextNote: "The scheme heads this list “What”.", group: {"claimMax":2,"perOption":2,"options":["He helps him take a shower.","He helps him get dressed.","He cooks lunch/dinner."],"perOptionSteps":[2,1]} },
     ],
     sourceMaterial: {
@@ -18245,7 +18245,7 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC German 2019 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -18258,7 +18258,7 @@ export const CARDS: SecCard[] = [
     questionText: "Paragraph 4 describes a day in the life of Karl and the narrator. Give four details. (lines 61 – 73)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":4,"perOption":2,"options":["Karl is having a good day.","(Karl) is wearing black socks.","(Karl) is wearing grey trousers.","(Karl) is wearing white shirt.","They have leftovers/food from other days for lunch / dinner.","They eat schnitzel, carrots, rice and chocolate cake. N.B. Any 2 food items needed","The narrator tells Karl to ‘enjoy his meal’.","The narrator gives Karl his tablets / reminds him of his tablets.","He says ‘Thank you’ a lot / ten thousand times a day.","The narrator ties his shoes.","The narrator butters his bread.","The narrator cleans Karl’s glasses."],"perOptionSteps":[2,2,1,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":4,"perOption":2,"options":["Karl is having a good day.","(Karl) is wearing black socks.","(Karl) is wearing grey trousers.","(Karl) is wearing white shirt.","They have leftovers/food from other days for lunch / dinner.","They eat schnitzel, carrots, rice and chocolate cake. N.B. Any 2 food items needed","The narrator tells Karl to ‘enjoy his meal’.","The narrator gives Karl his tablets / reminds him of his tablets.","He says ‘Thank you’ a lot / ten thousand times a day.","The narrator ties his shoes.","The narrator butters his bread.","The narrator cleans Karl’s glasses."],"perOptionSteps":[2,2,1,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -18272,7 +18272,7 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC German 2019 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -18285,7 +18285,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the narrator’s plan? (lines 74 – 77)",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "criterion", verbatim: "To travel to Africa (1) when he is 18. (1)", marks: 2, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", permittedMarks: [0,1,2], parts: [{"id":"p1","verbatim":"To travel to Africa","marks":1,"permittedMarks":[0,1]},{"id":"p2","verbatim":"when he is 18.","marks":1,"permittedMarks":[0,1]}] },
+    { id: "r-1", kind: "criterion", verbatim: "To travel to Africa (1) when he is 18. (1)", marks: 2, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", permittedMarks: [0,1,2], parts: [{"id":"p1","verbatim":"To travel to Africa","marks":1,"permittedMarks":[0,1]},{"id":"p2","verbatim":"when he is 18.","marks":1,"permittedMarks":[0,1]}] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -18299,7 +18299,7 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC German 2019 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -18312,7 +18312,7 @@ export const CARDS: SecCard[] = [
     questionText: "How is he preparing for this? Give details. (lines 74 – 95)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":2,"options":["He goes out to the garage.","He is doing up / working on a VW bus.","He changes engine parts / electrical parts.","He buys parts when he can / every few weeks.","He makes drawings of the bus.","He considers different paintwork / Zebra or leopard paintwork.","He considers a wide / panorama window / space for a tent on the roof.","He read books. N.B. In points 8, 9 and 10, allow singular and present tense.","He watched documentaries.","He read travel guides.","He learns so much about Africa/He is an expert on Africa."],"perOptionSteps":[2,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":2,"options":["He goes out to the garage.","He is doing up / working on a VW bus.","He changes engine parts / electrical parts.","He buys parts when he can / every few weeks.","He makes drawings of the bus.","He considers different paintwork / Zebra or leopard paintwork.","He considers a wide / panorama window / space for a tent on the roof.","He read books. N.B. In points 8, 9 and 10, allow singular and present tense.","He watched documentaries.","He read travel guides.","He learns so much about Africa/He is an expert on Africa."],"perOptionSteps":[2,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -18326,7 +18326,7 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC German 2019 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -18339,7 +18339,7 @@ export const CARDS: SecCard[] = [
     questionText: "Choose a suitable heading from the box\nfor each numbered paragraph of TEXT I.\nExplain briefly in English what the\nheading for each paragraph means.",
     tariffModel: {"kind":"fixed"}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":8,"perOption":2,"options":["Mutters Karriere","Mother’s career","Nun braucht Großvater Hilfe","(Now) Grandfather needs help","Es gibt auch gute Tage","There are good days too","Mein Plan für die Zukunft","My plan for the future / Planning my future"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":8,"perOption":2,"options":["Mutters Karriere","Mother’s career","Nun braucht Großvater Hilfe","(Now) Grandfather needs help","Es gibt auch gute Tage","There are good days too","Mein Plan für die Zukunft","My plan for the future / Planning my future"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -18353,7 +18353,7 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC German 2019 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -18366,7 +18366,7 @@ export const CARDS: SecCard[] = [
     questionText: "What belongs together?\nIndicate your answer in all cases by\ninserting the letters which correspond\nto the numbers in the box below.\nIn case of doubt, check with TEXT I.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":1,"options":["2 — E","3 — F","4 — A","5 — C","6 — D"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":1,"options":["2 — E","3 — F","4 — A","5 — C","6 — D"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -18380,7 +18380,7 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC German 2019 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -18814,7 +18814,7 @@ export const CARDS: SecCard[] = [
     questionText: "Look at the compound words below, which are underlined in TEXT I. Say which two words each compound is made up of and what the underlined words in the text mean. (i) Piratenschiff (Abschnitt 1) (ii) Handschuh(e) (Abschnitt 2) (iii) Krankenschwester (Abschnitt 3) (iv) vorgestern (Abschnitt 4) (v) Panoramafenster (Abschnitt 5)",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The scheme prints no mark on these lines; it prices the question \"(10 marks: 10 x 1 mark)\" and says: \"Compound words … say what words each compound word is made up of (5 marks) and what the underlined words mean. (5 marks)\". This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":5,"perOption":2,"options":["(i) Piratenschiff (Abschnitt 1) Piraten + Schiff pirate ship","(ii) Handschuh(e) (Abschnitt 2) Hand + Schuh(e) glove(s)","(iii) Krankenschwester (Abschnitt 3) Kranke(n) + Schwester nurse","(iv) vorgestern (Abschnitt 4) vor + gestern day before yesterday","(v) Panoramafenster (Abschnitt 5) Panorama + Fenster panorama window"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The scheme prints no mark on these lines; it prices the question \"(10 marks: 10 x 1 mark)\" and says: \"Compound words … say what words each compound word is made up of (5 marks) and what the underlined words mean. (5 marks)\".", group: {"claimMax":5,"perOption":2,"options":["(i) Piratenschiff (Abschnitt 1) Piraten + Schiff pirate ship","(ii) Handschuh(e) (Abschnitt 2) Hand + Schuh(e) glove(s)","(iii) Krankenschwester (Abschnitt 3) Kranke(n) + Schwester nurse","(iv) vorgestern (Abschnitt 4) vor + gestern day before yesterday","(v) Panoramafenster (Abschnitt 5) Panorama + Fenster panorama window"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -18824,7 +18824,7 @@ export const CARDS: SecCard[] = [
                 7
           ],
           "attribution": "SEC German 2019 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Work from the sentences exactly as the examination printed them. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Work from the sentences exactly as the examination printed them."
     },
     additionalSourceMaterials: [
           {
@@ -18853,7 +18853,7 @@ export const CARDS: SecCard[] = [
     questionText: "The sentences below are based on the content of TEXT I. Each sentence requires a preposition. Four prepositions are given in each case. Circle the correct preposition. (i) Großvater Karl hatte immer viel Zeit für / mit / vor / an mich. (ii) Um / beim / am / nach Morgen bekam ich Pfannkuchen von Henriette. (iii) Mit / im / in / aus Gewächshaus spielte ich Tarzan. (iv) Nun mache ich bis / gegen / zu / seit zwei Jahren bei Karl eine Lehre. (v) Karl kann sich für / an / von / aus Vieles nicht mehr erinnern.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":5,"perOption":1,"options":["(i) für (1)","(ii) am (1)","(iii) im (1)","(iv) seit (1)","(v) an (1)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each.", group: {"claimMax":5,"perOption":1,"options":["(i) für (1)","(ii) am (1)","(iii) im (1)","(iv) seit (1)","(v) an (1)"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -18863,7 +18863,7 @@ export const CARDS: SecCard[] = [
                 7
           ],
           "attribution": "SEC German 2019 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Work from the sentences exactly as the examination printed them. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Work from the sentences exactly as the examination printed them."
     },
     additionalSourceMaterials: [
           {
@@ -19163,7 +19163,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, German 2019 Ordinary Level, pp.21-23 — © State Examinations Commission.",
     id: "de-2019-ol-sp-a", topicId: "german-7-2", conceptId: "this-summer-want-holiday-with-only",
     section: "SP", questionRef: "2019 OL Section SP Q(a)",
-    questionText: "This summer you want to go on a holiday with only 150 euro in your pocket. Write a letter to your friend Philipp/Philippa telling him/her about your plans. Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below. Then complete the second part of the letter following the guidelines below.\nWrite 80 – 100 words.\nder nicht so viel Geld vielen Dank Sligeach/Sligo, 8. Juni 2019 tour and with whom you are going only have 150 euro to spend (a challenge/you must save for/…)\n(lovely area/you have friends there/…)\n(accommodation/tent/food/…) and what you will do to earn money during your trip (work on a farm/take jobs as/…)",
+    questionText: "This summer you want to go on a holiday with only 150 euro in your pocket. Write a letter to your friend Philipp/Philippa telling him/her about your plans. Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below. Then complete the second part of the letter following the guidelines below.\nWrite 80 – 100 words.\n\nin den Ferien\nder nicht so viel Geld\ndu mir schreibst\ndeinen Freunden\nvielen Dank\n\nSligeach/Sligo, 8. Juni 2019\nLiebe(r) Philipp/Philippa, erstmal __________ für deinen letzten Brief. Ich freue mich immer sehr, wenn __________. Weißt du schon, was du __________ machst? Fährst du mit __________ ins Ausland? Ich möchte im Juli einen Urlaub machen, __________ kostet.\n\n• Tell Philipp/Philippa you are going on a bike tour and with whom you are going\n• Say for how long you are going and that you only have 150 euro to spend\n• Give two reasons why you want to do this (a challenge/you must save for/…)\n• Say where you would like to go and why (lovely area/you have friends there/…)\n• Mention how you could save money (accommodation/tent/food/…) and what you will do to earn money during your trip (work on a farm/take jobs as/…)\n\nWrite a suitable closing sentence",
     totalMarks: 25,
     rubric: {
           "system": "french",
@@ -19341,7 +19341,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, German 2019 Ordinary Level — © State Examinations Commission.",
     id: "de-2019-ol-sp-a-fill", topicId: "german-7-2", conceptId: "firstly-complete-first-paragraph-letter-correctly",
     section: "SP", questionRef: "2019 OL Section SP Q(a) — the phrases in the box",
-    questionText: "Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below.",
+    questionText: "Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below.\n\nin den Ferien\nder nicht so viel Geld\ndu mir schreibst\ndeinen Freunden\nvielen Dank\n\nSligeach/Sligo, 8. Juni 2019\nLiebe(r) Philipp/Philippa, erstmal __________ für deinen letzten Brief. Ich freue mich immer sehr, wenn __________. Weißt du schon, was du __________ machst? Fährst du mit __________ ins Ausland? Ich möchte im Juli einen Urlaub machen, __________ kostet.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
     { id: "r-1", kind: "point", verbatim: "vielen Dank", marks: 1, contextNote: "The scheme prices the phrases on their own line: “St. (5) Completing the first paragraph. Insertion of appropriate sentences. (5 x 1 mark)”" },
@@ -19369,7 +19369,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, German 2019 Ordinary Level, pp.21-24 — © State Examinations Commission.",
     id: "de-2019-ol-sp-b", topicId: "german-7-4", conceptId: "story-german-describes-happens-pictures-below",
     section: "SP", questionRef: "2019 OL Section SP Q(b)",
-    questionText: "Write a story, in German, which describes what happens in the pictures below.\nFirstly, complete the account of the first picture by correctly inserting the phrases from the box on the facing page. Then give a short account of the remaining pictures in 80 – 100 words. You may use the present tense.",
+    questionText: "Write a story, in German, which describes what happens in the pictures below. Firstly, complete the account of the first picture by correctly inserting the phrases from the box on the facing page. Then give a short account of the remaining pictures in 80 – 100 words. You may use the present tense.\n\nin Hannas Zimmer\ntreffen sich\nnicht teuer sein\ndie Schule zu Ende\nnach einem Hostel\n\nIn drei Wochen ist __________ . Hanna und ihre Freundinnen __________, um ihre Ferien zu planen. Sie sitzen zusammen __________, trinken Kaffee und suchen im Internet __________ . Das Hostel soll schön und sauber, aber __________ .",
     totalMarks: 25,
     rubric: {
           "system": "french",
@@ -19501,7 +19501,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, German 2019 Ordinary Level — © State Examinations Commission.",
     id: "de-2019-ol-sp-b-fill", topicId: "german-7-4", conceptId: "firstly-complete-account-first-picture-correctly",
     section: "SP", questionRef: "2019 OL Section SP Q(b) — the phrases in the box",
-    questionText: "Firstly, complete the account of the first picture by correctly inserting the phrases from the box on the facing page.",
+    questionText: "Firstly, complete the account of the first picture by correctly inserting the phrases from the box on the facing page.\n\nin Hannas Zimmer\ntreffen sich\nnicht teuer sein\ndie Schule zu Ende\nnach einem Hostel\n\nIn drei Wochen ist __________ . Hanna und ihre Freundinnen __________, um ihre Ferien zu planen. Sie sitzen zusammen __________, trinken Kaffee und suchen im Internet __________ . Das Hostel soll schön und sauber, aber __________ .",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
     { id: "r-1", kind: "point", verbatim: "die Schule zu Ende", marks: 1, contextNote: "The scheme prices the phrases on their own line: “St. (5) Completing the first paragraph / Insertion of appropriate sentences. (5 x 1 mark)”" },
@@ -20338,7 +20338,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do you learn about the narrator’s parents? (lines 1 – 5)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":4,"options":["Her mother is a nurse.","Her father is an electrician.","They/Her parents work in a hospital."],"perOptionSteps":[4,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":4,"options":["Her mother is a nurse.","Her father is an electrician.","They/Her parents work in a hospital."],"perOptionSteps":[4,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -20352,7 +20352,7 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC German 2020 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -20365,7 +20365,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why do the narrator’s parents think their life is perfect? Give details. (lines 5 – 20)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":3,"options":["The/Their house is only five minutes away from work/their workplace/the hospital//work is nearby.","They live in a small house.","It has a small garden.","… with strawberries/a lawn.","The narrator/She played there/in the garden.","The area/it is quiet.","The area/it is green.","Their child/The narrator/Luise/She can cycle to school.","It only takes her fifteen minutes/quarter of an hour (to get to school).","A bus goes every ten minutes.","The narrator/Luise /She is able go into town. // She can go out with her friends.","Luise is a big girl now/is grown up."],"perOptionSteps":[3,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":3,"options":["The/Their house is only five minutes away from work/their workplace/the hospital//work is nearby.","They live in a small house.","It has a small garden.","… with strawberries/a lawn.","The narrator/She played there/in the garden.","The area/it is quiet.","The area/it is green.","Their child/The narrator/Luise/She can cycle to school.","It only takes her fifteen minutes/quarter of an hour (to get to school).","A bus goes every ten minutes.","The narrator/Luise /She is able go into town. // She can go out with her friends.","Luise is a big girl now/is grown up."],"perOptionSteps":[3,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -20379,7 +20379,7 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC German 2020 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -20392,7 +20392,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give details about Luise, the narrator. (lines 21 – 29)",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":4,"options":["Her name/She is Luise Helene Waldmann.","Her grandmother calls her ‘Luischen’.","Her friends call her Lu/Lulu.","She is in 10th class.","She has no siblings. // She is an only child.","She is seventeen years old.","She is old enough to get a driving licence / take driving lessons.","She does not know who is going to pay for the driving licence/lessons.","She does not want to ask her parents."],"perOptionSteps":[4,3,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":4,"options":["Her name/She is Luise Helene Waldmann.","Her grandmother calls her ‘Luischen’.","Her friends call her Lu/Lulu.","She is in 10th class.","She has no siblings. // She is an only child.","She is seventeen years old.","She is old enough to get a driving licence / take driving lessons.","She does not know who is going to pay for the driving licence/lessons.","She does not want to ask her parents."],"perOptionSteps":[4,3,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -20406,7 +20406,7 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC German 2020 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -20419,7 +20419,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe in detail Luise’s home life. (lines 29 – 40)",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":1,"options":["Her parents do shift work.","They are occasionally/rarely/sometimes at home.","They are tired (most of the time).","Sometimes one of them lies down on the sofa/on bed.","When one of them comes back from shopping he/she has to go back to work again.","The bathroom is cleaned once a week.","The kitchen is cleaned once a week.","Sometimes/rarely somebody cleans the windows.","Somebody cuts the grass/mows the lawn.","They don’t talk a lot."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":1,"options":["Her parents do shift work.","They are occasionally/rarely/sometimes at home.","They are tired (most of the time).","Sometimes one of them lies down on the sofa/on bed.","When one of them comes back from shopping he/she has to go back to work again.","The bathroom is cleaned once a week.","The kitchen is cleaned once a week.","Sometimes/rarely somebody cleans the windows.","Somebody cuts the grass/mows the lawn.","They don’t talk a lot."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -20433,7 +20433,7 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC German 2020 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -20446,7 +20446,7 @@ export const CARDS: SecCard[] = [
     questionText: "What questions do Luise’s friends ask her in school? (lines 41 – 46)",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. N.B. Allow use of past tense", group: {"claimMax":2,"perOption":3,"options":["(Questions) about the summer holidays / her holiday plans.","How about you?","Are you going away?","… to the sea?","… to see / stay with friends?","… to do a language course?","… hang around the swimming pool?","… to a festival?"],"perOptionSteps":[3,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. N.B. Allow use of past tense", group: {"claimMax":2,"perOption":3,"options":["(Questions) about the summer holidays / her holiday plans.","How about you?","Are you going away?","… to the sea?","… to see / stay with friends?","… to do a language course?","… hang around the swimming pool?","… to a festival?"],"perOptionSteps":[3,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -20460,7 +20460,7 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC German 2020 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -20473,7 +20473,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does Luise want to do this summer? (lines 47 – 48)",
     tariffModel: {"kind":"fixed"}, totalMarks: 1,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":1,"perOption":1,"options":["None of these/of the above.","She wants to earn money.","She wants to take driving classes/lessons."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":1,"perOption":1,"options":["None of these/of the above.","She wants to earn money.","She wants to take driving classes/lessons."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -20487,7 +20487,7 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC German 2020 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -20500,7 +20500,7 @@ export const CARDS: SecCard[] = [
     questionText: "Luise’s grandmother offers her a job. Give details. (lines 48 – 55)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":2,"options":["To look after her dog.","She will pay 50% / half the cost of the driving licence.","(The job/It lasts) for four weeks.","(The job/It) starts on Monday."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":2,"options":["To look after her dog.","She will pay 50% / half the cost of the driving licence.","(The job/It lasts) for four weeks.","(The job/It) starts on Monday."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -20514,7 +20514,7 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC German 2020 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -20527,7 +20527,7 @@ export const CARDS: SecCard[] = [
     questionText: "Luise gets a second job. Describe this job. (lines 56 – 70)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":4,"options":["(It’s) in a bakery","(It’s) part-time","(It’s) for the summer","(It) starts at 5.30 am","She has to put away/stack bread/bread rolls/shelves","She will work until 1 pm","She will work five times a week","She will earn 6 Euro per hour","She will begin work on Monday"],"perOptionSteps":[4,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":4,"options":["(It’s) in a bakery","(It’s) part-time","(It’s) for the summer","(It) starts at 5.30 am","She has to put away/stack bread/bread rolls/shelves","She will work until 1 pm","She will work five times a week","She will earn 6 Euro per hour","She will begin work on Monday"],"perOptionSteps":[4,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -20541,7 +20541,7 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC German 2020 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -20554,7 +20554,7 @@ export const CARDS: SecCard[] = [
     questionText: "At the end of the text Luise has three jobs. How does she try to do all three? Give details. (lines 81 – 96)",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":1,"options":["She has a plan","She gets up at 3.30 am","She puts Bonnie on a leash","She goes out onto the street","She collects / picks up the newspapers","She has a list with names/ house numbers","She drags/brings Bonnie home","She gives food and water to the dog// She feeds the dog","She washes her hands","She cycles to work/the bakery"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":1,"options":["She has a plan","She gets up at 3.30 am","She puts Bonnie on a leash","She goes out onto the street","She collects / picks up the newspapers","She has a list with names/ house numbers","She drags/brings Bonnie home","She gives food and water to the dog// She feeds the dog","She washes her hands","She cycles to work/the bakery"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -20568,7 +20568,7 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC German 2020 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -20581,7 +20581,7 @@ export const CARDS: SecCard[] = [
     questionText: "Choose a suitable heading from the box\nfor each numbered paragraph of TEXT I.\nExplain briefly in English what the\nheading for each paragraph means.",
     tariffModel: {"kind":"fixed"}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":8,"perOption":2,"options":["Bei uns zu Hause","At home/our house","Sommer und Ferienpläne","Summer and holiday plans","Der zweite Job","The second job","Kein guter Anfang","Not a good start"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":8,"perOption":2,"options":["Bei uns zu Hause","At home/our house","Sommer und Ferienpläne","Summer and holiday plans","Der zweite Job","The second job","Kein guter Anfang","Not a good start"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -20595,7 +20595,7 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC German 2020 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -20608,7 +20608,7 @@ export const CARDS: SecCard[] = [
     questionText: "What belongs together?\nIndicate your answer in all cases by\ninserting the letters which correspond\nto the numbers in the box below.\nIn case of doubt, check with TEXT I.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":1,"options":["2 — e","3 — b","4 — a","5 — f","6 — c"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":1,"options":["2 — e","3 — b","4 — a","5 — f","6 — c"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -20622,7 +20622,7 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC German 2020 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -21056,7 +21056,7 @@ export const CARDS: SecCard[] = [
     questionText: "Look at the compound words below, which are underlined in TEXT I. Say which two words each compound is made up of and what the underlined words in the text mean. (i) Innenstadt (Abschnitt 1) (ii) Einkaufstüte(n) (Abschnitt 2) (iii) Sprachkurs (Abschnitt 3) (iv) Hausnummer(n) (Abschnitt 5) (v) Hundefutter (Abschnitt 5)",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":5,"perOption":2,"options":["(i) Innen + Stadt (1) inner city/city centre (1)","(ii) Einkauf(s) + Tüte(n) (1) shopping bag(s) (1)","(iii) Sprach(e) + Kurs (1) language course (1)","(iv) Haus + Nummer(n) (1) house number(s) (1)","(v) Hunde + Futter (1) dog food (1)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each.", group: {"claimMax":5,"perOption":2,"options":["(i) Innen + Stadt (1) inner city/city centre (1)","(ii) Einkauf(s) + Tüte(n) (1) shopping bag(s) (1)","(iii) Sprach(e) + Kurs (1) language course (1)","(iv) Haus + Nummer(n) (1) house number(s) (1)","(v) Hunde + Futter (1) dog food (1)"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -21066,7 +21066,7 @@ export const CARDS: SecCard[] = [
                 7
           ],
           "attribution": "SEC German 2020 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Work from the sentences exactly as the examination printed them. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Work from the sentences exactly as the examination printed them."
     },
     additionalSourceMaterials: [
           {
@@ -21095,7 +21095,7 @@ export const CARDS: SecCard[] = [
     questionText: "The sentences below are based on the content of TEXT I. Each sentence requires a preposition. Four prepositions are given in each case. Circle the correct preposition. (i) Sie kann mit dem Fahrrad bei / im / zur / nach Schule fahren. (ii) Ihre Eltern kommen oft sehr müde zu / nach / in / am Hause. (iii) Luise will in / an / bei / aus den Ferien arbeiten. (iv) Ihr Job bei / um / zu / an Bäcker Reinhardt beginnt sehr früh morgens. (v) Und über / um / zu / in vier Uhr trägt sie Zeitungen aus.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":5,"perOption":1,"options":["(i) zur (1)","(ii) nach (1)","(iii) in (1)","(iv) bei (1)","(v) um (1)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each.", group: {"claimMax":5,"perOption":1,"options":["(i) zur (1)","(ii) nach (1)","(iii) in (1)","(iv) bei (1)","(v) um (1)"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -21105,7 +21105,7 @@ export const CARDS: SecCard[] = [
                 7
           ],
           "attribution": "SEC German 2020 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Work from the sentences exactly as the examination printed them. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Work from the sentences exactly as the examination printed them."
     },
     additionalSourceMaterials: [
           {
@@ -21403,7 +21403,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, German 2020 Ordinary Level, pp.21-23 — © State Examinations Commission.",
     id: "de-2020-ol-sp-a", topicId: "german-7-2", conceptId: "inviting-friend-come-ireland-attend-festival",
     section: "SP", questionRef: "2020 OL Section SP Q(a)",
-    questionText: "You are inviting your friend to come to Ireland to attend a festival with you.\nWrite a letter telling him/her about the details and your plans. Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below. Then complete the second part of the letter following the guidelines below. Write 80 – 100 words.\nnach Irland eine super Idee Cill Chainnigh/Kilkenny, 5. Mai 2020 Ireland (name, location, when)\ngoing to camp and how you are going to pay for them clothes to bring summer (two things)",
+    questionText: "You are inviting your friend to come to Ireland to attend a festival with you.\nWrite a letter telling him/her about the details and your plans. Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below. Then complete the second part of the letter following the guidelines below. Write 80 – 100 words.\n\nfür die Ferien\nnach Irland\nfast jede Stadt\nhaben wir sehr viele\neine super Idee\n\nCill Chainnigh/Kilkenny, 5. Mai 2020\nLiebe(r) Paul/Paula, ich habe __________! Wie du weißt, __________ Festivals hier in Irland. __________ hat im Sommer ihr eigenes Festival. Wenn du noch keine Pläne __________ hast, komm doch __________! Ich lade dich ein!\n\n• Tell your friend about a summer festival in Ireland (name, location, when)\n• Say what bands are playing and that you are going to camp\n• Tell your friend how much the tickets are and how you are going to pay for them\n• Say what the weather is like and say what clothes to bring\n• Tell your friend what else you can do in the summer (two things)\n\nWrite a suitable closing sentence",
     totalMarks: 25,
     rubric: {
           "system": "french",
@@ -21582,7 +21582,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, German 2020 Ordinary Level — © State Examinations Commission.",
     id: "de-2020-ol-sp-a-fill", topicId: "german-7-2", conceptId: "firstly-complete-first-paragraph-letter-correctly",
     section: "SP", questionRef: "2020 OL Section SP Q(a) — the phrases in the box",
-    questionText: "Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below.",
+    questionText: "Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below.\n\nfür die Ferien\nnach Irland\nfast jede Stadt\nhaben wir sehr viele\neine super Idee\n\nCill Chainnigh/Kilkenny, 5. Mai 2020\nLiebe(r) Paul/Paula, ich habe __________! Wie du weißt, __________ Festivals hier in Irland. __________ hat im Sommer ihr eigenes Festival. Wenn du noch keine Pläne __________ hast, komm doch __________! Ich lade dich ein!",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
     { id: "r-1", kind: "point", verbatim: "eine super Idee", marks: 1, contextNote: "The scheme prices the phrases on their own line: “St. (5) Completing the first paragraph. Insertion of appropriate sentences. (5 x 1 mark)”" },
@@ -21610,7 +21610,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, German 2020 Ordinary Level, pp.21-24 — © State Examinations Commission.",
     id: "de-2020-ol-sp-b", topicId: "german-7-4", conceptId: "story-german-describes-happens-pictures-below",
     section: "SP", questionRef: "2020 OL Section SP Q(b)",
-    questionText: "Write a story, in German, which describes what happens in the pictures below.\nFirstly, complete the account of the first picture by correctly inserting the phrases from the box on the facing page. Then give a short account of the remaining pictures in 80 – 100 words. You may use the present tense.",
+    questionText: "Write a story, in German, which describes what happens in the pictures below. Firstly, complete the account of the first picture by correctly inserting the phrases from the box on the facing page. Then give a short account of the remaining pictures in 80 – 100 words. You may use the present tense.\n\ndie gerne kochen\ninteressieren sich sehr\n500 Euro gewinnen\nseiner Klasse\nGlobale Küche 2020\n\nHerr Scholz erzählt __________ von einem Koch-Projekt. Das Projekt heißt __________ . Schüler und Schülerinnen, __________ , können an diesem Projekt teilnehmen. Zwei Mädchen und zwei Jungen __________ für internationale Küche und möchten auch gern __________ .",
     totalMarks: 25,
     rubric: {
           "system": "french",
@@ -21742,7 +21742,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, German 2020 Ordinary Level — © State Examinations Commission.",
     id: "de-2020-ol-sp-b-fill", topicId: "german-7-4", conceptId: "firstly-complete-account-first-picture-correctly",
     section: "SP", questionRef: "2020 OL Section SP Q(b) — the phrases in the box",
-    questionText: "Firstly, complete the account of the first picture by correctly inserting the phrases from the box on the facing page.",
+    questionText: "Firstly, complete the account of the first picture by correctly inserting the phrases from the box on the facing page.\n\ndie gerne kochen\ninteressieren sich sehr\n500 Euro gewinnen\nseiner Klasse\nGlobale Küche 2020\n\nHerr Scholz erzählt __________ von einem Koch-Projekt. Das Projekt heißt __________ . Schüler und Schülerinnen, __________ , können an diesem Projekt teilnehmen. Zwei Mädchen und zwei Jungen __________ für internationale Küche und möchten auch gern __________ .",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
     { id: "r-1", kind: "point", verbatim: "seiner Klasse", marks: 1, contextNote: "The scheme prices the phrases on their own line: “St. (5) Completing the first paragraph. Insertion of appropriate sentences. (5 x 1 mark)”" },
@@ -22615,7 +22615,7 @@ export const CARDS: SecCard[] = [
     questionText: "According to Leonora, the narrator, people have different ways of showing their emotions. Give details. (lines 1 – 4)",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":1,"perOption":2,"options":["In their facial expression","In their clothing"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":1,"perOption":2,"options":["In their facial expression","In their clothing"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -22629,7 +22629,7 @@ export const CARDS: SecCard[] = [
                 7
           ],
           "attribution": "SEC German 2021 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -22642,7 +22642,7 @@ export const CARDS: SecCard[] = [
     questionText: "The narrator has found her own way of showing how she feels. Give details. (lines 4 – 13)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":2,"options":["(Through) the colour of her fingernails/nail polish //By painting her fingernails.","She has 150 nail polish bottles in different colours// She has 150 nail polish bottles in any 2 of these colours: red, yellow, green, brown","She has a colour for every emotion/mood","She has a colour for every situation","She has a colour for every weather."],"perOptionSteps":[2,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":2,"options":["(Through) the colour of her fingernails/nail polish //By painting her fingernails.","She has 150 nail polish bottles in different colours// She has 150 nail polish bottles in any 2 of these colours: red, yellow, green, brown","She has a colour for every emotion/mood","She has a colour for every situation","She has a colour for every weather."],"perOptionSteps":[2,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -22656,7 +22656,7 @@ export const CARDS: SecCard[] = [
                 7
           ],
           "attribution": "SEC German 2021 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -22669,7 +22669,7 @@ export const CARDS: SecCard[] = [
     questionText: "The narrator describes one particular day. Give details. (lines 14 – 29)",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. N.B. Allow both past and present tense in all points N.B. Any two of these subjects needed.", group: {"claimMax":3,"perOption":3,"options":["It is boring.","It is a Tuesday.","It is raining.","She argues with her friend/Doro.","She has a lot of homework// She has homework for maths, English and history","She does not know where to start.","It is a grey day.","She paints her nails green/the colour of spring/the colour of hope.","She hopes her homework will take care of itself."],"perOptionSteps":[3,2,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. N.B. Allow both past and present tense in all points N.B. Any two of these subjects needed.", group: {"claimMax":3,"perOption":3,"options":["It is boring.","It is a Tuesday.","It is raining.","She argues with her friend/Doro.","She has a lot of homework// She has homework for maths, English and history","She does not know where to start.","It is a grey day.","She paints her nails green/the colour of spring/the colour of hope.","She hopes her homework will take care of itself."],"perOptionSteps":[3,2,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -22683,7 +22683,7 @@ export const CARDS: SecCard[] = [
                 7
           ],
           "attribution": "SEC German 2021 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -22696,7 +22696,7 @@ export const CARDS: SecCard[] = [
     questionText: "This day is suddenly disrupted. What happens? Give details. (lines 30 – 43)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":3,"options":["Her mother screams/shouts.","(Leonora) thinks her mother has seen a mouse/ is hysterical","She looks for her mother.","Her mother is at the kitchen table. N.B. on the kitchen table: 0 marks","Her mother has a letter / got a letter.","Her mother looks as if she had won the lotto.","Her mother is very happy.","Her parents got jobs as exchange teachers/ in Texas.","They are all going for a year","They are going after the holidays."],"perOptionSteps":[3,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":3,"options":["Her mother screams/shouts.","(Leonora) thinks her mother has seen a mouse/ is hysterical","She looks for her mother.","Her mother is at the kitchen table. N.B. on the kitchen table: 0 marks","Her mother has a letter / got a letter.","Her mother looks as if she had won the lotto.","Her mother is very happy.","Her parents got jobs as exchange teachers/ in Texas.","They are all going for a year","They are going after the holidays."],"perOptionSteps":[3,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -22710,7 +22710,7 @@ export const CARDS: SecCard[] = [
                 7
           ],
           "attribution": "SEC German 2021 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -22723,7 +22723,7 @@ export const CARDS: SecCard[] = [
     questionText: "How does Leonora feel about the news? (lines 43 – 48)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":3,"options":["She is shocked","She falls on to/into the nearest chair // she sits down.","She closes her eyes.","She is not happy. //She doesn’t like it.","The letter/It is a disaster.","Her life is ruined."],"perOptionSteps":[3,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":3,"options":["She is shocked","She falls on to/into the nearest chair // she sits down.","She closes her eyes.","She is not happy. //She doesn’t like it.","The letter/It is a disaster.","Her life is ruined."],"perOptionSteps":[3,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -22737,7 +22737,7 @@ export const CARDS: SecCard[] = [
                 7
           ],
           "attribution": "SEC German 2021 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -22750,7 +22750,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is Leonora’s dream? Give details. (lines 54 – 60)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":3,"options":["New York/San Francisco/a big American city/big American cities.","Cool cafés.","Crazy clothes shops.","Crowded streets.","Herself in the middle of it all."],"perOptionSteps":[3,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":3,"options":["New York/San Francisco/a big American city/big American cities.","Cool cafés.","Crazy clothes shops.","Crowded streets.","Herself in the middle of it all."],"perOptionSteps":[3,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -22764,7 +22764,7 @@ export const CARDS: SecCard[] = [
                 7
           ],
           "attribution": "SEC German 2021 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -22777,7 +22777,7 @@ export const CARDS: SecCard[] = [
     questionText: "How does she react to her parents’ plan? Give details. (lines 60 – 72)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":3,"options":["She does not want to live in a small town / in the hinterland/in the middle of nowhere.","She does not want to live among cowboys / cattle / oil millionaires.","She takes a deep breath.","(She tells her parents that) she is not going / she is staying.","She runs to her room.","She slams the door.","She throws herself onto her bed.","She cries into the pillow.","(She thinks) what a crappy day!","She reacts negatively// She doesn’t like it"],"perOptionSteps":[3,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":3,"options":["She does not want to live in a small town / in the hinterland/in the middle of nowhere.","She does not want to live among cowboys / cattle / oil millionaires.","She takes a deep breath.","(She tells her parents that) she is not going / she is staying.","She runs to her room.","She slams the door.","She throws herself onto her bed.","She cries into the pillow.","(She thinks) what a crappy day!","She reacts negatively// She doesn’t like it"],"perOptionSteps":[3,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -22791,7 +22791,7 @@ export const CARDS: SecCard[] = [
                 7
           ],
           "attribution": "SEC German 2021 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -22804,7 +22804,7 @@ export const CARDS: SecCard[] = [
     questionText: "What happens on Easter Sunday and how might this help Leonora? (lines 73 – 84)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "What: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme heads this list “What”. The scheme allows “Only 1 person mentioned” for 1 mark, in place of “Her aunt/Inge and uncle/Gerhard visit”, never beside it.", group: {"claimMax":1,"perOption":2,"options":["Her aunt/Inge and uncle/Gerhard visit","Her aunt/Inge asks Leonora what she thinks about Texas / her parents’ plan.","Leonora says she is staying / not going to Texas with her parents.","Her mother decorated the table with small chocolate eggs.","She baked an Easter cake. / They have an Easter cake.","Only 1 person mentioned"],"optionMarks":[2,2,2,2,2,1],"optionOf":[null,null,null,null,null,0]} },
+    { id: "r-1", kind: "anyN", verbatim: "What: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme heads this list “What”. The scheme allows “Only 1 person mentioned” for 1 mark, in place of “Her aunt/Inge and uncle/Gerhard visit”, never beside it.", group: {"claimMax":1,"perOption":2,"options":["Her aunt/Inge and uncle/Gerhard visit","Her aunt/Inge asks Leonora what she thinks about Texas / her parents’ plan.","Leonora says she is staying / not going to Texas with her parents.","Her mother decorated the table with small chocolate eggs.","She baked an Easter cake. / They have an Easter cake.","Only 1 person mentioned"],"optionMarks":[2,2,2,2,2,1],"optionOf":[null,null,null,null,null,0]} },
     { id: "r-2", kind: "point", verbatim: "(Her aunt suggests) Leonora could move in with Sabine.", marks: 2, contextNote: "The scheme heads this answer “How”." },
     ],
     sourceMaterial: {
@@ -22819,7 +22819,7 @@ export const CARDS: SecCard[] = [
                 7
           ],
           "attribution": "SEC German 2021 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -22832,7 +22832,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do we learn about Sabine? Give details. (lines 85 – 95)",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":3,"options":["She is Leonora’s cousin.","She is 19 years old.","She studies medicine.","She is in first semester","She is at university","… in Leipzig.","She has not seen Leonora for a long time","She does not like to come to family meetings/gatherings.","She never let Leonora play with her Barbie dolls.","She stole Leonora’s gummy bears","She got on Leonora’s nerves.","She always knew everything better."],"perOptionSteps":[3,3,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":3,"options":["She is Leonora’s cousin.","She is 19 years old.","She studies medicine.","She is in first semester","She is at university","… in Leipzig.","She has not seen Leonora for a long time","She does not like to come to family meetings/gatherings.","She never let Leonora play with her Barbie dolls.","She stole Leonora’s gummy bears","She got on Leonora’s nerves.","She always knew everything better."],"perOptionSteps":[3,3,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -22846,7 +22846,7 @@ export const CARDS: SecCard[] = [
                 7
           ],
           "attribution": "SEC German 2021 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -22859,7 +22859,7 @@ export const CARDS: SecCard[] = [
     questionText: "Choose a suitable heading from the box\nfor each numbered paragraph of TEXT I.\nExplain briefly in English what the\nheading for each paragraph means.",
     tariffModel: {"kind":"fixed"}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":8,"perOption":2,"options":["Ein grauer Tag","A grey day.","Mama ist glücklich – ich nicht","Mum is happy – I am not","Texas? Ohne mich!","Texas? Without me!","Ist das die Alternative?","Is this/that the alternative?"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":8,"perOption":2,"options":["Ein grauer Tag","A grey day.","Mama ist glücklich – ich nicht","Mum is happy – I am not","Texas? Ohne mich!","Texas? Without me!","Ist das die Alternative?","Is this/that the alternative?"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -22873,7 +22873,7 @@ export const CARDS: SecCard[] = [
                 7
           ],
           "attribution": "SEC German 2021 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -22886,7 +22886,7 @@ export const CARDS: SecCard[] = [
     questionText: "What belongs together?\nIndicate your answer in all cases by\ninserting the letters which correspond\nto the numbers in the box below.\nIn case of doubt, check with TEXT I.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":1,"options":["2 — D","3 — A","4 — F","5 — C","6 — E"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":1,"options":["2 — D","3 — A","4 — F","5 — C","6 — E"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -22900,7 +22900,7 @@ export const CARDS: SecCard[] = [
                 7
           ],
           "attribution": "SEC German 2021 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -22913,7 +22913,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do German students spend their money on? (Introduction)",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":4,"options":["Cinema","Books","Health insurance","Rent","Food","Travel","Going to clubs","Phone","Clothes"],"perOptionSteps":[4,3,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":4,"options":["Cinema","Books","Health insurance","Rent","Food","Travel","Going to clubs","Phone","Clothes"],"perOptionSteps":[4,3,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -22926,7 +22926,7 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC German 2021 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -22939,7 +22939,7 @@ export const CARDS: SecCard[] = [
     questionText: "When should students ask for a discount? Give examples. (Tipp 1)",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":4,"options":["When taking out a phone contract.","When opening a bank account.","When buying a new laptop.","When booking a holiday/trip.","When buying shoes.","When buying glasses.","When buying magazines."],"perOptionSteps":[4,3,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":4,"options":["When taking out a phone contract.","When opening a bank account.","When buying a new laptop.","When booking a holiday/trip.","When buying shoes.","When buying glasses.","When buying magazines."],"perOptionSteps":[4,3,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -22952,7 +22952,7 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC German 2021 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -22965,7 +22965,7 @@ export const CARDS: SecCard[] = [
     questionText: "Where should they show their student ID card? Give details. (Tipp 1)",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":4,"options":["(When going to) (a) park(s)","(When going to) (a) museum(s)","(When going to) (a) theatre(s)","(When going to) (a) concert(s)"],"perOptionSteps":[4,3,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":4,"options":["(When going to) (a) park(s)","(When going to) (a) museum(s)","(When going to) (a) theatre(s)","(When going to) (a) concert(s)"],"perOptionSteps":[4,3,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -22978,7 +22978,7 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC German 2021 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -22991,7 +22991,7 @@ export const CARDS: SecCard[] = [
     questionText: "What information is given about public transport? Give details. (Tipp 2)",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":3,"options":["(Students can get) cheap travel with semester tickets.","The bus is cheaper than the train.","One can travel from Hamburg to Berlin for 6 Euro (with a student ticket).","One can travel from Dortmund to Amsterdam for 13 Euro (with a student ticket).","WLAN/Wifi/Internet is included (in tickets for intercity busses)."],"perOptionSteps":[3,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":3,"options":["(Students can get) cheap travel with semester tickets.","The bus is cheaper than the train.","One can travel from Hamburg to Berlin for 6 Euro (with a student ticket).","One can travel from Dortmund to Amsterdam for 13 Euro (with a student ticket).","WLAN/Wifi/Internet is included (in tickets for intercity busses)."],"perOptionSteps":[3,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -23004,7 +23004,7 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC German 2021 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -23017,7 +23017,7 @@ export const CARDS: SecCard[] = [
     questionText: "What makes car sharing an attractive option? (Tipp 2)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":1,"perOption":3,"options":["One can share petrol expenses.","One can find/meet new friends.","One can meet interesting people."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":1,"perOption":3,"options":["One can share petrol expenses.","One can find/meet new friends.","One can meet interesting people."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -23030,7 +23030,7 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC German 2021 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -23043,7 +23043,7 @@ export const CARDS: SecCard[] = [
     questionText: "How can you keep fit and save money? Give details. (Tipp 3)",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":4,"options":["Don’t go to the gym/a fitness centre.","Play sport/exercise outside.","Go running/jogging.","Universities/colleges offer free sport programmes.","Play in a team.","Try out a new sport.","Eat healthy food.","You don’t need expensive protein shakes.","Eat meat/vegetables/fruit/tofu/nuts. N.B. TWO correct items needed"],"perOptionSteps":[4,3,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":4,"options":["Don’t go to the gym/a fitness centre.","Play sport/exercise outside.","Go running/jogging.","Universities/colleges offer free sport programmes.","Play in a team.","Try out a new sport.","Eat healthy food.","You don’t need expensive protein shakes.","Eat meat/vegetables/fruit/tofu/nuts. N.B. TWO correct items needed"],"perOptionSteps":[4,3,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -23056,7 +23056,7 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC German 2021 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -23069,7 +23069,7 @@ export const CARDS: SecCard[] = [
     questionText: "How can students save money on food? Give details. (Tipp 4)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":4,"options":["Cook (your own food)","Bring food from home.","Use recipe apps/ online recipes","Don’t meet your friends at McDonald’s // Don’t go to McDonalds.","Cook with friends.","Cook spaghetti Bolognese for 4 people for only 5 Euro.","Get free food on foodsharing.de. // Get free expired food from supermarkets.","Eat in the university canteen. // Food in the university’s canteen is cheaper/healthier (than fast food)."],"perOptionSteps":[4,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":4,"options":["Cook (your own food)","Bring food from home.","Use recipe apps/ online recipes","Don’t meet your friends at McDonald’s // Don’t go to McDonalds.","Cook with friends.","Cook spaghetti Bolognese for 4 people for only 5 Euro.","Get free food on foodsharing.de. // Get free expired food from supermarkets.","Eat in the university canteen. // Food in the university’s canteen is cheaper/healthier (than fast food)."],"perOptionSteps":[4,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -23082,7 +23082,7 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC German 2021 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -23095,7 +23095,7 @@ export const CARDS: SecCard[] = [
     questionText: "Based on TEXT II, indicate whether the\nfollowing statements are true or false.\nPut a tick ( ) in the appropriate boxes.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1-1", kind: "point", verbatim: "False", marks: 2, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The answer to statement 1, in the order the examination prints them." },
+    { id: "r-1-1", kind: "point", verbatim: "False", marks: 2, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The answer to statement 1, in the order the examination prints them." },
     { id: "r-1-2", kind: "point", verbatim: "True", marks: 2, contextNote: "The answer to statement 2, in the order the examination prints them." },
     { id: "r-1-3", kind: "point", verbatim: "True", marks: 2, contextNote: "The answer to statement 3, in the order the examination prints them." },
     { id: "r-1-4", kind: "point", verbatim: "False", marks: 2, contextNote: "The answer to statement 4, in the order the examination prints them." },
@@ -23112,7 +23112,7 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC German 2021 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -23125,7 +23125,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do you learn about Nele and her way of life? Give details. (Introduction)",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":4,"options":["She is 20 (years old).","She studies music / geography.","… in Hannover.","She wants to become a teacher.","She lives in a van/ a car N.B. lived: 0 marks","… for two years.","She gave an interview to the Hannoversche Allgemeine / a newspaper."],"perOptionSteps":[4,3,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":4,"options":["She is 20 (years old).","She studies music / geography.","… in Hannover.","She wants to become a teacher.","She lives in a van/ a car N.B. lived: 0 marks","… for two years.","She gave an interview to the Hannoversche Allgemeine / a newspaper."],"perOptionSteps":[4,3,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -23138,7 +23138,7 @@ export const CARDS: SecCard[] = [
                 19
           ],
           "attribution": "SEC German 2021 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -23151,7 +23151,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why did she choose this lifestyle? Give details. (Par. 1)",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":1,"perOption":2,"options":["She dreamed of travelling through Europe by car/in a van.","After her Abitur she travelled for a year in a van/ a car","She fell in love with it // She couldn’t give it up.","Life in a van/ in a car is great."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":1,"perOption":2,"options":["She dreamed of travelling through Europe by car/in a van.","After her Abitur she travelled for a year in a van/ a car","She fell in love with it // She couldn’t give it up.","Life in a van/ in a car is great."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -23164,7 +23164,7 @@ export const CARDS: SecCard[] = [
                 19
           ],
           "attribution": "SEC German 2021 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -23177,7 +23177,7 @@ export const CARDS: SecCard[] = [
     questionText: "Nele lists the contents of the van. Give details. (Par. 2)",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":4,"perOption":4,"options":["A cooker/stove","A sink","A fridge","A folding table","Camping chair(s)","A bed","A toilet","A box/bed for her dog.","A desk"],"perOptionSteps":[4,3,1,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":4,"perOption":4,"options":["A cooker/stove","A sink","A fridge","A folding table","Camping chair(s)","A bed","A toilet","A box/bed for her dog.","A desk"],"perOptionSteps":[4,3,1,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -23190,7 +23190,7 @@ export const CARDS: SecCard[] = [
                 19
           ],
           "attribution": "SEC German 2021 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -23203,7 +23203,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does she like about her lifestyle? Give details. (Par. 3)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":2,"options":["Freedom / being free. N.B. Free time: 0 marks","Flexibility/being flexible.","Independence/being independent.","She can park at the university.","She can park in front of/at her friends’ house.","She can leave town (when she doesn’t feel like meeting people).","She can stay overnight/sleep surrounded by/in nature.","She uses solar energy.","She saves water.","She doesn’t pay rent."],"perOptionSteps":[2,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":2,"options":["Freedom / being free. N.B. Free time: 0 marks","Flexibility/being flexible.","Independence/being independent.","She can park at the university.","She can park in front of/at her friends’ house.","She can leave town (when she doesn’t feel like meeting people).","She can stay overnight/sleep surrounded by/in nature.","She uses solar energy.","She saves water.","She doesn’t pay rent."],"perOptionSteps":[2,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -23216,7 +23216,7 @@ export const CARDS: SecCard[] = [
                 19
           ],
           "attribution": "SEC German 2021 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -23229,7 +23229,7 @@ export const CARDS: SecCard[] = [
     questionText: "Nele describes her parents’ reaction. Give details. (Par. 4)",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":1,"perOption":2,"options":["They were not enthusiastic/not excited/not in favour of it/not happy/not supportive.","They were frightened/worried","Now they think of her ‘mobile life’ / way of living as normal.","They tolerate her lifestyle / way of living","They know that she will settle down eventually / sometime."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":1,"perOption":2,"options":["They were not enthusiastic/not excited/not in favour of it/not happy/not supportive.","They were frightened/worried","Now they think of her ‘mobile life’ / way of living as normal.","They tolerate her lifestyle / way of living","They know that she will settle down eventually / sometime."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -23242,7 +23242,7 @@ export const CARDS: SecCard[] = [
                 19
           ],
           "attribution": "SEC German 2021 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -23255,7 +23255,7 @@ export const CARDS: SecCard[] = [
     questionText: "What problems does Nele mention? Give details. (Par. 5)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":2,"options":["It is not winter proof. // Cold weather/frost causes problems","The water freezes.","She can’t have a shower","She can’t wash up","She can’t cook.","She has to eat in the canteen.","She has to shower at her friends’ house.","She needs better insulation// Van is not well insulated","She needs good heating"],"perOptionSteps":[2,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":2,"options":["It is not winter proof. // Cold weather/frost causes problems","The water freezes.","She can’t have a shower","She can’t wash up","She can’t cook.","She has to eat in the canteen.","She has to shower at her friends’ house.","She needs better insulation// Van is not well insulated","She needs good heating"],"perOptionSteps":[2,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -23268,7 +23268,7 @@ export const CARDS: SecCard[] = [
                 19
           ],
           "attribution": "SEC German 2021 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -23281,7 +23281,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is her overall feeling about where she lives? (Par. 5)",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme allows “She likes it” for 1 mark, in place of the answer above, never beside it.", group: {"claimMax":1,"perOption":2,"options":["She feels at home.","She likes it"],"optionMarks":[2,1],"optionOf":[null,0]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme allows “She likes it” for 1 mark, in place of the answer above, never beside it.", group: {"claimMax":1,"perOption":2,"options":["She feels at home.","She likes it"],"optionMarks":[2,1],"optionOf":[null,0]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -23294,7 +23294,7 @@ export const CARDS: SecCard[] = [
                 19
           ],
           "attribution": "SEC German 2021 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -23307,7 +23307,7 @@ export const CARDS: SecCard[] = [
     questionText: "Complete the following sentences which\nare based on the article (TEXT III).\nIndicate your answer in all cases by writing\nthe correct letter (a), (b), (c) or (d) in the\nbox provided.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":2,"options":["1 — C","2 — D","3 — A","4 — B","5 — C"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":2,"options":["1 — C","2 — D","3 — A","4 — B","5 — C"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -23320,7 +23320,7 @@ export const CARDS: SecCard[] = [
                 19
           ],
           "attribution": "SEC German 2021 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -23333,7 +23333,7 @@ export const CARDS: SecCard[] = [
     questionText: "Look at the compound words below, which are underlined in TEXT I. Say which two words each compound is made up of and what the underlined words in the text mean. (i) Vampirrot (Abschnitt 1) (ii) Hausaufgaben (Abschnitt 2) (iii) Großstadt (Abschnitt 4) (iv) Osterkuchen (Abschnitt 5) (v) zusammenwohnen (Abschnitt 5)",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":5,"perOption":3,"options":["(i) Vampirrot (Abschnitt 1) Vampir (1) + rot (1) vampire red/ dark red (1)","(ii) Hausaufgaben (Abschnitt 2) Haus (1) + Aufgaben (1) homework (1)","(iii) Großstadt (Abschnitt 4) groß (1) + Stadt (1) (big) city (1)","(iv) Osterkuchen (Abschnitt 5) Oster(n) (1) + Kuchen (1) Easter cake (1)","(v) zusammenwohnen (Abschnitt 5) zusammen (1) + wohnen (1) to live together(1)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each.", group: {"claimMax":5,"perOption":3,"options":["(i) Vampirrot (Abschnitt 1) Vampir (1) + rot (1) vampire red/ dark red (1)","(ii) Hausaufgaben (Abschnitt 2) Haus (1) + Aufgaben (1) homework (1)","(iii) Großstadt (Abschnitt 4) groß (1) + Stadt (1) (big) city (1)","(iv) Osterkuchen (Abschnitt 5) Oster(n) (1) + Kuchen (1) Easter cake (1)","(v) zusammenwohnen (Abschnitt 5) zusammen (1) + wohnen (1) to live together(1)"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -23343,7 +23343,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2021 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Work from the sentences exactly as the examination printed them. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Work from the sentences exactly as the examination printed them."
     },
     additionalSourceMaterials: [
           {
@@ -23372,7 +23372,7 @@ export const CARDS: SecCard[] = [
     questionText: "The sentences below are based on the content of TEXT I. Each sentence requires a preposition. Four prepositions are given in each case. Circle the correct preposition. (i) Die Fläschchen sind alle an / bei / in / auf meinem Zimmer. (ii) Vor / Im / Am / Nach Dienstag regnet es stundenlang ‒ ein grauer Tag. (iii) Ich denke, Hellgrün ist die richtige Farbe mit / für / um / zu schlechtes Wetter. (iv) Ich sitze in / an / im / gegen meinem Schreibtisch. (v) Meine Mutter ruft vor / aus / neben / über der Küche.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":5,"perOption":3,"options":["(i) in (3)","(ii) am (3)","(iii) für (3)","(iv) an (3)","(v) aus (3)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each.", group: {"claimMax":5,"perOption":3,"options":["(i) in (3)","(ii) am (3)","(iii) für (3)","(iv) an (3)","(v) aus (3)"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -23382,7 +23382,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2021 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Work from the sentences exactly as the examination printed them. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Work from the sentences exactly as the examination printed them."
     },
     additionalSourceMaterials: [
           {
@@ -23695,7 +23695,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, German 2021 Ordinary Level, pp.21-23 — © State Examinations Commission.",
     id: "de-2021-ol-sp-a", topicId: "german-7-2", conceptId: "cousin-daniel-from-america-coming-visit",
     section: "SP", questionRef: "2021 OL Section SP Q(a)",
-    questionText: "Your cousin Daniel from America is coming to visit in the summer. Write a letter to your German friend Martin/ Martina telling him/her about it. Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below. Then complete the second part of the letter following the guidelines below.\nWrite 80 – 100 words.\ndie Sommerferien Bun Dobhráin/Bundoran, 15. Mai 2021 say how far the airport is two details about the course (every morning/ at the beach/what time/how much/…)\n(meet your friends/play sports/go out/…)(two details)\nSay that Daniel is a nice guy and you would like to visit him in America next year shopping/big cities/…) (three details)",
+    questionText: "Your cousin Daniel from America is coming to visit in the summer. Write a letter to your German friend Martin/ Martina telling him/her about it. Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below. Then complete the second part of the letter following the guidelines below.\nWrite 80 – 100 words.\n\ndie Nerven\ndie Sommerferien\nDeutschprüfung\nbeginnt das Abitur\n\nBun Dobhráin/Bundoran, 15. Mai 2021\nLiebe(r) Martin/Martina, noch ein paar Wochen und dann __________ . Der ganze Stress geht mir langsam auf __________ . Am 18. Juni ist meine __________ . Dann fangen endlich __________ an.\n\nAnswer any 5 of the following 6 points:\n\n• Say that your cousin Daniel is coming in July\n• Say that your family will go to the airport and say how far the airport is\n• Say that he wants to do a surf course and give two details about the course (every morning/ at the beach/what time/how much/…)\n• Say what you will do in the afternoon/evening (meet your friends/play sports/go out/…)(two details)\n• Say that Daniel is a nice guy and you would like to visit him in America next year\n• Say why you want to go to America (great shopping/big cities/…) (three details)\n\nAnd\nWrite a suitable closing sentence.",
     totalMarks: 26,
     rubric: {
           "system": "french",
@@ -23871,7 +23871,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, German 2021 Ordinary Level — © State Examinations Commission.",
     id: "de-2021-ol-sp-a-fill", topicId: "german-7-2", conceptId: "firstly-complete-first-paragraph-letter-correctly",
     section: "SP", questionRef: "2021 OL Section SP Q(a) — the phrases in the box",
-    questionText: "Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below.",
+    questionText: "Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below.\n\ndie Nerven\ndie Sommerferien\nDeutschprüfung\nbeginnt das Abitur\n\nBun Dobhráin/Bundoran, 15. Mai 2021\nLiebe(r) Martin/Martina, noch ein paar Wochen und dann __________ . Der ganze Stress geht mir langsam auf __________ . Am 18. Juni ist meine __________ . Dann fangen endlich __________ an.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r-1", kind: "point", verbatim: "beginnt das Abitur", marks: 1, contextNote: "The scheme prices the phrases on their own line: “St. (4) Completing the first paragraph. Insertion of appropriate sentences. (4 x 1 mark)”" },
@@ -23898,7 +23898,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, German 2021 Ordinary Level, pp.21-24 — © State Examinations Commission.",
     id: "de-2021-ol-sp-b", topicId: "german-7-4", conceptId: "story-german-auf-reise-geburtstag",
     section: "SP", questionRef: "2021 OL Section SP Q(b)",
-    questionText: "Write a story, in German, which auf die Reise 18. Geburtstag",
+    questionText: "Write a story, in German, which describes what happens in the pictures below. Firstly, complete the account of the first picture by correctly inserting the phrases from the box on the facing page. Then give a short account of the remaining pictures in 80 – 100 words. You may use the present tense.\n\neine große Überraschung\nauf die Reise\nganz Europa\n18. Geburtstag\n\nZu seinem __________ haben Emils Eltern __________ für ihren Sohn. Sie schenken ihm ein Interrail‐Ticket. Mit dem Ticket kann er durch __________ fahren. Emil freut sich sehr __________.\n\nNow give a short account of pictures 2 – 6. Write 3 sentences on 2 of the pictures and 2 sentences on 3 of the pictures (total 12 sentences).",
     totalMarks: 22,
     rubric: {
           "system": "french",
@@ -24029,7 +24029,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, German 2021 Ordinary Level — © State Examinations Commission.",
     id: "de-2021-ol-sp-b-fill", topicId: "german-7-4", conceptId: "story-german-auf-reise-geburtstag",
     section: "SP", questionRef: "2021 OL Section SP Q(b) — the phrases in the box",
-    questionText: "Write a story, in German, which auf die Reise 18. Geburtstag",
+    questionText: "Firstly, complete the account of the first picture by correctly inserting the phrases from the box on the facing page.\n\neine große Überraschung\nauf die Reise\nganz Europa\n18. Geburtstag\n\nZu seinem __________ haben Emils Eltern __________ für ihren Sohn. Sie schenken ihm ein Interrail‐Ticket. Mit dem Ticket kann er durch __________ fahren. Emil freut sich sehr __________.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
     { id: "r-1", kind: "point", verbatim: "18. Geburtstag", marks: 2, contextNote: "The scheme prices the phrases on their own line: “St. (8) Completing the first paragraph. Insertion of appropriate sentences. (4 x 2 marks)”" },
@@ -24901,7 +24901,7 @@ export const CARDS: SecCard[] = [
     questionText: "The narrator’s parents received an email. What information did it contain? Give details. (lines 1 – 13)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":3,"options":["A study / class / school trip (has been planned)","The study trip will take place from July 10th to (July) 16th.","Two teachers / Dr. Utz and Mrs. Kaiser will accompany the class.","The study trip programme.","… teacher’s contact data.","… number and address of the youth hostel.","… a packing list (for students).","… a special reminder to bring identity card / passport."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":3,"options":["A study / class / school trip (has been planned)","The study trip will take place from July 10th to (July) 16th.","Two teachers / Dr. Utz and Mrs. Kaiser will accompany the class.","The study trip programme.","… teacher’s contact data.","… number and address of the youth hostel.","… a packing list (for students).","… a special reminder to bring identity card / passport."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -24915,7 +24915,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2022 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -24928,7 +24928,7 @@ export const CARDS: SecCard[] = [
     questionText: "What rules must be followed? Give details. (lines 13 – 18)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":3,"options":["No (mobile) phones / tablets / computers.","No smoking.","No alcohol.","If breaking the rules students will be sent home (at own expense)."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":3,"options":["No (mobile) phones / tablets / computers.","No smoking.","No alcohol.","If breaking the rules students will be sent home (at own expense)."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -24942,7 +24942,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2022 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -24955,7 +24955,7 @@ export const CARDS: SecCard[] = [
     questionText: "The narrator describes his class teacher. Give details. (lines 22 – 25)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":2,"options":["His name is (Dr.) Utz.","He is a history teacher.","He is old-fashioned / a fossil.","He holds monologues (in classes).","He makes bad jokes. // Nobody can laugh at his jokes."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":2,"options":["His name is (Dr.) Utz.","He is a history teacher.","He is old-fashioned / a fossil.","He holds monologues (in classes).","He makes bad jokes. // Nobody can laugh at his jokes."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -24969,7 +24969,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2022 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -24982,7 +24982,7 @@ export const CARDS: SecCard[] = [
     questionText: "The narrator is not looking forward to a trip. What are his reasons? (lines 26 – 35)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":2,"options":["Because (Dr.) Utz /their class teacher is coming with the class.","The students will have to visit / there will be lots of ruins / old churches / old buildings.","The students will have to prepare oral presentation.","They will have to listen to oral presentations.","(There will be) boring bus trips","going from museum to museum/lots of museums.","Phones will not be allowed."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":2,"options":["Because (Dr.) Utz /their class teacher is coming with the class.","The students will have to visit / there will be lots of ruins / old churches / old buildings.","The students will have to prepare oral presentation.","They will have to listen to oral presentations.","(There will be) boring bus trips","going from museum to museum/lots of museums.","Phones will not be allowed."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -24996,7 +24996,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2022 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -25009,7 +25009,7 @@ export const CARDS: SecCard[] = [
     questionText: "At first, the mood on the bus is not great. Why? How is the mood improved? (lines 37 – 54)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Any one: The bus driver doesn’t look friendly. The driver refuses to play music. The bus driver says he is no DJ. There is no music on the bus.", marks: 2, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme heads this answer “Why”." },
+    { id: "r-1", kind: "point", verbatim: "Any one: The bus driver doesn’t look friendly. The driver refuses to play music. The bus driver says he is no DJ. There is no music on the bus.", marks: 2, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme heads this answer “Why”." },
     { id: "r-2", kind: "point", verbatim: "Any one: (Sarah has her) MP3-Player. They have music / there is music", marks: 2, contextNote: "The scheme heads this answer “How”." },
     ],
     sourceMaterial: {
@@ -25024,7 +25024,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2022 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -25037,7 +25037,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe what happens after midnight. (lines 55 – 62)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":2,"options":["The bus stops at a motor way station / rest stop / lay-by.","The bus stops for a toilet break. // Everybody runs for the toilets.","The bus driver / Herr Keller has a cigarette.","They continue their journey at 00.15 / a quarter after midnight.","(Five minutes later) they have / the bus has to turn back.","They forgot about Pavel. // Pavel was left behind.","They wonder: What did Pavel experience / what will Pavel tell them?","(But) Pavel was just using the toilet."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":2,"options":["The bus stops at a motor way station / rest stop / lay-by.","The bus stops for a toilet break. // Everybody runs for the toilets.","The bus driver / Herr Keller has a cigarette.","They continue their journey at 00.15 / a quarter after midnight.","(Five minutes later) they have / the bus has to turn back.","They forgot about Pavel. // Pavel was left behind.","They wonder: What did Pavel experience / what will Pavel tell them?","(But) Pavel was just using the toilet."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -25051,7 +25051,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2022 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -25064,7 +25064,7 @@ export const CARDS: SecCard[] = [
     questionText: "What disrupts the quiet moment on the bus? (lines 72 – 77)",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "A (mobile) phone is ringing.", marks: 2, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified." },
+    { id: "r-1", kind: "point", verbatim: "A (mobile) phone is ringing.", marks: 2, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text." },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -25078,7 +25078,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2022 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -25091,7 +25091,7 @@ export const CARDS: SecCard[] = [
     questionText: "How do the students and Herr Utz react to this? Give details. (lines 79 – 87)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Students: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme heads this list “Students”.", group: {"claimMax":1,"perOption":2,"options":["They panic. / Panic breaks out.","They try to / want to find the phone.","They try / want to switch the phone off.","They try to hide the phone.","They get very quiet / still."]} },
+    { id: "r-1", kind: "anyN", verbatim: "Students: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme heads this list “Students”.", group: {"claimMax":1,"perOption":2,"options":["They panic. / Panic breaks out.","They try to / want to find the phone.","They try / want to switch the phone off.","They try to hide the phone.","They get very quiet / still."]} },
     { id: "r-2", kind: "anyN", verbatim: "Herr Utz: the answers the scheme accepts", marks: null, contextNote: "The scheme heads this list “Herr Utz”.", group: {"claimMax":1,"perOption":2,"options":["He gets / rushes to the back of the bus.","He is looking for/wants the phone.","He shouts/gets mad.","He wants to know who owns the phone.","He counts to three."]} },
     ],
     sourceMaterial: {
@@ -25106,7 +25106,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2022 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -25119,7 +25119,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do the students decide to do? Give details. (lines 93 – 96)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":2,"options":["Not to say who owns the phone.","Not to say a word.","Not to give a name.","To stick together.","To get the phone back."],"perOptionSteps":[2,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":2,"options":["Not to say who owns the phone.","Not to say a word.","Not to give a name.","To stick together.","To get the phone back."],"perOptionSteps":[2,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -25133,7 +25133,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2022 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -25146,7 +25146,7 @@ export const CARDS: SecCard[] = [
     questionText: "Choose a suitable heading from the box\nfor each numbered paragraph of TEXT I.\nExplain briefly in English what the\nheading for each paragraph means.\nEine E‐Mail kommt an",
     tariffModel: {"kind":"fixed"}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":8,"perOption":2,"options":["Sieben Tage ohne Handys","Seven days without mobile phone","MP3-Player sind erlaubt","MP3-players are allowed","Eine lange Nacht","A long night","Alle gegen Utz","Everybody against Utz"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":8,"perOption":2,"options":["Sieben Tage ohne Handys","Seven days without mobile phone","MP3-Player sind erlaubt","MP3-players are allowed","Eine lange Nacht","A long night","Alle gegen Utz","Everybody against Utz"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -25160,7 +25160,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2022 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -25173,7 +25173,7 @@ export const CARDS: SecCard[] = [
     questionText: "What belongs together?\nIndicate your answer in all cases by\ninserting the letters which correspond\nto the numbers in the box below.\nIn case of doubt, check with TEXT I.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":1,"options":["2 — F","3 — B","4 — A","5 — D","6 — E"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":1,"options":["2 — F","3 — B","4 — A","5 — D","6 — E"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -25187,7 +25187,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2022 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -25648,7 +25648,7 @@ export const CARDS: SecCard[] = [
     questionText: "Look at the compound words below, which are underlined in TEXT I. Say which two words each compound is made up of and what the underlined words in the text mean. (i) Jugendherberge (Abschnitt 1) (ii) Computerverbot (Abschnitt 1) (iii) altmodisch (Abschnitt 2) (iv) Busfahrer (Abschnitt 3) (v) Autobahn (Abschnitt 4)",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":5,"perOption":3,"options":["(i) Jugendherberge (Abschnitt 1) Jugend (1) + Herberge (1) youth hostel (1)","(ii) Computerverbot (Abschnitt 1) Computer (1) + Verbot (1) computer ban (1)","(iii) altmodisch (Abschnitt 2) alt (1) + modisch (1) old fashioned (1)","(iv) Busfahrer (Abschnitt 3) Bus (1) + Fahrer (1) bus driver (1)","(v) Autobahn (Abschnitt 4) Auto (1) + Bahn (1) motorway (1)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each.", group: {"claimMax":5,"perOption":3,"options":["(i) Jugendherberge (Abschnitt 1) Jugend (1) + Herberge (1) youth hostel (1)","(ii) Computerverbot (Abschnitt 1) Computer (1) + Verbot (1) computer ban (1)","(iii) altmodisch (Abschnitt 2) alt (1) + modisch (1) old fashioned (1)","(iv) Busfahrer (Abschnitt 3) Bus (1) + Fahrer (1) bus driver (1)","(v) Autobahn (Abschnitt 4) Auto (1) + Bahn (1) motorway (1)"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -25658,7 +25658,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2022 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Work from the sentences exactly as the examination printed them. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Work from the sentences exactly as the examination printed them."
     },
     additionalSourceMaterials: [
           {
@@ -25687,7 +25687,7 @@ export const CARDS: SecCard[] = [
     questionText: "The sentences below are based on the content of TEXT I. Each sentence requires a preposition. Four prepositions are given in each case. Circle the correct preposition. (i) Die Studienfahrt der Klasse 10b beginnt an / am / seit / bis 10. Juli. (ii) Es gibt eine lange Liste mit / gegen / um / unter Verboten. (iii) Handys stehen auch unter / auf / vor / von der Liste. (iv) Studienfahrt heißt: stundenlang in / auf / im / beim Bus zu sitzen. (v) Die erste Pause gibt es am / vor / seit / nach Mitternacht.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":5,"perOption":3,"options":["(i) am (3)","(ii) mit (3)","(iii) auf (3)","(iv) im (3)","(v) nach (3)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each.", group: {"claimMax":5,"perOption":3,"options":["(i) am (3)","(ii) mit (3)","(iii) auf (3)","(iv) im (3)","(v) nach (3)"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -25697,7 +25697,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2022 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Work from the sentences exactly as the examination printed them. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Work from the sentences exactly as the examination printed them."
     },
     additionalSourceMaterials: [
           {
@@ -25994,7 +25994,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, German 2022 Ordinary Level, pp.14-18 — © State Examinations Commission.",
     id: "de-2022-ol-sp-a", topicId: "german-7-2", conceptId: "grandparents-gave-old-camper-van-18th",
     section: "SP", questionRef: "2022 OL Section SP Q(a)",
-    questionText: "Your grandparents gave you their old camper van for your 18th birthday.\nWrite a letter to your friend Paul/Paula telling him/her about your plans. Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below. Then complete the second part of the letter following the guidelines below.\nWrite 80 – 100 words.\nmit dem sie habe ich Gaillimh/Galway, 8. Juni 2022 Answer any 5 of the following 6 points:\n• Describe the van (age/colour/size/make…)\n(three details)\n• Say what is inside the van (bed/ kitchen/toilet…) and what you still have to buy (table/chairs/glasses…)\n• Say that you want to travel to a festival in summer and say where it will take place\n• Say that you will go to university in September and say where you will live (with friends/family…)\n• Say what you will study and why (two reasons)\n• Say you will go to Germany next year to visit Paul/Paula And Write a suitable closing sentence.",
+    questionText: "Your grandparents gave you their old camper van for your 18th birthday.\nWrite a letter to your friend Paul/Paula telling him/her about your plans. Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below. Then complete the second part of the letter following the guidelines below.\nWrite 80 – 100 words.\n\nvon meinen Großeltern\nmit dem sie\nder Welt\nhabe ich\n\nGaillimh/Galway, 8. Juni 2022\nLiebe(r) Paul/Paula, heute __________ sensationelle Neuigkeiten! Weißt du, was ich __________ zum 18. Geburtstag bekommen habe? Den alten Van, __________ jahrelang Urlaub gemacht haben. Ich habe die besten Großeltern __________ !\n\nAnswer any 5 of the following 6 points:\n\n• Describe the van (age/colour/size/make…) (three details)\n• Say what is inside the van (bed/ kitchen/toilet…) and what you still have to buy (table/chairs/glasses…)\n• Say that you want to travel to a festival in summer and say where it will take place\n• Say that you will go to university in September and say where you will live (with friends/family…)\n• Say what you will study and why (two reasons)\n• Say you will go to Germany next year to visit Paul/Paula\n\nAnd\nWrite a suitable closing sentence.",
     totalMarks: 26,
     rubric: {
           "system": "french",
@@ -26131,8 +26131,7 @@ export const CARDS: SecCard[] = [
                                   "point-2",
                                   "point-3",
                                   "point-4",
-                                  "point-5",
-                                  "cl"
+                                  "point-5"
                             ],
                             "contentAtMost": 7,
                             "rule": "N.B. If the content mark in the Schriftliche Produktion is 7 or less, use the reduced “Lower Ex.” scale (0-7) for expression."
@@ -26165,7 +26164,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, German 2022 Ordinary Level — © State Examinations Commission.",
     id: "de-2022-ol-sp-a-fill", topicId: "german-7-2", conceptId: "firstly-complete-first-paragraph-letter-correctly",
     section: "SP", questionRef: "2022 OL Section SP Q(a) — the phrases in the box",
-    questionText: "Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below.",
+    questionText: "Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below.\n\nvon meinen Großeltern\nmit dem sie\nder Welt\nhabe ich\n\nGaillimh/Galway, 8. Juni 2022\nLiebe(r) Paul/Paula, heute __________ sensationelle Neuigkeiten! Weißt du, was ich __________ zum 18. Geburtstag bekommen habe? Den alten Van, __________ jahrelang Urlaub gemacht haben. Ich habe die besten Großeltern __________ !",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r-1", kind: "point", verbatim: "habe ich", marks: 1, contextNote: "The scheme prices the phrases on their own line: “St. (4) Completing the first paragraph. Insertion of appropriate sentences. (4 x 1 mark)”" },
@@ -26192,7 +26191,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, German 2022 Ordinary Level, pp.14-19 — © State Examinations Commission.",
     id: "de-2022-ol-sp-b", topicId: "german-7-4", conceptId: "story-german-describes-happens-pictures-below",
     section: "SP", questionRef: "2022 OL Section SP Q(b)",
-    questionText: "Write a story, in German, which describes what happens in the pictures below.\nFirstly, complete the account of the first picture by correctly inserting the phrases from the box on the facing page. Then give a short account of the remaining pictures in 80 – 100 words. You may use the present tense.",
+    questionText: "Write a story, in German, which describes what happens in the pictures below. Firstly, complete the account of the first picture by correctly inserting the phrases from the box on the facing page. Then give a short account of the remaining pictures in 80 – 100 words. You may use the present tense.\n\nist voll im Trend\nund ihr Freund\nmöchten zusammen\nnach Informationen\n\nAnna __________ Jan trinken beide gern und oft Kaffee. Kaffeetrinken __________. Sie __________ ein Start‐up Unternehmen gründen und Kaffee verkaufen. Im Internet suchen sie __________ und finden eine kleine mobile Kaffee‐Bar. Aber wie bekommen sie das Geld, das sie brauchen?\n\nNow give a short account of pictures 2 – 6. Write 3 sentences on two of the pictures and 2 sentences on three of the pictures (total 12 sentences).",
     totalMarks: 22,
     rubric: {
           "system": "french",
@@ -26320,7 +26319,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, German 2022 Ordinary Level — © State Examinations Commission.",
     id: "de-2022-ol-sp-b-fill", topicId: "german-7-4", conceptId: "firstly-complete-account-first-picture-correctly",
     section: "SP", questionRef: "2022 OL Section SP Q(b) — the phrases in the box",
-    questionText: "Firstly, complete the account of the first picture by correctly inserting the phrases from the box on the facing page.",
+    questionText: "Firstly, complete the account of the first picture by correctly inserting the phrases from the box on the facing page.\n\nist voll im Trend\nund ihr Freund\nmöchten zusammen\nnach Informationen\n\nAnna __________ Jan trinken beide gern und oft Kaffee. Kaffeetrinken __________. Sie __________ ein Start‐up Unternehmen gründen und Kaffee verkaufen. Im Internet suchen sie __________ und finden eine kleine mobile Kaffee‐Bar. Aber wie bekommen sie das Geld, das sie brauchen?",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
     { id: "r-1", kind: "point", verbatim: "und ihr Freund", marks: 2, contextNote: "The scheme prices the phrases on their own line: “St. (8) Completing the first paragraph. Insertion of appropriate sentences. (4 x 2 marks)”" },
@@ -27198,7 +27197,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give details about the narrator’s first encounter with Ludwig. (lines 1 – 8)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":2,"options":["The narrator met Ludwig seven years ago.","(Ludwig arrived) into German class.","The School Principal brought Ludwig into class / he came in behind the Principal.","The Principal had his (big) hand on Ludwig’s shoulder.","The Principal introduced Ludwig."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":2,"options":["The narrator met Ludwig seven years ago.","(Ludwig arrived) into German class.","The School Principal brought Ludwig into class / he came in behind the Principal.","The Principal had his (big) hand on Ludwig’s shoulder.","The Principal introduced Ludwig."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -27212,7 +27211,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2023 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -27225,7 +27224,7 @@ export const CARDS: SecCard[] = [
     questionText: "How do new students normally react in Ludwig’s situation? Give details. (lines 8 – 12)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":2,"options":["They would blush / get a red face.","They would be full of fear / anxious.","They would (nearly) cry. / Their eyes would be wet.","They would be shy."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":2,"options":["They would blush / get a red face.","They would be full of fear / anxious.","They would (nearly) cry. / Their eyes would be wet.","They would be shy."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -27239,7 +27238,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2023 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -27252,7 +27251,7 @@ export const CARDS: SecCard[] = [
     questionText: "The narrator describes Ludwig. Give details. (lines 15 – 24)",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":2,"options":["He is/was of medium height/same height as the narrator.","… round face","… flat nose","… thin lips","… blonde hair / (nearly) white hair","His hair is/was hanging over his ears / looked like an earflap cap.","He was wearing a red / rain / light jacket. / He didn’t take off his red / rain / thin jacket.","His rain jacket had a hood.","Rain was dripping from his jacket.","Ludwig was laughing. / He was shaking with laughter."],"perOptionSteps":[2,2,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":2,"options":["He is/was of medium height/same height as the narrator.","… round face","… flat nose","… thin lips","… blonde hair / (nearly) white hair","His hair is/was hanging over his ears / looked like an earflap cap.","He was wearing a red / rain / light jacket. / He didn’t take off his red / rain / thin jacket.","His rain jacket had a hood.","Rain was dripping from his jacket.","Ludwig was laughing. / He was shaking with laughter."],"perOptionSteps":[2,2,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -27266,7 +27265,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2023 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -27279,7 +27278,7 @@ export const CARDS: SecCard[] = [
     questionText: "Ludwig seems to be disrespectful. How do the principal and the teacher react to this behaviour? Give details. (lines 27 – 31)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Principal: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme heads this list “Principal”.", group: {"claimMax":1,"perOption":2,"options":["He took his hand off Ludwig’s shoulder.","He rushed to the door.","He banged the door behind him."]} },
+    { id: "r-1", kind: "anyN", verbatim: "Principal: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme heads this list “Principal”.", group: {"claimMax":1,"perOption":2,"options":["He took his hand off Ludwig’s shoulder.","He rushed to the door.","He banged the door behind him."]} },
     { id: "r-2", kind: "anyN", verbatim: "Teacher: the answers the scheme accepts", marks: null, contextNote: "The scheme heads this list “Teacher”.", group: {"claimMax":1,"perOption":2,"options":["He sent Ludwig to a free seat.","… to the last row."]} },
     ],
     sourceMaterial: {
@@ -27294,7 +27293,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2023 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -27307,7 +27306,7 @@ export const CARDS: SecCard[] = [
     questionText: "The narrator describes his life seven years ago. Give details. (lines 32 – 39)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":2,"options":["He was eleven years old.","He (urgently) needed / wanted a friend / a friend is important.","He asked everybody (in his class) for their mobile number.","He counted the number of contacts every evening.","He believed / thought a good friend would ring three times (in a row)."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":2,"options":["He was eleven years old.","He (urgently) needed / wanted a friend / a friend is important.","He asked everybody (in his class) for their mobile number.","He counted the number of contacts every evening.","He believed / thought a good friend would ring three times (in a row)."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -27321,7 +27320,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2023 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -27334,7 +27333,7 @@ export const CARDS: SecCard[] = [
     questionText: "What did Ludwig do to become the narrator’s friend? Give details. (lines 40 – 45)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":2,"options":["He rang the narrator after two weeks (after arriving in his class).","… three times during one day.","He invites /asks the narrator …","… to come to his house / to stay overnight (at his house)."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":2,"options":["He rang the narrator after two weeks (after arriving in his class).","… three times during one day.","He invites /asks the narrator …","… to come to his house / to stay overnight (at his house)."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -27348,7 +27347,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2023 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -27361,7 +27360,7 @@ export const CARDS: SecCard[] = [
     questionText: "How do the two boys get to Ludwig’s house and what do they see and hear on their journey? Give details. (lines 50 – 63)",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "How: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme heads this list “How”.", group: {"claimMax":2,"perOption":1,"options":["They cycle / by bike.","They take a (small white) boat / ship."]} },
+    { id: "r-1", kind: "anyN", verbatim: "How: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme heads this list “How”.", group: {"claimMax":2,"perOption":1,"options":["They cycle / by bike.","They take a (small white) boat / ship."]} },
     { id: "r-2", kind: "anyN", verbatim: "What: the answers the scheme accepts", marks: null, contextNote: "The scheme heads this list “What”.", group: {"claimMax":3,"perOption":1,"options":["(They see) the weir / river","… green meadows/fields","… horses","… cattle","… sheep","… the bridge","… the pillar(s)","(They hear) cars/motor bikes/lorries (racing along the motor way)"]} },
     ],
     sourceMaterial: {
@@ -27376,7 +27375,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2023 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -27389,7 +27388,7 @@ export const CARDS: SecCard[] = [
     questionText: "Ludwig’s house is in an unusual location. Give details. (lines 64 – 74)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":2,"options":["It is two minutes away (from the jetty).","… at the river","… under the bridge / under the motorway","… beside / at the last (big) pillar.","(To the boys) it is the highest bridge in the world / one hundred meters high."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":2,"options":["It is two minutes away (from the jetty).","… at the river","… under the bridge / under the motorway","… beside / at the last (big) pillar.","(To the boys) it is the highest bridge in the world / one hundred meters high."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -27403,7 +27402,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2023 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -27416,7 +27415,7 @@ export const CARDS: SecCard[] = [
     questionText: "How do the two boys spend the afternoon? Give details. (lines 80 – 87)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":1,"options":["(They sit) on motor bikes.","(They pretend to be / play at being) police men","… motor bike racers","… gangsters","… soldiers","They forget that the bikes don’t function any more."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":1,"options":["(They sit) on motor bikes.","(They pretend to be / play at being) police men","… motor bike racers","… gangsters","… soldiers","They forget that the bikes don’t function any more."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -27430,7 +27429,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2023 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -27443,7 +27442,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why was that summer so special for the two boys? (lines 88 – 90)",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":1,"perOption":2,"options":["They never played like that again.","It was the end of their childhood."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":1,"perOption":2,"options":["They never played like that again.","It was the end of their childhood."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -27457,7 +27456,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2023 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -27470,7 +27469,7 @@ export const CARDS: SecCard[] = [
     questionText: "Choose a suitable heading from the box\nfor each numbered paragraph of TEXT I.\nExplain briefly in English what the\nheading for each paragraph means.",
     tariffModel: {"kind":"fixed"}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":8,"perOption":2,"options":["Das war Ludwig","That was Ludwig","Was ist ein guter Freund?","What is/makes a good friend?","Auf dem Weg zu Ludwigs Haus","On the way to Ludwig’s house","Ein besonderer Nachmittag","A special / amazing afternoon"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":8,"perOption":2,"options":["Das war Ludwig","That was Ludwig","Was ist ein guter Freund?","What is/makes a good friend?","Auf dem Weg zu Ludwigs Haus","On the way to Ludwig’s house","Ein besonderer Nachmittag","A special / amazing afternoon"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -27484,7 +27483,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2023 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -27497,7 +27496,7 @@ export const CARDS: SecCard[] = [
     questionText: "What belongs together?\nIndicate your answer in all cases by\ninserting the letters which correspond\nto the numbers in the box below.\nIn case of doubt, check with TEXT I.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":1,"options":["2 — A","3 — E","4 — F","5 — B","6 — D"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":1,"options":["2 — A","3 — E","4 — F","5 — B","6 — D"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -27511,7 +27510,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2023 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -27970,7 +27969,7 @@ export const CARDS: SecCard[] = [
     questionText: "Look at the compound words below, which are underlined in TEXT I. Say which two words each compound is made up of and what the underlined words in the text mean. (i) mittelgroß (Abschnitt 2) (ii) Regenjacke (Abschnitt 2) (iii) Deutschlehrer (Abschnitt 2) (iv) dreimal (Abschnitt 3) (v) Motorräder (Abschnitt 4)",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":5,"perOption":3,"options":["(i) mittelgroß (Abschnitt 2) mittel (1) + groß (1) middle-sized/medium (1)","(ii) Regenjacke (Abschnitt 2) Regen (1) + Jacke (1) rain jacket/coat (1)","(iii) Deutschlehrer (Abschnitt 2) Deutsch (1) + Lehrer (1) German teacher (1)","(iv) dreimal (Abschnitt 3) drei (1) + mal (1) three times (1)","(v) Motorräder (Abschnitt 4) Motor (1) + Räder (1) motor bikes (1)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each.", group: {"claimMax":5,"perOption":3,"options":["(i) mittelgroß (Abschnitt 2) mittel (1) + groß (1) middle-sized/medium (1)","(ii) Regenjacke (Abschnitt 2) Regen (1) + Jacke (1) rain jacket/coat (1)","(iii) Deutschlehrer (Abschnitt 2) Deutsch (1) + Lehrer (1) German teacher (1)","(iv) dreimal (Abschnitt 3) drei (1) + mal (1) three times (1)","(v) Motorräder (Abschnitt 4) Motor (1) + Räder (1) motor bikes (1)"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -27980,7 +27979,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2023 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Work from the sentences exactly as the examination printed them. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Work from the sentences exactly as the examination printed them."
     },
     additionalSourceMaterials: [
           {
@@ -28009,7 +28008,7 @@ export const CARDS: SecCard[] = [
     questionText: "The sentences below are based on the content of TEXT I. Each sentence requires a preposition. Four prepositions are given in each case. Circle the correct preposition. (i) Ludwig hat keine Angst mit / vor / gegen / um dem Direktor. (ii) Seine blonden Haare hängen ihm unter / auf / über / vor seine Ohren. (iii) Am / im / vor / nach zwei Wochen ruft Ludwig den Erzähler an. (iv) Der Erzähler darf gegen / während / bis / bei Ludwig übernachten. (v) Die Jungen fahren mit / über / vor / unter einem kleinen Schiff.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":5,"perOption":3,"options":["(i) vor (3)","(ii) über (3)","(iii) nach (3)","(iv) bei (3)","(v) mit (3)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each.", group: {"claimMax":5,"perOption":3,"options":["(i) vor (3)","(ii) über (3)","(iii) nach (3)","(iv) bei (3)","(v) mit (3)"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -28019,7 +28018,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2023 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Work from the sentences exactly as the examination printed them. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Work from the sentences exactly as the examination printed them."
     },
     additionalSourceMaterials: [
           {
@@ -28305,7 +28304,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, German 2023 Ordinary Level, pp.14-19 — © State Examinations Commission.",
     id: "de-2023-ol-sp-a", topicId: "german-7-2", conceptId: "planning-year-out-after-leaving-cert",
     section: "SP", questionRef: "2023 OL Section SP Q(a)",
-    questionText: "You are planning a year out after your Leaving Cert. Tell your friend Toni in Austria about your plans. Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below. Then complete the second part of the letter following the guidelines below.\nWrite 80 – 100 words.\nein Jahr lang ich habe nur noch Na Cealla Beaga/Killybegs, 20. Juni 2023 Answer any 5 of the following 6 points:\n• Say you have a job for the summer and where you are going to work (restaurant/office/sport centre…)\n• Say how much you are going to earn and that you want to save/spend the money to travel\n• Say where you want to go (countries/ towns…) and how you want to travel\n• Mention three things you would like to do on your trip (sightseeing/learn a language/make new friends…)\n• Say you want to travel with a friend/on your own and explain why (one reason)\n• Say where you are going to stay (camp sites/hostels/hotels…) and what you need to pack (two details)\nAnd Write a suitable closing sentence.",
+    questionText: "You are planning a year out after your Leaving Cert. Tell your friend Toni in Austria about your plans. Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below. Then complete the second part of the letter following the guidelines below.\nWrite 80 – 100 words.\n\nPhysik und Musik\nein Jahr lang\ndiese Idee\nich habe nur noch\n\nNa Cealla Beaga/Killybegs, 20. Juni 2023\nLiebe(r) Toni, bald habe ich es geschafft! __________ zwei Prüfungen in dieser Woche: __________. Und danach mache ich erstmal __________ Pause vom Lernen. Wie findest du __________ ?\n\nAnswer any 5 of the following 6 points:\n\n• Say you have a job for the summer and where you are going to work (restaurant/office/sport centre…)\n• Say how much you are going to earn and that you want to save/spend the money to travel\n• Say where you want to go (countries/ towns…) and how you want to travel\n• Mention three things you would like to do on your trip (sightseeing/learn a language/make new friends…)\n• Say you want to travel with a friend/on your own and explain why (one reason)\n• Say where you are going to stay (camp sites/hostels/hotels…) and what you need to pack (two details)\n\nAnd\nWrite a suitable closing sentence.",
     totalMarks: 26,
     rubric: {
           "system": "french",
@@ -28476,7 +28475,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, German 2023 Ordinary Level — © State Examinations Commission.",
     id: "de-2023-ol-sp-a-fill", topicId: "german-7-2", conceptId: "firstly-complete-first-paragraph-letter-correctly",
     section: "SP", questionRef: "2023 OL Section SP Q(a) — the phrases in the box",
-    questionText: "Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below.",
+    questionText: "Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below.\n\nPhysik und Musik\nein Jahr lang\ndiese Idee\nich habe nur noch\n\nNa Cealla Beaga/Killybegs, 20. Juni 2023\nLiebe(r) Toni, bald habe ich es geschafft! __________ zwei Prüfungen in dieser Woche: __________. Und danach mache ich erstmal __________ Pause vom Lernen. Wie findest du __________ ?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r-1", kind: "point", verbatim: "Ich habe nur noch", marks: 1, contextNote: "The scheme prices the phrases on their own line: “St. (4) Completing the first paragraph. Insertion of appropriate sentences. (4 x 1 mark)”" },
@@ -28503,7 +28502,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, German 2023 Ordinary Level, pp.14-20 — © State Examinations Commission.",
     id: "de-2023-ol-sp-b", topicId: "german-7-4", conceptId: "story-german-describes-happens-pictures-below",
     section: "SP", questionRef: "2023 OL Section SP Q(b)",
-    questionText: "Write a story, in German, which describes what happens in the pictures below.\nFirstly, complete the account of the first picture by correctly inserting the phrases from the box on the facing page. Then give a short account of the remaining pictures in 80 – 100 words. You may use the present tense.",
+    questionText: "Write a story, in German, which describes what happens in the pictures below. Firstly, complete the account of the first picture by correctly inserting the phrases from the box on the facing page. Then give a short account of the remaining pictures in 80 – 100 words. You may use the present tense.\n\ngibt es\nsind zwei\naus aller Welt\nim August\n\nHugo und seine Freundin Anna __________ echte Heavy Metal- Enthusiasten. __________ wollen sie zum großen Open Air Festival nach Wacken fahren. Das Festival __________ seit über 30 Jahren, und Hugo und Anna treffen sich dort mit Fans __________ .\n\nNow give a short account of pictures 2 – 6. Write 3 sentences on two of the pictures and 2 sentences on three of the pictures (total 12 sentences).",
     totalMarks: 22,
     rubric: {
           "system": "french",
@@ -28631,7 +28630,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, German 2023 Ordinary Level — © State Examinations Commission.",
     id: "de-2023-ol-sp-b-fill", topicId: "german-7-4", conceptId: "firstly-complete-account-first-picture-correctly",
     section: "SP", questionRef: "2023 OL Section SP Q(b) — the phrases in the box",
-    questionText: "Firstly, complete the account of the first picture by correctly inserting the phrases from the box on the facing page.",
+    questionText: "Firstly, complete the account of the first picture by correctly inserting the phrases from the box on the facing page.\n\ngibt es\nsind zwei\naus aller Welt\nim August\n\nHugo und seine Freundin Anna __________ echte Heavy Metal- Enthusiasten. __________ wollen sie zum großen Open Air Festival nach Wacken fahren. Das Festival __________ seit über 30 Jahren, und Hugo und Anna treffen sich dort mit Fans __________ .",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
     { id: "r-1", kind: "point", verbatim: "sind zwei", marks: 2, contextNote: "The scheme prices the phrases on their own line: “St. (8) Completing the first paragraph. Insertion of appropriate sentences. (4 x 2 marks)”" },
@@ -29262,7 +29261,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe the situation in German airports.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Answer this one in German. The scheme reads: “Where answers are all in German, award half marks.”", group: {"claimMax":1,"perOption":6,"options":["Chaotic","There are problems at check-in","There are problems at arrivals","There are (30,000) bags/suitcases missing","Luggage often lands at the wrong airport","Luggage not loaded on to planes","Luggage is left behind","There is a staff shortage","(Passengers are affected by) strikes in France/Italy","(Lufthansa has) cancelled flights"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Answer in English. The scheme reads: “Where answers are all in German, award half marks.”", group: {"claimMax":1,"perOption":6,"options":["Chaotic","There are problems at check-in","There are problems at arrivals","There are (30,000) bags/suitcases missing","Luggage often lands at the wrong airport","Luggage not loaded on to planes","Luggage is left behind","There is a staff shortage","(Passengers are affected by) strikes in France/Italy","(Lufthansa has) cancelled flights"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -29542,7 +29541,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe the narrator’s part-time job. Give details. (lines 1 – 6)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":2,"options":["The narrator works in a supermarket.","She works four hours a day.","She works at the checkout. // She scans rice / apples / milk / strawberry yogurt / honey / cream / ham / avocado / gummi bears (Allow: jelly babies) (3 items)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":2,"options":["The narrator works in a supermarket.","She works four hours a day.","She works at the checkout. // She scans rice / apples / milk / strawberry yogurt / honey / cream / ham / avocado / gummi bears (Allow: jelly babies) (3 items)"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -29556,7 +29555,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2024 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -29569,7 +29568,7 @@ export const CARDS: SecCard[] = [
     questionText: "What game does she play as she works? (lines 7 – 9)",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":1,"perOption":2,"options":["a guessing (game).","She is guessing the type of customer (standing in front of her)."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":1,"perOption":2,"options":["a guessing (game).","She is guessing the type of customer (standing in front of her)."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -29583,7 +29582,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2024 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -29596,7 +29595,7 @@ export const CARDS: SecCard[] = [
     questionText: "Who are her last customers on that day? Give details. (lines 9 – 15)",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":2,"perOption":1,"options":["A mother","… (with / and) a child / (little blonde) boy"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":2,"perOption":1,"options":["A mother","… (with / and) a child / (little blonde) boy"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -29610,7 +29609,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2024 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -29623,7 +29622,7 @@ export const CARDS: SecCard[] = [
     questionText: "The narrator has to plan her days exactly. What does she do every day? Give details. (lines 16 – 20)",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":2,"options":["She studies / goes to university","… works in the supermarket.","… does the shopping.","… goes home.","… looks after her sister / Ida.","… she looks after her mother."],"perOptionSteps":[2,2,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":2,"options":["She studies / goes to university","… works in the supermarket.","… does the shopping.","… goes home.","… looks after her sister / Ida.","… she looks after her mother."],"perOptionSteps":[2,2,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -29637,7 +29636,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2024 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -29650,7 +29649,7 @@ export const CARDS: SecCard[] = [
     questionText: "What happens on this particular day? Give details. (lines 21 – 32)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":2,"options":["The narrator / she rushes to the stop.","She takes the tram to university","… to copy exercises / texts","The photocopier does not work / is on strike / has a paper jam. Allow: Printer","The narrator kicks the copier (and it works again). Allow: Printer","She puts the photocopies into her rucksack. Allow: Bag","She runs to the tram."],"perOptionSteps":[2,1,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":2,"options":["The narrator / she rushes to the stop.","She takes the tram to university","… to copy exercises / texts","The photocopier does not work / is on strike / has a paper jam. Allow: Printer","The narrator kicks the copier (and it works again). Allow: Printer","She puts the photocopies into her rucksack. Allow: Bag","She runs to the tram."],"perOptionSteps":[2,1,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -29664,7 +29663,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2024 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -29677,7 +29676,7 @@ export const CARDS: SecCard[] = [
     questionText: "Where does the narrator want to go and what does she see on her way there? (lines 33 – 45)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "to the swimming pool", marks: 1, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme heads this answer “Where”." },
+    { id: "r-1", kind: "point", verbatim: "to the swimming pool", marks: 1, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme heads this answer “Where”." },
     { id: "r-2", kind: "anyN", verbatim: "What: the answers the scheme accepts", marks: null, contextNote: "The scheme heads this list “What”.", group: {"claimMax":3,"perOption":1,"options":["(She sees) the town / city","with its restaurants / shops","… homes / houses / apartments","… balconies (with flowers)","… (colourful) chairs","… people in ice cream parlours","… people meeting their friends","… people walking their dogs"]} },
     ],
     sourceMaterial: {
@@ -29692,7 +29691,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2024 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -29705,7 +29704,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does the narrator do after she reaches her destination? Give details. (lines 46 – 59)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":2,"options":["She throws / leaves / puts her rucksack onto a bench.","… pulls her dress over her head / takes off her dress.","… jumps into the water/pool.","… dives to the bottom.","… swims to the surface / pushes herself.","… swims 22 laps","… and 5 extra/additional laps.","… sits on the bench.","… and closes her eyes.","… inhales the summer air."],"perOptionSteps":[2,1,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":2,"options":["She throws / leaves / puts her rucksack onto a bench.","… pulls her dress over her head / takes off her dress.","… jumps into the water/pool.","… dives to the bottom.","… swims to the surface / pushes herself.","… swims 22 laps","… and 5 extra/additional laps.","… sits on the bench.","… and closes her eyes.","… inhales the summer air."],"perOptionSteps":[2,1,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -29719,7 +29718,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2024 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -29732,7 +29731,7 @@ export const CARDS: SecCard[] = [
     questionText: "The narrator takes in her surroundings. Give details. (lines 59 – 71)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":2,"options":["She smells sun cream / chorine / chips","She sees a father playing with his children.","… teenagers hanging around the pool / at the edge of the pool","… girls / Lena, Jana and Angelina from her class.","…. who do not greet her / who ignore her."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":2,"options":["She smells sun cream / chorine / chips","She sees a father playing with his children.","… teenagers hanging around the pool / at the edge of the pool","… girls / Lena, Jana and Angelina from her class.","…. who do not greet her / who ignore her."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -29746,7 +29745,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2024 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -29759,7 +29758,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe the person who suddenly appears from the water. (lines 72 – 78)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":2,"options":["a man","… tall / big","… with (ash-) blonde hair","… a slim / narrow face","… (ice-)blue eyes","… dark eyebrows","… narrow lips.","He looks like Ivan. // (Like Ivan) he has the second most/a beautiful face.","He cannot be Ivan. / He must be Ivan’s brother."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":2,"options":["a man","… tall / big","… with (ash-) blonde hair","… a slim / narrow face","… (ice-)blue eyes","… dark eyebrows","… narrow lips.","He looks like Ivan. // (Like Ivan) he has the second most/a beautiful face.","He cannot be Ivan. / He must be Ivan’s brother."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -29773,7 +29772,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2024 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -29786,7 +29785,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do you learn about Ivan’s brother? Give details. (lines 81 – 95)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":2,"options":["He is Ivan’s older brother. / He is older than Ivan.","He lives in London.","His name is Viktor.","He went to the same school (as the narrator) / they were in the same school.","He was four years older (than the narrator) / ahead of her in school.","He was in 12th class (when the narrator was in 8th class).","He was tall and handsome.","He was legendary / people talked a lot about him.","He was great at programming / a great programmer.","He liked using / surfing the darknet.","He is sitting at the swimming pool","…. staring at the narrator."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":2,"options":["He is Ivan’s older brother. / He is older than Ivan.","He lives in London.","His name is Viktor.","He went to the same school (as the narrator) / they were in the same school.","He was four years older (than the narrator) / ahead of her in school.","He was in 12th class (when the narrator was in 8th class).","He was tall and handsome.","He was legendary / people talked a lot about him.","He was great at programming / a great programmer.","He liked using / surfing the darknet.","He is sitting at the swimming pool","…. staring at the narrator."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -29800,7 +29799,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2024 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -29813,7 +29812,7 @@ export const CARDS: SecCard[] = [
     questionText: "Choose a suitable heading from the box\nfor each numbered paragraph of TEXT I.\nExplain briefly in English what the\nheading for each paragraph means.",
     tariffModel: {"kind":"fixed"}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":8,"perOption":2,"options":["Jeder Tag nach Plan","Every day is / has to be planned","Andere Menschen haben mehr Zeit","Other people have more time","Schwimmen tut gut","Swimming does / is good","Wer ist der Typ aus dem Wasser?","Who is the guy from the water?"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":8,"perOption":2,"options":["Jeder Tag nach Plan","Every day is / has to be planned","Andere Menschen haben mehr Zeit","Other people have more time","Schwimmen tut gut","Swimming does / is good","Wer ist der Typ aus dem Wasser?","Who is the guy from the water?"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -29827,7 +29826,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2024 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -29840,7 +29839,7 @@ export const CARDS: SecCard[] = [
     questionText: "What belongs together?\nIndicate your answer in all cases by\ninserting the letters which correspond\nto the numbers in the box below.\nIn case of doubt, check with TEXT I.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":1,"options":["2 — E","3 — A","4 — F","5 — B","6 — C"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":1,"options":["2 — E","3 — A","4 — F","5 — B","6 — C"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -29854,7 +29853,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2024 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -30368,7 +30367,7 @@ export const CARDS: SecCard[] = [
     questionText: "Look at the compound words below, which are underlined in TEXT I. Say which two words each compound is made up of and what the underlined words in the text mean. (i) Spielzeugauto (Abschnitt 1) (ii) Haltestelle (Abschnitt 2) (iii) Eiscafé(s) (Abschnitt 3) (iv) Sonnencreme (Abschnitt 4) (v) eisblau (Abschnitt 5)",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":5,"perOption":3,"options":["(i) Spielzeugauto (Abschnitt 1) Spielzeug /Spiel + Zeug (1) + Auto (1) toy car (1)","(ii) Haltestelle (Abschnitt 2) Halt(e) (1) + Stelle (1) (tram)stop (1)","(iii) Eiscafé(s) (Abschnitt 3) Eis (1) + Café(s) (1) ice cream parlour (1)","(iv) Sonnencreme (Abschnitt 4) Sonne(n) (1) + Creme (1) sun cream (1)","(v) eisblau (Abschnitt 5) Eis (1) + blau (1) ice-blue (1)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each.", group: {"claimMax":5,"perOption":3,"options":["(i) Spielzeugauto (Abschnitt 1) Spielzeug /Spiel + Zeug (1) + Auto (1) toy car (1)","(ii) Haltestelle (Abschnitt 2) Halt(e) (1) + Stelle (1) (tram)stop (1)","(iii) Eiscafé(s) (Abschnitt 3) Eis (1) + Café(s) (1) ice cream parlour (1)","(iv) Sonnencreme (Abschnitt 4) Sonne(n) (1) + Creme (1) sun cream (1)","(v) eisblau (Abschnitt 5) Eis (1) + blau (1) ice-blue (1)"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -30378,7 +30377,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2024 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Work from the sentences exactly as the examination printed them. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Work from the sentences exactly as the examination printed them."
     },
     additionalSourceMaterials: [
           {
@@ -30407,7 +30406,7 @@ export const CARDS: SecCard[] = [
     questionText: "The sentences below are based on the content of TEXT I. Each sentence requires a preposition. Four prepositions are given in each case. Circle the correct preposition. (i) Dort sitze ich jeden Tag vier Stunden an / am / in / gegen der Kasse. (ii) Danach versuche ich, schnell zu / in / nach / im die Uni zu kommen. (iii) Nach / Zu / Gegenüber / Vor Hause wartet Ida auf mich. (iv) Oft kann ich die Uniaufgaben im / bei / vor / in der Straßenbahn lösen. (v) Dann habe ich Zeit, am / vor / zum / im Schwimmbad zu fahren.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":5,"perOption":3,"options":["(i) an (3)","(ii) in (3)","(iii) zu (3)","(iv) in (3)","(v) zum (3)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each.", group: {"claimMax":5,"perOption":3,"options":["(i) an (3)","(ii) in (3)","(iii) zu (3)","(iv) in (3)","(v) zum (3)"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -30417,7 +30416,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2024 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Work from the sentences exactly as the examination printed them. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Work from the sentences exactly as the examination printed them."
     },
     additionalSourceMaterials: [
           {
@@ -30711,7 +30710,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, German 2024 Ordinary Level, pp.15-20 — © State Examinations Commission.",
     id: "de-2024-ol-sp-a", topicId: "german-7-2", conceptId: "going-start-university-september-letter-friend",
     section: "SP", questionRef: "2024 OL Section SP Q(a)",
-    questionText: "You are going to start university in\nSeptember. Write a letter to your friend Antonia/Anton telling her/him about the problems you face. Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below. Then complete the second part of the letter following the guidelines below.\nWrite 80 – 100 words.\nich organisieren muss von mir gehört Luimneach/Limerick, 10. Juni 2024 Answer any 5 of the following 6 points:\n• Say when your examinations end and what your last subject is\n• Say what you are going to study and where\n• Mention two problems you have (accommodation difficult to find/very expensive/your friends not there…)\n• Say you will have to stay with family members (uncle/aunt/grandparents…)\nand mention one advantage (cheaper/no rent/do not have to cook yourself…)\n• Mention two house rules you will have to observe (no loud music/no late nights/…)\n• Mention two chores you will have to do (go shopping/garden work/dog walking…)\nAnd Write a suitable closing sentence.",
+    questionText: "You are going to start university in\nSeptember. Write a letter to your friend Antonia/Anton telling her/him about the problems you face. Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below. Then complete the second part of the letter following the guidelines below.\nWrite 80 – 100 words.\n\nin den Prüfungen\nich organisieren muss\nwie viel Stress\nvon mir gehört\n\nLuimneach/Limerick, 10. Juni 2024\nLiebe(r) Antonia/Anton, du hast schon lange nichts mehr __________! Entschuldige bitte! Aber du weißt ja selbst, __________ man hat, wenn man mitten __________ steckt. Und dann gibt es auch noch so viel anderes, was __________!\n\nAnswer any 5 of the following 6 points:\n\n• Say when your examinations end and what your last subject is\n• Say what you are going to study and where\n• Mention two problems you have (accommodation difficult to find/very expensive/your friends not there…)\n• Say you will have to stay with family members (uncle/aunt/grandparents…) and mention one advantage (cheaper/no rent/do not have to cook yourself…)\n• Mention two house rules you will have to observe (no loud music/no late nights/…)\n• Mention two chores you will have to do (go shopping/garden work/dog walking…)\n\nAnd\nWrite a suitable closing sentence.",
     totalMarks: 26,
     rubric: {
           "system": "french",
@@ -30882,7 +30881,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, German 2024 Ordinary Level — © State Examinations Commission.",
     id: "de-2024-ol-sp-a-fill", topicId: "german-7-2", conceptId: "firstly-complete-first-paragraph-letter-correctly",
     section: "SP", questionRef: "2024 OL Section SP Q(a) — the phrases in the box",
-    questionText: "Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below.",
+    questionText: "Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below.\n\nin den Prüfungen\nich organisieren muss\nwie viel Stress\nvon mir gehört\n\nLuimneach/Limerick, 10. Juni 2024\nLiebe(r) Antonia/Anton, du hast schon lange nichts mehr __________! Entschuldige bitte! Aber du weißt ja selbst, __________ man hat, wenn man mitten __________ steckt. Und dann gibt es auch noch so viel anderes, was __________!",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r-1", kind: "point", verbatim: "von mir gehört", marks: 1, contextNote: "The scheme prices the phrases on their own line: “St. (4) Completing the first paragraph. Insertion of appropriate sentences. (4 x 1 mark)”" },
@@ -30909,7 +30908,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, German 2024 Ordinary Level, pp.15-21 — © State Examinations Commission.",
     id: "de-2024-ol-sp-b", topicId: "german-7-4", conceptId: "story-german-describes-happens-pictures-below",
     section: "SP", questionRef: "2024 OL Section SP Q(b)",
-    questionText: "Write a story, in German, which describes what happens in the pictures below.\nFirstly, complete the account of the first picture by correctly inserting the phrases from the box on the facing page. Then give a short account of the remaining pictures in 80 – 100 words. You may use the present tense.",
+    questionText: "Write a story, in German, which describes what happens in the pictures below. Firstly, complete the account of the first picture by correctly inserting the phrases from the box on the facing page. Then give a short account of the remaining pictures in 80 – 100 words. You may use the present tense.\n\nbestellt haben\nfür die Pizzeria\nGeld für sein Studium\nRucksack und Fahrrad\n\nUm __________ zu verdienen, arbeitet Emil am Wochenende __________ „Da Gino“. Er liefert mit __________ Pizzas aus, die Ginos Kunden __________ .\n\nNow give a short account of pictures 2 – 6. Write 3 sentences on two of the pictures and 2 sentences on three of the pictures (total 12 sentences).",
     totalMarks: 22,
     rubric: {
           "system": "french",
@@ -31037,7 +31036,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, German 2024 Ordinary Level — © State Examinations Commission.",
     id: "de-2024-ol-sp-b-fill", topicId: "german-7-4", conceptId: "firstly-complete-account-first-picture-correctly",
     section: "SP", questionRef: "2024 OL Section SP Q(b) — the phrases in the box",
-    questionText: "Firstly, complete the account of the first picture by correctly inserting the phrases from the box on the facing page.",
+    questionText: "Firstly, complete the account of the first picture by correctly inserting the phrases from the box on the facing page.\n\nbestellt haben\nfür die Pizzeria\nGeld für sein Studium\nRucksack und Fahrrad\n\nUm __________ zu verdienen, arbeitet Emil am Wochenende __________ „Da Gino“. Er liefert mit __________ Pizzas aus, die Ginos Kunden __________ .",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
     { id: "r-1", kind: "point", verbatim: "Geld für sein Studium", marks: 2, contextNote: "The scheme prices the phrases on their own line: “St. (8) Completing the first paragraph. Insertion of appropriate sentences. (4 x 2 marks)”" },
@@ -31879,7 +31878,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give details about the narrator’s travels. (lines 1 – 7)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. (allow answers in present tense)", group: {"claimMax":3,"perOption":4,"options":["She travelled a lot.","... travelled to all continents.","… to (nearly) all capitals.","She was in Antarctica / India / China / Canada.","She travelled by train / ship / airplane.","Every journey did something to her / affected her"],"perOptionSteps":[4,1,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. (allow answers in present tense)", group: {"claimMax":3,"perOption":4,"options":["She travelled a lot.","... travelled to all continents.","… to (nearly) all capitals.","She was in Antarctica / India / China / Canada.","She travelled by train / ship / airplane.","Every journey did something to her / affected her"],"perOptionSteps":[4,1,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -31893,7 +31892,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -31906,7 +31905,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is her attitude to travelling? Give details. (lines 7 – 12)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":4,"options":["She does not travel like tourists do / like a typical tourist.","… does not (want to) do anything specific/special/unusual.","… does not (want to) visit a museum","She just starts travelling (without a fixed plan/idea)","She is not nervous / anxious.","She is open to meeting people.","… to new experiences"],"perOptionSteps":[4,1,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":4,"options":["She does not travel like tourists do / like a typical tourist.","… does not (want to) do anything specific/special/unusual.","… does not (want to) visit a museum","She just starts travelling (without a fixed plan/idea)","She is not nervous / anxious.","She is open to meeting people.","… to new experiences"],"perOptionSteps":[4,1,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -31920,7 +31919,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -31933,7 +31932,7 @@ export const CARDS: SecCard[] = [
     questionText: "What did the narrator find out about a famous person from Clare Island? Give details. (lines 13 – 32)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":4,"options":["She was a pirate (for more than 50 years)","Her name was Grace / Gráinne (NíMháille)/Granuaile","She was born in 1530 / 500 hundred years ago.","… was a rebel","… at a time when women had no rights.","She has a long history.","Her story/life is/has been (well) documented (in archives).","There are many/endless/beautiful legends about her.","She was twice married.","… had four children","… divorced her second husband.","She sailed/went (up the Thames) to meet the queen of England / to meet Elisabeth I."],"perOptionSteps":[4,1,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":4,"options":["She was a pirate (for more than 50 years)","Her name was Grace / Gráinne (NíMháille)/Granuaile","She was born in 1530 / 500 hundred years ago.","… was a rebel","… at a time when women had no rights.","She has a long history.","Her story/life is/has been (well) documented (in archives).","There are many/endless/beautiful legends about her.","She was twice married.","… had four children","… divorced her second husband.","She sailed/went (up the Thames) to meet the queen of England / to meet Elisabeth I."],"perOptionSteps":[4,1,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -31947,7 +31946,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -31960,7 +31959,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give details about the narrator’s crossing to the island and her accommodation there. (lines 33 – 49)",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Crossing: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme heads this list “Crossing”. N.B. Allow answers in past tense.", group: {"claimMax":2,"perOption":3,"options":["She leaves from Roonagh Pier","She takes the ferry.// The ferry was called ‘Pirate Queen’","There was a storm (reaching storm force 8)/ rain.","With a good friend/with Tom Krausz/with a photographer friend.","The storm reaches storm force 8.","The waves are 10 metre high.","The author/she is afraid/worried/nervous."],"perOptionSteps":[3,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "Crossing: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme heads this list “Crossing”. N.B. Allow answers in past tense.", group: {"claimMax":2,"perOption":3,"options":["She leaves from Roonagh Pier","She takes the ferry.// The ferry was called ‘Pirate Queen’","There was a storm (reaching storm force 8)/ rain.","With a good friend/with Tom Krausz/with a photographer friend.","The storm reaches storm force 8.","The waves are 10 metre high.","The author/she is afraid/worried/nervous."],"perOptionSteps":[3,1]} },
     { id: "r-2", kind: "anyN", verbatim: "Accommodation: the answers the scheme accepts", marks: null, contextNote: "The scheme heads this list “Accommodation”.", group: {"claimMax":2,"perOption":3,"options":["They get two (single) rooms. // She has a single room","… in a B&B / O’Grady’s Guest House.","… near the harbour.","(From her room) she can see the ruins of Gráinne’s castle/of where she lived"],"perOptionSteps":[3,1]} },
     ],
     sourceMaterial: {
@@ -31975,7 +31974,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -31988,7 +31987,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does she learn about the island and the people there? Give details. (lines 50 – 64)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":1,"options":["It is a small island.","It is (roughly) seven km long","…five kilometres wide.","(There is a) 460 m high mountain (on the island).","… a light house.","130 inhabitants","… a primary school","(a school) with two teachers / approx. 20 children.","Older children have to go to school on the mainland / cannot go to school on the island / only come back on weekends.","There are sheep/cows/horses/donkeys (on the island).","There are five dolphins."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":1,"options":["It is a small island.","It is (roughly) seven km long","…five kilometres wide.","(There is a) 460 m high mountain (on the island).","… a light house.","130 inhabitants","… a primary school","(a school) with two teachers / approx. 20 children.","Older children have to go to school on the mainland / cannot go to school on the island / only come back on weekends.","There are sheep/cows/horses/donkeys (on the island).","There are five dolphins."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -32002,7 +32001,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -32015,7 +32014,7 @@ export const CARDS: SecCard[] = [
     questionText: "The narrator and her friend explore the island. Give details. (lines 65 ‒ 72)",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":1,"options":["They do not want / need a car // not want to be driven around.","want to walk // walk for hours/a lot.","They enjoy the calm/the quietness.","It is early summer / the start of summer","Meadows/fields are full of flowers. // There are flowers everywhere. // a lot of/many flowers","They can smell/see/hear the sea (from every location on the island)."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":1,"options":["They do not want / need a car // not want to be driven around.","want to walk // walk for hours/a lot.","They enjoy the calm/the quietness.","It is early summer / the start of summer","Meadows/fields are full of flowers. // There are flowers everywhere. // a lot of/many flowers","They can smell/see/hear the sea (from every location on the island)."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -32029,7 +32028,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -32042,7 +32041,7 @@ export const CARDS: SecCard[] = [
     questionText: "What makes the narrator happy when she is travelling? Give details. (lines 73 ‒ 78)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":3,"options":["Nothing (much) has to happen (to make her happy). // There isn’t much happening","…walking/wandering/hiking/roaming around.","…watching/looking around.","…sitting in / going to a pub.","…talking (to people).","…listening (to people)."],"perOptionSteps":[3,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":3,"options":["Nothing (much) has to happen (to make her happy). // There isn’t much happening","…walking/wandering/hiking/roaming around.","…watching/looking around.","…sitting in / going to a pub.","…talking (to people).","…listening (to people)."],"perOptionSteps":[3,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -32056,7 +32055,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -32069,7 +32068,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give details about the end of the narrator’s journey. (lines 79 ‒ 91)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":3,"options":["She travels/they travel to Westport House / the house where descendants of Grainne still live.","They got a friendly greeting /welcome (at Westport House)","They are shown around","(Their guide is) a woman called Gráinne","They see/are shown/ There is a statue of Gráinne / the pirate (in the park).","(They learn that) Gráinne Ní Mháille made history","as a woman and as a rebel."],"perOptionSteps":[3,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":3,"options":["She travels/they travel to Westport House / the house where descendants of Grainne still live.","They got a friendly greeting /welcome (at Westport House)","They are shown around","(Their guide is) a woman called Gráinne","They see/are shown/ There is a statue of Gráinne / the pirate (in the park).","(They learn that) Gráinne Ní Mháille made history","as a woman and as a rebel."],"perOptionSteps":[3,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -32083,7 +32082,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -32096,7 +32095,7 @@ export const CARDS: SecCard[] = [
     questionText: "Choose a suitable heading from the box\nfor each numbered paragraph of TEXT I.\nExplain briefly in English what the\nheading for each paragraph means.",
     tariffModel: {"kind":"fixed"}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional. NB. ‘…for 500 years’ is incorrect", group: {"claimMax":8,"perOption":2,"options":["Eine Rebellin vor 500 Jahren","A rebel 500 years ago","Auf der Fähre im Sturm","On the ferry/boat/ship in / travelling through the storm","Fakten über die Insel","Facts about the island","Was macht mich so glücklich?","What makes me (so) happy"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional. NB. ‘…for 500 years’ is incorrect", group: {"claimMax":8,"perOption":2,"options":["Eine Rebellin vor 500 Jahren","A rebel 500 years ago","Auf der Fähre im Sturm","On the ferry/boat/ship in / travelling through the storm","Fakten über die Insel","Facts about the island","Was macht mich so glücklich?","What makes me (so) happy"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -32110,7 +32109,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -32123,7 +32122,7 @@ export const CARDS: SecCard[] = [
     questionText: "What belongs together?\nIndicate your answer in all cases by\ninserting the letters which correspond\nto the numbers in the box below.\nIn case of doubt, check with TEXT I.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":1,"options":["2 — C","3 — F","4 — B","5 — A","6 — E"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":1,"options":["2 — C","3 — F","4 — B","5 — A","6 — E"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -32137,7 +32136,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -32622,7 +32621,7 @@ export const CARDS: SecCard[] = [
     questionText: "Look at the compound words below, which are underlined in TEXT I. Say which two words each compound is made up of and what the underlined words in the text mean. (i) fünfhundert (Abschnitt 2) (ii) Einzelzimmer (Abschnitt 3) (iii) Abendessen (Abschnitt 4) (iv) stundenlang (Abschnitt 5) (v) Frühsommer (Abschnitt 5)",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":5,"perOption":3,"options":["(i) fünfhundert (Abschnitt 2) fünf (1) + hundert (1) five hundred (1)","(ii) Einzelzimmer (Abschnitt 3) Einzel (1) + Zimmer (1) single room (1)","(iii) Abendessen (Abschnitt 4) Abend (1) + Essen (1) evening meal/dinner (1)","(iv) stundenlang (Abschnitt 5) stunden (1) + lang (1) for hours (1)","(v) Frühsommer (Abschnitt 5) früh (1) + Sommer (1) early summer /start of summer(1)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each.", group: {"claimMax":5,"perOption":3,"options":["(i) fünfhundert (Abschnitt 2) fünf (1) + hundert (1) five hundred (1)","(ii) Einzelzimmer (Abschnitt 3) Einzel (1) + Zimmer (1) single room (1)","(iii) Abendessen (Abschnitt 4) Abend (1) + Essen (1) evening meal/dinner (1)","(iv) stundenlang (Abschnitt 5) stunden (1) + lang (1) for hours (1)","(v) Frühsommer (Abschnitt 5) früh (1) + Sommer (1) early summer /start of summer(1)"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -32632,7 +32631,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Work from the sentences exactly as the examination printed them. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Work from the sentences exactly as the examination printed them."
     },
     additionalSourceMaterials: [
           {
@@ -32661,7 +32660,7 @@ export const CARDS: SecCard[] = [
     questionText: "The sentences below are based on the content of TEXT I. Each sentence requires a preposition. Four prepositions are given in each case. Circle the correct preposition. (i) Für / mit / gegenüber / bei ihrem Freund Tom hat sie alle Kontinente bereist. (ii) Im Jahr 2010 machen sie zusammen eine Reise zu / nach / an / gegen Irland. (iii) Bei Sturm und Regen landen sie mit / für / auf / wegen Clare Island. (iv) Stundenlang laufen sie über / im / in / aus die Insel. (v) Nach / am / während / auf Abend hören sie in der Kneipe den Menschen zu.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":5,"perOption":3,"options":["(i) Mit (3)","(ii) nach (3)","(iii) auf (3)","(iv) über (3)","(v) Am (3)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each.", group: {"claimMax":5,"perOption":3,"options":["(i) Mit (3)","(ii) nach (3)","(iii) auf (3)","(iv) über (3)","(v) Am (3)"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -32671,7 +32670,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Work from the sentences exactly as the examination printed them. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Work from the sentences exactly as the examination printed them."
     },
     additionalSourceMaterials: [
           {
@@ -32961,7 +32960,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, German 2025 Ordinary Level, pp.15-19 — © State Examinations Commission.",
     id: "de-2025-ol-sp-a", topicId: "german-7-2", conceptId: "friend-andrea-andreas-germany-planning-visit",
     section: "SP", questionRef: "2025 OL Section SP Q(a)",
-    questionText: "Your friend Andrea/Andreas in Germany is planning to visit you in Ireland during the summer. Write a letter to your friend telling them what to expect. Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below. Then complete the second part of the letter following the guidelines below.\nWrite 80 – 100 words.\narbeite ich damit wir Maigh Nuad/Maynooth, den 8. Juni Answer any 5 of the following 6 points:\n• Say where you live and describe your house\n• Say what you can do together during your friend’s visit in Ireland (two things)\n• Mention two reasons why August is a good time to visit (direct flights/good weather/…)\n• Advise how much money your friend should bring and why\n• Mention two ways in which you will improve your German before your friend arrives (watch German TV/listen to German music…)\n• Say that you will meet your friend at the airport and that you will travel by bus And Write a suitable closing sentence",
+    questionText: "Your friend Andrea/Andreas in Germany is planning to visit you in Ireland during the summer. Write a letter to your friend telling them what to expect. Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below. Then complete the second part of the letter following the guidelines below.\nWrite 80 – 100 words.\n\nvon den Gästen\narbeite ich\ndeinen Besuch\ndamit wir\n\nMaigh Nuad/Maynooth, den 8. Juni\nLiebe(r) Andrea/Andreas, ich freue mich so sehr auf __________ hier in Irland. Seit meiner letzten Prüfung im Juni __________ fast jeden Tag in einem Hotel. Ich bekomme viel Trinkgeld __________. Das Geld kann ich sparen, __________ viel Spaß haben können, wenn du hier bist.\n\nAnswer any 5 of the following 6 points:\n\n• Say where you live and describe your house\n• Say what you can do together during your friend’s visit in Ireland (two things)\n• Mention two reasons why August is a good time to visit (direct flights/good weather/…)\n• Advise how much money your friend should bring and why\n• Mention two ways in which you will improve your German before your friend arrives (watch German TV/listen to German music…)\n• Say that you will meet your friend at the airport and that you will travel by bus\n\nAnd\nWrite a suitable closing sentence",
     totalMarks: 26,
     rubric: {
           "system": "french",
@@ -33134,7 +33133,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, German 2025 Ordinary Level — © State Examinations Commission.",
     id: "de-2025-ol-sp-a-fill", topicId: "german-7-2", conceptId: "firstly-complete-first-paragraph-letter-correctly",
     section: "SP", questionRef: "2025 OL Section SP Q(a) — the phrases in the box",
-    questionText: "Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below.",
+    questionText: "Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below.\n\nvon den Gästen\narbeite ich\ndeinen Besuch\ndamit wir\n\nMaigh Nuad/Maynooth, den 8. Juni\nLiebe(r) Andrea/Andreas, ich freue mich so sehr auf __________ hier in Irland. Seit meiner letzten Prüfung im Juni __________ fast jeden Tag in einem Hotel. Ich bekomme viel Trinkgeld __________. Das Geld kann ich sparen, __________ viel Spaß haben können, wenn du hier bist.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r-1", kind: "point", verbatim: "deinen Besuch", marks: 1, contextNote: "The scheme prices the phrases on their own line: “St. (4) Completing the first paragraph. Insertion of appropriate sentences. (4 x 1mark)”" },
@@ -33161,7 +33160,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, German 2025 Ordinary Level, pp.15-20 — © State Examinations Commission.",
     id: "de-2025-ol-sp-b", topicId: "german-7-4", conceptId: "story-german-describes-happens-pictures-below",
     section: "SP", questionRef: "2025 OL Section SP Q(b)",
-    questionText: "Write a story, in German, which describes what happens in the pictures below.\nFirstly, complete the account of the first picture by correctly inserting the phrases from the box on the facing page. Then give a short account of the remaining pictures in 80 – 100 words. You may use the present tense.",
+    questionText: "Write a story, in German, which describes what happens in the pictures below. Firstly, complete the account of the first picture by correctly inserting the phrases from the box on the facing page. Then give a short account of the remaining pictures in 80 – 100 words. You may use the present tense.\n\nder Organisation\nGeld für\nihre Klasse\neinen Sprecher eingeladen\n\nElsa und __________ möchten etwas Gutes tun und __________ ‚Ein Herz für Kinder‘ sammeln. Sie haben __________. Er informiert die Klasse über die Arbeit __________.\n\nNow give a short account of pictures 2‐6. Write 3 sentences on two of the pictures and 2 sentences on three of the pictures (total 12 sentences).",
     totalMarks: 22,
     rubric: {
           "system": "french",
@@ -33292,7 +33291,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, German 2025 Ordinary Level — © State Examinations Commission.",
     id: "de-2025-ol-sp-b-fill", topicId: "german-7-4", conceptId: "firstly-complete-account-first-picture-correctly",
     section: "SP", questionRef: "2025 OL Section SP Q(b) — the phrases in the box",
-    questionText: "Firstly, complete the account of the first picture by correctly inserting the phrases from the box on the facing page.",
+    questionText: "Firstly, complete the account of the first picture by correctly inserting the phrases from the box on the facing page.\n\nder Organisation\nGeld für\nihre Klasse\neinen Sprecher eingeladen\n\nElsa und __________ möchten etwas Gutes tun und __________ ‚Ein Herz für Kinder‘ sammeln. Sie haben __________. Er informiert die Klasse über die Arbeit __________.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
     { id: "r-1", kind: "point", verbatim: "ihre Klasse", marks: 2, contextNote: "The scheme prices the phrases on their own line: “St. (8) Completing the first paragraph / Insertion of appropriate sentences. (4 x 2mark)”" },
@@ -34240,7 +34239,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does the narrator enjoy doing with his mother? (lines 1 – 4)",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":1,"perOption":2,"options":["Making salad","Talking about the salad"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":1,"perOption":2,"options":["Making salad","Talking about the salad"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -34254,7 +34253,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -34267,7 +34266,7 @@ export const CARDS: SecCard[] = [
     questionText: "Where does the narrator want to go instead of the summer camp? (lines 11 – 16)",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "to his Granny / Granny’s house", marks: 2, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified." },
+    { id: "r-1", kind: "point", verbatim: "to his Granny / Granny’s house", marks: 2, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text." },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -34281,7 +34280,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -34294,7 +34293,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why does the narrator’s mother think a summer camp is a good idea? Give details. (lines 17 – 31)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":4,"options":["Nature (will do him good)","Evenings with a…campfire","Games evenings/nights","Disco","It sounds like fun","It’s only for a week","It’s located in (the middle of) a forest","Fresh air","(Nearly) everyone in his class is going"],"perOptionSteps":[4,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":4,"options":["Nature (will do him good)","Evenings with a…campfire","Games evenings/nights","Disco","It sounds like fun","It’s only for a week","It’s located in (the middle of) a forest","Fresh air","(Nearly) everyone in his class is going"],"perOptionSteps":[4,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -34308,7 +34307,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -34321,7 +34320,7 @@ export const CARDS: SecCard[] = [
     questionText: "The narrator is against the idea of a summer camp. What are his reasons? (lines 17 – 32)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":3,"options":["“Nature? Me?”","It does not sound like fun (at all)","Smoke in his eyes","Uncomfortable seats","Cold nights","No way is he going into the forest","He doesn’t care about the other students (in his class)"],"perOptionSteps":[3,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":3,"options":["“Nature? Me?”","It does not sound like fun (at all)","Smoke in his eyes","Uncomfortable seats","Cold nights","No way is he going into the forest","He doesn’t care about the other students (in his class)"],"perOptionSteps":[3,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -34335,7 +34334,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -34348,7 +34347,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does the narrator see on the front of the brochure and why is it not realistic? (lines 32 – 43)",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "What: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme heads this list “What”.", group: {"claimMax":2,"perOption":4,"options":["Photos / pictures","huts","trees","tents","mountains / hills","(a) river","(a) blue sky"],"perOptionSteps":[4,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "What: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme heads this list “What”.", group: {"claimMax":2,"perOption":4,"options":["Photos / pictures","huts","trees","tents","mountains / hills","(a) river","(a) blue sky"],"perOptionSteps":[4,2]} },
     { id: "r-2", kind: "anyN", verbatim: "Why is it not realistic: the answers the scheme accepts", marks: null, contextNote: "The scheme heads this list “Why is it not realistic”.", group: {"claimMax":1,"perOption":2,"options":["There are no insects","… no wild boars","no rain"]} },
     ],
     sourceMaterial: {
@@ -34363,7 +34362,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -34376,7 +34375,7 @@ export const CARDS: SecCard[] = [
     questionText: "The narrator’s other option is to attend the holiday programme in his school. Why does he really hate this option? (lines 50 – 58)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":3,"options":["(The activities are) for children / kids","boring","Do arts and crafts","Collect flowers (from the school garden)","Awful","(Last year) he hid in the toilet","Counted the clouds"],"perOptionSteps":[3,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":3,"options":["(The activities are) for children / kids","boring","Do arts and crafts","Collect flowers (from the school garden)","Awful","(Last year) he hid in the toilet","Counted the clouds"],"perOptionSteps":[3,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -34390,7 +34389,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -34403,7 +34402,7 @@ export const CARDS: SecCard[] = [
     questionText: "The narrator decides to go to the summer camp. Why? Give details. (lines 59 – 68)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":3,"options":["The holiday programme is not for him // summer camp is better than holiday programme","Mother must work a lot","She doesn’t have much time for herself","She made plans without him","His mother is ok","It / Life is (really) not easy with him","Sometimes he does stupid things","Last week he tried to dry a t-shirt in the toaster"],"perOptionSteps":[3,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":3,"options":["The holiday programme is not for him // summer camp is better than holiday programme","Mother must work a lot","She doesn’t have much time for herself","She made plans without him","His mother is ok","It / Life is (really) not easy with him","Sometimes he does stupid things","Last week he tried to dry a t-shirt in the toaster"],"perOptionSteps":[3,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -34417,7 +34416,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -34430,7 +34429,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe the scene at the meeting point for the summer camp. (lines 69 – 81)",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":1,"perOption":2,"options":["bus park/parking space","edge of town ALLOW: suburbs","clouds","Almost all from the class are there","Some rich kids are not there","Even Jörg is there"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":1,"perOption":2,"options":["bus park/parking space","edge of town ALLOW: suburbs","clouds","Almost all from the class are there","Some rich kids are not there","Even Jörg is there"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -34444,7 +34443,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -34457,7 +34456,7 @@ export const CARDS: SecCard[] = [
     questionText: "The narrator lists several groups of students going to the summer camp. Give details. (lines 82 – 85)",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":3,"options":["Loud students / group","Nice students / group","The gamers / Students who play computer games","The horse girls / girls who like horses","Marko and (his/the) boys // the boys who always laugh too loudly"],"perOptionSteps":[3,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":3,"options":["Loud students / group","Nice students / group","The gamers / Students who play computer games","The horse girls / girls who like horses","Marko and (his/the) boys // the boys who always laugh too loudly"],"perOptionSteps":[3,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -34471,7 +34470,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -34484,7 +34483,7 @@ export const CARDS: SecCard[] = [
     questionText: "How does the narrator feel when getting on the bus? (lines 86 – 96)",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":1,"perOption":2,"options":["He’s in a bad mood / moody","He’s afraid / scared / anxious / nervous / worried","He will miss his Mum","He won’t say it / how he feels"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":1,"perOption":2,"options":["He’s in a bad mood / moody","He’s afraid / scared / anxious / nervous / worried","He will miss his Mum","He won’t say it / how he feels"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -34498,7 +34497,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -34511,7 +34510,7 @@ export const CARDS: SecCard[] = [
     questionText: "Choose a suitable heading from the box\nfor each numbered paragraph of TEXT I.\nExplain briefly in English what the\nheading for each paragraph means.",
     tariffModel: {"kind":"fixed"}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":8,"perOption":2,"options":["Ich mag den Wald nicht","I don’t like the forest","Das Ferienprogramm ist nicht für mich","The holiday / summer programme is not for me","Die Schüler aus meiner Klasse","Students from my class","Der Bus fährt ab","The bus leaves / departs"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":8,"perOption":2,"options":["Ich mag den Wald nicht","I don’t like the forest","Das Ferienprogramm ist nicht für mich","The holiday / summer programme is not for me","Die Schüler aus meiner Klasse","Students from my class","Der Bus fährt ab","The bus leaves / departs"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -34525,7 +34524,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -34538,7 +34537,7 @@ export const CARDS: SecCard[] = [
     questionText: "What belongs together?\nIndicate your answer in all cases by\ninserting the letters which correspond\nto the numbers in the box below.\nIn case of doubt, check with TEXT I.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":1,"options":["2 — a","3 — e","4 — f","5 — c","6 — b"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":1,"options":["2 — a","3 — e","4 — f","5 — c","6 — b"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -34552,7 +34551,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC German 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -34565,7 +34564,7 @@ export const CARDS: SecCard[] = [
     questionText: "What did these young people want to do instead of studying at university? (Introduction)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":4,"options":["an apprenticeship","be a technician","be a baker","be an assistant in a pharmacy/chemist"],"perOptionSteps":[4,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":4,"options":["an apprenticeship","be a technician","be a baker","be an assistant in a pharmacy/chemist"],"perOptionSteps":[4,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -34578,7 +34577,7 @@ export const CARDS: SecCard[] = [
                 13
           ],
           "attribution": "SEC German 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -34591,7 +34590,7 @@ export const CARDS: SecCard[] = [
     questionText: "What did Maximilian do in 2022? (Par. 1)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":1,"perOption":3,"options":["He finished school","At first/initially he wanted to study at/go to university","He wasn’t sure (if it/studying at university was a good idea)","He took the time to find out/decide what he really wanted to do//He took time out"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":1,"perOption":3,"options":["He finished school","At first/initially he wanted to study at/go to university","He wasn’t sure (if it/studying at university was a good idea)","He took the time to find out/decide what he really wanted to do//He took time out"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -34604,7 +34603,7 @@ export const CARDS: SecCard[] = [
                 13
           ],
           "attribution": "SEC German 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -34617,7 +34616,7 @@ export const CARDS: SecCard[] = [
     questionText: "Where is Maximilian doing his apprenticeship and what does he like about it? Give details. (Par. 2)",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Where: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme heads this list “Where”.", group: {"claimMax":1,"perOption":3,"options":["With Siemens","In Vienna"]} },
+    { id: "r-1", kind: "anyN", verbatim: "Where: the answers the scheme accepts", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme heads this list “Where”.", group: {"claimMax":1,"perOption":3,"options":["With Siemens","In Vienna"]} },
     { id: "r-2", kind: "anyN", verbatim: "What: the answers the scheme accepts", marks: null, contextNote: "The scheme heads this list “What”.", group: {"claimMax":2,"perOption":4,"options":["He loves the work","He learns so much from the others","(The best thing is that) he’s also earning money"],"perOptionSteps":[4,2]} },
     ],
     sourceMaterial: {
@@ -34631,7 +34630,7 @@ export const CARDS: SecCard[] = [
                 13
           ],
           "attribution": "SEC German 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -34644,7 +34643,7 @@ export const CARDS: SecCard[] = [
     questionText: "Where did Lena do her work experience? (Par. 3)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":1,"perOption":3,"options":["a bakery","in Linz"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":1,"perOption":3,"options":["a bakery","in Linz"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -34657,7 +34656,7 @@ export const CARDS: SecCard[] = [
                 13
           ],
           "attribution": "SEC German 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -34670,7 +34669,7 @@ export const CARDS: SecCard[] = [
     questionText: "What else does she say about her work experience? Give details. (Par. 3)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":4,"options":["She found it super / great.","She wanted to stay (working) there.","It was really/very interesting","It motivated her to do an apprenticeship","She thought why doesn’t she become a baker"],"perOptionSteps":[4,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":4,"options":["She found it super / great.","She wanted to stay (working) there.","It was really/very interesting","It motivated her to do an apprenticeship","She thought why doesn’t she become a baker"],"perOptionSteps":[4,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -34683,7 +34682,7 @@ export const CARDS: SecCard[] = [
                 13
           ],
           "attribution": "SEC German 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -34696,7 +34695,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe Lena’s apprenticeship. (Par. 4)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":4,"options":["After school","2 years.","Practical.","Creative.","Fun."],"perOptionSteps":[4,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":4,"options":["After school","2 years.","Practical.","Creative.","Fun."],"perOptionSteps":[4,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -34709,7 +34708,7 @@ export const CARDS: SecCard[] = [
                 13
           ],
           "attribution": "SEC German 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -34722,7 +34721,7 @@ export const CARDS: SecCard[] = [
     questionText: "After school, Carina went to university. Give details. (Par. 5)",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":3,"perOption":4,"options":["She studied pharmacy // wanted to work in a pharmacy / chemist","The course was too difficult for her.","She tried a different subject/ course of study.","She found it stressful.","She found it intense/intensive.","She tried a third course.","She decided she’d rather do an apprenticeship","She prefers the apprenticeship/Innsbruck"],"perOptionSteps":[4,3,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":3,"perOption":4,"options":["She studied pharmacy // wanted to work in a pharmacy / chemist","The course was too difficult for her.","She tried a different subject/ course of study.","She found it stressful.","She found it intense/intensive.","She tried a third course.","She decided she’d rather do an apprenticeship","She prefers the apprenticeship/Innsbruck"],"perOptionSteps":[4,3,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -34735,7 +34734,7 @@ export const CARDS: SecCard[] = [
                 13
           ],
           "attribution": "SEC German 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -34748,7 +34747,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why does she like working in the pharmacy so much? Give details. (Par. 6)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":4,"options":["(She likes) the contact with customers. ALLOW: people","(She likes) talking to them / the customers. ALLOW: people","She can stay in her (home)town."],"perOptionSteps":[4,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":4,"options":["(She likes) the contact with customers. ALLOW: people","(She likes) talking to them / the customers. ALLOW: people","She can stay in her (home)town."],"perOptionSteps":[4,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -34761,7 +34760,7 @@ export const CARDS: SecCard[] = [
                 13
           ],
           "attribution": "SEC German 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -34774,7 +34773,7 @@ export const CARDS: SecCard[] = [
     questionText: "Carina’s parents think differently now. Why? (Par. 7)",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "(They see that) she is very happy.", marks: 2, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified." },
+    { id: "r-1", kind: "point", verbatim: "(They see that) she is very happy.", marks: 2, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text." },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -34787,7 +34786,7 @@ export const CARDS: SecCard[] = [
                 13
           ],
           "attribution": "SEC German 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -34800,7 +34799,7 @@ export const CARDS: SecCard[] = [
     questionText: "Based on TEXT II, indicate whether\nthe following statements are true or\nfalse.\nPut a tick ( ) in the appropriate boxes.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1-1", kind: "point", verbatim: "False", marks: 2, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The answer to statement 1, in the order the examination prints them." },
+    { id: "r-1-1", kind: "point", verbatim: "False", marks: 2, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The answer to statement 1, in the order the examination prints them." },
     { id: "r-1-2", kind: "point", verbatim: "True", marks: 2, contextNote: "The answer to statement 2, in the order the examination prints them." },
     { id: "r-1-3", kind: "point", verbatim: "True", marks: 2, contextNote: "The answer to statement 3, in the order the examination prints them." },
     { id: "r-1-4", kind: "point", verbatim: "False", marks: 2, contextNote: "The answer to statement 4, in the order the examination prints them." },
@@ -34817,7 +34816,7 @@ export const CARDS: SecCard[] = [
                 13
           ],
           "attribution": "SEC German 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -34830,7 +34829,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do we learn about friends in the introduction?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":3,"options":["We have many of them on social media","We have only one best friend","Friends get on well together","spend a lot of time with them","laugh","argue / fight","friends for life","do things together","chat / text on phones","trust them"],"perOptionSteps":[3,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":3,"options":["We have many of them on social media","We have only one best friend","Friends get on well together","spend a lot of time with them","laugh","argue / fight","friends for life","do things together","chat / text on phones","trust them"],"perOptionSteps":[3,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -34843,7 +34842,7 @@ export const CARDS: SecCard[] = [
                 19
           ],
           "attribution": "SEC German 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -34856,7 +34855,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why is it difficult to find true friends on social media? (Par. 1)",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":1,"perOption":2,"options":["(Social media/it) only shows one side of us","(On Instagram/ TikTok) everyone wants to look fantastic","(On Instagram/ TikTok) everyone wants to be individual","(On Instagram/ TikTok) everyone wants to be perfect"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":1,"perOption":2,"options":["(Social media/it) only shows one side of us","(On Instagram/ TikTok) everyone wants to look fantastic","(On Instagram/ TikTok) everyone wants to be individual","(On Instagram/ TikTok) everyone wants to be perfect"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -34869,7 +34868,7 @@ export const CARDS: SecCard[] = [
                 19
           ],
           "attribution": "SEC German 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -34882,7 +34881,7 @@ export const CARDS: SecCard[] = [
     questionText: "What makes it difficult to find friends in real life? (Par. 1)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":1,"perOption":4,"options":["moving away for work","moving away for college","our fast society / life / world","our digital society / life / world"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":1,"perOption":4,"options":["moving away for work","moving away for college","our fast society / life / world","our digital society / life / world"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -34895,7 +34894,7 @@ export const CARDS: SecCard[] = [
                 19
           ],
           "attribution": "SEC German 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -34908,7 +34907,7 @@ export const CARDS: SecCard[] = [
     questionText: "What qualities does a good friend have? (Par. 2)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":3,"options":["likes us as we are","says “you are great” (in difficult times)","is similar to us","ticks like us"],"perOptionSteps":[3,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":3,"options":["likes us as we are","says “you are great” (in difficult times)","is similar to us","ticks like us"],"perOptionSteps":[3,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -34921,7 +34920,7 @@ export const CARDS: SecCard[] = [
                 19
           ],
           "attribution": "SEC German 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -34934,7 +34933,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does Tobias think about friendships between girls and boys? Give details. (Par. 3)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":3,"options":["It’s easier to be friends with boys","was friends with girls before","always fell in love with the girl","There is a risk one person wants more (than friendship)","It’s (more) complicated"],"perOptionSteps":[3,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":3,"options":["It’s easier to be friends with boys","was friends with girls before","always fell in love with the girl","There is a risk one person wants more (than friendship)","It’s (more) complicated"],"perOptionSteps":[3,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -34947,7 +34946,7 @@ export const CARDS: SecCard[] = [
                 19
           ],
           "attribution": "SEC German 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -34960,7 +34959,7 @@ export const CARDS: SecCard[] = [
     questionText: "Alina thinks girls need a best friend. Give details. (Par. 4)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":4,"options":["Can tell her everything","(This) trust is important","(Can talk about) big and small problems","Help each other","Laugh a lot","Is like a big sister"],"perOptionSteps":[4,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":4,"options":["Can tell her everything","(This) trust is important","(Can talk about) big and small problems","Help each other","Laugh a lot","Is like a big sister"],"perOptionSteps":[4,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -34973,7 +34972,7 @@ export const CARDS: SecCard[] = [
                 19
           ],
           "attribution": "SEC German 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -34986,7 +34985,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do we learn about Tobias’ best friend? Give details. (Par. 4)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":2,"perOption":4,"options":["Knows him since Kindergarten/playschool","Is always there for him","They do everything together","Listens to him (regardless)"],"perOptionSteps":[4,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text.", group: {"claimMax":2,"perOption":4,"options":["Knows him since Kindergarten/playschool","Is always there for him","They do everything together","Listens to him (regardless)"],"perOptionSteps":[4,2]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -34999,7 +34998,7 @@ export const CARDS: SecCard[] = [
                 19
           ],
           "attribution": "SEC German 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -35012,7 +35011,7 @@ export const CARDS: SecCard[] = [
     questionText: "Complete the following sentences which are\nbased on the article (TEXT III). Indicate your\nanswer in all cases by writing the correct\nletter (a), (b), (c) or (d) in the box provided.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":2,"options":["1 — C","2 — C","3 — A","4 — D","5 — D"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text. The scheme pays every one of these; none is optional.", group: {"claimMax":5,"perOption":2,"options":["1 — C","2 — C","3 — A","4 — D","5 — D"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -35025,7 +35024,7 @@ export const CARDS: SecCard[] = [
                 19
           ],
           "attribution": "SEC German 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Read the passage exactly as the examination printed it, then answer. This question is printed in Irish and in English and must be answered in Irish or English. Where all answers are in German: Award half marks only if manipulation of relevant information is attempted. Evidence needed that candidates have understood the text."
     },
   } as SecCard,
   {
@@ -35038,7 +35037,7 @@ export const CARDS: SecCard[] = [
     questionText: "Look at the compound words below, which are underlined in TEXT I. Say which two words each compound is made up of and what the underlined words in the text mean. (i) Italienischkurs (Abschnitt 1) (ii) Spielabend(e) (Abschnitt 2) (iii) Schulgarten (Abschnitt 3) (iv) hundertprozent (Abschnitt 4) (v) Busfenster (Abschnitt 5)",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":5,"perOption":3,"options":["(i) Italienischkurs (Abschnitt 1) Italienisch (1) + Kurs (1) Italian course (1)","(ii) Spielabend(e) (Abschnitt 2) Spiel (1) + Abend (1) games evening(s)/night(s) (1)","(iii) Schulgarten (Abschnitt 3) Schul (1) + Garten (1) school garden (1)","(iv) hundertprozent (Abschnitt 4) hundert (1) + Prozent (1) hundred percent/ 100%","(v) Busfenster (Abschnitt 5) Bus (1) + Fenster (1) bus window"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each.", group: {"claimMax":5,"perOption":3,"options":["(i) Italienischkurs (Abschnitt 1) Italienisch (1) + Kurs (1) Italian course (1)","(ii) Spielabend(e) (Abschnitt 2) Spiel (1) + Abend (1) games evening(s)/night(s) (1)","(iii) Schulgarten (Abschnitt 3) Schul (1) + Garten (1) school garden (1)","(iv) hundertprozent (Abschnitt 4) hundert (1) + Prozent (1) hundred percent/ 100%","(v) Busfenster (Abschnitt 5) Bus (1) + Fenster (1) bus window"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -35048,7 +35047,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Work from the sentences exactly as the examination printed them. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Work from the sentences exactly as the examination printed them."
     },
     additionalSourceMaterials: [
           {
@@ -35077,7 +35076,7 @@ export const CARDS: SecCard[] = [
     questionText: "The sentences below are based on the content of TEXT I. Each sentence requires a preposition. Four prepositions are given in each case. Circle the correct preposition. (i) Ich darf über / bei / für / nach Oma nicht übernachten. (ii) Ich muss an / bis / in / von das Feriencamp gehen. (iii) Ich will während / von / auf / vor der frischen Luft und Natur nichts wissen. (iv) Auf dem Parkplatz warten wir hinter / in / über / auf den Bus. (v) Ich sitze aus / durch / für / an dem Fenster und sehe meine Mutter.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified.", group: {"claimMax":5,"perOption":3,"options":["(i) bei (3)","(ii) in (3)","(iii) von (3)","(iv) auf (3)","(v) an (3)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Every gap is answered; the scheme prints the mark it pays on each.", group: {"claimMax":5,"perOption":3,"options":["(i) bei (3)","(ii) in (3)","(iii) von (3)","(iv) auf (3)","(v) an (3)"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -35087,7 +35086,7 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC German 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Work from the sentences exactly as the examination printed them. This question is printed in German and must be answered in German; the marking scheme halves the marks for an answer given in the language not specified."
+          "presentationNote": "Work from the sentences exactly as the examination printed them."
     },
     additionalSourceMaterials: [
           {
@@ -35377,7 +35376,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, German 2026 Ordinary Level, pp.15-19 — © State Examinations Commission.",
     id: "de-2026-ol-sp-a", topicId: "german-7-2", conceptId: "have-just-finished-leaving-certificate-organising",
     section: "SP", questionRef: "2026 OL Section SP Q(a)",
-    questionText: "You have just finished your Leaving\nCertificate, and you are organising your brother’s 21st birthday party. Write a letter to your friend Robin telling him/her about your plans. Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below. Then complete the second part of the letter following the guidelines below.\nWrite 80 – 100 words.\nPläne machen dass ich Port Láirge/Waterford, 13. Juni 2026 Answer any 5 of the following 6 points:\n• Say when and where the birthday party is taking place\n• Say how many people are coming to the party and how they will get there\n• Say that your brother would like a chocolate cake and that you will bake it\n• Say what present you will buy for your brother and why\n• Say that you will listen to music and dance at the party\n• Ask your friend if he/she would like to come to the party and mention one other thing you can do during the visit And Write a suitable closing sentence.",
+    questionText: "You have just finished your Leaving\nCertificate, and you are organising your brother’s 21st birthday party. Write a letter to your friend Robin telling him/her about your plans. Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below. Then complete the second part of the letter following the guidelines below.\nWrite 80 – 100 words.\n\nmusste ich\nPläne machen\norganisiere gerade\ndass ich\n\nPort Láirge/Waterford, 13. Juni 2026\nLiebe(r) Robin, ich bin so froh, __________ keine Prüfungen mehr habe! In den letzten Monaten __________ so viel lernen. Endlich ist Sommer und ich kann __________. Ich __________ eine Geburtstagsparty für meinen Bruder. Es wird toll!\n\nAnswer any 5 of the following 6 points:\n\n• Say when and where the birthday party is taking place\n• Say how many people are coming to the party and how they will get there\n• Say that your brother would like a chocolate cake and that you will bake it\n• Say what present you will buy for your brother and why\n• Say that you will listen to music and dance at the party\n• Ask your friend if he/she would like to come to the party and mention one other thing you can do during the visit\n\nAnd\nWrite a suitable closing sentence.",
     totalMarks: 26,
     rubric: {
           "system": "french",
@@ -35547,7 +35546,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, German 2026 Ordinary Level — © State Examinations Commission.",
     id: "de-2026-ol-sp-a-fill", topicId: "german-7-2", conceptId: "firstly-complete-first-paragraph-letter-correctly",
     section: "SP", questionRef: "2026 OL Section SP Q(a) — the phrases in the box",
-    questionText: "Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below.",
+    questionText: "Firstly, complete the first paragraph of the letter by correctly inserting the phrases given in the box below.\n\nmusste ich\nPläne machen\norganisiere gerade\ndass ich\n\nPort Láirge/Waterford, 13. Juni 2026\nLiebe(r) Robin, ich bin so froh, __________ keine Prüfungen mehr habe! In den letzten Monaten __________ so viel lernen. Endlich ist Sommer und ich kann __________. Ich __________ eine Geburtstagsparty für meinen Bruder. Es wird toll!",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r-1", kind: "point", verbatim: "dass ich", marks: 1, contextNote: "The scheme prices the phrases on their own line: “St. (4) Completing the first paragraph. Insertion of appropriate sentences. (4 x 1 mark)”" },
@@ -35574,7 +35573,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, German 2026 Ordinary Level, pp.15-20 — © State Examinations Commission.",
     id: "de-2026-ol-sp-b", topicId: "german-7-4", conceptId: "story-german-describes-happens-pictures-below",
     section: "SP", questionRef: "2026 OL Section SP Q(b)",
-    questionText: "Write a story, in German, which describes what happens in the pictures below. Firstly, complete the account of the first picture by correctly inserting the phrases from the box on the facing page. Then give a short account of the remaining pictures in 80 – 100 words.\nYou may use the present tense.",
+    questionText: "Write a story, in German, which describes what happens in the pictures below. Firstly, complete the account of the first picture by correctly inserting the phrases from the box on the facing page. Then give a short account of the remaining pictures in 80 – 100 words. You may use the present tense.\n\nliegt Müll\nan der Nordsee\nmithelfen\nlesen sie\n\nLukas und Noah machen zusammen __________ Urlaub. Auf einem Plakat __________, dass heute um 14 Uhr eine Müllsammelaktion stattfindet. Sie sehen warum: überall am Strand __________. Für die Jungen ist die Umwelt wichtig. Sie wollen deshalb bei dieser Aktion __________.\n\nNow give a short account of pictures 2 – 6. Write 3 sentences on two of the pictures and 2 sentences on three of the pictures (total 12 sentences).",
     totalMarks: 22,
     rubric: {
           "system": "french",
@@ -35699,7 +35698,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, German 2026 Ordinary Level — © State Examinations Commission.",
     id: "de-2026-ol-sp-b-fill", topicId: "german-7-4", conceptId: "firstly-complete-account-first-picture-correctly",
     section: "SP", questionRef: "2026 OL Section SP Q(b) — the phrases in the box",
-    questionText: "Firstly, complete the account of the first picture by correctly inserting the phrases from the box on the facing page.",
+    questionText: "Firstly, complete the account of the first picture by correctly inserting the phrases from the box on the facing page.\n\nliegt Müll\nan der Nordsee\nmithelfen\nlesen sie\n\nLukas und Noah machen zusammen __________ Urlaub. Auf einem Plakat __________, dass heute um 14 Uhr eine Müllsammelaktion stattfindet. Sie sehen warum: überall am Strand __________. Für die Jungen ist die Umwelt wichtig. Sie wollen deshalb bei dieser Aktion __________.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
     { id: "r-1", kind: "point", verbatim: "an der Nordsee", marks: 2, contextNote: "The scheme prices the phrases on their own line: “St. (8) Completing the first paragraph. Insertion of appropriate sentences. (4 x 2 marks)”" },

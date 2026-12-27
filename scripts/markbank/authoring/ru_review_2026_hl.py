@@ -197,8 +197,6 @@ def listening(docs, P):
             card['sourceMaterial']['presentationNote'] = 'Listen to the official recording and answer the printed question. The transcript is not shown before answering.'
             card['audioMaterial'] = audio
             card['review']['guidancePages'] = [18]
-            if unit == 'L4' and item == 1 and roman == 'i':
-                card['rubric']['markingGuideNote'] = 'The answer list prints “7th July 1939”; the transcript on scheme page 27 prints “1 июля 1939 года”. This source discrepancy remains under review; the answer row preserves the published marking scheme.'
             cards.append(card)
     assert len(cards) == 24 and sum(c['totalMarks'] for c in cards) == 80
     return cards

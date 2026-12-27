@@ -120,3 +120,56 @@ describe('German route locks: route b ticked, route a locked', () => {
     expect(screen.getAllByText(ROUTE_LOCKED_NOTE)).toHaveLength(2);
   });
 });
+
+describe('German tasks that span two columns or pages', () => {
+  test('the short exercise includes the bank and the paragraph, with the longer task kept separate', () => {
+    const story = card('de-2021-ol-sp-b').questionText;
+    const fill = card('de-2021-ol-sp-b-fill').questionText;
+    for (const prompt of [story, fill]) {
+      expect(prompt).toContain('eine große Überraschung');
+      expect(prompt).toContain('Zu seinem __________ haben Emils Eltern __________');
+      expect(prompt.match(/_{10}/g)).toHaveLength(4);
+    }
+    expect(story).toContain('Now give a short account of pictures 2 – 6.');
+    expect(fill).not.toContain('Now give a short account');
+  });
+
+  test('a letter to answer includes the letter as printed', () => {
+    expect(card('de-2023-hl-sp-a').questionText).toContain('du hast lange nichts von mir gehört.');
+    expect(card('de-2013-ol-sp-a').questionText).toContain('Say that you broke your arm while out cycling.');
+  });
+
+  test('the worked example in the relative pronoun bank is struck through', () => {
+    expect(card('de-2021-hl-ag-2').questionText).toContain('d\u0336a\u0336s\u0336');
+  });
+});
+
+describe('German marking directions', () => {
+  test('the condition on a German answer appears on the right reading texts', () => {
+    const condition = 'Award half marks only if manipulation of relevant information is attempted.';
+    const passage = card('de-2024-ol-t1-1-a-i');
+    expect(passage.rows[0].contextNote).toContain(condition);
+    expect(passage.sourceMaterial?.presentationNote).toContain(condition);
+    expect(card('de-2013-ol-ag-1').rows[0].contextNote).not.toContain('halves the marks');
+  });
+
+  test('a location or the previous question does not set the answer language', () => {
+    expect(card('de-2023-hl-l4-1-i').rows[0].contextNote).toContain('Answer in English.');
+    const instruction = card('de-2023-hl-l2-2').rows[0].contextNote;
+    expect(instruction).toContain('translation');
+    expect(instruction).not.toContain('Answer this one in German');
+  });
+
+  test('each writing grid uses its own expression scale', () => {
+    const expression = (id: string) => {
+      const c = deck.find(x => x.id === id);
+      if (c?.kind !== 'rubric' || c.rubric.system !== 'french') throw new Error(id);
+      const criteria = c.rubric.criteria;
+      return criteria[criteria.length - 1].lowerScale!;
+    };
+    expect(expression('de-2011-hl-at-b').rule).toContain('less than 60 words');
+    expect(expression('de-2017-hl-at-a').contentAtMost).toBe(6);
+    expect(expression('de-2022-ol-sp-a').contentCriteria).not.toContain('cl');
+    expect(card('de-2022-hl-deferred-sp-a').schemeCitation).toContain('16-19');
+  });
+});

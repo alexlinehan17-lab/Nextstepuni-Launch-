@@ -509,10 +509,22 @@ describe('no card can repeat the fabrication that shipped first time', () => {
     // The cap depends on the tariff: six REQUIRED rows, but a best-N-of-M card
     // may show up to MAX_OPTION_ROWS, because its surplus rows are a menu the
     // student picks from rather than a list they must recall.
+    // A choice of complete methods requires the common rows plus ONE method.
+    // Count that way only if each route independently earns the printed total,
+    // and still enforce the overall option limit (2012 Chemistry Q1(d)).
+    const requiredRows = (card: { totalMarks: number; tariffModel: { kind: string }; rows: readonly { route?: string; marks?: number | null }[] }) => {
+      const { rows } = card;
+      if (card.tariffModel.kind !== 'fixed' || rows.length > MAX_LONG_OPTION_ROWS) return rows.length;
+      const routes = [...new Set(rows.map(r => r.route).filter(Boolean))];
+      if (routes.length < 2 || !rows.every(r => r.marks && r.marks > 0)) return rows.length;
+      const methods = routes.map(route => rows.filter(r => !r.route || r.route === route));
+      if (!methods.every(m => m.reduce((sum, r) => sum + r.marks!, 0) === card.totalMarks)) return rows.length;
+      return Math.max(...methods.map(m => m.length));
+    };
     const bad = SAMPLE_CARDS.filter(isPointCard)
       .filter(c => !KNOWN_OVER_ROW_CAP.has(c.id))
       .filter(c => !isValidCardId(c.id) || c.rows.length === 0
-        || (c.taskGroups ? taskGroupsFault(c) !== null : c.rows.length > (isWholePricedQuestion(c) ? MAX_LONG_OPTION_ROWS : rowCapFor(c.tariffModel.kind))))
+        || (c.taskGroups ? taskGroupsFault(c) !== null : requiredRows(c) > (isWholePricedQuestion(c) ? MAX_LONG_OPTION_ROWS : rowCapFor(c.tariffModel.kind))))
       .map(c => `${c.questionRef} (${c.id}, ${c.rows.length} rows, ${c.tariffModel.kind})`);
     expect(bad, show(bad)).toEqual([]);
   });

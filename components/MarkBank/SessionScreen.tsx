@@ -203,6 +203,27 @@ const isClaimed = (claims: Record<string, RowClaim>, id: string) => {
   return typeof claim === 'number' ? Number.isFinite(claim) && claim > 0 : claim !== 'no';
 };
 
+// Only rows explicitly linked by the examiner have a prerequisite. It is
+// always a point on the same card. An absent or zero claim earns nothing.
+const prerequisiteMet = (row: MarkRow, claims: Record<string, RowClaim>) =>
+  !row.dependsOn || isClaimed(claims, row.dependsOn);
+
+// Drop dependent ticks, numeric awards and menu selections together. They
+// must not come back if the student later reselects the prerequisite.
+function clearDependentAwards<T>(
+  card: SecPointCard, values: Record<string, T>, clear: (parent: string) => boolean,
+): Record<string, T> {
+  let result = values;
+  card.rows.forEach((row, i) => {
+    if (!row.dependsOn || !clear(row.dependsOn)) return;
+    const id = rowId(row, i);
+    if (!(id in values)) return;
+    if (result === values) result = { ...values };
+    delete result[id];
+  });
+  return result;
+}
+
 /** Numeric claims are accepted only at explicitly published criterion steps. */
 export const criterionMarksClaimed = (row: MarkRow, claim: RowClaim) => {
   if (!row.permittedMarks) return 0;
@@ -496,18 +517,18 @@ export function committedRoute(
   // were scored on; a menu pick commits only where nothing is ticked.
   for (let i = 0; i < card.rows.length; i++) {
     const r = card.rows[i];
-    if (r.route && !r.parts?.length && isClaimed(claims, rowId(r, i))) return r.route;
+    if (r.route && prerequisiteMet(r, claims) && !r.parts?.length && isClaimed(claims, rowId(r, i))) return r.route;
   }
   // Component controls store their awards under the part IDs, not the row.
   // Positive credit commits that route; clearing every part to zero releases it.
   for (let i = 0; i < card.rows.length; i++) {
     const r = card.rows[i];
-    if (r.route && partsMarksClaimed(r, rowId(r, i), claims) > 0) return r.route;
+    if (r.route && prerequisiteMet(r, claims) && partsMarksClaimed(r, rowId(r, i), claims) > 0) return r.route;
   }
   for (let i = 0; i < card.rows.length; i++) {
     const r = card.rows[i];
     const id = rowId(r, i);
-    if (r.route && menuPicks(r, picks, id) > 0) return r.route;
+    if (r.route && prerequisiteMet(r, claims) && menuPicks(r, picks, id) > 0) return r.route;
   }
   return null;
 }
@@ -525,7 +546,7 @@ export function numericPlacementComplete(
   const numeric = (row: MarkRow) => Boolean(row.parts?.length || row.permittedMarks?.length);
   const complete = (row: MarkRow, id: string) => {
     // A published dependency can make this control unavailable and worth zero.
-    if (row.dependsOn && (claims[row.dependsOn] ?? 'no') === 'no') return true;
+    if (!prerequisiteMet(row, claims)) return true;
     if (row.parts?.length) return row.parts.every(part => awarded(partClaimId(id, part.id), part.permittedMarks));
     const permitted = conditionalPermittedMarks(card, row, claims);
     if (claims[id] === 'yes' && permitted && !permitted.includes(row.marks ?? 0)) return false;
@@ -559,7 +580,7 @@ export function marksClaimed(
   return card.rows.reduce((n, r, i) => {
     const id = rowId(r, i);
     // A notice adds nothing, whatever a saved claim says (isNoticeRow).
-    if (isNoticeRow(r, card.rows)) return n;
+    if (isNoticeRow(r, card.rows) || !prerequisiteMet(r, claims)) return n;
     // Points from an abandoned route earn nothing: the scheme forbids taking a
     // partial answer from one side of a // together with one from the other.
     if (r.route && route && r.route !== route) return n;
@@ -646,6 +667,7 @@ export function suggestGrade(
     const state = card.rows.map((r, i) => {
       const id = rowId(r, i);
       if (isNoticeRow(r, card.rows)) return 'notice';
+      if (!prerequisiteMet(r, claims)) return 'none';
       if (r.kind === 'anyN' && r.group) {
         const n = menuPicks(r, picks, id);
         return n === 0 ? 'none' : n >= Math.min(r.group.claimMax, r.group.options.length) ? 'full' : 'part';
@@ -2664,8 +2686,11 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
     && !drafts[card.id]?.trim() && !paperAttempts[card.id]);
   useEffect(() => {
     if (!revisit || !card) return;
-    setClaims(savedResponse?.claims ?? {});
-    setPicks(savedResponse?.picks ?? {});
+    const ticks = savedResponse?.claims ?? {};
+    const choices = savedResponse?.picks ?? {};
+    const unclaimed = (parent: string) => !isClaimed(ticks, parent);
+    setClaims(isPointCard(card) ? clearDependentAwards(card, ticks, unclaimed) : ticks);
+    setPicks(isPointCard(card) ? clearDependentAwards(card, choices, unclaimed) : choices);
     setRubricScores(savedResponse?.rubricScores ?? {});
     setRequirementChecks(savedResponse?.requirementChecks ?? {});
     setDrafts(previous => ({ ...previous, [card.id]: savedResponse?.draft ?? '' }));
@@ -2871,8 +2896,14 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
   const setClaim = useCallback((id: string, next: RowClaim) => {
     studyReview?.onCue('tap');
     setSchemeInteracted(true);
-    setClaims(prev => ({ ...prev, [id]: next }));
-  }, [studyReview]);
+    if (assessmentCard && isPointCard(assessmentCard) && !isClaimed({ [id]: next }, id)) {
+      const cleared = (parent: string) => parent === id;
+      setClaims(prev => clearDependentAwards(assessmentCard, { ...prev, [id]: next }, cleared));
+      setPicks(prev => clearDependentAwards(assessmentCard, prev, cleared));
+    } else {
+      setClaims(prev => ({ ...prev, [id]: next }));
+    }
+  }, [assessmentCard, studyReview]);
 
   const setRubricScore = useCallback((id: RubricScoreId, marks: number) => {
     studyReview?.onCue('tap');
@@ -3833,7 +3864,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                             claim={claimOf(id)}
                             showMarks={showsRowMarks(assessmentCard)}
                             blocked={
-                              (!!row.dependsOn && claimOf(row.dependsOn) === 'no')
+                              !prerequisiteMet(row, rowClaims)
                               || (!!row.route && !!routeTaken && row.route !== routeTaken)
                             }
                             blockedReason={
@@ -3841,7 +3872,9 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                               // its heading (RouteHeading), not under every row.
                               !!row.route && !!routeTaken && row.route !== routeTaken
                                 ? ''
-                                : undefined
+                                : !prerequisiteMet(row, rowClaims)
+                                  ? 'This mark requires the earlier answer linked to it in the scheme.'
+                                  : undefined
                             }
                             reduced={reduced}
                             picks={picks[id] ?? []}

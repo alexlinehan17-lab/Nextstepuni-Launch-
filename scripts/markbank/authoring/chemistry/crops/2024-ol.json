@@ -22,5 +22,6 @@
  ["scheme-q8b-ii", "scheme", 13, [110, 350, 202, 412]],
  ["scheme-q10b-i", "scheme", 15, [110, 500, 145, 529]],
  ["paper-q10a-i-print", "paper-panels", 11, [[52, 97, 545, 151.5]]],
- ["paper-q10c-i-print", "paper-panels", 11, [[52, 495, 433, 586.5]]]
+ ["paper-q10c-i-print", "paper-panels", 11, [[52, 495, 433, 586.5]]],
+ ["scheme-q7a-ii", "scheme", 12, [151, 276, 510, 401]]
 ]

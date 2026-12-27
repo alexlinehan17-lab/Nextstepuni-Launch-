@@ -2116,6 +2116,9 @@ def sitting(year, level):
         for c in cards:
             apply_scheme_notes(c, ws)
     cards = [_settle_glyphs(c) for c in cards]
+    from it_awards import apply_awards
+    for card in cards:
+        apply_awards(card)
     return cards, refused
 
 

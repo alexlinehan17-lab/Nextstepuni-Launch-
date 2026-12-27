@@ -534,14 +534,23 @@ def higher_cards(year, card_id, question_ref, concept_for, sitting=None):
     # Äußerung zum Thema: A, B, C, Dis. as printed; Expression 12, Lower E 7.
     at_one, at_two, at_nb, at_at = expression_scale(S, r'^Marking Written Expression in [ÄA]u[ßs]{1,2}erung')
     # (2015) a table of the full scale alone: no lower E, and no rule for it.
-    at_rule = rule_text(S, at_at, r'^If the content mark is', r'out of \d+') if at_one else None
+    # Some earlier schemes start the condition halfway along the line
+    # after "Expression: Marked out of 12 or 7." Stop before the other grid.
+    if at_one:
+        at_rule = rule_text(S, at_at, r'If the content mark is', r'out of 7\b')
+        at_rule = at_rule[at_rule.index('If the content mark is'):]
+        limit = int(re.search(r'content mark is (\d+)', at_rule)[1])
     for letter in 'ab':
         head, points = theme_grid(S, letter)
         criteria = [_criterion(p['id'], p['label'], p['marks'], p['lines']) for p in points]
+        rule = at_rule if at_one else None
+        if year == 2012 and letter == 'b':
+            # Leave the disputed option intact until its two printed allocations are reconciled.
+            rule = rule_text(S, at_at, r'^If the content mark is', r'out of \d+')
         criteria.append(_expression(12, at_two, {
             'label': 'Lower E', 'maxMarks': 7, 'permittedMarks': list(range(8)), 'bands': at_one,
-            'contentCriteria': [p['id'] for p in points], 'contentAtMost': 8, 'wordsUnder': 60,
-            'rule': at_rule} if at_one else None))
+            'contentCriteria': [p['id'] for p in points], 'contentAtMost': limit, 'wordsUnder': 60,
+            'rule': rule} if at_one else None))
         # A bullet opens an instruction of its own: an instruction printed
         # without a full stop ("• Award content marks first", 2019-2020) is
         # never joined to the bullet below it.
@@ -621,7 +630,10 @@ def higher_cards(year, card_id, question_ref, concept_for, sitting=None):
         if sp_nb:
             reqs.append(sp_nb)
         text, _page = task_text(P, 'SP', letter)
-        pages = sorted(set(_page_span(S, lo, hi) + _page_span(S, sp_at, sp_at + 1)))
+        # Include the page with the actual categories when the grid starts
+        # overleaf from its heading and instructions.
+        grid = _find(S, r'^Vocabulary ', sp_at)
+        pages = sorted(set(_page_span(S, lo, hi) + _page_span(S, sp_at, grid + 1)))
         assert len(points) >= n, (year, letter, len(points), n)
         out.append(_card(year, 'hl', 'SP', letter, 50, _rubric(reqs, criteria), text,
                          _source(P, year, 'hl', 'SP', letter, 'Schriftliche Produktion'),
@@ -815,7 +827,8 @@ def ordinary_cards(year, card_id, question_ref, concept_for):
             guide = [l for l in rest[c_at:] if not IS_EX(l)]
             criteria = [_criterion('content', 'C', c_marks, guide)]
             reqs = [l for l in rest[:c_at]] + ([ex_line] if ex_line else [])
-        content = [k_['id'] for k_ in criteria]
+        # In 2022 the heading prices C = 15 and CL = 1 separately.
+        content = [k_['id'] for k_ in criteria if not (year == 2022 and letter == 'a' and k_['id'] == 'cl')]
         criteria.append(_expression(10, two, {
             'label': 'Lower Ex.', 'maxMarks': 7, 'permittedMarks': list(range(8)), 'bands': one,
             'contentCriteria': content, 'contentAtMost': 7, 'rule': sp_rule}))

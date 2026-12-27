@@ -28138,8 +28138,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "economics-2023-HL-paper-p29-i1",
           "src": "/exam-figures/economics/markbank/economics-2023-HL-paper-p29-i1.png",
-          "srcHash": "8cc6cc72f8a25359f865de9f49aac0cb",
-          "alt": "A line chart headed 'Average electricity price charged to Irish households (2020-2022)', y-axis '€ cent per kwh' 0 to 30, x-axis 'Period' with five half-yearly points: 2020 S1 about 23, 2020 S2 about 25, 2021 S1 about 24, 2021 S2 about 28, 2022 S1 about 26.",
+          "srcHash": "8e81fd18b59fb4e2452408e8846286ba",
+          "alt": "A line chart headed 'Average electricity price charged to Irish households (2020-2022)', y-axis '€ cent per kwh' 0 to 30, x-axis 'Period' with five half-yearly points: 2020 S1 about 23, 2020 S2 about 25, 2021 S1 about 24, 2021 S2 about 28, 2022 S1 about 26. S = Semester. Adapted from seai.",
           "attribution": "SEC Leaving Certificate Economics 2023 Higher Level — © State Examinations Commission",
           "lettersVisible": []
     },

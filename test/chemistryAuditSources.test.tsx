@@ -174,3 +174,79 @@ describe('Chemistry soap practice preserves conflicting original guidance withou
     expect(onGrade).toHaveBeenCalledExactlyOnceWith({ cardId: soap.id, grade: 'shaky', marksClaimed: 0, marksAvailable: 0 });
   });
 });
+
+describe('Chemistry printed awards and conditions', () => {
+  const decks = [...HIGHER, ...CARDS];
+  const question = (id: string) => decks.find(c => c.id === `chem-${id}`) as SecQuestionCard;
+
+  it('counts the 2023 deferred answer or its working once and prices four separate entries', () => {
+    const d = question('2023-hl-deferred-q4-d');
+    expect(d.totalMarks).toBe(6);
+    expect(marksClaimed(d, { 'r-1': 'yes', 'r-2': 'yes' })).toBe(6);
+    expect(marksClaimed(d, { 'r-2': 'yes', 'r-3': 'yes' })).toBe(4);
+    expect(marksClaimed(d, { 'r-2': 'yes', 'r-3': 'yes', 'r-4': 'yes' })).toBe(6);
+    const b = question('2023-hl-deferred-q5-b');
+    expect(b.totalMarks).toBe(12);
+    expect(b.rows[0].permittedMarks).toEqual([0, 3, 6, 9, 12]);
+    expect(marksClaimed(b, { 'r-1': 9 })).toBe(9);
+    expect(marksClaimed(b, { 'r-1': 10 })).toBe(0);
+    expect(question('2023-hl-deferred-q4-c').rows[0].contextNote).toContain('²⁰⁴₈₂Pb');
+  });
+
+  it('keeps the calculation methods and alternative awards separate', () => {
+    const ph = question('2022-hl-deferred-q11-c-iv');
+    expect(marksClaimed(ph, { 'r-result': 'yes' })).toBe(6);
+    expect(marksClaimed(ph, { 'r-1': 'yes', 'r-alt-2': 'yes' })).toBe(3);
+    expect(marksClaimed(ph, { 'r-alt-1': 'yes', 'r-alt-2': 'yes' })).toBe(6);
+    const radical = question('2017-hl-q11-c-b-i');
+    expect(marksClaimed(radical, { 'r-short': 'yes' })).toBe(5);
+    expect(marksClaimed(radical, { 'r-2': 'yes', 'r-short': 'yes' })).toBe(4);
+    const halogens = question('2018-hl-q4-g');
+    expect(marksClaimed(halogens, { 'r-1': 3, 'r-2': 'yes' })).toBe(3);
+    expect(marksClaimed(halogens, { 'r-2': 'yes', 'r-3': 'yes' })).toBe(6);
+    const chromatography = question('2016-ol-q10-a');
+    expect(chromatography.rows.map(r => r.route)).toEqual(['a', 'b', 'c']);
+    expect(marksClaimed(chromatography, {}, { 'r-1': [0, 1], 'r-2': [0, 1] })).toBe(9);
+  });
+
+  it('retains the drawing instruction and the safety criterion under the printed joint tariffs', () => {
+    expect(question('2022-ol-deferred-q6-c-i-iii').rows[0]).toMatchObject({
+      verbatim: '(i) DRAW:', contextNote: '[Hs and Cs need not be explicitly shown.]', marks: null,
+    });
+    expect(question('2026-ol-q1-a-i-v').rows[3].verbatim).toMatch(/one appropriate safety/);
+    expect(question('2024-hl-q8-c-iii').figure?.alt).toContain('Q8(c)(iii)');
+  });
+
+  it('enforces only the printed prerequisite, including a menu and both columns of the table', () => {
+    const ester = question('2017-hl-q8-e');
+    expect(marksClaimed(ester, {}, { 'identify-a': [0, 1] })).toBe(0);
+    expect(marksClaimed(ester, { 'ester-a': 'yes' }, { 'identify-b': [0, 1] })).toBe(6);
+    expect(marksClaimed(ester, { 'ester-b': 'yes' }, { 'identify-b': [0, 1] })).toBe(11);
+    const colour = question('2012-hl-q1-d');
+    expect(marksClaimed(colour, { 'before-b': 'yes', 'after-b': 'yes' })).toBe(0);
+    expect(marksClaimed(colour, { 'indicator-b': 'yes', 'before-b': 'yes', 'after-b': 'yes' })).toBe(9);
+    const edta = question('2022-hl-deferred-q9-a-ii');
+    expect(marksClaimed(edta, { 'r-2': 'yes', 'r-3': 'yes' })).toBe(3);
+    expect(marksClaimed(edta, { 'r-2': 'yes', 'r-4': 'yes' })).toBe(6);
+    expect(question('2017-hl-q7-e').rows[1].dependsOn).toBeUndefined();
+  });
+
+  it('drops the justification when the student withdraws its prerequisite', () => {
+    const kc = question('2022-hl-deferred-q7-f-i');
+    expect(marksClaimed(kc, { 'r-2': 'yes' })).toBe(0);
+    expect(marksClaimed(kc, { 'r-1': 0, 'r-2': 'yes' })).toBe(0);
+    render(<SessionScreen cards={[kc]} subjectLabel="Chemistry" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
+    fireEvent.click(screen.getByRole('button', { name: /Reveal the marking scheme/i }));
+    const answer = screen.getByRole('button', { name: /Kc decreases/i });
+    const justify = screen.getByRole('button', { name: /increased temperature favours/i });
+    expect(justify).toBeDisabled();
+    fireEvent.click(answer);
+    fireEvent.click(justify);
+    expect(screen.getByText(/You claimed 6 of 6 marks/)).toBeInTheDocument();
+    fireEvent.click(answer);
+    expect(justify).toBeDisabled();
+    fireEvent.click(answer);
+    expect(justify).toHaveAttribute('aria-pressed', 'false');
+    expect(screen.getByText(/You claimed 3 of 6 marks/)).toBeInTheDocument();
+  });
+});

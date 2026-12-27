@@ -101,6 +101,7 @@ CROPS = {
     # crops also say which printed words are a picture's labels rather than
     # the question's (Printed(..., figures=True)).
     (2025, 'hl'): [
+        ('scheme-q3a-i', 'scheme', 8, (152, 215, 443, 390)),
         ('paper-q2', 'paper', 3, (80, 90, 520, 342)),
         ('paper-q3', 'paper', 4, (88, 227, 508, 291)),
         ('paper-q4l-b', 'paper', 5, (336, 556, 545, 675)),
@@ -136,6 +137,7 @@ CROPS = {
     # scheme keeps its published crop (chemistry-2025-OL-paper-q8-fig0); its
     # rectangle is listed here only so its labels stay out of the text.
     (2025, 'ol'): [
+        ('scheme-q3b-i', 'scheme', 8, (160, 343, 464, 522)),
         ('paper-q1', 'paper', 2, (70, 244, 525, 478)),
         ('paper-q1e', 'paper', 2, (388, 648, 545, 742)),
         ('paper-q2', 'paper', 3, (440, 88, 545, 345)),

@@ -9187,7 +9187,15 @@
      {
       "t": "anyN",
       "options": "Thángthas ar ghréithe potaireachta sa tuama/ thángthas ar cnámha sa tuama / Creideann na seandálaithe gur daoine tábhachtacha a cuireadh ann nuair a fuair siad bás / Is ábhar iontais fós é go bhfuil díon an Bhrú chomh dea-thógtha / choinnigh an díon an bháisteach amach ar feadh breis agus 5000 bliain / Iontas eile is ea an ealaín álainn mheigiliteach.",
-      "claim": 2,
+      "label": "sampla den tábhacht",
+      "claim": 1,
+      "per": 5
+     },
+     {
+      "t": "anyN",
+      "options": "Thángthas ar ghréithe potaireachta sa tuama/ thángthas ar cnámha sa tuama / Creideann na seandálaithe gur daoine tábhachtacha a cuireadh ann nuair a fuair siad bás / Is ábhar iontais fós é go bhfuil díon an Bhrú chomh dea-thógtha / choinnigh an díon an bháisteach amach ar feadh breis agus 5000 bliain / Iontas eile is ea an ealaín álainn mheigiliteach.",
+      "label": "den tsofaisticiúlacht",
+      "claim": 1,
       "per": 5
      }
     ],

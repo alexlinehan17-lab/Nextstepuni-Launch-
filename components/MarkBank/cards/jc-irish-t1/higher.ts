@@ -4799,7 +4799,8 @@ export const CARDS: SecCard[] = [
     practiceNotes: ["The scheme gives 5 for an example of the tomb's importance and 5 for an example of its sophistication, and prints the answers it accepts for both as one list."],
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "q4-d-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, group: {"claimMax":2,"perOption":5,"options":["Thángthas ar ghréithe potaireachta sa tuama","thángthas ar cnámha sa tuama","Creideann na seandálaithe gur daoine tábhachtacha a cuireadh ann nuair a fuair siad bás","Is ábhar iontais fós é go bhfuil díon an Bhrú chomh dea-thógtha","choinnigh an díon an bháisteach amach ar feadh breis agus 5000 bliain","Iontas eile is ea an ealaín álainn mheigiliteach"]} },
+    { id: "q4-d-1", kind: "anyN", verbatim: "sampla den tábhacht", marks: null, group: {"claimMax":1,"perOption":5,"options":["Thángthas ar ghréithe potaireachta sa tuama","thángthas ar cnámha sa tuama","Creideann na seandálaithe gur daoine tábhachtacha a cuireadh ann nuair a fuair siad bás","Is ábhar iontais fós é go bhfuil díon an Bhrú chomh dea-thógtha","choinnigh an díon an bháisteach amach ar feadh breis agus 5000 bliain","Iontas eile is ea an ealaín álainn mheigiliteach"]} },
+    { id: "q4-d-2", kind: "anyN", verbatim: "den tsofaisticiúlacht", marks: null, group: {"claimMax":1,"perOption":5,"options":["Thángthas ar ghréithe potaireachta sa tuama","thángthas ar cnámha sa tuama","Creideann na seandálaithe gur daoine tábhachtacha a cuireadh ann nuair a fuair siad bás","Is ábhar iontais fós é go bhfuil díon an Bhrú chomh dea-thógtha","choinnigh an díon an bháisteach amach ar feadh breis agus 5000 bliain","Iontas eile is ea an ealaín álainn mheigiliteach"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",

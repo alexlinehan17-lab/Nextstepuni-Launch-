@@ -628,7 +628,8 @@ def listening_cards(year, level, report=False):
             'audioMaterial': {**rec_audio['source'], 'label': f'Section {key[0][1]} · listening'},
         }
         out.append(card)
-    return out, refused
+    from eu_answer_rules import apply_rules
+    return apply_rules(out), refused
 
 
 def main():
