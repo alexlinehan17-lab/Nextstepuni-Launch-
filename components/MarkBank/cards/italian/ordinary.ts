@@ -202,9 +202,7 @@ export const CARDS: SecCard[] = [
     questionText: "In what way has it become easier to buy\nItalian products from abroad?\n(Par. 1)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1-1", kind: "point", verbatim: "People can now shop from a virtual/online", marks: 2, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “MammaPack (is a supermarket that) sells a large selection of products” 2 marks." },
-    { id: "r-1-2", kind: "point", verbatim: "supermarket", marks: 1 },
-    { id: "r-1-3", kind: "point", verbatim: "which has over 10,000 - products listed (in one place)/ and have their groceries delivered to their home", marks: 1 },
+    { id: "r-1-1", kind: "criterion", verbatim: "People can now shop from a virtual/online [2]\nsupermarket [1]\nwhich has over 10,000 - products listed (in one place)/ and have their groceries delivered to their home [1]", marks: 4, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “MammaPack (is a supermarket that) sells a large selection of products” 2 marks.", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2101,8 +2099,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does the term Greenchic mean for\nthose in Armadio Verde?\nGive two details.\n(Par. 4)",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1-1", kind: "point", verbatim: "Green sustainability", marks: 2, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Recycle” 1 mark." },
-    { id: "r-1-2", kind: "point", verbatim: "for the planet/people", marks: 2 },
+    { id: "r-1-1", kind: "criterion", verbatim: "Green sustainability (2)\nfor the planet/people (2)", marks: 4, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Recycle” 1 mark.", permittedMarks: [0,1,2,4] },
     { id: "r-2-1", kind: "point", verbatim: "Chic to have good taste", marks: 2 },
     { id: "r-2-2", kind: "point", verbatim: "feeling good about oneself/(the wellbeing of) others", marks: 2 },
     ],
@@ -3805,9 +3802,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why was the colour yellow chosen as\npart of the name Occhio al Giallo?\n(Par. 2)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1-1", kind: "point", verbatim: "It is the colour that a person with a visual impairment recognises best (because it provides good colour contrast)", marks: 2, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “It is easier to see” 1 mark; “To recognise (raise awareness) people with disabilities” 1 mark." },
-    { id: "r-1-2", kind: "point", verbatim: "It is a vital/energetic/key colour", marks: 2 },
-    { id: "r-1-3", kind: "point", verbatim: "It is NoisyVision’s (campaign) colour", marks: 2 },
+    { id: "r-1-1", kind: "criterion", verbatim: "It is the colour that a person with a visual impairment recognises best (because it provides good colour contrast) (2)\nIt is a vital/energetic/key colour (2).\nIt is NoisyVision’s (campaign) colour (2)", marks: 6, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “It is easier to see” 1 mark; “To recognise (raise awareness) people with disabilities” 1 mark.", permittedMarks: [0,1,2,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4436,7 +4431,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do we know about the sisters\nNicole and Aurora? Give one detail\nabout each sister.\n(Par. 1)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Nicole is a designer” 1 mark; “Aurora is a chef” 1 mark; “Aurora is on social media” 1 mark; “Aurora is younger/Nicole is older” 1 mark. The scheme prints: “One point for Nicole one point for Aurora”.", group: {"claimMax":2,"options":["They are (very) different (sisters)","Nicole is 29 years old","Aurora is five years younger (than Nicole)","Nicole is a fashion designer/designs wedding dresses/ Nicole is passionate about fashion design","Nicole’s brand is called Nicole Milano","Aurora is an aspiring chef/Aurora is passionate about cooking","Aurora is very active on social media","Aurora’s name on Instagram is @cooker.girl","They were born in Piedmont/in the province of Cuneo","Nicole lives in Turin","Aurora lives in Milan","They are women of their time/of the moment","They are passionate about everything (which they recount in the interview)"],"perOption":3} },
+    { id: "r-1", kind: "criterion", verbatim: "They are (very) different (sisters)\nNicole is 29 years old\nAurora is five years younger (than Nicole)\nNicole is a fashion designer/designs wedding dresses/ Nicole is passionate about fashion design\nNicole’s brand is called Nicole Milano\nAurora is an aspiring chef/Aurora is passionate about cooking\nAurora is very active on social media\nAurora’s name on Instagram is @cooker.girl\nThey were born in Piedmont/in the province of Cuneo\nNicole lives in Turin\nAurora lives in Milan\nThey are women of their time/of the moment\nThey are passionate about everything (which they recount in the interview)", marks: 6, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Nicole is a designer” 1 mark; “Aurora is a chef” 1 mark; “Aurora is on social media” 1 mark; “Aurora is younger/Nicole is older” 1 mark. The scheme prints: “One point for Nicole one point for Aurora”.", permittedMarks: [0,1,2,3,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7075,7 +7070,7 @@ export const CARDS: SecCard[] = [
     questionText: "At what time will the event start?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "At 17:30", marks: 6, contextNote: "The scheme also prints, for shorter answers: “(7:30 4 marks”; “(Afternoon/evening 3 marks)”; “(First Sunday in May/June/July 2 marks)”; “(Five)/Seven o’clock 2 marks)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "At 17:30", marks: 6, contextNote: "The scheme also prints, for shorter answers: “(7:30 4 marks”; “(Afternoon/evening 3 marks)”; “(First Sunday in May/June/July 2 marks)”; “((Five)/Seven o’clock 2 marks)”. Answer in English or Irish.", permittedMarks: [0,2,3,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7145,7 +7140,7 @@ export const CARDS: SecCard[] = [
     questionText: "How much money are participants encouraged to donate?",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Two euro", marks: 2, contextNote: "The scheme also prints, for shorter answers: “(Euro (with a number) 1 mark)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "Two euro", marks: 2, contextNote: "The scheme also prints, for shorter answers: “(Euro (with a number) 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7180,7 +7175,7 @@ export const CARDS: SecCard[] = [
     questionText: "When does the event take place?",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "At the weekend/At weekends", marks: 2, contextNote: "The scheme also prints, for shorter answers: “(Sunday/May/June/July/Summer 1 mark)”; “(When people are available 1 mark)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "At the weekend/At weekends", marks: 2, contextNote: "The scheme also prints, for shorter answers: “(Sunday/May/June/July/Summer 1 mark)”; “(When people are available 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7883,7 +7878,7 @@ export const CARDS: SecCard[] = [
     questionText: "For whom is Giulia going to buy a present?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Her best friend", marks: 6, contextNote: "The scheme prints: “Incorrect additional information minus 2 from off/full answer”. The scheme also prints, for shorter answers: “(Best friend +/- extra information 4 marks)”; “(Friend +/- extra information 2 marks)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "Her best friend", marks: 6, contextNote: "The scheme prints: “Incorrect additional information minus 2 from off/full answer”. The scheme also prints, for shorter answers: “(Best friend +/- extra information 4 marks)”; “(Friend +/- extra information 2 marks)”. Answer in English or Irish.", permittedMarks: [0,2,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7988,7 +7983,7 @@ export const CARDS: SecCard[] = [
     questionText: "When did Giulia get her phone back?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "(Only) this morning", marks: 4, contextNote: "(After her dentist’s appointment 2 marks) Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "(Only) this morning", marks: 4, contextNote: "(After her dentist’s appointment 2 marks) Answer in English or Irish.", permittedMarks: [0,2,4] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -8058,7 +8053,7 @@ export const CARDS: SecCard[] = [
     questionText: "Who can benefit from the bank account Giada is opening?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Young people, newly employed/who have a new job", marks: 6, contextNote: "The scheme also prints, for shorter answers: “(Working young people 4 marks)”; “(People who would use a discount card (at the cinema/ theatre/restaurants) 4 marks)”; “People on a budget (as there are no fees) 4 marks)”; “(Young people 3 marks)”; “(Working people 2 marks)”; “(Giada herself 1 mark)”; “(Children 1 mark)”; “(Cinemas/theatres/restaurants 1 mark)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "Young people, newly employed/who have a new job", marks: 6, contextNote: "The scheme also prints, for shorter answers: “(Working young people 4 marks)”; “(People who would use a discount card (at the cinema/ theatre/restaurants) 4 marks)”; “People on a budget (as there are no fees) 4 marks)”; “(Young people 3 marks)”; “(Working people 2 marks)”; “(Giada herself 1 mark)”; “(Children 1 mark)”; “(Cinemas/theatres/restaurants 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,2,3,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -8163,7 +8158,7 @@ export const CARDS: SecCard[] = [
     questionText: "Which instruments does Riccardo play?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Guitar and Violin", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(Musical/String instruments 1 mark)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "Guitar and Violin", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(Musical/String instruments 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,4] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -8198,7 +8193,7 @@ export const CARDS: SecCard[] = [
     questionText: "What subject did Riccardo teach?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Geography", marks: 3, contextNote: "The scheme also prints, for shorter answers: “(A science subject 1 mark)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "Geography", marks: 3, contextNote: "The scheme also prints, for shorter answers: “(A science subject 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,3] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -8233,7 +8228,7 @@ export const CARDS: SecCard[] = [
     questionText: "Where does Riccardo usually go on tour?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "(Various) cities in the North of Italy", marks: 5, contextNote: "The scheme also prints, for shorter answers: “(In Italy 1 mark)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "(Various) cities in the North of Italy", marks: 5, contextNote: "The scheme also prints, for shorter answers: “(In Italy 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,5] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -8303,7 +8298,7 @@ export const CARDS: SecCard[] = [
     questionText: "When was Riccardo last in Dublin?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Six months ago/When he was there for a concert", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(Last year 1 mark)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "Six months ago/When he was there for a concert", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(Last year 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,4] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -9006,7 +9001,7 @@ export const CARDS: SecCard[] = [
     questionText: "Who is Marco going on holiday with?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "His group of friends", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(A group of friends 3 marks)”; “(His friend 1 mark)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "His group of friends", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(A group of friends 3 marks)”; “(His friend 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,3,4] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -9146,7 +9141,7 @@ export const CARDS: SecCard[] = [
     questionText: "For how long did Anna have to rest?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Three weeks", marks: 5, contextNote: "The scheme also prints, for shorter answers: “(Few weeks 3 marks)”; “(A week 1 mark)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "Three weeks", marks: 5, contextNote: "The scheme also prints, for shorter answers: “(Few weeks 3 marks)”; “(A week 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,3,5] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -9216,7 +9211,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does Anna say about her team?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "They are (very) strong, passionate", marks: 6, contextNote: "The scheme also prints, for shorter answers: “(She is passionate about her team 2 marks)”; “(The trainer would have really liked her to play 2 marks)”; “(Committed/Supportive 1 mark)”; “(Found it difficult without her 1 mark)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "They are (very) strong, passionate", marks: 6, contextNote: "The scheme also prints, for shorter answers: “(She is passionate about her team 2 marks)”; “(The trainer would have really liked her to play 2 marks)”; “(Committed/Supportive 1 mark)”; “(Found it difficult without her 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,2,6] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -9321,7 +9316,7 @@ export const CARDS: SecCard[] = [
     questionText: "When did Sabrina work as a waitress?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "April and May", marks: 6, contextNote: "The scheme also prints, for shorter answers: “(Before she left 2 marks)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "April and May", marks: 6, contextNote: "The scheme also prints, for shorter answers: “(Before she left 2 marks)”. Answer in English or Irish.", permittedMarks: [0,2,6] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -9426,7 +9421,7 @@ export const CARDS: SecCard[] = [
     questionText: "At what time do Italians usually finish work?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "(Around) 7 pm/The Italians finish work late (Later than the Irish)", marks: 4, contextNote: "(In the evening 1 mark) Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "(Around) 7 pm/The Italians finish work late (Later than the Irish)", marks: 4, contextNote: "(In the evening 1 mark) Answer in English or Irish.", permittedMarks: [0,1,4] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10133,7 +10128,7 @@ export const CARDS: SecCard[] = [
     questionText: "At what time will the meeting start?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "7.15", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(Seven o’clock 2 marks)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "7.15", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(Seven o’clock 2 marks)”. Answer in English or Irish.", permittedMarks: [0,2,4] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10310,7 +10305,7 @@ export const CARDS: SecCard[] = [
     questionText: "For what age children will Agata organise art workshops?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Under tens", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(Ten-year-olds 2 marks)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "Under tens", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(Ten-year-olds 2 marks)”. Answer in English or Irish.", permittedMarks: [0,2,4] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10450,7 +10445,7 @@ export const CARDS: SecCard[] = [
     questionText: "When did Piero start sailing?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "As a child at (about) five years of age", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(As a child 3 marks)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "As a child at (about) five years of age", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(As a child 3 marks)”. Answer in English or Irish.", permittedMarks: [0,3,4] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10485,7 +10480,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the documentary about?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Marine plastic pollution", marks: 6, contextNote: "The scheme also prints, for shorter answers: “(Plastic pollution 4 marks)”; “(Pollution/Plastic/The sea 2 marks)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "Marine plastic pollution", marks: 6, contextNote: "The scheme also prints, for shorter answers: “(Plastic pollution 4 marks)”; “(Pollution/Plastic/The sea 2 marks)”. Answer in English or Irish.", permittedMarks: [0,2,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10660,7 +10655,7 @@ export const CARDS: SecCard[] = [
     questionText: "Where is Piero going after the sailing trip?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "The mountains (for a few days)", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(To have a break/On holidays 2 marks)”; “The seaside 1 mark)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "The mountains (for a few days)", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(To have a break/On holidays 2 marks)”; “The seaside 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,2,4] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -11266,7 +11261,7 @@ export const CARDS: SecCard[] = [
     questionText: "When are Michele and his friends going on a bike trip?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "This/ (next) weekend", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(The weekend 2 marks)”; “(Next week 1 mark)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "This/ (next) weekend", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(The weekend 2 marks)”; “(Next week 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,2,4] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -11441,7 +11436,7 @@ export const CARDS: SecCard[] = [
     questionText: "What item did Sara lose?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Her identity card", marks: 5, contextNote: "The scheme also prints, for shorter answers: “(Her card 2 marks)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "Her identity card", marks: 5, contextNote: "The scheme also prints, for shorter answers: “(Her card 2 marks)”. Answer in English or Irish.", permittedMarks: [0,2,5] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -11511,7 +11506,7 @@ export const CARDS: SecCard[] = [
     questionText: "Who found the missing item?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "The waiter from the restaurant (she ate at).", marks: 5, contextNote: "The scheme also prints, for shorter answers: “(Waiter 3 marks)”; “(Restaurant 2 marks)”; “(Waitress 1 marks)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "The waiter from the restaurant (she ate at).", marks: 5, contextNote: "The scheme also prints, for shorter answers: “(Waiter 3 marks)”; “(Restaurant 2 marks)”; “(Waitress 1 marks)”. Answer in English or Irish.", permittedMarks: [0,1,2,3,5] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -11546,7 +11541,7 @@ export const CARDS: SecCard[] = [
     questionText: "What subject does Laura teach?",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "She teaches English", marks: 2, contextNote: "The scheme also prints, for shorter answers: “(She is a language teacher 1 mark)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "She teaches English", marks: 2, contextNote: "The scheme also prints, for shorter answers: “(She is a language teacher 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -11722,8 +11717,7 @@ export const CARDS: SecCard[] = [
     questionText: "When do Irish work colleagues meet up?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1-1", kind: "point", verbatim: "After work", marks: 3, contextNote: "The scheme also prints, for shorter answers: “(When they are not working 1 mark)”; “(At the weekend 1 mark)”. Answer in English or Irish." },
-    { id: "r-1-2", kind: "point", verbatim: "on Friday", marks: 3 },
+    { id: "r-1-1", kind: "criterion", verbatim: "After work [3]\non Friday [3]", marks: 6, contextNote: "The scheme also prints, for shorter answers: “(When they are not working 1 mark)”; “(At the weekend 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -11758,7 +11752,7 @@ export const CARDS: SecCard[] = [
     questionText: "For how long does she want to travel in Italy?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Four (months) to five months", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(Four to five 1 mark)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "Four (months) to five months", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(Four to five 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,4] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -11793,8 +11787,7 @@ export const CARDS: SecCard[] = [
     questionText: "Where would Laura like to visit?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1-1", kind: "point", verbatim: "The beaches/where they serve great fish", marks: 2, contextNote: "The scheme also prints, for shorter answers: “(The beach 1 marks)”; “(An Italian island 1 mark)”. Answer in English or Irish." },
-    { id: "r-1-2", kind: "point", verbatim: "on the Italian islands", marks: 2 },
+    { id: "r-1-1", kind: "criterion", verbatim: "The beaches/where they serve great fish [2]\non the Italian islands [2]", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(The beach 1 marks)”; “(An Italian island 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,2,4] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -12290,9 +12283,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do you have to do to get a\ndiscount voucher worth 50 cent?\n(Par. 2)",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1-1", kind: "point", verbatim: "Insert", marks: 2, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Recycle waste” 1 mark." },
-    { id: "r-1-2", kind: "point", verbatim: "ten items", marks: 2 },
-    { id: "r-1-3", kind: "point", verbatim: "into the machine", marks: 1 },
+    { id: "r-1-1", kind: "criterion", verbatim: "Insert [2]\nten items [2]\ninto the machine [1]", marks: 5, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Recycle waste” 1 mark.", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -13306,10 +13297,7 @@ export const CARDS: SecCard[] = [
     questionText: "What volunteer activity is Daniele involved in?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1-1", kind: "point", verbatim: "Teaching", marks: 2, contextNote: "The scheme also prints, for shorter answers: “(Languages 1 mark)”. Answer in English or Irish." },
-    { id: "r-1-2", kind: "point", verbatim: "Italian", marks: 2 },
-    { id: "r-1-3", kind: "point", verbatim: "to young", marks: 1 },
-    { id: "r-1-4", kind: "point", verbatim: "foreigners", marks: 1 },
+    { id: "r-1-1", kind: "criterion", verbatim: "Teaching [2]\nItalian [2]\nto young [1]\nforeigners [1]", marks: 6, contextNote: "The scheme also prints, for shorter answers: “(Languages 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -13487,7 +13475,7 @@ export const CARDS: SecCard[] = [
     questionText: "When will Sara do an interview?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Next week", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(Next weekend 2 marks)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "Next week", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(Next weekend 2 marks)”. Answer in English or Irish.", permittedMarks: [0,2,4] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -13522,7 +13510,7 @@ export const CARDS: SecCard[] = [
     questionText: "For how long will Sara be on holidays?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "A month and a half", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(One month 2 marks)”; “(A few weeks/two weeks 1 mark)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "A month and a half", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(One month 2 marks)”; “(A few weeks/two weeks 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,2,4] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -13557,7 +13545,7 @@ export const CARDS: SecCard[] = [
     questionText: "Where does Sara wish to visit while on holidays?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "The capital cities of Europe", marks: 6, contextNote: "The scheme also prints, for shorter answers: “(Capital cities 4 marks)”; “(Europe 4 marks)”; “(A European capital/city 3 marks)”; “(A capital city 2 marks)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "The capital cities of Europe", marks: 6, contextNote: "The scheme also prints, for shorter answers: “(Capital cities 4 marks)”; “(Europe 4 marks)”; “(A European capital/city 3 marks)”; “(A capital city 2 marks)”. Answer in English or Irish.", permittedMarks: [0,2,3,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -13592,7 +13580,7 @@ export const CARDS: SecCard[] = [
     questionText: "How old is Gianfranco?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "31 years old", marks: 3, contextNote: "The scheme also prints, for shorter answers: “(In his 30’s 1 mark)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "31 years old", marks: 3, contextNote: "The scheme also prints, for shorter answers: “(In his 30’s 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,3] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -13663,7 +13651,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name two nationalities who visit the lakes areas. (ii)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "German, Swiss, Dutch, English", marks: 6, contextNote: "The scheme also prints, for shorter answers: “(Italian/American/Japanese 1 mark)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "German, Swiss, Dutch, English", marks: 6, contextNote: "The scheme also prints, for shorter answers: “(Italian/American/Japanese 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,6] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -13698,7 +13686,7 @@ export const CARDS: SecCard[] = [
     questionText: "Which member of Gianfranco’s family is French?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Grandmother", marks: 3, contextNote: "The scheme also prints, for shorter answers: “(Grandfather/grandparent 1 mark)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "Grandmother", marks: 3, contextNote: "The scheme also prints, for shorter answers: “(Grandfather/grandparent 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,3] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -13803,7 +13791,7 @@ export const CARDS: SecCard[] = [
     questionText: "When will Gianfranco open his restaurant?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Beginning of next year", marks: 6, contextNote: "The scheme also prints, for shorter answers: “(Next year 4 marks)”; “(Soon 2 marks)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "Beginning of next year", marks: 6, contextNote: "The scheme also prints, for shorter answers: “(Next year 4 marks)”; “(Soon 2 marks)”. Answer in English or Irish.", permittedMarks: [0,2,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -15481,7 +15469,7 @@ export const CARDS: SecCard[] = [
     questionText: "How will Piero travel to Sardinia?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "By train and ferry", marks: 6, contextNote: "The scheme also prints, for shorter answers: “(By car 1 mark)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "By train and ferry", marks: 6, contextNote: "The scheme also prints, for shorter answers: “(By car 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,6] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -15586,7 +15574,7 @@ export const CARDS: SecCard[] = [
     questionText: "Where is Laura doing her work experience?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "At the tourist office", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(A place for tourists/ a tourist facility 2 marks)”; “(In an office 2 marks)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "At the tourist office", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(A place for tourists/ a tourist facility 2 marks)”; “(In an office 2 marks)”. Answer in English or Irish.", permittedMarks: [0,2,4] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -15693,7 +15681,7 @@ export const CARDS: SecCard[] = [
     questionText: "How long has Sergio being working for Fanpage.it?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Six years", marks: 3, contextNote: "The scheme also prints, for shorter answers: “(A few years 1 mark)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "Six years", marks: 3, contextNote: "The scheme also prints, for shorter answers: “(A few years 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,3] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -17950,7 +17938,7 @@ export const CARDS: SecCard[] = [
     questionText: "Which part of Italy is Daniela from?",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Piedmont /The North", marks: 2, contextNote: "The scheme also prints, for shorter answers: “(Variation of Piedmontese 1 mark)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "Piedmont /The North", marks: 2, contextNote: "The scheme also prints, for shorter answers: “(Variation of Piedmontese 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -17985,8 +17973,8 @@ export const CARDS: SecCard[] = [
     questionText: "Where did Daniela sleep when she could not find accommodation?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Beach", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(In a sleeping bag 1 mark)”. Answer in English or Irish. The scheme prints this line as \"7. Two required 6 (4+2)\", an SEC misprint; it is read as \"7. Two required 6 marks (4+2)\", which the printed total of its section confirms." },
-    { id: "r-2", kind: "point", verbatim: "Campsite/Tent", marks: 2 },
+    { id: "r-1", kind: "point", verbatim: "Beach", marks: 4 },
+    { id: "r-2", kind: "criterion", verbatim: "Campsite/Tent", marks: 2, contextNote: "The scheme also prints, for shorter answers: “(In a sleeping bag 1 mark)”. Answer in English or Irish. The scheme prints this line as \"7. Two required 6 (4+2)\", an SEC misprint; it is read as \"7. Two required 6 marks (4+2)\", which the printed total of its section confirms.", permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -19752,7 +19740,7 @@ export const CARDS: SecCard[] = [
     questionText: "At what time did Raffaele wake up to queue for the new tablet offer?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Five a.m.", marks: 3, contextNote: "The scheme also prints, for shorter answers: “(Five o’clock 1 mark)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "Five a.m.", marks: 3, contextNote: "The scheme also prints, for shorter answers: “(Five o’clock 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,3] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -19787,7 +19775,7 @@ export const CARDS: SecCard[] = [
     questionText: "From tomorrow what will the discount on the tablet be?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Twenty percent", marks: 3, contextNote: "The scheme also prints, for shorter answers: “(Twenty 1 mark)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "Twenty percent", marks: 3, contextNote: "The scheme also prints, for shorter answers: “(Twenty 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,3] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -19822,7 +19810,7 @@ export const CARDS: SecCard[] = [
     questionText: "What did Raffaele write on the shop Facebook page?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "That someone had stolen his wallet and that he was very disappointed", marks: 6, contextNote: "The scheme also prints, for shorter answers: “(That someone had stolen his wallet 4 marks)”; “(That he was robbed 2 marks)”; “(He wrote about his wallet 2 marks)”; “(He was very disappointed 2 marks)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "That someone had stolen his wallet and that he was very disappointed", marks: 6, contextNote: "The scheme also prints, for shorter answers: “(That someone had stolen his wallet 4 marks)”; “(That he was robbed 2 marks)”; “(He wrote about his wallet 2 marks)”; “(He was very disappointed 2 marks)”. Answer in English or Irish.", permittedMarks: [0,2,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -19857,7 +19845,7 @@ export const CARDS: SecCard[] = [
     questionText: "What were the two people in the queue behind Raffaele doing?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "They were talking loudly and laughing in order to distract him", marks: 6, contextNote: "The scheme also prints, for shorter answers: “(They were talking loudly and laughing 5 marks)”; “(They were talking and laughing 4 marks)”; “(They were messing/playing 3 marks)*”; “(They were talking loudly 3 marks)”; “(They were talking 2 marks)”; “(They were laughing 2 marks)”; “(They were (trying to) distract him 1 mark)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "They were talking loudly and laughing in order to distract him", marks: 6, contextNote: "The scheme also prints, for shorter answers: “(They were talking loudly and laughing 5 marks)”; “(They were talking and laughing 4 marks)”; “(They were messing/playing 3 marks)*”; “(They were talking loudly 3 marks)”; “(They were talking 2 marks)”; “(They were laughing 2 marks)”; “(They were (trying to) distract him 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -20067,7 +20055,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does he say about the weekends?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "You have to go to bed early", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(You have to catch up on sleep 3 marks)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "You have to go to bed early", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(You have to catch up on sleep 3 marks)”. Answer in English or Irish.", permittedMarks: [0,3,4] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -20137,7 +20125,7 @@ export const CARDS: SecCard[] = [
     questionText: "Apart from sport, what other passion does Michele have?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Animals", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(Pets 1 mark)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "Animals", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(Pets 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,4] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -21644,7 +21632,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does Angela say about the train journey to the Amalfi Coast?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "It is longer and more expensive", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(It will take a few hours 1 mark)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "It is longer and more expensive", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(It will take a few hours 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,4] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -22031,7 +22019,7 @@ export const CARDS: SecCard[] = [
     questionText: "How did Sofia get the funding to do her documentary? Give one detail.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Won a prize for young directors/ An Italian-American producer financed it", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(Won a prize for directors 3 marks)”; “(An Italian-American financed it 3 marks)”; “(Won a prize 2 marks)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "Won a prize for young directors/ An Italian-American producer financed it", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(Won a prize for directors 3 marks)”; “(An Italian-American financed it 3 marks)”; “(Won a prize 2 marks)”. Answer in English or Irish.", permittedMarks: [0,2,3,4] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -24119,7 +24107,7 @@ export const CARDS: SecCard[] = [
     questionText: "How often did Simone’s band play when they became better known?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Every weekend/ at weekends", marks: 3, contextNote: "The scheme also prints, for shorter answers: “(Every week 1 mark)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "Every weekend/ at weekends", marks: 3, contextNote: "The scheme also prints, for shorter answers: “(Every week 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,3] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -24154,7 +24142,7 @@ export const CARDS: SecCard[] = [
     questionText: "Where did DJ Linus first hear Simone’s band?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "At a (Mediterranean) music festival", marks: 3, contextNote: "The scheme also prints, for shorter answers: “(At a festival 2 marks)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "At a (Mediterranean) music festival", marks: 3, contextNote: "The scheme also prints, for shorter answers: “(At a festival 2 marks)”. Answer in English or Irish.", permittedMarks: [0,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -25764,7 +25752,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why did Matteo have to cancel his holidays in August?",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "He started a new job", marks: 2, contextNote: "The scheme also prints, for shorter answers: “(His job 1 mark)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "He started a new job", marks: 2, contextNote: "The scheme also prints, for shorter answers: “(His job 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -26119,8 +26107,8 @@ export const CARDS: SecCard[] = [
     questionText: "Give two details about Michela’s job.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "She works in a travel agency (in Dublin)", marks: 3, contextNote: "The scheme also prints, for shorter answers: “(She works in Dublin 1 mark)”; “(She accompanies tourists 2 marks)”. Answer in English or Irish." },
-    { id: "r-2", kind: "point", verbatim: "She organizes excursions/ accompanies Italian tourists", marks: 2 },
+    { id: "r-1", kind: "criterion", verbatim: "She works in a travel agency (in Dublin)", marks: 3, contextNote: "(She works in Dublin 1 mark)\nAnswer in English or Irish.", permittedMarks: [0,1,3] },
+    { id: "r-2", kind: "criterion", verbatim: "She organizes excursions/ accompanies Italian tourists", marks: 2, contextNote: "(She accompanies tourists 2 marks)", permittedMarks: [0,2] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -26295,7 +26283,7 @@ export const CARDS: SecCard[] = [
     questionText: "Mention two types of tours that she would like to offer to tourists.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Tours inspired by famous Irish writers", marks: 3, contextNote: "The scheme also prints, for shorter answers: “(Tours inspired by famous Irish people 1 mark)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "Tours inspired by famous Irish writers", marks: 3, contextNote: "The scheme also prints, for shorter answers: “(Tours inspired by famous Irish people 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,3] },
     { id: "r-2", kind: "point", verbatim: "Bicycle tours", marks: 2 },
     ],
     sourceMaterial: {
@@ -27888,8 +27876,8 @@ export const CARDS: SecCard[] = [
     questionText: "When did Pasquale go to his grandparents’ village? (b) Why?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "(a) — In July", marks: 2, contextNote: "The scheme also prints, for shorter answers: “(Summer 1 mark)”. Answer in English or Irish." },
-    { id: "r-2", kind: "point", verbatim: "(b) — To help organise, a (traditional) music festival", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(Festival 1 mark)”." },
+    { id: "r-1", kind: "criterion", verbatim: "(a) — In July", marks: 2, contextNote: "The scheme also prints, for shorter answers: “(Summer 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,2] },
+    { id: "r-2", kind: "criterion", verbatim: "(b) — To help organise, a (traditional) music festival", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(Festival 1 mark)”.", permittedMarks: [0,1,4] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -29864,7 +29852,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r-1", kind: "point", verbatim: "(a) — Two months", marks: 2, contextNote: "Answer in English or Irish." },
-    { id: "r-2", kind: "point", verbatim: "(b) — To get a good job", marks: 2, contextNote: "The scheme also prints, for shorter answers: “(To get a job 1 mark)”." },
+    { id: "r-2", kind: "criterion", verbatim: "(b) — To get a good job", marks: 2, contextNote: "The scheme also prints, for shorter answers: “(To get a job 1 mark)”.", permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -29899,7 +29887,7 @@ export const CARDS: SecCard[] = [
     questionText: "When did Chiara’s cousin go to Cork? (b) How much did Chiara pay for her flight?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "(a) — Last summer", marks: 2, contextNote: "The scheme also prints, for shorter answers: “(Last year/During the summer holidays 1 mark)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "(a) — Last summer", marks: 2, contextNote: "The scheme also prints, for shorter answers: “(Last year/During the summer holidays 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,2] },
     { id: "r-2", kind: "point", verbatim: "(b) — €90", marks: 2 },
     ],
     sourceMaterial: {
@@ -30006,7 +29994,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why is Carlo in hospital? (b) Where had Marta and Carlo been on Saturday afternoon before going to the hospital?",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "(a) — He hurt his leg", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(He hurt himself 2 marks)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "(a) — He hurt his leg", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(He hurt himself 2 marks)”. Answer in English or Irish.", permittedMarks: [0,2,4] },
     { id: "r-2", kind: "point", verbatim: "(b) — At a football match in the stadium/On the bus", marks: 4 },
     ],
     sourceMaterial: {
@@ -30325,8 +30313,8 @@ export const CARDS: SecCard[] = [
     questionText: "What are the opening hours of the Centre? Monday to Friday: Saturday:",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Monday to Friday: 9am to 8pm", marks: 3, contextNote: "The scheme also prints, for shorter answers: “(9am 1 mark)”; “(10am 1 mark)”. Answer in English or Irish." },
-    { id: "r-2", kind: "point", verbatim: "Saturday: 10am to 1pm", marks: 3 },
+    { id: "r-1", kind: "criterion", verbatim: "Monday to Friday: 9am to 8pm", marks: 3, contextNote: "(9am 1 mark)\nAnswer in English or Irish.", permittedMarks: [0,1,3] },
+    { id: "r-2", kind: "criterion", verbatim: "Saturday: 10am to 1pm", marks: 3, contextNote: "(10am 1 mark)", permittedMarks: [0,1,3] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -31129,8 +31117,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does the job in the first advertisement\ninvolve?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1-1", kind: "point", verbatim: "Making sandwiches", marks: 2, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Preparing food” 1 mark." },
-    { id: "r-1-2", kind: "point", verbatim: "and serving customers", marks: 2 },
+    { id: "r-1-1", kind: "criterion", verbatim: "Making sandwiches and serving customers\n4 marks (2+2)", marks: 4, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Preparing food” 1 mark.", permittedMarks: [0,1,2,4] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -32210,8 +32197,8 @@ export const CARDS: SecCard[] = [
     questionText: "(i) What animals does Anna particularly like? (ii) Who helped Anna to find the job in Rome?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "(i) Cats", marks: 2, contextNote: "The scheme also prints, for shorter answers: “Abandoned animals (1 mark)”; “Aunt/friend (1 mark)”. Answer in English or Irish." },
-    { id: "r-2", kind: "point", verbatim: "(ii) Her aunt’s friend", marks: 3 },
+    { id: "r-1", kind: "criterion", verbatim: "(i) Cats", marks: 2, contextNote: "Abandoned animals (1 mark)\nAnswer in English or Irish.", permittedMarks: [0,1,2] },
+    { id: "r-2", kind: "criterion", verbatim: "(ii) Her aunt’s friend", marks: 3, contextNote: "Aunt/friend (1 mark)", permittedMarks: [0,1,3] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -32353,7 +32340,7 @@ export const CARDS: SecCard[] = [
     questionText: "Where is Rino, the film’s main character, from?",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Naples /Napoli", marks: 2, contextNote: "The scheme also prints, for shorter answers: “From the south (1 mark)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "Naples /Napoli", marks: 2, contextNote: "The scheme also prints, for shorter answers: “From the south (1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -32458,7 +32445,7 @@ export const CARDS: SecCard[] = [
     questionText: "What skill does Alessio like his characters to have?",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Play an instrument", marks: 2, contextNote: "The scheme also prints, for shorter answers: “Musical (1 mark)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "Play an instrument", marks: 2, contextNote: "The scheme also prints, for shorter answers: “Musical (1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-text",

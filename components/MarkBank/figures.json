@@ -10795,8 +10795,8 @@
  },
  "economics-2023-HL-paper-p29-i1": {
   "src": "/exam-figures/economics/markbank/economics-2023-HL-paper-p29-i1.png",
-  "md5": "8cc6cc72f8a25359f865de9f49aac0cb",
-  "alt": "A line chart headed 'Average electricity price charged to Irish households (2020-2022)', y-axis '€ cent per kwh' 0 to 30, x-axis 'Period' with five half-yearly points: 2020 S1 about 23, 2020 S2 about 25, 2021 S1 about 24, 2021 S2 about 28, 2022 S1 about 26.",
+  "md5": "8e81fd18b59fb4e2452408e8846286ba",
+  "alt": "A line chart headed 'Average electricity price charged to Irish households (2020-2022)', y-axis '€ cent per kwh' 0 to 30, x-axis 'Period' with five half-yearly points: 2020 S1 about 23, 2020 S2 about 25, 2021 S1 about 24, 2021 S2 about 28, 2022 S1 about 26. S = Semester. Adapted from seai.",
   "lettersVisible": [],
   "labelMeanings": [],
   "questionRef": "2023 HL Q15",
@@ -29390,8 +29390,8 @@
  },
  "maths-2025-HL-ask-p1-q4-a": {
   "src": "/exam-figures/maths/markbank/maths-2025-HL-ask-p1-q4-a.png",
-  "md5": "df13b9b1362cc8e3f6fa7209e8715788",
-  "alt": "The question as printed on the paper — In this question, i² = −1. (a) Write the complex number (2 + 3ii)/(4−5ii) in the form in the form a + b, where a, b∈ℝ.",
+  "md5": "effc850979c978c7d20a6a9e9944c8bb",
+  "alt": "The question as printed on the paper — Question 4 (30 marks) In this question, i² = −1. (a) Write the complex number (2 + 3i)/(4 − 5i) in the form a + bi, where a, b ∈ ℝ.",
   "lettersVisible": [],
   "labelMeanings": [],
   "questionRef": "2025 HL Paper 1 Q4(a)",
@@ -32470,8 +32470,8 @@
  },
  "maths-2024-HL-ask-p1-q9-b-i": {
   "src": "/exam-figures/maths/markbank/maths-2024-HL-ask-p1-q9-b-i.png",
-  "md5": "4ef7db1d899ad0bee768fa68bf43f43f",
-  "alt": "The question as printed on the paper — A sphere has a radius of R units. The part of the sphere that is cut off by a flat surface is called a “cap”, and has a volume of: CC = (𝜋𝜋 kk²)/3 k² (3R−k) Here, C is the volume of the cap and k is the height of the cap",
+  "md5": "8d6da884bb7afe3d811ddbb70cbe2b6c",
+  "alt": "The question as printed on the paper — Question 9 (50 marks) A sphere has a radius of R units. The part of the sphere that is cut off by a flat surface is called a “cap”, and has a volume of: C = (π k²/3)(3R − k). Here, C is the volume of the cap and k is the height of the cap, with 0 < k ≤ R. (b) A different sphere has a radius of 8 units and a cap with a height of y units, with 0 < y ≤ 8. The volume of this cap is (36π y) units³. (i) Use this, and the expression for C above, to show that: (y/3)(24 − y) = 36. (ii) Multiply out and solve the equation (y/3)(24 − y) = 36 to find the height of this cap.",
   "lettersVisible": [],
   "labelMeanings": [],
   "questionRef": "2024 HL Paper 1 Q9(b)(i), (ii)",
@@ -39738,7 +39738,7 @@
  "chemistry-2024-HL-scheme-q2c-iii": {
   "src": "/exam-figures/chemistry/markbank/chemistry-2024-HL-scheme-q2c-iii.png",
   "md5": "6b486a6d31ffffd3d0ec100251df77e8",
-  "alt": "The marking scheme's own answer to 2024 HL {ref}, as the State Examinations Commission printed it: the full structural formula of propane-1,2,3-triol (glycerol), a chain of three carbon atoms each bearing an O–H group, with every hydrogen drawn.",
+  "alt": "The marking scheme's own answer to 2024 HL Q2(c)(iii), as the State Examinations Commission printed it: the full structural formula of propane-1,2,3-triol (glycerol), a chain of three carbon atoms each bearing an O–H group, with every hydrogen drawn.",
   "solution": true,
   "lettersVisible": [],
   "labelMeanings": [],
@@ -39750,7 +39750,7 @@
  "chemistry-2024-HL-scheme-q6c-i": {
   "src": "/exam-figures/chemistry/markbank/chemistry-2024-HL-scheme-q6c-i.png",
   "md5": "62710676adde9863ae5d554020e71230",
-  "alt": "The marking scheme's own answer to 2024 HL {ref}, as the State Examinations Commission printed it: the full structural formula of methylpropane, a central carbon bonded to three CH₃ groups and one hydrogen, every hydrogen drawn.",
+  "alt": "The marking scheme's own answer to 2024 HL Q6(c)(i), as the State Examinations Commission printed it: the full structural formula of methylpropane, a central carbon bonded to three CH₃ groups and one hydrogen, every hydrogen drawn.",
   "solution": true,
   "lettersVisible": [],
   "labelMeanings": [],
@@ -39762,7 +39762,7 @@
  "chemistry-2024-HL-scheme-q6c-ii": {
   "src": "/exam-figures/chemistry/markbank/chemistry-2024-HL-scheme-q6c-ii.png",
   "md5": "e872db0e894d108c0b18167cd29b3925",
-  "alt": "The marking scheme's own answer to 2024 HL {ref}, as the State Examinations Commission printed it: three names and structures side by side, separated by //: but-1-ene (CH₂=CH–CH₂–CH₃), but-2-ene (CH₃–CH=CH–CH₃) and methylpropene (CH₂=C(CH₃)₂), every hydrogen drawn.",
+  "alt": "The marking scheme's own answer to 2024 HL Q6(c)(ii), as the State Examinations Commission printed it: three names and structures side by side, separated by //: but-1-ene (CH₂=CH–CH₂–CH₃), but-2-ene (CH₃–CH=CH–CH₃) and methylpropene (CH₂=C(CH₃)₂), every hydrogen drawn.",
   "solution": true,
   "lettersVisible": [],
   "labelMeanings": [],
@@ -39774,7 +39774,7 @@
  "chemistry-2024-HL-scheme-q7a-ii": {
   "src": "/exam-figures/chemistry/markbank/chemistry-2024-HL-scheme-q7a-ii.png",
   "md5": "b80faf16327f505d4459982427b3874d",
-  "alt": "The marking scheme's own answer to 2024 HL {ref}, as the State Examinations Commission printed it: the Kc expression set as a fraction, [H₂] [CO₂] over [H₂O][CO].",
+  "alt": "The marking scheme's own answer to 2024 HL Q7(a)(ii), as the State Examinations Commission printed it: the Kc expression set as a fraction, [H₂] [CO₂] over [H₂O][CO].",
   "solution": true,
   "lettersVisible": [],
   "labelMeanings": [],
@@ -39786,7 +39786,7 @@
  "chemistry-2024-HL-scheme-q7b-ii": {
   "src": "/exam-figures/chemistry/markbank/chemistry-2024-HL-scheme-q7b-ii.png",
   "md5": "1997b4ef8a91ab6bb9992ddd15bac201",
-  "alt": "The marking scheme's own answer to 2024 HL {ref}, as the State Examinations Commission printed it: a table under the equation H₂O(g) + CO(g) ⇌ H₂(g) + CO₂(g): initially 2.5, 2.5, 0, 0; at equilibrium 2.5 – x, 2.5 – x, x, x.",
+  "alt": "The marking scheme's own answer to 2024 HL Q7(b)(ii), as the State Examinations Commission printed it: a table under the equation H₂O(g) + CO(g) ⇌ H₂(g) + CO₂(g): initially 2.5, 2.5, 0, 0; at equilibrium 2.5 – x, 2.5 – x, x, x.",
   "solution": true,
   "lettersVisible": [],
   "labelMeanings": [],
@@ -39798,7 +39798,7 @@
  "chemistry-2024-HL-scheme-q8c-iii": {
   "src": "/exam-figures/chemistry/markbank/chemistry-2024-HL-scheme-q8c-iii.png",
   "md5": "2758dbadd02163cb4c76e9d7e1567e86",
-  "alt": "The marking scheme's own answer to 2024 HL {ref}, as the State Examinations Commission printed it: the full structural formula of 1,2-dichloroethane, Cl–CH₂–CH₂–Cl, every hydrogen drawn.",
+  "alt": "The marking scheme's own answer to 2024 HL Q8(c)(iii), as the State Examinations Commission printed it: the full structural formula of 1,2-dichloroethane, Cl–CH₂–CH₂–Cl, every hydrogen drawn.",
   "solution": true,
   "lettersVisible": [],
   "labelMeanings": [],
@@ -39810,7 +39810,7 @@
  "chemistry-2024-HL-scheme-q8c-iv": {
   "src": "/exam-figures/chemistry/markbank/chemistry-2024-HL-scheme-q8c-iv.png",
   "md5": "5249dc7bb9a3fe7f29137cca8482032e",
-  "alt": "The marking scheme's own answer to 2024 HL {ref}, as the State Examinations Commission printed it: the full structural formula of chloroethene, a C=C double bond with a chlorine and a hydrogen on one carbon and two hydrogens on the other.",
+  "alt": "The marking scheme's own answer to 2024 HL Q8(c)(iv), as the State Examinations Commission printed it: the full structural formula of chloroethene, a C=C double bond with a chlorine and a hydrogen on one carbon and two hydrogens on the other.",
   "solution": true,
   "lettersVisible": [],
   "labelMeanings": [],
@@ -39822,7 +39822,7 @@
  "chemistry-2024-HL-scheme-q8c-v": {
   "src": "/exam-figures/chemistry/markbank/chemistry-2024-HL-scheme-q8c-v.png",
   "md5": "7a608f0333e3c937ff367abcaaf21b9b",
-  "alt": "The marking scheme's own answer to 2024 HL {ref}, as the State Examinations Commission printed it: two repeating units of PVC drawn as a chain of four carbon atoms with a Cl on the first and third and hydrogens elsewhere, then, after a solidus, the alternative of one repeating unit in brackets with the subscript 2.",
+  "alt": "The marking scheme's own answer to 2024 HL Q8(c)(v), as the State Examinations Commission printed it: two repeating units of PVC drawn as a chain of four carbon atoms with a Cl on the first and third and hydrogens elsewhere, then, after a solidus, the alternative of one repeating unit in brackets with the subscript 2.",
   "solution": true,
   "lettersVisible": [],
   "labelMeanings": [],
@@ -39834,7 +39834,7 @@
  "chemistry-2024-HL-scheme-q11a-i": {
   "src": "/exam-figures/chemistry/markbank/chemistry-2024-HL-scheme-q11a-i.png",
   "md5": "21933a7bed0fbe253139572d1f822fe6",
-  "alt": "The marking scheme's own answer to 2024 HL {ref}, as the State Examinations Commission printed it: a dot and cross diagram of BF₃: boron in the centre sharing one electron pair with each of three fluorine atoms (one dot and one cross per bond), each fluorine carrying three lone pairs.",
+  "alt": "The marking scheme's own answer to 2024 HL Q11(a)(i), as the State Examinations Commission printed it: a dot and cross diagram of BF₃: boron in the centre sharing one electron pair with each of three fluorine atoms (one dot and one cross per bond), each fluorine carrying three lone pairs.",
   "solution": true,
   "lettersVisible": [],
   "labelMeanings": [],
@@ -151129,5 +151129,89 @@
   "year": 2014,
   "level": "foundation",
   "attribution": "SEC Leaving Certificate Mathematics 2014 Foundation Level — © State Examinations Commission"
+ },
+ "chemistry-2025-HL-scheme-q3a-i": {
+  "src": "/exam-figures/chemistry/markbank/chemistry-2025-HL-scheme-q3a-i.png",
+  "md5": "cbc95280201e2f123ae1da3d34ad228b",
+  "alt": "Chemistry 2025 HL Q3(a)(i) · Marking Scheme · volume of oxygen (cm³) — time (minutes)",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2025 HL Q3(a)(i)",
+  "year": 2025,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Chemistry 2025 Higher Level — © State Examinations Commission"
+ },
+ "chemistry-2024-HL-scheme-q3b-ii": {
+  "src": "/exam-figures/chemistry/markbank/chemistry-2024-HL-scheme-q3b-ii.png",
+  "md5": "6392502bdcd880ecddca40eeebbe9e94",
+  "alt": "Chemistry 2024 HL Q3(b)(ii) · Marking Scheme · rate (s⁻¹) — concentration (M)",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 HL Q3(b)(ii)",
+  "year": 2024,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Chemistry 2024 Higher Level — © State Examinations Commission"
+ },
+ "chemistry-2023-HL-scheme-q2a-i": {
+  "src": "/exam-figures/chemistry/markbank/chemistry-2023-HL-scheme-q2a-i.png",
+  "md5": "6cf3ee315113dcd9a428168237e80344",
+  "alt": "Chemistry 2023 HL Q2(a)(i) · Marking Scheme · water (H₂O) (3) · calcium carbide (CaC₂) (3) · correct arrangement of apparatus (3)",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 HL Q2(a)(i)",
+  "year": 2023,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Chemistry 2023 Higher Level — © State Examinations Commission"
+ },
+ "chemistry-2023-HL-deferred-scheme-q3c-i": {
+  "src": "/exam-figures/chemistry/markbank/chemistry-2023-HL-deferred-scheme-q3c-i.png",
+  "md5": "857b8552e578d890aae062f3f02cb8d6",
+  "alt": "Chemistry 2023 HL Q3(c)(i) — Deferred sitting · Marking Scheme · Volume (cm³) — Time (seconds)",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 HL Q3(c)(i) — Deferred sitting",
+  "year": 2023,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Chemistry 2023 Higher Level — © State Examinations Commission"
+ },
+ "chemistry-2025-OL-scheme-q3b-i": {
+  "src": "/exam-figures/chemistry/markbank/chemistry-2025-OL-scheme-q3b-i.png",
+  "md5": "4c60747743522d6060566c302beee27f",
+  "alt": "Chemistry 2025 OL Q3(b)(i) · Marking Scheme · Rate of reaction (1/minute) — Concentration (M)",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2025 OL Q3(b)(i)",
+  "year": 2025,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Chemistry 2025 Ordinary Level — © State Examinations Commission"
+ },
+ "chemistry-2024-OL-scheme-q7a-ii": {
+  "src": "/exam-figures/chemistry/markbank/chemistry-2024-OL-scheme-q7a-ii.png",
+  "md5": "cf28c2f518d2e251a4b1b93200d12262",
+  "alt": "Chemistry 2024 OL Q7(a)(ii) · Marking Scheme · Volume of O₂ (cm³) — Time (minutes)",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 OL Q7(a)(ii)",
+  "year": 2024,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Chemistry 2024 Ordinary Level — © State Examinations Commission"
+ },
+ "chemistry-2022-OL-deferred-scheme-q6c-i": {
+  "src": "/exam-figures/chemistry/markbank/chemistry-2022-OL-deferred-scheme-q6c-i.png",
+  "md5": "08ce58bfc8b52c94277b4b4f0a65b522",
+  "alt": "Chemistry 2022 OL Q6(c)(i) — Deferred sitting · Marking Scheme · [Hs and Cs need not be explicitly shown.]",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2022 OL Q6(c)(i) — Deferred sitting",
+  "year": 2022,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Chemistry 2022 Ordinary Level — © State Examinations Commission"
  }
 }

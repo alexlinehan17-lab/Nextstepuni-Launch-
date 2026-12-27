@@ -109,7 +109,7 @@
   },
   "bulgarian": {
     "cards": 219,
-    "contentHash": "1e12301fc6408657",
+    "contentHash": "4497fcf38a3702b0",
     "coveragePct": 100.0,
     "covered": 219,
     "excluded": 0,
@@ -139,7 +139,7 @@
   },
   "chemistry": {
     "cards": 3655,
-    "contentHash": "8327efbc9c0aafc6",
+    "contentHash": "1dfec5a96085f759",
     "coveragePct": 100.0,
     "covered": 3800,
     "excluded": 0,
@@ -154,7 +154,7 @@
   },
   "classical-studies": {
     "cards": 1032,
-    "contentHash": "6d3d1b94199ec501",
+    "contentHash": "6a43de5fc4ed3659",
     "coveragePct": 41.4,
     "covered": 1066,
     "excluded": 9,
@@ -214,7 +214,7 @@
   },
   "czech": {
     "cards": 155,
-    "contentHash": "fc10271ad3f1f686",
+    "contentHash": "bc37c3afe6ba4a7a",
     "coveragePct": 100.0,
     "covered": 219,
     "excluded": 0,
@@ -229,7 +229,7 @@
   },
   "danish": {
     "cards": 126,
-    "contentHash": "c450bea35e4cf9a2",
+    "contentHash": "58239c10130cde24",
     "coveragePct": 100.0,
     "covered": 126,
     "excluded": 0,
@@ -274,7 +274,7 @@
   },
   "economics": {
     "cards": 2297,
-    "contentHash": "09ed7f3697cae4f3",
+    "contentHash": "677d4abb0da0791f",
     "coveragePct": 100.0,
     "covered": 2268,
     "excluded": 0,
@@ -349,7 +349,7 @@
   },
   "french": {
     "cards": 2286,
-    "contentHash": "d5826527b9f09328",
+    "contentHash": "8c53b7777e17b8bc",
     "coveragePct": 95.9,
     "covered": 2012,
     "excluded": 0,
@@ -379,7 +379,7 @@
   },
   "german": {
     "cards": 1776,
-    "contentHash": "f7c5130ac8ec817c",
+    "contentHash": "6784af29925c8cc7",
     "coveragePct": 100.0,
     "covered": 1742,
     "excluded": 0,
@@ -469,7 +469,7 @@
   },
   "italian": {
     "cards": 2181,
-    "contentHash": "e7f3316973f2ebaf",
+    "contentHash": "79b2049544eccc88",
     "coveragePct": 100.0,
     "covered": 2270,
     "excluded": 0,
@@ -679,7 +679,7 @@
   },
   "jc-irish-t1": {
     "cards": 285,
-    "contentHash": "7137dc8cb373bc52",
+    "contentHash": "19a7f908ab5c6781",
     "coveragePct": 100.0,
     "covered": 317,
     "excluded": 0,
@@ -769,7 +769,7 @@
   },
   "jc-science": {
     "cards": 369,
-    "contentHash": "31919749c3268bdd",
+    "contentHash": "e171f3fc7a78484f",
     "coveragePct": 100.0,
     "covered": 440,
     "excluded": 0,
@@ -859,7 +859,7 @@
   },
   "lithuanian": {
     "cards": 775,
-    "contentHash": "d49b7296eaa63f68",
+    "contentHash": "9680ee243786756f",
     "coveragePct": 100.0,
     "covered": 775,
     "excluded": 0,
@@ -904,7 +904,7 @@
   },
   "maths": {
     "cards": 5188,
-    "contentHash": "3d91c84b2e247277",
+    "contentHash": "a0fc5c9e82151ca2",
     "coveragePct": 100.0,
     "covered": 5702,
     "excluded": 0,
@@ -994,7 +994,7 @@
   },
   "polish": {
     "cards": 805,
-    "contentHash": "84e0dbb540a3ee24",
+    "contentHash": "42d6d4f60e664a4b",
     "coveragePct": 100.0,
     "covered": 823,
     "excluded": 0,
@@ -1024,7 +1024,7 @@
   },
   "portuguese": {
     "cards": 744,
-    "contentHash": "c462bfae3420e766",
+    "contentHash": "4b2981d285c08db8",
     "coveragePct": 100.0,
     "covered": 744,
     "excluded": 0,
@@ -1054,7 +1054,7 @@
   },
   "romanian": {
     "cards": 187,
-    "contentHash": "d28a11174e022701",
+    "contentHash": "b378487845fabeb9",
     "coveragePct": 100.0,
     "covered": 215,
     "excluded": 0,
@@ -1069,7 +1069,7 @@
   },
   "russian": {
     "cards": 1495,
-    "contentHash": "46c9d7b9104b45bc",
+    "contentHash": "b6875b8e756cdd5e",
     "coveragePct": 100.0,
     "covered": 1496,
     "excluded": 0,
@@ -1084,7 +1084,7 @@
   },
   "slovakian": {
     "cards": 206,
-    "contentHash": "6841395223d3bbc9",
+    "contentHash": "6e5a3103c768d7e4",
     "coveragePct": 100.0,
     "covered": 206,
     "excluded": 0,
@@ -1114,7 +1114,7 @@
   },
   "spanish": {
     "cards": 2268,
-    "contentHash": "ccdbad54cf38c83f",
+    "contentHash": "e6c54fb0f489eecd",
     "coveragePct": 100.0,
     "covered": 2289,
     "excluded": 0,
@@ -1129,7 +1129,7 @@
   },
   "swedish": {
     "cards": 191,
-    "contentHash": "e51b890da1435dc3",
+    "contentHash": "8c6f2da2e92a6105",
     "coveragePct": 100.0,
     "covered": 191,
     "excluded": 0,

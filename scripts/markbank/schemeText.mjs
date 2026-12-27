@@ -537,9 +537,10 @@ export const rangeLabelFault = (band) => {
 const YEAR_LINE = /^(?:19|20)\d\d$/;
 
 export const comparableScheme = (raw) => {
-  const sourceLines = raw.replace(MARKS_CELL, ' ').replace(PAGE_MARKER, ' ').replace(PAGE_FOOTER, ' ')
+  const textLines = (value) => value.replace(MARKS_CELL, ' ').replace(PAGE_MARKER, ' ').replace(PAGE_FOOTER, ' ')
     .replace(JC_ENGLISH_FOOTER, ' ')
     .split('\n');
+  const sourceLines = textLines(raw);
   // A consecutive run of numeric-only lines can itself be the answer: the
   // 2025 OL flowchart outputs 0, 2, 4, 6, 8, 10, one value per scheme line.
   // Single numeric lines remain excluded as ambiguous mark/page cells. Requiring
@@ -556,10 +557,19 @@ export const comparableScheme = (raw) => {
   }
   if (numericRun.length >= 2) numericRuns.push(normalise(numericRun.join(' ')));
   const yearLines = sourceLines.map((l) => l.trim()).filter((l) => YEAR_LINE.test(l));
-  const lines = sourceLines.filter((l) => !MARKS_ONLY.test(l) && !LABEL_ONLY.test(l));
+  const content = (values) => values.filter((l) => !MARKS_ONLY.test(l) && !LABEL_ONLY.test(l));
+  const lines = content(sourceLines);
   const joined = lines.join(' ');
   const whole = normalise(joined);
+  // Portuguese 2015 HL II continues on p4 across a footer with a control
+  // character attached to its folio. 2022 OL A3(g) puts "Any two lines"
+  // in the scoring column beside four rows of Year / Place / Medal. Keep
+  // the normal reading too, including the complete selection rule.
+  const layout = raw
+    .replace(/^\d+\x03\n\x03\n\n(?=## Page \d+\n\n\x03\n)/gm, '')
+    .replace(/(⟨6 marks: 6 x 1 marks⟩\n[^\n]+) Any two lines$/gm, '$1');
   return [
+    ...(layout === raw ? [] : [normalise(content(textLines(layout)).join(' '))]),
     whole,
     normalise(lines.map((l) => l.replace(LEADING_LABEL, '')).join(' ')),
     whole.replace(DEGREE_O, '$1c'),

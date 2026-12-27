@@ -10,8 +10,12 @@ page-choices.json maps a card id to
       diagram's label). A hole is blank paper on the card; nothing is drawn in its place;
   {"add": [[page, x0, y0, x1, y1]]}       a picture on another page, shown with the cut the rules make;
 "contextOnly": true keeps the typed question when a region holds its stimulus alone, even if the same
-words occur there. Supply each with "why", and "source" when it is not the card's first source. This file is written by hand from the paper;
-the cut files are still generated from it by build.py.
+words occur there. For hand-measured regions showing the complete printed question, "retellings" may
+list the exact sorted words absent from the PDF text layer after checking them against the paper. These
+can be typed descriptions of illustrations, or words the PDF encodes incorrectly. The exception applies
+only to that one card and only to that difference. Give the reason in "why".
+Supply each choice with "why", and "source" when it is not the card's first source. This file is written
+by hand from the paper. The cut files are still generated from it by build.py.
 """
 import json, os
 

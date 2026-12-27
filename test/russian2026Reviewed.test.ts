@@ -134,3 +134,10 @@ describe('Russian 2026 Higher independent source review', () => {
     }
   });
 });
+
+it('keeps the printed July date without warning of a discrepancy with the transcript', () => {
+  const card = get('l4-1-i');
+  if (!isRubricCard(card) || card.rubric.system !== 'language-points') throw new Error('Missing date task');
+  expect(card.rubric.groups[0].rows[0].text).toBe('she was born 7th July 1939');
+  expect(card.rubric.markingGuideNote).toBe('');
+});

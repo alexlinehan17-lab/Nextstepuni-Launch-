@@ -15,7 +15,7 @@ describe('Mark Bank advertised card totals', () => {
       const cards = await loadCards(subjectId, level);
       expect(deckSize(subjectId, level), `${subjectId}/${level}`).toBe(cards.length);
     }
-  });
+  }, 180_000); // A cold run imports all 124 decks and their picture maps.
 
   it('uses the exact legacy identities and excludes the superseded Biology question', async () => {
     const identities = JSON.parse(readFileSync('scripts/markbank/biology-legacy-identities.json', 'utf8')) as Array<{ id: string; level: string; questionRef: string }>;

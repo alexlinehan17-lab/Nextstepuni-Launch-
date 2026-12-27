@@ -9,8 +9,11 @@
  * resolves to left to right exactly as before. The text and order of every line are unchanged.
  */
 
-import { describe, expect, it } from 'vitest';
-import { render } from '@testing-library/react';
+import { describe, expect, it, vi } from 'vitest';
+import { fireEvent, render } from '@testing-library/react';
+import { FRENCH_LISTENING_CARDS } from '../components/MarkBank/cards/french/listening';
+import { FRENCH_READING_CARDS } from '../components/MarkBank/cards/french/reading';
+import { frenchRowScoreId } from '../components/MarkBank/frenchRubric';
 import FrenchRubricPanel from '../components/MarkBank/FrenchRubricPanel';
 import { CARDS as GERMAN_HIGHER } from '../components/MarkBank/cards/german/higher';
 import type { FrenchRubric, SecRubricCard } from '../types/markBank';
@@ -80,5 +83,26 @@ describe('marking-grid panel: each scheme line takes its own direction', () => {
       if (el.closest('.mb-french-lower')) continue;
       expect(resolved(el.textContent ?? '')).not.toBe('rtl');
     }
+  });
+});
+
+describe('French printed deductions', () => {
+  it('associates the deduction with the selected listening detail', () => {
+    const card = FRENCH_LISTENING_CARDS.find(c => c.id === 'fr-2011-hl-listening-ld-q3') as GridCard;
+    const onScore = vi.fn();
+    const { getByRole } = render(
+      <FrenchRubricPanel card={card} scores={{ [frenchRowScoreId('r2')]: 1 }} onScore={onScore} />,
+    );
+    fireEvent.click(getByRole('button', { name: /Incorrect number/ }));
+    expect(onScore).toHaveBeenCalledWith('french:row:r2:deduction-1', 1);
+  });
+
+  it('offers the three printed penalties and records the number of excess words', () => {
+    const card = FRENCH_READING_CARDS.find(c => c.id === 'fr-2011-ol-reading-a4-q4') as GridCard;
+    const onScore = vi.fn();
+    const { getByRole, queryByRole } = render(<FrenchRubricPanel card={card} scores={{}} onScore={onScore} />);
+    fireEvent.click(getByRole('button', { name: /Claim -2 marks for Deduct/ }));
+    expect(onScore).toHaveBeenCalledWith('french:row:deduction-1', 2);
+    expect(queryByRole('button', { name: /Claim -4 marks/ })).toBeNull();
   });
 });

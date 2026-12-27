@@ -236,7 +236,17 @@ def printed_words(card, pieces, typed=('questionText', 'stem')):
                     got |= words_of(word[4])
         doc.close()
     want = set().union(*(words_of(card.get(field)) for field in typed))
-    return bool(want & got) and not (want - got - RETELLING)
+    missing = want - got - RETELLING
+    if not (want & got) or not missing:
+        return bool(want & got)
+    # A hand-measured, complete question can also contain words inside a picture
+    # or a broken PDF text layer. Accept only the exact difference checked against
+    # this card's print. A different set of missing words keeps the typed question.
+    from choices import PAGE_CHOICES
+    choice = PAGE_CHOICES.get(card.get('id')) or {}
+    return (len(pieces) == 1 and pieces[0][1] == choice.get('regions')
+            and not choice.get('contextOnly') and sorted(missing) == choice.get('retellings'))
+
 
 
 def clear_turn_over(path, regions):

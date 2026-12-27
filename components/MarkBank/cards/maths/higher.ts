@@ -12059,8 +12059,8 @@ export const CARDS: SecCard[] = [
     questionFigure: {
           "candId": "maths-2024-HL-ask-p1-q9-b-i",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-ask-p1-q9-b-i.png",
-          "srcHash": "4ef7db1d899ad0bee768fa68bf43f43f",
-          "alt": "The question as printed on the paper — A sphere has a radius of R units. The part of the sphere that is cut off by a flat surface is called a “cap”, and has a volume of: CC = (𝜋 kk²)/3 k² (3R−k) Here, C is the volume of the cap and k is the height of the… Full card prompt: A sphere has a radius of R units. The part of the sphere that is cut off by a flat surface is called a “cap”, and has a volume of: C = (πk²/3)(3R − k). Here, C is the volume of the cap and k is the height of the cap, with 0 < k ≤ R. A different sphere has a radius of 8 units and a cap with a height of y units, with 0 < y ≤ 8. The volume of this cap is (36πy) units³. (i) Use this, and the expression for C above, to show that: (y/3)(24 − y) = 36. (ii) Multiply out and solve the equation (y/3)(24 − y) = 36 to find the height of this cap.",
+          "srcHash": "8d6da884bb7afe3d811ddbb70cbe2b6c",
+          "alt": "The question as printed on the paper — Question 9 (50 marks) A sphere has a radius of R units. The part of the sphere that is cut off by a flat surface is called a “cap”, and has a volume of: C = (π k²/3)(3R − k). Here, C is the volume of the cap and k is the height of the cap, with 0 < k ≤ R. (b) A different sphere has a radius of 8 units and a cap with a height of y units, with 0 < y ≤ 8. The volume of this cap is (36π y) units³. (i) Use this, and the expression for C above, to show that: (y/3)(24 − y) = 36. (ii) Multiply out and solve the equation (y/3)(24 − y) = 36 to find the height of this cap.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission"
     },
@@ -14544,8 +14544,8 @@ export const CARDS: SecCard[] = [
     questionFigure: {
           "candId": "maths-2025-HL-ask-p1-q4-a",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-ask-p1-q4-a.png",
-          "srcHash": "df13b9b1362cc8e3f6fa7209e8715788",
-          "alt": "The question as printed on the paper — In this question, i² = −1. (a) Write the complex number (2 + 3ii)/(4−5ii) in the form in the form a + b, where a, b∈ℝ.",
+          "srcHash": "effc850979c978c7d20a6a9e9944c8bb",
+          "alt": "The question as printed on the paper — Question 4 (30 marks) In this question, i² = −1. (a) Write the complex number (2 + 3i)/(4 − 5i) in the form a + bi, where a, b ∈ ℝ.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission"
     },

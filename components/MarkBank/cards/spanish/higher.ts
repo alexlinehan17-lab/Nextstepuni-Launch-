@@ -2315,7 +2315,7 @@ export const CARDS: SecCard[] = [
                 "1 mark: Very small part of communicative intention conveyed.",
                 "0 marks: No communication of message.",
                 "Extra Notes:",
-                "1a) Letter / Email:",
+                "Letter / Email:",
                 "• Correct formal layout for letter/ email is expected.",
                 "• Correct register is required for full marks.",
                 "• Letter / email can be loosely based on the suggestions given.",
@@ -2426,11 +2426,7 @@ export const CARDS: SecCard[] = [
                       "guidance": []
                 }
           ],
-          "markingGuideNote": "TOTAL MARKS: 50 Candidates are required to attempt:- Either 1 (a) or 1 (b) AND Either 2 (a) or 2 (b)\nShould a candidate answer parts (a) and (b) of Question 1 or Question 2 in error, both must be corrected and marks awarded only for the higher scoring of the two.",
-          "practiceNotes": [
-                "Write your answer in Spanish, then place it on the published grid. You are marked on this task alone, and where it asks you to choose statements, turns or points, on the ones you chose.",
-                "Mark each point you wrote on its own against the scheme's ladder above."
-          ]
+          "markingGuideNote": "TOTAL MARKS: 50 Candidates are required to attempt:- Either 1 (a) or 1 (b) AND Either 2 (a) or 2 (b)\nShould a candidate answer parts (a) and (b) of Question 1 or Question 2 in error, both must be corrected and marks awarded only for the higher scoring of the two."
     },
     sourceMaterial: {
           "kind": "source-text",
@@ -2492,11 +2488,7 @@ export const CARDS: SecCard[] = [
                       "guidance": []
                 }
           ],
-          "markingGuideNote": "TOTAL MARKS: 50 Candidates are required to attempt:- Either 1 (a) or 1 (b) AND Either 2 (a) or 2 (b)\nShould a candidate answer parts (a) and (b) of Question 1 or Question 2 in error, both must be corrected and marks awarded only for the higher scoring of the two.",
-          "practiceNotes": [
-                "Write your answer in Spanish, then place it on the published grid. You are marked on this task alone, and where it asks you to choose statements, turns or points, on the ones you chose.",
-                "Mark each point you wrote on its own against the scheme's ladder above."
-          ]
+          "markingGuideNote": "TOTAL MARKS: 50 Candidates are required to attempt:- Either 1 (a) or 1 (b) AND Either 2 (a) or 2 (b)\nShould a candidate answer parts (a) and (b) of Question 1 or Question 2 in error, both must be corrected and marks awarded only for the higher scoring of the two."
     },
     sourceMaterial: {
           "kind": "source-text",
@@ -4692,7 +4684,7 @@ export const CARDS: SecCard[] = [
                 "1 mark: Very small part of communicative intention conveyed.",
                 "0 marks: No communication of message.",
                 "Extra Notes:",
-                "1a) Letter / Email:",
+                "Letter / Email:",
                 "• Correct formal layout for letter/ email is expected.",
                 "• Correct register is required for full marks.",
                 "• Letter / email can be loosely based on the suggestions given.",
@@ -4802,11 +4794,7 @@ export const CARDS: SecCard[] = [
                       "guidance": []
                 }
           ],
-          "markingGuideNote": "TOTAL MARKS: 50 Candidates are required to attempt:- Either 1 (a) or 1 (b) AND Either 2 (a) or 2 (b)\nShould a candidate answer parts (a) and (b) of Question 1 or Question 2 in error, both must be corrected and marks awarded only for the higher scoring of the two.",
-          "practiceNotes": [
-                "Write your answer in Spanish, then place it on the published grid. You are marked on this task alone, and where it asks you to choose statements, turns or points, on the ones you chose.",
-                "Mark each point you wrote on its own against the scheme's ladder above."
-          ]
+          "markingGuideNote": "TOTAL MARKS: 50 Candidates are required to attempt:- Either 1 (a) or 1 (b) AND Either 2 (a) or 2 (b)\nShould a candidate answer parts (a) and (b) of Question 1 or Question 2 in error, both must be corrected and marks awarded only for the higher scoring of the two."
     },
     sourceMaterial: {
           "kind": "source-text",
@@ -4867,11 +4855,7 @@ export const CARDS: SecCard[] = [
                       "guidance": []
                 }
           ],
-          "markingGuideNote": "TOTAL MARKS: 50 Candidates are required to attempt:- Either 1 (a) or 1 (b) AND Either 2 (a) or 2 (b)\nShould a candidate answer parts (a) and (b) of Question 1 or Question 2 in error, both must be corrected and marks awarded only for the higher scoring of the two.",
-          "practiceNotes": [
-                "Write your answer in Spanish, then place it on the published grid. You are marked on this task alone, and where it asks you to choose statements, turns or points, on the ones you chose.",
-                "Mark each point you wrote on its own against the scheme's ladder above."
-          ]
+          "markingGuideNote": "TOTAL MARKS: 50 Candidates are required to attempt:- Either 1 (a) or 1 (b) AND Either 2 (a) or 2 (b)\nShould a candidate answer parts (a) and (b) of Question 1 or Question 2 in error, both must be corrected and marks awarded only for the higher scoring of the two."
     },
     sourceMaterial: {
           "kind": "source-text",
@@ -7137,7 +7121,7 @@ export const CARDS: SecCard[] = [
                 "1 mark: Very small part of communicative intention conveyed.",
                 "0 marks: No communication of message.",
                 "Extra Notes:",
-                "1a) Letter / Email:",
+                "Letter / Email:",
                 "• Correct formal layout for letter/ email is expected.",
                 "• Correct register is required for full marks.",
                 "• Letter / email can be loosely based on the suggestions given.",
@@ -7247,11 +7231,7 @@ export const CARDS: SecCard[] = [
                       "guidance": []
                 }
           ],
-          "markingGuideNote": "TOTAL MARKS: 50 Candidates are required to attempt:- Either 1 (a) or 1 (b) AND Either 2 (a) or 2 (b)\nShould a candidate answer parts (a) and (b) of Question 1 or Question 2 in error, both must be corrected and marks awarded only for the higher scoring of the two.",
-          "practiceNotes": [
-                "Write your answer in Spanish, then place it on the published grid. You are marked on this task alone, and where it asks you to choose statements, turns or points, on the ones you chose.",
-                "Mark each point you wrote on its own against the scheme's ladder above."
-          ]
+          "markingGuideNote": "TOTAL MARKS: 50 Candidates are required to attempt:- Either 1 (a) or 1 (b) AND Either 2 (a) or 2 (b)\nShould a candidate answer parts (a) and (b) of Question 1 or Question 2 in error, both must be corrected and marks awarded only for the higher scoring of the two."
     },
     sourceMaterial: {
           "kind": "source-text",
@@ -7312,11 +7292,7 @@ export const CARDS: SecCard[] = [
                       "guidance": []
                 }
           ],
-          "markingGuideNote": "TOTAL MARKS: 50 Candidates are required to attempt:- Either 1 (a) or 1 (b) AND Either 2 (a) or 2 (b)\nShould a candidate answer parts (a) and (b) of Question 1 or Question 2 in error, both must be corrected and marks awarded only for the higher scoring of the two.",
-          "practiceNotes": [
-                "Write your answer in Spanish, then place it on the published grid. You are marked on this task alone, and where it asks you to choose statements, turns or points, on the ones you chose.",
-                "Mark each point you wrote on its own against the scheme's ladder above."
-          ]
+          "markingGuideNote": "TOTAL MARKS: 50 Candidates are required to attempt:- Either 1 (a) or 1 (b) AND Either 2 (a) or 2 (b)\nShould a candidate answer parts (a) and (b) of Question 1 or Question 2 in error, both must be corrected and marks awarded only for the higher scoring of the two."
     },
     sourceMaterial: {
           "kind": "source-text",
@@ -9579,7 +9555,7 @@ export const CARDS: SecCard[] = [
                 "1 mark: Very small part of communicative intention conveyed.",
                 "0 marks: No communication of message.",
                 "Extra Notes:",
-                "1a) Letter / Email:",
+                "Letter / Email:",
                 "• Correct formal layout for letter/ email is expected.",
                 "• Correct register is required for full marks.",
                 "• Letter / email can be loosely based on the suggestions given.",
@@ -9689,11 +9665,7 @@ export const CARDS: SecCard[] = [
                       "guidance": []
                 }
           ],
-          "markingGuideNote": "TOTAL MARKS: 50 Candidates are required to attempt:- Either 1 (a) or 1 (b) AND Either 2 (a) or 2 (b)\nShould a candidate answer parts (a) and (b) of Question 1 or Question 2 in error, both must be corrected and marks awarded only for the higher scoring of the two.",
-          "practiceNotes": [
-                "Write your answer in Spanish, then place it on the published grid. You are marked on this task alone, and where it asks you to choose statements, turns or points, on the ones you chose.",
-                "Mark each point you wrote on its own against the scheme's ladder above."
-          ]
+          "markingGuideNote": "TOTAL MARKS: 50 Candidates are required to attempt:- Either 1 (a) or 1 (b) AND Either 2 (a) or 2 (b)\nShould a candidate answer parts (a) and (b) of Question 1 or Question 2 in error, both must be corrected and marks awarded only for the higher scoring of the two."
     },
     sourceMaterial: {
           "kind": "source-text",
@@ -9754,11 +9726,7 @@ export const CARDS: SecCard[] = [
                       "guidance": []
                 }
           ],
-          "markingGuideNote": "TOTAL MARKS: 50 Candidates are required to attempt:- Either 1 (a) or 1 (b) AND Either 2 (a) or 2 (b)\nShould a candidate answer parts (a) and (b) of Question 1 or Question 2 in error, both must be corrected and marks awarded only for the higher scoring of the two.",
-          "practiceNotes": [
-                "Write your answer in Spanish, then place it on the published grid. You are marked on this task alone, and where it asks you to choose statements, turns or points, on the ones you chose.",
-                "Mark each point you wrote on its own against the scheme's ladder above."
-          ]
+          "markingGuideNote": "TOTAL MARKS: 50 Candidates are required to attempt:- Either 1 (a) or 1 (b) AND Either 2 (a) or 2 (b)\nShould a candidate answer parts (a) and (b) of Question 1 or Question 2 in error, both must be corrected and marks awarded only for the higher scoring of the two."
     },
     sourceMaterial: {
           "kind": "source-text",
@@ -10967,7 +10935,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe the alien’s impression of Barcelona.\nYou may not support your answer by reference to the extract on this examination paper.\n(Answer in ENGLISH)\nN.B. WRITE THE ANSWERS TO QUESTION 5 ON PAGE 14.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 12, contextNote: "The scheme prints no answer for this ask. In its place it prints “for any 4 relevant points” and “There are lots of people” and “It is jumbled and irrational in design” and “The streets are dangerous” and “They are always digging up the roads” and “The density of the traffic is serious” and “Barcelona is too hilly. He suggest a system of bicycles to ease the traffic” and “It seems to be the fashion to build more downwards than upwards” and “Full of varied specimens of the human race.” and “Difference between rich and poor,” and “Rushed lifestyle,” and “Any other relevant point is admissible.”, under the tariff “3+3+3+3 = 12 marks”. The examination paper directs that this question be answered in English.", permittedMarks: [0,3,6,9,12], unprinted: true },
+    { id: "r-1", kind: "anyN", verbatim: "3+3+3+3 = 12 marks for any 4 relevant points", marks: 12, contextNote: "Any other relevant point is admissible.", openList: true, group: {"claimMax":4,"perOption":3,"options":["There are lots of people","It is jumbled and irrational in design","The streets are dangerous","They are always digging up the roads","The density of the traffic is serious","Barcelona is too hilly. He suggest a system of bicycles to ease the traffic","It seems to be the fashion to build more downwards than upwards","Full of varied specimens of the human race.","Difference between rich and poor,","Rushed lifestyle,"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -12028,7 +11996,7 @@ export const CARDS: SecCard[] = [
                 "1 mark: Very small part of communicative intention conveyed.",
                 "0 marks: No communication of message.",
                 "Extra Notes:",
-                "1a) Letter/Email:",
+                "Letter/Email:",
                 "• Correct formal layout for letter/ email is expected.",
                 "• Correct register is required for full marks.",
                 "• Letter / email can be loosely based on the suggestions given.",
@@ -12138,11 +12106,7 @@ export const CARDS: SecCard[] = [
                       "guidance": []
                 }
           ],
-          "markingGuideNote": "TOTAL MARKS: 50 Candidates are required to attempt:- Either1 (a) or 1 (b) AND Either 2 (a) or 2 (b)\nShould a candidate answer parts (a) and (b) of Question 1 or Question 2 in error, both must be corrected and marks awarded only for the higher scoring of the two.",
-          "practiceNotes": [
-                "Write your answer in Spanish, then place it on the published grid. You are marked on this task alone, and where it asks you to choose statements, turns or points, on the ones you chose.",
-                "Mark each point you wrote on its own against the scheme's ladder above."
-          ]
+          "markingGuideNote": "TOTAL MARKS: 50 Candidates are required to attempt:- Either1 (a) or 1 (b) AND Either 2 (a) or 2 (b)\nShould a candidate answer parts (a) and (b) of Question 1 or Question 2 in error, both must be corrected and marks awarded only for the higher scoring of the two."
     },
     sourceMaterial: {
           "kind": "source-text",
@@ -12203,11 +12167,7 @@ export const CARDS: SecCard[] = [
                       "guidance": []
                 }
           ],
-          "markingGuideNote": "TOTAL MARKS: 50 Candidates are required to attempt:- Either1 (a) or 1 (b) AND Either 2 (a) or 2 (b)\nShould a candidate answer parts (a) and (b) of Question 1 or Question 2 in error, both must be corrected and marks awarded only for the higher scoring of the two.",
-          "practiceNotes": [
-                "Write your answer in Spanish, then place it on the published grid. You are marked on this task alone, and where it asks you to choose statements, turns or points, on the ones you chose.",
-                "Mark each point you wrote on its own against the scheme's ladder above."
-          ]
+          "markingGuideNote": "TOTAL MARKS: 50 Candidates are required to attempt:- Either1 (a) or 1 (b) AND Either 2 (a) or 2 (b)\nShould a candidate answer parts (a) and (b) of Question 1 or Question 2 in error, both must be corrected and marks awarded only for the higher scoring of the two."
     },
     sourceMaterial: {
           "kind": "source-text",
@@ -14472,7 +14432,7 @@ export const CARDS: SecCard[] = [
                 "1 mark: Very small part of communicative intention conveyed.",
                 "0 marks: No communication of message.",
                 "Extra Notes:",
-                "1a) Letter / Email:",
+                "Letter / Email:",
                 "• Correct formal layout for letter/ email is expected.",
                 "• Letter / email can be loosely based on the suggestions given.",
                 "• Candidates are expected to make five relevant points.",
@@ -14581,11 +14541,7 @@ export const CARDS: SecCard[] = [
                       "guidance": []
                 }
           ],
-          "markingGuideNote": "TOTAL MARKS: 50 Candidates are required to attempt:- Either 1 (a) or 1 (b) AND Either 2 (a) or 2 (b)\nShould a candidate answer parts (a) and (b) of Question 1 or Question 2 in error, both must be corrected and marks awarded only for the higher scoring of the two.",
-          "practiceNotes": [
-                "Write your answer in Spanish, then place it on the published grid. You are marked on this task alone, and where it asks you to choose statements, turns or points, on the ones you chose.",
-                "Mark each point you wrote on its own against the scheme's ladder above."
-          ]
+          "markingGuideNote": "TOTAL MARKS: 50 Candidates are required to attempt:- Either 1 (a) or 1 (b) AND Either 2 (a) or 2 (b)\nShould a candidate answer parts (a) and (b) of Question 1 or Question 2 in error, both must be corrected and marks awarded only for the higher scoring of the two."
     },
     sourceMaterial: {
           "kind": "source-text",
@@ -14646,11 +14602,7 @@ export const CARDS: SecCard[] = [
                       "guidance": []
                 }
           ],
-          "markingGuideNote": "TOTAL MARKS: 50 Candidates are required to attempt:- Either 1 (a) or 1 (b) AND Either 2 (a) or 2 (b)\nShould a candidate answer parts (a) and (b) of Question 1 or Question 2 in error, both must be corrected and marks awarded only for the higher scoring of the two.",
-          "practiceNotes": [
-                "Write your answer in Spanish, then place it on the published grid. You are marked on this task alone, and where it asks you to choose statements, turns or points, on the ones you chose.",
-                "Mark each point you wrote on its own against the scheme's ladder above."
-          ]
+          "markingGuideNote": "TOTAL MARKS: 50 Candidates are required to attempt:- Either 1 (a) or 1 (b) AND Either 2 (a) or 2 (b)\nShould a candidate answer parts (a) and (b) of Question 1 or Question 2 in error, both must be corrected and marks awarded only for the higher scoring of the two."
     },
     sourceMaterial: {
           "kind": "source-text",
@@ -16873,7 +16825,7 @@ export const CARDS: SecCard[] = [
                 "1 mark: Very small part of communicative intention conveyed.",
                 "0 marks: No communication of message.",
                 "Extra Notes:",
-                "1a) Letter/Email:",
+                "Letter/Email:",
                 "• Correct layout for letter/ email is expected.",
                 "• Correct register is required for full marks.",
                 "• Letter / email can be loosely based on the suggestions given.",
@@ -16983,11 +16935,7 @@ export const CARDS: SecCard[] = [
                       "guidance": []
                 }
           ],
-          "markingGuideNote": "TOTAL MARKS: 50 Candidates are required to attempt:- Either 1 (a) or 1 (b) AND Either 2 (a) or 2 (b)\nShould a candidate answer parts (a) and (b) of Question 1 or Question 2 in error, both must be corrected and marks awarded only for the higher scoring of the two.",
-          "practiceNotes": [
-                "Write your answer in Spanish, then place it on the published grid. You are marked on this task alone, and where it asks you to choose statements, turns or points, on the ones you chose.",
-                "Mark each point you wrote on its own against the scheme's ladder above."
-          ]
+          "markingGuideNote": "TOTAL MARKS: 50 Candidates are required to attempt:- Either 1 (a) or 1 (b) AND Either 2 (a) or 2 (b)\nShould a candidate answer parts (a) and (b) of Question 1 or Question 2 in error, both must be corrected and marks awarded only for the higher scoring of the two."
     },
     sourceMaterial: {
           "kind": "source-text",
@@ -17048,11 +16996,7 @@ export const CARDS: SecCard[] = [
                       "guidance": []
                 }
           ],
-          "markingGuideNote": "TOTAL MARKS: 50 Candidates are required to attempt:- Either 1 (a) or 1 (b) AND Either 2 (a) or 2 (b)\nShould a candidate answer parts (a) and (b) of Question 1 or Question 2 in error, both must be corrected and marks awarded only for the higher scoring of the two.",
-          "practiceNotes": [
-                "Write your answer in Spanish, then place it on the published grid. You are marked on this task alone, and where it asks you to choose statements, turns or points, on the ones you chose.",
-                "Mark each point you wrote on its own against the scheme's ladder above."
-          ]
+          "markingGuideNote": "TOTAL MARKS: 50 Candidates are required to attempt:- Either 1 (a) or 1 (b) AND Either 2 (a) or 2 (b)\nShould a candidate answer parts (a) and (b) of Question 1 or Question 2 in error, both must be corrected and marks awarded only for the higher scoring of the two."
     },
     sourceMaterial: {
           "kind": "source-text",
@@ -19257,7 +19201,7 @@ export const CARDS: SecCard[] = [
                 "Incorrect verb usage/ tenses wrong.",
                 "1 mark: Very small part of communicative intention conveyed.",
                 "0 marks: No communication of message.",
-                "1a) Letter / Email:",
+                "Letter / Email:",
                 "• Correct formal layout for letter/ email is expected.",
                 "• Correct register is required for full marks.",
                 "• Letter / email can be loosely based on the suggestions given.",
@@ -38298,7 +38242,6 @@ export const CARDS: SecCard[] = [
                 "• Allow a maximum of 6 marks each",
                 "• Note that each point should be developed and expanded.",
                 "• Letter/ email can be loosely based on the suggestions given.",
-                "• Candidates can make their own relevant points and need not use the guidelines given.",
                 "TOTAL MARKS: 30 MARKS (Mark each ‘turn’ individually)",
                 "6 marks: Communicative intention fulfilled.",
                 "Verbs must be correct for full marks.",

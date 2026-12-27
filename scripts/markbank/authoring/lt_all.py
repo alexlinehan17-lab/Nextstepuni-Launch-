@@ -240,7 +240,8 @@ def build(subject=SUBJECT):
                 continue
             _reading(P, S, priced, ask, year, level, ref, cards, refuse, pairs,
                      subject, printed)
-    return cards, refused, examples, excluded, pairs
+    from eu_answer_rules import apply_rules
+    return apply_rules(cards), refused, examples, excluded, pairs
 
 
 # The SEC's own words for a row it has filled in as the example, for an

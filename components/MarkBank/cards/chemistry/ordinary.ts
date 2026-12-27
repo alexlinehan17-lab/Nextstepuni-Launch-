@@ -190,8 +190,8 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the mass of NaCl produced if 0.0069 moles of NaCl were formed in the neutralisation reaction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Mr NaCl = 58.5", marks: 2, openList: true },
-    { id: "r-2", kind: "point", verbatim: "58.5 × 0.0069 = 0.40365 g", marks: 2, openList: true },
+    { id: "r-1", kind: "point", verbatim: "Mr NaCl = 58.5", marks: 2 },
+    { id: "r-2", kind: "point", verbatim: "58.5 × 0.0069 = 0.40365 g", marks: 2 },
     ],
   } as SecCard,
   {
@@ -272,7 +272,7 @@ export const CARDS: SecCard[] = [
     questionText: "In this experiment 0.1 moles of HCl were neutralised. The heat change was calculated to be 5.7 kJ. Find ΔH in kJ mol⁻¹ for the reaction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "5.7 ÷ 0.1 =", marks: 2, contextNote: "The scheme prints 5.7 over 0.1 as a fraction; ÷ stands for its bar.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "5.7 ÷ 0.1 =", marks: 2, contextNote: "The scheme prints 5.7 over 0.1 as a fraction; ÷ stands for its bar." },
     { id: "r-2", kind: "point", verbatim: "57 kJ mol⁻¹", marks: 2, openList: true },
     { id: "r-3", kind: "point", verbatim: "exothermic ⇒ –57.0 kJ mol⁻¹", marks: 1, openList: true },
     ],
@@ -364,7 +364,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the relationship between the volume and the temperature (in Kelvin) of a fixed mass of gas at constant pressure?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "directly proportional", marks: 6, contextNote: "The scheme adds: [inversely proportional unacceptable] [Allow 3 for ‘direct’ relationship]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "directly proportional", marks: 6, contextNote: "The scheme adds: [inversely proportional unacceptable] [Allow 3 for ‘direct’ relationship]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -391,7 +391,7 @@ export const CARDS: SecCard[] = [
     questionText: "‘Methanal (HCHO), ethanoic acid (CH₃COOH) and glucose (C₆H₁₂O₆) all have the same empirical formula.’ Is the statement above true or false? Explain.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "true", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "true", marks: 3 },
     { id: "r-2", kind: "point", verbatim: "all have empirical formula CH₂O / same ratio of number of atoms of elements C, H and O", marks: 3, contextNote: "The scheme adds: [EXPLAIN marks available only when IS marks awarded.]", openList: true },
     ],
   } as SecCard,
@@ -459,7 +459,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give one source of the sulfuric acid that is sometimes contained in acid rain.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "SO₂ / burning sulfur (sulfur compounds) etc", marks: 6, contextNote: "The scheme adds: [Award 3 for volcanoes, fossil fuels, etc]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "SO₂ / burning sulfur (sulfur compounds) etc", marks: 6, contextNote: "The scheme adds: [Award 3 for volcanoes, fossil fuels, etc]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -519,7 +519,7 @@ export const CARDS: SecCard[] = [
     questionText: "BeO is solid at room temperature and melts at 2,507 °C. Would you expect molten BeO to be able to conduct electricity? Explain your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "yes", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "yes", marks: 3 },
     { id: "r-2", kind: "point", verbatim: "ionic bonding (ionic compound) / ions free to move", marks: 3, contextNote: "The scheme adds: [EXPLAIN marks available only when WOULD marks awarded.]", openList: true },
     ],
   } as SecCard,
@@ -570,7 +570,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why would you expect O₂ to have low solubility in water?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "no attraction between polar water and non-polar oxygen molecules / water polar and oxygen non-polar / molecules (substances) with similar bonding dissolve one another / molecules (substances) with dissimilar bonding do not dissolve one another", marks: 5, contextNote: "The scheme adds: [Allow (3) for ‘like dissolves like’.]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "no attraction between polar water and non-polar oxygen molecules / water polar and oxygen non-polar / molecules (substances) with similar bonding dissolve one another / molecules (substances) with dissimilar bonding do not dissolve one another", marks: 5, contextNote: "The scheme adds: [Allow (3) for ‘like dissolves like’.]", permittedMarks: [0,3,5] },
     ],
   } as SecCard,
   {
@@ -1035,7 +1035,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
     { id: "r-1", kind: "point", verbatim: "[14 + (2 × 1) + 12 + 16 + 14 + (2 × 1)] = 60 g", marks: 6, openList: true },
-    { id: "r-2", kind: "point", verbatim: "27 moles urea", marks: 6, contextNote: "The scheme sets out the working, n = m over Ar = 1620 over 60 (3), = 27 moles urea (3); its own print is shown with the answer.", openList: true },
+    { id: "r-2", kind: "criterion", verbatim: "27 moles urea", marks: 6, contextNote: "The scheme sets out the working, n = m over Ar = 1620 over 60 (3), = 27 moles urea (3); its own print is shown with the answer.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "chemistry-2021-OL-scheme-q10c-ii",
@@ -1116,7 +1116,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write the equilibrium constant (Kc) expression for this reaction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Write the equilibrium constant (Kc) expression for this reaction.", marks: 6, contextNote: "The scheme answers this part with a drawing or notation its text cannot carry; its own print is shown with the answer. The scheme adds: [numerator correct (3) and denominator correct (3); inverted (3)] [Accept round brackets.]", openList: true, ask: true },
+    { id: "r-1", kind: "criterion", verbatim: "Write the equilibrium constant (Kc) expression for this reaction.", marks: 6, contextNote: "The scheme answers this part with a drawing or notation its text cannot carry; its own print is shown with the answer. The scheme adds: [numerator correct (3) and denominator correct (3); inverted (3)] [Accept round brackets.]", permittedMarks: [0,3,6], ask: true },
     ],
     figure: {
           "candId": "chemistry-2021-OL-scheme-q11b-ii",
@@ -1176,7 +1176,7 @@ export const CARDS: SecCard[] = [
     questionText: "Replace the words in the word equation above with chemical formulae and balance your equation.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Mg + ½ O₂ → MgO // 2Mg + O₂ → 2MgO", marks: 6, contextNote: "The scheme adds: [formulae (3), balancing (3)] The scheme prices this point [3 + 3].", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "Mg + ½ O₂ → MgO // 2Mg + O₂ → 2MgO", marks: 6, contextNote: "The scheme adds: [formulae (3), balancing (3)] The scheme prices this point [3 + 3].", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "chemistry-2021-OL-paper-q11c",
@@ -1436,7 +1436,7 @@ export const CARDS: SecCard[] = [
     questionText: "g per litre,",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "0.04 × 2 = 0.08 g l⁻¹", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "0.04 × 2 = 0.08 g l⁻¹", marks: 3 },
     ],
   } as SecCard,
   {
@@ -1503,8 +1503,8 @@ export const CARDS: SecCard[] = [
     questionText: "The major ingredient in oil of orange is limonene (C₁₀H₁₆). There are 0.003 moles of limonene in a bar of orange-flavoured chocolate. Find the mass of limonene in the bar of chocolate.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Mr = (10 × 12) + 16 = 136", marks: 3, openList: true },
-    { id: "r-2", kind: "point", verbatim: "0.003 × 136 = 0.408 g", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "Mr = (10 × 12) + 16 = 136", marks: 3 },
+    { id: "r-2", kind: "point", verbatim: "0.003 × 136 = 0.408 g", marks: 3 },
     ],
     figure: {
           "candId": "chemistry-2023-OL-scheme-q4f",
@@ -1574,8 +1574,8 @@ export const CARDS: SecCard[] = [
     questionText: "Titanium dioxide (TiO₂) is a white pigment used nowadays in cosmetics to replace the toxic white pigment containing lead that was used traditionally. Find the percentage by mass of titanium in titanium dioxide.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Mr = 48 + (2 × 16) = 80", marks: 3, openList: true },
-    { id: "r-2", kind: "point", verbatim: "% Ti = 48 ÷ 80 × 100 = 60%", marks: 3, contextNote: "The scheme prints 48 over 80 as a fraction; ÷ stands for its bar.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Mr = 48 + (2 × 16) = 80", marks: 3 },
+    { id: "r-2", kind: "point", verbatim: "% Ti = 48 ÷ 80 × 100 = 60%", marks: 3, contextNote: "The scheme prints 48 over 80 as a fraction; ÷ stands for its bar." },
     ],
     figure: {
           "candId": "chemistry-2023-OL-scheme-q4j",
@@ -1803,7 +1803,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"orderedSplit","notation":"[9 + 3]"}, totalMarks: 12,
     rows: [
     { id: "r-1", kind: "point", verbatim: "universal indicator paper or solution / pH meter", marks: null, contextNote: "The scheme adds: [Deduct 2 marks if indicator / named indicator used instead of universal indicator / pH meter.]", openList: true },
-    { id: "r-2", kind: "point", verbatim: "7", marks: null, openList: true },
+    { id: "r-2", kind: "point", verbatim: "7", marks: null },
     ],
   } as SecCard,
   {
@@ -1980,7 +1980,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the maximum number of sodium ions that can surround (as its nearest neighbours) a chloride ion in the crystal?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "6", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "6", marks: 3 },
     ],
     figure: {
           "candId": "chemistry-2023-OL-paper-p11-i0",
@@ -2074,7 +2074,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r-1", kind: "point", verbatim: "0.2 moles Mg₃N₂", marks: 3, openList: true },
-    { id: "r-2", kind: "point", verbatim: "100 × 0.2 = 20 g Mg₃N₂", marks: 3, openList: true },
+    { id: "r-2", kind: "point", verbatim: "100 × 0.2 = 20 g Mg₃N₂", marks: 3 },
     ],
   } as SecCard,
   {
@@ -2182,7 +2182,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write the equilibrium constant (Kc) expression for this reaction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Write the equilibrium constant (Kc) expression for this reaction.", marks: 6, contextNote: "The scheme answers this part with a drawing or notation its text cannot carry; its own print is shown with the answer. The scheme adds: [numerator correct (3) and denominator correct (3); inverted (3)] [Accept round brackets.]", openList: true, ask: true },
+    { id: "r-1", kind: "criterion", verbatim: "Write the equilibrium constant (Kc) expression for this reaction.", marks: 6, contextNote: "The scheme answers this part with a drawing or notation its text cannot carry; its own print is shown with the answer. The scheme adds: [numerator correct (3) and denominator correct (3); inverted (3)] [Accept round brackets.]", permittedMarks: [0,3,6], ask: true },
     ],
     figure: {
           "candId": "chemistry-2023-OL-scheme-q11b-ii",
@@ -2262,7 +2262,7 @@ export const CARDS: SecCard[] = [
     questionText: "How abundant is nitrogen in the air?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "about four-fifths (78 – 80%)", marks: 6, contextNote: "The scheme adds: [Allow (3) for most abundant or very abundant.]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "about four-fifths (78 – 80%)", marks: 6, contextNote: "The scheme adds: [Allow (3) for most abundant or very abundant.]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2312,7 +2312,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is corrosion of metals?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "reaction of metal with air (oxygen,water, chemicals in environment) / formation of metal oxide / damage caused by chemicals", marks: 6, contextNote: "The scheme adds: [Allow (3) for rusting.]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "reaction of metal with air (oxygen,water, chemicals in environment) / formation of metal oxide / damage caused by chemicals", marks: 6, contextNote: "The scheme adds: [Allow (3) for rusting.]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2326,7 +2326,7 @@ export const CARDS: SecCard[] = [
     questionText: "How does galvanising protect iron from corroding?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "keeps air (oxygen) away from the iron / covers the iron with zinc / zinc (Zn, galvanised layer) corrodes first (more easily than iron) / zinc (Zn) higher up electrochemical series (more easily oxidised)", marks: 6, contextNote: "The scheme adds: [Allow (3) for any reference to zinc / protective layer.]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "keeps air (oxygen) away from the iron / covers the iron with zinc / zinc (Zn, galvanised layer) corrodes first (more easily than iron) / zinc (Zn) higher up electrochemical series (more easily oxidised)", marks: 6, contextNote: "The scheme adds: [Allow (3) for any reference to zinc / protective layer.]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2495,7 +2495,7 @@ export const CARDS: SecCard[] = [
     questionText: "In your answerbook, replace the words in the word equation above with chemical formulae.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "K + H₂O → KOH + H₂", marks: 4, contextNote: "The scheme prices this point [4 × 1].", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "K + H₂O → KOH + H₂", marks: 4, contextNote: "The scheme prices this point [4 × 1].", permittedMarks: [0,1,2,3,4] },
     ],
   } as SecCard,
   {
@@ -2510,9 +2510,9 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "–log₁₀", marks: null, openList: true },
     { id: "r-2", kind: "point", verbatim: "[H⁺]", marks: null, openList: true },
-    { id: "r-3", kind: "point", verbatim: "7", marks: null, openList: true },
+    { id: "r-3", kind: "point", verbatim: "7", marks: null },
     { id: "r-4", kind: "point", verbatim: "-log₁₀(0.1)", marks: null, openList: true },
-    { id: "r-5", kind: "point", verbatim: "1", marks: null, openList: true },
+    { id: "r-5", kind: "point", verbatim: "1", marks: null },
     { id: "r-6", kind: "point", verbatim: "basic", marks: null, openList: true },
     { id: "r-7", kind: "point", verbatim: "it increases the pH", marks: null, openList: true },
     ],
@@ -2744,12 +2744,12 @@ export const CARDS: SecCard[] = [
     questionText: "(i) Calculate the number of moles of B₂O₃ in 140 g. (ii) Calculate the number of moles of B₄C produced. (iii) Calculate the mass of B₄C produced. (iv) Calculate the number of moles of CO produced. (v) Calculate the volume (in litres) of this quantity of CO gas, measured at s.t.p.",
     tariffModel: {"kind":"orderedSplit","notation":"[9 + 8 + 2 + 2 + 2 + 2]"}, totalMarks: 25,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "140 ÷ 70 = 2 (moles)", marks: null, contextNote: "The scheme prints 140 over 70 as a fraction; ÷ stands for its bar.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "2 ÷ 2 = 1 (mole)", marks: null, openList: true },
-    { id: "r-3", kind: "point", verbatim: "Mr = 56", marks: null, openList: true },
-    { id: "r-4", kind: "point", verbatim: "56 × 1 = 56 (g)", marks: null, openList: true },
-    { id: "r-5", kind: "point", verbatim: "2 × 3 = 6 (moles)", marks: null, openList: true },
-    { id: "r-6", kind: "point", verbatim: "6 × 22.4 = 134.4 (L)", marks: null, openList: true },
+    { id: "r-1", kind: "point", verbatim: "140 ÷ 70 = 2 (moles)", marks: null, contextNote: "The scheme prints 140 over 70 as a fraction; ÷ stands for its bar." },
+    { id: "r-2", kind: "point", verbatim: "2 ÷ 2 = 1 (mole)", marks: null },
+    { id: "r-3", kind: "point", verbatim: "Mr = 56", marks: null },
+    { id: "r-4", kind: "point", verbatim: "56 × 1 = 56 (g)", marks: null },
+    { id: "r-5", kind: "point", verbatim: "2 × 3 = 6 (moles)", marks: null },
+    { id: "r-6", kind: "point", verbatim: "6 × 22.4 = 134.4 (L)", marks: null },
     ],
   } as SecCard,
   {
@@ -2762,13 +2762,13 @@ export const CARDS: SecCard[] = [
     questionText: "Refer to the periodic table of the elements on page 79 of the Formulae and Tables booklet when answering this question. The names of the following seven elements are omitted from the passage below. Write in your answerbook the omitted element corresponding to each of the numbers 1 to 7. The first element of the periodic table of the elements is 1 . The element sodium is in the same group as 2 . The alkaline earth metals make up Group 2 and include the element 3 . The existence and properties of the element 4 in the same group as aluminium and the same period as 5 was predicted by Mendeleev before its actual discovery in 1875. Group 18 of the modern table contains the noble gases, including 6 . There were no noble gases in Mendeleev’s original table. The photograph shows Clarice Phelps, recognised as one of the scientists whose work led to the discovery in 2009 of element 117 that is in the same group as 7 .",
     tariffModel: {"kind":"orderedSplit","notation":"[9 + 6 + 2 + 2 + 2 + 2 + 2]"}, totalMarks: 25,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "1 = hydrogen / H", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "2 = lithium / Li", marks: null, openList: true },
-    { id: "r-3", kind: "point", verbatim: "3 = beryllium / Be", marks: null, openList: true },
-    { id: "r-4", kind: "point", verbatim: "4 = gallium / Ga", marks: null, openList: true },
-    { id: "r-5", kind: "point", verbatim: "5 = Selinium / Se", marks: null, openList: true },
-    { id: "r-6", kind: "point", verbatim: "6 = neon / Ne", marks: null, openList: true },
-    { id: "r-7", kind: "point", verbatim: "7 = fluorine / F", marks: null, openList: true },
+    { id: "r-1", kind: "point", verbatim: "1 = hydrogen / H", marks: null },
+    { id: "r-2", kind: "point", verbatim: "2 = lithium / Li", marks: null },
+    { id: "r-3", kind: "point", verbatim: "3 = beryllium / Be", marks: null },
+    { id: "r-4", kind: "point", verbatim: "4 = gallium / Ga", marks: null },
+    { id: "r-5", kind: "point", verbatim: "5 = Selinium / Se", marks: null },
+    { id: "r-6", kind: "point", verbatim: "6 = neon / Ne", marks: null },
+    { id: "r-7", kind: "point", verbatim: "7 = fluorine / F", marks: null },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3101,9 +3101,9 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the percentage of carbon by mass in heptane (C₇H₁₆).",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Mtotal = 100", marks: 2, openList: true },
-    { id: "r-2", kind: "point", verbatim: "7 × 12 = 84", marks: 2, openList: true },
-    { id: "r-3", kind: "point", verbatim: "84 ÷ 100 × 100 = 84 %", marks: 2, contextNote: "The scheme prints 84 over 100 as a fraction; ÷ stands for its bar.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Mtotal = 100", marks: 2 },
+    { id: "r-2", kind: "point", verbatim: "7 × 12 = 84", marks: 2 },
+    { id: "r-3", kind: "point", verbatim: "84 ÷ 100 × 100 = 84 %", marks: 2, contextNote: "The scheme prints 84 over 100 as a fraction; ÷ stands for its bar." },
     ],
   } as SecCard,
   {
@@ -3977,8 +3977,8 @@ export const CARDS: SecCard[] = [
     { id: "r-1", kind: "point", verbatim: "–log₁₀", marks: null, openList: true },
     { id: "r-2", kind: "point", verbatim: "[H⁺]", marks: null, openList: true },
     { id: "r-3", kind: "point", verbatim: "–log₁₀[0.01]", marks: null, openList: true },
-    { id: "r-4", kind: "point", verbatim: "= 2", marks: null, openList: true },
-    { id: "r-5", kind: "point", verbatim: "14 + log₁₀[0.01] = 12", marks: null, openList: true },
+    { id: "r-4", kind: "point", verbatim: "= 2", marks: null },
+    { id: "r-5", kind: "point", verbatim: "14 + log₁₀[0.01] = 12", marks: null },
     { id: "r-6", kind: "point", verbatim: "only works for aqueous solutions / not useful for very concentrated solutions", marks: null, openList: true },
     ],
   } as SecCard,
@@ -4082,9 +4082,9 @@ export const CARDS: SecCard[] = [
     questionText: "(ii) How many protons are present in an atom of ²²²₈₆Rn? (iii) How many neutrons are present in an atom of ²²²₈₆Rn? (iv) How many electrons are present in a neutral atom of ²²²₈₆Rn?",
     tariffModel: {"kind":"orderedSplit","notation":"[8 + 2 + 2]"}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "86", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "222 – 86 = 136", marks: null, openList: true },
-    { id: "r-3", kind: "point", verbatim: "86", marks: null, openList: true },
+    { id: "r-1", kind: "point", verbatim: "86", marks: null },
+    { id: "r-2", kind: "point", verbatim: "222 – 86 = 136", marks: null },
+    { id: "r-3", kind: "point", verbatim: "86", marks: null },
     ],
   } as SecCard,
   {
@@ -4184,7 +4184,7 @@ export const CARDS: SecCard[] = [
     questionText: "HPLC is an advanced instrumental method of separation which uses chromatography. What is meant by HPLC?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "high performance/pressure liquid chromatography", marks: 4, contextNote: "The scheme prices this point [4 × 1].", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "high performance/pressure liquid chromatography", marks: 4, contextNote: "The scheme prices this point [4 × 1].", permittedMarks: [0,1,2,3,4] },
     ],
   } as SecCard,
   {
@@ -4319,7 +4319,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the mass of 0.05 moles of Na₂CO₃?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "106 × 0.05 = 5.3 g", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "106 × 0.05 = 5.3 g", marks: 3 },
     ],
   } as SecCard,
   {
@@ -4361,7 +4361,7 @@ export const CARDS: SecCard[] = [
     questionText: "The average volume of HCl required to neutralise 25.0 cm³ of the 0.05 M sodium carbonate solution was 20.1 cm³. Calculate the concentration, in moles per litre, of the HCl solution used.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "0.124 moles HCl per litre", marks: 9, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "0.124 moles HCl per litre", marks: 9, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.", permittedMarks: [0,3,6,9] },
     ],
     figure: {
           "candId": "chemistry-2022-OL-scheme-q2f",
@@ -4468,7 +4468,7 @@ export const CARDS: SecCard[] = [
     questionText: "Some buses run on hydrogen gas which could be obtained from the electrolysis of water. Write a balanced equation for the formation of hydrogen gas from water.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "H₂O → H₂ + ½O₂ / 2H₂O → 2H₂ + O₂", marks: 6, contextNote: "The scheme adds: [formulae (3), balancing (3)] The scheme prices this point [3 + 3].", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "H₂O → H₂ + ½O₂ / 2H₂O → 2H₂ + O₂", marks: 6, contextNote: "The scheme adds: [formulae (3), balancing (3)] The scheme prices this point [3 + 3].", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -4558,7 +4558,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r-1", kind: "point", verbatim: "Mr = 59 + (2 × 27) + (4 × 16) = 177", marks: 3, openList: true },
-    { id: "r-2", kind: "point", verbatim: "% Co = 59 ÷ 177 × 100 = 33%", marks: 3, contextNote: "The scheme adds: [Slip error if not rounded.] The scheme prints 59 over 177 as a fraction; ÷ stands for its bar.", openList: true },
+    { id: "r-2", kind: "point", verbatim: "% Co = 59 ÷ 177 × 100 = 33%", marks: 3, contextNote: "The scheme adds: [Slip error if not rounded.] The scheme prints 59 over 177 as a fraction; ÷ stands for its bar." },
     ],
     figure: {
           "candId": "chemistry-2022-OL-scheme-q4i",
@@ -4825,7 +4825,7 @@ export const CARDS: SecCard[] = [
     { id: "r-1", kind: "point", verbatim: "biological / protein / produced in living cells", marks: null, openList: true },
     { id: "r-2", kind: "point", verbatim: "catalyst", marks: null, openList: true },
     { id: "r-3", kind: "point", verbatim: "solvent / fuel / fuel additive / disinfectant / hand sanitiser / preservative / to make essences (flavourings, drugs, lacquers, polishes, polymers) / chemical industry, etc", marks: null, openList: true },
-    { id: "r-4", kind: "point", verbatim: "2", marks: null, openList: true },
+    { id: "r-4", kind: "point", verbatim: "2", marks: null },
     ],
     questionFigure: {
           "candId": "chemistry-2022-OL-paper-q8a-print",
@@ -4871,7 +4871,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "blue colour of solution (copper ions, Cu²⁺, copper(II) sulfate, CuSO₄) disappears (fades) / magnesium (Mg) dissolves (appears to disappear) / brown (red, black) flecks of metal (copper, solid) appear", marks: null, openList: true },
     { id: "r-2", kind: "point", verbatim: "magnesium (Mg)", marks: null, openList: true },
-    { id: "r-3", kind: "point", verbatim: "no", marks: null, openList: true },
+    { id: "r-3", kind: "point", verbatim: "no", marks: null },
     { id: "r-4", kind: "point", verbatim: "sodium is above (higher up than) copper on electrochemical series / sodium more easily oxidised (more reactive) than copper / copper not easily oxidised compared to sodium / sodium metal cannot exist in solution", marks: null, openList: true },
     ],
     sourceMaterial: {
@@ -4985,8 +4985,8 @@ export const CARDS: SecCard[] = [
     questionText: "How many moles of oxygen (O₂) are there in 5.4 g?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "n = m ÷ Mr ⇒ 5.4 ÷ 32", marks: 3, contextNote: "The scheme prints m over Mr and 5.4 over 32 as fractions; ÷ stands for their bars.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "= 0.16875 moles O₂", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "n = m ÷ Mr ⇒ 5.4 ÷ 32", marks: 3, contextNote: "The scheme prints m over Mr and 5.4 over 32 as fractions; ÷ stands for their bars." },
+    { id: "r-2", kind: "point", verbatim: "= 0.16875 moles O₂", marks: 3 },
     ],
     figure: {
           "candId": "chemistry-2022-OL-scheme-q10c-i",
@@ -5010,7 +5010,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r-1", kind: "point", verbatim: "0.16875 × 22.4", marks: 3, openList: true },
-    { id: "r-2", kind: "point", verbatim: "= 3.78 litres O₂", marks: 3, openList: true },
+    { id: "r-2", kind: "point", verbatim: "= 3.78 litres O₂", marks: 3 },
     ],
   } as SecCard,
   {
@@ -5120,7 +5120,7 @@ export const CARDS: SecCard[] = [
     questionText: "A sample of gas was collected from a hot volcano plume. At 20 °C and at atmospheric pressure this sample of gas had a volume of 1.5 litres. Calculate, correct to one decimal place, the volume occupied by this gas while still in the plume where the temperature was 750 °C and the pressure was also atmospheric pressure. Name the law you used to calculate your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "5.2 litres", marks: 9, contextNote: "The scheme prices the answer (9) and sets out the working that earns it, (3) for each step, with Kelvin essential; its own print is shown with the answer. It adds: [Allow 56.3 litres …6]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "5.2 litres", marks: 9, contextNote: "The scheme prices the answer (9) and sets out the working that earns it, (3) for each step, with Kelvin essential; its own print is shown with the answer. It adds: [Allow 56.3 litres …6]", permittedMarks: [0,3,6,9] },
     { id: "r-2", kind: "point", verbatim: "combined (general) gas law / Charles’ law", marks: 1, openList: true },
     ],
     figure: {
@@ -5438,7 +5438,7 @@ export const CARDS: SecCard[] = [
     questionText: "A cup of coffee contains 0.095 g of caffeine (C₈H₁₀N₄O₂). Calculate the number of moles of caffeine in this cup.",
     tariffModel: {"kind":"orderedSplit","notation":"[4 + 2]"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Mr = 194", marks: null, openList: true },
+    { id: "r-1", kind: "point", verbatim: "Mr = 194", marks: null },
     { id: "r-2", kind: "point", verbatim: "0.00049 (moles)", marks: null, openList: true },
     ],
   } as SecCard,
@@ -5479,7 +5479,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name a piece of apparatus used to measure the heat of combustion of a compound.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "(bomb) calorimeter", marks: 6, contextNote: "The scheme adds: [allow 3 marks for e.g. thermometer]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "(bomb) calorimeter", marks: 6, contextNote: "The scheme adds: [allow 3 marks for e.g. thermometer]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -5505,7 +5505,7 @@ export const CARDS: SecCard[] = [
     questionText: "Identify the carboxylic acid found in the stings of nettles and ants.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "methanoic acid / formic acid", marks: 6, contextNote: "The scheme adds: [allow 3 marks for incorrect carboxylic acid]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "methanoic acid / formic acid", marks: 6, contextNote: "The scheme adds: [allow 3 marks for incorrect carboxylic acid]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -5518,7 +5518,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe what happens during the primary stage of sewage treatment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "screening / sedimentation / settling", marks: 6, contextNote: "The scheme adds: [allow 3 marks for any stage of sewage/water treatment]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "screening / sedimentation / settling", marks: 6, contextNote: "The scheme adds: [allow 3 marks for any stage of sewage/water treatment]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -5846,7 +5846,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
     { id: "r-1", kind: "point", verbatim: "1.5 or 6/4 or 3/2 moles NO₂", marks: 3, contextNote: "The scheme sets out the working, 4 moles urea ⇒ 6 moles NO₂, 1 mole urea ⇒ 1.5 or 6/4 or 3/2 moles NO₂ (3).", openList: true },
-    { id: "r-2", kind: "point", verbatim: "33.6 litres NO₂", marks: 4, contextNote: "The scheme adds: [Allow 907.2 litres NO₂ from 27 moles urea] It sets out the working, 1.5 × 22.4 (2) = 33.6 litres NO₂ (2); its own print is shown with the answer.", openList: true },
+    { id: "r-2", kind: "criterion", verbatim: "33.6 litres NO₂", marks: 4, contextNote: "The scheme adds: [Allow 907.2 litres NO₂ from 27 moles urea] It sets out the working, 1.5 × 22.4 (2) = 33.6 litres NO₂ (2); its own print is shown with the answer.", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "chemistry-2021-OL-scheme-q10c-iii",
@@ -5979,7 +5979,7 @@ export const CARDS: SecCard[] = [
     questionText: "The diagram below shows the structure of a benzene molecule on the left and the structure of a molecule of the antiseptic compound phenol on the right. The molecular formula of benzene is C₆H₆. Write the molecular formula of phenol.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "C₆H₆O / C₆H₅OH", marks: 6, contextNote: "The scheme adds: [Allow (3) for incorrect formula with six carbons and one oxygen.]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "C₆H₆O / C₆H₅OH", marks: 6, contextNote: "The scheme adds: [Allow (3) for incorrect formula with six carbons and one oxygen.]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "chemistry-2022-ol-paper-p006-i0",
@@ -6030,7 +6030,7 @@ export const CARDS: SecCard[] = [
     questionText: "(i) How many atoms, of which element, are lost when a molecule of ethanol is converted into a molecule of ethanal? (ii) Classify this reaction as an oxidation reaction or as a reduction reaction. (iii) How does the geometry around the carbon atom to which the oxygen is attached change as reaction X occurs?",
     tariffModel: {"kind":"orderedSplit","notation":"[6 + 6 + 2 + 1]"}, totalMarks: 15,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "2", marks: null, openList: true },
+    { id: "r-1", kind: "point", verbatim: "2", marks: null },
     { id: "r-2", kind: "point", verbatim: "hydrogen (H)", marks: null, openList: true },
     { id: "r-3", kind: "point", verbatim: "oxidation", marks: null, openList: true },
     { id: "r-4", kind: "point", verbatim: "tetrahedral to planar", marks: null, openList: true },
@@ -6055,7 +6055,7 @@ export const CARDS: SecCard[] = [
     questionText: "(i) How many atoms, of which element, are gained when a molecule of ethanal is converted into a molecule of ethanoic acid? (ii) Classify this reaction as an oxidation reaction or as a reduction reaction. (iii) What colour change is observed during reaction Y?",
     tariffModel: {"kind":"orderedSplit","notation":"[6 + 6 + 3 + 2 + 1]"}, totalMarks: 18,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "1", marks: null, openList: true },
+    { id: "r-1", kind: "point", verbatim: "1", marks: null },
     { id: "r-2", kind: "point", verbatim: "oxygen (O)", marks: null, openList: true },
     { id: "r-3", kind: "point", verbatim: "oxidation", marks: null, openList: true },
     { id: "r-4", kind: "point", verbatim: "purple / pink", marks: null, openList: true },
@@ -6103,7 +6103,7 @@ export const CARDS: SecCard[] = [
     questionText: "How many moles of carbon dioxide were used up in the electrolysis reaction to produce this quantity of oxygen?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "0.16875 × 2 = 0.3375 moles CO₂", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "0.16875 × 2 = 0.3375 moles CO₂", marks: 3 },
     ],
   } as SecCard,
   {
@@ -6117,7 +6117,7 @@ export const CARDS: SecCard[] = [
     questionText: "What mass of CO by‐product was produced by MOXIE in one hour?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Mr CO = 28 / n = m ÷ Mr", marks: 2, contextNote: "The scheme prints m over Mr as a fraction; ÷ stands for its bar.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Mr CO = 28 / n = m ÷ Mr", marks: 2, contextNote: "The scheme prints m over Mr as a fraction; ÷ stands for its bar." },
     { id: "r-2", kind: "point", verbatim: "0.3375 × 28 = 9.45 – 9.52 g CO", marks: 2, openList: true },
     ],
     figure: {
@@ -6222,7 +6222,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r-1", kind: "point", verbatim: "0.16875 × 6 × 10²³", marks: 3, openList: true },
-    { id: "r-2", kind: "point", verbatim: "= 1.0125 × 10²³ molecules O₂", marks: 3, openList: true },
+    { id: "r-2", kind: "point", verbatim: "= 1.0125 × 10²³ molecules O₂", marks: 3 },
     ],
   } as SecCard,
   {
@@ -6402,7 +6402,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the average volume of HCl required to neutralise the Na₂CO₃.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "(22.5 + 22.4) ÷ 2 = 22.45 cm³", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "(22.5 + 22.4) ÷ 2 = 22.45 cm³", marks: 3 },
     ],
     figure: {
           "candId": "chemistry-2023-OL-paper-p03-i0",
@@ -6424,7 +6424,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the concentration, in moles per litre, of the HCl solution.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "0.111 mol l⁻¹ HCl", marks: 9, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "0.111 mol l⁻¹ HCl", marks: 9, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.", permittedMarks: [0,3,6,9] },
     ],
     figure: {
           "candId": "chemistry-2023-OL-scheme-q2d-iii",
@@ -6651,7 +6651,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the average rate of reaction during the first 4 minutes.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "48 ÷ 4 = 12 (cm³ minute⁻¹)", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "48 ÷ 4 = 12 (cm³ minute⁻¹)", marks: 3 },
     ],
     figure: {
           "candId": "chemistry-2024-OL-paper-q7",
@@ -6735,8 +6735,8 @@ export const CARDS: SecCard[] = [
     questionText: "Multistriatin has a relative molecular mass of 170. Calculate its molecular formula.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "5 × 12 + 9 × 1 + 1 × 16 = 85", marks: 2, openList: true },
-    { id: "r-2", kind: "point", verbatim: "170 ÷ 85 = 2", marks: 2, openList: true },
+    { id: "r-1", kind: "point", verbatim: "5 × 12 + 9 × 1 + 1 × 16 = 85", marks: 2 },
+    { id: "r-2", kind: "point", verbatim: "170 ÷ 85 = 2", marks: 2 },
     { id: "r-3", kind: "point", verbatim: "10:18:2 / C₁₀H₁₈O₂", marks: 2, openList: true },
     ],
   } as SecCard,
@@ -6753,15 +6753,25 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "labelled axis", marks: 3, openList: true },
     { id: "r-2", kind: "point", verbatim: "scaled axes", marks: 3, openList: true },
-    { id: "r-3", kind: "point", verbatim: "points plotted", marks: 6, contextNote: "The scheme prices this point [6 × 1].", openList: true },
+    { id: "r-3", kind: "criterion", verbatim: "points plotted", marks: 6, contextNote: "The scheme prices this point [6 × 1].", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "r-4", kind: "point", verbatim: "line of best fit", marks: 3, contextNote: "The scheme adds: [maximum of 12 marks if graph paper is not used]", openList: true },
     ],
-    figure: {
+    questionFigure: {
           "candId": "chemistry-2025-OL-paper-q3",
           "src": "/exam-figures/chemistry/markbank/chemistry-2025-OL-paper-q3.png",
           "srcHash": "2ac1caf90c80e9ce1c60e3abbc6d3def",
           "alt": "Two conical flasks standing on paper marked with a cross: in the first the cross is visible through the clear solution (cross visible initially); in the second the solution is cloudy and the cross is hidden (cross obscured after t seconds). Below, a table: concentration of Na₂S₂O₃ (M) 0, 0.02, 0.04, 0.06, 0.08, 0.1 against rate of reaction (1/minutes) 0, 0.4, 0.8, 1.2, 1.6, 2.0.",
+          "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Chemistry 2025 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
+    },
+    figure: {
+          "candId": "chemistry-2025-OL-scheme-q3b-i",
+          "src": "/exam-figures/chemistry/markbank/chemistry-2025-OL-scheme-q3b-i.png",
+          "srcHash": "4c60747743522d6060566c302beee27f",
+          "alt": "Chemistry 2025 OL Q3(b)(i) · Marking Scheme · Rate of reaction (1/minute) — Concentration (M)",
+          "attribution": "SEC Leaving Certificate Chemistry 2025 Ordinary Level — © State Examinations Commission",
+          "solution": true,
           "lettersVisible": []
     },
   } as SecCard,
@@ -6874,6 +6884,7 @@ export const CARDS: SecCard[] = [
     { id: "r-1", kind: "point", verbatim: "aluminium oxide / Al₂O₃", marks: null, openList: true },
     { id: "r-2", kind: "point", verbatim: "white", marks: null, openList: true },
     { id: "r-3", kind: "point", verbatim: "to prevent suckback", marks: null, openList: true },
+    { id: "r-iv-1", kind: "criterion", verbatim: "one appropriate safety or procedural precaution", marks: null, contextNote: "(iv)" },
     { id: "r-4", kind: "point", verbatim: "insoluble in water / less dense than water / non polar", marks: null, openList: true },
     ],
     figure: {
@@ -6997,8 +7008,8 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the average volume of HCl needed to neutralise the NaOH.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "26.5 + 26.6 = 53.1", marks: 3, openList: true },
-    { id: "r-2", kind: "point", verbatim: "53.1 ÷ 2 = 26.55 (cm³)", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "26.5 + 26.6 = 53.1", marks: 3 },
+    { id: "r-2", kind: "point", verbatim: "53.1 ÷ 2 = 26.55 (cm³)", marks: 3 },
     ],
     figure: {
           "candId": "chemistry-2026-OL-paper-q2c",
@@ -7023,7 +7034,7 @@ export const CARDS: SecCard[] = [
     { id: "r-1", kind: "point", verbatim: "M1V1 ÷ n1 = M2V2 ÷ n2 // M ÷ 1000 × v", marks: 2, contextNote: "Two routes, printed side by side and separated by //; each line is a fraction, ÷ standing for its bar.", openList: true },
     { id: "r-2", kind: "point", verbatim: "(0.2)(26.55) ÷ 1 // 0.2 ÷ 1000 × 26.55 = 5.31 × 10⁻³", marks: 2, openList: true },
     { id: "r-3", kind: "point", verbatim: "(M)(25)", marks: 2, contextNote: "The scheme prints this line as (M)(25) over 1 // 5.31 × 10⁻³ over 25, × 1000; its own print is shown with the answer.", openList: true },
-    { id: "r-4", kind: "point", verbatim: "= 0.21 (moles per litre)", marks: 2, openList: true },
+    { id: "r-4", kind: "point", verbatim: "= 0.21 (moles per litre)", marks: 2 },
     ],
     questionFigure: {
           "candId": "chemistry-2026-OL-paper-q2c-ii-print",
@@ -7054,8 +7065,8 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the concentration of the NaOH, in grams per litre.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Mr (NaOH) = 40", marks: 2, openList: true },
-    { id: "r-2", kind: "point", verbatim: "0.21 × 40 = 8.4 − 8.5 (g)", marks: 2, openList: true },
+    { id: "r-1", kind: "point", verbatim: "Mr (NaOH) = 40", marks: 2 },
+    { id: "r-2", kind: "point", verbatim: "0.21 × 40 = 8.4 − 8.5 (g)", marks: 2 },
     ],
     figure: {
           "candId": "chemistry-2026-OL-paper-q2",
@@ -7158,7 +7169,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "labelled axis", marks: 3, openList: true },
     { id: "r-2", kind: "point", verbatim: "scaled axes", marks: 3, openList: true },
-    { id: "r-3", kind: "point", verbatim: "points plotted accurately", marks: 6, contextNote: "The scheme prices this point [6×1].", openList: true },
+    { id: "r-3", kind: "criterion", verbatim: "points plotted accurately", marks: 6, contextNote: "The scheme prices this point [6×1].", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "r-4", kind: "point", verbatim: "curve of good fit", marks: 3, contextNote: "The scheme adds: [max 12 marks if not on graph paper]", openList: true },
     ],
     figure: {
@@ -7332,9 +7343,9 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the percentage by mass of aluminium in Al₂O₃.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Mr = 102", marks: 2, openList: true },
+    { id: "r-1", kind: "point", verbatim: "Mr = 102", marks: 2 },
     { id: "r-2", kind: "point", verbatim: "54 ÷ 102", marks: 2, contextNote: "The scheme prints 54 over 102 as a fraction; ÷ stands for its bar.", openList: true },
-    { id: "r-3", kind: "point", verbatim: "× 100 ≈ 53 %", marks: 2, openList: true },
+    { id: "r-3", kind: "point", verbatim: "× 100 ≈ 53 %", marks: 2 },
     ],
   } as SecCard,
   {
@@ -7411,8 +7422,8 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "relative attraction of an atom", marks: null, openList: true },
     { id: "r-2", kind: "point", verbatim: "for shared electrons / single covalent bond", marks: null, openList: true },
-    { id: "r-3", kind: "point", verbatim: "B = 2.04", marks: null, openList: true },
-    { id: "r-4", kind: "point", verbatim: "Cl = 3.16", marks: null, openList: true },
+    { id: "r-3", kind: "point", verbatim: "B = 2.04", marks: null },
+    { id: "r-4", kind: "point", verbatim: "Cl = 3.16", marks: null },
     { id: "r-5", kind: "point", verbatim: "polar covalent / polar", marks: null, openList: true },
     { id: "r-6", kind: "point", verbatim: "any reference to difference in electronegativity ≈ 1.12", marks: null, openList: true },
     { id: "r-7", kind: "point", verbatim: "correct valence electrons on boron", marks: null, contextNote: "The scheme prints a dot and cross diagram of BCl₃ beneath these two points; it is shown with the answer.", openList: true },
@@ -7457,6 +7468,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"orderedSplit","notation":"[6+2]"}, totalMarks: 8,
     rows: [
     { id: "r-1", kind: "point", verbatim: "transfer of electrons", marks: null, openList: true },
+    { id: "r-ii-1", kind: "criterion", verbatim: "any correct ionic compound", marks: null, contextNote: "(ii)" },
     ],
   } as SecCard,
   {
@@ -7518,7 +7530,7 @@ export const CARDS: SecCard[] = [
     questionText: "When compound B burns completely in oxygen, two other compounds are produced. Copy, complete and balance the following chemical equation for the complete combustion of compound B. C₂H₂ + O₂ →",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "2½O₂ → 2CO₂ + H₂O", marks: 6, contextNote: "The scheme prices this point [3×2]. The scheme completes C₂H₂ + 2½O₂ → 2CO₂ + H₂O, the ½ set as a small fraction; its own print is shown with the answer.", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "2½O₂ → 2CO₂ + H₂O", marks: 6, contextNote: "The scheme prices this point [3×2]. The scheme completes C₂H₂ + 2½O₂ → 2CO₂ + H₂O, the ½ set as a small fraction; its own print is shown with the answer.", permittedMarks: [0,2,4,6] },
     ],
     figure: {
           "candId": "chemistry-2026-OL-scheme-q6c-i",
@@ -7871,7 +7883,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write an expression for the equilibrium constant Kc for this reaction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "[SO₃]²", marks: 6, contextNote: "The scheme adds: [award 3 marks if round brackets used] Printed as a fraction with [SO₂]²[O₂] beneath the bar; the scheme's own print is shown with the answer.", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "[SO₃]²", marks: 6, contextNote: "The scheme adds: [award 3 marks if round brackets used] Printed as a fraction with [SO₂]²[O₂] beneath the bar; the scheme's own print is shown with the answer.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "chemistry-2026-OL-scheme-q9a-ii",
@@ -8037,6 +8049,7 @@ export const CARDS: SecCard[] = [
     { id: "r-3", kind: "point", verbatim: "beta", marks: null, openList: true },
     { id: "r-4", kind: "point", verbatim: "gamma", marks: null, openList: true },
     { id: "r-5", kind: "point", verbatim: "gamma", marks: null, openList: true },
+    { id: "r-iv-1", kind: "criterion", verbatim: "any correct example", marks: null, contextNote: "(iv)" },
     { id: "r-6", kind: "point", verbatim: "food irradiation / cancer treatment / archaeological dating etc.", marks: null, openList: true },
     { id: "r-7", kind: "point", verbatim: "time taken for half the nuclei (in a sample) to decay", marks: null, openList: true },
     ],
@@ -8104,8 +8117,8 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the mass of MgCl₂ produced.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Mr = 95", marks: 3, openList: true },
-    { id: "r-2", kind: "point", verbatim: "0.15 × 95 = 14.25 (g)", marks: 2, openList: true },
+    { id: "r-1", kind: "point", verbatim: "Mr = 95", marks: 3 },
+    { id: "r-2", kind: "point", verbatim: "0.15 × 95 = 14.25 (g)", marks: 2 },
     ],
   } as SecCard,
   {
@@ -8119,7 +8132,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the volume of H₂ gas produced under conditions of s.t.p.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "0.15 × 22.4 = 3.36 (L)", marks: 5, openList: true },
+    { id: "r-1", kind: "point", verbatim: "0.15 × 22.4 = 3.36 (L)", marks: 5 },
     ],
   } as SecCard,
   {
@@ -8133,6 +8146,7 @@ export const CARDS: SecCard[] = [
     questionText: "(i) State two safety precautions that should be taken when carrying out a flame test. (ii) Describe the steps involved in carrying out a flame test. (iii) Name the colour of the flame for KCl. A sample of sodium chloride (NaCl) was tested in a similar manner. (iv) How could cross-contamination between the two salts be avoided? (v) State the colour of the flame for NaCl.",
     tariffModel: {"kind":"orderedSplit","notation":"[12+8+(5×1)]"}, totalMarks: 25,
     rows: [
+    { id: "r-i-1", kind: "criterion", verbatim: "any two relevant safety precautions", marks: null, contextNote: "(i)" },
     { id: "r-1", kind: "anyN", verbatim: "dip pre-soaked (wet) wooden splint (platinum wire)", marks: null, contextNote: "Any 2 of these.", openList: true, group: {"claimMax":2,"options":["dip pre-soaked (wet) wooden splint (platinum wire)","into a sample of salt","hold over a blue Bunsen flame"]} },
     { id: "r-2", kind: "point", verbatim: "violet / purple", marks: null, openList: true },
     { id: "r-3", kind: "point", verbatim: "use a new wooden splint each time / clean platinum wire with concentrated HCl", marks: null, openList: true },
@@ -8153,6 +8167,10 @@ export const CARDS: SecCard[] = [
     { id: "r-1", kind: "point", verbatim: "measure (of the tendency) of a fuel to resist knocking", marks: null, openList: true },
     { id: "r-2", kind: "point", verbatim: "toxic etc.", marks: null, openList: true },
     { id: "r-3", kind: "point", verbatim: "isomerisation / catalytic cracking / dehydrocyclization / adding oxygenates", marks: null, openList: true },
+    { id: "r-iv-1", kind: "point", verbatim: "Fraction", marks: null, contextNote: "(iv)" },
+    { id: "r-iv-2", kind: "point", verbatim: "Corresponding use", marks: null },
+    { id: "r-iv-3", kind: "point", verbatim: "Fraction", marks: null },
+    { id: "r-iv-4", kind: "point", verbatim: "Corresponding use", marks: null },
     ],
   } as SecCard,
   {
@@ -8353,7 +8371,7 @@ export const CARDS: SecCard[] = [
     questionText: "How would you expect the initial rate of this reaction to be affected by using the same volume of a more concentrated HCl solution? Explain your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Due to a typographical error in Question 3(c)(iv) candidates who attempted Question 3 are to be awarded full marks [4] for part (iv).", marks: 4, contextNote: "The scheme prints no answer for this part: because of a typographical error in it, the SEC awarded the full 4 marks to every candidate who attempted Question 3.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Due to a typographical error in Question 3(c)(iv) candidates who attempted Question 3 are to be awarded full marks [4] for part (iv).", marks: 4, contextNote: "The scheme prints no answer for this part: because of a typographical error in it, the SEC awarded the full 4 marks to every candidate who attempted Question 3." },
     ],
     figure: {
           "candId": "chemistry-2026-OL-paper-q3",
@@ -8527,8 +8545,8 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the concentration, in moles per litre, of the HCl solution.",
     tariffModel: {"kind":"orderedSplit","notation":"[5 + 2 + 2]"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "(0.05)(25) ÷ 1000 = 0.00125 (moles per 25 cm³)", marks: null, contextNote: "The scheme prints (0.05)(25) over 1000 as a fraction; ÷ stands for its bar.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "0.00125 × 2 = 0.0025", marks: null, openList: true },
+    { id: "r-1", kind: "point", verbatim: "(0.05)(25) ÷ 1000 = 0.00125 (moles per 25 cm³)", marks: null, contextNote: "The scheme prints (0.05)(25) over 1000 as a fraction; ÷ stands for its bar.\n[award 5 marks for formula/ implied if no other marks awarded]", openList: true },
+    { id: "r-2", kind: "point", verbatim: "0.00125 × 2 = 0.0025", marks: null },
     { id: "r-3", kind: "point", verbatim: "(0.0025)(1000) ÷ 18 = 0.13 - 0.14 M", marks: null, contextNote: "The scheme prints (0.0025)(1000) over 18 as a fraction; ÷ stands for its bar.", openList: true },
     ],
     figure: {
@@ -8860,7 +8878,7 @@ export const CARDS: SecCard[] = [
     questionText: "Molecular structures X and Y both represent cyclic hydrocarbons that contain six carbon atoms. Which of these hydrocarbons is an aromatic compound?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "X", marks: 6, openList: true },
+    { id: "r-1", kind: "point", verbatim: "X", marks: 6 },
     ],
     figure: {
           "candId": "chemistry-2024-OL-paper-q4k",
@@ -8889,7 +8907,7 @@ export const CARDS: SecCard[] = [
     { id: "r-2", kind: "point", verbatim: "1s², 2s², 2p³ / 2, 5", marks: null, openList: true },
     { id: "r-3", kind: "point", verbatim: "1s², 2s², 2p⁵ / 2, 7", marks: null, openList: true },
     { id: "r-4", kind: "point", verbatim: "Draw a dot and cross diagram to show the arrangement of the valence electrons in a molecule of NF₃.", marks: null, contextNote: "The scheme answers (iv) with a drawing; its own print is shown with the answer.", openList: true },
-    { id: "r-5", kind: "point", verbatim: "3.98 – 3.04 = 0.94", marks: null, openList: true },
+    { id: "r-5", kind: "point", verbatim: "3.98 – 3.04 = 0.94", marks: null },
     { id: "r-6", kind: "point", verbatim: "polar / polar covalent", marks: null, contextNote: "The scheme adds: [accept covalent]", openList: true },
     { id: "r-7", kind: "point", verbatim: "pyramidal", marks: null, contextNote: "The scheme adds: [accept tetrahedral/triangular/trigonal]", openList: true },
     ],
@@ -8922,7 +8940,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw the molecular structure of each of the two isomers with the molecular formula C₄H₁₀, including all atoms and bonds.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Draw the molecular structure of each of the two isomers with the molecular formula C₄H₁₀, including all atoms and bonds.", marks: 9, contextNote: "The scheme answers this part with a drawing or notation its text cannot carry; its own print is shown with the answer. It prices the part [7 + 2]. The scheme adds: [allow maximum marks of 3 + 3 for expanded molecular formulae]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "Draw the molecular structure of each of the two isomers with the molecular formula C₄H₁₀, including all atoms and bonds.", marks: 9, contextNote: "The scheme answers this part with a drawing or notation its text cannot carry; its own print is shown with the answer. It prices the part [7 + 2]. The scheme adds: [allow maximum marks of 3 + 3 for expanded molecular formulae]", permittedMarks: [0,3,6,7,9] },
     ],
     figure: {
           "candId": "chemistry-2024-OL-scheme-q6a-ii",
@@ -8947,15 +8965,25 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "labelled axis", marks: 3, openList: true },
     { id: "r-2", kind: "point", verbatim: "scaled axes", marks: 3, openList: true },
-    { id: "r-3", kind: "point", verbatim: "points plotted", marks: 6, contextNote: "The scheme adds: [maximum of 3 × 1 if graph paper not used] The scheme prices this point [6 × 1].", openList: true },
+    { id: "r-3", kind: "criterion", verbatim: "points plotted", marks: 6, contextNote: "The scheme adds: [maximum of 3 × 1 if graph paper not used] The scheme prices this point [6 × 1].", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "r-4", kind: "point", verbatim: "curve of best fit", marks: 3, openList: true },
     ],
-    figure: {
+    questionFigure: {
           "candId": "chemistry-2024-OL-paper-q7",
           "src": "/exam-figures/chemistry/markbank/chemistry-2024-OL-paper-q7.png",
           "srcHash": "bebf85f04a32ddc692f37564d59eb193",
           "alt": "Two pieces of Question 7's print stacked. Above, the apparatus: a conical flask holding hydrogen peroxide with manganese dioxide (catalyst) on the bottom, a delivery tube from its stopper into a gas syringe marked from 0 to 100, and a stopwatch beside it. Below, the results table: time (minutes) 0, 2, 4, 6, 8, 10, 12, 14, 16, 18 against volume of O₂ (cm³) 0, 29, 48, 63, 73, 81, 87, 90, 92, 92.",
+          "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Chemistry 2024 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
+    },
+    figure: {
+          "candId": "chemistry-2024-OL-scheme-q7a-ii",
+          "src": "/exam-figures/chemistry/markbank/chemistry-2024-OL-scheme-q7a-ii.png",
+          "srcHash": "cf28c2f518d2e251a4b1b93200d12262",
+          "alt": "Chemistry 2024 OL Q7(a)(ii) · Marking Scheme · Volume of O₂ (cm³) — Time (minutes)",
+          "attribution": "SEC Leaving Certificate Chemistry 2024 Ordinary Level — © State Examinations Commission",
+          "solution": true,
           "lettersVisible": []
     },
   } as SecCard,
@@ -8984,7 +9012,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw the molecular structure of compound S, including all atoms and bonds.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Draw the molecular structure of compound S, including all atoms and bonds.", marks: 6, contextNote: "The scheme answers this part with a drawing or notation its text cannot carry; its own print is shown with the answer. The scheme adds: [allow 3 marks for CH₃CHO]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "Draw the molecular structure of compound S, including all atoms and bonds.", marks: 6, contextNote: "The scheme answers this part with a drawing or notation its text cannot carry; its own print is shown with the answer. The scheme adds: [allow 3 marks for CH₃CHO]", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "chemistry-2024-OL-paper-q8b-ii-print",
@@ -9064,9 +9092,9 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the empirical formula of multistriatin.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "C: 70.59 ÷ 12 = 5.88", marks: 3, contextNote: "The scheme prints each ratio as a fraction (70.59 over 12, 10.59 over 1, 18.82 over 16); ÷ stands for each bar.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "H: 10.59 ÷ 1 = 10.59", marks: 3, openList: true },
-    { id: "r-3", kind: "point", verbatim: "O: 18.82 ÷ 16 = 1.18", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "C: 70.59 ÷ 12 = 5.88", marks: 3, contextNote: "The scheme prints each ratio as a fraction (70.59 over 12, 10.59 over 1, 18.82 over 16); ÷ stands for each bar." },
+    { id: "r-2", kind: "point", verbatim: "H: 10.59 ÷ 1 = 10.59", marks: 3 },
+    { id: "r-3", kind: "point", verbatim: "O: 18.82 ÷ 16 = 1.18", marks: 3 },
     { id: "r-4", kind: "point", verbatim: "5:9:1 / C₅H₉O", marks: 3, openList: true },
     ],
   } as SecCard,
@@ -9081,7 +9109,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write the equilibrium constant (Kc) expression for this equilibrium.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "[N₂O₄] ÷ [NO₂]²", marks: 7, contextNote: "The scheme adds: [allow 4 marks if order is reversed] The scheme prints [N₂O₄] over [NO₂]² as a fraction; ÷ stands for its bar, and its own print is shown with the answer.", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "[N₂O₄] ÷ [NO₂]²", marks: 7, contextNote: "The scheme adds: [allow 4 marks if order is reversed] The scheme prints [N₂O₄] over [NO₂]² as a fraction; ÷ stands for its bar, and its own print is shown with the answer.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "chemistry-2024-OL-scheme-q10b-i",
@@ -9103,7 +9131,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write the equation for the combined gas law.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "P₁V₁ ÷ T₁ = P₂V₂ ÷ T₂", marks: 6, contextNote: "The scheme adds: [accept PV=nRT] [accept equation for Boyle/Charles law for 3 marks] The scheme prints P₁V₁ over T₁ and P₂V₂ over T₂ as fractions; ÷ stands for each bar.", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "P₁V₁ ÷ T₁ = P₂V₂ ÷ T₂", marks: 6, contextNote: "The scheme adds: [accept PV=nRT] [accept equation for Boyle/Charles law for 3 marks] The scheme prints P₁V₁ over T₁ and P₂V₂ over T₂ as fractions; ÷ stands for each bar.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -9268,7 +9296,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the atomic number of lithium?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "3", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "3", marks: 3 },
     ],
   } as SecCard,
   {
@@ -9282,7 +9310,7 @@ export const CARDS: SecCard[] = [
     questionText: "How many neutrons are there in an atom of ⁷₃Li?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "4", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "4", marks: 3 },
     ],
   } as SecCard,
   {
@@ -9348,7 +9376,7 @@ export const CARDS: SecCard[] = [
     questionText: "Replace the words in the word equation with the chemical formulae for hydrochloric acid, potassium hydroxide and the products of their reaction to give a balanced equation.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "HCl + KOH → KCl + H₂O", marks: 6, contextNote: "The scheme gives (2 + 2) for two correct molecular formulae and (2) for the full balanced equation.", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "HCl + KOH → KCl + H₂O", marks: 6, contextNote: "The scheme gives (2 + 2) for two correct molecular formulae and (2) for the full balanced equation.", permittedMarks: [0,2,4,6] },
     ],
   } as SecCard,
   {
@@ -9505,7 +9533,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the volume of this quantity of nitrogen gas, in litres measured at s.t.p.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "0.2 × 22.4 = 4.48 litres N₂", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "0.2 × 22.4 = 4.48 litres N₂", marks: 3 },
     ],
   } as SecCard,
   {
@@ -9519,7 +9547,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the mass of one mole of magnesium nitride (Mg₃N₂)?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "(3 × 24 + 2 × 14) = 100", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "(3 × 24 + 2 × 14) = 100", marks: 3 },
     ],
   } as SecCard,
   {
@@ -9683,7 +9711,7 @@ export const CARDS: SecCard[] = [
     questionText: "(i) Copy and complete the diagram by labelling the locations of the ethanol and the catalyst and showing how the ethene gas could have been collected. (ii) Identify the catalyst used in this preparation. (iii) Describe how you could carry out a test for unsaturation on a sample of ethene.",
     tariffModel: {"kind":"orderedSplit","notation":"[11 + 6 + 6 + 2 + 2 + 2]"}, totalMarks: 29,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "ethanol", marks: null, openList: true },
+    { id: "r-1", kind: "point", verbatim: "ethanol", marks: null },
     { id: "r-2", kind: "point", verbatim: "catalyst (alumina, aluminium oxide, Al₂O₃ )", marks: null, openList: true },
     { id: "r-3", kind: "point", verbatim: "collection over water / collection in gas syringe", marks: null, contextNote: "The scheme adds: [Labels not required for water, trough, syringe, etc]", openList: true },
     { id: "r-4", kind: "point", verbatim: "Al₂O₃ / aluminium oxide / alumina", marks: null, openList: true },
@@ -9719,7 +9747,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the mass of Na₂CO₃ required to prepare 250 cm³ of a sodium carbonate solution of exactly 0.05 M concentration.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "1.325 g", marks: 6, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "1.325 g", marks: 6, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "chemistry-2022-OL-scheme-q2c-ii",
@@ -9771,7 +9799,7 @@ export const CARDS: SecCard[] = [
     questionText: "state whether the H atoms that bond achieve a noble gas arrangement of electrons,",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "yes", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "yes", marks: 3 },
     ],
   } as SecCard,
   {
@@ -9785,7 +9813,7 @@ export const CARDS: SecCard[] = [
     questionText: "explain whether the octet rule is satisfied.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "no", marks: 1, contextNote: "The scheme prices these points [2 × 1], one each.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "no", marks: 1, contextNote: "The scheme prices these points [2 × 1], one each." },
     { id: "r-2", kind: "point", verbatim: "only 2 electrons in valence (outer) shell of H₂ / each H atom has one electron in valence (outer) shell / H₂ doesn’t have 8 electrons in valence (outer) shell", marks: 1, contextNote: "The scheme adds: [Allow 2 marks for yes, noble gas (He) configuration (full outer shell) achieved.]", openList: true },
     ],
   } as SecCard,
@@ -9930,7 +9958,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write the equilibrium constant (Kc) expression for this reaction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Write the equilibrium constant (Kc) expression for this reaction.", marks: 8, contextNote: "The scheme answers this part with a drawing or notation its text cannot carry; its own print is shown with the answer. The scheme adds: [numerator correct (4) and denominator correct (4); inverted (4)] [Accept round brackets.]", openList: true, ask: true },
+    { id: "r-1", kind: "criterion", verbatim: "Write the equilibrium constant (Kc) expression for this reaction.", marks: 8, contextNote: "The scheme answers this part with a drawing or notation its text cannot carry; its own print is shown with the answer. The scheme adds: [numerator correct (4) and denominator correct (4); inverted (4)] [Accept round brackets.]", permittedMarks: [0,4,8], ask: true },
     ],
     figure: {
           "candId": "chemistry-2022-OL-scheme-q10b-iii",
@@ -10180,7 +10208,7 @@ export const CARDS: SecCard[] = [
     questionText: "the time taken to produce half this volume of hydrogen,",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "2.2 – 2.6 minutes", marks: 6, contextNote: "The scheme adds: [First 3 marks can be awarded for extrapolating from 36 cm³.]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "2.2 – 2.6 minutes", marks: 6, contextNote: "The scheme adds: [First 3 marks can be awarded for extrapolating from 36 cm³.]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "chemistry-2021-OL-paper-q9",
@@ -10444,7 +10472,7 @@ export const CARDS: SecCard[] = [
     questionText: "Benzoic acid crystals are much more soluble in hot water than in cold. Name the procedure that could have been used to purify the impure batch based on this fact.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "recrystallisation", marks: 6, contextNote: "The scheme adds: [Allow (3) for ‘crystallisation’ or for ‘filtration of hot impure solution followed by cooling of filtrate’.]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "recrystallisation", marks: 6, contextNote: "The scheme adds: [Allow (3) for ‘crystallisation’ or for ‘filtration of hot impure solution followed by cooling of filtrate’.]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "chemistry-2020-OL-paper-q1c-table",
@@ -10466,10 +10494,10 @@ export const CARDS: SecCard[] = [
     questionText: "In your answerbook match each substance A, B, C and D referred to in the table below with one of the substances in the following list: soap ethanoic acid ethanal clove oil",
     tariffModel: {"kind":"orderedSplit","notation":"[3 + 2 + 2 + 2]"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "A: soap", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "B: clove oil", marks: null, openList: true },
-    { id: "r-3", kind: "point", verbatim: "C: ethanoic acid", marks: null, openList: true },
-    { id: "r-4", kind: "point", verbatim: "D: ethanal", marks: null, contextNote: "The scheme adds: [Take order of question unless clearly labelled.]", openList: true },
+    { id: "r-1", kind: "point", verbatim: "A: soap", marks: null },
+    { id: "r-2", kind: "point", verbatim: "B: clove oil", marks: null },
+    { id: "r-3", kind: "point", verbatim: "C: ethanoic acid", marks: null },
+    { id: "r-4", kind: "point", verbatim: "D: ethanal", marks: null, contextNote: "The scheme adds: [Take order of question unless clearly labelled.]" },
     ],
     figure: {
           "candId": "chemistry-2020-OL-paper-q1d-table",
@@ -10603,7 +10631,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why was it necessary to carry out Titration 4?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "titrations 2 & 3 not close enough (do not agree) / titrations must agree to within 0.1 cm³ / end point passed (overshot) in third titration", marks: 6, contextNote: "The scheme adds: [Allow 3 for ‘to get an accurate result’]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "titrations 2 & 3 not close enough (do not agree) / titrations must agree to within 0.1 cm³ / end point passed (overshot) in third titration", marks: 6, contextNote: "The scheme adds: [Allow 3 for ‘to get an accurate result’]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "chemistry-2020-OL-paper-q2-table",
@@ -10669,7 +10697,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate, in moles per litre, the concentration of the HCl solution.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "0.09 moles per litre", marks: 9, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "0.09 moles per litre", marks: 9, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.", permittedMarks: [0,3,6,9] },
     ],
     questionFigure: {
           "candId": "chemistry-2020-OL-paper-q2d-iv-print",
@@ -10945,7 +10973,7 @@ export const CARDS: SecCard[] = [
     questionText: "Use the valencies of hydrogen and silicon to predict the chemical formula of silicon hydride.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "SiH₄", marks: 6, contextNote: "The scheme adds: [Allow (3) for valencies Si:4 (IV) and H:1(I) where formula not given or incorrect formula given]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "SiH₄", marks: 6, contextNote: "The scheme adds: [Allow (3) for valencies Si:4 (IV) and H:1(I) where formula not given or incorrect formula given]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -10998,8 +11026,8 @@ export const CARDS: SecCard[] = [
     questionText: "Sachets of silica gel (SiO₂) are often used to absorb moisture inside packaging. Calculate the percentage by mass, to the nearest whole number, of the element silicon in silica gel.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "M_(r) = 28 + 16 + 16 = 60", marks: 3, openList: true },
-    { id: "r-2", kind: "point", verbatim: "% Si = 28 ÷ 60 × 100 = 47%", marks: 3, contextNote: "The scheme prints 28 over 60 as a fraction; ÷ stands for its bar. The scheme adds: [Slip penalty if not rounded]", openList: true },
+    { id: "r-1", kind: "point", verbatim: "M_(r) = 28 + 16 + 16 = 60", marks: 3 },
+    { id: "r-2", kind: "criterion", verbatim: "% Si = 28 ÷ 60 × 100 = 47%", marks: 3, contextNote: "The scheme prints 28 over 60 as a fraction; ÷ stands for its bar. The scheme adds: [Slip penalty if not rounded]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -11173,8 +11201,8 @@ export const CARDS: SecCard[] = [
     questionText: "(ii) in an atom of carbon–13, (iii) in an atom of carbon–14?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "7", marks: 3, contextNote: "For (ii). The scheme prices these points (2 × 3), one each.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "8", marks: 3, contextNote: "For (iii).", openList: true },
+    { id: "r-1", kind: "point", verbatim: "7", marks: 3, contextNote: "For (ii). The scheme prices these points (2 × 3), one each." },
+    { id: "r-2", kind: "point", verbatim: "8", marks: 3, contextNote: "For (iii)." },
     ],
     figure: {
           "candId": "chemistry-2020-OL-paper-q5-table",
@@ -11326,7 +11354,7 @@ export const CARDS: SecCard[] = [
     questionText: "Copy, complete and balance the following equation for the complete combustion of CH₄ in oxygen: CH₄ + O₂ →",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "CH₄ + 2O₂ → CO₂ + 2H₂O", marks: 6, contextNote: "The scheme adds: [formulae (3), balancing (3)] The scheme prices this point [3 + 3].", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "CH₄ + 2O₂ → CO₂ + 2H₂O", marks: 6, contextNote: "The scheme adds: [formulae (3), balancing (3)] The scheme prices this point [3 + 3].", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -11378,7 +11406,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "gives hydroxyl (hydroxide) ions (OH⁻)", marks: 3, contextNote: "The scheme prices this point and the next (2 × 3), one each, or instead the last row (6). The examiner marks one or the other, not a mix.", openList: true, route: "a" },
     { id: "r-2", kind: "point", verbatim: "in aqueous solution (water)", marks: 3, openList: true, route: "a" },
-    { id: "r-3", kind: "point", verbatim: "proton (hydrogen ion, H⁺) acceptor", marks: 6, contextNote: "Or instead, (6). The scheme adds: [Allow 3 for either ‘reacts with acid to form salt and water’ or for ‘substance with pH above 7’]", openList: true, route: "b" },
+    { id: "r-3", kind: "criterion", verbatim: "proton (hydrogen ion, H⁺) acceptor", marks: 6, contextNote: "Or instead, (6). The scheme adds: [Allow 3 for either ‘reacts with acid to form salt and water’ or for ‘substance with pH above 7’]", permittedMarks: [0,3,6], route: "b" },
     ],
   } as SecCard,
   {
@@ -11393,7 +11421,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "pH = –log", marks: 3, contextNote: "The scheme prices this point and the next (2 × 3), one each.", openList: true },
     { id: "r-2", kind: "point", verbatim: "[H⁺] / [H₃O⁺]", marks: 3, openList: true },
-    { id: "r-3", kind: "point", verbatim: "pOH = –log 0.05 = 1.3", marks: 3, contextNote: "The scheme gives the answer, 12.7, priced (6), then this step and the next, (3) each.", openList: true },
+    { id: "r-3", kind: "point", verbatim: "pOH = –log 0.05 = 1.3", marks: 3, contextNote: "The scheme gives the answer, 12.7, priced (6), then this step and the next, (3) each." },
     { id: "r-4", kind: "point", verbatim: "pH = 14 – pOH = 14 – 1.3 = 12.7", marks: 3, contextNote: "The scheme adds: [No rounding or incorrect rounding = slip error] [Allow (3) for pH = –log 0.05 = 1.3]", openList: true },
     ],
   } as SecCard,
@@ -11718,8 +11746,8 @@ export const CARDS: SecCard[] = [
     questionText: "(i) in an oxygen atom, (ii) in a magnesium atom?",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "2, 6", marks: 6, contextNote: "For (i). The scheme prices these points (2 × 6), one each. It adds: [Allow (3) for 2 electrons in first shell] [Allow (3) for 6 electrons in outer (valence) shell]", openList: true },
-    { id: "r-2", kind: "point", verbatim: "2, 8, 2", marks: 6, contextNote: "For (ii). The scheme adds: [Allow (3) for 2 electrons in first shell] [Allow (3) for 2 electrons in outer (valence) shell] [Take order of question unless clearly labelled.][Accept Bohr diagram.]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "2, 6", marks: 6, contextNote: "For (i). The scheme prices these points (2 × 6), one each. It adds: [Allow (3) for 2 electrons in first shell] [Allow (3) for 6 electrons in outer (valence) shell]", permittedMarks: [0,3,6] },
+    { id: "r-2", kind: "criterion", verbatim: "2, 8, 2", marks: 6, contextNote: "For (ii). The scheme adds: [Allow (3) for 2 electrons in first shell] [Allow (3) for 2 electrons in outer (valence) shell] [Take order of question unless clearly labelled.][Accept Bohr diagram.]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -11860,7 +11888,7 @@ export const CARDS: SecCard[] = [
     questionText: "Use the combined gas law to calculate the volume of the gas at standard temperature of 273 K and standard pressure of 1 × 10⁵ Pa.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "80.0 cm³", marks: 6, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "80.0 cm³", marks: 6, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "chemistry-2020-OL-paper-q10b-iv-print",
@@ -11963,7 +11991,7 @@ export const CARDS: SecCard[] = [
     questionText: "What mass of CO₂ was used up when 18.0 g of glucose were made?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Mr = 12 + (2 × 16) = 44", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "Mr = 12 + (2 × 16) = 44", marks: 3 },
     { id: "r-2", kind: "point", verbatim: "0.6 moles carbon dioxide", marks: 2, openList: true },
     { id: "r-3", kind: "point", verbatim: "0.6 × 44 = 26.4 g carbon dioxide", marks: 2, openList: true },
     ],
@@ -12071,7 +12099,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write the equilibrium constant (Kc) expression for the reaction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Write the equilibrium constant (Kc) expression for the reaction.", marks: 6, contextNote: "The scheme answers this part with a drawing or notation its text cannot carry; its own print is shown with the answer. The scheme adds: [numerator correct (3); denominator correct (3); correct expression inverted (3)][plus signs in expression unacceptable]", openList: true, ask: true },
+    { id: "r-1", kind: "criterion", verbatim: "Write the equilibrium constant (Kc) expression for the reaction.", marks: 6, contextNote: "The scheme answers this part with a drawing or notation its text cannot carry; its own print is shown with the answer. The scheme adds: [numerator correct (3); denominator correct (3); correct expression inverted (3)][plus signs in expression unacceptable]", permittedMarks: [0,3,6], ask: true },
     ],
     figure: {
           "candId": "chemistry-2020-OL-scheme-q11b-ii",
@@ -12144,7 +12172,7 @@ export const CARDS: SecCard[] = [
     questionText: "the substances which react to form the main product,",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "feedstock", marks: 6, contextNote: "The scheme adds: [Allow raw materials (3)]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "feedstock", marks: 6, contextNote: "The scheme adds: [Allow raw materials (3)]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -12585,7 +12613,7 @@ export const CARDS: SecCard[] = [
     questionText: "The equation for the titration reaction is: 2HCl + Na₂CO₃ → 2NaCl + H₂O + CO₂ The student carried out a number of titrations and noted that, on average, 22.6 cm³ of the hydrochloric acid solution reacted with 25.0 cm³ of the 0.05 M Na₂CO₃ solution. Calculate, in moles per litre, the concentration of the HCl solution.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "0.11 mol l⁻¹", marks: 9, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "0.11 mol l⁻¹", marks: 9, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.", permittedMarks: [0,3,6,9] },
     ],
     figure: {
           "candId": "chemistry-2019-OL-scheme-q2f",
@@ -12608,7 +12636,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why was the lake water filtered first?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "to remove suspended (insoluble) solids / so that only dissolved solids are left in A", marks: 5, contextNote: "The scheme adds: [Allow 3 for remove solids (impurities, dirt, stones, grit, seeds, small pieces of plant, etc]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "to remove suspended (insoluble) solids / so that only dissolved solids are left in A", marks: 5, contextNote: "The scheme adds: [Allow 3 for remove solids (impurities, dirt, stones, grit, seeds, small pieces of plant, etc]", permittedMarks: [0,3,5] },
     ],
     figure: {
           "candId": "chemistry-2019-OL-paper-q3",
@@ -12753,7 +12781,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r-1", kind: "point", verbatim: "65.7 × 5", marks: 3, openList: true },
-    { id: "r-2", kind: "point", verbatim: "= 328.5 g l⁻¹", marks: 3, openList: true },
+    { id: "r-2", kind: "point", verbatim: "= 328.5 g l⁻¹", marks: 3 },
     ],
     figure: {
           "candId": "chemistry-2019-OL-paper-q3",
@@ -12817,7 +12845,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the relationship between the pressure and the volume of a fixed mass of gas at constant temperature?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "inversely (indirectly, reciprocally) proportional / vary inversely (indirectly, reciprocally) / pV = constant / p ∝ 1/V / V ∝ 1/p", marks: 6, contextNote: "The scheme adds: [Allow (3) for indirect or inverse or pressure increases as volume decreases or pressure decreases as volume increases or (3) for Boyle’s law.]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "inversely (indirectly, reciprocally) proportional / vary inversely (indirectly, reciprocally) / pV = constant / p ∝ 1/V / V ∝ 1/p", marks: 6, contextNote: "The scheme adds: [Allow (3) for indirect or inverse or pressure increases as volume decreases or pressure decreases as volume increases or (3) for Boyle’s law.]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -12898,8 +12926,8 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the percentage by mass of zinc in zinc oxide (ZnO), a white compound used in total sunblock creams.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Mr = 65 + 16 = 81", marks: 3, openList: true },
-    { id: "r-2", kind: "point", verbatim: "% Zn = 65 ÷ 81 × 100 = 80.2 %", marks: 3, contextNote: "The scheme prints 65 over 81 as a fraction; ÷ stands for its bar.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Mr = 65 + 16 = 81", marks: 3 },
+    { id: "r-2", kind: "point", verbatim: "% Zn = 65 ÷ 81 × 100 = 80.2 %", marks: 3, contextNote: "The scheme prints 65 over 81 as a fraction; ÷ stands for its bar." },
     ],
   } as SecCard,
   {
@@ -13122,7 +13150,7 @@ export const CARDS: SecCard[] = [
     questionText: "Would you expect compound X to have a high melting point?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "yes", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "yes", marks: 3 },
     ],
   } as SecCard,
   {
@@ -13136,7 +13164,7 @@ export const CARDS: SecCard[] = [
     questionText: "Would you expect compound X to be soluble in water?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "yes", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "yes", marks: 3 },
     ],
   } as SecCard,
   {
@@ -13209,8 +13237,8 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"orderedSplit","notation":"[6 + 6 + 3]"}, totalMarks: 15,
     rows: [
     { id: "r-1", kind: "point", verbatim: "liquid (liquefied) petroleum gas", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "C (CH₃CH₂CH₂CH₃, C₄H₁₀, butane)", marks: null, openList: true },
-    { id: "r-3", kind: "point", verbatim: "CH₃CH₂CH₃ (C₃H₈, propane)", marks: null, openList: true },
+    { id: "r-2", kind: "point", verbatim: "C (CH₃CH₂CH₂CH₃, C₄H₁₀, butane)", marks: null },
+    { id: "r-3", kind: "point", verbatim: "CH₃CH₂CH₃ (C₃H₈, propane)", marks: null },
     ],
     figure: {
           "candId": "chemistry-2019-OL-paper-q6c",
@@ -13348,11 +13376,11 @@ export const CARDS: SecCard[] = [
     questionText: "Plot a graph, on graph paper, of mass (in mg) of CO₂ (y‐axis) versus time.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "tick once for axes correctly labelled with unit (mg and minute) or quantity (mass and time)", marks: 3, openList: true },
-    { id: "r-2", kind: "point", verbatim: "tick once for axes correctly scaled", marks: 3, openList: true },
-    { id: "r-3", kind: "point", verbatim: "tick once for 6 points correctly plotted", marks: 3, openList: true },
-    { id: "r-4", kind: "point", verbatim: "tick once for 2 further points correctly plotted", marks: 3, contextNote: "The scheme adds: [Minus 3 if graph not on graph paper.]", openList: true },
-    { id: "r-5", kind: "point", verbatim: "smooth curve correctly drawn through points and (0, 0)", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "tick once for axes correctly labelled with unit (mg and minute) or quantity (mass and time)", marks: 3 },
+    { id: "r-2", kind: "point", verbatim: "tick once for axes correctly scaled", marks: 3 },
+    { id: "r-3", kind: "point", verbatim: "tick once for 6 points correctly plotted", marks: 3 },
+    { id: "r-4", kind: "point", verbatim: "tick once for 2 further points correctly plotted", marks: 3, contextNote: "The scheme adds: [Minus 3 if graph not on graph paper.]" },
+    { id: "r-5", kind: "point", verbatim: "smooth curve correctly drawn through points and (0, 0)", marks: 3 },
     ],
     questionFigure: {
           "candId": "chemistry-2019-OL-paper-q7a-i-print",
@@ -13544,7 +13572,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw the structure of a molecule of X showing all the atoms and bonds present.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Draw the structure of a molecule of X showing all the atoms and bonds present.", marks: 6, contextNote: "The scheme answers this part with a drawing or notation its text cannot carry; its own print is shown with the answer. The scheme adds: [Hs need not be shown explicitly.][Allow 3 for a molecule with a carbonyl group.]", openList: true, ask: true },
+    { id: "r-1", kind: "criterion", verbatim: "Draw the structure of a molecule of X showing all the atoms and bonds present.", marks: 6, contextNote: "The scheme answers this part with a drawing or notation its text cannot carry; its own print is shown with the answer. The scheme adds: [Hs need not be shown explicitly.][Allow 3 for a molecule with a carbonyl group.]", permittedMarks: [0,3,6], ask: true },
     ],
     figure: {
           "candId": "chemistry-2019-OL-scheme-q8c",
@@ -13613,7 +13641,7 @@ export const CARDS: SecCard[] = [
     questionText: "CH₃OH + 1½O₂ → _____ + _____ Copy, complete, and balance the equation above to show the complete combustion of W in oxygen.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "CH₃OH + 1½O₂ → CO₂ + 2H₂O", marks: 6, contextNote: "The scheme adds: [formulae (3), balancing (3)] The scheme prices this point [3 + 3].", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "CH₃OH + 1½O₂ → CO₂ + 2H₂O", marks: 6, contextNote: "The scheme adds: [formulae (3), balancing (3)] The scheme prices this point [3 + 3].", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "chemistry-2019-OL-paper-q8",
@@ -13660,7 +13688,7 @@ export const CARDS: SecCard[] = [
     questionText: "Define pH.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "pH = –log [H⁺] / pH = – log [H₃O⁺]", marks: 6, contextNote: "The scheme adds: [Allow –log (3)]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "pH = –log [H⁺] / pH = – log [H₃O⁺]", marks: 6, contextNote: "The scheme adds: [Allow –log (3)]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -13686,7 +13714,7 @@ export const CARDS: SecCard[] = [
     questionText: "The pH of pure neutral water is 7. What is its pOH?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "7", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "7", marks: 3 },
     ],
   } as SecCard,
   {
@@ -13699,7 +13727,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the pH of a 0.01 M sodium hydroxide (NaOH) solution.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "pOH = –log 0.01 = 2.0", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "pOH = –log 0.01 = 2.0", marks: 3 },
     { id: "r-2", kind: "point", verbatim: "pH = 14 – pOH = 14 – 2.0 = 12.0", marks: 3, openList: true },
     ],
   } as SecCard,
@@ -13809,7 +13837,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write the equilibrium constant (Kc) expression for the reaction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Write the equilibrium constant (Kc) expression for the reaction.", marks: 6, contextNote: "The scheme answers this part with a drawing or notation its text cannot carry; its own print is shown with the answer. The scheme adds: [numerator correct (3) and denominator correct (3); inverted (3)]", openList: true, ask: true },
+    { id: "r-1", kind: "criterion", verbatim: "Write the equilibrium constant (Kc) expression for the reaction.", marks: 6, contextNote: "The scheme answers this part with a drawing or notation its text cannot carry; its own print is shown with the answer. The scheme adds: [numerator correct (3) and denominator correct (3); inverted (3)]", permittedMarks: [0,3,6], ask: true },
     ],
     figure: {
           "candId": "chemistry-2019-OL-scheme-q10b-iii",
@@ -13896,9 +13924,9 @@ export const CARDS: SecCard[] = [
     questionText: "What mass of Ag₂S is formed when 10.8 g of Ag react?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Mr = (108 + 108 + 32) = 248", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "Mr = (108 + 108 + 32) = 248", marks: 3 },
     { id: "r-2", kind: "point", verbatim: "0.05 moles Ag₂S", marks: 2, openList: true },
-    { id: "r-3", kind: "point", verbatim: "0.05 × 248 = 12.4 g Ag₂S", marks: 2, openList: true },
+    { id: "r-3", kind: "point", verbatim: "0.05 × 248 = 12.4 g Ag₂S", marks: 2 },
     ],
   } as SecCard,
   {
@@ -13938,7 +13966,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the atomic number of magnesium.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "12", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "12", marks: 3 },
     ],
   } as SecCard,
   {
@@ -13952,7 +13980,7 @@ export const CARDS: SecCard[] = [
     questionText: "How many neutrons has an atom of ²⁵₁₂Mg?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "13", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "13", marks: 3 },
     ],
   } as SecCard,
   {
@@ -13980,7 +14008,7 @@ export const CARDS: SecCard[] = [
     questionText: "How many electrons are present in every neutral magnesium atom?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "12", marks: 4, openList: true },
+    { id: "r-1", kind: "point", verbatim: "12", marks: 4 },
     ],
   } as SecCard,
   {
@@ -14104,7 +14132,7 @@ export const CARDS: SecCard[] = [
     questionText: "Nitrogen gas is unreactive and is converted into more reactive nitrates. Give one method of natural fixation of nitrogen.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "lightning / nitrogen‐fixing bacteria / legumes (named legume plant)", marks: 6, contextNote: "The scheme adds: [Allow bacteria (3)]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "lightning / nitrogen‐fixing bacteria / legumes (named legume plant)", marks: 6, contextNote: "The scheme adds: [Allow bacteria (3)]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "chemistry-2019-OL-paper-q11c-a",
@@ -14420,7 +14448,7 @@ export const CARDS: SecCard[] = [
     questionText: "How was the combustion test carried out?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "unstopper and quickly insert lighting taper (splint, match) into test tube / bring lighting taper (splint, match) into contact with ethene", marks: 6, contextNote: "The scheme adds: [Allow (5) for ‘insert taper (splint, match)’.]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "unstopper and quickly insert lighting taper (splint, match) into test tube / bring lighting taper (splint, match) into contact with ethene", marks: 6, contextNote: "The scheme adds: [Allow (5) for ‘insert taper (splint, match)’.]", permittedMarks: [0,5,6] },
     ],
     figure: {
           "candId": "chemistry-2018-OL-paper-q1",
@@ -14464,7 +14492,7 @@ export const CARDS: SecCard[] = [
     questionText: "Copy, complete and balance the following equation for the complete combustion of ethene in oxygen: C₂H₄ + 3O₂ → _______ + ________",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "C₂H₄ + 3O₂ → 2CO₂ + 2H₂O", marks: 6, contextNote: "The scheme adds: [products (3), balancing (3)] The scheme prices this point [3 + 3].", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "C₂H₄ + 3O₂ → 2CO₂ + 2H₂O", marks: 6, contextNote: "The scheme adds: [products (3), balancing (3)] The scheme prices this point [3 + 3].", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "chemistry-2018-OL-paper-q1",
@@ -14623,8 +14651,8 @@ export const CARDS: SecCard[] = [
     questionText: "The equation for the titration reaction is: 2HCl + Na₂CO₃ → 2NaCl + H₂O + CO₂ Using figures from the table above, calculate, in moles per litre, the concentration of the HCl solution that was titrated against 25.0 cm³ portions of the 0.05 M Na₂CO₃ solution.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "(22.7 + 22.6) ÷ 2 = 22.65 cm³", marks: 3, openList: true },
-    { id: "r-2", kind: "point", verbatim: "0.11 moles l⁻¹", marks: 9, contextNote: "The scheme sets out the working that earns it in two boxed routes, (3) a step; its own print is shown with the answer. The scheme adds: [Treat answer given as 0.1 M as a slip.]", openList: true },
+    { id: "r-1", kind: "point", verbatim: "(22.7 + 22.6) ÷ 2 = 22.65 cm³", marks: 3 },
+    { id: "r-2", kind: "criterion", verbatim: "0.11 moles l⁻¹", marks: 9, contextNote: "The scheme sets out the working that earns it in two boxed routes, (3) a step; its own print is shown with the answer. The scheme adds: [Treat answer given as 0.1 M as a slip.]", permittedMarks: [0,3,6,9] },
     ],
     questionFigure: {
           "candId": "chemistry-2018-OL-paper-q2f-print",
@@ -14733,7 +14761,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "axes correctly labelled with unit or quantity", marks: 3, contextNote: "The scheme adds: [Deduct (3) for axes reversed.]", openList: true },
     { id: "r-2", kind: "point", verbatim: "axes correctly scaled", marks: 3, openList: true },
-    { id: "r-3", kind: "point", verbatim: "eight points correctly plotted (on candidate’s scale)", marks: 6, contextNote: "The scheme adds: [Allow (3) for 6 points correctly plotted.]", openList: true },
+    { id: "r-3", kind: "criterion", verbatim: "eight points correctly plotted (on candidate’s scale)", marks: 6, contextNote: "The scheme adds: [Allow (3) for 6 points correctly plotted.]", permittedMarks: [0,3,6] },
     { id: "r-4", kind: "point", verbatim: "smooth CURVE correctly drawn through points and (0, 0)", marks: 3, contextNote: "The scheme adds: [Straight line(s) unacceptable for curve.]", openList: true },
     ],
     questionFigure: {
@@ -14880,7 +14908,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write a balanced equation for the reaction that occurs when hydrogen gas reacts with chlorine gas producing hydrogen chloride.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "H₂ + Cl₂ → 2HCl / ½ H₂ + ½ Cl₂ → HCl", marks: 6, contextNote: "The scheme adds: [Allow (3) for HCl.] [reactants & product (3), balancing (3)] The scheme prices this point [3 + 3].", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "H₂ + Cl₂ → 2HCl / ½ H₂ + ½ Cl₂ → HCl", marks: 6, contextNote: "The scheme adds: [Allow (3) for HCl.] [reactants & product (3), balancing (3)] The scheme prices this point [3 + 3].", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -14921,7 +14949,7 @@ export const CARDS: SecCard[] = [
     questionText: "The molecular formula of glucose is C₆H₁₂O₆. Write the empirical formula for glucose.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "CH₂O", marks: 6, contextNote: "The scheme adds: [Allow (3) for ratio 1:2:1.]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "CH₂O", marks: 6, contextNote: "The scheme adds: [Allow (3) for ratio 1:2:1.]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -14947,10 +14975,10 @@ export const CARDS: SecCard[] = [
     questionText: "A 500 cm³ sample of swimming pool water contained 0.11 g of dissolved solids. Express this concentration in parts per million (p.p.m. or mg per litre).",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "0.11 × 2 = 0.22 g per litre", marks: 3, contextNote: "The scheme's first route, this step and the next; its second route is the last two rows. The examiner marks one route, not a mix.", openList: true, route: "a" },
-    { id: "r-2", kind: "point", verbatim: "0.22 × 1000 = 220 ppm (mg l⁻¹)", marks: 3, openList: true, route: "a" },
+    { id: "r-1", kind: "point", verbatim: "0.11 × 2 = 0.22 g per litre", marks: 3, contextNote: "The scheme's first route, this step and the next; its second route is the last two rows. The examiner marks one route, not a mix.", route: "a" },
+    { id: "r-2", kind: "point", verbatim: "0.22 × 1000 = 220 ppm (mg l⁻¹)", marks: 3, route: "a" },
     { id: "r-3", kind: "point", verbatim: "0.11 × 1000 = 110 mg per 500 cm³", marks: 3, contextNote: "Or by the scheme's second route, this step and the next.", openList: true, route: "b" },
-    { id: "r-4", kind: "point", verbatim: "110 × 2 = 220 ppm (mg l⁻¹)", marks: 3, openList: true, route: "b" },
+    { id: "r-4", kind: "point", verbatim: "110 × 2 = 220 ppm (mg l⁻¹)", marks: 3, route: "b" },
     ],
   } as SecCard,
   {
@@ -14963,7 +14991,7 @@ export const CARDS: SecCard[] = [
     questionText: "Identify the process defined as ‘emission of an electron by an unstable nucleus’.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "beta-decay (beta-radiation) / β-decay (β-radiation)", marks: 6, contextNote: "The scheme adds: [Allow (3) for ‘radioactivity’ or ‘beta’.][Allow (3) for ‘beta-particle’ or ‘β-particle’.]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "beta-decay (beta-radiation) / β-decay (β-radiation)", marks: 6, contextNote: "The scheme adds: [Allow (3) for ‘radioactivity’ or ‘beta’.][Allow (3) for ‘beta-particle’ or ‘β-particle’.]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -15010,7 +15038,7 @@ export const CARDS: SecCard[] = [
     questionText: "Argon (Ar) is a gaseous unreactive element that exists as single atoms. Why is this element unreactive?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "argon has eight electrons in outer shell / argon has a stable electron arrangement (configuration) / argon is a noble (inert) gas / argon in Group 18 (Group 8, Group VIII, Group 0)", marks: 5, contextNote: "The scheme adds: [Allow ‘argon doesn’t need any more electrons’.] [Allow (3) for ‘argon has a full outer shell’.]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "argon has eight electrons in outer shell / argon has a stable electron arrangement (configuration) / argon is a noble (inert) gas / argon in Group 18 (Group 8, Group VIII, Group 0)", marks: 5, contextNote: "The scheme adds: [Allow ‘argon doesn’t need any more electrons’.] [Allow (3) for ‘argon has a full outer shell’.]", permittedMarks: [0,3,5] },
     ],
   } as SecCard,
   {
@@ -15024,7 +15052,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw dot and cross diagrams to show the covalent bonding in F₂ and in O₂.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Draw dot and cross diagrams to show the covalent bonding in F₂ and in O₂.", marks: 12, contextNote: "The scheme answers this part with drawings, priced (9 + 3); its own print, with the faults it deducts for, is shown with the answer. The scheme adds: [Take drawings in order of question unless answered in reverse order and both molecules clearly labelled.][All dots or all crosses acceptable.]", openList: true, ask: true },
+    { id: "r-1", kind: "criterion", verbatim: "Draw dot and cross diagrams to show the covalent bonding in F₂ and in O₂.", marks: 12, contextNote: "The scheme answers this part with drawings, priced (9 + 3); its own print, with the faults it deducts for, is shown with the answer. The scheme adds: [Take drawings in order of question unless answered in reverse order and both molecules clearly labelled.][All dots or all crosses acceptable.]", permittedMarks: [0,3,6,9,12], ask: true },
     ],
     figure: {
           "candId": "chemistry-2018-OL-scheme-q5b",
@@ -15061,7 +15089,7 @@ export const CARDS: SecCard[] = [
     questionText: "have ionic bonding, Explain your reasoning in each case.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "C", marks: 5, openList: true },
+    { id: "r-1", kind: "point", verbatim: "C", marks: 5 },
     { id: "r-2", kind: "point", verbatim: "high melting (boiling) point / high m.p. (b.p.) / 730 / 1380", marks: 2, openList: true },
     ],
     figure: {
@@ -15084,7 +15112,7 @@ export const CARDS: SecCard[] = [
     questionText: "be gaseous and have polar covalent bonding, Explain your reasoning in each case.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "B", marks: 5, openList: true },
+    { id: "r-1", kind: "point", verbatim: "B", marks: 5 },
     { id: "r-2", kind: "point", verbatim: "boiling point (b.p.) below room temperature (about 20 °C) / –196 / electronegativity difference (e.n.) 0.96 / 0.4 < 0.96 < 1.7", marks: 2, openList: true },
     ],
     figure: {
@@ -15107,7 +15135,7 @@ export const CARDS: SecCard[] = [
     questionText: "have pure covalent bonding. Explain your reasoning in each case.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "A", marks: 5, openList: true },
+    { id: "r-1", kind: "point", verbatim: "A", marks: 5 },
     { id: "r-2", kind: "point", verbatim: "low melting (boiling) point / low m.p. (b.p.) / –114 / –85 electronegativity difference (e.n.) zero", marks: 2, openList: true },
     ],
     figure: {
@@ -15679,7 +15707,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the atomic number of chlorine?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "17", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "17", marks: 3 },
     ],
   } as SecCard,
   {
@@ -15693,7 +15721,7 @@ export const CARDS: SecCard[] = [
     questionText: "How many electrons occupy each of the main energy levels (shells) in a chlorine atom?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "2, 8, 7", marks: 4, contextNote: "The scheme adds: [Allow correct Bohr diagram for (3); allow s, p configuration (3).]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "2, 8, 7", marks: 4, contextNote: "The scheme adds: [Allow correct Bohr diagram for (3); allow s, p configuration (3).]", permittedMarks: [0,3,4] },
     ],
   } as SecCard,
   {
@@ -15735,7 +15763,7 @@ export const CARDS: SecCard[] = [
     questionText: "Copy and complete in your answerbook the following statement. ‘One mole of N₂O has a mass of …………… grams, contains ………………. N₂O molecules and occupies a volume of ……….. litres at s.t.p.’",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "(14 × 2) + 16 = 44", marks: 3, contextNote: "The scheme prices these points [3 × 3], one each.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "(14 × 2) + 16 = 44", marks: 3, contextNote: "The scheme prices these points [3 × 3], one each." },
     { id: "r-2", kind: "point", verbatim: "6.0 × 10²³", marks: 3, openList: true },
     { id: "r-3", kind: "point", verbatim: "22.4", marks: 3, openList: true },
     ],
@@ -15781,8 +15809,8 @@ export const CARDS: SecCard[] = [
     questionText: "When 16 g of NH₄NO₃ react according to the equation above, how many moles of water are formed? What volume does the N₂O gas produced occupy at s.t.p.?",
     tariffModel: {"kind":"fixed"}, totalMarks: 13,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "0.4 moles H₂O / 2/5 moles H₂O", marks: 6, contextNote: "For \"how many moles of water are formed?\" The scheme sets out the working that earns it in a box, (3) + (3).", openList: true },
-    { id: "r-2", kind: "point", verbatim: "4.48 litres N₂O", marks: 7, contextNote: "For \"What volume does the N₂O gas produced occupy at s.t.p.?\" The scheme sets out the working that earns it in a box, (3) + (4).", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "0.4 moles H₂O / 2/5 moles H₂O", marks: 6, contextNote: "For \"how many moles of water are formed?\" The scheme sets out the working that earns it in a box, (3) + (3).", permittedMarks: [0,3,6] },
+    { id: "r-2", kind: "criterion", verbatim: "4.48 litres N₂O", marks: 7, contextNote: "For \"What volume does the N₂O gas produced occupy at s.t.p.?\" The scheme sets out the working that earns it in a box, (3) + (4).", permittedMarks: [0,3,4,7] },
     ],
     figure: {
           "candId": "chemistry-2018-OL-scheme-q10c-iii",
@@ -15847,7 +15875,7 @@ export const CARDS: SecCard[] = [
     questionText: "Diffusion is evidence for the movement of tiny particles in a liquid or in a gas. Give an example of diffusion.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "ink (dye, coloured crystal) in water (liquid) / smoke in air /scent from opened perfume bottle (gas tap, chemical with an odour, named chemical with strong odour) fills room / HCl and NH₃ at ends of glass tube / etc", marks: 6, contextNote: "The scheme adds: [Allow (3) for description of diffusion.]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "ink (dye, coloured crystal) in water (liquid) / smoke in air /scent from opened perfume bottle (gas tap, chemical with an odour, named chemical with strong odour) fills room / HCl and NH₃ at ends of glass tube / etc", marks: 6, contextNote: "The scheme adds: [Allow (3) for description of diffusion.]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -15908,7 +15936,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write the equilibrium constant (Kc) expression for this reaction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Write the equilibrium constant (Kc) expression for this reaction.", marks: 6, contextNote: "The scheme answers this part with a drawing or notation its text cannot carry; its own print is shown with the answer. The scheme adds: [Allow (3) for expression inverted.] [Square brackets not essential.]", openList: true, ask: true },
+    { id: "r-1", kind: "criterion", verbatim: "Write the equilibrium constant (Kc) expression for this reaction.", marks: 6, contextNote: "The scheme answers this part with a drawing or notation its text cannot carry; its own print is shown with the answer. The scheme adds: [Allow (3) for expression inverted.] [Square brackets not essential.]", permittedMarks: [0,3,6], ask: true },
     ],
     figure: {
           "candId": "chemistry-2018-OL-scheme-q11b-ii",
@@ -16025,7 +16053,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the major use of this product?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "NH₃: make fertilizer (urea, ammonium nitrate, ammonium sulfate, nitric acid, nylon)", marks: 6, contextNote: "Any one of these: the one for the industry studied.", openList: true, group: {"claimMax":1,"perOption":6,"options":["NH₃: make fertilizer (urea, ammonium nitrate, ammonium sulfate, nitric acid, nylon)","HNO₃: fertilizer (ammonium nitrate, calcium ammonium nitrate, CAN, explosive) manufacture","MgO: refractory / fire brick / lining chimneys (furnaces)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "NH₃: make fertilizer (urea, ammonium nitrate, ammonium sulfate, nitric acid, nylon)", marks: 6, contextNote: "Any one of these: the one for the industry studied.\n[Response to WHAT is linked to response to STATE.]", openList: true, group: {"claimMax":1,"perOption":6,"options":["NH₃: make fertilizer (urea, ammonium nitrate, ammonium sulfate, nitric acid, nylon)","HNO₃: fertilizer (ammonium nitrate, calcium ammonium nitrate, CAN, explosive) manufacture","MgO: refractory / fire brick / lining chimneys (furnaces)"]} },
     ],
   } as SecCard,
   {
@@ -16039,7 +16067,7 @@ export const CARDS: SecCard[] = [
     questionText: "Select, from the left of the scheme below, two feedstock materials for the industry you studied.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "NH₃: H₂ in natural gas or coal", marks: 6, contextNote: "Any two of these, from the line of the industry studied.", openList: true, group: {"claimMax":2,"perOption":3,"options":["NH₃: H₂ in natural gas or coal","N₂ in air","river water","HNO₃: ammonia","O₂ in air","MgO: seawater","limestone"]} },
+    { id: "r-1", kind: "anyN", verbatim: "NH₃: H₂ in natural gas or coal", marks: 6, contextNote: "Any two of these, from the line of the industry studied.\n[Response to SELECT is linked to response to STATE.]", openList: true, group: {"claimMax":2,"perOption":3,"options":["NH₃: H₂ in natural gas or coal","N₂ in air","river water","HNO₃: ammonia","O₂ in air","MgO: seawater","limestone"]} },
     ],
     figure: {
           "candId": "chemistry-2018-OL-paper-q11c-b",
@@ -16061,7 +16089,7 @@ export const CARDS: SecCard[] = [
     questionText: "Select an infrastructural feature from the right of the scheme below and explain how it is essential in the industry you studied.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "transport network: to transport feedstock (workers, product)", marks: 6, contextNote: "Any one of these.", openList: true, group: {"claimMax":1,"perOption":6,"options":["transport network: to transport feedstock (workers, product)","third-level institute: to supply educated workforce","power supply: to provide energy for furnaces (kilns, pumps)","telecommunications: to allow communications with suppliers (market, customers, workforce)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "transport network: to transport feedstock (workers, product)", marks: 6, contextNote: "Any one of these.\n[Response to SELECT is linked to response to STATE.]", openList: true, group: {"claimMax":1,"perOption":6,"options":["transport network: to transport feedstock (workers, product)","third-level institute: to supply educated workforce","power supply: to provide energy for furnaces (kilns, pumps)","telecommunications: to allow communications with suppliers (market, customers, workforce)"]} },
     ],
     figure: {
           "candId": "chemistry-2018-OL-paper-q11c-b",
@@ -16083,7 +16111,7 @@ export const CARDS: SecCard[] = [
     questionText: "How does the industry you studied deal with either emissions or waste effluent?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "NH₃: scrubbers (filters, electrostatic precipitation) to remove dust (ammonia)", marks: 4, contextNote: "Any one of these: the first three are the scheme's answers for emissions, the last three for waste effluent.", openList: true, group: {"claimMax":1,"perOption":4,"options":["NH₃: scrubbers (filters, electrostatic precipitation) to remove dust (ammonia)","HNO₃: scrubbers (filters, electrostatic precipitation) to remove oxides of / nitrogen (ammonia)","MgO: scrubbers (filters, electrostatic precipitation) to remove dust","NH₃: remove ammonia or nitrates from waste water before release from plant / adjust pH of water","HNO₃: remove ammonia or nitrates from waste water before release from plant / adjust pH of water","MgO: remove suspended solids from water / adjust pH of water"]} },
+    { id: "r-1", kind: "anyN", verbatim: "NH₃: scrubbers (filters, electrostatic precipitation) to remove dust (ammonia)", marks: 4, contextNote: "Any one of these: the first three are the scheme's answers for emissions, the last three for waste effluent.\n[Response to HOW is linked to response to STATE.]", openList: true, group: {"claimMax":1,"perOption":4,"options":["NH₃: scrubbers (filters, electrostatic precipitation) to remove dust (ammonia)","HNO₃: scrubbers (filters, electrostatic precipitation) to remove oxides of / nitrogen (ammonia)","MgO: scrubbers (filters, electrostatic precipitation) to remove dust","NH₃: remove ammonia or nitrates from waste water before release from plant / adjust pH of water","HNO₃: remove ammonia or nitrates from waste water before release from plant / adjust pH of water","MgO: remove suspended solids from water / adjust pH of water"]} },
     ],
   } as SecCard,
   {
@@ -16154,7 +16182,7 @@ export const CARDS: SecCard[] = [
     questionText: "Copy, complete and balance the following equation for the complete combustion of ethyne in oxygen. C₂H₂ + 2½ O₂ → _______ + ________",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "C₂H₂ + 2½O₂ → 2CO₂ + H₂O", marks: 6, contextNote: "The scheme adds: [products (3), balancing (3)] The scheme prices this point [3 + 3].", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "C₂H₂ + 2½O₂ → 2CO₂ + H₂O", marks: 6, contextNote: "The scheme adds: [products (3), balancing (3)] The scheme prices this point [3 + 3].", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -16206,7 +16234,7 @@ export const CARDS: SecCard[] = [
     questionText: "How many different indicators were separated in the process shown?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "3", marks: 3, contextNote: "The scheme adds: [Allow 4.]", openList: true },
+    { id: "r-1", kind: "point", verbatim: "3", marks: 3, contextNote: "The scheme adds: [Allow 4.]" },
     ],
     figure: {
           "candId": "chemistry-2017-OL-paper-q1c",
@@ -16432,7 +16460,7 @@ export const CARDS: SecCard[] = [
     questionText: "in moles per litre,",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "0.078 – 0.08 mol l⁻¹", marks: 9, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "0.078 – 0.08 mol l⁻¹", marks: 9, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.", permittedMarks: [0,3,6,9] },
     ],
     figure: {
           "candId": "chemistry-2017-OL-scheme-q2e-i",
@@ -16455,7 +16483,7 @@ export const CARDS: SecCard[] = [
     questionText: "in grams per litre.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Mr = 40*", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "Mr = 40*", marks: 3 },
     { id: "r-2", kind: "point", verbatim: "0.0782 × 40 = 3.128 g l⁻¹ [3.12 – 3.2 g l⁻¹]", marks: 3, openList: true },
     ],
   } as SecCard,
@@ -16700,7 +16728,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write a balanced equation for the reaction that occurs when magnesium burns in oxygen.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "2Mg + O₂ → 2MgO / Mg + ½ O₂ → MgO", marks: 6, contextNote: "The scheme adds: [reactants & product (3), balancing (3)] The scheme prices this point [3 + 3].", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "2Mg + O₂ → 2MgO / Mg + ½ O₂ → MgO", marks: 6, contextNote: "The scheme adds: [reactants & product (3), balancing (3)] The scheme prices this point [3 + 3].", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -16747,10 +16775,10 @@ export const CARDS: SecCard[] = [
     questionText: "A 100 cm³ sample of lake water contained 0.016 g of suspended solids. Express this concentration in parts per million (p.p.m. or mg per litre).",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "0.016 × 10 = 0.16 g per litre", marks: 3, contextNote: "The scheme's first route, this step and the next; its second route is the last two rows. The examiner marks one route, not a mix.", openList: true, route: "a" },
-    { id: "r-2", kind: "point", verbatim: "0.16 × 1000 = 160 ppm (mg l⁻¹)", marks: 3, openList: true, route: "a" },
+    { id: "r-1", kind: "point", verbatim: "0.016 × 10 = 0.16 g per litre", marks: 3, contextNote: "The scheme's first route, this step and the next; its second route is the last two rows. The examiner marks one route, not a mix.", route: "a" },
+    { id: "r-2", kind: "point", verbatim: "0.16 × 1000 = 160 ppm (mg l⁻¹)", marks: 3, route: "a" },
     { id: "r-3", kind: "point", verbatim: "0.016 × 1000 = 16 mg per 100 cm³", marks: 3, contextNote: "Or by the scheme's second route, this step and the next.", openList: true, route: "b" },
-    { id: "r-4", kind: "point", verbatim: "16 × 10 = 160 ppm (mg l⁻¹)", marks: 3, openList: true, route: "b" },
+    { id: "r-4", kind: "point", verbatim: "16 × 10 = 160 ppm (mg l⁻¹)", marks: 3, route: "b" },
     ],
   } as SecCard,
   {
@@ -16777,7 +16805,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one method by which nitrogen is fixed in nature.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "lightning / bacteria", marks: 6, contextNote: "The scheme adds: [Allow (3) for clover, legumes, etc.]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "lightning / bacteria", marks: 6, contextNote: "The scheme adds: [Allow (3) for clover, legumes, etc.]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -16854,7 +16882,7 @@ export const CARDS: SecCard[] = [
     questionText: "In terms of subatomic particles, how do ¹²₆X and ¹⁴₆X differ?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "different number of neutrons / one has 6 neutrons, one has 8 neutrons", marks: 6, contextNote: "The scheme adds: [Allow (3) for ‘different mass numbers’.]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "different number of neutrons / one has 6 neutrons, one has 8 neutrons", marks: 6, contextNote: "The scheme adds: [Allow (3) for ‘different mass numbers’.]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -16882,7 +16910,7 @@ export const CARDS: SecCard[] = [
     questionText: "How many electrons are present in each of these atoms?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "6", marks: 6, openList: true },
+    { id: "r-1", kind: "point", verbatim: "6", marks: 6 },
     ],
   } as SecCard,
   {
@@ -16971,7 +16999,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give one natural source of methane. Why are mercaptans added to methane gas before it is piped to customers?",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "paddy fields / bog (marsh) / decomposition of organic waste (slurry) / decomposition of vegetation / animal digestive systems, etc", marks: 6, contextNote: "The scheme adds: [Allow (3) for cow, ruminant or other named mammal; allow (3) for ‘animal waste’.]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "paddy fields / bog (marsh) / decomposition of organic waste (slurry) / decomposition of vegetation / animal digestive systems, etc", marks: 6, contextNote: "The scheme adds: [Allow (3) for cow, ruminant or other named mammal; allow (3) for ‘animal waste’.]", permittedMarks: [0,3,6] },
     { id: "r-2", kind: "point", verbatim: "to give it an odour (smell) / detection by odour (smell) / for safety / in case of a leak to enable detection", marks: 6, openList: true },
     ],
     figure: {
@@ -17157,7 +17185,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "Draw the structure of an ethanol molecule.", marks: 5, contextNote: "The scheme answers this with a drawing; its own print is shown with the answer. The scheme adds: [Hs of ethyl group need not be explicitly shown.]", openList: true, ask: true },
     { id: "r-2", kind: "point", verbatim: "circle around OH", marks: 6, contextNote: "The scheme adds: [Allow OH in incorrect alcohol.]", openList: true },
-    { id: "r-3", kind: "point", verbatim: "ethanol is polar covalent / hydrogen bonds (dipole-dipole attractions) can form between ethanol and water", marks: 6, contextNote: "The scheme adds: [‘Like dissolves like’ allow (3).][‘OH makes it soluble in water’ allow (3).]", openList: true },
+    { id: "r-3", kind: "criterion", verbatim: "ethanol is polar covalent / hydrogen bonds (dipole-dipole attractions) can form between ethanol and water", marks: 6, contextNote: "The scheme adds: [‘Like dissolves like’ allow (3).][‘OH makes it soluble in water’ allow (3).]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "chemistry-2017-OL-scheme-q8a",
@@ -17419,7 +17447,7 @@ export const CARDS: SecCard[] = [
     questionText: "From your graph, estimate the volume of oxygen gas produced in the first 1.5 minutes of the reaction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "64 cm³ [60 – 70 cm³]", marks: 6, contextNote: "The scheme adds: [Allow (3) for extrapolation involving 1.5 minutes done on graph where corresponding volume not written.]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "64 cm³ [60 – 70 cm³]", marks: 6, contextNote: "The scheme adds: [Allow (3) for extrapolation involving 1.5 minutes done on graph where corresponding volume not written.]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "chemistry-2017-OL-paper-q9",
@@ -17498,7 +17526,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the underlined term.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "attraction for a shared pair of electrons", marks: 4, contextNote: "The scheme adds: [Allow (2) for ‘attraction for shared electrons’.]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "attraction for a shared pair of electrons", marks: 4, contextNote: "The scheme adds: [Allow (2) for ‘attraction for shared electrons’.]", permittedMarks: [0,2,4] },
     ],
     questionFigure: {
           "candId": "chemistry-2017-OL-paper-q10b-i-print",
@@ -17611,7 +17639,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the mass in grams of one mole of sodium azide (NaN₃)?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "23 + (3 × 14) = 65", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "23 + (3 × 14) = 65", marks: 3 },
     ],
     figure: {
           "candId": "chemistry-2017-OL-paper-q10c",
@@ -17633,7 +17661,7 @@ export const CARDS: SecCard[] = [
     questionText: "How many moles of sodium azide are there in 130 g of this solid?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "2", marks: 6, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "2", marks: 6, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer." },
     ],
     figure: {
           "candId": "chemistry-2017-OL-scheme-q10c-iii",
@@ -17656,7 +17684,7 @@ export const CARDS: SecCard[] = [
     questionText: "When 130 g of sodium azide react according to the equation above, 46 g of sodium are formed. What mass of nitrogen gas is formed?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "130 – 46 = 84 g nitrogen gas", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "130 – 46 = 84 g nitrogen gas", marks: 3 },
     ],
     figure: {
           "candId": "chemistry-2017-OL-paper-q10c",
@@ -17678,8 +17706,8 @@ export const CARDS: SecCard[] = [
     questionText: "A driver’s airbag holds 67.2 litres of nitrogen gas when fully inflated at s.t.p. How many moles of nitrogen gas are needed to fill it?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "1 mole = 22.4 litres", marks: 3, openList: true },
-    { id: "r-2", kind: "point", verbatim: "67.2 ÷ 22.4 = 3 moles N₂", marks: 4, openList: true },
+    { id: "r-1", kind: "point", verbatim: "1 mole = 22.4 litres", marks: 3 },
+    { id: "r-2", kind: "point", verbatim: "67.2 ÷ 22.4 = 3 moles N₂", marks: 4 },
     ],
     figure: {
           "candId": "chemistry-2017-OL-paper-q10c",
@@ -17701,7 +17729,7 @@ export const CARDS: SecCard[] = [
     questionText: "Does the reaction stop when equilibrium is reached? Explain your answer.",
     tariffModel: {"kind":"orderedSplit","notation":"[4 + 3]"}, totalMarks: 7,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "no", marks: null, openList: true },
+    { id: "r-1", kind: "point", verbatim: "no", marks: null },
     { id: "r-2", kind: "point", verbatim: "forward and reverse reactions continue (have equal rates) / both reactions continue / chemical equilibrium is dynamic", marks: null, contextNote: "The scheme adds: [EXPLAIN marks may be awarded (7) marks unless response to DOES is incorrect.]", openList: true },
     ],
     figure: {
@@ -17724,7 +17752,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write the equilibrium constant (Kc) expression for this reaction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Write the equilibrium constant (Kc) expression for this reaction.", marks: 6, contextNote: "The scheme answers this with the expression set as a fraction, which its text cannot carry; its own print is shown with the answer. The scheme adds: [Allow (3) for numerator only correct; allow (3) for denominator only correct; allow (3) for correct numerator and denominator inverted.]", openList: true, ask: true },
+    { id: "r-1", kind: "criterion", verbatim: "Write the equilibrium constant (Kc) expression for this reaction.", marks: 6, contextNote: "The scheme answers this with the expression set as a fraction, which its text cannot carry; its own print is shown with the answer. The scheme adds: [Allow (3) for numerator only correct; allow (3) for denominator only correct; allow (3) for correct numerator and denominator inverted.]", permittedMarks: [0,3,6], ask: true },
     ],
     questionFigure: {
           "candId": "chemistry-2017-OL-paper-q11a-ii-print",
@@ -17845,7 +17873,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the pH of 0.3 M hydrochloric acid (HCl) solution.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "pH = – log 0.3", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "pH = – log 0.3", marks: 3 },
     { id: "r-2", kind: "point", verbatim: "= 0.523 (0.5 – 0.523)", marks: 3, openList: true },
     ],
     figure: {
@@ -17868,7 +17896,7 @@ export const CARDS: SecCard[] = [
     questionText: "List, in order of their increasing acidity: a beer with a pH of 3.9, tap‐water with a pH of 7.5, a mouthwash with a pH of 8.0 and coffee that has a pH of 5.0.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "mouthwash, tapwater, coffee, beer", marks: 6, contextNote: "The scheme adds: [Allow (3) for reverse order.]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "mouthwash, tapwater, coffee, beer", marks: 6, contextNote: "The scheme adds: [Allow (3) for reverse order.]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "chemistry-2017-OL-paper-q11b",
@@ -17904,7 +17932,7 @@ export const CARDS: SecCard[] = [
     questionText: "How does (i) the greenhouse effect, (ii) the ozone layer, help make conditions favourable for life on Earth?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "blocks uv / protects from uv / protects from harmful rays from sun /prevents skin cancer(s)", marks: 6, contextNote: "For (ii). The scheme adds: [Allow (3) marks for ‘protects from eye (tissue) damage’ / ‘prevents damage to plants or plankton’.]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "blocks uv / protects from uv / protects from harmful rays from sun /prevents skin cancer(s)", marks: 6, contextNote: "For (ii). The scheme adds: [Allow (3) marks for ‘protects from eye (tissue) damage’ / ‘prevents damage to plants or plankton’.]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -18082,7 +18110,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write a balanced equation for the complete combustion of ethene in oxygen.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "C₂H₄ + 3O₂ → 2CO₂ + 2H₂O", marks: 6, contextNote: "The scheme adds: [products (3), balancing (3)] The scheme prices this point [3 + 3].", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "C₂H₄ + 3O₂ → 2CO₂ + 2H₂O", marks: 6, contextNote: "The scheme adds: [products (3), balancing (3)] The scheme prices this point [3 + 3].", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "chemistry-2016-OL-paper-q1a",
@@ -18171,7 +18199,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the underlined term.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "sufficient acid (solution from burette) has been added to exactly react with the base (solution in conical flask) / when indicator just changes from one colour to the other / base (solution in conical flask) just used up / equal number of moles of hydrochloric acid (HCl) and sodium hydroxide (NaOH) reacted", marks: 5, contextNote: "The scheme adds: [Allow 3 marks if underlined words omitted from statements above.]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "sufficient acid (solution from burette) has been added to exactly react with the base (solution in conical flask) / when indicator just changes from one colour to the other / base (solution in conical flask) just used up / equal number of moles of hydrochloric acid (HCl) and sodium hydroxide (NaOH) reacted", marks: 5, contextNote: "The scheme adds: [Allow 3 marks if underlined words omitted from statements above.]", permittedMarks: [0,3,5] },
     ],
     questionFigure: {
           "candId": "chemistry-2016-OL-paper-q2a-print",
@@ -18262,7 +18290,7 @@ export const CARDS: SecCard[] = [
     questionText: "in moles per litre,",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "0.09 mol l⁻¹", marks: 9, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "0.09 mol l⁻¹", marks: 9, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.", permittedMarks: [0,3,6,9] },
     ],
     figure: {
           "candId": "chemistry-2016-OL-scheme-q2d-i",
@@ -18285,8 +18313,9 @@ export const CARDS: SecCard[] = [
     questionText: "in grams per litre.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Mr = 40*", marks: 3, openList: true },
-    { id: "r-2", kind: "point", verbatim: "0.09 × 40 = 3.6 g l⁻¹", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "Mr = 40*", marks: 3, route: "a" },
+    { id: "r-2", kind: "point", verbatim: "0.09 × 40 = 3.6 g l⁻¹", marks: 3, route: "a" },
+    { id: "r-short", kind: "point", verbatim: "[Award (5) for 0.09 × 40 not calculated or calculated incorrectly.]", marks: 5, route: "b", alone: true },
     ],
   } as SecCard,
   {
@@ -18351,7 +18380,7 @@ export const CARDS: SecCard[] = [
     questionText: "In your answerbook complete and balance the equation for the reaction: H₂O₂ → _____ + O₂",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "2H₂O₂ → 2H₂O + O₂ / H₂O₂ → H₂O + ½O₂", marks: 6, contextNote: "The scheme adds: [product (3), balancing (3)] The scheme prices this point [3 + 3].", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "2H₂O₂ → 2H₂O + O₂ / H₂O₂ → H₂O + ½O₂", marks: 6, contextNote: "The scheme adds: [product (3), balancing (3)] The scheme prices this point [3 + 3].", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "chemistry-2016-OL-paper-q3",
@@ -18407,7 +18436,7 @@ export const CARDS: SecCard[] = [
     questionText: "Find from your graph the volume of oxygen produced during the first three minutes of reaction. Explain why the reaction slows down as it proceeds.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "60 cm³ [58 – 62 cm³]", marks: 6, contextNote: "The scheme adds: [Allow (3) for correct reading of candidate’s axes having shown horizontal and vertical lines meeting at 3 minutes if answer is outside range.] [Allow (3) for extrapolation done well but y-axis read incorrectly.]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "60 cm³ [58 – 62 cm³]", marks: 6, contextNote: "The scheme adds: [Allow (3) for correct reading of candidate’s axes having shown horizontal and vertical lines meeting at 3 minutes if answer is outside range.] [Allow (3) for extrapolation done well but y-axis read incorrectly.]", permittedMarks: [0,3,6] },
     { id: "r-2", kind: "point", verbatim: "rate decreases (slows down) with time / initial rate greatest / more reactant (hydrogen peroxide, H₂O₂) at start / rate proportional to concentration / reactant (hydrogen peroxide, H₂O₂) gets used up", marks: 6, openList: true },
     ],
     figure: {
@@ -18453,7 +18482,7 @@ export const CARDS: SecCard[] = [
     questionText: "What are the three states of matter?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "solid, liquid, gas", marks: 6, contextNote: "The scheme adds: [Allow (3) for two correct states.]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "solid, liquid, gas", marks: 6, contextNote: "The scheme adds: [Allow (3) for two correct states.]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -18492,7 +18521,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the apparatus used to measure the calorific value of a food, e.g. a new snack bar.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "bomb calorimeter", marks: 6, contextNote: "The scheme adds: [Allow (3) for ‘bomb’ on its own.]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "bomb calorimeter", marks: 6, contextNote: "The scheme adds: [Allow (3) for ‘bomb’ on its own.]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -18544,7 +18573,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r-1", kind: "point", verbatim: "22.4", marks: 3, openList: true },
-    { id: "r-2", kind: "point", verbatim: "× 2 = 44.8 litres", marks: 3, contextNote: "The scheme adds: [Award (2) for 24 litres as molar volume.]", openList: true },
+    { id: "r-2", kind: "criterion", verbatim: "× 2 = 44.8 litres", marks: 3, contextNote: "The scheme adds: [Award (2) for 24 litres as molar volume.]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -18570,7 +18599,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one beneficial effect on the environment of removing nitrates and phosphates in tertiary sewage treatment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "to avoid algal bloom / to avoid eutrophication / to avoid scum / to avoid smelly water / to avoid fish kill / to avoid pollution of water, etc", marks: 6, contextNote: "The scheme adds: [Allow (3) for ‘cleaning the water’.]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "to avoid algal bloom / to avoid eutrophication / to avoid scum / to avoid smelly water / to avoid fish kill / to avoid pollution of water, etc", marks: 6, contextNote: "The scheme adds: [Allow (3) for ‘cleaning the water’.]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -18649,7 +18678,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 11,
     rows: [
     { id: "r-1", kind: "point", verbatim: "Mendeleev", marks: 5, openList: true },
-    { id: "r-2", kind: "point", verbatim: "same (similar) chemical properties / generally have same number of electrons in outer shell", marks: 6, contextNote: "The scheme adds: [Allow (3) for ‘same (similar) physical properties’.]", openList: true },
+    { id: "r-2", kind: "criterion", verbatim: "same (similar) chemical properties / generally have same number of electrons in outer shell", marks: 6, contextNote: "The scheme adds: [Allow (3) for ‘same (similar) physical properties’.]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "chemistry-2016-OL-paper-q5a",
@@ -18695,7 +18724,7 @@ export const CARDS: SecCard[] = [
     questionText: "If an atom of Z has ten neutrons in its nucleus, what is its mass number?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "19", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "19", marks: 3 },
     ],
     figure: {
           "candId": "chemistry-2016-OL-paper-q5b",
@@ -19127,7 +19156,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw the structure of each of the three compounds A, B and C, showing all the atoms and all the bonds. Mark clearly with an asterisk (*) the only carbon atom in your three structures that is in planar geometry.",
     tariffModel: {"kind":"fixed"}, totalMarks: 17,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Draw the structure of each of the three compounds A, B and C, showing all the atoms and all the bonds.", marks: 15, contextNote: "The scheme answers this with drawings of A, B and C, priced ((2 × 6) + 3); its own print is shown with the answer.", openList: true, ask: true },
+    { id: "r-1", kind: "criterion", verbatim: "Draw the structure of each of the three compounds A, B and C, showing all the atoms and all the bonds.", marks: 15, contextNote: "The scheme answers this with drawings of A, B and C, priced ((2 × 6) + 3); its own print is shown with the answer.", permittedMarks: [0,6,12,15], ask: true },
     { id: "r-2", kind: "point", verbatim: "Mark clearly with an asterisk (*) the only carbon atom in your three structures that is in planar geometry.", marks: 2, contextNote: "The scheme prices the asterisk (2) and sets it in its drawings, shown with the answer.", openList: true, ask: true },
     ],
     figure: {
@@ -19316,7 +19345,9 @@ export const CARDS: SecCard[] = [
     questionText: "Describe with the aid of labelled diagrams an experiment you carried out to separate a mixture of three indicators using chromatography.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "apply mixture using dropper (capillary tube) / spotting on paper", marks: 12, contextNote: "Any three of these, the first (6), then (3) and (3): by paper chromatography, the scheme listing four points and pricing the part (6 + 3 + 3).", openList: true, group: {"claimMax":3,"perOption":6,"options":["apply mixture using dropper (capillary tube) / spotting on paper","about 2 cm (slightly, just) above (below*) eluent**","place paper in tank (beaker, other suitable container)","allow solvent to reach end of paper / allow time for separation"],"perOptionSteps":[6,3,3]} },
+    { id: "r-1", kind: "anyN", verbatim: "apply mixture using dropper (capillary tube) / spotting on paper", marks: 12, contextNote: "paper chromatography (6 + 3 + 3)\n[*In paper chromatography the solvent reservoir could be higher than the paper in which case the mobile phase moves down the paper.] [For eluent** allow mobile phase, solvent or named solvent, e.g. water.] [One diagram is sufficient; award maximum (9) marks if no diagram given.]", openList: true, route: "a", group: {"claimMax":3,"perOption":6,"options":["apply mixture using dropper (capillary tube) / spotting on paper","about 2 cm (slightly, just) above (below*) eluent**","place paper in tank (beaker, other suitable container)","allow solvent to reach end of paper / allow time for separation"],"perOptionSteps":[6,3,3]} },
+    { id: "r-2", kind: "anyN", verbatim: "apply mixture using dropper (capillary tube) / spotting on plate", marks: 12, contextNote: "thin-layer chromatography (6 + 3 + 3)\n[For eluent** allow mobile phase, solvent or named solvent, e.g. water.] [One diagram is sufficient; award maximum (9) marks if no diagram given.]", openList: true, route: "b", group: {"claimMax":3,"perOption":6,"options":["apply mixture using dropper (capillary tube) / spotting on plate","about 2 cm (slightly, just) above eluent**","place plate in tank (beaker, other suitable container)","allow solvent to reach end of plate / allow time for separation"],"perOptionSteps":[6,3,3]} },
+    { id: "r-3", kind: "anyN", verbatim: "dissolve mixture in small volume of eluent** / add mixture to column", marks: 12, contextNote: "column chromatography (6 + 3 + 3)\n[For eluent** allow mobile phase, solvent or named solvent, e.g. water.] [One diagram is sufficient; award maximum (9) marks if no diagram given.]", openList: true, route: "c", group: {"claimMax":3,"perOption":6,"options":["dissolve mixture in small volume of eluent** / add mixture to column","add mixture to column / add eluent","keep adding eluent","allow components to reach end of column in turn / allow time for separation"],"perOptionSteps":[6,3,3]} },
     ],
   } as SecCard,
   {
@@ -19401,7 +19432,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the pH of a 0.2 M solution of nitric acid (HNO₃).",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "pH = – log 0.2", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "pH = – log 0.2", marks: 3 },
     { id: "r-2", kind: "point", verbatim: "= 0.70 (0.69 – 0.70)", marks: 3, openList: true },
     ],
     figure: {
@@ -19472,7 +19503,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
     { id: "r-1", kind: "point", verbatim: "tetrahedral", marks: 6, contextNote: "The scheme adds: [Clear diagram acceptable.]", openList: true },
-    { id: "r-2", kind: "point", verbatim: "no", marks: 3, contextNote: "The scheme prices this point and the next (2 × 3), one each.", openList: true },
+    { id: "r-2", kind: "point", verbatim: "no", marks: 3, contextNote: "The scheme prices this point and the next (2 × 3), one each." },
     { id: "r-3", kind: "point", verbatim: "non-polar / not attracted to polar water molecules / low electronegativity difference between carbon and hydrogen / covalent / hydrocarbon", marks: 3, contextNote: "The scheme adds: [Accept ‘like dissolves like’ with no further explanation.] [‘Shared pair of electrons’ not acceptable.]", openList: true },
     ],
   } as SecCard,
@@ -19631,8 +19662,8 @@ export const CARDS: SecCard[] = [
     questionText: "If a pouch contains 28 g of iron, how many moles of iron are present? How many moles of iron oxide (Fe₂O₃) are produced when all of the iron in this pouch reacts?",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "0.5 moles Fe", marks: 6, contextNote: "For \"If a pouch contains 28 g of iron, how many moles of iron are present?\" The scheme sets out the working that earns it in a box, (3) + (3).", openList: true },
-    { id: "r-2", kind: "point", verbatim: "0.25 moles Fe₂O₃", marks: 6, contextNote: "For \"How many moles of iron oxide (Fe₂O₃) are produced when all of the iron in this pouch reacts?\" The scheme sets out the working that earns it in a box, (3) + (3).", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "0.5 moles Fe", marks: 6, contextNote: "For \"If a pouch contains 28 g of iron, how many moles of iron are present?\" The scheme sets out the working that earns it in a box, (3) + (3).", permittedMarks: [0,3,6] },
+    { id: "r-2", kind: "criterion", verbatim: "0.25 moles Fe₂O₃", marks: 6, contextNote: "For \"How many moles of iron oxide (Fe₂O₃) are produced when all of the iron in this pouch reacts?\" The scheme sets out the working that earns it in a box, (3) + (3).", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "chemistry-2016-OL-scheme-q11b-iii",
@@ -19811,7 +19842,7 @@ export const CARDS: SecCard[] = [
     { id: "r-1", kind: "point", verbatim: "steam distillation", marks: null, contextNote: "For (i).", openList: true },
     { id: "r-2", kind: "point", verbatim: "Liebig condenser", marks: null, contextNote: "For (ii).", openList: true },
     { id: "r-3", kind: "point", verbatim: "cool (condense) distillate (vapours) / change vapours into liquids", marks: null, contextNote: "For (iii).", openList: true },
-    { id: "r-4", kind: "point", verbatim: "Y", marks: null, contextNote: "For (iv).", openList: true },
+    { id: "r-4", kind: "point", verbatim: "Y", marks: null, contextNote: "For (iv)." },
     { id: "r-5", kind: "point", verbatim: "milky (white, cloudy) liquid", marks: null, contextNote: "For (v).", openList: true },
     ],
     figure: {
@@ -19836,7 +19867,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw the structure of a cyclohexane (C₆H₁₂) molecule.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Draw the structure of a cyclohexane (C₆H₁₂) molecule.", marks: 6, contextNote: "The scheme answers this part with a drawing or notation its text cannot carry; its own print is shown with the answer. The scheme adds: [Allow (3) for benzene or for a correct cyclohexane structure with aromaticity incorrectly indicated.]", openList: true, ask: true },
+    { id: "r-1", kind: "criterion", verbatim: "Draw the structure of a cyclohexane (C₆H₁₂) molecule.", marks: 6, contextNote: "The scheme answers this part with a drawing or notation its text cannot carry; its own print is shown with the answer. The scheme adds: [Allow (3) for benzene or for a correct cyclohexane structure with aromaticity incorrectly indicated.]", permittedMarks: [0,3,6], ask: true },
     ],
     figure: {
           "candId": "chemistry-2015-OL-scheme-q1b-i",
@@ -20026,11 +20057,11 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the mass of anhydrous sodium carbonate (Na₂CO₃) required to prepare exactly 500 cm³ of a solution of concentration 0.05 moles per litre.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Mr = 106", marks: 3, contextNote: "Both of the scheme's routes open with this step.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "106 × 0.05 = 5.3 g / l", marks: 3, contextNote: "The scheme's first route, this step and the next; its second route is the last two rows. The examiner marks one route, not a mix.", openList: true, route: "a" },
-    { id: "r-3", kind: "point", verbatim: "5.3 ÷ 2 = 2.65 g / 500 cm³", marks: 3, openList: true, route: "a" },
-    { id: "r-4", kind: "point", verbatim: "106 ÷ 2 = 53 g", marks: 3, contextNote: "Or by the scheme's second route, this step and the next.", openList: true, route: "b" },
-    { id: "r-5", kind: "point", verbatim: "53 × 0.05 = 2.65 g / 500 cm³", marks: 3, openList: true, route: "b" },
+    { id: "r-1", kind: "point", verbatim: "Mr = 106", marks: 3, contextNote: "Both of the scheme's routes open with this step." },
+    { id: "r-2", kind: "point", verbatim: "106 × 0.05 = 5.3 g / l", marks: 3, contextNote: "The scheme's first route, this step and the next; its second route is the last two rows. The examiner marks one route, not a mix.", route: "a" },
+    { id: "r-3", kind: "point", verbatim: "5.3 ÷ 2 = 2.65 g / 500 cm³", marks: 3, route: "a" },
+    { id: "r-4", kind: "point", verbatim: "106 ÷ 2 = 53 g", marks: 3, contextNote: "Or by the scheme's second route, this step and the next.", route: "b" },
+    { id: "r-5", kind: "point", verbatim: "53 × 0.05 = 2.65 g / 500 cm³", marks: 3, route: "b" },
     ],
     figure: {
           "candId": "chemistry-2015-OL-paper-q2",
@@ -20098,7 +20129,7 @@ export const CARDS: SecCard[] = [
     questionText: "Find the concentration of the hydrochloric acid solution in moles per litre.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "0.1(1) mol l⁻¹", marks: 9, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "0.1(1) mol l⁻¹", marks: 9, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.", permittedMarks: [0,3,6,9] },
     ],
     figure: {
           "candId": "chemistry-2015-OL-scheme-q2h",
@@ -20121,7 +20152,7 @@ export const CARDS: SecCard[] = [
     questionText: "A flame test was carried out to test for potassium ions in the water from potassium nitrate (KNO₃) in the run-off of fertiliser from farms in the area. What colour flame would indicate the presence of potassium?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "purple (lilac, violet)", marks: 5, contextNote: "The scheme adds: [Allow ‘pink’ for (3).]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "purple (lilac, violet)", marks: 5, contextNote: "The scheme adds: [Allow ‘pink’ for (3).]", permittedMarks: [0,3,5] },
     ],
   } as SecCard,
   {
@@ -20189,7 +20220,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r-1", kind: "point", verbatim: "0.03 × 2", marks: 3, openList: true },
-    { id: "r-2", kind: "point", verbatim: "= 0.06 g / l", marks: 3, openList: true },
+    { id: "r-2", kind: "point", verbatim: "= 0.06 g / l", marks: 3 },
     ],
   } as SecCard,
   {
@@ -20203,8 +20234,8 @@ export const CARDS: SecCard[] = [
     questionText: "of dissolved solids in grams per litre and in mg per litre (p.p.m.).",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "0.13 × 5 = 0.65 g / l", marks: 3, openList: true },
-    { id: "r-2", kind: "point", verbatim: "0.65 × 1000 = 650 mg / l (ppm)", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "0.13 × 5 = 0.65 g / l", marks: 3 },
+    { id: "r-2", kind: "point", verbatim: "0.65 × 1000 = 650 mg / l (ppm)", marks: 3 },
     ],
   } as SecCard,
   {
@@ -20256,7 +20287,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write a balanced equation for the reaction that occurs when magnesium burns in oxygen.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "2Mg + O₂ → 2MgO / Mg + ½O₂ → MgO", marks: 6, contextNote: "The scheme adds: [formulae (3), balancing (3)] [BALANCING marks may only be awarded if FORMULAE marks have been awarded.] [Allow (3) for MgO if no other marks awarded.] The scheme prices this point [3 + 3].", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "2Mg + O₂ → 2MgO / Mg + ½O₂ → MgO", marks: 6, contextNote: "The scheme adds: [formulae (3), balancing (3)] [BALANCING marks may only be awarded if FORMULAE marks have been awarded.] [Allow (3) for MgO if no other marks awarded.] The scheme prices this point [3 + 3].", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -20269,7 +20300,7 @@ export const CARDS: SecCard[] = [
     questionText: "How many electrons are shared between the atoms in (i) a single covalent bond, (ii) a triple covalent bond?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "2", marks: 3, contextNote: "For (i).", openList: true },
+    { id: "r-1", kind: "point", verbatim: "2", marks: 3, contextNote: "For (i)." },
     ],
   } as SecCard,
   {
@@ -20282,7 +20313,7 @@ export const CARDS: SecCard[] = [
     questionText: "How many electrons are shared between the atoms in (i) a single covalent bond, (ii) a triple covalent bond?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "6", marks: 3, contextNote: "The scheme adds: [Allow (3) for (i) 1 and (ii) 3.] For (ii).", openList: true },
+    { id: "r-1", kind: "point", verbatim: "6", marks: 3, contextNote: "The scheme adds: [Allow (3) for (i) 1 and (ii) 3.] For (ii)." },
     ],
   } as SecCard,
   {
@@ -20390,7 +20421,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is an ion?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "a charged atom / charged group of atoms / species with unequal number of protons and electrons / an atom (group of atoms) with a positive or negative charge / an atom (group of atoms) that has lost or gained electrons", marks: 5, contextNote: "The scheme adds: [Allow (3) for ‘charged particle’.]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "a charged atom / charged group of atoms / species with unequal number of protons and electrons / an atom (group of atoms) with a positive or negative charge / an atom (group of atoms) that has lost or gained electrons", marks: 5, contextNote: "The scheme adds: [Allow (3) for ‘charged particle’.]", permittedMarks: [0,3,5] },
     ],
     figure: {
           "candId": "chemistry-2015-OL-paper-q5",
@@ -20411,7 +20442,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a diagram to show the arrangement of electrons in a sodium atom. Explain in words how a sodium atom becomes a sodium ion.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Draw a diagram to show the arrangement of electrons in a sodium atom.", marks: 6, contextNote: "The scheme answers this with a drawing; its own print is shown with the answer. The scheme adds: [Allow (3) for two correctly filled inner shells.] [Allow (3) marks for 2, 8, 1.]", openList: true, ask: true },
+    { id: "r-1", kind: "criterion", verbatim: "Draw a diagram to show the arrangement of electrons in a sodium atom.", marks: 6, contextNote: "The scheme answers this with a drawing; its own print is shown with the answer. The scheme adds: [Allow (3) for two correctly filled inner shells.] [Allow (3) marks for 2, 8, 1.]", permittedMarks: [0,3,6], ask: true },
     { id: "r-2", kind: "point", verbatim: "loses an electron", marks: 3, contextNote: "For \"Explain in words how a sodium atom becomes a sodium ion.\"", openList: true },
     ],
     figure: {
@@ -20434,7 +20465,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a diagram to show the arrangement of all 17 electrons in a chlorine atom. Explain in words how a chlorine atom becomes a chloride ion.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Draw a diagram to show the arrangement of all 17 electrons in a chlorine atom.", marks: 6, contextNote: "The scheme answers this with a drawing; its own print is shown with the answer. The scheme adds: [Allow (3) marks for 2, 8, 7.]", openList: true, ask: true },
+    { id: "r-1", kind: "criterion", verbatim: "Draw a diagram to show the arrangement of all 17 electrons in a chlorine atom.", marks: 6, contextNote: "The scheme answers this with a drawing; its own print is shown with the answer. The scheme adds: [Allow (3) marks for 2, 8, 7.]", permittedMarks: [0,3,6], ask: true },
     { id: "r-2", kind: "point", verbatim: "gains an electron", marks: 3, contextNote: "For \"Explain in words how a chlorine atom becomes a chloride ion.\"", openList: true },
     ],
     figure: {
@@ -20458,7 +20489,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why are chlorine atoms smaller than sodium atoms?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "fewer protons in sodium / more protons in chlorine / smaller nuclear charge in sodium / bigger nuclear charge in chlorine / electrons held more tightly by nucleus in chlorine / electrons held less tightly by nucleus in sodium", marks: 6, contextNote: "The scheme adds: [Allow (3) marks for ‘atomic radius decreases across the periodic table’.]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "fewer protons in sodium / more protons in chlorine / smaller nuclear charge in sodium / bigger nuclear charge in chlorine / electrons held more tightly by nucleus in chlorine / electrons held less tightly by nucleus in sodium", marks: 6, contextNote: "The scheme adds: [Allow (3) marks for ‘atomic radius decreases across the periodic table’.]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "chemistry-2015-OL-paper-q5",
@@ -20666,7 +20697,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"orderedSplit","notation":"[6 + 3 + 3]"}, totalMarks: 12,
     rows: [
     { id: "r-1", kind: "point", verbatim: "contains a benzene ring", marks: null, contextNote: "For \"Explain aromatic in terms of chemical structure.\"", openList: true },
-    { id: "r-2", kind: "point", verbatim: "yes", marks: null, contextNote: "For \"Would you expect compound E to have a high octane number?\"", openList: true },
+    { id: "r-2", kind: "point", verbatim: "yes", marks: null, contextNote: "For \"Would you expect compound E to have a high octane number?\"" },
     { id: "r-3", kind: "point", verbatim: "it is cyclic / benzene ring / has a high degree of unsaturation", marks: null, contextNote: "For \"Explain your answer.\" The scheme adds: [Allow ‘resists knocking’.] [‘Aromatic’ not acceptable.]", openList: true },
     ],
     figure: {
@@ -20729,7 +20760,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the pH of a 0.03 M solution of sulfuric acid (H₂SO₄).",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "[H⁺] = 0.03 × 2 = 0.06", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "[H⁺] = 0.03 × 2 = 0.06", marks: 3 },
     { id: "r-2", kind: "point", verbatim: "pH = – log 0.06 = 1.2(2)", marks: 3, contextNote: "The scheme adds: [Allow (3) marks (consequentially) for 1.5(2).]", openList: true },
     ],
   } as SecCard,
@@ -21081,7 +21112,7 @@ export const CARDS: SecCard[] = [
     questionText: "Copy and complete the table.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Copy and complete the table.", marks: 15, contextNote: "The scheme answers this with the completed table, priced \"(3 × 4) + (3 × 1)\"; its own print is shown with the answer.", openList: true, ask: true },
+    { id: "r-1", kind: "criterion", verbatim: "Copy and complete the table.", marks: 15, contextNote: "The scheme answers this with the completed table, priced \"(3 × 4) + (3 × 1)\"; its own print is shown with the answer.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15], ask: true },
     ],
     questionFigure: {
           "candId": "chemistry-2015-OL-paper-q10a-print",
@@ -21187,7 +21218,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the heat of combustion of hexane.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "– 8326 ÷ 2 = – 4163 kJ mol⁻¹", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "– 8326 ÷ 2 = – 4163 kJ mol⁻¹", marks: 3 },
     ],
   } as SecCard,
   {
@@ -21201,7 +21232,7 @@ export const CARDS: SecCard[] = [
     questionText: "Is this reaction exothermic? Give a reason for your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "yes", marks: 3, contextNote: "For \"Is this reaction exothermic?\"", openList: true },
+    { id: "r-1", kind: "point", verbatim: "yes", marks: 3, contextNote: "For \"Is this reaction exothermic?\"" },
     { id: "r-2", kind: "point", verbatim: "∆H negative / all combustion reactions are exothermic / hexane is a fuel", marks: 3, contextNote: "For \"Give a reason for your answer.\"", openList: true },
     ],
   } as SecCard,
@@ -21236,7 +21267,7 @@ export const CARDS: SecCard[] = [
     questionText: "How many moles are there in 5 g of neon gas?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "0.25 moles", marks: 6, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "0.25 moles", marks: 6, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "chemistry-2015-OL-scheme-q10c-ii",
@@ -21259,7 +21290,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r-1", kind: "point", verbatim: "6 × 10²³", marks: 3, openList: true },
-    { id: "r-2", kind: "point", verbatim: "0.25 × 6 × 10²³ = 1.5 × 10²³", marks: 3, openList: true },
+    { id: "r-2", kind: "point", verbatim: "0.25 × 6 × 10²³ = 1.5 × 10²³", marks: 3 },
     ],
     figure: {
           "candId": "chemistry-2015-OL-paper-q10c",
@@ -21603,7 +21634,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why should the first few test-tubes of gas collected be discarded?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "contain mostly displaced air / do not contain ethyne", marks: 6, contextNote: "The scheme adds: [impure (3) marks]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "contain mostly displaced air / do not contain ethyne", marks: 6, contextNote: "The scheme adds: [impure (3) marks]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "chemistry-2014-OL-paper-q1",
@@ -21811,7 +21842,7 @@ export const CARDS: SecCard[] = [
     questionText: "in moles per litre,",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "25 × M = 17.4 × 0.13", marks: 6, openList: true },
+    { id: "r-1", kind: "point", verbatim: "25 × M = 17.4 × 0.13", marks: 6 },
     { id: "r-2", kind: "point", verbatim: "M = 0.09048 (0.09 – 0.1)", marks: 3, openList: true },
     ],
   } as SecCard,
@@ -21870,8 +21901,8 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of a suitable apparatus for carrying out this experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "suitable diagram (mix and match collection system)", marks: 6, contextNote: "The scheme adds: [Graduation marks omitted or dropping funnel with liquid …deduct 3 marks for each]", openList: true },
-    { id: "r-2", kind: "point", verbatim: "any two correct labels (apparatus or chemicals)", marks: 6, contextNote: "The scheme adds: [Accept diagram of reaction in progress or before it commences.] The scheme prices this point [2 × 3].", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "suitable diagram (mix and match collection system)", marks: 6, contextNote: "The scheme adds: [Graduation marks omitted or dropping funnel with liquid …deduct 3 marks for each]", permittedMarks: [0,3,6] },
+    { id: "r-2", kind: "criterion", verbatim: "any two correct labels (apparatus or chemicals)", marks: 6, contextNote: "The scheme adds: [Accept diagram of reaction in progress or before it commences.] The scheme prices this point [2 × 3].", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "chemistry-2014-OL-scheme-q3c",
@@ -21950,7 +21981,7 @@ export const CARDS: SecCard[] = [
     questionText: "How many neutrons are there in an atom of Li?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "4", marks: 6, openList: true },
+    { id: "r-1", kind: "point", verbatim: "4", marks: 6 },
     ],
     questionFigure: {
           "candId": "chemistry-2014-OL-paper-q4a-print",
@@ -21985,7 +22016,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the shape of an ammonia (NH₃) molecule?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "state or draw pyramidal", marks: 6, contextNote: "The scheme adds: [‘Tetrahedral’ allow 3; ‘tetrahedral’ does not cancel pyramidal drawing.]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "state or draw pyramidal", marks: 6, contextNote: "The scheme adds: [‘Tetrahedral’ allow 3; ‘tetrahedral’ does not cancel pyramidal drawing.]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -21999,7 +22030,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r-1", kind: "point", verbatim: "endothermic", marks: 3, contextNote: "The scheme prices these points [2 × 3], one each. For \"Is this reaction exothermic or endothermic?\"", openList: true },
-    { id: "r-2", kind: "point", verbatim: "the heat change (ΔH) is positive (+) / heat is absorbed (taken in)", marks: 3, contextNote: "The scheme adds: [‘Is’ and ‘Explain’ are linked, i.e. ‘endothermic’ essential for the explanation to receive marks.] For \"Explain your answer.\"", openList: true },
+    { id: "r-2", kind: "point", verbatim: "the heat change (ΔH) is positive (+) / heat is absorbed (taken in)", marks: 3, contextNote: "The scheme adds: [‘Is’ and ‘Explain’ are linked, i.e. ‘endothermic’ essential for the explanation to receive marks.] For \"Explain your answer.\"", openList: true, dependsOn: "r-1" },
     ],
     questionFigure: {
           "candId": "chemistry-2014-OL-paper-q4d-print",
@@ -22080,7 +22111,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the percentage by mass of sulfur in sulfur trioxide (SO₃).",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "40 %", marks: 6, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "40 %", marks: 6, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "chemistry-2014-OL-scheme-q4i",
@@ -22268,7 +22299,7 @@ export const CARDS: SecCard[] = [
     questionText: "Copy the equation into your answer book and balance it.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "CH₄ + 2O₂ → CO₂ + 2H₂O", marks: 6, contextNote: "The scheme prices the balanced equation (2 × 3).", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "CH₄ + 2O₂ → CO₂ + 2H₂O", marks: 6, contextNote: "The scheme prices the balanced equation (2 × 3).", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "chemistry-2014-OL-paper-q6",
@@ -22326,7 +22357,7 @@ export const CARDS: SecCard[] = [
     questionText: "Would you expect compound C or compound D to have the higher octane number? Give a reason for your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "D", marks: 3, contextNote: "For \"Would you expect compound C or compound D ...?\" The scheme prices this point and the next (2 × 3), one each.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "D", marks: 3, contextNote: "For \"Would you expect compound C or compound D ...?\" The scheme prices this point and the next (2 × 3), one each." },
     { id: "r-2", kind: "point", verbatim: "shorter chain / branched", marks: 3, contextNote: "For \"Give a reason for your answer.\"", openList: true },
     ],
     figure: {
@@ -22404,8 +22435,8 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the pH of (i) a 0.01 M solution of hydrochloric acid (HCl), (ii) a 0.01 M solution of sodium hydroxide (NaOH).",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "2", marks: 6, contextNote: "For (i). The scheme prices this answer and the next (6 + 6), one each.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "12", marks: 6, contextNote: "For (ii).", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "2", marks: 6, contextNote: "For (i). The scheme prices this answer and the next (6 + 6), one each.", permittedMarks: [0,3,6] },
+    { id: "r-2", kind: "point", verbatim: "12", marks: 6, contextNote: "For (ii)." },
     ],
     figure: {
           "candId": "chemistry-2014-OL-scheme-q7c",
@@ -22499,9 +22530,9 @@ export const CARDS: SecCard[] = [
     questionText: "(i) is found in vinegar, (ii) is often produced by the fermentation of sugars in fruit, e.g. grapes, (iii) produces a red precipitate when heated with Fehling’s solution?",
     tariffModel: {"kind":"orderedSplit","notation":"[6 + 6 + 3]"}, totalMarks: 15,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Z", marks: null, contextNote: "For (i).", openList: true },
-    { id: "r-2", kind: "point", verbatim: "X", marks: null, contextNote: "For (ii).", openList: true },
-    { id: "r-3", kind: "point", verbatim: "Y", marks: null, contextNote: "For (iii).", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Z", marks: null, contextNote: "For (i)." },
+    { id: "r-2", kind: "point", verbatim: "X", marks: null, contextNote: "For (ii)." },
+    { id: "r-3", kind: "point", verbatim: "Y", marks: null, contextNote: "For (iii)." },
     ],
     figure: {
           "candId": "chemistry-2014-OL-paper-q8",
@@ -22560,8 +22591,8 @@ export const CARDS: SecCard[] = [
     questionText: "Would you expect the water supply in a limestone district to be hard? Give a reason for your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "yes", marks: 6, contextNote: "For \"Would you expect the water supply in a limestone district to be hard?\"", openList: true },
-    { id: "r-2", kind: "point", verbatim: "would contain calcium (Ca) ions (compounds, Ca²⁺) / limestone would dissolve in rainwater (carbonic acid, H₂CO₃) / limestone is a calcium compound (calcium carbonate, CaCO₃)", marks: 6, contextNote: "For \"Give a reason for your answer.\" The scheme adds: [Allow 3 marks for ‘contains calcium’.]", openList: true },
+    { id: "r-1", kind: "point", verbatim: "yes", marks: 6, contextNote: "For \"Would you expect the water supply in a limestone district to be hard?\"" },
+    { id: "r-2", kind: "criterion", verbatim: "would contain calcium (Ca) ions (compounds, Ca²⁺) / limestone would dissolve in rainwater (carbonic acid, H₂CO₃) / limestone is a calcium compound (calcium carbonate, CaCO₃)", marks: 6, contextNote: "For \"Give a reason for your answer.\" The scheme adds: [Allow 3 marks for ‘contains calcium’.]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -22785,7 +22816,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write the equilibrium constant (Kc) expression for the reaction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Write the equilibrium constant (Kc) expression for the reaction.", marks: 6, contextNote: "The scheme answers this part with a drawing or notation its text cannot carry; its own print is shown with the answer. It prices the part [2 × 3].", openList: true, ask: true },
+    { id: "r-1", kind: "criterion", verbatim: "Write the equilibrium constant (Kc) expression for the reaction.", marks: 6, contextNote: "The scheme answers this part with a drawing or notation its text cannot carry; its own print is shown with the answer. It prices the part [2 × 3].", permittedMarks: [0,3,6], ask: true },
     ],
     questionFigure: {
           "candId": "chemistry-2014-OL-paper-q10c-ii-print",
@@ -22838,7 +22869,7 @@ export const CARDS: SecCard[] = [
     questionText: "Use his principle to predict the effect on the equilibrium yield of ammonia in the reaction above of increasing the pressure.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "increase in ammonia yield", marks: 6, contextNote: "The scheme adds: [‘Reaction goes to the right’, (3) marks.]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "increase in ammonia yield", marks: 6, contextNote: "The scheme adds: [‘Reaction goes to the right’, (3) marks.]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "chemistry-2014-OL-paper-q10c-eq",
@@ -23313,7 +23344,7 @@ export const CARDS: SecCard[] = [
     questionText: "in moles per litre,",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "0.14 moles per litre", marks: 9, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "0.14 moles per litre", marks: 9, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.\n[Formula alone 3 marks] [3 marks for each correct side of the expression. If both sides are incorrect then allow 3 marks for correct formula.]", permittedMarks: [0,3,6,9] },
     ],
     figure: {
           "candId": "chemistry-2013-OL-scheme-q2f-i",
@@ -23336,7 +23367,7 @@ export const CARDS: SecCard[] = [
     questionText: "in grams per litre.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "5.11 grams per litre", marks: 3, contextNote: "The scheme sets out the working in a box beneath it, \"0.14 × 36.5 = 5.11\" (3), the same three marks. The scheme adds: [If answers are not given to two decimal places, deduct one mark. Make this deduction once only.] [3 marks for writing answer (i) × 36.5 or for correctly multiplying it out. Where M_(r) is given as 36 treat as slip.]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "5.11 grams per litre", marks: 3, contextNote: "The scheme sets out the working in a box beneath it, \"0.14 × 36.5 = 5.11\" (3), the same three marks. The scheme adds: [If answers are not given to two decimal places, deduct one mark. Make this deduction once only.] [3 marks for writing answer (i) × 36.5 or for correctly multiplying it out. Where M_(r) is given as 36 treat as slip.]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -23447,7 +23478,7 @@ export const CARDS: SecCard[] = [
     questionText: "In which of the three states of matter do the particles vibrate about fixed positions?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "solid", marks: 6, contextNote: "The scheme adds: [Accept liquid or gas for 3 marks]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "solid", marks: 6, contextNote: "The scheme adds: [Accept liquid or gas for 3 marks]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -23460,7 +23491,7 @@ export const CARDS: SecCard[] = [
     questionText: "In the diagram on the right, D is the distance between the centres of two identical atoms joined by a single covalent bond. What term is used for half this distance?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "atomic radius / covalent radius", marks: 6, contextNote: "The scheme adds: [Accept radius for 3 marks]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "atomic radius / covalent radius", marks: 6, contextNote: "The scheme adds: [Accept radius for 3 marks]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "chemistry-2013-OL-paper-q4b",
@@ -23579,7 +23610,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write the equilibrium constant (Kc) expression for the following reaction:",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Write the equilibrium constant (Kc) expression for the following reaction:", marks: 6, contextNote: "The scheme answers this part with a drawing or notation its text cannot carry; its own print is shown with the answer. The scheme adds: [3 for numerator correct, 3 for denominator correct, 3 if both correct but inverted]", openList: true, ask: true },
+    { id: "r-1", kind: "criterion", verbatim: "Write the equilibrium constant (Kc) expression for the following reaction:", marks: 6, contextNote: "The scheme answers this part with a drawing or notation its text cannot carry; its own print is shown with the answer. The scheme adds: [3 for numerator correct, 3 for denominator correct, 3 if both correct but inverted]", permittedMarks: [0,3,6], ask: true },
     ],
     questionFigure: {
           "candId": "chemistry-2013-OL-paper-q4i-print",
@@ -23635,7 +23666,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name a metal which is extracted by an electrochemical method.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "sodium / aluminium / lithium / magnesium / calcium / other correct answer", marks: 6, contextNote: "The scheme adds: [Accept potassium][Accept copper for 3 marks]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "sodium / aluminium / lithium / magnesium / calcium / other correct answer", marks: 6, contextNote: "The scheme adds: [Accept potassium][Accept copper for 3 marks]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -23765,7 +23796,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a diagram showing the arrangement of electrons in an atom of carbon–14. Use dots (•) or crosses (×) to represent the electrons.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Draw a diagram showing the arrangement of electrons in an atom of carbon–14. Use dots (•) or crosses (×) to represent the electrons.", marks: 6, contextNote: "The scheme answers this part with a drawing or notation its text cannot carry; its own print is shown with the answer. It prices the part [2 × 3]. The scheme adds: [Allow 3 marks for showing 2 electrons in inner shell. Allow 3 marks for showing 4 electrons in the outer shell. Where 14 e correctly arranged 2, 8, 4 allow 5.]", openList: true, ask: true },
+    { id: "r-1", kind: "criterion", verbatim: "Draw a diagram showing the arrangement of electrons in an atom of carbon–14. Use dots (•) or crosses (×) to represent the electrons.", marks: 6, contextNote: "The scheme answers this part with a drawing or notation its text cannot carry; its own print is shown with the answer. It prices the part [2 × 3]. The scheme adds: [Allow 3 marks for showing 2 electrons in inner shell. Allow 3 marks for showing 4 electrons in the outer shell. Where 14 e correctly arranged 2, 8, 4 allow 5.]", permittedMarks: [0,3,6], ask: true },
     ],
     figure: {
           "candId": "chemistry-2013-OL-scheme-q5d",
@@ -24245,8 +24276,8 @@ export const CARDS: SecCard[] = [
     questionText: "How many moles of sodium hydrogencarbonate (NaHCO₃) were used up?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Mr = 84", marks: 3, openList: true },
-    { id: "r-2", kind: "point", verbatim: "8.4 ÷ 84 = 0.1", marks: 4, contextNote: "The scheme adds: [Treat M_(r) = 83 as slip]", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Mr = 84", marks: 3 },
+    { id: "r-2", kind: "point", verbatim: "8.4 ÷ 84 = 0.1", marks: 4, contextNote: "The scheme adds: [Treat M_(r) = 83 as slip]" },
     ],
   } as SecCard,
   {
@@ -24261,7 +24292,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r-1", kind: "point", verbatim: "0.1 mol NaHCO₃ ≡ 0.05 mol H₂O", marks: 3, openList: true },
-    { id: "r-2", kind: "point", verbatim: "0.05 × 18 = 0.9 g", marks: 3, contextNote: "The scheme adds: [Award 3 marks if 18 used in calculation attempt]", openList: true },
+    { id: "r-2", kind: "point", verbatim: "0.05 × 18 = 0.9 g", marks: 3, contextNote: "The scheme adds: [Award 3 marks if 18 used in calculation attempt]" },
     ],
   } as SecCard,
   {
@@ -24276,7 +24307,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r-1", kind: "point", verbatim: "0.1 mol NaHCO₃ ≡ 0.05 mol CO₂", marks: 3, openList: true },
-    { id: "r-2", kind: "point", verbatim: "0.05 × 22.4 = 1.12 l", marks: 3, contextNote: "The scheme adds: [Award 3 marks if 22.4 used in calculation attempt]", openList: true },
+    { id: "r-2", kind: "point", verbatim: "0.05 × 22.4 = 1.12 l", marks: 3, contextNote: "The scheme adds: [Award 3 marks if 22.4 used in calculation attempt]" },
     ],
   } as SecCard,
   {
@@ -24290,8 +24321,8 @@ export const CARDS: SecCard[] = [
     questionText: "How many molecules of carbon dioxide did this volume contain?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "1.12 litres CO₂ = 0.05 mol", marks: 3, openList: true },
-    { id: "r-2", kind: "point", verbatim: "0.05 × 6 × 10²³ = 3 × 10²²", marks: 3, contextNote: "The scheme adds: [Award 3 marks if 6 × 10²³ used in calculation attempt]", openList: true },
+    { id: "r-1", kind: "point", verbatim: "1.12 litres CO₂ = 0.05 mol", marks: 3 },
+    { id: "r-2", kind: "point", verbatim: "0.05 × 6 × 10²³ = 3 × 10²²", marks: 3, contextNote: "The scheme adds: [Award 3 marks if 6 × 10²³ used in calculation attempt]" },
     ],
   } as SecCard,
   {
@@ -24431,8 +24462,8 @@ export const CARDS: SecCard[] = [
     questionText: "What do the letters CFC and HCFC represent?",
     tariffModel: {"kind":"orderedSplit","notation":"[5 + 1]"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "CFCs: chlorofluorocarbon(s)", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "HCFCs: hydrochlorofluorocarbons(s)", marks: null, openList: true },
+    { id: "r-1", kind: "point", verbatim: "CFCs: chlorofluorocarbon(s)", marks: null },
+    { id: "r-2", kind: "point", verbatim: "HCFCs: hydrochlorofluorocarbons(s)", marks: null },
     ],
   } as SecCard,
   {
@@ -24781,7 +24812,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the concentration of the sodium hydroxide solution in moles per litre.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "0.064 moles per litre", marks: 9, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer. The scheme adds: [Accept 0.06]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "0.064 moles per litre", marks: 9, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer. The scheme adds: [Accept 0.06]", permittedMarks: [0,3,6,9] },
     ],
     figure: {
           "candId": "chemistry-2012-OL-scheme-q2f",
@@ -24874,7 +24905,7 @@ export const CARDS: SecCard[] = [
     questionText: "the number of moles of HCl in 100 cm³ of 2M HCl,",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "0.2 moles", marks: 9, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "0.2 moles", marks: 9, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.", permittedMarks: [0,3,6,9] },
     ],
     questionFigure: {
           "candId": "chemistry-2012-OL-paper-q3d-i-print",
@@ -24905,7 +24936,7 @@ export const CARDS: SecCard[] = [
     questionText: "how many kilojoules of heat would be produced if 1 mole of HCl reacted fully with NaOH.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "57 kJ mol⁻¹", marks: 6, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "57 kJ mol⁻¹", marks: 6, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "chemistry-2012-OL-paper-q3d-ii-print",
@@ -25069,7 +25100,7 @@ export const CARDS: SecCard[] = [
     questionText: "What effect, if any, would the charged rod have on the stream of water in the test shown in the diagram at right?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "stream attracted (deflected towards, moves towards, bends towards) rod", marks: 6, contextNote: "The scheme adds: [Allow 3 marks for ‘deflected’]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "stream attracted (deflected towards, moves towards, bends towards) rod", marks: 6, contextNote: "The scheme adds: [Allow 3 marks for ‘deflected’]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "chemistry-2012-OL-paper-q4g",
@@ -25090,7 +25121,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the shape of the ammonia (NH₃) molecule?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "pyramidal", marks: 6, contextNote: "The scheme adds: [Accept “tetrahedral” for 3 marks ] [Accept diagram with or without lone pair.]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "pyramidal", marks: 6, contextNote: "The scheme adds: [Accept “tetrahedral” for 3 marks ] [Accept diagram with or without lone pair.]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "chemistry-2012-OL-scheme-q4h",
@@ -25112,7 +25143,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the mass of 11.2 litres of oxygen gas (O₂) at s.t.p.?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "16 g", marks: 6, contextNote: "The scheme prints no mark beside this answer: its rubric allots six to each item, and its outline prices the item \"(i) (6)\". The scheme adds: [Allow (3) for 0.5 moles or 11.2/22.4 moles]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "16 g", marks: 6, contextNote: "The scheme prints no mark beside this answer: its rubric allots six to each item, and its outline prices the item \"(i) (6)\". The scheme adds: [Allow (3) for 0.5 moles or 11.2/22.4 moles]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -25186,7 +25217,7 @@ export const CARDS: SecCard[] = [
     questionText: "Atoms are made up of the subatomic particles protons, neutrons and electrons. Copy the following table into your answer book and fill in the missing information.",
     tariffModel: {"kind":"fixed"}, totalMarks: 21,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "electron", marks: 21, contextNote: "All seven entries the scheme fills in, three each, in its table's order: the electron's name, relative mass and location; the neutron's name and location; the proton's relative mass and relative charge. Its own print of the completed table is shown with the answer. The scheme adds: \"* 1/2000 to 1/1800 [Accept “negligible”]\"", openList: true, group: {"claimMax":7,"perOption":3,"options":["electron","0.0005 to 0.00056*","cloud / shell(s) / outside nucleus","neutron","nucleus","1","1 / +1 / +"]} },
+    { id: "r-1", kind: "anyN", verbatim: "electron", marks: 21, contextNote: "All seven entries the scheme fills in, three each, in its table's order: the electron's name, relative mass and location; the neutron's name and location; the proton's relative mass and relative charge. Its own print of the completed table is shown with the answer. The scheme adds: \"* 1/2000 to 1/1800 [Accept “negligible”]\"", group: {"claimMax":7,"perOption":3,"options":["electron","0.0005 to 0.00056*","cloud / shell(s) / outside nucleus","neutron","nucleus","1","1 / +1 / +"]} },
     ],
     questionFigure: {
           "candId": "chemistry-2012-OL-paper-q5b-print",
@@ -25358,10 +25389,10 @@ export const CARDS: SecCard[] = [
     questionText: "a 0.01 M sodium hydroxide (NaOH) solution,",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "pOH = – log 0.01 / = 2", marks: 3, contextNote: "The scheme's first route, this step and the next; its second route is the last two rows. The examiner marks one route, not a mix.", openList: true, route: "a" },
-    { id: "r-2", kind: "point", verbatim: "pH = 14 – 2 / = 12", marks: 3, openList: true, route: "a" },
-    { id: "r-3", kind: "point", verbatim: "[H⁺] = 10⁻¹⁴ ÷ 0.01 = 10⁻¹²", marks: 3, contextNote: "Or by the scheme's second route, this step and the next.", openList: true, route: "b" },
-    { id: "r-4", kind: "point", verbatim: "pH = – log 10⁻¹² = 12", marks: 3, openList: true, route: "b" },
+    { id: "r-1", kind: "point", verbatim: "pOH = – log 0.01 / = 2", marks: 3, contextNote: "The scheme's first route, this step and the next; its second route is the last two rows. The examiner marks one route, not a mix.", route: "a" },
+    { id: "r-2", kind: "point", verbatim: "pH = 14 – 2 / = 12", marks: 3, route: "a" },
+    { id: "r-3", kind: "point", verbatim: "[H⁺] = 10⁻¹⁴ ÷ 0.01 = 10⁻¹²", marks: 3, contextNote: "Or by the scheme's second route, this step and the next.", route: "b" },
+    { id: "r-4", kind: "point", verbatim: "pH = – log 10⁻¹² = 12", marks: 3, route: "b" },
     ],
     figure: {
           "candId": "chemistry-2012-OL-scheme-q7a-i",
@@ -25384,8 +25415,8 @@ export const CARDS: SecCard[] = [
     questionText: "a solution of hydrochloric acid (HCl) of concentration 3.65 grams per litre.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "3.65 ÷ 36.5 / = 0.1", marks: 3, openList: true },
-    { id: "r-2", kind: "point", verbatim: "pH = – log 0.1 / = 1", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "3.65 ÷ 36.5 / = 0.1", marks: 3 },
+    { id: "r-2", kind: "point", verbatim: "pH = – log 0.1 / = 1", marks: 3 },
     ],
   } as SecCard,
   {
@@ -25747,7 +25778,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r-1", kind: "point", verbatim: "6 × 12 + 12 + 6 × 16 / 72 + 12 + 96", marks: 3, openList: true },
-    { id: "r-2", kind: "point", verbatim: "= 180", marks: 3, openList: true },
+    { id: "r-2", kind: "point", verbatim: "= 180", marks: 3 },
     ],
   } as SecCard,
   {
@@ -25760,7 +25791,7 @@ export const CARDS: SecCard[] = [
     questionText: "Find the percentage by mass of hydrogen in glucose.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "6.6 to 6.7%", marks: 6, contextNote: "The scheme prices the answer for the whole ask and sets out the working that earns it, with the marks for each step, in a box; its own print is shown with the answer.", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "6.6 to 6.7%", marks: 6, contextNote: "The scheme prices the answer for the whole ask and sets out the working that earns it, with the marks for each step, in a box; its own print is shown with the answer.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "chemistry-2012-OL-scheme-q10b-percentage",
@@ -25782,7 +25813,7 @@ export const CARDS: SecCard[] = [
     questionText: "How many moles are there in 9 grams of glucose?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "0.05 mol", marks: 6, contextNote: "The scheme prices the answer for the whole ask and sets out the working that earns it, with the marks for each step, in a box; its own print is shown with the answer.", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "0.05 mol", marks: 6, contextNote: "The scheme prices the answer for the whole ask and sets out the working that earns it, with the marks for each step, in a box; its own print is shown with the answer.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "chemistry-2012-OL-scheme-q10b-moles",
@@ -26421,7 +26452,7 @@ export const CARDS: SecCard[] = [
     questionText: "A number of accurate titrations were carried out. The balanced equation for the titration reaction is: Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂ It was found that, on average, 25.0 cm³ of the 0.05 M sodium carbonate (Na₂CO₃) solution were neutralised by 22.7 cm³ of the hydrochloric acid (HCl) solution. Calculate the concentration of the hydrochloric acid solution in moles per litre.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "0.11 M", marks: 9, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "0.11 M", marks: 9, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.\n[Allow 3 marks for calculation formula if no other marks are awarded]", permittedMarks: [0,3,6,9] },
     ],
     figure: {
           "candId": "chemistry-2011-OL-scheme-q2h",
@@ -26498,7 +26529,7 @@ export const CARDS: SecCard[] = [
     questionText: "From your graph find the volume of oxygen produced in the first 3 minutes.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "52 ± 2 cm³", marks: 6, contextNote: "The scheme adds: [Allow 3 marks in ±4 range]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "52 ± 2 cm³", marks: 6, contextNote: "The scheme adds: [Allow 3 marks in ±4 range]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "chemistry-2011-OL-paper-q3c",
@@ -26609,7 +26640,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why is the use of benzene (C₆H₆) not permitted in the school laboratory?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "carcinogenic", marks: 6, contextNote: "The scheme adds: [Allow 3 marks for health hazard or harmful]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "carcinogenic", marks: 6, contextNote: "The scheme adds: [Allow 3 marks for health hazard or harmful]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -26643,7 +26674,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write the equilibrium constant (Kc) expression for the equilibrium:",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Write the equilibrium constant (Kc) expression for the equilibrium:", marks: 6, contextNote: "The scheme answers this part with a drawing or notation its text cannot carry; its own print is shown with the answer. The scheme adds: [Allow 3 marks for top / 3 marks for bottom / 3 marks if inverted]", openList: true, ask: true },
+    { id: "r-1", kind: "criterion", verbatim: "Write the equilibrium constant (Kc) expression for the equilibrium:", marks: 6, contextNote: "The scheme answers this part with a drawing or notation its text cannot carry; its own print is shown with the answer. The scheme adds: [Allow 3 marks for top / 3 marks for bottom / 3 marks if inverted]", permittedMarks: [0,3,6], ask: true },
     ],
     questionFigure: {
           "candId": "chemistry-2011-OL-paper-q4g-print",
@@ -26686,7 +26717,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the percentage by mass of nitrogen in ammonium nitrate (NH₄NO₃).",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "35 %", marks: 6, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "35 %", marks: 6, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "chemistry-2011-OL-scheme-q4i",
@@ -26794,7 +26825,7 @@ export const CARDS: SecCard[] = [
     questionText: "Neils Bohr described a theory of atomic structure that involved the electrons occupying shells, orbits or fixed energy levels. What is the maximum number of electrons that can occupy the second shell (main energy level)?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "8", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "8", marks: 3 },
     ],
   } as SecCard,
   {
@@ -27039,7 +27070,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the pH of (i) 0.1 M hydrochloric acid (HCl), (ii) 0.1 M sulfuric acid (H₂SO₄).",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "1", marks: 9, contextNote: "For (i). The scheme sets out the working that earns it in a box: \"{– log ₁₀ [0.1] (6)}= 1 (3)\".", openList: true },
+    { id: "r-1", kind: "point", verbatim: "1", marks: 9, contextNote: "For (i). The scheme sets out the working that earns it in a box: \"{– log ₁₀ [0.1] (6)}= 1 (3)\"." },
     ],
   } as SecCard,
   {
@@ -27438,7 +27469,7 @@ export const CARDS: SecCard[] = [
     questionText: "How many moles of aluminium reacted?",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "0.1", marks: 9, contextNote: "The scheme sets out the working that earns it beneath: \"2.7 ÷ 27 = 0.1\" (3 × 3).", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "0.1", marks: 9, contextNote: "The scheme sets out the working that earns it beneath: \"2.7 ÷ 27 = 0.1\" (3 × 3).", permittedMarks: [0,3,6,9] },
     ],
     figure: {
           "candId": "chemistry-2011-OL-paper-q11b-eq",
@@ -27482,7 +27513,7 @@ export const CARDS: SecCard[] = [
     questionText: "What mass of aluminium chloride was formed?",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "13.35", marks: 12, contextNote: "The scheme sets out the working that earns it beneath: \"[27 + 3(35.5)] × 0.1\" (4 × 3).", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "13.35", marks: 12, contextNote: "The scheme sets out the working that earns it beneath: \"[27 + 3(35.5)] × 0.1\" (4 × 3).", permittedMarks: [0,3,6,9,12] },
     ],
     figure: {
           "candId": "chemistry-2011-OL-paper-q11b-eq",
@@ -27859,7 +27890,7 @@ export const CARDS: SecCard[] = [
     questionText: "Show clearly that a solution containing 5.3 g of anhydrous sodium carbonate, Na₂CO₃, in 1 litre is a 0.05 M solution.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "5.3 ÷ 106 = 0.05", marks: 6, contextNote: "The scheme adds: [Allow 3 marks for arriving at the Mr of 106]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "5.3 ÷ 106 = 0.05", marks: 6, contextNote: "The scheme adds: [Allow 3 marks for arriving at the Mr of 106]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -27873,7 +27904,7 @@ export const CARDS: SecCard[] = [
     questionText: "Find the molarity of the hydrochloric acid solution correct to two decimal places.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "0.09 M", marks: 9, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "0.09 M", marks: 9, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.", permittedMarks: [0,3,6,9] },
     ],
     figure: {
           "candId": "chemistry-2010-OL-scheme-q2f",
@@ -28109,7 +28140,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write the equilibrium constant (Kc) expression for the following reaction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Write the equilibrium constant (Kc) expression for the following reaction.", marks: 6, contextNote: "The scheme answers this part with a drawing or notation its text cannot carry; its own print is shown with the answer.", openList: true, ask: true },
+    { id: "r-1", kind: "criterion", verbatim: "Write the equilibrium constant (Kc) expression for the following reaction.", marks: 6, contextNote: "The scheme answers this part with a drawing or notation its text cannot carry; its own print is shown with the answer.\n[Allow 3 marks for top or bottom correct or 3 marks for inverted expression]", permittedMarks: [0,3,6], ask: true },
     ],
     questionFigure: {
           "candId": "chemistry-2010-OL-paper-q4i-print",
@@ -28304,8 +28335,8 @@ export const CARDS: SecCard[] = [
     questionText: "Use dot and cross diagrams to describe the bonding in the ammonia molecule. What is the shape of the ammonia molecule?",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Use dot and cross diagrams to describe the bonding in the ammonia molecule.", marks: 6, contextNote: "The scheme answers this with a drawing; its own print is shown with the answer. It prices the drawing (2 × 3) by what it shows: [arrangement of electrons in nitrogen – 3 marks combined with 3 hydrogen atoms – 3 marks]", openList: true, ask: true },
-    { id: "r-2", kind: "point", verbatim: "Pyramidal", marks: 6, contextNote: "The scheme adds: [allow 3 marks for tetrahedral] For \"What is the shape of the ammonia molecule?\"", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "Use dot and cross diagrams to describe the bonding in the ammonia molecule.", marks: 6, contextNote: "The scheme answers this with a drawing; its own print is shown with the answer. It prices the drawing (2 × 3) by what it shows: [arrangement of electrons in nitrogen – 3 marks combined with 3 hydrogen atoms – 3 marks]", permittedMarks: [0,3,6], ask: true },
+    { id: "r-2", kind: "criterion", verbatim: "Pyramidal", marks: 6, contextNote: "The scheme adds: [allow 3 marks for tetrahedral] For \"What is the shape of the ammonia molecule?\"", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "chemistry-2010-OL-scheme-q5c",
@@ -28464,7 +28495,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
     { id: "r-1", kind: "point", verbatim: "Sooty / luminous / yellow", marks: 3, contextNote: "For \"Describe the appearance of the flame ...\"", openList: true },
-    { id: "r-2", kind: "point", verbatim: "C₂H₂ + 2½O₂ → 2CO₂ + H₂O", marks: 6, contextNote: "The scheme adds: [Formulae 3 marks + balancing 3 marks or 3 marks for LHS + 3 marks for RHS] For the balanced equation.", openList: true },
+    { id: "r-2", kind: "criterion", verbatim: "C₂H₂ + 2½O₂ → 2CO₂ + H₂O", marks: 6, contextNote: "The scheme adds: [Formulae 3 marks + balancing 3 marks or 3 marks for LHS + 3 marks for RHS] For the balanced equation.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -28559,8 +28590,8 @@ export const CARDS: SecCard[] = [
     questionText: "Plot, on graph paper, a graph of volume (y-axis) versus time (x-axis). From the graph estimate the volume of gas liberated after 3 minutes.",
     tariffModel: {"kind":"fixed"}, totalMarks: 18,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Axes", marks: 6, contextNote: "The scheme prices this point [2 × 3]. For the graph: the scheme prices what it shows and draws it, shown with the answer.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "All points plotted correctly", marks: 6, contextNote: "The scheme adds: [Allow 3 marks for 6 correctly plotted points]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "Axes", marks: 6, contextNote: "The scheme prices this point [2 × 3]. For the graph: the scheme prices what it shows and draws it, shown with the answer.", permittedMarks: [0,3,6] },
+    { id: "r-2", kind: "criterion", verbatim: "All points plotted correctly", marks: 6, contextNote: "The scheme adds: [Allow 3 marks for 6 correctly plotted points]", permittedMarks: [0,3,6] },
     { id: "r-3", kind: "point", verbatim: "Curve drawn", marks: 3, openList: true },
     { id: "r-4", kind: "point", verbatim: "34 ± 2", marks: 3, contextNote: "For \"From the graph estimate the volume of gas liberated after 3 minutes.\"", openList: true },
     ],
@@ -28938,7 +28969,7 @@ export const CARDS: SecCard[] = [
     questionText: "The terms below are all encountered in the study of chemistry. alpha particle diffusion Arrhenius base reducing agent molecule empirical formula In your answer book, match each term with its description (A, B, C, D, E or F) in the table below.",
     tariffModel: {"kind":"fixed"}, totalMarks: 25,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "A: Arrhenius base", marks: 25, contextNote: "Any five of these, the first (9), then (6), (4), (3) and (3): the scheme lists six matches and prices them \"[9 + 6 + 4 + (2 × 3)]\".", openList: true, group: {"claimMax":5,"perOption":9,"options":["A: Arrhenius base","B: Reducing agent","C: Empirical formula","D: Molecule","E: Alpha particles","F: Diffusion"],"perOptionSteps":[9,6,4,3,3]} },
+    { id: "r-1", kind: "anyN", verbatim: "A: Arrhenius base", marks: 25, contextNote: "Any five of these, the first (9), then (6), (4), (3) and (3): the scheme lists six matches and prices them \"[9 + 6 + 4 + (2 × 3)]\".", group: {"claimMax":5,"perOption":9,"options":["A: Arrhenius base","B: Reducing agent","C: Empirical formula","D: Molecule","E: Alpha particles","F: Diffusion"],"perOptionSteps":[9,6,4,3,3]} },
     ],
     questionFigure: {
           "candId": "chemistry-2010-OL-paper-q11b-print",
@@ -29237,7 +29268,7 @@ export const CARDS: SecCard[] = [
     questionText: "After two accurate titrations it was found that 25.0 cm³ of 0.10 M sodium hydroxide solution was neutralised by 22.5 cm³ of the hydrochloric acid solution. Calculate the concentration of the hydrochloric acid solution in moles per litre.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "0.1 – 0.111 mol l⁻¹", marks: 12, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "0.1 – 0.111 mol l⁻¹", marks: 12, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.", permittedMarks: [0,3,6,9,12] },
     ],
     figure: {
           "candId": "chemistry-2022-OL-deferred-scheme-q2e",
@@ -29328,7 +29359,7 @@ export const CARDS: SecCard[] = [
     questionText: "in grams per litre,",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "3.5 × 4 = 14 g per litre", marks: 6, openList: true },
+    { id: "r-1", kind: "point", verbatim: "3.5 × 4 = 14 g per litre", marks: 6 },
     ],
   } as SecCard,
   {
@@ -29447,7 +29478,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the percentage by mass of oxygen in calcium carbonate (CaCO₃).",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "48%", marks: 6, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "48%", marks: 6, contextNote: "The scheme prices the answer for the whole part and sets out the working that earns it, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "chemistry-2022-OL-deferred-scheme-q4h",
@@ -29490,7 +29521,7 @@ export const CARDS: SecCard[] = [
     questionText: "The electronegativities of hydrogen and chlorine are 2.20 and 3.16 respectively. Use these values to predict whether the bond in hydrogen chloride (HCl) is ionic, polar covalent or pure covalent.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "polar covalent", marks: 6, contextNote: "The scheme adds: [Allow (3) for 1.04 difference if no conclusion or incorrect conclusion about bonding given.]", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "polar covalent", marks: 6, contextNote: "The scheme adds: [Allow (3) for 1.04 difference if no conclusion or incorrect conclusion about bonding given.]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -29583,7 +29614,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r-1", kind: "point", verbatim: "2, 8, 8,", marks: 3, contextNote: "The scheme prices these points [2 × 3], one each.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "1", marks: 3, openList: true },
+    { id: "r-2", kind: "point", verbatim: "1", marks: 3 },
     ],
   } as SecCard,
   {
@@ -29665,10 +29696,20 @@ export const CARDS: SecCard[] = [
     questionText: "(i) Draw the structural formula of benzene. (ii) Would you expect methylbenzene to be more soluble in water or in cyclohexane? Give a reason for your answer. (iii) Why is benzene no longer considered suitable for use as a solvent in the school laboratory?",
     tariffModel: {"kind":"orderedSplit","notation":"[9+ 6 + 4 + 2]"}, totalMarks: 21,
     rows: [
+    { id: "r-i", kind: "point", verbatim: "(i) DRAW:", marks: null, contextNote: "[Hs and Cs need not be explicitly shown.]" },
     { id: "r-1", kind: "point", verbatim: "more soluble in cyclohexane / less soluble in water", marks: null, openList: true },
     { id: "r-2", kind: "point", verbatim: "methylbenzene non polar and cyclohexane non polar / methylbenzene non polar and water polar", marks: null, openList: true },
     { id: "r-3", kind: "point", verbatim: "toxic / carcinogenic", marks: null, openList: true },
     ],
+    figure: {
+          "candId": "chemistry-2022-OL-deferred-scheme-q6c-i",
+          "src": "/exam-figures/chemistry/markbank/chemistry-2022-OL-deferred-scheme-q6c-i.png",
+          "srcHash": "08ce58bfc8b52c94277b4b4f0a65b522",
+          "alt": "Chemistry 2022 OL Q6(c)(i) — Deferred sitting · Marking Scheme · [Hs and Cs need not be explicitly shown.]",
+          "attribution": "SEC Leaving Certificate Chemistry 2022 Ordinary Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -29743,8 +29784,8 @@ export const CARDS: SecCard[] = [
     { id: "r-1", kind: "point", verbatim: "pH = – log₁₀", marks: 3, contextNote: "The scheme prices these points [2 × 3].", openList: true },
     { id: "r-2", kind: "point", verbatim: "[H⁺] / [H₃O⁺]", marks: 3, contextNote: "The scheme prices these points [2 × 3].", openList: true },
     { id: "r-3", kind: "point", verbatim: "[H⁺] = 2 × 0.05 = 0.1 moles per litre", marks: 6, contextNote: "The scheme gives the answer, 1.0, priced (12), then the working that earns it, step by step.", openList: true },
-    { id: "r-4", kind: "point", verbatim: "pH = – log 0.1", marks: 3, openList: true },
-    { id: "r-5", kind: "point", verbatim: "= 1.0", marks: 3, contextNote: "The scheme adds: [Allow 6 marks for –log 0.05 = 1.3]", openList: true },
+    { id: "r-4", kind: "point", verbatim: "pH = – log 0.1", marks: 3 },
+    { id: "r-5", kind: "point", verbatim: "= 1.0", marks: 3, contextNote: "The scheme adds: [Allow 6 marks for –log 0.05 = 1.3]" },
     ],
   } as SecCard,
   {
@@ -29908,7 +29949,7 @@ export const CARDS: SecCard[] = [
     questionText: "Plot a graph (on graph paper) of the volume of oxygen (y‐axis) against time (x‐axis).",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "axes correctly labelled with unit or quantity", marks: 6, contextNote: "The scheme prices this point [2 × 3].", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "axes correctly labelled with unit or quantity", marks: 6, contextNote: "The scheme prices this point [2 × 3].", permittedMarks: [0,3,6] },
     { id: "r-2", kind: "point", verbatim: "axes correctly scaled", marks: 3, openList: true },
     { id: "r-3", kind: "point", verbatim: "six points other than (0, 0) correctly plotted", marks: 3, openList: true },
     { id: "r-4", kind: "point", verbatim: "smooth curve correctly drawn through points and (0, 0)", marks: 3, contextNote: "The scheme adds: [Allow (3) for 5 points correctly plotted.]", openList: true },
@@ -29936,7 +29977,7 @@ export const CARDS: SecCard[] = [
     { id: "r-1", kind: "point", verbatim: "80 cm³ [76 – 84 cm³]", marks: null, openList: true },
     { id: "r-2", kind: "point", verbatim: "45 seconds", marks: null, contextNote: "The scheme adds: [40 – 50 secs]", openList: true },
     { id: "r-3", kind: "point", verbatim: "1.33 cm³/sec", marks: null, openList: true },
-    { id: "r-4", kind: "point", verbatim: "[60 ÷ 45 = 1.33]", marks: null, openList: true },
+    { id: "r-4", kind: "point", verbatim: "[60 ÷ 45 = 1.33]", marks: null },
     ],
     figure: {
           "candId": "chemistry-2022-OL-deferred-paper-q9",
@@ -30024,7 +30065,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write the equilibrium constant expression Kc for the following system: N₂ (g) + 3H₂ (g) ⇋ 2NH₃ (g)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Write the equilibrium constant expression Kc for the following system: N₂ (g) + 3H₂ (g) ⇋ 2NH₃ (g)", marks: 6, contextNote: "The scheme answers this part with a drawing or notation its text cannot carry; its own print is shown with the answer. It adds: [Allow (3) for numerator only correct; allow (3) for denominator only correct; allow (3) for correct numerator and denominator inverted.]", openList: true, ask: true },
+    { id: "r-1", kind: "criterion", verbatim: "Write the equilibrium constant expression Kc for the following system: N₂ (g) + 3H₂ (g) ⇋ 2NH₃ (g)", marks: 6, contextNote: "The scheme answers this part with a drawing or notation its text cannot carry; its own print is shown with the answer. It adds: [Allow (3) for numerator only correct; allow (3) for denominator only correct; allow (3) for correct numerator and denominator inverted.]", permittedMarks: [0,3,6], ask: true },
     ],
     figure: {
           "candId": "chemistry-2022-OL-deferred-scheme-q10c-ii",
@@ -30138,7 +30179,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r-1", kind: "point", verbatim: "0.4 × 201", marks: 3, openList: true },
-    { id: "r-2", kind: "point", verbatim: "= 80.4 g", marks: 3, openList: true },
+    { id: "r-2", kind: "point", verbatim: "= 80.4 g", marks: 3 },
     ],
   } as SecCard,
   {
@@ -30152,8 +30193,8 @@ export const CARDS: SecCard[] = [
     questionText: "How many moles of oxygen gas would Priestley have obtained for his bell‐jar experiments by decomposing 0.4 moles of HgO? What volume would this oxygen have occupied, measured at s.t.p?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "0.2 moles of O₂", marks: 2, contextNote: "The scheme adds: (Allow 1 mark for 0.4 moles of oxygen atoms)", openList: true },
-    { id: "r-2", kind: "point", verbatim: "0.2 × 22.4 = 4.48 l", marks: 2, openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "0.2 moles of O₂", marks: 2, contextNote: "The scheme adds: (Allow 1 mark for 0.4 moles of oxygen atoms)", permittedMarks: [0,1,2] },
+    { id: "r-2", kind: "point", verbatim: "0.2 × 22.4 = 4.48 l", marks: 2 },
     ],
   } as SecCard,
   {
@@ -30177,11 +30218,13 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Chemistry 2022 Ordinary Level, deferred examination — © State Examinations Commission.",
     id: "chem-2022-ol-deferred-q11-d-a-i-iii", topicId: "chem-u3", conceptId: "ammonia-nitric-acid-or-magnesia-industry",
     section: "B", questionRef: "2022 OL Q11(d)A(i)–(iii) — Deferred sitting",
-    stem: "State two ways in which industrial chemistry has made a positive contribution to modern society. Give two differences between a batch and a continuous process. Glass and stainless steel are often used in the manufacture of reaction vessels in industry. Give one chemical property of these materials which makes them suitable for this purpose. Answer any one of the following.",
+    stem: "Answer any one of the following.",
     questionText: "(i) Give one major use for ammonia. (ii) Write a chemical equation for the oxidation of nitrogen monoxide in air. (iii) Write the chemical formula for magnesium oxide.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "making fertilizer / making explosives", marks: 6, contextNote: "Answer any one: (i) a use for ammonia, (ii) the equation, (iii) the formula, ANY ONE: (6). The scheme prices (ii)'s equation FORMULAE: (3); BALANCING: (3).", openList: true, group: {"claimMax":1,"perOption":6,"options":["making fertilizer / making explosives","2NO + O₂ → 2NO₂ / NO + ½ O₂ → NO₂","MgO"]} },
+    { id: "r-1", kind: "point", verbatim: "making fertilizer / making explosives", marks: 6, contextNote: "(i)", route: "a" },
+    { id: "r-2", kind: "criterion", verbatim: "2NO + O₂ → 2NO₂ / NO + ½ O₂ → NO₂", marks: 6, contextNote: "(ii) FORMULAE: (3); BALANCING: (3)", permittedMarks: [0,3,6], route: "b" },
+    { id: "r-3", kind: "point", verbatim: "MgO", marks: 6, contextNote: "(iii)", route: "c" },
     ],
   } as SecCard,
   {

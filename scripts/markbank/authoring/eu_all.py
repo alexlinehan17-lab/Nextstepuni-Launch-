@@ -406,7 +406,8 @@ def build(subject):
                      refuse, pairs, how.get((ask.section, ask.q), 'address'))
         faults += [(f'{stamp} Q{q}', want, got)
                    for (_sec, q), want, got in S.unsettled]
-    return cards, refused, examples, excluded, pairs, faults
+    from eu_answer_rules import apply_rules
+    return apply_rules(cards), refused, examples, excluded, pairs, faults
 
 
 # The paragraph reference the SEC closes a reprinted question with, and

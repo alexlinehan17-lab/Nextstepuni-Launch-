@@ -330,7 +330,8 @@ def cards(year, level):
         if got != want_total:
             raise ValueError(f'{year} {level} Część {part}: cards add to {got}, '
                              f'the scheme prints {want_total}')
-    return out
+    from eu_answer_rules import apply_rules
+    return apply_rules(out)
 
 
 SECTION_TOTAL = re.compile(

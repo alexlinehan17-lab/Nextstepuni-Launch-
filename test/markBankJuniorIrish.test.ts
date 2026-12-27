@@ -15,6 +15,7 @@ import { describe, expect, it } from 'vitest';
 import { CARDS as HIGHER } from '../components/MarkBank/cards/jc-irish/higher';
 import { CARDS as ORDINARY } from '../components/MarkBank/cards/jc-irish/ordinary';
 import HOSTED from '../components/MarkBank/hostedAudio.json';
+import type { PictureCuts } from '../components/MarkBank/pictureCuts';
 import PICTURES from '../components/MarkBank/cards/pictures/jc-irish.json';
 import { rubricLanguage } from '../components/MarkBank/frenchRubric';
 import { irishPictureTickTraces } from '../scripts/markbank/jcIrishScheme.mjs';
@@ -319,16 +320,30 @@ describe('Junior Cycle Irish', () => {
     expect(row.group.optionOf).toEqual([null, 0]);
   });
 
-  it('draws on the card the pictures a question asks about', () => {
-    expect(Object.keys(PICTURES.cards).sort())
-      .toEqual(['2022', '2023', '2024', '2025', '2026'].flatMap(year => ['hl-q6', 'ol-q8-a', 'ol-q8-b', 'ol-q9'].map(id => `jc-irish-${year}-${id}`)).sort());
+  it('keeps the original full pages and shows each reviewed extract on its question', () => {
+    const whole = ['2022', '2023', '2024', '2025', '2026'].flatMap(year =>
+      ['hl-q6', 'ol-q8-a', 'ol-q8-b', 'ol-q9'].map(id => `jc-irish-${year}-${id}`));
+    const extracts = {
+      2022: 'hl-q4-g hl-q4-h hl-q5-abc hl-q5-d hl-q9-a hl-q9-b ol-q7-g ol-q7-h',
+      2023: 'hl-q4-g hl-q5-a hl-q5-b hl-q5-c hl-q5-d hl-q9-a hl-q9-b ol-q7-i',
+      2024: 'hl-q4-g hl-q5-a hl-q5-b hl-q5-c hl-q5-d hl-q9-a hl-q9-b ol-q6-i ol-q7-i',
+      2025: 'hl-q4-h hl-q5-ab hl-q5-c hl-q5-d hl-q9-a hl-q9-b ol-q7-i',
+      2026: 'hl-q4-h hl-q5-ab hl-q5-c hl-q5-d hl-q9-a hl-q9-b ol-q7-h',
+    };
+    const pieces = Object.entries(extracts).flatMap(([year, parts]) =>
+      parts.split(' ').map(part => `jc-irish-${year}-${part}`));
+    const { cards, cuts } = PICTURES as unknown as PictureCuts;
+    expect(Object.keys(cards).sort()).toEqual([...whole, ...pieces].sort());
+    expect(cuts).toHaveLength(32);
+    for (const id of [...whole, ...pieces]) {
+      expect(cards[id], id).toHaveLength(1);
+      expect(cards[id][0][1], id).toHaveLength(whole.includes(id) ? 0 : 1);
+    }
   });
 
-  // Desk rule (15 Dec 2026): a picture ends on white paper with its last line whole. The Mark Bank cards draw their
-  // printed page whole (no cut), which ends on the page's own margin; the Ways In pictures in public/exam-figures/jc-irish
-  // are crops, so their outermost three rows and columns must hold no print (2025 OL Q9's strip was cut through its frames).
-  it('draws no picture cut through its own print', () => {
-    expect(PICTURES.cuts).toEqual([]);
+  // The card extracts refer to full page previews. The separate Ways In PNGs
+  // need a white margin so no frame is clipped, as happened on 2025 OL Q9.
+  it('keeps paper proportions and a clear margin around Ways In pictures', () => {
     for (const [, width, height] of PICTURES.previews as [string, number, number][]) {
       expect(Math.abs(width / height - 595.22 / 842), `${width}x${height}`).toBeLessThan(0.002);
     }

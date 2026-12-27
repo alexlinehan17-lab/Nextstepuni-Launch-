@@ -1661,10 +1661,12 @@ export interface FrenchAnswerRow {
   id: string;
   text: string;
   /** Marks the row earns when claimed; negative for a printed deduction
-   * ("➢ Incorrect year = -1 Mark"); 0 for an answer the scheme prices at 0. */
+   * ("➢ Incorrect year = -1 Mark"); 0 for an unpriced ladder position.
+   * Explicit zero-mark examples are directions, never response slots. */
   marks: number;
   /** A row the student places at one of several printed values (cloze: 3, or
-   * 2 after the scheme's careless-transcription deduction). */
+   * 2 after the scheme's careless-transcription deduction). Repeated
+   * deductions use negative steps, limited by the printed cap or task total. */
   steps?: number[];
   /** A dash or asterisk line: the scheme's partial-credit alternative. */
   partial?: boolean;

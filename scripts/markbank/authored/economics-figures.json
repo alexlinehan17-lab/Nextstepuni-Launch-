@@ -1239,7 +1239,7 @@
   "kind": "figure",
   "drawingComplete": true,
   "truncated": false,
-  "description": "A line chart headed 'Average electricity price charged to Irish households (2020-2022)', y-axis '€ cent per kwh' 0 to 30, x-axis 'Period' with five half-yearly points: 2020 S1 about 23, 2020 S2 about 25, 2021 S1 about 24, 2021 S2 about 28, 2022 S1 about 26.",
+  "description": "A line chart headed 'Average electricity price charged to Irish households (2020-2022)', y-axis '€ cent per kwh' 0 to 30, x-axis 'Period' with five half-yearly points: 2020 S1 about 23, 2020 S2 about 25, 2021 S1 about 24, 2021 S2 about 28, 2022 S1 about 26. S = Semester. Adapted from seai.",
   "lettersVisible": [],
   "labelMeanings": [],
   "questionRef": "2023 HL Q15",

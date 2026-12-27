@@ -190,7 +190,7 @@ def writing(docs, source, base):
         if is_essay:
             no_content=squash(re.search(r'Answers which.*?no marks for\s+language\.',content,re.S).group())
             limits.append({'id':'no-content','maxMarks':0,'when':{'any':[{'criterionIds':['content'],'atMost':0,'ignoreDeductions':True}]},'guidance':[no_content]})
-        global_view=squash(expression[:expression.index('If the content mark')]).rstrip('•\uf0b7 ').strip()
+        global_view=squash(expression[:expression.index('If the content mark')]).rstrip('•\uf0b7\x02 ').strip()
         annotation=squash(between(expression,'Put square box','Penalise students'))
         annotation=('Put square box')+' '+annotation
         accommodations=between(source['generalWrittenGuidance'],'Waivers:','Language issues')

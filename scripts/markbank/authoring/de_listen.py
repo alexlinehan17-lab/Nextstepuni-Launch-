@@ -1776,8 +1776,15 @@ def cards(year, level, refuse, card_id, question_ref, concept_for, sitting=None)
             refuse('the Topic Atlas holds no question for this listening part', ref,
                    f'{year} {level.upper()} {fileid}: no Atlas question {part}')
             continue
-        lang = language_of(leaf.rule, printed)
-        rows = mark_rows(items, language_note(lang, leaf.rule), general)
+        # Part II Q1 asks for a note in German. Q2 expressly allows
+        # translation. Keep any part rule without applying Q1's instruction.
+        if level == 'hl' and part == 2 and q == 2:
+            direction = f'Second Part — “{leaf.rule}”' if leaf.rule else ''
+        elif re.search(r'\bin German (?:airports|cities)\b', printed, re.I):
+            direction = 'Answer in English.' + (f' The scheme reads: “{leaf.rule}”' if leaf.rule else '')
+        else:
+            direction = language_note(language_of(leaf.rule, printed), leaf.rule)
+        rows = mark_rows(items, direction, general)
         # The paper asks for a number of answers the scheme does not pay:
         # "Mention three events." over "Any two: 12 marks: 6, 6" (2013
         # Ordinary). The scheme's count is what the card claims; say so.

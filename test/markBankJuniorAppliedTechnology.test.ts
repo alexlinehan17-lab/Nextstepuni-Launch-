@@ -13,6 +13,8 @@ import { expectSavedTopics } from './helpers/authoredTopics';
 import { describe, expect, it } from 'vitest';
 import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
+import PICTURES from '../components/MarkBank/cards/pictures/jc-applied-technology.json';
+import type { PictureCuts } from '../components/MarkBank/pictureCuts';
 import { JUNIOR_DECKS } from '../components/MarkBank/cards/juniorDecks';
 import { JUNIOR_SUBJECTS, loadCards } from '../components/MarkBank/deck';
 import { stemKeepsPrintedBreaks } from '../components/MarkBank/stemText';
@@ -293,13 +295,37 @@ describe('Junior Cycle Applied Technology deck', () => {
   // mended after the deck was built, and the photographs showed the old crops (a word and a box beside three pictures).
   it("the built deck shows the authored file's pictures, crops and holes included", async () => {
     const built = await loadCards(SUBJECT, 'common');
+    const { cards, cuts } = PICTURES as unknown as PictureCuts;
+    const additions = new Map(Object.entries(cards)
+      .filter(([, rows]) => rows[0][0] === -1)
+      .map(([id, rows]) => {
+        expect(rows, id).toHaveLength(1);
+        expect(rows[0][1], id).toHaveLength(1);
+        return [id, cuts[rows[0][1][0]]] as const;
+      }));
+    expect(additions.size).toBe(15);
+    expect(cuts).toHaveLength(13);
     type Source = { title?: string; pages?: number[]; regions?: Region[] };
     const pictures = (card: { sourceMaterial?: Source; additionalSourceMaterials?: Source[] }) => JSON.stringify(
       [card.sourceMaterial, ...(card.additionalSourceMaterials ?? [])]
         .map(source => source && { title: source.title, pages: source.pages, regions: source.regions }));
     for (const card of authored) {
       const deck = built.find(each => each.id === card.id)!;
-      expect(pictures(deck as never), card.id).toBe(pictures(card));
+      const cut = additions.get(card.id);
+      if (!cut) {
+        expect(pictures(deck as never), card.id).toBe(pictures(card));
+        continue;
+      }
+      // These prompts previously had no source at all. The added extract must
+      // retain the exact paper page, measured rectangle and any masked print.
+      expect(pictures(card), card.id).toBe('[null]');
+      const [p, x0, y0, x1, y1, h] = cut;
+      expect(pictures(deck as never), card.id).toBe(pictures({
+        sourceMaterial: {
+          title: 'The question as printed', pages: [p],
+          regions: [{ p, r: [x0, y0, x1, y1], ...(h?.length ? { h } : {}) }],
+        },
+      }));
     }
   });
 });

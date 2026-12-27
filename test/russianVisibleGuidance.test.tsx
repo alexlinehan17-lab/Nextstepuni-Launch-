@@ -581,12 +581,10 @@ describe('Russian source directions visible in the practice session',()=>{
     expect(note).toHaveTextContent('When it should be Russian: award NO marks.');
     expect(note).toHaveTextContent('does not print separate marks for individual forms');
   });
-  it('shows the unresolved July1/July7 source discrepancy',async()=>{
+  it('shows the 7 July date shared by the answer list and transcript without a false discrepancy', async () => {
     reveal('l4-1-i');
-    const note=screen.getByText(/The answer list prints “7th July 1939”/);
-    await waitFor(()=>expect(note).toBeVisible());
-    expect(note).toHaveTextContent('1 июля 1939 года');
-    expect(note).toHaveTextContent('source discrepancy remains under review');
+    await waitFor(() => expect(screen.getByText(/she was born 7th July 1939/i)).toBeVisible());
+    expect(screen.queryByText(/1 июля 1939 года|source discrepancy remains under review/i)).not.toBeInTheDocument();
   });
   it.each(['ir1-1-i','ir2-1'])('shows the Ordinary Russian-language exception for %s',async suffix=>{
     reveal(suffix,'ol');

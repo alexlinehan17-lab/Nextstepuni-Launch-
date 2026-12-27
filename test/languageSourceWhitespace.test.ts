@@ -35,3 +35,19 @@ describe('nonempty source evidence', () => {
     }
   });
 });
+
+describe('Portuguese answers split by the printed layout', () => {
+  it('joins a page continuation across a folio carrying a control glyph', () => {
+    const source = comparableScheme('mas\n2\x03\n\x03\n\n## Page 4\n\n\x03\ncada vez era mais difícil');
+    expect(claimMatches(source, 'mas cada vez era mais difícil')).toBe(true);
+    expect(claimMatches(source, 'mas era mais difícil')).toBe(false);
+  });
+
+  it('preserves both the medals in their rows and the scoring column', () => {
+    const source = comparableScheme('2021 Poland Gold\n2012 Helsinki/ Finland Silver ⟨6 marks: 6 x 1 marks⟩\n2016 Amsterdam Gold Any two lines\n2020 Tokyo/Japan Silver');
+    expect(claimMatches(source, 'Any two lines')).toBe(true);
+    expect(claimMatches(source, '2016 Amsterdam Gold 2020 Tokyo/Japan Silver')).toBe(true);
+    expect(claimMatches(source, '2016 Amsterdam Silver')).toBe(false);
+    expect(claimMatches(source, '2021 Poland Silver')).toBe(false);
+  });
+});

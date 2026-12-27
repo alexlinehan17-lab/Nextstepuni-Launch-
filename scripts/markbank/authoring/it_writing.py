@@ -15,6 +15,7 @@ a candidate answers three, are one card cited "Section C Q1(a)–(e)". A task th
 scheme prices by fields or by order, not by a grid (Ordinary C2's form and C3's
 sequence), is a point card, built here too.
 """
+import json
 import os
 import re
 import sys
@@ -528,12 +529,23 @@ def higher(year):
     # "Use the descriptors in Appendix 1"; 2010-2011 print "Mark according to
     # the descriptors in Appendix 1, bearing in mind:".
     use1 = S.lines[S.at(r'^(?:Use|Mark according to) the descriptors in Appendix 1', b3)]
+    # The Appendix describes the general scale. The earlier B3 pages give
+    # specific points for each choice, often split over two columns or pages.
+    # Preserve the paper title separately from the scheme's own heading.
+    with open(os.path.join(HERE, 'it-prescribed-texts.json'), encoding='utf-8') as fh:
+        essay = json.load(fh)[str(year)]
     for route, item, text, page in P.essay_asks():
+        book = essay[route.lower()]
+        entry = book[str(item)]
+        content = book['byline'] + entry['points']
+        pages = sorted(set(entry['pages'] + S.pages(a1, a1_end - 1)))
         card = rubric_card(year, 'hl', item, None, [],
-                           [criterion('essay', 'Essay', 60, guide)],
-                           [S.lines[b3], use1], text, page, 60,
-                           topic=ESSAY_TOPIC, section=f'B3{route}',
-                           note=use1, pages=S.pages(a1, a1_end - 1))
+                           [criterion('essay', 'Essay', 60, content + guide)],
+                           essay['rules'], text, page, 60,
+                           topic=ESSAY_TOPIC, section=f'B3{route}', note=use1, pages=pages)
+        # Keep the existing question's conceptId when restoring the shared lead.
+        card['questionText'] = '\n\n'.join([essay['instruction'], book['title'], text])
+        card['sourceMaterial'].update(label='SECTION B', title=essay['sourceTitle'])
         card['id'] = f'it-{year}-hl-b3{route.lower()}-{item}'
         card['section'] = 'B'
         out.append(card)

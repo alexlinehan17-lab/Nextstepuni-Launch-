@@ -488,7 +488,8 @@ def reading_cards(year, level):
         if source:
             card['sourceMaterial'] = source
         out.append(card)
-    return out
+    from eu_answer_rules import apply_rules
+    return apply_rules(out)
 
 
 def section_intro(doc):
@@ -652,7 +653,8 @@ def listening_cards(year, level):
         got = sum(c['totalMarks'] for c in out if c['section'] == f'L{part}')
         if got != want:
             raise ValueError(f'{year} {level} Parte {part}: cards add to {got}, the scheme prints {want}')
-    return out
+    from eu_answer_rules import apply_rules
+    return apply_rules(out)
 
 
 # ================================================================ 2026 HL ===
