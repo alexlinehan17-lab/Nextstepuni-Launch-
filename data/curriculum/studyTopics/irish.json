@@ -1,0 +1,1231 @@
+{
+  "subjectId": "irish",
+  "specificationId": "irish:current",
+  "document": "An Ardteistiméireacht Gaeilge, Siollabais Nuashonraithe na hArdteistiméireachta (Gnáthleibhéal agus Ardleibhéal) le héifeacht ó 2010",
+  "source": "https://curriculumonline.ie/getmedia/e6cc5fab-653e-4c0d-b491-f1c512886c96/lc_irish_syllabus.pdf",
+  "date": "2014-07-10",
+  "fileSha256": "a587b9705a551cf34a21f194659de7db17fbc3074efb37581a7700c2f3e0e203",
+  "firstExamYear": 2012,
+  "levels": [
+    "higher",
+    "ordinary",
+    "foundation"
+  ],
+  "groups": [
+    {
+      "id": "irish-higher-objectives",
+      "title": "Cuspóirí Múinteoireachta",
+      "page": 36,
+      "pdfPage": 44,
+      "topics": [
+        {
+          "id": "irish-higher-cluastuiscint",
+          "code": "(i)",
+          "title": "Cluastuiscint",
+          "page": 36,
+          "pdfPage": 44,
+          "printed": "Teanga Labhartha (Cluastuiscint)"
+        },
+        {
+          "id": "irish-higher-reading-comprehension",
+          "code": "(ii)",
+          "title": "Léamhthuiscint",
+          "page": 37,
+          "pdfPage": 45,
+          "printed": "Téacsanna Scríofa (Léamhthuiscint)"
+        },
+        {
+          "id": "irish-higher-litriocht",
+          "code": "(iii)",
+          "title": "Litríocht",
+          "page": 37,
+          "pdfPage": 45,
+          "printed": "Litríocht"
+        },
+        {
+          "id": "irish-higher-oral-exam",
+          "code": "",
+          "title": "Labhairt",
+          "page": 37,
+          "pdfPage": 45,
+          "printed": "Labhairt"
+        },
+        {
+          "id": "irish-higher-scriobh",
+          "code": "",
+          "title": "Scríobh",
+          "page": 37,
+          "pdfPage": 45,
+          "printed": "Scríobh"
+        },
+        {
+          "id": "irish-higher-grammar",
+          "code": "",
+          "title": "An Fheasacht Teanga",
+          "page": 36,
+          "pdfPage": 44,
+          "printed": "An Fheasacht Teanga"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "irish-higher-themes",
+      "title": "Topaicí",
+      "page": 41,
+      "pdfPage": 49,
+      "topics": [
+        {
+          "id": "irish-higher-topic-1",
+          "code": "1",
+          "title": "An Scoláire Féin",
+          "page": 41,
+          "pdfPage": 49,
+          "printed": "1. An Scoláire Féin"
+        },
+        {
+          "id": "irish-higher-topic-2",
+          "code": "2",
+          "title": "Áit Chónaithe",
+          "page": 41,
+          "pdfPage": 49,
+          "printed": "2. Áit Chónaithe"
+        },
+        {
+          "id": "irish-higher-topic-3",
+          "code": "3",
+          "title": "An Scoil agus Cúrsaí Oideachais",
+          "page": 41,
+          "pdfPage": 49,
+          "printed": "3. An Scoil agus Cúrsaí Oideachais"
+        },
+        {
+          "id": "irish-higher-topic-4",
+          "code": "4",
+          "title": "Cairdeas agus Caidreamh",
+          "page": 41,
+          "pdfPage": 49,
+          "printed": "4. Cairdeas agus Caidreamh"
+        },
+        {
+          "id": "irish-higher-topic-5",
+          "code": "5",
+          "title": "Ceol",
+          "page": 41,
+          "pdfPage": 49,
+          "printed": "5. Ceol"
+        },
+        {
+          "id": "irish-higher-topic-6",
+          "code": "6",
+          "title": "Spórt",
+          "page": 42,
+          "pdfPage": 50,
+          "printed": "6. Spórt"
+        },
+        {
+          "id": "irish-higher-topic-7",
+          "code": "7",
+          "title": "Caitheamh Aimsire",
+          "page": 42,
+          "pdfPage": 50,
+          "printed": "7. Caitheamh Aimsire"
+        },
+        {
+          "id": "irish-higher-topic-8",
+          "code": "8",
+          "title": "An Ghaeilge",
+          "page": 42,
+          "pdfPage": 50,
+          "printed": "8. An Ghaeilge"
+        },
+        {
+          "id": "irish-higher-topic-9",
+          "code": "9",
+          "title": "Na Meáin Chumarsáide",
+          "page": 42,
+          "pdfPage": 50,
+          "printed": "9. Na Meáin Chumarsáide"
+        },
+        {
+          "id": "irish-higher-topic-10",
+          "code": "10",
+          "title": "Saol na hOibre",
+          "page": 42,
+          "pdfPage": 50,
+          "printed": "10. Saol na hOibre"
+        },
+        {
+          "id": "irish-higher-topic-11",
+          "code": "11",
+          "title": "Taisteal agus Teangacha",
+          "page": 43,
+          "pdfPage": 51,
+          "printed": "11. Taisteal agus Teangacha"
+        },
+        {
+          "id": "irish-higher-topic-12",
+          "code": "12",
+          "title": "An Aimsir",
+          "page": 43,
+          "pdfPage": 51,
+          "printed": "12. An Aimsir"
+        },
+        {
+          "id": "irish-higher-topic-13",
+          "code": "13",
+          "title": "Daoine ar Leith",
+          "page": 43,
+          "pdfPage": 51,
+          "printed": "13. Daoine ar Leith"
+        },
+        {
+          "id": "irish-higher-topic-14",
+          "code": "14",
+          "title": "Creideamh agus Eitic",
+          "page": 43,
+          "pdfPage": 51,
+          "printed": "14. Creideamh agus Eitic"
+        },
+        {
+          "id": "irish-higher-topic-15",
+          "code": "15",
+          "title": "Cultúr",
+          "page": 43,
+          "pdfPage": 51,
+          "printed": "15. Cultúr"
+        },
+        {
+          "id": "irish-higher-topic-16",
+          "code": "16",
+          "title": "Fadhbanna an Duine Óig",
+          "page": 44,
+          "pdfPage": 52,
+          "printed": "16. Fadhbanna an Duine Óig"
+        },
+        {
+          "id": "irish-higher-topic-17",
+          "code": "17",
+          "title": "Tionsclaíocht",
+          "page": 44,
+          "pdfPage": 52,
+          "printed": "17. Tionsclaíocht"
+        },
+        {
+          "id": "irish-higher-topic-18",
+          "code": "18",
+          "title": "An Timpeallacht",
+          "page": 44,
+          "pdfPage": 52,
+          "printed": "18. An Timpeallacht"
+        },
+        {
+          "id": "irish-higher-topic-19",
+          "code": "19",
+          "title": "Cúrsaí Náisiúnta agus Idirnáisiúnta",
+          "page": 44,
+          "pdfPage": 52,
+          "printed": "19. Cúrsaí Náisiúnta agus Idirnáisiúnta"
+        },
+        {
+          "id": "irish-higher-topic-20",
+          "code": "20",
+          "title": "An Státchóras",
+          "page": 44,
+          "pdfPage": 52,
+          "printed": "20. An Státchóras"
+        },
+        {
+          "id": "irish-higher-topic-21",
+          "code": "21",
+          "title": "Airgead",
+          "page": 45,
+          "pdfPage": 53,
+          "printed": "21. Airgead"
+        },
+        {
+          "id": "irish-higher-topic-22",
+          "code": "22",
+          "title": "Faisean",
+          "page": 45,
+          "pdfPage": 53,
+          "printed": "22. Faisean"
+        },
+        {
+          "id": "irish-higher-topic-23",
+          "code": "23",
+          "title": "Bia agus Sláinte",
+          "page": 45,
+          "pdfPage": 53,
+          "printed": "23. Bia agus Sláinte"
+        },
+        {
+          "id": "irish-higher-topic-24",
+          "code": "24",
+          "title": "Laethanta Saoire",
+          "page": 45,
+          "pdfPage": 53,
+          "printed": "24. Laethanta Saoire"
+        },
+        {
+          "id": "irish-higher-topic-25",
+          "code": "25",
+          "title": "An Tríú Domhan",
+          "page": 46,
+          "pdfPage": 54,
+          "printed": "25. An Tríú Domhan"
+        },
+        {
+          "id": "irish-higher-topic-26",
+          "code": "26",
+          "title": "An Litríocht",
+          "page": 46,
+          "pdfPage": 54,
+          "printed": "26. An Litríocht"
+        },
+        {
+          "id": "irish-higher-topic-27",
+          "code": "27",
+          "title": "Teicneolaíocht Faisnéise agus Cumarsáide (TFC)",
+          "page": 46,
+          "pdfPage": 54,
+          "printed": "27. Teicneolaíocht Faisnéise agus Cumarsáide (TFC)"
+        },
+        {
+          "id": "irish-higher-topic-28",
+          "code": "28",
+          "title": "Ábhair eile a gcuireann an scoláire spéis iontu",
+          "page": 46,
+          "pdfPage": 54,
+          "printed": "28. Ábhair eile a gcuireann an scoláire spéis iontu"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "irish-higher-pros",
+      "title": "PRÓS: Gnáthleibhéal agus Ardleibhéal",
+      "page": 3,
+      "pdfPage": 3,
+      "topics": [
+        {
+          "id": "irish-higher-prose-clann-lir",
+          "code": "(i)",
+          "title": "Clann Lir",
+          "page": 3,
+          "pdfPage": 3,
+          "printed": "Clann Lir"
+        },
+        {
+          "id": "irish-higher-prose-athair",
+          "code": "(ii)",
+          "title": "Athair",
+          "page": 3,
+          "pdfPage": 3,
+          "printed": "Athair"
+        },
+        {
+          "id": "irish-higher-prose-an-glantoir",
+          "code": "(ii)",
+          "title": "Glantóir",
+          "page": 3,
+          "pdfPage": 3,
+          "printed": "Glantóir"
+        },
+        {
+          "id": "irish-higher-prose-an-bothar-go-santiago",
+          "code": "(ii)",
+          "title": "An Bóthar go Santiago",
+          "page": 3,
+          "pdfPage": 3,
+          "printed": "An Bóthar go Santiago"
+        },
+        {
+          "id": "irish-higher-prose-cuairteoir",
+          "code": "(iii)",
+          "title": "Cuairteoir",
+          "page": 3,
+          "pdfPage": 3,
+          "printed": "Cuairteoir"
+        },
+        {
+          "id": "irish-higher-prose-an-tiriseoir",
+          "code": "(iv)",
+          "title": "An tIriseoir",
+          "page": 3,
+          "pdfPage": 3,
+          "printed": "An tIriseoir"
+        },
+        {
+          "id": "irish-higher-prose-eoinin-na-nean",
+          "code": "(v)",
+          "title": "Eoinín na nÉan",
+          "page": 4,
+          "pdfPage": 4,
+          "printed": "Eoinín na nÉan"
+        },
+        {
+          "id": "irish-higher-prose-an-feileacan-agus-an-crann-ull",
+          "code": "(v)",
+          "title": "An Féileacán agus an Crann Úll",
+          "page": 4,
+          "pdfPage": 4,
+          "printed": "An Féileacán agus an Crann Úll"
+        },
+        {
+          "id": "irish-higher-studied-prose-pros-roghnach",
+          "code": "1(b)",
+          "title": "Prós: Ábhar Roghnach",
+          "page": 4,
+          "pdfPage": 4,
+          "printed": "1(b) Prós: Ábhar Roghnach"
+        }
+      ],
+      "document": "Ciorclán 0071/2025, Ábhar Dualgais do Scrúdú Gaeilge na hArdteistiméireachta i mí an Mheithimh 2027 agus mí an Mheithimh 2028",
+      "source": "https://assets.gov.ie/static/documents/5b8e6718/Circular_0071.2025.pdf",
+      "date": "2025-10-22",
+      "fileSha256": "43ba5498c1d34a3ddb1e0b3deb9630caec36bab49f7c1c43d62b607719ef3af6",
+      "level": "higher"
+    },
+    {
+      "id": "irish-higher-filiocht",
+      "title": "FILÍOCHT: Gnáthleibhéal agus Ardleibhéal",
+      "page": 6,
+      "pdfPage": 6,
+      "topics": [
+        {
+          "id": "irish-higher-poetry-dinit-an-bhroin",
+          "code": "(i)",
+          "title": "Dínit an Bhróin",
+          "page": 6,
+          "pdfPage": 6,
+          "printed": "Dínit an Bhróin"
+        },
+        {
+          "id": "irish-higher-poetry-deireadh-na-feide",
+          "code": "(ii)",
+          "title": "Deireadh na Feide",
+          "page": 6,
+          "pdfPage": 6,
+          "printed": "Deireadh na Feide"
+        },
+        {
+          "id": "irish-higher-poetry-inion",
+          "code": "(iii)",
+          "title": "Iníon",
+          "page": 6,
+          "pdfPage": 6,
+          "printed": "Iníon"
+        },
+        {
+          "id": "irish-higher-poetry-glaoch-abhaile",
+          "code": "(iv)",
+          "title": "Glaoch Abhaile",
+          "page": 6,
+          "pdfPage": 6,
+          "printed": "Glaoch Abhaile"
+        },
+        {
+          "id": "irish-higher-poetry-uirchill-an-chreagain",
+          "code": "(v)",
+          "title": "Úirchill an Chreagáin",
+          "page": 6,
+          "pdfPage": 6,
+          "printed": "Úirchill an Chreagáin"
+        },
+        {
+          "id": "irish-higher-studied-poetry-filiocht-roghnach",
+          "code": "2(b)",
+          "title": "Filíocht: Ábhar Roghnach",
+          "page": 6,
+          "pdfPage": 6,
+          "printed": "2 (b) Filíocht: Ábhar Roghnach"
+        }
+      ],
+      "document": "Ciorclán 0071/2025, Ábhar Dualgais do Scrúdú Gaeilge na hArdteistiméireachta i mí an Mheithimh 2027 agus mí an Mheithimh 2028",
+      "source": "https://assets.gov.ie/static/documents/5b8e6718/Circular_0071.2025.pdf",
+      "date": "2025-10-22",
+      "fileSha256": "43ba5498c1d34a3ddb1e0b3deb9630caec36bab49f7c1c43d62b607719ef3af6",
+      "level": "higher"
+    },
+    {
+      "id": "irish-higher-prose-breise",
+      "title": "Prós Breise",
+      "page": 8,
+      "pdfPage": 8,
+      "topics": [
+        {
+          "id": "irish-higher-prose-coirin-na-dtonn",
+          "code": "(i)",
+          "title": "Cóirín na dTonn",
+          "page": 8,
+          "pdfPage": 8,
+          "printed": "Cóirín na dTonn"
+        },
+        {
+          "id": "irish-higher-prose-an-nollaig-thiar",
+          "code": "(ii)",
+          "title": "An Nollaig Thiar",
+          "page": 8,
+          "pdfPage": 8,
+          "printed": "An Nollaig Thiar"
+        },
+        {
+          "id": "irish-higher-prose-deirdre",
+          "code": "(iii)",
+          "title": "Deirdre",
+          "page": 8,
+          "pdfPage": 8,
+          "printed": "Deirdre"
+        },
+        {
+          "id": "irish-higher-prose-dordan",
+          "code": "(iv)",
+          "title": "Dordán",
+          "page": 8,
+          "pdfPage": 8,
+          "printed": "Dordán"
+        },
+        {
+          "id": "irish-higher-prose-blath-na-dtulach",
+          "code": "(v)",
+          "title": "Bláth na dTulach",
+          "page": 8,
+          "pdfPage": 8,
+          "printed": "Bláth na dTulach"
+        }
+      ],
+      "document": "Ciorclán 0071/2025, Ábhar Dualgais do Scrúdú Gaeilge na hArdteistiméireachta i mí an Mheithimh 2027 agus mí an Mheithimh 2028",
+      "source": "https://assets.gov.ie/static/documents/5b8e6718/Circular_0071.2025.pdf",
+      "date": "2025-10-22",
+      "fileSha256": "43ba5498c1d34a3ddb1e0b3deb9630caec36bab49f7c1c43d62b607719ef3af6",
+      "level": "higher"
+    },
+    {
+      "id": "irish-higher-danta-breise",
+      "title": "Dánta Breise",
+      "page": 9,
+      "pdfPage": 9,
+      "topics": [
+        {
+          "id": "irish-higher-danta-tren-bhfearann-breac",
+          "code": "(i)",
+          "title": "Trén bhFearann Breac",
+          "page": 9,
+          "pdfPage": 9,
+          "printed": "Trén bhFearann Breac"
+        },
+        {
+          "id": "irish-higher-danta-eanair-1991",
+          "code": "(ii)",
+          "title": "Eanáir 1991",
+          "page": 9,
+          "pdfPage": 9,
+          "printed": "Eanáir 1991"
+        },
+        {
+          "id": "irish-higher-danta-ag-tiomaint-siar",
+          "code": "(iii)",
+          "title": "Ag Tiomáint Siar",
+          "page": 9,
+          "pdfPage": 9,
+          "printed": "Ag Tiomáint Siar"
+        },
+        {
+          "id": "irish-higher-danta-dijeridiu",
+          "code": "(iv)",
+          "title": "Dijeridiú",
+          "page": 9,
+          "pdfPage": 9,
+          "printed": "Dijeridiú"
+        },
+        {
+          "id": "irish-higher-danta-anthony-daly",
+          "code": "(v)",
+          "title": "Anthony Daly",
+          "page": 9,
+          "pdfPage": 9,
+          "printed": "Anthony Daly"
+        }
+      ],
+      "document": "Ciorclán 0071/2025, Ábhar Dualgais do Scrúdú Gaeilge na hArdteistiméireachta i mí an Mheithimh 2027 agus mí an Mheithimh 2028",
+      "source": "https://assets.gov.ie/static/documents/5b8e6718/Circular_0071.2025.pdf",
+      "date": "2025-10-22",
+      "fileSha256": "43ba5498c1d34a3ddb1e0b3deb9630caec36bab49f7c1c43d62b607719ef3af6",
+      "level": "higher"
+    },
+    {
+      "id": "irish-ordinary-objectives",
+      "title": "Cuspóirí Múinteoireachta",
+      "page": 4,
+      "pdfPage": 11,
+      "topics": [
+        {
+          "id": "irish-ordinary-cluastuiscint",
+          "code": "(i)",
+          "title": "Cluastuiscint",
+          "page": 4,
+          "pdfPage": 11,
+          "printed": "Teanga Labhartha (Cluastuiscint)"
+        },
+        {
+          "id": "irish-ordinary-reading-comprehension",
+          "code": "(ii)",
+          "title": "Léamhthuiscint",
+          "page": 4,
+          "pdfPage": 11,
+          "printed": "Téacsanna Scríofa (Léamhthuiscint)"
+        },
+        {
+          "id": "irish-ordinary-litriocht",
+          "code": "(iii)",
+          "title": "Litríocht",
+          "page": 4,
+          "pdfPage": 11,
+          "printed": "Litríocht"
+        },
+        {
+          "id": "irish-ordinary-oral-exam",
+          "code": "",
+          "title": "Labhairt",
+          "page": 4,
+          "pdfPage": 11,
+          "printed": "Labhairt"
+        },
+        {
+          "id": "irish-ordinary-scriobh",
+          "code": "",
+          "title": "Scríobh",
+          "page": 4,
+          "pdfPage": 11,
+          "printed": "Scríobh"
+        },
+        {
+          "id": "irish-ordinary-grammar",
+          "code": "",
+          "title": "An Fheasacht Teanga",
+          "page": 3,
+          "pdfPage": 10,
+          "printed": "An Fheasacht Teanga"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "irish-ordinary-themes",
+      "title": "Liosta na dTopaicí",
+      "page": 27,
+      "pdfPage": 34,
+      "topics": [
+        {
+          "id": "irish-ordinary-topic-1",
+          "code": "1",
+          "title": "An Scoláire Féin",
+          "page": 27,
+          "pdfPage": 34,
+          "printed": "1. An Scoláire Féin"
+        },
+        {
+          "id": "irish-ordinary-topic-2",
+          "code": "2",
+          "title": "Áit Chónaithe",
+          "page": 27,
+          "pdfPage": 34,
+          "printed": "2. Áit Chónaithe"
+        },
+        {
+          "id": "irish-ordinary-topic-3",
+          "code": "3",
+          "title": "An Scoil agus Cúrsaí Oideachais",
+          "page": 27,
+          "pdfPage": 34,
+          "printed": "3. An Scoil agus Cúrsaí Oideachais"
+        },
+        {
+          "id": "irish-ordinary-topic-4",
+          "code": "4",
+          "title": "Cairdeas",
+          "page": 27,
+          "pdfPage": 34,
+          "printed": "4. Cairdeas"
+        },
+        {
+          "id": "irish-ordinary-topic-5",
+          "code": "5",
+          "title": "Ceol",
+          "page": 27,
+          "pdfPage": 34,
+          "printed": "5. Ceol"
+        },
+        {
+          "id": "irish-ordinary-topic-6",
+          "code": "6",
+          "title": "Spórt",
+          "page": 28,
+          "pdfPage": 35,
+          "printed": "6. Spórt"
+        },
+        {
+          "id": "irish-ordinary-topic-7",
+          "code": "7",
+          "title": "Caitheamh Aimsire",
+          "page": 28,
+          "pdfPage": 35,
+          "printed": "7. Caitheamh Aimsire"
+        },
+        {
+          "id": "irish-ordinary-topic-8",
+          "code": "8",
+          "title": "An Ghaeilge",
+          "page": 28,
+          "pdfPage": 35,
+          "printed": "8. An Ghaeilge"
+        },
+        {
+          "id": "irish-ordinary-topic-9",
+          "code": "9",
+          "title": "Na Meáin Chumarsáide",
+          "page": 28,
+          "pdfPage": 35,
+          "printed": "9. Na Meáin Chumarsáide"
+        },
+        {
+          "id": "irish-ordinary-topic-10",
+          "code": "10",
+          "title": "Saol na hOibre",
+          "page": 28,
+          "pdfPage": 35,
+          "printed": "10. Saol na hOibre"
+        },
+        {
+          "id": "irish-ordinary-topic-11",
+          "code": "11",
+          "title": "Taisteal agus Teangacha",
+          "page": 29,
+          "pdfPage": 36,
+          "printed": "11. Taisteal agus Teangacha"
+        },
+        {
+          "id": "irish-ordinary-topic-12",
+          "code": "12",
+          "title": "An Aimsir",
+          "page": 29,
+          "pdfPage": 36,
+          "printed": "12. An Aimsir"
+        },
+        {
+          "id": "irish-ordinary-topic-13",
+          "code": "13",
+          "title": "Daoine ar Leith",
+          "page": 29,
+          "pdfPage": 36,
+          "printed": "13. Daoine ar Leith"
+        },
+        {
+          "id": "irish-ordinary-topic-14",
+          "code": "14",
+          "title": "Creideamh agus Eitic",
+          "page": 29,
+          "pdfPage": 36,
+          "printed": "14. Creideamh agus Eitic"
+        },
+        {
+          "id": "irish-ordinary-topic-15",
+          "code": "15",
+          "title": "Cultúr",
+          "page": 29,
+          "pdfPage": 36,
+          "printed": "15. Cultúr"
+        },
+        {
+          "id": "irish-ordinary-topic-16",
+          "code": "16",
+          "title": "Fadhbanna an Duine Óig",
+          "page": 29,
+          "pdfPage": 36,
+          "printed": "16. Fadhbanna an Duine Óig"
+        },
+        {
+          "id": "irish-ordinary-topic-17",
+          "code": "17",
+          "title": "Tionsclaíocht",
+          "page": 30,
+          "pdfPage": 37,
+          "printed": "17. Tionsclaíocht"
+        },
+        {
+          "id": "irish-ordinary-topic-18",
+          "code": "18",
+          "title": "An Timpeallacht",
+          "page": 30,
+          "pdfPage": 37,
+          "printed": "18. An Timpeallacht"
+        },
+        {
+          "id": "irish-ordinary-topic-19",
+          "code": "19",
+          "title": "Cúrsaí Náisiúnta agus Idirnáisiúnta",
+          "page": 30,
+          "pdfPage": 37,
+          "printed": "19. Cúrsaí Náisiúnta agus Idirnáisiúnta"
+        },
+        {
+          "id": "irish-ordinary-topic-20",
+          "code": "20",
+          "title": "An Státchóras",
+          "page": 30,
+          "pdfPage": 37,
+          "printed": "20. An Státchóras"
+        },
+        {
+          "id": "irish-ordinary-topic-21",
+          "code": "21",
+          "title": "Airgead",
+          "page": 30,
+          "pdfPage": 37,
+          "printed": "21. Airgead"
+        },
+        {
+          "id": "irish-ordinary-topic-22",
+          "code": "22",
+          "title": "Faisean",
+          "page": 31,
+          "pdfPage": 38,
+          "printed": "22. Faisean"
+        },
+        {
+          "id": "irish-ordinary-topic-23",
+          "code": "23",
+          "title": "Bia agus Sláinte",
+          "page": 31,
+          "pdfPage": 38,
+          "printed": "23. Bia agus Sláinte"
+        },
+        {
+          "id": "irish-ordinary-topic-24",
+          "code": "24",
+          "title": "Laethanta Saoire",
+          "page": 31,
+          "pdfPage": 38,
+          "printed": "24. Laethanta Saoire"
+        },
+        {
+          "id": "irish-ordinary-topic-25",
+          "code": "25",
+          "title": "Teicneolaíocht Faisnéise agus Cumarsáide (TFC)",
+          "page": 31,
+          "pdfPage": 38,
+          "printed": "25. Teicneolaíocht Faisnéise agus Cumarsáide (TFC)"
+        },
+        {
+          "id": "irish-ordinary-topic-26",
+          "code": "26",
+          "title": "Ábhair eile a gcuireann an scoláire spéis iontu",
+          "page": 32,
+          "pdfPage": 39,
+          "printed": "26. Ábhair eile a gcuireann an scoláire spéis iontu"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "irish-ordinary-pros",
+      "title": "PRÓS: Gnáthleibhéal agus Ardleibhéal",
+      "page": 3,
+      "pdfPage": 3,
+      "topics": [
+        {
+          "id": "irish-ordinary-prose-clann-lir",
+          "code": "(i)",
+          "title": "Clann Lir",
+          "page": 3,
+          "pdfPage": 3,
+          "printed": "Clann Lir"
+        },
+        {
+          "id": "irish-ordinary-prose-athair",
+          "code": "(ii)",
+          "title": "Athair",
+          "page": 3,
+          "pdfPage": 3,
+          "printed": "Athair"
+        },
+        {
+          "id": "irish-ordinary-prose-an-glantoir",
+          "code": "(ii)",
+          "title": "Glantóir",
+          "page": 3,
+          "pdfPage": 3,
+          "printed": "Glantóir"
+        },
+        {
+          "id": "irish-ordinary-prose-an-bothar-go-santiago",
+          "code": "(ii)",
+          "title": "An Bóthar go Santiago",
+          "page": 3,
+          "pdfPage": 3,
+          "printed": "An Bóthar go Santiago"
+        },
+        {
+          "id": "irish-ordinary-prose-cuairteoir",
+          "code": "(iii)",
+          "title": "Cuairteoir",
+          "page": 3,
+          "pdfPage": 3,
+          "printed": "Cuairteoir"
+        },
+        {
+          "id": "irish-ordinary-prose-an-tiriseoir",
+          "code": "(iv)",
+          "title": "An tIriseoir",
+          "page": 3,
+          "pdfPage": 3,
+          "printed": "An tIriseoir"
+        },
+        {
+          "id": "irish-ordinary-prose-eoinin-na-nean",
+          "code": "(v)",
+          "title": "Eoinín na nÉan",
+          "page": 4,
+          "pdfPage": 4,
+          "printed": "Eoinín na nÉan"
+        },
+        {
+          "id": "irish-ordinary-prose-an-feileacan-agus-an-crann-ull",
+          "code": "(v)",
+          "title": "An Féileacán agus an Crann Úll",
+          "page": 4,
+          "pdfPage": 4,
+          "printed": "An Féileacán agus an Crann Úll"
+        },
+        {
+          "id": "irish-ordinary-studied-prose-pros-roghnach",
+          "code": "1(b)",
+          "title": "Prós: Ábhar Roghnach",
+          "page": 4,
+          "pdfPage": 4,
+          "printed": "1(b) Prós: Ábhar Roghnach"
+        }
+      ],
+      "document": "Ciorclán 0071/2025, Ábhar Dualgais do Scrúdú Gaeilge na hArdteistiméireachta i mí an Mheithimh 2027 agus mí an Mheithimh 2028",
+      "source": "https://assets.gov.ie/static/documents/5b8e6718/Circular_0071.2025.pdf",
+      "date": "2025-10-22",
+      "fileSha256": "43ba5498c1d34a3ddb1e0b3deb9630caec36bab49f7c1c43d62b607719ef3af6",
+      "level": "ordinary"
+    },
+    {
+      "id": "irish-ordinary-filiocht",
+      "title": "FILÍOCHT: Gnáthleibhéal agus Ardleibhéal",
+      "page": 6,
+      "pdfPage": 6,
+      "topics": [
+        {
+          "id": "irish-ordinary-poetry-dinit-an-bhroin",
+          "code": "(i)",
+          "title": "Dínit an Bhróin",
+          "page": 6,
+          "pdfPage": 6,
+          "printed": "Dínit an Bhróin"
+        },
+        {
+          "id": "irish-ordinary-poetry-deireadh-na-feide",
+          "code": "(ii)",
+          "title": "Deireadh na Feide",
+          "page": 6,
+          "pdfPage": 6,
+          "printed": "Deireadh na Feide"
+        },
+        {
+          "id": "irish-ordinary-poetry-inion",
+          "code": "(iii)",
+          "title": "Iníon",
+          "page": 6,
+          "pdfPage": 6,
+          "printed": "Iníon"
+        },
+        {
+          "id": "irish-ordinary-poetry-glaoch-abhaile",
+          "code": "(iv)",
+          "title": "Glaoch Abhaile",
+          "page": 6,
+          "pdfPage": 6,
+          "printed": "Glaoch Abhaile"
+        },
+        {
+          "id": "irish-ordinary-poetry-uirchill-an-chreagain",
+          "code": "(v)",
+          "title": "Úirchill an Chreagáin",
+          "page": 6,
+          "pdfPage": 6,
+          "printed": "Úirchill an Chreagáin"
+        },
+        {
+          "id": "irish-ordinary-write-about-a-studied-poem-optional",
+          "code": "2(b)",
+          "title": "Filíocht: Ábhar Roghnach",
+          "page": 6,
+          "pdfPage": 6,
+          "printed": "2 (b) Filíocht: Ábhar Roghnach"
+        }
+      ],
+      "document": "Ciorclán 0071/2025, Ábhar Dualgais do Scrúdú Gaeilge na hArdteistiméireachta i mí an Mheithimh 2027 agus mí an Mheithimh 2028",
+      "source": "https://assets.gov.ie/static/documents/5b8e6718/Circular_0071.2025.pdf",
+      "date": "2025-10-22",
+      "fileSha256": "43ba5498c1d34a3ddb1e0b3deb9630caec36bab49f7c1c43d62b607719ef3af6",
+      "level": "ordinary"
+    },
+    {
+      "id": "irish-foundation-objectives",
+      "title": "CUSPÓIRÍ MÚINTEOIREACHTA",
+      "page": 3,
+      "pdfPage": 3,
+      "topics": [
+        {
+          "id": "irish-foundation-aural-cluastuiscint",
+          "code": "3.1 (i)",
+          "title": "Cluastuiscint",
+          "page": 3,
+          "pdfPage": 3,
+          "printed": "Teanga Labhartha (Cluastuiscint)"
+        },
+        {
+          "id": "irish-foundation-leamhthuiscint",
+          "code": "3.1 (ii)",
+          "title": "Léamhthuiscint",
+          "page": 3,
+          "pdfPage": 3,
+          "printed": "Téacsanna Scríofa (Léamhthuiscint)"
+        },
+        {
+          "id": "irish-foundation-labhairt",
+          "code": "3.2",
+          "title": "Labhairt",
+          "page": 4,
+          "pdfPage": 4,
+          "printed": "Labhairt"
+        },
+        {
+          "id": "irish-foundation-scriobh",
+          "code": "3.3",
+          "title": "Scríobh",
+          "page": 4,
+          "pdfPage": 4,
+          "printed": "Scríobh"
+        }
+      ],
+      "document": "An Ardteistiméireacht Gaeilge, Bonnleibhéal Siollabas Nuashonraithe na hArdteistiméireachta le héifeacht ó 2010",
+      "source": "https://curriculumonline.ie/getmedia/886a5333-37e2-47a5-a5dd-5bd7e9232f28/Bonnleibheal-Siollabas-Nuashonraithe-na-hArdteistimeireachta-o-2010.pdf",
+      "date": "2011-10-28",
+      "fileSha256": "3c5822d33a5c61353c48663d43df730967bccfc77580b31c668743f851d1b5e0",
+      "level": "foundation"
+    },
+    {
+      "id": "irish-foundation-themes",
+      "title": "LIOSTA NA dTOPAICÍ",
+      "page": 5,
+      "pdfPage": 5,
+      "topics": [
+        {
+          "id": "irish-foundation-topic-1",
+          "code": "1",
+          "title": "An Scoláire Féin",
+          "page": 5,
+          "pdfPage": 5,
+          "printed": "An Scoláire Féin"
+        },
+        {
+          "id": "irish-foundation-topic-2",
+          "code": "2",
+          "title": "Caitheamh Aimsire",
+          "page": 5,
+          "pdfPage": 5,
+          "printed": "Caitheamh Aimsire"
+        },
+        {
+          "id": "irish-foundation-topic-3",
+          "code": "3",
+          "title": "Ait Chónaithe",
+          "page": 5,
+          "pdfPage": 5,
+          "printed": "Ait Chónaithe"
+        },
+        {
+          "id": "irish-foundation-topic-4",
+          "code": "4",
+          "title": "Scoil",
+          "page": 5,
+          "pdfPage": 5,
+          "printed": "Scoil"
+        },
+        {
+          "id": "irish-foundation-topic-5",
+          "code": "5",
+          "title": "An Ceantar Dúchais/Áitiúil",
+          "page": 6,
+          "pdfPage": 6,
+          "printed": "An Ceantar Dúchais/Áitiúil"
+        },
+        {
+          "id": "irish-foundation-topic-6",
+          "code": "6",
+          "title": "Saol an Bhaile Mhóir",
+          "page": 6,
+          "pdfPage": 6,
+          "printed": "Saol an Bhaile Mhóir"
+        },
+        {
+          "id": "irish-foundation-topic-7",
+          "code": "7",
+          "title": "Saol na Tuaithe",
+          "page": 6,
+          "pdfPage": 6,
+          "printed": "Saol na Tuaithe"
+        },
+        {
+          "id": "irish-foundation-topic-8",
+          "code": "8",
+          "title": "Seirbhísí an Cheantair",
+          "page": 6,
+          "pdfPage": 6,
+          "printed": "Seirbhísí an Cheantair"
+        },
+        {
+          "id": "irish-foundation-topic-9",
+          "code": "9",
+          "title": "Obair agus Saol na hOibre",
+          "page": 7,
+          "pdfPage": 7,
+          "printed": "Obair agus Saol na hOibre"
+        },
+        {
+          "id": "irish-foundation-topic-10",
+          "code": "10",
+          "title": "Éadaí agus Faisean",
+          "page": 7,
+          "pdfPage": 7,
+          "printed": "Éadaí agus Faisean"
+        },
+        {
+          "id": "irish-foundation-topic-11",
+          "code": "11",
+          "title": "Ceol",
+          "page": 7,
+          "pdfPage": 7,
+          "printed": "Ceol"
+        },
+        {
+          "id": "irish-foundation-topic-12",
+          "code": "12",
+          "title": "Cúrsaí Sláinte",
+          "page": 7,
+          "pdfPage": 7,
+          "printed": "Cúrsaí Sláinte"
+        },
+        {
+          "id": "irish-foundation-topic-13",
+          "code": "13",
+          "title": "Fadhbanna an Duine Óig",
+          "page": 8,
+          "pdfPage": 8,
+          "printed": "Fadhbanna an Duine Óig"
+        },
+        {
+          "id": "irish-foundation-topic-14",
+          "code": "14",
+          "title": "Am agus Aimsir",
+          "page": 8,
+          "pdfPage": 8,
+          "printed": "Am agus Aimsir"
+        },
+        {
+          "id": "irish-foundation-topic-15",
+          "code": "15",
+          "title": "Cúrsaí Taistil",
+          "page": 8,
+          "pdfPage": 8,
+          "printed": "Cúrsaí Taistil"
+        },
+        {
+          "id": "irish-foundation-topic-16",
+          "code": "16",
+          "title": "Éire agus an Ghaeilge",
+          "page": 8,
+          "pdfPage": 8,
+          "printed": "Éire agus an Ghaeilge"
+        },
+        {
+          "id": "irish-foundation-topic-17",
+          "code": "17",
+          "title": "Tíortha Eile",
+          "page": 8,
+          "pdfPage": 8,
+          "printed": "Tíortha Eile"
+        },
+        {
+          "id": "irish-foundation-topic-18",
+          "code": "18",
+          "title": "Ábhair eile a gcuireann an scoláire spéis iontu",
+          "page": 9,
+          "pdfPage": 9,
+          "printed": "Ábhair eile a gcuireann an scoláire spéis iontu"
+        }
+      ],
+      "document": "An Ardteistiméireacht Gaeilge, Bonnleibhéal Siollabas Nuashonraithe na hArdteistiméireachta le héifeacht ó 2010",
+      "source": "https://curriculumonline.ie/getmedia/886a5333-37e2-47a5-a5dd-5bd7e9232f28/Bonnleibheal-Siollabas-Nuashonraithe-na-hArdteistimeireachta-o-2010.pdf",
+      "date": "2011-10-28",
+      "fileSha256": "3c5822d33a5c61353c48663d43df730967bccfc77580b31c668743f851d1b5e0",
+      "level": "foundation"
+    }
+  ],
+  "former": {
+    "document": "Gaeilge, Treoirlínte do Mhúinteoirí, Imlitir M4/04",
+    "source": "https://curriculumonline.ie/getmedia/ec7ba6cf-44ac-4851-aa08-7d9209712f3d/SCSEC16_Gaeilge_guidelines.pdf",
+    "date": "2004-09-01",
+    "fileSha256": "379070fd0f02b178eb8250491fe91653f2dc4aed4c46d5b46a944718b3b64ae8",
+    "topics": [
+      {
+        "id": "former-irish-p",
+        "code": "(a)",
+        "title": "An tÁbhar Ainmnithe: Prós",
+        "page": 2,
+        "pdfPage": 4,
+        "printed": "An tÁbhar Ainmnithe: Prós"
+      },
+      {
+        "id": "former-irish-f",
+        "code": "(b)",
+        "title": "An tÁbhar Ainmnithe: Filíocht",
+        "page": 3,
+        "pdfPage": 5,
+        "printed": "An tÁbhar Ainmnithe: Filíocht"
+      },
+      {
+        "id": "former-irish-b",
+        "code": "(ii)",
+        "title": "Próstéacs Breise",
+        "page": 6,
+        "pdfPage": 8,
+        "printed": "Maidir leis an bPróstéacs Breise",
+        "level": "higher"
+      },
+      {
+        "id": "former-irish-d",
+        "code": "(iii)",
+        "title": "Dánta Dualgais Breise",
+        "page": 7,
+        "pdfPage": 9,
+        "printed": "Dánta Dualgais Breise",
+        "level": "higher"
+      },
+      {
+        "id": "former-irish-s",
+        "code": "(iv)",
+        "title": "Stair na Gaeilge",
+        "page": 7,
+        "pdfPage": 9,
+        "printed": "Stair na Gaeilge",
+        "level": "higher"
+      }
+    ]
+  }
+}

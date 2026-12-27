@@ -66,8 +66,16 @@ describe('question aliases', () => {
     const asks = asksForQuestion('irish', 2026, 'foundation', 'LC001BLP100IV.pdf', '3');
     expect(ids(asks)).toEqual(['irish-2026-fl-w-4a', 'irish-2026-fl-w-4b', 'irish-2026-fl-w-5a', 'irish-2026-fl-w-5b']);
     expect(new Set(modelTopicsForQuestion('irish', 2026, 'foundation', 'LC001BLP100IV.pdf', '3'))).toEqual(new Set([
-      'irish-foundation-write-a-notice', 'irish-foundation-write-a-letter', 'irish-foundation-write-from-pictures',
+      'irish-foundation-scriobh', 'irish-foundation-topic-2', 'irish-foundation-topic-17',
+      'irish-foundation-topic-1', 'irish-foundation-topic-3',
     ]));
+    expect(asks.map(ask => ask.paperSection)).toEqual(['Scríobh', 'Scríobh', 'Scríobh', 'Scríobh']);
+    expect(asks.map(ask => ask.topics.map(topic => topic.title))).toEqual([
+      ['Scríobh', 'Caitheamh Aimsire'],
+      ['Scríobh', 'Tíortha Eile'],
+      ['Scríobh', 'An Scoláire Féin'],
+      ['Scríobh', 'Ait Chónaithe'],
+    ]);
     for (const ask of asks) {
       expect(params(atlasLinkForCard(ask.cardId)!.href).get('q')).toBe(ask.n);
       expect(ask.n).not.toBe('3');
