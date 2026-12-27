@@ -15,7 +15,8 @@ import { CARDS as FOUNDATION } from '../components/MarkBank/cards/irish/foundati
 
 type Raw = { id: string; level: string; reviewedAt?: string; criteria: { guidance: string[] }[] };
 const DIR = 'components/MarkBank/cards/irish';
-const raw: Raw[] = readdirSync(DIR).filter(name => name.endsWith('.json'))
+// printedSupport.json indexes marking guidance by card ID. Its entries are checked in markBankIrish.test.ts.
+const raw: Raw[] = readdirSync(DIR).filter(name => name.endsWith('.json') && name !== 'printedSupport.json')
   .flatMap(name => (JSON.parse(readFileSync(`${DIR}/${name}`, 'utf8')) as { cards: Raw[] }).cards);
 // irish_cards.py imports PyMuPDF at module level, which CI does not install.
 const hasPyMuPDF = (() => {

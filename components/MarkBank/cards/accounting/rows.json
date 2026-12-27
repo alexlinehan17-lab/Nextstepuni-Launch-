@@ -828,7 +828,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(i) Interest Cover Net Profit before interest 65,000 + 30,000 = 3.17 times Interest 30,000",
+     "text": "(i) Interest Cover\nNet Profit before interest / Interest\n(65,000 + 30,000) / 30,000 = 3.17 times",
      "marks": 8,
      "page": 13
     }
@@ -839,7 +839,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) Cash Purchases Creditors x 12 = 2 77,000 x 12 = 462,000 Credit Purchases 2 (opening stock + purchases – closing stock = cost of sales) (Purchases = 725,000 – 60,000 + 65,000 = 730,000) Cash Purchases 730,000 – 462,000 = 268,000",
+     "text": "(ii) Cash Purchases\nCreditors / Credit Purchases x 12 = 2\n(77,000 x 12) / 2 = 462,000\n(opening stock + purchases – closing stock = cost of sales)\n(Purchases = 725,000 – 60,000 + 65,000 = 730,000)\nCash Purchases 730,000 – 462,000 = 268,000",
      "marks": 10,
      "page": 13
     }
@@ -850,7 +850,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iii) Dividend Cover Net Profit after Preference Dividend 65,000 – 5,000 = 1.33 times Ordinary Dividend 45,000",
+     "text": "(iii) Dividend Cover\nNet Profit after Preference Dividend / Ordinary Dividend\n(65,000 – 5,000) / 45,000 = 1.33 times",
      "marks": 8,
      "page": 13
     }
@@ -861,7 +861,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iv) Market Price Market Price = 10 Market Price = 10 = 150 cent EPS 15",
+     "text": "(iv) Market Price\nMarket Price / EPS = 10\nMarket Price / 15 = 10\n= 150 cent",
      "marks": 9,
      "page": 13
     }
@@ -872,7 +872,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(v) Dividend Yield Dividend per share x 100 11.25 x 100 = 7.5% Market Price 150",
+     "text": "(v) Dividend Yield\nDividend per share / Market Price x 100\n(11.25 x 100) / 150 = 7.5%",
      "marks": 10,
      "page": 13
     }
@@ -1829,7 +1829,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Dept X 140,000 35,000 = €4 per M.H",
+     "text": "Dept X 140,000 / 35,000 = €4 per M.H",
      "marks": 3,
      "page": 22
     }
@@ -1840,7 +1840,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Dept Y 36,000 45,000 = €0.80 per L.H",
+     "text": "Dept Y 36,000 / 45,000 = €0.80 per L.H",
      "marks": 3,
      "page": 22
     }
@@ -1851,7 +1851,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Dept Z 40,000 20,000 = €2 per L.H.",
+     "text": "Dept Z 40,000 / 20,000 = €2 per L.H.",
      "marks": 3,
      "page": 22
     }
@@ -2928,21 +2928,21 @@
     },
     {
      "id": "r2",
-     "text": "G. Mitchell 1,200",
+     "text": "Add: Cheques drawn not yet cashed\n400103 G. Mitchell 1,200",
      "marks": 3,
      "page": 7,
      "figure": "1,200"
     },
     {
      "id": "r3",
-     "text": "T. Reid 500",
+     "text": "Add: Cheques drawn not yet cashed\n400104 T. Reid 500",
      "marks": 3,
      "page": 7,
      "figure": "500"
     },
     {
      "id": "r4",
-     "text": "P. Clarke 1,840",
+     "text": "Add: Cheques drawn not yet cashed\n400105 P. Clarke 1,840",
      "marks": 3,
      "page": 7,
      "figure": "1,840"
@@ -2967,6 +2967,50 @@
      "marks": 2,
      "page": 7,
      "figure": "7,205"
+    }
+   ],
+   "alternativeRows": [
+    {
+     "id": "a1",
+     "text": "Balance as per Bank Statement 7,205",
+     "marks": 2,
+     "page": 7
+    },
+    {
+     "id": "a2",
+     "text": "Add Lodgement not yet credited 3,500",
+     "marks": 3,
+     "page": 7
+    },
+    {
+     "id": "a3",
+     "text": "Less Cheques drawn not yet cashed\n400103 G. Mitchell 1,200",
+     "marks": 3,
+     "page": 7
+    },
+    {
+     "id": "a4",
+     "text": "Less Cheques drawn not yet cashed\n400104 T. Reid 500",
+     "marks": 3,
+     "page": 7
+    },
+    {
+     "id": "a5",
+     "text": "Less Cheques drawn not yet cashed\n400105 P. Clarke 1,840",
+     "marks": 3,
+     "page": 7
+    },
+    {
+     "id": "a6",
+     "text": "Add Bank error 290",
+     "marks": 8,
+     "page": 7
+    },
+    {
+     "id": "a7",
+     "text": "Balance as per adjusted Bank Account 7,455",
+     "marks": 3,
+     "page": 7
     }
    ]
   },
@@ -3148,7 +3192,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iii) Rate of stock turnover Cost of goods sold 498,000 Average Stock 52,000 = 9.57 times 1⁄2 (46,000 + 58,000) = 52,000",
+     "text": "(iii) Rate of stock turnover\nCost of goods sold / Average Stock\n498,000 / 52,000 = 9.57 times\n1⁄2 (46,000 + 58,000) = 52,000",
      "marks": 10,
      "page": 9
     }
@@ -3159,7 +3203,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iv) Period of credit received from Creditors Creditors x 365 = 64,000 x 365 = 45.8 days Credit Purchases 510,000",
+     "text": "(iv) Period of credit received from Creditors\n(Creditors x 365) / Credit Purchases = (64,000 x 365) / 510,000 = 45.8 days",
      "marks": 10,
      "page": 9
     }
@@ -3737,7 +3781,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(a) Selling Price per unit = 480,000 = €12 per unit 40,000",
+     "text": "(a) Selling Price per unit = 480,000 / 40,000 = €12 per unit",
      "marks": 10,
      "page": 13
     }
@@ -3748,7 +3792,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(b) Variable cost per unit = 160,000 = €4 per unit 40,000",
+     "text": "(b) Variable cost per unit = 160,000 / 40,000 = €4 per unit",
      "marks": 10,
      "page": 13
     }
@@ -3759,7 +3803,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(c) Contributions per unit Selling price 12.00 Less Variable cost 4.00 = €8 per unit Contribution 8.00",
+     "text": "(c) Contributions per unit\nSelling price 12.00\nLess Variable cost 4.00\nContribution 8.00 = €8 per unit",
      "marks": 15,
      "page": 13
     }
@@ -3770,7 +3814,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(d) Break-even point in units = Fixed Cost = 64,000 = 8,000 units Contribution 8 Sales Value = 8,000 units × €12 = €96,000",
+     "text": "(d) Break-even point in units = Fixed Cost / Contribution = 64,000 / 8 = 8,000 units\nSales Value = 8,000 units × €12 = €96,000",
      "marks": 20,
      "page": 13
     }
@@ -3781,7 +3825,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(e) Margin of safety = Budgeted Sales = 40,000 – 8,000 = 32,000 units Break –even point Sales Value = 32,000 × €12 = €384,000",
+     "text": "(e) Margin of safety = Budgeted Sales\nBreak –even point = 40,000 – 8,000 = 32,000 units\nSales Value = 32,000 × €12 = €384,000",
      "marks": 10,
      "page": 13
     }
@@ -3792,7 +3836,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(f) To achieve a net profit of 120,000 FC + TP = 64,000 + 120,000 = 184,000 = 8 8 8 23,000 units",
+     "text": "(f) To achieve a net profit of 120,000\n(FC + TP) / 8 = (64,000 + 120,000) / 8 = 184,000 / 8 = 23,000 units",
      "marks": 15,
      "page": 13
     }
@@ -4011,54 +4055,54 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Units 1,430",
+     "text": "Goldstar\nUnits 1,430",
      "marks": 1,
      "page": 14,
      "figure": "1,430"
     },
     {
      "id": "r2",
-     "text": "Units 1,740",
+     "text": "Silverstar\nUnits 1,740",
      "marks": 1,
      "page": 14,
      "figure": "1,740"
     },
     {
      "id": "r3",
-     "text": "Labour hour per unit 8",
+     "text": "Goldstar\nLabour hour per unit 8 hrs",
      "marks": 1,
      "page": 14,
      "figure": "8"
     },
     {
      "id": "r4",
-     "text": "Labour hour per unit 5",
+     "text": "Silverstar\nLabour hour per unit 5 hrs",
      "marks": 1,
      "page": 14,
      "figure": "5"
     },
     {
      "id": "r5",
-     "text": "Goldstar 11,440",
+     "text": "Goldstar 11,440 hrs",
      "marks": 1,
      "page": 14
     },
     {
      "id": "r6",
-     "text": "Silverstar 8,700",
+     "text": "Silverstar 8,700 hrs",
      "marks": 1,
      "page": 14
     },
     {
      "id": "r7",
-     "text": "Wage rate per hour €9",
+     "text": "Goldstar\nWage rate per hour €9",
      "marks": 1,
      "page": 14,
      "figure": "€9"
     },
     {
      "id": "r8",
-     "text": "Wage rate per hour €9",
+     "text": "Silverstar\nWage rate per hour €9",
      "marks": 1,
      "page": 14,
      "figure": "€9"
@@ -4069,6 +4113,32 @@
      "marks": 4,
      "page": 14,
      "figure": "€181,260"
+    }
+   ],
+   "alternativeRows": [
+    {
+     "id": "a1",
+     "text": "Goldstar (1,430 units × 8 hrs) = 11,440 hrs",
+     "marks": 3,
+     "page": 14
+    },
+    {
+     "id": "a2",
+     "text": "Silverstar (1,740 units x 5 hrs) = 8,700 hrs",
+     "marks": 3,
+     "page": 14
+    },
+    {
+     "id": "a3",
+     "text": "Budgeted direct labour hrs 20,140 hrs\nLabour rate per hour = €9",
+     "marks": 2,
+     "page": 14
+    },
+    {
+     "id": "a4",
+     "text": "Total = €181,260",
+     "marks": 4,
+     "page": 14
     }
    ]
   },
@@ -4838,7 +4908,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(i) Opening Stock Cost of Sales = 10 875,000 Average stock 10 x Average Stock Average Stock = 87,500 Opening Stock = (87,500 x 2) less 80,400 €94,600",
+     "text": "(i) Opening Stock\nCost of Sales / Average stock = 10\n875,000 / (10 x Average Stock)\nAverage Stock = 87,500\nOpening Stock = (87,500 x 2) less 80,400\n€94,600",
      "marks": 10,
      "page": 12
     }
@@ -4849,7 +4919,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) Gearing Debt Capital x 100 = 240,000 + 100,000 x 100 = 36.45% Capital employed 932,800 0.364 5to 1 0.574 to 1",
+     "text": "(ii) Gearing\nDebt Capital / Capital employed x 100 = (240,000 + 100,000) / 932,800 x 100 = 36.45%\n0.364 5to 1\n0.574 to 1",
      "marks": 9,
      "page": 12
     }
@@ -4860,7 +4930,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iii) Earnings per share Net profit after preference dividend = 40,800 = 7.42c Number of ordinary shares 550,000",
+     "text": "(iii) Earnings per share\nNet profit after preference dividend / Number of ordinary shares = 40,800 / 550,000 = 7.42c",
      "marks": 10,
      "page": 12
     }
@@ -4871,7 +4941,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iv) Dividend Yield Dividend per share x 100 = 4.55 x 100 = 5.05% Market Price 90",
+     "text": "(iv) Dividend Yield\nDividend per share / Market Price x 100 = 4.55 / 90 x 100 = 5.05%",
      "marks": 12,
      "page": 12
     }
@@ -4882,7 +4952,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(v) Period to recoup share price Market price = 90 = 19.78 years Dividend per Share 4.55c",
+     "text": "(v) Period to recoup share price\nMarket price / Dividend per Share = 90 / 4.55c = 19.78 years",
      "marks": 9,
      "page": 12
     }
@@ -5725,19 +5795,19 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Fixed Costs + Target Profit = 225,700",
+     "text": "Fixed Costs 225,700",
      "marks": 2,
      "page": 18
     },
     {
      "id": "r2",
-     "text": "Fixed Costs + Target Profit = 272,400",
+     "text": "Target Profit 272,400",
      "marks": 3,
      "page": 18
     },
     {
      "id": "r3",
-     "text": "Fixed Costs + Target Profit = 99,026 units",
+     "text": "(Fixed Costs + Target Profit) / CPU = (225,700 + 272,400) / 5.03 = 99,026 units",
      "marks": 2,
      "page": 18
     },
@@ -6898,7 +6968,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iii) Period of Credit given to Debtors Debtors × 365 = 58,000 × 365 = 23.01 days Credit Sales 920,000",
+     "text": "(iii) Period of Credit given to Debtors\n(Debtors × 365) / Credit Sales = (58,000 × 365) / 920,000 = 23.01 days",
      "marks": 10,
      "page": 10
     }
@@ -6909,7 +6979,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iv) Return on Capital Employed Net Profit + Interest × 100 = 214,000 + 8,400 × 100 = 21.74% Capital Employed 1 1,023,000 1 Note: for parts (iii) and (iv) if there are no labels for answer deduct 1m in each case.",
+     "text": "(iv) Return on Capital Employed\n(Net Profit + Interest) / Capital Employed × 100 / 1 = (214,000 + 8,400) / 1,023,000 × 100 / 1 = 21.74%\nNote: for parts (iii) and (iv) if there are no labels for answer deduct 1m in each case.",
      "marks": 10,
      "page": 10
     }
@@ -7516,7 +7586,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(a) (i) Overhead absorption rate per Direct Labour Hour Direct Labour Hour rate: Budget factory overheads = 108000 = €7.20 per labour hour Budgeted Direct labour hours 15000hrs",
+     "text": "(a) (i) Overhead absorption rate per Direct Labour Hour\nDirect Labour Hour rate: Budget factory overheads / Budgeted Direct labour hours = 108000 / 15000hrs = €7.20 per labour hour",
      "marks": 15,
      "page": 14,
      "block": true,
@@ -9090,7 +9160,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(i) Cash Purchases: = Total purchases less credit purchases Credit purchases = 98,000 x 12 = 470,400 2.5 Cash purchases = 600,000 – 470,400 = 129,600 129,600",
+     "text": "(i) Cash Purchases: = Total purchases less credit purchases\nCredit purchases = (98,000 x 12) / 2.5 = 470,400\nCash purchases = 600,000 – 470,400 = 129,600\n129,600",
      "marks": 12,
      "page": 13
     }
@@ -9101,7 +9171,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) Interest Cover Profit before interest = 63,000 = 3.15 times Interest 20,000",
+     "text": "(ii) Interest Cover\nProfit before interest / Interest = 63,000 / 20,000 = 3.15 times",
      "marks": 8,
      "page": 13
     }
@@ -9112,7 +9182,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iii) Dividend Cover Profit after (Interest and Pref Dividend) = 43,000 - 15,000 = 2.8 times Ordinary dividend 10,000",
+     "text": "(iii) Dividend Cover\nProfit after (Interest and Pref Dividend) / Ordinary dividend = (43,000 - 15,000) / 10,000 = 2.8 times",
      "marks": 8,
      "page": 13
     }
@@ -9123,7 +9193,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iv) Period to recoup price Market price = 115 = 34.50 years Dividend per share 3.333",
+     "text": "(iv) Period to recoup price\nMarket price / Dividend per share = 115 / 3.333 = 34.50 years",
      "marks": 12,
      "page": 13
     }
@@ -10104,7 +10174,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Machine hour absorption rate Dept 1 36,060 = €9.015 per machine hour 4,000",
+     "text": "Machine hour absorption rate Dept 1 36,060 / 4,000 = €9.015 per machine hour",
      "marks": 4,
      "page": 20
     }
@@ -10115,7 +10185,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Machine hour absorption rate Dept 2 25,340 = €25.34 per machine hour 1,000",
+     "text": "Machine hour absorption rate Dept 2 25,340 / 1,000 = €25.34 per machine hour",
      "marks": 4,
      "page": 20
     }
@@ -11151,7 +11221,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) Gross Profit Margin 740,000 - 490,000 = 250,000 Gross Profit × 100 250,000 × 100 = 33.78% Sales 1 1",
+     "text": "(ii) Gross Profit Margin\n740,000 - 490,000 = 250,000\nGross Profit / Sales × 100 / 1\n250,000 / □ × 100 / 1 = 33.78%",
      "marks": 10,
      "page": 9
     }
@@ -11162,7 +11232,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iii) Credit Period received from Creditors Creditors x 365 75,000 × 365 = 60.03 days Credit Purchases = 456,000",
+     "text": "(iii) Credit Period received from Creditors\n(Creditors x 365) / Credit Purchases = (75,000 × 365) / 456,000 = 60.03 days",
      "marks": 10,
      "page": 9
     }
@@ -11241,7 +11311,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(d) (i) Net Profit + Interest x 100 106,000 + 7,000 x 100 = 22.15% Capital Employed 510,000 (ii) 2010 - 18% 2011 - 22% Return on Capital Employed has increased by approx 4%. This is an excellent return as they would only have received about 3% from a bank.",
+     "text": "(d) (i) ((Net Profit + Interest) x 100) / Capital Employed\n((106,000 + 7,000) x 100) / 510,000 = 22.15%\n(ii) 2010 - 18% 2011 - 22% Return on Capital Employed has increased by approx 4%. This is an excellent return as they would only have received about 3% from a bank.",
      "marks": 10,
      "page": 9,
      "block": true,
@@ -11741,7 +11811,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(a) Selling Price = €400,000 = €8 per unit 50,000",
+     "text": "(a) Selling Price = €400,000 / 50,000 = €8 per unit",
      "marks": 12,
      "page": 13
     }
@@ -11752,7 +11822,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(b) Variable Cost per unit = €170,000 = €3.40 per unit 50,000",
+     "text": "(b) Variable Cost per unit = €170,000 / 50,000 = €3.40 per unit",
      "marks": 10,
      "page": 13
     }
@@ -11774,7 +11844,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(d) Break- even -point Fixed costs = 36,000 = 7,827 units C.P.U. €4.60",
+     "text": "(d) Break- even -point Fixed costs / C.P.U. = 36,000 / €4.60 = 7,827 units",
      "marks": 10,
      "page": 13
     }
@@ -13082,7 +13152,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(i) Opening stock Cost of sales = 10 = 852,000 Average stock 10 x Av stock Average stock = 85,200 Opening stock = (85,200 x 2) less 31,500 = €138,900",
+     "text": "(i) Opening stock\nCost of sales / Average stock = 10 = 852,000 / (10 x Av stock)\nAverage stock = 85,200\nOpening stock = (85,200 x 2) less 31,500 = €138,900",
      "marks": 12,
      "page": 11
     }
@@ -13093,7 +13163,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) Earnings per share Net profit after preference dividend = 26,000 Number of ordinary shares 550,000 4.73c",
+     "text": "(ii) Earnings per share\nNet profit after preference dividend / Number of ordinary shares = 26,000 / 550,000\n4.73c",
      "marks": 10,
      "page": 11
     }
@@ -13104,7 +13174,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iii) Dividend Yield Dividend Per Share x 100 = 3.64c x 100 Market price 85c 4.28%",
+     "text": "(iii) Dividend Yield\n(Dividend Per Share x 100) / Market price = (3.64c x 100) / 85c\n4.28%",
      "marks": 12,
      "page": 11
     }
@@ -13115,7 +13185,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iv) Period to recoup share Market price = 85c Earnings per share 4.73c 18 years 17.97 years",
+     "text": "(iv) Period to recoup share\nMarket price / Earnings per share = 85c / 4.73c\n18 years\n17.97 years",
      "marks": 8,
      "page": 11
     }
@@ -13126,7 +13196,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(v) Interest Cover Net profit before interest = 31,000 + 16,000 Debenture Interest 16,000 = 47,000 2.94 times 16,000",
+     "text": "(v) Interest Cover\nNet profit before interest / Debenture Interest = (31,000 + 16,000) / 16,000\n= 47,000 / 16,000\n2.94 times",
      "marks": 8,
      "page": 11
     }
@@ -13872,7 +13942,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Dept A €160,000 32,000 = € 5 per M.H",
+     "text": "Dept A €160,000 / 32,000 = € 5 per M.H",
      "marks": 2,
      "page": 20
     }
@@ -13883,7 +13953,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Dept B €33,600 48,000 = €0.70 per L.H",
+     "text": "Dept B €33,600 / 48,000 = €0.70 per L.H",
      "marks": 2,
      "page": 20
     }
@@ -13894,7 +13964,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Dept C 46,200 22,000 = €2.10 per LH",
+     "text": "Dept C 46,200 / 22,000 = €2.10 per LH",
      "marks": 2,
      "page": 20
     }
@@ -14995,21 +15065,21 @@
     },
     {
      "id": "r2",
-     "text": "Insurance 4,900",
+     "text": "Add: Cheques drawn not yet cashed\n432107 Insurance 4,900",
      "marks": 4,
      "page": 8,
      "figure": "4,900"
     },
     {
      "id": "r3",
-     "text": "T. Fallon 2,300",
+     "text": "Add: Cheques drawn not yet cashed\n432109 T. Fallon 2,300",
      "marks": 4,
      "page": 8,
      "figure": "2,300"
     },
     {
      "id": "r4",
-     "text": "Unrecorded Lodgement 13,500",
+     "text": "Less: Lodgement not yet credited\nUnrecorded Lodgement 13,500",
      "marks": 4,
      "page": 8,
      "figure": "13,500"
@@ -15027,6 +15097,44 @@
      "marks": 2,
      "page": 8,
      "figure": "11,186"
+    }
+   ],
+   "alternativeRows": [
+    {
+     "id": "a1",
+     "text": "Balance as per Bank Statement 11,186",
+     "marks": 3,
+     "page": 8
+    },
+    {
+     "id": "a2",
+     "text": "Add: Lodgement not yet credited\nUnrecorded Lodgement 13,500",
+     "marks": 4,
+     "page": 8
+    },
+    {
+     "id": "a3",
+     "text": "Less: Cheques drawn not yet cashed\n432107 Insurance 4,900",
+     "marks": 4,
+     "page": 8
+    },
+    {
+     "id": "a4",
+     "text": "Less: Cheques drawn not yet cashed\n432109 T. Fallon 2,300",
+     "marks": 4,
+     "page": 8
+    },
+    {
+     "id": "a5",
+     "text": "Add: Bank Error 190",
+     "marks": 8,
+     "page": 8
+    },
+    {
+     "id": "a6",
+     "text": "Balance as per Adjusted Bank Account 17,676",
+     "marks": 2,
+     "page": 8
     }
    ]
   },
@@ -15196,7 +15304,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) Period of Credit given to Debtors Debtors x 365 = 24,000 x 365 = 21 days Credit Sales 1 420,000 1",
+     "text": "(ii) Period of Credit given to Debtors\nDebtors / Credit Sales x 365 / 1 = 24,000 / 420,000 x 365 / 1 = 21 days",
      "marks": 10,
      "page": 10
     }
@@ -15207,7 +15315,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iii) Return on Capital Employed Net Profit x Interest = 76,000 + 5,400 x 100 = 10.77% Capital Employed 756,000 1",
+     "text": "(iii) Return on Capital Employed\n(Net Profit x Interest) / Capital Employed = (76,000 + 5,400) / 756,000 x 100 / 1 = 10.77%",
      "marks": 10,
      "page": 10
     }
@@ -15218,7 +15326,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iv) % Mark up on cost Gross Profit x 100 = 178,000 x 100 = 73.55% Cost of Sales 1 242,000 1",
+     "text": "(iv) % Mark up on cost\nGross Profit / Cost of Sales x 100 / 1 = 178,000 / 242,000 x 100 / 1 = 73.55%",
      "marks": 10,
      "page": 10
     }
@@ -15765,7 +15873,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(c) Overhead absorption Dept A - Machine hours Budgeted Overheads = 98,000 = €39.20 per machine hour Budgeted Machine hours 2,500",
+     "text": "(c) Overhead absorption Dept A - Machine hours\nBudgeted Overheads / Budgeted Machine hours = 98,000 / 2,500 = €39.20 per machine hour",
      "marks": 16,
      "page": 14
     }
@@ -15776,7 +15884,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(d) Overhead absorption rate for Dept B - Labour hours Budgeted Overheads = €66,000 = €55.00 per Labour hour Budgeted Labour hrs 1,200",
+     "text": "(d) Overhead absorption rate for Dept B - Labour hours\nBudgeted Overheads / Budgeted Labour hrs = €66,000 / 1,200 = €55.00 per Labour hour",
      "marks": 16,
      "page": 14
     }
@@ -16931,7 +17039,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(i) Cash Sales Debtors x 12 = 2 Credit sales = 43,000 x 12 Credit sales 2 Credit Sales = €258,000 Cash sales = €950,000 – €258,000 = €692,000",
+     "text": "(i) Cash Sales\n(Debtors x 12) / Credit sales = 2\nCredit sales = (43,000 x 12) / 2\nCredit Sales = €258,000\nCash sales = €950,000 – €258,000 = €692,000",
      "marks": 12,
      "page": 12
     }
@@ -16942,7 +17050,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) Return on Capital Employed Profit before interest x 100 = €65,000 x 100 = 8.21% Capital employed €792,000",
+     "text": "(ii) Return on Capital Employed\n(Profit before interest x 100) / Capital employed = (€65,000 x 100) / €792,000 = 8.21%",
      "marks": 8,
      "page": 12
     }
@@ -16953,7 +17061,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iii) Earnings per share Net profit after pref. dividend = €47,000 – €5,000 = 12 cent Number of ordinary shares €350,000",
+     "text": "(iii) Earnings per share\nNet profit after pref. dividend / Number of ordinary shares = (€47,000 – €5,000) / €350,000 = 12 cent",
      "marks": 10,
      "page": 12
     }
@@ -16964,7 +17072,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iv) Dividend Yield Dividend per share x 100 = 10c x 100 = 7.69% Market Price 130c",
+     "text": "(iv) Dividend Yield\n(Dividend per share x 100) / Market Price = (10c x 100) / 130c = 7.69 %",
      "marks": 12,
      "page": 12
     }
@@ -16975,7 +17083,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(v) Period to recoup price Market price = 130 = 13 years Dividend per share 10c",
+     "text": "(v) Period to recoup price\nMarket price / Dividend per share = 130 / 10c = 13 years",
      "marks": 8,
      "page": 12
     }
@@ -19170,7 +19278,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iii) Rate of Stock Turnover Opening Stock + Closing Stock Cost of Sales 2 Average Stock 98,000 + 22,000 = 60,000 336,000 = 5.6 times 2 60,000",
+     "text": "(iii) Rate of Stock Turnover\n(Opening Stock + Closing Stock) / 2\n(98,000 + 22,000) / 2 = 60,000\nCost of Sales / Average Stock\n336,000 / 60,000 = 5.6 times",
      "marks": 4,
      "page": 8
     }
@@ -19181,7 +19289,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iv) Period of Credit received from Creditors Creditors × 365 Credit Purchases 1 36,000 × 365 = 50.54 days 260,000 1",
+     "text": "(iv) Period of Credit received from Creditors\nCreditors / Credit Purchases × 365 / 1\n36,000 / 260,000 × 365 / 1 = 50.54 days",
      "marks": 8,
      "page": 8
     }
@@ -19258,7 +19366,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(d) Net Profit + Interest × 100 = 80,000 + 4,000 × 100 = 14.48% Capital Employed 1 580,000 1 Return on Capital Employed has gone from 12% to 14.48% an increase of 2.28%. This is a good return, the business is profitable, you would only get a return of about 3% from a Bank.",
+     "text": "(d) (Net Profit + Interest) / Capital Employed × 100 / 1 = (80,000 + 4,000) / 580,000 × 100 / 1 = 14.48%\nReturn on Capital Employed has gone from 12% to 14.48% an increase of 2.28%. This is a good return, the business is profitable, you would only get a return of about 3% from a Bank.",
      "marks": 10,
      "page": 8
     }
@@ -19736,7 +19844,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(a) Selling Price per Unit = 960,000 = €12 per unit 80,000 units",
+     "text": "(a) Selling Price per Unit = 960,000 / 80,000 units = €12 per unit",
      "marks": 14,
      "page": 13
     }
@@ -19747,7 +19855,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(b) Variable cost per unit = 400,000 = €5 per unit 80,000",
+     "text": "(b) Variable cost per unit = 400,000 / 80,000 = €5 per unit",
      "marks": 14,
      "page": 13
     }
@@ -19769,7 +19877,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(d) Break-even point = Fixed Costs = 73,000 = 10,429 units C.P.U. 7",
+     "text": "(d) Break-even point = Fixed Costs / C.P.U. = 73,000 / 7 = 10,429 units",
      "marks": 14,
      "page": 13
     }
@@ -19791,7 +19899,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(f) To achieve a profit of €300,000 FC + TP 73,000 + 300,000 373,000 = = = 53,286 units C.P.U 7 7 Sales Value = 53,286 x €12 = €639,432",
+     "text": "(f) To achieve a profit of €300,000\n(FC + TP) / C.P.U = (73,000 + 300,000) / 7 = 373,000 / 7 = 53,286 units\nSales Value = 53,286 x €12 = €639,432",
      "marks": 10,
      "page": 13
     }
@@ -21141,7 +21249,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(i) Opening stock Cost of sales = 12 Average stock Average stock × 12 = 720,000 Average stock = 720,000 12 Average stock = 60,000 Opening stock = (60,000 × 2) less 51,500 = €68,500",
+     "text": "(i) Opening stock\nCost of sales / Average stock = 12\nAverage stock × 12 = 720,000\nAverage stock = 720,000 / 12\nAverage stock = 60,000\nOpening stock = (60,000 × 2) less 51,500 = €68,500",
      "marks": 12,
      "page": 12
     }
@@ -21152,7 +21260,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) Earnings per share Net profit after preference dividend = 49,000 Number of ordinary shares 650,000 7.54c",
+     "text": "(ii) Earnings per share\nNet profit after preference dividend / Number of ordinary shares = 49,000 / 650,000\n7.54c",
      "marks": 10,
      "page": 12
     }
@@ -21163,7 +21271,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iii) Dividend Yield Dividend per share × 100 = 6c × 100 Market price 95c 6.32%",
+     "text": "(iii) Dividend Yield\n(Dividend per share × 100) / Market price = (6c × 100) / 95c\n6.32%",
      "marks": 12,
      "page": 12
     }
@@ -21174,7 +21282,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iv) Price earnings ratio Market price = 95c Earnings per share 7.54c 12.60 years",
+     "text": "(iv) Price earnings ratio\nMarket price / Earnings per share = 95c / 7.54c\n12.60 years",
      "marks": 8,
      "page": 12
     }
@@ -21185,7 +21293,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(v) Interest Cover Net profit before interest = 54,000 + 14,000 Debenture Interest 14,000 = 68,000 4.86 times 14,000",
+     "text": "(v) Interest Cover\nNet profit before interest / Debenture Interest = (54,000 + 14,000) / 14,000\n= 68,000 / 14,000\n4.86 times",
      "marks": 8,
      "page": 12
     }
@@ -22737,21 +22845,21 @@
     },
     {
      "id": "r2",
-     "text": "T. Mulvey 1,800",
+     "text": "Add: Cheques drawn not yet cashed\n0017 T. Mulvey 1,800",
      "marks": 4,
      "page": 7,
      "figure": "1,800"
     },
     {
      "id": "r3",
-     "text": "Wages 1,400",
+     "text": "Add: Cheques drawn not yet cashed\n0020 Wages 1,400",
      "marks": 4,
      "page": 7,
      "figure": "1,400"
     },
     {
      "id": "r4",
-     "text": "Sales 9,450",
+     "text": "Less: Lodgement not yet credited\nSales 9,450",
      "marks": 4,
      "page": 7,
      "figure": "9,450"
@@ -22766,6 +22874,44 @@
     {
      "id": "r6",
      "text": "27,095",
+     "marks": 2,
+     "page": 7
+    }
+   ],
+   "alternativeRows": [
+    {
+     "id": "a1",
+     "text": "Balance as per Bank Statement 27,095",
+     "marks": 3,
+     "page": 7
+    },
+    {
+     "id": "a2",
+     "text": "Add: Lodgement not yet credited\nSales 9,450",
+     "marks": 4,
+     "page": 7
+    },
+    {
+     "id": "a3",
+     "text": "Less: Cheques drawn not yet cashed\n0017 T. Mulvey 1,800",
+     "marks": 4,
+     "page": 7
+    },
+    {
+     "id": "a4",
+     "text": "Less: Cheques drawn not yet cashed\n0020 Wages 1,400",
+     "marks": 4,
+     "page": 7
+    },
+    {
+     "id": "a5",
+     "text": "Add: Bank Error 160",
+     "marks": 8,
+     "page": 7
+    },
+    {
+     "id": "a6",
+     "text": "33,505",
      "marks": 2,
      "page": 7
     }
@@ -22928,7 +23074,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(a) (i) Sales – Cost of Sales = Gross Profit 640,000 –380,000 = 260,000 Gross Profit × 100 260,000 × 100 = 40.63% Sales 1 640,000 1 (ii) Rate of Stock Turnover Opening Stock + Closing Stock Cost of Sales 2 Average Stock 28,000 + 16,000 380,000 = 17.27 times 2 22,000 Return on Capital Employed (iii) Net Profit + Interest × 100 148,000 + 7,200 × 100 = 16.37% Capital Employed 1 948,000 1 How many more shares can Springfield Ltd issue/sell? (iv) Authorised - Issued 800,000 – 720,000 = 80,000 shares",
+     "text": "(a) (i) Sales – Cost of Sales = Gross Profit\n640,000 – 380,000 = 260,000\nGross Profit / Sales × 100 / 1\n260,000 / 640,000 × 100 / 1 = 40.63%\n(ii) Rate of Stock Turnover\n(Opening Stock + Closing Stock) / 2\n(28,000 + 16,000) / 2\nCost of Sales / Average Stock\n380,000 / 22,000 = 17.27 times\n(iii) Return on Capital Employed\n(Net Profit + Interest) / Capital Employed × 100 / 1\n(148,000 + 7,200) / 948,000 × 100 / 1 = 16.37%\n(iv) How many more shares can Springfield Ltd issue/sell?\nAuthorised - Issued 800,000 – 720,000 = 80,000 shares",
      "marks": 40,
      "page": 9,
      "block": true,
@@ -23516,7 +23662,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(a) Production Dept: Fixed 30,000 = €6 per hour 5,000",
+     "text": "(a) Production Dept: Fixed 30,000 / 5,000 = €6 per hour",
      "marks": 10,
      "page": 13
     }
@@ -23527,7 +23673,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(a) Production Dept: Variable 18,000 = €3.60 per hour 5,000",
+     "text": "(a) Production Dept: Variable 18,000 / 5,000 = €3.60 per hour",
      "marks": 10,
      "page": 13
     }
@@ -24697,7 +24843,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(i) Cash Purchases = total purchases less credit purchases Total purchases = cost of sales + closing stock - opening stock Total purchases = 752,000 + 65,000 - 55,000 Total purchases = 762,000 Credit purchases = 90,000 × 12 = 540,000 2 Cash purchases = 762,000 - 540,000 = 222,000",
+     "text": "(i) Cash Purchases = total purchases less credit purchases\nTotal purchases = cost of sales + closing stock - opening stock\nTotal purchases = 752,000 + 65,000 - 55,000\nTotal purchases = 762,000\nCredit purchases = (90,000 × 12) / 2 = 540,000\nCash purchases = 762,000 - 540,000 = 222,000",
      "marks": 12,
      "page": 11
     }
@@ -24708,7 +24854,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) Dividend Yield Dividend per share × 100 = 7 × 100 = 5.6% Market price 125",
+     "text": "(ii) Dividend Yield\n(Dividend per share × 100) / Market price = (7 × 100) / 125 = 5.6%",
      "marks": 10,
      "page": 11
     }
@@ -24719,7 +24865,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iii) Price earnings ratio Market price = 125 = 5.3 to 1 EPS 23.6 5.3 years",
+     "text": "(iii) Price earnings ratio\nMarket price / EPS = 125 / 23.6 = 5.3 to 1\n5.3 years",
      "marks": 10,
      "page": 11
     }
@@ -24730,7 +24876,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iv) Return on Capital Employed Operating profit × 100 = 145,000 × 100 = 12.85% Capital employed 1,128,000",
+     "text": "(iv) Return on Capital Employed\n(Operating profit × 100) / Capital employed = (145,000 × 100) / 1,128,000 = 12.85%",
      "marks": 9,
      "page": 11
     }
@@ -24741,7 +24887,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(v) Dividend Cover Net profit - preference dividend = 133,000 - 15,000 = 3.37 times Ordinary dividend 35,000",
+     "text": "(v) Dividend Cover\n(Net profit - preference dividend) / Ordinary dividend = (133,000 - 15,000) / 35,000 = 3.37 times",
      "marks": 9,
      "page": 11
     }
@@ -25610,7 +25756,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Overhead Rate Production 1 - (Machine Hours) 572,760 = €19.09 per machine hour 30,000 hours",
+     "text": "Overhead Rate Production 1 - (Machine Hours) 572,760 / 30,000 hours = €19.09 per machine hour",
      "marks": 6,
      "page": 18
     }
@@ -25621,7 +25767,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Overhead Rate Production 2 - (Labour Hours) 280,840 = €6.24 per labour hour 45,000 hours",
+     "text": "Overhead Rate Production 2 - (Labour Hours) 280,840 / 45,000 hours = €6.24 per labour hour",
      "marks": 6,
      "page": 18
     }
@@ -26677,7 +26823,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) Percentage Mark up on cost Gross profit 100 × Cost of sales 1 100 300,000 × 1 = 78.95% 380,000",
+     "text": "(ii) Percentage Mark up on cost\nGross profit / Cost of sales × 100 / 1\n300,000 / 380,000 × 100 / 1 = 78.95%",
      "marks": 10,
      "page": 9
     }
@@ -26688,7 +26834,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iii) Net Profit Margin Net profit 100 Sales × 1 80,000 100 × = 11.76% 680,000 1",
+     "text": "(iii) Net Profit Margin\nNet profit / Sales × 100 / 1\n80,000 / 680,000 × 100 / 1 = 11.76%",
      "marks": 10,
      "page": 9
     }
@@ -26699,7 +26845,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iv) Period of credit given to debtors Debtors 365 × Credit sales 1 20,000 365 × 1 = 10.73 days 680,000",
+     "text": "(iv) Period of credit given to debtors\nDebtors / Credit sales × 365 / 1\n20,000 / 680,000 × 365 / 1 = 10.73 days",
      "marks": 10,
      "page": 9
     }
@@ -26765,7 +26911,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(d) Return on Capital Employed: Net profit + interest 100 80,000 + 9,000 100 × = × = 15.56% Capital employed 1 572,000 1 Return on capital employed has decreased from 18% in 2014 to 15.56% in 2015. This is a decrease of 2.44%. This is a good return, the business is profitable, and you would only get a return of about 2/3% from a bank or risk free investment.",
+     "text": "(d) Return on Capital Employed:\n(Net profit + interest) / Capital employed × 100 / 1 = (80,000 + 9,000) / 572,000 × 100 / 1 = 15.56%\nReturn on capital employed has decreased from 18% in 2014 to 15.56% in 2015. This is a decrease of 2.44%. This is a good return, the business is profitable, and you would only get a return of about 2/3% from a bank or risk free investment.",
      "marks": 10,
      "page": 9,
      "block": true,
@@ -27164,7 +27310,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(a) Selling Price per unit = 770,000 = €14 per unit 55,000 units",
+     "text": "(a) Selling Price per unit = 770,000 / 55,000 units = €14 per unit",
      "marks": 12,
      "page": 13
     }
@@ -27175,7 +27321,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(b) Variable cost per unit = 467,500 = €8.50 per unit 55,000 units",
+     "text": "(b) Variable cost per unit = 467,500 / 55,000 units = €8.50 per unit",
      "marks": 12,
      "page": 13
     }
@@ -27197,7 +27343,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(d) Break-even point = fixed costs = 137,500 C.P.U. 5.50 = 25,000 units Sales value = 25,000 × €14 = €350,000",
+     "text": "(d) Break-even point = fixed costs / C.P.U. = 137,500 / 5.50 = 25,000 units\nSales value = 25,000 × €14 = €350,000",
      "marks": 10,
      "page": 13
     }
@@ -27219,7 +27365,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(f) To achieve a profit of €400,000 FC + TP = 137,500 + 400,000 = 537,500 5.50 5.50 5.50 = 97,728 units Sales value = 97,728 units × €14 = €1,368,192 Alternative Let N = number of units SP – VC – FC = profit 14N – 8.5N – 137,500 = 400,000 5.5N = 537,500 N = 537,500 = 97,728 units 5.50 Sales value = 97,728 units × €14 = €1,368,192",
+     "text": "(f) To achieve a profit of €400,000\n(FC + TP) / 5.50 = (137,500 + 400,000) / 5.50 = 537,500 / 5.50 = 97,728 units\nSales value = 97,728 units × €14 = €1,368,192\nAlternative\nLet N = number of units\nSP – VC – FC = profit\n14N – 8.5N – 137,500 = 400,000\n5.5N = 537,500\nN = 537,500 / 5.50 = 97,728 units\nSales value = 97,728 units × €14 = €1,368,192",
      "marks": 17,
      "page": 13
     }
@@ -28709,7 +28855,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(i) Closing Stock Cost of sales = 10 Average stock Average stock × 10 = 565,000 Average stock = 565,000 10 Average stock = 56,500 Closing stock = (56,500 × 2) less 73,000 = €40,000",
+     "text": "(i) Closing Stock\nCost of sales / Average stock = 10\nAverage stock × 10 = 565,000\nAverage stock = 565,000 / 10\nAverage stock = 56,500\nClosing stock = (56,500 × 2) less 73,000 = €40,000",
      "marks": 12,
      "page": 11
     }
@@ -28720,7 +28866,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) Dividend Yield Dividend per share × 100 = 9.44c × 100 = 6.99% Market price 135c",
+     "text": "(ii) Dividend Yield\n(Dividend per share × 100) / Market price = (9.44c × 100) / 135c = 6.99%",
      "marks": 12,
      "page": 11
     }
@@ -28731,7 +28877,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iii) Earnings per Ordinary Share Net profit after preference dividend = 114,000 – 7,500 = 23.67c Number of ordinary shares 450,000",
+     "text": "(iii) Earnings per Ordinary Share\nNet profit after preference dividend / Number of ordinary shares = (114,000 – 7,500) / 450,000 = 23.67c",
      "marks": 10,
      "page": 11
     }
@@ -28742,7 +28888,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iv) Return on Equity Funds Net profit after tax and dividends = 114,000 – 7,500 × 100 = 20.13% Equity funds 450,000 + 79,000",
+     "text": "(iv) Return on Equity Funds\nNet profit after tax and dividends / Equity funds = ((114,000 – 7,500) × 100) / (450,000 + 79,000) = 20.13%",
      "marks": 8,
      "page": 11
     }
@@ -28753,7 +28899,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(v) Interest Cover Operating Profit = 130,000 = 8.13 times Interest 16,000",
+     "text": "(v) Interest Cover\nOperating Profit / Interest = 130,000 / 16,000 = 8.13 times",
      "marks": 8,
      "page": 11
     }
@@ -29629,7 +29775,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Variable cost per unit = 180,000 60,000 = €3 per unit",
+     "text": "Variable cost per unit = 180,000 / 60,000 = €3 per unit",
      "marks": 4,
      "page": 17
     },
@@ -31051,7 +31197,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) Rate of Stock Turnover opening stock + closing stock cost of sales 2 average stock 24,000 + 16,000 = 368,000 = 18.4 times 2 20,000",
+     "text": "(ii) Rate of Stock Turnover\n(opening stock + closing stock) / 2\ncost of sales / average stock\n(24,000 + 16,000) / 2 = 368,000 / 20,000 = 18.4 times",
      "marks": 8,
      "page": 10
     }
@@ -31062,7 +31208,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iii) Return on Capital Employed net profit + interest × 100 = 171,000 + 8,000 × 100 = 18.06% capital employed 1 991,000 1",
+     "text": "(iii) Return on Capital Employed\n(net profit + interest) / capital employed × 100 / 1 = (171,000 + 8,000) / 991,000 × 100 / 1 = 18.06%",
      "marks": 12,
      "page": 10
     }
@@ -31073,7 +31219,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iv) Period of Credit received from Creditors creditors × 365 credit purchases 1 53,000 × 365 = 53.74 days or 54 days or 1.77 months 360,000 1",
+     "text": "(iv) Period of Credit received from Creditors\ncreditors / credit purchases × 365 / 1\n53,000 / 360,000 × 365 / 1 = 53.74 days or 54 days or 1.77 months",
      "marks": 8,
      "page": 10
     }
@@ -31662,7 +31808,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Direct labour hour rate = Budget factory overheads = €120,000 = €7.50 per labour hour Budgeted direct labour hours 16,000 hrs",
+     "text": "Direct labour hour rate = Budget factory overheads / Budgeted direct labour hours = €120,000 / 16,000 hrs = €7.50 per labour hour",
      "marks": 15,
      "page": 14
     }
@@ -31673,7 +31819,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) Overhead absorption rate per Machine Hour Machine hour rate = Budgeted factory overheads = €120,000 = €15 per machine hour Budgeted machine hours 8,000 hrs",
+     "text": "(ii) Overhead absorption rate per Machine Hour\nMachine hour rate = Budgeted factory overheads / Budgeted machine hours = €120,000 / 8,000 hrs = €15 per machine hour",
      "marks": 15,
      "page": 14
     }
@@ -32978,7 +33124,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(i) Cash purchases if the period of credit received from trade creditors is 21⁄2 months Creditors × 12 = 21⁄2 months Credit purchases 80,000 × 12 = 21⁄2 960,000 = 21⁄2x x = 384,000 X Total purchases = cost of sales + closing stock – opening stock 560,000 + 90,000 – 60,000 = 590,000 Cash purchases = total purchases – credit purchases 590,000 – 384,000 = €206,000",
+     "text": "(i) Cash purchases if the period of credit received from trade creditors is 2½ months\nCreditors / Credit purchases × 12 = 2½ months\n80,000 / X × 12 = 2½\n960,000 = 2½x\nx = 384,000\nTotal purchases = cost of sales + closing stock – opening stock\n560,000 + 90,000 – 60,000 = 590,000\nCash purchases = total purchases – credit purchases\n590,000 – 384,000 = €206,000",
      "marks": 12,
      "page": 14
     }
@@ -32989,7 +33135,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) Dividend yield = dividend per share × 100 = x% market value DPS = ordinary dividend × 100 = 29,000 × 100 = 8.29 cent market value 350,000 Dividend yield = dividend per share × 100 = 8.29 × 100 = 6.14% market value 135",
+     "text": "(ii) Dividend yield = dividend per share / market value × 100 = x%\nDPS = ordinary dividend / market value × 100 = 29,000 / 350,000 × 100 = 8.29 cent\nDividend yield = dividend per share / market value × 100 = 8.29 / 135 × 100 = 6.14%",
      "marks": 10,
      "page": 14
     }
@@ -33000,7 +33146,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iii) Price earnings ratio = market value = x years earnings per share Earnings per share = net profit – preference dividend × 100 = x cent no. of issued ordinary shares EPS = 82,000 – 16,000 = 66,000 × 100 = 18.86 cent 350,000 350,000 P/E Ratio = market value 135 = 7.16 years earnings per share 18.86",
+     "text": "(iii) Price earnings ratio = market value / earnings per share = x years\nEarnings per share = (net profit – preference dividend) / no. of issued ordinary shares × 100 = x cent\nEPS = (82,000 – 16,000) / 350,000 = 66,000 / 350,000 × 100 = 18.86 cent\nP/E Ratio = market value / earnings per share\n135 / 18.86 = 7.16 years",
      "marks": 10,
      "page": 14
     }
@@ -33011,7 +33157,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iv) Return on capital employed = net profit + interest × 100 = x% capital employed 82,000 + 18,000 × 100 = 10.75% 930,000",
+     "text": "(iv) Return on capital employed = (net profit + interest) / capital employed × 100 = x%\n(82,000 + 18,000) / 930,000 × 100 = 10.75%",
      "marks": 9,
      "page": 14
     }
@@ -33022,7 +33168,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(v) Interest cover = net profit + interest interest 82,000 + 18,000 = 5.56 times 18,000",
+     "text": "(v) Interest cover = (net profit + interest) / interest\n(82,000 + 18,000) / 18,000 = 5.56 times",
      "marks": 9,
      "page": 15
     }
@@ -34793,21 +34939,21 @@
     },
     {
      "id": "r2",
-     "text": "C. Quigley 2,720",
+     "text": "Add: cheques drawn not yet cashed\n400104 C. Quigley 2,720",
      "marks": 4,
      "page": 7,
      "figure": "2,720"
     },
     {
      "id": "r3",
-     "text": "T. Walsh 450",
+     "text": "Add: cheques drawn not yet cashed\n400107 T. Walsh 450",
      "marks": 4,
      "page": 7,
      "figure": "450"
     },
     {
      "id": "r4",
-     "text": "Sales 5,600",
+     "text": "Less: lodgement not yet credited\nSales 5,600",
      "marks": 4,
      "page": 7,
      "figure": "5,600"
@@ -34825,6 +34971,44 @@
      "marks": 2,
      "page": 7,
      "figure": "715"
+    }
+   ],
+   "alternativeRows": [
+    {
+     "id": "a1",
+     "text": "Balance as per bank statement 715",
+     "marks": 3,
+     "page": 7
+    },
+    {
+     "id": "a2",
+     "text": "Add: lodgement not yet credited\nSales 5,600",
+     "marks": 4,
+     "page": 7
+    },
+    {
+     "id": "a3",
+     "text": "Less: cheques drawn not yet cashed\n400104 C. Quigley 2,720",
+     "marks": 4,
+     "page": 7
+    },
+    {
+     "id": "a4",
+     "text": "Less: cheques drawn not yet cashed\n400107 T. Walsh 450",
+     "marks": 4,
+     "page": 7
+    },
+    {
+     "id": "a5",
+     "text": "Add: bank error 240",
+     "marks": 8,
+     "page": 7
+    },
+    {
+     "id": "a6",
+     "text": "Balance as per adjusted cash book 3,385",
+     "marks": 2,
+     "page": 7
     }
    ]
   },
@@ -35073,7 +35257,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) Net Profit Margin Net profit × 100 = 254,000 × 100 = 38.48% Sales 1 660,000 1",
+     "text": "(ii) Net Profit Margin\nNet profit / Sales × 100 / 1 = 254,000 / 660,000 × 100 / 1 = 38.48%",
      "marks": 8,
      "page": 9
     }
@@ -35084,7 +35268,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iii) Period of Credit given to Debtors Debtors × 365 = 65,000 × 365 = 35.95 days Credit sales 1 660,000 1",
+     "text": "(iii) Period of Credit given to Debtors\nDebtors / Credit sales × 365 / 1 = 65,000 / 660,000 × 365 / 1 = 35.95 days",
      "marks": 12,
      "page": 9
     }
@@ -35163,7 +35347,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(d) Net profit + interest × 100 = 254,000 + 5,400 × 100 = 27.08% Capital employed 1 958,000 1 Return on capital employed for 2017 was 27.08% which marks an increase from 19% in 2016. This is a good return, the business is profitable as the return currently available from the banks is less than 2%. Overall Larchfield Ltd is therefore performing well and is profitable.",
+     "text": "(d) (Net profit + interest) / Capital employed × 100 / 1 = (254,000 + 5,400) / 958,000 × 100 / 1 = 27.08%\nReturn on capital employed for 2017 was 27.08% which marks an increase from 19% in 2016. This is a good return, the business is profitable as the return currently available from the banks is less than 2%. Overall Larchfield Ltd is therefore performing well and is profitable.",
      "marks": 10,
      "page": 10,
      "block": true,
@@ -35634,7 +35818,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(a) Selling price per unit = 880,000 = €20 per unit 44,000 units",
+     "text": "(a) Selling price per unit = 880,000 / 44,000 units = €20 per unit",
      "marks": 14,
      "page": 15,
      "block": true
@@ -35646,7 +35830,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(b) Variable cost per unit = 440,000 = €10 per unit 44,000 units",
+     "text": "(b) Variable cost per unit = 440,000 / 44,000 units = €10 per unit",
      "marks": 14,
      "page": 15
     }
@@ -35668,7 +35852,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(d) Break‐even point = fixed costs = 141,500 C.P.U. 10 = 14,150 units Sales value = 14,150 × €20 = €283,000",
+     "text": "(d) Break‐even point = fixed costs / C.P.U. = 141,500 / 10 = 14,150 units\nSales value = 14,150 × €20 = €283,000",
      "marks": 6,
      "page": 15
     }
@@ -37162,7 +37346,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(i) Cash sales if the average period of credit given to debtors is 1.5 months Debtors × 12 = 1.5 months Credit sales 78,000 × 12 = 1.5 936,000 = 1.5x x = 624,000 X Cash sales = total sales–credit sales 960,000 – 624,000 = €336,000",
+     "text": "(i) Cash sales if the average period of credit given to debtors is 1.5 months\nDebtors / Credit sales × 12 = 1.5 months\n78,000 / X × 12 = 1.5\n936,000 = 1.5x\nx = 624,000\nCash sales = total sales–credit sales\n960,000 – 624,000 = €336,000",
      "marks": 10,
      "page": 11
     }
@@ -37173,7 +37357,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) Dividend yield = dividend per share × 100 market value DPS = Ordinary dividend × 100 = 35,000 × 100 = 7 cent Issued ord. shares 500,000 Dividend yield = dividend per share × 100 = 7 × 100 = 5.19% market value 135",
+     "text": "(ii) Dividend yield = dividend per share / market value × 100\nDPS = Ordinary dividend / Issued ord. shares × 100 = 35,000 / 500,000 × 100 = 7 cent\nDividend yield = dividend per share / market value × 100 = 7 / 135 × 100 = 5.19%",
      "marks": 10,
      "page": 11
     }
@@ -37184,7 +37368,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iii) Dividend cover net profit – preference dividend Ordinary dividend 90,000 ‐ 20,000 = 2 times 35,000",
+     "text": "(iii) Dividend cover\n(net profit – preference dividend) / Ordinary dividend\n(90,000 - 20,000) / 35,000 = 2 times",
      "marks": 10,
      "page": 11,
      "block": true
@@ -37196,7 +37380,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iv) Return on capital employed = net profit + interest × 100 capital employed 90,000 + 15,000 × 100 = 9.66% 1,087,000",
+     "text": "(iv) Return on capital employed = (net profit + interest) / capital employed × 100\n(90,000 + 15,000) / 1,087,000 × 100 = 9.66%",
      "marks": 10,
      "page": 11
     }
@@ -37207,7 +37391,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(v) EPS = 90,000 – 20,000 = 70,000 × 100 = 14 cent 500,000 500,000 Market value = 135 = 9.64 years EPS 14",
+     "text": "(v) EPS = (90,000 – 20,000) / 500,000 = 70,000 / 500,000 × 100 = 14 cent\nMarket value / EPS = 135 / 14 = 9.64 years",
      "marks": 10,
      "page": 11
     }
@@ -38110,7 +38294,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Overhead Rate Production X ‐ (Machine Hours) 605,200 = €12.61 per machine hour 48,000 hours",
+     "text": "Overhead Rate Production X ‐ (Machine Hours) 605,200 / 48,000 hours = €12.61 per machine hour",
      "marks": 6,
      "page": 22
     }
@@ -38121,7 +38305,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Overhead Rate Production Y ‐ (Labour Hours) 391,550 = €13.05 per labour hour 30,000 hours Or based on Machine Hours 391,550 32,000 hours = €12.24 per machine hour",
+     "text": "Overhead Rate Production Y ‐ (Labour Hours)\n391,550 / 30,000 hours = €13.05 per labour hour\nOr based on Machine Hours\n391,550 / 32,000 hours = €12.24 per machine hour",
      "marks": 6,
      "page": 22
     }
@@ -39399,7 +39583,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(a) (i) Gross Profit Margin Gross profit × 100 sales 1 305,000 × 100 = 46.92% 650,000 1",
+     "text": "(a) (i) Gross Profit Margin\nGross profit / sales × 100 / 1\n305,000 / 650,000 × 100 / 1 = 46.92%",
      "marks": 10,
      "page": 9
     }
@@ -39421,7 +39605,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iii) Period of Credit given to Creditors Creditors × 365 Credit purchases 1 33,000 × 365 = 35.22 days 342,000 1",
+     "text": "(iii) Period of Credit given to Creditors\nCreditors / Credit purchases × 365 / 1\n33,000 / 342,000 × 365 / 1 = 35.22 days",
      "marks": 10,
      "page": 9
     }
@@ -39432,7 +39616,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iv) Rate of Stock Turnover Cost of sales Average stock Average stock Opening stock + closing stock = 33,000 + 30,000 = 31,500 2 2 345,000 = 10.95 times 31,500",
+     "text": "(iv) Rate of Stock Turnover\nCost of sales / Average stock\nAverage stock\n(Opening stock + closing stock) / 2 = (33,000 + 30,000) / 2 = 31,500\n345,000 / 31,500 = 10.95 times",
      "marks": 8,
      "page": 9
     }
@@ -39498,7 +39682,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(d) (i) Return on Capital Employed: Net profit + interest × 100 = 155,000 + 7,000 × 100 = 16.62% Capital employed 1 975,000 1 (ii) Return on capital employed has increased from 12% in 2017 to 16.62% in 2018. This is an increase of 4.62%. This is a good return, the business is profitable, and you would only get a return of about 2/3% from a bank or risk free investment.",
+     "text": "(d) (i) Return on Capital Employed:\n(Net profit + interest) / Capital employed × 100 / 1 = (155,000 + 7,000) / 975,000 × 100 / 1 = 16.62%\n(ii) Return on capital employed has increased from 12% in 2017 to 16.62% in 2018. This is an increase of 4.62%. This is a good return, the business is profitable, and you would only get a return of about 2/3% from a bank or risk free investment.",
      "marks": 10,
      "page": 10
     }
@@ -41160,7 +41344,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) Interest cover Profit before interest & tax = 120,000 = 7.5 times Interest 16,000",
+     "text": "(ii) Interest cover\nProfit before interest & tax / Interest = 120,000 / 16,000 = 7.5 times",
      "marks": 8,
      "page": 15
     }
@@ -41171,7 +41355,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iii) Return on Shareholders’ funds Net profit – preference dividend 104,000 – 12,000 × 100 = = 15.81% Shareholders’ funds 582,000",
+     "text": "(iii) Return on Shareholders’ funds\n(Net profit – preference dividend) / Shareholders’ funds = ((104,000 – 12,000) × 100) / 582,000 = 15.81%",
      "marks": 10,
      "page": 15
     }
@@ -41193,7 +41377,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(v) Dividend yield Dividend per share 7.83 Market price per × 100 = 120 × 100 = 6.53% share 48-12 36/460 =36 =7.83",
+     "text": "(v) Dividend yield\nDividend per share / Market price per share × 100 = 7.83 / 120 × 100 = 6.53%\n48-12 =36\n36/460 =7.83",
      "marks": 10,
      "page": 15
     }
@@ -42002,7 +42186,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Variable Cost per Unit = 25,200 7,200 = €3.50",
+     "text": "Variable Cost per Unit = 25,200 / 7,200 = €3.50",
      "marks": 4,
      "page": 26
     },
@@ -43541,7 +43725,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(a) (i) Gross Profit Margin Gross profit 100 × Sales 1 138,500 100 20.07% × = 690,000 1",
+     "text": "(a) (i) Gross Profit Margin\nGross profit / Sales × 100 / 1\n138,500 / 690,000 × 100 / 1 = 20.07%",
      "marks": 10,
      "page": 9
     }
@@ -43563,7 +43747,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iii) Period of Credit given to Debtors Debtors 365 × Credit sales 1 50,000 365 26.45 days × = 690,000 1",
+     "text": "(iii) Period of Credit given to Debtors\nDebtors / Credit sales × 365 / 1\n50,000 / 690,000 × 365 / 1 = 26.45 days",
      "marks": 10,
      "page": 9
     }
@@ -44031,7 +44215,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(a) Selling price per Unit 750,000 €15 per unit 50,000 units",
+     "text": "(a) Selling price per Unit = 750,000 / 50,000 units = €15 per unit",
      "marks": 10,
      "page": 16
     }
@@ -44042,7 +44226,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(b) Variable cost per unit 475,000 €9 .50 per unit = = 50,000",
+     "text": "(b) Variable cost per unit = 475,000 / 50,000 = €9.50 per unit",
      "marks": 10,
      "page": 16
     }
@@ -44053,7 +44237,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(c) Contribution per unit SP - VC = C = = €15 - €9.50 €5.50 per unit",
+     "text": "(c) Contribution per unit = SP - VC = C\n€15 - €9.50 = €5.50 per unit",
      "marks": 10,
      "page": 16
     }
@@ -44064,7 +44248,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(d) Break-even point = Fixed Costs = 81,000 C.P.U. = 5.50 14727.27 × 15 = €220,909.09 14728 x 15 = €220,920",
+     "text": "(d) Break-even point = Fixed Costs / C.P.U. = 81,000 / 5.50\n14727.27 × 15 = €220,909.09\n14728 x 15 = €220,920",
      "marks": 10,
      "page": 16
     }
@@ -45540,7 +45724,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(i) Cash sales if the period of credit given to debtors is 3 months. Debtors X 12 = 3 174,000 X 12 = 3 Credit sales Credit sales 174,000 X 12 = 696,000 3 Total sales less credit sales = cash sales 908,000 ‐ 696,000 = 212,000",
+     "text": "(i) Cash sales if the period of credit given to debtors is 3 months.\n(Debtors X 12) / Credit sales = 3\n(174,000 X 12) / Credit sales = 3\n(174,000 X 12) / 3 = 696,000\nTotal sales less credit sales = cash sales\n908,000 - 696,000 = 212,000",
      "marks": 12,
      "page": 14
     }
@@ -45551,7 +45735,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) Return on capital employed. Operating profit X100 39,000 + 20,000 X 100 = 9.5% Capital Employed 621,000",
+     "text": "(ii) Return on capital employed.\n(Operating profit X100) / Capital Employed\n((39,000 + 20,000) X 100) / 621,000 = 9.5%",
      "marks": 10,
      "page": 14
     }
@@ -45562,7 +45746,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iii) The Current Market Price if the Price Earnings Ratio is 12 times EPS = Net profit – preference dividend 39,000 ‐ 9,000 = 15 c No of ordinary shares 200,000 Price Earnings Ratio x Earnings Per Share 12 x 15c = 180c",
+     "text": "(iii) The Current Market Price if the Price Earnings Ratio is 12 times\nEPS = (Net profit – preference dividend) / No of ordinary shares\n(39,000 - 9,000) / 200,000 = 15 c\nPrice Earnings Ratio x Earnings Per Share\n12 x 15c = 180c",
      "marks": 10,
      "page": 14
     }
@@ -45573,7 +45757,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iv) Dividend Cover Net Profit – Preference Dividend 30,000 = = 7.5 times Ordinary Dividend 4,000",
+     "text": "(iv) Dividend Cover\n(Net Profit – Preference Dividend) / Ordinary Dividend = 30,000 / 4,000 = 7.5 times",
      "marks": 10,
      "page": 14
     }
@@ -45584,7 +45768,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(v) Interest Cover Operating Profit 39,000 + 20,000 2.95 = = Debenture Interest 20,000 times",
+     "text": "(v) Interest Cover\nOperating Profit / Debenture Interest = (39,000 + 20,000) / 20,000 = 2.95 times",
      "marks": 8,
      "page": 14
     }
@@ -46155,7 +46339,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Dept A €234,000 36,000 = € 6.50 per M.H",
+     "text": "Dept A €234,000 / 36,000 = € 6.50 per M.H",
      "marks": 2,
      "page": 27
     }
@@ -46166,7 +46350,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Dept B €64,800 54,000 = €1.20 per L.H",
+     "text": "Dept B €64,800 / 54,000 = €1.20 per L.H",
      "marks": 2,
      "page": 27
     }
@@ -46177,7 +46361,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Dept C €88,400 26,000 = €3.40 per LH",
+     "text": "Dept C €88,400 / 26,000 = €3.40 per LH",
      "marks": 2,
      "page": 27
     }
@@ -47675,7 +47859,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) Return on Capital Employed Net profit + Interest × 100 =157,000 + 18,000 × 100 =17.55% Capital Employed 1 997,000 1",
+     "text": "(ii) Return on Capital Employed\n(Net profit + Interest) / Capital Employed × 100 / 1 = (157,000 + 18,000) / 997,000 × 100 / 1 = 17.55%",
      "marks": 10,
      "page": 11
     }
@@ -47686,7 +47870,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iii) Period of credit given to debtors Debtors × 365 = 75,000 × 365 = 32.21 days Credit Sales 1 850,000 1 or 1.06 months",
+     "text": "(iii) Period of credit given to debtors\nDebtors / Credit Sales × 365 / 1 = 75,000 / 850,000 × 365 / 1 = 32.21 days or 1.06 months",
      "marks": 10,
      "page": 11
     }
@@ -47697,7 +47881,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iv) Percentage mark up on cost Gross Profit x 100 417,000 x 100 = 96.30% Cost of Sales 1 433,000",
+     "text": "(iv) Percentage mark up on cost\nGross Profit / Cost of Sales x 100 / 1\n417,000 / 433,000 x 100 = 96.30%",
      "marks": 10,
      "page": 11
     }
@@ -48231,7 +48415,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Direct Labour Hour rate = Budget Factory overheads = 120,000 = €8 per labour hour Budgeted Direct labour hours 15,000hrs",
+     "text": "Direct Labour Hour rate = Budget Factory overheads / Budgeted Direct labour hours = 120,000 / 15,000hrs = €8 per labour hour",
      "marks": 15,
      "page": 15
     }
@@ -48242,7 +48426,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) Overhead absorption rate per Machine Hour Machine Hour rate = Budgeted factory Overheads = 120,000 = €10 per machine hour Budgeted Machinery Hours 12,000hrs",
+     "text": "(ii) Overhead absorption rate per Machine Hour\nMachine Hour rate = Budgeted factory Overheads / Budgeted Machinery Hours = 120,000 / 12,000hrs = €10 per machine hour",
      "marks": 15,
      "page": 15
     }
@@ -49777,7 +49961,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(i) The Opening Stock if the Rate of Stock Turnover is 8 based on Average Stock Cost of Sales = 8 times Average Stock Average Stock x 8 = 790,000 Average Stock = 790,000 = 98,750 8 Average Stock = ? + 50,000 = 98,750 2 Opening stock = €197,500 -€50,000 = €147,500 Opening Stock = €147,500",
+     "text": "(i) The Opening Stock if the Rate of Stock Turnover is 8 based on Average Stock\nCost of Sales / Average Stock = 8 times\nAverage Stock x 8 = 790,000\nAverage Stock = 790,000 / 8 = 98,750\nAverage Stock = (? + 50,000) / 2 = 98,750\nOpening stock = €197,500 - €50,000 = €147,500\nOpening Stock = €147,500",
      "marks": 12,
      "page": 16
     }
@@ -49788,7 +49972,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) Interest Cover = Net profit + interest 50,000 + 30,000 = 2.67 times Interest 30,000",
+     "text": "(ii) Interest Cover = (Net profit + interest) / Interest\n(50,000 + 30,000) / 30,000 = 2.67 times",
      "marks": 8,
      "page": 16
     }
@@ -49799,7 +49983,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iii) Dividend Cover Net profit – Preference dividend X100 = 50,000 – 10,500 = 1.15 times Ordinary dividend 34,500",
+     "text": "(iii) Dividend Cover\n((Net profit – Preference dividend) X100) / Ordinary dividend = (50,000 – 10,500) / 34,500 = 1.15 times",
      "marks": 10,
      "page": 16
     }
@@ -49810,7 +49994,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iv) Return on shareholders funds Net profit – Preference dividend X 100 50,000 – 10,500 X 100 = 9.19% Ordinary shares +Reserves 350,000 +80,000",
+     "text": "(iv) Return on shareholders funds\n((Net profit – Preference dividend) X 100) / (Ordinary shares + Reserves)\n((50,000 – 10,500) X 100) / (350,000 + 80,000) = 9.19%",
      "marks": 10,
      "page": 16
     }
@@ -49821,7 +50005,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(v) Price Earnings Ratio = Market price = 160c 14.17 years EPS 11.29c EPS Net profit – preference dividend X100 = 50,000 – 10,500 = 11.29 C Ordinary Share capital 350,000",
+     "text": "(v) Price Earnings Ratio = Market price / EPS = 160c / 11.29c\n14.17 years\nEPS\n((Net profit – preference dividend) X100) / Ordinary Share capital = (50,000 – 10,500) / 350,000 = 11.29 C",
      "marks": 10,
      "page": 16
     }
@@ -52355,7 +52539,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(i) Cash Purchases if the period of credit received from trade creditors is 3.6 months and 20% of total purchase are cash purchases. Credit Purchases Creditors X 12 = 3.6 months Credit purchases 21,000 X 12 = €70,000 3.6 Cash Purchases 70,000 = 80% of total purchases 70,000 X 20 = €17,500 80",
+     "text": "(i) Cash Purchases if the period of credit received from trade creditors is 3.6 months and 20% of total purchase are cash purchases.\nCredit Purchases\n(Creditors X 12) / Credit purchases = 3.6 months\n(21,000 X 12) / 3.6 = €70,000\nCash Purchases\n70,000 = 80% of total purchases\n70,000 / 80 X 20 = €17,500",
      "marks": 10,
      "page": 19
     }
@@ -52366,7 +52550,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) Price earnings Ratio Market Price 140c = = 15.96 years Earnings Per Share 8.77c EPS = Np – preference dividend = 41,000 -9,000 = 8.77 cent Number of ordinary shares 365,000",
+     "text": "(ii) Price earnings Ratio\nMarket Price / Earnings Per Share = 140c / 8.77c = 15.96 years\nEPS = (Np – preference dividend) / Number of ordinary shares = (41,000 - 9,000) / 365,000 = 8.77 cent",
      "marks": 10,
      "page": 19
     }
@@ -52377,7 +52561,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iii) Return on Shareholder Funds Net profit – preference dividend Shareholders Funds 41,000 – 9,000 x 100 365,000 + 101,000 = 6.87 %",
+     "text": "(iii) Return on Shareholder Funds\n(Net profit – preference dividend) / Shareholders Funds\n(41,000 – 9,000) / (365,000 + 101,000) x 100 = 6.87%",
      "marks": 10,
      "page": 19
     }
@@ -52388,7 +52572,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iv) Dividend Cover Net profit – preference dividend EPS OR Ordinary Share Dividend DPS 41,000 – 9,000 9,000 = 3.56 times OR 8.77 cent 2.47 cent = 3.55 times",
+     "text": "(iv) Dividend Cover\n(Net profit – preference dividend) / Ordinary Share Dividend OR EPS / DPS\n(41,000 – 9,000) / 9,000 = 3.56 times OR 8.77 cent / 2.47 cent = 3.55 times",
      "marks": 10,
      "page": 19
     }
@@ -52399,7 +52583,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(v) Gearing - Debt to Capital Employed - 500,000 + 150,000 x 100 = 58.24 % 1,116,000 Debt to Equity - 500,000 + 150,000 x 100 = 139.48 % 466,000",
+     "text": "(v) Gearing - Debt to Capital Employed -\n((500,000 + 150,000) x 100) / 1,116,000 = 58.24%\nDebt to Equity -\n((500,000 + 150,000) x 100) / 466,000 = 139.48%",
      "marks": 10,
      "page": 20
     }
@@ -53580,11 +53764,12 @@
     },
     {
      "id": "r11",
-     "text": "Fixed Overheads per Direct Labour Hour = €3.50",
+     "text": "Fixed Overheads per Direct Labour Hour\n= €579,550 / ((15,110x6 hrs) + (8,325 unitsx9 hrs))\n= €579,550 / 165,585 hrs\n= €3.50",
      "marks": 1,
      "page": 38
     }
-   ]
+   ],
+   "result": "Cost per Unit\nGolden 297\nPortland 429.50"
   },
   "acc-2022-hl-q9(e)": {
    "how": "heading",
@@ -54395,7 +54580,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iv) Rate of Stock Turnover Opening Stock + Closing Stock 2 44,000 + 40,000 = €42,000 2 Cost of Sales Average Stock 390,000 = 9.29 times 42,000",
+     "text": "(iv) Rate of Stock Turnover\n(Opening Stock + Closing Stock) / 2\n(44,000 + 40,000) / 2 = €42,000\nCost of Sales / Average Stock\n390,000 / 42,000 = 9.29 times",
      "marks": 8,
      "page": 11
     }
@@ -54847,7 +55032,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(a) Selling price per unit = 800,000 = €20 per unit 40,000 units",
+     "text": "(a) Selling price per unit = 800,000 / 40,000 units = €20 per unit",
      "marks": 15,
      "page": 16
     }
@@ -54858,7 +55043,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(b) Variable cost per unit = 360,000 =€9.00 per unit 40,000 units",
+     "text": "(b) Variable cost per unit = 360,000 / 40,000 units = €9.00 per unit",
      "marks": 15,
      "page": 16
     }
@@ -54880,7 +55065,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(d) Break-even point = Fixed Costs €209,000 = 19,000units C.P.U €11 Sales Value 19,000 x €20 = €380,000",
+     "text": "(d) Break-even point = Fixed Costs / C.P.U\n€209,000 / €11 = 19,000 units\nSales Value 19,000 x €20 = €380,000",
      "marks": 10,
      "page": 16
     }
@@ -55305,7 +55490,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(i) Cash Sales if the average period of credit given to debtors is 1.5 months. DebtorsX12 42,000 x 12 months = €336,000 (credit purchases) Credit sales 1.5 (months) Total sales – credit sales = cash purchases €580,000 - €336,000 = €244,000",
+     "text": "(i) Cash Sales if the average period of credit given to debtors is 1.5 months.\nDebtorsX12 / Credit sales\n(42,000 x 12 months) / 1.5 (months) = €336,000 (credit purchases)\nTotal sales – credit sales = cash purchases\n€580,000 - €336,000 = €244,000",
      "marks": 10,
      "page": 6
     }
@@ -55316,7 +55501,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) Return on Capital Employed. Operating Profit x 100 = 87,500 + 22,400 x 100 = 9.31% Capital Employed 1,180,500",
+     "text": "(ii) Return on Capital Employed.\n(Operating Profit x 100) / Capital Employed = (87,500 + 22,400) / 1,180,500 x 100 = 9.31%",
      "marks": 10,
      "page": 6
     }
@@ -55327,7 +55512,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iii) Dividend Yield. *Dividend per Share x 100 = 4.34 cent x 100 = 3.21% Market Price per Share 135 cent *DPS = Total dividend– preference dividend €35,000-€6,800 x 100 = 4.34 cent Number of ordinary shares 650,000",
+     "text": "(iii) Dividend Yield.\n(*Dividend per Share x 100) / Market Price per Share = (4.34 cent x 100) / 135 cent = 3.21%\n*DPS = (Total dividend– preference dividend) / Number of ordinary shares\n(€35,000-€6,800) / 650,000 x 100 = 4.34 cent",
      "marks": 10,
      "page": 6
     }
@@ -55338,7 +55523,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iv) Price Earnings Ratio . Market Price per Share = 135 cent = 10.87 years *Earnings per Share 12.42 cent *EPS = Profit after interest/tax/pref divs = 87,500 – 6,800 x 100 = 12.42 cent Number of Ordinary Shares 650,000",
+     "text": "(iv) Price Earnings Ratio .\nMarket Price per Share / *Earnings per Share = 135 cent / 12.42 cent = 10.87 years\n*EPS = Profit after interest/tax/pref divs / Number of Ordinary Shares = (87,500 – 6,800) / 650,000 x 100 = 12.42 cent",
      "marks": 10,
      "page": 6
     }
@@ -55349,7 +55534,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(v) Interest Cover. Operating profit = 87,500 + 22,400 = 4.91 times Interest charges 22,400",
+     "text": "(v) Interest Cover.\nOperating profit / Interest charges = (87,500 + 22,400) / 22,400 = 4.91 times",
      "marks": 10,
      "page": 6
     }
@@ -57013,7 +57198,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(i) Opening Stock Cost of Sales = 14 Average Stock €560,000 = €40,000 14 (€40,000 x 2) = €80,000 €80,000 – €42,000 = €38,000",
+     "text": "(i) Opening Stock\nCost of Sales / Average Stock = 14\n€560,000 / 14 = €40,000\n(€40,000 x 2) = €80,000\n€80,000 – €42,000 = €38,000",
      "marks": 10,
      "page": 14
     }
@@ -57036,7 +57221,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iii) Price Earnings Ratio Market Price 130c = = 5.85 years Earnings Per Share 22.22c EPS = Net profit - Preference dividend Number of ordinary shares €104,000 - €4,000 = 22.22 cent 450,000",
+     "text": "(iii) Price Earnings Ratio\nMarket Price / Earnings Per Share = 130c / 22.22c = 5.85 years\nEPS = (Net profit - Preference dividend) / Number of ordinary shares\n(€104,000 - €4,000) / 450,000 = 22.22 cent",
      "marks": 10,
      "page": 14
     }
@@ -57047,7 +57232,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iv) Dividend Cover Net profit - Preference dividend Ordinary dividend €104,000 - €4,000 = 2.78 times €36,000 OR EPS 22.22 cent = 2.78 times DPS 8 cent Dividend per share = €36,000 450,000 = 8 cent per share",
+     "text": "(iv) Dividend Cover\n(Net profit - Preference dividend) / Ordinary dividend\n(€104,000 - €4,000) / €36,000 = 2.78 times\nOR\nEPS / DPS\n22.22 cent / 8 cent = 2.78 times\nDividend per share = €36,000 / 450,000 = 8 cent per share",
      "marks": 10,
      "page": 14
     }
@@ -57058,7 +57243,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(v) Dividend Yield Dividend per share x 100 8 cent x 100 = 6.15% Market price 130 cent DPS = Ordinary Dividend No of Ordinary Shares €36,000 = 8 cent 450,000",
+     "text": "(v) Dividend Yield\nDividend per share / Market price x 100\n8 cent / 130 cent x 100 = 6.15%\nDPS = Ordinary Dividend / No of Ordinary Shares\n€36,000 / 450,000 = 8 cent",
      "marks": 10,
      "page": 15
     }
@@ -57816,7 +58001,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "100,000 420,000 25,000 120,000 75,000 300,000 300,000 = €4 per unit variable cost 75,000 Units 25,000 70,000 100,000 Factory overheads 120,000 300,000 420,000 Variable Cost (100,000) (280,000) (400,000) Fixed Cost 20,000 20,000 20,000 Fixed Costs are €20,000",
+     "text": "100,000  420,000\n25,000  120,000\n75,000  300,000\n300,000 / 75,000 = €4 per unit variable cost\n\nUnits 25,000\nFactory overheads 120,000\nVariable Cost (100,000)\nFixed Cost 20,000\n\nUnits 70,000\nFactory overheads 300,000\nVariable Cost (280,000)\nFixed Cost 20,000\n\nUnits 100,000\nFactory overheads 420,000\nVariable Cost (400,000)\nFixed Cost 20,000\n\nFixed Costs are €20,000",
      "marks": 8,
      "page": 27
     }
@@ -57827,7 +58012,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) (a) Break-even point 247,250 = 21,133 units 27-15.3 Margin of Safety 80,000 -21,133 = 58,867 units",
+     "text": "(ii) (a) Break-even point 247,250 / (27-15.3) = 21,133 units\nMargin of Safety 80,000 -21,133 = 58,867 units",
      "marks": 16,
      "page": 27
     }
@@ -57850,7 +58035,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iii) Let X = the number of units 30X - (13.95X +1.50X) - 247,250 = 3X 30X - 13.95X - 1.5X – 3X = 247,250 11.55X = 247,250 X = 21,407 units",
+     "text": "(iii) Let X = the number of units\n30X - (13.95X +1.50X) - 247,250 = 3X\n30X - 13.95X - 1.5X – 3X = 247,250\n11.55X = 247,250\nX = 21,407 units\nAlternative answer -\nFixed Costs / (CPU – 10%sp) = 247,250 / (30 –(13.95 + 1.5) -3) = 21,407 units",
      "marks": 14,
      "page": 28
     }
@@ -57861,7 +58046,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iv) Let S = Selling price 80,000S - 80,000(13.95 + 0.06S) - 271,975 = 688,750 80000S - 1,116,000 - 4,800S - 271,975 = 688,750 80,000S - 4,800S = 1,116,000 + 271,975 + 688,750 75,200S = 2,076,725 S = €27.62",
+     "text": "(iv) Let S = Selling price\n80,000S - 80,000(13.95 + 0.06S) - 271,975 = 688,750\n80000S - 1,116,000 - 4,800S - 271,975 = 688,750\n80,000S - 4,800S = 1,116,000 + 271,975 + 688,750\n75,200S = 2,076,725\nS = €27.62\nAlternative answer\n80,000 = (271,975 + 688,750) / (S – (13.95+ 0.06S))\nS = €27.62",
      "marks": 14,
      "page": 28
     }
@@ -59259,7 +59444,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(i) Percentage mark up on cost Gross profit x 100 225,000 x 100 = 50% Cost of sales 1 450,000 1",
+     "text": "(i) Percentage mark up on cost\nGross profit / Cost of sales x 100 / 1\n225,000 / 450,000 x 100 / 1 = 50%",
      "marks": 10,
      "page": 13
     }
@@ -59270,7 +59455,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) Return on capital employed 10] Net profit + interest = 95,000 + 15,000 X 100 = 16.54% Capital employed 665,000 1",
+     "text": "(ii) Return on capital employed\n(Net profit + interest) / Capital employed = (95,000 + 15,000) / 665,000 X 100 / 1 = 16.54%",
      "marks": 10,
      "page": 13,
      "block": true,
@@ -59283,7 +59468,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iii) Period of credit given to debtors Debtors × 365 = 55,000 × 365 = 29.74 days Credit sales 1 675,000 1",
+     "text": "(iii) Period of credit given to debtors\nDebtors / Credit sales × 365 / 1 = 55,000 / 675,000 × 365 / 1 = 29.74 days",
      "marks": 10,
      "page": 13
     }
@@ -59294,7 +59479,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iv) Net profit margin (percentage) Net profit x 100 = 95,000 x 100 = 14.07% Sales 1 675,000",
+     "text": "(iv) Net profit margin (percentage)\nNet profit / Sales x 100 / 1 = 95,000 / 675,000 x 100 = 14.07%",
      "marks": 10,
      "page": 13
     }
@@ -59755,7 +59940,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Overhead absorption rates per direct labour hour Production department Fixed Variable Budgeted Overheads 45,000 18,000 Budgeted labour hours 9,000 9,000 = €5 per direct labour hour = €2 per direct labour hour",
+     "text": "Overhead absorption rates per direct labour hour\nProduction department\nBudgeted Overheads / Budgeted labour hours\nFixed 45,000 / 9,000 = €5 per direct labour hour\nVariable 18,000 / 9,000 = €2 per direct labour hour",
      "marks": 22,
      "page": 19
     }
@@ -59766,7 +59951,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Service department Fixed Variable Budgeted Overheads 11,000 16,000 Budgeted labour hours 5,000 5,000 = €2.20 per direct labour hour = €3.20 per direct labour hour",
+     "text": "Service department\nBudgeted Overheads / Budgeted labour hours\nFixed 11,000 / 5,000 = €2.20 per direct labour hour\nVariable 16,000 / 5,000 = €3.20 per direct labour hour",
      "marks": 22,
      "page": 19
     }
@@ -61301,7 +61486,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(i) 605,000 = 60,500 x 2 = 121,000 10 121,000 - 65,000 = 56,000",
+     "text": "(i) 605,000 / 10 = 60,500 x 2 = 121,000\n121,000 - 65,000 = 56,000",
      "marks": 10,
      "page": 18
     }
@@ -61312,7 +61497,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) Return on Capital Employed = Operating Profit x 100 Capital Employed 110,000 + 12,000 x 100 = 17.3% 705,000",
+     "text": "(ii) Return on Capital Employed = Operating Profit / Capital Employed x 100\n(110,000 + 12,000) / 705,000 x 100 = 17.3%",
      "marks": 10,
      "page": 18
     }
@@ -61323,7 +61508,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iii) P/E ratio = Market Price EPS 125c = 4.61 years 27.1c EPS = 110,000 - 1,600 = 27.1c 400,000",
+     "text": "(iii) P/E ratio = Market Price / EPS\n125c / 27.1c = 4.61 years\nEPS = (110,000 - 1,600) / 400,000 = 27.1c",
      "marks": 10,
      "page": 18
     }
@@ -61334,7 +61519,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iv) Gearing = Fixed Interest Debt x 100 Capital Employed 190,000 x 100 = 26.95% 705,000 As an alternative Debt to Equity is fully acceptable here and the student should arrive at an answer of 36.89% for full marks.",
+     "text": "(iv) Gearing = Fixed Interest Debt / Capital Employed x 100\n190,000 / 705,000 x 100 = 26.95%\nAs an alternative Debt to Equity is fully acceptable here and the student should arrive at an answer of 36.89% for full marks.",
      "marks": 10,
      "page": 18
     }
@@ -61345,7 +61530,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(v) Dividend Yield DPS x 100 MP 4.6c x 100 = 3.68% 125c DPS = 20,000 - 1,600 = 4.6cent 400,000",
+     "text": "(v) Dividend Yield\nDPS / MP x 100\n4.6c / 125c x 100 = 3.68%\nDPS = (20,000 - 1,600) / 400,000 = 4.6cent",
      "marks": 10,
      "page": 18
     }
@@ -62250,7 +62435,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iv) Break Even Point = 115,600 = 9,476 units 12.20",
+     "text": "(iv) Break Even Point = 115,600 / 12.20 = 9,476 units",
      "marks": 5,
      "page": 29
     }
@@ -63357,21 +63542,21 @@
     },
     {
      "id": "r2",
-     "text": "C. Connolly 2,270",
+     "text": "Add: Cheques drawn not yet cashed\n300104 C. Connolly 2,270",
      "marks": 4,
      "page": 10,
      "figure": "2,270"
     },
     {
      "id": "r3",
-     "text": "T.Williams 290",
+     "text": "Add: Cheques drawn not yet cashed\n300107 T.Williams 290",
      "marks": 4,
      "page": 10,
      "figure": "290"
     },
     {
      "id": "r4",
-     "text": "Sales 3,600",
+     "text": "Less: Lodgement not yet credited\nSales 3,600",
      "marks": 4,
      "page": 10,
      "figure": "3,600"
@@ -63389,6 +63574,44 @@
      "marks": 2,
      "page": 10,
      "figure": "2,300"
+    }
+   ],
+   "alternativeRows": [
+    {
+     "id": "a1",
+     "text": "Balance as per Bank statement 2,300",
+     "marks": 3,
+     "page": 10
+    },
+    {
+     "id": "a2",
+     "text": "Add: Lodgement not yet credited\nSales 3,600",
+     "marks": 4,
+     "page": 10
+    },
+    {
+     "id": "a3",
+     "text": "Less: Cheques drawn not yet cashed\n300104 C. Connolly 2,270",
+     "marks": 4,
+     "page": 10
+    },
+    {
+     "id": "a4",
+     "text": "Less: Cheques drawn not yet cashed\n300107 T. Williams 290",
+     "marks": 4,
+     "page": 10
+    },
+    {
+     "id": "a5",
+     "text": "Add: Bank Error 420",
+     "marks": 8,
+     "page": 10
+    },
+    {
+     "id": "a6",
+     "text": "Balance as per Adjusted bank account 3,760",
+     "marks": 2,
+     "page": 10
     }
    ]
   },
@@ -63538,7 +63761,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(a) (i) Gross profit margin Gross Profit x 100 Sales 1 280,000 x 100 750,000 1 = 37.33% {10)",
+     "text": "(a) (i) Gross profit margin\nGross Profit / Sales x 100 / 1\n280,000 / 750,000 x 100 / 1 = 37.33%",
      "marks": 10,
      "page": 12,
      "block": true,
@@ -63574,7 +63797,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iv) Rate of Stock Turnover Cost of Sales Average Stock 470,000 = 8.03 times 58,500 Average Stock Opening Stock + Closing Stock 2 57,000 + 60,000 = €58,500 [ 10] 2",
+     "text": "(iv) Rate of Stock Turnover\nCost of Sales / Average Stock\n470,000 / 58,500 = 8.03 times\nAverage Stock\n(Opening Stock + Closing Stock) / 2\n(57,000 + 60,000) / 2 = €58,500",
      "marks": 10,
      "page": 12,
      "block": true,
@@ -64017,7 +64240,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Selling price per unit = 600,000 = €15 per unit 40,000 units",
+     "text": "Selling price per unit = 600,000 / 40,000 units = €15 per unit",
      "marks": 15,
      "page": 17
     }
@@ -64028,7 +64251,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Variable cost per unit = 320,000 =€8.00 per unit 40,000 units",
+     "text": "Variable cost per unit = 320,000 / 40,000 units = €8.00 per unit",
      "marks": 15,
      "page": 17
     }
@@ -64050,7 +64273,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Break-even point = Fixed Costs €143,185 = 20,455 units C.P.U €7 Sales Value 20,455 x €15 = €306,825",
+     "text": "Break-even point = Fixed Costs / C.P.U\n€143,185 / €7 = 20,455 units\nSales Value 20,455 x €15 = €306,825",
      "marks": 10,
      "page": 17
     }
@@ -65766,7 +65989,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(a) (i) Cash sales: Debtors x 12 = 2 months €103,000 x 12 = 2 x = €618,000 Credit sales x Cash sales = €1,898,000 - €618,000 = €1,280,000",
+     "text": "(a) (i) Cash sales:\n(Debtors x 12) / Credit sales = 2 months\n(€103,000 x 12) / x = 2\nx = €618,000\nCash sales = €1,898,000 - €618,000 = €1,280,000",
      "marks": 12,
      "page": 18
     }
@@ -65777,7 +66000,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) ROCE: Operating profit x 100 €232,000 + €14,000 x 100 Capital employed €1,885,000 = 13.05%",
+     "text": "(ii) ROCE:\n(Operating profit x 100) / Capital employed\n((€232,000 + €14,000) x 100) / €1,885,000 = 13.05%",
      "marks": 10,
      "page": 18
     }
@@ -65788,7 +66011,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iii) Interest cover: Operating profit €232,000 + €14,000 Interest €14,000 = 17.57 times",
+     "text": "(iii) Interest cover:\nOperating profit / Interest\n(€232,000 + €14,000) / €14,000 = 17.57 times",
      "marks": 8,
      "page": 18
     }
@@ -65799,7 +66022,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iv) Price earnings ratio: Market price 160 cent EPS 22.11 cent = 7.24 years EPS = €232,000 - €33,000 900,000",
+     "text": "(iv) Price earnings ratio:\nMarket price / EPS\n160 cent / 22.11 cent = 7.24 years\nEPS = (€232,000 - €33,000) / 900,000",
      "marks": 10,
      "page": 18
     }
@@ -65810,7 +66033,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(v) Dividend cover: Net profit – Preference dividend €232,000 - €33,000 Ordinary dividend €89,000 = 2.24 times Alternative method: EPS 22.11 cent DPS 9.89 cent = 2.24 times",
+     "text": "(v) Dividend cover:\n(Net profit – Preference dividend) / Ordinary dividend\n(€232,000 - €33,000) / €89,000 = 2.24 times\nAlternative method:\nEPS / DPS\n22.11 cent / 9.89 cent = 2.24 times",
      "marks": 10,
      "page": 18
     }
@@ -65986,7 +66209,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(a) Break Even Point Fixed Costs 218,460 = 17,435 Units CPU 36.4 -23.87 Margin of Safety Budgeted Sales – Break Even Point 42,000 - 17,435 = 24,565 units",
+     "text": "(a) Break Even Point\nFixed Costs / CPU\n218,460 / (36.4 -23.87) = 17,435 Units\nMargin of Safety\nBudgeted Sales – Break Even Point\n42,000 - 17,435 = 24,565 units",
      "marks": 15,
      "page": 26
     }
@@ -65997,7 +66220,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(b) Net Profit 2024 307,800 Increase in net profit by 25% 76,950 Net Profit for 2025 384,750 Fixed Costs + Target Profit = 218,460 +384,750 = 48,142 units CPU 36.4 – 23.87",
+     "text": "(b) Net Profit 2024 307,800\nIncrease in net profit by 25% 76,950\nNet Profit for 2025 384,750\n(Fixed Costs + Target Profit) / CPU = (218,460 +384,750) / (36.4 – 23.87) = 48,142 units",
      "marks": 12,
      "page": 26
     }
@@ -66008,7 +66231,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(c) 45,000 = 231,460 + N 34 - (22.05 + 1.7) Profit = €229,790",
+     "text": "(c) 45,000 = (231,460 + N) / (34 - (22.05 + 1.7))\nProfit = €229,790",
      "marks": 14,
      "page": 26
     }
@@ -66019,7 +66242,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(d) 42,000 = 240,306 + 307,800 X – (22.05+ 0.05X) Selling price = €36.95",
+     "text": "(d) 42,000 = (240,306 + 307,800) / (X – (22.05+ 0.05X))\nSelling price = €36.95",
      "marks": 13,
      "page": 27
     }
@@ -66030,7 +66253,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(e) X = 218,460 + 3.5X 35 – (22.05 + 1.75) 28,372 units",
+     "text": "(e) X = (218,460 + 3.5X) / (35 – (22.05 + 1.75))\n28,372 units",
      "marks": 14,
      "page": 27
     }
@@ -66096,7 +66319,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(d) Unit Cost of budgeted Closing Stock Shaded Clear € € Material X (4*3.50) 14 (6*3.50) 21 Material Y (5*6.50) 32.50 (3*6.50) 19.50 Wages (6*17) 102 (9*17) 153 Variable Costs (6*8.50) 51 (9*8.50) 76.50 Fixed Costs (6*4) 24 (9*4) 36 223.50 306",
+     "text": "(d) Unit Cost of budgeted Closing Stock\n\nShaded  €\nMaterial X (4*3.50) 14\nMaterial Y (5*6.50) 32.50\nWages (6*17) 102\nVariable Costs (6*8.50) 51\nFixed Costs (6*4) 24\n223.50\n\nClear  €\nMaterial X (6*3.50) 21\nMaterial Y (3*6.50) 19.50\nWages (9*17) 153\nVariable Costs (9*8.50) 76.50\nFixed Costs (9*4) 36\n306\n\nFixed Overheads per Direct Labour Hour\n656,616 / ((12,872 x 6) + (9,658 x 9)) = €4 per LH",
      "marks": 11,
      "page": 29
     }
@@ -67379,7 +67602,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Net profit margin (percentage) Net profit x 100 = 36,000 x 100 = 4.26% Sales 1 846,000",
+     "text": "Net profit margin (percentage)\nNet profit / Sales x 100 / 1 = 36,000 / 846,000 x 100 = 4.26%",
      "marks": 10,
      "page": 12
     }
@@ -67390,7 +67613,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Return on capital employed Net profit + interest = 36,000 + 9,600 X 100 = 6.03% Capital employed 756,000 1",
+     "text": "Return on capital employed\n(Net profit + interest) / Capital employed = (36,000 + 9,600) / 756,000 X 100 / 1 = 6.03%",
      "marks": 10,
      "page": 12
     }
@@ -67401,7 +67624,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iv) Period of credit received from creditors Creditors × 365 = 67,000 × 365 = 38.12 days Credit Purchases 1 641,600 1",
+     "text": "(iv) Period of credit received from creditors\nCreditors / Credit Purchases × 365 / 1 = 67,000 / 641,600 × 365 / 1 = 38.12 days",
      "marks": 10,
      "page": 12
     }
@@ -67928,7 +68151,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(a) Overhead absorption rates per direct labour hour Budgeted Overheads 210,000 Budgeted labour hours 12,000 = €17.50 per labour hour",
+     "text": "(a) Overhead absorption rates per direct labour hour\nBudgeted Overheads / Budgeted labour hours\n210,000 / 12,000 = €17.50 per labour hour",
      "marks": 17,
      "page": 17
     }
@@ -67939,7 +68162,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Overhead absorption rates per machine hour Budgeted Overheads 210,000 Budgeted labour hours 24,000 = €8.75 per machine hour",
+     "text": "Overhead absorption rates per machine hour\nBudgeted Overheads / Budgeted labour hours\n210,000 / 24,000 = €8.75 per machine hour",
      "marks": 17,
      "page": 17
     }
@@ -69455,7 +69678,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(i) Creditors x 12 = 2 Months Credit purchases 1 28,000 x 12 = 2 Credit Purch 28,000 x 12 = 2 x = 168,000 = Credit purchases x Credit purchases = 30% of total purchases Cash purchases = 70% of total purchases 168,000 ÷ 30 x 70 = €392,000 = Cash purchases",
+     "text": "(i) Creditors / Credit purchases x 12 / 1 = 2 Months\n28,000 / Credit Purch x 12 = 2\n(28,000 x 12) / x = 2\nx = 168,000 = Credit purchases\nCredit purchases = 30% of total purchases\nCash purchases = 70% of total purchases\n168,000 ÷ 30 x 70 = €392,000 = Cash purchases",
      "marks": 10,
      "page": 17
     }
@@ -69466,7 +69689,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) Return on Capital Employed = Net Profit + interest – investment income x 100 Capital Employed 1 121,500 + 17,500 – 6,000 x 100 = 133,000 x 100 = 15.27% 871,000 871,000",
+     "text": "(ii) Return on Capital Employed = (Net Profit + interest – investment income) / Capital Employed x 100 / 1\n((121,500 + 17,500 – 6,000) x 100) / 871,000 = (133,000 x 100) / 871,000 = 15.27%",
      "marks": 10,
      "page": 17
     }
@@ -69477,7 +69700,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iii) P/E ratio = Market Price EPS 125c = 4.51 years 27.74c EPS = 121,500 - 5,000 = 27.74 cent 420,000",
+     "text": "(iii) P/E ratio = Market Price / EPS\n125c / 27.74c = 4.51 years\nEPS = (121,500 - 5,000) / 420,000 = 27.74 cent",
      "marks": 10,
      "page": 17
     }
@@ -69488,7 +69711,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iv) Gearing = Debentures + Preference shares x 100 = Capital Employed 250,000 + 100,000 x 100 = 40.18% or Debt to Equity = 67.18% 871,000",
+     "text": "(iv) Gearing = ((Debentures + Preference shares) x 100) / Capital Employed =\n((250,000 + 100,000) x 100) / 871,000 = 40.18% or Debt to Equity = 67.18%",
      "marks": 10,
      "page": 17
     }
@@ -70351,33 +70574,34 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Budgeted Overheads 570,280",
+     "text": "Production 1 (Machine Hours)\nBudgeted Overheads 570,280",
      "marks": 2,
      "page": 30,
      "figure": "570,280"
     },
     {
      "id": "r2",
-     "text": "Budgeted Overheads 507,720",
+     "text": "Production 2 (Labour Hours)\nBudgeted Overheads 507,720",
      "marks": 2,
      "page": 30,
      "figure": "507,720"
     },
     {
      "id": "r3",
-     "text": "Budgeted Hours 90,000",
+     "text": "Production 1 (Machine Hours)\nBudgeted Hours 90,000",
      "marks": 2,
      "page": 30,
      "figure": "90,000"
     },
     {
      "id": "r4",
-     "text": "Budgeted Hours 105,000",
+     "text": "Production 2 (Labour Hours)\nBudgeted Hours 105,000",
      "marks": 2,
      "page": 30,
      "figure": "105,000"
     }
-   ]
+   ],
+   "result": "Production 1 (Machine Hours)\n€6.34 per machine hour\nProduction 2 (Labour Hours)\n€4.84 per labour hour"
   },
   "acc-2026-hl-q8(d)": {
    "how": "span",
@@ -72230,7 +72454,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(i) Net Profit Margin Net profit x 100 150,000 x 100 = 22.73% Sales 1 660,000 1",
+     "text": "(i) Net Profit Margin\nNet profit / Sales x 100 / 1\n150,000 / 660,000 x 100 / 1 = 22.73%",
      "marks": 10,
      "page": 13
     }
@@ -72252,7 +72476,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(iii) Period of Credit given to Debtors Debtors × 365 = 36,000 × 365 = 19.91 days Credit sales 1 660,000 1",
+     "text": "(iii) Period of Credit given to Debtors\nDebtors / Credit sales × 365 / 1 = 36,000 / 660,000 × 365 / 1 = 19.91 days",
      "marks": 10,
      "page": 13
     }
@@ -72834,7 +73058,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(a) Selling price per unit = 900,000 = €15 per unit 60,000 units",
+     "text": "(a) Selling price per unit = 900,000 / 60,000 units = €15 per unit",
      "marks": 15,
      "page": 18
     }
@@ -72845,7 +73069,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(b) Variable cost per unit = 540,000 = €9.00 per unit 60,000 units",
+     "text": "(b) Variable cost per unit = 540,000 / 60,000 units = €9.00 per unit",
      "marks": 15,
      "page": 18
     }
@@ -72867,7 +73091,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(d) Break-even point = Fixed Costs €159,540 = 26,590units C.P.U €6 Sales Value 26,590 x €15 = €398,850",
+     "text": "(d) Break-even point = Fixed Costs / C.P.U\n€159,540 / €6 = 26,590 units\nSales Value 26,590 x €15 = €398,850",
      "marks": 10,
      "page": 18
     }

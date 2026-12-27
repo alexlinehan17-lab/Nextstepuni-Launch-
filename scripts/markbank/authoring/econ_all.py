@@ -61,6 +61,31 @@ for c in cards:
         failed.append(f"{c['id']} asks the same question as {asked[k]}: {k[3][:70]}")
     asked[k] = c['id']
 
+# Fixed labels, printed table cells, complete examples and one attempt award.
+# Key these to stable row ids so a change in ordering cannot move an answer.
+with open(os.path.join(DIR, 'economics-printed-answers.json')) as fh:
+    printed = json.load(fh)
+for card in cards:
+    correction = printed.pop(card['id'], None)
+    if not correction:
+        continue
+    by_id = {row['id']: row for row in card['rows']}
+    if correction.get('awardAttempt'):
+        # The four marks are for attempting this question. The reasons
+        # printed beneath the rule are unpriced examples for practice.
+        assert card['totalMarks'] == 4 and set(by_id) == {'r-credit', 'r-reasons'}
+        card['tariffModel']['kind'] = 'fixed'
+        card['rows'] = [by_id['r-credit']]
+    for row_id, fields in correction['cells'].items():
+        row = by_id[row_id]
+        for field, value in fields.items():
+            if value is None:
+                del row[field]
+            else:
+                row[field] = value
+if printed:
+    failed.append(f'Unmatched printed answers: {sorted(printed)}')
+
 if failed:
     for f in failed:
         print('REFUSING', f, file=sys.stderr)

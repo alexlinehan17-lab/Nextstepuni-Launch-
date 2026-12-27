@@ -10,7 +10,7 @@
 import { fireEvent, render, screen } from '@testing-library/react';
 import { describe, expect, it, vi } from 'vitest';
 import { accountingCardsForLevel } from '../components/MarkBank/cards/accounting/factory';
-import AccountingAssessment, { accountingMarks, accountingRowScoreId, accountingScoreId } from '../components/MarkBank/AccountingAssessment';
+import AccountingAssessment, { accountingAlternativeId, accountingMarks, accountingRowScoreId, accountingScoreId } from '../components/MarkBank/AccountingAssessment';
 import type { AccountingRubric, SecRubricCard } from '../types/markBank';
 
 vi.mock('../components/PaperTrail/vaultDocs', () => ({ vaultPdf: vi.fn(() => new Promise(() => {})) }));
@@ -58,5 +58,41 @@ describe('Accounting scheme rows', () => {
     fireEvent.click(screen.getByRole('button', { name: `${row.text} · ${row.marks}m` }));
     expect(onClaim).toHaveBeenCalledWith(accountingRowScoreId(row.id), 1);
     expect(screen.queryByLabelText(`Your marks out of ${card.totalMarks}`)).not.toBeInTheDocument();
+  });
+});
+
+describe('Printed Accounting calculations', () => {
+  const ordinary = accountingCardsForLevel('ordinary') as Card[];
+
+  it('keeps numerator, denominator and result in reading order', () => {
+    expect(byId('acc-2010-hl-q5(a)(i)').rubric.rows![0].text).toContain('(65,000 + 30,000) / 30,000 = 3.17 times');
+    expect(ordinary.find(c => c.id === 'acc-2012-ol-q5(a)(ii)')!.rubric.rows![0].text).toContain('250,000 / □');
+    expect(byId('acc-2026-hl-q8(c)').rubric.result).toContain('€6.34 per machine hour');
+  });
+
+  it('prices one method at a time even with saved claims for both methods', () => {
+    const cards = ordinary.filter(c => c.rubric.alternativeRows);
+    expect(cards).toHaveLength(6);
+    for (const card of cards) {
+      const first = card.rubric.rows!;
+      const other = card.rubric.alternativeRows!;
+      const claims = { [accountingRowScoreId(first[0].id)]: 1, [accountingRowScoreId(other[0].id)]: 1 };
+      expect(accountingMarks(card, claims)).toBe(first[0].marks);
+      expect(accountingMarks(card, { ...claims, [accountingAlternativeId]: 1 })).toBe(other[0].marks);
+      expect(other.reduce((total, row) => total + row.marks, 0)).toBe(card.totalMarks);
+    }
+  });
+
+  it('changes the claim rows and published marks with the method', () => {
+    const card = ordinary.find(c => c.id === 'acc-2010-ol-q9(e)')!;
+    const onClaim = vi.fn();
+    const props = { card, score: 0, onClaim, onScore: vi.fn() };
+    const { rerender } = render(<AccountingAssessment {...props} />);
+    fireEvent.click(screen.getByRole('button', { name: 'Alternative' }));
+    expect(onClaim).toHaveBeenCalledWith(accountingAlternativeId, 1);
+    rerender(<AccountingAssessment {...props} scores={{ [accountingAlternativeId]: 1 }} />);
+    expect(screen.getByRole('button', { name: 'Alternative' }).getAttribute('aria-pressed')).toBe('true');
+    expect(screen.getByText('Goldstar (1,430 units × 8 hrs) = 11,440 hrs')).toBeDefined();
+    expect(screen.queryByText('Goldstar 11,440 hrs')).toBeNull();
   });
 });

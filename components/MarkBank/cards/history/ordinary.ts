@@ -3872,7 +3872,7 @@ export const CARDS: SecCard[] = [
     questionText: "Do documents A and B agree about the Irish attitude to temporary marriages and divorce? Refer to both documents in your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "criterion", verbatim: "Yes or No? Candidate makes choice and gives at least two reasons for choice", marks: 10, contextNote: "The scheme prints no answer here: any correct one earns the marks.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    { id: "r-1", kind: "criterion", verbatim: "Yes or No? Candidate makes choice and gives at least two reasons for choice", marks: 10, contextNote: "Mark quality of answer on its merits.\nExcellent = 9-10 mks\nVery good = 7-8 mks\nGood = 5-6 mks\nFair = 3-4 mks\nWeak = 0-2 mk\nAnswer referring to one document only = 5M max", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -3896,7 +3896,7 @@ export const CARDS: SecCard[] = [
     questionText: "The authors of documents A and B show different concerns regarding marriage. What are those concerns? Refer to both documents in your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "criterion", verbatim: "Compare the evidence in both documents", marks: 10, contextNote: "The scheme prints no answer here: any correct one earns the marks.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    { id: "r-1", kind: "criterion", verbatim: "Compare the evidence in both documents", marks: 10, contextNote: "Mark quality of answer on its merits.\nExcellent = 9-10 mks\nVery good = 7-8 mks\nGood = 5-6 mks\nFair = 3-4 mks\nWeak = 0-2 mk\nAnswer referring to one document only = 5M max", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -3920,7 +3920,7 @@ export const CARDS: SecCard[] = [
     questionText: "Would it be fair to base your opinion of marriage in Ireland on document A alone? Give a reason for your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "criterion", verbatim: "Yes or No?", marks: 10, contextNote: "The scheme prints no answer here: any correct one earns the marks.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    { id: "r-1", kind: "criterion", verbatim: "Yes or No?", marks: 10, contextNote: "Mark quality of answer on its merits.\nExcellent = 9-10 mks\nVery good = 7-8 mks\nGood = 5-6 mks\nFair = 3-4 mks\nWeak = 0-2 mk", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -3944,7 +3944,7 @@ export const CARDS: SecCard[] = [
     questionText: "Is document B a primary source or a secondary source? Give a reason for your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "criterion", verbatim: "Primary or secondary?", marks: 10, contextNote: "The scheme prints no answer here: any correct one earns the marks.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    { id: "r-1", kind: "criterion", verbatim: "Primary or secondary?", marks: 10, contextNote: "Mark quality of answer on its merits.\nExcellent = 9-10 mks\nVery good = 7-8 mks\nGood = 5-6 mks\nFair = 3-4 mks\nWeak = 0-2 mk", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7525,7 +7525,7 @@ export const CARDS: SecCard[] = [
     questionText: "Compare the role of the poet as set out in document A with his role as set out in document B. Refer to each document in your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "criterion", verbatim: "Compare role of poet as set out in Document A with role of poet as set out in Document B", marks: 10, contextNote: "The scheme prints no answer here: any correct one earns the marks.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    { id: "r-1", kind: "criterion", verbatim: "Compare role of poet as set out in Document A with role of poet as set out in Document B", marks: 10, contextNote: "Mark quality of answer on its merits.\nExcellent = 9-10 mks\nVery good = 7-8 mks\nGood = 5-6 mks\nFair = 3-4 mks\nWeak = 0-2 mk\nAnswer referring to one document only = 5M max", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7549,7 +7549,7 @@ export const CARDS: SecCard[] = [
     questionText: "Which document, A or B, is more sympathetic to Irish bardic poets? Explain your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "criterion", verbatim: "Which is more sympathetic to bardic poets, A or B?", marks: 10, contextNote: "The scheme prints no answer here: any correct one earns the marks.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    { id: "r-1", kind: "criterion", verbatim: "Which is more sympathetic to bardic poets, A or B?", marks: 10, contextNote: "Mark quality of answer on its merits.\nExcellent = 9-10 mks\nVery good = 7-8 mks\nGood = 5-6 mks\nFair = 3-4 mks\nWeak = 0-2 mk\nAnswer referring to one document only = 5M max", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7573,7 +7573,7 @@ export const CARDS: SecCard[] = [
     questionText: "Do you consider document A an objective source? Give a reason for your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "criterion", verbatim: "Yes or No? One reason only required", marks: 10, contextNote: "The scheme prints no answer here: any correct one earns the marks.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    { id: "r-1", kind: "criterion", verbatim: "Yes or No? One reason only required", marks: 10, contextNote: "Mark quality of answer on its merits.\nExcellent = 9-10 mks\nVery good = 7-8 mks\nGood = 5-6 mks\nFair = 3-4 mks\nWeak = 0-2 mk", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -22215,7 +22215,7 @@ export const CARDS: SecCard[] = [
     questionText: "What evidence is there in document A of the extent of Hugh O’Neill’s preparations?",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 10, contextNote: "The scheme prints one Criticism answer, under (a), and it is about the King’s proclamation (document B), which part (b) asks about. It prints nothing for this part.", unprinted: true },
+    { id: "r-1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 10, contextNote: "Document A describes Hugh O’Neill’s preparations. The only answer printed under (a) describes the King’s proclamation in document B, which the paper asks about in (b).", unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -22239,9 +22239,9 @@ export const CARDS: SecCard[] = [
     questionText: "What evidence is there in document B of the attitude of the King towards Hugh O’Neill?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Document A is a proclamation by the King in which he pardons O’Neill and accepts him as a “good subject” and restores his “rank and dignity” as Earl", marks: null },
+    { id: "r-1", kind: "point", verbatim: "Document A is a proclamation by the King in which he pardons O’Neill and accepts him as a “good subject” and restores his “rank and dignity” as Earl", marks: null, contextNote: "The paper calls the proclamation document B. The scheme calls it document A and prints this answer under (a)." },
     { id: "r-2", kind: "point", verbatim: "He acknowledges him as his subject and as a nobleman of Ireland", marks: null },
-    { id: "r-3", kind: "point", verbatim: "He offers him royal protection.", marks: null },
+    { id: "r-3", kind: "point", verbatim: "He offers him royal protection.", marks: null, contextNote: "Mark quality of answer on its merits.\nAnswer to be marked on a sliding scale out of 10:\nExcellent = 9-10 mks\nVery good = 7-8 mks\nGood = 5-6 mks\nFair = 3-4 mks\nWeak = 0-2 mks" },
     ],
     sourceMaterial: {
           "kind": "source-text",

@@ -37,6 +37,8 @@ import { CARDS as GEOGRAPHY_ORDINARY } from '../components/MarkBank/cards/geogra
 import { FRENCH_LISTENING_CARDS } from '../components/MarkBank/cards/french/listening';
 import { FRENCH_READING_CARDS } from '../components/MarkBank/cards/french/reading';
 import { FRENCH_CLOZE_CARDS } from '../components/MarkBank/cards/french/cloze';
+import irishExtracts from '../components/MarkBank/cards/irish/printedSupport.json';
+import peExtracts from '../components/MarkBank/cards/physical-education/printedSupport.json';
 import { CARDS as IRISH_HIGHER } from '../components/MarkBank/cards/irish/higher';
 import { CARDS as IRISH_ORDINARY } from '../components/MarkBank/cards/irish/ordinary';
 import politics from '../components/MarkBank/cards/politics-and-society/authored.json';
@@ -60,6 +62,7 @@ import { CARDS as TECHNOLOGY_ORDINARY } from '../components/MarkBank/cards/techn
 import technologyExclusions from '../scripts/markbank/authoring/exclusions/technology.json';
 import { CARDS as BUSINESS_ORDINARY } from '../components/MarkBank/cards/business/ordinary';
 import { businessExpectedLayout } from '../components/MarkBank/businessRubric';
+import printedResponses from '../scripts/markbank/authored/business-printed-responses.json';
 import businessPrintedKeys from '../scripts/markbank/authored/business-printed-keys.json';
 import businessReleaseReview from '../scripts/markbank/audit-20261130/business-release-review-cases-20261203.json';
 import businessCalculationProvenance from '../scripts/markbank/audit-20261130/business-reviewed-calculation-provenance-20261203.json';
@@ -267,10 +270,26 @@ describe('answer clarity: priced answers are rows, not prose', () => {
     const pointSum = (part: IrishAllocation['parts'][number]) => [...part.rows.reduce((best, row) =>
       best.set(row.group ?? row.id, Math.max(best.get(row.group ?? row.id) ?? 0, row.marks)), new Map<string, number>()).values()]
       .reduce((sum, marks) => sum + marks, 0);
-    const checkAllocation = (card: { id: string; questionText: string }, criterion: { guidance: string[]; maxMarks: number; allocation?: IrishAllocation }) => {
+    const checkAllocation = (card: { id: string; questionText: string }, criterion: { id: string; guidance: string[]; maxMarks: number; allocation?: IrishAllocation }) => {
       const allocation = criterion.allocation!;
       const corpus = normalise(criterion.guidance.join(' ') + ' ' + card.questionText);
-      const lifted = (text: string) => corpus.includes(normalise(text)) || text.split(': ').every(piece => corpus.includes(normalise(piece)));
+      // A printed example can continue below a table in the other column. Allow
+      // that exact join only for the card, criterion and field which cite it.
+      const source = criterion.guidance.join(' ');
+      type Cut = [number, number] | (string | [number, number])[];
+      const extracts = irishExtracts as unknown as Record<string, Record<string, { samples?: Cut[]; directions?: Cut[] }>>;
+      const extract = extracts[card.id]?.[criterion.id];
+      const lifted = (text: string, cuts?: Cut[]) => corpus.includes(normalise(text))
+        || text.split(': ').every(piece => corpus.includes(normalise(piece)))
+        || cuts?.some(cut => Array.isArray(cut) && typeof cut[0] !== 'number'
+          && (cut as (string | [number, number])[]).map(piece => {
+            if (typeof piece === 'string') return piece;
+            const [start, end] = piece;
+            expect(start, card.id).toBeGreaterThanOrEqual(0);
+            expect(end, card.id).toBeGreaterThan(start);
+            expect(end, card.id).toBeLessThanOrEqual(source.length);
+            return source.substring(start, end);
+          }).join('') === text) === true;
       let total = 0;
       for (const part of allocation.parts) {
         if (part.prompt) expect(lifted(part.prompt), `${card.id}: prompt "${part.prompt.slice(0, 40)}" is not lifted`).toBe(true);
@@ -284,7 +303,7 @@ describe('answer clarity: priced answers are rows, not prose', () => {
             expect(row.steps.at(-1), `${card.id}: steps end at the row's marks`).toBe(row.marks);
           }
         }
-        for (const sample of part.samples ?? []) expect(lifted(sample), `${card.id}: sample "${sample.slice(0, 40)}" is not lifted`).toBe(true);
+        for (const sample of part.samples ?? []) expect(lifted(sample, extract?.samples), `${card.id}: sample "${sample.slice(0, 40)}" is not lifted`).toBe(true);
         // A ladder prices how many are right; tariff rows add up to the sub-question; an answer list
         // (listening and reading) prices each alternative, so its best row is what counts.
         if (part.ladder) expect(part.ladder.at(-1), card.id).toBe(part.tariff);
@@ -297,7 +316,7 @@ describe('answer clarity: priced answers are rows, not prose', () => {
       }
       expect(total, `${card.id}: parts add to ${total}`).toBe(criterion.maxMarks);
       for (const note of allocation.directions) {
-        expect(lifted(note), `${card.id}: direction "${note.slice(0, 40)}" is not lifted`).toBe(true);
+        expect(lifted(note, extract?.directions), `${card.id}: direction "${note.slice(0, 40)}" is not lifted`).toBe(true);
       }
     };
     for (const { card, criteria } of irishCards) for (const criterion of criteria) if (criterion.allocation) checkAllocation(card, criterion);
@@ -352,14 +371,34 @@ describe('answer clarity: priced answers are rows, not prose', () => {
         if (part.bands) expect(Math.max(...part.bands.flatMap(band => band.marks)), `${card.id}: ladder top`).toBe(part.max);
         for (const row of part.rows ?? []) {
           expect(row.text.length, `${card.id}: empty row`).toBeGreaterThan(0);
-          expect(corpus.includes(normalise(row.text)), `${card.id}: row "${row.text.slice(0, 40)}" is not lifted`).toBe(true);
+          // Five repeated claims share a single printed heading. Verify each numbered position.
+          if (card.id === 'politics-2019-ol-q2-e' && part.id === 'p1') {
+            expect(corpus).toContain('fivehumanrights');
+            expect(part.rows).toHaveLength(5);
+            expect(row.text).toBe(`Human right ${part.rows!.indexOf(row) + 1}`);
+          }
+          const words = card.id === 'politics-2019-ol-q2-e' && part.id === 'p1' ? 'Human right' : row.text;
+          expect(corpus.includes(normalise(words)), `${card.id}: row "${row.text.slice(0, 40)}" is not lifted`).toBe(true);
           expect(row.marks, card.id).toBeLessThanOrEqual(part.max);
         }
         if (part.ladder) expect(part.ladder.at(-1), card.id).toBe(part.max);
         total += part.max;
       }
       expect(total, `${card.id}: parts add to ${total}`).toBe(card.totalMarks);
-      for (const line of [...allocation!.examples, ...allocation!.directions]) {
+      // Verify repeated headings and interleaved columns from their original line positions.
+      const sourceLines = (schemeGuidance ?? []).flatMap(block => block.split('\n'));
+      const grouped: Record<string, number[][]> = {
+        'politics-2022-ol-q1-n': [[2,3,4],[2,5,6],[2,7],[2,8],[2,9,10],[11,12],[11,13,14],[11,15,16],[11,17]],
+        'politics-2022-ol-q1-r': [[2,4,5],[2,7],[2,9],[10,12],[10,14,15],[10,17]],
+        'politics-2023-hl-q1-o': [[3,5,4,6],[3,7,4,8],[3,9,4,10],[3,11,4,12]],
+        'politics-2023-ol-q3-b-limitation': [[5],[7],[9,11],[13,15]],
+      };
+      const columns = grouped[card.id];
+      if (columns) {
+        expect(allocation!.examples.map(normalise), card.id).toEqual(
+          columns.map(indices => normalise(indices.map(index => sourceLines[index]).join(' '))));
+      }
+      for (const line of [...(columns ? [] : allocation!.examples), ...allocation!.directions, allocation!.exampleLead ?? '']) {
         expect(corpus.includes(normalise(line)), `${card.id}: "${line.slice(0, 40)}" is not lifted`).toBe(true);
       }
     }
@@ -383,7 +422,17 @@ describe('answer clarity: priced answers are rows, not prose', () => {
     const structured = criteria.filter(({ criterion }) => criterion.allocation);
     for (const { card, criterion } of structured) {
       const allocation = criterion.allocation!;
-      const corpus = normalise(criterion.guidance.join(' ') + ' ' + criterion.label);
+      // A terse price in the original index can be backed by the full descriptors
+      // in the printed table. Check the transcribed cells in their original order.
+      type Cells = { bands?: string[]; caption?: string; examples?: string[]; heading?: string; rule?: string; notes?: string[] };
+      const cells = (peExtracts as Record<string, Record<string, Cells>>)[card.id]?.[criterion.id];
+      if (cells?.bands) expect(allocation.bands?.map(band => band.label), card.id).toEqual(cells.bands);
+      if (cells?.examples) expect(allocation.published, card.id).toEqual({ heading: cells.heading, examples: cells.examples });
+      if (cells?.notes) expect(allocation.notes, card.id).toEqual(cells.notes);
+      if (cells?.rule) expect(allocation.rows?.map(row => row.text), card.id).toEqual([cells.rule]);
+      if (cells?.caption) expect(allocation.caption, card.id).toBe(cells.caption);
+      const corpus = normalise([...criterion.guidance, criterion.label, ...cells?.bands ?? [],
+        cells?.caption, cells?.rule, ...cells?.notes ?? []].join(' '));
       for (const band of allocation.bands ?? []) {
         expect(corpus.includes(normalise(band.label)), `${card.id}/${criterion.label}: band "${band.label}" is not lifted`).toBe(true);
         for (const mark of band.marks) expect(criterion.permittedMarks, `${card.id}/${criterion.label}: band mark ${mark}`).toContain(mark);
@@ -550,9 +599,9 @@ describe('answer clarity: priced answers are rows, not prose', () => {
       // Each a printed partial or alternative as a step on its row ("Green ribbons (ribbons = 3m)",
       // "Swastika 8M" / "Germanic cross = 4M"), a price for an answer the scheme does not print
       // ("One opinion = 5M"), or the bank's unprinted row where the scheme prints no answer at all.
-      ['A or B – which is the more objective historical source?', 10, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 'The scheme prints no answer here: any correct one earns the marks.'],
-      ['A or B – which is the more valuable source about bardic schools and poets?', 10, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 'The scheme prints no answer here: any correct one earns the marks.'],
-      ['A or B – which offers more valuable depiction of life in Gaelic Ireland?', 10, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 'The scheme prints no answer here: any correct one earns the marks.'],
+      ['A or B – which is the more objective historical source?', 10, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 'Comment on each document. Mark each 0-5 according to quality\nExcellent = 5 mks\nVery good = 4 mks\nGood = 3 mks\nFair = 2 mks\nWeak = 0-1 mk\nAnswer referring to one document only = 5M max'],
+      ['A or B – which is the more valuable source about bardic schools and poets?', 10, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 'Comment on each document. Mark each reason 0-5 according to quality\nExcellent = 5 mks\nVery good = 4 mks\nGood = 3 mks\nFair = 2 mks\nWeak = 0-1 mk\nAnswer referring to one document only = 5M max'],
+      ['A or B – which offers more valuable depiction of life in Gaelic Ireland?', 10, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 'Comment on each document. Mark each 0-5 according to quality\nExcellent = 5 mks\nVery good = 4 mks\nGood = 3 mks\nFair = 2 mks\nWeak = 0-1 mk\nAnswer referring to one document only = 5M max'],
       ['Advantage is that with a visual source we can see for ourselves – we can look upon the scene as it actually was on the day. With the written source we have to rely on the writer that his description is fair and accurate.', 10, [0, 5, 10], undefined],
       ['An attempt to bring guns into Northern Ireland (through Dublin Airport)', 6, [0, 3, 6], '„To bring in guns‟ only = 3M'],
       ['Any TWO countries invaded by Napoleon 3M + 3M', 6, [0, 3, 6], 'The scheme prints no answer here: any correct one earns the marks.'],
@@ -566,11 +615,11 @@ describe('answer clarity: priced answers are rows, not prose', () => {
       ['Battleship/ Warship', 6, [0, 3, 6], 'Ship = 3M'],
       ['By launching the Dreadnought', 6, [0, 3, 6], '‘Quickly’ ALONE = 3M'],
       ['Clonmel prison', 6, [0, 3, 6], 'Clonmel only (3m), prison only (3m)'],
-      ['Compare role of poet as set out in Document A with role of poet as set out in Document B', 10, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 'The scheme prints no answer here: any correct one earns the marks.'],
-      ['Compare the evidence in both documents', 10, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 'The scheme prints no answer here: any correct one earns the marks.'],
+      ['Compare role of poet as set out in Document A with role of poet as set out in Document B', 10, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 'Mark quality of answer on its merits.\nExcellent = 9-10 mks\nVery good = 7-8 mks\nGood = 5-6 mks\nFair = 3-4 mks\nWeak = 0-2 mk\nAnswer referring to one document only = 5M max'],
+      ['Compare the evidence in both documents', 10, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 'Mark quality of answer on its merits.\nExcellent = 9-10 mks\nVery good = 7-8 mks\nGood = 5-6 mks\nFair = 3-4 mks\nWeak = 0-2 mk\nAnswer referring to one document only = 5M max'],
       ['Cusack was its founder/ One of its first Secretaries', 6, [0, 3, 6], 'Supporter ONLY = 3M'],
-      ['Do the documents agree about Irish attitudes to divorce? Yes or no, with supporting points from each document.', 10, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 'The scheme prints no answer here: any correct one earns the marks.'],
-      ['Do the documents agree about Irish attitudes to marriage? Yes or no, with supporting points from each document.', 10, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 'The scheme prints no answer here: any correct one earns the marks.'],
+      ['Do the documents agree about Irish attitudes to divorce? Yes or no, with supporting points from each document.', 10, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 'Mark each 0-5 according to quality.\nExcellent = 5 mks\nVery good = 4 mks\nGood = 3 mks\nFair = 2 mks\nWeak = 0-1 mk\nAnswer referring to one document only = 5M max'],
+      ['Do the documents agree about Irish attitudes to marriage? Yes or no, with supporting points from each document.', 10, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 'Mark each 0-5 according to quality\nExcellent = 5 mks\nVery good = 4 mks\nGood = 3 mks\nFair = 2 mks\nWeak = 0-1 mk\nAnswer referring to one document only = 5M max'],
       ['Document A describes the 1967 march as “a great folk festival” characterised by “good humour”, a colourful musical social and traditional occasion which set out to offend no-one\nDocument B describes the 1969 march as one fraught with tension, with Catholic Bogsiders feeling “sick of Protestants and police cordons and riot tenders and drumbeating”, oppressed by the marchers’ triumphalism and the security apparatus of the state\nCatholics were not part of the traditional spectacle but stayed at home “irritated, ill-humoured and apprehensive”\nThe intervening events in Northern Ireland 1967-1969 had clearly increased sectarian tensions and the entrenchment of the two communities in Derry', 10, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], undefined],
       ['Document A does not support the claim: Faulkner went by helicopter because he couldn’t travel by road to Stormont He could see evidence of paramilitary activity on the ground from his helicopter There were even barricades at Dundonald House in Stormont itself That barricade reappeared only an hour after it had been removed', 5, [0, 1, 2, 3, 4, 5], undefined],
       ['Document A is a primary source because it is from a memoir/autobiography where the writer is remembering herself as a little girl witnessing the events from eighty years earlier.', 10, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], undefined],
@@ -590,7 +639,7 @@ describe('answer clarity: priced answers are rows, not prose', () => {
       ['One opinion', 5, undefined, 'The scheme prints no answer here: any correct one earns the marks.'],
       ['Opinions of him differed from pure white to deepest black/ from hero to villain', 6, [0, 3, 6], '„Opinions of him differed‟ only = 3M'],
       ['Oriental rugs', 8, [0, 4, 8], 'Rugs ONLY = 4M'],
-      ['Primary or secondary?', 10, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 'The scheme prints no answer here: any correct one earns the marks.'],
+      ['Primary or secondary?', 10, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 'Mark quality of answer on its merits.\nExcellent = 9-10 mks\nVery good = 7-8 mks\nGood = 5-6 mks\nFair = 3-4 mks\nWeak = 0-2 mk'],
       ['Private/ family houses', 6, [0, 3, 6], '„Houses‟ only = 3M'],
       ['Reasons given for selecting phrase', 8, [0, 4, 8], 'Examples: If it is true that masked and armed men blocked roads, it is objective; If it is true that workers were threatened at workplaces such as H & W, it is objective; If it is not true that such things happened, it is biased. — Mark quality of explanation on its merits. — Max = 10M'],
       ['Residents and foreign-owned businesses in the town', 5, [0, 3, 5], 'TWO groups = 5m, ONE group = 3m'],
@@ -602,19 +651,23 @@ describe('answer clarity: priced answers are rows, not prose', () => {
       ['The Nazi-Soviet Non-aggression Pact', 6, [0, 3, 6], 'Marriage/agreement between Hitler and Stalin (3M only) — Marriage/wedding only = 0M'],
       ['The Tu-104 was one of the first jet passenger planes in the world', 6, [0, 3, 6], 'Plane ONLY = 3M'],
       ['The original six members had access to Irish, British and Danish fisheries', 6, [0, 3, 6], 'access to Irish fisheries alone = 3m'],
-      ['The scheme prints no answer for this part.', 10, undefined, 'The scheme prints one Criticism answer, under (a), and it is about the King’s proclamation (document B), which part (b) asks about. It prints nothing for this part.'],
+      ['The scheme prints no answer for this part.', 10, undefined, 'Document A describes Hugh O’Neill’s preparations. The only answer printed under (a) describes the King’s proclamation in document B, which the paper asks about in (b).'],
       ['Third class', 8, [0, 4, 8], 'Train ONLY = 4M'],
       ['Two reasons for Yes or No', 8, [0, 4, 8], 'Sermon advised “restraint towards people of different religious persuasions” — Above quote only = 2M — Seems to be reasonable advice to behave respectfully to others, to not give offence which could lead to trouble At the same time the Apprentice Boys are asked to keep “firmness in defence of their Protestant heritage”, to assert themselves and keep the faith — Mark quality of explanation on its merits. — Max = 10M'],
       ['Von Eckstadt Vienna 1848', 6, [0, 3, 6], 'Any TWO @ 3M each'],
       ['We can see men, women and children – presumably families', 6, [0, 3, 6], 'Children ONLY = 3M'],
-      ['Which is more sympathetic to bardic poets, A or B?', 10, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 'The scheme prints no answer here: any correct one earns the marks.'],
+      ['Which is more sympathetic to bardic poets, A or B?', 10, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 'Mark quality of answer on its merits.\nExcellent = 9-10 mks\nVery good = 7-8 mks\nGood = 5-6 mks\nFair = 3-4 mks\nWeak = 0-2 mk\nAnswer referring to one document only = 5M max'],
       ['While it is not clear from either document who was ultimately responsible for the crisis, it could be argued that the crisis was exacerbated by the Congolese cutting the rope (Document A) and by the behaviour of the Belgian paratroopers (Document B).', 10, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], undefined],
-      ['Yes or No? Candidate makes choice and gives at least two reasons for choice', 10, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 'The scheme prints no answer here: any correct one earns the marks.'],
-      ['Yes or No? One reason only required', 10, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 'The scheme prints no answer here: any correct one earns the marks.'],
-      ['Yes or No?', 10, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 'The scheme prints no answer here: any correct one earns the marks.'],
+      ['Yes or No? Candidate makes choice and gives at least two reasons for choice', 10, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 'Mark quality of answer on its merits.\nExcellent = 9-10 mks\nVery good = 7-8 mks\nGood = 5-6 mks\nFair = 3-4 mks\nWeak = 0-2 mk\nAnswer referring to one document only = 5M max'],
+      ['Yes or No? One reason only required', 10, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 'Mark quality of answer on its merits.\nExcellent = 9-10 mks\nVery good = 7-8 mks\nGood = 5-6 mks\nFair = 3-4 mks\nWeak = 0-2 mk'],
+      ['Yes or No?', 10, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 'Mark quality of answer on its merits.\nExcellent = 9-10 mks\nVery good = 7-8 mks\nGood = 5-6 mks\nFair = 3-4 mks\nWeak = 0-2 mk'],
       ['Yes, the documents agree that the bardic poet was an influential figure\nDocument A As a master of history and poetry he would be influential Influential because of his wealth and affluence He had gained victory over the Devil and the world', 5, [0, 1, 2, 3, 4, 5], undefined],
     ]);
     expect(rows.filter(({ row }) => !row.verbatim.trim()).map(({ card }) => card.id)).toEqual([]);
+    const proclamation = cards.find(card => card.id === 'hist-2015-ol-em-s1-q3b')!;
+    expect(proclamation.rows[0].contextNote).toBe('The paper calls the proclamation document B. The scheme calls it document A and prints this answer under (a).');
+    expect(proclamation.rows[0].verbatim).toMatch(/^Document A is a proclamation/);
+    expect(proclamation.rows.at(-1)?.contextNote).toContain('Weak = 0-2 mks');
     // 2020 OL Q3(a) prices each component and answers the one that needs an answer:
     // "Document A is a primary source = 5M" / "Reason = 5M" / the reason / "5M + 5M 10M".
     const answeredSplit = cards.find(card => card.id === 'hist-2020-ol-lm-s1-q3a')!;
@@ -941,6 +994,22 @@ describe('answer clarity: priced answers are rows, not prose', () => {
     // Fixed keys read at the printed positions. Flattened text can be from the
     // right page yet give the key to the next question or lose the first cell.
     const keyIds = Object.keys(businessPrintedKeys);
+    const responseIds: string[] = [];
+    const visualWords = new Map<string, Set<string>>();
+    for (const [id, source] of Object.entries(printedResponses)) {
+      const card = lifted.find(c => c.id === id)!;
+      if ('questionText' in source) expect(card.questionText, id).toBe(source.questionText);
+      if (!('expected' in source)) continue;
+      responseIds.push(id);
+      const expected = card.rubric.expected!;
+      expect(expected, id).toEqual(source.expected);
+      expect(businessExpectedLayout(card.rubric)?.kind, id).toBe('reference');
+      for (let p = expected.page; p <= (expected.lastPage ?? expected.page); p++) expect(card.rubric.schemePages, id).toContain(p);
+      // Three chart axes and a product label on the paper are absent from the flattened scheme.
+      if ('visualWords' in source) visualWords.set(id, new Set(source.visualWords));
+    }
+    expect(responseIds).toHaveLength(132);
+    expect(visualWords.size).toBe(4);
     expect(keyIds).toHaveLength(79);
     for (const [id, key] of Object.entries(businessPrintedKeys)) {
       const card = lifted.find(c => c.id === id)!;
@@ -960,9 +1029,9 @@ describe('answer clarity: priced answers are rows, not prose', () => {
     // slices: 2022 Higher 55, 2022 Ordinary 68, 2023 Higher 49 (its Question 3 prints no answer: three cards without rows).
     // 26 Dec 2026: four true or false tables read down their own columns (text to slice), and 2021 Higher Q6(C)(ii), whose
     // scheme prints only "Accept relevant reward", no longer lists that as a response.
-    expect(lifted).toHaveLength(1960 + 55 + 68 + 49);
-    expect(lifted.filter(card => card.rubric.expected!.lifted === 'geometry')).toHaveLength(190 - 4);
-    expect(lifted.filter(card => card.rubric.expected!.lifted === 'slice')).toHaveLength(222 + 55 + 68 + 49 + keyIds.length);
+    expect(lifted).toHaveLength(1960 + 55 + 68 + 49 + 3); // the three 2013 option pairs
+    expect(lifted.filter(card => card.rubric.expected!.lifted === 'geometry')).toHaveLength(190 - 4 - 22);
+    expect(lifted.filter(card => card.rubric.expected!.lifted === 'slice')).toHaveLength(222 + 55 + 68 + 49 + keyIds.length + 103);
     expect(lifted.find(card => card.id === 'bus-2013-hl-s1-q4')!.rubric.expected!.lifted).toBe('slice');
     // Five reviewed calculation summaries join original table cells or replace
     // the printed x with ×. Bind each exact string to its own page and reviewed crop,
@@ -1004,7 +1073,7 @@ describe('answer clarity: priced answers are rows, not prose', () => {
               const token = normalise(word);
               // A column label the layout hyphenated over two header lines ("Take-" / "over") is two words of the page, as bus_expected.py's gate reads it.
               const hyphenated = (t: string) => Array.from({ length: Math.max(0, t.length - 5) }, (_, k) => k + 3).some(i => corpus.includes(t.slice(0, i)) && corpus.includes(t.slice(i)));
-              if (token) expect(corpus.includes(token) || cells.has(token) || hyphenated(token), `${card.id}/${item.id}: "${word}" is not a word the ${card.year} scheme prints`).toBe(true);
+              if (token) expect(corpus.includes(token) || cells.has(token) || hyphenated(token) || visualWords.get(card.id)?.has(word) === true, `${card.id}/${item.id}: "${word}" is not a word the ${card.year} scheme prints`).toBe(true);
             }
           } else {
             expect(corpus.includes(normalise(piece)), `${card.id}/${item.id}: "${piece.slice(0, 50)}" is not lifted from the ${card.year} scheme`).toBe(true);
@@ -1015,7 +1084,7 @@ describe('answer clarity: priced answers are rows, not prose', () => {
     // The source-reviewed examples and fixed keys use the published controls.
     // The wider cumulative-example heuristic is outside this release.
     expect(lifted.filter(card => businessExpectedLayout(card.rubric)?.kind === 'reference').map(card => card.id).sort())
-      .toEqual([...keyIds, ...businessReleaseReview.explicitReferenceIds,
+      .toEqual([...keyIds, ...responseIds, ...businessReleaseReview.explicitReferenceIds,
         // The numbered true or false answers, listed in order; the marks are placed on the scheme's own scale beside them.
         'bus-2011-hl-s1-q8', 'bus-2018-hl-s1-q9', 'bus-2024-hl-s1-q7', 'bus-2026-ol-s1-q2'].sort());
     // Four per-response and fourteen pool layouts become references; two other
@@ -1027,7 +1096,7 @@ describe('answer clarity: priced answers are rows, not prose', () => {
     // 25 Dec 2026: ten more drawings, tables and fractions show the printed answer (one per response, nine pooled).
     // 26 Dec 2026: the four numbered true or false tables become references, and 2021 Higher Q6(C)(ii) prints no response.
     // Deferred: per response 8 + 4 + 3, pooled 47 + 64 + 46 (2022 Higher, 2022 Ordinary, 2023 Higher).
-    expect([layouts.filter(kind => kind === 'per-response').length, layouts.filter(kind => kind === 'pool').length]).toEqual([258 + 15 - 4 - 2 + 11 - 1 - 1, 1721 + 157 - 14 + 2 - 11 - 3 - 5 - 9 - 4 - keyIds.length]);
+    expect([layouts.filter(kind => kind === 'per-response').length, layouts.filter(kind => kind === 'pool').length]).toEqual([258 + 15 - 4 - 2 + 11 - 1 - 1 - 13, 1721 + 157 - 14 + 2 - 11 - 3 - 5 - 9 - 4 - keyIds.length - 116]);
     // What bus_expected.py could not lift — the text-layer reason, then the slice's — each with the pages it looked at.
     // Every entry is a recorded exclusion whose slice reason carries the page evidence; a new shape here needs its own evidence.
     const review = JSON.parse(readFileSync(resolve(__dirname, '..', 'scripts', 'markbank', 'authored', 'business-expected-review.json'), 'utf8')) as Array<{ id: string; reason: string; schemePages: number[] }>;
@@ -1055,9 +1124,9 @@ describe('answer clarity: priced answers are rows, not prose', () => {
       expect(entry.schemePages.length, entry.id).toBeGreaterThan(0);
     }
     const reviewed = new Set(review.map(entry => entry.id));
-    // Every card either carries its rows or is on the review list; the three route-pool expansions share their template's data.
+    // The three 2013 route pairs now have their own published responses.
     // + the three 2023 Higher deferred Question 3 cards, whose scheme prints no answer (their row says so).
-    expect(cards.filter(card => !card.rubric.expected && !reviewed.has(card.id)).length).toBe(3 + 3);
+    expect(cards.filter(card => !card.rubric.expected && !reviewed.has(card.id)).length).toBe(3);
   });
 
 });

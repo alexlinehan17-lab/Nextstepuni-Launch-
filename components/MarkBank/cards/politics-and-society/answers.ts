@@ -48,6 +48,7 @@
  */
 
 import type { PoliticsAllocation, PoliticsAnswerRow, PoliticsBand, PoliticsCriterion, PoliticsPart, PoliticsRubric, SecRubricCard } from '../../../../types/markBank';
+import printedParts from './printedParts.json';
 
 export interface PoliticsAnswerSource {
   id: string;
@@ -317,7 +318,7 @@ interface Region {
 }
 
 /** Cut one card's block into parts, one per criterion, or say why not. */
-export function parsePoliticsAnswers(source: PoliticsAnswerSource): PoliticsAnswerResult {
+export function parsePoliticsBlock(source: PoliticsAnswerSource): PoliticsAnswerResult {
   const criteria = source.criteria;
   if (criteria.length === 0) return { ok: false, reason: 'no criteria' };
 
@@ -777,6 +778,34 @@ export function parsePoliticsAnswers(source: PoliticsAnswerSource): PoliticsAnsw
   void words;
   const seen = new Set<string>();
   return { ok: true, allocation: { parts, examples, directions: directions.filter(note => !seen.has(note) && seen.add(note)) } };
+}
+
+interface PrintedPart extends Partial<PoliticsAllocation> {
+  pages: number[];
+  length: number;
+  lines: number[];
+}
+
+// The printed block can cover neighbouring exercises, or interleave two columns.
+// Keep the original in schemeGuidance. Select this exercise before matching prices.
+// Where line breaks split a response, the reviewed fields rejoin the printed words.
+const printed: Record<string, PrintedPart> = printedParts;
+
+export function parsePoliticsAnswers(source: PoliticsAnswerSource): PoliticsAnswerResult {
+  const part = printed[source.id];
+  if (!part) return parsePoliticsBlock(source);
+  const lines = source.schemeGuidance.flatMap(block => block.split('\n'));
+  if (lines.length !== part.length || part.lines.some(i => lines[i] === undefined)) {
+    return { ok: false, reason: 'scheme block changed, recheck printed parts' };
+  }
+  const parsed = parsePoliticsBlock({ ...source, schemeGuidance: part.lines.map(i => lines[i]) });
+  if (!parsed.ok) return parsed;
+  return { ok: true, allocation: {
+    parts: part.parts ?? parsed.allocation.parts,
+    ...(part.exampleLead ? { exampleLead: part.exampleLead } : {}),
+    examples: part.examples ?? parsed.allocation.examples,
+    directions: part.directions ?? parsed.allocation.directions,
+  } };
 }
 
 type PoliticsCard = SecRubricCard & { rubric: PoliticsRubric };

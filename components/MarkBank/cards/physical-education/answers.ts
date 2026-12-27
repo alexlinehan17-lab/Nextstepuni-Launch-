@@ -38,6 +38,8 @@
 
 import type { PhysicalEducationAllocation, PhysicalEducationRubric, SecRubricCard } from '../../../../types/markBank';
 
+import printedSupport from './printedSupport.json';
+
 type Criterion = PhysicalEducationRubric['criteria'][number];
 
 export type PhysicalEducationAnswerResult =
@@ -47,7 +49,7 @@ export type PhysicalEducationAnswerResult =
 /** The quality words that make an item a band rather than a component. */
 const QUALITY = /^(?:very\s+good(?:\s*[–-]\s*excellent)?|good|fair|poor|excellent|weak)\b/i;
 /** "label: 3–4" items separated by ";" and closed by "." */
-const ITEM = /([^:;.]+?):\s*(\+?)(\d+)(?:\s*[–-]\s*(\d+))?(?:\s*marks?)?/g;
+const ITEM = /((?:[^:;.]|(?<=\d)\.(?=\d))+?):\s*(\+?)(\d+)(?:\s*[–-]\s*(\d+))?(?:\s*marks?)?/g;
 const SUB_LADDER = /:\s*((?:(?:very\s+good(?:\s*[–-]\s*excellent)?|good|fair|poor|excellent)\s+\d+\s*,?\s*)+)\.?/i;
 const SUB_BAND = /(very\s+good(?:\s*[–-]\s*excellent)?|good|fair|poor|excellent)\s+(\d+)/gi;
 /** "4 marks + 2 marks", "4 + 3 + 3", "6 marks (3 + 3)": a descending allocation over counted answers. */
@@ -353,6 +355,37 @@ export function parsePhysicalEducationAnswers(criterion: Criterion): PhysicalEdu
   return { ok: false, reason: 'prose over several permitted marks' };
 }
 
+interface PrintedSupport {
+  caption?: string;
+  bands?: string[];
+  heading?: string;
+  examples?: string[];
+  notes?: string[];
+  rule?: string;
+}
+
+const support: Record<string, Record<string, PrintedSupport>> = printedSupport;
+
+// The allocation parser establishes the legal marks. The printed descriptors
+// and examples complete that allocation without creating extra claims.
+function completeAllocation(cardId: string, id: string, parsed: PhysicalEducationAllocation): PhysicalEducationAllocation {
+  const printed = support[cardId]?.[id];
+  if (!printed) return parsed;
+  const allocation = { ...parsed };
+  if (printed.bands && allocation.bands) {
+    const labels = printed.bands;
+    allocation.bands = allocation.bands.map((band, index) => ({ ...band, label: labels[index] }));
+    if (printed.caption) allocation.caption = printed.caption;
+    else delete allocation.caption;
+  }
+  if (printed.rule && allocation.rows?.length === 1) {
+    allocation.rows = [{ ...allocation.rows[0], text: printed.rule }];
+  }
+  if (printed.examples) allocation.published = { heading: printed.heading, examples: printed.examples };
+  if (printed.notes) allocation.notes = printed.notes;
+  return allocation;
+}
+
 export function withPhysicalEducationAnswers<T extends SecRubricCard & { rubric: PhysicalEducationRubric }>(card: T): T {
   return {
     ...card,
@@ -360,7 +393,7 @@ export function withPhysicalEducationAnswers<T extends SecRubricCard & { rubric:
       ...card.rubric,
       criteria: card.rubric.criteria.map(criterion => {
         const result = parsePhysicalEducationAnswers(criterion);
-        return result.ok ? { ...criterion, allocation: result.allocation } : criterion;
+        return result.ok ? { ...criterion, allocation: completeAllocation(card.id, criterion.id, result.allocation) } : criterion;
       }),
     },
   };

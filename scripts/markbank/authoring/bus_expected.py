@@ -359,23 +359,49 @@ def under_parent(card, roman):
 with open(os.path.join(ROOT, 'scripts/markbank/authored/business-printed-keys.json'), encoding='utf-8') as fh:
     PRINTED_KEYS = json.load(fh)
 
+with open(os.path.join(ROOT, 'scripts/markbank/authored/business-printed-responses.json'), encoding='utf-8') as fh:
+    PRINTED_RESPONSES = json.load(fh)
+
 _source_digests = {}
 
 
-def printed_key(card, spec):
-    pages = spec['pages']
+def printed_source(card, spec, pages):
     if not pages or pages != list(range(pages[0], pages[-1] + 1)) or not set(pages) <= set(card['rubric']['schemePages']):
         raise ValueError(f"{card['id']}: key outside the cited pages")
     for folder, fid, field in [('markingschemes', card['rubric']['schemeFileid'], 'schemeSha256'),
                                ('exampapers', card['paperFileid'], 'paperSha256')]:
         if field == 'paperSha256' and field not in spec:
             continue
+        if fid.endswith('-deferred'):
+            folder = 'deferredexams' if folder == 'exampapers' else 'deferredmarkingschemes'
+            fid = fid.removesuffix('-deferred')
         path = os.path.join(ROOT, 'paper-trail-corpus', folder, str(card['year']), fid + '.pdf')
         if path not in _source_digests:
             with open(path, 'rb') as fh:
                 _source_digests[path] = hashlib.sha256(fh.read()).hexdigest()
         if spec[field] != _source_digests[path]:
             raise ValueError(f"{card['id']}: check the printed key against {fid} again")
+
+
+def reviewed_response(card):
+    """Restore the reviewed column or passage after text cleanup and keep the published allocation."""
+    spec = PRINTED_RESPONSES.get(card['id'])
+    if not spec:
+        return
+    expected = spec.get('expected', card['rubric'].get('expected'))
+    if not expected or not expected['items']:
+        raise ValueError(f"{card['id']}: missing printed response")
+    pages = list(range(expected['page'], expected.get('lastPage', expected['page']) + 1))
+    printed_source(card, spec, pages)
+    if 'expected' in spec:
+        card['rubric']['expected'] = expected
+    if 'questionText' in spec:
+        card['questionText'] = spec['questionText']
+
+
+def printed_key(card, spec):
+    pages = spec['pages']
+    printed_source(card, spec, pages)
     items = [{'id': f'e{i}', 'text': text} for i, text in enumerate(spec['answers'], 1)]
     if not items or any(not item['text'].strip() for item in items):
         raise ValueError(f"{card['id']}: missing answer")
@@ -1301,11 +1327,15 @@ def main():
                     card['rubric']['expected'] = fresh[card['id']]['rubric']['expected']
         with open(REVIEW, encoding='utf-8') as fh:
             review = [r for r in json.load(fh) if r['id'] not in only] + [why[i] for i in only if i in why]
-    for card in data['cards']: within_its_question(card); without_furniture(card); close_brackets(card); examiner_notes(card)
+    for card in data['cards']:
+        within_its_question(card); without_furniture(card); close_brackets(card); examiner_notes(card)
+        reviewed_response(card)
     if '--write' in sys.argv:
         # The deferred sittings' own file (business/deferred_lib.py): its lifted responses take the same pass.
         with open(DEFERRED, encoding='utf-8') as fh: deferred = json.load(fh)
-        for card in deferred['cards']: examiner_notes(card)
+        for card in deferred['cards']:
+            examiner_notes(card)
+            reviewed_response(card)
         with open(DEFERRED, 'w', encoding='utf-8') as fh:
             json.dump(deferred, fh, ensure_ascii=False, indent=2)
             fh.write('\n')

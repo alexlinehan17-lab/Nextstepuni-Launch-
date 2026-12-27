@@ -3833,7 +3833,7 @@ export const CARDS: SecCard[] = [
     questionText: "How does the woman respond to his suggestions? Give details.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Answer in English or Irish.", group: {"claimMax":2,"perOption":1,"options":["How does the woman respond to his suggestions? Give details.","She tells him to contact his cousin. (1)","She will think about it again then. (1)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Answer in English or Irish.", group: {"claimMax":2,"perOption":1,"options":["She tells him to contact his cousin. (1)","She will think about it again then. (1)"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",

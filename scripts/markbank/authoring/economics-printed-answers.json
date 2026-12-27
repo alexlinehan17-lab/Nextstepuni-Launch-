@@ -1,0 +1,1394 @@
+{
+  "econ-2010-hl-sb-q4-b-i": {
+    "pages": [
+      18
+    ],
+    "cells": {
+      "r-answer": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2011-ol-sa-q4-a": {
+    "pages": [
+      5
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      },
+      "r-2": {
+        "openList": null
+      },
+      "r-3": {
+        "openList": null
+      },
+      "r-4": {
+        "openList": null
+      },
+      "r-5": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2011-ol-sa-q5": {
+    "pages": [
+      5
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2011-ol-sa-q7": {
+    "pages": [
+      6
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2011-ol-sb-q2-b": {
+    "pages": [
+      12
+    ],
+    "cells": {
+      "r-rain-curve": {
+        "openList": null
+      },
+      "r-rain-direction": {
+        "openList": null
+      },
+      "r-truck-curve": {
+        "openList": null
+      },
+      "r-truck-direction": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2011-ol-sb-q3-a-iii": {
+    "pages": [
+      14
+    ],
+    "cells": {
+      "r-rent": {
+        "openList": null
+      },
+      "r-stock": {
+        "openList": null
+      },
+      "r-wages": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2012-hl-sa-q4": {
+    "pages": [
+      6
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      },
+      "r-2": {
+        "openList": null
+      },
+      "r-3": {
+        "openList": null
+      },
+      "r-4": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2012-hl-sa-q9-b": {
+    "pages": [
+      9
+    ],
+    "cells": {
+      "r-answer": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2012-ol-sa-q1-a": {
+    "pages": [
+      5
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2012-ol-sa-q1-b": {
+    "pages": [
+      5
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2012-ol-sb-q7-a-i": {
+    "pages": [
+      29
+    ],
+    "cells": {
+      "r-good": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2012-ol-sb-q7-a-ii": {
+    "pages": [
+      29
+    ],
+    "cells": {
+      "r-good": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2013-hl-sa-q3": {
+    "pages": [
+      5
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2013-ol-sa-q2": {
+    "pages": [
+      5
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2013-ol-sa-q8-a": {
+    "pages": [
+      8
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      },
+      "r-2": {
+        "openList": null
+      },
+      "r-3": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2014-hl-sa-q2-i": {
+    "pages": [
+      5
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2014-ol-sa-q2": {
+    "pages": [
+      5
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2014-ol-sa-q6": {
+    "pages": [
+      6
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2014-ol-sa-q8": {
+    "pages": [
+      7
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2014-ol-sb-q1-a-i": {
+    "pages": [
+      9
+    ],
+    "cells": {
+      "r-p": {
+        "openList": null
+      },
+      "r-ac": {
+        "openList": null
+      },
+      "r-mc": {
+        "openList": null
+      },
+      "r-ar": {
+        "openList": null
+      },
+      "r-mr": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2015-hl-sa-q7": {
+    "pages": [
+      7
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2015-ol-sa-q2": {
+    "pages": [
+      5
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2015-ol-sa-q7-ii": {
+    "pages": [
+      7
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2015-ol-sb-q1-a-i": {
+    "pages": [
+      9
+    ],
+    "cells": {
+      "r-p": {
+        "openList": null
+      },
+      "r-q": {
+        "openList": null
+      },
+      "r-ac": {
+        "openList": null
+      },
+      "r-mc": {
+        "openList": null
+      },
+      "r-ar": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2015-ol-sb-q5-b-ii": {
+    "pages": [
+      23
+    ],
+    "cells": {
+      "r-answer": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2015-ol-sb-q6-b-ii": {
+    "pages": [
+      26
+    ],
+    "cells": {
+      "r-answer": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2015-ol-sb-q7-a-i": {
+    "pages": [
+      28
+    ],
+    "cells": {
+      "r-answer": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2016-hl-sa-q1-a": {
+    "pages": [
+      5
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      },
+      "r-2": {
+        "openList": null
+      },
+      "r-3": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2016-ol-sa-q2": {
+    "pages": [
+      5
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2016-ol-sa-q5": {
+    "pages": [
+      7
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2017-hl-sa-q2": {
+    "pages": [
+      5
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2017-hl-sa-q7-b": {
+    "pages": [
+      7
+    ],
+    "cells": {
+      "r-answer": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2017-hl-sb-q3-c-i": {
+    "pages": [
+      17,
+      18
+    ],
+    "cells": {
+      "r-explanation": {
+        "verbatim": "The marginal revenue product of labour is the additional revenue earned from the employment of one additional worker. It is computed by multiplying the product price by the MPPL."
+      }
+    }
+  },
+  "econ-2017-ol-sa-q1": {
+    "pages": [
+      5
+    ],
+    "cells": {
+      "r-a": {
+        "openList": null
+      },
+      "r-b": {
+        "openList": null
+      },
+      "r-c": {
+        "openList": null
+      },
+      "r-d": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2017-ol-sa-q4": {
+    "pages": [
+      6
+    ],
+    "cells": {
+      "r-soccer": {
+        "openList": null
+      },
+      "r-cheese": {
+        "openList": null
+      },
+      "r-tourists": {
+        "openList": null
+      },
+      "r-cars": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2017-ol-sa-q9-i": {
+    "pages": [
+      8
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      },
+      "r-2": {
+        "openList": null
+      },
+      "r-3": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2018-hl-sa-q4-b": {
+    "pages": [
+      7
+    ],
+    "cells": {
+      "r-answer": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2018-hl-sa-q5": {
+    "pages": [
+      8
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2018-hl-sb-q2-b-i": {
+    "pages": 16,
+    "cells": {
+      "r-explanation": {
+        "group": {
+          "claimMax": 4,
+          "perOption": 2,
+          "options": [
+            "Equilibrium occurs where (a) MC = MR & (b) MC is rising.",
+            "The firm will produce Q1 and sell this output at price P1",
+            "The firm’s cost of production is shown at point G.",
+            "Should costs rise between points E and D then market price tends to remain constant at P1.",
+            "This firm is earning SNPs because AR exceeds AC or barriers to entry exist. (AR>AC)"
+          ]
+        }
+      }
+    }
+  },
+  "econ-2018-ol-sa-q2-i": {
+    "pages": [
+      6
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      },
+      "r-2": {
+        "openList": null
+      },
+      "r-3": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2018-ol-sa-q3": {
+    "pages": [
+      7
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2018-ol-sa-q5": {
+    "pages": [
+      9
+    ],
+    "cells": {
+      "r-bus": {
+        "openList": null
+      },
+      "r-train": {
+        "openList": null
+      },
+      "r-windscreen": {
+        "openList": null
+      },
+      "r-diesel": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2018-ol-sb-q5-a-i": {
+    "pages": [
+      21
+    ],
+    "cells": {
+      "r-2": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2019-hl-sa-q2": {
+    "pages": [
+      6
+    ],
+    "cells": {
+      "r-derived": {
+        "openList": null
+      },
+      "r-register": {
+        "openList": null
+      },
+      "r-cyclical": {
+        "openList": null
+      },
+      "r-backward": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2019-hl-sa-q5-i": {
+    "pages": [
+      7
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      },
+      "r-2": {
+        "openList": null
+      },
+      "r-3": {
+        "openList": null
+      },
+      "r-4": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2019-hl-sa-q7-a": {
+    "pages": [
+      8
+    ],
+    "cells": {
+      "r-debt": {
+        "openList": null
+      },
+      "r-unemployment": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2019-ol-sa-q2-i": {
+    "pages": [
+      6
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      },
+      "r-2": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2019-ol-sb-q1-a-i": {
+    "pages": [
+      10
+    ],
+    "cells": {
+      "r-p": {
+        "openList": null
+      },
+      "r-q": {
+        "openList": null
+      },
+      "r-ac": {
+        "openList": null
+      },
+      "r-ar": {
+        "openList": null
+      },
+      "r-mr": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2019-ol-sb-q6-b-ii": {
+    "pages": [
+      26
+    ],
+    "cells": {
+      "r-answer": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2020-hl-sa-q4-ii": {
+    "pages": [
+      6
+    ],
+    "cells": {
+      "r-tick": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2020-hl-sa-q9-i": {
+    "pages": [
+      11
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      },
+      "r-2": {
+        "openList": null
+      },
+      "r-3": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2021-hl-q11-a-ii": {
+    "pages": [
+      13
+    ],
+    "cells": {
+      "r-answer": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2021-hl-sa-q2": {
+    "pages": [
+      4
+    ],
+    "cells": {
+      "r-jobseeker": {
+        "openList": null
+      },
+      "r-less-well-off": {
+        "openList": null
+      },
+      "r-benefit": {
+        "openList": null
+      },
+      "r-cars": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2021-ol-q14-a-i-capital": {
+    "pages": [
+      17
+    ],
+    "cells": {
+      "r-verdict": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2021-ol-q14-c-ii": {
+    "pages": [
+      18
+    ],
+    "cells": {
+      "r-verdict": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2021-ol-q15-a-ii-sanitiser": {
+    "pages": 20,
+    "cells": {
+      "r-explanation": {
+        "verbatim": "The Law of Supply states that as prices rise the quantity supplied will rise and as prices falls the quantity supplied will fall. This was the case in 2021 as the price consumers were willing to pay increased supply increased (Many new producers entered the market and supply increased)."
+      }
+    }
+  },
+  "econ-2021-ol-q15-b-i": {
+    "pages": [
+      20
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2021-ol-q15-b-ii": {
+    "pages": [
+      21
+    ],
+    "cells": {
+      "r-verdict": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2021-ol-sa-q2": {
+    "pages": [
+      4
+    ],
+    "cells": {
+      "r-exports": {
+        "openList": null
+      },
+      "r-drugs": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2021-ol-sa-q3-i": {
+    "pages": [
+      5
+    ],
+    "cells": {
+      "r-calculation": {
+        "openList": null
+      },
+      "r-interpretation": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2022-hl-deferred-q11-a-i": {
+    "pages": [
+      14
+    ],
+    "cells": {
+      "r-2018": {
+        "openList": null
+      },
+      "r-2019": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2022-hl-deferred-q11-a-iii": {
+    "pages": [
+      14
+    ],
+    "cells": {
+      "r-tick": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2022-hl-deferred-sa-q8-b": {
+    "pages": [
+      11
+    ],
+    "cells": {
+      "r-true": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2022-hl-q15-b-i": {
+    "pages": 33,
+    "cells": {
+      "r-1": {
+        "group": {
+          "claimMax": 1,
+          "perOption": 8,
+          "options": [
+            "During the period December 2013 to December 2015. This can be seen as the amount of Sterling which can be bought per Euro declines.",
+            "During the period December 2018 to December 2019. This can be seen as the amount of Sterling which can be bought per Euro declines.",
+            "During the period December 2020 to December 2021. This can be seen as the amount of Sterling which can be bought per Euro declines."
+          ]
+        }
+      }
+    }
+  },
+  "econ-2022-hl-q15-c-i": {
+    "pages": [
+      35
+    ],
+    "cells": {
+      "r-contributor": {
+        "openList": null
+      },
+      "r-beneficiary": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2022-hl-sa-q7-a-i": {
+    "pages": [
+      11
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2022-hl-seca-q4-a-ticks": {
+    "pages": [
+      7
+    ],
+    "cells": {
+      "r-salaries": {
+        "openList": null
+      },
+      "r-exports": {
+        "openList": null
+      },
+      "r-saving": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2022-ol-q11-a-i": {
+    "pages": [
+      13
+    ],
+    "cells": {
+      "r-highest": {
+        "openList": null
+      },
+      "r-lowest": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2022-ol-sa-q9-ii": {
+    "pages": [
+      11
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2022-ol-seca-q4-ticks": {
+    "pages": [
+      6
+    ],
+    "cells": {
+      "r-samsung": {
+        "openList": null
+      },
+      "r-case": {
+        "openList": null
+      },
+      "r-plug": {
+        "openList": null
+      },
+      "r-pixel": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2022-ol-seca-q7-a-ii-ticks": {
+    "pages": [
+      9
+    ],
+    "cells": {
+      "r-wages": {
+        "openList": null
+      },
+      "r-materials": {
+        "openList": null
+      },
+      "r-light": {
+        "openList": null
+      },
+      "r-rent": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2023-hl-q14-a-ii": {
+    "pages": [
+      27
+    ],
+    "cells": {
+      "r-credit": {
+        "contextNote": "Question should have stated Labour Force Survey and not Quarterly National Household Survey.\n\nThe Live Register includes those who receive a partial social welfare payment: Some people on the Live Register are in employment but part time and are still eligible for social welfare payments. Technically, they are not out of work but are included as being fully unemployed.\n\nFull-time employment in the hidden or shadow economy: Some people on the Live Register work full time in the hidden/shadow economy and illegally receive a social welfare payment. As they receive a social welfare payment, they are counted as unemployed.\n\nVoluntarily unemployed: Some people on the Live Register are not actively seeking work.\n\nLabour Force Survey surveys a large sample size: The CSO surveys a large number of households each quarter. Statistically, the larger the sample size, the more accurate the results.",
+        "marks": 4,
+        "openList": null,
+        "verbatim": "Award 4 marks to all candidates who attempted this question."
+      }
+    },
+    "awardAttempt": true
+  },
+  "econ-2023-hl-q15-a-ii": {
+    "pages": 31,
+    "cells": {
+      "r-1": {
+        "verbatim": "Cost-push inflation occurs when increases in cost of production² are passed on to the consumer of the finished product in the form of higher prices²."
+      },
+      "r-2": {
+        "verbatim": "Demand-pull inflation occurs when (aggregate) demand is greater than (aggregate) supply² of goods and services in the economy leading to upward pressure on prices²."
+      }
+    }
+  },
+  "econ-2023-hl-q15-b-ii-depreciation": {
+    "pages": 33,
+    "cells": {
+      "r-1": {
+        "verbatim": "Answer: Depreciation Explanation: Between 01/09/2022 and 01/11/2022 the conversion rate of the Euro to Pound Sterling falls from 0.90 to 0.86. This means that every Euro is now worth less i.e. 86 pence instead of 90 pence."
+      }
+    }
+  },
+  "econ-2023-hl-q16-a-ii": {
+    "pages": 35,
+    "cells": {
+      "r-explanation": {
+        "verbatim": "• The demand curve will shift to the left from D1 to D2. • Why? Buses are substitute goods for cars. Some households will feel reduced need for a car as school transport has been provided. They will switch to the free transport. • The equilibrium price will decrease from P1 to P2. • The equilibrium quantity will decrease from Q1 to Q2."
+      }
+    }
+  },
+  "econ-2023-hl-q16-b-i": {
+    "pages": 36,
+    "cells": {
+      "r-1": {
+        "verbatim": "Answer: Yes\nExplanation: Market failure occurs when the price mechanism in the free market leads to an inefficient / inequitable allocation of resources. The production of these goods has led to negative externalities for third parties such as individuals who aren’t involved in the production or consumption of these goods have suffered the negative consequences of pollution and ill health."
+      }
+    }
+  },
+  "econ-2023-hl-sa-q2-a": {
+    "pages": [
+      6
+    ],
+    "cells": {
+      "r-choice": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2023-hl-sa-q5-a": {
+    "pages": [
+      10
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      },
+      "r-2": {
+        "openList": null
+      },
+      "r-3": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2023-hl-seca-q6-a": {
+    "pages": [
+      11
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null,
+        "verbatim": "VAT — Indirect Tax\nPAYE — Direct Tax\nCustoms and Excise Duty — Indirect Tax"
+      }
+    }
+  },
+  "econ-2023-ol-seca-q4-a-i": {
+    "pages": [
+      8
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2024-hl-q14-b-i": {
+    "pages": [
+      35
+    ],
+    "cells": {
+      "r-diagram": {
+        "contextNote": null,
+        "group": {
+          "claimMax": 12,
+          "perOption": 1,
+          "options": [
+            "Price axis",
+            "P",
+            "C",
+            "Q",
+            "Qty axis",
+            "MR",
+            "AR",
+            "AC",
+            "MC",
+            "E",
+            "T or •",
+            "A"
+          ]
+        },
+        "kind": "anyN",
+        "openList": null,
+        "verbatim": "Diagram"
+      }
+    }
+  },
+  "econ-2024-ol-q11-a-i": {
+    "pages": [
+      13
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      },
+      "r-2": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2024-ol-q13-b-i": {
+    "pages": [
+      23
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      },
+      "r-2": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2024-ol-q14-b-ii": {
+    "pages": [
+      29
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2024-ol-q15-a": {
+    "pages": [
+      33
+    ],
+    "cells": {
+      "r-machinery": {
+        "openList": null
+      },
+      "r-workers": {
+        "openList": null
+      },
+      "r-owners": {
+        "openList": null
+      },
+      "r-land-explanation": {
+        "verbatim": "Anything supplied by nature which helps in producing the output from the farm.\nThe ground on which the farm is located / is built."
+      }
+    }
+  },
+  "econ-2024-ol-q15-b-i": {
+    "pages": [
+      34
+    ],
+    "cells": {
+      "r-1": {
+        "contextNote": "S₁ → S₂\nE₁ → E₂\nPe₁ → Pe₂\nQe₁ → Qe₂\n3 @ 5",
+        "openList": null,
+        "verbatim": "S₂ · Price · S₁\nE₂ · Pe₂\nE₁ · Pe₁\nD\nQe₂ · Qe₁ · Quantity"
+      }
+    }
+  },
+  "econ-2024-ol-q15-c-ii": {
+    "pages": [
+      35
+    ],
+    "cells": {
+      "r-answer": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2024-ol-sa-q10": {
+    "pages": [
+      12
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2024-ol-sa-q2-a": {
+    "pages": [
+      6
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2024-ol-sa-q8-i": {
+    "pages": [
+      11
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      },
+      "r-2": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2024-ol-seca-q3-a-ticks": {
+    "pages": [
+      8
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null,
+        "verbatim": "False — Barriers to entry exist in the Irish coffee shop market."
+      },
+      "r-2": {
+        "openList": null,
+        "verbatim": "True — The demand curve / average revenue curve for coffee in an Irish coffee shop is downward-sloping from left to right."
+      }
+    }
+  },
+  "econ-2024-ol-seca-q5-ticks": {
+    "pages": [
+      10
+    ],
+    "cells": {
+      "r-beef": {
+        "verbatim": "Export — This is a visible export. The money leaves Germany and goes into the Irish economy / it is an inflow of funds to Ireland."
+      },
+      "r-hotel": {
+        "verbatim": "Import — This is an invisible import. The sale of an intangible foreign service (hotels) to Irish citizens. The payments for the hotels go into the French economy / they are an outflow of funds from Ireland to France."
+      }
+    }
+  },
+  "econ-2024-ol-seca-q7-ticks": {
+    "pages": [
+      11
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null,
+        "verbatim": "Positive — The introduction of the plastic bag levy has led to a decrease in the number of plastic bags being bought by consumers when shopping."
+      },
+      "r-2": {
+        "openList": null,
+        "verbatim": "Normative — The government should increase the amount of the old age pension to reduce poverty levels."
+      }
+    }
+  },
+  "econ-2025-hl-q9-a": {
+    "pages": [
+      21
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null
+      },
+      "r-2": {
+        "openList": null
+      },
+      "r-3": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2025-hl-sa-q2-b": {
+    "pages": [
+      7,
+      8
+    ],
+    "cells": {
+      "r-1": {
+        "group": {
+          "claimMax": 2,
+          "perOption": 3,
+          "options": [
+            "Interest rates / access to credit – higher interest rates encourage household savings as deposit returns increase, while lower rates reduce the incentive to save. When borrowing is more accessible, households may save less and rely more on credit for major purchases. However, if borrowing becomes harder to obtain, households may need to save more to fund future expenses.",
+            "Rate of inflation – if inflation is high or rising, households may choose to spend rather than save, as the value of their savings will decline over time. However, if inflation is low or stable, households may be more inclined to save as their savings will retain its purchasing power.",
+            "Employment security – if a household has a stable and long-term job (e.g. permanent contracts), it may feel comfortable spending more and saving less. However, workers in temporary contracts, self-employment, or more volatile industries may save more as a financial safety net in case of job loss.",
+            "Economic outlook / consumer confidence – if households feel more optimistic about the economy, they may save less and spend more. If uncertainty is high (e.g. due to a recession), households may increase their precautionary savings.",
+            "Government policies / taxation – tax incentives for saving (e.g. tax relief on pension contributions) may encourage higher household savings. If households regard the rate of DIRT (Deposit Interest Retention Tax) as high, they may save less.",
+            "Levels of household debt – if a household has high levels of debt (e.g. mortgage, car loan, personal loan), it may focus on repaying debt(s) rather than saving. If debt levels are low / non-existent, households may feel they can save more.",
+            "Demographics / life stage – Younger households may save less to prioritise major expenses such as buying a home or raising children. Households near retirement may save more as they shift focus towards financial security and future planning.",
+            "Availability / reliability of social protection benefits – if households are confident that state pensions / social welfare benefits will provide for their needs, they may feel less need to save. However, if households are uncertain about the future sustainability of these supports, they may choose to save more as a precaution.",
+            "Security of savings – if households trust that their savings are safe in banks, they are more likely to save. However, if they fear banking failures / instability, they may withdraw funds and invest elsewhere or spend it."
+          ]
+        }
+      }
+    }
+  },
+  "econ-2025-hl-seca-q5-b": {
+    "pages": [
+      16
+    ],
+    "cells": {
+      "r-1": {
+        "openList": null,
+        "verbatim": "Normative Statement — All citizens in Ireland deserve free healthcare to ensure equal access to medical services."
+      },
+      "r-2": {
+        "openList": null,
+        "verbatim": "Positive Statement — If the Irish government were to raise the corporation tax rate by 3%, it would reduce foreign direct investment in the country by at least 25%."
+      }
+    }
+  },
+  "econ-2025-ol-seca-q8-i-ticks": {
+    "pages": [
+      14
+    ],
+    "cells": {
+      "r-tick": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2025-ol-seca-q9-ticks": {
+    "pages": [
+      15
+    ],
+    "cells": {
+      "r-iphone": {
+        "verbatim": "Apple iPhone 16 · Complement — The apple iPhone can be used along with the apple watch. Having one good allows you to use the other good."
+      },
+      "r-samsung": {
+        "verbatim": "Samsung Galaxy Watch 7 · Substitute — The Samsung watch would be purchased instead of the apple watch, making it a substitute."
+      }
+    }
+  },
+  "econ-2026-hl-q11-c-ii-agree": {
+    "pages": [
+      34,
+      35
+    ],
+    "cells": {
+      "r-1": {
+        "group": {
+          "claimMax": 1,
+          "perOption": 6,
+          "options": [
+            "Reduces pressure on the healthcare system / Reduces future government healthcare expenditure – the reduced cost of gym memberships would encourage greater participation in physical activity, which may reduce the incidence of lifestyle- related illnesses such as obesity and heart disease. This would ease demand for HSE services. / According to the World Health Organisation, physical inactivity costs Ireland approx. €1.5 billion annually, so increased participation in exercise may reduce future government healthcare spending.",
+            "Increases labour productivity – improved physical health of employees may reduce absenteeism and increase efficiency. This may increase output and efficiency across the Irish economy.",
+            "Supports the domestic sports and leisure industry / Encourages efficient use of spare capacity in gyms / improves access to gyms – reduced after-tax membership costs may increase demand for gyms and fitness services. This may increase employment and investment in Ireland’s fitness industry. // Gyms often have unused capacity at off-peak times. Reduced membership prices may increase the use of existing facilities without needing new government investment. This would make more efficient use of resources in the economy",
+            "Improves mental health outcomes – increased participation in exercise may reduce stress, anxiety and depression and reduce reliance on mental health services.",
+            "Encourages active ageing – tax relief may incentivise older age groups to remain physically active, which improves their mobility and independence and may reduce their need for care services and nursing home provision.",
+            "Supports national physical activity targets – the tax relief proposal would help the government meet its national physical activity targets, such as increasing participation levels under the National Sports Policy.",
+            "Corrects market failure caused by positive externalities – gym participation creates positive externalities as it benefits not only the gymgoer but also society through improved public health. As the social benefits are not reflected in the gym membership price, participation may be underprovided. Tax relief would act like a (Pigouvian) subsidy in that it reduces the cost of gym membership and encourages greater participation where positive externalities exist."
+          ]
+        }
+      }
+    }
+  },
+  "econ-2026-hl-sa-q2-b": {
+    "pages": [
+      8,
+      9
+    ],
+    "cells": {
+      "r-1": {
+        "group": {
+          "claimMax": 2,
+          "perOption": 3,
+          "options": [
+            "To increase market share – streaming companies may prioritise increasing their user base by keeping subscription prices low or by offering free ad-supported services. By attracting many users, firms can strengthen their position in the market and reduce competition, even if this limits profits in the short run.",
+            "To build brand loyalty / user retention – firms may offer discounted student plans or free versions of their service to encourage long-term use. By keeping users on their platform, streaming companies aim to reduce consumers switching to rival services i.e. Apple. They accept reduced short-term profits in return for greater long-term stability.",
+            "To invest in innovation and service quality – streaming platforms may invest heavily in personalised recommendations, new features, or exclusive content. While this increases costs and reduces short-term profits, it can improve user experience and engagement. This helps the firm to remain competitive in the long run.",
+            "To ensure long-run survival and growth – streaming companies often operate in a highly competitive market with high fixed costs. So, they may accept low profits in the short run to remain in business / grow their operations / secure their long-term future.",
+            "To discourage the entry of new firms / barrier to entry / limit pricing – streaming companies may keep subscription prices low, even if profits are reduced. This is to make the market less attractive to potential new competitors. By doing so, firms aim to protect their position and future profits.",
+            "To prevent government intervention – a firm focused only on profit maximisation may take actions that could increase the risk of government intervention. To avoid this government intervention, the business may choose to balance profit maximisation with compliance and responsible business practices.",
+            "To uphold ethical and social responsibility – a steaming company may avoid extreme profit maximisation to uphold ethical business practices and maintain a positive public image. This may lead to steady long-term sales rather than short-term spikes in profits."
+          ]
+        }
+      }
+    }
+  },
+  "econ-2026-hl-sa-q3-a-disagree": {
+    "pages": [
+      10,
+      11
+    ],
+    "cells": {
+      "r-1": {
+        "group": {
+          "claimMax": 1,
+          "perOption": 6,
+          "options": [
+            "Opportunity cost of government spending – subsidising public transport for All- Ireland finals would require public funds that could instead be used for essential services such as healthcare, housing, education etc. These areas may deliver greater long-term economic and social benefits. This means the subsidy may not represent the most efficient use of scarce government resources.",
+            "Regressive use of taxpayers’ money – attendance at All-Ireland finals involves high ticket prices and associated costs, which are more easily afforded by higher-income households. Subsidising public transport may therefore disproportionately benefit supporters who can already afford to attend, while being funded from general tax revenue paid by all citizens.",
+            "Unequal benefit for taxpayers – not all counties reach All-Ireland finals regularly, which means many taxpayers would never benefit from the subsidy. As it is funded through general taxation, some taxpayers would be paying for a policy that gives them little or no direct benefit.",
+            "Unnecessary subsidy / Deadweight loss – subsidising public transport may benefit many supporters who would have travelled to the match anyway, even without the subsidy. This means government spending does not significantly change behaviour and results in a deadweight loss, where public funds are spent without creating any additional economic benefit.",
+            "Capacity constraints and overcrowding – public transport services may struggle to meet the sharp increase in demand on match days. Without sufficient additional capacity, subsidies could lead to overcrowding / reduced service quality / inconvenience for regular commuters who rely on public transport for work or essential travel.",
+            "Limited impact on overall attendance decisions – travel costs may represent only a small proportion of the total cost of attending an All-Ireland final when ticket prices, accommodation and food are considered. As a result, subsidised transport may have little effect on actual attendances, which would reduce the effectiveness of the policy.",
+            "It sets a risky precedent – subsidising transport for major sporting events could create pressure for similar subsidies to be paid for concerts, festivals or other large events. This may make it difficult for the government to apply a consistent / economically sustainable public transport subsidy policy.",
+            "Lack of fairness across sports – taxpayers would fund transport subsidies for one sporting event, while supporters of other sports would not receive similar support. This may raise concerns about the fair use of public funds."
+          ]
+        }
+      }
+    }
+  },
+  "econ-2026-ol-sa-q10-i": {
+    "pages": [
+      15
+    ],
+    "cells": {
+      "r-highest": {
+        "openList": null
+      },
+      "r-lowest": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2026-ol-sa-q4-a": {
+    "pages": [
+      9
+    ],
+    "cells": {
+      "r-tick": {
+        "openList": null
+      }
+    }
+  },
+  "econ-2026-ol-sa-q7": {
+    "pages": [
+      12
+    ],
+    "cells": {
+      "r-b": {
+        "openList": null
+      },
+      "r-c": {
+        "openList": null
+      },
+      "r-d": {
+        "openList": null
+      }
+    }
+  }
+}

@@ -9,6 +9,7 @@ import { CARDS as ORDINARY } from '../components/MarkBank/cards/business/ordinar
 import { cardsForTopic } from '../components/MarkBank/deck';
 import authored from '../scripts/markbank/authored/business.json';
 import printedKeys from '../scripts/markbank/authored/business-printed-keys.json';
+import printedResponses from '../scripts/markbank/authored/business-printed-responses.json';
 import supplement from '../components/MarkBank/cards/business/rubric-authored.json';
 import routePools from '../components/MarkBank/cards/business/route-pools.json';
 import selectionReviews from '../scripts/markbank/authored/business-selection-reviews.json';
@@ -27,7 +28,7 @@ vi.mock('../components/PaperTrail/vaultDocs', () => ({
 const cards = [...HIGHER, ...ORDINARY];
 // The printed answers replace the short key formerly repeated in the guidance.
 const publishedKey = ({ id, rubric }: SecRubricCard & { rubric: BusinessRubric }) =>
-  Object.hasOwn(printedKeys, id)
+  Object.hasOwn(printedKeys, id) || Object.hasOwn(printedResponses, id)
     ? [...rubric.guidance, rubric.expected!.items.map(item => item.text).join(' | ')].join(' ')
     : rubric.guidance.join(' ');
 // The rubric union also holds systems with no scheme file or guidance list, so
@@ -2714,7 +2715,7 @@ describe('Business 2016 Ordinary full paper', () => {
     expect(cohort).toHaveLength(15);
     for (let q = 1; q <= 15; q++) expect(cohort.filter(card => qOf(card) === String(q)).map(card => card.totalMarks), String(q)).toEqual([10]);
     for (const [q, stepList, key] of [
-      [2, [0, 4, 7, 10], 'email, letter, memo'], [4, [0, 5, 10], 'Labour and Enterprise'], [6, [0, 4, 7, 10], '(i) Planning (ii) Organising (iii) Controlling'],
+      [2, [0, 4, 7, 10], 'Email | Letter | Memo/Memorandum'], [4, [0, 5, 10], 'Labour and Enterprise'], [6, [0, 4, 7, 10], '(i) Planning (ii) Organising (iii) Controlling'],
       [8, [0, 5, 10], 'Race or colour'], [10, [0, 2, 4, 6, 8, 10], 'TRUE; FALSE; TRUE; TRUE; TRUE'], [12, [0, 5, 10], 'Common Fisheries Policy'],
       [14, [0, 3, 6, 8, 10], 'Stage 1 — Launch/Introduction | Stage 2 — Growth | Stage 3 — Maturity | Stage 5 — Decline'], [15, [0, 2, 4, 6, 8, 10], '1 — B | 2 — D | 3 — F | 4 — C | 5 — A'],
     ] as const) {
