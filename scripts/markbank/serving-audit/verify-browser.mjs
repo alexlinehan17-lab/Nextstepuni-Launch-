@@ -10,8 +10,8 @@ import { pathToFileURL } from 'node:url';
 const { chromium } = await import(pathToFileURL(process.env.PLAYWRIGHT_MODULE_PATH).href);
 const destination = resolve(process.env.SERVING_BROWSER_OUTPUT);
 const inventory = JSON.parse(await readFile(resolve(destination, 'source.json'), 'utf8'));
-// The inventory still accounts for every written part. The two practice
-// counters exclude only parts filed solely in the Former syllabus group.
+// The historical inventory calls every part without playable audio written.
+// Check it in full before deriving the two current practice counters.
 async function currentWrittenCount(deck) {
   const model = JSON.parse(await readFile(resolve('data/atlasModel', deck.subjectId + '.json'), 'utf8'));
   const former = new Set(model.groups.filter(group => group.id === 'former').flatMap(group => group.topics));
@@ -25,7 +25,10 @@ async function currentWrittenCount(deck) {
   }
   const written = deck.cards.filter(card => !card.audio);
   assert.equal(written.length, deck.writtenCount, deck.subjectId + '/' + deck.level + ' full written inventory');
-  return written.filter(card => !archived.has(card.id)).length;
+  const unavailable = new Set(deck.unpublishedRecordingIds);
+  assert.equal(written.filter(card => unavailable.has(card.id)).length, deck.unpublishedRecordingIds.length,
+    deck.subjectId + '/' + deck.level + ' each unavailable recording belongs to one non-audio part');
+  return written.filter(card => !archived.has(card.id) && !unavailable.has(card.id)).length;
 }
 
 const server = spawn(process.execPath, ['node_modules/vite/bin/vite.js', '--host', '127.0.0.1', '--port', '5271', '--strictPort'], { stdio: ['ignore', 'pipe', 'pipe'] });
