@@ -15,7 +15,7 @@
 
 import { getLinkParam, linkGeneration } from '../../utils/inPlaceLink';
 import { atlasArchives, hasPreviousTopic, modelTopicsForQuestion, sectionsInTopic } from './atlasModel';
-import { questionsForTopics, topicsForSubject } from './topics';
+import { logicalQuestionIdentity, questionsForTopics, topicsForSubject, type TopicSibling } from './topics';
 
 export interface VaultLocation {
   subjectId: string;
@@ -105,6 +105,23 @@ export function initialVaultFocus(): VaultFocus | null {
     ...(n ? { n } : {}),
     ...(fileid ? { fileid } : {}),
   };
+}
+
+/** One edition per printed question, newest first: the preferred language where it exists, the other
+ *  edition otherwise (the topic page's own order). */
+export function oneEditionNewestFirst(editions: TopicSibling[], langPref: 'ev' | 'iv', focus?: VaultFocus | null) {
+  const byQ = new Map<string, TopicSibling>();
+  for (const q of editions) {
+    const key = logicalQuestionIdentity(q);
+    const cur = byQ.get(key);
+    // A bilingual source booklet (e.g. Classical Studies Paper X) can
+    // share both question number and language with the main paper.
+    // Honour the linked file for that question while the language matches.
+    const linked = focus?.fileid === q.fileid && focus.year === q.year
+      && focus.level === q.level && focus.n === q.n;
+    if (!cur || (q.lang === langPref && (cur.lang !== langPref || linked))) byQ.set(key, q);
+  }
+  return [...byQ.values()].sort((a, b) => b.year - a.year || a.level.localeCompare(b.level) || a.n.localeCompare(b.n, undefined, { numeric: true }));
 }
 
 /** Put the linked question first without hiding the rest of the topic. Older

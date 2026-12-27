@@ -17,7 +17,7 @@ import { usePulse } from '../../hooks/usePulse';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowLeft, ChevronRight, Ellipsis } from 'lucide-react';
 import { atlasArchives, atlasCourseId } from './atlasModel';
-import { categoryOf, countTopicQuestions, logicalQuestionIdentity, siblingsFor, subjectAtlasStats, taggedYearsForSubject, topicLabel, topicsForSubject, topicYearSets, type SubjectTopic, type TopicSibling } from './topics';
+import { categoryOf, countTopicQuestions, siblingsFor, subjectAtlasStats, taggedYearsForSubject, topicLabel, topicsForSubject, topicYearSets, type SubjectTopic, type TopicSibling } from './topics';
 import { addCard, hasCard, removeCard } from './reviewStore';
 import { masteryForSubject, type TopicMastery } from './topicMastery';
 import { downloadPack } from './revisionPack';
@@ -35,7 +35,7 @@ import { PaperSubjectArtwork } from './PaperSubjects';
 import './atlas.css';
 import { releaseVaultPdfs } from './vaultDocs';
 import { getLinkParam } from '../../utils/inPlaceLink';
-import { buildVaultLink, consumeInitialVaultLocation, initialVaultFocus, prioritiseVaultFocus, topicForVaultFocus } from './vaultDeepLink';
+import { buildVaultLink, consumeInitialVaultLocation, initialVaultFocus, oneEditionNewestFirst, prioritiseVaultFocus, topicForVaultFocus } from './vaultDeepLink';
 import { examTopicTaxonomyFor } from '../../data/examTopics/registry';
 import { isListeningSection, sectionsInTopic, paperSections, hasPreviousTopic, isModelLoaded, isModelSubject, loadAtlasModel } from './atlasModel';
 import { defaultOrder, LEVEL_WORD, ORDER_WORD, topicMap, type TopicOrder } from './topicMap';
@@ -53,18 +53,6 @@ const YearMarks: React.FC<{ years: number[]; asked: Set<number>; label: string; 
     {years.map(y => <i key={y} className={asked.has(y) ? 'on' : undefined} />)}
   </span>
 );
-/** One edition per printed question, newest first: the preferred language where it exists, the other
- *  edition otherwise (the topic page's own order). */
-const oneEditionNewestFirst = (editions: TopicSibling[], langPref: 'ev' | 'iv') => {
-  const byQ = new Map<string, TopicSibling>();
-  for (const q of editions) {
-    const key = logicalQuestionIdentity(q);
-    const cur = byQ.get(key);
-    if (!cur || (cur.lang !== langPref && q.lang === langPref)) byQ.set(key, q);
-  }
-  return [...byQ.values()].sort((a, b) => b.year - a.year || a.level.localeCompare(b.level) || a.n.localeCompare(b.n, undefined, { numeric: true }));
-};
-
 /** The laptop panel's picture: the newest question on the topic that can show as the printed paper,
  *  drawn by the topic page's own card (picture only), trying the newest first. No picture: the fallback. */
 const NewestPicture: React.FC<{ candidates: TopicSibling[]; fallback: React.ReactNode }> = ({ candidates, fallback }) => {
@@ -326,7 +314,7 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
   // One edition per printed question: the preferred language where it exists,
   // the other edition otherwise (an Irish-only sitting still shows under
   // English, marked as Gaeilge on the card).
-  const questions = useMemo(() => oneEditionNewestFirst(allEditions, langPref), [allEditions, langPref]);
+  const questions = useMemo(() => oneEditionNewestFirst(allEditions, langPref, linkedFocus), [allEditions, langPref, linkedFocus]);
 
   if (modelPending) {
     return <div className="w-full max-w-2xl mx-auto pb-12"><p role="status" className="text-[13px] py-6" style={{ color: '#7a7068' }}>Loading this subject’s topics…</p></div>;
