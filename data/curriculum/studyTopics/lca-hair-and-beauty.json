@@ -1,0 +1,54 @@
+{
+  "subjectId": "lca-hair-and-beauty",
+  "specificationId": "lca-hair-and-beauty:legacy-current",
+  "document": "Leaving Certificate Applied Hair and Beauty",
+  "source": "https://curriculumonline.ie/getmedia/9a71cdc1-0b87-46a1-93d7-6bec9b7c9d23/Hair-Beauty.pdf",
+  "date": "2000-09-27",
+  "fileSha256": "1c8112fd300b90b79d92e8f4bc37ec7e1fa9e161af732f55afe25ed9068cfc24",
+  "firstExamYear": 2027,
+  "levels": [
+    "common"
+  ],
+  "groups": [
+    {
+      "id": "lca-hair-and-beauty-group-1",
+      "title": "NUMBER AND SEQUENCE OF MODULES",
+      "pdfPage": 8,
+      "page": 4,
+      "topics": [
+        {
+          "id": "lca-hair-and-beauty-0-0",
+          "code": "1",
+          "title": "Salon and Customer Care",
+          "pdfPage": 8,
+          "page": 4,
+          "printed": "Module 1 Salon and Customer Care"
+        },
+        {
+          "id": "lca-hair-and-beauty-1-0",
+          "code": "2",
+          "title": "Haircare",
+          "pdfPage": 8,
+          "page": 4,
+          "printed": "Module 2 Haircare"
+        },
+        {
+          "id": "lca-hair-and-beauty-2-0",
+          "code": "3",
+          "title": "Beautycare",
+          "pdfPage": 8,
+          "page": 4,
+          "printed": "Module 3 Beautycare"
+        },
+        {
+          "id": "lca-hair-and-beauty-3-0",
+          "code": "4",
+          "title": "Bodycare",
+          "pdfPage": 8,
+          "page": 4,
+          "printed": "Module 4 Bodycare"
+        }
+      ]
+    }
+  ]
+}

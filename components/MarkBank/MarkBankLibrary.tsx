@@ -29,7 +29,7 @@
  */
 
 import { askRecord, isCurrentCard, isFormerTopic, paperSections } from '../PaperTrail/atlasModel';
-import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { Bookmark, ChevronDown } from 'lucide-react';
 import SubjectAvatar from '../SubjectAvatar';
 import { Button, Glyph, TextButton } from '../ui/Button';
@@ -43,7 +43,7 @@ import { useBackStep } from '../../contexts/NavigationContext';
 import { useToolBar } from '../launchpad/toolBar';
 import { getSubjectStarCrew } from '../../data/subjectStarCrew';
 import { markBankCurriculumMenu, menuTopicIds } from './curriculumMenu';
-import { JUNIOR_SUBJECTS, SUBJECTS, LEVEL_LABEL, levelsFor, type Level, type MarkBankSubject } from './deck';
+import { JUNIOR_SUBJECTS, SUBJECTS, LEVEL_LABEL, hasPapersOnly, levelsFor, type Level, type MarkBankSubject } from './deck';
 import { JUNIOR_LISTENING_TO_COME } from './juniorRelease';
 import { completeListeningExercises, resolveSessionQueue, sessionExerciseCount } from './sessionPlanning';
 import { planSession } from './scheduler';
@@ -127,8 +127,10 @@ interface Props {
 
 /** The starting-point check's door on the subject home (off: the approved boards have none). */
 const SHOW_STARTING_POINT_DOOR = false;
+const AppliedTopics = lazy(() => import('./AppliedTopics'));
 
 export default function MarkBankLibrary({examDate,subjectId,level,cards:availableCards,paperSection,onPaperSectionChange,state,now,chooseSubject,chooseLevel,canSelectSubject,onStart,onStartingPoint,busy,ready,loading,error,onRetry,online,listeningCount=0,onOpenListeningStudio,pages:heldPages,onPagesChange,mySubjectIds,savedIds,subjects=SUBJECTS}:Props){
+  const papersOnly = hasPapersOnly(subjectId, level);
   const base = subjects.find(item => item.id === subjectId) ?? subjects[0];
   const wide = useWide();
   const [picked, setPicked] = useState<{ subject: string; level: Level; name: string }>();
@@ -143,6 +145,10 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards:availabl
   </div>;
   const menu = useMemo(() => markBankCurriculumMenu(subjectId, level, examDate, cards), [subjectId, level, examDate, cards]);
   const strands = menu.strands;
+  // Retain the course's section prefix when dropping it would make two rows indistinguishable.
+  const strandName = (strand: (typeof strands)[number]) =>
+    strand.label && strands.some(other => other.id !== strand.id && other.title === strand.title)
+      ? strand.label + ': ' + strand.title : unitTitle(strand.title);
   const cardsByTopic = useMemo(() => {
     const grouped = new Map<string, SecCard[]>();
     for (const card of cards) for (const id of menuTopicIds(card, menu)) { const list = grouped.get(id) ?? []; list.push(card); grouped.set(id, list); }
@@ -203,10 +209,11 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards:availabl
 
   // The bar names the page: the library on the subject home, the subject inside it.
   useToolBar(page.at === 'home'
-    ? { over: 'The practice library', title: 'Mark Bank', search: { label: 'Search topics', onPress: openSearch } }
+    ? { over: 'The practice library', title: 'Mark Bank', search: papersOnly ? undefined : { label: 'Search topics', onPress: openSearch } }
     : { over: 'Mark Bank', title: base.title });
 
   useEffect(() => {
+    if (papersOnly) return;
     const handler = (event: KeyboardEvent) => { if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') { event.preventDefault(); openSearch(); } };
     window.addEventListener('keydown', handler);
     return () => window.removeEventListener('keydown', handler);
@@ -297,7 +304,7 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards:availabl
   const subjectButton = (
     <div className="mb-subject-slot" ref={subjectButtonRef}>
       <SubjectButton wide={wide} subject={base.title} subjectId={subjectId} level={level}
-        meta={`${LEVEL_LABEL[level]} level${settled ? ` · ${plural(current.length, 'question')}` : ''}`}
+        meta={papersOnly ? 'Common level · LCA' : `${LEVEL_LABEL[level]} level${settled ? ` · ${plural(current.length, 'question')}` : ''}`}
         levels={levelOptions} subjects={pickerSubjects} mine={Boolean(mySubjectIds?.length)}
         onSubject={pickSubject} onLevel={pickLevel} />
     </div>
@@ -309,7 +316,7 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards:availabl
           onPress={() => push({ at: 'strand', strandId: strands[0].id, topicId: wide ? firstAvailable(strands[0].topics) : undefined })} />
       ); })()}</List>
     : <List label="All topics">{strands.map((strand, index) => { const s = strandStats(strand); return (
-        <Row key={strand.id} lead={serial(index + 1)} title={unitTitle(strand.title)} progress={s.count ? s.tried / s.count : 0}
+        <Row key={strand.id} lead={serial(index + 1)} title={strandName(strand)} progress={s.count ? s.tried / s.count : 0}
           meta={`${plural(strand.topics.length, 'topic')} · ${s.tried ? `${s.tried.toLocaleString()} of ${s.count.toLocaleString()} tried` : `${plural(s.count, 'question')}, none tried yet`}`}
           onPress={() => push({ at: 'strand', strandId: strand.id, topicId: wide ? firstAvailable(strand.topics) : undefined })} />
       ); })}</List>;
@@ -410,6 +417,12 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards:availabl
   let body: ReactNode;
   if (failed) {
     body = <div className="mb-page">{subjectButton}<div className="mb-sec"><ErrorState sentence="The questions could not be loaded." onRetry={onRetry} /></div></div>;
+  } else if (papersOnly) {
+    const pending = <div className="mb-page">{subjectRow}{subjectButton}<LoadingShape label="Loading paper questions" rows={4} immediate /></div>;
+    body = !settled ? pending :
+      <Suspense fallback={pending}>
+        <AppliedTopics subjectId={subjectId} wide={wide} strands={strands} subjectPicker={<>{subjectRow}{subjectButton}</>} />
+      </Suspense>;
   } else if (page.at === 'home' || !settled) {
     const now_ = now();
     const left = (
@@ -445,7 +458,7 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards:availabl
   } else if (page.at === 'search') {
     const query = searchQuery; const setQuery = setSearchQuery;
     const needle = query.trim().toLowerCase();
-    const results = needle ? shownTopics(allTopics.filter(topic => `${topic.title} ${topic.strand.title}`.toLowerCase().includes(needle))) : [];
+    const results = needle ? shownTopics(allTopics.filter(topic => `${topic.title} ${strandName(topic.strand)}`.toLowerCase().includes(needle))) : [];
     body = <div className="mb-page">
       <div className="mb-search">
         <SearchField label="Search topics" placeholder={`Search ${base.title.toLowerCase()} topics…`} value={query} autoFocus
@@ -454,7 +467,7 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards:availabl
       </div>
       {needle && results.length > 0 && <section className="mb-sec" aria-label={`Results for “${query}”`}>
         <p className="t-meta">{plural(results.length, 'matching topic')}</p>
-        <List label="Matching topics">{results.map(topic => topicRow(topic, { meta: strands.length > 1 ? unitTitle(topic.strand.title) : undefined }))}</List>
+        <List label="Matching topics">{results.map(topic => topicRow(topic, { meta: strands.length > 1 ? strandName(topic.strand) : undefined }))}</List>
       </section>}
       {needle && !results.length && <div className="mb-sec mb-empty"><h2 className="t-heading">No topics found.</h2><p className="t-sub">Try a different phrase or show every topic.</p><Button onClick={() => { setQuery(''); setAvailableOnly(false); }}>Reset filters</Button></div>}
     </div>;
@@ -521,7 +534,7 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards:availabl
     }
   }
 
-  return <main className="mb-library" aria-busy={busy || loading} data-page={page.at}>
+  return <main className="mb-library" data-applied={subjectId.startsWith('lca-') || undefined} aria-busy={busy || loading} data-page={page.at}>
     {loading && <p className="sr-only" role="status">Loading this question bank…</p>}
     {body}
   </main>;

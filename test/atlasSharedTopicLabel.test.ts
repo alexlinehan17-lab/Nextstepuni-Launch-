@@ -18,10 +18,13 @@ describe('shared topic lists and actual examination levels', () => {
     expect(atlasHeadingGroups('japanese')?.map(group => group.label)).toEqual(labels);
   });
 
-  it('keeps Common Level for the actual Link Modules Common examination', () => {
+  it('uses both official modules for the Link Modules Common examination', () => {
     const topics = topicsForSubject('link-modules').map(topic => topic.subtopicId);
-    expect(topics.length).toBeGreaterThan(0);
-    expect(strandsFor('link-modules', topics).map(group => group.name)).toEqual(['Common Level']);
-    expect(modelHeadingGroups('lcvp', 'common').map(group => group.label)).toEqual(['Common Level']);
+    const labels = ['Preparation for the World of Work', 'Enterprise Education'];
+    const groups = modelHeadingGroups('lcvp', 'common');
+    expect(groups.flatMap(g => g.topics).map(t => t.id).sort()).toEqual([...topics].sort());
+    expect(topics).toHaveLength(8);
+    expect(strandsFor('link-modules', topics).map(group => group.name)).toEqual(labels);
+    expect(groups.map(group => group.label)).toEqual(labels);
   });
 });

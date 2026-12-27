@@ -1,0 +1,102 @@
+{
+  "subjectId": "lca-information-and-communication-tech",
+  "specificationId": "lca-information-and-communication-tech:legacy-current",
+  "document": "Leaving Certificate Applied Information and Communication Technology - Specialism",
+  "source": "https://curriculumonline.ie/getmedia/9f55199a-e53d-4148-9787-a08b297f6803/LCA-ICT-SPECIALISM.pdf",
+  "date": "2020-09-10",
+  "fileSha256": "42dce1d3b2faf66b7ad1c9fd1f63b6c0d7dd8b981f5478e0995bc70626f4daa1",
+  "firstExamYear": 2027,
+  "levels": [
+    "common"
+  ],
+  "groups": [
+    {
+      "id": "lca-information-and-communication-tech-group-1",
+      "title": "Number and sequence of modules",
+      "pdfPage": 11,
+      "page": 11,
+      "topics": [
+        {
+          "id": "lca-information-and-communication-tech-1-0",
+          "code": "1",
+          "title": "Word processing",
+          "pdfPage": 11,
+          "page": 11,
+          "printed": "Module 1: Word processing"
+        },
+        {
+          "id": "lca-information-and-communication-tech-presentation",
+          "code": "2",
+          "title": "The presentation of ideas",
+          "pdfPage": 11,
+          "page": 11,
+          "printed": "Module 2: The presentation of ideas"
+        },
+        {
+          "id": "lca-information-and-communication-tech-2-0",
+          "code": "3",
+          "title": "Spreadsheets",
+          "pdfPage": 11,
+          "page": 11,
+          "printed": "Module 3: Spreadsheets"
+        },
+        {
+          "id": "lca-information-and-communication-tech-5-0",
+          "code": "4",
+          "title": "The internet and digital literacy",
+          "pdfPage": 11,
+          "page": 11,
+          "printed": "Module 4: The internet and digital literacy"
+        }
+      ]
+    },
+    {
+      "id": "lca-information-and-communication-tech-group-2",
+      "title": "Assessment guidelines",
+      "pdfPage": 43,
+      "page": 43,
+      "topics": [
+        {
+          "id": "lca-information-and-communication-tech-0-0",
+          "code": "",
+          "title": "General theory",
+          "pdfPage": 43,
+          "page": 43,
+          "printed": "General theory"
+        }
+      ]
+    }
+  ],
+  "former": {
+    "document": "Leaving Certificate Applied Information and Communication Technology",
+    "source": "https://curriculumonline.ie/getmedia/38ec5fa5-bda1-4793-8382-f38452b72bb7/ICT-Specialism.pdf",
+    "date": "2000-09-27",
+    "fileSha256": "e8859d2a5cd8605e2f90a89217d95dadb41f2537107132bc047537116042b3ca",
+    "topics": [
+      {
+        "id": "former-lca-information-and-communication-tech-3-0",
+        "code": "2",
+        "title": "Databases",
+        "pdfPage": 9,
+        "page": 5,
+        "printed": "Module 2: Databases"
+      },
+      {
+        "id": "former-lca-information-and-communication-tech-4-0",
+        "code": "4",
+        "title": "Desktop Publishing",
+        "pdfPage": 9,
+        "page": 5,
+        "printed": "Module 4: Desktop Publishing"
+      },
+      {
+        "id": "former-lca-information-and-communication-tech-6-0",
+        "code": "6",
+        "title": "Text Entry",
+        "pdfPage": 9,
+        "page": 5,
+        "printed": "Module 6: Text Entry"
+      }
+    ]
+  }
+}

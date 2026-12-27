@@ -14,6 +14,7 @@ import SessionScreen, { suggestRubricGrade } from '../components/MarkBank/Sessio
 import { vaultPdf } from '../components/PaperTrail/vaultDocs';
 import { PHYSICAL_EDUCATION_TASKS, fullPaperQuestionFor } from '../components/PaperTrail/physicalEducationTasks';
 import { questionsForTopics, siblingsFor, topicsForSubject, subjectAtlasStats } from '../components/PaperTrail/topics';
+import { askRecord, loadAtlasModel } from '../components/PaperTrail/atlasModel';
 import { findCanonicalTopic, resolveCurriculumSpecification } from '../curriculumRegistry';
 import { examTopicDefinition } from '../data/examTopics/registry';
 import VaultQuestionCard from '../components/PaperTrail/VaultQuestionCard';
@@ -404,7 +405,8 @@ describe('Physical Education independent paper review', () => {
     }
   });
 
-  it('gives every reviewed Mark Bank card an Atlas task with the same canonical topic and specification', () => {
+  it('gives every reviewed Mark Bank card an Atlas task with the same canonical topic and specification', async () => {
+    await loadAtlasModel('physical-education');
     const atlas=questionsForTopics('physical-education',null);
     const anchors = new Map<string, string[]>();
     expect(PHYSICAL_EDUCATION_TASKS).toHaveLength(REVIEWED_CARDS.length);
@@ -420,9 +422,12 @@ describe('Physical Education independent paper review', () => {
       expect(task.totalMarks).toBe(card.totalMarks);
       // A deferred sitting's task is numbered as June's: its question is the one on its own paper (file id).
       expect(atlas.filter(q => q.year===task.year && q.level===task.level && q.n===task.n && q.fileid===task.fileid)).toHaveLength(1);
-      for (const topic of task.examTopicIds) {
-        expect(examTopicDefinition(topic)).toBeDefined();
-        expect(siblingsFor('physical-education',topic).some(q => q.year===task.year && q.level===task.level && q.n===task.n && q.fileid===task.fileid)).toBe(true);
+      for (const topic of task.examTopicIds) expect(examTopicDefinition(topic)).toBeDefined();
+      const ask = askRecord(task.cardId)!;
+      expect([ask.year, ask.level, ask.fileid, ask.n]).toEqual([task.year, task.level, task.fileid, task.n]);
+      expect(ask.topics.length).toBeGreaterThan(0);
+      for (const { id } of ask.topics) {
+        expect(siblingsFor('physical-education',id).some(q => q.year===task.year && q.level===task.level && q.n===task.n && q.fileid===task.fileid)).toBe(true);
       }
       expect(questionsForTopics('physical-education',[card.topicId]).some(q => q.year===task.year && q.level===task.level && q.n===task.n)).toBe(true);
       expect(fullPaperQuestionFor(task)).toBe(task.parentQuestion);
@@ -443,8 +448,13 @@ describe('Physical Education independent paper review', () => {
     expect(atlas.filter(q => q.year===2021 && q.level==='ordinary')).toHaveLength(59);
     expect(subjectAtlasStats('physical-education').questions).toBe(atlas.length);
     const biomech='physical-education-higher-1-learning-and-improving-skill-technique-biomechanics';
-    expect(siblingsFor('physical-education',biomech).some(q => q.year===2021 && q.n==='14(a)')).toBe(false);
-    expect(topicsForSubject('physical-education').find(topic => topic.subtopicId===biomech)?.count).toBe(questionsForTopics('physical-education',[biomech]).length);
+    // The superseded selection still opens its saved tasks. New practice uses the corrected filing.
+    const includes14a = (id: string) => siblingsFor('physical-education', id)
+      .some(q => q.level === 'higher' && q.year === 2021 && q.n === '14(a)');
+    expect(includes14a(biomech)).toBe(true);
+    expect(includes14a('pe-hl-topic-1')).toBe(false);
+    expect(includes14a('physical-education-higher-4-planning-for-optimum-performance')).toBe(true);
+    expect(topicsForSubject('physical-education').find(topic => topic.subtopicId==='pe-hl-topic-1')?.count).toBe(questionsForTopics('physical-education',['pe-hl-topic-1']).length);
   });
 
   it('renders the shared task in Atlas without exposing its marking scheme before reveal', async () => {

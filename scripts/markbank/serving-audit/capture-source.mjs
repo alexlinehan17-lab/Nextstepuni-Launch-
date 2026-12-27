@@ -29,13 +29,17 @@ try {
         // registration path. The route test separately exercises Vite loading.
         registerAtlasModelFile(JSON.parse(await readFile('data/atlasModel/' + subjectId + '.json', 'utf8')));
         const written = cards.filter(c => !c.audioMaterial);
+        // Keep the full non-audio inventory for release provenance. A printed
+        // listening task without its recording cannot be practised as writing.
+        const unpublishedRecordingIds = written.filter(c => c.sourceMaterial?.recordingUnpublished ||
+          c.additionalSourceMaterials?.some(source => source.recordingUnpublished)).map(c => c.id);
         const menu = markBankCurriculumMenu(subjectId, level, '2027-06-09', written);
         const topics = new Set(menu.strands.flatMap(g => g.topics.map(t => t.id)));
         const sittings = listeningSittings(cards);
         const studio = new Set(sittings.flatMap(s => s.sections.flatMap(section => section.cards.map(c => c.id))));
         decks.push({ subjectId, level, title: [...SUBJECTS, ...JUNIOR_SUBJECTS].find(s => s.id === subjectId).title,
           advertisedCount: deckSize(subjectId, level), loadedCount: cards.length,
-          writtenCount: written.length, listeningCount: cards.length - written.length,
+          writtenCount: written.length, listeningCount: cards.length - written.length, unpublishedRecordingIds,
           fallbackMenu: !menu.model,
           routeHashes: {
             // Approved Maths nests these exact headings under Paper 1/2.

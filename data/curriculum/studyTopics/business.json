@@ -1,0 +1,609 @@
+{
+  "subjectId": "business",
+  "specificationId": "business:2027",
+  "document": "Curriculum Specification for Leaving Certificate Business",
+  "source": "https://curriculumonline.ie/getmedia/e81ccca9-fdf5-42e9-a291-52e9549820c9/SC-Business-Spec-ENG.pdf",
+  "date": "2024-08-28",
+  "fileSha256": "ff26f040d645945378c1c88e732ad2880dc0ce711ff6aff236b08c133c6f9ea6",
+  "firstExamYear": 2027,
+  "levels": [
+    "higher",
+    "ordinary"
+  ],
+  "groups": [
+    {
+      "id": "business-higher-su",
+      "title": "Unifying Strand: Investigating Business",
+      "page": 13,
+      "pdfPage": 14,
+      "topics": [
+        {
+          "id": "business-higher-new-course-u1",
+          "code": "U1",
+          "title": "Developing questions to research",
+          "page": 13,
+          "pdfPage": 14,
+          "printed": "U1. Developing questions to research"
+        },
+        {
+          "id": "business-higher-new-course-u2",
+          "code": "U2",
+          "title": "Managing information",
+          "page": 13,
+          "pdfPage": 14,
+          "printed": "U2 Managing information"
+        },
+        {
+          "id": "business-higher-new-course-u3",
+          "code": "U3",
+          "title": "Project planning",
+          "page": 14,
+          "pdfPage": 15,
+          "printed": "U3 Project planning"
+        },
+        {
+          "id": "business-higher-new-course-u4",
+          "code": "U4",
+          "title": "Analysing and evaluating information",
+          "page": 14,
+          "pdfPage": 15,
+          "printed": "U4 Analysing and evaluating information"
+        },
+        {
+          "id": "business-higher-new-course-u5-presenting-findings-and-perspectives",
+          "code": "U5",
+          "title": "Presenting findings and perspectives",
+          "page": 14,
+          "pdfPage": 15,
+          "printed": "U5 Presenting findings and perspectives"
+        },
+        {
+          "id": "business-higher-new-course-u6",
+          "code": "U6",
+          "title": "Acknowledging sources",
+          "page": 14,
+          "pdfPage": 15,
+          "printed": "U6 Acknowledging sources"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "business-higher-s1",
+      "title": "Strand 1: Exploring the Business Environment",
+      "page": 15,
+      "pdfPage": 16,
+      "topics": [
+        {
+          "id": "business-higher-new-course-11-key-stakeholders-in-business",
+          "code": "1",
+          "title": "Key stakeholders in business",
+          "page": 15,
+          "pdfPage": 16,
+          "printed": "1. Key stakeholders in business"
+        },
+        {
+          "id": "business-higher-new-course-12-forms-of-business-business-regulation-and-governance",
+          "code": "2",
+          "title": "Forms of business, business regulation and governance",
+          "page": 16,
+          "pdfPage": 17,
+          "printed": "2. Forms of business, business regulation and governance"
+        },
+        {
+          "id": "business-higher-new-course-13-business-and-the-economy",
+          "code": "3",
+          "title": "Business and the economy",
+          "page": 16,
+          "pdfPage": 17,
+          "printed": "3. Business and the economy"
+        },
+        {
+          "id": "business-higher-new-course-14-the-influence-of-national-and-eu-policy",
+          "code": "4",
+          "title": "The influence of national and EU policy",
+          "page": 16,
+          "pdfPage": 17,
+          "printed": "4. The influence of national and EU policy"
+        },
+        {
+          "id": "business-higher-new-course-15-irish-business-globally-and-internationally",
+          "code": "5",
+          "title": "Irish business globally and internationally",
+          "page": 17,
+          "pdfPage": 18,
+          "printed": "5. Irish business globally and internationally"
+        },
+        {
+          "id": "business-higher-new-course-16",
+          "code": "6",
+          "title": "Applying my learning",
+          "page": 18,
+          "pdfPage": 19,
+          "printed": "6. Applying my learning"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "business-higher-s2",
+      "title": "Strand 2: Understanding enterprise",
+      "page": 19,
+      "pdfPage": 20,
+      "topics": [
+        {
+          "id": "business-higher-new-course-21-enterprise-in-its-broadest-sense",
+          "code": "1",
+          "title": "Enterprise in its broadest sense",
+          "page": 19,
+          "pdfPage": 20,
+          "printed": "1. Enterprise in its broadest sense"
+        },
+        {
+          "id": "business-higher-new-course-22-idea-development",
+          "code": "2",
+          "title": "Idea development",
+          "page": 20,
+          "pdfPage": 21,
+          "printed": "2. Idea development"
+        },
+        {
+          "id": "business-higher-new-course-23-business-planning",
+          "code": "3",
+          "title": "Business planning",
+          "page": 20,
+          "pdfPage": 21,
+          "printed": "3. Business planning"
+        },
+        {
+          "id": "business-higher-new-course-24-the-target-market",
+          "code": "4",
+          "title": "The target market",
+          "page": 20,
+          "pdfPage": 21,
+          "printed": "4. The target market"
+        },
+        {
+          "id": "business-higher-new-course-25-operations-and-finance",
+          "code": "5",
+          "title": "Operations and finance",
+          "page": 21,
+          "pdfPage": 22,
+          "printed": "5. Operations and finance"
+        },
+        {
+          "id": "business-higher-new-course-26-growth-development-and-expansion",
+          "code": "6",
+          "title": "Growth, development, and expansion",
+          "page": 21,
+          "pdfPage": 22,
+          "printed": "6. Growth, development, and expansion"
+        },
+        {
+          "id": "business-higher-new-course-27-managing-risk",
+          "code": "7",
+          "title": "Managing risk",
+          "page": 22,
+          "pdfPage": 23,
+          "printed": "7. Managing risk"
+        },
+        {
+          "id": "business-higher-new-course-28",
+          "code": "8",
+          "title": "Applying my learning",
+          "page": 22,
+          "pdfPage": 23,
+          "printed": "8. Applying my learning"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "business-higher-s3",
+      "title": "Strand 3: Leading in Business",
+      "page": 23,
+      "pdfPage": 24,
+      "topics": [
+        {
+          "id": "business-higher-new-course-31-leading-and-managing-an-organisation",
+          "code": "1",
+          "title": "Leading and managing an organisation",
+          "page": 23,
+          "pdfPage": 24,
+          "printed": "1. Leading and managing an organisation"
+        },
+        {
+          "id": "business-higher-new-course-32-leading-and-managing-people",
+          "code": "2",
+          "title": "Leading and managing people",
+          "page": 24,
+          "pdfPage": 25,
+          "printed": "2. Leading and managing people"
+        },
+        {
+          "id": "business-higher-new-course-33-the-importance-of-communication",
+          "code": "3",
+          "title": "The importance of communication",
+          "page": 25,
+          "pdfPage": 26,
+          "printed": "3. The importance of communication"
+        },
+        {
+          "id": "business-higher-new-course-34-the-rationale-for-planning",
+          "code": "4",
+          "title": "The rationale for planning",
+          "page": 25,
+          "pdfPage": 26,
+          "printed": "4. The rationale for planning"
+        },
+        {
+          "id": "business-higher-new-course-35",
+          "code": "5",
+          "title": "Applying my learning",
+          "page": 26,
+          "pdfPage": 27,
+          "printed": "5. Applying my learning"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "business-higher-s4",
+      "title": "Strand 4: Being Informed and Making Informed Decisions",
+      "page": 27,
+      "pdfPage": 28,
+      "topics": [
+        {
+          "id": "business-higher-new-course-41-making-informed-decisions-as-a-consumer",
+          "code": "1",
+          "title": "Making informed decisions as a consumer",
+          "page": 27,
+          "pdfPage": 28,
+          "printed": "1. Making informed decisions as a consumer"
+        },
+        {
+          "id": "business-higher-new-course-42-making-informed-financial-decisions",
+          "code": "2",
+          "title": "Making informed financial decisions",
+          "page": 28,
+          "pdfPage": 29,
+          "printed": "2. Making informed financial decisions"
+        },
+        {
+          "id": "business-higher-new-course-43-being-an-informed-employee",
+          "code": "3",
+          "title": "Being an informed employee",
+          "page": 29,
+          "pdfPage": 30,
+          "printed": "3. Being an informed employee"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "business-ordinary-su",
+      "title": "Unifying Strand: Investigating Business",
+      "page": 13,
+      "pdfPage": 14,
+      "topics": [
+        {
+          "id": "business-ordinary-new-course-u1",
+          "code": "U1",
+          "title": "Developing questions to research",
+          "page": 13,
+          "pdfPage": 14,
+          "printed": "U1. Developing questions to research"
+        },
+        {
+          "id": "business-ordinary-new-course-u2-managing-information",
+          "code": "U2",
+          "title": "Managing information",
+          "page": 13,
+          "pdfPage": 14,
+          "printed": "U2 Managing information"
+        },
+        {
+          "id": "business-ordinary-new-course-u3-project-planning",
+          "code": "U3",
+          "title": "Project planning",
+          "page": 14,
+          "pdfPage": 15,
+          "printed": "U3 Project planning"
+        },
+        {
+          "id": "business-ordinary-new-course-u4-analysing-and-evaluating-information",
+          "code": "U4",
+          "title": "Analysing and evaluating information",
+          "page": 14,
+          "pdfPage": 15,
+          "printed": "U4 Analysing and evaluating information"
+        },
+        {
+          "id": "business-ordinary-new-course-u5-presenting-findings-and-perspectives",
+          "code": "U5",
+          "title": "Presenting findings and perspectives",
+          "page": 14,
+          "pdfPage": 15,
+          "printed": "U5 Presenting findings and perspectives"
+        },
+        {
+          "id": "business-ordinary-new-course-u6",
+          "code": "U6",
+          "title": "Acknowledging sources",
+          "page": 14,
+          "pdfPage": 15,
+          "printed": "U6 Acknowledging sources"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "business-ordinary-s1",
+      "title": "Strand 1: Exploring the Business Environment",
+      "page": 15,
+      "pdfPage": 16,
+      "topics": [
+        {
+          "id": "business-ordinary-new-course-11-key-stakeholders-in-business",
+          "code": "1",
+          "title": "Key stakeholders in business",
+          "page": 15,
+          "pdfPage": 16,
+          "printed": "1. Key stakeholders in business"
+        },
+        {
+          "id": "business-ordinary-new-course-12-forms-of-business-business-regulation-and-governance",
+          "code": "2",
+          "title": "Forms of business, business regulation and governance",
+          "page": 16,
+          "pdfPage": 17,
+          "printed": "2. Forms of business, business regulation and governance"
+        },
+        {
+          "id": "business-ordinary-new-course-13-business-and-the-economy",
+          "code": "3",
+          "title": "Business and the economy",
+          "page": 16,
+          "pdfPage": 17,
+          "printed": "3. Business and the economy"
+        },
+        {
+          "id": "business-ordinary-new-course-14-the-influence-of-national-and-eu-policy",
+          "code": "4",
+          "title": "The influence of national and EU policy",
+          "page": 16,
+          "pdfPage": 17,
+          "printed": "4. The influence of national and EU policy"
+        },
+        {
+          "id": "business-ordinary-new-course-15-irish-business-globally-and-internationally",
+          "code": "5",
+          "title": "Irish business globally and internationally",
+          "page": 17,
+          "pdfPage": 18,
+          "printed": "5. Irish business globally and internationally"
+        },
+        {
+          "id": "business-ordinary-new-course-16-applying-my-learning",
+          "code": "6",
+          "title": "Applying my learning",
+          "page": 18,
+          "pdfPage": 19,
+          "printed": "6. Applying my learning"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "business-ordinary-s2",
+      "title": "Strand 2: Understanding enterprise",
+      "page": 19,
+      "pdfPage": 20,
+      "topics": [
+        {
+          "id": "business-ordinary-new-course-21-enterprise-in-its-broadest-sense",
+          "code": "1",
+          "title": "Enterprise in its broadest sense",
+          "page": 19,
+          "pdfPage": 20,
+          "printed": "1. Enterprise in its broadest sense"
+        },
+        {
+          "id": "business-ordinary-new-course-22-idea-development",
+          "code": "2",
+          "title": "Idea development",
+          "page": 20,
+          "pdfPage": 21,
+          "printed": "2. Idea development"
+        },
+        {
+          "id": "business-ordinary-new-course-23-business-planning",
+          "code": "3",
+          "title": "Business planning",
+          "page": 20,
+          "pdfPage": 21,
+          "printed": "3. Business planning"
+        },
+        {
+          "id": "business-ordinary-new-course-24-the-target-market",
+          "code": "4",
+          "title": "The target market",
+          "page": 20,
+          "pdfPage": 21,
+          "printed": "4. The target market"
+        },
+        {
+          "id": "business-ordinary-new-course-25-operations-and-finance",
+          "code": "5",
+          "title": "Operations and finance",
+          "page": 21,
+          "pdfPage": 22,
+          "printed": "5. Operations and finance"
+        },
+        {
+          "id": "business-ordinary-new-course-26-growth-development-and-expansion",
+          "code": "6",
+          "title": "Growth, development, and expansion",
+          "page": 21,
+          "pdfPage": 22,
+          "printed": "6. Growth, development, and expansion"
+        },
+        {
+          "id": "business-ordinary-new-course-27-managing-risk",
+          "code": "7",
+          "title": "Managing risk",
+          "page": 22,
+          "pdfPage": 23,
+          "printed": "7. Managing risk"
+        },
+        {
+          "id": "business-ordinary-new-course-28-applying-my-learning",
+          "code": "8",
+          "title": "Applying my learning",
+          "page": 22,
+          "pdfPage": 23,
+          "printed": "8. Applying my learning"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "business-ordinary-s3",
+      "title": "Strand 3: Leading in Business",
+      "page": 23,
+      "pdfPage": 24,
+      "topics": [
+        {
+          "id": "business-ordinary-new-course-31-leading-and-managing-an-organisation",
+          "code": "1",
+          "title": "Leading and managing an organisation",
+          "page": 23,
+          "pdfPage": 24,
+          "printed": "1. Leading and managing an organisation"
+        },
+        {
+          "id": "business-ordinary-new-course-32-leading-and-managing-people",
+          "code": "2",
+          "title": "Leading and managing people",
+          "page": 24,
+          "pdfPage": 25,
+          "printed": "2. Leading and managing people"
+        },
+        {
+          "id": "business-ordinary-new-course-33-the-importance-of-communication",
+          "code": "3",
+          "title": "The importance of communication",
+          "page": 25,
+          "pdfPage": 26,
+          "printed": "3. The importance of communication"
+        },
+        {
+          "id": "business-ordinary-new-course-34-the-rationale-for-planning",
+          "code": "4",
+          "title": "The rationale for planning",
+          "page": 25,
+          "pdfPage": 26,
+          "printed": "4. The rationale for planning"
+        },
+        {
+          "id": "business-ordinary-new-course-35-applying-my-learning",
+          "code": "5",
+          "title": "Applying my learning",
+          "page": 26,
+          "pdfPage": 27,
+          "printed": "5. Applying my learning"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "business-ordinary-s4",
+      "title": "Strand 4: Being Informed and Making Informed Decisions",
+      "page": 27,
+      "pdfPage": 28,
+      "topics": [
+        {
+          "id": "business-ordinary-new-course-41-making-informed-decisions-as-a-consumer",
+          "code": "1",
+          "title": "Making informed decisions as a consumer",
+          "page": 27,
+          "pdfPage": 28,
+          "printed": "1. Making informed decisions as a consumer"
+        },
+        {
+          "id": "business-ordinary-new-course-42-making-informed-financial-decisions",
+          "code": "2",
+          "title": "Making informed financial decisions",
+          "page": 28,
+          "pdfPage": 29,
+          "printed": "2. Making informed financial decisions"
+        },
+        {
+          "id": "business-ordinary-new-course-43-being-an-informed-employee",
+          "code": "3",
+          "title": "Being an informed employee",
+          "page": 29,
+          "pdfPage": 30,
+          "printed": "3. Being an informed employee"
+        }
+      ],
+      "level": "ordinary"
+    }
+  ],
+  "former": {
+    "document": "Leaving Certificate Business Syllabus",
+    "source": "https://curriculumonline.ie/getmedia/fb629c5b-f6e5-4193-ad4c-faf0e3c704c9/SCSEC08_Business_syllabus_Eng.pdf",
+    "date": "2000-06-14",
+    "fileSha256": "f85a70b8f1174bf65c7bbb48ef971f322624210ccc3283db71c5f88ce63b1134",
+    "topics": [
+      {
+        "id": "former-business-a",
+        "code": "4.1",
+        "title": "Household and business manager",
+        "page": 9,
+        "pdfPage": 12,
+        "printed": "4.1 Household and business manager"
+      },
+      {
+        "id": "former-business-b",
+        "code": "4.4",
+        "title": "Monitoring the business",
+        "page": 9,
+        "pdfPage": 12,
+        "printed": "4.4 Monitoring the business"
+      },
+      {
+        "id": "former-business-c",
+        "code": "1.1",
+        "title": "People and their relationships in business",
+        "page": 4,
+        "pdfPage": 7,
+        "printed": "1.1 People and their relationships in business"
+      },
+      {
+        "id": "former-business-d",
+        "code": "6.3",
+        "title": "Community development",
+        "page": 13,
+        "pdfPage": 16,
+        "printed": "6.3 Community development"
+      },
+      {
+        "id": "former-business-e",
+        "code": "4.3",
+        "title": "Changing role of management",
+        "page": 9,
+        "pdfPage": 12,
+        "printed": "4.3 Changing role of management"
+      },
+      {
+        "id": "former-business-f",
+        "code": "3.3",
+        "title": "Management activities",
+        "page": 7,
+        "pdfPage": 10,
+        "printed": "3.3 Management activities"
+      }
+    ]
+  }
+}

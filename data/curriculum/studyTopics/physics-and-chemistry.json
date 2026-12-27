@@ -1,0 +1,311 @@
+{
+  "subjectId": "physics-and-chemistry",
+  "specificationId": "physics-and-chemistry:current",
+  "document": "Leaving Certificate Programme Physics and Chemistry",
+  "source": "https://curriculumonline.ie/getmedia/a3c83bc8-6b45-4076-bd09-5f25a07c5c98/SCSEC28_physicsChem_syllabus_eng.pdf",
+  "date": "2008-04-18",
+  "fileSha256": "a5c75f9e1a698fab0d4368e04f70a000a0d4d1ea0263eb090d509bb639831677",
+  "firstExamYear": 2010,
+  "levels": [
+    "higher",
+    "ordinary"
+  ],
+  "groups": [
+    {
+      "id": "pc-syllabus",
+      "title": "Physics and Chemistry",
+      "page": 1,
+      "pdfPage": 1,
+      "topics": [
+        {
+          "id": "pc-a",
+          "code": "1",
+          "title": "Displacement. Velocity. Acceleration.",
+          "page": 1,
+          "pdfPage": 1,
+          "printed": "Displacement. Velocity. Acceleration."
+        },
+        {
+          "id": "pc-b",
+          "code": "1",
+          "title": "Mass. Newton’s laws of motion and gravitation. Conservation of momentum. Force. Weight.",
+          "page": 1,
+          "pdfPage": 1,
+          "printed": "Mass. Newton’s laws of motion and gravitation. Conservation of momentum. Force. Weight."
+        },
+        {
+          "id": "pc-c",
+          "code": "1",
+          "title": "Coulomb’s law. Electric fields. Field strength and potential.",
+          "page": 1,
+          "pdfPage": 1,
+          "printed": "Coulomb’s law. Electric fields. Field strength and potential."
+        },
+        {
+          "id": "pc-d",
+          "code": "1",
+          "title": "Capacitors and capacitance.",
+          "page": 1,
+          "pdfPage": 1,
+          "printed": "Capacitors and capacitance."
+        },
+        {
+          "id": "pc-e",
+          "code": "2",
+          "title": "Work. Energy. Kinetic and Potential Energy. Conservation of energy.",
+          "page": 1,
+          "pdfPage": 1,
+          "printed": "Work. Energy. Kinetic and Potential Energy. Conservation of energy."
+        },
+        {
+          "id": "pc-f",
+          "code": "2",
+          "title": "Concept of temperature. Celsius Scale. Gas thermometer. Definition of gas scale. Absolute scale.",
+          "page": 1,
+          "pdfPage": 1,
+          "printed": "Concept of temperature. Celsius Scale. Gas thermometer. Definition of gas scale. Absolute scale."
+        },
+        {
+          "id": "pc-g",
+          "code": "2",
+          "title": "Gas laws. General gas equation.",
+          "page": 1,
+          "pdfPage": 1,
+          "printed": "Gas laws. General gas equation."
+        },
+        {
+          "id": "pc-h",
+          "code": "3",
+          "title": "Laws of reflection and refraction of light. Formation of images by mirrors and lenses; telescope and microscope.",
+          "page": 1,
+          "pdfPage": 1,
+          "printed": "Laws of reflection and refraction of light. Formation of images by mirrors and lenses; telescope and microscope."
+        },
+        {
+          "id": "pc-i",
+          "code": "4",
+          "title": "Transverse and longitudinal waves. Meaning of frequency, wavelength, amplitude, velocity.",
+          "page": 1,
+          "pdfPage": 1,
+          "printed": "Transverse and longitudinal waves. Meaning of frequency, wavelength, amplitude, velocity."
+        },
+        {
+          "id": "pc-j",
+          "code": "4",
+          "title": "Interference and diffraction patterns: ripple tank. Interference and diffraction of light waves.",
+          "page": 1,
+          "pdfPage": 1,
+          "printed": "Interference and diffraction patterns: ripple tank. Interference and diffraction of light waves."
+        },
+        {
+          "id": "pc-k",
+          "code": "4",
+          "title": "Nature of light. Electromagnetic spectrum.",
+          "page": 1,
+          "pdfPage": 1,
+          "printed": "Nature of light. Electromagnetic spectrum."
+        },
+        {
+          "id": "pc-l",
+          "code": "5",
+          "title": "The structure of the atom: electrons, protons, neutrons, atomic number, mass number, atomic weight.",
+          "page": 2,
+          "pdfPage": 2,
+          "printed": "The structure of the atom: electrons, protons, neutrons, atomic number, mass number, atomic weight."
+        },
+        {
+          "id": "pc-m",
+          "code": "5",
+          "title": "Radioactivity and isotopes. Emission of alpha, beta and gamma rays.",
+          "page": 2,
+          "pdfPage": 2,
+          "printed": "Radioactivity and isotopes. Emission of alpha, beta and gamma rays."
+        },
+        {
+          "id": "pc-n",
+          "code": "5",
+          "title": "Nuclear reactions, fission and fusion. Mass energy conservation.",
+          "page": 2,
+          "pdfPage": 2,
+          "printed": "Nuclear reactions, fission and fusion. Mass energy conservation."
+        },
+        {
+          "id": "pc-o",
+          "code": "5",
+          "title": "Energy levels. Electron probability distribution (qualitative treatment).",
+          "page": 2,
+          "pdfPage": 2,
+          "printed": "Energy levels. Electron probability distribution (qualitative treatment)."
+        },
+        {
+          "id": "pc-p",
+          "code": "5",
+          "title": "Orbitals. Ionisation energy.",
+          "page": 2,
+          "pdfPage": 2,
+          "printed": "Orbitals. Ionisation energy."
+        },
+        {
+          "id": "pc-q",
+          "code": "6",
+          "title": "The Periodic Table in relation to atomic structure",
+          "page": 2,
+          "pdfPage": 2,
+          "printed": "The Periodic Table in relation to atomic structure"
+        },
+        {
+          "id": "pc-r",
+          "code": "7",
+          "title": "Ionic, covalent, metallic bonds. Electronegativity. Polar covalent bonds.",
+          "page": 2,
+          "pdfPage": 2,
+          "printed": "Ionic, covalent, metallic bonds. Electronegativity. Polar covalent bonds."
+        },
+        {
+          "id": "pc-s",
+          "code": "8",
+          "title": "Structure and shape of simple molecules of both organic and inorganic compounds (linear, planar and tetrahedral).",
+          "page": 2,
+          "pdfPage": 2,
+          "printed": "Structure and shape of simple molecules of both organic and inorganic compounds (linear, planar and tetrahedral)."
+        },
+        {
+          "id": "pc-t",
+          "code": "9",
+          "title": "Electric current as a flow of electrons. Magnetic effect of current. Definition of unit current.",
+          "page": 2,
+          "pdfPage": 2,
+          "printed": "Electric current as a flow of electrons. Magnetic effect of current. Definition of unit current."
+        },
+        {
+          "id": "pc-u",
+          "code": "9",
+          "title": "Potential difference. Relations between current and potential difference for various kinds of conduction. Ohm’s law. Resistance. Heating effect of current.",
+          "page": 2,
+          "pdfPage": 2,
+          "printed": "Potential difference. Relations between current and potential difference for various kinds of conduction. Ohm’s law. Resistance. Heating effect of current."
+        },
+        {
+          "id": "pc-v",
+          "code": "10",
+          "title": "Methods of producing magnetic fields. Force on current-carrying conductor in magnetic field. Moving-coil meters and galvanometers.",
+          "page": 2,
+          "pdfPage": 2,
+          "printed": "Methods of producing magnetic fields. Force on current-carrying conductor in magnetic field. Moving-coil meters and galvanometers."
+        },
+        {
+          "id": "pc-w",
+          "code": "10",
+          "title": "Electromagnetic induction: elementary ideas on alternating current.",
+          "page": 2,
+          "pdfPage": 2,
+          "printed": "Electromagnetic induction: elementary ideas on alternating current."
+        },
+        {
+          "id": "pc-x",
+          "code": "11",
+          "title": "Relative atomic mass (atomic weight), relative molecular mass (molecular weight), Formula weight. Avogadro constant and the mole. Chemical equations.",
+          "page": 2,
+          "pdfPage": 2,
+          "printed": "Relative atomic mass (atomic weight), relative molecular mass (molecular weight), Formula weight. Avogadro constant and the mole. Chemical equations."
+        },
+        {
+          "id": "pc-y",
+          "code": "12",
+          "title": "First Law of Thermodynamics. Hess’s law. Heats of combustion, formation, solution, reaction.",
+          "page": 3,
+          "pdfPage": 3,
+          "printed": "First Law of Thermodynamics. Hess’s law. Heats of combustion, formation, solution, reaction."
+        },
+        {
+          "id": "pc-z",
+          "code": "13",
+          "title": "The Brønsted-Lowry theory of acid and basis. Strong acids, pH and indicators. Acid-base titrations.",
+          "page": 3,
+          "pdfPage": 3,
+          "printed": "The Brønsted-Lowry theory of acid and basis. Strong acids, pH and indicators. Acid-base titrations."
+        },
+        {
+          "id": "pc-0",
+          "code": "14",
+          "title": "Oxidation and reduction as electron transfer; voltaic cells; electrochemical series.",
+          "page": 3,
+          "pdfPage": 3,
+          "printed": "Oxidation and reduction as electron transfer; voltaic cells; electrochemical series."
+        },
+        {
+          "id": "pc-1",
+          "code": "14",
+          "title": "Qualitative description of electrical conduction in solution. Faraday’s laws: electrolysis of water and simple melts.",
+          "page": 3,
+          "pdfPage": 3,
+          "printed": "Qualitative description of electrical conduction in solution. Faraday’s laws: electrolysis of water and simple melts."
+        },
+        {
+          "id": "pc-2",
+          "code": "15",
+          "title": "Hydrogen, oxygen, water, hydrogen peroxide.",
+          "page": 3,
+          "pdfPage": 3,
+          "printed": "Hydrogen, oxygen, water, hydrogen peroxide."
+        },
+        {
+          "id": "pc-3",
+          "code": "15",
+          "title": "Comparison of the single binary compounds of the following with hydrogen: Na, K, Ca, Mg, C, N, S, halogens.",
+          "page": 3,
+          "pdfPage": 3,
+          "printed": "Comparison of the single binary compounds of the following with hydrogen: Na, K, Ca, Mg, C, N, S, halogens."
+        },
+        {
+          "id": "pc-4",
+          "code": "15",
+          "title": "Comparisons of the oxides of Na, K, Mg, Ca, Al, C, N, S, Fe, Cu",
+          "page": 3,
+          "pdfPage": 3,
+          "printed": "Comparisons of the oxides of Na, K, Mg, Ca, Al, C, N, S, Fe, Cu"
+        },
+        {
+          "id": "pc-5",
+          "code": "15",
+          "title": "Comparisons of the chlorides of Na, K, Ca, Mg, C, P, Fe, Cu",
+          "page": 3,
+          "pdfPage": 3,
+          "printed": "Comparisons of the chlorides of Na, K, Ca, Mg, C, P, Fe, Cu"
+        },
+        {
+          "id": "pc-6",
+          "code": "16(i)",
+          "title": "Hydrocarbons.",
+          "page": 3,
+          "pdfPage": 3,
+          "printed": "Hydrocarbons."
+        },
+        {
+          "id": "pc-7",
+          "code": "16(ii)",
+          "title": "The hydroxyl group in alcohols and phenols with special reference to methanol, ethanol and phenol.",
+          "page": 3,
+          "pdfPage": 3,
+          "printed": "The hydroxyl group in alcohols and phenols with special reference to methanol, ethanol and phenol."
+        },
+        {
+          "id": "pc-8",
+          "code": "16(iii)",
+          "title": "The hydroxyl group in acids with special reference to formic, acetic and benzoic acids. Acid derivatives: esters.",
+          "page": 3,
+          "pdfPage": 3,
+          "printed": "The hydroxyl group in acids with special reference to formic, acetic and benzoic acids. Acid derivatives: esters."
+        },
+        {
+          "id": "pc-9",
+          "code": "16(iv)",
+          "title": "The carbonyl group in aldehydes, with special reference to acetaldehyde. The carbonyl group in ketones, acetone.",
+          "page": 3,
+          "pdfPage": 3,
+          "printed": "The carbonyl group in aldehydes, with special reference to acetaldehyde. The carbonyl group in ketones, acetone."
+        }
+      ]
+    }
+  ]
+}

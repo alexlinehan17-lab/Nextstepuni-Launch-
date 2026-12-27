@@ -1,4 +1,6 @@
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { expectFiledAndGetArchiveIds } from './atlasFilingAssertions';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
 import { existsSync } from 'node:fs';
 import { CARDS } from '../components/MarkBank/cards/home-economics/higher';
 import { tariffReconciles } from '../types/markBank';
@@ -14,7 +16,6 @@ import runtime from '../data/examTopics/home-economics-s-and-s-question-runtime.
 import crosswalk from '../data/examTopics/home-economics-s-and-s-curriculum-crosswalk.json';
 import { preferredAnswersUrl } from '../components/PaperTrail/vaultResolve';
 import { PAPER_TOPIC_TAGS } from '../data/paperTrail/topicTags';
-import { browseTopicIdsForQuestion } from '../components/PaperTrail/topics';
 
 it.skipIf(![review2022, review].every(r => Object.values(r.sources).every(source => existsSync(source.path))))(
 'verifies every available deferred Home Economics original against its pinned hash', () => {
@@ -27,6 +28,8 @@ const get = (suffix: string) => {
   if (!c || c.kind !== 'question') throw new Error(suffix);
   return c;
 };
+
+beforeAll(() => loadAtlasModel('home-economics'));
 
 describe('Home Economics 2022 deferred Section A', () => {
   const cards2022 = CARDS.filter(c => c.id.startsWith('he-2022-hl-deferred-sa-'));
@@ -77,7 +80,7 @@ describe('Home Economics 2022 deferred Section A', () => {
       const mapping = runtime.questionMappings.find(r => r[0] === 'h' && r[1] === 'e' && r[2] === 2022 && r[4] === file && r[5] === n)!;
       expect(mapping?.[7]).toBe('deferred');
       const expected = Object.entries(crosswalk).filter(([k, nodes]) => k.includes('-higher-') && nodes.includes(c.topicId)).map(([k]) => k);
-      expect(browseTopicIdsForQuestion(tags, tags.q.find(q => q.n === n)!)).toEqual(expect.arrayContaining(expected));
+      expect(expectFiledAndGetArchiveIds(tags, tags.q.find(q => q.n === n)!)).toEqual(expect.arrayContaining(expected));
     }
     const wrongYear = structuredClone(review2022); wrongYear.year = 2023;
     expect(() => homeEconomicsSourceMap(wrongYear)).toThrow(/archive identity/);
@@ -138,7 +141,7 @@ describe('Home Economics 2022 deferred Section B', () => {
       const mapping = runtime.questionMappings.find(r => r[0] === 'h' && r[1] === 'e' && r[2] === 2022 && r[4] === file && r[5] === n)!;
       expect(mapping?.[7]).toBe('deferred');
       const expected = Object.entries(crosswalk).filter(([k, nodes]) => k.includes('-higher-') && nodes.includes(c.topicId)).map(([k]) => k);
-      expect(browseTopicIdsForQuestion(tags, tags.q.find(q => q.n === n)!)).toEqual(expect.arrayContaining(expected));
+      expect(expectFiledAndGetArchiveIds(tags, tags.q.find(q => q.n === n)!)).toEqual(expect.arrayContaining(expected));
     }
   });
 });
@@ -164,7 +167,7 @@ describe('Home Economics deferred source boundaries', () => {
       const expected = Object.entries(crosswalk).filter(([k, nodes]) => k.includes('-higher-') && nodes.includes(card.topicId)).map(([k]) => k);
       const mapping = runtime.questionMappings.find(r => r[0] === 'h' && r[1] === 'e' && r[2] === 2023 && r[4] === file && r[5] === n)!;
       expect(mapping?.[7]).toBe('deferred');
-      expect(browseTopicIdsForQuestion(tags, tags.q.find(q => q.n === n)!)).toEqual(expect.arrayContaining(expected));
+      expect(expectFiledAndGetArchiveIds(tags, tags.q.find(q => q.n === n)!)).toEqual(expect.arrayContaining(expected));
     }
   });
   const getC = (part: string) => {
@@ -249,7 +252,7 @@ describe('Home Economics deferred source boundaries', () => {
       for (const v of c.answerVariants ?? []) expect(tariffReconciles({ ...c, rows: v.rows }), `${c.id}/${v.id}`).toBe(true);
       const n = c.questionRef.match(/Q(\d+)/)![1];
       const expected = Object.entries(crosswalk).filter(([k, nodes]) => k.includes('-higher-') && nodes.includes(c.topicId)).map(([k]) => k);
-      expect(browseTopicIdsForQuestion(tags, tags.q.find(q => q.n === n)!)).toEqual(expect.arrayContaining(expected));
+      expect(expectFiledAndGetArchiveIds(tags, tags.q.find(q => q.n === n)!)).toEqual(expect.arrayContaining(expected));
     }
   });
   it('retains the B1 chart, three carbohydrate headings, paired classes and reserved environmental points', () => {
@@ -281,7 +284,7 @@ describe('Home Economics deferred source boundaries', () => {
       expect(tariffReconciles(c), c.id).toBe(true);
       expect(c.paperFileid).toBe('LC098ALP039EV-deferred');
       const expected = Object.entries(crosswalk).filter(([k, nodes]) => k.includes('-higher-') && nodes.includes(c.topicId)).map(([k]) => k);
-      expect(browseTopicIdsForQuestion(tags, tags.q[0])).toEqual(expect.arrayContaining(expected));
+      expect(expectFiledAndGetArchiveIds(tags, tags.q[0])).toEqual(expect.arrayContaining(expected));
     }
     expect(preferredAnswersUrl('home-economics-s-and-s', 2023, file, 'stale')).toBe(`/paper-answers/2023/${file}.json`);
   });
@@ -342,7 +345,7 @@ describe('Home Economics deferred source boundaries', () => {
       const expected = Object.entries(crosswalk).filter(([k, nodes]) => k.includes('-higher-') && nodes.includes(c.topicId)).map(([k]) => k);
       expect(topics).toEqual(expect.arrayContaining(expected));
       const question = tags.q.find(q => q.n === n)!;
-      expect(browseTopicIdsForQuestion(tags, question)).toEqual(expect.arrayContaining(expected));
+      expect(expectFiledAndGetArchiveIds(tags, question)).toEqual(expect.arrayContaining(expected));
     }
   });
 });
@@ -376,7 +379,7 @@ describe('Home Economics 2022 deferred Section C', () => {
       expect(mapping?.[7], task.id).toBe('deferred');
       const expected = Object.entries(crosswalk).filter(([k, nodes]) => k.includes('-higher-') && nodes.includes(task.topicId)).map(([k]) => k);
       expect((mapping[6] as number[]).map(i => runtime.topicIds[i])).toEqual(expect.arrayContaining(expected));
-      expect(browseTopicIdsForQuestion(tags, tags.q.find(q => q.n === n)!)).toEqual(expect.arrayContaining(expected));
+      expect(expectFiledAndGetArchiveIds(tags, tags.q.find(q => q.n === n)!)).toEqual(expect.arrayContaining(expected));
     }
   });
   it('preserves the historical table, full heating routes, exact paired tariffs and earlier sketch', () => {

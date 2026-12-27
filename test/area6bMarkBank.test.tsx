@@ -10,7 +10,8 @@ import React from 'react';
 import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest';
 import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
 import MarkBankLibrary, { type LibraryPage } from '../components/MarkBank/MarkBankLibrary';
-import { loadCards } from '../components/MarkBank/deck';
+import { OpenInPlaceContext } from '../components/launchpad/openInPlace';
+import { loadCards, markBankSubjectsForCycle } from '../components/MarkBank/deck';
 import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
 import { cardsForMenuTopic, markBankCurriculumMenu } from '../components/MarkBank/curriculumMenu';
 import { resolveSessionQueue } from '../components/MarkBank/sessionPlanning';
@@ -208,3 +209,27 @@ describe('a claimed scheme row (the board\'s claim row)', () => {
     expect(row.querySelector('.ui-mark--square')).toHaveClass('ui-mark--on');
   });
 });
+
+it('opens an uncarded Applied topic in the Atlas without offering an empty practice session', async () => {
+  const open = vi.fn();
+  const subjectId = 'lca-french';
+  await loadAtlasModel(subjectId);
+  render(<OpenInPlaceContext.Provider value={open}>
+    <MarkBankLibrary subjectId={subjectId} level="common" subjects={markBankSubjectsForCycle('lca')}
+      cards={[]} state={{ v: 1, cards: {}, updatedAt: 0 }} now={() => NOW}
+      chooseSubject={vi.fn()} chooseLevel={vi.fn()} canSelectSubject={() => true} onStart={vi.fn()}
+      busy={false} ready loading={false} error={false} onRetry={vi.fn()} online />
+  </OpenInPlaceContext.Provider>);
+  const row = await screen.findByRole('button', { name: /Reading Comprehension.*questions/ }, { timeout: 10000 });
+  expect(screen.queryByRole('button', { name: /Practise/ })).not.toBeInTheDocument();
+  fireEvent.click(row);
+  const target = new URL(open.mock.calls[0][0]);
+  expect(target.searchParams.get('subject')).toBe(subjectId);
+  expect(target.searchParams.get('topic')).toBe('lca-french-1-0');
+  expect(screen.queryByText('Numbers')).not.toBeInTheDocument();
+  expect(screen.queryByText('Listening Comprehension')).not.toBeInTheDocument();
+  fireEvent.click(screen.getByRole('button', { name: /Travel and Transport.*39 questions/ }));
+  const mixed = new URL(open.mock.calls[1][0]);
+  expect(mixed.searchParams.get('topic')).toBe('lca-french-m2u1');
+  expect(mixed.searchParams.get('section')).toBe('written');
+}, 15000);

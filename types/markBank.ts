@@ -2055,6 +2055,10 @@ export type SecPointCard = SecQuestionCard | SecDiagramCard;
 export type SecCard = SecPointCard | SecRubricCard;
 
 export const isSecCard = (c: MarkBankCard): c is SecCard => c.source === 'sec';
+// A printed listening task without a published recording still isn't written practice.
+export const isWrittenPracticeCard = (card: SecCard): boolean =>
+  !card.audioMaterial && !card.sourceMaterial?.recordingUnpublished &&
+  !card.additionalSourceMaterials?.some(source => source.recordingUnpublished);
 export const isPointCard = (c: SecCard): c is SecPointCard => c.kind === 'question' || c.kind === 'diagram';
 export const isRubricCard = (c: SecCard): c is SecRubricCard => c.kind === 'rubric';
 /** A card whose paper has no published marking scheme: shown, never scored. */

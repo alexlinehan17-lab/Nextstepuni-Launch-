@@ -14,8 +14,8 @@
  */
 
 import { getLinkParam, linkGeneration } from '../../utils/inPlaceLink';
-import { hasPreviousTopic } from './atlasModel';
-import { topicsForSubject } from './topics';
+import { atlasArchives, hasPreviousTopic, modelTopicsForQuestion, sectionsInTopic } from './atlasModel';
+import { questionsForTopics, topicsForSubject } from './topics';
 
 export interface VaultLocation {
   subjectId: string;
@@ -69,6 +69,29 @@ export function buildVaultLink(subjectId: string, subtopicId: string, origin?: s
 /** The question a card's Atlas link names: year, level, booklet and question beside the topic.
  *  Read with the topic link, so the feed opens on that question's year and level. */
 export interface VaultFocus { year?: number; level?: string; n?: string; fileid?: string }
+
+/**
+ * A heading can keep its identity while a misfiled question moves elsewhere.
+ * Keep the requested list whenever it still contains the question, including
+ * archived selections. Only follow a move for an unambiguous printed question.
+ */
+export function topicForVaultFocus(subject: string, topic: string, focus: VaultFocus | null): string {
+  if (!focus?.year || !focus.level || !focus.n) return topic;
+  let fileid = focus.fileid;
+  if (!fileid) {
+    const matches = questionsForTopics(subject, null).filter(q =>
+      q.year === focus.year && q.level === focus.level && q.n === focus.n);
+    if (matches.length !== 1) return topic;
+    fileid = matches[0].fileid;
+  }
+  for (const archive of atlasArchives(subject)) {
+    const address = [archive, focus.year, focus.level, fileid, focus.n] as const;
+    if (sectionsInTopic(topic, ...address).length) return topic;
+    const ids = modelTopicsForQuestion(...address);
+    if (ids?.length) return ids[0];
+  }
+  return topic;
+}
 
 export function initialVaultFocus(): VaultFocus | null {
   const year = Number(getLinkParam('year'));

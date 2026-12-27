@@ -1,0 +1,293 @@
+{
+  "subjectId": "dcg",
+  "specificationId": "design-and-communication-graphics:current",
+  "document": "Leaving Certificate Design and Communication Graphics Syllabus (Ordinary Level and Higher Level)",
+  "source": "https://curriculumonline.ie/getmedia/c288dafe-12a9-4641-b5bb-382b99871423/SCSEC33_Design_Comm_Graphics_syllabus_eng.pdf",
+  "date": "2007-02-05",
+  "fileSha256": "9bc3284f47db0e7498ae8733860f33842930e2dd85362b0e107a33ee64f0066b",
+  "firstExamYear": 2009,
+  "levels": [
+    "higher",
+    "ordinary"
+  ],
+  "groups": [
+    {
+      "id": "dcg-higher-a",
+      "title": "Plane and Descriptive Geometry",
+      "page": 8,
+      "pdfPage": 12,
+      "topics": [
+        {
+          "id": "dcg-higher-a-1",
+          "code": "1.",
+          "title": "Projection Systems",
+          "page": 12,
+          "pdfPage": 16,
+          "printed": "1. Projection Systems"
+        },
+        {
+          "id": "dcg-higher-a-2",
+          "code": "2.",
+          "title": "Plane Geometry",
+          "page": 15,
+          "pdfPage": 19,
+          "printed": "2. Plane Geometry"
+        },
+        {
+          "id": "design-and-communication-graphics-higher-conic-sections",
+          "code": "3.",
+          "title": "Conic Sections",
+          "page": 16,
+          "pdfPage": 20,
+          "printed": "3. Conic Sections"
+        },
+        {
+          "id": "dcg-higher-a-4",
+          "code": "4.",
+          "title": "Descriptive Geometry of Lines and Planes",
+          "page": 17,
+          "pdfPage": 21,
+          "printed": "4. Descriptive Geometry of Lines and Planes"
+        },
+        {
+          "id": "dcg-higher-a-5",
+          "code": "5.",
+          "title": "Intersection and Development of Surfaces",
+          "page": 18,
+          "pdfPage": 22,
+          "printed": "5. Intersection and Development of Surfaces"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "dcg-higher-b",
+      "title": "Communication of Design and Computer Graphics",
+      "page": 8,
+      "pdfPage": 12,
+      "topics": [
+        {
+          "id": "dcg-higher-b-1",
+          "code": "1.",
+          "title": "Graphics in Design and Communication",
+          "page": 20,
+          "pdfPage": 24,
+          "printed": "1. Graphics in Design and Communication"
+        },
+        {
+          "id": "dcg-higher-b-2",
+          "code": "2.",
+          "title": "Communication of Design",
+          "page": 21,
+          "pdfPage": 25,
+          "printed": "2. Communication of Design"
+        },
+        {
+          "id": "dcg-higher-b-3",
+          "code": "3.",
+          "title": "Freehand Drawing",
+          "page": 22,
+          "pdfPage": 26,
+          "printed": "3. Freehand Drawing"
+        },
+        {
+          "id": "dcg-higher-b-4",
+          "code": "4.",
+          "title": "Information and Communication Technologies",
+          "page": 23,
+          "pdfPage": 27,
+          "printed": "4. Information and Communication Technologies"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "dcg-higher-c",
+      "title": "Applied Graphics",
+      "page": 8,
+      "pdfPage": 12,
+      "topics": [
+        {
+          "id": "design-and-communication-graphics-higher-dynamic-mechanisms",
+          "code": "1.",
+          "title": "Dynamic Mechanisms",
+          "page": 29,
+          "pdfPage": 33,
+          "printed": "1. Dynamic Mechanisms"
+        },
+        {
+          "id": "design-and-communication-graphics-higher-structural-forms",
+          "code": "2.",
+          "title": "Structural Forms",
+          "page": 30,
+          "pdfPage": 34,
+          "printed": "2. Structural Forms"
+        },
+        {
+          "id": "design-and-communication-graphics-higher-geological-geometry",
+          "code": "3.",
+          "title": "Geologic Geometry",
+          "page": 31,
+          "pdfPage": 35,
+          "printed": "3. Geologic Geometry"
+        },
+        {
+          "id": "design-and-communication-graphics-higher-surface-geometry",
+          "code": "4.",
+          "title": "Surface Geometry",
+          "page": 32,
+          "pdfPage": 36,
+          "printed": "4. Surface Geometry"
+        },
+        {
+          "id": "design-and-communication-graphics-higher-assemblies",
+          "code": "5.",
+          "title": "Assemblies",
+          "page": 33,
+          "pdfPage": 37,
+          "printed": "5. Assemblies"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "dcg-ordinary-a",
+      "title": "Plane and Descriptive Geometry",
+      "page": 8,
+      "pdfPage": 12,
+      "topics": [
+        {
+          "id": "dcg-ordinary-a-1",
+          "code": "1.",
+          "title": "Projection Systems",
+          "page": 12,
+          "pdfPage": 16,
+          "printed": "1. Projection Systems"
+        },
+        {
+          "id": "dcg-ordinary-a-2",
+          "code": "2.",
+          "title": "Plane Geometry",
+          "page": 15,
+          "pdfPage": 19,
+          "printed": "2. Plane Geometry"
+        },
+        {
+          "id": "design-and-communication-graphics-ordinary-conic-sections",
+          "code": "3.",
+          "title": "Conic Sections",
+          "page": 16,
+          "pdfPage": 20,
+          "printed": "3. Conic Sections"
+        },
+        {
+          "id": "dcg-ordinary-a-4",
+          "code": "4.",
+          "title": "Descriptive Geometry of Lines and Planes",
+          "page": 17,
+          "pdfPage": 21,
+          "printed": "4. Descriptive Geometry of Lines and Planes"
+        },
+        {
+          "id": "dcg-ordinary-a-5",
+          "code": "5.",
+          "title": "Intersection and Development of Surfaces",
+          "page": 18,
+          "pdfPage": 22,
+          "printed": "5. Intersection and Development of Surfaces"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "dcg-ordinary-b",
+      "title": "Communication of Design and Computer Graphics",
+      "page": 8,
+      "pdfPage": 12,
+      "topics": [
+        {
+          "id": "dcg-ordinary-b-1",
+          "code": "1.",
+          "title": "Graphics in Design and Communication",
+          "page": 20,
+          "pdfPage": 24,
+          "printed": "1. Graphics in Design and Communication"
+        },
+        {
+          "id": "dcg-ordinary-b-2",
+          "code": "2.",
+          "title": "Communication of Design",
+          "page": 21,
+          "pdfPage": 25,
+          "printed": "2. Communication of Design"
+        },
+        {
+          "id": "dcg-ordinary-b-3",
+          "code": "3.",
+          "title": "Freehand Drawing",
+          "page": 22,
+          "pdfPage": 26,
+          "printed": "3. Freehand Drawing"
+        },
+        {
+          "id": "dcg-ordinary-b-4",
+          "code": "4.",
+          "title": "Information and Communication Technologies",
+          "page": 23,
+          "pdfPage": 27,
+          "printed": "4. Information and Communication Technologies"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "dcg-ordinary-c",
+      "title": "Applied Graphics",
+      "page": 8,
+      "pdfPage": 12,
+      "topics": [
+        {
+          "id": "design-and-communication-graphics-ordinary-dynamic-mechanisms",
+          "code": "1.",
+          "title": "Dynamic Mechanisms",
+          "page": 29,
+          "pdfPage": 33,
+          "printed": "1. Dynamic Mechanisms"
+        },
+        {
+          "id": "dcg-ordinary-c-2",
+          "code": "2.",
+          "title": "Structural Forms",
+          "page": 30,
+          "pdfPage": 34,
+          "printed": "2. Structural Forms"
+        },
+        {
+          "id": "design-and-communication-graphics-ordinary-geological-geometry",
+          "code": "3.",
+          "title": "Geologic Geometry",
+          "page": 31,
+          "pdfPage": 35,
+          "printed": "3. Geologic Geometry"
+        },
+        {
+          "id": "design-and-communication-graphics-ordinary-surface-geometry",
+          "code": "4.",
+          "title": "Surface Geometry",
+          "page": 32,
+          "pdfPage": 36,
+          "printed": "4. Surface Geometry"
+        },
+        {
+          "id": "design-and-communication-graphics-ordinary-assemblies",
+          "code": "5.",
+          "title": "Assemblies",
+          "page": 33,
+          "pdfPage": 37,
+          "printed": "5. Assemblies"
+        }
+      ],
+      "level": "ordinary"
+    }
+  ]
+}

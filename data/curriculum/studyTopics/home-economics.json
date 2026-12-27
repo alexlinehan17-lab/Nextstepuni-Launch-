@@ -1,0 +1,567 @@
+{
+  "subjectId": "home-economics",
+  "specificationId": "home-economics:current",
+  "document": "Leaving Certificate Home Economics—Scientific and Social (Ordinary and Higher Levels)",
+  "source": "https://curriculumonline.ie/getmedia/b9bc688f-3a5d-48a7-90f1-b60063f49c74/SCSEC21_Home_Economics_syllabus_eng.pdf",
+  "date": "2003-07-04",
+  "fileSha256": "26df25459f29e95122a266522923a34095cb39b8e5c0630ec7b28d60441df8f2",
+  "firstExamYear": 2004,
+  "levels": [
+    "higher",
+    "ordinary"
+  ],
+  "groups": [
+    {
+      "id": "home-economics-1-1",
+      "title": "Food science and nutrition",
+      "page": 8,
+      "pdfPage": 12,
+      "topics": [
+        {
+          "id": "home-economics-1-1-1",
+          "code": "1.1.1",
+          "title": "Food choices",
+          "page": 8,
+          "pdfPage": 12,
+          "printed": "1.1.1 Food choices"
+        },
+        {
+          "id": "home-economics-1-1-2",
+          "code": "1.1.2",
+          "title": "Protein",
+          "page": 8,
+          "pdfPage": 12,
+          "printed": "1.1.2 Protein"
+        },
+        {
+          "id": "home-economics-1-1-3",
+          "code": "1.1.3",
+          "title": "Carbohydrates",
+          "page": 9,
+          "pdfPage": 13,
+          "printed": "1.1.3 Carbohydrates"
+        },
+        {
+          "id": "home-economics-1-1-4",
+          "code": "1.1.4",
+          "title": "Lipids",
+          "page": 11,
+          "pdfPage": 15,
+          "printed": "1.1.4 Lipids"
+        },
+        {
+          "id": "home-economics-1-1-5",
+          "code": "1.1.5",
+          "title": "Vitamins",
+          "page": 12,
+          "pdfPage": 16,
+          "printed": "1.1.5 Vitamins"
+        },
+        {
+          "id": "home-economics-1-1-6",
+          "code": "1.1.6",
+          "title": "Mineral elements",
+          "page": 12,
+          "pdfPage": 16,
+          "printed": "1.1.6 Mineral elements"
+        },
+        {
+          "id": "home-economics-1-1-7",
+          "code": "1.1.7",
+          "title": "Water",
+          "page": 13,
+          "pdfPage": 17,
+          "printed": "1.1.7 Water"
+        }
+      ]
+    },
+    {
+      "id": "home-economics-1-2",
+      "title": "Diet and health",
+      "page": 13,
+      "pdfPage": 17,
+      "topics": [
+        {
+          "id": "home-economics-1-2-1",
+          "code": "1.2.1",
+          "title": "Energy",
+          "page": 13,
+          "pdfPage": 17,
+          "printed": "1.2.1 Energy"
+        },
+        {
+          "id": "home-economics-1-2-2",
+          "code": "1.2.2",
+          "title": "Dietary guidelines",
+          "page": 13,
+          "pdfPage": 17,
+          "printed": "1.2.2 Dietary guidelines"
+        },
+        {
+          "id": "home-economics-1-2-3",
+          "code": "1.2.3",
+          "title": "Dietary and food requirements",
+          "page": 14,
+          "pdfPage": 18,
+          "printed": "1.2.3 Dietary and food requirements"
+        },
+        {
+          "id": "home-economics-1-2-4",
+          "code": "1.2.4",
+          "title": "The Irish diet",
+          "page": 14,
+          "pdfPage": 18,
+          "printed": "1.2.4 The Irish diet"
+        }
+      ]
+    },
+    {
+      "id": "home-economics-1-3",
+      "title": "Preparation and processing of food",
+      "page": 15,
+      "pdfPage": 19,
+      "topics": [
+        {
+          "id": "home-economics-1-3-1",
+          "code": "1.3.1",
+          "title": "The Irish food industry",
+          "page": 15,
+          "pdfPage": 19,
+          "printed": "1.3.1 The Irish food industry"
+        },
+        {
+          "id": "home-economics-1-3-2",
+          "code": "1.3.2",
+          "title": "Food commodities",
+          "page": 15,
+          "pdfPage": 19,
+          "printed": "1.3.2 Food commodities"
+        },
+        {
+          "id": "home-economics-1-3-3",
+          "code": "1.3.3",
+          "title": "Meal management and planning",
+          "page": 15,
+          "pdfPage": 19,
+          "printed": "1.3.3 Meal management and planning"
+        },
+        {
+          "id": "home-economics-1-3-4",
+          "code": "1.3.4",
+          "title": "Food preparation and cooking processes",
+          "page": 16,
+          "pdfPage": 20,
+          "printed": "1.3.4 Food preparation and cooking processes"
+        },
+        {
+          "id": "home-economics-1-3-5",
+          "code": "1.3.5",
+          "title": "Food processing and packaging",
+          "page": 17,
+          "pdfPage": 21,
+          "printed": "1.3.5 Food processing and packaging"
+        },
+        {
+          "id": "home-economics-1-3-6",
+          "code": "1.3.6",
+          "title": "Food additives",
+          "page": 17,
+          "pdfPage": 21,
+          "printed": "1.3.6 Food additives"
+        },
+        {
+          "id": "home-economics-1-3-7",
+          "code": "1.3.7",
+          "title": "Food legislation",
+          "page": 18,
+          "pdfPage": 22,
+          "printed": "1.3.7 Food legislation"
+        },
+        {
+          "id": "home-economics-1-3-8",
+          "code": "1.3.8",
+          "title": "Food spoilage",
+          "page": 18,
+          "pdfPage": 22,
+          "printed": "1.3.8 Food spoilage"
+        },
+        {
+          "id": "home-economics-1-3-9",
+          "code": "1.3.9",
+          "title": "Preservation",
+          "page": 19,
+          "pdfPage": 23,
+          "printed": "1.3.9 Preservation"
+        },
+        {
+          "id": "home-economics-1-3-10",
+          "code": "1.3.10",
+          "title": "Food safety and hygiene",
+          "page": 19,
+          "pdfPage": 23,
+          "printed": "1.3.10 Food safety and hygiene"
+        }
+      ]
+    },
+    {
+      "id": "home-economics-2-1",
+      "title": "Family resource management",
+      "page": 20,
+      "pdfPage": 24,
+      "topics": [
+        {
+          "id": "home-economics-2-1-1",
+          "code": "2.1.1",
+          "title": "Components of management",
+          "page": 20,
+          "pdfPage": 24,
+          "printed": "2.1.1 Components of management"
+        },
+        {
+          "id": "home-economics-2-1-2",
+          "code": "2.1.2",
+          "title": "Attributes affecting management",
+          "page": 20,
+          "pdfPage": 24,
+          "printed": "2.1.2 Attributes affecting management"
+        },
+        {
+          "id": "home-economics-2-1-3",
+          "code": "2.1.3",
+          "title": "Management of household financial resources",
+          "page": 21,
+          "pdfPage": 25,
+          "printed": "2.1.3 Management of household financial resources"
+        },
+        {
+          "id": "home-economics-2-1-4",
+          "code": "2.1.4",
+          "title": "Housing",
+          "page": 22,
+          "pdfPage": 26,
+          "printed": "2.1.4 Housing"
+        },
+        {
+          "id": "home-economics-2-1-5",
+          "code": "2.1.5",
+          "title": "Household technology",
+          "page": 22,
+          "pdfPage": 26,
+          "printed": "2.1.5 Household technology"
+        },
+        {
+          "id": "home-economics-2-1-6",
+          "code": "2.1.6",
+          "title": "Textiles",
+          "page": 22,
+          "pdfPage": 26,
+          "printed": "2.1.6 Textiles"
+        }
+      ]
+    },
+    {
+      "id": "home-economics-2-2",
+      "title": "Consumer studies",
+      "page": 23,
+      "pdfPage": 27,
+      "topics": [
+        {
+          "id": "home-economics-2-2-1",
+          "code": "2.2.1",
+          "title": "Consumer choices",
+          "page": 23,
+          "pdfPage": 27,
+          "printed": "2.2.1 Consumer choices"
+        },
+        {
+          "id": "home-economics-2-2-2",
+          "code": "2.2.2",
+          "title": "Consumer responsibility",
+          "page": 23,
+          "pdfPage": 27,
+          "printed": "2.2.2 Consumer responsibility"
+        },
+        {
+          "id": "home-economics-2-2-3",
+          "code": "2.2.3",
+          "title": "Consumer protection",
+          "page": 23,
+          "pdfPage": 27,
+          "printed": "2.2.3 Consumer protection"
+        }
+      ]
+    },
+    {
+      "id": "home-economics-3-1",
+      "title": "The family in society",
+      "page": 24,
+      "pdfPage": 28,
+      "topics": [
+        {
+          "id": "home-economics-3-1-1",
+          "code": "3.1.1",
+          "title": "Introducing sociological concepts",
+          "page": 24,
+          "pdfPage": 28,
+          "printed": "3.1.1 Introducing sociological concepts"
+        },
+        {
+          "id": "home-economics-3-1-2",
+          "code": "3.1.2",
+          "title": "Defining the family",
+          "page": 24,
+          "pdfPage": 28,
+          "printed": "3.1.2 Defining the family"
+        },
+        {
+          "id": "home-economics-3-1-3",
+          "code": "3.1.3",
+          "title": "Family structures",
+          "page": 24,
+          "pdfPage": 28,
+          "printed": "3.1.3 Family structures"
+        },
+        {
+          "id": "home-economics-3-1-4",
+          "code": "3.1.4",
+          "title": "Family functions",
+          "page": 25,
+          "pdfPage": 29,
+          "printed": "3.1.4 Family functions"
+        },
+        {
+          "id": "home-economics-3-1-5",
+          "code": "3.1.5",
+          "title": "Marriage",
+          "page": 25,
+          "pdfPage": 29,
+          "printed": "3.1.5 Marriage"
+        },
+        {
+          "id": "home-economics-3-1-6",
+          "code": "3.1.6",
+          "title": "Family as a caring unit",
+          "page": 25,
+          "pdfPage": 29,
+          "printed": "3.1.6 Family as a caring unit"
+        },
+        {
+          "id": "home-economics-3-1-7",
+          "code": "3.1.7",
+          "title": "Family law",
+          "page": 27,
+          "pdfPage": 31,
+          "printed": "3.1.7 Family law"
+        }
+      ]
+    },
+    {
+      "id": "home-economics-4",
+      "title": "Elective 1: Home design and management",
+      "page": 1,
+      "pdfPage": 5,
+      "topics": [
+        {
+          "id": "home-economics-4-1-1",
+          "code": "4.1.1",
+          "title": "Housing styles",
+          "page": 30,
+          "pdfPage": 34,
+          "printed": "4.1.1 Housing styles"
+        },
+        {
+          "id": "home-economics-4-1-2",
+          "code": "4.1.2",
+          "title": "Housing provision",
+          "page": 30,
+          "pdfPage": 34,
+          "printed": "4.1.2 Housing provision"
+        },
+        {
+          "id": "home-economics-4-2",
+          "code": "4.2",
+          "title": "House building and design",
+          "page": 31,
+          "pdfPage": 35,
+          "printed": "4.2 House building and design"
+        },
+        {
+          "id": "home-economics-4-3",
+          "code": "4.3",
+          "title": "Designing the house interior",
+          "page": 32,
+          "pdfPage": 36,
+          "printed": "4.3 Designing the house interior"
+        },
+        {
+          "id": "home-economics-4-4",
+          "code": "4.4",
+          "title": "The energy-efficient home",
+          "page": 32,
+          "pdfPage": 36,
+          "printed": "4.4 The energy-efficient home"
+        },
+        {
+          "id": "home-economics-4-5-1",
+          "code": "4.5.1",
+          "title": "Electricity",
+          "page": 33,
+          "pdfPage": 37,
+          "printed": "4.5.1 Electricity"
+        },
+        {
+          "id": "home-economics-4-5-2",
+          "code": "4.5.2",
+          "title": "Water",
+          "page": 33,
+          "pdfPage": 37,
+          "printed": "4.5.2 Water"
+        },
+        {
+          "id": "home-economics-4-5-3",
+          "code": "4.5.3",
+          "title": "Heating",
+          "page": 33,
+          "pdfPage": 37,
+          "printed": "4.5.3 Heating"
+        },
+        {
+          "id": "home-economics-4-5-4",
+          "code": "4.5.4",
+          "title": "Insulation",
+          "page": 34,
+          "pdfPage": 38,
+          "printed": "4.5.4 Insulation"
+        },
+        {
+          "id": "home-economics-4-5-5",
+          "code": "4.5.5",
+          "title": "Ventilation",
+          "page": 34,
+          "pdfPage": 38,
+          "printed": "4.5.5 Ventilation"
+        },
+        {
+          "id": "home-economics-4-5-6",
+          "code": "4.5.6",
+          "title": "Lighting",
+          "page": 34,
+          "pdfPage": 38,
+          "printed": "4.5.6 Lighting"
+        }
+      ]
+    },
+    {
+      "id": "home-economics-5",
+      "title": "Elective 2: Textiles, Fashion, and Design",
+      "page": 1,
+      "pdfPage": 5,
+      "topics": [
+        {
+          "id": "home-economics-5-1",
+          "code": "5.1",
+          "title": "Contemporary clothing and fashion",
+          "page": 35,
+          "pdfPage": 39,
+          "printed": "5.1 Contemporary clothing and fashion"
+        },
+        {
+          "id": "home-economics-5-2",
+          "code": "5.2",
+          "title": "Textile science",
+          "page": 35,
+          "pdfPage": 39,
+          "printed": "5.2 Textile science"
+        },
+        {
+          "id": "home-economics-5-3",
+          "code": "5.3",
+          "title": "Design evaluation and garment construction",
+          "page": 36,
+          "pdfPage": 40,
+          "printed": "5.3 Design evaluation and garment construction"
+        },
+        {
+          "id": "home-economics-5-4",
+          "code": "5.4",
+          "title": "The clothing and textile industries",
+          "page": 36,
+          "pdfPage": 40,
+          "printed": "5.4 The clothing and textile industries"
+        }
+      ]
+    },
+    {
+      "id": "home-economics-6",
+      "title": "Elective 3: Social studies",
+      "page": 1,
+      "pdfPage": 5,
+      "topics": [
+        {
+          "id": "home-economics-6-1",
+          "code": "6.1",
+          "title": "Social change and the family",
+          "page": 37,
+          "pdfPage": 41,
+          "printed": "6.1 Social change and the family"
+        },
+        {
+          "id": "home-economics-6-2",
+          "code": "6.2",
+          "title": "Education",
+          "page": 37,
+          "pdfPage": 41,
+          "printed": "6.2 Education"
+        },
+        {
+          "id": "home-economics-6-3-1",
+          "code": "6.3.1",
+          "title": "Concepts of work",
+          "page": 38,
+          "pdfPage": 42,
+          "printed": "6.3.1 Concepts of work"
+        },
+        {
+          "id": "home-economics-6-3-2",
+          "code": "6.3.2",
+          "title": "Reconciling employment with family responsibilities",
+          "page": 39,
+          "pdfPage": 43,
+          "printed": "6.3.2 Reconciling employment with family responsibilities"
+        },
+        {
+          "id": "home-economics-6-4",
+          "code": "6.4",
+          "title": "Leisure",
+          "page": 39,
+          "pdfPage": 43,
+          "printed": "6.4 Leisure"
+        },
+        {
+          "id": "home-economics-6-5",
+          "code": "6.5",
+          "title": "Unemployment",
+          "page": 40,
+          "pdfPage": 44,
+          "printed": "6.5 Unemployment"
+        },
+        {
+          "id": "home-economics-6-6",
+          "code": "6.6",
+          "title": "Poverty",
+          "page": 40,
+          "pdfPage": 44,
+          "printed": "6.6 Poverty"
+        },
+        {
+          "id": "home-economics-6-7",
+          "code": "6.7",
+          "title": "Statutory and community responses to creating employment and eliminating poverty",
+          "page": 41,
+          "pdfPage": 45,
+          "printed": "6.7 Statutory and community responses to creating employment and eliminating poverty"
+        }
+      ]
+    }
+  ]
+}

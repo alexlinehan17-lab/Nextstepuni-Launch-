@@ -235,7 +235,7 @@ describe('the Topic Atlas question card on a question alias', () => {
     const expected = ['clas-2026-hl-q1a', 'clas-2026-hl-q1b'];
     const asks = asksForQuestion(sibling.subjectId, sibling.year, sibling.level, sibling.fileid, sibling.n);
     expect(ids(asks)).toEqual(expected);
-    expect(asks.every(ask => ask.topics.some(topic => topic.id === 'classical-studies-higher-temples'))).toBe(true);
+    expect(asks.every(ask => ask.topics.some(topic => topic.id === 'classical-studies-temples'))).toBe(true);
     expect(isQuestionAlias(sibling.subjectId, sibling.year, sibling.level, sibling.fileid, sibling.n)).toBe(false);
     const openPaper = vi.fn();
     // The design's card offers the full paper once it knows whether the print can be drawn: a "Full paper" button
@@ -244,7 +244,7 @@ describe('the Topic Atlas question card on a question alias', () => {
     delete (window as unknown as Record<string, unknown>).IntersectionObserver; // an absent observer shows the card at once
     vi.stubGlobal('fetch', vi.fn(async () => ({ ok: false, json: async () => null })));
     try {
-      render(<VaultQuestionCard sibling={sibling} saved={false} onToggleReview={() => {}} onOpenInPaper={openPaper} topicId="classical-studies-higher-temples" />);
+      render(<VaultQuestionCard sibling={sibling} saved={false} onToggleReview={() => {}} onOpenInPaper={openPaper} topicId="classical-studies-temples" />);
       expect(screen.queryByTestId('atlas-parts-on-topic')).toBeNull();
       expect(screen.queryByRole('button', { name: 'Show the whole printed question' })).toBeNull();
       const practice = screen.getAllByRole('link', { name: /Practise these 2 parts in the Mark Bank/ });

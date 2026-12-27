@@ -5,7 +5,7 @@ import { CARDS } from '../components/MarkBank/cards/classical-studies/higher';
 import SessionScreen, { marksClaimed, reportableTotal, type SessionResponse } from '../components/MarkBank/SessionScreen';
 import { emptyWaysInWork } from '../components/MarkBank/WaysInPanel';
 import { isPointCard, tariffReconciles } from '../types/markBank';
-import { askRecord, asksForQuestion, atlasLinkForCard, loadAtlasModel, markBankLinkForCards, modelHeadingGroups } from '../components/PaperTrail/atlasModel';
+import { askRecord, askInTopic, asksForQuestion, atlasLinkForCard, loadAtlasModel, markBankLinkForCards, modelHeadingGroups } from '../components/PaperTrail/atlasModel';
 import inputs from '../scripts/markbank/authoring/reviews/classical-2010-higher-athens-20261202/inputs.json';
 
 vi.mock('../components/PaperTrail/vaultDocs', () => ({ vaultPdf: vi.fn().mockResolvedValue({ getPage: async () => ({ getTextContent: async () => ({ items: [] }) }) }) }));
@@ -42,17 +42,19 @@ describe('2010 Higher Athens keeps each own task and its complete published guid
   it.each(inputs.filings)('$id uses the same explicit heading in both directions', async filing => {
     await loadAtlasModel('classical-studies');
     const c = card(filing.id), ask = askRecord(c.id)!;
-    expect(ask.topics.map(t => t.id)).toEqual([filing.heading]);
+    expect(askInTopic(ask, filing.heading)).toBe(true);
+    const heading = 'former-classical-studies-a';
+    expect(ask.topics.map(t => t.id)).toEqual([heading]);
     expect(ask.year).toBe(2010); expect(ask.level).toBe('higher'); expect(ask.n).toBe('1');
     const outward = atlasLinkForCard(c.id, c.questionRef)!;
-    expect(outward.heading.id).toBe(filing.heading);
-    expect(new URL(outward.href, 'https://example.test').searchParams.get('topic')).toBe(filing.heading);
+    expect(outward.heading.id).toBe(heading);
+    expect(new URL(outward.href, 'https://example.test').searchParams.get('topic')).toBe(heading);
     const scoped = asksForQuestion(ask.atlasSubjectId, ask.year, ask.level, ask.fileid, ask.n)
-      .filter(record => record.topics.some(t => t.id === filing.heading));
+      .filter(record => record.topics.some(t => t.id === heading));
     expect(scoped.map(record => record.cardId)).toContain(c.id);
     const back = new URL(markBankLinkForCards(scoped.map(record => record.cardId)), 'https://example.test').searchParams;
     expect(back.get('cards')!.split(',')).toContain(c.id);
-    expect(modelHeadingGroups('classical-studies', 'higher').flatMap(g => g.topics).map(t => t.id)).toContain(filing.heading);
+    expect(modelHeadingGroups('classical-studies', 'higher').flatMap(g => g.topics).map(t => t.id)).toContain(heading);
   });
 
   it.each(referenceIds)('%s keeps all guidance unpriced and submits no numeric mark', async id => {

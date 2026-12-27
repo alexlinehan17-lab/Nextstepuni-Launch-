@@ -16,10 +16,12 @@
  */
 
 import fs from 'node:fs';
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { expectFiledAndGetArchiveIds } from './atlasFilingAssertions';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
 import { CARDS as DCG_HIGHER } from '../components/MarkBank/cards/dcg/higher';
 import { CARDS as DCG_ORDINARY } from '../components/MarkBank/cards/dcg/ordinary';
-import { browseTopicIdsForQuestion, topicsForPaper } from '../components/PaperTrail/topics';
+import { topicsForPaper } from '../components/PaperTrail/topics';
 import { examTopicDefinition } from '../data/examTopics/registry';
 
 const ATLAS_SUBJECT = 'design-and-communication-graphics';
@@ -42,6 +44,8 @@ const deferredPaper = (paper: { fileid: string }) => paper.fileid.endsWith('-def
 const atlasAddress = (section: string, q: number) => (section === 'A'
   ? { paperKey: 'section-a', n: String(q) }
   : { paperKey: 'single', n: String(section === 'B' ? q : q + 3) });
+
+beforeAll(() => loadAtlasModel('dcg'));
 
 describe('DCG booklets', () => {
   it('resolves each section to the booklet the Atlas files it under, 2010-2026', async () => {
@@ -132,7 +136,7 @@ describe('DCG cards in the Topic Atlas', () => {
         missing.push(`${card.id}: ${fileid} has no question ${n}`);
         continue;
       }
-      if (!browseTopicIdsForQuestion(paper, question).some(id => examTopicDefinition(id)?.level === card.level)) {
+      if (!expectFiledAndGetArchiveIds(paper, question, card.id).some(id => examTopicDefinition(id)?.level === card.level)) {
         missing.push(`${card.id}: question ${n} has no ${card.level} topic`);
       }
     }

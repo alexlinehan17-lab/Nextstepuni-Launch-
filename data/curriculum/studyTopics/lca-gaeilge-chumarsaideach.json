@@ -1,0 +1,78 @@
+{
+  "subjectId": "lca-gaeilge-chumarsaideach",
+  "specificationId": "lca-gaeilge-chumarsaideach:legacy-current",
+  "document": "Leaving Certificate Applied Gaeilge Chumarsáideach",
+  "source": "https://curriculumonline.ie/getmedia/8ef2e646-5723-42ae-a662-e41402954797/Gaeilge.pdf",
+  "date": "2010-07-28",
+  "fileSha256": "d9a49b59e44bc4ab468dae002b343917dd3b46a9ce905738075eb85f325e44b3",
+  "firstExamYear": 2027,
+  "levels": [
+    "common"
+  ],
+  "groups": [
+    {
+      "id": "lca-gaeilge-chumarsaideach-group-1",
+      "title": "Scrúdú Seachtrach",
+      "pdfPage": 7,
+      "page": 7,
+      "topics": [
+        {
+          "id": "lca-gaeilge-chumarsaideach-listening",
+          "code": "",
+          "title": "Éisteacht/Tuiscint",
+          "pdfPage": 10,
+          "page": 10,
+          "printed": "Éisteacht/Tuiscint"
+        },
+        {
+          "id": "lca-gaeilge-chumarsaideach-reading",
+          "code": "",
+          "title": "scrúdú léamhthuisceana",
+          "pdfPage": 7,
+          "page": 7,
+          "printed": "scrúdú léamhthuisceana"
+        },
+        {
+          "id": "lca-gaeilge-chumarsaideach-writing",
+          "code": "",
+          "title": "scrúdú scríofa",
+          "pdfPage": 7,
+          "page": 7,
+          "printed": "scrúdú scríofa"
+        },
+        {
+          "id": "lca-gaeilge-chumarsaideach-research",
+          "code": "",
+          "title": "Scileanna taighde",
+          "pdfPage": 6,
+          "page": 6,
+          "printed": "Scileanna taighde"
+        }
+      ]
+    },
+    {
+      "id": "lca-gaeilge-chumarsaideach-group-2",
+      "title": "Cur Síos ar na Modúil",
+      "pdfPage": 5,
+      "page": 5,
+      "topics": [
+        {
+          "id": "lca-gaeilge-chumarsaideach-module-1",
+          "code": "1",
+          "title": "An Ghaeilge thart timpeall orainn",
+          "pdfPage": 5,
+          "page": 5,
+          "printed": "Modúl 1: An Ghaeilge thart timpeall orainn"
+        },
+        {
+          "id": "lca-gaeilge-chumarsaideach-module-2",
+          "code": "2",
+          "title": "An Ghaeilge mar theanga bheo",
+          "pdfPage": 5,
+          "page": 5,
+          "printed": "Modúl 2: An Ghaeilge mar theanga bheo"
+        }
+      ]
+    }
+  ]
+}

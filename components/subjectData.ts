@@ -130,28 +130,28 @@ export const LCA_SUBJECTS: LCSubject[] = [
   // STEM
   { name: 'Mathematical Applications', group: 'stem', isMaths: true },
   { name: 'Leaving Cert Maths', group: 'stem', establishedSubject: 'Mathematics', levels: ['higher', 'ordinary', 'foundation'], aliases: ['Mathematics', 'Ordinary Maths', 'Maths'] },
-  { name: 'Information & Communication Tech.', group: 'stem', aliases: ['ICT', 'Information and Communication Technology', 'Information and Communications Technology', 'Information and Communications Technology (Voc. Specialism)'] },
+  { name: 'Information and Communication Technology - Specialism', group: 'stem', aliases: ['Information & Communication Tech.', 'ICT', 'Information and Communication Technology', 'Information and Communications Technology', 'Information and Communications Technology (Voc. Specialism)'] },
   { name: 'Introduction to ICT', group: 'stem', noWrittenExam: true, aliases: ['Introduction to Information and Communication Technology', 'Introduction to Information and Communications Technology'] },
   { name: 'Science', group: 'stem', noWrittenExam: true },
   // Business / vocational
   { name: 'Vocational Preparation & Guidance', group: 'business', noWrittenExam: true, aliases: ['VPG', 'Vocational Preparation and Guidance', 'Vocational Studies', 'Vocational Studies and Preparation'] },
-  { name: 'Office Admin And Customer', group: 'business', aliases: ['Office Administration and Customer Care'] },
-  { name: 'Hotel / Catering & Tourism', group: 'business', aliases: ['Hotel, Catering and Tourism', 'Hotel Catering and Tourism'] },
+  { name: 'Office Administration and Customer Care', group: 'business', aliases: ['Office Admin And Customer'] },
+  { name: 'Hotel Catering & Tourism', group: 'business', aliases: ['Hotel / Catering & Tourism', 'Hotel, Catering and Tourism', 'Hotel Catering and Tourism'] },
   // Humanities
   { name: 'Social Education', group: 'humanities', lastWrittenExamYear: 2026 },
   { name: 'SPHE', group: 'humanities', noWrittenExam: true, aliases: ['Social Personal and Health Education'] },
   { name: 'Religious Education', group: 'humanities', noWrittenExam: true },
   // Practical / vocational specialisms
   { name: 'Engineering', group: 'practical' },
-  { name: 'Graphics And Construction Studies', group: 'practical', aliases: ['Wood Technology', 'Woodwork', 'Woodcraft'] },
-  { name: 'Agriculture / Horticulture', group: 'practical', aliases: ['Agriculture/ Horticulture', 'Agriculture/Horticulture'] },
-  { name: 'Childcare / Community Care', group: 'practical', aliases: ['Childcare/Community Care'] },
-  { name: 'Hair And Beauty', group: 'practical' },
+  { name: 'Graphics & Construction Studies', group: 'practical', aliases: ['Graphics And Construction Studies', 'Wood Technology', 'Woodwork', 'Woodcraft'] },
+  { name: 'Agriculture, Horticulture', group: 'practical', aliases: ['Agriculture / Horticulture', 'Agriculture/ Horticulture', 'Agriculture/Horticulture'] },
+  { name: 'Childcare/Community Care', group: 'practical', aliases: ['Childcare / Community Care'] },
+  { name: 'Hair and Beauty', group: 'practical', aliases: ['Hair And Beauty'] },
   { name: 'Active Leisure Studies', group: 'practical' },
   { name: 'Leisure and Recreation', group: 'practical', noWrittenExam: true },
   { name: 'Technology', group: 'practical' },
   // Creative
-  { name: 'Crafts & Design', group: 'creative', aliases: ['Craft and Design'] },
+  { name: 'Craft and Design', group: 'creative', aliases: ['Crafts & Design'] },
   // Keep the old umbrella choice for saved profiles, alongside its official courses.
   { name: 'Arts Education', group: 'creative', noWrittenExam: true },
   { name: 'Dance', group: 'creative', noWrittenExam: true },

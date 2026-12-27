@@ -1,0 +1,337 @@
+{
+  "subjectId": "accounting",
+  "specificationId": "accounting:outgoing",
+  "document": "Leaving Certificate Accounting Syllabus, Ordinary and Higher Levels",
+  "source": "https://curriculumonline.ie/getmedia/1cc50fb4-90da-428c-83d4-df53c8f49dd9/SCSEC01_Accounting_syllabus_English.pdf",
+  "date": "2000-06-19",
+  "fileSha256": "d5d121dcdea16e05601279631d64874abbe61c6006165cc844140a796da85399",
+  "firstExamYear": 2010,
+  "levels": [
+    "higher",
+    "ordinary"
+  ],
+  "groups": [
+    {
+      "id": "accounting-higher",
+      "title": "Syllabus Content",
+      "page": 6,
+      "pdfPage": 7,
+      "topics": [
+        {
+          "id": "acc-h-8-1",
+          "code": "8.1",
+          "title": "The Conceptual Framework of Accounting",
+          "page": 6,
+          "pdfPage": 7,
+          "printed": "8.1 The Conceptual Framework of Accounting"
+        },
+        {
+          "id": "acc-h-8-2",
+          "code": "8.2",
+          "title": "The Regulatory Framework of Accounting (H.L.)",
+          "page": 7,
+          "pdfPage": 8,
+          "printed": "8.2 The Regulatory Framework of Accounting (H.L.)"
+        },
+        {
+          "id": "acc-h-8-3-1",
+          "code": "8.3.1",
+          "title": "Double.Entry Bookkeeping",
+          "page": 8,
+          "pdfPage": 9,
+          "printed": "8.3.1 Double.Entry Bookkeeping"
+        },
+        {
+          "id": "acc-h-8-3-2",
+          "code": "8.3.2",
+          "title": "Bank Reconciliation Statement",
+          "page": 9,
+          "pdfPage": 10,
+          "printed": "8.3.2 Bank Reconciliation Statement"
+        },
+        {
+          "id": "accounting-higher-control-accounts",
+          "code": "8.3.3",
+          "title": "Control Accounts",
+          "page": 10,
+          "pdfPage": 11,
+          "printed": "8.3.3 Control Accounts"
+        },
+        {
+          "id": "acc-h-8-3-4",
+          "code": "8.3.4",
+          "title": "Suspense Accounts",
+          "page": 11,
+          "pdfPage": 12,
+          "printed": "8.3.4 Suspense Accounts"
+        },
+        {
+          "id": "acc-h-8-4",
+          "code": "8.4",
+          "title": "Sole Traders",
+          "page": 11,
+          "pdfPage": 12,
+          "printed": "8.4 Sole Traders"
+        },
+        {
+          "id": "acc-h-8-5-1",
+          "code": "8.5.1",
+          "title": "Share Capital, Reserves and Loan Capital",
+          "page": 12,
+          "pdfPage": 13,
+          "printed": "8.5.1 Share Capital, Reserves and Loan Capital"
+        },
+        {
+          "id": "acc-h-8-5-2",
+          "code": "8.5.2",
+          "title": "Financial Statements of Limited Companies",
+          "page": 12,
+          "pdfPage": 13,
+          "printed": "8.5.2 Financial Statements of Limited Companies"
+        },
+        {
+          "id": "acc-h-8-5-3",
+          "code": "8.5.3",
+          "title": "Appreciation of Annual Reports of Public Limited Companies (HL)",
+          "page": 13,
+          "pdfPage": 14,
+          "printed": "8.5.3 Appreciation of Annual Reports of Public Limited Companies (HL)"
+        },
+        {
+          "id": "acc-h-8-6-1",
+          "code": "8.6.1",
+          "title": "Manufacturing Accounts",
+          "page": 13,
+          "pdfPage": 14,
+          "printed": "8.6.1 Manufacturing Accounts"
+        },
+        {
+          "id": "acc-h-8-6-2",
+          "code": "8.6.2",
+          "title": "Stock",
+          "page": 14,
+          "pdfPage": 15,
+          "printed": "8.6.2 Stock"
+        },
+        {
+          "id": "acc-h-8-6-3",
+          "code": "8.6.3",
+          "title": "Club Accounts and Accounts of Service Firms",
+          "page": 14,
+          "pdfPage": 15,
+          "printed": "8.6.3 Club Accounts and Accounts of Service Firms"
+        },
+        {
+          "id": "acc-h-8-6-4",
+          "code": "8.6.4",
+          "title": "Departmental Accounts",
+          "page": 15,
+          "pdfPage": 16,
+          "printed": "8.6.4 Departmental Accounts"
+        },
+        {
+          "id": "accounting-higher-farm-accounts",
+          "code": "8.6.5",
+          "title": "Farm Accounts",
+          "page": 16,
+          "pdfPage": 17,
+          "printed": "8.6.5 Farm Accounts"
+        },
+        {
+          "id": "acc-h-8-7",
+          "code": "8.7",
+          "title": "Incomplete Records",
+          "page": 16,
+          "pdfPage": 17,
+          "printed": "8.7 Incomplete Records"
+        },
+        {
+          "id": "accounting-higher-cash-flow-statements",
+          "code": "8.8",
+          "title": "Cash Flow Statements",
+          "page": 17,
+          "pdfPage": 18,
+          "printed": "8.8 Cash Flow Statements"
+        },
+        {
+          "id": "acc-h-8-9",
+          "code": "8.9",
+          "title": "Analysis and Interpretation of Financial Statements",
+          "page": 17,
+          "pdfPage": 18,
+          "printed": "8.9 Analysis and Interpretation of Financial Statements"
+        },
+        {
+          "id": "acc-h-8-10",
+          "code": "8.10",
+          "title": "Management Accounting",
+          "page": 18,
+          "pdfPage": 19,
+          "printed": "8.10 Management Accounting"
+        },
+        {
+          "id": "acc-h-8-11",
+          "code": "8.11",
+          "title": "Information Technology and Computer Applications in Accounting",
+          "page": 19,
+          "pdfPage": 20,
+          "printed": "8.11 Information Technology and Computer Applications in Accounting"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "accounting-ordinary",
+      "title": "Syllabus Content",
+      "page": 6,
+      "pdfPage": 7,
+      "topics": [
+        {
+          "id": "acc-o-8-1",
+          "code": "8.1",
+          "title": "The Conceptual Framework of Accounting",
+          "page": 6,
+          "pdfPage": 7,
+          "printed": "8.1 The Conceptual Framework of Accounting"
+        },
+        {
+          "id": "acc-o-8-3-1",
+          "code": "8.3.1",
+          "title": "Double.Entry Bookkeeping",
+          "page": 8,
+          "pdfPage": 9,
+          "printed": "8.3.1 Double.Entry Bookkeeping"
+        },
+        {
+          "id": "accounting-ordinary-bank-reconciliation-statement",
+          "code": "8.3.2",
+          "title": "Bank Reconciliation Statement",
+          "page": 9,
+          "pdfPage": 10,
+          "printed": "8.3.2 Bank Reconciliation Statement"
+        },
+        {
+          "id": "accounting-ordinary-control-accounts",
+          "code": "8.3.3",
+          "title": "Control Accounts",
+          "page": 10,
+          "pdfPage": 11,
+          "printed": "8.3.3 Control Accounts"
+        },
+        {
+          "id": "acc-o-8-3-4",
+          "code": "8.3.4",
+          "title": "Suspense Accounts",
+          "page": 11,
+          "pdfPage": 12,
+          "printed": "8.3.4 Suspense Accounts"
+        },
+        {
+          "id": "acc-o-8-4",
+          "code": "8.4",
+          "title": "Sole Traders",
+          "page": 11,
+          "pdfPage": 12,
+          "printed": "8.4 Sole Traders"
+        },
+        {
+          "id": "acc-o-8-5-1",
+          "code": "8.5.1",
+          "title": "Share Capital, Reserves and Loan Capital",
+          "page": 12,
+          "pdfPage": 13,
+          "printed": "8.5.1 Share Capital, Reserves and Loan Capital"
+        },
+        {
+          "id": "acc-o-8-5-2",
+          "code": "8.5.2",
+          "title": "Financial Statements of Limited Companies",
+          "page": 12,
+          "pdfPage": 13,
+          "printed": "8.5.2 Financial Statements of Limited Companies"
+        },
+        {
+          "id": "acc-o-8-6-1",
+          "code": "8.6.1",
+          "title": "Manufacturing Accounts",
+          "page": 13,
+          "pdfPage": 14,
+          "printed": "8.6.1 Manufacturing Accounts"
+        },
+        {
+          "id": "acc-o-8-6-2",
+          "code": "8.6.2",
+          "title": "Stock",
+          "page": 14,
+          "pdfPage": 15,
+          "printed": "8.6.2 Stock"
+        },
+        {
+          "id": "acc-o-8-6-3",
+          "code": "8.6.3",
+          "title": "Club Accounts and Accounts of Service Firms",
+          "page": 14,
+          "pdfPage": 15,
+          "printed": "8.6.3 Club Accounts and Accounts of Service Firms"
+        },
+        {
+          "id": "acc-o-8-6-4",
+          "code": "8.6.4",
+          "title": "Departmental Accounts",
+          "page": 15,
+          "pdfPage": 16,
+          "printed": "8.6.4 Departmental Accounts"
+        },
+        {
+          "id": "accounting-ordinary-farm-accounts",
+          "code": "8.6.5",
+          "title": "Farm Accounts",
+          "page": 16,
+          "pdfPage": 17,
+          "printed": "8.6.5 Farm Accounts"
+        },
+        {
+          "id": "acc-o-8-7",
+          "code": "8.7",
+          "title": "Incomplete Records",
+          "page": 16,
+          "pdfPage": 17,
+          "printed": "8.7 Incomplete Records"
+        },
+        {
+          "id": "accounting-ordinary-cash-flow-statements",
+          "code": "8.8",
+          "title": "Cash Flow Statements",
+          "page": 17,
+          "pdfPage": 18,
+          "printed": "8.8 Cash Flow Statements"
+        },
+        {
+          "id": "acc-o-8-9",
+          "code": "8.9",
+          "title": "Analysis and Interpretation of Financial Statements",
+          "page": 17,
+          "pdfPage": 18,
+          "printed": "8.9 Analysis and Interpretation of Financial Statements"
+        },
+        {
+          "id": "acc-o-8-10",
+          "code": "8.10",
+          "title": "Management Accounting",
+          "page": 18,
+          "pdfPage": 19,
+          "printed": "8.10 Management Accounting"
+        },
+        {
+          "id": "acc-o-8-11",
+          "code": "8.11",
+          "title": "Information Technology and Computer Applications in Accounting",
+          "page": 19,
+          "pdfPage": 20,
+          "printed": "8.11 Information Technology and Computer Applications in Accounting"
+        }
+      ],
+      "level": "ordinary"
+    }
+  ]
+}

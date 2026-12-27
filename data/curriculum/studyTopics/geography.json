@@ -1,0 +1,538 @@
+{
+  "subjectId": "geography",
+  "specificationId": "geography:outgoing",
+  "document": "Leaving Certificate Geography Syllabus (Ordinary and Higher Levels)",
+  "source": "https://curriculumonline.ie/getmedia/9da21be1-3f99-4f50-88ee-ba7ce6638e1a/SCSEC17_Geography_syllabus_eng.pdf",
+  "date": "2005-04-08",
+  "fileSha256": "400d7308446465c08ed63f080b3a6917a9c1fe500328000224e4de4f7ec814f0",
+  "firstExamYear": 2006,
+  "levels": [
+    "higher",
+    "ordinary"
+  ],
+  "groups": [
+    {
+      "id": "geography-higher-unit-1",
+      "title": "Patterns and processes in the physical environment",
+      "page": 8,
+      "pdfPage": 10,
+      "topics": [
+        {
+          "id": "geography-higher-physical-1-1",
+          "code": "1.1",
+          "title": "The tectonic cycle",
+          "page": 10,
+          "pdfPage": 12,
+          "printed": "The tectonic cycle"
+        },
+        {
+          "id": "geography-higher-physical-1-2",
+          "code": "1.2",
+          "title": "The rock cycle",
+          "page": 10,
+          "pdfPage": 12,
+          "printed": "The rock cycle"
+        },
+        {
+          "id": "geography-higher-physical-1-3",
+          "code": "1.3",
+          "title": "Landform development (i)",
+          "page": 11,
+          "pdfPage": 13,
+          "printed": "Landform development (i)"
+        },
+        {
+          "id": "geography-higher-physical-1-4",
+          "code": "1.4",
+          "title": "Landform development (ii)",
+          "page": 11,
+          "pdfPage": 13,
+          "printed": "Landform development (ii)"
+        },
+        {
+          "id": "geography-higher-physical-1-5",
+          "code": "1.5",
+          "title": "Landform development (iii)",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "Landform development (iii)"
+        },
+        {
+          "id": "geography-higher-physical-1-6",
+          "code": "1.6",
+          "title": "Landform development (iv)",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "Landform development (iv)"
+        },
+        {
+          "id": "geography-higher-physical-1-7",
+          "code": "1.7",
+          "title": "Human interaction",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "Human interaction"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "geography-higher-unit-2",
+      "title": "Regional geography",
+      "page": 8,
+      "pdfPage": 10,
+      "topics": [
+        {
+          "id": "geography-higher-regional-2-1",
+          "code": "2.1",
+          "title": "The concept of a region",
+          "page": 14,
+          "pdfPage": 16,
+          "printed": "The concept of a region"
+        },
+        {
+          "id": "geography-higher-regional-2-2",
+          "code": "2.2",
+          "title": "The dynamics of regions",
+          "page": 14,
+          "pdfPage": 16,
+          "printed": "The dynamics of regions"
+        },
+        {
+          "id": "geography-higher-regional-2-3",
+          "code": "2.3",
+          "title": "The complexity of regions (i)",
+          "page": 16,
+          "pdfPage": 18,
+          "printed": "The complexity of regions (i)"
+        },
+        {
+          "id": "geography-higher-regional-2-4",
+          "code": "2.4",
+          "title": "The complexity of regions (ii)",
+          "page": 16,
+          "pdfPage": 18,
+          "printed": "The complexity of regions (ii)"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "geography-higher-unit-3",
+      "title": "The Geographical Investigation and skills unit",
+      "page": 8,
+      "pdfPage": 10,
+      "topics": [
+        {
+          "id": "geography-higher-project-investigation",
+          "code": "3",
+          "title": "The Geographical Investigation",
+          "page": 4,
+          "pdfPage": 6,
+          "printed": "The Geographical Investigation"
+        },
+        {
+          "id": "geography-higher-map-photo",
+          "code": "1",
+          "title": "Map and aerial photograph interpretation",
+          "page": 20,
+          "pdfPage": 22,
+          "printed": "Map and aerial photograph interpretation"
+        },
+        {
+          "id": "geography-higher-satellite",
+          "code": "2",
+          "title": "Satellite imagery",
+          "page": 20,
+          "pdfPage": 22,
+          "printed": "Satellite imagery"
+        },
+        {
+          "id": "geography-higher-tablesgraphs-questions",
+          "code": "3",
+          "title": "Figure interpretation",
+          "page": 20,
+          "pdfPage": 22,
+          "printed": "Figure interpretation"
+        },
+        {
+          "id": "geography-higher-census",
+          "code": "4",
+          "title": "Census of population data",
+          "page": 20,
+          "pdfPage": 22,
+          "printed": "Census of population data"
+        },
+        {
+          "id": "geography-higher-weather-data",
+          "code": "5",
+          "title": "Weather maps and weather data",
+          "page": 20,
+          "pdfPage": 22,
+          "printed": "Weather maps and weather data"
+        },
+        {
+          "id": "geography-higher-texts",
+          "code": "6",
+          "title": "Textual sources",
+          "page": 20,
+          "pdfPage": 22,
+          "printed": "Textual sources"
+        },
+        {
+          "id": "geography-higher-gis",
+          "code": "7",
+          "title": "Geographical information systems (GIS)",
+          "page": 20,
+          "pdfPage": 22,
+          "printed": "Geographical information systems (GIS)"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "geography-higher-unit-4",
+      "title": "Patterns and processes in economic activities",
+      "page": 22,
+      "pdfPage": 24,
+      "topics": [
+        {
+          "id": "geography-higher-economic-development",
+          "code": "4.1-4.2",
+          "title": "Economic Development",
+          "page": 24,
+          "pdfPage": 26,
+          "printed": "Economic Development"
+        },
+        {
+          "id": "geography-higher-economic-multinationals-globalisation",
+          "code": "4.3",
+          "title": "The global economy",
+          "page": 25,
+          "pdfPage": 27,
+          "printed": "The global economy"
+        },
+        {
+          "id": "geography-higher-economic-european-union",
+          "code": "4.4",
+          "title": "Ireland and the European Union",
+          "page": 26,
+          "pdfPage": 28,
+          "printed": "Ireland and the European Union"
+        },
+        {
+          "id": "geography-higher-economic-environmental-impact",
+          "code": "4.5",
+          "title": "Environmental impact",
+          "page": 26,
+          "pdfPage": 28,
+          "printed": "Environmental impact"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "geography-higher-unit-5",
+      "title": "Patterns and processes in the human environment",
+      "page": 22,
+      "pdfPage": 24,
+      "topics": [
+        {
+          "id": "geography-higher-human-population",
+          "code": "5.1-5.3",
+          "title": "The dynamics of population",
+          "page": 28,
+          "pdfPage": 30,
+          "printed": "The dynamics of population"
+        },
+        {
+          "id": "geography-higher-settlement",
+          "code": "5.4-5.6",
+          "title": "The dynamics of settlement",
+          "page": 29,
+          "pdfPage": 31,
+          "printed": "The dynamics of settlement"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "geography-higher-unit-6-9",
+      "title": "OPTIONAL UNITS",
+      "page": 32,
+      "pdfPage": 34,
+      "topics": [
+        {
+          "id": "geography-higher-option-global-interdependence",
+          "code": "6",
+          "title": "Global interdependence",
+          "page": 32,
+          "pdfPage": 34,
+          "printed": "Global interdependence"
+        },
+        {
+          "id": "geography-higher-option-geoecology",
+          "code": "7",
+          "title": "Geoecology",
+          "page": 32,
+          "pdfPage": 34,
+          "printed": "Geoecology"
+        },
+        {
+          "id": "geography-higher-option-culture-identity",
+          "code": "8",
+          "title": "Culture and identity",
+          "page": 32,
+          "pdfPage": 34,
+          "printed": "Culture and identity"
+        },
+        {
+          "id": "geography-higher-option-atmosphere-ocean",
+          "code": "9",
+          "title": "The atmosphere — ocean environment",
+          "page": 32,
+          "pdfPage": 34,
+          "printed": "The atmosphere — ocean environment"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "geography-ordinary-unit-1",
+      "title": "Patterns and processes in the physical environment",
+      "page": 8,
+      "pdfPage": 10,
+      "topics": [
+        {
+          "id": "geography-ordinary-physical-1-1",
+          "code": "1.1",
+          "title": "The tectonic cycle",
+          "page": 10,
+          "pdfPage": 12,
+          "printed": "The tectonic cycle"
+        },
+        {
+          "id": "geography-ordinary-physical-1-2",
+          "code": "1.2",
+          "title": "The rock cycle",
+          "page": 10,
+          "pdfPage": 12,
+          "printed": "The rock cycle"
+        },
+        {
+          "id": "geography-ordinary-physical-1-3",
+          "code": "1.3",
+          "title": "Landform development (i)",
+          "page": 11,
+          "pdfPage": 13,
+          "printed": "Landform development (i)"
+        },
+        {
+          "id": "geography-ordinary-physical-1-4",
+          "code": "1.4",
+          "title": "Landform development (ii)",
+          "page": 11,
+          "pdfPage": 13,
+          "printed": "Landform development (ii)"
+        },
+        {
+          "id": "geography-ordinary-physical-1-5",
+          "code": "1.5",
+          "title": "Landform development (iii)",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "Landform development (iii)"
+        },
+        {
+          "id": "geography-ordinary-physical-1-6",
+          "code": "1.6",
+          "title": "Landform development (iv)",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "Landform development (iv)"
+        },
+        {
+          "id": "geography-ordinary-physical-1-7",
+          "code": "1.7",
+          "title": "Human interaction",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "Human interaction"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "geography-ordinary-unit-2",
+      "title": "Regional geography",
+      "page": 8,
+      "pdfPage": 10,
+      "topics": [
+        {
+          "id": "geography-ordinary-regional-2-1",
+          "code": "2.1",
+          "title": "The concept of a region",
+          "page": 14,
+          "pdfPage": 16,
+          "printed": "The concept of a region"
+        },
+        {
+          "id": "geography-ordinary-regional-2-2",
+          "code": "2.2",
+          "title": "The dynamics of regions",
+          "page": 14,
+          "pdfPage": 16,
+          "printed": "The dynamics of regions"
+        },
+        {
+          "id": "geography-ordinary-regional-2-3",
+          "code": "2.3",
+          "title": "The complexity of regions (i)",
+          "page": 16,
+          "pdfPage": 18,
+          "printed": "The complexity of regions (i)"
+        },
+        {
+          "id": "geography-ordinary-regional-2-4",
+          "code": "2.4",
+          "title": "The complexity of regions (ii)",
+          "page": 16,
+          "pdfPage": 18,
+          "printed": "The complexity of regions (ii)"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "geography-ordinary-unit-3",
+      "title": "The Geographical Investigation and skills unit",
+      "page": 8,
+      "pdfPage": 10,
+      "topics": [
+        {
+          "id": "geography-ordinary-project-investigation",
+          "code": "3",
+          "title": "The Geographical Investigation",
+          "page": 4,
+          "pdfPage": 6,
+          "printed": "The Geographical Investigation"
+        },
+        {
+          "id": "geography-ordinary-map-photo",
+          "code": "1",
+          "title": "Map and aerial photograph interpretation",
+          "page": 19,
+          "pdfPage": 21,
+          "printed": "Map and aerial photograph interpretation"
+        },
+        {
+          "id": "geography-ordinary-satellite",
+          "code": "2",
+          "title": "Satellite imagery",
+          "page": 19,
+          "pdfPage": 21,
+          "printed": "Satellite imagery"
+        },
+        {
+          "id": "geography-ordinary-graph-style-questions",
+          "code": "3",
+          "title": "Figure interpretation",
+          "page": 19,
+          "pdfPage": 21,
+          "printed": "Figure interpretation"
+        },
+        {
+          "id": "geography-ordinary-census",
+          "code": "4",
+          "title": "Census of population data",
+          "page": 19,
+          "pdfPage": 21,
+          "printed": "Census of population data"
+        },
+        {
+          "id": "geography-ordinary-weather-data",
+          "code": "5",
+          "title": "Weather maps and weather data",
+          "page": 19,
+          "pdfPage": 21,
+          "printed": "Weather maps and weather data"
+        },
+        {
+          "id": "geography-ordinary-texts",
+          "code": "6",
+          "title": "Textual sources",
+          "page": 19,
+          "pdfPage": 21,
+          "printed": "Textual sources"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "geography-ordinary-unit-4",
+      "title": "Patterns and processes in economic activities",
+      "page": 22,
+      "pdfPage": 24,
+      "topics": [
+        {
+          "id": "geography-ordinary-economic-development",
+          "code": "4.1-4.2",
+          "title": "Economic Development",
+          "page": 24,
+          "pdfPage": 26,
+          "printed": "Economic Development"
+        },
+        {
+          "id": "geography-ordinary-economic-multinationals-globalisation",
+          "code": "4.3",
+          "title": "The global economy",
+          "page": 25,
+          "pdfPage": 27,
+          "printed": "The global economy"
+        },
+        {
+          "id": "geography-ordinary-economic-ireland-the-eu",
+          "code": "4.4",
+          "title": "Ireland and the European Union",
+          "page": 26,
+          "pdfPage": 28,
+          "printed": "Ireland and the European Union"
+        },
+        {
+          "id": "geography-ordinary-economic-environmental-impact",
+          "code": "4.5",
+          "title": "Environmental impact",
+          "page": 26,
+          "pdfPage": 28,
+          "printed": "Environmental impact"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "geography-ordinary-unit-5",
+      "title": "Patterns and processes in the human environment",
+      "page": 22,
+      "pdfPage": 24,
+      "topics": [
+        {
+          "id": "geography-ordinary-human-population",
+          "code": "5.1-5.3",
+          "title": "The dynamics of population",
+          "page": 28,
+          "pdfPage": 30,
+          "printed": "The dynamics of population"
+        },
+        {
+          "id": "geography-ordinary-settlement",
+          "code": "5.4-5.6",
+          "title": "The dynamics of settlement",
+          "page": 29,
+          "pdfPage": 31,
+          "printed": "The dynamics of settlement"
+        }
+      ],
+      "level": "ordinary"
+    }
+  ]
+}

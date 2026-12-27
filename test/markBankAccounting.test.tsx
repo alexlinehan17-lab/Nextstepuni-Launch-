@@ -3,6 +3,7 @@ import { describe, expect, it, vi } from 'vitest';
 import { fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
+import { askRecord, loadAtlasModel } from '../components/PaperTrail/atlasModel';
 import { CARDS } from '../components/MarkBank/cards/accounting/higher';
 import { CARDS as ORDINARY } from '../components/MarkBank/cards/accounting/ordinary';
 import authored from '../components/MarkBank/cards/accounting/authored.json';
@@ -56,7 +57,8 @@ describe('Accounting corpus reconciliation', () => {
     expect(reconciliation.logicalTasks).toBe(authored.cards.length);
   });
 
-  it('preserves every old Atlas question and exposes only reviewed additions', () => {
+  it('preserves every old Atlas question and exposes only reviewed additions', async () => {
+    await loadAtlasModel('accounting');
     const atlas = questionsForTopics('accounting', null);
     // A deferred sitting's task is its own question, numbered as June's: its identity carries the sitting.
     const identity = (year: number, level: string, n: string, fileid = '') =>
@@ -74,9 +76,11 @@ describe('Accounting corpus reconciliation', () => {
       ...authored.cards.map(card => identity(card.year, card.level, card.taskKey, card.paperFileid))]);
     expect(new Set(atlas.map(q => identity(q.year, q.level, q.n, q.fileid)))).toEqual(expected);
     expect(atlas).toHaveLength(expected.size);
-    for (const topic of new Set(authored.cards.flatMap(card => card.examTopicIds))) {
+    const topicsFor = (id: string) => askRecord(id)!.topics.map(t => t.id);
+    expect(authored.cards.every(card => topicsFor(card.id).length > 0)).toBe(true);
+    for (const topic of new Set(authored.cards.flatMap(card => topicsFor(card.id)))) {
       const visible = new Set(questionsForTopics('accounting', [topic]).map(q => identity(q.year, q.level, q.n, q.fileid)));
-      for (const card of authored.cards.filter(card => card.examTopicIds.includes(topic))) {
+      for (const card of authored.cards.filter(card => topicsFor(card.id).includes(topic))) {
         expect(visible.has(identity(card.year, card.level, card.taskKey, card.paperFileid)), `${card.id} in ${topic}`).toBe(true);
       }
     }

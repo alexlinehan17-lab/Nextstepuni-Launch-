@@ -1,11 +1,12 @@
 import { readFileSync } from 'node:fs';
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { expectFiledAndGetArchiveIds } from './atlasFilingAssertions';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
 import { CARDS } from '../components/MarkBank/cards/lcvp/common';
 import { tariffReconciles } from '../types/markBank';
 import review from '../scripts/markbank/authoring/lcvp/2018-cl-main-review.json';
 import anchors from '../scripts/paper-trail/answers/2018/LC462CLP000EV.pdf.json';
 import { PAPER_TOPIC_TAGS } from '../data/paperTrail/topicTags';
-import { browseTopicIdsForQuestion } from '../components/PaperTrail/topics';
 import { curriculumNodeIdsForExamTopic } from '../data/examTopics/registry';
 // Large review JSON is read at run time, not imported, so the test typecheck stays within its heap.
 const authored = JSON.parse(readFileSync(`${__dirname}/../scripts/markbank/authored/lcvp.json`, 'utf8'));
@@ -17,6 +18,8 @@ const get = (suffix: string) => {
   if (!card || card.kind !== 'question') throw new Error(suffix);
   return card;
 };
+
+beforeAll(() => loadAtlasModel('lcvp'));
 
 describe('LCVP 2018: source asks, preserved identities and approved marketing guidance', () => {
   it('preserves the original review and covers 48 independently counted source asks', () => {
@@ -171,12 +174,12 @@ describe('LCVP 2018: source asks, preserved identities and approved marketing gu
     expect(local.reviewedEnglish2018.canonicalTopicIdsByQuestion['12']).toEqual(['lcvp-link-modules-1-0', 'lcvp-link-modules-1-1', 'lcvp-link-modules-1-2']);
     expect(local.reviewedEnglish2018.canonicalTopicIdsByQuestion['13']).toEqual(['lcvp-link-modules-0-0', 'lcvp-link-modules-0-2', 'lcvp-link-modules-0-3']);
     const paper = PAPER_TOPIC_TAGS.find(p => p.subjectId === 'link-modules' && p.year === 2018 && p.lang === 'ev' && p.fileid === 'LC462CLP000EV.pdf')!;
-    for (const [n, topics] of Object.entries(local.reviewedEnglish2018.originalAtlasTopicIds as Record<string, string[]>)) expect(browseTopicIdsForQuestion(paper, paper.q.find(q => q.n === n)!)).toEqual(expect.arrayContaining(topics));
+    for (const [n, topics] of Object.entries(local.reviewedEnglish2018.originalAtlasTopicIds as Record<string, string[]>)) expect(expectFiledAndGetArchiveIds(paper, paper.q.find(q => q.n === n)!)).toEqual(expect.arrayContaining(topics));
     for (const mapping of local.reviewedEnglish2018.markBankMappings) {
-      const topics = browseTopicIdsForQuestion(paper, paper.q.find(q => q.n === mapping.n)!);
+      const topics = expectFiledAndGetArchiveIds(paper, paper.q.find(q => q.n === mapping.n)!, mapping.id);
       expect(topics, mapping.id).toEqual(expect.arrayContaining(mapping.atlasTopicIds));
       expect(topics.some(t => curriculumNodeIdsForExamTopic(t).includes(mapping.topicId)), mapping.id).toBe(true);
     }
-    for (const n of ['9', '11', '16', '17']) expect(browseTopicIdsForQuestion(paper, paper.q.find(q => q.n === n)!).length).toBeGreaterThan(0);
+    for (const n of ['9', '11', '16', '17']) expect(expectFiledAndGetArchiveIds(paper, paper.q.find(q => q.n === n)!).length).toBeGreaterThan(0);
   });
 });

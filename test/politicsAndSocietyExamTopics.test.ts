@@ -5,7 +5,8 @@
  * Politics & Society reference-parity and preservation gates.
  */
 
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
 import { CURRICULUM } from '../curriculum';
 import politicsAndSocietyBaselineJson from './fixtures/politicsAndSocietyTopicQuestionBaseline.json';
 import { subjectAtlasStats, topicsForPaper, topicsForSubject } from '../components/PaperTrail/topics';
@@ -39,6 +40,8 @@ type Baseline = Array<{
   questions: string[];
 }>;
 
+beforeAll(() => loadAtlasModel('politics-and-society'));
+
 describe('Politics and Society exam-topic registry', () => {
   const taxonomy = examTopicTaxonomyFor('politics-and-society')!;
   const baseline = politicsAndSocietyBaselineJson as Baseline;
@@ -48,7 +51,7 @@ describe('Politics and Society exam-topic registry', () => {
     expect(taxonomy.groups.map(group => group.label)).toEqual(['Higher Level', 'Ordinary Level']);
     expect(taxonomy.topics.filter(topic => topic.level === 'higher').map(topic => topic.label)).toEqual(topicLabels);
     expect(taxonomy.topics.filter(topic => topic.level === 'ordinary').map(topic => topic.label)).toEqual(topicLabels);
-    expect(topicsForSubject('politics-and-society')).toHaveLength(20);
+    expect(topicsForSubject('politics-and-society')).toHaveLength(16);
   });
 
   it('crosswalks all content and assessment-lens buckets to real curriculum nodes', () => {
@@ -127,7 +130,7 @@ describe('Politics and Society exam-topic registry', () => {
   it('surfaces all 140 distinct local cards without inflating translations', () => {
     expect(subjectAtlasStats('politics-and-society')).toMatchObject({
       questions: 140,
-      topics: 20,
+      topics: 16,
       yearMin: 2018,
       yearMax: 2026,
     });

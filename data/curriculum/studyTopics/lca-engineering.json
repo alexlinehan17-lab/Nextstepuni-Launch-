@@ -1,0 +1,110 @@
+{
+  "subjectId": "lca-engineering",
+  "specificationId": "lca-engineering:legacy-current",
+  "document": "Leaving Certificate Applied Engineering",
+  "source": "https://curriculumonline.ie/getmedia/810ef507-a10e-4bbd-86ce-68d2c17e6967/Engineering_0.pdf",
+  "date": "2000-09-27",
+  "fileSha256": "62c4ad96aa8bc047cd41d11d3e2406289573b72c51d24a5c10e0bf8f93e367c0",
+  "firstExamYear": 2027,
+  "levels": [
+    "common"
+  ],
+  "groups": [
+    {
+      "id": "lca-engineering-group-1",
+      "title": "NUMBER AND SEQUENCE OF MODULES",
+      "pdfPage": 10,
+      "page": 6,
+      "topics": [
+        {
+          "id": "lca-engineering-core",
+          "code": "1",
+          "title": "Engineering Core (Mandatory)",
+          "pdfPage": 10,
+          "page": 6,
+          "printed": "Module 1: Engineering Core (Mandatory)"
+        },
+        {
+          "id": "lca-engineering-general",
+          "code": "2",
+          "title": "General Engineering",
+          "pdfPage": 10,
+          "page": 6,
+          "printed": "Module 2: General Engineering"
+        },
+        {
+          "id": "lca-engineering-1-1",
+          "code": "3",
+          "title": "Motor Engineering",
+          "pdfPage": 10,
+          "page": 6,
+          "printed": "Module 3: Motor Engineering"
+        },
+        {
+          "id": "lca-engineering-decorative",
+          "code": "4",
+          "title": "Decorative Metalwork",
+          "pdfPage": 10,
+          "page": 6,
+          "printed": "Module 4: Decorative Metalwork"
+        },
+        {
+          "id": "lca-engineering-2-0",
+          "code": "5",
+          "title": "Engineering Systems",
+          "pdfPage": 10,
+          "page": 6,
+          "printed": "Module 5: Engineering Systems"
+        }
+      ]
+    },
+    {
+      "id": "lca-engineering-group-2",
+      "title": "ENGINEERING SYSTEMS",
+      "pdfPage": 7,
+      "page": 3,
+      "topics": [
+        {
+          "id": "lca-engineering-2-1",
+          "code": "1",
+          "title": "COMPUTER AIDED DESIGN",
+          "pdfPage": 7,
+          "page": 3,
+          "printed": "TOPIC 1 COMPUTER AIDED DESIGN"
+        },
+        {
+          "id": "lca-engineering-2-2",
+          "code": "2",
+          "title": "ELECTRICITY (DOMESTIC)",
+          "pdfPage": 7,
+          "page": 3,
+          "printed": "TOPIC 2 ELECTRICITY (DOMESTIC)"
+        },
+        {
+          "id": "lca-engineering-2-3",
+          "code": "3",
+          "title": "ELECTRONICS",
+          "pdfPage": 7,
+          "page": 3,
+          "printed": "TOPIC 3 ELECTRONICS"
+        },
+        {
+          "id": "lca-engineering-2-4",
+          "code": "4",
+          "title": "MECHANISMS",
+          "pdfPage": 8,
+          "page": 4,
+          "printed": "TOPIC 4 MECHANISMS"
+        },
+        {
+          "id": "lca-engineering-2-5",
+          "code": "5",
+          "title": "PNEUMATICS",
+          "pdfPage": 8,
+          "page": 4,
+          "printed": "TOPIC 5 PNEUMATICS"
+        }
+      ]
+    }
+  ]
+}

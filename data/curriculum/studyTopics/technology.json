@@ -1,0 +1,243 @@
+{
+  "subjectId": "technology",
+  "specificationId": "technology:current",
+  "document": "Leaving Certificate Technology Syllabus (Ordinary Level and Higher Level)",
+  "source": "https://curriculumonline.ie/getmedia/da63d79a-b84f-4b8c-ba06-a4cb1fd21e07/SCSEC34_Technology_syllabus_eng.pdf",
+  "date": "2006-10-12",
+  "fileSha256": "8195258709db93f2712882d6dd46312ad48992c4cd9444ba9a755a0bb9a3f38f",
+  "firstExamYear": 2009,
+  "levels": [
+    "higher",
+    "ordinary"
+  ],
+  "groups": [
+    {
+      "id": "technology-higher-core",
+      "title": "SYLLABUS CORE",
+      "page": 11,
+      "pdfPage": 15,
+      "topics": [
+        {
+          "id": "technology-higher-a-process-of-design",
+          "code": "",
+          "title": "CORE: A PROCESS OF DESIGN",
+          "page": 12,
+          "pdfPage": 16,
+          "printed": "CORE: A PROCESS OF DESIGN"
+        },
+        {
+          "id": "technology-higher-project-quality-management",
+          "code": "",
+          "title": "CORE: PROJECT AND QUALITY MANAGEMENT",
+          "page": 15,
+          "pdfPage": 19,
+          "printed": "CORE: PROJECT AND QUALITY MANAGEMENT"
+        },
+        {
+          "id": "technology-higher-materials-and-production",
+          "code": "",
+          "title": "CORE: MATERIALS AND PRODUCTION",
+          "page": 17,
+          "pdfPage": 21,
+          "printed": "CORE: MATERIALS AND PRODUCTION"
+        },
+        {
+          "id": "technology-higher-communications-graphics-media",
+          "code": "",
+          "title": "CORE: COMMUNICATIONS AND GRAPHIC MEDIA",
+          "page": 18,
+          "pdfPage": 22,
+          "printed": "CORE: COMMUNICATIONS AND GRAPHIC MEDIA"
+        },
+        {
+          "id": "technology-higher-information-and-communications-technology",
+          "code": "",
+          "title": "CORE: INFORMATION AND COMMUNICATIONS TECHNOLOGY",
+          "page": 19,
+          "pdfPage": 23,
+          "printed": "CORE: INFORMATION AND COMMUNICATIONS TECHNOLOGY"
+        },
+        {
+          "id": "technology-higher-structures-mechanisms",
+          "code": "",
+          "title": "CORE: STRUCTURES AND MECHANISMS",
+          "page": 20,
+          "pdfPage": 24,
+          "printed": "CORE: STRUCTURES AND MECHANISMS"
+        },
+        {
+          "id": "technology-higher-energy-electricity-and-electronics",
+          "code": "",
+          "title": "CORE: ENERGY, ELECTRICITY AND ELECTRONICS",
+          "page": 22,
+          "pdfPage": 26,
+          "printed": "CORE: ENERGY, ELECTRICITY AND ELECTRONICS"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "technology-higher-options",
+      "title": "OPTIONS",
+      "page": 25,
+      "pdfPage": 29,
+      "topics": [
+        {
+          "id": "technology-higher-option-electronics-control",
+          "code": "",
+          "title": "OPTION: ELECTRONICS AND CONTROL",
+          "page": 26,
+          "pdfPage": 30,
+          "printed": "OPTION: ELECTRONICS AND CONTROL"
+        },
+        {
+          "id": "technology-higher-option-applied-control-systems",
+          "code": "",
+          "title": "OPTION: APPLIED CONTROL SYSTEMS",
+          "page": 28,
+          "pdfPage": 32,
+          "printed": "OPTION: APPLIED CONTROL SYSTEMS"
+        },
+        {
+          "id": "technology-higher-option-information-communications-technology",
+          "code": "",
+          "title": "OPTION: INFORMATION AND COMMUNICATIONS TECHNOLOGY",
+          "page": 30,
+          "pdfPage": 34,
+          "printed": "OPTION: INFORMATION AND COMMUNICATIONS TECHNOLOGY"
+        },
+        {
+          "id": "technology-higher-option-manufacturing-systems",
+          "code": "",
+          "title": "OPTION: MANUFACTURING SYSTEMS",
+          "page": 32,
+          "pdfPage": 36,
+          "printed": "OPTION: MANUFACTURING SYSTEMS"
+        },
+        {
+          "id": "technology-higher-option-materials-technology",
+          "code": "",
+          "title": "OPTION: MATERIALS TECHNOLOGY",
+          "page": 35,
+          "pdfPage": 39,
+          "printed": "OPTION: MATERIALS TECHNOLOGY"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "technology-ordinary-core",
+      "title": "SYLLABUS CORE",
+      "page": 11,
+      "pdfPage": 15,
+      "topics": [
+        {
+          "id": "technology-ordinary-a-process-of-design",
+          "code": "",
+          "title": "CORE: A PROCESS OF DESIGN",
+          "page": 12,
+          "pdfPage": 16,
+          "printed": "CORE: A PROCESS OF DESIGN"
+        },
+        {
+          "id": "technology-ordinary-project-quality-management",
+          "code": "",
+          "title": "CORE: PROJECT AND QUALITY MANAGEMENT",
+          "page": 15,
+          "pdfPage": 19,
+          "printed": "CORE: PROJECT AND QUALITY MANAGEMENT"
+        },
+        {
+          "id": "technology-ordinary-materials-production",
+          "code": "",
+          "title": "CORE: MATERIALS AND PRODUCTION",
+          "page": 17,
+          "pdfPage": 21,
+          "printed": "CORE: MATERIALS AND PRODUCTION"
+        },
+        {
+          "id": "technology-ordinary-communications-graphics-media",
+          "code": "",
+          "title": "CORE: COMMUNICATIONS AND GRAPHIC MEDIA",
+          "page": 18,
+          "pdfPage": 22,
+          "printed": "CORE: COMMUNICATIONS AND GRAPHIC MEDIA"
+        },
+        {
+          "id": "technology-ordinary-information-and-communications-technology",
+          "code": "",
+          "title": "CORE: INFORMATION AND COMMUNICATIONS TECHNOLOGY",
+          "page": 19,
+          "pdfPage": 23,
+          "printed": "CORE: INFORMATION AND COMMUNICATIONS TECHNOLOGY"
+        },
+        {
+          "id": "technology-ordinary-structures-mechanisms",
+          "code": "",
+          "title": "CORE: STRUCTURES AND MECHANISMS",
+          "page": 20,
+          "pdfPage": 24,
+          "printed": "CORE: STRUCTURES AND MECHANISMS"
+        },
+        {
+          "id": "technology-ordinary-energy-electricity-and-electronics",
+          "code": "",
+          "title": "CORE: ENERGY, ELECTRICITY AND ELECTRONICS",
+          "page": 22,
+          "pdfPage": 26,
+          "printed": "CORE: ENERGY, ELECTRICITY AND ELECTRONICS"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "technology-ordinary-options",
+      "title": "OPTIONS",
+      "page": 25,
+      "pdfPage": 29,
+      "topics": [
+        {
+          "id": "technology-ordinary-option-2-electronics-control",
+          "code": "",
+          "title": "OPTION: ELECTRONICS AND CONTROL",
+          "page": 26,
+          "pdfPage": 30,
+          "printed": "OPTION: ELECTRONICS AND CONTROL"
+        },
+        {
+          "id": "technology-ordinary-option-1-applied-control-systems",
+          "code": "",
+          "title": "OPTION: APPLIED CONTROL SYSTEMS",
+          "page": 28,
+          "pdfPage": 32,
+          "printed": "OPTION: APPLIED CONTROL SYSTEMS"
+        },
+        {
+          "id": "technology-ordinary-option-3-information-communications-technology",
+          "code": "",
+          "title": "OPTION: INFORMATION AND COMMUNICATIONS TECHNOLOGY",
+          "page": 30,
+          "pdfPage": 34,
+          "printed": "OPTION: INFORMATION AND COMMUNICATIONS TECHNOLOGY"
+        },
+        {
+          "id": "technology-ordinary-option-4-manufacturing-systems",
+          "code": "",
+          "title": "OPTION: MANUFACTURING SYSTEMS",
+          "page": 32,
+          "pdfPage": 36,
+          "printed": "OPTION: MANUFACTURING SYSTEMS"
+        },
+        {
+          "id": "technology-ordinary-option-5-materials-technology",
+          "code": "",
+          "title": "OPTION: MATERIALS TECHNOLOGY",
+          "page": 35,
+          "pdfPage": 39,
+          "printed": "OPTION: MATERIALS TECHNOLOGY"
+        }
+      ],
+      "level": "ordinary"
+    }
+  ]
+}

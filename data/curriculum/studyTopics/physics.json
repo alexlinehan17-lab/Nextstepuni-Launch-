@@ -1,0 +1,633 @@
+{
+  "subjectId": "physics",
+  "specificationId": "physics:2027",
+  "document": "Curriculum Specification for Leaving Certificate Physics",
+  "source": "https://curriculumonline.ie/getmedia/aec702a9-4818-45f1-917e-497c3a9a2466/SC-PHYSICS-Spec-EN.pdf",
+  "date": "2025-10-14",
+  "fileSha256": "4af65da8407dc7400a5369249f4eee67b592e61e3fb4fc249d57ed3a167e051f",
+  "firstExamYear": 2027,
+  "levels": [
+    "higher",
+    "ordinary"
+  ],
+  "groups": [
+    {
+      "id": "physics-higher-su",
+      "title": "Unifying Strand: The Nature of Science",
+      "page": 12,
+      "pdfPage": 13,
+      "topics": [
+        {
+          "id": "physics-higher-new-course-u1",
+          "code": "U1",
+          "title": "Scientific knowledge",
+          "page": 12,
+          "pdfPage": 13,
+          "printed": "U1. Scientific knowledge"
+        },
+        {
+          "id": "physics-higher-new-course-u2",
+          "code": "U2",
+          "title": "Investigating in science",
+          "page": 12,
+          "pdfPage": 13,
+          "printed": "U2. Investigating in science"
+        },
+        {
+          "id": "physics-higher-new-course-u3",
+          "code": "U3",
+          "title": "Science in society",
+          "page": 13,
+          "pdfPage": 14,
+          "printed": "U3. Science in society"
+        },
+        {
+          "id": "physics-higher-new-course-u4-m",
+          "code": "U4",
+          "title": "Modelling in Physics",
+          "page": 13,
+          "pdfPage": 14,
+          "printed": "U4. Modelling in Physics"
+        },
+        {
+          "id": "physics-higher-new-course-u4-u",
+          "code": "U4",
+          "title": "Unit analysis",
+          "page": 13,
+          "pdfPage": 14,
+          "printed": "U4. Unit analysis"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "physics-higher-s1",
+      "title": "Strand 1: Forces and Motion: Kinematics and Dynamics",
+      "page": 14,
+      "pdfPage": 15,
+      "topics": [
+        {
+          "id": "physics-higher-new-course-11-particle-motion-in-a-straight-line",
+          "code": "1.1",
+          "title": "Particle motion in a straight line",
+          "page": 14,
+          "pdfPage": 15,
+          "printed": "1.1. Particle motion in a straight line"
+        },
+        {
+          "id": "physics-higher-new-course-12-forces-acting-on-a-particle",
+          "code": "1.2",
+          "title": "Forces acting on a particle",
+          "page": 15,
+          "pdfPage": 16,
+          "printed": "1.2. Forces acting on a particle"
+        },
+        {
+          "id": "physics-higher-new-course-13-stretching-and-compressing-objects",
+          "code": "1.3",
+          "title": "Stretching and compressing objects",
+          "page": 16,
+          "pdfPage": 17,
+          "printed": "1.3. Stretching and compressing objects"
+        },
+        {
+          "id": "physics-higher-new-course-14-a-work-energy-model-for-analysing-particle-motion",
+          "code": "1.4",
+          "title": "A work-energy model for analysing particle motion",
+          "page": 16,
+          "pdfPage": 17,
+          "printed": "1.4. A work-energy model for analysing particle motion"
+        },
+        {
+          "id": "physics-higher-new-course-15-forces-acting-in-a-gravitational-field",
+          "code": "1.5",
+          "title": "Forces acting in a gravitational field",
+          "page": 16,
+          "pdfPage": 17,
+          "printed": "1.5. Forces acting in a gravitational field"
+        },
+        {
+          "id": "physics-higher-new-course-16-uniform-circular-motion",
+          "code": "1.6",
+          "title": "Uniform circular motion",
+          "page": 17,
+          "pdfPage": 18,
+          "printed": "1.6. Uniform circular motion"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "physics-higher-s2",
+      "title": "Strand 2: Wave Motion and Energy Transfer",
+      "page": 18,
+      "pdfPage": 19,
+      "topics": [
+        {
+          "id": "physics-higher-new-course-21-the-transfer-of-heat-energy-and-temperature-change",
+          "code": "2.1",
+          "title": "The transfer of heat energy and temperature change",
+          "page": 18,
+          "pdfPage": 19,
+          "printed": "2.1. The transfer of heat energy and temperature change"
+        },
+        {
+          "id": "physics-higher-new-course-22-travelling-waves-as-models-of-disturbances-transferring-energy-without-transferring-matter",
+          "code": "2.2",
+          "title": "Travelling waves as models of disturbances transferring energy without transferring matter",
+          "page": 19,
+          "pdfPage": 20,
+          "printed": "2.2. Travelling waves as models of disturbances transferring energy without transferring matter"
+        },
+        {
+          "id": "physics-higher-new-course-23-wave-behaviour-caused-by-the-interaction-of-waves-with-their-environment",
+          "code": "2.3",
+          "title": "Wave behaviour caused by the interaction of waves with their environment",
+          "page": 19,
+          "pdfPage": 20,
+          "printed": "2.3. Wave behaviour caused by the interaction of waves with their environment"
+        },
+        {
+          "id": "physics-higher-new-course-24-electromagnetic-energy",
+          "code": "2.4",
+          "title": "Electromagnetic Energy",
+          "page": 20,
+          "pdfPage": 21,
+          "printed": "2.4. Electromagnetic Energy"
+        },
+        {
+          "id": "physics-higher-new-course-25-sound-energy",
+          "code": "2.5",
+          "title": "Sound Energy",
+          "page": 20,
+          "pdfPage": 21,
+          "printed": "2.5. Sound Energy"
+        },
+        {
+          "id": "physics-higher-new-course-26-principle-of-superposition-of-waves",
+          "code": "2.6",
+          "title": "Principle of superposition of waves",
+          "page": 20,
+          "pdfPage": 21,
+          "printed": "2.6. Principle of superposition of waves"
+        },
+        {
+          "id": "physics-higher-new-course-27-wave-effects",
+          "code": "2.7",
+          "title": "Wave effects",
+          "page": 21,
+          "pdfPage": 22,
+          "printed": "2.7. Wave effects"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "physics-higher-s3",
+      "title": "Strand 3: Electric and Magnetic Fields and their Interactions",
+      "page": 22,
+      "pdfPage": 23,
+      "topics": [
+        {
+          "id": "physics-higher-new-course-31-charge-interactions",
+          "code": "3.1",
+          "title": "Charge interactions",
+          "page": 22,
+          "pdfPage": 23,
+          "printed": "3.1. Charge interactions"
+        },
+        {
+          "id": "physics-higher-new-course-32-modelling-electric-fields",
+          "code": "3.2",
+          "title": "Modelling electric fields",
+          "page": 23,
+          "pdfPage": 24,
+          "printed": "3.2. Modelling electric fields"
+        },
+        {
+          "id": "physics-higher-new-course-33-electric-circuits",
+          "code": "3.3",
+          "title": "Electric circuits",
+          "page": 23,
+          "pdfPage": 24,
+          "printed": "3.3. Electric circuits"
+        },
+        {
+          "id": "physics-higher-new-course-34-magnetic-fields-around-permanent-and-temporary-magnets",
+          "code": "3.4",
+          "title": "Magnetic fields around permanent and temporary magnets",
+          "page": 24,
+          "pdfPage": 25,
+          "printed": "3.4. Magnetic fields around permanent and temporary magnets"
+        },
+        {
+          "id": "physics-higher-new-course-35-the-force-experienced-by-a-current-carrying-conductor-in-a-magnetic-field",
+          "code": "3.5",
+          "title": "The force experienced by a current-carrying conductor in a magnetic field.",
+          "page": 24,
+          "pdfPage": 25,
+          "printed": "3.5. The force experienced by a current-carrying conductor in a magnetic field."
+        },
+        {
+          "id": "physics-higher-new-course-36-induced-potential-difference-and-the-generator-effect",
+          "code": "3.6",
+          "title": "Induced potential difference and the generator effect",
+          "page": 25,
+          "pdfPage": 26,
+          "printed": "3.6. Induced potential difference and the generator effect"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "physics-higher-s4",
+      "title": "Strand 4: Modern Physics Atomic and Nuclear",
+      "page": 26,
+      "pdfPage": 27,
+      "topics": [
+        {
+          "id": "physics-higher-new-course-41-the-electron",
+          "code": "4.1",
+          "title": "The electron",
+          "page": 26,
+          "pdfPage": 27,
+          "printed": "4.1. The electron"
+        },
+        {
+          "id": "physics-higher-new-course-42-photoelectric-emission-and-x-ray-production",
+          "code": "4.2",
+          "title": "Photoelectric emission and X-Ray production",
+          "page": 27,
+          "pdfPage": 28,
+          "printed": "4.2. Photoelectric emission and X-Ray production"
+        },
+        {
+          "id": "physics-higher-new-course-43-early-models-of-the-atom",
+          "code": "4.3",
+          "title": "Early models of the atom",
+          "page": 27,
+          "pdfPage": 28,
+          "printed": "4.3. Early models of the atom"
+        },
+        {
+          "id": "physics-higher-new-course-44-radioactivity",
+          "code": "4.4",
+          "title": "Radioactivity",
+          "page": 27,
+          "pdfPage": 28,
+          "printed": "4.4. Radioactivity"
+        },
+        {
+          "id": "physics-higher-new-course-45-mass-energy-equivalence",
+          "code": "4.5",
+          "title": "Mass energy equivalence",
+          "page": 28,
+          "pdfPage": 29,
+          "printed": "4.5. Mass energy equivalence"
+        },
+        {
+          "id": "physics-higher-new-course-46-harnessing-energy-from-nuclear-processes",
+          "code": "4.6",
+          "title": "Harnessing energy from nuclear processes",
+          "page": 28,
+          "pdfPage": 29,
+          "printed": "4.6. Harnessing energy from nuclear processes"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "physics-ordinary-su",
+      "title": "Unifying Strand: The Nature of Science",
+      "page": 12,
+      "pdfPage": 13,
+      "topics": [
+        {
+          "id": "physics-ordinary-new-course-u1",
+          "code": "U1",
+          "title": "Scientific knowledge",
+          "page": 12,
+          "pdfPage": 13,
+          "printed": "U1. Scientific knowledge"
+        },
+        {
+          "id": "physics-ordinary-new-course-u2-investigating-in-science",
+          "code": "U2",
+          "title": "Investigating in science",
+          "page": 12,
+          "pdfPage": 13,
+          "printed": "U2. Investigating in science"
+        },
+        {
+          "id": "physics-ordinary-new-course-u3",
+          "code": "U3",
+          "title": "Science in society",
+          "page": 13,
+          "pdfPage": 14,
+          "printed": "U3. Science in society"
+        },
+        {
+          "id": "physics-ordinary-new-course-u4-modelling-in-physics",
+          "code": "U4",
+          "title": "Modelling in Physics",
+          "page": 13,
+          "pdfPage": 14,
+          "printed": "U4. Modelling in Physics"
+        },
+        {
+          "id": "physics-ordinary-new-course-u4-unit-analysis",
+          "code": "U4",
+          "title": "Unit analysis",
+          "page": 13,
+          "pdfPage": 14,
+          "printed": "U4. Unit analysis"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "physics-ordinary-s1",
+      "title": "Strand 1: Forces and Motion: Kinematics and Dynamics",
+      "page": 14,
+      "pdfPage": 15,
+      "topics": [
+        {
+          "id": "physics-ordinary-new-course-11-particle-motion-in-a-straight-line",
+          "code": "1.1",
+          "title": "Particle motion in a straight line",
+          "page": 14,
+          "pdfPage": 15,
+          "printed": "1.1. Particle motion in a straight line"
+        },
+        {
+          "id": "physics-ordinary-new-course-12-forces-acting-on-a-particle",
+          "code": "1.2",
+          "title": "Forces acting on a particle",
+          "page": 15,
+          "pdfPage": 16,
+          "printed": "1.2. Forces acting on a particle"
+        },
+        {
+          "id": "physics-ordinary-new-course-13-stretching-and-compressing-objects",
+          "code": "1.3",
+          "title": "Stretching and compressing objects",
+          "page": 16,
+          "pdfPage": 17,
+          "printed": "1.3. Stretching and compressing objects"
+        },
+        {
+          "id": "physics-ordinary-new-course-14-a-work-energy-model-for-analysing-particle-motion",
+          "code": "1.4",
+          "title": "A work-energy model for analysing particle motion",
+          "page": 16,
+          "pdfPage": 17,
+          "printed": "1.4. A work-energy model for analysing particle motion"
+        },
+        {
+          "id": "physics-ordinary-new-course-15-forces-acting-in-a-gravitational-field",
+          "code": "1.5",
+          "title": "Forces acting in a gravitational field",
+          "page": 16,
+          "pdfPage": 17,
+          "printed": "1.5. Forces acting in a gravitational field"
+        },
+        {
+          "id": "physics-ordinary-new-course-16-uniform-circular-motion",
+          "code": "1.6",
+          "title": "Uniform circular motion",
+          "page": 17,
+          "pdfPage": 18,
+          "printed": "1.6. Uniform circular motion"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "physics-ordinary-s2",
+      "title": "Strand 2: Wave Motion and Energy Transfer",
+      "page": 18,
+      "pdfPage": 19,
+      "topics": [
+        {
+          "id": "physics-ordinary-new-course-21-the-transfer-of-heat-energy-and-temperature-change",
+          "code": "2.1",
+          "title": "The transfer of heat energy and temperature change",
+          "page": 18,
+          "pdfPage": 19,
+          "printed": "2.1. The transfer of heat energy and temperature change"
+        },
+        {
+          "id": "physics-ordinary-new-course-22-travelling-waves-as-models-of-disturbances-transferring-energy-without-transferring-matter",
+          "code": "2.2",
+          "title": "Travelling waves as models of disturbances transferring energy without transferring matter",
+          "page": 19,
+          "pdfPage": 20,
+          "printed": "2.2. Travelling waves as models of disturbances transferring energy without transferring matter"
+        },
+        {
+          "id": "physics-ordinary-new-course-23-wave-behaviour-caused-by-the-interaction-of-waves-with-their-environment",
+          "code": "2.3",
+          "title": "Wave behaviour caused by the interaction of waves with their environment",
+          "page": 19,
+          "pdfPage": 20,
+          "printed": "2.3. Wave behaviour caused by the interaction of waves with their environment"
+        },
+        {
+          "id": "physics-ordinary-new-course-24-electromagnetic-energy",
+          "code": "2.4",
+          "title": "Electromagnetic Energy",
+          "page": 20,
+          "pdfPage": 21,
+          "printed": "2.4. Electromagnetic Energy"
+        },
+        {
+          "id": "physics-ordinary-new-course-25-sound-energy",
+          "code": "2.5",
+          "title": "Sound Energy",
+          "page": 20,
+          "pdfPage": 21,
+          "printed": "2.5. Sound Energy"
+        },
+        {
+          "id": "physics-ordinary-new-course-26-principle-of-superposition-of-waves",
+          "code": "2.6",
+          "title": "Principle of superposition of waves",
+          "page": 20,
+          "pdfPage": 21,
+          "printed": "2.6. Principle of superposition of waves"
+        },
+        {
+          "id": "physics-ordinary-new-course-27-wave-effects",
+          "code": "2.7",
+          "title": "Wave effects",
+          "page": 21,
+          "pdfPage": 22,
+          "printed": "2.7. Wave effects"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "physics-ordinary-s3",
+      "title": "Strand 3: Electric and Magnetic Fields and their Interactions",
+      "page": 22,
+      "pdfPage": 23,
+      "topics": [
+        {
+          "id": "physics-ordinary-new-course-31-charge-interactions",
+          "code": "3.1",
+          "title": "Charge interactions",
+          "page": 22,
+          "pdfPage": 23,
+          "printed": "3.1. Charge interactions"
+        },
+        {
+          "id": "physics-ordinary-new-course-32-modelling-electric-fields",
+          "code": "3.2",
+          "title": "Modelling electric fields",
+          "page": 23,
+          "pdfPage": 24,
+          "printed": "3.2. Modelling electric fields"
+        },
+        {
+          "id": "physics-ordinary-new-course-33-electric-circuits",
+          "code": "3.3",
+          "title": "Electric circuits",
+          "page": 23,
+          "pdfPage": 24,
+          "printed": "3.3. Electric circuits"
+        },
+        {
+          "id": "physics-ordinary-new-course-34-magnetic-fields-around-permanent-and-temporary-magnets",
+          "code": "3.4",
+          "title": "Magnetic fields around permanent and temporary magnets",
+          "page": 24,
+          "pdfPage": 25,
+          "printed": "3.4. Magnetic fields around permanent and temporary magnets"
+        },
+        {
+          "id": "physics-ordinary-new-course-35-the-force-experienced-by-a-current-carrying-conductor-in-a-magnetic-field",
+          "code": "3.5",
+          "title": "The force experienced by a current-carrying conductor in a magnetic field.",
+          "page": 24,
+          "pdfPage": 25,
+          "printed": "3.5. The force experienced by a current-carrying conductor in a magnetic field."
+        },
+        {
+          "id": "physics-ordinary-new-course-36-induced-potential-difference-and-the-generator-effect",
+          "code": "3.6",
+          "title": "Induced potential difference and the generator effect",
+          "page": 25,
+          "pdfPage": 26,
+          "printed": "3.6. Induced potential difference and the generator effect"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "physics-ordinary-s4",
+      "title": "Strand 4: Modern Physics Atomic and Nuclear",
+      "page": 26,
+      "pdfPage": 27,
+      "topics": [
+        {
+          "id": "physics-ordinary-new-course-41-the-electron",
+          "code": "4.1",
+          "title": "The electron",
+          "page": 26,
+          "pdfPage": 27,
+          "printed": "4.1. The electron"
+        },
+        {
+          "id": "physics-ordinary-new-course-42-photoelectric-emission-and-x-ray-production",
+          "code": "4.2",
+          "title": "Photoelectric emission and X-Ray production",
+          "page": 27,
+          "pdfPage": 28,
+          "printed": "4.2. Photoelectric emission and X-Ray production"
+        },
+        {
+          "id": "physics-ordinary-new-course-43-early-models-of-the-atom",
+          "code": "4.3",
+          "title": "Early models of the atom",
+          "page": 27,
+          "pdfPage": 28,
+          "printed": "4.3. Early models of the atom"
+        },
+        {
+          "id": "physics-ordinary-new-course-44-radioactivity",
+          "code": "4.4",
+          "title": "Radioactivity",
+          "page": 27,
+          "pdfPage": 28,
+          "printed": "4.4. Radioactivity"
+        },
+        {
+          "id": "physics-ordinary-new-course-45-mass-energy-equivalence",
+          "code": "4.5",
+          "title": "Mass energy equivalence",
+          "page": 28,
+          "pdfPage": 29,
+          "printed": "4.5. Mass energy equivalence"
+        },
+        {
+          "id": "physics-ordinary-new-course-46-harnessing-energy-from-nuclear-processes",
+          "code": "4.6",
+          "title": "Harnessing energy from nuclear processes",
+          "page": 28,
+          "pdfPage": 29,
+          "printed": "4.6. Harnessing energy from nuclear processes"
+        }
+      ],
+      "level": "ordinary"
+    }
+  ],
+  "former": {
+    "document": "Leaving Certificate Physics Syllabus",
+    "source": "https://curriculumonline.ie/getmedia/a789272e-823f-4d40-b095-4ff8f6f195e4/SCSEC27_Physics_syllabus_eng.pdf",
+    "date": "2005-03-16",
+    "fileSha256": "1bbfd4ef4d1376947ff55a7607d1f9cd58604b9940d8367688635590097d5962",
+    "topics": [
+      {
+        "id": "former-physics-a",
+        "code": "",
+        "title": "Mechanics",
+        "page": 1,
+        "pdfPage": 5,
+        "printed": "Mechanics"
+      },
+      {
+        "id": "former-physics-b",
+        "code": "",
+        "title": "Vibrations and Sound",
+        "page": 1,
+        "pdfPage": 5,
+        "printed": "Vibrations and Sound"
+      },
+      {
+        "id": "former-physics-c",
+        "code": "",
+        "title": "Light",
+        "page": 1,
+        "pdfPage": 5,
+        "printed": "Light"
+      },
+      {
+        "id": "former-physics-d",
+        "code": "",
+        "title": "Electricity",
+        "page": 1,
+        "pdfPage": 5,
+        "printed": "Electricity"
+      },
+      {
+        "id": "former-physics-e",
+        "code": "Option 2:",
+        "title": "Applied Electricity",
+        "page": 1,
+        "pdfPage": 5,
+        "printed": "Option 2: Applied Electricity"
+      }
+    ]
+  }
+}

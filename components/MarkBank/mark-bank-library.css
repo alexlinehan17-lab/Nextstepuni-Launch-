@@ -8,6 +8,7 @@
 .mb-kicker { margin: 0; font: 500 11px/1.5 'DM Sans', sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--mb-muted, var(--muted-foreground)); }
 
 .mb-library { min-width: 0; padding: 0 0 var(--space-12); color: var(--ink-primary); font-family: var(--font-ui); }
+.mb-library .ui-row-lead { width: max-content; min-width: 30px; }
 .mb-library :is(h1, h2, h3, p, dl, dd, dt) { margin: 0; }
 /* The phone's editorial shell bolds every h1 in DM Sans; the library's headlines keep their own style. */
 .mb-library :is(h1, h2, h3).t-title { font-family: var(--font-ui); font-weight: 400; letter-spacing: -0.04em; }
@@ -54,6 +55,7 @@
 .mb-subject-art > * { display: block; width: 100%; height: 100%; }
 .mb-subject-copy { display: flex; flex: 1; min-width: 0; flex-direction: column; gap: 1px; }
 .mb-subject-copy > .t-name-sm { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mb-library[data-applied] .mb-subject-copy > .t-name-sm { white-space: normal; overflow-wrap: anywhere; }
 .mb-library .mb-subject-slot + .mb-note { margin-top: var(--space-3); }
 
 /* What to practise now. */

@@ -1,0 +1,54 @@
+{
+  "subjectId": "lca-office-admin-and-customer",
+  "specificationId": "lca-office-admin-and-customer:legacy-current",
+  "document": "Leaving Certificate Applied Office Administration and Customer Care",
+  "source": "https://curriculumonline.ie/getmedia/50229a17-be44-4c56-85df-ea5496e23cf5/Office-admin.pdf",
+  "date": "2000-09-28",
+  "fileSha256": "26e936965f64838e659e58c81bec911cfb4cedf233073d1e1bec53ae357823e8",
+  "firstExamYear": 2027,
+  "levels": [
+    "common"
+  ],
+  "groups": [
+    {
+      "id": "lca-office-admin-and-customer-group-1",
+      "title": "NUMBER AND SEQUENCE OF MODULES",
+      "pdfPage": 8,
+      "page": 4,
+      "topics": [
+        {
+          "id": "lca-office-admin-and-customer-0-0",
+          "code": "1",
+          "title": "Retailing and Selling",
+          "pdfPage": 8,
+          "page": 4,
+          "printed": "1. Retailing and Selling"
+        },
+        {
+          "id": "lca-office-admin-and-customer-1-0",
+          "code": "2",
+          "title": "Office Assistant",
+          "pdfPage": 8,
+          "page": 4,
+          "printed": "2. Office Assistant"
+        },
+        {
+          "id": "lca-office-admin-and-customer-2-0",
+          "code": "3",
+          "title": "Office Practice",
+          "pdfPage": 8,
+          "page": 4,
+          "printed": "3. Office Practice"
+        },
+        {
+          "id": "lca-office-admin-and-customer-3-0",
+          "code": "4",
+          "title": "Retailing and the Consumer",
+          "pdfPage": 8,
+          "page": 4,
+          "printed": "4. Retailing and the Consumer"
+        }
+      ]
+    }
+  ]
+}

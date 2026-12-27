@@ -10,7 +10,7 @@
 import { describe, test, expect, beforeEach, vi } from 'vitest';
 import { render, screen, fireEvent } from '@testing-library/react';
 import ReviewSession from '@/components/PaperTrail/ReviewSession';
-import { addCard, gradeCard } from '@/components/PaperTrail/reviewStore';
+import { addCard, gradeCard, loadDeck } from '@/components/PaperTrail/reviewStore';
 import { setMark } from '@/components/PaperTrail/attemptStore';
 import { PAPER_TOPIC_TAGS } from '@/data/paperTrail/topicTags';
 
@@ -60,7 +60,7 @@ describe('Paper Trail — daily review session', () => {
     expect(screen.getByText(/Your deck is empty/i)).toBeInTheDocument();
   });
 
-  test('once caught up, it points at the weakest topic', () => {
+  test('a direct visit tops up from a saved mark and points at the weakest topic once caught up', async () => {
     // A weak self-mark on a real tagged question → computeProgress finds a topic
     // (which also tops the daily set up with that topic's questions).
     const p = PAPER_TOPIC_TAGS[0];
@@ -68,6 +68,8 @@ describe('Paper Trail — daily review session', () => {
     setMark(`u1|${p.subjectId}|${p.year}|${p.level}|${p.lang}|${p.fileid}`, q.n, { score: 2, max: 20, ts: NOW });
     addCard('u1', { subjectId: 'business', year: 2022, level: 'higher', lang: 'ev', fileid: 'f1', n: '1' }, undefined, NOW);
     render(<ReviewSession uid="u1" now={NOW} subjectLabel={label} onOpenQuestion={noop} onBack={noop} />);
+    await screen.findByRole('button', { name: /^Good/ });
+    expect(loadDeck('u1').some(card => card.subjectId === p.subjectId)).toBe(true);
     // Grade the whole of today's set (due card + weakest-topic top-up).
     let guard = 0;
     while (screen.queryByRole('button', { name: /^Good/ }) && guard++ < 60) {

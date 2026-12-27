@@ -19,7 +19,7 @@ import { isModelLoaded, isModelSubject, loadAtlasModel } from './atlasModel';
 import type { TopicMastery } from './topicMastery';
 import { isTopicToCome } from '../MarkBank/juniorRelease';
 import { defaultOrder, LEVEL_WORD, ORDER_WORD, topicMap, type TopicOrder } from './topicMap';
-import { topicsForSubject, type SubjectAtlasStats, type SubjectTopic } from './topics';
+import { countTopicQuestions, topicsForSubject, type SubjectAtlasStats, type SubjectTopic } from './topics';
 import '../ui/phone-page.css';
 import './phone-atlas.css';
 
@@ -48,7 +48,6 @@ export interface PhoneAtlasProps {
 }
 
 const plural = (count: number, word: string) => `${count.toLocaleString()} ${word}${count === 1 ? '' : 's'}`;
-const asked = (topics: SubjectTopic[]) => topics.reduce((sum, topic) => sum + topic.count, 0);
 
 /** Dragging the topics puts the keyboard away, as iPhone lists do: it covers the page without making it shorter, so the
  *  last topics could not be scrolled out from behind it. */
@@ -79,7 +78,7 @@ export function PhoneAtlas({ subjectId, subjects, mineIds, subjectLabel, heading
 
       {strands.length ? <div onTouchMove={putKeyboardAway}>
         <div className="pat-head">
-          <p className="t-sub">{plural(level ? strands.reduce((sum, { strand, ordered }) => strand.id === 'former' ? sum : sum + asked(ordered), 0) : stats.questions, 'question')}, {ORDER_WORD[order]}</p>
+          <p className="t-sub">{plural(level ? countTopicQuestions(strands.flatMap(({ strand, ordered }) => strand.id === 'former' ? [] : ordered)) : stats.questions, 'question')}, {ORDER_WORD[order]}</p>
           {years.length ? (
             <div className="pat-line t-meta" aria-hidden="true">
               <span className="pat-axis">
@@ -94,7 +93,7 @@ export function PhoneAtlas({ subjectId, subjects, mineIds, subjectLabel, heading
         {strands.map(({ strand, ordered }) => (
           <section key={strand.id} aria-label={strand.name}>
             {strands.length > 1 ? (
-              <div className="pat-strand"><h3 className="t-label">{strand.name}</h3><span className="t-meta">{plural(asked(ordered), 'question')}</span></div>
+              <div className="pat-strand"><h3 className="t-label">{strand.name}</h3><span className="t-meta">{plural(countTopicQuestions(ordered), 'question')}</span></div>
             ) : null}
             {strand.id === 'former' && <p className="t-sub">These questions cover material no longer examined. They are excluded from current course totals.</p>}
             <ul className="pat-topics">

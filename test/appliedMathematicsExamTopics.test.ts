@@ -6,7 +6,8 @@
  * factual headings only; commercial question text and solutions stay excluded.
  */
 
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
 import { CURRICULUM } from '../curriculum';
 import { PAPER_TRAIL_INDEX } from '../paperTrailData';
 import appliedMathematicsBaselineJson from './fixtures/appliedMathematicsTopicQuestionBaseline.json';
@@ -79,6 +80,8 @@ type Baseline = Array<{
   questions: string[];
 }>;
 
+beforeAll(() => loadAtlasModel('applied-mathematics'));
+
 describe('Applied Mathematics exam-topic registry', () => {
   const taxonomy = examTopicTaxonomyFor('applied-mathematics')!;
   const baseline = appliedMathematicsBaselineJson as Baseline;
@@ -88,7 +91,7 @@ describe('Applied Mathematics exam-topic registry', () => {
     expect(taxonomy.groups.map(group => group.label)).toEqual(['Higher Level', 'Ordinary Level']);
     expect(taxonomy.topics.filter(topic => topic.level === 'higher').map(topic => topic.label)).toEqual(higherLabels);
     expect(taxonomy.topics.filter(topic => topic.level === 'ordinary').map(topic => topic.label)).toEqual(ordinaryLabels);
-    expect(topicsForSubject('applied-mathematics')).toHaveLength(39);
+    expect(topicsForSubject('applied-mathematics')).toHaveLength(38);
   });
 
   it('crosswalks every exam topic to real official-curriculum nodes', () => {
@@ -171,9 +174,10 @@ describe('Applied Mathematics exam-topic registry', () => {
       }
     }
     expect(subjectAtlasStats('applied-mathematics')).toMatchObject({
+      // Only questions wholly filed under the former syllabus leave current totals.
       // June's 318 and each carded deferred sitting's ten questions (2022 and 2023 Higher).
-      questions: 318 + 10 + 10,
-      topics: 39,
+      questions: 318 + 10 + 10 - 83,
+      topics: 32,
       yearMin: 2010,
       yearMax: 2026,
     });

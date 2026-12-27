@@ -453,6 +453,7 @@ export const SUBJECT_STAR_CREW: Record<string, StarCrewArtwork> = {
 };
 
 const ARTWORK_ALIASES: Record<string, string> = {
+  "craft and design": "crafts-and-design",
   "agriculture horticulture": "agricultural-science",
   "applied technology": "technology",
   "business studies": "business",
@@ -461,15 +462,18 @@ const ARTWORK_ALIASES: Record<string, string> = {
   "gaeilge chumarsaideach": "irish",
   // Archive-only subjects from the 1995-2009 Paper Trail papers.
   "an cursa gaeilge agus chumarsaideach": "irish",
+  "an ghaeilge agus an chumarsaid": "irish",
   "technical drawing": "design-and-communication-graphics",
   "graphics": "design-and-communication-graphics",
   "graphics and construction studies": "construction-studies",
   "history early modern": "history",
   "information and communication tech": "computer-science",
+  "information and communication technology specialism": "computer-science",
   "irish t1": "irish",
   "jewish studies": "hebrew-studies",
   "mathematical applications": "mathematics",
   "office admin and customer": "business",
+  "office administration and customer care": "business",
   "accounting": "accounting",
   "agricultural science": "agricultural-science",
   "ancient greek": "ancient-greek",

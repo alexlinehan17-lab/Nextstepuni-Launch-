@@ -1,0 +1,70 @@
+{
+  "subjectId": "lca-agriculture-horticulture",
+  "specificationId": "lca-agriculture-horticulture:legacy-current",
+  "document": "Leaving Certificate Applied Agriculture, Horticulture",
+  "source": "https://curriculumonline.ie/getmedia/7625789d-9ed4-47f1-8b92-e9a1bb14927b/Agri_Horti_0.pdf",
+  "date": "2000-09-27",
+  "fileSha256": "b8b2921cf6bf140ea184728b24cbf56480f60c6c34ee71bab8df8903d451aa23",
+  "firstExamYear": 2027,
+  "levels": [
+    "common"
+  ],
+  "groups": [
+    {
+      "id": "lca-agriculture-horticulture-group-1",
+      "title": "NUMBER AND SEQUENCE OF MODULES",
+      "pdfPage": 10,
+      "page": 6,
+      "topics": [
+        {
+          "id": "lca-agriculture-horticulture-1-0",
+          "code": "1",
+          "title": "Basic Horticulture",
+          "pdfPage": 10,
+          "page": 6,
+          "printed": "Module 1: Basic Horticulture"
+        },
+        {
+          "id": "lca-agriculture-horticulture-1-1",
+          "code": "2",
+          "title": "Garden Design",
+          "pdfPage": 10,
+          "page": 6,
+          "printed": "Module 2: Garden Design"
+        },
+        {
+          "id": "lca-agriculture-horticulture-1-2",
+          "code": "3",
+          "title": "Floristry, Fruit and Vegetables.",
+          "pdfPage": 10,
+          "page": 6,
+          "printed": "Module 3: Floristry, Fruit and Vegetables."
+        },
+        {
+          "id": "lca-agriculture-horticulture-1-3",
+          "code": "4",
+          "title": "Forestry",
+          "pdfPage": 10,
+          "page": 6,
+          "printed": "Module 4: Forestry"
+        },
+        {
+          "id": "lca-agriculture-horticulture-1-4",
+          "code": "5",
+          "title": "Grass",
+          "pdfPage": 10,
+          "page": 6,
+          "printed": "Module 5: Grass"
+        },
+        {
+          "id": "lca-agriculture-horticulture-1-5",
+          "code": "6",
+          "title": "Milk and Meat Production.",
+          "pdfPage": 10,
+          "page": 6,
+          "printed": "Module 6: Milk and Meat Production."
+        }
+      ]
+    }
+  ]
+}

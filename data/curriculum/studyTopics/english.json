@@ -1,0 +1,666 @@
+{
+  "subjectId": "english",
+  "specificationId": "english:outgoing",
+  "document": "The Leaving Certificate English Syllabus",
+  "source": "https://curriculumonline.ie/getmedia/79aab7be-cdd3-4bf1-937f-34e203b1b915/SCSEC14_English_Syllabus.pdf",
+  "date": "2000-08-19",
+  "fileSha256": "65f2f76348d1e0f244ddca78130fd3543348eb1b4793cdd9d2a44e8778d29a58",
+  "firstExamYear": 2001,
+  "levels": [
+    "higher",
+    "ordinary"
+  ],
+  "groups": [
+    {
+      "id": "english-domains",
+      "title": "STRUCTURE OF THE SYLLABUS",
+      "page": 4,
+      "pdfPage": 5,
+      "topics": [
+        {
+          "id": "english-comprehending",
+          "code": "2.1 (i)",
+          "title": "Comprehending",
+          "page": 13,
+          "pdfPage": 14,
+          "printed": "Comprehending"
+        },
+        {
+          "id": "english-composing",
+          "code": "2.1 (ii)",
+          "title": "Composing",
+          "page": 13,
+          "pdfPage": 14,
+          "printed": "Composing"
+        }
+      ]
+    },
+    {
+      "id": "english-language",
+      "title": "LEARNING OUTCOMES",
+      "page": 8,
+      "pdfPage": 9,
+      "topics": [
+        {
+          "id": "english-use-information",
+          "code": "4.1",
+          "title": "The language of information",
+          "page": 4,
+          "pdfPage": 5,
+          "printed": "The language of information"
+        },
+        {
+          "id": "english-use-argument",
+          "code": "4.2",
+          "title": "The language of argument",
+          "page": 4,
+          "pdfPage": 5,
+          "printed": "The language of argument"
+        },
+        {
+          "id": "english-use-persuasion",
+          "code": "4.3",
+          "title": "The language of persuasion",
+          "page": 4,
+          "pdfPage": 5,
+          "printed": "The language of persuasion"
+        },
+        {
+          "id": "english-use-narration",
+          "code": "4.4",
+          "title": "The language of narration",
+          "page": 4,
+          "pdfPage": 5,
+          "printed": "The language of narration"
+        },
+        {
+          "id": "english-use-aesthetic",
+          "code": "4.5",
+          "title": "The aesthetic use of language",
+          "page": 4,
+          "pdfPage": 5,
+          "printed": "The aesthetic use of language"
+        }
+      ]
+    },
+    {
+      "id": "english-higher-texts",
+      "title": "One text for study on its own",
+      "page": 2,
+      "pdfPage": 2,
+      "topics": [
+        {
+          "id": "english-higher-text-girl-on-an-altar",
+          "code": "",
+          "title": "Girl on an Altar",
+          "page": 2,
+          "pdfPage": 2,
+          "printed": "Girl on an Altar (H/O)"
+        },
+        {
+          "id": "english-higher-text-hamnet",
+          "code": "",
+          "title": "Hamnet",
+          "page": 2,
+          "pdfPage": 2,
+          "printed": "Hamnet (H/O)"
+        },
+        {
+          "id": "english-higher-text-the-great-gatsby",
+          "code": "",
+          "title": "The Great Gatsby",
+          "page": 2,
+          "pdfPage": 2,
+          "printed": "The Great Gatsby (H/O)"
+        },
+        {
+          "id": "english-higher-othello",
+          "code": "",
+          "title": "Othello",
+          "page": 2,
+          "pdfPage": 2,
+          "printed": "Othello (H/O)"
+        },
+        {
+          "id": "english-higher-text-dracula",
+          "code": "",
+          "title": "Dracula",
+          "page": 2,
+          "pdfPage": 2,
+          "printed": "Dracula (H/O)"
+        }
+      ],
+      "document": "Circular Number: 0021/2025, Prescribed Material for the Leaving Certificate English Examination in 2027",
+      "source": "https://curriculumonline.ie/getmedia/ee4aa8b9-06c6-4091-974b-ea444dbae0af/Prescribed-Material-for-the-Leaving-Certificate-English-Examination-2027.pdf",
+      "date": "2025-02-27",
+      "fileSha256": "c5ea2453709d5f99e40603f74bbb962c014c791715df36c3c92d1fa3cbbb7e10",
+      "level": "higher"
+    },
+    {
+      "id": "english-higher-modes",
+      "title": "The Comparative Modes for Examination in 2027",
+      "page": 3,
+      "pdfPage": 3,
+      "topics": [
+        {
+          "id": "english-higher-comparative-theme-or-issue",
+          "code": "(i)",
+          "title": "Theme or issue",
+          "page": 3,
+          "pdfPage": 3,
+          "printed": "(i) Theme or issue"
+        },
+        {
+          "id": "english-higher-comparative-cultural-context",
+          "code": "(ii)",
+          "title": "Cultural Context",
+          "page": 3,
+          "pdfPage": 3,
+          "printed": "(ii) Cultural Context"
+        },
+        {
+          "id": "english-higher-comparative-vision-viewpoint",
+          "code": "(iii)",
+          "title": "General Vision and Viewpoint",
+          "page": 3,
+          "pdfPage": 3,
+          "printed": "(iii) General Vision and Viewpoint"
+        }
+      ],
+      "document": "Circular Number: 0021/2025, Prescribed Material for the Leaving Certificate English Examination in 2027",
+      "source": "https://curriculumonline.ie/getmedia/ee4aa8b9-06c6-4091-974b-ea444dbae0af/Prescribed-Material-for-the-Leaving-Certificate-English-Examination-2027.pdf",
+      "date": "2025-02-27",
+      "fileSha256": "c5ea2453709d5f99e40603f74bbb962c014c791715df36c3c92d1fa3cbbb7e10",
+      "level": "higher"
+    },
+    {
+      "id": "english-higher-poems",
+      "title": "Poetry",
+      "page": 6,
+      "pdfPage": 6,
+      "topics": [
+        {
+          "id": "english-higher-poetry-bishop",
+          "code": "",
+          "title": "BISHOP, Elizabeth",
+          "page": 6,
+          "pdfPage": 6,
+          "printed": "BISHOP, Elizabeth"
+        },
+        {
+          "id": "english-higher-poetry-dickinson",
+          "code": "",
+          "title": "DICKINSON, Emily",
+          "page": 6,
+          "pdfPage": 6,
+          "printed": "DICKINSON, Emily"
+        },
+        {
+          "id": "english-higher-poetry-donne",
+          "code": "",
+          "title": "DONNE, John",
+          "page": 7,
+          "pdfPage": 7,
+          "printed": "DONNE, John"
+        },
+        {
+          "id": "english-higher-poetry-kavanagh",
+          "code": "",
+          "title": "KAVANAGH, Patrick",
+          "page": 7,
+          "pdfPage": 7,
+          "printed": "KAVANAGH, Patrick"
+        },
+        {
+          "id": "english-higher-poetry-mahon",
+          "code": "",
+          "title": "MAHON, Derek",
+          "page": 7,
+          "pdfPage": 7,
+          "printed": "MAHON, Derek"
+        },
+        {
+          "id": "english-higher-poetry-meehan",
+          "code": "",
+          "title": "MEEHAN, Paula",
+          "page": 8,
+          "pdfPage": 8,
+          "printed": "MEEHAN, Paula"
+        },
+        {
+          "id": "english-higher-poetry-rich",
+          "code": "",
+          "title": "RICH, Adrienne",
+          "page": 8,
+          "pdfPage": 8,
+          "printed": "RICH, Adrienne"
+        },
+        {
+          "id": "english-higher-poetry-yeats",
+          "code": "",
+          "title": "YEATS, William Butler",
+          "page": 8,
+          "pdfPage": 8,
+          "printed": "YEATS, William Butler"
+        }
+      ],
+      "document": "Circular Number: 0021/2025, Prescribed Material for the Leaving Certificate English Examination in 2027",
+      "source": "https://curriculumonline.ie/getmedia/ee4aa8b9-06c6-4091-974b-ea444dbae0af/Prescribed-Material-for-the-Leaving-Certificate-English-Examination-2027.pdf",
+      "date": "2025-02-27",
+      "fileSha256": "c5ea2453709d5f99e40603f74bbb962c014c791715df36c3c92d1fa3cbbb7e10",
+      "level": "higher"
+    },
+    {
+      "id": "english-higher-unseen",
+      "title": "SECTION C: Poetry",
+      "page": 20,
+      "pdfPage": 21,
+      "topics": [
+        {
+          "id": "english-higher-unseen-poetry",
+          "code": "(i)",
+          "title": "An unseen poem",
+          "page": 20,
+          "pdfPage": 21,
+          "printed": "(i) An unseen poem"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "english-ordinary-texts",
+      "title": "One text for study on its own",
+      "page": 2,
+      "pdfPage": 2,
+      "topics": [
+        {
+          "id": "english-ordinary-text-girl-on-an-altar",
+          "code": "",
+          "title": "Girl on an Altar",
+          "page": 2,
+          "pdfPage": 2,
+          "printed": "Girl on an Altar (H/O)"
+        },
+        {
+          "id": "english-ordinary-text-a-raisin-in-the-sun",
+          "code": "",
+          "title": "A Raisin in the Sun",
+          "page": 2,
+          "pdfPage": 2,
+          "printed": "A Raisin in the Sun (O)"
+        },
+        {
+          "id": "english-ordinary-text-sive",
+          "code": "",
+          "title": "Sive",
+          "page": 2,
+          "pdfPage": 2,
+          "printed": "Sive (O)"
+        },
+        {
+          "id": "english-ordinary-text-hamnet",
+          "code": "",
+          "title": "Hamnet",
+          "page": 2,
+          "pdfPage": 2,
+          "printed": "Hamnet (H/O)"
+        },
+        {
+          "id": "english-ordinary-text-the-cove",
+          "code": "",
+          "title": "The Cove",
+          "page": 2,
+          "pdfPage": 2,
+          "printed": "The Cove (O)"
+        },
+        {
+          "id": "english-ordinary-text-the-great-gatsby",
+          "code": "",
+          "title": "The Great Gatsby",
+          "page": 2,
+          "pdfPage": 2,
+          "printed": "The Great Gatsby (H/O)"
+        },
+        {
+          "id": "english-ordinary-othello",
+          "code": "",
+          "title": "Othello",
+          "page": 2,
+          "pdfPage": 2,
+          "printed": "Othello (H/O)"
+        },
+        {
+          "id": "english-ordinary-text-dracula",
+          "code": "",
+          "title": "Dracula",
+          "page": 2,
+          "pdfPage": 2,
+          "printed": "Dracula (H/O)"
+        },
+        {
+          "id": "english-ordinary-text-the-underground-railroad",
+          "code": "",
+          "title": "The Underground Railroad",
+          "page": 2,
+          "pdfPage": 2,
+          "printed": "The Underground Railroad (O)"
+        }
+      ],
+      "document": "Circular Number: 0021/2025, Prescribed Material for the Leaving Certificate English Examination in 2027",
+      "source": "https://curriculumonline.ie/getmedia/ee4aa8b9-06c6-4091-974b-ea444dbae0af/Prescribed-Material-for-the-Leaving-Certificate-English-Examination-2027.pdf",
+      "date": "2025-02-27",
+      "fileSha256": "c5ea2453709d5f99e40603f74bbb962c014c791715df36c3c92d1fa3cbbb7e10",
+      "level": "ordinary"
+    },
+    {
+      "id": "english-ordinary-modes",
+      "title": "The Comparative Modes for Examination in 2027",
+      "page": 3,
+      "pdfPage": 3,
+      "topics": [
+        {
+          "id": "english-ordinary-comparative-theme",
+          "code": "(i)",
+          "title": "Theme",
+          "page": 3,
+          "pdfPage": 3,
+          "printed": "(i) Theme"
+        },
+        {
+          "id": "english-ordinary-comparative-social-setting",
+          "code": "(ii)",
+          "title": "Social Setting",
+          "page": 3,
+          "pdfPage": 3,
+          "printed": "(ii) Social Setting"
+        },
+        {
+          "id": "english-ordinary-comparative-relationships",
+          "code": "(iii)",
+          "title": "Relationships",
+          "page": 3,
+          "pdfPage": 3,
+          "printed": "(iii) Relationships"
+        }
+      ],
+      "document": "Circular Number: 0021/2025, Prescribed Material for the Leaving Certificate English Examination in 2027",
+      "source": "https://curriculumonline.ie/getmedia/ee4aa8b9-06c6-4091-974b-ea444dbae0af/Prescribed-Material-for-the-Leaving-Certificate-English-Examination-2027.pdf",
+      "date": "2025-02-27",
+      "fileSha256": "c5ea2453709d5f99e40603f74bbb962c014c791715df36c3c92d1fa3cbbb7e10",
+      "level": "ordinary"
+    },
+    {
+      "id": "english-ordinary-poems",
+      "title": "Poetry prescribed for ordinary level 2027",
+      "page": 9,
+      "pdfPage": 9,
+      "topics": [
+        {
+          "id": "english-ordinary-poetry-brooks",
+          "code": "",
+          "title": "BROOKS, Gwendolyn",
+          "page": 9,
+          "pdfPage": 9,
+          "printed": "BROOKS, Gwendolyn"
+        },
+        {
+          "id": "english-ordinary-poetry-bryce-2027",
+          "code": "",
+          "title": "BRYCE, Colette",
+          "page": 9,
+          "pdfPage": 9,
+          "printed": "BRYCE, Colette"
+        },
+        {
+          "id": "english-ordinary-poetry-bishop",
+          "code": "",
+          "title": "BISHOP, Elizabeth",
+          "page": 9,
+          "pdfPage": 9,
+          "printed": "BISHOP, Elizabeth"
+        },
+        {
+          "id": "english-ordinary-poetry-dickinson",
+          "code": "",
+          "title": "DICKINSON, Emily",
+          "page": 9,
+          "pdfPage": 9,
+          "printed": "DICKINSON, Emily"
+        },
+        {
+          "id": "english-ordinary-poetry-donne",
+          "code": "",
+          "title": "DONNE, John",
+          "page": 9,
+          "pdfPage": 9,
+          "printed": "DONNE, John"
+        },
+        {
+          "id": "english-ordinary-poetry-duffy",
+          "code": "",
+          "title": "DUFFY, Carol Ann",
+          "page": 9,
+          "pdfPage": 9,
+          "printed": "DUFFY, Carol Ann"
+        },
+        {
+          "id": "english-ordinary-poetry-france",
+          "code": "",
+          "title": "FRANCE, Linda",
+          "page": 9,
+          "pdfPage": 9,
+          "printed": "FRANCE, Linda"
+        },
+        {
+          "id": "english-ordinary-poetry-joseph",
+          "code": "",
+          "title": "JOSEPH, Alison",
+          "page": 9,
+          "pdfPage": 9,
+          "printed": "JOSEPH, Alison"
+        },
+        {
+          "id": "english-ordinary-poetry-kavanagh",
+          "code": "",
+          "title": "KAVANAGH, Patrick",
+          "page": 9,
+          "pdfPage": 9,
+          "printed": "KAVANAGH, Patrick"
+        },
+        {
+          "id": "english-ordinary-poetry-loden",
+          "code": "",
+          "title": "LODEN, Rachel",
+          "page": 9,
+          "pdfPage": 9,
+          "printed": "LODEN, Rachel"
+        },
+        {
+          "id": "english-ordinary-poetry-mahon",
+          "code": "",
+          "title": "MAHON, Derek",
+          "page": 9,
+          "pdfPage": 9,
+          "printed": "MAHON, Derek"
+        },
+        {
+          "id": "english-ordinary-poetry-meehan-2027",
+          "code": "",
+          "title": "MEEHAN, Paula",
+          "page": 9,
+          "pdfPage": 9,
+          "printed": "MEEHAN, Paula"
+        },
+        {
+          "id": "english-ordinary-poetry-morrissey",
+          "code": "",
+          "title": "MORRISSEY, Sinéad",
+          "page": 9,
+          "pdfPage": 9,
+          "printed": "MORRISSEY, Sinéad"
+        },
+        {
+          "id": "english-ordinary-poetry-muldoon-2027",
+          "code": "",
+          "title": "MULDOON, Paul",
+          "page": 9,
+          "pdfPage": 9,
+          "printed": "MULDOON, Paul"
+        },
+        {
+          "id": "english-ordinary-poetry-nowlan",
+          "code": "",
+          "title": "NOWLAN, Alden",
+          "page": 9,
+          "pdfPage": 9,
+          "printed": "NOWLAN, Alden"
+        },
+        {
+          "id": "english-ordinary-poetry-olusanya",
+          "code": "",
+          "title": "OLUSANYA, Felicia",
+          "page": 10,
+          "pdfPage": 10,
+          "printed": "OLUSANYA, Felicia"
+        },
+        {
+          "id": "english-ordinary-poetry-ramsell",
+          "code": "",
+          "title": "RAMSELL, Billy",
+          "page": 10,
+          "pdfPage": 10,
+          "printed": "RAMSELL, Billy"
+        },
+        {
+          "id": "english-ordinary-poetry-rich",
+          "code": "",
+          "title": "RICH, Adrienne",
+          "page": 10,
+          "pdfPage": 10,
+          "printed": "RICH, Adrienne"
+        },
+        {
+          "id": "english-ordinary-poetry-robinson",
+          "code": "",
+          "title": "ROBINSON, Edwin Arlington",
+          "page": 10,
+          "pdfPage": 10,
+          "printed": "ROBINSON, Edwin Arlington"
+        },
+        {
+          "id": "english-ordinary-poetry-seibles",
+          "code": "",
+          "title": "SEIBLES, Tim",
+          "page": 10,
+          "pdfPage": 10,
+          "printed": "SEIBLES, Tim"
+        },
+        {
+          "id": "english-ordinary-poetry-shakespeare-2027",
+          "code": "",
+          "title": "SHAKESPEARE, William",
+          "page": 10,
+          "pdfPage": 10,
+          "printed": "SHAKESPEARE, William"
+        },
+        {
+          "id": "english-ordinary-poetry-shelley",
+          "code": "",
+          "title": "SHELLEY, Percy Bysshe",
+          "page": 10,
+          "pdfPage": 10,
+          "printed": "SHELLEY, Percy Bysshe"
+        },
+        {
+          "id": "english-ordinary-poetry-stone",
+          "code": "",
+          "title": "STONE, Degna",
+          "page": 10,
+          "pdfPage": 10,
+          "printed": "STONE, Degna"
+        },
+        {
+          "id": "english-ordinary-poetry-yeats",
+          "code": "",
+          "title": "YEATS, William Butler",
+          "page": 10,
+          "pdfPage": 10,
+          "printed": "YEATS, William Butler"
+        }
+      ],
+      "document": "Circular Number: 0021/2025, Prescribed Material for the Leaving Certificate English Examination in 2027",
+      "source": "https://curriculumonline.ie/getmedia/ee4aa8b9-06c6-4091-974b-ea444dbae0af/Prescribed-Material-for-the-Leaving-Certificate-English-Examination-2027.pdf",
+      "date": "2025-02-27",
+      "fileSha256": "c5ea2453709d5f99e40603f74bbb962c014c791715df36c3c92d1fa3cbbb7e10",
+      "level": "ordinary"
+    },
+    {
+      "id": "english-ordinary-unseen",
+      "title": "SECTION C: Poetry",
+      "page": 20,
+      "pdfPage": 21,
+      "topics": [
+        {
+          "id": "english-ordinary-unseen-poetry",
+          "code": "(i)",
+          "title": "An unseen poem",
+          "page": 21,
+          "pdfPage": 22,
+          "printed": "(i) An unseen poem"
+        }
+      ],
+      "level": "ordinary"
+    }
+  ],
+  "former": {
+    "document": "The Leaving Certificate English Syllabus",
+    "source": "https://curriculumonline.ie/getmedia/79aab7be-cdd3-4bf1-937f-34e203b1b915/SCSEC14_English_Syllabus.pdf",
+    "date": "2000-08-19",
+    "fileSha256": "65f2f76348d1e0f244ddca78130fd3543348eb1b4793cdd9d2a44e8778d29a58",
+    "topics": [
+      {
+        "id": "former-english-single",
+        "code": "SECTION A",
+        "title": "In-depth study of a text",
+        "page": 20,
+        "pdfPage": 21,
+        "printed": "SECTION A: In-depth study of a text"
+      },
+      {
+        "id": "former-english-genre",
+        "code": "6.4",
+        "title": "a literary genre",
+        "page": 17,
+        "pdfPage": 18,
+        "printed": "a literary genre",
+        "level": "higher"
+      },
+      {
+        "id": "former-english-hero",
+        "code": "6.4",
+        "title": "Hero/Heroine/Villain",
+        "page": 18,
+        "pdfPage": 19,
+        "printed": "Hero/Heroine/Villain",
+        "level": "ordinary"
+      },
+      {
+        "id": "former-english-story",
+        "code": "6.4",
+        "title": "Aspects of story: tension, climax, resolution, ending, etc.",
+        "page": 18,
+        "pdfPage": 19,
+        "printed": "Aspects of story: tension, climax, resolution, ending, etc.",
+        "level": "ordinary"
+      },
+      {
+        "id": "former-english-poetry",
+        "code": "SECTION C",
+        "title": "Poetry",
+        "page": 20,
+        "pdfPage": 21,
+        "printed": "SECTION C: Poetry"
+      }
+    ]
+  }
+}

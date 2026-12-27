@@ -9,6 +9,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { beforeAll, describe, expect, it } from 'vitest';
+import { expectFiledAndGetArchiveIds } from './atlasFilingAssertions';
 import businessReference from '../data/examTopics/business.json';
 import businessEvidence from '../data/examTopics/business-local-crosswalk.json';
 import curriculumCrosswalk from '../data/examTopics/business-curriculum-crosswalk.json';
@@ -17,7 +18,6 @@ import sourceReviews from '../data/examTopics/business-source-reviewed-topics.js
 import { PAPER_TOPIC_TAGS } from '../data/paperTrail/topicTags';
 import { SUBJECTS as MARK_BANK_SUBJECTS } from '../components/MarkBank/deck';
 import {
-  browseTopicIdsForQuestion,
   subjectAtlasStats,
   topicsForPaper,
   topicsForSubject,
@@ -91,11 +91,11 @@ describe('Business exam-topic registry', () => {
       .toEqual(referenceTopics.map(topic => topic.id));
     expect(taxonomy.topics.map(topic => topic.label))
       .toEqual(referenceTopics.map(topic => topic.label));
-    // The Atlas shows one list: the new-course headings at both levels.
     const newCourse = taxonomy.topics.filter(topic => topic.course === 'new').map(topic => topic.id);
-    expect(topicsForSubject('business').map(topic => topic.subtopicId).sort()).toEqual([...newCourse].sort());
-    expect(atlasHeadings('business')!.map(topic => topic.id).sort()).toEqual([...newCourse].sort());
-    expect(topicsForSubject('business')).toHaveLength(46);
+    expect(newCourse).toHaveLength(46);
+    expect(topicsForSubject('business').map(topic => topic.subtopicId).sort())
+      .toEqual(atlasHeadings('business')!.map(topic => topic.id).sort());
+    expect(topicsForSubject('business')).toHaveLength(62);
   });
 
   it('keeps the official 2027 specification separate and bridges every practice bucket', () => {
@@ -288,7 +288,7 @@ describe('Business exam-topic registry', () => {
     const papers = PAPER_TOPIC_TAGS.filter(paper => paper.subjectId === 'business');
     for (const paper of papers) {
       for (const question of paper.q) {
-        const ids = browseTopicIdsForQuestion(paper, question);
+        const ids = expectFiledAndGetArchiveIds(paper, question);
         expect(
           ids.length,
           `${paper.level}|${paper.lang}|${paper.year}|${paper.fileid}|${question.n}`,
@@ -402,8 +402,9 @@ describe('Business exam-topic registry', () => {
   it('surfaces all 721 entitled questions, and the carded deferred sittings\', through the 46 headings of the one list', () => {
     // + the carded deferred sittings' printed questions (2022 Higher 21, 2022 Ordinary 24, 2023 Higher 21).
     expect(subjectAtlasStats('business')).toMatchObject({
-      questions: 721 + 21 + 24 + 21,
-      topics: 46,
+      // Only questions wholly filed under the former syllabus leave current totals.
+      questions: 721 + 21 + 24 + 21 - 105,
+      topics: 56,
       yearMin: 2010,
       yearMax: 2026,
     });

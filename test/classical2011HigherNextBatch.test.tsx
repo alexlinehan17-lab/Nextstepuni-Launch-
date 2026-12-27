@@ -4,7 +4,7 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import { CARDS } from '../components/MarkBank/cards/classical-studies/higher';
 import SessionScreen, { marksClaimed, numericPlacementComplete, partClaimId, type SessionResponse } from '../components/MarkBank/SessionScreen';
 import { tariffReconciles, type SecQuestionCard } from '../types/markBank';
-import { askRecord, atlasLinkForCard, loadAtlasModel, markBankLinkForCards } from '../components/PaperTrail/atlasModel';
+import { askRecord, askInTopic, atlasLinkForCard, loadAtlasModel, markBankLinkForCards } from '../components/PaperTrail/atlasModel';
 import { isPublishedAllocationRow, publishedAllocationInstruction } from '../utils/markBankPublishedAllocations.mjs';
 import proposals from '../scripts/markbank/authoring/reviews/classical-2011-higher-next28-20261203/cards.json';
 import filings from '../scripts/markbank/authoring/reviews/classical-2011-higher-next28-20261203/filings.json';
@@ -12,6 +12,36 @@ import filings from '../scripts/markbank/authoring/reviews/classical-2011-higher
 vi.mock('../components/PaperTrail/vaultDocs', () => ({ vaultPdf: vi.fn().mockResolvedValue({ getPage: async () => ({ getTextContent: async () => ({ items: [] }) }) }) }));
 vi.mock('../components/PaperTrail/CropView', () => ({ default: ({ region }: { region: unknown }) => <div data-testid="original-region">{JSON.stringify(region)}</div> }));
 afterEach(cleanup);
+const expectedHeading: Record<string, string> = {
+  'clas-2011-hl-t2i': 'classical-studies-characterisation',
+  'clas-2011-hl-t2iia': 'classical-studies-exploits',
+  'clas-2011-hl-t2iib': 'classical-studies-exploits',
+  'clas-2011-hl-t2iiia': 'classical-studies-exploits',
+  'clas-2011-hl-t2iiib': 'classical-studies-exploits',
+  'clas-2011-hl-t2iva': 'classical-studies-exploits',
+  'clas-2011-hl-t2ivb': 'classical-studies-exploits',
+  'clas-2011-hl-t3ia': 'former-classical-studies-c',
+  'clas-2011-hl-t3ib': 'classical-studies-historical-context',
+  'clas-2011-hl-t3iiia': 'former-classical-studies-c',
+  'clas-2011-hl-t3iiib': 'former-classical-studies-c',
+  'clas-2011-hl-t3iiic': 'former-classical-studies-c',
+  'clas-2011-hl-t3iv': 'classical-studies-historical-context',
+  'clas-2011-hl-t4ib': 'former-classical-studies-d',
+  'clas-2011-hl-t4iiib': 'former-classical-studies-d',
+  'clas-2011-hl-t5ib': 'classical-studies-tragedy',
+  'clas-2011-hl-t5iii': 'classical-studies-tragedy',
+  'clas-2011-hl-t6ia': 'classical-studies-heroic-narratives',
+  'clas-2011-hl-t6ib': 'classical-studies-heroic-society',
+  'clas-2011-hl-t6iia': 'classical-studies-hero-types',
+  'clas-2011-hl-t9ia': 'former-classical-studies-i',
+  'clas-2011-hl-t9ib': 'former-classical-studies-i',
+  'clas-2011-hl-t9ic': 'former-classical-studies-i',
+  'clas-2011-hl-t9iiia': 'former-classical-studies-i',
+  'clas-2011-hl-t9iiib': 'former-classical-studies-i',
+  'clas-2011-hl-t9iiic': 'former-classical-studies-i',
+  'clas-2011-hl-t9iva': 'former-classical-studies-i',
+  'clas-2011-hl-t9ivb': 'former-classical-studies-i',
+};
 const find = (id: string): SecQuestionCard => {
   const c = CARDS.find(card => card.id === id);
   if (!c || c.kind !== 'question') throw new Error(`Missing reviewed 2011 task ${id}`);
@@ -46,14 +76,16 @@ describe('2011 Higher next28 exact original source and discovery routes', () => 
       .toEqual(scheme.pages.map(page => JSON.stringify(scheme.regions!.filter(region => !Array.isArray(region) && region.p === page)))));
   });
 
-  it.each(filings)('$id retains its own original topic and opens its exact Practice link', async filing => {
+  it.each(filings)('$id resolves its original topic, current filing and exact Practice link', async filing => {
     await loadAtlasModel('classical-studies');
     const c = find(filing.id), ask = askRecord(c.id)!;
-    expect(ask.topics.map(topic => topic.id)).toEqual(filing.headings);
+    for (const previous of filing.headings) expect(askInTopic(ask, previous)).toBe(true);
+    const headings = [expectedHeading[filing.id]];
+    expect(ask.topics.map(topic => topic.id)).toEqual(headings);
     expect(ask.year).toBe(2011); expect(ask.level).toBe('higher');
     expect(ask.n).toBe(c.section!.match(/^Topic (\d+)/)![1]);
     const link = atlasLinkForCard(c.id, c.questionRef)!;
-    expect(link.heading.id).toBe(filing.headings[0]);
+    expect(link.heading.id).toBe(headings[0]);
     expect(new URL(markBankLinkForCards([c.id]), 'https://example.test').searchParams.get('cards')).toBe(c.id);
   });
 });

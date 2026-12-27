@@ -11716,7 +11716,7 @@ export const CURRICULUM: CurriculumSubject[] = [
   },
   {
     "id": "lca-agriculture-horticulture",
-    "name": "Agriculture / Horticulture (LCA)",
+    "name": "Agriculture, Horticulture (LCA)",
     "category": "practical-applied",
     "levels": [
       "common"
@@ -11766,7 +11766,7 @@ export const CURRICULUM: CurriculumSubject[] = [
   },
   {
     "id": "lca-childcare-community-care",
-    "name": "Childcare / Community Care (LCA)",
+    "name": "Childcare/Community Care (LCA)",
     "category": "practical-applied",
     "levels": [
       "common"
@@ -11826,7 +11826,7 @@ export const CURRICULUM: CurriculumSubject[] = [
   },
   {
     "id": "lca-crafts-and-design",
-    "name": "Crafts & Design (LCA)",
+    "name": "Craft and Design (LCA)",
     "category": "arts",
     "levels": [
       "common"
@@ -12196,7 +12196,7 @@ export const CURRICULUM: CurriculumSubject[] = [
   },
   {
     "id": "lca-graphics-and-construction-studies",
-    "name": "Graphics and Construction Studies (LCA)",
+    "name": "Graphics & Construction Studies (LCA)",
     "category": "practical-applied",
     "levels": [
       "common"
@@ -12296,7 +12296,7 @@ export const CURRICULUM: CurriculumSubject[] = [
   },
   {
     "id": "lca-hotel-catering-and-tourism",
-    "name": "Hotel, Catering & Tourism (LCA)",
+    "name": "Hotel Catering & Tourism (LCA)",
     "category": "practical-applied",
     "levels": [
       "common"
@@ -12346,7 +12346,7 @@ export const CURRICULUM: CurriculumSubject[] = [
   },
   {
     "id": "lca-information-and-communication-tech",
-    "name": "Information & Communication Technology (LCA)",
+    "name": "Information and Communication Technology - Specialism (LCA)",
     "category": "practical-applied",
     "levels": [
       "common"

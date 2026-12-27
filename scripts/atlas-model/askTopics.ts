@@ -16,7 +16,7 @@ import { physicalEducationTask } from '../../components/PaperTrail/physicalEduca
 import { examTopicDefinition } from '../../data/examTopics/registry';
 import { CURRICULUM } from '../../curriculum';
 import type { PaperLang, PaperLevel } from '../../types/paperTrail';
-import type { SecCard } from '../../types/markBank';
+import { isWrittenPracticeCard, type SecCard } from '../../types/markBank';
 import { englishBooklet } from '../../components/PaperTrail/atlasModel';
 import { addressContext, atlasAddress } from './cardAtlasAddress';
 import { publishedStudyTopics } from './studyTopics';
@@ -91,6 +91,7 @@ export const MODEL_SUBJECTS: readonly string[] = ['biology', 'chemistry', 'agric
   // A Junior Cycle subject joins once its lane has committed both its deck (registered in cards/juniorDecks.ts by
   // build-deck.mjs) and its filing (filings/<jc id>.json): from then on build-ask-topics writes its record and the
   // headings manifest lists it, and both Atlas checks gate it like any other subject (jc/groundwork/REQUESTS.md 7).
+  ...FILED_SUBJECTS.filter(id => id.startsWith('lca-')),
   ...JUNIOR_SUBJECTS.map(subject => subject.id).filter(id => id in JUNIOR_DECKS && FILED_SUBJECTS.includes(id))];
 export const filingFor = (subject: string): SubjectFiling | null => Object.values(FILINGS).find(f => f.subject === subject) ?? null;
 
@@ -142,8 +143,20 @@ export async function deriveAskTopics(subjectId: string): Promise<AskDerivation>
     const modes = new Map<string, Set<boolean>>();
     for (const card of cards) for (const id of filing.asks[card.id]?.[0] ?? []) {
       const row = modes.get(id) ?? new Set<boolean>();
-      row.add(Boolean(card.audioMaterial));
+      row.add(!isWrittenPracticeCard(card));
       modes.set(id, row);
+    }
+    // An Applied paper may have a theme assessed only in its listening
+    // section. Include the printed parts even before a practice deck exists.
+    if (subjectId.startsWith('lca-') && listeningOnly.size) {
+      for (const [, , , , , sections] of filing.atlasOnly ?? []) for (const [, headings] of sections) {
+        const listening = headings.some(id => listeningOnly.has(id));
+        for (const id of headings) {
+          const row = modes.get(id) ?? new Set<boolean>();
+          row.add(listening);
+          modes.set(id, row);
+        }
+      }
     }
     for (const [id, row] of modes) {
       if (!row.has(false)) listeningOnly.add(id);

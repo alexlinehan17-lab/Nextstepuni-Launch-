@@ -8,14 +8,15 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { expectFiledAndGetArchiveIds } from './atlasFilingAssertions';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
 import { CURRICULUM } from '../curriculum';
 import economicsReference from '../data/examTopics/economics.json';
 import economicsCrosswalk from '../data/examTopics/economics-local-crosswalk.json';
 import curriculumCrosswalk from '../data/examTopics/economics-curriculum-crosswalk.json';
 import { PAPER_TOPIC_TAGS } from '../data/paperTrail/topicTags';
 import {
-  browseTopicIdsForQuestion,
   subjectAtlasStats,
   topicsForPaper,
   topicsForSubject,
@@ -90,6 +91,8 @@ type Baseline = Array<{
 const baseline = preservationBaseline as Baseline;
 const evidence = economicsCrosswalk;
 
+beforeAll(() => loadAtlasModel('economics'));
+
 describe('Economics exam-topic registry', () => {
   const taxonomy = examTopicTaxonomyFor('economics')!;
 
@@ -103,7 +106,7 @@ describe('Economics exam-topic registry', () => {
       .toEqual(higherLabels);
     expect(taxonomy.topics.filter(topic => topic.level === 'ordinary').map(topic => topic.label))
       .toEqual(ordinaryLabels);
-    expect(topicsForSubject('economics')).toHaveLength(40);
+    expect(topicsForSubject('economics')).toHaveLength(41);
   });
 
   it('bridges every practice bucket only to canonical NCCA Economics nodes', () => {
@@ -357,7 +360,7 @@ describe('Economics exam-topic registry', () => {
     const papers = PAPER_TOPIC_TAGS.filter(paper => paper.subjectId === 'economics');
     for (const paper of papers) {
       for (const question of paper.q) {
-        const topicIds = browseTopicIdsForQuestion(paper, question);
+        const topicIds = expectFiledAndGetArchiveIds(paper, question);
         expect(topicIds.length, `${paper.level}|${paper.lang}|${paper.year}|${question.n}`)
           .toBeGreaterThan(0);
         expect(topicIds.every(topicId => valid.get(topicId) === paper.level)).toBe(true);
@@ -442,8 +445,9 @@ describe('Economics exam-topic registry', () => {
     // 549 June questions and the 16 of the 2022 Higher deferred sitting, a
     // paper of its own (its questions are never collapsed into June's).
     expect(subjectAtlasStats('economics')).toMatchObject({
-      questions: 565,
-      topics: 40,
+      // Only questions wholly filed under the former syllabus leave current totals.
+      questions: 565 - 11,
+      topics: 36,
       yearMin: 2010,
       yearMax: 2026,
     });

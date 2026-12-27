@@ -1,0 +1,158 @@
+{
+  "subjectId": "lca-mathematical-applications",
+  "specificationId": "lca-mathematical-applications:legacy-current",
+  "document": "Leaving Certificate Applied Mathematical Applications",
+  "source": "https://curriculumonline.ie/getmedia/e24dde0f-8fce-456a-bfd9-705f1473b8c2/LCA-Mathematical-Applications.pdf",
+  "date": "2022-04-11",
+  "fileSha256": "822abef53afb585cb684ca5149259d5f6a49a2301eb4fcbc178bc37f6a3d67bc",
+  "firstExamYear": 2027,
+  "levels": [
+    "common"
+  ],
+  "groups": [
+    {
+      "id": "lca-mathematical-applications-group-1",
+      "title": "Mathematical Concepts and Skills (MCS)",
+      "pdfPage": 20,
+      "page": 20,
+      "topics": [
+        {
+          "id": "lca-mathematical-applications-mcs-2",
+          "code": "MCS.2",
+          "title": "reason mathematically about problems",
+          "pdfPage": 20,
+          "page": 20,
+          "printed": "MCS.2. reason mathematically about problems so that they can:"
+        },
+        {
+          "id": "lca-mathematical-applications-mcs-3",
+          "code": "MCS.3",
+          "title": "investigate 2D and 3D shapes",
+          "pdfPage": 21,
+          "page": 21,
+          "printed": "MCS.3. investigate 2D and 3D shapes so that they can:"
+        },
+        {
+          "id": "lca-mathematical-applications-mcs-4",
+          "code": "MCS.4",
+          "title": "explore certain types of relationships and expressions",
+          "pdfPage": 21,
+          "page": 21,
+          "printed": "MCS.4. explore certain types of relationships and expressions so that they can:"
+        },
+        {
+          "id": "lca-mathematical-applications-mcs-5",
+          "code": "MCS.5",
+          "title": "carry out a statistical investigation",
+          "pdfPage": 21,
+          "page": 21,
+          "printed": "MCS.5. carry out a statistical investigation so that they can:"
+        }
+      ]
+    },
+    {
+      "id": "lca-mathematical-applications-group-2",
+      "title": "Mathematics and Planning",
+      "pdfPage": 22,
+      "page": 22,
+      "topics": [
+        {
+          "id": "lca-mathematical-applications-m1u1",
+          "code": "1",
+          "title": "Research and planning",
+          "pdfPage": 22,
+          "page": 22,
+          "printed": "Unit 1: Research and planning"
+        },
+        {
+          "id": "lca-mathematical-applications-m1u2",
+          "code": "2",
+          "title": "Budgeting",
+          "pdfPage": 22,
+          "page": 22,
+          "printed": "Unit 2: Budgeting"
+        }
+      ]
+    },
+    {
+      "id": "lca-mathematical-applications-group-3",
+      "title": "Mathematics and the World Around Me",
+      "pdfPage": 26,
+      "page": 26,
+      "topics": [
+        {
+          "id": "lca-mathematical-applications-m2u1",
+          "code": "1",
+          "title": "Current Affairs",
+          "pdfPage": 26,
+          "page": 26,
+          "printed": "Unit 1: Current Affairs"
+        },
+        {
+          "id": "lca-mathematical-applications-m2u2",
+          "code": "2",
+          "title": "Travel and Recreation",
+          "pdfPage": 26,
+          "page": 26,
+          "printed": "Unit 2: Travel and Recreation"
+        }
+      ]
+    },
+    {
+      "id": "lca-mathematical-applications-group-4",
+      "title": "Mathematics and Life skills",
+      "pdfPage": 30,
+      "page": 30,
+      "topics": [
+        {
+          "id": "lca-mathematical-applications-m3u1",
+          "code": "1",
+          "title": "Personal finance",
+          "pdfPage": 30,
+          "page": 30,
+          "printed": "Unit 1: Personal finance"
+        },
+        {
+          "id": "lca-mathematical-applications-m3u2",
+          "code": "2",
+          "title": "Healthy life choices",
+          "pdfPage": 30,
+          "page": 30,
+          "printed": "Unit 2: Healthy life choices"
+        }
+      ]
+    },
+    {
+      "id": "lca-mathematical-applications-group-5",
+      "title": "NUMBER AND SEQUENCE OF MODULES",
+      "pdfPage": 12,
+      "page": 12,
+      "topics": [
+        {
+          "id": "lca-mathematical-applications-work",
+          "code": "4",
+          "title": "Mathematics and Work",
+          "pdfPage": 12,
+          "page": 12,
+          "printed": "Module 4: Mathematics and Work"
+        }
+      ]
+    }
+  ],
+  "former": {
+    "document": "Leaving Certificate Applied Mathematical Applications",
+    "source": "https://mayfieldcommunityschool.ie/wp-content/uploads/2016/06/LCA-Maths.pdf",
+    "date": "2000-09-27",
+    "fileSha256": "340d37cd2de1c71537cb98bee22d59da363c20e91f601a8a3db2aed130b5a261",
+    "topics": [
+      {
+        "id": "former-lca-mathematical-applications-games",
+        "code": "1",
+        "title": "The Mathematics of Games and Sport",
+        "pdfPage": 38,
+        "page": 34,
+        "printed": "Unit 1: The Mathematics of Games and Sport"
+      }
+    ]
+  }
+}

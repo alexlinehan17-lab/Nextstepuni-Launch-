@@ -5,11 +5,13 @@ import partialCreditReview from '../scripts/markbank/authoring/reviews/construct
  */
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { expectFiledAndGetArchiveIds } from './atlasFilingAssertions';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
 import { loadCards } from '../components/MarkBank/deck';
 import { libraryTopicIds } from '../components/MarkBank/libraryGroups';
 import { resolveCurriculumSpecification, findCanonicalTopic } from '../curriculumRegistry';
-import { topicsForPaper, browseTopicIdsForQuestion } from '../components/PaperTrail/topics';
+import { topicsForPaper } from '../components/PaperTrail/topics';
 import type { SecCard, SecQuestionCard } from '../types/markBank';
 import { CARD_ID_ALIASES } from '../components/MarkBank/cardAliases';
 import { CONSTRUCTION_REVIEWED_PAPERS } from './fixtures/constructionReviewedPapers';
@@ -17,6 +19,8 @@ import { hasConstructionSources } from './fixtures/constructionSources';
 import ownQuestionBoundaries from '../scripts/markbank/authoring/reviews/construction-boundaries-20261201/review.json';
 
 const FILEID = { higher: 'LC029ALP000EV.pdf', ordinary: 'LC029GLP000EV.pdf' } as const;
+
+beforeAll(() => loadAtlasModel('construction-studies'));
 
 describe('Construction Studies papers reviewed on the shared engine', () => {
   it('lists the reviewed papers', () => {
@@ -115,7 +119,7 @@ for (const paper of CONSTRUCTION_REVIEWED_PAPERS) {
         expect(libraryTopicIds(card).sort()).toEqual([...binding.canonicalTopicIds].sort());
         for (const topic of binding.canonicalTopicIds) expect(findCanonicalTopic(spec, topic)?.id).toBe(topic);
         const question = atlas!.q.find(q => q.n === binding.questionNumber)!;
-        expect(browseTopicIdsForQuestion(atlas!, question)).toEqual(expect.arrayContaining(binding.atlasTopicIds));
+        expect(expectFiledAndGetArchiveIds(atlas!, question, card.id)).toEqual(expect.arrayContaining(binding.atlasTopicIds));
       }
       const questions = paper.level === 'higher' ? 10 : 9;
       for (let n = 1; n <= questions; n += 1) expect(atlas!.q.filter(q => q.n === String(n))).toHaveLength(1);

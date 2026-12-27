@@ -9,6 +9,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { beforeAll, describe, expect, it } from 'vitest';
+import { expectFiledAndGetArchiveIds } from './atlasFilingAssertions';
 import chemistryReference from '../data/examTopics/chemistry.json';
 import chemistryEvidence from '../data/examTopics/chemistry-local-crosswalk.json';
 import curriculumCrosswalk from '../data/examTopics/chemistry-curriculum-crosswalk.json';
@@ -16,7 +17,6 @@ import reviewed2026 from '../data/examTopics/chemistry-2026-exam-topic-map.json'
 import reviewedOmissions from '../data/examTopics/chemistry-reference-omissions-topic-map.json';
 import { PAPER_TOPIC_TAGS } from '../data/paperTrail/topicTags';
 import {
-  browseTopicIdsForQuestion,
   subjectAtlasStats,
   topicsForPaper,
   topicsForSubject,
@@ -85,7 +85,7 @@ describe('Chemistry exam-topic registry', () => {
     expect(taxonomy.topics.map(topic => topic.label))
       .toEqual(referenceTopics.map(topic => topic.label));
     // The registry keeps all 76 reference topics; the Atlas browses the single model's one list (new course, 34).
-    expect(topicsForSubject('chemistry')).toHaveLength(34);
+    expect(topicsForSubject('chemistry')).toHaveLength(50);
   });
 
   it('bridges every practice bucket to the correct canonical specification', () => {
@@ -212,7 +212,7 @@ describe('Chemistry exam-topic registry', () => {
     const papers = PAPER_TOPIC_TAGS.filter(paper => paper.subjectId === 'chemistry');
     for (const paper of papers) {
       for (const question of paper.q) {
-        const ids = browseTopicIdsForQuestion(paper, question);
+        const ids = expectFiledAndGetArchiveIds(paper, question);
         expect(
           ids.length,
           `${paper.level}|${paper.lang}|${paper.year}|${paper.fileid}|${question.n}`,
@@ -314,7 +314,7 @@ describe('Chemistry exam-topic registry', () => {
   it('surfaces all 374 entitled June questions and 33 deferred ones through the single model\'s 34 headings', () => {
     expect(subjectAtlasStats('chemistry')).toMatchObject({
       questions: 374 + 11 + 11 + 11,
-      topics: 34,
+      topics: 40,
       yearMin: 2010,
       yearMax: 2026,
     });

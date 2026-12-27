@@ -84,6 +84,11 @@ export const PAPER_TRAIL_SYLLABUS_HISTORY: Record<string, SyllabusHistory> = {
   'lca-mathematical-applications': { changes: [2023] },
   'lca-information-and-communication-tech': { changes: [2023] },
   'lca-english-and-communications': { changes: [2023] },
+  'lca-social-education': {
+    changes: [2027],
+    text: 'Students starting LCA from 2025 take SPHE in place of modules 1 and 4. There is no final Social Education exam for these students. Credits come from key assignments and the Contemporary Issues Task.',
+    gridText: 'For students starting LCA from 2025, Social Education has no final exam.',
+  },
 };
 
 /** The short tag shown beside an earlier-syllabus year or paper. */

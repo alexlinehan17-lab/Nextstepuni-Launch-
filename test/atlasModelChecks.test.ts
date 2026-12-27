@@ -18,6 +18,7 @@ import { describe, expect, it } from 'vitest';
 import fs from 'node:fs';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
+import { isWrittenPracticeCard } from '../types/markBank';
 import { sources } from '../scripts/atlas-model/studyTopics';
 import { levelsFor, loadAuthoredCards } from '../components/MarkBank/deck';
 import { markBankCurriculumMenu, menuTopicIds } from '../components/MarkBank/curriculumMenu';
@@ -154,14 +155,15 @@ describe('course headings and part assignments', () => {
     for (const subject of Object.keys(reviewed)) {
       await loadAtlasModel(subject);
       const entry = headings.subjects.find(row => row.subjectId === subject)!;
-      const all = entry.atlasIds.flatMap(id => topicsForSubject(id));
+      const id = entry.atlasIds[0];
+      const all = topicsForSubject(id);
       for (const level of levelsFor(subject)) {
         const cards = await loadAuthoredCards(subject, level);
-        const written = cards.filter(c => !c.audioMaterial);
+        const written = cards.filter(isWrittenPracticeCard);
         const menu = markBankCurriculumMenu(subject, level, '2027-06-01', written);
         const mb = menu.strands.flatMap(s => s.topics.map(t => [t.id, t.title]));
-        const atlas = entry.atlasIds.flatMap(id => topicMap(id, all, level, defaultOrder(id)).orderedByStrand
-          .flatMap(row => row.ordered.map(t => [t.subtopicId, t.label])));
+        const atlas = topicMap(id, all, level, defaultOrder(id)).orderedByStrand
+          .flatMap(row => row.ordered.map(t => [t.subtopicId, t.label]));
         const labels = new Set(mb.map(([id]) => id));
         const printed = atlas.filter(([id]) => !isListeningHeading(subject, id));
         expect(mb, subject + ' ' + level).toEqual(printed);

@@ -1,0 +1,86 @@
+{
+  "subjectId": "lca-technology",
+  "specificationId": "lca-technology:legacy-current",
+  "document": "Leaving Certificate Applied Technology",
+  "source": "https://curriculumonline.ie/getmedia/28a3eda2-b468-4d4c-9554-5781273fed8a/Technology.pdf",
+  "date": "2000-09-28",
+  "fileSha256": "c6daba4c00236a0e7247c1ca1cd0cac621638b45ac4b2bd79df7bd29e92902a5",
+  "firstExamYear": 2027,
+  "levels": [
+    "common"
+  ],
+  "groups": [
+    {
+      "id": "lca-technology-group-1",
+      "title": "NUMBER AND SEQUENCE OF MODULES",
+      "pdfPage": 9,
+      "page": 5,
+      "topics": [
+        {
+          "id": "lca-technology-intro",
+          "code": "1",
+          "title": "Introducing Technology",
+          "pdfPage": 9,
+          "page": 5,
+          "printed": "Module 1: Introducing Technology"
+        },
+        {
+          "id": "lca-technology-design",
+          "code": "2",
+          "title": "Design and Manufacture",
+          "pdfPage": 9,
+          "page": 5,
+          "printed": "Module 2: Design and Manufacture"
+        },
+        {
+          "id": "lca-technology-water",
+          "code": "3",
+          "title": "Water Technology",
+          "pdfPage": 9,
+          "page": 5,
+          "printed": "Module 3: Water Technology"
+        },
+        {
+          "id": "lca-technology-0-3",
+          "code": "4",
+          "title": "Electrical understanding and Basic Electronics",
+          "pdfPage": 9,
+          "page": 5,
+          "printed": "Module 4: Electrical understanding and Basic Electronics"
+        }
+      ]
+    },
+    {
+      "id": "lca-technology-group-2",
+      "title": "INTRODUCING TECHNOLOGY",
+      "pdfPage": 14,
+      "page": 10,
+      "topics": [
+        {
+          "id": "lca-technology-0-1",
+          "code": "1",
+          "title": "Drawing and Sketching",
+          "pdfPage": 14,
+          "page": 10,
+          "printed": "Unit 1: Drawing and Sketching"
+        },
+        {
+          "id": "lca-technology-0-2",
+          "code": "3",
+          "title": "Health and safety",
+          "pdfPage": 14,
+          "page": 10,
+          "printed": "Unit 3: Health and safety"
+        },
+        {
+          "id": "lca-technology-0-4",
+          "code": "6",
+          "title": "Tools, Equipment and Processes",
+          "pdfPage": 14,
+          "page": 10,
+          "printed": "Unit 6: Tools, Equipment and Processes"
+        }
+      ]
+    }
+  ]
+}

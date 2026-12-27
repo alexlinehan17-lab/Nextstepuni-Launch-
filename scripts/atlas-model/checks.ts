@@ -24,7 +24,7 @@ import { JUNIOR_SUBJECTS, SUBJECTS, levelsFor, loadCards } from '../../component
 import {
   browseTopicIdsForQuestion, logicalQuestionIdentity, questionsForTopics, topicLabel, topicsForPaper,
 } from '../../components/PaperTrail/topics';
-import { askRecord, asksForQuestion, isPageCounter, isModelSubject, loadAllAtlasModels } from '../../components/PaperTrail/atlasModel';
+import { askRecord, asksForQuestion, isPageCounter, isModelSubject, loadAllAtlasModels, modelHeadingGroups } from '../../components/PaperTrail/atlasModel';
 import { physicalEducationTask } from '../../components/PaperTrail/physicalEducationTasks';
 import { curriculumNodeIdsForExamTopic, examTopicDefinition, examTopicTaxonomyFor } from '../../data/examTopics/registry';
 import { PAPER_TRAIL_SUBJECTS } from '../../paperTrailData';
@@ -76,6 +76,7 @@ export async function runAtlasModelChecks(): Promise<CheckResult> {
   const result: CheckResult = { cards: {}, questions: {}, creditOnly: {}, totals: { cards: 0, cardsReaching: 0, atlasQuestions: 0, atlasQuestionsWithCard: 0 } };
   const credited = new Map<string, Set<string>>(); // atlas subject -> logical identities with a card
   const credit = (atlas: string, identity: string) => { const s = credited.get(atlas) ?? new Set(); s.add(identity); credited.set(atlas, s); };
+  const menuTopics = new Map<string, Set<string>>();
   const juniorAtlas = new Set<string>();
   for (const subject of [...SUBJECTS, ...JUNIOR_SUBJECTS]) {
     const cards: SecCard[] = [];
@@ -121,16 +122,25 @@ export async function runAtlasModelChecks(): Promise<CheckResult> {
       }
       credit(atlas, identity);
       if (!headings.length) { miss('no-heading', card.id); continue; }
-      const defs = headings.map(id => examTopicDefinition(id)).filter(Boolean);
-      // A common-level heading (Japanese, LCVP) serves every level of the paper.
-      if (defs.length && !defs.some(d => d!.level === card.level || d!.level === 'common')) { miss('no-heading-at-level', card.id); continue; }
       // Same topic.
       if (isModelSubject(atlas)) {
         const record = askRecord(card.id);
         if (!record || record.n !== n || record.year !== card.year) { miss('no-topic-record', card.id); continue; }
-        if (!record.topics.some(t => headings.includes(t.id))) { miss('topic-differs', card.id); continue; }
+        // A retained heading id may have been level-specific in the earlier menu.
+        // Check the actual course at this level, including shared and former headings.
+        const key = atlas + '|' + card.level;
+        let allowed = menuTopics.get(key);
+        if (!allowed) {
+          allowed = new Set(modelHeadingGroups(atlas, card.level).flatMap(group => group.topics.map(t => t.id)));
+          menuTopics.set(key, allowed);
+        }
+        if (!record.topics.length || record.topics.some(t => !allowed.has(t.id))) { miss('no-heading-at-level', card.id); continue; }
+        if (!record.topics.every(t => headings.includes(t.id))) { miss('topic-differs', card.id); continue; }
         result.totals.cardsReaching++; continue;
       }
+      const defs = headings.map(id => examTopicDefinition(id)).filter(Boolean);
+      // A common-level heading (Japanese, LCVP) serves every level of the paper.
+      if (defs.length && !defs.some(d => d!.level === card.level || d!.level === 'common')) { miss('no-heading-at-level', card.id); continue; }
       const own = [card.topicId, ...(card.additionalTopicIds ?? [])].flatMap(id => [...expand(id)]);
       const taxonomy = examTopicTaxonomyFor(atlas);
       let mapped: string[];
@@ -158,7 +168,8 @@ export async function runAtlasModelChecks(): Promise<CheckResult> {
     // 21 Nov).
     const practical = (q: { fileid: string }) => (s.id === 'music' && /^LC067[AG]LPU00(?:EV|IV)\.pdf$/.test(q.fileid))
       || (s.id === 'art' && /^LC014[AG]LP0(?:09|10|11)(?:EV|IV)\.pdf$/.test(q.fileid));
-    const inScope = questionsForTopics(s.id, null).filter(q => q.year >= 2010 && q.year <= 2026 && q.lang === lang && !practical(q));
+    // Check both physical History archives exactly once, even though the course menu combines them.
+    const inScope = questionsForTopics(s.id, null).filter(q => q.subjectId === s.id && q.year >= 2010 && q.year <= 2026 && q.lang === lang && !practical(q));
     if (!inScope.length) continue;
     const have = credited.get(s.id) ?? new Set();
     const missing: string[] = [];

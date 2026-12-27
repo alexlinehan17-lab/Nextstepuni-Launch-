@@ -30,6 +30,7 @@ import { isRubricCard, tariffReconciles, type SecRubricCard } from '../types/mar
 import { CARD_ID_ALIASES } from '../components/MarkBank/cardAliases';
 import { waysInSourceFromMarkBank } from '../components/WaysIn/sources';
 import { paperRegionFor, questionsInDisplayOrder } from '../components/PaperTrail/paperRegion';
+import { askRecord, loadAtlasModel } from '../components/PaperTrail/atlasModel';
 import { questionLabel, questionsForTopics } from '../components/PaperTrail/topics';
 import type { PaperAnswerMap } from '../types/paperTrail';
 
@@ -2113,7 +2114,8 @@ describe('independently reviewed Geography sittings', () => {
     }
   });
 
-  it('files every card under its own printed question, listed under each of its headings', () => {
+  it('files every card under its own printed question, listed under each of its headings', async () => {
+    await loadAtlasModel('geography');
     // 2026-10-23: the 649 cards of 2010-2019 Part One once resolved to the
     // Part Two question sharing their number; now every card has its own.
     const listed = new Map<string, Set<string>>();
@@ -2137,7 +2139,12 @@ describe('independently reviewed Geography sittings', () => {
         paperKey, 'ev', fileid);
       for (const topic of authoredById.get(card.id)?.atlasTopicIds ?? []) {
         if (!filed.includes(topic)) missing.push(`${card.id}: ${topic} not filed for Q${n}`);
-        else if (!under(topic).has(`${card.year}|${card.level}|${paperKey}|${fileid}|${n}`)) {
+      }
+      const ask = askRecord(card.id)!;
+      expect([ask.year, ask.level, ask.fileid, ask.n], card.id).toEqual([card.year, card.level, fileid, n]);
+      expect(ask.topics.length, card.id).toBeGreaterThan(0);
+      for (const { id: topic } of ask.topics) {
+        if (!under(topic).has(`${card.year}|${card.level}|${paperKey}|${fileid}|${n}`)) {
           missing.push(`${card.id}: Q${n} not listed under ${topic}`);
         }
       }

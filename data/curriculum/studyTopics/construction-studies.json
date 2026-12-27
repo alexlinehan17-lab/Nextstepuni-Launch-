@@ -1,0 +1,327 @@
+{
+  "subjectId": "construction-studies",
+  "specificationId": "construction-studies:outgoing",
+  "document": "Leaving Certificate Construction Studies Syllabus, Ordinary Level and Higher Level Courses",
+  "source": "https://curriculumonline.ie/getmedia/01cd4efc-abf5-4adb-b3da-2b85b4be3611/SCSEC11_Construction_syllabus_Eng.pdf",
+  "date": "2007-11-28",
+  "fileSha256": "623d5a7c5c4acd076ec7d55c8105036b52e51cdfa7154d53111d159520ae3b44",
+  "firstExamYear": 2010,
+  "levels": [
+    "higher",
+    "ordinary"
+  ],
+  "groups": [
+    {
+      "id": "construction-studies-higher-theory",
+      "title": "Part 1 – Construction Theory and Drawings",
+      "page": 2,
+      "pdfPage": 3,
+      "topics": [
+        {
+          "id": "construction-studies-higher-general",
+          "code": "",
+          "title": "General",
+          "page": 2,
+          "pdfPage": 3,
+          "printed": "General"
+        },
+        {
+          "id": "construction-studies-higher-substructure",
+          "code": "",
+          "title": "Substructure",
+          "page": 2,
+          "pdfPage": 3,
+          "printed": "Substructure"
+        },
+        {
+          "id": "construction-studies-higher-superstructure",
+          "code": "",
+          "title": "Superstructure",
+          "page": 2,
+          "pdfPage": 3,
+          "printed": "Superstructure"
+        },
+        {
+          "id": "construction-studies-higher-internal-construction",
+          "code": "",
+          "title": "Internal Construction",
+          "page": 3,
+          "pdfPage": 4,
+          "printed": "Internal Construction"
+        },
+        {
+          "id": "construction-studies-higher-services-and-external-works",
+          "code": "",
+          "title": "Services and External Works",
+          "page": 3,
+          "pdfPage": 4,
+          "printed": "Services and External Works"
+        },
+        {
+          "id": "construction-studies-higher-heat-and-thermal-effects-in-buildings",
+          "code": "",
+          "title": "Heat and Thermal Effects in Buildings",
+          "page": 4,
+          "pdfPage": 5,
+          "printed": "Heat and Thermal Effects in Buildings"
+        },
+        {
+          "id": "construction-studies-higher-illumination-in-buildings",
+          "code": "",
+          "title": "Illumination in Buildings",
+          "page": 4,
+          "pdfPage": 5,
+          "printed": "Illumination in Buildings"
+        },
+        {
+          "id": "construction-studies-higher-sound",
+          "code": "",
+          "title": "Sound in Buildings",
+          "page": 4,
+          "pdfPage": 5,
+          "printed": "Sound in Buildings"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "construction-studies-higher-practical",
+      "title": "Part II – Practical Skills",
+      "page": 5,
+      "pdfPage": 6,
+      "topics": [
+        {
+          "id": "construction-studies-higher-tools",
+          "code": "",
+          "title": "Tools",
+          "page": 5,
+          "pdfPage": 6,
+          "printed": "Tools"
+        },
+        {
+          "id": "construction-studies-higher-processes",
+          "code": "",
+          "title": "Processes",
+          "page": 5,
+          "pdfPage": 6,
+          "printed": "Processes"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "construction-studies-higher-course-work",
+      "title": "Part III – Course Work and Projects",
+      "page": 5,
+      "pdfPage": 6,
+      "topics": [
+        {
+          "id": "construction-studies-higher-suggested-experiments",
+          "code": "",
+          "title": "Suggested Experiments",
+          "page": 6,
+          "pdfPage": 7,
+          "printed": "Suggested Experiments:"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "construction-studies-higher-appendix-1",
+      "title": "CONSTRUCTION STUDIES - Appendix 1",
+      "page": 8,
+      "pdfPage": 9,
+      "topics": [
+        {
+          "id": "construction-studies-higher-design",
+          "code": "",
+          "title": "Design",
+          "page": 8,
+          "pdfPage": 9,
+          "printed": "Design"
+        },
+        {
+          "id": "construction-studies-higher-structures",
+          "code": "",
+          "title": "Structures",
+          "page": 9,
+          "pdfPage": 10,
+          "printed": "Structures"
+        },
+        {
+          "id": "construction-studies-higher-new-technology-applications",
+          "code": "",
+          "title": "New Technology Applications",
+          "page": 9,
+          "pdfPage": 10,
+          "printed": "New Technology Applications"
+        },
+        {
+          "id": "construction-studies-higher-marketing",
+          "code": "",
+          "title": "Marketing",
+          "page": 9,
+          "pdfPage": 10,
+          "printed": "Marketing"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "construction-studies-ordinary-theory",
+      "title": "Part 1 – Construction Theory and Drawings",
+      "page": 2,
+      "pdfPage": 3,
+      "topics": [
+        {
+          "id": "construction-studies-ordinary-general",
+          "code": "",
+          "title": "General",
+          "page": 2,
+          "pdfPage": 3,
+          "printed": "General"
+        },
+        {
+          "id": "construction-studies-ordinary-substructure",
+          "code": "",
+          "title": "Substructure",
+          "page": 2,
+          "pdfPage": 3,
+          "printed": "Substructure"
+        },
+        {
+          "id": "construction-studies-ordinary-superstructure",
+          "code": "",
+          "title": "Superstructure",
+          "page": 2,
+          "pdfPage": 3,
+          "printed": "Superstructure"
+        },
+        {
+          "id": "construction-studies-ordinary-internal-construction",
+          "code": "",
+          "title": "Internal Construction",
+          "page": 3,
+          "pdfPage": 4,
+          "printed": "Internal Construction"
+        },
+        {
+          "id": "construction-studies-ordinary-services-and-external-works",
+          "code": "",
+          "title": "Services and External Works",
+          "page": 3,
+          "pdfPage": 4,
+          "printed": "Services and External Works"
+        },
+        {
+          "id": "construction-studies-ordinary-heat-and-thermal-effects-in-buildings",
+          "code": "",
+          "title": "Heat and Thermal Effects in Buildings",
+          "page": 4,
+          "pdfPage": 5,
+          "printed": "Heat and Thermal Effects in Buildings"
+        },
+        {
+          "id": "construction-studies-ordinary-illumination-in-buildings",
+          "code": "",
+          "title": "Illumination in Buildings",
+          "page": 4,
+          "pdfPage": 5,
+          "printed": "Illumination in Buildings"
+        },
+        {
+          "id": "construction-studies-ordinary-sound",
+          "code": "",
+          "title": "Sound in Buildings",
+          "page": 4,
+          "pdfPage": 5,
+          "printed": "Sound in Buildings"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "construction-studies-ordinary-practical",
+      "title": "Part II – Practical Skills",
+      "page": 5,
+      "pdfPage": 6,
+      "topics": [
+        {
+          "id": "construction-studies-ordinary-tools",
+          "code": "",
+          "title": "Tools",
+          "page": 5,
+          "pdfPage": 6,
+          "printed": "Tools"
+        },
+        {
+          "id": "construction-studies-ordinary-processes",
+          "code": "",
+          "title": "Processes",
+          "page": 5,
+          "pdfPage": 6,
+          "printed": "Processes"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "construction-studies-ordinary-course-work",
+      "title": "Part III – Course Work and Projects",
+      "page": 5,
+      "pdfPage": 6,
+      "topics": [
+        {
+          "id": "construction-studies-ordinary-suggested-experiments",
+          "code": "",
+          "title": "Suggested Experiments",
+          "page": 6,
+          "pdfPage": 7,
+          "printed": "Suggested Experiments:"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "construction-studies-ordinary-appendix-1",
+      "title": "CONSTRUCTION STUDIES - Appendix 1",
+      "page": 8,
+      "pdfPage": 9,
+      "topics": [
+        {
+          "id": "construction-studies-ordinary-design",
+          "code": "",
+          "title": "Design",
+          "page": 8,
+          "pdfPage": 9,
+          "printed": "Design"
+        },
+        {
+          "id": "construction-studies-ordinary-structures",
+          "code": "",
+          "title": "Structures",
+          "page": 9,
+          "pdfPage": 10,
+          "printed": "Structures"
+        },
+        {
+          "id": "construction-studies-ordinary-new-technology-applications",
+          "code": "",
+          "title": "New Technology Applications",
+          "page": 9,
+          "pdfPage": 10,
+          "printed": "New Technology Applications"
+        },
+        {
+          "id": "construction-studies-ordinary-marketing",
+          "code": "",
+          "title": "Marketing",
+          "page": 9,
+          "pdfPage": 10,
+          "printed": "Marketing"
+        }
+      ],
+      "level": "ordinary"
+    }
+  ]
+}

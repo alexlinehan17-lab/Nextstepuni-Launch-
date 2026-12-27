@@ -1,0 +1,54 @@
+{
+  "subjectId": "lca-crafts-and-design",
+  "specificationId": "lca-crafts-and-design:legacy-current",
+  "document": "Leaving Certificate Applied Craft and Design",
+  "source": "https://curriculumonline.ie/getmedia/b62aee6f-9fe9-4b2c-8820-b5af9950afb5/Craft-Design_0.pdf",
+  "date": "2000-09-27",
+  "fileSha256": "2d207a3aa43f7c0941abed7b3a53cfcbe533da6cad92730f9fd612839af60d2d",
+  "firstExamYear": 2027,
+  "levels": [
+    "common"
+  ],
+  "groups": [
+    {
+      "id": "lca-crafts-and-design-group-1",
+      "title": "NUMBER AND SEQUENCE OF MODULES",
+      "pdfPage": 10,
+      "page": 6,
+      "topics": [
+        {
+          "id": "lca-crafts-and-design-area-1",
+          "code": "1",
+          "title": "FASHION AND TEXTILES",
+          "pdfPage": 5,
+          "page": 1,
+          "printed": "AREA 1: FASHION AND TEXTILES"
+        },
+        {
+          "id": "lca-crafts-and-design-area-2",
+          "code": "2",
+          "title": "GRAPHIC COMMUNICATION AND PRINT MEDIA",
+          "pdfPage": 6,
+          "page": 2,
+          "printed": "AREA 2: GRAPHIC COMMUNICATION AND PRINT MEDIA"
+        },
+        {
+          "id": "lca-crafts-and-design-area-3",
+          "code": "3",
+          "title": "THREE-DIMENSIONAL STUDIES",
+          "pdfPage": 7,
+          "page": 3,
+          "printed": "AREA 3: THREE-DIMENSIONAL STUDIES"
+        },
+        {
+          "id": "lca-crafts-and-design-area-4",
+          "code": "4",
+          "title": "LENS BASED STUDIES",
+          "pdfPage": 8,
+          "page": 4,
+          "printed": "AREA 4: LENS BASED STUDIES"
+        }
+      ]
+    }
+  ]
+}

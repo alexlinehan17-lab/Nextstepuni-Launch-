@@ -1,7 +1,8 @@
 import { readFileSync } from 'node:fs';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { CARDS } from '../components/MarkBank/cards/lcvp/common';
-import { asksForQuestion, atlasLinkForCard, loadAtlasModel } from '../components/PaperTrail/atlasModel';
+import { topicForVaultFocus } from '../components/PaperTrail/vaultDeepLink';
+import { askInTopic, askRecord, asksForQuestion, atlasLinkForCard, loadAtlasModel } from '../components/PaperTrail/atlasModel';
 import { tariffReconciles } from '../types/markBank';
 import { LCVP_BATCH4_ADDED_IDS } from './fixtures/lcvpBatch4Added';
 
@@ -53,19 +54,28 @@ describe.each(years)('LCVP %i: approved corrections and separately read source a
     }
   });
 
-  it('joins each card to its own booklet question and back under its recorded heading', () => {
+  it('joins each card to its own booklet question and back under its current and saved headings', () => {
     for (const b of bindings) {
       const link = atlasLinkForCard(b.cardId);
       expect(link, b.cardId).not.toBeNull();
       const params = new URL(link!.href, 'https://example.test').searchParams;
       expect(params.get('subject'), b.cardId).toBe('link-modules');
-      expect(filings[b.cardId][0], b.cardId).toContain(link!.heading.id);
+      const ask = askRecord(b.cardId)!;
+      const previous = filings[b.cardId][0];
+      expect(previous.length, b.cardId).toBeGreaterThan(0);
+      for (const id of previous) {
+        const resolved = topicForVaultFocus('link-modules', id, ask);
+        // Old links identify a printed question, which may contain several independently filed parts.
+        const parts = asksForQuestion('link-modules', ask.year, ask.level, ask.fileid, ask.n);
+        expect(parts.some(part => askInTopic(part, resolved)), b.cardId).toBe(true);
+      }
+      expect(ask.topics[0].id, b.cardId).toBe(link!.heading.id);
       expect(params.get('topic'), b.cardId).toBe(link!.heading.id);
       const match = /Section ([ABC]) Q(\d+)/.exec(b.questionRef)!;
       const n = String((sectionOffsets[match[1]] ?? -100) + Number(match[2]));
       expect(params.get('q'), b.cardId).toBe(n);
       expect(asksForQuestion('link-modules', year, 'common', `${prepared.paperFileid}.pdf`, n)
-        .some(ask => ask.cardId === b.cardId), b.cardId).toBe(true);
+        .some(part => part.cardId === b.cardId && part.topics.some(t => t.id === link!.heading.id)), b.cardId).toBe(true);
     }
   });
 });

@@ -1,0 +1,421 @@
+{
+  "subjectId": "engineering",
+  "specificationId": "engineering:materials-and-technology",
+  "document": "Leaving Certificate Engineering Syllabus, Ordinary and Higher Level Courses",
+  "source": "https://curriculumonline.ie/getmedia/a2934262-1866-46d6-a156-bbfb629f6306/SCSEC13_Engineering_syllabus_Eng.pdf",
+  "date": "2007-11-19",
+  "fileSha256": "367183714a15e511beb611928ef3239c92702b9089d2acc009118b15a0a95d06",
+  "firstExamYear": 1985,
+  "levels": [
+    "higher",
+    "ordinary"
+  ],
+  "groups": [
+    {
+      "id": "engineering-higher-workshop",
+      "title": "1. Workshop Processes",
+      "page": 1,
+      "pdfPage": 2,
+      "topics": [
+        {
+          "id": "engineering-higher-workshop-health-and-safety",
+          "code": "",
+          "title": "HEALTH AND SAFETY",
+          "page": 1,
+          "pdfPage": 2,
+          "printed": "HEALTH AND SAFETY"
+        },
+        {
+          "id": "engineering-higher-workshop-benchwork",
+          "code": "",
+          "title": "BENCHWORK",
+          "page": 2,
+          "pdfPage": 3,
+          "printed": "BENCHWORK"
+        },
+        {
+          "id": "engineering-higher-workshop-heat-treatment-of-metals",
+          "code": "",
+          "title": "HEAT TREATMENT OF METALS",
+          "page": 2,
+          "pdfPage": 3,
+          "printed": "HEAT TREATMENT OF METALS"
+        },
+        {
+          "id": "engineering-higher-workshop-plastics-processing",
+          "code": "",
+          "title": "PLASTICS PROCESSING",
+          "page": 2,
+          "pdfPage": 3,
+          "printed": "PLASTICS PROCESSING"
+        },
+        {
+          "id": "engineering-higher-workshop-fabrication-and-finishing-of-metals",
+          "code": "",
+          "title": "FABRICATION AND FINISHING OF METALS",
+          "page": 2,
+          "pdfPage": 3,
+          "printed": "FABRICATION AND FINISHING OF METALS"
+        },
+        {
+          "id": "engineering-higher-workshop-machining",
+          "code": "",
+          "title": "MACHINING",
+          "page": 2,
+          "pdfPage": 3,
+          "printed": "MACHINING"
+        },
+        {
+          "id": "engineering-higher-workshop-technology",
+          "code": "",
+          "title": "TECHNOLOGY",
+          "page": 3,
+          "pdfPage": 4,
+          "printed": "TECHNOLOGY"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "engineering-higher-materials",
+      "title": "2. Materials and Technology",
+      "page": 3,
+      "pdfPage": 4,
+      "topics": [
+        {
+          "id": "engineering-higher-health-and-safety",
+          "code": "",
+          "title": "HEALTH AND SAFETY",
+          "page": 3,
+          "pdfPage": 4,
+          "printed": "HEALTH AND SAFETY"
+        },
+        {
+          "id": "engineering-higher-classification-and-origin-of-metals",
+          "code": "",
+          "title": "CLASSIFICATION AND ORIGIN OF METALS",
+          "page": 3,
+          "pdfPage": 4,
+          "printed": "CLASSIFICATION AND ORIGIN OF METALS"
+        },
+        {
+          "id": "engineering-higher-structure-of-metals",
+          "code": "",
+          "title": "STRUCTURE OF METALS",
+          "page": 3,
+          "pdfPage": 4,
+          "printed": "STRUCTURE OF METALS"
+        },
+        {
+          "id": "engineering-higher-iron-and-steel",
+          "code": "",
+          "title": "IRON AND STEEL",
+          "page": 4,
+          "pdfPage": 5,
+          "printed": "IRON AND STEEL"
+        },
+        {
+          "id": "engineering-higher-non-ferrous-metals",
+          "code": "",
+          "title": "NON-FERROUS METALS",
+          "page": 4,
+          "pdfPage": 5,
+          "printed": "NON-FERROUS METALS"
+        },
+        {
+          "id": "engineering-higher-heat-treatment",
+          "code": "",
+          "title": "HEAT TREATMENT OF METALS",
+          "page": 4,
+          "pdfPage": 5,
+          "printed": "HEAT TREATMENT OF METALS"
+        },
+        {
+          "id": "engineering-higher-corrosion-of-metals",
+          "code": "",
+          "title": "CORROSION OF METALS",
+          "page": 4,
+          "pdfPage": 5,
+          "printed": "CORROSION OF METALS"
+        },
+        {
+          "id": "engineering-higher-testing-of-materials-and-products",
+          "code": "",
+          "title": "MATERIALS TESTING",
+          "page": 4,
+          "pdfPage": 5,
+          "printed": "MATERIALS TESTING."
+        },
+        {
+          "id": "engineering-higher-polymers",
+          "code": "",
+          "title": "PLASTICS",
+          "page": 4,
+          "pdfPage": 5,
+          "printed": "PLASTICS"
+        },
+        {
+          "id": "engineering-higher-joining-of-materials",
+          "code": "",
+          "title": "JOINING OF MATERIALS",
+          "page": 5,
+          "pdfPage": 6,
+          "printed": "JOINING OF MATERIALS."
+        },
+        {
+          "id": "engineering-higher-machining",
+          "code": "",
+          "title": "MACHINING",
+          "page": 5,
+          "pdfPage": 6,
+          "printed": "MACHINING"
+        },
+        {
+          "id": "engineering-higher-metrology",
+          "code": "",
+          "title": "METROLOGY",
+          "page": 5,
+          "pdfPage": 6,
+          "printed": "METROLOGY"
+        },
+        {
+          "id": "engineering-higher-manufacturing-processes",
+          "code": "",
+          "title": "MANUFACTURING PROCESSES",
+          "page": 5,
+          "pdfPage": 6,
+          "printed": "MANUFACTURING PROCESSES"
+        },
+        {
+          "id": "engineering-higher-technology",
+          "code": "",
+          "title": "TECHNOLOGY",
+          "page": 6,
+          "pdfPage": 7,
+          "printed": "TECHNOLOGY"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "engineering-higher-appendix-1",
+      "title": "ENGINEERING – Appendix 1.",
+      "page": 6,
+      "pdfPage": 7,
+      "topics": [
+        {
+          "id": "engineering-higher-control-technology",
+          "code": "",
+          "title": "Control Technology",
+          "page": 6,
+          "pdfPage": 7,
+          "printed": "Control Technology"
+        },
+        {
+          "id": "engineering-higher-computer-aided-design",
+          "code": "",
+          "title": "Computer Aided Design",
+          "page": 6,
+          "pdfPage": 7,
+          "printed": "Computer Aided Design"
+        },
+        {
+          "id": "engineering-higher-computer-aided-manufacture",
+          "code": "",
+          "title": "Computer Aided Manufacture",
+          "page": 7,
+          "pdfPage": 8,
+          "printed": "Computer Aided Manufacture"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "engineering-ordinary-workshop",
+      "title": "1. Workshop Processes",
+      "page": 1,
+      "pdfPage": 2,
+      "topics": [
+        {
+          "id": "engineering-ordinary-workshop-health-and-safety",
+          "code": "",
+          "title": "HEALTH AND SAFETY",
+          "page": 1,
+          "pdfPage": 2,
+          "printed": "HEALTH AND SAFETY"
+        },
+        {
+          "id": "engineering-ordinary-workshop-benchwork",
+          "code": "",
+          "title": "BENCHWORK",
+          "page": 2,
+          "pdfPage": 3,
+          "printed": "BENCHWORK"
+        },
+        {
+          "id": "engineering-ordinary-workshop-heat-treatment-of-metals",
+          "code": "",
+          "title": "HEAT TREATMENT OF METALS",
+          "page": 2,
+          "pdfPage": 3,
+          "printed": "HEAT TREATMENT OF METALS"
+        },
+        {
+          "id": "engineering-ordinary-workshop-plastics-processing",
+          "code": "",
+          "title": "PLASTICS PROCESSING",
+          "page": 2,
+          "pdfPage": 3,
+          "printed": "PLASTICS PROCESSING"
+        },
+        {
+          "id": "engineering-ordinary-workshop-fabrication-and-finishing-of-metals",
+          "code": "",
+          "title": "FABRICATION AND FINISHING OF METALS",
+          "page": 2,
+          "pdfPage": 3,
+          "printed": "FABRICATION AND FINISHING OF METALS"
+        },
+        {
+          "id": "engineering-ordinary-workshop-machining",
+          "code": "",
+          "title": "MACHINING",
+          "page": 2,
+          "pdfPage": 3,
+          "printed": "MACHINING"
+        },
+        {
+          "id": "engineering-ordinary-workshop-technology",
+          "code": "",
+          "title": "TECHNOLOGY",
+          "page": 3,
+          "pdfPage": 4,
+          "printed": "TECHNOLOGY"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "engineering-ordinary-materials",
+      "title": "2. Materials and Technology",
+      "page": 3,
+      "pdfPage": 4,
+      "topics": [
+        {
+          "id": "engineering-ordinary-health-and-safety",
+          "code": "",
+          "title": "HEALTH AND SAFETY",
+          "page": 3,
+          "pdfPage": 4,
+          "printed": "HEALTH AND SAFETY"
+        },
+        {
+          "id": "engineering-ordinary-classification-and-origin-of-metals",
+          "code": "",
+          "title": "CLASSIFICATION AND ORIGIN OF METALS",
+          "page": 3,
+          "pdfPage": 4,
+          "printed": "CLASSIFICATION AND ORIGIN OF METALS"
+        },
+        {
+          "id": "engineering-ordinary-iron-and-steel",
+          "code": "",
+          "title": "IRON AND STEEL",
+          "page": 4,
+          "pdfPage": 5,
+          "printed": "IRON AND STEEL"
+        },
+        {
+          "id": "engineering-ordinary-non-ferrous-metals",
+          "code": "",
+          "title": "NON-FERROUS METALS",
+          "page": 4,
+          "pdfPage": 5,
+          "printed": "NON-FERROUS METALS"
+        },
+        {
+          "id": "engineering-ordinary-materials-heat-treatment-of-metals",
+          "code": "",
+          "title": "HEAT TREATMENT OF METALS",
+          "page": 4,
+          "pdfPage": 5,
+          "printed": "HEAT TREATMENT OF METALS"
+        },
+        {
+          "id": "engineering-ordinary-polymers",
+          "code": "",
+          "title": "PLASTICS",
+          "page": 4,
+          "pdfPage": 5,
+          "printed": "PLASTICS"
+        },
+        {
+          "id": "engineering-ordinary-joining-of-materials",
+          "code": "",
+          "title": "JOINING OF MATERIALS",
+          "page": 5,
+          "pdfPage": 6,
+          "printed": "JOINING OF MATERIALS."
+        },
+        {
+          "id": "engineering-ordinary-machining",
+          "code": "",
+          "title": "MACHINING",
+          "page": 5,
+          "pdfPage": 6,
+          "printed": "MACHINING"
+        },
+        {
+          "id": "engineering-ordinary-metrology",
+          "code": "",
+          "title": "METROLOGY",
+          "page": 5,
+          "pdfPage": 6,
+          "printed": "METROLOGY"
+        },
+        {
+          "id": "engineering-ordinary-technology",
+          "code": "",
+          "title": "TECHNOLOGY",
+          "page": 6,
+          "pdfPage": 7,
+          "printed": "TECHNOLOGY"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "engineering-ordinary-appendix-1",
+      "title": "ENGINEERING – Appendix 1.",
+      "page": 6,
+      "pdfPage": 7,
+      "topics": [
+        {
+          "id": "engineering-ordinary-control-technology",
+          "code": "",
+          "title": "Control Technology",
+          "page": 6,
+          "pdfPage": 7,
+          "printed": "Control Technology"
+        },
+        {
+          "id": "engineering-ordinary-computer-aided-design",
+          "code": "",
+          "title": "Computer Aided Design",
+          "page": 6,
+          "pdfPage": 7,
+          "printed": "Computer Aided Design"
+        },
+        {
+          "id": "engineering-ordinary-computer-aided-manufacture",
+          "code": "",
+          "title": "Computer Aided Manufacture",
+          "page": 7,
+          "pdfPage": 8,
+          "printed": "Computer Aided Manufacture"
+        }
+      ],
+      "level": "ordinary"
+    }
+  ]
+}

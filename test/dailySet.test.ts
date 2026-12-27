@@ -8,6 +8,7 @@
  * the committed tag data + localStorage stores (jsdom).
  */
 import { describe, it, expect, beforeEach } from 'vitest';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
 import { topUpDaily } from '../components/PaperTrail/dailySet';
 import { setMark } from '../components/PaperTrail/attemptStore';
 import { addCard, loadDeck, dueCards } from '../components/PaperTrail/reviewStore';
@@ -19,7 +20,8 @@ const p = PAPER_TOPIC_TAGS[0];
 describe('Paper Trail — Daily 10 top-up', () => {
   beforeEach(() => localStorage.clear());
 
-  it('tops an empty deck up from the weakest topics', () => {
+  it('tops an empty deck up from the weakest topics', async () => {
+    await loadAtlasModel(p.subjectId);
     // A weak self-mark on a real tagged question makes its topic the weakest.
     setMark(`u1|${p.subjectId}|${p.year}|${p.level}|${p.lang}|${p.fileid}`, p.q[0].n, { score: 2, max: 20, ts: NOW });
     const added = topUpDaily('u1', NOW, 5);

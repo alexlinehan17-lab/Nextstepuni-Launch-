@@ -9,6 +9,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { beforeAll, describe, expect, it } from 'vitest';
+import { expectFiledAndGetArchiveIds } from './atlasFilingAssertions';
 import { askRecord, atlasHeadings, loadAllAtlasModels } from '../components/PaperTrail/atlasModel';
 import physicsReference from '../data/examTopics/physics.json';
 import physicsEvidence from '../data/examTopics/physics-local-crosswalk.json';
@@ -131,9 +132,10 @@ describe('Physics exam-topic registry', () => {
       .toEqual(referenceTopics.map(topic => topic.label));
     // The single model (Alex, 18 Nov 2026): the Atlas shows one list, the new-course headings at both levels.
     const newCourse = taxonomy.topics.filter(topic => topic.course === 'new').map(topic => topic.id).sort();
-    expect(topicsForSubject('physics').map(topic => topic.subtopicId).sort()).toEqual(newCourse);
-    expect(atlasHeadings('physics')!.map(topic => topic.id).sort()).toEqual(newCourse);
-    expect(topicsForSubject('physics')).toHaveLength(53);
+    expect(newCourse).toHaveLength(53);
+    expect(topicsForSubject('physics').map(topic => topic.subtopicId).sort())
+      .toEqual(atlasHeadings('physics')!.map(topic => topic.id).sort());
+    expect(topicsForSubject('physics')).toHaveLength(65);
   });
 
   it('bridges every practice bucket to the correct canonical specification', () => {
@@ -277,7 +279,7 @@ describe('Physics exam-topic registry', () => {
     const papers = PAPER_TOPIC_TAGS.filter(paper => paper.subjectId === 'physics');
     for (const paper of papers) {
       for (const question of paper.q) {
-        const ids = browseTopicIdsForQuestion(paper, question);
+        const ids = expectFiledAndGetArchiveIds(paper, question);
         expect(
           ids.length,
           `${paper.level}|${paper.lang}|${paper.year}|${paper.fileid}|${question.n}`,
@@ -559,10 +561,11 @@ describe('Physics exam-topic registry', () => {
     ))).toBe(true);
   });
 
-  it('surfaces all 460 entitled questions through the 53 headings of the one list', () => {
+  it('counts current Physics questions and keeps past material accessible', () => {
     expect(subjectAtlasStats('physics')).toMatchObject({
-      questions: 460,
-      topics: 53,
+      // Only questions wholly filed under the former syllabus leave current totals.
+      questions: 460 - 29,
+      topics: 60,
       yearMin: 2010,
       yearMax: 2026,
     });

@@ -1,10 +1,11 @@
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { expectFiledAndGetArchiveIds } from './atlasFilingAssertions';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
 import { CARDS } from '../components/MarkBank/cards/home-economics/ordinary';
 import { tariffReconciles } from '../types/markBank';
 import runtime from '../data/examTopics/home-economics-s-and-s-question-runtime.json';
 import crosswalk from '../data/examTopics/home-economics-s-and-s-curriculum-crosswalk.json';
 import anchors from '../scripts/paper-trail/answers/2023/LC098GLP039EV.pdf.json';
-import { browseTopicIdsForQuestion } from '../components/PaperTrail/topics';
 import { PAPER_TOPIC_TAGS } from '../data/paperTrail/topicTags';
 import { preferredAnswersUrl } from '../components/PaperTrail/vaultResolve';
 import { paperRegionFor, schemeRegionFor } from '../components/PaperTrail/paperRegion';
@@ -15,6 +16,8 @@ const get = (id: string) => {
   if (!card || card.kind !== 'question') throw new Error(`Missing question: ${id}`);
   return card;
 };
+
+beforeAll(() => loadAtlasModel('home-economics'));
 
 describe('2023 Ordinary Home Economics recovered tasks', () => {
   it('keeps the original bathroom and fashion images with their evaluation tasks', () => {
@@ -259,7 +262,7 @@ describe('2023 Ordinary Home Economics recovered tasks', () => {
     for (const c of cards) {
       const m = c.questionRef.match(/Section ([BC]) (?:E\d )?Q(\d+)/)!;
       const n = String(Number(m[2]) + (m[1] === 'C' ? 5 : 0));
-      const topics = browseTopicIdsForQuestion(paper, paper.q.find(q => q.n === n)!);
+      const topics = expectFiledAndGetArchiveIds(paper, paper.q.find(q => q.n === n)!, c.id);
       expect(topics.some(t => (crosswalk as Record<string, string[]>)[t]?.includes(c.topicId)), c.id).toBe(true);
     }
     const c = get('he-2023-ol-sa-q14');

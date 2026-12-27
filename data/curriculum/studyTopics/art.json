@@ -1,0 +1,247 @@
+{
+  "subjectId": "art",
+  "specificationId": "art:current",
+  "document": "Art Curriculum Specification, Leaving Certificate, Ordinary and Higher Level",
+  "source": "https://curriculumonline.ie/getmedia/d809df63-51e4-43dc-b091-3c5f18a8312d/Leaving-Certificate-Art-Specification_EN.pdf",
+  "date": "2020-05-28",
+  "fileSha256": "795d319b84952e12cf2fe6eb4baddf042a4c53124ed0832d8bb3408186067da5",
+  "firstExamYear": 2023,
+  "levels": [
+    "higher",
+    "ordinary"
+  ],
+  "groups": [
+    {
+      "id": "art-europe",
+      "title": "1. Europe and the wider world",
+      "page": 27,
+      "pdfPage": 27,
+      "topics": [
+        {
+          "id": "art-europe-medieval",
+          "code": "",
+          "title": "Romanesque and Gothic (c. 1000 – 1500s)",
+          "page": 27,
+          "pdfPage": 27,
+          "printed": "Romanesque and Gothic (c. 1000 – 1500s)"
+        },
+        {
+          "id": "art-europe-renaissance",
+          "code": "",
+          "title": "The Renaissance – Proto, Early, High Renaissance & Mannerism (c. 1300 – 1600s)",
+          "page": 27,
+          "pdfPage": 27,
+          "printed": "The Renaissance – Proto, Early, High Renaissance & Mannerism (c. 1300 – 1600s)"
+        },
+        {
+          "id": "art-europe-baroque",
+          "code": "",
+          "title": "Baroque (c. 1600 – 1700s)",
+          "page": 27,
+          "pdfPage": 27,
+          "printed": "Baroque (c. 1600 – 1700s)"
+        },
+        {
+          "id": "art-europe-realism",
+          "code": "",
+          "title": "Realism, Impressionism and Post-Impressionism (c. 1850 – 1900s)",
+          "page": 27,
+          "pdfPage": 27,
+          "printed": "Realism, Impressionism and Post-Impressionism (c. 1850 – 1900s)"
+        },
+        {
+          "id": "art-europe-modernism",
+          "code": "",
+          "title": "Modernism (c. 1900 – 1960s)",
+          "page": 27,
+          "pdfPage": 27,
+          "printed": "Modernism (c. 1900 – 1960s)"
+        },
+        {
+          "id": "art-europe-post-1960",
+          "code": "",
+          "title": "Post 1960",
+          "page": 27,
+          "pdfPage": 27,
+          "printed": "Post 1960"
+        }
+      ]
+    },
+    {
+      "id": "art-ireland",
+      "title": "2. Ireland and its place in the wider world",
+      "page": 27,
+      "pdfPage": 27,
+      "topics": [
+        {
+          "id": "art-ireland-pre-christian",
+          "code": "",
+          "title": "Pre-Christian (c. 4,000 BCE – 500 CE)",
+          "page": 27,
+          "pdfPage": 27,
+          "printed": "Pre-Christian (c. 4,000 BCE – 500 CE)"
+        },
+        {
+          "id": "art-ireland-insular",
+          "code": "",
+          "title": "Insular Art (c. 500 – 1100s)",
+          "page": 27,
+          "pdfPage": 27,
+          "printed": "Insular Art (c. 500 – 1100s)"
+        },
+        {
+          "id": "art-ireland-late-medieval",
+          "code": "",
+          "title": "Late Medieval Architecture and Art (c. 1100 – 1550s)",
+          "page": 27,
+          "pdfPage": 27,
+          "printed": "Late Medieval Architecture and Art (c. 1100 – 1550s)"
+        },
+        {
+          "id": "art-ireland-georgian",
+          "code": "",
+          "title": "Georgian period (c. 1720 – 1800s)",
+          "page": 27,
+          "pdfPage": 27,
+          "printed": "Georgian period (c. 1720 – 1800s)"
+        },
+        {
+          "id": "art-ireland-modernism",
+          "code": "",
+          "title": "Irish Art and Modernism (c. 1880 – c. 1960s)",
+          "page": 27,
+          "pdfPage": 27,
+          "printed": "Irish Art and Modernism (c. 1880 – c. 1960s)"
+        },
+        {
+          "id": "art-ireland-post-1960",
+          "code": "",
+          "title": "Post 1960",
+          "page": 27,
+          "pdfPage": 27,
+          "printed": "Post 1960"
+        }
+      ]
+    },
+    {
+      "id": "art-today",
+      "title": "3. Today’s world",
+      "page": 27,
+      "pdfPage": 27,
+      "topics": [
+        {
+          "id": "art-today-theory",
+          "code": "",
+          "title": "Artists: Theory and thinking",
+          "page": 27,
+          "pdfPage": 27,
+          "printed": "Artists: Theory and thinking"
+        },
+        {
+          "id": "art-today-processes",
+          "code": "",
+          "title": "Artists: Processes and media",
+          "page": 27,
+          "pdfPage": 27,
+          "printed": "Artists: Processes and media"
+        },
+        {
+          "id": "art-today-social",
+          "code": "",
+          "title": "Art as Social Commentary or Commentator",
+          "page": 27,
+          "pdfPage": 27,
+          "printed": "Art as Social Commentary or Commentator"
+        },
+        {
+          "id": "art-today-environment",
+          "code": "",
+          "title": "Art and the Environment",
+          "page": 27,
+          "pdfPage": 27,
+          "printed": "Art and the Environment"
+        }
+      ]
+    },
+    {
+      "id": "art-visual",
+      "title": "The Visual Studies Framework",
+      "page": 23,
+      "pdfPage": 23,
+      "topics": [
+        {
+          "id": "art-visual-context",
+          "code": "",
+          "title": "Context",
+          "page": 24,
+          "pdfPage": 24,
+          "printed": "Context"
+        },
+        {
+          "id": "art-visual-artists",
+          "code": "",
+          "title": "Artists and Artworks",
+          "page": 24,
+          "pdfPage": 24,
+          "printed": "Artists and Artworks"
+        },
+        {
+          "id": "art-visual-elements",
+          "code": "",
+          "title": "Art Elements and Design Principles",
+          "page": 25,
+          "pdfPage": 25,
+          "printed": "Art Elements and Design Principles"
+        }
+      ]
+    },
+    {
+      "id": "art-create",
+      "title": "Create strand",
+      "page": 17,
+      "pdfPage": 17,
+      "topics": [
+        {
+          "id": "art-create-making",
+          "code": "2.1",
+          "title": "Making",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "2.1 Making"
+        },
+        {
+          "id": "art-create-process",
+          "code": "2.3",
+          "title": "Process",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "2.3 Process"
+        }
+      ]
+    }
+  ],
+  "former": {
+    "document": "Leaving Certificate Art Syllabus",
+    "source": "https://curriculumonline.ie/getmedia/ca08dbe2-98aa-499e-b0f8-cd8446302f96/SCSEC06_Art_Syllabus_Eng.pdf",
+    "date": "2007-03-20",
+    "fileSha256": "ca9e5506cc2b5f7344066ff9977d5b16e2c1182fa1bc67a8c1f2456f2ddefa55",
+    "topics": [
+      {
+        "id": "former-art-i",
+        "code": "",
+        "title": "Art in Ireland (from Prehistoric times to the present)",
+        "page": 3,
+        "pdfPage": 3,
+        "printed": "Art in Ireland (from Prehistoric times to the present)"
+      },
+      {
+        "id": "former-art-e",
+        "code": "",
+        "title": "European Art (from 1000 A. D. to the present)",
+        "page": 3,
+        "pdfPage": 3,
+        "printed": "European Art (from 1000 A. D. to the present)"
+      }
+    ]
+  }
+}

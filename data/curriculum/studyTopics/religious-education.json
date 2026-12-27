@@ -1,0 +1,229 @@
+{
+  "subjectId": "religious-education",
+  "specificationId": "religious-education:2003",
+  "document": "Leaving Certificate Religious Education Syllabus (Ordinary Level and Higher Level)",
+  "source": "https://curriculumonline.ie/getmedia/55900bde-5836-4eef-b94c-d569b31d5b70/SCSEC29_Religious_Ed_syllabus_eng.pdf",
+  "date": "2003-06-18",
+  "fileSha256": "6e1985fe87c5c9152a2114f2be70a89d92aac96cd8022d2965dbaddc71d71c55",
+  "firstExamYear": 2005,
+  "levels": [
+    "higher",
+    "ordinary"
+  ],
+  "groups": [
+    {
+      "id": "re-higher-one",
+      "title": "Unit One",
+      "page": 7,
+      "pdfPage": 11,
+      "topics": [
+        {
+          "id": "religious-education-higher-a-the-search-for-meaning-values",
+          "code": "Section A",
+          "title": "The search for meaning and values",
+          "page": 1,
+          "pdfPage": 5,
+          "printed": "Section A: The search for meaning and values"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "re-higher-two",
+      "title": "Unit Two",
+      "page": 7,
+      "pdfPage": 11,
+      "topics": [
+        {
+          "id": "religious-education-higher-b-christianity",
+          "code": "Section B",
+          "title": "Christianity: origins and contemporary expressions",
+          "page": 1,
+          "pdfPage": 5,
+          "printed": "Section B: Christianity: origins and contemporary expressions"
+        },
+        {
+          "id": "religious-education-higher-c-world-religions",
+          "code": "Section C",
+          "title": "World religions",
+          "page": 1,
+          "pdfPage": 5,
+          "printed": "Section C: World religions"
+        },
+        {
+          "id": "religious-education-higher-d-moral-decision-making",
+          "code": "Section D",
+          "title": "Moral decision-making",
+          "page": 1,
+          "pdfPage": 5,
+          "printed": "Section D: Moral decision-making"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "re-higher-ree",
+      "title": "Unit Three",
+      "page": 7,
+      "pdfPage": 11,
+      "topics": [
+        {
+          "id": "religious-education-higher-e-religion-gender",
+          "code": "Section E",
+          "title": "Religion and gender",
+          "page": 1,
+          "pdfPage": 5,
+          "printed": "Section E: Religion and gender"
+        },
+        {
+          "id": "religious-education-higher-f-issues-of-justice-peace",
+          "code": "Section F",
+          "title": "Issues of justice and peace",
+          "page": 1,
+          "pdfPage": 5,
+          "printed": "Section F: Issues of justice and peace"
+        },
+        {
+          "id": "religious-education-higher-g-worship-prayer-ritual",
+          "code": "Section G",
+          "title": "Worship, prayer and ritual",
+          "page": 1,
+          "pdfPage": 5,
+          "printed": "Section G: Worship, prayer and ritual"
+        },
+        {
+          "id": "religious-education-higher-h-the-bible",
+          "code": "Section H",
+          "title": "The Bible: literature and sacred text",
+          "page": 1,
+          "pdfPage": 5,
+          "printed": "Section H: The Bible: literature and sacred text"
+        },
+        {
+          "id": "religious-education-higher-i-religion-the-irish-experience",
+          "code": "Section I",
+          "title": "Religion: the Irish experience",
+          "page": 1,
+          "pdfPage": 5,
+          "printed": "Section I: Religion: the Irish experience"
+        },
+        {
+          "id": "religious-education-higher-j-religion-science",
+          "code": "Section J",
+          "title": "Religion and science",
+          "page": 1,
+          "pdfPage": 5,
+          "printed": "Section J: Religion and science"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "re-ordinary-one",
+      "title": "Unit One",
+      "page": 7,
+      "pdfPage": 11,
+      "topics": [
+        {
+          "id": "religious-education-ordinary-a-the-search-for-meaning-values",
+          "code": "Section A",
+          "title": "The search for meaning and values",
+          "page": 1,
+          "pdfPage": 5,
+          "printed": "Section A: The search for meaning and values"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "re-ordinary-two",
+      "title": "Unit Two",
+      "page": 7,
+      "pdfPage": 11,
+      "topics": [
+        {
+          "id": "religious-education-ordinary-b-christianity",
+          "code": "Section B",
+          "title": "Christianity: origins and contemporary expressions",
+          "page": 1,
+          "pdfPage": 5,
+          "printed": "Section B: Christianity: origins and contemporary expressions"
+        },
+        {
+          "id": "religious-education-ordinary-c-world-religions",
+          "code": "Section C",
+          "title": "World religions",
+          "page": 1,
+          "pdfPage": 5,
+          "printed": "Section C: World religions"
+        },
+        {
+          "id": "religious-education-ordinary-d-moral-decision-making",
+          "code": "Section D",
+          "title": "Moral decision-making",
+          "page": 1,
+          "pdfPage": 5,
+          "printed": "Section D: Moral decision-making"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "re-ordinary-ree",
+      "title": "Unit Three",
+      "page": 7,
+      "pdfPage": 11,
+      "topics": [
+        {
+          "id": "religious-education-ordinary-e-religion-gender",
+          "code": "Section E",
+          "title": "Religion and gender",
+          "page": 1,
+          "pdfPage": 5,
+          "printed": "Section E: Religion and gender"
+        },
+        {
+          "id": "religious-education-ordinary-f-issues-of-justice-peace",
+          "code": "Section F",
+          "title": "Issues of justice and peace",
+          "page": 1,
+          "pdfPage": 5,
+          "printed": "Section F: Issues of justice and peace"
+        },
+        {
+          "id": "religious-education-ordinary-g-worship-prayer-ritual",
+          "code": "Section G",
+          "title": "Worship, prayer and ritual",
+          "page": 1,
+          "pdfPage": 5,
+          "printed": "Section G: Worship, prayer and ritual"
+        },
+        {
+          "id": "religious-education-ordinary-h-the-bible",
+          "code": "Section H",
+          "title": "The Bible: literature and sacred text",
+          "page": 1,
+          "pdfPage": 5,
+          "printed": "Section H: The Bible: literature and sacred text"
+        },
+        {
+          "id": "religious-education-ordinary-i-religion-the-irish-experience",
+          "code": "Section I",
+          "title": "Religion: the Irish experience",
+          "page": 1,
+          "pdfPage": 5,
+          "printed": "Section I: Religion: the Irish experience"
+        },
+        {
+          "id": "religious-education-ordinary-j-religion-science",
+          "code": "Section J",
+          "title": "Religion and science",
+          "page": 1,
+          "pdfPage": 5,
+          "printed": "Section J: Religion and science"
+        }
+      ],
+      "level": "ordinary"
+    }
+  ]
+}
