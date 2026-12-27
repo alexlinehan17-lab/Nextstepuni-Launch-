@@ -3,7 +3,7 @@ import type { AccountingRubric, CardSourceMaterial, SecRubricCard } from '../../
 import { resolveCurriculumSpecification } from '../../../../curriculumRegistry';
 import authored from './authored.json';
 import lifted from './rows.json';
-const ROWS = lifted.cards as Record<string, { how: string; rows: AccountingRubric['rows'] }>;
+const ROWS = lifted.cards as Record<string, Pick<AccountingRubric, 'rows' | 'result' | 'alternativeRows'>>;
 
 type AuthoredTask = Omit<(typeof authored.cards)[number], 'level' | 'schemeRegions'> & {
   level: 'higher' | 'ordinary';
@@ -53,6 +53,8 @@ const makeCard = (task: AuthoredTask): SecRubricCard => {
     rubric: {
       system: 'accounting', solution, allocationNote: task.allocationNote, taskFocus: task.taskFocus ?? undefined,
       ...(ROWS[task.id] ? { rows: ROWS[task.id].rows } : {}),
+      ...(ROWS[task.id]?.result ? { result: ROWS[task.id].result } : {}),
+      ...(ROWS[task.id]?.alternativeRows ? { alternativeRows: ROWS[task.id].alternativeRows } : {}),
       ...((task as { schemeOmitsTask?: boolean }).schemeOmitsTask ? { unprintedAnswer: { citation: DEFERRED_SCHEME_NOTE } } : {}),
     },
   };

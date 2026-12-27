@@ -1,5 +1,7 @@
 /** @license SPDX-License-Identifier: Apache-2.0 */
 import { describe, expect, it } from 'vitest';
+import reviewedCells from '../scripts/markbank/authored/maths-solution-cells.json';
+import captions from '../scripts/markbank/authored/maths-solution-figures-catalogue.json';
 import { CARDS as HIGHER } from '../components/MarkBank/cards/maths/higher';
 import { CARDS as ORDINARY } from '../components/MarkBank/cards/maths/ordinary';
 
@@ -7,6 +9,26 @@ const ALL = [...HIGHER, ...ORDINARY];
 const byId = new Map(ALL.map(card => [card.id, card]));
 
 describe('Maths question presentation', () => {
+  it('keeps printed workings, descriptions and page references on the reviewed question', () => {
+    const indexed = new Map(captions.map(item => [item.file, item]));
+    const work = reviewedCells.flatMap(source => source.tasks);
+    expect(new Set(work.map(t => t.id)).size).toBe(209);
+    expect(new Set(work.map(t => t.file)).size).toBe(work.length);
+    for (const { id, file, cells } of work) {
+      const card = byId.get(id);
+      if (!card || !('mathematicsScale' in card) || !card.mathematicsScale || !card.figure) throw new Error(id);
+      expect(card.figure.src, id).toBe('/exam-figures/maths/markbank/' + file);
+      expect(card.figure.solution, id).toBe(true);
+      expect(card.figure.alt, id).toBe(indexed.get(file)?.description);
+      for (const [page] of cells) expect(card.mathematicsScale.schemePages, id).toContain(page);
+    }
+    const graph = byId.get('maths-2022-ol-p1-q7-a-i');
+    if (!graph || !('mathematicsScale' in graph)) throw new Error('Missing heart-rate graph');
+    expect(graph.mathematicsScale?.schemePages).toEqual([19, 20]);
+    expect(indexed.get('maths-2021-OL-paper-p008-i0.png')?.description).toContain('€50·40');
+    expect(indexed.get('maths-2021-OL-paper-p008-i1.png')?.description).toContain('€560');
+  });
+
   it('never ships the old hard-cut question-crop description', () => {
     const figures = ALL.flatMap(card =>
       'questionFigure' in card && card.questionFigure

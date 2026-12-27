@@ -102,6 +102,32 @@ const sectionA = CARDS.filter(card => card.year === 2022 && june(card) && card.s
 const cards2022Deferred = () => CARDS.filter(card => card.id.startsWith('econ-2022-hl-deferred-'));
 
 describe('Economics SEC source review (completion remains pending)', () => {
+  it('puts each closed selection with the complete printed statement and keeps explanations open', () => {
+    const ticks = ORDINARY.find(card => card.id === 'econ-2024-ol-seca-q3-a-ticks')!;
+    expect(ticks.rows.map(row => row.verbatim)).toEqual([
+      'False — Barriers to entry exist in the Irish coffee shop market.',
+      'True — The demand curve / average revenue curve for coffee in an Irish coffee shop is downward-sloping from left to right.',
+    ]);
+    expect(ticks.rows.some(row => row.openList)).toBe(false);
+    const farm = ORDINARY.find(card => card.id === 'econ-2024-ol-q15-a')!;
+    expect(farm.rows.map(row => !!row.openList)).toEqual([false, false, false, true, true]);
+    expect(farm.rows[4].verbatim).toContain('The ground on which the farm is located / is built.');
+  });
+
+  it('counts only the attempt in 2023 Q14(a)(ii) and keeps the twelve diagram labels distinct in 2024', () => {
+    const attempt = CARDS.find(card => card.id === 'econ-2023-hl-q14-a-ii')!;
+    expect(attempt.tariffModel.kind).toBe('fixed');
+    expect(attempt.rows.map(row => [row.verbatim, row.marks])).toEqual([
+      ['Award 4 marks to all candidates who attempted this question.', 4],
+    ]);
+    expect(attempt.rows[0].contextNote).toContain('The Live Register includes');
+    const diagram = CARDS.find(card => card.id === 'econ-2024-hl-q14-b-i')!.rows[0];
+    expect(diagram.group).toMatchObject({ perOption: 1, claimMax: 12 });
+    expect(diagram.group?.options).toHaveLength(12);
+    expect(diagram.group?.options).toContain('T or •');
+    expect(diagram.contextNote).toContain('Irish diagram labels');
+  });
+
   it('carries 2024 Ordinary Irish labels, field order and the missing tariff explanation', () => {
     const card = (s: string) => ORDINARY.find(c => c.id === `econ-2024-ol-${s}`)!;
     for (const [s,note] of [
@@ -2636,6 +2662,7 @@ else: raise AssertionError('accepted omitted Irish choose-two directive')
     expect(exchange.rows[0].contextNote).toContain('pounds per €1 (£/€)');
     expect(exchange.rows[0].contextNote).toContain('83p to 74p');
     expect(exchange.rows[0].group?.options.join(' ')).not.toContain('pence');
+    expect(exchange.rows[0].group?.options.every(text => text.endsWith('per Euro declines.'))).toBe(true);
     expect(exchange.rows[0].group?.options).toHaveLength(3);
   });
 

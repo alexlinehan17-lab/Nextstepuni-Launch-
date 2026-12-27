@@ -25,6 +25,10 @@ def descending(label,guidance):
 
 TASKS=[]
 PART_REF_OVERRIDES={}
+# Keep saved work attached when restoring the question and its printed context.
+RETAINED_CONCEPT_IDS={'7b':'pe-1-11-5d8f6720b030'}
+# Keep saved work attached when restoring the question and its printed context.
+RETAINED_CONCEPT_IDS={'7b':'pe-1-11-5d8f6720b030'}
 CONTEXT={}
 for i,(statement,answer) in enumerate([
     ('Carbohydrates are the body’s main source of energy.','True'),
@@ -67,7 +71,7 @@ for i,(statement,answer) in enumerate([
 TASKS += [
 ('7a','1-11',[6],[7],'Is the statement about South American and European soccer players an example of discrimination, prejudice, stereotyping or inclusion?',
  [fixed('Classification',2,'Stereotyping or prejudice.')]),
-('7b','1-11',[6],[7],'Explain your classification of the statement in Question 7(a).',
+('7b','1-11',[6],[7],'(b) Explain your answer.',
  [('Explanation',6,'Clear and accurate explanation: 6; accurate: 4; vaguely accurate: 2.',[0,2,4,6])]),
 ('8a','1-0',[6],[8],'White water rafting is an example of outdoor and adventure activities. Name one other physical activity that is an outdoor and adventure activity.',
  [fixed('Activity',2,'Appropriate outdoor/adventure activity other than white water rafting.')]),
@@ -137,7 +141,7 @@ TASKS += [
  [fixed(f'Method {i}',2,'Appropriate method to collect the school participation data.') for i in (1,2)]),
 ('16aii','1-2',[23],[21],'Give a possible reason why 64% of students play Gaelic games but only 2% go swimming.',
  [fixed('Reason',4,'A clear, accurate possible reason based on school/location context. The scheme prints 4 marks; its second description has no numeric partial score.')]),
-('16aiii','1-2',[23,24],[21],'Discuss why there is a change in the participation levels of year groups (Result 3 in Figure 9).',
+('16aiii','1-2',[23,24],[22],'Discuss why there is a change in the participation levels of year groups (Result 3 in Figure 9).',
  [('Discussion',8,'Clear and detailed discussion of the first-to-sixth-year change and reasons: 6–8; some discussion: 3–5; limited discussion: 1–2.')]),
 ('16aiv','1-3',[23,24],[22],'Describe two ways a school can help increase participation levels in physical activity.',
  repeat('Way',2,4,'Clear and accurate description: 4; somewhat clear and accurate: 2.',[0,2,4])),
@@ -186,7 +190,7 @@ TASKS += [
 ]
 CONTEXT.update({
  '7a':'South American soccer players are seen as passionate, skilful and flair-oriented but sometimes lack discipline. European players are tactical, team-oriented and more disciplined.',
- '7b':'South American soccer players are seen as passionate, skilful and flair-oriented but sometimes lack discipline. European players are tactical, team-oriented and more disciplined. Classify the statement using the choices in 7(a), then explain that same classification.',
+ '7b':'South American soccer players are seen as passionate, skilful and flair-oriented but sometimes lack discipline. European players are tactical, team-oriented and more disciplined.\n(a) Is the statement above an example of discrimination, prejudice, stereotyping or inclusion?',
  '12':'The original stopwatch/coaching photograph is included on page 9.',
  '14aii':'The original tennis photograph is included on page 15.',
  '14bii':'First name a nutrient as requested in 14(b)(i), then explain why an athlete would eat that same nutrient.',

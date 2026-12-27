@@ -1317,6 +1317,8 @@ export interface PoliticsPart {
 }
 
 export interface PoliticsAllocation {
+  /** Printed introduction when the scheme qualifies this list. */
+  exampleLead?: string;
   parts: PoliticsPart[];
   /** The scheme's indicative points ("Responses may make reference to"), shown as a list; never a checklist. */
   examples: string[];
@@ -1436,6 +1438,8 @@ export interface PhysicalEducationAllocation {
   caption?: string;
   bands?: Array<{ label: string; marks: number[] }>;
   rows?: Array<{ id: string; text: string; marks: number; steps?: number[] }>;
+  /** Unpriced examples from the scheme, separate from the scored rows. */
+  published?: { heading?: string; examples: string[] };
   /** The rest of the guidance: accept/do-not-accept rules, scheme examples. */
   notes: string[];
 }
@@ -1493,6 +1497,10 @@ export interface AccountingRubric {
    * the crop and the half-mark stepper.
    */
   rows?: AccountingRow[];
+  /** A printed result beneath the inputs, with no separate award. */
+  result?: string;
+  /** A second complete calculation with its own distribution of the same marks. */
+  alternativeRows?: AccountingRow[];
   /**
    * Set only on a task its deferred scheme sets out no solution for (the SEC's page-2 note: a deferred scheme "will
    * only have been finalised for the questions attempted by the candidates"). The card shows UNPRINTED_ANSWER, then

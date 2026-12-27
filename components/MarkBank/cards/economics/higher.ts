@@ -765,7 +765,7 @@ export const CARDS: SecCard[] = [
     questionText: "Is this tax an example of a progressive or a regressive tax? Explain your answer.",
     tariffModel: {"kind":"fixed","notation":"2 + 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 5,
     rows: [
-    { id: "r-answer", kind: "point", verbatim: "It is a regressive tax", marks: 2, contextNote: "Stating it, 2 marks, and explaining it, 3 (the scheme prints 5 marks: State: 2 marks. Explain: 3 marks).", openList: true },
+    { id: "r-answer", kind: "point", verbatim: "It is a regressive tax", marks: 2, contextNote: "Stating it, 2 marks, and explaining it, 3 (the scheme prints 5 marks: State: 2 marks. Explain: 3 marks)." },
     { id: "r-why", kind: "point", verbatim: "because it does not take into account your ability to pay the tax/ people on lower incomes would pay a greater proportion of their income in tax.", marks: 3, contextNote: "Why, 3 marks.", openList: true },
     ],
     sourceMaterial: {
@@ -2821,10 +2821,10 @@ export const CARDS: SecCard[] = [
     questionText: "In relation to each statement listed below, indicate whether it is an internal or external (a) economy of scale or (b) diseconomy of scale. (Place a tick (√) for each correct answer.) Repetitive tasks, workers are bored R&D costs are shared by many firms Discounts are available for bulk buying Inadequate infrastructure",
     tariffModel: {"kind":"fixed","notation":"4 @ 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Repetitive tasks, workers are bored — (b) Diseconomy of Scale — Internal", marks: 4, contextNote: "Ticked internal, under diseconomy of scale: 4 marks. 4 correct answers at 4 marks each.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "R&D costs are shared by many firms — (a) Economy of Scale — External", marks: 4, contextNote: "Ticked external, under economy of scale: 4 marks. 4 correct answers at 4 marks each.", openList: true },
-    { id: "r-3", kind: "point", verbatim: "Discounts are available for bulk buying — (a) Economy of Scale — Internal", marks: 4, contextNote: "Ticked internal, under economy of scale: 4 marks. 4 correct answers at 4 marks each.", openList: true },
-    { id: "r-4", kind: "point", verbatim: "Inadequate infrastructure — (b) Diseconomy of Scale — External", marks: 4, contextNote: "Ticked external, under diseconomy of scale: 4 marks. 4 correct answers at 4 marks each.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Repetitive tasks, workers are bored — (b) Diseconomy of Scale — Internal", marks: 4, contextNote: "Ticked internal, under diseconomy of scale: 4 marks. 4 correct answers at 4 marks each." },
+    { id: "r-2", kind: "point", verbatim: "R&D costs are shared by many firms — (a) Economy of Scale — External", marks: 4, contextNote: "Ticked external, under economy of scale: 4 marks. 4 correct answers at 4 marks each." },
+    { id: "r-3", kind: "point", verbatim: "Discounts are available for bulk buying — (a) Economy of Scale — Internal", marks: 4, contextNote: "Ticked internal, under economy of scale: 4 marks. 4 correct answers at 4 marks each." },
+    { id: "r-4", kind: "point", verbatim: "Inadequate infrastructure — (b) Diseconomy of Scale — External", marks: 4, contextNote: "Ticked external, under diseconomy of scale: 4 marks. 4 correct answers at 4 marks each." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3094,7 +3094,7 @@ export const CARDS: SecCard[] = [
     questionText: "Is this a progressive tax or a regressive tax? Explain your answer.",
     tariffModel: {"kind":"questionTotal","notation":"9","answer":null,"ofParts":null,"perPart":null}, totalMarks: 9,
     rows: [
-    { id: "r-answer", kind: "point", verbatim: "Regressive.", marks: null, contextNote: "The answer: regressive.", openList: true },
+    { id: "r-answer", kind: "point", verbatim: "Regressive.", marks: null, contextNote: "The answer: regressive." },
     { id: "r-1", kind: "point", verbatim: "Because it does not take into account a person’s ability to pay the tax.", marks: null, contextNote: "Why.", openList: true },
     { id: "r-2", kind: "point", verbatim: "People on lower income would pay a greater proportion of their income in tax.", marks: null, contextNote: "Claim the complete answer: the scheme prices the answer and its explanation 9 marks together, without dividing them.", openList: true },
     ],
@@ -4428,7 +4428,7 @@ export const CARDS: SecCard[] = [
     questionText: "Read each statement below and indicate if the price elasticity of demand (PED) for the product is most likely to be elastic or inelastic. (Tick ✓ the correct box.) Consumers are strongly attached and loyal to the product. Many close substitutes are available for the product. The product is a luxury product. The product accounts for only a small fraction of a consumer’s weekly expenditure.",
     tariffModel: {"kind":"fixed","notation":"4 @ 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each statement ticked", marks: 16, contextNote: "4 at 4 marks each.", openList: true, group: {"claimMax":4,"perOption":4,"options":["INELASTIC — Consumers are strongly attached and loyal to the product.","ELASTIC — Many close substitutes are available for the product.","ELASTIC — The product is a luxury product.","INELASTIC — The product accounts for only a small fraction of a consumer’s weekly expenditure."]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each statement ticked", marks: 16, contextNote: "4 at 4 marks each.", group: {"claimMax":4,"perOption":4,"options":["INELASTIC — Consumers are strongly attached and loyal to the product.","ELASTIC — Many close substitutes are available for the product.","ELASTIC — The product is a luxury product.","INELASTIC — The product accounts for only a small fraction of a consumer’s weekly expenditure."]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -5875,7 +5875,7 @@ export const CARDS: SecCard[] = [
     questionText: "Is this statement true? Circle the correct answer. YES / NO",
     tariffModel: {"kind":"fixed","notation":"1","answer":null,"ofParts":null,"perPart":null}, totalMarks: 1,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "YES", marks: 1, contextNote: "The circled answer, 1 mark: the scheme circles YES.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "YES", marks: 1, contextNote: "The circled answer, 1 mark: the scheme circles YES." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7521,7 +7521,7 @@ export const CARDS: SecCard[] = [
     questionText: "Read each statement below and indicate if the statement is true or false. [Tick (✓) the appropriate box.] A good with an income elasticity of demand (YED) of +2.5 is a luxury good. If the cross-price elasticity of demand (CED) is negative then it may be said that the goods are complements. When demand is price elastic, a reduction in price will lead to a decrease in total revenue. When many close substitute goods are available, demand for any one of them should be highly elastic.",
     tariffModel: {"kind":"fixed","notation":"5 + 4 + 4 + 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 17,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each statement ticked correctly", marks: 17, contextNote: "All four: the 1st correct response 5 marks, the other three 4 each.", openList: true, group: {"claimMax":4,"perOption":5,"options":["TRUE — A good with an income elasticity of demand (YED) of +2.5 is a luxury good.","TRUE — If the cross-price elasticity of demand (CED) is negative then it may be said that the goods are complements.","FALSE — When demand is price elastic, a reduction in price will lead to a decrease in total revenue.","TRUE — When many close substitute goods are available, demand for any one of them should be highly elastic."],"perOptionSteps":[5,4,4,4]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each statement ticked correctly", marks: 17, contextNote: "All four: the 1st correct response 5 marks, the other three 4 each.", group: {"claimMax":4,"perOption":5,"options":["TRUE — A good with an income elasticity of demand (YED) of +2.5 is a luxury good.","TRUE — If the cross-price elasticity of demand (CED) is negative then it may be said that the goods are complements.","FALSE — When demand is price elastic, a reduction in price will lead to a decrease in total revenue.","TRUE — When many close substitute goods are available, demand for any one of them should be highly elastic."],"perOptionSteps":[5,4,4,4]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8801,9 +8801,9 @@ export const CARDS: SecCard[] = [
     questionText: "What is represented by the lines numbered 1 to 3? Use the answer box provided.",
     tariffModel: {"kind":"fixed","notation":"3 x 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "1 — Marginal cost", marks: 3, contextNote: "Line 1, 3 marks.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "2 — Average costs", marks: 3, contextNote: "Line 2, 3 marks.", openList: true },
-    { id: "r-3", kind: "point", verbatim: "3 — Average Revenue / Marginal Revenue / Demand", marks: 3, contextNote: "Line 3, 3 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "1 — Marginal cost", marks: 3, contextNote: "Line 1, 3 marks." },
+    { id: "r-2", kind: "point", verbatim: "2 — Average costs", marks: 3, contextNote: "Line 2, 3 marks." },
+    { id: "r-3", kind: "point", verbatim: "3 — Average Revenue / Marginal Revenue / Demand", marks: 3, contextNote: "Line 3, 3 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -10448,7 +10448,7 @@ export const CARDS: SecCard[] = [
     questionText: "Indicate by means of a tick (✓) which of the following statements is TRUE or FALSE. The labour force includes part‐time workers. Quasi‐rent is economic rent earned by a factor of production in the long run. The market value of an existing bond rises if the rate of interest falls. Capital Widening refers to the situation where the capital stock is increasing at the same rate as the labour force.",
     tariffModel: {"kind":"fixed","notation":"6 + 4 + 3 + 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each statement ticked correctly", marks: 16, contextNote: "All four: the 1st correct response 6 marks, the 2nd 4, the 3rd and 4th 3 each. The completed table is shown with the answer.", openList: true, group: {"claimMax":4,"perOption":6,"options":["TRUE — The labour force includes part-time workers.","FALSE — Quasi-rent is economic rent earned by a factor of production in the long run.","TRUE — The market value of an existing bond rises if the rate of interest falls.","TRUE — Capital Widening refers to the situation where the capital stock is increasing at the same rate as the labour force."],"perOptionSteps":[6,4,3,3]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each statement ticked correctly", marks: 16, contextNote: "All four: the 1st correct response 6 marks, the 2nd 4, the 3rd and 4th 3 each. The completed table is shown with the answer.", group: {"claimMax":4,"perOption":6,"options":["TRUE — The labour force includes part-time workers.","FALSE — Quasi-rent is economic rent earned by a factor of production in the long run.","TRUE — The market value of an existing bond rises if the rate of interest falls.","TRUE — Capital Widening refers to the situation where the capital stock is increasing at the same rate as the labour force."],"perOptionSteps":[6,4,3,3]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -10709,7 +10709,7 @@ export const CARDS: SecCard[] = [
     questionText: "Is Good A a substitute or a complement to Good B? Explain your answer.",
     tariffModel: {"kind":"fixed","notation":"2 + 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 5,
     rows: [
-    { id: "r-answer", kind: "point", verbatim: "Good A is a Complement.", marks: 2, contextNote: "Complement, 2 marks.", openList: true },
+    { id: "r-answer", kind: "point", verbatim: "Good A is a Complement.", marks: 2, contextNote: "Complement, 2 marks." },
     { id: "r-reason", kind: "point", verbatim: "It has a Negative CED. Price and demand move in opposite directions: as the price of Good B falls the demand for Good A rises.", marks: 3, contextNote: "The reason, 3 marks.", openList: true },
     ],
     sourceMaterial: {
@@ -11336,7 +11336,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed","notation":"5 + 5 + 5","answer":null,"ofParts":null,"perPart":null}, totalMarks: 15,
     rows: [
     { id: "r-diagram", kind: "point", verbatim: "Explain with the aid of a diagram", marks: 5, contextNote: "The diagram, 5 marks. The scheme’s diagram is shown with the answer.", openList: true, ask: true },
-    { id: "r-explanation", kind: "point", verbatim: "The marginal revenue product of labour is the additional revenue earned from the employment of one additional worker. It is computed by multiplying the product price by the MPPL . 5 marks and 1 other of the following points: For a competitive profit-maximising firm the MRPL curve is the firm’s demand curve for labour: A firm will employ the quantity of labour at which the wage rate equals the marginal productivity of labour/A profit-maximising level of employment is given where a firm hires up to a point where the wage paid to the last worker employed equals his/her marginal revenue productivity of labour/Therefore the MRP curve is the demand curve for labour because it shows the quantity of labour demanded at each price or wage rate. OR The reasons why MRPL slopes downwards: The MRPL usually slope downwards from left to right, showing the lower the wage rate, the larger the number of workers employed. It slopes downward due to the following: The Law of diminishing returns: as more and more workers are employed, their marginal product begins to decline as each worker adds less to production. Hence the MRP of each extra unit of labour is less than the previous unit. The law of demand: to sell a greater output a firm will have to reduce the price of its product. As a greater number of units are produced, they can only be sold at lower prices. Hence the MRP of each extra unit of labour declines. 5 marks Diagram + explanation of MRPL + one other point at", marks: 5, contextNote: "The explanation of MRPL, 5 marks.", openList: true },
+    { id: "r-explanation", kind: "point", verbatim: "The marginal revenue product of labour is the additional revenue earned from the employment of one additional worker. It is computed by multiplying the product price by the MPPL.", marks: 5, contextNote: "The explanation of MRPL, 5 marks.", openList: true },
     { id: "r-other", kind: "anyN", verbatim: "One other point — any one", marks: 5, contextNote: "One other point, 5 marks.", openList: true, group: {"claimMax":1,"perOption":5,"options":["For a competitive profit-maximising firm the MRPL curve is the firm’s demand curve for labour: A firm will employ the quantity of labour at which the wage rate equals the marginal productivity of labour/A profit-maximising level of employment is given where a firm hires up to a point where the wage paid to the last worker employed equals his/her marginal revenue productivity of labour/Therefore the MRP curve is the demand curve for labour because it shows the quantity of labour demanded at each price or wage rate.","The reasons why MRPL slopes downwards: The MRPL usually slope downwards from left to right, showing the lower the wage rate, the larger the number of workers employed. It slopes downward due to the following: The Law of diminishing returns: as more and more workers are employed, their marginal product begins to decline as each worker adds less to production. Hence the MRP of each extra unit of labour is less than the previous unit. The law of demand: to sell a greater output a firm will have to reduce the price of its product. As a greater number of units are produced, they can only be sold at lower prices. Hence the MRP of each extra unit of labour declines."]} },
     ],
     sourceMaterial: {
@@ -12283,7 +12283,7 @@ export const CARDS: SecCard[] = [
     questionText: "Does this law apply in the short run or in the long run? Explain your answer.",
     tariffModel: {"kind":"questionTotal","notation":"6 (2 + 4)","answer":null,"ofParts":null,"perPart":null}, totalMarks: 6,
     rows: [
-    { id: "r-answer", kind: "point", verbatim: "It applies in the short run only.", marks: null, contextNote: "The scheme prices the answer and its reason 6 (2 + 4) together and does not say which earns which.", openList: true },
+    { id: "r-answer", kind: "point", verbatim: "It applies in the short run only.", marks: null, contextNote: "The scheme prices the answer and its reason 6 (2 + 4) together and does not say which earns which." },
     { id: "r-reason", kind: "point", verbatim: "It is only in the short run that at least one input is fixed. In the long run all inputs are variable.", marks: null, contextNote: "Claim both: 6 marks in all.", openList: true },
     ],
     sourceMaterial: {
@@ -12307,7 +12307,7 @@ export const CARDS: SecCard[] = [
     questionText: "Read each statement below and indicate if the statement is TRUE or FALSE. [Tick (✓) the correct box.] ‘Double counting’ could occur when economic activity is measured using the expenditure method. Exports represent an injection into the circular flow of income. Gross Domestic Product (GDP) includes a provision for depreciation. Primary school teacher salaries are categorised as transfer payments in Ireland.",
     tariffModel: {"kind":"fixed","notation":"2 x 6, 2 x 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each statement ticked correctly", marks: 16, contextNote: "All four: the first two correct 6 marks each, the other two 2 each. The completed table is shown with the answer.", openList: true, group: {"claimMax":4,"perOption":6,"options":["FALSE — ‘Double counting’ could occur when economic activity is measured using the expenditure method.","TRUE — Exports represent an injection into the circular flow of income.","FALSE — Gross Domestic Product (GDP) includes a provision for depreciation.","FALSE — Primary school teacher salaries are categorised as transfer payments in Ireland."],"perOptionSteps":[6,6,2,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each statement ticked correctly", marks: 16, contextNote: "All four: the first two correct 6 marks each, the other two 2 each. The completed table is shown with the answer.", group: {"claimMax":4,"perOption":6,"options":["FALSE — ‘Double counting’ could occur when economic activity is measured using the expenditure method.","TRUE — Exports represent an injection into the circular flow of income.","FALSE — Gross Domestic Product (GDP) includes a provision for depreciation.","FALSE — Primary school teacher salaries are categorised as transfer payments in Ireland."],"perOptionSteps":[6,6,2,2]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -12788,7 +12788,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed","notation":"Diagram 9 (9 x 1) + explanation 8 (4 x 2)","answer":null,"ofParts":null,"perPart":null}, totalMarks: 17,
     rows: [
     { id: "r-diagram", kind: "anyN", verbatim: "The diagram — each correctly labelled element", marks: 9, contextNote: "The diagram, 9 marks: 1 for each of the nine elements the scheme lists. The completed diagram is shown with the answer.", openList: true, group: {"claimMax":9,"perOption":1,"options":["Price axis","Quantity axis","Kinked D/C","Distinct MR","MC","AC","P1","Q1","Point G"]} },
-    { id: "r-explanation", kind: "anyN", verbatim: "The explanation — any four points", marks: 8, contextNote: "The explanation, 8 marks: any four of the five points, 2 marks each.", openList: true, group: {"claimMax":4,"perOption":2,"options":["Equilibrium occurs where","The firm will produce Q1 and sell this output at price P1","The firm’s cost of production is shown at point G.","Should costs rise between points E and D then market price tends to remain constant at P1.","This firm is earning SNPs because AR exceeds AC or barriers to entry exist. (AR>AC)"]} },
+    { id: "r-explanation", kind: "anyN", verbatim: "The explanation — any four points", marks: 8, contextNote: "The explanation, 8 marks: any four of the five points, 2 marks each.", openList: true, group: {"claimMax":4,"perOption":2,"options":["Equilibrium occurs where (a) MC = MR & (b) MC is rising.","The firm will produce Q1 and sell this output at price P1","The firm’s cost of production is shown at point G.","Should costs rise between points E and D then market price tends to remain constant at P1.","This firm is earning SNPs because AR exceeds AC or barriers to entry exist. (AR>AC)"]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -14126,10 +14126,10 @@ export const CARDS: SecCard[] = [
     questionText: "Indicate by means of a tick (✓) whether each of the following statements is TRUE or FALSE.",
     tariffModel: {"kind":"fixed","notation":"4 @ 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
-    { id: "r-derived", kind: "point", verbatim: "TRUE — The demand for labour is a derived demand.", marks: 4, contextNote: "TRUE, 4 marks.", openList: true },
-    { id: "r-register", kind: "point", verbatim: "FALSE — The Live Register is the most accurate measure of Ireland’s unemployment rate.", marks: 4, contextNote: "FALSE, 4 marks.", openList: true },
-    { id: "r-cyclical", kind: "point", verbatim: "TRUE — Cyclical unemployment is caused by a recession.", marks: 4, contextNote: "TRUE, 4 marks.", openList: true },
-    { id: "r-backward", kind: "point", verbatim: "TRUE — The backward bending labour supply curve illustrates the concept that workers substitute leisure for work as wages rise beyond a certain level.", marks: 4, contextNote: "TRUE, 4 marks. The completed table is shown in the figure.", openList: true },
+    { id: "r-derived", kind: "point", verbatim: "TRUE — The demand for labour is a derived demand.", marks: 4, contextNote: "TRUE, 4 marks." },
+    { id: "r-register", kind: "point", verbatim: "FALSE — The Live Register is the most accurate measure of Ireland’s unemployment rate.", marks: 4, contextNote: "FALSE, 4 marks." },
+    { id: "r-cyclical", kind: "point", verbatim: "TRUE — Cyclical unemployment is caused by a recession.", marks: 4, contextNote: "TRUE, 4 marks." },
+    { id: "r-backward", kind: "point", verbatim: "TRUE — The backward bending labour supply curve illustrates the concept that workers substitute leisure for work as wages rise beyond a certain level.", marks: 4, contextNote: "TRUE, 4 marks. The completed table is shown in the figure." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -14217,10 +14217,10 @@ export const CARDS: SecCard[] = [
     questionText: "Write in full the label (not abbreviation) for each of the lines numbered 1 to 4. Use the answer box provided.",
     tariffModel: {"kind":"fixed","notation":"4 @ 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "1 — Marginal Cost", marks: 2, contextNote: "Line 1, 2 marks.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "2 — Average Cost", marks: 2, contextNote: "Line 2, 2 marks.", openList: true },
-    { id: "r-3", kind: "point", verbatim: "3 — Marginal Revenue", marks: 2, contextNote: "Line 3, 2 marks.", openList: true },
-    { id: "r-4", kind: "point", verbatim: "4 — Demand / Average Revenue", marks: 2, contextNote: "Line 4, 2 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "1 — Marginal Cost", marks: 2, contextNote: "Line 1, 2 marks." },
+    { id: "r-2", kind: "point", verbatim: "2 — Average Cost", marks: 2, contextNote: "Line 2, 2 marks." },
+    { id: "r-3", kind: "point", verbatim: "3 — Marginal Revenue", marks: 2, contextNote: "Line 3, 2 marks." },
+    { id: "r-4", kind: "point", verbatim: "4 — Demand / Average Revenue", marks: 2, contextNote: "Line 4, 2 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -14351,8 +14351,8 @@ export const CARDS: SecCard[] = [
     questionText: "Place a tick (✓) in the correct box to indicate the approximate rates which reflect Irish Government Debt‐to‐GDP rate, and Unemployment rate in the past year. Tick one box only in each case. (i) Government Debt‐to‐GDP rate 40% 70% 120% (ii) Unemployment rate 6% 9% 12%",
     tariffModel: {"kind":"questionTotal","notation":"5 + 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 9,
     rows: [
-    { id: "r-debt", kind: "point", verbatim: "Approximate debt to GDP ratio 70%", marks: null, contextNote: "The scheme prices the two ticks 5 + 4 and does not say which earns which.", openList: true },
-    { id: "r-unemployment", kind: "point", verbatim: "Approximate unemployment rate 6%", marks: null, contextNote: "Claim both: 9 marks in all.", openList: true },
+    { id: "r-debt", kind: "point", verbatim: "Approximate debt to GDP ratio 70%", marks: null, contextNote: "The scheme prices the two ticks 5 + 4 and does not say which earns which." },
+    { id: "r-unemployment", kind: "point", verbatim: "Approximate unemployment rate 6%", marks: null, contextNote: "Claim both: 9 marks in all." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -16131,7 +16131,7 @@ export const CARDS: SecCard[] = [
     questionText: "Indicate by means of a tick (✓) which of the following statements would cause the equilibrium to shift from E1 to E2? Tick one option only and explain your answer. (a) Irish farmers’ growing fears about Brexit. (b) An increase in a subsidy from the Irish government for beef farmers. (c) An increase in the number of vegetarian consumers in Ireland.",
     tariffModel: {"kind":"fixed","notation":"4 + 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 8,
     rows: [
-    { id: "r-tick", kind: "point", verbatim: "(b) An increase in a subsidy from the Irish government for beef farmers.", marks: 4, contextNote: "The tick, 4 marks.", openList: true },
+    { id: "r-tick", kind: "point", verbatim: "(b) An increase in a subsidy from the Irish government for beef farmers.", marks: 4, contextNote: "The tick, 4 marks." },
     { id: "r-explanation", kind: "point", verbatim: "An increase is a subsidy for beef farmers may help them to reduce costs and so entice farmers to produce more beef, shifting supply to the right from S1 to S2.", marks: 4, contextNote: "The explanation, 4 marks.", openList: true },
     ],
     sourceMaterial: {
@@ -16334,9 +16334,9 @@ export const CARDS: SecCard[] = [
     questionText: "Write in full the label (not abbreviation) for each of the lines numbered 1 to 3. Use the answer box provided.",
     tariffModel: {"kind":"fixed","notation":"3 x 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "1 — Marginal Cost", marks: 3, contextNote: "Line 1, 3 marks.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "2 — Demand/ Average Revenue", marks: 3, contextNote: "Line 2, 3 marks.", openList: true },
-    { id: "r-3", kind: "point", verbatim: "3 — Marginal Revenue", marks: 3, contextNote: "Line 3, 3 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "1 — Marginal Cost", marks: 3, contextNote: "Line 1, 3 marks." },
+    { id: "r-2", kind: "point", verbatim: "2 — Demand/ Average Revenue", marks: 3, contextNote: "Line 2, 3 marks." },
+    { id: "r-3", kind: "point", verbatim: "3 — Marginal Revenue", marks: 3, contextNote: "Line 3, 3 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -18111,10 +18111,10 @@ export const CARDS: SecCard[] = [
     questionText: "Select, using a tick (✓) whether each of the following statements are normative statements or positive statements.",
     tariffModel: {"kind":"questionTotal","notation":"4 + 4, 4 + 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 15,
     rows: [
-    { id: "r-jobseeker", kind: "point", verbatim: "Positive — If the Irish government increase jobseeker’s allowance by 5% in the 2022 budget, unemployment in Ireland will increase by at least 2% by 2023.", marks: null, contextNote: "POSITIVE: a prediction that evidence could test, whether or not it comes true.", openList: true },
-    { id: "r-less-well-off", kind: "point", verbatim: "Normative — We have to do more for the less well off in society.", marks: null, contextNote: "NORMATIVE: “have to” says what ought to happen.", openList: true },
-    { id: "r-benefit", kind: "point", verbatim: "Normative — The government should have increased unemployment benefit by more than €0.10 this year.", marks: null, contextNote: "NORMATIVE: “should” is a value judgement.", openList: true },
-    { id: "r-cars", kind: "point", verbatim: "Positive — Sales of new cars in Ireland decreased during 2020.", marks: null, contextNote: "POSITIVE: a statement of fact that the figures can check. The scheme prices the four ticks together as 4 + 4, 4 + 3 without naming which row earns which; the completed table is shown in the figure.", openList: true },
+    { id: "r-jobseeker", kind: "point", verbatim: "Positive — If the Irish government increase jobseeker’s allowance by 5% in the 2022 budget, unemployment in Ireland will increase by at least 2% by 2023.", marks: null, contextNote: "POSITIVE: a prediction that evidence could test, whether or not it comes true." },
+    { id: "r-less-well-off", kind: "point", verbatim: "Normative — We have to do more for the less well off in society.", marks: null, contextNote: "NORMATIVE: “have to” says what ought to happen." },
+    { id: "r-benefit", kind: "point", verbatim: "Normative — The government should have increased unemployment benefit by more than €0.10 this year.", marks: null, contextNote: "NORMATIVE: “should” is a value judgement." },
+    { id: "r-cars", kind: "point", verbatim: "Positive — Sales of new cars in Ireland decreased during 2020.", marks: null, contextNote: "POSITIVE: a statement of fact that the figures can check. The scheme prices the four ticks together as 4 + 4, 4 + 3 without naming which row earns which; the completed table is shown in the figure." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -18744,7 +18744,7 @@ export const CARDS: SecCard[] = [
     questionText: "Would you consider this market to be competitive, moderately concentrated, or highly concentrated? Explain your answer.",
     tariffModel: {"kind":"fixed","notation":"3 + 5","answer":null,"ofParts":null,"perPart":null}, totalMarks: 8,
     rows: [
-    { id: "r-answer", kind: "point", verbatim: "Highly concentrated", marks: 3, contextNote: "The answer, 3 marks: the HHI of 4,262 is above 2,500.", openList: true },
+    { id: "r-answer", kind: "point", verbatim: "Highly concentrated", marks: 3, contextNote: "The answer, 3 marks: the HHI of 4,262 is above 2,500." },
     { id: "r-explanation", kind: "anyN", verbatim: "Why it is highly concentrated — any one", marks: 5, contextNote: "The explanation, 5 marks.", openList: true, group: {"claimMax":1,"perOption":5,"options":["The HHI is greater than 2500.","92% of the market share is shared between two firms.","The industry is dominated by two firms."]} },
     ],
     sourceMaterial: {
@@ -20314,9 +20314,9 @@ export const CARDS: SecCard[] = [
     questionText: "Categorise each of the following as either an injection, or a leakage from the circular flow of income. 1. The Irish government increases public sector salaries by 1% in 2023. 2. Irish exports increase to record €160bn despite the Covid-19 Pandemic. 3. Irish consumers saved more than €10bn in the first quarter of 2021.",
     tariffModel: {"kind":"questionTotal","notation":"3 + 3 + 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 8,
     rows: [
-    { id: "r-salaries", kind: "point", verbatim: "Injection — The Irish government increases public sector salaries by 1% in 2023.", marks: null, contextNote: "Government spending on pay is an INJECTION.", openList: true },
-    { id: "r-exports", kind: "point", verbatim: "Injection — Irish exports increase to record €160 bn despite the Covid 19 Pandemic.", marks: null, contextNote: "Exports are an INJECTION: money from outside the circular flow.", openList: true },
-    { id: "r-saving", kind: "point", verbatim: "Leakage — Irish consumers saved more than €10bn in first quarter of 2021.", marks: null, contextNote: "Saving is a LEAKAGE: income not spent. The scheme prices the three 3 + 3 + 2 without naming which row earns which; the completed table is shown in the figure.", openList: true },
+    { id: "r-salaries", kind: "point", verbatim: "Injection — The Irish government increases public sector salaries by 1% in 2023.", marks: null, contextNote: "Government spending on pay is an INJECTION." },
+    { id: "r-exports", kind: "point", verbatim: "Injection — Irish exports increase to record €160 bn despite the Covid 19 Pandemic.", marks: null, contextNote: "Exports are an INJECTION: money from outside the circular flow." },
+    { id: "r-saving", kind: "point", verbatim: "Leakage — Irish consumers saved more than €10bn in first quarter of 2021.", marks: null, contextNote: "Saving is a LEAKAGE: income not spent. The scheme prices the three 3 + 3 + 2 without naming which row earns which; the completed table is shown in the figure." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -20663,7 +20663,7 @@ export const CARDS: SecCard[] = [
     questionText: "Identify which chart accurately displays the correct trend in the ECB rate from 2000 to 2020. Choose by means of a tick (✓ ) one of the boxes below.",
     tariffModel: {"kind":"fixed","notation":"1","answer":null,"ofParts":null,"perPart":null}, totalMarks: 1,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Figure B", marks: 1, contextNote: "Tick FIGURE B, 1 mark: the ECB rate fell after 2008 and sat at zero; Figure A has it rising through the 2010s. The scheme writes “2000 to 2021”; the paper says 2020.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Figure B", marks: 1, contextNote: "Tick FIGURE B, 1 mark: the ECB rate fell after 2008 and sat at zero; Figure A has it rising through the 2010s. The scheme writes “2000 to 2021”; the paper says 2020." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -22826,7 +22826,7 @@ export const CARDS: SecCard[] = [
     questionText: "Identify one period where the value of the Euro depreciates against the Pound Sterling. Explain your answer.",
     tariffModel: {"kind":"bestNofParts","notation":"1 @ 8","answer":1,"ofParts":3,"perPart":8}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "A period when the euro depreciates — any one", marks: 8, contextNote: "Name one period and explain the depreciation (4 + 4). Interpret the values as pounds per €1 (£/€), as the scheme explanation does: €1 buys fewer pounds as the line falls; the paper prints €/£ on the axis. For example, December 2013 to December 2015 falls from about £0.83 to £0.74 per euro (83p to 74p). The scheme’s “0.80 pence” wording is incorrect: 0.80 pounds is 80 pence. The listed periods are examples from the graph, not a closed list.", openList: true, group: {"claimMax":1,"perOption":8,"options":["During the period December 2013 to December 2015. This can be seen as the amount of Sterling which can be bought per Euro","During the period December 2018 to December 2019. This can be seen as the amount of Sterling which can be bought per Euro","During the period December 2020 to December 2021. This can be seen as the amount of Sterling which can be bought per Euro"]} },
+    { id: "r-1", kind: "anyN", verbatim: "A period when the euro depreciates — any one", marks: 8, contextNote: "Name one period and explain the depreciation (4 + 4). Interpret the values as pounds per €1 (£/€), as the scheme explanation does: €1 buys fewer pounds as the line falls; the paper prints €/£ on the axis. For example, December 2013 to December 2015 falls from about £0.83 to £0.74 per euro (83p to 74p). The scheme’s “0.80 pence” wording is incorrect: 0.80 pounds is 80 pence. The listed periods are examples from the graph, not a closed list.", openList: true, group: {"claimMax":1,"perOption":8,"options":["During the period December 2013 to December 2015. This can be seen as the amount of Sterling which can be bought per Euro declines.","During the period December 2018 to December 2019. This can be seen as the amount of Sterling which can be bought per Euro declines.","During the period December 2020 to December 2021. This can be seen as the amount of Sterling which can be bought per Euro declines."]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -22976,8 +22976,8 @@ export const CARDS: SecCard[] = [
     questionText: "Using the data in the graph above, name the country which is the EU’s largest contributor and which country is the EU’s largest beneficiary.",
     tariffModel: {"kind":"questionTotal","notation":"7","answer":null,"ofParts":null,"perPart":null}, totalMarks: 7,
     rows: [
-    { id: "r-contributor", kind: "point", verbatim: "Largest EU Contributor: GERMANY", marks: null, contextNote: "Germany: the deepest bar below zero (net contributor).", openList: true },
-    { id: "r-beneficiary", kind: "point", verbatim: "Largest EU Beneficiary: POLAND", marks: null, contextNote: "Poland: the tallest bar above zero. The scheme prices the two together as 4 + 3, the first correct answer 4 and the second 3.", openList: true },
+    { id: "r-contributor", kind: "point", verbatim: "Largest EU Contributor: GERMANY", marks: null, contextNote: "Germany: the deepest bar below zero (net contributor)." },
+    { id: "r-beneficiary", kind: "point", verbatim: "Largest EU Beneficiary: POLAND", marks: null, contextNote: "Poland: the tallest bar above zero. The scheme prices the two together as 4 + 3, the first correct answer 4 and the second 3." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -23924,7 +23924,7 @@ export const CARDS: SecCard[] = [
     questionText: "5% of new private cars purchased in 2020 in Ireland were electric‐powered vehicles. This is a good example of a market failure. In your opinion, is the statement above true or false? Explain your choice. Indicate your answer by ticking (✓) the box. True: False:",
     tariffModel: {"kind":"fixed","notation":"2 + 6","answer":null,"ofParts":null,"perPart":null}, totalMarks: 8,
     rows: [
-    { id: "r-true", kind: "point", verbatim: "True", marks: 2, contextNote: "Tick TRUE, 2 marks: the scheme ticks True.", openList: true },
+    { id: "r-true", kind: "point", verbatim: "True", marks: 2, contextNote: "Tick TRUE, 2 marks: the scheme ticks True." },
     { id: "r-explanation", kind: "point", verbatim: "Market failure occurs when economic resources are not allocated efficiently, caused by the price mechanism in the market working imperfectly. This can be seen in the electric-powered vehicle market. In this market there is partial market failure as the market produces a price or the quantity supplied is unsatisfactory. The high price charged for EV’s means that the market has failed.", marks: 6, contextNote: "The explanation, 6 marks: what market failure is, and the high price of electric vehicles as a partial market failure.", openList: true },
     ],
     sourceMaterial: {
@@ -24105,8 +24105,8 @@ export const CARDS: SecCard[] = [
     questionText: "Using the data above name the years in which Ireland had a budget surplus.",
     tariffModel: {"kind":"fixed","notation":"4 + 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 7,
     rows: [
-    { id: "r-2018", kind: "point", verbatim: "Year 1 — 2018", marks: 4, contextNote: "The scheme prints 4 beside 2018 and 3 beside 2019.", openList: true },
-    { id: "r-2019", kind: "point", verbatim: "Year 2 — 2019", marks: 3, contextNote: "The second year of surplus.", openList: true },
+    { id: "r-2018", kind: "point", verbatim: "Year 1 — 2018", marks: 4, contextNote: "The scheme prints 4 beside 2018 and 3 beside 2019." },
+    { id: "r-2019", kind: "point", verbatim: "Year 2 — 2019", marks: 3, contextNote: "The second year of surplus." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -24181,7 +24181,7 @@ export const CARDS: SecCard[] = [
     questionText: "In your opinion, in 2020 which policy was the Irish government pursuing? Tick (✓) your choice: Expansionary: Contractionary: Explain your choice using a relevant example to illustrate your understanding.",
     tariffModel: {"kind":"fixed","notation":"1 + 5","answer":null,"ofParts":null,"perPart":null}, totalMarks: 6,
     rows: [
-    { id: "r-tick", kind: "point", verbatim: "Expansionary", marks: 1, contextNote: "Tick EXPANSIONARY, 1 mark: the scheme ticks Expansionary.", openList: true },
+    { id: "r-tick", kind: "point", verbatim: "Expansionary", marks: 1, contextNote: "Tick EXPANSIONARY, 1 mark: the scheme ticks Expansionary." },
     { id: "r-explanation", kind: "point", verbatim: "The government is spending more money than it is receiving in revenues. This may involve decreasing taxes, increasing government expenditures or both in order to fight recessionary pressures. With the pandemic (Covid-19) the government increased expenditure on health (PPE, nurse on call ventilators and beds), education (PPE, teachers, SNA’s and hours) and unemployment benefit.", marks: 5, contextNote: "The explanation with an example, 5 marks: spending above revenue, with the pandemic spending on health, education and unemployment benefit.", openList: true },
     ],
     sourceMaterial: {
@@ -25691,7 +25691,7 @@ export const CARDS: SecCard[] = [
     questionText: "Select, using a tick (✓) if petrol is considered to have price elastic demand or price inelastic demand. Explain your answer.",
     tariffModel: {"kind":"fixed","notation":"1 + 5","answer":null,"ofParts":null,"perPart":null}, totalMarks: 6,
     rows: [
-    { id: "r-choice", kind: "point", verbatim: "Price inelastic", marks: 1, contextNote: "Tick PRICE INELASTIC, 1 mark.", openList: true },
+    { id: "r-choice", kind: "point", verbatim: "Price inelastic", marks: 1, contextNote: "Tick PRICE INELASTIC, 1 mark." },
     { id: "r-explanation", kind: "anyN", verbatim: "Why petrol demand is price inelastic", marks: 5, contextNote: "Explain, 5 marks.", openList: true, group: {"claimMax":1,"perOption":5,"options":["Petrol has price inelastic demand as if price increases; the percentage increase in price will be greater than the percentage decrease in quantity demanded.","Petrol is a necessity for many motorists and if price rises consumers still need petrol and if price rises demand will fall by a lower proportion/percentage."]} },
     ],
     sourceMaterial: {
@@ -26070,9 +26070,9 @@ export const CARDS: SecCard[] = [
     questionText: "The diagram below shows the Production Possibilities Frontier for a digital manufacturing company that produces both laptops and tablet devices. Identify from the diagram above which option (A, B or C) represents, • an efficient • an inefficient • and an impossible production point respectively. Complete the table below.",
     tariffModel: {"kind":"questionTotal","notation":"6","answer":null,"ofParts":null,"perPart":null}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Efficient Production Point C", marks: null, contextNote: "Efficient: C, on the frontier.\n\nIrish source correction: use C for efficient, A for inefficient and B for impossible, as printed in the actual question. The Irish scheme uses P instead of C in its diagram/table.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "Inefficient Production Point A", marks: null, contextNote: "Inefficient: A, inside the frontier.", openList: true },
-    { id: "r-3", kind: "point", verbatim: "Impossible Production Point B", marks: null, contextNote: "Impossible: B, outside the frontier. The scheme gives one 6 for the three letters.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Efficient Production Point C", marks: null, contextNote: "Efficient: C, on the frontier.\n\nIrish source correction: use C for efficient, A for inefficient and B for impossible, as printed in the actual question. The Irish scheme uses P instead of C in its diagram/table." },
+    { id: "r-2", kind: "point", verbatim: "Inefficient Production Point A", marks: null, contextNote: "Inefficient: A, inside the frontier." },
+    { id: "r-3", kind: "point", verbatim: "Impossible Production Point B", marks: null, contextNote: "Impossible: B, outside the frontier. The scheme gives one 6 for the three letters." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -26161,7 +26161,7 @@ export const CARDS: SecCard[] = [
     questionText: "In each case below, indicate by placing a tick (✓) whether the tax is an example of direct taxation or indirect taxation. VAT; PAYE; Customs and Excise Duty.",
     tariffModel: {"kind":"fixed","notation":"6","answer":null,"ofParts":null,"perPart":null}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Tax Direct Tax Indirect Tax VAT ✓ PAYE ✓ Customs and Excise Duty ✓", marks: 6, contextNote: "VAT: INDIRECT; PAYE: DIRECT; Customs and Excise Duty: INDIRECT. The scheme gives 6 for the three ticks; the completed table is shown in the figure.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "VAT — Indirect Tax\nPAYE — Direct Tax\nCustoms and Excise Duty — Indirect Tax", marks: 6, contextNote: "VAT: INDIRECT; PAYE: DIRECT; Customs and Excise Duty: INDIRECT. The scheme gives 6 for the three ticks; the completed table is shown in the figure." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -27756,10 +27756,9 @@ export const CARDS: SecCard[] = [
     id: "econ-2023-hl-q14-a-ii", topicId: "economics-3-2", conceptId: "why-the-labour-force-survey-is-better",
     section: "B", questionRef: "2023 HL Q14(a)(ii)",
     questionText: "Another method of measuring unemployment is the Quarterly National Household Survey. Give two reasons why this measure is considered more accurate than data collected from the Live Register.",
-    tariffModel: {"kind":"questionTotal","notation":"4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 4,
+    tariffModel: {"kind":"fixed","notation":"4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 4,
     rows: [
-    { id: "r-credit", kind: "point", verbatim: "Award 4 marks to all candidates who attempted this question. Question should have stated Labour Force Survey and not Quarterly National Household Survey.", marks: null, contextNote: "The SEC gave all 4 marks for any attempt: the question should have named the Labour Force Survey.", openList: true },
-    { id: "r-reasons", kind: "point", verbatim: "The Live Register includes those who receive a partial social welfare payment: Some people on the Live Register are in employment but part time and are still eligible for social welfare payments. Technically, they are not out of work but are included as being fully unemployed.\n\nFull-time employment in the hidden or shadow economy: Some people on the Live Register work full time in the hidden/shadow economy and illegally receive a social welfare payment. As they receive a social welfare payment, they are counted as unemployed.\n\nVoluntarily unemployed: Some people on the Live Register are not actively seeking work.\n\nLabour Force Survey surveys a large sample size: The CSO surveys a large number of households each quarter. Statistically, the larger the sample size, the more accurate the results.", marks: null, contextNote: "The scheme’s reasons the survey is more accurate, for practice.", openList: true },
+    { id: "r-credit", kind: "point", verbatim: "Award 4 marks to all candidates who attempted this question.", marks: 4, contextNote: "Question should have stated Labour Force Survey and not Quarterly National Household Survey.\n\nThe Live Register includes those who receive a partial social welfare payment: Some people on the Live Register are in employment but part time and are still eligible for social welfare payments. Technically, they are not out of work but are included as being fully unemployed.\n\nFull-time employment in the hidden or shadow economy: Some people on the Live Register work full time in the hidden/shadow economy and illegally receive a social welfare payment. As they receive a social welfare payment, they are counted as unemployed.\n\nVoluntarily unemployed: Some people on the Live Register are not actively seeking work.\n\nLabour Force Survey surveys a large sample size: The CSO surveys a large number of households each quarter. Statistically, the larger the sample size, the more accurate the results." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -28155,8 +28154,8 @@ export const CARDS: SecCard[] = [
     questionText: "Distinguish between demand‐pull inflation and cost‐push inflation.",
     tariffModel: {"kind":"fixed","notation":"4 + 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Cost-push inflation occurs when increases in cost of production", marks: 4, contextNote: "Cost-push, 4 marks: higher costs of production passed on as higher prices.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "Demand-pull inflation occurs when (aggregate) demand is greater than", marks: 4, contextNote: "Demand-pull, 4 marks: aggregate demand greater than aggregate supply pulls prices up. The scheme’s small 2s mark the split within each.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Cost-push inflation occurs when increases in cost of production² are passed on to the consumer of the finished product in the form of higher prices².", marks: 4, contextNote: "Cost-push, 4 marks: higher costs of production passed on as higher prices.", openList: true },
+    { id: "r-2", kind: "point", verbatim: "Demand-pull inflation occurs when (aggregate) demand is greater than (aggregate) supply² of goods and services in the economy leading to upward pressure on prices².", marks: 4, contextNote: "Demand-pull, 4 marks: aggregate demand greater than aggregate supply pulls prices up. The scheme’s small 2s mark the split within each.", openList: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -28301,7 +28300,7 @@ export const CARDS: SecCard[] = [
     questionText: "Does the prevailing trend on the graph below indicate appreciation or depreciation of the Euro (€) to Pound Sterling (£)? Explain your answer.",
     tariffModel: {"kind":"fixed","notation":"6","answer":null,"ofParts":null,"perPart":null}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Answer: Depreciation Explanation: Between 01/09/2022 and 01/11/2022 the conversion rate of the Euro to Pound Sterling falls from 0.90 to 0.86. This means that every Euro is now worth less i.e. 86 pence instead of 90 pence. (iii) Should the Irish government be concerned if the Euro to Dollar exchange rate is appreciating? Yes: No: Justify your answer.", marks: 6, contextNote: "DEPRECIATION, 6 marks with the explanation: from 01/09/2022 to 01/11/2022 the euro falls from £0.90 to £0.86, so each euro buys less sterling.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Answer: Depreciation Explanation: Between 01/09/2022 and 01/11/2022 the conversion rate of the Euro to Pound Sterling falls from 0.90 to 0.86. This means that every Euro is now worth less i.e. 86 pence instead of 90 pence.", marks: 6, contextNote: "DEPRECIATION, 6 marks with the explanation: from 01/09/2022 to 01/11/2022 the euro falls from £0.90 to £0.86, so each euro buys less sterling.", openList: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -28609,7 +28608,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed","notation":"7 + 8","answer":null,"ofParts":null,"perPart":null}, totalMarks: 15,
     rows: [
     { id: "r-diagram", kind: "point", verbatim: "The demand curve will shift to the left from D1 to D2.", marks: 7, contextNote: "Diagram, 7 marks: demand shifts LEFT from D1 to D2; the equilibrium price falls from P1 to P2 and the quantity from Q1 to Q2. The official diagram is shown in the figure.\n\nIrish scheme correction: D1→D2 is a leftward shift of demand (éileamh), not supply (soláthar). Free school transport substitutes for car travel, reducing equilibrium price and quantity.", openList: true },
-    { id: "r-explanation", kind: "point", verbatim: "• The demand curve will shift to the left from D1 to D2. • Why? Buses are substitute goods for cars. Some households will feel reduced need for a car as school transport has been provided. They will switch to the free transport. • The equilibrium price will decrease from P1 to P2. • The equilibrium quantity will decrease from Q1 to Q2. (iii) The rapid introduction of this scheme created an additional demand of 6,000 bus tickets in late September 2022 after schools had opened.", marks: 8, contextNote: "Explanation, 8 marks: free school buses are a substitute for cars, so demand for cars falls and the equilibrium price and quantity fall.", openList: true },
+    { id: "r-explanation", kind: "point", verbatim: "• The demand curve will shift to the left from D1 to D2. • Why? Buses are substitute goods for cars. Some households will feel reduced need for a car as school transport has been provided. They will switch to the free transport. • The equilibrium price will decrease from P1 to P2. • The equilibrium quantity will decrease from Q1 to Q2.", marks: 8, contextNote: "Explanation, 8 marks: free school buses are a substitute for cars, so demand for cars falls and the equilibrium price and quantity fall.", openList: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -28704,7 +28703,7 @@ export const CARDS: SecCard[] = [
     questionText: "Does this represent a market failure? Justify your answer.",
     tariffModel: {"kind":"fixed","notation":"5","answer":null,"ofParts":null,"perPart":null}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Explanation: Market failure occurs when the price mechanism in the free market leads to an inefficient / inequitable allocation of resources. The production of these goods has led to negative externalities for third parties such as individuals who aren’t involved in the production or consumption of these goods have suffered the negative consequences of pollution and ill health. (ii) The Circular Economy and Miscellaneous Provisions Act 2022 became law in Ireland in", marks: 5, contextNote: "Answer YES: the scheme credits no no answer. Justify, 5 marks: dumping imposed negative externalities (pollution, ill health) on third parties.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Answer: Yes\nExplanation: Market failure occurs when the price mechanism in the free market leads to an inefficient / inequitable allocation of resources. The production of these goods has led to negative externalities for third parties such as individuals who aren’t involved in the production or consumption of these goods have suffered the negative consequences of pollution and ill health.", marks: 5, contextNote: "Answer YES: the scheme credits no no answer. Justify, 5 marks: dumping imposed negative externalities (pollution, ill health) on third parties.", openList: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -31531,7 +31530,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain, with the aid of a fully labelled diagram (including the axes), the long-run equilibrium of a firm operating in monopolistic competition. Draw the diagram.",
     tariffModel: {"kind":"fixed","notation":"12 x 1","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-diagram", kind: "point", verbatim: "Price P C Q Qty MR AR AC MC E T A", marks: 12, contextNote: "Twelve labels at 1 mark each: Price axis, P, C, Q, Quantity axis, MR, AR, AC, MC, E, T (or a dot) and A. MC = MR at E sets output Q; AR is tangent to AC at T, so price P equals cost C; A marks the minimum of AC. The official diagram is shown in the figure.\n\nIrish diagram labels: C1 is equilibrium quantity/output, corresponding to Q in the English solution. C at the shared P/C price-cost level means cost. The marking table also accepts II/MR for marginal revenue and CI/MC for marginal cost.", openList: true },
+    { id: "r-diagram", kind: "anyN", verbatim: "Diagram", marks: 12, contextNote: "Irish diagram labels: C1 is equilibrium quantity/output, corresponding to Q in the English solution. C at the shared P/C price-cost level means cost. The marking table also accepts II/MR for marginal revenue and CI/MC for marginal cost.", group: {"claimMax":12,"perOption":1,"options":["Price axis","P","C","Q","Qty axis","MR","AR","AC","MC","E","T or •","A"]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -32701,7 +32700,7 @@ export const CARDS: SecCard[] = [
     questionText: "Outline two economic factors which some households in Ireland may consider when deciding how much of their income to save (other than their level of income).",
     tariffModel: {"kind":"bestNofParts","notation":"2 @ 3","answer":2,"ofParts":9,"perPart":3}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "A factor other than income — any two", marks: 6, contextNote: "Two factors, 3 marks each. Answer either (b) or (c).", openList: true, group: {"claimMax":2,"perOption":3,"options":["Interest rates / access to credit – higher interest rates encourage household savings as deposit returns increase, while lower rates reduce the incentive to save. When borrowing is more accessible, households may save less and rely more on credit for major purchases. However, if borrowing becomes harder to obtain, households may need to save more to fund future expenses.","Rate of inflation – if inflation is high or rising, households may choose to spend rather than save, as the value of their savings will decline over time. However, if inflation is low or stable, households may be more inclined to save as their savings will retain its purchasing power.","Employment security – if a household has a stable and long-term job (e.g. permanent contracts), it may feel comfortable spending more and saving less. However, workers in temporary contracts, self-employment, or more volatile industries may save more as a financial safety net in case of job loss.","Economic outlook / consumer confidence – if households feel more optimistic about the economy, they may save less and spend more. If uncertainty is high (e.g. due to a recession), households may increase their precautionary savings.","Government policies / taxation – tax incentives for saving (e.g. tax relief on pension contributions) may encourage higher household savings. If households regard the rate of DIRT (Deposit Interest Retention Tax) as high, they may save less.","Levels of household debt – if a household has high levels of debt (e.g. mortgage, car loan, personal loan), it may focus on repaying debt(s) rather than saving. If debt levels are low / non-existent, households may feel they can save more.","Demographics / life stage – Younger households may save less to prioritise major expenses such as buying a home or raising children. Households near retirement may save more as they shift focus towards financial security and future planning.","Availability / reliability of social protection benefits – if households are confident that state pensions / social welfare benefits will provide for their needs, they may feel less need to save. However, if households are uncertain about the future sustainability of these supports, they may choose to save more as a precaution.","Security of savings – if households trust that their savings are safe in banks, they are more likely to save. However, if they fear banking failures / instability, they may withdraw funds and invest elsewhere or spend it. OR"]} },
+    { id: "r-1", kind: "anyN", verbatim: "A factor other than income — any two", marks: 6, contextNote: "Two factors, 3 marks each. Answer either (b) or (c).", openList: true, group: {"claimMax":2,"perOption":3,"options":["Interest rates / access to credit – higher interest rates encourage household savings as deposit returns increase, while lower rates reduce the incentive to save. When borrowing is more accessible, households may save less and rely more on credit for major purchases. However, if borrowing becomes harder to obtain, households may need to save more to fund future expenses.","Rate of inflation – if inflation is high or rising, households may choose to spend rather than save, as the value of their savings will decline over time. However, if inflation is low or stable, households may be more inclined to save as their savings will retain its purchasing power.","Employment security – if a household has a stable and long-term job (e.g. permanent contracts), it may feel comfortable spending more and saving less. However, workers in temporary contracts, self-employment, or more volatile industries may save more as a financial safety net in case of job loss.","Economic outlook / consumer confidence – if households feel more optimistic about the economy, they may save less and spend more. If uncertainty is high (e.g. due to a recession), households may increase their precautionary savings.","Government policies / taxation – tax incentives for saving (e.g. tax relief on pension contributions) may encourage higher household savings. If households regard the rate of DIRT (Deposit Interest Retention Tax) as high, they may save less.","Levels of household debt – if a household has high levels of debt (e.g. mortgage, car loan, personal loan), it may focus on repaying debt(s) rather than saving. If debt levels are low / non-existent, households may feel they can save more.","Demographics / life stage – Younger households may save less to prioritise major expenses such as buying a home or raising children. Households near retirement may save more as they shift focus towards financial security and future planning.","Availability / reliability of social protection benefits – if households are confident that state pensions / social welfare benefits will provide for their needs, they may feel less need to save. However, if households are uncertain about the future sustainability of these supports, they may choose to save more as a precaution.","Security of savings – if households trust that their savings are safe in banks, they are more likely to save. However, if they fear banking failures / instability, they may withdraw funds and invest elsewhere or spend it."]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -32984,8 +32983,8 @@ export const CARDS: SecCard[] = [
     questionText: "Determine whether each of the economic statements below is a positive statement or a normative statement. Indicate your choice below by ticking (✓) the relevant box. 1. All citizens in Ireland deserve free healthcare to ensure equal access to medical services. 2. If the Irish government were to raise the corporation tax rate by 3%, it would reduce foreign direct investment in the country by at least 25%.",
     tariffModel: {"kind":"fixed","notation":"2 @ 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "All citizens in Ireland deserve free healthcare to", marks: 3, contextNote: "Statement 1 is NORMATIVE: a value judgement (“deserve”), 3 marks.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "If the Irish government were to raise the", marks: 3, contextNote: "Statement 2 is POSITIVE: a prediction that can be tested against evidence, 3 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Normative Statement — All citizens in Ireland deserve free healthcare to ensure equal access to medical services.", marks: 3, contextNote: "Statement 1 is NORMATIVE: a value judgement (“deserve”), 3 marks." },
+    { id: "r-2", kind: "point", verbatim: "Positive Statement — If the Irish government were to raise the corporation tax rate by 3%, it would reduce foreign direct investment in the country by at least 25%.", marks: 3, contextNote: "Statement 2 is POSITIVE: a prediction that can be tested against evidence, 3 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -33188,9 +33187,9 @@ export const CARDS: SecCard[] = [
     questionText: "Using the answer box provided, write out in full what each of the numbered items (1 to 3) in the diagram above represent. Do not use abbreviations.",
     tariffModel: {"kind":"questionTotal","notation":"6","answer":null,"ofParts":null,"perPart":null}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Marginal cost", marks: null, contextNote: "Item 1, the green curve through E.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "Average revenue = Demand", marks: null, contextNote: "Item 2, the kinked yellow curve.", openList: true },
-    { id: "r-3", kind: "point", verbatim: "Marginal revenue", marks: null, contextNote: "Item 3, the red line with the vertical gap. The scheme gives one 6 for the three labels, with no published per-label split.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Marginal cost", marks: null, contextNote: "Item 1, the green curve through E." },
+    { id: "r-2", kind: "point", verbatim: "Average revenue = Demand", marks: null, contextNote: "Item 2, the kinked yellow curve." },
+    { id: "r-3", kind: "point", verbatim: "Marginal revenue", marks: null, contextNote: "Item 3, the red line with the vertical gap. The scheme gives one 6 for the three labels, with no published per-label split." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -35252,7 +35251,7 @@ export const CARDS: SecCard[] = [
     questionText: "Outline two reasons why streaming companies, like Spotify, may pursue objectives other than profit maximisation.",
     tariffModel: {"kind":"bestNofParts","notation":"2 @ 3","answer":2,"ofParts":7,"perPart":3}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "A reason for another objective — any two", marks: 6, contextNote: "Two reasons, 3 marks each. Answer either (b) or (c).", openList: true, group: {"claimMax":2,"perOption":3,"options":["To increase market share – streaming companies may prioritise increasing their user base by keeping subscription prices low or by offering free ad-supported services. By attracting many users, firms can strengthen their position in the market and reduce competition, even if this limits profits in the short run.","To build brand loyalty / user retention – firms may offer discounted student plans or free versions of their service to encourage long-term use. By keeping users on their platform, streaming companies aim to reduce consumers switching to rival services i.e. Apple. They accept reduced short-term profits in return for greater long-term stability.","To invest in innovation and service quality – streaming platforms may invest heavily in personalised recommendations, new features, or exclusive content. While this increases costs and reduces short-term profits, it can improve user experience and engagement. This helps the firm to remain competitive in the long run.","To ensure long-run survival and growth – streaming companies often operate in a highly competitive market with high fixed costs. So, they may accept low profits in the short run to remain in business / grow their operations / secure their long-term future.","To discourage the entry of new firms / barrier to entry / limit pricing – streaming companies may keep subscription prices low, even if profits are reduced. This is to make the market less attractive to potential new competitors. By doing so, firms aim to protect their position and future profits.","To prevent government intervention – a firm focused only on profit maximisation may take actions that could increase the risk of government intervention. To avoid this government intervention, the business may choose to balance profit maximisation with compliance and responsible business practices.","To uphold ethical and social responsibility – a steaming company may avoid extreme profit maximisation to uphold ethical business practices and maintain a positive public image. This may lead to steady long-term sales rather than short-term spikes in profits. OR"]} },
+    { id: "r-1", kind: "anyN", verbatim: "A reason for another objective — any two", marks: 6, contextNote: "Two reasons, 3 marks each. Answer either (b) or (c).", openList: true, group: {"claimMax":2,"perOption":3,"options":["To increase market share – streaming companies may prioritise increasing their user base by keeping subscription prices low or by offering free ad-supported services. By attracting many users, firms can strengthen their position in the market and reduce competition, even if this limits profits in the short run.","To build brand loyalty / user retention – firms may offer discounted student plans or free versions of their service to encourage long-term use. By keeping users on their platform, streaming companies aim to reduce consumers switching to rival services i.e. Apple. They accept reduced short-term profits in return for greater long-term stability.","To invest in innovation and service quality – streaming platforms may invest heavily in personalised recommendations, new features, or exclusive content. While this increases costs and reduces short-term profits, it can improve user experience and engagement. This helps the firm to remain competitive in the long run.","To ensure long-run survival and growth – streaming companies often operate in a highly competitive market with high fixed costs. So, they may accept low profits in the short run to remain in business / grow their operations / secure their long-term future.","To discourage the entry of new firms / barrier to entry / limit pricing – streaming companies may keep subscription prices low, even if profits are reduced. This is to make the market less attractive to potential new competitors. By doing so, firms aim to protect their position and future profits.","To prevent government intervention – a firm focused only on profit maximisation may take actions that could increase the risk of government intervention. To avoid this government intervention, the business may choose to balance profit maximisation with compliance and responsible business practices.","To uphold ethical and social responsibility – a steaming company may avoid extreme profit maximisation to uphold ethical business practices and maintain a positive public image. This may lead to steady long-term sales rather than short-term spikes in profits."]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -35332,7 +35331,7 @@ export const CARDS: SecCard[] = [
     questionText: "Do you agree or disagree with this proposal? Indicate your answer below by ticking (✓) the relevant box and justify your answer. Justify the choice: DISAGREE.",
     tariffModel: {"kind":"bestNofParts","notation":"1 @ 6","answer":1,"ofParts":8,"perPart":6}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "A reason not to subsidise public transport", marks: 6, contextNote: "One developed justification for the disagree position, 6 marks. The scheme credits both positions; these are its examples, not a closed list.", openList: true, group: {"claimMax":1,"perOption":6,"options":["Opportunity cost of government spending – subsidising public transport for All- Ireland finals would require public funds that could instead be used for essential services such as healthcare, housing, education etc. These areas may deliver greater long-term economic and social benefits. This means the subsidy may not represent the most efficient use of scarce government resources.","Regressive use of taxpayers’ money – attendance at All-Ireland finals involves high ticket prices and associated costs, which are more easily afforded by higher-income households. Subsidising public transport may therefore disproportionately benefit supporters who can already afford to attend, while being funded from general tax revenue paid by all citizens.","Unequal benefit for taxpayers – not all counties reach All-Ireland finals regularly, which means many taxpayers would never benefit from the subsidy. As it is funded through general taxation, some taxpayers would be paying for a policy that gives them little or no direct benefit.","Unnecessary subsidy / Deadweight loss – subsidising public transport may benefit many supporters who would have travelled to the match anyway, even without the subsidy. This means government spending does not significantly change behaviour and results in a deadweight loss, where public funds are spent without creating any additional economic benefit.","Capacity constraints and overcrowding – public transport services may struggle to meet the sharp increase in demand on match days. Without sufficient additional capacity, subsidies could lead to overcrowding / reduced service quality / inconvenience for regular commuters who rely on public transport for work or essential travel.","Limited impact on overall attendance decisions – travel costs may represent only a small proportion of the total cost of attending an All-Ireland final when ticket prices, accommodation and food are considered. As a result, subsidised transport may have little effect on actual attendances, which would reduce the effectiveness of the policy.","It sets a risky precedent – subsidising transport for major sporting events could create pressure for similar subsidies to be paid for concerts, festivals or other large events. This may make it difficult for the government to apply a consistent / economically sustainable public transport subsidy policy.","Lack of fairness across sports – taxpayers would fund transport subsidies for one sporting event, while supporters of other sports would not receive similar support. This may raise concerns about the fair use of public funds. 3 Answer either"]} },
+    { id: "r-1", kind: "anyN", verbatim: "A reason not to subsidise public transport", marks: 6, contextNote: "One developed justification for the disagree position, 6 marks. The scheme credits both positions; these are its examples, not a closed list.", openList: true, group: {"claimMax":1,"perOption":6,"options":["Opportunity cost of government spending – subsidising public transport for All- Ireland finals would require public funds that could instead be used for essential services such as healthcare, housing, education etc. These areas may deliver greater long-term economic and social benefits. This means the subsidy may not represent the most efficient use of scarce government resources.","Regressive use of taxpayers’ money – attendance at All-Ireland finals involves high ticket prices and associated costs, which are more easily afforded by higher-income households. Subsidising public transport may therefore disproportionately benefit supporters who can already afford to attend, while being funded from general tax revenue paid by all citizens.","Unequal benefit for taxpayers – not all counties reach All-Ireland finals regularly, which means many taxpayers would never benefit from the subsidy. As it is funded through general taxation, some taxpayers would be paying for a policy that gives them little or no direct benefit.","Unnecessary subsidy / Deadweight loss – subsidising public transport may benefit many supporters who would have travelled to the match anyway, even without the subsidy. This means government spending does not significantly change behaviour and results in a deadweight loss, where public funds are spent without creating any additional economic benefit.","Capacity constraints and overcrowding – public transport services may struggle to meet the sharp increase in demand on match days. Without sufficient additional capacity, subsidies could lead to overcrowding / reduced service quality / inconvenience for regular commuters who rely on public transport for work or essential travel.","Limited impact on overall attendance decisions – travel costs may represent only a small proportion of the total cost of attending an All-Ireland final when ticket prices, accommodation and food are considered. As a result, subsidised transport may have little effect on actual attendances, which would reduce the effectiveness of the policy.","It sets a risky precedent – subsidising transport for major sporting events could create pressure for similar subsidies to be paid for concerts, festivals or other large events. This may make it difficult for the government to apply a consistent / economically sustainable public transport subsidy policy.","Lack of fairness across sports – taxpayers would fund transport subsidies for one sporting event, while supporters of other sports would not receive similar support. This may raise concerns about the fair use of public funds."]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -36141,7 +36140,7 @@ export const CARDS: SecCard[] = [
     questionText: "Do you agree or disagree, that gym memberships should receive tax relief? Indicate your opinion below by ticking (✓) the relevant box and justify your choice. Justify the choice: AGREE.",
     tariffModel: {"kind":"bestNofParts","notation":"1 @ 6","answer":1,"ofParts":7,"perPart":6}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "A reason for tax relief on gym memberships", marks: 6, contextNote: "One developed justification for the agree position, 6 marks. The scheme credits both positions; these are its examples, not a closed list.", openList: true, group: {"claimMax":1,"perOption":6,"options":["Reduces pressure on the healthcare system / Reduces future government healthcare expenditure – the reduced cost of gym memberships would encourage greater participation in physical activity, which may reduce the incidence of lifestyle- related illnesses such as obesity and heart disease. This would ease demand for HSE services. / According to the World Health Organisation, physical inactivity costs Ireland approx. €1.5 billion annually, so increased participation in exercise may reduce future government healthcare spending.","Increases labour productivity – improved physical health of employees may reduce absenteeism and increase efficiency. This may increase output and efficiency across the Irish economy.","Supports the domestic sports and leisure industry / Encourages efficient use of spare capacity in gyms / improves access to gyms – reduced after-tax membership costs may increase demand for gyms and fitness services. This may increase employment and investment in Ireland’s fitness industry. // Gyms often have unused capacity at off-peak times. Reduced membership prices may increase the use of existing facilities without needing new government investment. This would make more efficient use of resources in the economy","Improves mental health outcomes – increased participation in exercise may reduce stress, anxiety and depression and reduce reliance on mental health services.","Encourages active ageing – tax relief may incentivise older age groups to remain physically active, which improves their mobility and independence and may reduce their need for care services and nursing home provision.","Supports national physical activity targets – the tax relief proposal would help the government meet its national physical activity targets, such as increasing participation levels under the National Sports Policy.","Corrects market failure caused by positive externalities – gym participation creates positive externalities as it benefits not only the gymgoer but also society through improved public health. As the social benefits are not reflected in the gym membership price, participation may be underprovided. Tax relief would act like a (Pigouvian) subsidy in that it reduces the cost of gym membership and encourages greater participation where positive externalities exist. OR"]} },
+    { id: "r-1", kind: "anyN", verbatim: "A reason for tax relief on gym memberships", marks: 6, contextNote: "One developed justification for the agree position, 6 marks. The scheme credits both positions; these are its examples, not a closed list.", openList: true, group: {"claimMax":1,"perOption":6,"options":["Reduces pressure on the healthcare system / Reduces future government healthcare expenditure – the reduced cost of gym memberships would encourage greater participation in physical activity, which may reduce the incidence of lifestyle- related illnesses such as obesity and heart disease. This would ease demand for HSE services. / According to the World Health Organisation, physical inactivity costs Ireland approx. €1.5 billion annually, so increased participation in exercise may reduce future government healthcare spending.","Increases labour productivity – improved physical health of employees may reduce absenteeism and increase efficiency. This may increase output and efficiency across the Irish economy.","Supports the domestic sports and leisure industry / Encourages efficient use of spare capacity in gyms / improves access to gyms – reduced after-tax membership costs may increase demand for gyms and fitness services. This may increase employment and investment in Ireland’s fitness industry. // Gyms often have unused capacity at off-peak times. Reduced membership prices may increase the use of existing facilities without needing new government investment. This would make more efficient use of resources in the economy","Improves mental health outcomes – increased participation in exercise may reduce stress, anxiety and depression and reduce reliance on mental health services.","Encourages active ageing – tax relief may incentivise older age groups to remain physically active, which improves their mobility and independence and may reduce their need for care services and nursing home provision.","Supports national physical activity targets – the tax relief proposal would help the government meet its national physical activity targets, such as increasing participation levels under the National Sports Policy.","Corrects market failure caused by positive externalities – gym participation creates positive externalities as it benefits not only the gymgoer but also society through improved public health. As the social benefits are not reflected in the gym membership price, participation may be underprovided. Tax relief would act like a (Pigouvian) subsidy in that it reduces the cost of gym membership and encourages greater participation where positive externalities exist."]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",

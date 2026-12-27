@@ -1,5 +1,6 @@
 /** @license SPDX-License-Identifier: Apache-2.0 */
 import React from 'react';
+import { Button } from '../approved-ui-runtime';
 import { UNPRINTED_ANSWER, type AccountingRubric, type SecRubricCard } from '../../types/markBank';
 import SourceMaterialReader from './SourceMaterialReader';
 import { ClaimRow } from './ClaimRows';
@@ -8,6 +9,11 @@ export const accountingScoreId = 'accounting:allocation' as const;
 export type AccountingScoreId = typeof accountingScoreId | `accounting:row:${string}`;
 /** A claimed row of a task's lifted scheme rows (cards/accounting/rows.json): 1 when claimed. */
 export const accountingRowScoreId = (rowId: string): AccountingScoreId => `accounting:row:${rowId}`;
+// Claims for both methods may be saved. Only the selected method contributes.
+export const accountingAlternativeId = accountingRowScoreId('alternative');
+function methodRows(rubric: AccountingRubric, scores: Partial<Record<string, number>>) {
+  return rubric.alternativeRows && scores[accountingAlternativeId] === 1 ? rubric.alternativeRows : rubric.rows;
+}
 /** Half marks occur in the published non-transfer convention. Clamp persisted
  * and entered scores as well as the controls; never reward invalid values. */
 export function accountingMark(maximum: number, value = 0): number {
@@ -17,7 +23,7 @@ export function accountingMark(maximum: number, value = 0): number {
 /** The task's marks: the claimed rows' marks, never above the task. A task without rows, or a session saved
  * before its rows existed (no row claimed, a stepper figure kept), keeps the stepper's figure. */
 export function accountingMarks(card: SecRubricCard & { rubric: AccountingRubric }, scores: Partial<Record<string, number>>): number {
-  const rows = card.rubric.rows ?? [];
+  const rows = methodRows(card.rubric, scores) ?? [];
   const claimed = rows.filter(row => (scores[accountingRowScoreId(row.id)] ?? 0) > 0);
   if (!claimed.length) return accountingMark(card.totalMarks, scores[accountingScoreId]);
   return Math.min(card.totalMarks, claimed.reduce((sum, row) => sum + row.marks, 0));
@@ -31,7 +37,8 @@ const AccountingAssessment: React.FC<{
   onClaim?: (id: AccountingScoreId, value: number) => void;
 }> = ({ card, score, onScore, scores = {}, onClaim }) => {
   const selected = accountingMark(card.totalMarks, score);
-  const rows = card.rubric.rows;
+  const rows = methodRows(card.rubric, scores);
+  const alternative = scores[accountingAlternativeId] === 1;
   if (card.rubric.unprintedAnswer) {
     // A task the deferred scheme sets out no solution for: the fixed line, then the SEC's note it rests on, and
     // nothing to claim. Even neutral border, no accent (as English's unprintedAnswer).
@@ -55,7 +62,16 @@ const AccountingAssessment: React.FC<{
         <p className="mb-scheme-sub">
           The scheme’s own lines with their marks, as printed; {claimed} of {card.totalMarks} marks claimed.
         </p>
-        <div role="list" aria-label="Scheme rows" className="mb-anyn-options">
+        {card.rubric.alternativeRows && (
+          <div role="group" aria-label="Calculation method"
+            style={{ display: 'flex', flexWrap: 'wrap', gap: 'var(--space-3)', marginBlock: 'var(--space-4)' }}>
+            <Button type="button" variant="outline" className="mb-mark-btn" aria-pressed={!alternative}
+              onClick={() => onClaim(accountingAlternativeId, 0)}>First method</Button>
+            <Button type="button" variant="outline" className="mb-mark-btn" aria-pressed={alternative}
+              onClick={() => onClaim(accountingAlternativeId, 1)}>Alternative</Button>
+          </div>
+        )}
+        <div role="list" aria-label="Scheme rows" className="mb-anyn-options mb-accounting-rows">
           {rows.map(row => {
             const on = (scores[accountingRowScoreId(row.id)] ?? 0) > 0;
             return (
@@ -65,6 +81,9 @@ const AccountingAssessment: React.FC<{
             );
           })}
         </div>
+        {card.rubric.result && (
+          <p className="mb-scheme-sub" style={{ whiteSpace: 'pre-line', marginTop: 16 }}>{card.rubric.result}</p>
+        )}
         <p className="mb-scheme-sub" style={{ marginTop: 16 }}>{card.rubric.allocationNote}</p>
         <SourceMaterialReader source={card.rubric.solution} subjectId={card.subjectId}
           year={card.year} paperFileid={card.paperFileid!} />

@@ -62,8 +62,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p007-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p007-i0.png",
-          "srcHash": "ca23d09509d6899116ac7698a313ecaa",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 1 Q1(a), typeset as the State Examinations Commission set it. It reads: Note: The model solutions for each question are not intended to be exhaustive – there may be other correct solutions. Any Examiner unsure of the validity of the approach adopted by a particular candidate to a particular question should contact his / her Advising Examiner. Section A 380/100 × 121 = €459∙8",
+          "srcHash": "bd5704d5da4d4f8a3286d952901cc552",
+          "alt": "2021 OL Paper 1 Q1(a). 380/100 × 121 = €459·8",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -111,8 +111,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p007-i1",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p007-i1.png",
-          "srcHash": "434db5ddc6797194dca59fe5ac1a35ce",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 1 Q1(b), typeset as the State Examinations Commission set it. It reads: 130∙2/21 × 121 = €750∙20",
+          "srcHash": "04a1af4db661dcf9f70b7c014c6a3882",
+          "alt": "2021 OL Paper 1 Q1(b). 130·2/21 × 121 = €750·20",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -153,8 +153,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p008-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p008-i0.png",
-          "srcHash": "0323836ba0e61565ef35f09a04f569c6",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 1 Q1, typeset as the State Examinations Commission set it. It reads: 336/2 × 100 = €16 800 16800/30 = €560 for one computer",
+          "srcHash": "89b31d0730c452c8396c9b1ba8292d1f",
+          "alt": "2021 OL Paper 1 Q1(c). 290·4/121 × 21 = €50·40",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -195,8 +195,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p008-i1",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p008-i1.png",
-          "srcHash": "8ee56ec3a65a09fd6c5dfa3a4a76cf07",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 1 Q1(c), typeset as the State Examinations Commission set it. It reads: 290∙4/121 × 21 = €50∙40",
+          "srcHash": "cae5ff82e45a934a7f310c506483710d",
+          "alt": "2021 OL Paper 1 Q1(d). 336/2 × 100 = €16 800. 16800/30 = €560 for one computer",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -238,8 +238,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p009-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p009-i0.png",
-          "srcHash": "7821d827ed6a508aa8997cbbd455c377",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 1 Q2, typeset as the State Examinations Commission set it. It reads: (−3 + 4i)(4 − 3i)/(4 + 3i)(4 − 3i) = (0 + 25i)/25 = 0 + 25/25 i or 0 + i or 25/25 i or i",
+          "srcHash": "81c4d36aeb0a682dc23ae645a5921328",
+          "alt": "2021 OL Paper 1 Q2(a). z₁ + z₂ = 1 + 7i (diagram below). Re, Im. z₁ (−3, 4), z₂ (4, 3), z₁ + z₂ (1, 7).",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -281,8 +281,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p009-i1",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p009-i1.png",
-          "srcHash": "3bb6d5e15184781a599319044c3c3c17",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 1 Q2(a), typeset as the State Examinations Commission set it. It reads: z₁ + z₂ = 1 + 7i (diagram below)",
+          "srcHash": "a14a00ce44074df5567cf09d305ee29c",
+          "alt": "2021 OL Paper 1 Q2(b). [(−3 + 4i)(4 − 3i)]/[(4 + 3i)(4 − 3i)] = (0 + 25i)/25 = 0 + (25/25)i or 0 + i or (25/25)i or i",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -541,8 +541,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p012-i1",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p012-i1.png",
-          "srcHash": "346af2fde87ceb84b1831b40e0502cdb",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 1 Q4(b), typeset as the State Examinations Commission set it. It reads: y = 2x−7 x² + 4x²−28x + 49 −49 = 0 5x²−28x = 0 x(5x−28) = 0 x = 0 or x = 28/5 y = −7 or y = 21/5",
+          "srcHash": "7e691d1df4bfc3260918731487f72a25",
+          "alt": "2021 OL Paper 1 Q4(b). y = 2x − 7. x² + 4x² − 28x + 49 − 49 = 0. 5x² − 28x = 0. x(5x − 28) = 0. x = 0 or x = 28/5. y = −7 or y = 21/5",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -812,8 +812,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p016-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p016-i0.png",
-          "srcHash": "7916943043934fdf907044531f988371",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 1 Q6, typeset as the State Examinations Commission set it. It reads: a = 4, d = 5 S₅₀ = 50/2 [2(4) + (50 − 1)5] = 6325",
+          "srcHash": "ff557459e25b6c9efe1a732e590c6936",
+          "alt": "2021 OL Paper 1 Q6(a)(iii). −5 + 3(n − 1) = 247. 3n = 255. n = 85",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -854,8 +854,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p016-i1",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p016-i1.png",
-          "srcHash": "176557e6ff68506410fbb793fb6cfbd8",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 1 Q6(a)(iii), typeset as the State Examinations Commission set it. It reads: −5 + 3(n−1) = 247 3n = 255 n = 85",
+          "srcHash": "c1482661e4505bed0e9178637477d74d",
+          "alt": "2021 OL Paper 1 Q6(b). a = 4, d = 5. S₅₀ = 50/2 [2(4) + (50 − 1)5] = 6325",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -897,8 +897,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p017-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p017-i0.png",
-          "srcHash": "348db622971f652cb7d30416efd71a3b",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 1 Q7, typeset as the State Examinations Commission set it. It reads: 0·5% of 12012 = 60∙06 2% of 8472 = 169·44 54800 – (12012 + 8472) = 34316 4∙5% of 34316 = 1544∙22 Total = €1773∙72",
+          "srcHash": "1fa11db083dac4d167c86f9b75a2de92",
+          "alt": "2021 OL Paper 1 Q7(a). €12 012 + €8472 + €49 560 = €70,044",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -940,8 +940,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p017-i1",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p017-i1.png",
-          "srcHash": "4d2a6740fba3acb288071de79bf13d26",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 1 Q7(a), typeset as the State Examinations Commission set it. It reads: Section B €12 012 + €8472 + €49 560 = €70,044",
+          "srcHash": "278f3dfd1eaa503ba37e77c2217ffc84",
+          "alt": "2021 OL Paper 1 Q7(b). 0·5% of 12012 = 60·06. 2% of 8472 = 169·44. 4·5% of 49560 = 2230·20. Total = €2459·70",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -983,8 +983,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p017-i2",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p017-i2.png",
-          "srcHash": "2a99e6d32ae235912df81c2217390a59",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 1 Q7(b), typeset as the State Examinations Commission set it. It reads: 0·5% of 12012 = 60∙06 2% of 8472 = 169·44 4∙5% of 49560 = 2230∙20 Total = €2459∙70",
+          "srcHash": "94781b5a05d66f6a2b23843989abee90",
+          "alt": "2021 OL Paper 1 Q7(c). 0·5% of 12012 = 60·06. 2% of 8472 = 169·44. 54800 − (12012 + 8472) = 34316. 4·5% of 34316 = 1544·22. Total = €1773·72",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -1032,8 +1032,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p018-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p018-i0.png",
-          "srcHash": "da6b0d9830846925a4c3e155fd16e1b3",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 1 Q7, typeset as the State Examinations Commission set it. It reads: Top rate USC = 3496∙18 −(2459∙70) = 1036∙48 83000 −70044 = 12956 1036∙48/12956 × 100 = 8%",
+          "srcHash": "6eb5f65bf11a207ebec3d265ad8d5f3c",
+          "alt": "2021 OL Paper 1 Q7(d). 1602·72 − [60·06 + 169·44] = 1373·22. 1373·22/4·5 × 100 = 30516. 30516 + 12012 + 8472 = €51,000",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -1075,8 +1075,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p018-i1",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p018-i1.png",
-          "srcHash": "9f5b14d29b1aef02bdb21e81318ff2e7",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 1 Q7(d), typeset as the State Examinations Commission set it. It reads: 1602∙72 −[60∙06 + 169∙44] = 1373∙22 1373∙22/4∙5 × 100 = 30516 30516 + 12012 + 8472 = €51,000",
+          "srcHash": "6ca03e4f7f40d93f523dbc4eaeb68c8d",
+          "alt": "2021 OL Paper 1 Q7(e). Top rate USC = 3496·18 − (2459·70) = 1036·48. 83000 − 70044 = 12956. 1036·48/12956 × 100 = 8%",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -1118,8 +1118,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p019-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p019-i0.png",
-          "srcHash": "22b699c21ee0a458db0878de9da18426",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 1 Q8, typeset as the State Examinations Commission set it. It reads: Width is (10 −2x) therefore if x is 6 (greater than 5), then 2x is greater than 10 resulting in a negative width",
+          "srcHash": "646777dc323b7f4aa50503e881371eb4",
+          "alt": "2021 OL Paper 1 Q8(a). l = (10 − 2x), b = (10 − 2x), h = x",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -1161,8 +1161,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p019-i1",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p019-i1.png",
-          "srcHash": "44a14463ddeb12b5e7ddc25c23e5a8a6",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 1 Q8(a), typeset as the State Examinations Commission set it. It reads: l = (10 −2x), b = (10 −2x), h = x",
+          "srcHash": "daaea2b76c70f6854eae05d04ad928ff",
+          "alt": "2021 OL Paper 1 Q8(b). V = (10 − 2x)(10 − 2x)x. V = x(100 − 40x + 4x²). V = 100x − 40x² + 4x³",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -1204,8 +1204,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p019-i2",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p019-i2.png",
-          "srcHash": "8dd5181019fa756f3cd179daae95b845",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 1 Q8(b), typeset as the State Examinations Commission set it. It reads: V = (10 −2x)(10 −2x)x V = x(100 −40x + 4x²) V = 100x−40x² + 4x³ Width is (10 −2x) therefore if x is 6",
+          "srcHash": "6443a87d060e4f1a11e6e82b54bc0c98",
+          "alt": "2021 OL Paper 1 Q8(c). Width is (10 − 2x) therefore if x is 6 (greater than 5), then 2x is greater than 10 resulting in a negative width",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -1247,8 +1247,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p020-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p020-i0.png",
-          "srcHash": "fa2ffb91f2f39911b1bbf6c7e710c5d8",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 1 Q8(d), typeset as the State Examinations Commission set it. It reads: + 0·5 1·5 V(x) 40·5 73∙5 (m³)",
+          "srcHash": "a9574ceb1ca1aafbacedc426967dba2d",
+          "alt": "2021 OL Paper 1 Q8(d), (e). x (m): 0, 0·5, 1, 1·5, 2, 2·5, 3, 3·5, 4, 4·5, 5. V(x) (m³): 0, 40·5, 64, 73·5, 72, 62·5, 48, 31·5, 16, 4·5, 0. Graph of V(x) against x through the plotted points.",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -1290,8 +1290,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p021-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p021-i0.png",
-          "srcHash": "3aebcc462a164819cb8ee5d87fc123c3",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 1 Q8(f)(i), typeset as the State Examinations Commission set it. It reads: + x = 0∙35 and x = 3∙55 + (iii) 54",
+          "srcHash": "29edd95e61031b21e58e73d9f0ba6b8b",
+          "alt": "2021 OL Paper 1 Q8(f)(i), (ii), (iii). (i) 74. (ii) x = 0·35 and x = 3·55. (iii) 54. Graph of V(x) against x with horizontal lines at 74, 54 and 30.",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -1333,8 +1333,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p022-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p022-i0.png",
-          "srcHash": "cf7b268bca2a152835a07ef7bb7f610f",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 1 Q9(a), typeset as the State Examinations Commission set it. It reads: (iii) S₂₀ = 20/2 [2(1) + (20 − 1)1] = 210",
+          "srcHash": "37fbd663f08098547e50b83d5cd974e3",
+          "alt": "2021 OL Paper 1 Q9(a)(i). 4th Pattern. Four dots above four rows of four crosses.",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -1376,8 +1376,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p022-i1",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p022-i1.png",
-          "srcHash": "219bb7b5e9e1d5de7867fb651d177f1f",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 1 Q9(a)(i), typeset as the State Examinations Commission set it. It reads: × × × × × × × × × × × × × × × × 4th Pattern",
+          "srcHash": "69e52a51e485b731b52482335a97bf29",
+          "alt": "2021 OL Paper 1 Q9(a)(ii). Tₙ = 1 + (n − 1)1. Tₙ = n",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -1419,8 +1419,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p022-i2",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p022-i2.png",
-          "srcHash": "3b4d2a4850703de86eb7eebdf03bc3a1",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 1 Q9(a)(ii), typeset as the State Examinations Commission set it. It reads: Tₙ = 1 + (n−1)1 Tₙ = n",
+          "srcHash": "a903b82053ad6be6bed0ced48a630029",
+          "alt": "2021 OL Paper 1 Q9(a)(iii). S₂₀ = 20/2 [2(1) + (20 − 1)1] = 210",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -1462,8 +1462,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p023-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p023-i0.png",
-          "srcHash": "23561b2ef62d1b89a31a8703f74c86a4",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 1 Q9(a), typeset as the State Examinations Commission set it. It reads: ",
+          "srcHash": "0e8d4424be2b806422a3849a4c301a3a",
+          "alt": "2021 OL Paper 1 Q9(a)(iv). Pattern 1, 2, 3, 4, 5, 6. Number 1, 4, 9, 16, 25, 36. No of crosses = n²",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -1505,8 +1505,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p023-i1",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p023-i1.png",
-          "srcHash": "d1100fe38234b64501c0bba940f88365",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 1 Q9(a)(iv), typeset as the State Examinations Commission set it. It reads: Pattern Number No of crosses = n²",
+          "srcHash": "cc7e9870bcd77a9b6793b527cbf33fd2",
+          "alt": "2021 OL Paper 1 Q9(a)(v). Worked solution. 144",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -1591,8 +1591,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p024-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p024-i0.png",
-          "srcHash": "e73fddcd76646058e14f45d5b99b18c8",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 1 Q9(b)(i), typeset as the State Examinations Commission set it. It reads: (i) T₁ = 1²/2 + b + c or 1/2 + b + c T₂ = 2²/2 + 2b + c or 2 + 2b + c",
+          "srcHash": "359c2d0e212fadae352858b00307fe47",
+          "alt": "2021 OL Paper 1 Q9(b)(i). T₁ = 1²/2 + b + c or 1/2 + b + c. T₂ = 2²/2 + 2b + c or 2 + 2b + c",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -1961,8 +1961,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p032-i1",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p032-i1.png",
-          "srcHash": "8b0ade6678d41da08edbf4494a1ef225",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 2 Q1(b)(ii), typeset as the State Examinations Commission set it. It reads: 8/16 or 1/2 1/4 + 1/4 = 1/2",
+          "srcHash": "7a06007068e94ef880497c134e05fe5d",
+          "alt": "2021 OL Paper 2 Q1(b)(ii). 8/16 or 1/2 or 1/4 + 1/4 = 1/2",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -2004,8 +2004,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p033-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p033-i0.png",
-          "srcHash": "58eccc92e4d855008c69cec9d0fe1aad",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 2 Q1(c), typeset as the State Examinations Commission set it. It reads: (ii) 7/16 4/16 + 4/16 − 1/16 = 7/16",
+          "srcHash": "cb9d838ecae06d500328d781f35f383d",
+          "alt": "2021 OL Paper 2 Q1(c)(i). 1/16 or 1/4 × 1/4 = 1/16",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -2047,8 +2047,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p033-i1",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p033-i1.png",
-          "srcHash": "4d863d6e9d5ace50dbc99c5e1c911190",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 2 Q1(c)(i), typeset as the State Examinations Commission set it. It reads: (i) 1/16 1/4 × 1/4 = 1/16",
+          "srcHash": "c434e0ea29e0e339cd45414c9a0e3a69",
+          "alt": "2021 OL Paper 2 Q1(c)(ii). 7/16 or 4/16 + 4/16 − 1/16 = 7/16",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -2226,8 +2226,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p035-i1",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p035-i1.png",
-          "srcHash": "5b583afb50e68b4a95396ffdf6921240",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 2 Q3(a), typeset as the State Examinations Commission set it. It reads: slope = (−2 − 2)/(0 − (−1)) = −4 y−2 = −4[x−(−1)] y = −4x−4 + 2 y = −4x−2 A: 2 = −m + c",
+          "srcHash": "8d2d1cbf5eb02672b1d2f5432df4148c",
+          "alt": "2021 OL Paper 2 Q3(a). slope = (−2 − 2)/(0 − (−1)) = −4. y − 2 = −4[x − (−1)]. y = −4x − 4 + 2. y = −4x − 2 or A: 2 = −m + c. B: −2 = m(0) + c ⇒ c = −2. From A: 2 = −m − 2 ⇒ m = −4 → y = −4x − 2",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -2329,8 +2329,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p036-i1",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p036-i1.png",
-          "srcHash": "b4d398521652d0e340d4075509e5cfaf",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 2 Q3(b)(ii), typeset as the State Examinations Commission set it. It reads: l: 3x−4y = 5 (ii) h: (−8x + 4y = −40)/(−5x = −35) x = 7 ⟹−8(7) + 4y = −40 4y = 56 −40 4y = 16 y = 4 l∩k = (7, 4) Graphical Method Line h: (5, 0), (6, 2) or (3, −4)",
+          "srcHash": "e4fce07257b0bf4f425cfcb21ae46e9f",
+          "alt": "2021 OL Paper 2 Q3(b)(ii). l: 3x − 4y = 5. h: −8x + 4y = −40. −5x = −35. x = 7 ⇒ −8(7) + 4y = −40. 4y = 56 − 40. 4y = 16. y = 4. l ∩ k = (7, 4) or Graphical Method. Line h: (5, 0), (6, 2) or (3, −4). Intersection at (7, 4), P(6, −3).",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -2372,8 +2372,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p037-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p037-i0.png",
-          "srcHash": "8ab0514b58fc5c1c3aea09bf68a33b5d",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 2 Q4(a), typeset as the State Examinations Commission set it. It reads: (ii) [ ,/2 ]/2 (2, −1) Graphical Solution:",
+          "srcHash": "3df2dae5edc3814e3459c947b6ef3b8b",
+          "alt": "2021 OL Paper 2 Q4(a)(i). A(6, 2) and B(−2, −4)",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -2415,8 +2415,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p037-i1",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p037-i1.png",
-          "srcHash": "750c65da59dc3653f9233551a0661f05",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 2 Q4(a)(i), typeset as the State Examinations Commission set it. It reads: A(6, 2) and B(−2, −4)",
+          "srcHash": "bbc9a3487453505da21ed0b770824973",
+          "alt": "2021 OL Paper 2 Q4(a)(ii). [(6 + (−2))/2, (2 + (−4))/2]. (2, −1). Graphical Solution. A (6, 2), B (−2, −4), C (2, −1).",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -2458,8 +2458,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p038-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p038-i0.png",
-          "srcHash": "c616d72af461efcdebbc9a112e8040d7",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 2 Q4(a)(iii), typeset as the State Examinations Commission set it. It reads: ",
+          "srcHash": "4327a0e8eba8702ad39684fb0e0e8063",
+          "alt": "2021 OL Paper 2 Q4(a)(iii). Circle through P(2, 4), A at (6, 2) and B at (−2, −4).",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -2544,8 +2544,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p039-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p039-i0.png",
-          "srcHash": "0b8e134f61e74b67b644cbd462fc897d",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 2 Q4(b), typeset as the State Examinations Commission set it. It reads: (x−2)² + (y + 1)² = 25 (2 −2)² + (k + 1)² = 25 k² + 2k + 1 = 25. k² + 2k−24 = 0 (k + 6)(k−4) = 0 k = −6 or k = 4 k = 4 (first quadrant) [P(2, 4) plotted on diagram above] Graphical Solution:",
+          "srcHash": "a5bba652682c01320e61344d3eac5a19",
+          "alt": "2021 OL Paper 2 Q4(b). (x − 2)² + (y + 1)² = 25. (2 − 2)² + (k + 1)² = 25. k² + 2k + 1 = 25. k² + 2k − 24 = 0. (k + 6)(k − 4) = 0. k = −6 or k = 4. k = 4 (first quadrant) [P(2, 4) plotted on diagram above] Graphical Solution: Circle with C(2, −1), P(2, 4), A(6, 2) and B(−2, −4).",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -2586,8 +2586,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p040-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p040-i0.png",
-          "srcHash": "d5d7ac9636d2b808723a7aaa7e3163dd",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 2 Q5(a), typeset as the State Examinations Commission set it. It reads: Mean: (178∙7 + 147∙9)/2 = 163∙3 147∙9 + (178∙7 )/2 = 163∙3 Std. Dev.: 4𝜎= 178∙7 −147∙9 ⇒ 𝜎= 7∙7 2𝜎= 178∙7 −163∙3 ⇒ 𝜎= 7∙7",
+          "srcHash": "05853196bccca786451030a22b291af9",
+          "alt": "2021 OL Paper 2 Q5(a). Mean: (178·7 + 147·9)/2 = 163·3 or 147·9 + ((178·7 − 147·9)/2) = 163·3. Std. Dev.: 4σ = 178·7 − 147·9 ⇒ σ = 7·7 or 2σ = 178·7 − 163·3 ⇒ σ = 7·7",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -2629,8 +2629,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p040-i1",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p040-i1.png",
-          "srcHash": "707906b502ec262ffb874a4248682d35",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 2 Q5(b)(i), typeset as the State Examinations Commission set it. It reads: (Scatter Plot below) Height vs Arm Span Arm Span (cm) 150 155 Height (cm)",
+          "srcHash": "185b3b935c8f6c7a1331c4d2370c37a9",
+          "alt": "2021 OL Paper 2 Q5(b)(i). (Scatter Plot below) Height vs Arm Span. Height (cm) horizontal, Arm Span (cm) vertical. Filled points and open circles rise from lower left to upper right.",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -2672,8 +2672,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p040-i2",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p040-i2.png",
-          "srcHash": "0ed61ace5c05b9aaf30d5d9746388073",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 2 Q5(b)(ii), typeset as the State Examinations Commission set it. It reads: 0∙2 ✓ 0∙9 −0∙6",
+          "srcHash": "1425dcc6f33f0adee96edea4e95555f0",
+          "alt": "2021 OL Paper 2 Q5(b)(ii). 0·2, 0·9 ✓, −0·6",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -2758,8 +2758,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p042-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p042-i0.png",
-          "srcHash": "caa569a2416c12f0320a64285488cb59",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 2 Q6, typeset as the State Examinations Commission set it. It reads: Area DEF = 18∙75/2∙5² = 3 cm²",
+          "srcHash": "5581a963d88a99dfd50e66d427be97ad",
+          "alt": "2021 OL Paper 2 Q6(b)(ii). Area DEF = 18·75/(2·5)² = 3 cm²",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -2808,8 +2808,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p041-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p041-i0.png",
-          "srcHash": "2255892407595aae04c5819cc23691bc",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 2 Q6(a)(i), typeset as the State Examinations Commission set it. It reads: (a)(i) (a)(ii)",
+          "srcHash": "cc81aa1b836a4289035c6ffac10cfcfb",
+          "alt": "2021 OL Paper 2 Q6(a)(i). Triangle ABC with two pairs of intersecting arcs and the perpendicular bisector of AC through their intersections.",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -2852,8 +2852,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p041-i1",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p041-i1.png",
-          "srcHash": "8a9867943d5ac47fbd369d54a6a8fd33",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 2 Q6(a)(ii), typeset as the State Examinations Commission set it. It reads: (a)(ii)",
+          "srcHash": "1692a132593aea911fa3eebc84b273a3",
+          "alt": "2021 OL Paper 2 Q6(a)(ii). Triangle ABC inscribed in a circle. The perpendicular bisectors of AC and AB meet at its marked centre. Construction arcs are shown on both lines.",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -2938,8 +2938,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p043-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p043-i0.png",
-          "srcHash": "5b6ae44a68d033f9dd62cbe1d32460ef",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 2 Q7(a)(i), typeset as the State Examinations Commission set it. It reads: Section B",
+          "srcHash": "d53ed2521b1f3afd7abdba698b9f3305",
+          "alt": "2021 OL Paper 2 Q7(a)(i). Histogram. Age Group, % of subscribers. The printed paper gives 15–25, 24%. 25–35, 27%. 35–45, 25%. 45–55, 16%. 55–65, 8%. The bar for 45–55 reaches 18% in the printed scheme.",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -2981,8 +2981,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p043-i1",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p043-i1.png",
-          "srcHash": "7331895cc375a0db0cd6a39fe1dc9360",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 2 Q7(a)(ii), typeset as the State Examinations Commission set it. It reads: (ii) (27 + 25 + 16)/100 = 68% 68% × 1000 = 680 people 270 + 250 + 160 = 680",
+          "srcHash": "82a6b57c16498c7e9c46c7e6d1c254a7",
+          "alt": "2021 OL Paper 2 Q7(a)(ii). (27 + 25 + 16)/100 = 68%. 68% × 1000 = 680 people or 270 + 250 + 160 = 680",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -3255,8 +3255,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p047-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p047-i0.png",
-          "srcHash": "dc9e48a2b30a6adea3f5d11df9c27fac",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 2 Q8(a)(i), typeset as the State Examinations Commission set it. It reads: (i) A = 10/2 (10 + 0 + 2[200]) = 5(410) = 2050 m² A = 10/2 (0 + 0 + 2[110] + 10/2 (10 + 0 + 2[90])) = 1100 + 950 = 2050 m²",
+          "srcHash": "d12729b9f439ecd0d17f644060f150b7",
+          "alt": "2021 OL Paper 2 Q8(a)(i). A = 10/2 (10 + 0 + 2[200]) = 5(410) = 2050 m² or A = 10/2 (0 + 0 + 2[110] + 10/2 (10 + 0 + 2[90])) = 1100 + 950 = 2050 m²",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -3340,8 +3340,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p048-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p048-i0.png",
-          "srcHash": "b164827ea5eba6df19a99cd903e37b6e",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 2 Q8(b)(i), typeset as the State Examinations Commission set it. It reads: (i) V = 2/3 𝜋(21³) = 6174𝜋 (cm³)",
+          "srcHash": "aa94dd41709340d60e45de1acc8cd30a",
+          "alt": "2021 OL Paper 2 Q8(b)(i). V = 2/3 π(21³) = 6174π (cm³)",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -3382,8 +3382,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p049-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p049-i0.png",
-          "srcHash": "aa0018a0545c9cee1e1624841bcf15b7",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 2 Q8(b)(ii), typeset as the State Examinations Commission set it. It reads: (ii) V = 1/3 𝜋r²h 1/3 𝜋r²h = 6174𝜋 h = 6174/1 r² h = 1/3 r² h = 6174/1 (21)² h = 1/3 (21)² = 42 Total Height = 42 + 21 = 63 cm",
+          "srcHash": "94b7a03207cd027eec634fbf876b5d8b",
+          "alt": "2021 OL Paper 2 Q8(b)(ii). V = 1/3 πr²h. 1/3 πr²h = 6174π. h = 6174/((1/3)r²) or h = 6174/((1/3)(21)²) = 42. Total Height = 42 + 21 = 63 cm",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -3485,8 +3485,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p050-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p050-i0.png",
-          "srcHash": "c9b2395db9b9d31ce42611fba2840bf8",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 2 Q9(a), typeset as the State Examinations Commission set it. It reads: ",
+          "srcHash": "d23a9e6194f6ee7a44e0a6b0c8770f42",
+          "alt": "2021 OL Paper 2 Q9(a)(i). 250 × 10 = 2500 = 2500/1000 = 2·5",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -3532,8 +3532,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p050-i1",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p050-i1.png",
-          "srcHash": "752eaba7c36b71427a2305a808eaee60",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 2 Q9(a)(i), typeset as the State Examinations Commission set it. It reads: 250 × 10 = 2500 = 2500/1000 = 2·5",
+          "srcHash": "832b2983258c8d742728b384f994654d",
+          "alt": "2021 OL Paper 2 Q9(a)(ii). Diagram. S, L, E on a horizontal line marked in steps of 1 unit, five each side of L. Ray from L at 14° above LE.",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -3638,8 +3638,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p052-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p052-i0.png",
-          "srcHash": "f269a94a7a0e1044d849460ad31e8721",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 2 Q9(b), typeset as the State Examinations Commission set it. It reads: (ii) C = 2𝜋(10) (/360) C = 12∙217 Total Distance = 10 + 10 + 12∙21 = 32∙217 = 32∙22",
+          "srcHash": "682aca1a3399be7528199aa1d4ac662d",
+          "alt": "2021 OL Paper 2 Q9(b)(i). x/sin 47 = 260/sin 36. x = 260(sin 47)/sin 36. x = 323·5058411. x = 323·506. x = 324",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -3680,8 +3680,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p052-i1",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p052-i1.png",
-          "srcHash": "015afb693a979e06e5e628e410cfaec1",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 2 Q9(b)(i), typeset as the State Examinations Commission set it. It reads: (i) x/(sin 47) = 260/(sin 36) x = (260(sin 47))/(sin 36) x = 323∙5058411 x = 323∙506 x = 324",
+          "srcHash": "1de705d62116baf6827e8f5598a2fbdf",
+          "alt": "2021 OL Paper 2 Q9(b)(ii). C = 2π(10)(70/360). C = 12·217. Total Distance = 10 + 10 + 12·21 = 32·217 = 32·22",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -3723,8 +3723,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p053-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p053-i0.png",
-          "srcHash": "307cc6c4fd97232290ec2bba3ef52922",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 2 Q10(a)(i), typeset as the State Examinations Commission set it. It reads: ",
+          "srcHash": "502289b507d05727bce044faf487baa9",
+          "alt": "2021 OL Paper 2 Q10(a)(i). Graph with C(−3, 2) on line l, A at (3, −5), B at (6, 4) and a point at (−2, −5).",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -3766,8 +3766,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p053-i1",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p053-i1.png",
-          "srcHash": "e7cd9069443f06d4ceeacc3e2678cfda",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 2 Q10(a)(ii), typeset as the State Examinations Commission set it. It reads: F(–6, 4) y−(−5) = −1(x−3) x + y = −2 y−4 = 0(x−6) y = 4 ⇒x + 4 = −2 x = −6 F = (−6, 4)",
+          "srcHash": "23ef8de3dffb22cea5ae74a4edf6ac84",
+          "alt": "2021 OL Paper 2 Q10(a)(ii). F(−6, 4). Graph with lines FA and FB meeting at F, A(3, −5), B(6, 4), C(−3, 2), T(−2, −5) or y − (−5) = −1(x − 3). x + y = −2. y − 4 = 0(x − 6). y = 4 ⇒ x + 4 = −2. x = −6. F = (−6, 4)",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -3809,8 +3809,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p054-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p054-i0.png",
-          "srcHash": "fc6335246e82a143c18363b2b906214c",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 2 Q10(b)(i), typeset as the State Examinations Commission set it. It reads: d = √81 + 4 = √85 = 9(∈ℕ) ⟹d⁴ = 6561 Note: Accept d = √85, d⁴ = 7225 for Full Credit",
+          "srcHash": "ffa9c4df8154fd213edde5dbc4e71df8",
+          "alt": "2021 OL Paper 2 Q10(b)(i). d = √(81 + 4) = √85 = 9(∈ ℕ) ⇒ d⁴ = 6561. Note: Accept d = √85, d⁴ = 7225 for Full Credit",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -3852,8 +3852,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p054-i1",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p054-i1.png",
-          "srcHash": "3caa3d6e772e705e51059e3ad5c95c07",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 2 Q10(b)(ii), typeset as the State Examinations Commission set it. It reads: |PB| = √16 + (m−4)² = √41 16 + m²−8m + 16 = 41 m²−8m−9 = 0 (m + 1)(m−9) = 0 ⇒m = −1 (m = 9 not valid) P(2, −1) (plot on map)",
+          "srcHash": "c2a7e06e6df885d78f9bfe11ff81f14e",
+          "alt": "2021 OL Paper 2 Q10(b)(ii). |PB| = √(16 + (m − 4)²) = √41. 16 + m² − 8m + 16 = 41. m² − 8m − 9 = 0. (m + 1)(m − 9) = 0 ⇒ m = −1 (m = 9 not valid). P(2, −1) (plot on map)",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -3895,8 +3895,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p055-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p055-i0.png",
-          "srcHash": "f2d0897ac426ad4c55522621bd4e6819",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 2 Q10(c)(i), typeset as the State Examinations Commission set it. It reads: k: x−y−3 = 0 T∈k⟹ (−2) −(−5) −3 = 0 −2 + 5 −3 = 0 [5 −5 = 0] [0 = 0 True]",
+          "srcHash": "42047eb6df8909d6ec694c1e4c32afa5",
+          "alt": "2021 OL Paper 2 Q10(c)(i). k: x − y − 3 = 0. T ∈ k ⇒ (−2) − (−5) − 3 = 0. −2 + 5 − 3 = 0. [5 − 5 = 0] [0 = 0 True]",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -3938,8 +3938,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2021-OL-paper-p055-i1",
           "src": "/exam-figures/maths/markbank/maths-2021-OL-paper-p055-i1.png",
-          "srcHash": "0d67a603d3eeceb60278dcf4fdcf7727",
-          "alt": "The marking scheme's printed worked solution for 2021 OL Paper 2 Q10(c)(ii), typeset as the State Examinations Commission set it. It reads: Example: k: x−y−3 = 0 Let x = 1 ⟹1 −y−3 = 0 y = −2 (1, −2) ∈k",
+          "srcHash": "a97d9bd9cc852327c7e7ac23ae98937f",
+          "alt": "2021 OL Paper 2 Q10(c)(ii). Example: k: x − y − 3 = 0. Let x = 1 ⇒ 1 − y − 3 = 0. y = −2. (1, −2) ∈ k. Line k through T(−2, −5), (1, −2) and P(2, −1).",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -4200,8 +4200,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2022-OL-paper-p009-i1",
           "src": "/exam-figures/maths/markbank/maths-2022-OL-paper-p009-i1.png",
-          "srcHash": "8c13d939c4706c7457f0f1bf95f92538",
-          "alt": "The marking scheme's printed worked solution for 2022 OL Paper 1 Q2(b), typeset as the State Examinations Commission set it. It reads: (b) 320/36 = 3¹⁴",
+          "srcHash": "b49800ba65992b876aaa57b938dd2e33",
+          "alt": "2022 OL Paper 1 Q2(b). Worked solution. 3²⁰/3⁶ = 3¹⁴",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -4553,8 +4553,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2022-OL-paper-p012-i3",
           "src": "/exam-figures/maths/markbank/maths-2022-OL-paper-p012-i3.png",
-          "srcHash": "fdadc92849fdb784287902ad7f7eb1aa",
-          "alt": "The marking scheme's printed worked solution for 2022 OL Paper 1 Q4(b)(i), typeset as the State Examinations Commission set it. It reads: Accept any value of x > 5 Graph below [accept any reasonable tangent that contains (4, 2)] u′(4) = 2/4 or 1/2 , approximately [or value consistent with candidate’s graph of tangent]",
+          "srcHash": "246ae6c10c767379d4c1d5b9a572529c",
+          "alt": "2022 OL Paper 1 Q4(b)(i), (ii). (i) Accept any value of x > 5. (ii) Graph below [accept any reasonable tangent that contains (4, 2)] u′(4) = 2/4 or 1/2, approximately [or value consistent with candidate’s graph of tangent]. Curve y = u(x) with rising tangent at (4, 2).",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -4830,7 +4830,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "maths-2022-ol-p1-q7-a-i-r1", kind: "anyN", verbatim: "1 element correct", marks: 15, contextNote: "The scheme marks this on a sliding scale: nothing for 0, one part for 4, two parts for 8, three parts for 12. The full scale runs to 15. Full Credit –1: 9 elements correct, and an appropriate curve, including A. Note: Solution requires 11 elements 4 values in table, and 6 integer- valued points to be plotted, joined by an appropriate curve (which must include the point A). Marked in order: Low Partial Credit; Mid Partial Credit; High Partial Credit.", openList: true, group: {"claimMax":3,"perOption":4,"options":["1 element correct","4 elements correct","8 elements correct"],"perOptionSteps":[4,4,7]} },
     ],
-    mathematicsScale: {"code":"15D","marks":[0,4,8,12,15],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV.pdf","schemePages":[19],"generalNotesPages":[4,5]},
+    mathematicsScale: {"code":"15D","marks":[0,4,8,12,15],"fullCreditMinusOne":true,"schemeFileid":"LC003GLP000EV.pdf","schemePages":[19,20],"generalNotesPages":[4,5]},
     sourceMaterial: {
           "kind": "source-question",
           "label": "OFFICIAL QUESTION PAGES",
@@ -4853,8 +4853,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2022-OL-paper-p018-i0",
           "src": "/exam-figures/maths/markbank/maths-2022-OL-paper-p018-i0.png",
-          "srcHash": "4b6d37d4f00416d08e07ddeffa9ca319",
-          "alt": "The marking scheme's printed worked solution for 2022 OL Paper 1 Q7(a)(i), typeset as the State Examinations Commission set it. It reads: Table below Graph below Time (minutes) Heart-rate (BPM)",
+          "srcHash": "9421e0b9870629cb9919e1a51539a32b",
+          "alt": "2022 OL Paper 1 Q7(a)(i), (ii). (i) Table below. (ii) Graph below. Time (minutes) 0, 1, 2, 3, 4, 5, 6. Heart-rate (BPM) 158, 160, 165, 171, 175, 175, 169. Curve through the plotted points up to (6, 169).",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -4940,8 +4940,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2022-OL-paper-p018-i2",
           "src": "/exam-figures/maths/markbank/maths-2022-OL-paper-p018-i2.png",
-          "srcHash": "222cf17de43c4916cb726c89ecf0fa07",
-          "alt": "The marking scheme's printed worked solution for 2022 OL Paper 1 Q7(c), typeset as the State Examinations Commission set it. It reads: Graph below",
+          "srcHash": "4be0c7731e446969d4f6265e17c1981a",
+          "alt": "2022 OL Paper 1 Q7(c). Graph below. Heart-rate, in BPM (h(x)) against Time, in minutes (x). From (6, 169) a horizontal line to (8, 169), then a straight line to (10, 149).",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -4983,8 +4983,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2022-OL-paper-p019-i0",
           "src": "/exam-figures/maths/markbank/maths-2022-OL-paper-p019-i0.png",
-          "srcHash": "6f767b68a75645dbc4594aad29f11973",
-          "alt": "The marking scheme's printed worked solution for 2022 OL Paper 1 Q7(d), typeset as the State Examinations Commission set it. It reads: Heart-rate, in BPM (h(x)) c(6) = 0∙1(169) −7 = 9∙9 [calories per min]",
+          "srcHash": "79b76e93193d85464eeed0cc19ffdaa2",
+          "alt": "2022 OL Paper 1 Q7(d). c(6) = 0·1(169) − 7 = 9·9 [calories per min]",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -5112,8 +5112,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2022-OL-paper-p021-i0",
           "src": "/exam-figures/maths/markbank/maths-2022-OL-paper-p021-i0.png",
-          "srcHash": "7744d05c853f15af5187ec7ee6c0adb3",
-          "alt": "The marking scheme's printed worked solution for 2022 OL Paper 1 Q8(a)(i), typeset as the State Examinations Commission set it. It reads: (a) (i) 12/100 × 200 = 24 [ml]",
+          "srcHash": "ee14d5e86a33c341da9bd36dac61b913",
+          "alt": "2022 OL Paper 1 Q8(a)(i). 12/100 × 200 = 24 [ml]",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -5885,8 +5885,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2022-OL-paper-p026-i1",
           "src": "/exam-figures/maths/markbank/maths-2022-OL-paper-p026-i1.png",
-          "srcHash": "35597255ce5ef6ad23f0c525250184b1",
-          "alt": "The marking scheme's printed worked solution for 2022 OL Paper 1 Q10(b), typeset as the State Examinations Commission set it. It reads: Points: (0, 1), (2, 5), and (4, 1) [or any other valid points that must be on graph, if supported by working out] Graph below. Graph should pass through the three points above, and should cut the horizontal axis at t > 4.",
+          "srcHash": "64e6bf38ee0be174bc351090f08adedf",
+          "alt": "2022 OL Paper 1 Q10(b). Points: (0, 1), (2, 5), and (4, 1) [or any other valid points that must be on graph, if supported by working out] Graph below. Graph should pass through the three points above, and should cut the horizontal axis at t > 4. Height, k metres. Time, t seconds.",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -5928,8 +5928,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2022-OL-paper-p027-i0",
           "src": "/exam-figures/maths/markbank/maths-2022-OL-paper-p027-i0.png",
-          "srcHash": "17bed4956dca0adac53f8e2fc4e1af7f",
-          "alt": "The marking scheme's printed worked solution for 2022 OL Paper 1 Q10(c)(i), typeset as the State Examinations Commission set it. It reads: (2, 5) Height, k metres (0, 1) Time, t seconds 33 × 0∙85 = 28∙05",
+          "srcHash": "9efb8157b9af71d65116ae7e271371e8",
+          "alt": "2022 OL Paper 1 Q10(c)(i). 33 × 0·85 = 28·05",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -6014,8 +6014,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2022-OL-paper-p032-i0",
           "src": "/exam-figures/maths/markbank/maths-2022-OL-paper-p032-i0.png",
-          "srcHash": "de935664f9ed5f7f24582f3617bdea85",
-          "alt": "The marking scheme's printed worked solution for 2022 OL Paper 2 Q1(a)(i), typeset as the State Examinations Commission set it. It reads: Detailed marking notes Note: The model solutions for each question are not intended to be exhaustive – there may be other correct solutions. Any Examiner unsure of the validity of the approach adopted by a particular candidate to a particular question should contact his / her Advising Examiner. Where steps are listed in the Marking Notes, unless otherwise specified, they are taken as being independent – that is, in a",
+          "srcHash": "6bf390e6f0cdc13c0ecbe3eef26ccd7a",
+          "alt": "2022 OL Paper 2 Q1(a)(i). m_AC = (3 − 0)/(0 − (−2)) = (3 − 0)/(0 + 2) = 3/2",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -6143,8 +6143,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2022-OL-paper-p033-i1",
           "src": "/exam-figures/maths/markbank/maths-2022-OL-paper-p033-i1.png",
-          "srcHash": "92662c8045fa6def5d9646b171bebb32",
-          "alt": "The marking scheme's printed worked solution for 2022 OL Paper 2 Q1(b)(iii), typeset as the State Examinations Commission set it. It reads: x = 0 : 0 + 4y−13 = 0 4y = 13 y = 13/4 y = 13/4 N = (0, 13/4 )",
+          "srcHash": "31e0672c1e95bc6b0331ac63b59a3569",
+          "alt": "2022 OL Paper 2 Q1(b)(iii). x = 0: 0 + 4y − 13 = 0. 4y = 13. y = 13/4. y = 13/4. N = (0, 13/4)",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -6615,8 +6615,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2022-OL-paper-p039-i0",
           "src": "/exam-figures/maths/markbank/maths-2022-OL-paper-p039-i0.png",
-          "srcHash": "b5ccb363f1291394aec4be45eb507c93",
-          "alt": "The marking scheme's printed worked solution for 2022 OL Paper 2 Q4(b)(i), typeset as the State Examinations Commission set it. It reads: (b)(i) 68 [%] (b)(ii) (ii) 100 + 2(20) = 140",
+          "srcHash": "1d1ee21744f579b5017aae7f81576a78",
+          "alt": "2022 OL Paper 2 Q4(b)(i), (ii). (b)(i) 68 [%]. Area under curve shaded from 80 to 120. (b)(ii) 100 + 2(20) = 140. Area to the right of 140 shaded.",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -6879,8 +6879,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2022-OL-paper-p043-i1",
           "src": "/exam-figures/maths/markbank/maths-2022-OL-paper-p043-i1.png",
-          "srcHash": "ff101c1b07c34df4e9c766476a1b800c",
-          "alt": "The marking scheme's printed worked solution for 2022 OL Paper 2 Q6(a)(ii), typeset as the State Examinations Commission set it. It reads: 2X = 130° so X = 65° OR |∠DOB| = 180 −130 = 50° X = (180 − 50)/2 = 130/2 = 65°",
+          "srcHash": "1d75ecdd168bf90cc7514263f5b897f7",
+          "alt": "2022 OL Paper 2 Q6(a)(ii). 2X = 130° so X = 65° OR |∠DOB| = 180 − 130 = 50°. X = (180 − 50)/2 = 130/2 = 65°",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -7017,8 +7017,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2022-OL-paper-p045-i0",
           "src": "/exam-figures/maths/markbank/maths-2022-OL-paper-p045-i0.png",
-          "srcHash": "7886da6cfb6845114459884f23c0714b",
-          "alt": "The marking scheme's printed worked solution for 2022 OL Paper 2 Q7(a)(i), typeset as the State Examinations Commission set it. It reads: (i) Day X/9 5 4 8 Day Y 7 5 9/3 5/3 4/5 8/4 5 7 5 3/9 3/7 5/6 4/0 1 5 3 9/4 7/3 6/7 0/0 1 6 3/9 4 3 7/8 0/1 6 9",
+          "srcHash": "7fd4113d8bfd0c5010f57ca116ee8d15",
+          "alt": "2022 OL Paper 2 Q7(a)(i). Day X | stem | Day Y. 9 5 | 4 | 8. 7 5 3 3 | 5 | 4 5. 9 7 | 6 | 0 1 3. 4 3 | 7 | 0 6 9. Blank | 8 | 1.",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -7630,8 +7630,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2022-OL-paper-p051-i0",
           "src": "/exam-figures/maths/markbank/maths-2022-OL-paper-p051-i0.png",
-          "srcHash": "9d7337abff88ea025c727f7c60effae1",
-          "alt": "The marking scheme's printed worked solution for 2022 OL Paper 2 Q9(a), typeset as the State Examinations Commission set it. It reads: Answer: 5 times Possible height: 8∙5/5 = 1∙7 m",
+          "srcHash": "fd01e33b7afb5e617883994507e274c1",
+          "alt": "2022 OL Paper 2 Q9(a). Answer: 5 times. Possible height: 8·5/5 = 1·7 m",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -8299,8 +8299,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2023-OL-paper-p008-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-OL-paper-p008-i0.png",
-          "srcHash": "b8d61e865373192b3b9a94778f4e4c9d",
-          "alt": "The marking scheme's printed worked solution for 2023 OL Paper 1 Q2(a)(i), typeset as the State Examinations Commission set it. It reads: Im z̅₁ z₂ -1 -1 -2 z₁ -3 -4",
+          "srcHash": "c849b393d5b62cd28024b0690c7c747b",
+          "alt": "2023 OL Paper 1 Q2(a)(i), (ii). Diagram. Re, Im. z̅₁ (3, 3), z₂ (5, 1), z₃ (6, −2), z₁ (3, −3).",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -8473,8 +8473,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2023-OL-paper-p010-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-OL-paper-p010-i0.png",
-          "srcHash": "8f7178b75bc309bda3042a9f49dee2a2",
-          "alt": "The marking scheme's printed worked solution for 2023 OL Paper 1 Q3(a), typeset as the State Examinations Commission set it. It reads: 6x + 12 −5 = 3 x = (−4)/6 or (−2)/3",
+          "srcHash": "71836402871aeed64e629b59485b1b35",
+          "alt": "2023 OL Paper 1 Q3(a). 6x + 12 − 5 = 3. x = −4/6 or −2/3",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -8515,8 +8515,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2023-OL-paper-p011-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-OL-paper-p011-i0.png",
-          "srcHash": "2700efffce171a0a438b963b236d56d7",
-          "alt": "The marking scheme's printed worked solution for 2023 OL Paper 1 Q3(c), typeset as the State Examinations Commission set it. It reads: 4x−4y = −4 2x + 4y = 19 => 6x = 15 = > x = 15/6 = 5/2 5/2 + 1 = y y = 7/2 Mathematics – Ordinary Level",
+          "srcHash": "546b8d587540c0d3f95788a94ef17d3e",
+          "alt": "2023 OL Paper 1 Q3(c). 4x − 4y = −4. 2x + 4y = 19 ⇒ 6x = 15 ⇒ x = 15/6 = 5/2. 5/2 + 1 = y. y = 7/2",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -8731,8 +8731,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2023-OL-paper-p014-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-OL-paper-p014-i0.png",
-          "srcHash": "e321d480bd1ce7bef7e4f6aceaf01d5f",
-          "alt": "The marking scheme's printed worked solution for 2023 OL Paper 1 Q5(a)(i), typeset as the State Examinations Commission set it. It reads: (a) (i) (12 000)/240 × 320 = €16 000",
+          "srcHash": "da25baac59fb0f399b438dfe0691bda5",
+          "alt": "2023 OL Paper 1 Q5(a)(i). 12 000/240 × 320 = €16 000",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -8817,8 +8817,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2023-OL-paper-p014-i2",
           "src": "/exam-figures/maths/markbank/maths-2023-OL-paper-p014-i2.png",
-          "srcHash": "5c7f43f8c766ece59fb413a38f775fc0",
-          "alt": "The marking scheme's printed worked solution for 2023 OL Paper 1 Q5(b)(i), typeset as the State Examinations Commission set it. It reads: (b) (i) 120/180 or 2/3 [of an hour] Mathematics – Ordinary Level",
+          "srcHash": "edb1dcd069edde8757cdbff24fc04ea5",
+          "alt": "2023 OL Paper 1 Q5(b)(i). 120/180 or 2/3 [of an hour]",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -8860,8 +8860,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2023-OL-paper-p015-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-OL-paper-p015-i0.png",
-          "srcHash": "293cddaf521219b9b3318a3bc3f5131a",
-          "alt": "The marking scheme's printed worked solution for 2023 OL Paper 1 Q5(b)(ii), typeset as the State Examinations Commission set it.",
+          "srcHash": "ad9fbacefb4331aa33a115bcc656e959",
+          "alt": "2023 OL Paper 1 Q5(b)(ii). T₁ = 2/3. T₂ = 120/220 = 6/11. 2(120)/(2/3 + 6/11) = 198",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -9073,8 +9073,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2023-OL-paper-p018-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-OL-paper-p018-i0.png",
-          "srcHash": "95cf14b536dba4ecabe756b2e9671fd9",
-          "alt": "The marking scheme's printed worked solution for 2023 OL Paper 1 Q7(a)(i), typeset as the State Examinations Commission set it. It reads: (a) (i) 1000/(15 + 10) = 40",
+          "srcHash": "5955d7b518e4f32755a4990f9001df45",
+          "alt": "2023 OL Paper 1 Q7(a)(i). 1000/(15 + 10) = 40",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -9160,8 +9160,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2023-OL-paper-p018-i2",
           "src": "/exam-figures/maths/markbank/maths-2023-OL-paper-p018-i2.png",
-          "srcHash": "bd3eae74e1154dc06be21b6e7be1776d",
-          "alt": "The marking scheme's printed worked solution for 2023 OL Paper 1 Q7(a)(iii), typeset as the State Examinations Commission set it. It reads: C(S + 10) = 1000 CS + 10C = 1000 CS = 1000 −10C S = (1000 − 10C)/C Or S = 1000/C − 10 Mathematics – Ordinary Level",
+          "srcHash": "bb86c93956a375e3ab95f4cf7f40b0e2",
+          "alt": "2023 OL Paper 1 Q7(a)(iii). C(S + 10) = 1000. CS + 10C = 1000. CS = 1000 − 10C. S = (1000 − 10C)/C Or S = 1000/C − 10",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -9814,8 +9814,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2023-OL-paper-p023-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-OL-paper-p023-i0.png",
-          "srcHash": "669489ebc4c2ec366b818c4b6a94313a",
-          "alt": "The marking scheme's printed worked solution for 2023 OL Paper 1 Q9(b)(i), typeset as the State Examinations Commission set it. It reads: 2924 C(t) 2100 2478 6000 5000 4000 3000 2000 1000",
+          "srcHash": "ff8c56921b502c7d0f0ff8c69c84ec75",
+          "alt": "2023 OL Paper 1 Q9(b)(i), (ii). t: 0, 1, 2, 3, 4, 5, 6. C(t): 2100, 2478, 2924, 3450, 4071, 4804, 5669. Rising curve through the seven plotted points.",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -9986,8 +9986,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2023-OL-paper-p024-i2",
           "src": "/exam-figures/maths/markbank/maths-2023-OL-paper-p024-i2.png",
-          "srcHash": "9ed0a4ae6b9de64bcf721218471f8964",
-          "alt": "The marking scheme's printed worked solution for 2023 OL Paper 1 Q10(b)(i), typeset as the State Examinations Commission set it. It reads: (b) (i) 3/8 × 100 = 37 ∙ 5 % 15/20 × 25 = 18 ∙ 75 Mathematics – Ordinary Level",
+          "srcHash": "ece740b2f6bf7ae81651e1a4e931d00a",
+          "alt": "2023 OL Paper 1 Q10(b)(i), (ii). 3/8 × 100 = 37·5 %. 15/20 × 25 = 18·75",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -10334,8 +10334,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2023-OL-paper-p032-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-OL-paper-p032-i0.png",
-          "srcHash": "33031678918da0d3e0c1baa3f82fd9a9",
-          "alt": "The marking scheme's printed worked solution for 2023 OL Paper 2 Q1(c)(i), typeset as the State Examinations Commission set it. It reads: & Mathematics – Ordinary Level",
+          "srcHash": "5c02068826ab8786a4237ed23605ad9a",
+          "alt": "2023 OL Paper 2 Q1(c)(i), (ii). Two graphs. A rising line through (4, 2) and (5, 4), and a falling line through (4, 2) and (7, 0).",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -10519,8 +10519,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2023-OL-paper-p035-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-OL-paper-p035-i0.png",
-          "srcHash": "1516912f816913bfd0ffabb43220cb35",
-          "alt": "The marking scheme's printed worked solution for 2023 OL Paper 2 Q3(a)(i), typeset as the State Examinations Commission set it. It reads: 7 × 6 × 5 × 4 × 3 × 2 × 1 = 5040 ways 7 ! or/= 5040",
+          "srcHash": "0e158307a262f6abc8421ae5217b399f",
+          "alt": "2023 OL Paper 2 Q3(a)(i). 7 × 6 × 5 × 4 × 3 × 2 × 1 = 5040 ways or 7! = 5040",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -10562,8 +10562,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2023-OL-paper-p035-i1",
           "src": "/exam-figures/maths/markbank/maths-2023-OL-paper-p035-i1.png",
-          "srcHash": "aca7bb15a70da8754cf2f39148d04506",
-          "alt": "The marking scheme's printed worked solution for 2023 OL Paper 2 Q3(a)(ii), typeset as the State Examinations Commission set it. It reads: 1 × 5 × 4 × 3 × 2 × 1 × 4 = 480 ways 5! × or/(4 = ) 480",
+          "srcHash": "b756732e0c4810f0b4bc986da115e3c8",
+          "alt": "2023 OL Paper 2 Q3(a)(ii). 1 × 5 × 4 × 3 × 2 × 1 × 4 = 480 ways or 5! × 4 = 480",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -10604,8 +10604,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2023-OL-paper-p035-i2",
           "src": "/exam-figures/maths/markbank/maths-2023-OL-paper-p035-i2.png",
-          "srcHash": "2d6341291630d8db2fd3b8142a769b0b",
-          "alt": "The marking scheme's printed worked solution for 2023 OL Paper 2 Q3(a)(iii), typeset as the State Examinations Commission set it.",
+          "srcHash": "954c2b9df9d0ffb645f0905b554ca48d",
+          "alt": "2023 OL Paper 2 Q3(a)(iii). ⁷P₃ = 210 or (7)(6)(5) = 210",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -10654,8 +10654,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2023-OL-paper-p036-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-OL-paper-p036-i0.png",
-          "srcHash": "c890e05fa767792d26c432e8bfdb279c",
-          "alt": "The marking scheme's printed worked solution for 2023 OL Paper 2 Q3(b)(i), typeset as the State Examinations Commission set it. It reads: 0∙95 Correlation coefficient B Scatterplot (A, B, or C) (i) Table above & (ii) Strong positive linear correlation so as x goes up y goes up. (ii) Points all lie or/close to a positive straight line Mathematics – Ordinary Level",
+          "srcHash": "9e99ab7e1f8527742b10e6b29aca1eff",
+          "alt": "2023 OL Paper 2 Q3(b)(i), (ii). Correlation coefficient 0·95, 0·6, −0·95. Scatterplot (A, B, or C) B, C, A. (i) Table above. (ii) Strong positive linear correlation so as x goes up y goes up. or (ii) Points all lie close to a positive straight line",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -10697,8 +10697,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2023-OL-paper-p037-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-OL-paper-p037-i0.png",
-          "srcHash": "1c8eafd1d59ec479b2fb84c0791dca46",
-          "alt": "The marking scheme's printed worked solution for 2023 OL Paper 2 Q4(a)(i), typeset as the State Examinations Commission set it. It reads: S . S. S = (0 ∙7)(0 ∙7)(0 ∙7) = 0 ∙ 343 or 343/1000 or 34 ∙ 3%",
+          "srcHash": "34732267c763d0c6758a4497cbd64939",
+          "alt": "2023 OL Paper 2 Q4(a)(i). S.S.S = (0·7)(0·7)(0·7) = 0·343 or 343/1000 or 34·3%",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -11074,8 +11074,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2023-OL-paper-p041-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-OL-paper-p041-i0.png",
-          "srcHash": "0e3c154927141d131f23b93e45f03a48",
-          "alt": "The marking scheme's printed worked solution for 2023 OL Paper 2 Q6(a), typeset as the State Examinations Commission set it. It reads: ",
+          "srcHash": "52848112129f8d780e329d3aba2e9476",
+          "alt": "2023 OL Paper 2 Q6(a). Parallelogram ABCD with AB 8 cm, AD and BC 6 cm, 50° at A, 130° at B, construction arcs at C and D.",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -11168,8 +11168,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2023-OL-paper-p042-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-OL-paper-p042-i0.png",
-          "srcHash": "420133b4b34f6a197fd6603471638408",
-          "alt": "The marking scheme's printed worked solution for 2023 OL Paper 2 Q6(c), typeset as the State Examinations Commission set it. It reads: Statement ….. True Justification: Opposite sides are parallel and equal in length. Any other valid or/reason Mathematics – Ordinary Level",
+          "srcHash": "589700d2dd7f8766cf545b7fc8511aa3",
+          "alt": "2023 OL Paper 2 Q6(c). Statement ….. True. Justification: Opposite sides are parallel and equal in length. or Any other valid reason",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -11749,8 +11749,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2023-OL-paper-p049-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-OL-paper-p049-i0.png",
-          "srcHash": "938d6946f2f35ce2f8774cab1ff0fc35",
-          "alt": "The marking scheme's printed worked solution for 2023 OL Paper 2 Q9(a)(i), typeset as the State Examinations Commission set it. It reads: Answer: 59 + 18 + 10 = 87 & Might be local students getting there first or students arriving together by school buses Might not be or/representative Leaves out students who or/arrive later to school",
+          "srcHash": "f645e1fee7bb6fd6324468e15a03257c",
+          "alt": "2023 OL Paper 2 Q9(a)(i), (iii). (i) Answer: 59 + 18 + 10 = 87. (iii) Might be local students getting there first or students arriving together by school buses or Might not be representative or Leaves out students who arrive later to school",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -11840,8 +11840,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2023-OL-paper-p050-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-OL-paper-p050-i0.png",
-          "srcHash": "7d8138bb477c4be8ef0201893e7d640d",
-          "alt": "The marking scheme's printed worked solution for 2023 OL Paper 2 Q9(a)(iv), typeset as the State Examinations Commission set it. It reads: Histogram Number of students Minutes spent reading per day Other acceptable graph or// chart",
+          "srcHash": "317b84fe62c2276e634ff5d7a89282d1",
+          "alt": "2023 OL Paper 2 Q9(a)(iv). Histogram. Minutes spent reading per day 0–30, 30–60, 60–90, 90–120, 120–150, 150–180. Number of Students 16, 35, 62, 59, 18, 10. or No. of students, pie chart for the same groups, or Other acceptable graph / chart",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -12119,8 +12119,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2023-OL-paper-p053-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-OL-paper-p053-i0.png",
-          "srcHash": "30f219912e72be6d84da1da5b4a81b38",
-          "alt": "The marking scheme's printed worked solution for 2023 OL Paper 2 Q10(c)(i), typeset as the State Examinations Commission set it. It reads: 1 (1,1) (1,2) (1,3) (1,4) (1,5) 2 (2,1) (2,2) (2,3) (2,4) (2,5) 3 (3,1) (3,2) (3,3) (3,4) (3,5) 4 (4,1) (4,2) (4,3) (4,4) (4,5) 5 (5,1) (5,2) (5,3) (5,4) (5,5) Tree diagram Some other or/acceptable list of outcomes",
+          "srcHash": "56fdf36e1df8845c63de5c0f5cb35655",
+          "alt": "2023 OL Paper 2 Q10(c)(i). Table with rows and columns 1 to 5. Each cell shows (row, column), from (1,1) to (5,5) or Tree diagram or Some other acceptable list of outcomes",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -12205,8 +12205,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2023-OL-paper-p054-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-OL-paper-p054-i0.png",
-          "srcHash": "83cb5696d93407741dc4da4dd23289df",
-          "alt": "The marking scheme's printed worked solution for 2023 OL Paper 2 Q10(c)(iii), typeset as the State Examinations Commission set it. It reads: Probability (4 or 5): P(4 or 5) = 3/25 + 4/25 = 7/25 or 0 ∙ 28 or 28%",
+          "srcHash": "6b21cb3e3e1795b09f2328eda7574263",
+          "alt": "2023 OL Paper 2 Q10(c)(iii). Probability (4 or 5): P(4 or 5) = 3/25 + 4/25 = 7/25 or 0·28 or 28%",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -12374,8 +12374,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2024-OL-paper-p007-i0",
           "src": "/exam-figures/maths/markbank/maths-2024-OL-paper-p007-i0.png",
-          "srcHash": "2b120da6656b0f36b41c1bb7e9190bdc",
-          "alt": "The marking scheme's printed worked solution for 2024 OL Paper 1 Q1(c), typeset as the State Examinations Commission set it. It reads: (c) (52 875)/(112 ∙ 5) × 100 = [€]47 000",
+          "srcHash": "99a263a05d76b81261337c46d5ac7b43",
+          "alt": "2024 OL Paper 1 Q1(c). 52 875/112·5 × 100 = [€]47 000",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -12552,8 +12552,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2024-OL-paper-p009-i0",
           "src": "/exam-figures/maths/markbank/maths-2024-OL-paper-p009-i0.png",
-          "srcHash": "666b5a6426ce276193fdce6b2e2135c0",
-          "alt": "The marking scheme's printed worked solution for 2024 OL Paper 1 Q3(a), typeset as the State Examinations Commission set it. It reads: Set B Set A cost per block 12/60 = 0 ∙ 2 Set B cost per block 28/150 = 0 ∙ 1867",
+          "srcHash": "a359a919c57ef6bacdbd2ecb6a8b6bbe",
+          "alt": "2024 OL Paper 1 Q3(a). Set B. Set A cost per block 12/60 = 0·2. Set B cost per block 28/150 = 0·1867",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -12678,8 +12678,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2024-OL-paper-p011-i0",
           "src": "/exam-figures/maths/markbank/maths-2024-OL-paper-p011-i0.png",
-          "srcHash": "dc96110cc55d209730f5679f80235031",
-          "alt": "The marking scheme's printed worked solution for 2024 OL Paper 1 Q4(a), typeset as the State Examinations Commission set it. It reads: 8x−20 −1 = 3x + 7 5x = 28 xx = 28/5 = 5 ∙ 6",
+          "srcHash": "e4155baa3dbed6dd0c4df8cf6c65c02a",
+          "alt": "2024 OL Paper 1 Q4(a). 8x − 20 − 1 = 3x + 7. 5x = 28. x = 28/5 = 5·6",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -12720,8 +12720,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2024-OL-paper-p011-i1",
           "src": "/exam-figures/maths/markbank/maths-2024-OL-paper-p011-i1.png",
-          "srcHash": "212e6fb59c604ce47a4fadf87ef1f778",
-          "alt": "The marking scheme's printed worked solution for 2024 OL Paper 1 Q4(b), typeset as the State Examinations Commission set it. It reads: (b) 154/(4 + 3) = 22 One part 5 parts = [€]110 Martha’s",
+          "srcHash": "d79199f86bd6b4cce9381f379b52ff6d",
+          "alt": "2024 OL Paper 1 Q4(b). 154/(4 + 3) = 22 One part. 5 parts = [€]110 Martha’s",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -12804,8 +12804,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2024-OL-paper-p012-i0",
           "src": "/exam-figures/maths/markbank/maths-2024-OL-paper-p012-i0.png",
-          "srcHash": "d2edeb96343de6e35fe7ee30f7d8edbd",
-          "alt": "The marking scheme's printed worked solution for 2024 OL Paper 1 Q5(a), typeset as the State Examinations Commission set it. It reads: (a) (3(2) + 5)/10 − 1/(2 + 3) [11/10 − 1/5] = 9/10",
+          "srcHash": "ae58ffea177e47f51c7c9334055503fd",
+          "alt": "2024 OL Paper 1 Q5(a). (3(2) + 5)/10 − 1/(2 + 3). [11/10 − 1/5] = 9/10",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -12892,8 +12892,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2024-OL-paper-p012-i2",
           "src": "/exam-figures/maths/markbank/maths-2024-OL-paper-p012-i2.png",
-          "srcHash": "6dddfd50e69c55ce019834c52d1df474",
-          "alt": "The marking scheme's printed worked solution for 2024 OL Paper 1 Q5(c), typeset as the State Examinations Commission set it. It reads: 2/3",
+          "srcHash": "7ca686fb06a4eb05a86ff97d56d34428",
+          "alt": "2024 OL Paper 1 Q5(c). Worked solution. 2/3",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -13066,8 +13066,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2024-OL-paper-p014-i0",
           "src": "/exam-figures/maths/markbank/maths-2024-OL-paper-p014-i0.png",
-          "srcHash": "27a626c30e12d94d32b39f2a399d1656",
-          "alt": "The marking scheme's printed worked solution for 2024 OL Paper 1 Q7(a)(i), typeset as the State Examinations Commission set it. It reads: Time & Number of bacteria",
+          "srcHash": "026c7af031dc500bf3129fda59db267e",
+          "alt": "2024 OL Paper 1 Q7(a)(i), (ii). (i) Time 0, 1, 2, 3, 4, 5. Number of bacteria 20, 21, 16, 11, 12, 25. (ii) Graph of Number of bacteria, P(t) (thousands) against Time, t (hours), through these values.",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -13369,8 +13369,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2024-OL-paper-p016-i2",
           "src": "/exam-figures/maths/markbank/maths-2024-OL-paper-p016-i2.png",
-          "srcHash": "6def0cd5c1f0b0c727096a984779fb3d",
-          "alt": "The marking scheme's printed worked solution for 2024 OL Paper 1 Q8(a)(iii), typeset as the State Examinations Commission set it. It reads: ",
+          "srcHash": "740e58118ce400ea597c30da6528a84b",
+          "alt": "2024 OL Paper 1 Q8(a)(iii). Distance from home along the route (km) against Time. Line from 07:00 at 0 through A at 08:30, 20 and B at 09:00, 32, level to 09:30 and down to 0 at 10:30.",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -13843,8 +13843,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2024-OL-paper-p021-i0",
           "src": "/exam-figures/maths/markbank/maths-2024-OL-paper-p021-i0.png",
-          "srcHash": "64875bef931f2a3236d52be607b3e898",
-          "alt": "The marking scheme's printed worked solution for 2024 OL Paper 1 Q10(b)(iii), typeset as the State Examinations Commission set it. It reads: 3550 × 5 = [€]17 750 OR 3550/20% = [€]17 750",
+          "srcHash": "3aebb22f7fb5b52cedd2f075efa0347d",
+          "alt": "2024 OL Paper 1 Q10(b)(iii). 3550 × 5 = [€]17 750 OR 3550/20% = [€]17 750",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -14148,8 +14148,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2024-OL-paper-p027-i1",
           "src": "/exam-figures/maths/markbank/maths-2024-OL-paper-p027-i1.png",
-          "srcHash": "c0b9be2b60026462167bb68d3d474a69",
-          "alt": "The marking scheme's printed worked solution for 2024 OL Paper 2 Q2(b), typeset as the State Examinations Commission set it. It reads: = 6/14 [= 3/7 ]",
+          "srcHash": "c75e5dc4f378f62624ae05c34d4d2dda",
+          "alt": "2024 OL Paper 2 Q2(b). Worked solution. = 6/14 [= 3/7]",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -14197,8 +14197,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2024-OL-paper-p027-i2",
           "src": "/exam-figures/maths/markbank/maths-2024-OL-paper-p027-i2.png",
-          "srcHash": "e72da58b01276265bb41be8944e3f915",
-          "alt": "The marking scheme's printed worked solution for 2024 OL Paper 2 Q2(c), typeset as the State Examinations Commission set it. It reads: & (d) = 7/13 = 6/13",
+          "srcHash": "5d3d88da1b241c82e5f4f3644e856e73",
+          "alt": "2024 OL Paper 2 Q2(c), (d). (c) = 7/13. (d) = 6/13",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -14240,8 +14240,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2024-OL-paper-p028-i0",
           "src": "/exam-figures/maths/markbank/maths-2024-OL-paper-p028-i0.png",
-          "srcHash": "9a0b181126478be6fa8582157d5af1f8",
-          "alt": "The marking scheme's printed worked solution for 2024 OL Paper 2 Q3(a)(i), typeset as the State Examinations Commission set it. It reads: 1 = 1/2 (4) − 1 1 = 1",
+          "srcHash": "aebc36a059ee80ed88f5e621ca96bbfa",
+          "alt": "2024 OL Paper 2 Q3(a)(i), (ii). (i) 1 = 1/2 (4) − 1. 1 = 1. (ii) Graph of the rising line through (0, −1) and (2, 0).",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -14452,8 +14452,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2024-OL-paper-p030-i2",
           "src": "/exam-figures/maths/markbank/maths-2024-OL-paper-p030-i2.png",
-          "srcHash": "ba05de54846fa854d7ce2dd434d7792a",
-          "alt": "The marking scheme's printed worked solution for 2024 OL Paper 2 Q4(b), typeset as the State Examinations Commission set it. It reads: ",
+          "srcHash": "fb1f49ad56bfa7bf9b2acb452fc7bf2f",
+          "alt": "2024 OL Paper 2 Q4(b). Circle with left and right points (1, −1) and (7, −1), top at (4, 2), bottom at (4, −4).",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -14537,8 +14537,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2024-OL-paper-p032-i0",
           "src": "/exam-figures/maths/markbank/maths-2024-OL-paper-p032-i0.png",
-          "srcHash": "15297db5bfda220c655e9116fa8540b3",
-          "alt": "The marking scheme's printed worked solution for 2024 OL Paper 2 Q5(a)(i), typeset as the State Examinations Commission set it. It reads: (a) (i) = (7 ∙ 2 + 8 ∙ 4)/2 = 15∙6/2 = 7 ∙8 OR 8∙4 −7∙2 = 1∙2 1∙2 = 2𝜎 𝜎= 0∙6",
+          "srcHash": "56bb2e17b7c50e9ded0cf129b247230d",
+          "alt": "2024 OL Paper 2 Q5(a)(i). = (7·2 + 8·4)/2 = 15·6/2 = 7·8 OR 8·4 − 7·2 = 1·2. 1·2 = 2σ. σ = 0·6. Bell curve marked 6·6, 7·2, 7·8, 8·4, 9·0.",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -14671,8 +14671,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2024-OL-paper-p034-i0",
           "src": "/exam-figures/maths/markbank/maths-2024-OL-paper-p034-i0.png",
-          "srcHash": "6e6766d56c1578759bd927a20a29cb45",
-          "alt": "The marking scheme's printed worked solution for 2024 OL Paper 2 Q6(a)(i), typeset as the State Examinations Commission set it. It reads: &",
+          "srcHash": "2d5aea5e0ead8da89588229a20bee88f",
+          "alt": "2024 OL Paper 2 Q6(a)(i), (ii). Triangle XYZ. Arcs at Y and Z and inside the triangle show the angle bisectors from Y and Z meeting at a marked point.",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -14800,8 +14800,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2024-OL-paper-p035-i0",
           "src": "/exam-figures/maths/markbank/maths-2024-OL-paper-p035-i0.png",
-          "srcHash": "feb005cc93b760430df765d353689255",
-          "alt": "The marking scheme's printed worked solution for 2024 OL Paper 2 Q7(a)(i), typeset as the State Examinations Commission set it. It reads: ",
+          "srcHash": "73099164e5c04fef98c3bb9dc21b0273",
+          "alt": "2024 OL Paper 2 Q7(a)(i). Heart Rate (before exercise) | stem | Heart Rate (after exercise). 8 7 5 0 | 6 | blank. 7 6 0 | 7 | 1 9. Blank | 8 | 1 3 7. Blank | 9 | 1. Blank | 10 | 2 8. Blank | 11 | 3 8. Key: 0 | 6 = 60 bpm. Key: 7 | 1 = 71 bpm",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -14888,8 +14888,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2024-OL-paper-p035-i2",
           "src": "/exam-figures/maths/markbank/maths-2024-OL-paper-p035-i2.png",
-          "srcHash": "b6702f99597f511542597f2574131e97",
-          "alt": "The marking scheme's printed worked solution for 2024 OL Paper 2 Q7(a)(iii), typeset as the State Examinations Commission set it. It reads: The standard deviation has increased following exercise Reason: There is a greater spread in the data",
+          "srcHash": "d49d6bd1bc1f18df6e739c2274fff08d",
+          "alt": "2024 OL Paper 2 Q7(a)(iii). The standard deviation has increased following exercise. Reason: There is a greater spread in the data",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -15198,8 +15198,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2024-OL-paper-p038-i2",
           "src": "/exam-figures/maths/markbank/maths-2024-OL-paper-p038-i2.png",
-          "srcHash": "84cd4b5be92a5f02e81fd5e55f1a6c7e",
-          "alt": "The marking scheme's printed worked solution for 2024 OL Paper 2 Q8(a)(iii), typeset as the State Examinations Commission set it. It reads: No Answer: (iii) TTTTTT AA = (1 ∙ 5)/(1 ∙ 4) A = 46 ∙974 … A = 47 [°] 47° ≠ 1/2 (65°)",
+          "srcHash": "65a3ff84541ab239234ae195460d272f",
+          "alt": "2024 OL Paper 2 Q8(a)(iii). Answer: No. Tan A = 1·5/1·4. A = 46·974 … A = 47 [°]. 47° ≠ 1/2 (65°)",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -15415,8 +15415,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2024-OL-paper-p040-i1",
           "src": "/exam-figures/maths/markbank/maths-2024-OL-paper-p040-i1.png",
-          "srcHash": "c98177e18b4e5c10dce8d0f5fd5121be",
-          "alt": "The marking scheme's printed worked solution for 2024 OL Paper 2 Q9(b)(i), typeset as the State Examinations Commission set it. It reads: U (100) V (42) C (37) Bought vanilla and a cone = 42 + 37 −55 = 24 people",
+          "srcHash": "bad5190ba06a8440671c94af00fedda5",
+          "alt": "2024 OL Paper 2 Q9(b)(i). U (100), V (42), C (37). V only 18, both 24, C only 13, outside 45. Bought vanilla and a cone = 42 + 37 − 55 = 24 people",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -15886,8 +15886,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2025-OL-paper-p006-i1",
           "src": "/exam-figures/maths/markbank/maths-2025-OL-paper-p006-i1.png",
-          "srcHash": "00f2a6acad500aff22afb236ae46314f",
-          "alt": "The marking scheme's printed worked solution for 2025 OL Paper 1 Q1(a)(ii), typeset as the State Examinations Commission set it. It reads: 35 −28 = 7 7/35 × 100 = 20%",
+          "srcHash": "4406a88363de2b8203b0c01fcdf294ae",
+          "alt": "2025 OL Paper 1 Q1(a)(ii). 35 − 28 = 7. 7/35 × 100 = 20%",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -15972,8 +15972,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2025-OL-paper-p007-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-OL-paper-p007-i0.png",
-          "srcHash": "22ad75bf4f3b92b73622bff55c837a22",
-          "alt": "The marking scheme's printed worked solution for 2025 OL Paper 1 Q2(a)(i), typeset as the State Examinations Commission set it. It reads: ",
+          "srcHash": "ebcb46cb4228b781a4483234ecf30505",
+          "alt": "2025 OL Paper 1 Q2(a)(i). Re, Im. z₁ (−1, 2), z₂ (2, 3), z₃ (4, −1).",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -16236,8 +16236,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2025-OL-paper-p010-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-OL-paper-p010-i0.png",
-          "srcHash": "8969adedd73333d2594ec74a2c8a61b1",
-          "alt": "The marking scheme's printed worked solution for 2025 OL Paper 1 Q4(a), typeset as the State Examinations Commission set it. It reads: 5a−15 = 2a + 7 5a−2a = 7 + 15 a = 22/3",
+          "srcHash": "dad8418c78a8cdfa65e23dfb3d2107dc",
+          "alt": "2025 OL Paper 1 Q4(a). 5a − 15 = 2a + 7. 5a − 2a = 7 + 15. a = 22/3",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -16492,8 +16492,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2025-OL-paper-p013-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-OL-paper-p013-i0.png",
-          "srcHash": "488e792ab5421872428e2ba402fd3d59",
-          "alt": "The marking scheme's printed worked solution for 2025 OL Paper 1 Q6(a)(i), typeset as the State Examinations Commission set it. It reads: 90 × 1∙25 = €112∙50 22∙50/112∙50 × 100 = 20%",
+          "srcHash": "445373f2d34d4bc27bc16e235df0c46d",
+          "alt": "2025 OL Paper 1 Q6(a)(i), (ii). (i) 90 × 1·25 = €112·50. (ii) 22·50/112·50 × 100 = 20%",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -16664,8 +16664,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2025-OL-paper-p014-i1",
           "src": "/exam-figures/maths/markbank/maths-2025-OL-paper-p014-i1.png",
-          "srcHash": "51ea2a1a0e4930a7982337002dd543b7",
-          "alt": "The marking scheme's printed worked solution for 2025 OL Paper 1 Q7(b), typeset as the State Examinations Commission set it. It reads: 8 × 0∙85 = [€]6∙80",
+          "srcHash": "418b16381fd8550084b9d6a515ef68ec",
+          "alt": "2025 OL Paper 1 Q7(b). 8 × 0·85 = [€]6·80. Value of one share (€) against Month. A dot at Aug, 6·80.",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -16750,8 +16750,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2025-OL-paper-p015-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-OL-paper-p015-i0.png",
-          "srcHash": "8739cd67aceffd57c192899506115275",
-          "alt": "The marking scheme's printed worked solution for 2025 OL Paper 1 Q7(d)(i), typeset as the State Examinations Commission set it. It reads: 2∙58 3∙33 4∙29 5∙54 7∙14 9∙22 P",
+          "srcHash": "096c0b71e438d879775109b5962511b0",
+          "alt": "2025 OL Paper 1 Q7(d)(i), (ii). (i) m: 0, 1, 2, 3, 4, 5, 6. P: 2, 2·58, 3·33, 4·29, 5·54, 7·14, 9·22. (ii) Value of one share (€) against Month. Rising curve from Jan to Jul crosses the line marked A between Mar and Apr.",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -16923,8 +16923,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2025-OL-paper-p016-i1",
           "src": "/exam-figures/maths/markbank/maths-2025-OL-paper-p016-i1.png",
-          "srcHash": "d66115efea95e941bf5b6989dc960ed3",
-          "alt": "The marking scheme's printed worked solution for 2025 OL Paper 1 Q8(a)(ii), typeset as the State Examinations Commission set it. It reads: P(x) −4 1 14 14 11",
+          "srcHash": "3ee3f3f36d41d490f7a41dab26347c45",
+          "alt": "2025 OL Paper 1 Q8(a)(ii), (iii). (ii) x: 0, 1, 2, 3, 4, 5, 6, 7. P(x): −4, 5, 11, 14, 14, 11, 5, −4. (iii) Downward opening curve of Profit, P(x) (in millions of euro) against Number of phones produced, x (in tens of thousands).",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -16967,8 +16967,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2025-OL-paper-p016-i2",
           "src": "/exam-figures/maths/markbank/maths-2025-OL-paper-p016-i2.png",
-          "srcHash": "13a8daa78f320a667243e04de45e0202",
-          "alt": "The marking scheme's printed worked solution for 2025 OL Paper 1 Q8(a)(iv), typeset as the State Examinations Commission set it. It reads: 1∙2 ≤ x ≤ 5∙8",
+          "srcHash": "1737349480d4cdecee1bf5afa77647b3",
+          "alt": "2025 OL Paper 1 Q8(a)(iv). Profit, P(x) (in millions of euro) against Number of phones produced, x (in tens of thousands). Horizontal line at 6, verticals from the intersections with the curve to the x axis. 1·2 ≤ x ≤ 5·8",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -17053,8 +17053,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2025-OL-paper-p017-i1",
           "src": "/exam-figures/maths/markbank/maths-2025-OL-paper-p017-i1.png",
-          "srcHash": "bb8ef9152d9fef32d7af60406d757589",
-          "alt": "The marking scheme's printed worked solution for 2025 OL Paper 1 Q8(c)(i), typeset as the State Examinations Commission set it. It reads: R(2) = 8 R(2) + 3 = 8 + 3 = 11",
+          "srcHash": "e6e5b9713bad8e8dcc3a5845e96bf44b",
+          "alt": "2025 OL Paper 1 Q8(c)(i), (ii). (i) R(2) = 8. R(2) + 3 = 8 + 3 = 11. (ii) Profit (in millions of euro). A second curve with the same shape as R(x), three units above it.",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -17139,8 +17139,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2025-OL-paper-p018-i1",
           "src": "/exam-figures/maths/markbank/maths-2025-OL-paper-p018-i1.png",
-          "srcHash": "66001f931973387ebb7e687b3bb446e7",
-          "alt": "The marking scheme's printed worked solution for 2025 OL Paper 1 Q9(b)(i), typeset as the State Examinations Commission set it. It reads: ",
+          "srcHash": "ebcb2094b6d1533f2cd38c65a42dc81b",
+          "alt": "2025 OL Paper 1 Q9(b)(i). Four dots on a dotted circle joined by all four sides and both diagonals of a square.",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -17356,8 +17356,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2025-OL-paper-p020-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-OL-paper-p020-i0.png",
-          "srcHash": "9706003e61c7f98bd36d9eace3ed7704",
-          "alt": "The marking scheme's printed worked solution for 2025 OL Paper 1 Q10(a)(i), typeset as the State Examinations Commission set it. It reads: (a)(i)",
+          "srcHash": "2570e51fe6071666546d29b00c0b8381",
+          "alt": "2025 OL Paper 1 Q10(a)(i). Net on a square grid. Four rectangles, each seven squares wide, stacked with heights two, three, two and three squares. A two-by-three rectangle on each side of the second rectangle.",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -17615,8 +17615,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2025-OL-paper-p026-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-OL-paper-p026-i0.png",
-          "srcHash": "b8b774a489e2e78899aab4ee51298b8d",
-          "alt": "The marking scheme's printed worked solution for 2025 OL Paper 2 Q1(a)(i), typeset as the State Examinations Commission set it. It reads: Detailed marking notes Note: The model solutions for each question are not intended to be exhaustive – there may be other correct solutions. Any Examiner unsure of the validity of the approach adopted by a particular candidate to a particular question should contact his / her Advising Examiner. 94 −72 = 22 22/94 × 100 = 23∙4[%]",
+          "srcHash": "129d274eaba5cd74e3c9c2666d6d9258",
+          "alt": "2025 OL Paper 2 Q1(a)(i). 94 − 72 = 22. 22/94 × 100 = 23·4[%]",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -17959,8 +17959,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2025-OL-paper-p028-i2",
           "src": "/exam-figures/maths/markbank/maths-2025-OL-paper-p028-i2.png",
-          "srcHash": "637f8dfd229398e1da057dd44a0d8ee4",
-          "alt": "The marking scheme's printed worked solution for 2025 OL Paper 2 Q3(c)(i), typeset as the State Examinations Commission set it. It reads: √(7 −3)² + (2 + 1)² = 5 Any two of:",
+          "srcHash": "c6697bb9c32f097e3977c3ff93b5635a",
+          "alt": "2025 OL Paper 2 Q3(c)(i), (ii). (i) √((7 − 3)² + (2 + 1)²) = 5. (ii) Any two of: Circle centred at (−1, 3) with labelled points (−1, 8), (−4, 7), (−5, 6), (−6, 3), (−5, 0), (−4, −1), (−1, −2), (2, −1), (3, 0), (4, 3), (3, 6) and an unlabelled point at (2, 7).",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -18002,8 +18002,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2025-OL-paper-p029-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-OL-paper-p029-i0.png",
-          "srcHash": "73d7a767e86512cc95a346013d257917",
-          "alt": "The marking scheme's printed worked solution for 2025 OL Paper 2 Q4(a)(i), typeset as the State Examinations Commission set it. It reads: (i) m = (0 − 3)/(2 + 5) m = − 3/7",
+          "srcHash": "925972702e242aba60741037d83ddbdd",
+          "alt": "2025 OL Paper 2 Q4(a)(i). m = (0 − 3)/(2 + 5). m = −3/7",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -18132,8 +18132,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2025-OL-paper-p030-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-OL-paper-p030-i0.png",
-          "srcHash": "b16b21b9a41d20b5694fb18cc71d9c47",
-          "alt": "The marking scheme's printed worked solution for 2025 OL Paper 2 Q4(b), typeset as the State Examinations Commission set it. It reads: Neither m_l = 2/3 m_k = (−2)/3",
+          "srcHash": "61b7f917822cf4cbfb1dbc3f6a212db8",
+          "alt": "2025 OL Paper 2 Q4(b). Neither. mₗ = 2/3. mₖ = −2/3",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -18304,8 +18304,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2025-OL-paper-p032-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-OL-paper-p032-i0.png",
-          "srcHash": "2822c00a490082e0b54005a36e9269b6",
-          "alt": "The marking scheme's printed worked solution for 2025 OL Paper 2 Q6(a)(i), typeset as the State Examinations Commission set it. It reads: ",
+          "srcHash": "0a175fb4b82758f42e8b6651c6a2bb7d",
+          "alt": "2025 OL Paper 2 Q6(a)(i). Marks in exam 34, 48, 62, 76, 90. Bell curve centred at 62.",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -18390,8 +18390,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2025-OL-paper-p032-i2",
           "src": "/exam-figures/maths/markbank/maths-2025-OL-paper-p032-i2.png",
-          "srcHash": "3b995d79a11316fb2bb189ad7e1dd9f3",
-          "alt": "The marking scheme's printed worked solution for 2025 OL Paper 2 Q6(b), typeset as the State Examinations Commission set it. It reads: ",
+          "srcHash": "9993753a7bb500cfb4433de0f290605a",
+          "alt": "2025 OL Paper 2 Q6(b). Worked solution. 6, 6, 9, 12, 17",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -18433,8 +18433,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2025-OL-paper-p033-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-OL-paper-p033-i0.png",
-          "srcHash": "1a29d05f2c0c069c579d805546fefaa8",
-          "alt": "The marking scheme's printed worked solution for 2025 OL Paper 2 Q7(a)(i), typeset as the State Examinations Commission set it. It reads: Tree Diagram 0∙7 Win 0∙3 0∙6 0∙4 0∙7 Lose 0∙3",
+          "srcHash": "a74df2ca5bc344404f46e1ef714d2365",
+          "alt": "2025 OL Paper 2 Q7(a)(i), (ii). Tree Diagram. 0·6 Win → 0·7 Win = 0·42, 0·3 Lose = 0·18. 0·4 Lose → 0·7 Win = 0·28, 0·3 Lose = 0·12.",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -18736,8 +18736,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2025-OL-paper-p036-i1",
           "src": "/exam-figures/maths/markbank/maths-2025-OL-paper-p036-i1.png",
-          "srcHash": "e05a4a029ae95d7d9a0aed188d4d7e3c",
-          "alt": "The marking scheme's printed worked solution for 2025 OL Paper 2 Q8(a)(ii), typeset as the State Examinations Commission set it. It reads: ",
+          "srcHash": "95cc4ab36babef01a6ed063407add4f2",
+          "alt": "2025 OL Paper 2 Q8(a)(ii). Pie chart. Petrol 119°, Hybrid 93°, Fully Electric 69°, Diesel 79°.",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -18952,8 +18952,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "maths-2025-OL-paper-p039-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-OL-paper-p039-i0.png",
-          "srcHash": "3a33376740dda7f1774fb24d8f8a09e5",
-          "alt": "The marking scheme's printed worked solution for 2025 OL Paper 2 Q9(a)(i), typeset as the State Examinations Commission set it. It reads: (i)(ii) Midpoint of [AB] constructed",
+          "srcHash": "72c6ccc44755cdaa56b32e34748327db",
+          "alt": "2025 OL Paper 2 Q9(a)(i), (ii). (i) Midpoint of [AB] constructed. (ii) Triangle ABC, D on AB with AD and DB marked 7·5. CD meets the line from A to the midpoint of CB at O. Both halves of CB marked 5.",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []

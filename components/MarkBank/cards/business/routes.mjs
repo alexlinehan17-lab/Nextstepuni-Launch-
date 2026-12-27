@@ -38,9 +38,10 @@ export function expandBusinessRoutePools(pools) {
       const marks = responses.flatMap(response => response.allocations)
         .reduce((sum, allocation) => sum + allocation.maxMarks, 0);
       if (marks !== template.totalMarks) throw new Error(`Business route tariff changed: ${pool.id}`);
+      const id = isLegacy(selected) ? legacy.id : `${pool.id}-${selected.map(option => option.id).join('-')}`;
+      const expected = pool.expectedByRoute?.[id];
       return {
-        ...template,
-        id: isLegacy(selected) ? legacy.id : `${pool.id}-${selected.map(option => option.id).join('-')}`,
+        ...template, id,
         ...(isLegacy(selected) ? { correction: legacy.correction } : {}),
         questionText: `${pool.routePrompt}\n${selected.map(option => option.label).join('\n')}`,
         topicId: selected[0].topicId,
@@ -48,7 +49,7 @@ export function expandBusinessRoutePools(pools) {
           .filter(id => id !== selected[0].topicId),
         routePoolId: pool.id,
         selectedOptionIds: selected.map(option => option.id),
-        rubric: { ...template.rubric, responses },
+        rubric: { ...template.rubric, responses, ...(expected ? { expected } : {}) },
       };
     });
   });

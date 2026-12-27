@@ -1842,11 +1842,11 @@ export const CARDS: SecCard[] = [
     questionText: "Name each of the lines numbered 1 to 5. Use the answer box provided.",
     tariffModel: {"kind":"fixed","notation":"2 + 3 + 3 + 3 + 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 13,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "1 — PRICE", marks: 2, contextNote: "Line 1, 2 marks.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "2 — MARGINAL COST", marks: 3, contextNote: "Line 2, 3 marks (2 + 1).", openList: true },
-    { id: "r-3", kind: "point", verbatim: "3 — AVERAGE COST", marks: 3, contextNote: "Line 3, 3 marks (2 + 1).", openList: true },
-    { id: "r-4", kind: "point", verbatim: "4 — DEMAND / AR / MR", marks: 3, contextNote: "Line 4, 3 marks (2 + 1).", openList: true },
-    { id: "r-5", kind: "point", verbatim: "5 — QUANTITY", marks: 2, contextNote: "Line 5, 2 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "1 — PRICE", marks: 2, contextNote: "Line 1, 2 marks." },
+    { id: "r-2", kind: "point", verbatim: "2 — MARGINAL COST", marks: 3, contextNote: "Line 2, 3 marks (2 + 1)." },
+    { id: "r-3", kind: "point", verbatim: "3 — AVERAGE COST", marks: 3, contextNote: "Line 3, 3 marks (2 + 1)." },
+    { id: "r-4", kind: "point", verbatim: "4 — DEMAND / AR / MR", marks: 3, contextNote: "Line 4, 3 marks (2 + 1)." },
+    { id: "r-5", kind: "point", verbatim: "5 — QUANTITY", marks: 2, contextNote: "Line 5, 2 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1919,7 +1919,7 @@ export const CARDS: SecCard[] = [
     questionText: "In relation to the following barriers to trade, match the barrier with the correct explanation. (One answer is completed for illustration purposes.) Barrier: A. Administrative barriers B. Embargo C. Quota D. Subsidy E. Tariff Explanation: 1. A payment to exporters to reduce production costs. 2. A limit on the quantity of goods imported. 3. Rules / regulations applying to imports. 4. A tax on imports. 5. A total ban on imports.",
     tariffModel: {"kind":"fixed","notation":"6 + 6 + 2 + 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each barrier matched", marks: 16, contextNote: "The four the paper leaves open (D, Subsidy, is matched for illustration): 1st and 2nd correct response: 2 x 6 marks each. 3rd and 4th correct responses: 2 x 2 marks each.", openList: true, group: {"claimMax":4,"perOption":6,"options":["Administrative barriers — Rules / regulations applying to imports.","Embargo — A total ban on imports.","Quota — A limit on the quantity of goods imported.","Tariff — A tax on imports."],"perOptionSteps":[6,6,2,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each barrier matched", marks: 16, contextNote: "The four the paper leaves open (D, Subsidy, is matched for illustration): 1st and 2nd correct response: 2 x 6 marks each. 3rd and 4th correct responses: 2 x 2 marks each.", group: {"claimMax":4,"perOption":6,"options":["Administrative barriers — Rules / regulations applying to imports.","Embargo — A total ban on imports.","Quota — A limit on the quantity of goods imported.","Tariff — A tax on imports."],"perOptionSteps":[6,6,2,2]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1966,7 +1966,7 @@ export const CARDS: SecCard[] = [
     questionText: "Some of the factors outlined below influence consumer demand for a good. Write TRUE or FALSE after each of the following sentences. (i) The price of the good itself. (ii) The cost of producing the good. (iii) The state of production technology. (iv) The income of the consumer.",
     tariffModel: {"kind":"fixed","notation":"6 + 6 + 3 + 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 17,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each sentence marked true or false", marks: 17, contextNote: "All four: 1st and 2nd correct responses: 2 x 6 marks, the 3rd 3 and the 4th 2.", openList: true, group: {"claimMax":4,"perOption":6,"options":["The price of the good itself. — TRUE","The cost of producing the good. — FALSE","The state of production technology. — FALSE","The income of the consumer. — TRUE"],"perOptionSteps":[6,6,3,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each sentence marked true or false", marks: 17, contextNote: "All four: 1st and 2nd correct responses: 2 x 6 marks, the 3rd 3 and the 4th 2.", group: {"claimMax":4,"perOption":6,"options":["The price of the good itself. — TRUE","The cost of producing the good. — FALSE","The state of production technology. — FALSE","The income of the consumer. — TRUE"],"perOptionSteps":[6,6,3,2]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2267,11 +2267,11 @@ export const CARDS: SecCard[] = [
     questionText: "In relation to each of the above statements, answer the three following questions: (i) state whether the demand curve or supply curve will shift; (ii) state whether the curve you mention will shift to the right or the left; (iii) explain why the curve has shifted in the direction you have stated.",
     tariffModel: {"kind":"fixed","notation":"(3 + 3 + 4) x 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 20,
     rows: [
-    { id: "r-rain-curve", kind: "point", verbatim: "Unexpected heavy rainfall — Demand Curve", marks: 3, contextNote: "Heavy rainfall: (i) the demand curve, 3 marks.", openList: true },
-    { id: "r-rain-direction", kind: "point", verbatim: "Unexpected heavy rainfall — Right", marks: 3, contextNote: "Heavy rainfall: (ii) to the right, 3 marks.", openList: true },
+    { id: "r-rain-curve", kind: "point", verbatim: "Unexpected heavy rainfall — Demand Curve", marks: 3, contextNote: "Heavy rainfall: (i) the demand curve, 3 marks." },
+    { id: "r-rain-direction", kind: "point", verbatim: "Unexpected heavy rainfall — Right", marks: 3, contextNote: "Heavy rainfall: (ii) to the right, 3 marks." },
     { id: "r-rain-why", kind: "point", verbatim: "More people will want / need umbrellas — so the demand will increase or — the D/C will shift to the right", marks: 4, contextNote: "Heavy rainfall: (iii) why, 4 marks: the scheme prints 2 beside each of its two points, the second put either way.", openList: true },
-    { id: "r-truck-curve", kind: "point", verbatim: "Breakdown of the main supply truck — Supply Curve", marks: 3, contextNote: "The supply truck: (i) the supply curve, 3 marks.", openList: true },
-    { id: "r-truck-direction", kind: "point", verbatim: "Breakdown of the main supply truck — Left", marks: 3, contextNote: "The supply truck: (ii) to the left, 3 marks.", openList: true },
+    { id: "r-truck-curve", kind: "point", verbatim: "Breakdown of the main supply truck — Supply Curve", marks: 3, contextNote: "The supply truck: (i) the supply curve, 3 marks." },
+    { id: "r-truck-direction", kind: "point", verbatim: "Breakdown of the main supply truck — Left", marks: 3, contextNote: "The supply truck: (ii) to the left, 3 marks." },
     { id: "r-truck-why", kind: "point", verbatim: "Less umbrellas will be supplied due to the breakdown — so the supply will fall or — the S/C will shift to the left.", marks: 4, contextNote: "The supply truck: (iii) why, 4 marks: 2 beside each of its two points, the second put either way.", openList: true },
     ],
     sourceMaterial: {
@@ -2441,9 +2441,9 @@ export const CARDS: SecCard[] = [
     questionText: "State whether each of the three underlined costs above is an example of a fixed cost or a variable cost.",
     tariffModel: {"kind":"fixed","notation":"3 + 3 + 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 9,
     rows: [
-    { id: "r-rent", kind: "point", verbatim: "Rent — Fixed Costs", marks: 3, contextNote: "Rent, a fixed cost: 3 marks.", openList: true },
-    { id: "r-stock", kind: "point", verbatim: "Stock — Variable Costs", marks: 3, contextNote: "Stock, a variable cost: 3 marks.", openList: true },
-    { id: "r-wages", kind: "point", verbatim: "Wages — Variable Costs", marks: 3, contextNote: "Wages, a variable cost: 3 marks.", openList: true },
+    { id: "r-rent", kind: "point", verbatim: "Rent — Fixed Costs", marks: 3, contextNote: "Rent, a fixed cost: 3 marks." },
+    { id: "r-stock", kind: "point", verbatim: "Stock — Variable Costs", marks: 3, contextNote: "Stock, a variable cost: 3 marks." },
+    { id: "r-wages", kind: "point", verbatim: "Wages — Variable Costs", marks: 3, contextNote: "Wages, a variable cost: 3 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3627,7 +3627,7 @@ export const CARDS: SecCard[] = [
     questionText: "Which of the following economists developed the Canons of Taxation? (Circle the correct answer.) John Maynard Keynes Adam Smith David Ricardo",
     tariffModel: {"kind":"fixed","notation":"2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Adam Smith", marks: 2, contextNote: "The economist, 2 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Adam Smith", marks: 2, contextNote: "The economist, 2 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3650,7 +3650,7 @@ export const CARDS: SecCard[] = [
     questionText: "In relation to the following canons of taxation, match the canon with its appropriate explanation. Canons: A Equity B Certainty C Convenience D Economy Explanation: 1 The tax revenue collected should be greater than the costs of collection. 2 The tax should be collected in a way and at a time which accommodates the taxpayer. 3 Takes a higher proportion of an individual’s income in tax as income increases. 4 An individual’s tax bill should be clear.",
     tariffModel: {"kind":"fixed","notation":"4 + 4 + 3 + 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 14,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each canon matched", marks: 14, contextNote: "All four (the scheme’s answer row: A 3, B 4, C 2, D 1): the first two correct responses 4 marks each, the 3rd and 4th 3 each.", openList: true, group: {"claimMax":4,"perOption":4,"options":["Equity — Takes a higher proportion of an individual’s income in tax as income increases.","Certainty — An individual’s tax bill should be clear.","Convenience — The tax should be collected in a way and at a time which accommodates the taxpayer.","Economy — The tax revenue collected should be greater than the costs of collection."],"perOptionSteps":[4,4,3,3]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each canon matched", marks: 14, contextNote: "All four (the scheme’s answer row: A 3, B 4, C 2, D 1): the first two correct responses 4 marks each, the 3rd and 4th 3 each.", group: {"claimMax":4,"perOption":4,"options":["Equity — Takes a higher proportion of an individual’s income in tax as income increases.","Certainty — An individual’s tax bill should be clear.","Convenience — The tax should be collected in a way and at a time which accommodates the taxpayer.","Economy — The tax revenue collected should be greater than the costs of collection."],"perOptionSteps":[4,4,3,3]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -5096,7 +5096,7 @@ export const CARDS: SecCard[] = [
     questionText: "Which good will Germany produce? Explain briefly.",
     tariffModel: {"kind":"fixed","notation":"4 + 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 7,
     rows: [
-    { id: "r-good", kind: "point", verbatim: "It should produce Cars.", marks: 4, contextNote: "The good, 4 marks.", openList: true },
+    { id: "r-good", kind: "point", verbatim: "It should produce Cars.", marks: 4, contextNote: "The good, 4 marks." },
     { id: "r-why", kind: "point", verbatim: "It is three times more efficient than France in the production of cars.", marks: 3, contextNote: "Why, 3 marks.", openList: true },
     ],
     sourceMaterial: {
@@ -5129,7 +5129,7 @@ export const CARDS: SecCard[] = [
     questionText: "Which good will France produce? Explain briefly.",
     tariffModel: {"kind":"fixed","notation":"4 + 1","answer":null,"ofParts":null,"perPart":null}, totalMarks: 5,
     rows: [
-    { id: "r-good", kind: "point", verbatim: "It should produce Wine.", marks: 4, contextNote: "The good, 4 marks.", openList: true },
+    { id: "r-good", kind: "point", verbatim: "It should produce Wine.", marks: 4, contextNote: "The good, 4 marks." },
     { id: "r-why", kind: "point", verbatim: "It is least inefficient in the production of wine than in car production.", marks: 1, contextNote: "Why, 1 mark.", openList: true },
     ],
     sourceMaterial: {
@@ -5503,7 +5503,7 @@ export const CARDS: SecCard[] = [
     questionText: "Some of the factors outlined below influence the supply of an individual firm. Write True or False after each of the following sentences. (i) The price of the good itself. (ii) The cost of labour. (iii) The consumer’s taste / preference for the good. (iv) The state of the firm’s production technology.",
     tariffModel: {"kind":"fixed","notation":"6 + 6 + 2 + 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each sentence marked", marks: 16, contextNote: "All four: 2 at 6 marks + 2 at 2 marks, the first two correct 6 each. The scheme prints (iv) as “the company’s production technology”.", openList: true, group: {"claimMax":4,"perOption":6,"options":["TRUE — (i) The price of the good itself.","TRUE — (ii) The cost of labour.","FALSE — (iii) The consumer’s taste / preference for the good.","TRUE — (iv) The state of the company’s production technology."],"perOptionSteps":[6,6,2,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each sentence marked", marks: 16, contextNote: "All four: 2 at 6 marks + 2 at 2 marks, the first two correct 6 each. The scheme prints (iv) as “the company’s production technology”.", group: {"claimMax":4,"perOption":6,"options":["TRUE — (i) The price of the good itself.","TRUE — (ii) The cost of labour.","FALSE — (iii) The consumer’s taste / preference for the good.","TRUE — (iv) The state of the company’s production technology."],"perOptionSteps":[6,6,2,2]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -5696,9 +5696,9 @@ export const CARDS: SecCard[] = [
     questionText: "Name each of the curves numbered 1 to 3. Use the answer box provided.",
     tariffModel: {"kind":"fixed","notation":"3 x 5 (3 + 2)","answer":null,"ofParts":null,"perPart":null}, totalMarks: 15,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "1 — Marginal Cost", marks: 5, contextNote: "Curve 1, 5 (3+2) marks.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "2 — Average Cost", marks: 5, contextNote: "Curve 2, 5 (3+2) marks.", openList: true },
-    { id: "r-3", kind: "point", verbatim: "3 — Marginal Revenue", marks: 5, contextNote: "Curve 3, 5 (3+2) marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "1 — Marginal Cost", marks: 5, contextNote: "Curve 1, 5 (3+2) marks." },
+    { id: "r-2", kind: "point", verbatim: "2 — Average Cost", marks: 5, contextNote: "Curve 2, 5 (3+2) marks." },
+    { id: "r-3", kind: "point", verbatim: "3 — Marginal Revenue", marks: 5, contextNote: "Curve 3, 5 (3+2) marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7297,7 +7297,7 @@ export const CARDS: SecCard[] = [
     questionText: "Indicate by means of a tick (✓) the category to which each good or service belongs: Irish farmers selling beef in the UK. Irish rugby supporters travelling to France. Americans using Aer Lingus to travel to Ireland. Irish consumers buying Abercrombie hoodies from USA on-line.",
     tariffModel: {"kind":"fixed","notation":"10 + 2 + 2 + 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each statement ticked", marks: 16, contextNote: "All four: the first correct response 10 marks, the 2nd, 3rd and 4th 2 each.", openList: true, group: {"claimMax":4,"perOption":10,"options":["Visible exports — Irish farmers selling beef in the UK","Invisible imports — Irish rugby supporters travelling to France","Invisible exports — Americans using Aer Lingus to travel to Ireland","Visible imports — Irish consumers buying Abercrombie hoodies from USA on-line"],"perOptionSteps":[10,2,2,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each statement ticked", marks: 16, contextNote: "All four: the first correct response 10 marks, the 2nd, 3rd and 4th 2 each.", group: {"claimMax":4,"perOption":10,"options":["Visible exports — Irish farmers selling beef in the UK","Invisible imports — Irish rugby supporters travelling to France","Invisible exports — Americans using Aer Lingus to travel to Ireland","Visible imports — Irish consumers buying Abercrombie hoodies from USA on-line"],"perOptionSteps":[10,2,2,2]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7400,7 +7400,7 @@ export const CARDS: SecCard[] = [
     questionText: "Tick (✓) True or False after each of the following statements: W1 is the minimum wage rate in the above diagram. Trade Union members will work below wage rate W1. As the wage rate increases above W1, the supply of labour decreases.",
     tariffModel: {"kind":"fixed","notation":"7 + 7 + 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 17,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each statement marked", marks: 17, contextNote: "All three: the 1st and 2nd correct responses 7 marks each, the 3rd 3. The scheme prints the third statement as “Above W1, as the wage rate increases, …”.", openList: true, group: {"claimMax":3,"perOption":7,"options":["TRUE — W1 is the minimum wage rate in the above diagram","FALSE — Trade Union members will work below wage rate W1.","FALSE — Above W1, as the wage rate increases, the supply of labour decreases."],"perOptionSteps":[7,7,3]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each statement marked", marks: 17, contextNote: "All three: the 1st and 2nd correct responses 7 marks each, the 3rd 3. The scheme prints the third statement as “Above W1, as the wage rate increases, …”.", group: {"claimMax":3,"perOption":7,"options":["TRUE — W1 is the minimum wage rate in the above diagram","FALSE — Trade Union members will work below wage rate W1.","FALSE — Above W1, as the wage rate increases, the supply of labour decreases."],"perOptionSteps":[7,7,3]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7455,7 +7455,7 @@ export const CARDS: SecCard[] = [
     questionText: "Match the economic ideas listed below with the associated economist: Economic Idea: A. Canons of Taxation B. Liquidity Preference Theory C. Theory of Population and Food Supply D. Worker exploitation in a capitalist system Economist: 1. John Maynard Keynes 2. Karl Marx 3. Adam Smith 4. Thomas Malthus",
     tariffModel: {"kind":"fixed","notation":"8 + 3 + 3 + 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 17,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each idea matched", marks: 17, contextNote: "All four: the 1st correct response 8 marks, the 2nd, 3rd and 4th 3 each.", openList: true, group: {"claimMax":4,"perOption":8,"options":["A. Canons of Taxation — 3. Adam Smith","B. Liquidity Preference Theory — 1. John Maynard Keynes","C. Theory of Population and Food Supply — 4. Thomas Malthus","D. Worker exploitation in a capitalist system — 2. Karl Marx"],"perOptionSteps":[8,3,3,3]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each idea matched", marks: 17, contextNote: "All four: the 1st correct response 8 marks, the 2nd, 3rd and 4th 3 each.", group: {"claimMax":4,"perOption":8,"options":["A. Canons of Taxation — 3. Adam Smith","B. Liquidity Preference Theory — 1. John Maynard Keynes","C. Theory of Population and Food Supply — 4. Thomas Malthus","D. Worker exploitation in a capitalist system — 2. Karl Marx"],"perOptionSteps":[8,3,3,3]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7511,11 +7511,11 @@ export const CARDS: SecCard[] = [
     questionText: "State what each of the five labels circled above represents.",
     tariffModel: {"kind":"fixed","notation":"5 @ 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 20,
     rows: [
-    { id: "r-p", kind: "point", verbatim: "P — Price", marks: 4, contextNote: "P, 4 marks.", openList: true },
-    { id: "r-ac", kind: "point", verbatim: "AC — Average Cost", marks: 4, contextNote: "AC, 4 marks.", openList: true },
-    { id: "r-mc", kind: "point", verbatim: "MC — Marginal Cost", marks: 4, contextNote: "MC, 4 marks.", openList: true },
-    { id: "r-ar", kind: "point", verbatim: "AR — Average Revenue", marks: 4, contextNote: "AR, 4 marks.", openList: true },
-    { id: "r-mr", kind: "point", verbatim: "MR — Marginal Revenue", marks: 4, contextNote: "MR, 4 marks.", openList: true },
+    { id: "r-p", kind: "point", verbatim: "P — Price", marks: 4, contextNote: "P, 4 marks." },
+    { id: "r-ac", kind: "point", verbatim: "AC — Average Cost", marks: 4, contextNote: "AC, 4 marks." },
+    { id: "r-mc", kind: "point", verbatim: "MC — Marginal Cost", marks: 4, contextNote: "MC, 4 marks." },
+    { id: "r-ar", kind: "point", verbatim: "AR — Average Revenue", marks: 4, contextNote: "AR, 4 marks." },
+    { id: "r-mr", kind: "point", verbatim: "MR — Marginal Revenue", marks: 4, contextNote: "MR, 4 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -9042,7 +9042,7 @@ export const CARDS: SecCard[] = [
     questionText: "Which of the characteristics / assumptions listed below refer to Perfect Competition? (Write True or False after each sentence.) (i) The goods are homogenous / identical. (ii) Barriers to entry exist in this market. (iii) There are many buyers and sellers in the market. (iv) The goods are close substitutes.",
     tariffModel: {"kind":"fixed","notation":"8 + 4 + 2 + 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each sentence marked correctly", marks: 16, contextNote: "All four: the first correct response 8 marks, the 2nd 4, the 3rd and 4th 2 each.", openList: true, group: {"claimMax":4,"perOption":8,"options":["TRUE — (i) The goods are homogenous / identical.","FALSE — (ii) Barriers to entry exist in this market.","TRUE — (iii) There are many buyers and sellers in the market.","FALSE — (iv) The goods are close substitutes."],"perOptionSteps":[8,4,2,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each sentence marked correctly", marks: 16, contextNote: "All four: the first correct response 8 marks, the 2nd 4, the 3rd and 4th 2 each.", group: {"claimMax":4,"perOption":8,"options":["TRUE — (i) The goods are homogenous / identical.","FALSE — (ii) Barriers to entry exist in this market.","TRUE — (iii) There are many buyers and sellers in the market.","FALSE — (iv) The goods are close substitutes."],"perOptionSteps":[8,4,2,2]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -9183,7 +9183,7 @@ export const CARDS: SecCard[] = [
     questionText: "Circle the correct answer in each case to complete the following statement. A 10% decrease in the market price of this Apple iPhone 6 will result in a fall / rise in the quantity demanded by 28% / 2.8%.",
     tariffModel: {"kind":"fixed","notation":"4 + 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 7,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each circled answer", marks: 7, contextNote: "Both circled answers, as the scheme boxes them: a rise, by 28%. The first correct 4 marks, the second 3.", openList: true, group: {"claimMax":2,"perOption":4,"options":["rise","28%"],"perOptionSteps":[4,3]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each circled answer", marks: 7, contextNote: "Both circled answers, as the scheme boxes them: a rise, by 28%. The first correct 4 marks, the second 3.", group: {"claimMax":2,"perOption":4,"options":["rise","28%"],"perOptionSteps":[4,3]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -9279,11 +9279,11 @@ export const CARDS: SecCard[] = [
     questionText: "State what each of the 5 labels circled above represent.",
     tariffModel: {"kind":"fixed","notation":"5 @ 5","answer":null,"ofParts":null,"perPart":null}, totalMarks: 25,
     rows: [
-    { id: "r-p", kind: "point", verbatim: "P — Price", marks: 5, contextNote: "P, 5 marks.", openList: true },
-    { id: "r-q", kind: "point", verbatim: "Q — Quantity", marks: 5, contextNote: "Q, 5 marks.", openList: true },
-    { id: "r-ac", kind: "point", verbatim: "AC — Average Cost", marks: 5, contextNote: "AC, 5 marks (3 + 2).", openList: true },
-    { id: "r-mc", kind: "point", verbatim: "MC — Marginal Cost", marks: 5, contextNote: "MC, 5 marks (3 + 2).", openList: true },
-    { id: "r-ar", kind: "point", verbatim: "AR — Average Revenue", marks: 5, contextNote: "AR, 5 marks (3 + 2).", openList: true },
+    { id: "r-p", kind: "point", verbatim: "P — Price", marks: 5, contextNote: "P, 5 marks." },
+    { id: "r-q", kind: "point", verbatim: "Q — Quantity", marks: 5, contextNote: "Q, 5 marks." },
+    { id: "r-ac", kind: "point", verbatim: "AC — Average Cost", marks: 5, contextNote: "AC, 5 marks (3 + 2)." },
+    { id: "r-mc", kind: "point", verbatim: "MC — Marginal Cost", marks: 5, contextNote: "MC, 5 marks (3 + 2)." },
+    { id: "r-ar", kind: "point", verbatim: "AR — Average Revenue", marks: 5, contextNote: "AR, 5 marks (3 + 2)." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -10173,7 +10173,7 @@ export const CARDS: SecCard[] = [
     questionText: "Is the export of beef from Ireland a visible export or an invisible export? Explain your answer.",
     tariffModel: {"kind":"fixed","notation":"3 + 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 6,
     rows: [
-    { id: "r-answer", kind: "point", verbatim: "Answer: Visible export", marks: 3, contextNote: "The answer, 3 marks.", openList: true },
+    { id: "r-answer", kind: "point", verbatim: "Answer: Visible export", marks: 3, contextNote: "The answer, 3 marks." },
     { id: "r-explanation", kind: "point", verbatim: "Explanation: It is the purchase of an Irish good by a citizen in the US.", marks: 3, contextNote: "The explanation, 3 marks.", openList: true },
     ],
     sourceMaterial: {
@@ -10355,7 +10355,7 @@ export const CARDS: SecCard[] = [
     questionText: "Is income tax a direct or indirect tax? Explain your answer.",
     tariffModel: {"kind":"fixed","notation":"3 + 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 6,
     rows: [
-    { id: "r-answer", kind: "point", verbatim: "Answer: Direct tax.", marks: 3, contextNote: "The answer, 3 marks.", openList: true },
+    { id: "r-answer", kind: "point", verbatim: "Answer: Direct tax.", marks: 3, contextNote: "The answer, 3 marks." },
     { id: "r-explanation", kind: "point", verbatim: "Explanation: It is a tax levied on income.", marks: 3, contextNote: "The explanation, 3 marks.", openList: true },
     ],
     sourceMaterial: {
@@ -10477,7 +10477,7 @@ export const CARDS: SecCard[] = [
     questionText: "Does this spending on social housing represent current expenditure or capital expenditure by the government? Explain your answer.",
     tariffModel: {"kind":"fixed","notation":"3 + 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 6,
     rows: [
-    { id: "r-answer", kind: "point", verbatim: "Answer: Capital expenditure", marks: 3, contextNote: "The answer, 3 marks.", openList: true },
+    { id: "r-answer", kind: "point", verbatim: "Answer: Capital expenditure", marks: 3, contextNote: "The answer, 3 marks." },
     { id: "r-explanation", kind: "point", verbatim: "Explanation: Citizens will benefit from social housing over a number of years.", marks: 3, accepts: ["This is a once-off / long-term item of expenditure."], contextNote: "The explanation, 3 marks. The scheme also accepts its second statement.", openList: true },
     ],
     sourceMaterial: {
@@ -10910,7 +10910,7 @@ export const CARDS: SecCard[] = [
     questionText: "Indicate by means of a tick (✓) the category to which each statement belongs. A tax on goods imported into the country. A complete ban on the importation of certain goods. A physical limit placed by the government on the amount of goods that can be imported. Any payment or assistance given by the government to Irish producers of goods or services.",
     tariffModel: {"kind":"fixed","notation":"8 + 4 + 2 + 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each statement ticked correctly", marks: 16, contextNote: "All four: the first correct response 8 marks, the 2nd 4, the 3rd and 4th 2 each.", openList: true, group: {"claimMax":4,"perOption":8,"options":["A tax on goods imported into the country — Tariff","A complete ban on the importation of certain goods — Embargo","A physical limit placed by the government on the amount of goods that can be imported — Quota","Any payment or assistance given by the government to Irish producers of goods or services — Subsidy"],"perOptionSteps":[8,4,2,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each statement ticked correctly", marks: 16, contextNote: "All four: the first correct response 8 marks, the 2nd 4, the 3rd and 4th 2 each.", group: {"claimMax":4,"perOption":8,"options":["A tax on goods imported into the country — Tariff","A complete ban on the importation of certain goods — Embargo","A physical limit placed by the government on the amount of goods that can be imported — Quota","Any payment or assistance given by the government to Irish producers of goods or services — Subsidy"],"perOptionSteps":[8,4,2,2]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -11087,7 +11087,7 @@ export const CARDS: SecCard[] = [
     questionText: "Match the economic ideas listed below with the related economist: Economic Idea: A. The Multiplier B. Law of Comparative Advantage C. Laissez Faire D. Worker exploitation in a capitalist system. Economist: 1. Karl Marx 2. Adam Smith 3. John Maynard Keynes 4. David Ricardo",
     tariffModel: {"kind":"fixed","notation":"8 + 4 + 2 + 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each idea matched", marks: 16, contextNote: "All four (the scheme’s answer row: A 3, B 4, C 2, D 1): the first correct response 8 marks, the 2nd 4, the 3rd and 4th 2 each.", openList: true, group: {"claimMax":4,"perOption":8,"options":["The Multiplier — John Maynard Keynes","Law of Comparative Advantage — David Ricardo","Laissez Faire — Adam Smith","Worker exploitation in a capitalist system. — Karl Marx"],"perOptionSteps":[8,4,2,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each idea matched", marks: 16, contextNote: "All four (the scheme’s answer row: A 3, B 4, C 2, D 1): the first correct response 8 marks, the 2nd 4, the 3rd and 4th 2 each.", group: {"claimMax":4,"perOption":8,"options":["The Multiplier — John Maynard Keynes","Law of Comparative Advantage — David Ricardo","Laissez Faire — Adam Smith","Worker exploitation in a capitalist system. — Karl Marx"],"perOptionSteps":[8,4,2,2]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -12960,10 +12960,10 @@ export const CARDS: SecCard[] = [
     questionText: "In relation to the following taxes, match the tax with its appropriate explanation. (One explanation has no match.) Tax: A VAT B DIRT C PAYE D Customs duty Explanation: 1 A tax on income. 2 A tax on goods imported into a country. 3 A tax on the profit made on disposal of an asset. 4 A tax on interest earned on deposits in financial institutions. 5 A tax on purchases of goods and services.",
     tariffModel: {"kind":"fixed","notation":"4 x 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
-    { id: "r-a", kind: "point", verbatim: "A VAT — 5 A tax on purchases and services.", marks: 4, contextNote: "VAT, 4 marks: the scheme’s answer row puts 5 under A.", openList: true },
-    { id: "r-b", kind: "point", verbatim: "B DIRT — 4 A tax on interest earned on deposits in financial institutions.", marks: 4, contextNote: "DIRT, 4 marks: the scheme’s answer row puts 4 under B.", openList: true },
-    { id: "r-c", kind: "point", verbatim: "C PAYE — 1 A tax on income.", marks: 4, contextNote: "PAYE, 4 marks: the scheme’s answer row puts 1 under C.", openList: true },
-    { id: "r-d", kind: "point", verbatim: "D Customs duty — 2 A tax on goods imported into a country.", marks: 4, contextNote: "Customs duty, 4 marks: the scheme’s answer row puts 2 under D.", openList: true },
+    { id: "r-a", kind: "point", verbatim: "A VAT — 5 A tax on purchases and services.", marks: 4, contextNote: "VAT, 4 marks: the scheme’s answer row puts 5 under A." },
+    { id: "r-b", kind: "point", verbatim: "B DIRT — 4 A tax on interest earned on deposits in financial institutions.", marks: 4, contextNote: "DIRT, 4 marks: the scheme’s answer row puts 4 under B." },
+    { id: "r-c", kind: "point", verbatim: "C PAYE — 1 A tax on income.", marks: 4, contextNote: "PAYE, 4 marks: the scheme’s answer row puts 1 under C." },
+    { id: "r-d", kind: "point", verbatim: "D Customs duty — 2 A tax on goods imported into a country.", marks: 4, contextNote: "Customs duty, 4 marks: the scheme’s answer row puts 2 under D." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -13086,10 +13086,10 @@ export const CARDS: SecCard[] = [
     questionText: "Indicate by means of a tick (✓) the category to which each good or service belongs: Expenditure of Irish soccer supporters having travelled to Austria. Irish firms selling cheese in Germany. Foreign tourists using Ryanair to travel to Ireland. Irish consumers buying cars in the UK and bringing them back to Ireland.",
     tariffModel: {"kind":"fixed","notation":"4 x 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
-    { id: "r-soccer", kind: "point", verbatim: "Expenditure of Irish soccer supporters having travelled to Austria. — Invisible imports", marks: 4, contextNote: "Invisible imports, 4 marks.", openList: true },
-    { id: "r-cheese", kind: "point", verbatim: "Irish firms selling cheese in Germany. — Visible exports", marks: 4, contextNote: "Visible exports, 4 marks.", openList: true },
-    { id: "r-tourists", kind: "point", verbatim: "Foreign tourists using Ryanair to travel to Ireland. — Invisible exports", marks: 4, contextNote: "Invisible exports, 4 marks.", openList: true },
-    { id: "r-cars", kind: "point", verbatim: "Irish consumers buying cars in the UK and bringing them back to Ireland. — Visible imports", marks: 4, contextNote: "Visible imports, 4 marks.", openList: true },
+    { id: "r-soccer", kind: "point", verbatim: "Expenditure of Irish soccer supporters having travelled to Austria. — Invisible imports", marks: 4, contextNote: "Invisible imports, 4 marks." },
+    { id: "r-cheese", kind: "point", verbatim: "Irish firms selling cheese in Germany. — Visible exports", marks: 4, contextNote: "Visible exports, 4 marks." },
+    { id: "r-tourists", kind: "point", verbatim: "Foreign tourists using Ryanair to travel to Ireland. — Invisible exports", marks: 4, contextNote: "Invisible exports, 4 marks." },
+    { id: "r-cars", kind: "point", verbatim: "Irish consumers buying cars in the UK and bringing them back to Ireland. — Visible imports", marks: 4, contextNote: "Visible imports, 4 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -13268,9 +13268,9 @@ export const CARDS: SecCard[] = [
     questionText: "Write in words the full label (not abbreviations) for each of the lines numbered 1 to 3. Use the answer box provided.",
     tariffModel: {"kind":"fixed","notation":"3 x 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "1 — Marginal Cost", marks: 4, contextNote: "Line 1, 4 marks.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "2 — Average Cost", marks: 4, contextNote: "Line 2, 4 marks.", openList: true },
-    { id: "r-3", kind: "point", verbatim: "3 — Average revenue / marginal revenue / demand", marks: 4, contextNote: "Line 3, 4 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "1 — Marginal Cost", marks: 4, contextNote: "Line 1, 4 marks." },
+    { id: "r-2", kind: "point", verbatim: "2 — Average Cost", marks: 4, contextNote: "Line 2, 4 marks." },
+    { id: "r-3", kind: "point", verbatim: "3 — Average revenue / marginal revenue / demand", marks: 4, contextNote: "Line 3, 4 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -14757,9 +14757,9 @@ export const CARDS: SecCard[] = [
     questionText: "Write in words the full label (not abbreviations) for each of the lines numbered 1 to 3. Use the answer box provided.",
     tariffModel: {"kind":"fixed","notation":"3 x 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "1 — Marginal cost", marks: 4, contextNote: "Line 1, 4 marks.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "2 — Average cost", marks: 4, contextNote: "Line 2, 4 marks.", openList: true },
-    { id: "r-3", kind: "point", verbatim: "3 — Average revenue", marks: 4, contextNote: "Line 3, 4 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "1 — Marginal cost", marks: 4, contextNote: "Line 1, 4 marks." },
+    { id: "r-2", kind: "point", verbatim: "2 — Average cost", marks: 4, contextNote: "Line 2, 4 marks." },
+    { id: "r-3", kind: "point", verbatim: "3 — Average revenue", marks: 4, contextNote: "Line 3, 4 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -14814,7 +14814,7 @@ export const CARDS: SecCard[] = [
     questionText: "Some of the factors below influence the supply of an individual firm. Write True or False after each of the following sentences. (i) The price of the good itself. (ii) The consumer’s level of income. (iii) The cost of the firm’s raw materials. (iv) The state of the firm’s production technology.",
     tariffModel: {"kind":"fixed","notation":"2 x 6 & 2 x 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each sentence marked correctly", marks: 16, contextNote: "All four: the first two correct 6 marks each, the other two 2 each.", openList: true, group: {"claimMax":4,"perOption":6,"options":["True — (i) The price of the good itself.","False — (ii) The consumer’s level of income.","True — (iii) The cost of the firm’s raw materials.","True — (iv) The state of the firm’s production technology."],"perOptionSteps":[6,6,2,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each sentence marked correctly", marks: 16, contextNote: "All four: the first two correct 6 marks each, the other two 2 each.", group: {"claimMax":4,"perOption":6,"options":["True — (i) The price of the good itself.","False — (ii) The consumer’s level of income.","True — (iii) The cost of the firm’s raw materials.","True — (iv) The state of the firm’s production technology."],"perOptionSteps":[6,6,2,2]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -15005,10 +15005,10 @@ export const CARDS: SecCard[] = [
     questionText: "The following items are either substitute goods or complementary goods for cars. From the list below, identify which items are substitute goods for cars and which are complementary goods for cars. Write your answers in the spaces provided. BUS WINDSCREEN WIPERS TRAIN DIESEL",
     tariffModel: {"kind":"fixed","notation":"4 @ 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
-    { id: "r-bus", kind: "point", verbatim: "Substitute goods — BUS", marks: 4, contextNote: "Substitute goods, 4 marks.", openList: true },
-    { id: "r-train", kind: "point", verbatim: "Substitute goods — TRAIN", marks: 4, contextNote: "Substitute goods, 4 marks.", openList: true },
-    { id: "r-windscreen", kind: "point", verbatim: "Complementary goods — WINDSCREEN WIPERS", marks: 4, contextNote: "Complementary goods, 4 marks.", openList: true },
-    { id: "r-diesel", kind: "point", verbatim: "Complementary goods — DIESEL", marks: 4, contextNote: "Complementary goods, 4 marks.", openList: true },
+    { id: "r-bus", kind: "point", verbatim: "Substitute goods — BUS", marks: 4, contextNote: "Substitute goods, 4 marks." },
+    { id: "r-train", kind: "point", verbatim: "Substitute goods — TRAIN", marks: 4, contextNote: "Substitute goods, 4 marks." },
+    { id: "r-windscreen", kind: "point", verbatim: "Complementary goods — WINDSCREEN WIPERS", marks: 4, contextNote: "Complementary goods, 4 marks." },
+    { id: "r-diesel", kind: "point", verbatim: "Complementary goods — DIESEL", marks: 4, contextNote: "Complementary goods, 4 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -15882,7 +15882,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"questionTotal","notation":"6 (3 + 3)","answer":null,"ofParts":null,"perPart":null}, totalMarks: 6,
     rows: [
     { id: "r-1", kind: "point", verbatim: "€67.4 bn - €70.1 bn = €2.7 billion.", marks: null, contextNote: "The scheme prices the answer and its explanation 6 (3 + 3) together and does not say which earns which.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "A budget deficit.", marks: null, contextNote: "Part of the answer.", openList: true },
+    { id: "r-2", kind: "point", verbatim: "A budget deficit.", marks: null, contextNote: "Part of the answer." },
     { id: "r-3", kind: "point", verbatim: "It is planning to spend more than it is bringing in in current revenue.", marks: null, contextNote: "Claim the complete answer: 6 marks in all.", openList: true },
     ],
     sourceMaterial: {
@@ -16638,8 +16638,8 @@ export const CARDS: SecCard[] = [
     questionText: "Write in words the full label (not abbreviations) for each of the lines numbered 1 and 2. Use the answer box provided.",
     tariffModel: {"kind":"fixed","notation":"2 @ 6","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "1 Marginal cost", marks: 6, contextNote: "Line 1, 6 marks.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "2 Average cost", marks: 6, contextNote: "Line 2, 6 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "1 Marginal cost", marks: 6, contextNote: "Line 1, 6 marks." },
+    { id: "r-2", kind: "point", verbatim: "2 Average cost", marks: 6, contextNote: "Line 2, 6 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -16974,11 +16974,11 @@ export const CARDS: SecCard[] = [
     questionText: "Write out in full what each of the five labels circled above represents. Copy the diagram into your answer book.",
     tariffModel: {"kind":"fixed","notation":"5 @ 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 20,
     rows: [
-    { id: "r-p", kind: "point", verbatim: "P Price", marks: 4, contextNote: "4 marks.", openList: true },
-    { id: "r-q", kind: "point", verbatim: "Q Quantity", marks: 4, contextNote: "4 marks.", openList: true },
-    { id: "r-ac", kind: "point", verbatim: "AC Average Cost", marks: 4, contextNote: "4 marks.", openList: true },
-    { id: "r-ar", kind: "point", verbatim: "AR Average Revenue", marks: 4, contextNote: "4 marks.", openList: true },
-    { id: "r-mr", kind: "point", verbatim: "MR Marginal Revenue", marks: 4, contextNote: "4 marks.", openList: true },
+    { id: "r-p", kind: "point", verbatim: "P Price", marks: 4, contextNote: "4 marks." },
+    { id: "r-q", kind: "point", verbatim: "Q Quantity", marks: 4, contextNote: "4 marks." },
+    { id: "r-ac", kind: "point", verbatim: "AC Average Cost", marks: 4, contextNote: "4 marks." },
+    { id: "r-ar", kind: "point", verbatim: "AR Average Revenue", marks: 4, contextNote: "4 marks." },
+    { id: "r-mr", kind: "point", verbatim: "MR Marginal Revenue", marks: 4, contextNote: "4 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -17910,7 +17910,7 @@ export const CARDS: SecCard[] = [
     questionText: "Is VAT an example of a direct tax or an indirect tax? Explain your answer.",
     tariffModel: {"kind":"fixed","notation":"3 + 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 6,
     rows: [
-    { id: "r-answer", kind: "point", verbatim: "It is an indirect tax.", marks: 3, contextNote: "The answer, 3 marks.", openList: true },
+    { id: "r-answer", kind: "point", verbatim: "It is an indirect tax.", marks: 3, contextNote: "The answer, 3 marks." },
     { id: "r-reason", kind: "point", verbatim: "It is not a tax on income or wealth / it is a tax on spending. It is placed on consumer / user and is collected through a third party.", marks: 3, contextNote: "The explanation, 3 marks.", openList: true },
     ],
     sourceMaterial: {
@@ -18441,8 +18441,8 @@ export const CARDS: SecCard[] = [
     questionText: "Study the statements below and indicate by placing a tick (✓) in the correct box which is a positive statement and which is a normative statement.",
     tariffModel: {"kind":"questionTotal","notation":"1 @ 9, 1 @ 6","answer":null,"ofParts":null,"perPart":null}, totalMarks: 15,
     rows: [
-    { id: "r-exports", kind: "point", verbatim: "Positive — In 2022 exports in Ireland will grow by 10% due to Brexit.", marks: null, contextNote: "POSITIVE: a forecast the figures can check once 2022 has happened.", openList: true },
-    { id: "r-drugs", kind: "point", verbatim: "Normative — Increased government expenditure on drug abuse will reduce the number of deaths.", marks: null, contextNote: "NORMATIVE: a judgement about what a policy will achieve. The scheme prices the two ticks together, the first correct 9 and the second 6; the completed table is shown in the figure.", openList: true },
+    { id: "r-exports", kind: "point", verbatim: "Positive — In 2022 exports in Ireland will grow by 10% due to Brexit.", marks: null, contextNote: "POSITIVE: a forecast the figures can check once 2022 has happened." },
+    { id: "r-drugs", kind: "point", verbatim: "Normative — Increased government expenditure on drug abuse will reduce the number of deaths.", marks: null, contextNote: "NORMATIVE: a judgement about what a policy will achieve. The scheme prices the two ticks together, the first correct 9 and the second 6; the completed table is shown in the figure." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -18482,8 +18482,8 @@ export const CARDS: SecCard[] = [
     questionText: "Using the formula supplied, calculate the consumers price elasticity of demand when the price of Kerosene (home fuel heating oil) changes due to an increase in carbon tax. Indicate if the demand for Kerosene is price elastic or price inelastic.",
     tariffModel: {"kind":"questionTotal","notation":"6 @ 2, 1 @ 2, 1 @ 1","answer":null,"ofParts":null,"perPart":null}, totalMarks: 15,
     rows: [
-    { id: "r-calculation", kind: "point", verbatim: "Answer: - 4.71", marks: null, contextNote: "PED = (ΔQ ÷ ΔP) × ((P1 + P2) ÷ (Q1 + Q2)) = (−250 ÷ +50) × (1,650 ÷ 1,750) = −4.71. The working is worth 6 @ 2 and the answer 1 @ 2; the official working is shown in the figure.", openList: true },
-    { id: "r-interpretation", kind: "point", verbatim: "It is elastic (the PED is greater than 1 in absolute terms).", marks: null, contextNote: "Elastic: −4.71 is greater than 1 in absolute terms. The scheme prints its last 1 @ 1 before (ii) and totals the question at 15, so the calculation and the answer are one card.", openList: true },
+    { id: "r-calculation", kind: "point", verbatim: "Answer: - 4.71", marks: null, contextNote: "PED = (ΔQ ÷ ΔP) × ((P1 + P2) ÷ (Q1 + Q2)) = (−250 ÷ +50) × (1,650 ÷ 1,750) = −4.71. The working is worth 6 @ 2 and the answer 1 @ 2; the official working is shown in the figure." },
+    { id: "r-interpretation", kind: "point", verbatim: "It is elastic (the PED is greater than 1 in absolute terms).", marks: null, contextNote: "Elastic: −4.71 is greater than 1 in absolute terms. The scheme prints its last 1 @ 1 before (ii) and totals the question at 15, so the calculation and the answer are one card." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -19440,7 +19440,7 @@ export const CARDS: SecCard[] = [
     questionText: "Is the above an example of current or capital government expenditure? Explain your answer.",
     tariffModel: {"kind":"fixed","notation":"7 + 7","answer":null,"ofParts":null,"perPart":null}, totalMarks: 14,
     rows: [
-    { id: "r-verdict", kind: "point", verbatim: "Capital expenditure.", marks: 7, contextNote: "The answer, 7 marks.", openList: true },
+    { id: "r-verdict", kind: "point", verbatim: "Capital expenditure.", marks: 7, contextNote: "The answer, 7 marks." },
     { id: "r-why", kind: "point", verbatim: "This is a once off/long term item of expenditure. Citizens will benefit from the windfarm for many years.", marks: 7, contextNote: "The explanation, 7 marks. The scheme prints three 7s down part (a) and totals it 21; the third is (ii)’s.", openList: true },
     ],
     sourceMaterial: {
@@ -19602,7 +19602,7 @@ export const CARDS: SecCard[] = [
     questionText: "Is Value Added Tax a direct tax or an indirect tax? Explain your answer.",
     tariffModel: {"kind":"fixed","notation":"5 + 5","answer":null,"ofParts":null,"perPart":null}, totalMarks: 10,
     rows: [
-    { id: "r-verdict", kind: "point", verbatim: "Indirect Tax.", marks: 5, contextNote: "The answer, 5 marks.", openList: true },
+    { id: "r-verdict", kind: "point", verbatim: "Indirect Tax.", marks: 5, contextNote: "The answer, 5 marks." },
     { id: "r-why", kind: "point", verbatim: "It is a tax on spending/transactions. It is not a tax on income.", marks: 5, contextNote: "The explanation, 5 marks.", openList: true },
     ],
     sourceMaterial: {
@@ -19682,7 +19682,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"questionTotal","notation":"7","answer":null,"ofParts":null,"perPart":null}, totalMarks: 7,
     rows: [
     { id: "r-answer", kind: "point", verbatim: "Yes.", marks: null, contextNote: "YES.", openList: true },
-    { id: "r-explanation", kind: "point", verbatim: "The Law of Supply states that as prices rise the quantity supplied will rise and as prices falls the quantity supplied will fall. This was the case in 2021 as the price consumers were willing to pay increased supply increased (Many new producers entered the market and supply increased). (b) Nike is famous for its ‘Just do it’ advertising campaign. (i) Indicate by means of a tick (✓) which diagram accurately reflects the impact this highly successful advertising campaign had on the equilibrium of Nike products. Diagram A Diagram B Diagram B √", marks: null, contextNote: "Explain: as the price consumers were willing to pay rose, supply rose. The scheme gives one 7 for the answer and its explanation, with no published split.", openList: true },
+    { id: "r-explanation", kind: "point", verbatim: "The Law of Supply states that as prices rise the quantity supplied will rise and as prices falls the quantity supplied will fall. This was the case in 2021 as the price consumers were willing to pay increased supply increased (Many new producers entered the market and supply increased).", marks: null, contextNote: "Explain: as the price consumers were willing to pay rose, supply rose. The scheme gives one 7 for the answer and its explanation, with no published split.", openList: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -19708,7 +19708,7 @@ export const CARDS: SecCard[] = [
     questionText: "Indicate by means of a tick (✓) which diagram accurately reflects the impact this highly successful advertising campaign had on the demand for Nike products.",
     tariffModel: {"kind":"fixed","notation":"10","answer":null,"ofParts":null,"perPart":null}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Diagram B √", marks: 10, contextNote: "Diagram B, 10 marks: a successful campaign raises demand at every price, so D2 lies to the right of D1.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Diagram B √", marks: 10, contextNote: "Diagram B, 10 marks: a successful campaign raises demand at every price, so D2 lies to the right of D1." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -19742,7 +19742,7 @@ export const CARDS: SecCard[] = [
     questionText: "The cost of cotton which is a raw material used in the production of Nike Clothing increases. Would this impact on the demand curve or the supply curve? Explain your answer.",
     tariffModel: {"kind":"fixed","notation":"8 + 7","answer":null,"ofParts":null,"perPart":null}, totalMarks: 15,
     rows: [
-    { id: "r-verdict", kind: "point", verbatim: "Supply curve.", marks: 8, contextNote: "The answer, 8 marks.", openList: true },
+    { id: "r-verdict", kind: "point", verbatim: "Supply curve.", marks: 8, contextNote: "The answer, 8 marks." },
     { id: "r-why", kind: "point", verbatim: "An increase in the price of cotton, a key input in the production of Nike Clothing will shift the supply curve to the left as it is an increase in the cost of production.", marks: 7, contextNote: "The explanation, 7 marks: a higher input cost shifts supply to the left.", openList: true },
     ],
     sourceMaterial: {
@@ -20210,10 +20210,10 @@ export const CARDS: SecCard[] = [
     questionText: "Apple released the iPhone 13 in September 2021. In the table below, identify by placing a tick (✓ ) which two items are substitute goods and which two items are complementary goods for the iPhone 13.",
     tariffModel: {"kind":"questionTotal","notation":"15","answer":null,"ofParts":null,"perPart":null}, totalMarks: 15,
     rows: [
-    { id: "r-samsung", kind: "point", verbatim: "Substitute — Samsung S21", marks: null, contextNote: "Samsung S21: SUBSTITUTE, a rival phone.", openList: true },
-    { id: "r-case", kind: "point", verbatim: "Complementary — iPhone 13 case", marks: null, contextNote: "iPhone 13 case: COMPLEMENTARY, used with the phone.", openList: true },
-    { id: "r-plug", kind: "point", verbatim: "Complementary — iPhone charging plug", marks: null, contextNote: "iPhone charging plug: COMPLEMENTARY.", openList: true },
-    { id: "r-pixel", kind: "point", verbatim: "Substitute — Google Pixel 4A smartphone", marks: null, contextNote: "Google Pixel 4A: SUBSTITUTE. The scheme prices the four ticks together as 15, the first correct 9 and the other three 2 each; the completed table is shown in the figure.", openList: true },
+    { id: "r-samsung", kind: "point", verbatim: "Substitute — Samsung S21", marks: null, contextNote: "Samsung S21: SUBSTITUTE, a rival phone." },
+    { id: "r-case", kind: "point", verbatim: "Complementary — iPhone 13 case", marks: null, contextNote: "iPhone 13 case: COMPLEMENTARY, used with the phone." },
+    { id: "r-plug", kind: "point", verbatim: "Complementary — iPhone charging plug", marks: null, contextNote: "iPhone charging plug: COMPLEMENTARY." },
+    { id: "r-pixel", kind: "point", verbatim: "Substitute — Google Pixel 4A smartphone", marks: null, contextNote: "Google Pixel 4A: SUBSTITUTE. The scheme prices the four ticks together as 15, the first correct 9 and the other three 2 each; the completed table is shown in the figure." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -20467,10 +20467,10 @@ export const CARDS: SecCard[] = [
     questionText: "Indicate by means of a tick ( ✓) which of the costs in the table below are fixed costs and which costs are variable costs.",
     tariffModel: {"kind":"questionTotal","notation":"4 + 4 + 1 + 1","answer":null,"ofParts":null,"perPart":null}, totalMarks: 10,
     rows: [
-    { id: "r-wages", kind: "point", verbatim: "Variable — Wages €1,000", marks: null, contextNote: "Wages: VARIABLE, they rise with output.", openList: true },
-    { id: "r-materials", kind: "point", verbatim: "Variable — Raw Materials €1,500", marks: null, contextNote: "Raw materials: VARIABLE.", openList: true },
-    { id: "r-light", kind: "point", verbatim: "Variable — Light & Heat €300", marks: null, contextNote: "Light and heat: VARIABLE.", openList: true },
-    { id: "r-rent", kind: "point", verbatim: "Fixed — Rent of the premises €750", marks: null, contextNote: "Rent: FIXED, owed whatever the output. The scheme prices the four together as 4 + 4 + 1 + 1 without naming which row earns which; the completed table is shown in the figure.", openList: true },
+    { id: "r-wages", kind: "point", verbatim: "Variable — Wages €1,000", marks: null, contextNote: "Wages: VARIABLE, they rise with output." },
+    { id: "r-materials", kind: "point", verbatim: "Variable — Raw Materials €1,500", marks: null, contextNote: "Raw materials: VARIABLE." },
+    { id: "r-light", kind: "point", verbatim: "Variable — Light & Heat €300", marks: null, contextNote: "Light and heat: VARIABLE." },
+    { id: "r-rent", kind: "point", verbatim: "Fixed — Rent of the premises €750", marks: null, contextNote: "Rent: FIXED, owed whatever the output. The scheme prices the four together as 4 + 4 + 1 + 1 without naming which row earns which; the completed table is shown in the figure." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -20715,7 +20715,7 @@ export const CARDS: SecCard[] = [
     questionText: "Indicate if the demand is price elastic, price inelastic or unit elastic.",
     tariffModel: {"kind":"fixed","notation":"2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "UNIT ELASTIC", marks: 2, contextNote: "Unit elastic, 2 marks: the PED from (i) is exactly −1.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "UNIT ELASTIC", marks: 2, contextNote: "Unit elastic, 2 marks: the PED from (i) is exactly −1." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -20842,8 +20842,8 @@ export const CARDS: SecCard[] = [
     questionText: "Using the data above complete the table below: Which service has the highest market share? Which service has the lowest market share?",
     tariffModel: {"kind":"questionTotal","notation":"9 + 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-highest", kind: "point", verbatim: "YouTube", marks: null, contextNote: "Highest: YouTube, about 164 million users.", openList: true },
-    { id: "r-lowest", kind: "point", verbatim: "Vimeo", marks: null, contextNote: "Lowest: Vimeo, about 15 million, just below Amazon Prime Video. The scheme prices the two together as 9 + 3, the first correct answer 9 and the second 3.", openList: true },
+    { id: "r-highest", kind: "point", verbatim: "YouTube", marks: null, contextNote: "Highest: YouTube, about 164 million users." },
+    { id: "r-lowest", kind: "point", verbatim: "Vimeo", marks: null, contextNote: "Lowest: Vimeo, about 15 million, just below Amazon Prime Video. The scheme prices the two together as 9 + 3, the first correct answer 9 and the second 3." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -23107,7 +23107,7 @@ export const CARDS: SecCard[] = [
     questionText: "Identify, with a tick (✓), which one of the following firms exist in a monopoly market structure in Ireland.",
     tariffModel: {"kind":"fixed","notation":"8","answer":null,"ofParts":null,"perPart":null}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Iarnród Eireann (Irish Rail)", marks: 8, contextNote: "Tick IARNRÓD ÉIREANN (IRISH RAIL), 8 marks: the sole provider of rail services in the State. Aer Lingus competes with other airlines and VHI with other health insurers.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Iarnród Eireann (Irish Rail)", marks: 8, contextNote: "Tick IARNRÓD ÉIREANN (IRISH RAIL), 8 marks: the sole provider of rail services in the State. Aer Lingus competes with other airlines and VHI with other health insurers." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -25513,7 +25513,7 @@ export const CARDS: SecCard[] = [
     questionText: "Indicate using a tick (✔) in the table below if the above measure is an example of a company using price competition or non‐price competition. Explain your answer.",
     tariffModel: {"kind":"questionTotal","notation":"12","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Non-price competition ✔", marks: null, contextNote: "Tick NON-PRICE COMPETITION: the scheme credits no price-competition answer for this app-based offer. The completed table is shown in the figure.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Non-price competition ✔", marks: null, contextNote: "Tick NON-PRICE COMPETITION: the scheme credits no price-competition answer for this app-based offer. The completed table is shown in the figure." },
     { id: "r-2", kind: "point", verbatim: "Lidl is competing with other supermarkets to increase its sales / market share by means other than changing its prices for all its customers.", marks: null, contextNote: "Explain the choice. The scheme prices the tick and the explanation together as one 12 (first correct answer 8, second 4), with no fixed share for either. Answer either (a) or (b).", openList: true },
     ],
     sourceMaterial: {
@@ -25596,8 +25596,8 @@ export const CARDS: SecCard[] = [
     questionText: "Coffee shops in Ireland operate in monopolistic competition. Indicate by means of a tick (✔) whether you regard each statement below to be true or false. 1. Barriers to entry exist in the Irish coffee shop market. 2. The demand curve / average revenue curve for coffee in an Irish coffee shop is downward‐sloping from left to right.",
     tariffModel: {"kind":"questionTotal","notation":"12","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Barriers to entry exist in the Irish coffee shop market.", marks: null, contextNote: "Statement 1 is FALSE: firms in monopolistic competition are free to enter and leave the market.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "Irish coffee shop is downward-sloping from left to right.", marks: null, contextNote: "Statement 2 is TRUE: each shop’s product is differentiated, so it faces a downward-sloping demand / average revenue curve. The scheme prices the two together as one 12 (first correct answer 8, second 4); the completed table is shown in the figure. Answer either (a) or (b).", openList: true },
+    { id: "r-1", kind: "point", verbatim: "False — Barriers to entry exist in the Irish coffee shop market.", marks: null, contextNote: "Statement 1 is FALSE: firms in monopolistic competition are free to enter and leave the market." },
+    { id: "r-2", kind: "point", verbatim: "True — The demand curve / average revenue curve for coffee in an Irish coffee shop is downward-sloping from left to right.", marks: null, contextNote: "Statement 2 is TRUE: each shop’s product is differentiated, so it faces a downward-sloping demand / average revenue curve. The scheme prices the two together as one 12 (first correct answer 8, second 4); the completed table is shown in the figure. Answer either (a) or (b)." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -25753,8 +25753,8 @@ export const CARDS: SecCard[] = [
     questionText: "Indicate by means of a tick (✔) which of the following are either an import into or an export from the Irish economy. Explain the reason for your choice in each case. 1. Farmers in Ireland selling beef to the German market. 2. Irish tourists staying in hotels in France.",
     tariffModel: {"kind":"fixed","notation":"2 @ 6","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-beef", kind: "point", verbatim: "This is a visible export.", marks: 6, contextNote: "Tick EXPORT: a good sold from Ireland to Germany, so money flows into Ireland. The choice and its reason, 6 marks.", openList: true },
-    { id: "r-hotel", kind: "point", verbatim: "This is an invisible import.", marks: 6, contextNote: "Tick IMPORT: Irish residents buy a service (hotels) in France, so money flows out of Ireland. The choice and its reason, 6 marks. The completed table is shown in the figure.", openList: true },
+    { id: "r-beef", kind: "point", verbatim: "Export — This is a visible export. The money leaves Germany and goes into the Irish economy / it is an inflow of funds to Ireland.", marks: 6, contextNote: "Tick EXPORT: a good sold from Ireland to Germany, so money flows into Ireland. The choice and its reason, 6 marks.", openList: true },
+    { id: "r-hotel", kind: "point", verbatim: "Import — This is an invisible import. The sale of an intangible foreign service (hotels) to Irish citizens. The payments for the hotels go into the French economy / they are an outflow of funds from Ireland to France.", marks: 6, contextNote: "Tick IMPORT: Irish residents buy a service (hotels) in France, so money flows out of Ireland. The choice and its reason, 6 marks. The completed table is shown in the figure.", openList: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -25836,8 +25836,8 @@ export const CARDS: SecCard[] = [
     questionText: "Study the statements below and indicate, by placing a tick (✔) in the correct box which is a positive statement and which is a normative statement. 1. The introduction of the plastic bag levy has led to a decrease in the number of plastic bags being bought by consumers when shopping. 2. The government should increase the amount of the old age pension to reduce poverty levels.",
     tariffModel: {"kind":"questionTotal","notation":"12","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "The introduction of the plastic bag levy has led to a decrease", marks: null, contextNote: "Statement 1 is POSITIVE: a claim about what happened, which data could test.\n\nIrish labels: Dearfach means positive (a testable factual statement); Normatach means normative (a value judgement). Here positive does not mean a beneficial effect.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "The government should increase the amount of the", marks: null, contextNote: "Statement 2 is NORMATIVE: “should” is a value judgement. The scheme prices the two together as one 12 (first correct answer 8, second 4); the completed table is shown in the figure.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Positive — The introduction of the plastic bag levy has led to a decrease in the number of plastic bags being bought by consumers when shopping.", marks: null, contextNote: "Statement 1 is POSITIVE: a claim about what happened, which data could test.\n\nIrish labels: Dearfach means positive (a testable factual statement); Normatach means normative (a value judgement). Here positive does not mean a beneficial effect." },
+    { id: "r-2", kind: "point", verbatim: "Normative — The government should increase the amount of the old age pension to reduce poverty levels.", marks: null, contextNote: "Statement 2 is NORMATIVE: “should” is a value judgement. The scheme prices the two together as one 12 (first correct answer 8, second 4); the completed table is shown in the figure." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -25883,8 +25883,8 @@ export const CARDS: SecCard[] = [
     questionText: "From the data given, state in the boxes below, which country has the lowest level of inequality and which country has the highest level of inequality. (i) Country with the lowest level of inequality. (ii) Country with the highest level of inequality.",
     tariffModel: {"kind":"questionTotal","notation":"12","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Slovakia", marks: null, contextNote: "(i) Lowest inequality: Slovakia, the smallest coefficient, 0.22.\n\nIrish country labels: An tSlóvaic is Slovakia (lowest, 0.22); SAM / Na Stáit Aontaithe is the USA (highest, 0.38).", openList: true },
-    { id: "r-2", kind: "point", verbatim: "USA", marks: null, contextNote: "(ii) Highest inequality: USA, the largest coefficient, 0.38. The scheme prices the two together as one 12: the first correct answer 8 and the second 4.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Slovakia", marks: null, contextNote: "(i) Lowest inequality: Slovakia, the smallest coefficient, 0.22.\n\nIrish country labels: An tSlóvaic is Slovakia (lowest, 0.22); SAM / Na Stáit Aontaithe is the USA (highest, 0.38)." },
+    { id: "r-2", kind: "point", verbatim: "USA", marks: null, contextNote: "(ii) Highest inequality: USA, the largest coefficient, 0.38. The scheme prices the two together as one 12: the first correct answer 8 and the second 4." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -25977,7 +25977,7 @@ export const CARDS: SecCard[] = [
     questionText: "Assume the market for matcha tea is in equilibrium (E1). Indicate, by means of a tick (✔), whether Diagram A or Diagram B shows its new market equilibrium position following media coverage of its positive health effects. Explain your answer including the effects on equilibrium price and equilibrium quantity.",
     tariffModel: {"kind":"fixed","notation":"8 + 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Diagram A ✔", marks: 8, contextNote: "Tick DIAGRAM A, 8 marks: favourable media coverage changes tastes, so DEMAND shifts right to D2. Diagram B moves supply.\n\nIrish diagram labels: É1/É2 are demand curves, C1/C2 are equilibrium points; Praghas is price and Cainníocht is quantity. The scheme uses D/E instead. Select Léaráid A: demand shifts right and the new price and quantity are higher.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Diagram A ✔", marks: 8, contextNote: "Tick DIAGRAM A, 8 marks: favourable media coverage changes tastes, so DEMAND shifts right to D2. Diagram B moves supply.\n\nIrish diagram labels: É1/É2 are demand curves, C1/C2 are equilibrium points; Praghas is price and Cainníocht is quantity. The scheme uses D/E instead. Select Léaráid A: demand shifts right and the new price and quantity are higher." },
     { id: "r-2", kind: "point", verbatim: "• The demand curve shifts to the right (D2). • The demand for matcha tea will increase due to its health benefits being reported in the media, which increase consumers’ taste/preference for the drink. • The increase in demand will result in an excess demand or a shortage, which will drive up the new equilibrium price. • There will be a new higher equilibrium price. • There will be a new higher equilibrium quantity.", marks: 4, contextNote: "Explain, 4 marks: demand shifts right, the shortage at the old price drives the price up, and the new equilibrium price and quantity are both higher.", openList: true },
     ],
     sourceMaterial: {
@@ -26023,8 +26023,8 @@ export const CARDS: SecCard[] = [
     questionText: "Which company had the highest price increase? Which company had the lowest price increase?",
     tariffModel: {"kind":"questionTotal","notation":"12","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Flogas", marks: null, contextNote: "Highest: Flogas, the tallest bar.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "Electric Ireland", marks: null, contextNote: "Lowest: Electric Ireland, the shortest bar. The scheme prices the two together as one 12: the first correct answer 8 and the second 4. The chart compares percentage increases, not price levels.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Flogas", marks: null, contextNote: "Highest: Flogas, the tallest bar." },
+    { id: "r-2", kind: "point", verbatim: "Electric Ireland", marks: null, contextNote: "Lowest: Electric Ireland, the shortest bar. The scheme prices the two together as one 12: the first correct answer 8 and the second 4. The chart compares percentage increases, not price levels." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -26843,8 +26843,8 @@ export const CARDS: SecCard[] = [
     questionText: "Which country had the lowest food price inflation? Which country had the highest food price inflation?",
     tariffModel: {"kind":"questionTotal","notation":"13","answer":null,"ofParts":null,"perPart":null}, totalMarks: 13,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Switzerland", marks: null, contextNote: "Lowest: Switzerland, the shortest bar.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "Turkey", marks: null, contextNote: "Highest: Turkey, the longest bar. The scheme prices the two together as one 13: the first correct answer 8 and the second 5.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Switzerland", marks: null, contextNote: "Lowest: Switzerland, the shortest bar." },
+    { id: "r-2", kind: "point", verbatim: "Turkey", marks: null, contextNote: "Highest: Turkey, the longest bar. The scheme prices the two together as one 13: the first correct answer 8 and the second 5." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -27326,7 +27326,7 @@ export const CARDS: SecCard[] = [
     questionText: "Indicate with a tick (✔) below whether VAT is an example of a direct tax or an indirect tax. Explain your choice.",
     tariffModel: {"kind":"questionTotal","notation":"7","answer":null,"ofParts":null,"perPart":null}, totalMarks: 7,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Indirect tax ✔", marks: null, contextNote: "Tick INDIRECT TAX: the scheme credits no direct-tax answer.\n\nIrish tax labels: CBL means VAT; Cáin indíreach is indirect tax. Select it and explain collection by the supplier from the customer.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Indirect tax ✔", marks: null, contextNote: "Tick INDIRECT TAX: the scheme credits no direct-tax answer.\n\nIrish tax labels: CBL means VAT; Cáin indíreach is indirect tax. Select it and explain collection by the supplier from the customer." },
     { id: "r-2", kind: "point", verbatim: "VAT is a tax on spending / on goods and services. It is placed on the consumer / user and is collected through a third party.", marks: null, contextNote: "Explain the choice. The scheme gives one 7 for the tick and the explanation together, with no published split.", openList: true },
     ],
     sourceMaterial: {
@@ -27539,11 +27539,11 @@ export const CARDS: SecCard[] = [
     questionText: "The table below concerns factors of production which may be found on a farm. Complete the table by either naming or explaining each factor of production. Some parts have already been completed for you.",
     tariffModel: {"kind":"questionTotal","notation":"20","answer":null,"ofParts":null,"perPart":null}, totalMarks: 20,
     rows: [
-    { id: "r-machinery", kind: "point", verbatim: "Capital", marks: null, contextNote: "Farm Machinery: name the factor, Capital.\n\nIrish factor names: Caipiteal = Capital, Saothar = Labour, Fiontraíocht = Enterprise, Talamh = Land. Fill only the missing names and meanings; the supplied entries remain given.", openList: true },
-    { id: "r-workers", kind: "point", verbatim: "Labour", marks: null, contextNote: "Farm Workers: name the factor, Labour.", openList: true },
-    { id: "r-owners", kind: "point", verbatim: "Enterprise", marks: null, contextNote: "Farm Owners: name the factor, Enterprise.", openList: true },
+    { id: "r-machinery", kind: "point", verbatim: "Capital", marks: null, contextNote: "Farm Machinery: name the factor, Capital.\n\nIrish factor names: Caipiteal = Capital, Saothar = Labour, Fiontraíocht = Enterprise, Talamh = Land. Fill only the missing names and meanings; the supplied entries remain given." },
+    { id: "r-workers", kind: "point", verbatim: "Labour", marks: null, contextNote: "Farm Workers: name the factor, Labour." },
+    { id: "r-owners", kind: "point", verbatim: "Enterprise", marks: null, contextNote: "Farm Owners: name the factor, Enterprise." },
     { id: "r-owners-explanation", kind: "point", verbatim: "The one taking a risk in setting up the farm in return for profit.", marks: null, contextNote: "Farm Owners: explain Enterprise, the risk-taker who sets up the farm for profit.", openList: true },
-    { id: "r-land-explanation", kind: "point", verbatim: "Anything supplied by nature which helps in producing the output from the farm.", marks: null, contextNote: "Farm Land: explain Land, anything supplied by nature (the scheme also accepts “The ground on which the farm is located / is built.”). The scheme prices the five blanks as 3 @ 5 and 1 @ 3, 1 @ 2 (20) without naming which cell earns which; the completed table is shown in the figure.", openList: true },
+    { id: "r-land-explanation", kind: "point", verbatim: "Anything supplied by nature which helps in producing the output from the farm.\nThe ground on which the farm is located / is built.", marks: null, contextNote: "Farm Land: explain Land, anything supplied by nature (the scheme also accepts “The ground on which the farm is located / is built.”). The scheme prices the five blanks as 3 @ 5 and 1 @ 3, 1 @ 2 (20) without naming which cell earns which; the completed table is shown in the figure.", openList: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -27601,7 +27601,7 @@ export const CARDS: SecCard[] = [
     questionText: "As a result, the increase in fertiliser prices has affected the supply of Irish farm output. Show the effect of this development on the diagram above.",
     tariffModel: {"kind":"fixed","notation":"3 @ 5","answer":null,"ofParts":null,"perPart":null}, totalMarks: 15,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "S2 Price S1 E2 Pe2 E1 Pe1 D Qe2 Qe1 Quantity", marks: 15, contextNote: "Shift supply LEFT from S1 to S2: dearer fertiliser means less is supplied at every price. Mark the new equilibrium E2, the higher price Pe2 and the lower quantity Qe2. The scheme gives 3 @ 5 for the diagram without naming the three; the official diagram is shown in the figure.\n\nIrish graph labels: C is the initial equilibrium, Pc its price and Cc its quantity; É is demand and S supply. Shift supply left: higher new price, lower quantity. The scheme mixes English E/Pe/D with Irish quantity Ce.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "S₂ · Price · S₁\nE₂ · Pe₂\nE₁ · Pe₁\nD\nQe₂ · Qe₁ · Quantity", marks: 15, contextNote: "S₁ → S₂\nE₁ → E₂\nPe₁ → Pe₂\nQe₁ → Qe₂\n3 @ 5\n\nIrish graph labels: C is the initial equilibrium, Pc its price and Cc its quantity; É is demand and S supply. Shift supply left: higher new price, lower quantity. The scheme mixes English E/Pe/D with Irish quantity Ce." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -27814,7 +27814,7 @@ export const CARDS: SecCard[] = [
     questionText: "Indicate if the demand for a bar of chocolate is price elastic or price inelastic. Explain your answer.",
     tariffModel: {"kind":"questionTotal","notation":"5","answer":null,"ofParts":null,"perPart":null}, totalMarks: 5,
     rows: [
-    { id: "r-answer", kind: "point", verbatim: "Answer: Price elastic demand", marks: null, contextNote: "Price ELASTIC: the PED of −1.71 is greater than 1 in absolute value.", openList: true },
+    { id: "r-answer", kind: "point", verbatim: "Answer: Price elastic demand", marks: null, contextNote: "Price ELASTIC: the PED of −1.71 is greater than 1 in absolute value." },
     { id: "r-explanation", kind: "point", verbatim: "The answer is greater than 1 in absolute terms. The percentage change in the price of the product has caused a greater percentage change in the quantity demanded of the product. Every 1% fall in price has caused 1.71% rise in quantity demanded.", marks: null, contextNote: "Explain: the percentage change in quantity demanded is greater than the percentage change in price. Here the price RISES from 100 to 140 cent and the quantity falls; the scheme’s last line describes a 1% price fall. The scheme gives one 5 for the answer and the explanation together.", openList: true },
     ],
     sourceMaterial: {
@@ -28658,7 +28658,7 @@ export const CARDS: SecCard[] = [
     questionText: "Identify, with a tick (✔), which one of the following firms exist in a monopoly market structure in Ireland. In a monopoly market structure, there are barriers to entry. Outline one such possible barrier to entry.",
     tariffModel: {"kind":"questionTotal","notation":"12","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-tick", kind: "point", verbatim: "An Post (mail service for letter post) ✔", marks: null, contextNote: "(i) Tick An Post: the mail service for letter post is the monopoly.", openList: true },
+    { id: "r-tick", kind: "point", verbatim: "An Post (mail service for letter post) ✔", marks: null, contextNote: "(i) Tick An Post: the mail service for letter post is the monopoly." },
     { id: "r-barrier", kind: "point", verbatim: "The Government may grant a company the sole right to produce a good or supply a service\n\nA patent / copyright will confer the sole right on a business to a particular manufacturing process for a particular commodity.\n\nFirms may enter trade agreements with other suppliers i.e. collude with them so that no other firm can supply the product or service in the market.\n\nA company may acquire the sole right to the available raw materials thereby becoming a monopoly in that particular industry e.g. oil exploration company.\n\nFor some industries the capital required to get established in that industry is so large that only the company which can raise the necessary capital can operate in the market.\n\nBy merging with a competitor or buying out the competitor a firm may become a monopoly supplier in that industry.\n\nAn individual or group of individuals may, by fear, force or threats, stop other individuals competing with the supplier e.g. the supply of illegal drugs.\n\nA monopolist can set prices so low that new entrants cannot compete with these prices and are forced out of the market.", marks: null, contextNote: "(ii) One barrier to entry; these are the scheme’s examples. The scheme prices (i) and (ii) together: the first correct answer 8 marks and the second 4.", openList: true },
     ],
     sourceMaterial: {
@@ -28699,8 +28699,8 @@ export const CARDS: SecCard[] = [
     questionText: "In the table below, indicate by means of a tick (✔) which of the following are either a substitute to or a complement for the Apple Watch series 10. Explain the reason for your choice in each case.",
     tariffModel: {"kind":"fixed","notation":"2 @ 6","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-iphone", kind: "point", verbatim: "The apple iPhone can be used along with", marks: 6, contextNote: "Apple iPhone 16: COMPLEMENT, with the reason (used along with the watch), 6 marks.", openList: true },
-    { id: "r-samsung", kind: "point", verbatim: "The Samsung watch would be purchased", marks: 6, contextNote: "Samsung Galaxy Watch 7: SUBSTITUTE, with the reason (bought instead of the Apple watch), 6 marks.", openList: true },
+    { id: "r-iphone", kind: "point", verbatim: "Apple iPhone 16 · Complement — The apple iPhone can be used along with the apple watch. Having one good allows you to use the other good.", marks: 6, contextNote: "Apple iPhone 16: COMPLEMENT, with the reason (used along with the watch), 6 marks.", openList: true },
+    { id: "r-samsung", kind: "point", verbatim: "Samsung Galaxy Watch 7 · Substitute — The Samsung watch would be purchased instead of the apple watch, making it a substitute.", marks: 6, contextNote: "Samsung Galaxy Watch 7: SUBSTITUTE, with the reason (bought instead of the Apple watch), 6 marks.", openList: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -30456,7 +30456,7 @@ export const CARDS: SecCard[] = [
     questionText: "Do you consider this proposed spending on the light rail system in Cork current or capital government expenditure? Indicate your choice by placing a tick (✓) in the relevant box below and explain your answer.",
     tariffModel: {"kind":"questionTotal","notation":"12","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-tick", kind: "point", verbatim: "Capital", marks: null, contextNote: "Tick CAPITAL: the scheme ticks Capital only.", openList: true },
+    { id: "r-tick", kind: "point", verbatim: "Capital", marks: null, contextNote: "Tick CAPITAL: the scheme ticks Capital only." },
     { id: "r-explain", kind: "point", verbatim: "Capital expenditure is spending by the government on items that are not used up during the year / expenditure which is once off expenditure / benefits accrue for the long term / increase the productive capacity of the country.", marks: null, contextNote: "Explain why it is capital expenditure. Answer (a) or (b).", openList: true },
     ],
     sourceMaterial: {
@@ -30602,9 +30602,9 @@ export const CARDS: SecCard[] = [
     questionText: "Match the canon of taxation with its appropriate explanation in the table below. Convenience (A) is completed for your benefit.",
     tariffModel: {"kind":"questionTotal","notation":"12","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-b", kind: "point", verbatim: "3. The amount paid should be clear and straightforward.", marks: null, contextNote: "B. Certainty matches explanation 3.", openList: true },
-    { id: "r-c", kind: "point", verbatim: "4. The amount of revenue collected should be greater than the cost of collection.", marks: null, contextNote: "C. Economy matches explanation 4.", openList: true },
-    { id: "r-d", kind: "point", verbatim: "1. The system of taxation should take a higher proportion of income in tax as income rises/the ability of each person to pay tax must be considered.", marks: null, contextNote: "D. Equity matches explanation 1.", openList: true },
+    { id: "r-b", kind: "point", verbatim: "3. The amount paid should be clear and straightforward.", marks: null, contextNote: "B. Certainty matches explanation 3." },
+    { id: "r-c", kind: "point", verbatim: "4. The amount of revenue collected should be greater than the cost of collection.", marks: null, contextNote: "C. Economy matches explanation 4." },
+    { id: "r-d", kind: "point", verbatim: "1. The system of taxation should take a higher proportion of income in tax as income rises/the ability of each person to pay tax must be considered.", marks: null, contextNote: "D. Equity matches explanation 1." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -30717,8 +30717,8 @@ export const CARDS: SecCard[] = [
     questionText: "Using the information above, answer the following questions: State the area in which government expenditure is highest. State one of the areas in which government expenditure is lowest.",
     tariffModel: {"kind":"questionTotal","notation":"6","answer":null,"ofParts":null,"perPart":null}, totalMarks: 6,
     rows: [
-    { id: "r-highest", kind: "point", verbatim: "Social Protection", marks: null, contextNote: "Highest: Social Protection, €27bn.", openList: true },
-    { id: "r-lowest", kind: "point", verbatim: "Transport/Justice", marks: null, contextNote: "Lowest: Transport or Justice, €4bn each. First correct 4 marks, second 2.", openList: true },
+    { id: "r-highest", kind: "point", verbatim: "Social Protection", marks: null, contextNote: "Highest: Social Protection, €27bn." },
+    { id: "r-lowest", kind: "point", verbatim: "Transport/Justice", marks: null, contextNote: "Lowest: Transport or Justice, €4bn each. First correct 4 marks, second 2." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",

@@ -16,6 +16,15 @@ import { isPointCard, optionGroupMarks, type SecCard } from '../types/markBank';
 const listening = [...GERMAN_HIGHER, ...GERMAN_ORDINARY].filter(card => /^L[1-4]$/.test(card.section));
 
 describe('German listening cards', () => {
+  it('only credits the two answers under the repeated question in 2011 Higher L3', () => {
+    const card = listening.find(c => c.id === 'de-2011-hl-l3-3-ii');
+    if (!card || !isPointCard(card)) throw new Error('Missing 2011 listening card');
+    expect(card.rows[0].group).toMatchObject({
+      claimMax: 2, perOption: 1,
+      options: ['She tells him to contact his cousin. (1)', 'She will think about it again then. (1)'],
+    });
+  });
+
   it('carry the SEC recording of their own year', () => {
     const wrong = listening.filter((card: SecCard) => {
       // A deferred card ("de-2022-hl-deferred-…") carries its own sitting's recording.

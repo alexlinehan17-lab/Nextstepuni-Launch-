@@ -13,7 +13,7 @@
 import React from 'react';
 import type { PhysicalEducationRubric, SecRubricCard } from '../../types/markBank';
 import SourceMaterialReader from './SourceMaterialReader';
-import { ClaimRow, MarkStrip, marksChip } from './ClaimRows';
+import { ClaimDirections, ClaimRow, MarkStrip, marksChip } from './ClaimRows';
 import {
   physicalEducationCriterionMarks,
   physicalEducationMarks,
@@ -76,6 +76,9 @@ const CriterionBody: React.FC<{ criterion: Criterion; scores: PhysicalEducationS
           onStep={step => onScore(id, bandValue === step ? 0 : step)}
         />
       ))}
+      {allocation.published && (
+        <ClaimDirections title={allocation.published.heading ?? 'From the marking scheme'} notes={allocation.published.examples} />
+      )}
       {allocation.notes.length > 0 && <p className="mb-pe-notes">{allocation.notes.join(' ')}</p>}
     </>
   );

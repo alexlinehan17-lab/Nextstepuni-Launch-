@@ -6,12 +6,37 @@
  * one mark inside one band of the printed grid, per answer; a ticked ceiling
  * holds each answer at its printed maximum.
  */
+import { rubricCardsForLevel } from '@/components/MarkBank/cards/religious-education/rubric';
 import { describe, expect, test } from 'vitest';
 import { fireEvent, render, screen, within } from '@testing-library/react';
 
 import ReligiousEducationRubricPanel, { bandHeading, religiousEducationMarks } from '@/components/MarkBank/ReligiousEducationRubricPanel';
 import { reAnswerBandId, reAnswerScoreId, reCeilingScoreId, reWayScoreId } from '@/components/MarkBank/religiousEducationScoring';
 import { tariffReconciles, type ReligiousEducationRubric, type SecRubricCard } from '@/types/markBank';
+
+describe('Religious Education instructions printed beside the grid', () => {
+  const ordinary = rubricCardsForLevel('ordinary');
+  const higher = rubricCardsForLevel('higher');
+
+  test('applies the 33 mark condition once and the explicit 10 × 2 condition to each answer', () => {
+    const single = ordinary.find(item => item.id === 're-2024-ol-a-2-a')!;
+    const pair = higher.find(item => item.id === 're-2024-hl-c-c')!;
+    expect(religiousEducationMarks(single, { [reAnswerScoreId(0)]: 40, [reCeilingScoreId]: 1 })).toBe(33);
+    const both = { [reAnswerScoreId(0)]: 20, [reAnswerScoreId(1)]: 8 };
+    expect(religiousEducationMarks(pair, both)).toBe(28);
+    expect(religiousEducationMarks(pair, { ...both, [reCeilingScoreId]: 1 })).toBe(18);
+  });
+
+  test('keeps the teaching beside its religion and the examiner’s instruction outside the response list', () => {
+    const table = higher.find(item => item.id === 're-2016-hl-f-a')!;
+    expect(table.stem).toContain('ISLAM ― VICEREGENT OF THE EARTH');
+    expect(table.questionText).toMatch(/^Outline what is involved/);
+    const { rubric: printed } = ordinary.find(item => item.id === 're-2026-ol-a-1-a-ii')!;
+    if (printed.system !== 'religious-education') throw new Error(printed.system);
+    expect(printed.directions[0]).toContain('an idea put forward by Plato');
+    expect(printed.points.join(' ')).not.toContain('Allow descriptive answers');
+  });
+});
 
 const bands = [
   { label: 'EXCELLENT', printed: '10-8', marks: [8, 9, 10], descriptor: ['Relevance: completely & clearly relevant'] },

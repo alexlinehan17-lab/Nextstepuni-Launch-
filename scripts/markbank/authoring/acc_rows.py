@@ -654,6 +654,36 @@ for item in review['tasks']:
             reasons[cid]=item['observation']+' '+item['nextAction']
     else:
         raise ValueError(f'{cid}: unknown review status')
+# Row geometry can flatten fractions or interleave adjacent methods. Keep the
+# original claim ids and marks. Recheck the page if either source has changed.
+workings=json.load(open('scripts/markbank/authored/accounting-printed-workings.json'))
+for cid, spec in workings.items():
+    c=by_id[cid]
+    path=scheme_path(c['year'], c['paperFileid'])
+    if path not in checked_sources:
+        with open(path,'rb') as pdf:
+            checked_sources[path]=hashlib.sha256(pdf.read()).hexdigest()
+    if spec['source'] != path or spec['sha256'] != checked_sources[path]:
+        raise ValueError(f'{cid}: recheck the original scheme')
+    entry=sidecar[cid]
+    rows=entry['rows']
+    digest=hashlib.sha256(json.dumps(rows,sort_keys=True,ensure_ascii=False).encode()).hexdigest()
+    if digest != spec['rowsSha256'] or len(rows) != len(spec['text']):
+        raise ValueError(f'{cid}: reviewed calculation inputs changed')
+    for row,text in zip(rows,spec['text']):
+        if not text.strip() or row.get('figure','') not in text or row['page'] not in spec['pages']:
+            raise ValueError(f'{cid}: missing figure or wrong page')
+        row['text']=text
+    if 'result' in spec:
+        entry['result']=spec['result']
+    if 'alternative' in spec:
+        other=spec['alternative']
+        if (sum(r['marks'] for r in other) != c['totalMarks']
+            or any(r['marks'] <= 0 or not r['text'].strip() or r['page'] not in spec['pages'] for r in other)
+            or len({r['id'] for r in rows+other}) != len(rows)+len(other)):
+            raise ValueError(f'{cid}: invalid alternative calculation')
+        entry['alternativeRows']=other
+
 sidecar=dict(sorted(sidecar.items()))
 residue=[{'id':cid,'reason':reasons[cid]} for cid in sorted(reasons)]
 if '--write' in sys.argv:

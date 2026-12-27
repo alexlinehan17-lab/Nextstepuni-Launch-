@@ -215,6 +215,220 @@
           ],
           "markingGuideNote": "The official support notes illustrate possible responses. Assess your explanation and evaluation against the published allocation; other relevant answers are considered on their merits."
         }
+      },
+      "expectedByRoute": {
+        "bus-2013-hl-s3-q1b-labour-relations-employment-appeals": {
+          "page": 21,
+          "lastPage": 22,
+          "items": [
+            {
+              "id": "e1",
+              "text": "(ii) Labour Relations Commission"
+            },
+            {
+              "id": "e2",
+              "text": "The Labour Relations Commission (LRC) is responsible for promoting good industrial relations practices and procedures through the provision of a range of services to employers, trade unions and employees."
+            },
+            {
+              "id": "e3",
+              "text": "How does the Labour Relations Commission operate?"
+            },
+            {
+              "id": "e4",
+              "text": "Conciliation Service/Workplace Mediation Service – voluntary process/ independent third party mediates/outcomes reached by consensus/not legally binding."
+            },
+            {
+              "id": "e5",
+              "text": "Rights Commissioner Service – single/small group of employees/issues connected to minimum wages, safety at work."
+            },
+            {
+              "id": "e6",
+              "text": "Industrial Relations Advisory Service – grievance procedures/codes of best practice."
+            },
+            {
+              "id": "e7",
+              "text": "Appointment of Equality Officers and the provision of staff and facilities for them to investigate issues in relation to discrimination."
+            },
+            {
+              "id": "e8",
+              "text": "Reviewing and monitoring developments in the area of industrial relations."
+            },
+            {
+              "id": "e9",
+              "text": "Evaluation: Own judgement required"
+            },
+            {
+              "id": "e10",
+              "text": "(iii) Employment Appeals Tribunal."
+            },
+            {
+              "id": "e11",
+              "text": "The Employment Appeals Tribunal is an independent body set up to provide a fair, inexpensive and informal means for individuals to seek remedies for alleged infringements of their statutory rights in relation to employment, equality and industrial relations rights."
+            },
+            {
+              "id": "e12",
+              "text": "How does the Employment Appeals Tribunal operate?"
+            },
+            {
+              "id": "e13",
+              "text": "The written determinations (decisions) of the Employment Appeals Tribunal are final and conclusive; they are subject only to the appropriate avenue of legal appeal."
+            },
+            {
+              "id": "e14",
+              "text": "Where an employee is successful with a case taken under the Unfair Dismissals Act s/he may be reinstated, redeployed to a different job in the firm or in different branch of the firm, or receive financial compensation for income lost up to a maximum of 2 years’ pay."
+            },
+            {
+              "id": "e15",
+              "text": "Evaluation: Own judgement required"
+            },
+            {
+              "id": "e16",
+              "text": "It is planned that in 2013 a Workplace Relations Commission will bring together the existing services of the Labour Relations Commission, Rights Commissioner Service, Equality Tribunal, the National Employment Rights Authority and the first instance functions of the Employment Appeals Tribunal. The Labour Court will be the single appeal body for all workplace relations appeals, including those currently heard by the Employment Appeals Tribunal."
+            }
+          ],
+          "lifted": "slice",
+          "presentation": "reference"
+        },
+        "bus-2013-hl-s3-q1b-small-claims-employment-appeals": {
+          "page": 21,
+          "lastPage": 22,
+          "items": [
+            {
+              "id": "e1",
+              "text": "(i) Small Claims Court"
+            },
+            {
+              "id": "e2",
+              "text": "The small claims court deals with consumer claims and business claims relating to goods or services purchased for private use, up to a maximum value of €2,000. It is possible to pursue small claims through this service against product and service providers in any EU state, except Denmark."
+            },
+            {
+              "id": "e3",
+              "text": "How does the small claims court operate?"
+            },
+            {
+              "id": "e4",
+              "text": "Both sides in the dispute get to make their case and are encouraged to reach an agreed settlement. No solicitors are required."
+            },
+            {
+              "id": "e5",
+              "text": "Decisions made by the registrar of the court are not legally binding but are usually accepted."
+            },
+            {
+              "id": "e6",
+              "text": "Appeals came be made through the District Court and heard before a judge."
+            },
+            {
+              "id": "e7",
+              "text": "Evaluation: Own judgement required"
+            },
+            {
+              "id": "e8",
+              "text": "(iii) Employment Appeals Tribunal."
+            },
+            {
+              "id": "e9",
+              "text": "The Employment Appeals Tribunal is an independent body set up to provide a fair, inexpensive and informal means for individuals to seek remedies for alleged infringements of their statutory rights in relation to employment, equality and industrial relations rights."
+            },
+            {
+              "id": "e10",
+              "text": "How does the Employment Appeals Tribunal operate?"
+            },
+            {
+              "id": "e11",
+              "text": "The written determinations (decisions) of the Employment Appeals Tribunal are final and conclusive; they are subject only to the appropriate avenue of legal appeal."
+            },
+            {
+              "id": "e12",
+              "text": "Where an employee is successful with a case taken under the Unfair Dismissals Act s/he may be reinstated, redeployed to a different job in the firm or in different branch of the firm, or receive financial compensation for income lost up to a maximum of 2 years’ pay."
+            },
+            {
+              "id": "e13",
+              "text": "Evaluation: Own judgement required"
+            },
+            {
+              "id": "e14",
+              "text": "It is planned that in 2013 a Workplace Relations Commission will bring together the existing services of the Labour Relations Commission, Rights Commissioner Service, Equality Tribunal, the National Employment Rights Authority and the first instance functions of the Employment Appeals Tribunal. The Labour Court will be the single appeal body for all workplace relations appeals, including those currently heard by the Employment Appeals Tribunal."
+            }
+          ],
+          "lifted": "slice",
+          "presentation": "reference"
+        },
+        "bus-2013-hl-s3-q1b-small-claims-labour-relations": {
+          "page": 21,
+          "lastPage": 22,
+          "items": [
+            {
+              "id": "e1",
+              "text": "(i) Small Claims Court"
+            },
+            {
+              "id": "e2",
+              "text": "The small claims court deals with consumer claims and business claims relating to goods or services purchased for private use, up to a maximum value of €2,000. It is possible to pursue small claims through this service against product and service providers in any EU state, except Denmark."
+            },
+            {
+              "id": "e3",
+              "text": "How does the small claims court operate?"
+            },
+            {
+              "id": "e4",
+              "text": "Both sides in the dispute get to make their case and are encouraged to reach an agreed settlement. No solicitors are required."
+            },
+            {
+              "id": "e5",
+              "text": "Decisions made by the registrar of the court are not legally binding but are usually accepted."
+            },
+            {
+              "id": "e6",
+              "text": "Appeals came be made through the District Court and heard before a judge."
+            },
+            {
+              "id": "e7",
+              "text": "Evaluation: Own judgement required"
+            },
+            {
+              "id": "e8",
+              "text": "(ii) Labour Relations Commission"
+            },
+            {
+              "id": "e9",
+              "text": "The Labour Relations Commission (LRC) is responsible for promoting good industrial relations practices and procedures through the provision of a range of services to employers, trade unions and employees."
+            },
+            {
+              "id": "e10",
+              "text": "How does the Labour Relations Commission operate?"
+            },
+            {
+              "id": "e11",
+              "text": "Conciliation Service/Workplace Mediation Service – voluntary process/ independent third party mediates/outcomes reached by consensus/not legally binding."
+            },
+            {
+              "id": "e12",
+              "text": "Rights Commissioner Service – single/small group of employees/issues connected to minimum wages, safety at work."
+            },
+            {
+              "id": "e13",
+              "text": "Industrial Relations Advisory Service – grievance procedures/codes of best practice."
+            },
+            {
+              "id": "e14",
+              "text": "Appointment of Equality Officers and the provision of staff and facilities for them to investigate issues in relation to discrimination."
+            },
+            {
+              "id": "e15",
+              "text": "Reviewing and monitoring developments in the area of industrial relations."
+            },
+            {
+              "id": "e16",
+              "text": "Evaluation: Own judgement required"
+            },
+            {
+              "id": "e17",
+              "text": "It is planned that in 2013 a Workplace Relations Commission will bring together the existing services of the Labour Relations Commission, Rights Commissioner Service, Equality Tribunal, the National Employment Rights Authority and the first instance functions of the Employment Appeals Tribunal. The Labour Court will be the single appeal body for all workplace relations appeals, including those currently heard by the Employment Appeals Tribunal."
+            }
+          ],
+          "lifted": "slice",
+          "presentation": "reference"
+        }
       }
     }
   ]

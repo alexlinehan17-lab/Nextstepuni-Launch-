@@ -16,7 +16,8 @@ import { CARDS as FOUNDATION } from '../components/MarkBank/cards/irish/foundati
 
 type Raw = { id: string; questionText: string; questionRef: string; atlasQuestionId?: string; memberCardIds?: string[]; taskRequirements?: string[] };
 const DIR = 'components/MarkBank/cards/irish';
-const files = readdirSync(DIR).filter(name => name.endsWith('.json'));
+// printedSupport.json indexes marking guidance by card ID. Its entries are checked in markBankIrish.test.ts.
+const files = readdirSync(DIR).filter(name => name.endsWith('.json') && name !== 'printedSupport.json');
 const raw: Raw[] = files.flatMap(name => (JSON.parse(readFileSync(`${DIR}/${name}`, 'utf8')) as { cards: Raw[] }).cards);
 
 describe('Irish: choice is not a route', () => {
