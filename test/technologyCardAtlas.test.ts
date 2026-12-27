@@ -23,6 +23,12 @@ const cards = [...TECHNOLOGY_HIGHER, ...TECHNOLOGY_ORDINARY];
 beforeAll(() => loadAtlasModel('technology'));
 
 describe('Technology cards in the Topic Atlas', () => {
+  it('keeps the previous graph labels out of the smart materials question', () => {
+    const card = cards.find(c => c.id === 'tech-2023-hl-b2d');
+    expect(card?.stem || '').toBe('');
+    expect(card?.questionText).toContain('Shape memory materials • Piezoelectric materials.');
+  });
+
   it('reads a printed section and question off every card', () => {
     for (const card of cards) {
       expect(card.questionRef, card.id).toMatch(/^\d{4} (?:HL|OL) Section [ABC] Q\d+/);

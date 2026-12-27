@@ -173,26 +173,35 @@
           "items": [
             {
               "id": "e1",
-              "text": "35,300 X 20% =7,060"
+              "text": "Workings"
             },
             {
               "id": "e2",
-              "text": "5,700 X 40% = 2,280"
+              "text": "35,300 X 20% =7,060"
             },
             {
               "id": "e3",
-              "text": "9,340"
+              "text": "5,700 X 40% = 2,280"
             },
             {
               "id": "e4",
-              "text": "Less Tax Credits 3,400"
+              "text": "9,340"
             },
             {
               "id": "e5",
+              "text": "Less Tax Credits 3,400"
+            },
+            {
+              "id": "e6",
+              "text": "5,940"
+            },
+            {
+              "id": "e7",
               "text": "Answer: €5,940"
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       }
     },
@@ -276,18 +285,23 @@
             },
             {
               "id": "e2",
-              "text": "PAYE = 5,940 7,580"
+              "text": "PAYE = 5,940"
             },
             {
               "id": "e3",
-              "text": "41,000 – 7,580 = 33,420"
+              "text": "7,580"
             },
             {
               "id": "e4",
+              "text": "41,000 – 7,580 = 33,420"
+            },
+            {
+              "id": "e5",
               "text": "Answer: €33,420"
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       }
     },
@@ -1200,20 +1214,31 @@
           "items": [
             {
               "id": "e1",
-              "text": "Tariff:",
-              "detail": [
-                "A tax on an import, e.g. customs duty. Its effect is to raise the price of the import and so discourage its consumption in the domestic market. E.g. a tariff on Australian pork makes Irish pork more competitive in the domestic market."
-              ]
+              "text": "Protectionist measures are put in place to:"
             },
             {
               "id": "e2",
-              "text": "Quota:",
-              "detail": [
-                "A limit on the number of units of a good that may be imported or exported. Quotas discourage imports and encourage sales of domestically produced goods. E.g. the EU has placed a quota on Chinese textiles which is blocking the importation of almost two million items of clothing to Ireland."
-              ]
+              "text": "Reduce imports"
+            },
+            {
+              "id": "e3",
+              "text": "Protect jobs"
+            },
+            {
+              "id": "e4",
+              "text": "Improve the balance of payments"
+            },
+            {
+              "id": "e5",
+              "text": "Tariff: A tax on an import, e.g. customs duty. Its effect is to raise the price of the import and so discourage its consumption in the domestic market. E.g. a tariff on Australian pork makes Irish pork more competitive in the domestic market."
+            },
+            {
+              "id": "e6",
+              "text": "Quota: A limit on the number of units of a good that may be imported or exported. Quotas discourage imports and encourage sales of domestically produced goods. E.g. the EU has placed a quota on Chinese textiles which is blocking the importation of almost two million items of clothing to Ireland."
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       }
     },
@@ -2719,41 +2744,31 @@
           "items": [
             {
               "id": "e1",
-              "text": "Meeting and talking",
-              "detail": [
-                "A meeting is arranged between the employer and employees. The human resources (HR) manager might represent the employer and the shop steward might represent the employees. They discuss the issue and try to resolve the problem."
-              ]
+              "text": "Industrial relations conflict can be resolved by using non‐legislative methods of resolution. The employer and employees involved in industrial relations conflict should first try to resolve the dispute in a non‐legislative manner through, in order of formality:"
             },
             {
               "id": "e2",
-              "text": "Negotiation",
-              "detail": [
-                "Both parties meet and bargain with each other. They make offers and counter- offers until a compromise is reached that is acceptable to both sides."
-              ]
+              "text": "Meeting and talking A meeting is arranged between the employer and employees. The human resources (HR) manager might represent the employer and the shop steward might represent the employees. They discuss the issue and try to resolve the problem."
             },
             {
               "id": "e3",
-              "text": "Conciliation",
-              "detail": [
-                "Then dispute is referred to an independent conciliator who listens to both sides of the dispute. The conciliator tries to get both sides to come to an agreed solution."
-              ]
+              "text": "Negotiation Both parties meet and bargain with each other. They make offers and counter- offers until a compromise is reached that is acceptable to both sides."
             },
             {
               "id": "e4",
-              "text": "Mediation",
-              "detail": [
-                "An independent mediator hears both sides of the dispute and outlines how they think the problem should be resolved. Mediation encourages the employer and employees to solve the dispute together."
-              ]
+              "text": "Conciliation Then dispute is referred to an independent conciliator who listens to both sides of the dispute. The conciliator tries to get both sides to come to an agreed solution."
             },
             {
               "id": "e5",
-              "text": "Arbitration",
-              "detail": [
-                "An independent arbitrator listens to both parties in the dispute and makes a decision on how the problem should be resolved. This recommendation is not legally binding and can be rejected by one or both of the parties."
-              ]
+              "text": "Mediation An independent mediator hears both sides of the dispute and outlines how they think the problem should be resolved. Mediation encourages the employer and employees to solve the dispute together."
+            },
+            {
+              "id": "e6",
+              "text": "Arbitration An independent arbitrator listens to both parties in the dispute and makes a decision on how the problem should be resolved. This recommendation is not legally binding and can be rejected by one or both of the parties."
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       }
     },
@@ -2891,41 +2906,34 @@
           "items": [
             {
               "id": "e1",
-              "text": "Monitors and enforces GDPR:",
-              "detail": [
-                "Order data controllers to provide information to the data subject when requested. It can also force a data controller to delete incorrect information held on the data subject."
-              ]
+              "text": "The Data Protection Commission (DPC) is the supervisory authority responsible for monitoring the application of the General Data Protection Regulation (GDPR)."
             },
             {
               "id": "e2",
-              "text": "Promotes public awareness of GDPR:",
-              "detail": [
-                "Informs the public about their rights under the GDPR through its website and publishes materials such as guidelines and infographics."
-              ]
+              "text": "Monitors and enforces GDPR: Order data controllers to provide information to the data subject when requested. It can also force a data controller to delete incorrect information held on the data subject."
             },
             {
               "id": "e3",
-              "text": "Prohibits data transfer:",
-              "detail": [
-                "Stop the transfer of data outside Ireland in certain circumstances"
-              ]
+              "text": "Promotes public awareness of GDPR: Informs the public about their rights under the GDPR through its website and publishes materials such as guidelines and infographics."
             },
             {
               "id": "e4",
-              "text": "Impose fines:",
-              "detail": [
-                "Impose fines up to €20 million or 4% of annual turnover, whichever is larger, for very serious breaches of the GDPR."
-              ]
+              "text": "Prohibits data transfer: Stop the transfer of data outside Ireland in certain circumstances"
             },
             {
               "id": "e5",
-              "text": "Data audits:",
-              "detail": [
-                "Investigates the processes used by data processors and controllers. It can enter a business’s premises, speak to relevant staff and inspect and copy information."
-              ]
+              "text": "Impose fines: Impose fines up to €20 million or 4% of annual turnover, whichever is larger, for very serious breaches of the GDPR."
+            },
+            {
+              "id": "e6",
+              "text": "Data audits: Investigates the processes used by data processors and controllers. It can enter a business’s premises, speak to relevant staff and inspect and copy information."
             }
           ],
-          "lifted": "slice"
+          "notes": [
+            "Plus Evaluation"
+          ],
+          "lifted": "slice",
+          "presentation": "reference"
         }
       },
       "additionalTopicIds": [
@@ -3592,41 +3600,35 @@
           "items": [
             {
               "id": "e1",
-              "text": "Funding:",
-              "detail": [
-                "Enterprise Ireland provides funding and supports for companies e.g. entrepreneurs with business propositions for a high potential start-up or large companies expanding their activities and growing international sales. It can also provide equity investment for business."
-              ]
+              "text": "Enterprise Ireland has the responsibility for developing Indigenous Irish industry with an export focus. It is focused on helping Irish‐owned business with 10 or more employees seeking to deliver new export sales."
             },
             {
               "id": "e2",
-              "text": "International Offices:",
-              "detail": [
-                "Operates over thirty international offices worldwide. They help Irish businesses by providing marketing services and organising introductions with potential clients abroad."
-              ]
+              "text": "Enterprise Ireland assists businesses in the following ways:"
             },
             {
               "id": "e3",
-              "text": "Encouraging Research & Development (R&D):",
-              "detail": [
-                "Encourages businesses to invest in R&D and to develop new products, thus increasing the likelihood of long-term business success."
-              ]
+              "text": "Funding: Enterprise Ireland provides funding and supports for companies e.g. entrepreneurs with business propositions for a high potential start-up or large companies expanding their activities and growing international sales. It can also provide equity investment for business."
             },
             {
               "id": "e4",
-              "text": "Market Research Centres:",
-              "detail": [
-                "Provides business with a range of up-to-date information, including market size, key competitors and country statistics. This information is available online and at the Market Research Centre in Dublin."
-              ]
+              "text": "International Offices: Operates over thirty international offices worldwide. They help Irish businesses by providing marketing services and organising introductions with potential clients abroad."
             },
             {
               "id": "e5",
-              "text": "Events:",
-              "detail": [
-                "Organises trade missions and trade fairs, often in co-ordination with country visits by government ministers. These trade missions build links with other countries and give Irish businesses the opportunity to meet with heads of government and consumers."
-              ]
+              "text": "Encouraging Research & Development (R&D): Encourages businesses to invest in R&D and to develop new products, thus increasing the likelihood of long-term business success."
+            },
+            {
+              "id": "e6",
+              "text": "Market Research Centres: Provides business with a range of up-to-date information, including market size, key competitors and country statistics. This information is available online and at the Market Research Centre in Dublin."
+            },
+            {
+              "id": "e7",
+              "text": "Events: Organises trade missions and trade fairs, often in co-ordination with country visits by government ministers. These trade missions build links with other countries and give Irish businesses the opportunity to meet with heads of government and consumers."
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       },
       "additionalTopicIds": [
@@ -4599,27 +4601,23 @@
           "items": [
             {
               "id": "e1",
-              "text": "Refund",
-              "detail": [
-                "If a consumer purchases a faulty good and complains promptly then s/he is entitled to a full cash refund. For example if a consumer purchases a pair of football boots and they rip when playing football for the first time, then s/he is entitled to a full refund of money paid (i.e. goods not fit for purpose)"
-              ]
+              "text": "The form of redress is dependent on how serious the fault is, the time it occurred and how soon after the purchase the complaint was made."
             },
             {
               "id": "e2",
-              "text": "Replacement",
-              "detail": [
-                "A replacement may also be provided, e.g. a new model of the same or similar quality given in its place, when a consumer who has a faulty product returns it and his happy to accept a new product in its place. This may happen if the original good wasn’t fit for purpose or of merchantable quality."
-              ]
+              "text": "Refund If a consumer purchases a faulty good and complains promptly then s/he is entitled to a full cash refund. For example if a consumer purchases a pair of football boots and they rip when playing football for the first time, then s/he is entitled to a full refund of money paid (i.e. goods not fit for purpose)"
             },
             {
               "id": "e3",
-              "text": "Repair",
-              "detail": [
-                "The fault identified in the product is fixed and it is returned to full working order."
-              ]
+              "text": "Replacement A replacement may also be provided, e.g. a new model of the same or similar quality given in its place, when a consumer who has a faulty product returns it and his happy to accept a new product in its place. This may happen if the original good wasn’t fit for purpose or of merchantable quality."
+            },
+            {
+              "id": "e4",
+              "text": "Repair The fault identified in the product is fixed and it is returned to full working order."
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       }
     },
@@ -6602,41 +6600,39 @@
           "items": [
             {
               "id": "e1",
-              "text": "Lower risk of bankruptcy:",
-              "detail": [
-                "A business that collects and pays its debts on time should avoid cash flow problems that can lead to bankruptcy."
-              ]
+              "text": "A credit control system means controlling the amount of credit, the payment period given to customers and ensuring that payments are made on time. It involves checking credit worthiness of customers, setting credit limits and periods, deciding penalties for late payments, reducing bad debts."
             },
             {
               "id": "e2",
-              "text": "Reduces bad debts:",
-              "detail": [
-                "The business gives only the most reliable customers credit terms. This reduces the incidence of bad debts."
-              ]
+              "text": "Goods are sold and payment is not made until some time into the future. A trade debtor is created, leading to possible risk of bad debts. There will be an increase in administrative expenses to the business eg. invoices, credit notes, etc. There will be shortages of cash because the business is not getting paid by customers on time."
             },
             {
               "id": "e3",
-              "text": "Increased sales and profits:",
-              "detail": [
-                "By selecting the best and most reliable customers for credit purposes, businesses can build, maintain and increase sales."
-              ]
+              "text": "McCann Ltd will see by implementing a credit control system it might help the performance of the business in the following ways:"
             },
             {
               "id": "e4",
-              "text": "Less borrowings:",
-              "detail": [
-                "Businesses will not have to rely on a bank overdraft to deal with cash shortages"
-              ]
+              "text": "Lower risk of bankruptcy: A business that collects and pays its debts on time should avoid cash flow problems that can lead to bankruptcy."
             },
             {
               "id": "e5",
-              "text": "Administration:",
-              "detail": [
-                "Having an efficient administrative system where invoicing, payment demands and follow up phone calls and visits occur promptly to ensure payment. Having reminders set up on the system to inform customers approaching the end of their credit period."
-              ]
+              "text": "Reduces bad debts: The business gives only the most reliable customers credit terms. This reduces the incidence of bad debts."
+            },
+            {
+              "id": "e6",
+              "text": "Increased sales and profits: By selecting the best and most reliable customers for credit purposes, businesses can build, maintain and increase sales."
+            },
+            {
+              "id": "e7",
+              "text": "Less borrowings: Businesses will not have to rely on a bank overdraft to deal with cash shortages"
+            },
+            {
+              "id": "e8",
+              "text": "Administration: Having an efficient administrative system where invoicing, payment demands and follow up phone calls and visits occur promptly to ensure payment. Having reminders set up on the system to inform customers approaching the end of their credit period."
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       }
     },
@@ -7929,22 +7925,23 @@
           "items": [
             {
               "id": "e1",
-              "text": "Title 1m"
+              "text": "Head2Toe Ltd / Sales in Munster"
             },
             {
               "id": "e2",
-              "text": "X axis (County) 1m"
+              "text": "Sales in 000's"
             },
             {
               "id": "e3",
-              "text": "Y axis (€/sales) 1 m"
+              "text": "Clare · Cork · Kerry · Limerick · Tipperary · Waterford"
             },
             {
               "id": "e4",
-              "text": "6 bars @ 2 m"
+              "text": "County"
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       }
     },
@@ -16586,18 +16583,23 @@
           "items": [
             {
               "id": "e1",
-              "text": "Formula: Current Assets – Closing Stock : Current Liabilities"
+              "text": "Formula: Current Assets – Closing Stock : Current Liabilities ❷"
             },
             {
               "id": "e2",
-              "text": "32,000 : 64,000"
+              "text": "94,000 ❶ - 62,000 ❶ : 64,000 ❶"
             },
             {
               "id": "e3",
-              "text": "0.5 : 1"
+              "text": "32,000 : 64,000"
+            },
+            {
+              "id": "e4",
+              "text": "0.5 : 1 ❶"
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       }
     },
@@ -17056,14 +17058,15 @@
           "items": [
             {
               "id": "e1",
-              "text": "Break-even Point = Fixed Costs Selling Price per unit – Variable Costs"
+              "text": "Break-even Point = Fixed Costs / (Selling Price per unit – Variable Costs)"
             },
             {
               "id": "e2",
-              "text": "Break-even Point = €200,000 ❷ €80❶ - €55❶ = 8,000 units❷"
+              "text": "€200,000 / (€80 – €55) = 8,000 units"
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       }
     },
@@ -21217,34 +21220,27 @@
           "items": [
             {
               "id": "e1",
-              "text": "Short term finance:",
-              "detail": [
-                "TouchData Ltd could arrange a bank overdraft facility with its bank to finance the deficit in March. The overdraft facility provides extra flexibility for TouchData Ltd when it needs it most. However, care should be taken because the rate of interest charged on a bank overdraft is high. Other short term sources could be considered, such as trade credit (delaying payment to creditors/ seeking an extension period of credit from creditors)."
-              ]
+              "text": "Situation- deficit in March"
             },
             {
               "id": "e2",
-              "text": "Increase receipts:",
-              "detail": [
-                "TouchData Ltd should try to increase receipts in January and February by changing its marketing mix, e.g. lowering price to sell more, designing new products or more effective promotion campaigns."
-              ]
+              "text": "Short term finance: TouchData Ltd could arrange a bank overdraft facility with its bank to finance the deficit in March. The overdraft facility provides extra flexibility for TouchData Ltd when it needs it most. However, care should be taken because the rate of interest charged on a bank overdraft is high. Other short term sources could be considered, such as trade credit (delaying payment to creditors/ seeking an extension period of credit from creditors)."
             },
             {
               "id": "e3",
-              "text": "Credit Control:",
-              "detail": [
-                "TouchData Ltd should ensure effective credit control by reducing the period of credit given to debtors or offering discounts to encourage debtors to pay on time. The business could also adopt a cash sales only policy."
-              ]
+              "text": "Increase receipts: TouchData Ltd should try to increase receipts in January and February by changing its marketing mix, e.g. lowering price to sell more, designing new products or more effective promotion campaigns."
             },
             {
               "id": "e4",
-              "text": "Reduce payments:",
-              "detail": [
-                "TouchData Ltd could decrease its cash payments by sourcing cheaper suppliers, restructuring loan repayments or asking employees to take a wage decrease."
-              ]
+              "text": "Credit Control: TouchData Ltd should ensure effective credit control by reducing the period of credit given to debtors or offering discounts to encourage debtors to pay on time. The business could also adopt a cash sales only policy."
+            },
+            {
+              "id": "e5",
+              "text": "Reduce payments: TouchData Ltd could decrease its cash payments by sourcing cheaper suppliers, restructuring loan repayments or asking employees to take a wage decrease."
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       }
     },
@@ -21768,30 +21764,23 @@
           "items": [
             {
               "id": "e1",
-              "text": "Diagram 10m"
+              "text": "PRODUCT LIFE CYCLE"
             },
             {
               "id": "e2",
-              "text": "5@1m: each stage"
+              "text": "SALES"
             },
             {
               "id": "e3",
-              "text": "Curve -2m"
+              "text": "Introduction → Growth → Maturity → Saturation → Decline"
             },
             {
               "id": "e4",
-              "text": "Title -1m"
-            },
-            {
-              "id": "e5",
-              "text": "Sales 1m"
-            },
-            {
-              "id": "e6",
-              "text": "Time 1m"
+              "text": "TIME"
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       }
     },

@@ -6,6 +6,7 @@ export const PICTURE_CUT_FILES: Record<string, () => Promise<{ default: unknown 
   'applied-maths': () => import('./applied-maths.json'),
   'art': () => import('./art.json'),
   'biology': () => import('./biology.json'),
+  'bulgarian': () => import('./bulgarian.json'),
   'business': () => import('./business.json'),
   'chemistry': () => import('./chemistry.json'),
   'classical-studies': () => import('./classical-studies.json'),

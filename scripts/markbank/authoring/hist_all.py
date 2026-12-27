@@ -698,10 +698,37 @@ def split_card(P, year, level, field, key, ask, section, topic_id, ref):
 UNPRINTED_ANSWER = 'The scheme prints no answer for this part.'
 SCHEME_UNANSWERED = {
     (2015, 'ol', 'em', ('1', 3, 'a', None)): (
-        'The scheme prints one Criticism answer, under (a), and it is about the '
-        'King\u2019s proclamation (document B), which part (b) asks about. It prints '
-        'nothing for this part.'),
+        'Document A describes Hugh O’Neill’s preparations. The only answer printed under (a) '
+        'describes the King’s proclamation in document B, which the paper asks about in (b).'),
 }
+
+
+def document_scale(card, scheme):
+    """Keep the scale following an early documents answer, including any one-document ceiling."""
+    uid = card['id']
+    if uid == 'hist-2015-ol-em-s1-q3b':
+        # The proclamation is B in the paper. Keep the scheme's conflicting letter in its
+        # own words and flag it at the answer, including the scale on the last line.
+        row, last = card['rows'][0], card['rows'][-1]
+        row['contextNote'] = 'The paper calls the proclamation document B. The scheme calls it document A and prints this answer under (a).'
+        source = ' '.join(scheme.raw.split())
+        start = source.index('Mark quality of answer', source.index(last['verbatim']))
+        last['contextNote'] = scale_lines(source[start:source.index('Max = 10M', start)].strip())
+    elif re.fullmatch(r'hist-(?:2010-(?:hl|ol)-em-s1-q[23][ab]|2011-hl-em-s1-q3a|'
+                      r'2011-ol-em-s1-q(?:2[ab]|3a))', uid):
+        row, = card['rows']
+        source = ' '.join(scheme.raw.split())
+        # The same two-word opening can also occur in another question.
+        scale, = re.findall(re.escape(row['verbatim']) + r' ((?:Comment on each document\. )?'
+                            r'Mark (?:each|quality) [^=]+?Excellent = [^=]+?Very good = [^=]+?'
+                            r'Good = [^=]+?Fair = [^=]+?Weak = 0-[12] mk'
+                            r'(?: Answer referring to one document only = 5M max)?) 10M', source)
+        row['contextNote'] = scale_lines(scale)
+
+
+def scale_lines(scale):
+    return re.sub(r' (?=Excellent =|Very good =|Good =|Fair =|Weak =|Answer referring to|'
+                  r'Answer to be marked)', '\n', scale)
 
 
 def unanswered_card(P, S, year, level, field, key, section, ref, note):
@@ -1093,6 +1120,7 @@ def build():
                         if row['kind'] != 'anyN':
                             row['verbatim'] = document_lines(row['verbatim'])
                     printed_lines(card)
+                    document_scale(card, S)
                     cards.append(card)
     return (cards, exclusions, refused, examples, title_pairs, tariff_checks,
             extra_topic_checks, title_variants)

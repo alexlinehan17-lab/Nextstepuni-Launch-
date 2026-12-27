@@ -9299,7 +9299,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the cutting tool shown.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "The protective screen covers the machining area when the CNC lathe is in operation. If the screen is lifted, the machining process stops.", marks: 6 },
+    { id: "r-1", kind: "point", verbatim: "Slocombe or centre drill bit", marks: 6 },
     ],
     questionFigure: {
           "candId": "engineering-2021-OL-paper-q6ci-art",
@@ -9321,7 +9321,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe the function of the cutting tool shown.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "If the emergency stop button is pressed the machining process will stop.", marks: 6 },
+    { id: "r-1", kind: "point", verbatim: "A slocombe or centre drill bit is used for drilling countersunk holes to accommodate lathe centres and for starting the holes on centre when drilling on the lathe.", marks: 6 },
     ],
     questionFigure: {
           "candId": "engineering-2021-OL-paper-q6ci-art",
@@ -9341,10 +9341,10 @@ export const CARDS: SecCard[] = [
     id: "eng-2021-ol-q6-c-iii", topicId: "eng-2-11", conceptId: "safety-precautions-should-be-observed-when",
     section: "A", questionRef: "2021 OL Q6(c)(iii)",
     questionText: "State two safety precautions that should be observed when using the cutting tool shown.",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "The CNC software allows the user to simulate a part program before machining.", marks: null },
-    { id: "r-2", kind: "point", verbatim: "Emergency stop", marks: null },
+    { id: "r-1", kind: "point", verbatim: "Wear correct PPE i.e. goggles.", marks: 3 },
+    { id: "r-2", kind: "point", verbatim: "Ensure the drill is secured correctly before drilling.", marks: 3 },
     ],
     questionFigure: {
           "candId": "engineering-2021-OL-paper-q6ci-art",
@@ -11438,7 +11438,8 @@ export const CARDS: SecCard[] = [
     questionText: "Describe one of the processes named by you, at 6(c)(i) above. OR Identify one other CNC process.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "A knurling tool is set on centre and at 90° against a piece of round section bar. The lathe is set so that the chuck revolves at a low speed. The knurling tool is then pressed against the rotating steel bar and pressure is slowly increased until the tool produces a pattern on the bar.", marks: 6, group: {"claimMax":1,"perOption":6,"options":["A knurling tool is set on centre and at 90° against a piece of round section bar. The lathe is set so that the chuck revolves at a low speed. The knurling tool is then pressed against the rotating steel bar and pressure is slowly increased until the tool produces a pattern on the bar.","Parting off Secure the parting off tool in the tool post, square to the workpiece. Check that the tool tip is in line with the centre of the workpiece. Align the tool tip outside of the line where you require to cut. Select a suitable cutting speed and direction and turn on the lathe. Engage the tool tip into the turning workpiece and cut in a continuous motion.","A CNC lathe / Lazer machine / Milling machine."]} },
+    { id: "r-1", kind: "anyN", verbatim: "Knurling / Parting off.", marks: 6, route: "a", group: {"options":["A knurling tool is set on centre and at 90° against a piece of round section bar. The lathe is set so that the chuck revolves at a low speed. The knurling tool is then pressed against the rotating steel bar and pressure is slowly increased until the tool produces a pattern on the bar.","Parting off Secure the parting off tool in the tool post, square to the workpiece. Check that the tool tip is in line with the centre of the workpiece. Align the tool tip outside of the line where you require to cut. Select a suitable cutting speed and direction and turn on the lathe. Engage the tool tip into the turning workpiece and cut in a continuous motion."],"claimMax":1,"perOption":6} },
+    { id: "r-2", kind: "point", verbatim: "A CNC lathe / Lazer machine / Milling machine.", marks: 6, route: "b" },
     ],
   } as SecCard,
   {
@@ -11451,7 +11452,10 @@ export const CARDS: SecCard[] = [
     questionText: "Name two items of personal protective equipment (PPE) that should be worn when operating a lathe. OR List two advantages of using CNC machines in manufacturing.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Safety glasses or shield.", marks: 8, group: {"claimMax":2,"perOption":4,"options":["Safety glasses or shield.","A lab coat / overall to ensure no lose clothing can get caught in the spinning chuck.","CNC machines can manufacture complicated products.","CNC machines support the automation of mass production."]} },
+    { id: "r-1", kind: "point", verbatim: "Safety glasses or shield.", marks: 4, route: "a" },
+    { id: "r-2", kind: "point", verbatim: "A lab coat / overall to ensure no lose clothing can get caught in the spinning chuck.", marks: 4, route: "a" },
+    { id: "r-3", kind: "point", verbatim: "CNC machines can manufacture complicated products.", marks: 4, route: "b" },
+    { id: "r-4", kind: "point", verbatim: "CNC machines support the automation of mass production.", marks: 4, route: "b" },
     ],
   } as SecCard,
   {
@@ -13073,7 +13077,8 @@ export const CARDS: SecCard[] = [
     questionText: "Describe any one of the processes named by you, at Q6(c)(i) above. OR Name one CNC machine commonly used in the engineering workshop.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "A knurling tool is fitted to the tool post and set at 90° to work. The centre lathe is then turned on at a very slow speed. The knurling tool is moved into the workpiece. Two opposing rollers which press into the piece are moved parallel to the axis of the work producing a diamond pattern on the surface of the material. A lubricant should be used on the workpiece and rollers to help reduce friction.", marks: 6, group: {"claimMax":1,"perOption":6,"options":["A knurling tool is fitted to the tool post and set at 90° to work. The centre lathe is then turned on at a very slow speed. The knurling tool is moved into the workpiece. Two opposing rollers which press into the piece are moved parallel to the axis of the work producing a diamond pattern on the surface of the material. A lubricant should be used on the workpiece and rollers to help reduce friction.","Computer numerically controlled (CNC) lathes are commonly used in the engineering workshop."]} },
+    { id: "r-1", kind: "point", verbatim: "A knurling tool is fitted to the tool post and set at 90° to work. The centre lathe is then turned on at a very slow speed. The knurling tool is moved into the workpiece. Two opposing rollers which press into the piece are moved parallel to the axis of the work producing a diamond pattern on the surface of the material. A lubricant should be used on the workpiece and rollers to help reduce friction.", marks: 6, route: "a" },
+    { id: "r-2", kind: "point", verbatim: "Computer numerically controlled (CNC) lathes are commonly used in the engineering workshop.", marks: 6, route: "b" },
     ],
   } as SecCard,
   {

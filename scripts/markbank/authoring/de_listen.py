@@ -1833,6 +1833,12 @@ def cards(year, level, refuse, card_id, question_ref, concept_for, sitting=None)
             },
             'audioMaterial': {**rec['source'], 'label': f'{PART_TITLE[part]} · listening'},
         }
+        if card['id'] == 'de-2011-hl-l3-3-ii':
+            # Scheme p. 6 repeats the question above the two one-mark answers.
+            group = rows[0]['group']
+            prompt, first, second = group['options']
+            assert prompt == text and group['claimMax'] == 2
+            group['options'] = [first, second]
         if choices:
             card['questionChoices'] = choices
         out.append(card)

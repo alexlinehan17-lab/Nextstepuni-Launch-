@@ -8,7 +8,8 @@ import { politicsPartScoreId, politicsRowScoreId, politicsPlacementComplete } fr
 import { CARDS as HIGHER } from '../components/MarkBank/cards/politics-and-society/higher';
 import { CARDS as ORDINARY } from '../components/MarkBank/cards/politics-and-society/ordinary';
 import authored from '../components/MarkBank/cards/politics-and-society/authored.json';
-import { withPoliticsAnswers } from '../components/MarkBank/cards/politics-and-society/answers';
+import printedParts from '../components/MarkBank/cards/politics-and-society/printedParts.json';
+import { parsePoliticsBlock, politicsAnswerSource } from '../components/MarkBank/cards/politics-and-society/answers';
 import { withSchemeCorrections } from '../components/MarkBank/cards/politics-and-society/corrections';
 import { OWN_QUESTION_REPAIRS, withOwnQuestionSources } from '../components/MarkBank/cards/politics-and-society/ownQuestions';
 import evidence from '../scripts/markbank/audit-20261130/politics-own-questions-20261202.json';
@@ -20,7 +21,13 @@ vi.mock('../components/PaperTrail/CropView', () => ({ default: ({ region }: { re
 afterEach(cleanup);
 type Card = SecRubricCard & { rubric: PoliticsRubric };
 const cards = [...HIGHER, ...ORDINARY] as Card[];
-const oldCards = (authored.cards as Card[]).map(card => withPoliticsAnswers(withSchemeCorrections(card)));
+// Reconstruct the unscoped block for the original deployment hashes. The
+// independently reviewed part is the only allocation allowed to differ below.
+const oldCards = (authored.cards as Card[]).map(card => {
+  const corrected = withSchemeCorrections(card);
+  const old = parsePoliticsBlock(politicsAnswerSource(corrected));
+  return old.ok ? { ...corrected, rubric: { ...corrected.rubric, allocation: old.allocation } } : corrected;
+});
 const oldById = new Map(oldCards.map(card => [card.id, card]));
 const get = (id: string) => {
   const card = cards.find(card => card.id === id);
@@ -48,9 +55,18 @@ describe('Politics own questions, original context and published assessment', ()
       // 2022 Higher Q2(d): its last printed bullet is a rule for the examiner, read as a direction since 26 Dec 2026.
       const mended = card.id === 'politics-2022-hl-q2-d' ? 'fe0c2d647223154801d2e5f6d7efd574e566230012fc4f7bdd8a8f91c6d5b76f' : undefined;
       expect(hash(old), `${card.id}: original deployed object`).toBe(mended ?? repair?.after ?? live.sha256);
-      if (!OWN_QUESTION_REPAIRS[card.id]) { expect(card).toEqual(old); unchanged += 1; }
+      if (card.id in printedParts) {
+        const { allocation, ...rubric } = card.rubric;
+        expect(allocation, card.id).toBeDefined();
+        expect(allocation, card.id).not.toEqual(old.rubric.allocation);
+        expect(allocation!.parts.reduce((sum, p) => sum + p.max, 0), card.id).toBe(card.totalMarks);
+        expect({ ...card, rubric: { ...rubric, allocation: old.rubric.allocation } }).toEqual(old);
+      } else if (!OWN_QUESTION_REPAIRS[card.id]) { expect(card).toEqual(old); unchanged += 1; }
     }
-    expect(unchanged).toBe(618);
+    expect(unchanged).toBe(516);
+    expect(Object.keys(printedParts)).toHaveLength(102);
+    const reviewed = Object.fromEntries(Object.keys(printedParts).map(id => [id, get(id).rubric.allocation]));
+    expect(hash(reviewed)).toBe('78ed137002fcd85326b7c32dbc5a6d944068adb64f0cbf4bddac3472ecf77dec');
   });
 
   it.each(evidence.scope)('%s keeps its identity, wording, complete criteria and claim prices', id => {

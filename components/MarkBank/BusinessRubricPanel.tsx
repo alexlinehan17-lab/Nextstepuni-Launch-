@@ -74,6 +74,7 @@ export default function BusinessRubricPanel({ card, scores, onScore }: Props) {
               </li>
             ))}
           </ul>
+          {rubric.expected!.notes?.map(note => <p key={note} className="mb-scheme-sub">{note}</p>)}
           <p style={MUTED}>Compare your answer with the scheme, then use the published mark allocations below.</p>
         </section>
       )}

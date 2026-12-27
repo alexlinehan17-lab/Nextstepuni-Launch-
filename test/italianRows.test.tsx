@@ -20,6 +20,12 @@ const byId = (id: string) => {
   return card as SecQuestionCard;
 };
 
+test('matches each 2018 internet safety statement to its number once', () => {
+  const rows = ['a', 'e'].flatMap(letter => byId(`it-2018-ol-b5-${letter}-match`).rows);
+  expect(rows.map(row => row.verbatim.split(' — ')[1])).toEqual(['3', '1', '4', '2', '6', '8', '7', '5']);
+  expect(rows.map(row => row.marks)).toEqual(Array(8).fill(2));
+});
+
 describe('an Italian answer priced in halves', () => {
   test('is two rows at the printed prices that still add up to the card', () => {
     const card = byId('it-2021-hl-b2b-1-a');

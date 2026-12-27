@@ -14986,10 +14986,10 @@ export const CARDS: SecCard[] = [
     questionText: "Match the Internet Safety advice on the opposite page with the statements below by placing the correct number in the space provided.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "(a) Do not share your password. — 3 Do not share your password", marks: 2, contextNote: "Each topic is matched to the number of the printed point it refers to, on the page this card opens. The examination prints 8 topics; this card takes 4 of them. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian." },
-    { id: "r-2", kind: "point", verbatim: "(b) Do not trust people you have met online. — 1 Do not trust people you have met online", marks: 2 },
-    { id: "r-3", kind: "point", verbatim: "(c) Do not send pictures of yourself. — 4 Do not send pictures of yourself", marks: 2 },
-    { id: "r-4", kind: "point", verbatim: "(d) Never reveal personal details. — 2 Never reveal your personal details", marks: 2 },
+    { id: "r-1", kind: "point", verbatim: "(a) Do not share your password. — 3", marks: 2, contextNote: "Each topic is matched to the number of the printed point it refers to, on the page this card opens. The examination prints 8 topics; this card takes 4 of them. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian." },
+    { id: "r-2", kind: "point", verbatim: "(b) Do not trust people you have met online. — 1", marks: 2 },
+    { id: "r-3", kind: "point", verbatim: "(c) Do not send pictures of yourself. — 4", marks: 2 },
+    { id: "r-4", kind: "point", verbatim: "(d) Never reveal personal details. — 2", marks: 2 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -15036,10 +15036,10 @@ export const CARDS: SecCard[] = [
     questionText: "Match the Internet Safety advice on the opposite page with the statements below by placing the correct number in the space provided.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "(e) Do not open any suspicious attachments. — 6 Do not open any suspicious attachments", marks: 2, contextNote: "Each topic is matched to the number of the printed point it refers to, on the page this card opens. The examination prints 8 topics; this card takes 4 of them. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian." },
-    { id: "r-2", kind: "point", verbatim: "(f) Do not use the internet to lie, ridicule or deceive other people. — 8 Do not use internet to lie, ridicule or deceive other people", marks: 2 },
-    { id: "r-3", kind: "point", verbatim: "(g) If you see something upsetting online, talk to your parents or to your teachers. — 7 If you see something upsetting online, talk to you parents or to your teachers", marks: 2 },
-    { id: "r-4", kind: "point", verbatim: "(h) Do not meet up with people you don’t know. — 5 Do not meet up with people you don’t know", marks: 2 },
+    { id: "r-1", kind: "point", verbatim: "(e) Do not open any suspicious attachments. — 6", marks: 2, contextNote: "Each topic is matched to the number of the printed point it refers to, on the page this card opens. The examination prints 8 topics; this card takes 4 of them. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian." },
+    { id: "r-2", kind: "point", verbatim: "(f) Do not use the internet to lie, ridicule or deceive other people. — 8", marks: 2 },
+    { id: "r-3", kind: "point", verbatim: "(g) If you see something upsetting online, talk to your parents or to your teachers. — 7", marks: 2 },
+    { id: "r-4", kind: "point", verbatim: "(h) Do not meet up with people you don’t know. — 5", marks: 2 },
     ],
     sourceMaterial: {
           "kind": "source-text",

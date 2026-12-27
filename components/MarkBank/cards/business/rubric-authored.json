@@ -1923,7 +1923,6 @@
      "Three stages in the correct order at 2 each and two non-generic examples at 2 each."
     ],
     "guidance": [
-     "Answer key (scheme page 11): Manufacturer ↓ Wholesaler ↓ Retailer ↓ Consumer; examples: Any valid examples e.g. Toyota, Philips, Jacobs.",
      "The allocation summary prints “Three stages in correct order @ 2 marks each Two non-generic examples @ 2 marks each”."
     ],
     "responses": [
@@ -2021,7 +2020,8 @@
        "text": "Any valid examples e.g. Toyota, Philips, Jacobs."
       }
      ],
-     "lifted": "geometry"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -2914,7 +2914,6 @@
      "Complete every row. The published sequence is 4 + 3 + 3."
     ],
     "guidance": [
-     "Scheme grounds (page 10): (i) Gender/Male/Female (ii) Marital status (iii) Family Status (iv) Sexual orientation (v) Religious beliefs (vi) Age (vii) Race (viii) Disability (ix) Membership of traveller community.",
      "For 0, 1, 2 or 3 correct grounds, record 0, 4, 7 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -2947,25 +2946,43 @@
      "items": [
       {
        "id": "e1",
-       "text": "Gender/Male/Female (vi) Age"
+       "text": "(i) Gender/Male/Female"
       },
       {
        "id": "e2",
-       "text": "Marital status (vii) Race"
+       "text": "(ii) Marital status"
       },
       {
        "id": "e3",
-       "text": "Family Status (viii) Disability"
+       "text": "(iii) Family Status"
       },
       {
        "id": "e4",
-       "text": "Sexual orientation (ix) Membership of traveller community."
+       "text": "(iv) Sexual orientation"
       },
       {
        "id": "e5",
-       "text": "Religious beliefs"
+       "text": "(v) Religious beliefs"
+      },
+      {
+       "id": "e6",
+       "text": "(vi) Age"
+      },
+      {
+       "id": "e7",
+       "text": "(vii) Race"
+      },
+      {
+       "id": "e8",
+       "text": "(viii) Disability"
+      },
+      {
+       "id": "e9",
+       "text": "(ix) Membership of traveller community."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -3137,10 +3154,7 @@
      "items": [
       {
        "id": "e1",
-       "text": "A (ii) Illustrate, using examples from the above text where intrapreneurship benefits the Castlewest Hotel and Conference Centre.",
-       "detail": [
-        "Benefits of intrapreneurship to the Castlewest Hotel and Conference Centre include:"
-       ]
+       "text": "Benefits of intrapreneurship to the Castlewest Hotel and Conference Centre include:"
       },
       {
        "id": "e2",
@@ -3148,13 +3162,7 @@
       },
       {
        "id": "e3",
-       "text": "New Products/Markets identified",
-       "detail": [
-        "Intrapreneurship results in new products/services being developed. Intrapreneurs are champions of change,",
-        "looking for ways to grow and expand the business constantly, to improve the business process or product for",
-        "the business in which they are employed. New product and market development is very important to ensure",
-        "the continued viability of any/all businesses."
-       ]
+       "text": "New Products/Markets identified Intrapreneurship results in new products/services being developed. Intrapreneurs are champions of change, looking for ways to grow and expand the business constantly, to improve the business process or product for the business in which they are employed. New product and market development is very important to ensure the continued viability of any/all businesses."
       },
       {
        "id": "e4",
@@ -3162,33 +3170,19 @@
       },
       {
        "id": "e5",
-       "text": "Business Growth/success/profitability",
-       "detail": [
-        "Staff through their loyalty and hard work contribute to the growth and success of the business over the years,",
-        "resulting in many new procedures being introduced into the business."
-       ]
+       "text": "Business Growth/success/profitability Staff through their loyalty and hard work contribute to the growth and success of the business over the years, resulting in many new procedures being introduced into the business."
       },
       {
        "id": "e6",
-       "text": "The Marketing Manager, Pat Butler, redesigned the website to include an on-line booking facility, which also provides a customer database.",
-       "detail": [
-        "Various ideas introduced result in greater productivity in the business. Many new ideas and cost",
-        "cutting measures introduced result in greater profitability in the business.",
-        "An on-line booking system will result in lower administration costs, as customers complete their own",
-        "bookings on line, and increase the profit margins for the firm (fewer personnel required etc.)."
-       ]
+       "text": "The Marketing Manager, Pat Butler, redesigned the website to include an on-line booking facility, which also provides a customer database. Various ideas introduced result in greater productivity in the business. Many new ideas and cost cutting measures introduced result in greater profitability in the business. An on-line booking system will result in lower administration costs, as customers complete their own bookings on line, and increase the profit margins for the firm (fewer personnel required etc.)."
       },
       {
        "id": "e7",
-       "text": "Using the hotel intranet Judy O Brien, the Assistant Manager, provides weekly update to all staff on the hotel’s performance.",
-       "detail": [
-        "More enjoyable workplace/nurturing of in-house talent to promote innovation.",
-        "Where staff are offered the opportunity to be intrapreneurial they are generally more productive, happier and",
-        "more fulfilled in their work. They enjoy and are committed to what they do. There is greater motivation and",
-        "improved industrial relations which saves time and money in the business."
-       ]
+       "text": "Using the hotel intranet Judy O Brien, the Assistant Manager, provides weekly update to all staff on the hotel’s performance. More enjoyable workplace/nurturing of in-house talent to promote innovation. Where staff are offered the opportunity to be intrapreneurial they are generally more productive, happier and more fulfilled in their work. They enjoy and are committed to what they do. There is greater motivation and improved industrial relations which saves time and money in the business."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -7814,8 +7808,7 @@
      "Five stages in order at 2 each, the two axes at 1 each, and a correct diagram 3."
     ],
     "guidance": [
-     "The allocation summary prints “Product Life Cycle 5 ordered stages @ 2 marks each 2 axes @ 1 mark each Correct diagram @ 3 marks”.",
-     "Scheme diagram labels (page 18): Sales Introduction Growth Maturity Saturation Decline Time."
+     "The allocation summary prints “Product Life Cycle 5 ordered stages @ 2 marks each 2 axes @ 1 mark each Correct diagram @ 3 marks”."
     ],
     "responses": [
      {
@@ -7922,13 +7915,23 @@
      "items": [
       {
        "id": "e1",
-       "text": "Sales"
+       "text": "Product Life Cycle"
       },
       {
        "id": "e2",
-       "text": "Introduction Growth Maturity Saturation Decline Time"
+       "text": "Sales"
+      },
+      {
+       "id": "e3",
+       "text": "Introduction → Growth → Maturity → Saturation → Decline"
+      },
+      {
+       "id": "e4",
+       "text": "Time"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -8484,7 +8487,6 @@
      "Complete every row. The published sequence is 3 + 3 + 3."
     ],
     "guidance": [
-     "Scheme types (page 19): Public Liability; Employers Liability; Motor; Buildings and contents insurance.",
      "For 0, 1, 2 or 3 correct types, record 0, 3, 6 or 9 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -8517,25 +8519,31 @@
      "items": [
       {
        "id": "e1",
-       "text": "Public Liability – to protect against claims by members of the public (coffee shop)"
+       "text": "Public Liability"
       },
       {
        "id": "e2",
-       "text": "Employers Liability – to protect against claims by staff (bakery and coffee shop)"
+       "text": "Employers Liability"
       },
       {
        "id": "e3",
-       "text": "Motor – required by law for van"
+       "text": "Motor"
       },
       {
        "id": "e4",
-       "text": "Buildings and contents insurance – against burglary, fire, flood, etc"
+       "text": "Buildings and contents insurance"
       },
       {
        "id": "e5",
-       "text": "Employers PRSI – required by law for employers to pay some/all employees PRSI Also: Fidelity Guarantee, Consequential Loss, Product Liability Insurance."
+       "text": "Employers PRSI"
+      },
+      {
+       "id": "e6",
+       "text": "Also: Fidelity Guarantee, Consequential Loss, Product Liability Insurance."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -8645,9 +8653,15 @@
       },
       {
        "id": "e5",
-       "text": "Employers PRSI – required by law for employers to pay some/all employees PRSI Also: Fidelity Guarantee, Consequential Loss, Product Liability Insurance."
+       "text": "Employers PRSI – required by law for employers to pay some/all employees PRSI"
+      },
+      {
+       "id": "e6",
+       "text": "Also: Fidelity Guarantee, Consequential Loss, Product Liability Insurance."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -9205,9 +9219,7 @@
     "taskRequirements": [
      "Two types at 6 marks each (3 + 3)."
     ],
-    "guidance": [
-     "Scheme examples: 1. Work to Rule/ Overtime Ban: 2. ‘Go Slow’"
-    ],
+    "guidance": [],
     "responses": [
      {
       "id": "response-1",
@@ -9277,40 +9289,35 @@
      "items": [
       {
        "id": "e1",
-       "text": "A (ii) Describe two types of official Industrial action a trade union can undertake as part of a trade dispute."
-      },
-      {
-       "id": "e2",
        "text": "Work to Rule/ Overtime Ban:"
       },
       {
-       "id": "e3",
+       "id": "e2",
        "text": "They only work as per their contract."
       },
       {
-       "id": "e4",
+       "id": "e3",
        "text": "They follow the rules of their employment contracts to the ‘letter of the law’."
       },
       {
-       "id": "e5",
+       "id": "e4",
        "text": "‘Go Slow’"
       },
       {
-       "id": "e6",
+       "id": "e5",
        "text": "They stay on their jobs but drastically slow down the operations, sometimes making it impossible for the business to operate."
       },
       {
-       "id": "e7",
+       "id": "e6",
        "text": "As they are still at work they are entitled to get paid."
       },
       {
-       "id": "e8",
-       "text": "Official Strike is organised, by unions, so as to comply with the law. It is a complete withdrawal of labour. Workers are entitled to strike pay. Certain conditions must be met in advance of any strike",
-       "detail": [
-        "taking place."
-       ]
+       "id": "e7",
+       "text": "Official Strike is organised, by unions, so as to comply with the law. It is a complete withdrawal of labour. Workers are entitled to strike pay. Certain conditions must be met in advance of any strike taking place."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -12003,26 +12010,19 @@
      "items": [
       {
        "id": "e1",
-       "text": "Net Profit Margin = Net Profit x 100"
+       "text": "Net Profit Margin = Net Profit / Sales x 100 / 1"
       },
       {
        "id": "e2",
-       "text": "Sales 1 x"
+       "text": "33,750 / 135,000 X 100 / 1"
       },
       {
        "id": "e3",
-       "text": "33,750 100"
-      },
-      {
-       "id": "e4",
-       "text": "135,000 1"
-      },
-      {
-       "id": "e5",
        "text": "= 25%"
       }
      ],
-     "lifted": "geometry"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -14345,29 +14345,19 @@
      "items": [
       {
        "id": "e1",
-       "text": "Calculation of ROI:"
+       "text": "ROI = Net Profit x 100 / Capital Employed"
       },
       {
        "id": "e2",
-       "text": "ROI = __Net Profit____ x 100"
+       "text": "€57,000 / (€140,000 + €56,000 + €24,000) x 100"
       },
       {
        "id": "e3",
-       "text": "Capital Employed",
-       "detail": [
-        "= __________€57,000_________"
-       ]
-      },
-      {
-       "id": "e4",
-       "text": "€140,000 + €56,000 + €24,000"
-      },
-      {
-       "id": "e5",
-       "text": "= 25.91% or 26%"
+       "text": "25.91% or 26%"
       }
      ],
-     "lifted": "geometry"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -14551,16 +14541,27 @@
       },
       {
        "id": "e2",
-       "text": "Meetings allow information to be disseminated to the various stakeholders in the company, e.g. a meeting of management and the employees of the firm regarding industrial",
-       "detail": [
-        "relations issues."
-       ]
+       "text": "Meetings allow information to be disseminated to the various stakeholders in the company, e.g. a meeting of management and the employees of the firm regarding industrial relations issues."
       },
       {
        "id": "e3",
        "text": "Meetings are creative forums, e.g. a brainstorming session during the idea generation stage of the product development process."
+      },
+      {
+       "id": "e4",
+       "text": "4. Meetings are appropriate when sensitive or confidential issues are being discussed e.g. redundancy, dismissal of staff and business contraction/expansion."
+      },
+      {
+       "id": "e5",
+       "text": "5. Meeting allow for feedback to be given and received."
+      },
+      {
+       "id": "e6",
+       "text": "6. A written record (i.e. minutes) of decisions can be made for future reference."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -16393,7 +16394,6 @@
      "Complete every row. The published sequence is 4 + 3 + 3."
     ],
     "guidance": [
-     "Scheme situations (page 9): persons under 18 (except for everyday items such as food, clothes); persons under the influence of alcohol/drugs; bankrupt persons; people of unsound mind; persons with diplomatic immunity.",
      "For 0, 1, 2 or 3 correct situations, record 0, 4, 7 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -16426,9 +16426,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "o persons under 18 (except for everyday items such as food, clothes) o persons under the influence of alcohol/drugs o bankrupt persons o people of unsound mind o persons with diplomatic immunity"
+       "text": "persons under 18 (except for everyday items such as food, clothes)"
+      },
+      {
+       "id": "e2",
+       "text": "persons under the influence of alcohol/drugs"
+      },
+      {
+       "id": "e3",
+       "text": "bankrupt persons"
+      },
+      {
+       "id": "e4",
+       "text": "people of unsound mind"
+      },
+      {
+       "id": "e5",
+       "text": "persons with diplomatic immunity"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -16711,7 +16729,6 @@
      "Complete every row. The published sequence is 4 + 3 + 3."
     ],
     "guidance": [
-     "Scheme methods (page 10): (i) Letter (ii) Memorandum (iii) Business documents (iv) Fax (v) Report (vi) Newsletter (vii) E-mail (viii) Minutes (ix) Notices (x) Text messages.",
      "For 0, 1, 2 or 3 correct methods, record 0, 4, 7 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -16744,25 +16761,47 @@
      "items": [
       {
        "id": "e1",
-       "text": "Letter (vi) Newsletter"
+       "text": "(i) Letter"
       },
       {
        "id": "e2",
-       "text": "Memorandum (vii) E-mail"
+       "text": "(ii) Memorandum"
       },
       {
        "id": "e3",
-       "text": "Business documents (viii) Minutes"
+       "text": "(iii) Business documents"
       },
       {
        "id": "e4",
-       "text": "Fax (ix) Notices"
+       "text": "(iv) Fax"
       },
       {
        "id": "e5",
-       "text": "Report (x) Text messages"
+       "text": "(v) Report"
+      },
+      {
+       "id": "e6",
+       "text": "(vi) Newsletter"
+      },
+      {
+       "id": "e7",
+       "text": "(vii) E-mail"
+      },
+      {
+       "id": "e8",
+       "text": "(viii) Minutes"
+      },
+      {
+       "id": "e9",
+       "text": "(ix) Notices"
+      },
+      {
+       "id": "e10",
+       "text": "(x) Text messages"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -17913,7 +17952,6 @@
      "Complete every row. The published sequence is 5 + 5 + 5."
     ],
     "guidance": [
-     "Scheme grounds (page 12): (i) Gender/Male/Female (ii) Marital status (iii) Family Status (iv) Sexual orientation (v) Religious beliefs (vi) Age (vii) Race (viii) Disability (ix) Membership of traveller community.",
      "For 0, 1, 2 or 3 correct grounds, record 0, 5, 10 or 15 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -17946,9 +17984,43 @@
      "items": [
       {
        "id": "e1",
-       "text": "Gender/Male/Female (vi) Age"
+       "text": "(i) Gender/Male/Female"
+      },
+      {
+       "id": "e2",
+       "text": "(ii) Marital status"
+      },
+      {
+       "id": "e3",
+       "text": "(iii) Family Status"
+      },
+      {
+       "id": "e4",
+       "text": "(iv) Sexual orientation"
+      },
+      {
+       "id": "e5",
+       "text": "(v) Religious beliefs"
+      },
+      {
+       "id": "e6",
+       "text": "(vi) Age"
+      },
+      {
+       "id": "e7",
+       "text": "(vii) Race"
+      },
+      {
+       "id": "e8",
+       "text": "(viii) Disability"
+      },
+      {
+       "id": "e9",
+       "text": "(ix) Membership of traveller community."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -18021,9 +18093,35 @@
      "items": [
       {
        "id": "e1",
-       "text": "Marital status (vii) Race"
+       "text": "To ensure that all people in the country are treated equally and to ensure that discrimination on certain grounds does not occur."
+      },
+      {
+       "id": "e2",
+       "text": "To work towards the elimination of discrimination in employment"
+      },
+      {
+       "id": "e3",
+       "text": "To advise businesses, employees and the public on their rights and responsibilities under equality legislation"
+      },
+      {
+       "id": "e4",
+       "text": "To promote equality of opportunity in employment"
+      },
+      {
+       "id": "e5",
+       "text": "To assist people with complaints about workplace discrimination"
+      },
+      {
+       "id": "e6",
+       "text": "To monitor and review the operation of the Act"
+      },
+      {
+       "id": "e7",
+       "text": "To advise and support an employee to bring a claim to the Equality Tribunal but it has no power to decide a case."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -20143,7 +20241,6 @@
      "Complete every row. The published sequence is 1 + 1 + 1."
     ],
     "guidance": [
-     "Scheme types (page 17): House/Buildings Insurance; Contents insurance; Motor insurance; Health Insurance; Life Assurance.",
      "For 0, 1, 2 or 3 correct types, record 0, 1, 2 or 3 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -20176,25 +20273,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "House/Buildings Insurance – provides protection against loss or damage to the structure of the building – fire, flood, storm"
+       "text": "House/Buildings Insurance"
       },
       {
        "id": "e2",
-       "text": "Contents insurance – provides protection against loss or damage to contents caused by burglary, fire, flood"
+       "text": "Contents insurance"
       },
       {
        "id": "e3",
-       "text": "Motor insurance – compulsory by law to have third party insurance. Other policies Third Party Fire and Theft and Comprehensive"
+       "text": "Motor insurance"
       },
       {
        "id": "e4",
-       "text": "Health Insurance – provided by VHI, Aviva, Quinn – covers the cost of hospital care and some medical bills in the event of serious illness or accident"
+       "text": "Health Insurance"
       },
       {
        "id": "e5",
-       "text": "Life Assurance – three types of policies – Whole Life, Endowment Life assurance and Term assurance. Is used to provide lump sum compensation on the death of the insured and/or a method of saving."
+       "text": "Life Assurance"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -22036,9 +22135,31 @@
      "items": [
       {
        "id": "e1",
-       "text": "Improved decision making because of a wider range of views"
+       "text": "(i) Motivation – teamwork encourages greater effort and recognition is given for everyone's achievements"
+      },
+      {
+       "id": "e2",
+       "text": "(ii) Improved decision making because of a wider range of views"
+      },
+      {
+       "id": "e3",
+       "text": "(iii) More ideas – members of a team are more forthcoming with ideas leading to more creative solutions"
+      },
+      {
+       "id": "e4",
+       "text": "(iv) Support – team members share the responsibility and can help each other"
+      },
+      {
+       "id": "e5",
+       "text": "(v) Workload is shared / greater use of people’s talents / work gets done faster/better"
+      },
+      {
+       "id": "e6",
+       "text": "(vi) Improved job satisfaction – reduces labour turnover and absenteeism."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -22477,7 +22598,6 @@
      "Formula 4 and each of the two ratios 6."
     ],
     "guidance": [
-     "Scheme (page 22): Formula: Current Assets : Current Liabilities Workings: 2010 2009 900,000 : 500,000 800,000 : 400.000 1.8 : 1 2 : 1.",
      "The allocation summary prints “(i) Formula @ 4 marks Two ratios @ 6 marks each”."
     ],
     "responses": [
@@ -22543,18 +22663,19 @@
       },
       {
        "id": "e2",
-       "text": "Workings: 2010 2009"
+       "text": "Workings:"
       },
       {
        "id": "e3",
-       "text": "900,000 : 500,000 800,000 : 400.000"
+       "text": "2010 900,000 : 500,000 1.8 : 1"
       },
       {
        "id": "e4",
-       "text": "1.8 : 1 2 : 1"
+       "text": "2009 800,000 : 400.000 2 : 1"
       }
      ],
-     "lifted": "geometry"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -25422,124 +25543,23 @@
     "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
     "expected": {
      "page": 34,
+     "lastPage": 35,
      "items": [
       {
        "id": "e1",
-       "text": "PAYE is a direct tax on income earned from employment."
+       "text": "Pay As You Earn PAYE is a direct tax on income earned from employment. PAYE is remitted by the business every month to the revenue commissioners. It is deducted at source by the employer and passed onto the Revenue Commissioners. Taxpayers receive a certificate of tax credits which is forwarded to employers and which will reduce the amount of tax they have to pay."
       },
       {
        "id": "e2",
-       "text": "PAYE is remitted by the business every month to the revenue commissioners."
+       "text": "Value Added Tax VAT is an indirect tax charged on the sale of goods and services. Businesses register for VAT and receive a VAT number. VAT is remitted by the business every two months to the revenue commissioners. The VAT paid is the difference between the VAT paid on purchases and collected from sales VAT is charged at different rates, depending on the type of goods or services involved."
       },
       {
        "id": "e3",
-       "text": "It is deducted at source by the employer and passed onto the Revenue Commissioners."
-      },
-      {
-       "id": "e4",
-       "text": "Taxpayers receive a certificate of tax credits which is forwarded to employers and which will reduce the amount of tax they have to pay."
-      },
-      {
-       "id": "e5",
-       "text": "Implication for business (evaluation)"
-      },
-      {
-       "id": "e6",
-       "text": "The collection of PAYE is an administrative cost for business/ It is a bureaucratic system requiring the completion of many different taxation forms e.g. P12A, P60, P45, P12 and",
-       "detail": [
-        "P21."
-       ]
-      },
-      {
-       "id": "e7",
-       "text": "It is a progressive tax because the more income you earn the more tax you pay. High rates of PAYE are a disincentive for people to do overtime, which affects a business’s ability to",
-       "detail": [
-        "meet sales orders."
-       ]
-      },
-      {
-       "id": "e8",
-       "text": "Value Added Tax"
-      },
-      {
-       "id": "e9",
-       "text": "VAT is an indirect tax charged on the sale of goods and services."
-      },
-      {
-       "id": "e10",
-       "text": "Businesses register for VAT and receive a VAT number."
-      },
-      {
-       "id": "e11",
-       "text": "VAT is remitted by the business every two months to the revenue commissioners."
-      },
-      {
-       "id": "e12",
-       "text": "The VAT paid is the difference between the VAT paid on purchases and collected from sales"
-      },
-      {
-       "id": "e13",
-       "text": "VAT is charged at different rates, depending on the type of goods or services involved."
-      },
-      {
-       "id": "e14",
-       "text": "Implication for business (evaluation)"
-      },
-      {
-       "id": "e15",
-       "text": "The collection of VAT is a significant administrative cost for business."
-      },
-      {
-       "id": "e16",
-       "text": "High rates of VAT on raw materials and components increase the costs of production for business affecting margins and cash flows."
-      },
-      {
-       "id": "e17",
-       "text": "High rates of VAT increase the purchase price for consumers. This reduces the demand for goods and services of business."
-      },
-      {
-       "id": "e18",
-       "text": "The government’s planned reduction in VAT rates in the tourism sector from 13.5% to 9% should encourage growth in the tourism sector.",
-       "detail": [
-        "Corporation Tax."
-       ]
-      },
-      {
-       "id": "e19",
-       "text": "Corporation tax is a tax on the profits made by companies."
-      },
-      {
-       "id": "e20",
-       "text": "The current rate of corporation tax is 12.5% for manufacturing businesses."
-      },
-      {
-       "id": "e21",
-       "text": "Expenses of the business are allowable when calculating the taxable profits of the business."
-      },
-      {
-       "id": "e22",
-       "text": "Companies must prepare annual final accounts to show their taxable profit."
-      },
-      {
-       "id": "e23",
-       "text": "Implication for business (evaluation)"
-      },
-      {
-       "id": "e24",
-       "text": "Corporation tax in Ireland is relatively low by international standards. This encourages Irish entrepreneurs and foreign investors to set up business here. If corporation tax was to",
-       "detail": [
-        "increase it could act as a disincentive to FDI."
-       ]
-      },
-      {
-       "id": "e25",
-       "text": "Corporation tax reduces the size of profits and consequently the amount available as retained earnings. This could put pressure on the business to borrow money, leading to",
-       "detail": [
-        "high gearing.",
-        "(No repeat points in either explanations or implications for each tax.)"
-       ]
+       "text": "Corporation Tax. Corporation tax is a tax on the profits made by companies. The current rate of corporation tax is 12.5% for manufacturing businesses. Expenses of the business are allowable when calculating the taxable profits of the business. Companies must prepare annual final accounts to show their taxable profit."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -25627,124 +25647,23 @@
     "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
     "expected": {
      "page": 34,
+     "lastPage": 35,
      "items": [
       {
        "id": "e1",
-       "text": "PAYE is a direct tax on income earned from employment."
+       "text": "Pay As You Earn Implication for business (evaluation) The collection of PAYE is an administrative cost for business/ It is a bureaucratic system requiring the completion of many different taxation forms e.g. P12A, P60, P45, P12 and P21. It is a progressive tax because the more income you earn the more tax you pay. High rates of PAYE are a disincentive for people to do overtime, which affects a business’s ability to meet sales orders."
       },
       {
        "id": "e2",
-       "text": "PAYE is remitted by the business every month to the revenue commissioners."
+       "text": "Value Added Tax Implication for business (evaluation) The collection of VAT is a significant administrative cost for business. High rates of VAT on raw materials and components increase the costs of production for business affecting margins and cash flows. High rates of VAT increase the purchase price for consumers. This reduces the demand for goods and services of business. The government’s planned reduction in VAT rates in the tourism sector from 13.5% to 9% should encourage growth in the tourism sector. Corporation Tax."
       },
       {
        "id": "e3",
-       "text": "It is deducted at source by the employer and passed onto the Revenue Commissioners."
-      },
-      {
-       "id": "e4",
-       "text": "Taxpayers receive a certificate of tax credits which is forwarded to employers and which will reduce the amount of tax they have to pay."
-      },
-      {
-       "id": "e5",
-       "text": "Implication for business (evaluation)"
-      },
-      {
-       "id": "e6",
-       "text": "The collection of PAYE is an administrative cost for business/ It is a bureaucratic system requiring the completion of many different taxation forms e.g. P12A, P60, P45, P12 and",
-       "detail": [
-        "P21."
-       ]
-      },
-      {
-       "id": "e7",
-       "text": "It is a progressive tax because the more income you earn the more tax you pay. High rates of PAYE are a disincentive for people to do overtime, which affects a business’s ability to",
-       "detail": [
-        "meet sales orders."
-       ]
-      },
-      {
-       "id": "e8",
-       "text": "Value Added Tax"
-      },
-      {
-       "id": "e9",
-       "text": "VAT is an indirect tax charged on the sale of goods and services."
-      },
-      {
-       "id": "e10",
-       "text": "Businesses register for VAT and receive a VAT number."
-      },
-      {
-       "id": "e11",
-       "text": "VAT is remitted by the business every two months to the revenue commissioners."
-      },
-      {
-       "id": "e12",
-       "text": "The VAT paid is the difference between the VAT paid on purchases and collected from sales"
-      },
-      {
-       "id": "e13",
-       "text": "VAT is charged at different rates, depending on the type of goods or services involved."
-      },
-      {
-       "id": "e14",
-       "text": "Implication for business (evaluation)"
-      },
-      {
-       "id": "e15",
-       "text": "The collection of VAT is a significant administrative cost for business."
-      },
-      {
-       "id": "e16",
-       "text": "High rates of VAT on raw materials and components increase the costs of production for business affecting margins and cash flows."
-      },
-      {
-       "id": "e17",
-       "text": "High rates of VAT increase the purchase price for consumers. This reduces the demand for goods and services of business."
-      },
-      {
-       "id": "e18",
-       "text": "The government’s planned reduction in VAT rates in the tourism sector from 13.5% to 9% should encourage growth in the tourism sector.",
-       "detail": [
-        "Corporation Tax."
-       ]
-      },
-      {
-       "id": "e19",
-       "text": "Corporation tax is a tax on the profits made by companies."
-      },
-      {
-       "id": "e20",
-       "text": "The current rate of corporation tax is 12.5% for manufacturing businesses."
-      },
-      {
-       "id": "e21",
-       "text": "Expenses of the business are allowable when calculating the taxable profits of the business."
-      },
-      {
-       "id": "e22",
-       "text": "Companies must prepare annual final accounts to show their taxable profit."
-      },
-      {
-       "id": "e23",
-       "text": "Implication for business (evaluation)"
-      },
-      {
-       "id": "e24",
-       "text": "Corporation tax in Ireland is relatively low by international standards. This encourages Irish entrepreneurs and foreign investors to set up business here. If corporation tax was to",
-       "detail": [
-        "increase it could act as a disincentive to FDI."
-       ]
-      },
-      {
-       "id": "e25",
-       "text": "Corporation tax reduces the size of profits and consequently the amount available as retained earnings. This could put pressure on the business to borrow money, leading to",
-       "detail": [
-        "high gearing.",
-        "(No repeat points in either explanations or implications for each tax.)"
-       ]
+       "text": "Corporation Tax. Implication for business (evaluation) Corporation tax in Ireland is relatively low by international standards. This encourages Irish entrepreneurs and foreign investors to set up business here. If corporation tax was to increase it could act as a disincentive to FDI. Corporation tax reduces the size of profits and consequently the amount available as retained earnings. This could put pressure on the business to borrow money, leading to high gearing. (No repeat points in either explanations or implications for each tax.)"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -26829,8 +26748,7 @@
      "Eight labels at 1 each and the curve 2."
     ],
     "guidance": [
-     "The allocation summary prints “8@ 1 mark +2marks for curve”. Scheme diagram (page 39): The Product Life Cycle Sales Volume Introduction Growth Maturity Saturation Decline Time.",
-     "Scheme note: Diagram requires title, axes correctly labelled and stages must be in correct order."
+     "The allocation summary prints “8@ 1 mark +2marks for curve”."
     ],
     "responses": [
      {
@@ -26938,20 +26856,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "Sales"
+       "text": "The Product Life Cycle"
       },
       {
        "id": "e2",
-       "text": "Volume"
+       "text": "Sales Volume"
       },
       {
        "id": "e3",
-       "text": "Introduction Growth Maturity Saturation Decline Time",
-       "detail": [
-        "Note: Diagram requires title, axes correctly labelled and stages must be in correct order."
-       ]
+       "text": "Introduction → Growth → Maturity → Saturation → Decline"
+      },
+      {
+       "id": "e4",
+       "text": "Time"
+      },
+      {
+       "id": "e5",
+       "text": "Note: Diagram requires title, axes correctly labelled and stages must be in correct order."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -28986,52 +28911,75 @@
     "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
     "expected": {
      "page": 10,
+     "lastPage": 11,
      "items": [
       {
        "id": "e1",
-       "text": "Unsuitable qualifications for the post"
+       "text": "Fair:"
       },
       {
        "id": "e2",
-       "text": "Incompetence / incapable of carrying out required duties; unable to do the work"
+       "text": "Unsuitable qualifications for the post"
       },
       {
        "id": "e3",
-       "text": "Improper / unacceptable conduct / misconduct of employee"
+       "text": "Incompetence / incapable of carrying out required duties; unable to do the work"
       },
       {
        "id": "e4",
-       "text": "Redundancy – due to closure or competition."
+       "text": "Improper / unacceptable conduct / misconduct of employee"
       },
       {
        "id": "e5",
-       "text": "Unfair:"
+       "text": "Redundancy – due to closure or competition."
       },
       {
        "id": "e6",
-       "text": "Religious opinions • Pregnancy, giving birth or any matters connected with"
+       "text": "Unfair:"
       },
       {
        "id": "e7",
-       "text": "Political opinions pregnancy or birth"
+       "text": "Religious opinions"
       },
       {
        "id": "e8",
-       "text": "Race or colour • Availing of legal rights to maternity leave, carer's leave or"
+       "text": "Political opinions"
       },
       {
        "id": "e9",
-       "text": "Sexual orientation parental leave"
+       "text": "Race or colour"
       },
       {
        "id": "e10",
-       "text": "Membership of the • Membership or proposed membership of a trade union or Traveller community engaging in trade union activities, whether during work or"
+       "text": "Sexual orientation"
       },
       {
        "id": "e11",
-       "text": "Unfair selection for outside of working hours redundancy • Legal proceedings against an employer where an employee is a party or a witness."
+       "text": "Membership of the Traveller community"
+      },
+      {
+       "id": "e12",
+       "text": "Unfair selection for redundancy"
+      },
+      {
+       "id": "e13",
+       "text": "Pregnancy, giving birth or any matters connected with pregnancy or birth"
+      },
+      {
+       "id": "e14",
+       "text": "Availing of legal rights to maternity leave, carer's leave or parental leave"
+      },
+      {
+       "id": "e15",
+       "text": "Membership or proposed membership of a trade union or engaging in trade union activities, whether during work or outside of working hours"
+      },
+      {
+       "id": "e16",
+       "text": "Legal proceedings against an employer where an employee is a party or a witness."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -29497,9 +29445,7 @@
     "taskRequirements": [
      "Explanation 4 and two responsibilities at 3 each."
     ],
-    "guidance": [
-     "Scheme: An employer is a person or business which hires employees/staff to produce goods or provide services and pays them agreed wages/salaries for their work. Responsibilities include to provide a safe and healthy working environment."
-    ],
+    "guidance": [],
     "responses": [
      {
       "id": "response-1",
@@ -29569,33 +29515,31 @@
       },
       {
        "id": "e2",
-       "text": "Outline two responsibilities of an employer"
-      },
-      {
-       "id": "e3",
        "text": "to provide a safe and healthy working environment"
       },
       {
-       "id": "e4",
+       "id": "e3",
        "text": "to pay the agreed wage for the work done (at least MWR)"
       },
       {
-       "id": "e5",
+       "id": "e4",
        "text": "to adhere to legislation e.g. Employment Equality, Unfair Dismissal"
       },
       {
-       "id": "e6",
+       "id": "e5",
        "text": "to provide a contract of employment"
       },
       {
-       "id": "e7",
+       "id": "e6",
        "text": "to keep appropriate records for income tax and PRSI returns"
       },
       {
-       "id": "e8",
+       "id": "e7",
        "text": "to provide appropriate annual leave as per legislation."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -29924,13 +29868,23 @@
      "items": [
       {
        "id": "e1",
-       "text": "Gross Profit Margin = Gross Profit × 100 = 84,000 × 100 = 20% Sales 1 420,000 1"
+       "text": "Gross Profit Margin = Gross Profit / Sales × 100 / 1"
       },
       {
        "id": "e2",
-       "text": "Net Profit Margin = Net Profit × 100 = 31,500 × 100 = 7.5% Sales 1 420,000 1"
+       "text": "84,000 / 420,000 × 100 / 1 = 20%"
+      },
+      {
+       "id": "e3",
+       "text": "Net Profit Margin = Net Profit / Sales × 100 / 1"
+      },
+      {
+       "id": "e4",
+       "text": "31,500 / 420,000 × 100 / 1 = 7.5%"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -30417,88 +30371,31 @@
     "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
     "expected": {
      "page": 17,
+     "lastPage": 18,
      "items": [
       {
        "id": "e1",
-       "text": "Long Term Finance:",
-       "detail": [
-        "Mortgage/Long Term Loan/Debenture: It is taken out for more than 5 years. If the bank lends the",
-        "€400,000 to RIM Ltd it will hold the deeds of the factory warehouse as security against the",
-        "repayment of the loan. It is paid in agreed instalments including interest which is tax deductible. If",
-        "RIM Ltd defaults on the repayment then the bank can recover their money through the repossession",
-        "and sale of the warehouse.",
-        "Equity/Share Capital/Owners Capital: RIM Ltd is a Private limited company and the €400,000",
-        "needed to purchase the warehouse could be raised by selling ordinary shares to new or existing",
-        "shareholders. No security or repayments are required for RIM Ltd.",
-        "Government Grants: Government agencies such as Enterprise Ireland or County Enterprise Boards",
-        "could be approached for grant aid assistance to help purchase the factory warehouse for €400,000.",
-        "Normally they are interest free and do not have to be repaid if used for their intended purpose.",
-        "Link: “It set about identifying the financing options available to purchase the factory warehouse for",
-        "the agreed price of €400,000.”"
-       ]
+       "text": "Long Term Finance: Mortgage/Long Term Loan/Debenture: It is taken out for more than 5 years. If the bank lends the €400,000 to RIM Ltd it will hold the deeds of the factory warehouse as security against the repayment of the loan. It is paid in agreed instalments including interest which is tax deductible. If RIM Ltd defaults on the repayment then the bank can recover their money through the repossession and sale of the warehouse. Equity/Share Capital/Owners Capital: RIM Ltd is a Private limited company and the €400,000 needed to purchase the warehouse could be raised by selling ordinary shares to new or existing shareholders. No security or repayments are required for RIM Ltd. Government Grants: Government agencies such as Enterprise Ireland or County Enterprise Boards could be approached for grant aid assistance to help purchase the factory warehouse for €400,000. Normally they are interest free and do not have to be repaid if used for their intended purpose. Link: “It set about identifying the financing options available to purchase the factory warehouse for the agreed price of €400,000.”"
       },
       {
        "id": "e2",
-       "text": "Medium Term Finance:",
-       "detail": [
-        "Medium Term Loan: RIM Ltd could get a medium term bank loan with a fixed rate of interest that",
-        "would be repaid in equal monthly instalments up to a five year period, allowing the company to cash",
-        "purchase and negotiate the best cash prices available for heating equipment, fixtures and fittings etc.",
-        "The bank may require security or personal guarantees. Interest paid is tax deductible. RIM Ltd will",
-        "know in advance the amount and number of repayments and can budget accordingly.",
-        "Link: “An additional €50,000 was required to refurbish the warehouse into 50 stall units which could",
-        "then be rented out to farmers and crafts people”.",
-        "Identify and describe the most appropriate sources of finance to meet the needs of"
-       ]
+       "text": "Medium Term Finance: Medium Term Loan: RIM Ltd could get a medium term bank loan with a fixed rate of interest that would be repaid in equal monthly instalments up to a five year period, allowing the company to cash purchase and negotiate the best cash prices available for heating equipment, fixtures and fittings etc. The bank may require security or personal guarantees. Interest paid is tax deductible. RIM Ltd will know in advance the amount and number of repayments and can budget accordingly. Link: “An additional €50,000 was required to refurbish the warehouse into 50 stall units which could then be rented out to farmers and crafts people”."
       },
       {
        "id": "e3",
-       "text": "individual stallholders."
+       "text": "Medium Term Finance: Hire Purchase: This is a method of finance that would allow the individual stallholders to purchase an asset such as a transport vehicle over a five year period or less. The stallholder will get immediate possession of the transport vehicle, however, ownership doesn’t transfer until the last instalment is made. HP is an expensive source of finance. No security is required but the HP Co. may repossess the asset if there is a default in repayments. Leasing: This would involve the renting of an asset by the individual stallholder from a finance company. The stallholder will not have to come up with a lump sum and would have the full use and possession of an asset, provided s/he makes fixed and regular payments to the company. While leasing costs more than cash purchase it can help the cash flow of a business. Link: “The stallholders had to initially purchase a transport vehicle, equip their stall”."
       },
       {
        "id": "e4",
-       "text": "Medium Term Finance:",
-       "detail": [
-        "Hire Purchase: This is a method of finance that would allow the individual stallholders to purchase",
-        "an asset such as a transport vehicle over a five year period or less. The stallholder will get immediate",
-        "possession of the transport vehicle, however, ownership doesn’t transfer until the last instalment is",
-        "made. HP is an expensive source of finance. No security is required but the HP Co. may repossess",
-        "the asset if there is a default in repayments.",
-        "Leasing: This would involve the renting of an asset by the individual stallholder from a finance",
-        "company. The stallholder will not have to come up with a lump sum and would have the full use and",
-        "possession of an asset, provided s/he makes fixed and regular payments to the company. While",
-        "leasing costs more than cash purchase it can help the cash flow of a business.",
-        "Link: “The stallholders had to initially purchase a transport vehicle, equip their stall”."
-       ]
+       "text": "Short Term Finance: Bank Overdraft: This is a facility offered by a bank that allows current account holders to withdraw more money from their account than they actually have in it. Interest is charged on the outstanding balance on a daily basis. It can be recalled by the bank at any time. The individual stallholders could use their overdraft facility to purchase stock or pay the wages of part time staff. It can be used as a form of working capital to aid in day-to-day business operations. Accrued Expenses: This source of finance frees up money by delaying the payment of regular bills such as utilities, rent or insurance. This would free up cash to pay for supplies which in turn could be sold allowing these bills to be paid later. Trade Credit: Stallholders may buy stock for resale on a “buy now and pay later” basis. The amount of credit available is influenced by the creditworthiness of the stallholder. There is no direct charge but cash discounts may be forgone. Link: “The stallholders would have to manage cash flow effectively and control essential costs such as raw materials, stock, transport operating costs, wages and insurance”."
       },
       {
        "id": "e5",
-       "text": "Short Term Finance:",
-       "detail": [
-        "Bank Overdraft: This is a facility offered by a bank that allows current account holders to withdraw",
-        "more money from their account than they actually have in it. Interest is charged on the outstanding",
-        "balance on a daily basis. It can be recalled by the bank at any time. The individual stallholders could",
-        "use their overdraft facility to purchase stock or pay the wages of part time staff. It can be used as a",
-        "form of working capital to aid in day-to-day business operations.",
-        "Accrued Expenses: This source of finance frees up money by delaying the payment of regular bills",
-        "such as utilities, rent or insurance. This would free up cash to pay for supplies which in turn could be",
-        "sold allowing these bills to be paid later.",
-        "Trade Credit: Stallholders may buy stock for resale on a “buy now and pay later” basis. The amount",
-        "of credit available is influenced by the creditworthiness of the stallholder. There is no direct charge",
-        "but cash discounts may be forgone.",
-        "Link: “The stallholders would have to manage cash flow effectively and control essential costs such",
-        "as raw materials, stock, transport operating costs, wages and insurance”."
-       ]
-      },
-      {
-       "id": "e6",
-       "text": "OR",
-       "detail": [
-        "Link: “The stallholders had to ........equip their stall and pay the agreed stall rent of €50 a day to RIM",
-        "Ltd”. (Candidate treating “equip stall” as a purchase of “stock”)"
-       ]
+       "text": "OR Link: “The stallholders had to ........equip their stall and pay the agreed stall rent of €50 a day to RIM Ltd”. (Candidate treating “equip stall” as a purchase of “stock”)"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -32026,33 +31923,31 @@
      "items": [
       {
        "id": "e1",
-       "text": "Describe two benefits to the town of Kilduff, of the Fitzpatrick brothers setting up Solar Solutions Ltd."
-      },
-      {
-       "id": "e2",
        "text": "Creates jobs/employment for people in the area"
       },
       {
-       "id": "e3",
+       "id": "e2",
        "text": "Spin off business – other businesses will benefit from the existence of Solar Solutions Ltd. e.g. more money spent in local shops, cafes, etc"
       },
       {
-       "id": "e4",
+       "id": "e3",
        "text": "Attracts other business to set up in area, creating a culture of enterprise"
       },
       {
-       "id": "e5",
+       "id": "e4",
        "text": "May lead to training employees in new skills – apprenticeships – upskilling"
       },
       {
-       "id": "e6",
+       "id": "e5",
        "text": "Improved infrastructure – more investment in roads / services"
       },
       {
-       "id": "e7",
+       "id": "e6",
        "text": "Improves local economy – more consumer expenditure."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -32385,9 +32280,7 @@
     "taskRequirements": [
      "State it for 5 marks."
     ],
-    "guidance": [
-     "Answer: Surplus (scheme page 16)."
-    ],
+    "guidance": [],
     "responses": [
      {
       "id": "response-1",
@@ -32416,13 +32309,11 @@
      "items": [
       {
        "id": "e1",
-       "text": "Balance of Trade = Visible Exports – Visible Imports = €1,400m – €1,200m = €200m"
-      },
-      {
-       "id": "e2",
-       "text": "State whether it is a surplus or a deficit. Surplus"
+       "text": "Surplus"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -39059,8 +38950,7 @@
      "Each formula 1; calculations ROI 5, current ratio 3, acid test ratio 4 and debt/equity ratio 4."
     ],
     "guidance": [
-     "The allocation summary prints “Ratio formulas 1 m each Calculation (5+3+4+4)”.",
-     "Scheme (page 37): Return on Investment = Net Profit x100 / Cap. Employed (Ordinary share capital + Retained Earnings + Long Term Loan) 50,000/(500,000 + 100,000 + 300,000) 50,000/900,000 5.56%; Current Ratio = Current Assets: Current Liabilities 155,000: 85,000 1.82:1; Acid Test Ratio = Current Assets – Closing Stock: Current Liabilities (155,000 – 80,000): 85,000 75,000:85,000 0.88:1; Debt Equity Ratio = Debt: Equity/ (Ordinary share capital + Retained Earnings) 300,000: (500,000 + 100,000) 300,000:600,000 0.5:1."
+     "The allocation summary prints “Ratio formulas 1 m each Calculation (5+3+4+4)”."
     ],
     "responses": [
      {
@@ -39183,58 +39073,55 @@
      "items": [
       {
        "id": "e1",
-       "text": "Acid Test Ratio:"
+       "text": "Return on Investment = Net Profit x100 / Cap. Employed (Ordinary share capital + Retained Earnings + Long Term Loan)"
       },
       {
        "id": "e2",
-       "text": "Debt/Equity Ratio.",
-       "detail": [
-        "Return on Investment = Net Profit x100 / Cap. Employed",
-        "(Ordinary share capital + Retained Earnings + Long Term Loan)"
-       ]
+       "text": "50,000/(500,000 + 100,000 + 300,000) 50,000/900,000"
       },
       {
        "id": "e3",
-       "text": "50,000/(500,000 + 100,000 + 300,000)"
-      },
-      {
-       "id": "e4",
-       "text": "50,000/900,000"
-      },
-      {
-       "id": "e5",
        "text": "5.56%"
       },
       {
-       "id": "e6",
+       "id": "e4",
        "text": "Current Ratio = Current Assets: Current Liabilities"
       },
       {
-       "id": "e7",
+       "id": "e5",
        "text": "155,000: 85,000"
       },
       {
+       "id": "e6",
+       "text": "1.82:1"
+      },
+      {
+       "id": "e7",
+       "text": "Acid Test Ratio = Current Assets – Closing Stock: Current Liabilities"
+      },
+      {
        "id": "e8",
-       "text": "1.82:1 Acid Test Ratio = Current Assets – Closing Stock: Current Liabilities"
+       "text": "(155,000 – 80,000): 85,000 75,000:85,000"
       },
       {
        "id": "e9",
-       "text": "(155,000 – 80,000): 85,000"
+       "text": "0.88:1"
       },
       {
        "id": "e10",
-       "text": "75,000:85,000 0.88:1 Debt Equity Ratio = Debt: Equity/ (Ordinary share capital + Retained Earnings)"
+       "text": "Debt Equity Ratio = Debt: Equity/ (Ordinary share capital + Retained Earnings)"
       },
       {
        "id": "e11",
-       "text": "300,000: (500,000 + 100,000)"
+       "text": "300,000: (500,000 + 100,000) 300,000:600,000"
       },
       {
        "id": "e12",
-       "text": "300,000:600,000 0.5:1"
+       "text": "0.5:1"
       }
      ],
-     "lifted": "geometry"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -41143,10 +41030,7 @@
      "items": [
       {
        "id": "e1",
-       "text": "Workings",
-       "detail": [
-        "(Show your workings)"
-       ]
+       "text": "Workings"
       },
       {
        "id": "e2",
@@ -41154,42 +41038,23 @@
       },
       {
        "id": "e3",
-       "text": "Debtors €12,000"
-      },
-      {
-       "id": "e4",
        "text": "CA 12000 + 15000 + 8000 = €35000"
       },
       {
-       "id": "e5",
-       "text": "Bank Overdraft €20,000"
-      },
-      {
-       "id": "e6",
+       "id": "e4",
        "text": "CL 20000 + 50000 = €70000"
       },
       {
-       "id": "e7",
-       "text": "Cash €15,000"
-      },
-      {
-       "id": "e8",
-       "text": "Creditors €50,000"
-      },
-      {
-       "id": "e9",
+       "id": "e5",
        "text": "Current Ratio = €35,000: €70,000"
       },
       {
-       "id": "e10",
-       "text": "Closing Stock € 8,000"
-      },
-      {
-       "id": "e11",
+       "id": "e6",
        "text": "Answer: 0.5:1"
       }
      ],
-     "lifted": "geometry"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -42218,7 +42083,6 @@
      "Complete every row. The published sequence is 4 + 3 + 3."
     ],
     "guidance": [
-     "Scheme departments (page 10): HUMAN RESOURCES, PRODUCTION, SALES, R & D, MARKETING, IT, QUALITY CONTROL.",
      "For 0, 1, 2 or 3 correct departments, record 0, 4, 7 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -42251,21 +42115,35 @@
      "items": [
       {
        "id": "e1",
-       "text": "HUMAN RESOURCES • MARKETING"
+       "text": "HUMAN RESOURCES"
       },
       {
        "id": "e2",
-       "text": "PRODUCTION • IT"
+       "text": "PRODUCTION"
       },
       {
        "id": "e3",
-       "text": "SALES • QUALITY CONTROL"
+       "text": "SALES"
       },
       {
        "id": "e4",
        "text": "R & D"
+      },
+      {
+       "id": "e5",
+       "text": "MARKETING"
+      },
+      {
+       "id": "e6",
+       "text": "IT"
+      },
+      {
+       "id": "e7",
+       "text": "QUALITY CONTROL"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -43124,7 +43002,6 @@
      "Complete every row. The published sequence is 5 + 5."
     ],
     "guidance": [
-     "Scheme elements (page 10): offer and acceptance (agreement), consideration, consent to contract, capacity to contract, legality of form, legality of purpose.",
      "For 0, 1 or 2 correct elements, record 0, 5 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -43156,21 +43033,39 @@
      "items": [
       {
        "id": "e1",
-       "text": "Offer ]    Agreement • Capacity to Contract"
+       "text": "Agreement"
       },
       {
        "id": "e2",
-       "text": "Acceptance ] • Legality of Form"
+       "text": "Offer"
       },
       {
        "id": "e3",
-       "text": "Consideration • Legality of Purpose"
+       "text": "Acceptance"
       },
       {
        "id": "e4",
+       "text": "Consideration"
+      },
+      {
+       "id": "e5",
        "text": "Consent to Contract"
+      },
+      {
+       "id": "e6",
+       "text": "Capacity to Contract"
+      },
+      {
+       "id": "e7",
+       "text": "Legality of Form"
+      },
+      {
+       "id": "e8",
+       "text": "Legality of Purpose"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -45456,13 +45351,19 @@
      "items": [
       {
        "id": "e1",
-       "text": "Draft Bar Chart",
-       "detail": [
-        "€bn. Taxation recieved by Irish Government in 2012",
-        "Income Tax VAT Corporation Tax Excise Duties"
-       ]
+       "text": "Taxation received by Irish Government in 2012"
+      },
+      {
+       "id": "e2",
+       "text": "€bn."
+      },
+      {
+       "id": "e3",
+       "text": "Income Tax · VAT · Corporation Tax · Excise Duties"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "additionalTopicIds": [
@@ -47745,7 +47646,6 @@
      "Complete every row. The published sequence is 5 + 5."
     ],
     "guidance": [
-     "Scheme examples (page 21): Insurance; Electricity; Wages; Raw Materials/Supplies; Fuel; Horse feed/tack.",
      "For 0, 1 or 2 correct items, record 0, 5 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -47777,13 +47677,31 @@
      "items": [
       {
        "id": "e1",
-       "text": "Insurance • Wages • Fuel"
+       "text": "Insurance"
       },
       {
        "id": "e2",
-       "text": "Electricity • Raw Materials/Supplies • Horse feed/tack."
+       "text": "Electricity"
+      },
+      {
+       "id": "e3",
+       "text": "Wages"
+      },
+      {
+       "id": "e4",
+       "text": "Raw Materials/Supplies"
+      },
+      {
+       "id": "e5",
+       "text": "Fuel"
+      },
+      {
+       "id": "e6",
+       "text": "Horse feed/tack."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -48422,13 +48340,15 @@
       },
       {
        "id": "e2",
-       "text": "INTRODUCTION          GROWTH                MATURITY        SATURATION       DECLINE"
+       "text": "INTRODUCTION → GROWTH → MATURITY → SATURATION → DECLINE"
       },
       {
        "id": "e3",
        "text": "TIME"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -51952,7 +51872,7 @@
       },
       {
        "id": "e4",
-       "text": "Gross Income 80,000"
+       "text": "Gross Income 80,000 (2m)"
       },
       {
        "id": "e5",
@@ -51960,15 +51880,15 @@
       },
       {
        "id": "e6",
-       "text": "€32,800 @ 20% 6,560"
+       "text": "€32,800 @ 20% 6,560 (1m)"
       },
       {
        "id": "e7",
-       "text": "€47,200 @ 41% (1m) 19,352 OF"
+       "text": "€47,200 @ 41% (1m) 19,352 (1m) OF"
       },
       {
        "id": "e8",
-       "text": "Gross PAYE Tax 25,912 OF"
+       "text": "Gross PAYE Tax 25,912 (1m) OF"
       },
       {
        "id": "e9",
@@ -51976,15 +51896,15 @@
       },
       {
        "id": "e10",
-       "text": "Single Person 1,650"
+       "text": "Single Person 1,650 (1m)"
       },
       {
        "id": "e11",
-       "text": "PAYE 1,650"
+       "text": "PAYE 1,650 (1m)"
       },
       {
        "id": "e12",
-       "text": "Rent 320"
+       "text": "Rent 320 (1m)"
       },
       {
        "id": "e13",
@@ -51992,10 +51912,51 @@
       },
       {
        "id": "e14",
-       "text": "Net Tax Payable 22,292 OF"
+       "text": "(A) Net Tax Payable 22,292 (1m) OF"
+      },
+      {
+       "id": "e15",
+       "text": "(B) Employee's PRSI"
+      },
+      {
+       "id": "e16",
+       "text": "€80,000 @ 4% 3,200 (2m)"
+      },
+      {
+       "id": "e17",
+       "text": "(C)Universal Social Charge (USC)"
+      },
+      {
+       "id": "e18",
+       "text": "€10,036 @ 2% 200.72 (1m)"
+      },
+      {
+       "id": "e19",
+       "text": "€5,980 @ 4% 239.20 (1m)"
+      },
+      {
+       "id": "e20",
+       "text": "Balance of €63,984 @ 7% (1m) 4,478.88 (1m) OF 4,918.80 (1m) OF"
+      },
+      {
+       "id": "e21",
+       "text": "Total Statutory Deductions (A+B+C) (30,410.80)"
+      },
+      {
+       "id": "e22",
+       "text": "Net Income (Take-home Pay) p.a. (€78,000 - €30,410.80) 47,589.20"
+      },
+      {
+       "id": "e23",
+       "text": "Net Income (Take-home Pay) p.m. (47,589.20 ÷ 12) (2m) 3,965.77 (1m)"
+      },
+      {
+       "id": "e24",
+       "text": "OF = Own Figure"
       }
      ],
-     "lifted": "geometry"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -52824,6 +52785,7 @@
     "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
     "expected": {
      "page": 37,
+     "lastPage": 38,
      "items": [
       {
        "id": "e1",
@@ -52839,10 +52801,7 @@
       },
       {
        "id": "e4",
-       "text": "E.g. Irish Permanent and Trustee Savings Bank merged to form Permanent TSB.",
-       "detail": [
-        "Avonmore Co-op and Waterford Foods merged to form Glanbia plc."
-       ]
+       "text": "E.g. Irish Permanent and Trustee Savings Bank merged to form Permanent TSB. Avonmore Co-op and Waterford Foods merged to form Glanbia plc."
       },
       {
        "id": "e5",
@@ -52874,16 +52833,63 @@
       },
       {
        "id": "e12",
-       "text": "Eircom took over Meteor mobile phone company for €420 million. Google bought the popular online video site YouTube for $1.65 billion. Google has acquired Motorola",
-       "detail": [
-        "Mobility, a mobile device manufacturing company, for $12.5 billion."
-       ]
+       "text": "Eircom took over Meteor mobile phone company for €420 million. Google bought the popular online video site YouTube for $1.65 billion. Google has acquired Motorola Mobility, a mobile device manufacturing company, for $12.5 billion."
       },
       {
        "id": "e13",
        "text": "Evaluation: Own judgement required"
+      },
+      {
+       "id": "e14",
+       "text": "A Strategic alliance:"
+      },
+      {
+       "id": "e15",
+       "text": "When two or more independent firms agree to co-operate and share resources and expertise with each other for the mutual benefit of all parties involved."
+      },
+      {
+       "id": "e16",
+       "text": "The firms remain completely independent legally and each firm maintains its own separate trading identity."
+      },
+      {
+       "id": "e17",
+       "text": "Google has worked with several corporations, in order to improve production and services. In January 2013, Google announced a partnership with Kia Motors and Hyundai. The partnership integrates Google Maps and Places into new car models to be released later in 2013."
+      },
+      {
+       "id": "e18",
+       "text": "The firms benefit from the sharing of resources and talent that otherwise they wouldn’t have access to. Either party can end the arrangement easily if they choose to do so."
+      },
+      {
+       "id": "e19",
+       "text": "Evaluation: Own judgement required"
+      },
+      {
+       "id": "e20",
+       "text": "A Franchise:"
+      },
+      {
+       "id": "e21",
+       "text": "This is a business arrangement whereby the franchisor (the existing business with the proven business model) grants a contractual licence/permission to the franchisee (person setting up the business) to use its name, logo and business idea in return for a fee or a percentage of profits or sales."
+      },
+      {
+       "id": "e22",
+       "text": "The franchisor can expand his business without having to invest further capital or take additional risks as these are passed onto the franchisee in the contractual arrangement."
+      },
+      {
+       "id": "e23",
+       "text": "Some franchises in Ireland include, The Zip Yard, Gloria Jean’s Coffees, McDonalds and GEMS."
+      },
+      {
+       "id": "e24",
+       "text": "It is a cost effective form of expansion for the franchisor. It can be risky for a franchisor as if standards are not maintained by the franchisee the image of the franchisor could be affected."
+      },
+      {
+       "id": "e25",
+       "text": "Evaluation: Own judgement required"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -53586,46 +53592,35 @@
      "items": [
       {
        "id": "e1",
-       "text": "Discuss the reasons why the ‘All Weather-Wellies Ltd’ marketing department might engage in market segmentation."
-      },
-      {
-       "id": "e2",
        "text": "To focus its marketing strategy on the customers who are most likely to buy the wellington boots."
       },
       {
-       "id": "e3",
+       "id": "e2",
        "text": "To achieve cost effective use of resources by avoiding markets which will not be profitable"
       },
       {
-       "id": "e4",
+       "id": "e3",
        "text": "May give ‘All-Weather Wellies Ltd’ a competitive advantage in the wellington boots market"
       },
       {
+       "id": "e4",
+       "text": "‘All- Weather Wellies Ltd’ will have the opportunity to build loyal relationships with its customers from a young age and increase its potential for development of future products e.g. accessories such as umbrellas, scarves and hats."
+      },
+      {
        "id": "e5",
-       "text": "‘All- Weather Wellies Ltd’ will have the opportunity to build loyal relationships with its customers from a young age and increase its potential for development of",
-       "detail": [
-        "future products e.g. accessories such as umbrellas, scarves and hats."
-       ]
+       "text": "Market segmentation provides information to help All-Weather Wellies Ltd’ decide on the most appropriate marketing strategy and promotion mix to use for marketing the wellington boots e.g. Radio, T.V, competitions, sponsorship, social media etc."
       },
       {
        "id": "e6",
-       "text": "Market segmentation provides information to help All-Weather Wellies Ltd’ decide on the most appropriate marketing strategy and promotion mix to use for marketing the wellington boots e.g. Radio, T.V, competitions, sponsorship, social",
-       "detail": [
-        "media etc."
-       ]
+       "text": "Advertising is better targeted: The selection of a certain segment will allow All- Weather Wellies Ltd to better target advertising. This will increase the impact of advertising and lead to higher sales."
       },
       {
        "id": "e7",
-       "text": "Advertising is better targeted: The selection of a certain segment will allow All- Weather Wellies Ltd to better target advertising. This will increase the impact of",
-       "detail": [
-        "advertising and lead to higher sales."
-       ]
-      },
-      {
-       "id": "e8",
        "text": "Price can be accurately used to set the right image for the product if matched or targeted at the consumer’s income."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -56499,14 +56494,15 @@
      "items": [
       {
        "id": "e1",
-       "text": "BALANCE OF TRADE = €1,300m"
+       "text": "BALANCE OF TRADE = €1,300m – €1,500m [must show minus] = – €200m [must show minus]"
       },
       {
        "id": "e2",
-       "text": "€1,500m [must show minus] = – €200m [must show minus] ✓ Deficit"
+       "text": "✓ Deficit"
       }
      ],
-     "lifted": "geometry"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -58640,57 +58636,51 @@
      "items": [
       {
        "id": "e1",
-       "text": "Outline two challenges/difficulties that the agri‐business sector in Ireland may face."
-      },
-      {
-       "id": "e2",
        "text": "Many agri‐business firms in Ireland are small on a worldwide scale – makes it more difficult to compete."
       },
       {
-       "id": "e3",
+       "id": "e2",
        "text": "Free trade in EU countries means greater competition for Irish agri‐ + business companies."
       },
       {
-       "id": "e4",
+       "id": "e3",
        "text": "Large supermarkets offer low prices for their products – this makes it very difficult to make a profit."
       },
       {
-       "id": "e5",
+       "id": "e4",
        "text": "More R & D necessary to develop new products – very costly."
       },
       {
-       "id": "e6",
+       "id": "e5",
        "text": "Consumer concerns about quality of food due to recent health scares"
       },
       {
-       "id": "e7",
+       "id": "e6",
        "text": "horsemeat in burgers, CJD."
       },
       {
-       "id": "e8",
+       "id": "e7",
        "text": "Unpredictable Irish weather – crop failure – affects supply to agri‐ business companies."
       },
       {
-       "id": "e9",
+       "id": "e8",
        "text": "Traceability of products now essential – extra cost of packaging."
       },
       {
-       "id": "e10",
+       "id": "e9",
        "text": "Threat of takeover by larger firms or foreign firms."
       },
       {
-       "id": "e11",
+       "id": "e10",
        "text": "Changes in EU Legislation may put extra pressure on costs."
       },
       {
-       "id": "e12",
-       "text": "Consumer trends may change – marketing essential.",
-       "detail": [
-        "Note:   The expected responses are not exhaustive.",
-        "Marks may be awarded for any other correct answer."
-       ]
+       "id": "e11",
+       "text": "Consumer trends may change – marketing essential. Note: The expected responses are not exhaustive. Marks may be awarded for any other correct answer."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -58809,18 +58799,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "Heading"
+       "text": "Employment Levels in Hospitality Sector in Ireland 2005-2013"
       },
       {
        "id": "e2",
-       "text": "Labels: Year No.empl"
+       "text": "Number Employed"
       },
       {
        "id": "e3",
-       "text": "Correct Points: [Does not have to be scaled from ‘0’]"
+       "text": "2005 · 2007 · 2009 · 2011 · 2013"
+      },
+      {
+       "id": "e4",
+       "text": "Year"
+      },
+      {
+       "id": "e5",
+       "text": "[Does not have to be scaled from ‘0’]"
       }
      ],
-     "lifted": "slice"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -59813,16 +59812,11 @@
      "items": [
       {
        "id": "e1",
-       "text": "Outline how the mentoring system provided by the County Enterprise Board works.",
-       "detail": [
-        "An experienced businessperson acts as an advisor to a new business /",
-        "entrepreneur during the start‐up period.  This involves speaking to the",
-        "entrepreneur about their own experiences, advising them on how to start‐",
-        "up and run the business and overseeing the running of the business in a",
-        "guidance role."
-       ]
+       "text": "An experienced businessperson acts as an advisor to a new business / entrepreneur during the start‐up period. This involves speaking to the entrepreneur about their own experiences, advising them on how to start‐ up and run the business and overseeing the running of the business in a guidance role."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "additionalTopicIds": [
@@ -61912,7 +61906,6 @@
      "Complete every row. The published sequence is 5 + 5."
     ],
     "guidance": [
-     "Scheme methods (page 27): Survey/Questionnaire; Consumer panel; Interview; Observation.",
      "For 0, 1 or 2 correct methods, record 0, 5 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -61944,13 +61937,23 @@
      "items": [
       {
        "id": "e1",
-       "text": "Survey/Questionnaire • Consumer panel"
+       "text": "Survey/Questionnaire"
       },
       {
        "id": "e2",
-       "text": "Interview • Observation"
+       "text": "Interview"
+      },
+      {
+       "id": "e3",
+       "text": "Consumer panel"
+      },
+      {
+       "id": "e4",
+       "text": "Observation"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -71346,7 +71349,6 @@
      "Complete every row. The published sequence is 5 + 5."
     ],
     "guidance": [
-     "Scheme examples (page 14): Teachers’ salaries; Building schools; Extending schools; Education initiatives.",
      "For 0, 1 or 2 correct examples, record 0, 5 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -71378,17 +71380,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "Teachers’ salaries • Education initiatives"
+       "text": "Teachers’ salaries"
       },
       {
        "id": "e2",
-       "text": "Building schools • Infrastructure – IT, Labs."
+       "text": "Building schools"
       },
       {
        "id": "e3",
        "text": "Extending schools"
+      },
+      {
+       "id": "e4",
+       "text": "Education initiatives"
+      },
+      {
+       "id": "e5",
+       "text": "Infrastructure – IT, Labs."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -71536,7 +71548,6 @@
      "Complete every row. The published sequence is 5 + 5 + 5."
     ],
     "guidance": [
-     "Scheme examples (page 14): VAT; Income Tax (PAYE); Corporation Tax; Motor Tax; Property Tax; Capital Gains Tax; Capital Acquisitions Tax; DIRT.",
      "For 0, 1, 2 or 3 correct taxes, record 0, 5, 10 or 15 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -71569,21 +71580,39 @@
      "items": [
       {
        "id": "e1",
-       "text": "VAT • Property Tax"
+       "text": "VAT"
       },
       {
        "id": "e2",
-       "text": "Income Tax (PAYE) • Capital Gains Tax"
+       "text": "Income Tax (PAYE)"
       },
       {
        "id": "e3",
-       "text": "Corporation Tax • Capital Acquisitions Tax"
+       "text": "Corporation Tax"
       },
       {
        "id": "e4",
-       "text": "Motor Tax • DIRT"
+       "text": "Motor Tax"
+      },
+      {
+       "id": "e5",
+       "text": "Property Tax"
+      },
+      {
+       "id": "e6",
+       "text": "Capital Gains Tax"
+      },
+      {
+       "id": "e7",
+       "text": "Capital Acquisitions Tax"
+      },
+      {
+       "id": "e8",
+       "text": "DIRT"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -73374,36 +73403,23 @@
      "items": [
       {
        "id": "e1",
-       "text": "Mason Motors Ltd – Net Profit 2010‐2014"
+       "text": "Mason Motors Ltd – Net Profit 2010-2014"
       },
       {
        "id": "e2",
-       "text": "Profit",
-       "detail": [
-        "€"
-       ]
-      },
-      {
-       "id": "e3",
-       "text": "Title"
-      },
-      {
-       "id": "e4",
        "text": "Profit €"
       },
       {
-       "id": "e5",
-       "text": "Years"
+       "id": "e3",
+       "text": "2010 · 2011 · 2012 · 2013 · 2014"
       },
       {
-       "id": "e6",
-       "text": "Bars"
-      },
-      {
-       "id": "e7",
+       "id": "e4",
        "text": "Year"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -74371,10 +74387,7 @@
      "items": [
       {
        "id": "e1",
-       "text": "This is the means by which the product gets from the manufacturer to the consumer.",
-       "detail": [
-        "The channel used may take the form of direct selling from the manufacturer to the consumer or may include other intermediaries such as wholesalers, agents and retailers."
-       ]
+       "text": "This is the means by which the product gets from the manufacturer to the consumer. The channel used may take the form of direct selling from the manufacturer to the consumer or may include other intermediaries such as wholesalers, agents and retailers."
       },
       {
        "id": "e2",
@@ -74382,14 +74395,11 @@
       },
       {
        "id": "e3",
-       "text": "MANUFACTURER"
-      },
-      {
-       "id": "e4",
-       "text": "CONSUMER"
+       "text": "MANUFACTURER → CONSUMER"
       }
      ],
-     "lifted": "slice"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -75544,46 +75554,35 @@
     "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
     "expected": {
      "page": 24,
+     "lastPage": 25,
      "items": [
       {
        "id": "e1",
-       "text": "The Director makes the final decision and it can be appealed to the"
+       "text": "The Director of the Equality Tribunal decides whether discrimination cases be examined by the Equality Mediation Officers who deal with the case in a conciliatory manner or by an Equality Officer who follows a more formal approach."
       },
       {
        "id": "e2",
-       "text": "Labour Court within 42 days."
+       "text": "The Director makes the final decision and it can be appealed to the"
       },
       {
        "id": "e3",
-       "text": "Refer the complaint to an Equality Mediator, who facilities both parties to reach a mutually acceptable agreement.",
-       "detail": [
-        "Mediation is an attempt to get agreement between the parties. At the end",
-        "of mediation both sides sign an agreement which is legally binding so",
-        "that both sides must keep to the terms of the decision. Mediation is held",
-        "in private and the agreement is not published.",
-        "If you do not reach an agreement through mediation you can request your",
-        "case be brought to investigation."
-       ]
+       "text": "Labour Court within 42 days."
       },
       {
        "id": "e4",
-       "text": "Investigation",
-       "detail": [
-        "If you reject the offer of mediation your complaint will go to",
-        "investigation handled by an Equality Officer. Investigation is also held in",
-        "private. At the end of the investigation the Tribunal Equality Officer will",
-        "issue a decision which is legally binding but it may be appealed by either",
-        "party to the Labour Court within 42 days.",
-        "All decisions by law must be published but in sensitive cases names may",
-        "be withheld."
-       ]
+       "text": "Refer the complaint to an Equality Mediator, who facilities both parties to reach a mutually acceptable agreement. Mediation is an attempt to get agreement between the parties. At the end of mediation both sides sign an agreement which is legally binding so that both sides must keep to the terms of the decision. Mediation is held in private and the agreement is not published. If you do not reach an agreement through mediation you can request your case be brought to investigation."
       },
       {
        "id": "e5",
+       "text": "Investigation If you reject the offer of mediation your complaint will go to investigation handled by an Equality Officer. Investigation is also held in private. At the end of the investigation the Tribunal Equality Officer will issue a decision which is legally binding but it may be appealed by either party to the Labour Court within 42 days. All decisions by law must be published but in sensitive cases names may be withheld."
+      },
+      {
+       "id": "e6",
        "text": "Evaluation required"
       }
      ],
-     "lifted": "geometry"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -77461,14 +77460,15 @@
       },
       {
        "id": "e3",
-       "text": "Introduction Growth Maturity Saturation Decline"
+       "text": "Introduction → Growth → Maturity → Saturation → Decline"
       },
       {
        "id": "e4",
        "text": "TIME"
       }
      ],
-     "lifted": "geometry"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -78073,39 +78073,15 @@
      "items": [
       {
        "id": "e1",
-       "text": "Having been made redundant, Lia O’Brien has decided to set up her own enterprise manufacturing individually designed disposable tableware and paper cups for small",
-       "detail": [
-        "coffee shops and restaurants. She recognises, however,",
-        "that having an idea and having the will to succeed will",
-        "not be enough to ensure success.",
-        "Discuss the key issues Lia will have to address before setting up her",
-        "business enterprise.",
-        "Raising finance/capital: Lia will decide how much debt capital and",
-        "equity capital she is going to use as sources of finance for the growth and",
-        "expansion of her business. Debt capital carries the risks associated with",
-        "being highly geared. Fixed interest repayments on debt capital must be",
-        "made regardless of profitability.",
-        "Production method A firm must choose an appropriate method of",
-        "production that suits the type of good being manufactured and the",
-        "potential demand for the product. Job or batch production have different",
-        "demands in terms of automation, staffing and storage. Lia will have to",
-        "opt for job or batch production in order to manufacture the different",
-        "range of products she is selling.",
-        "Ownership options: An ownership structure has to be decided upon.",
-        "Different structures have different demands in terms of risk, control,",
-        "ownership, liability, tax implications etc. It would be advisable for Lia to",
-        "choose a private limited company structure because of the benefits of",
-        "limited liability, incorporation and raising finance etc.",
-        "Marketing her business: Finding customers/ Market research/Deciding",
-        "on brand /USP/Advertising etc."
-       ]
+       "text": "Raising finance/capital: Lia will decide how much debt capital and equity capital she is going to use as sources of finance for the growth and expansion of her business. Debt capital carries the risks associated with being highly geared. Fixed interest repayments on debt capital must be made regardless of profitability. Production method A firm must choose an appropriate method of production that suits the type of good being manufactured and the potential demand for the product. Job or batch production have different demands in terms of automation, staffing and storage. Lia will have to opt for job or batch production in order to manufacture the different range of products she is selling. Ownership options: An ownership structure has to be decided upon. Different structures have different demands in terms of risk, control, ownership, liability, tax implications etc. It would be advisable for Lia to choose a private limited company structure because of the benefits of limited liability, incorporation and raising finance etc. Marketing her business: Finding customers/ Market research/Deciding on brand /USP/Advertising etc."
       },
       {
        "id": "e2",
        "text": "Availability of services: (Infrastructure/Utilities/Labour etc.)"
       }
      ],
-     "lifted": "geometry"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -81321,7 +81297,6 @@
      "Complete every row. The published sequence is 4 + 3 + 3."
     ],
     "guidance": [
-     "Scheme examples (page 10): email, letter, memo, business documents (invoice, statement, credit note), report, agenda, minutes, notice, texting, social media.",
      "For 0, 1, 2 or 3 correct methods, record 0, 4, 7 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -81354,28 +81329,47 @@
      "items": [
       {
        "id": "e1",
-       "text": "Email • Report"
+       "text": "Email"
       },
       {
        "id": "e2",
-       "text": "Letter • Agenda"
+       "text": "Letter"
       },
       {
        "id": "e3",
-       "text": "Memo/Memorandum • Minutes"
+       "text": "Memo/Memorandum"
       },
       {
        "id": "e4",
-       "text": "Business Document; • Notice"
+       "text": "Business Document; Invoice, Statement, Credit Note etc."
       },
       {
        "id": "e5",
-       "text": "Invoice, Statement, • Texting",
-       "detail": [
-        "Credit Note etc. • Social Media – Twitter"
-       ]
+       "text": "Report"
+      },
+      {
+       "id": "e6",
+       "text": "Agenda"
+      },
+      {
+       "id": "e7",
+       "text": "Minutes"
+      },
+      {
+       "id": "e8",
+       "text": "Notice"
+      },
+      {
+       "id": "e9",
+       "text": "Texting"
+      },
+      {
+       "id": "e10",
+       "text": "Social Media – Twitter"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -91601,26 +91595,27 @@
       },
       {
        "id": "e3",
-       "text": "Profit at Forecast output = 1,800,000 – 1,600,000 = €200,000 Units Selling Variable Fixed Total Total Profit/loss"
+       "text": "Profit at Forecast output = 1,800,000 – 1,600,000 = €200,000"
       },
       {
        "id": "e4",
-       "text": "Price Costs Costs Costs Revenue"
+       "text": "Units · Selling Price · Variable Costs · Fixed Costs · Total Costs · Total Revenue · Profit/loss"
       },
       {
        "id": "e5",
-       "text": "0 30 20 400,000 400,000 0 (400,000)"
+       "text": "0 · 30 · 20 · 400,000 · 400,000 · 0 · (400,000)"
       },
       {
        "id": "e6",
-       "text": "40,000 30 20 400,000 1,200,000 1,200,000 0"
+       "text": "40,000 · 30 · 20 · 400,000 · 1,200,000 · 1,200,000 · 0"
       },
       {
        "id": "e7",
-       "text": "60,000 30 20 400,000 1,600,000 1,800,000 200,000"
+       "text": "60,000 · 30 · 20 · 400,000 · 1,600,000 · 1,800,000 · 200,000"
       }
      ],
-     "lifted": "slice"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -93440,9 +93435,35 @@
      "items": [
       {
        "id": "e1",
-       "text": "TOTAL REVENUE"
+       "text": "Calculation of Margin of Safety"
+      },
+      {
+       "id": "e2",
+       "text": "75,000 units – 50,000 units = 25,000 units"
+      },
+      {
+       "id": "e3",
+       "text": "OR"
+      },
+      {
+       "id": "e4",
+       "text": "€1,350,000-€900,000=€450,000"
+      },
+      {
+       "id": "e5",
+       "text": "*Answer must show correct unit of measurement to be awarded marks (units or €)."
+      },
+      {
+       "id": "e6",
+       "text": "Explanation:"
+      },
+      {
+       "id": "e7",
+       "text": "How far forecasted sales/sales revenue can fall before the firm becomes lossmaking."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -94591,7 +94612,7 @@
      "Each percentage 5: workings 4 and the answer 1."
     ],
     "guidance": [
-     "Scheme (page 9): Gross Profit Percentage (i) 99,000 x 100 = 45% 220,000; Net Profit Percentage (ii) 55,000 x 100 = 25% 220,000; 1m for correct answer. 4m for workings."
+     "1m for correct answer. 4m for workings."
     ],
     "responses": [
      {
@@ -94654,18 +94675,23 @@
      "items": [
       {
        "id": "e1",
-       "text": "Gross Profit Percentage Net Profit Percentage"
+       "text": "Gross Profit Percentage"
       },
       {
        "id": "e2",
-       "text": "99,000 x 100 = 45% (ii) 55,000 x 100 = 25%"
+       "text": "99,000 / 220,000 x 100 / 1 = 45%"
       },
       {
        "id": "e3",
-       "text": "220,000 1 220,000 1"
+       "text": "Net Profit Percentage"
+      },
+      {
+       "id": "e4",
+       "text": "55,000 / 220,000 x 100 / 1 = 25%"
       }
      ],
-     "lifted": "geometry"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -96981,20 +97007,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "PAYE – Pay As You Earn: This is a direct tax paid by employees on their income /wages /salaries. It is deducted at source by the employer at a specified rate and forwarded the Revenue Commissioners. It is a statutory",
-       "detail": [
-        "deduction from wages/salaries.",
-        "Capital Gains Tax is a tax on gains or profits made on the sale of assets.",
-        "DIRT (Deposit Interest Retention Tax) is a tax charged on the interest",
-        "earned on bank accounts. It is deducted by the bank before interest is paid",
-        "and forwarded to the Revenue Commissioners.",
-        "Corporation Tax is a tax on company profits. A reduced rate applied to the",
-        "profits of foreign companies based in Ireland.",
-        "Other examples: Excise duty, Import duty, Capital Acquisitions Tax, Local",
-        "Property Tax, Vehicle Registration Tax, Motor Tax."
-       ]
+       "text": "PAYE – Pay As You Earn: This is a direct tax paid by employees on their income /wages /salaries. It is deducted at source by the employer at a specified rate and forwarded the Revenue Commissioners. It is a statutory deduction from wages/salaries."
+      },
+      {
+       "id": "e2",
+       "text": "Capital Gains Tax is a tax on gains or profits made on the sale of assets."
+      },
+      {
+       "id": "e3",
+       "text": "DIRT (Deposit Interest Retention Tax) is a tax charged on the interest earned on bank accounts. It is deducted by the bank before interest is paid and forwarded to the Revenue Commissioners."
+      },
+      {
+       "id": "e4",
+       "text": "Corporation Tax is a tax on company profits. A reduced rate applied to the profits of foreign companies based in Ireland."
+      },
+      {
+       "id": "e5",
+       "text": "Other examples: Excise duty, Import duty, Capital Acquisitions Tax, Local Property Tax, Vehicle Registration Tax, Motor Tax."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -108981,26 +109014,23 @@
      "items": [
       {
        "id": "e1",
-       "text": "Calculations:"
+       "text": "(i) PRSI €2,800 (70,000 x 4 / 100)"
       },
       {
        "id": "e2",
-       "text": "PRSI €2,800 (70,000 x 4 / 100)"
+       "text": "(ii) USC €2,100 (70,000 x 3 / 100)"
       },
       {
        "id": "e3",
-       "text": "USC €2,100 (70,000 x 3 / 100)"
-      },
-      {
-       "id": "e4",
        "text": "(iii) Total Deductions €21,790"
       },
       {
-       "id": "e5",
+       "id": "e4",
        "text": "(iv) Take Home Pay €48, 210"
       }
      ],
-     "lifted": "geometry"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -110350,8 +110380,7 @@
      "Two explanations: 8 (4 + 4) and 7 (4 + 3)."
     ],
     "guidance": [
-     "The 8-mark allowance is not tied to either term.",
-     "Scheme: An employee is an individual who works for an employer in the production of goods or services in return for a fee called wages or salary. A manager is a person who is responsible for controlling or running or administering an organisation or group of staff."
+     "The 8-mark allowance is not tied to either term."
     ],
     "responses": [
      {
@@ -110429,13 +110458,11 @@
       },
       {
        "id": "e2",
-       "text": "explain the term manager.",
-       "detail": [
-        "A manager is a person who is responsible for controlling or running",
-        "or administering an organisation or group of staff."
-       ]
+       "text": "A manager is a person who is responsible for controlling or running or administering an organisation or group of staff."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -115328,22 +115355,15 @@
      "items": [
       {
        "id": "e1",
-       "text": "Bank Overdraft is a short-term source of finance. It involves permission from the bank to withdraw more money than is in the current account. This short-term source of finance is available for one year and must be repaid",
-       "detail": [
-        "with interest.",
-        "Leasing is the use of a fixed asset in return for an agreed payment over a",
-        "period of 1-5 years. It is a medium-term source of finance, used for",
-        "medium-term needs such as vehicles and equipment. The hirer of the asset",
-        "never obtains ownership, but possession and usage are immediate. No",
-        "security required.",
-        "Medium term loan is money borrowed from a financial institution for a",
-        "period of 1 – 5 years. It is must be repaid in regular instalments with",
-        "interest. It is a medium-term source of finance. It is used for medium-term",
-        "needs such as buying equipment, computers, vehicles. Ownership of the",
-        "asset is immediate."
-       ]
+       "text": "Share Capital/Equity Capital is a long-term source of finance, provided by investors known as shareholders. No security is required. The money is used to finance the business. Any profits made are divided among shareholders in the form of dividends. The investment remains in the company as long as it exists and is repaid only on winding up."
+      },
+      {
+       "id": "e2",
+       "text": "Bank Overdraft is a short-term source of finance. It involves permission from the bank to withdraw more money than is in the current account. This short-term source of finance is available for one year and must be repaid with interest. Leasing is the use of a fixed asset in return for an agreed payment over a period of 1-5 years. It is a medium-term source of finance, used for medium-term needs such as vehicles and equipment. The hirer of the asset never obtains ownership, but possession and usage are immediate. No security required. Medium term loan is money borrowed from a financial institution for a period of 1 – 5 years. It is must be repaid in regular instalments with interest. It is a medium-term source of finance. It is used for medium-term needs such as buying equipment, computers, vehicles. Ownership of the asset is immediate."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -119427,9 +119447,51 @@
      "items": [
       {
        "id": "e1",
-       "text": "The PAYE which Ben has to pay (iii) The total amount of PRSI"
+       "text": "Gross Salary 55,000"
+      },
+      {
+       "id": "e2",
+       "text": "Voucher 5,000"
+      },
+      {
+       "id": "e3",
+       "text": "Taxable Income 60,000 ❷"
+      },
+      {
+       "id": "e4",
+       "text": "Pay As You Earn"
+      },
+      {
+       "id": "e5",
+       "text": "34,550 x 0.20 6,910 ❸"
+      },
+      {
+       "id": "e6",
+       "text": "25,450 ❶ x 0.40 10,180 ❶ 17,090 ❶"
+      },
+      {
+       "id": "e7",
+       "text": "Tax Credits"
+      },
+      {
+       "id": "e8",
+       "text": "PAYE 1650"
+      },
+      {
+       "id": "e9",
+       "text": "Single Person 1650"
+      },
+      {
+       "id": "e10",
+       "text": "Dependent Relative 70 (3370) ❶"
+      },
+      {
+       "id": "e11",
+       "text": "PAYE Ben has to Pay 13,720 ❶"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -119521,14 +119583,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "The total amount of USC"
+       "text": "Universal Social Charge"
       },
       {
        "id": "e2",
-       "text": "Ben’s net annual take home pay"
+       "text": "12,012 x 0.005 60.06 ❸"
+      },
+      {
+       "id": "e3",
+       "text": "7,360 x 0.02 147.20 ❶"
+      },
+      {
+       "id": "e4",
+       "text": "40,628 ❶ x0.0475 1929.83 ❶"
+      },
+      {
+       "id": "e5",
+       "text": "USC 2,137.09 ❶"
       }
      ],
-     "lifted": "geometry"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -125995,14 +126070,19 @@
      "items": [
       {
        "id": "e1",
-       "text": "Using figures provided, calculate the Balance of Payments for the month of January 2019. Show your workings.",
-       "detail": [
-        "Balance of Payments = Total Exports minus Total Imports",
-        "= €13,703 million minus €6,520 million",
-        "= Balance of Payments: €7,183 million"
-       ]
+       "text": "Balance of Payments = Total Exports minus Total Imports"
+      },
+      {
+       "id": "e2",
+       "text": "= €13,703 million minus €6,520 million"
+      },
+      {
+       "id": "e3",
+       "text": "= Balance of Payments: €7,183 million"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -126027,9 +126107,7 @@
     "taskRequirements": [
      "State it for 5 marks."
     ],
-    "guidance": [
-     "Answer: Surplus."
-    ],
+    "guidance": [],
     "responses": [
      {
       "id": "response-1",
@@ -126058,18 +126136,11 @@
      "items": [
       {
        "id": "e1",
-       "text": "Using figures provided, calculate the Balance of Payments for the month of January 2019. Show your workings.",
-       "detail": [
-        "Balance of Payments = Total Exports minus Total Imports",
-        "= €13,703 million minus €6,520 million",
-        "= Balance of Payments: €7,183 million"
-       ]
-      },
-      {
-       "id": "e2",
-       "text": "State whether it is a surplus or deficit: Surplus"
+       "text": "Surplus"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -126918,7 +126989,7 @@
      "Shareholders, Board of Directors and Managing Director 1 each; four departments 3 each."
     ],
     "guidance": [
-     "Scheme (page 17): Shareholders, Board of Directors, Managing Director; Finance, Production, Marketing, HR. Accept other relevant departments."
+     "Accept other relevant departments."
     ],
     "responses": [
      {
@@ -127002,28 +127073,39 @@
      "items": [
       {
        "id": "e1",
-       "text": "Board of"
+       "text": "Shareholders"
       },
       {
        "id": "e2",
-       "text": "Directors"
+       "text": "Board of Directors"
       },
       {
        "id": "e3",
-       "text": "Managing"
+       "text": "Managing Director"
       },
       {
        "id": "e4",
-       "text": "Director"
+       "text": "Finance"
       },
       {
        "id": "e5",
-       "text": "Finance Production Marketing HR",
-       "detail": [
-        "Accept other relevant departments."
-       ]
+       "text": "Production"
+      },
+      {
+       "id": "e6",
+       "text": "Marketing"
+      },
+      {
+       "id": "e7",
+       "text": "HR"
+      },
+      {
+       "id": "e8",
+       "text": "Accept other relevant departments."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -128210,29 +128292,23 @@
      "items": [
       {
        "id": "e1",
-       "text": "Outline three factors which Joanie should consider when deciding on the price of her ice cream."
-      },
-      {
-       "id": "e2",
        "text": "Cost of production / research & development – Joanie must consider the cost of manufacturing each item before deciding on the price of each item."
       },
       {
-       "id": "e3",
+       "id": "e2",
        "text": "The target market – Joanie must consider the group of people that each product is aimed at. e.g. Joanie might have products especially aimed at children."
       },
       {
-       "id": "e4",
+       "id": "e3",
        "text": "Competition – a business must consider the prices of their competitors’ products. Joanie must decide whether to charge the same, a higher or a lower price than her competitors."
       },
       {
-       "id": "e5",
-       "text": "Economic conditions/demand – higher prices can be charged in a booming economy. Joanie may decide to charge a higher price for her products if the economy continues to grow.",
-       "detail": [
-        "Accept points relevant to seasonal fluctuations or catering for events",
-        "(premium pricing)."
-       ]
+       "id": "e4",
+       "text": "Economic conditions/demand – higher prices can be charged in a booming economy. Joanie may decide to charge a higher price for her products if the economy continues to grow. Accept points relevant to seasonal fluctuations or catering for events (premium pricing)."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -128258,7 +128334,6 @@
      "Complete every row. The published sequence is 4 + 4 + 4 + 3."
     ],
     "guidance": [
-     "Answer key (scheme page 22): (a) Threat (b) Opportunity (c) Weakness (d) Strength.",
      "For 0, 1, 2, 3 or 4 correct elements, record 0, 4, 8, 12 or 15 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -128292,21 +128367,19 @@
      "items": [
       {
        "id": "e1",
-       "text": "Strength: (d) – The shop has developed a good reputation for high quality ice-cream & excellent service.",
-       "detail": [
-        "Weakness: (c) – The packaging and cutlery used by the business is",
-        "not biodegradable.",
-        "Opportunity: (b) – Joanie is considering opening a second ice cream",
-        "bar in summer 2020.",
-        "Threat: (a) – A new competitor has recently opened an ice",
-        "cream bar in a nearby location."
-       ]
+       "text": "Strength: (d) – The shop has developed a good reputation for high quality ice-cream & excellent service. Weakness: (c) – The packaging and cutlery used by the business is not biodegradable. Opportunity: (b) – Joanie is considering opening a second ice cream bar in summer 2020. Threat: (a) – A new competitor has recently opened an ice cream bar in a nearby location."
       },
       {
        "id": "e2",
        "text": "OR"
+      },
+      {
+       "id": "e3",
+       "text": "(a) Threat (b) Opportunity (c) Weakness (d) Strength"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -128399,41 +128472,39 @@
      "items": [
       {
        "id": "e1",
-       "text": "Outline two ways that Joanie’s Gelato Ice Cream Bar could become more environmentally responsible."
-      },
-      {
-       "id": "e2",
        "text": "Sourcing ethically produced raw materials."
       },
       {
-       "id": "e3",
+       "id": "e2",
        "text": "Recycling their waste."
       },
       {
-       "id": "e4",
+       "id": "e3",
        "text": "Reducing wastage – reduce packaging and use environmentally friendly packaging."
       },
       {
-       "id": "e5",
+       "id": "e4",
        "text": "Conduct an environmentally responsible audit."
       },
       {
-       "id": "e6",
+       "id": "e5",
        "text": "Use eco-friendly vehicles such as electric cars or hybrid vehicles."
       },
       {
-       "id": "e7",
+       "id": "e6",
        "text": "Energy – Use a renewable source of energy such as wind power or solar power."
       },
       {
-       "id": "e8",
+       "id": "e7",
        "text": "Awareness – promote awareness amongst staff of the need to be environmentally friendly."
       },
       {
-       "id": "e9",
+       "id": "e8",
        "text": "Reduce carbon footprint – source materials locally."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -132897,14 +132968,15 @@
       },
       {
        "id": "e2",
-       "text": "2017 2018"
+       "text": "2017 40,000-10,000:20,000 = 1.5:1"
       },
       {
        "id": "e3",
-       "text": "40,000-10,000:20,000 = 1.5:1 62,500-42,500:25,000 = 0.8:1"
+       "text": "2018 62,500-42,500:25,000 = 0.8:1"
       }
      ],
-     "lifted": "slice"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -133030,14 +133102,15 @@
       },
       {
        "id": "e2",
-       "text": "2017 2018"
+       "text": "2017 40,000:20,000 = 2:1"
       },
       {
        "id": "e3",
-       "text": "40,000:20,000 = 2:1 62,500:25,000 = 2.5:1"
+       "text": "2018 62,500:25,000 = 2.5:1"
       }
      ],
-     "lifted": "slice"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -133053,7 +133126,7 @@
    "sourceLabel": "QUESTION PAPER",
    "sourceTitle": "2019 Business · Section 3 Question 5",
    "questionRef": "2019 HL Section 3 Q5(B)(iii)",
-   "questionText": "BioMed Ltd’s Current Ratio rose from 2:1 in 2017 to 2.5:1 in 2018. Its Acid Test Ratio fell from 1.5:1 to 0.8:1.\n\nAnalyse the significance of these trends for the liquidity of BioMed Ltd.",
+   "questionText": "BioMed Ltd’s Current Ratio rose from 2:1 in 2017 to 2.5:1 in 2018. Its Acid Test Ratio fell from 1.5:1 to 0.8:1.\n\nAnalyse the significance of the trends for the liquidity of BioMed Ltd.",
    "totalMarks": 6,
    "topicId": "business-3-19",
    "conceptId": "liquidity-trend-analysis",
@@ -134747,21 +134820,15 @@
      "items": [
       {
        "id": "e1",
-       "text": "Calculate the amount of compensation Henry will receive from Allianz. Show your workings."
+       "text": "Insured Value / Actual Value x loss suffered ="
       },
       {
        "id": "e2",
-       "text": "Insured Value x loss suffered ="
-      },
-      {
-       "id": "e3",
-       "text": "Actual Value",
-       "detail": [
-        "200,000 x 36,000 = €28,800",
-        "250,000"
-       ]
+       "text": "200,000 / 250,000 x 36,000 = €28,800"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -135858,7 +135925,7 @@
    "sourceLabel": "QUESTION PAPER",
    "sourceTitle": "2020 Business · Section 1 Question 9",
    "questionRef": "2020 HL Section 1 Q9(i)",
-   "questionText": "Study the Apple product table in the question paper. Fill in an appropriate stage of the Product Life Cycle for each product in the 2020 examination context:\n• Apple iPod Touch, released September 2007\n• New Apple Watch Series 5, released September 2019\n• Apple iPhone 7, released September 2016.",
+   "questionText": "(i) Study the table below and fill in an appropriate stage of the Product Life Cycle for each product.\nApple iPod Touch Release date Sept 2007\nNew Apple Watch series 5 Release date Sept 2019\nApple iPhone 7 Release date Sept 2016",
    "totalMarks": 6,
    "topicId": "business-4-17",
    "conceptId": "apple-product-life-cycle-stages",
@@ -135914,9 +135981,19 @@
      "items": [
       {
        "id": "e1",
-       "text": "Decline Growth Saturation"
+       "text": "Apple iPod Touch — Decline"
+      },
+      {
+       "id": "e2",
+       "text": "New Apple Watch series 5 — Growth"
+      },
+      {
+       "id": "e3",
+       "text": "Apple iPhone 7 — Saturation"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -136411,7 +136488,6 @@
      "Complete every row. The published sequence is 4 + 3 + 3."
     ],
     "guidance": [
-     "Scheme examples (page 11): Transport CIE Iarnród Eireann Bus Eireann Dublin Bus; Communications RTE An Post; Industrial Relations Workplace Relations Commission (WRC).",
      "For 0, 1, 2 or 3 correct agencies, record 0, 4, 7 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -136444,28 +136520,47 @@
      "items": [
       {
        "id": "e1",
-       "text": "CIE RTE Workplace"
+       "text": "Transport"
       },
       {
        "id": "e2",
-       "text": "Iarnród Eireann An Post Relations"
+       "text": "CIE"
       },
       {
        "id": "e3",
-       "text": "State Agency Commission"
+       "text": "Iarnród Eireann"
       },
       {
        "id": "e4",
-       "text": "Bus Eireann",
-       "detail": [
-        "(WRC)"
-       ]
+       "text": "Bus Eireann"
       },
       {
        "id": "e5",
        "text": "Dublin Bus"
+      },
+      {
+       "id": "e6",
+       "text": "Communications"
+      },
+      {
+       "id": "e7",
+       "text": "RTE"
+      },
+      {
+       "id": "e8",
+       "text": "An Post"
+      },
+      {
+       "id": "e9",
+       "text": "Industrial Relations"
+      },
+      {
+       "id": "e10",
+       "text": "Workplace Relations Commission (WRC)"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "additionalTopicIds": [
@@ -137902,33 +137997,23 @@
     "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
     "expected": {
      "page": 24,
+     "lastPage": 25,
      "items": [
       {
        "id": "e1",
-       "text": "B (ii) High Labour Turnover:",
-       "detail": [
-        "If management do not value staff’s opinions or provide challenging",
-        "work, it can lead to staff pursuing other employment opportunities.",
-        "Staff will pursue job opportunities that satisfy their esteem needs.",
-        "As a result, some employees have left to pursue opportunities in other",
-        "medical companies."
-       ]
+       "text": "High Labour Turnover: If management do not value staff’s opinions or provide challenging work, it can lead to staff pursuing other employment opportunities. Staff will pursue job opportunities that satisfy their esteem needs. As a result, some employees have left to pursue opportunities in other medical companies."
       },
       {
        "id": "e2",
-       "text": "Low Staff Morale:",
-       "detail": [
-        "If management do not consult with staff or listen to staff’s input. It can",
-        "have a negative effect on the atmosphere in the workplace. Staff could",
-        "become demotivated.",
-        "Staff find it difficult to approach Maria about issues."
-       ]
+       "text": "Low Staff Morale: If management do not consult with staff or listen to staff’s input. It can have a negative effect on the atmosphere in the workplace. Staff could become demotivated. Staff find it difficult to approach Maria about issues."
       },
       {
        "id": "e3",
-       "text": "Reduced Productivity"
+       "text": "Reduced Productivity A Theory X approach to management or an autocratic leadership style can reduce productivity in the workplace. She regularly gives instructions to management, without taking any valuable feedback."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -140039,9 +140124,7 @@
     "taskRequirements": [
      "State it for 5 marks."
     ],
-    "guidance": [
-     "Answer: Surplus."
-    ],
+    "guidance": [],
     "responses": [
      {
       "id": "response-1",
@@ -140070,13 +140153,11 @@
      "items": [
       {
        "id": "e1",
-       "text": "Balance of Trade = Visible Exports – Visible Imports = €153bn – €89bn = €64 billion"
-      },
-      {
-       "id": "e2",
-       "text": "State whether it is a surplus or deficit: Surplus"
+       "text": "Surplus"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -145624,13 +145705,23 @@
      "items": [
       {
        "id": "e1",
-       "text": "3 A (ii) € Total Exports (55 + 53) 108bn"
+       "text": "€"
       },
       {
        "id": "e2",
-       "text": "Total Imports (27 + 86) 113bn Deficit – 5bn"
+       "text": "Total Exports (55 + 53) 108bn"
+      },
+      {
+       "id": "e3",
+       "text": "– Total Imports (27 + 86) 113bn"
+      },
+      {
+       "id": "e4",
+       "text": "Deficit – 5bn"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -148667,67 +148758,29 @@
     "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
     "expected": {
      "page": 56,
+     "lastPage": 57,
      "items": [
       {
        "id": "e1",
-       "text": "Outline the Promotion and Place elements of the Marketing Mix for a product or service of your choice.",
+       "text": "Promotion:",
        "detail": [
-        "7 B (ii) Promotion:"
+        "Promotion refers to all methods used by the business to create awareness of the product/service.",
+        "It may involve advertising, sales promotion, public relations or direct selling.",
+        "Promotion methods used depend on the type of product, budget available, position in product life cycle. Reference to product or service of choice – Nike uses a variety of methods of promotion. They use advertising – some of Nikes TV ads are famous. They also use PR. Nike were one of the first companies to use Celebrity Endorsements – they use sports stars such as Michael Jordan, Rory McIllroy, Maria Sharapova and Cristiano Ronaldo. Evaluation – I think Nike is excellent at the Promotion element of the marketing mix. Using PR and paying celebrities to endorse their product creates a demand for their products amongst sports fans/the target market. I also believe it is really clever that they also use creative tv and social media advertising to highlight their brand values and to highlight the athletes they are associated with."
        ]
       },
       {
        "id": "e2",
-       "text": "Promotion refers to all methods used by the business to create awareness of the product/service."
-      },
-      {
-       "id": "e3",
-       "text": "It may involve advertising, sales promotion, public relations or direct selling."
-      },
-      {
-       "id": "e4",
-       "text": "Promotion methods used depend on the type of product, budget available, position in product life cycle.",
+       "text": "Place:",
        "detail": [
-        "Reference to product or service of choice – Nike uses a variety of",
-        "methods of promotion. They use advertising – some of Nikes TV ads",
-        "are famous. They also use PR. Nike were one of the first companies to",
-        "use Celebrity Endorsements – they use sports stars such as Michael",
-        "Jordan, Rory McIllroy, Maria Sharapova and Cristiano Ronaldo.",
-        "Evaluation – I think Nike is excellent at the Promotion element of the",
-        "marketing mix. Using PR and paying celebrities to endorse their",
-        "product creates a demand for their products amongst sports fans/the",
-        "target market. I also believe it is really clever that they also use creative",
-        "tv and social media advertising to highlight their brand values and to",
-        "highlight the athletes they are associated with."
-       ]
-      },
-      {
-       "id": "e5",
-       "text": "Place:"
-      },
-      {
-       "id": "e6",
-       "text": "Place refers to the channels of distribution used by the producer to get product/service to the market."
-      },
-      {
-       "id": "e7",
-       "text": "Channels of distribution used depend on type of product, costs, market location etc."
-      },
-      {
-       "id": "e8",
-       "text": "The channel of distribution can have an effect on the availability of the product and the profitability of the business.",
-       "detail": [
-        "e.g. Nike or Huawei use the following: Manufacturer – Retailer –",
-        "Consumer.",
-        "Reference to product or service of choice – Nike manufacture sports",
-        "goods but use a range of retailers such as JD Sports, Elverys, Asos,",
-        "Sportsdirect etc.",
-        "Evaluation – I think this is an effective strategy for Nike because the",
-        "business products are widely available and therefore this increases",
-        "sales. Using retailers ensures the goods are accessible by the target",
-        "market."
+        "Place refers to the channels of distribution used by the producer to get product/service to the market.",
+        "Channels of distribution used depend on type of product, costs, market location etc.",
+        "The channel of distribution can have an effect on the availability of the product and the profitability of the business. e.g. Nike or Huawei use the following: Manufacturer – Retailer – Consumer. Reference to product or service of choice – Nike manufacture sports goods but use a range of retailers such as JD Sports, Elverys, Asos, Sportsdirect etc. Evaluation – I think this is an effective strategy for Nike because the business products are widely available and therefore this increases sales. Using retailers ensures the goods are accessible by the target market."
        ]
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -150019,9 +150072,11 @@
      "items": [
       {
        "id": "e1",
-       "text": "i.e. a decrease in invisible imports might help to achieve/increase a balance of payments surplus or could help reduce a balance of payments deficit."
+       "text": "A decrease in invisible imports leads to less money leaving the economy This can have a positive impact on the Balance of payments. i.e. a decrease in invisible imports might help to achieve/increase a balance of payments surplus or could help reduce a balance of payments deficit."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -150235,34 +150290,19 @@
      "items": [
       {
        "id": "e1",
-       "text": "Net Profit x 100"
+       "text": "Net Profit / Capital employed x 100 / 1"
       },
       {
        "id": "e2",
-       "text": "Capital employed 1"
+       "text": "72,000 / (450,000 + 100,000 + 26,000) x 100 / 1"
       },
       {
        "id": "e3",
-       "text": "72,000 x 100"
-      },
-      {
-       "id": "e4",
-       "text": "450,000 100,000"
-      },
-      {
-       "id": "e5",
-       "text": "+ + 26,000 1"
-      },
-      {
-       "id": "e6",
-       "text": "72,000 x 100 = 12.5%"
-      },
-      {
-       "id": "e7",
-       "text": "576,000 1"
+       "text": "72,000 / 576,000 x 100 / 1 = 12.5%"
       }
      ],
-     "lifted": "geometry"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -150806,29 +150846,15 @@
      "items": [
       {
        "id": "e1",
-       "text": "From the information provided, calculate the Gross Profit Percentage and Net Profit Percentage for 2020. Show workings."
+       "text": "42,000 / 210,000 x 100 / 1 = 20%"
       },
       {
        "id": "e2",
-       "text": "Gross Profit Percentage: Net Profit Percentage:"
-      },
-      {
-       "id": "e3",
-       "text": "20% 3 (ii) 5% 3"
-      },
-      {
-       "id": "e4",
-       "text": "8m"
-      },
-      {
-       "id": "e5",
-       "text": "Workings: Workings:"
-      },
-      {
-       "id": "e6",
-       "text": "7m 42000 x 100 = 20% 3 10,500 x 100 = 5% 2 210,000 1 2 210,000 1 2"
+       "text": "10,500 / 210,000 x 100 / 1 = 5%"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -158237,10 +158263,7 @@
       },
       {
        "id": "e2",
-       "text": "WHOLESALER for",
-       "detail": [
-        "arrows"
-       ]
+       "text": "WHOLESALER"
       },
       {
        "id": "e3",
@@ -158250,7 +158273,9 @@
        "id": "e4",
        "text": "CONSUMER"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -159788,44 +159813,19 @@
      "items": [
       {
        "id": "e1",
-       "text": "2 (A) Illustrate the impact of the following economic variables on Irish businesses."
+       "text": "Interest rates This refers to the cost of borrowing capital. The interest charged on loans/borrowings from financial institutions. E.G. A decrease in interest rates leads to more consumer borrowing. Consumers will use borrowed finance to pay for houses, cars, furniture etc. This has a positive impact on Irish businesses as sales increase."
       },
       {
        "id": "e2",
-       "text": "Interest rates",
-       "detail": [
-        "This refers to the cost of borrowing capital. The interest",
-        "charged on loans/borrowings from financial institutions.",
-        "E.G. A decrease in interest rates leads to more consumer",
-        "borrowing. Consumers will use borrowed finance to pay for",
-        "houses, cars, furniture etc. This has a positive impact on",
-        "Irish businesses as sales increase."
-       ]
+       "text": "Inflation rates This refers to a rise in the average level of prices from one period to the next. If inflation is low, i.e. price increases are minimal, this has a positive impact on a business’s costs. The cost of running expenses, raw materials etc will not increase dramatically."
       },
       {
        "id": "e3",
-       "text": "Inflation rates",
-       "detail": [
-        "This refers to a rise in the average level of prices from one",
-        "period to the next.",
-        "If inflation is low, i.e. price increases are minimal, this has a",
-        "positive impact on a business’s costs. The cost of running",
-        "expenses, raw materials etc will not increase dramatically."
-       ]
-      },
-      {
-       "id": "e4",
-       "text": "Employment",
-       "detail": [
-        "This refers to the percentage of the labour force who are",
-        "engaged in paid employment.",
-        "A decrease in employment levels has a negative impact on",
-        "Irish businesses. When the people/the labour force have",
-        "less income, consumer spending decreases. This leads to a",
-        "decrease in sales for Irish businesses."
-       ]
+       "text": "Employment This refers to the percentage of the labour force who are engaged in paid employment. A decrease in employment levels has a negative impact on Irish businesses. When the people/the labour force have less income, consumer spending decreases. This leads to a decrease in sales for Irish businesses."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -163510,112 +163510,72 @@
      "items": [
       {
        "id": "e1",
-       "text": "Selling Price per unit €15"
+       "text": "Calculations only"
       },
       {
        "id": "e2",
-       "text": "Fixed Costs €200,000"
+       "text": "Break-even Point = F.C. / (S.P – V.C) = 200,000 / (15 – 5) = 20,000 units"
       },
       {
        "id": "e3",
-       "text": "Variable Costs per unit €5"
+       "text": "Margin of Safety = Volume of Sales – BEP = 30,000 – 20,000 = 10,000 units"
       },
       {
        "id": "e4",
-       "text": "Breakeven point"
+       "text": "Profit at Forecast Output:"
       },
       {
        "id": "e5",
-       "text": "Margin of safety at the forecast output"
+       "text": "Units · Selling Price · Variable Costs · Fixed Costs · Total Costs · Total Revenue · Profit"
       },
       {
        "id": "e6",
-       "text": "Profit at forecast output."
+       "text": "0 · 15 · 0 · 200,000 · 200,000 · 0 · -200,000"
       },
       {
        "id": "e7",
-       "text": "Calculations only",
-       "detail": [
-        "Break-even Point = F.C."
-       ]
+       "text": "20000 · 15 · 100,000 · 200,000 · 300,000 · 300,000 · 0"
       },
       {
        "id": "e8",
-       "text": "S.P – V.C"
+       "text": "30000 · 15 · 150,000 · 200,000 · 350,000 · 450,000 · 100,000"
       },
       {
        "id": "e9",
-       "text": "= 200,000"
-      },
-      {
-       "id": "e10",
-       "text": "15 – 5"
-      },
-      {
-       "id": "e11",
-       "text": "= 20,000 units"
-      },
-      {
-       "id": "e12",
-       "text": "Margin of Safety = Volume of Sales – BEP"
-      },
-      {
-       "id": "e13",
-       "text": "= 30,000 – 20,000 = 10,000 units"
-      },
-      {
-       "id": "e14",
-       "text": "Profit at Forecast Output:",
-       "detail": [
-        "Units Selling Variable Fixed Total Total Profit"
-       ]
-      },
-      {
-       "id": "e15",
-       "text": "Price Costs Costs Costs Revenue"
-      },
-      {
-       "id": "e16",
-       "text": "0 15 0 200,000 200,000 0 -200,000"
-      },
-      {
-       "id": "e17",
-       "text": "20000 15 100,000 200,000 300,000 300,000 0"
-      },
-      {
-       "id": "e18",
-       "text": "30000 15 150,000 200,000 350,000 450,000 100,000"
-      },
-      {
-       "id": "e19",
        "text": "Answer: €100,000"
       },
       {
-       "id": "e20",
-       "text": "0 20,000 30,000"
+       "id": "e10",
+       "text": "or"
       },
       {
-       "id": "e21",
-       "text": "Variable Costs (€5) 0 100,000 150,000"
+       "id": "e11",
+       "text": "0 · 20,000 · 30,000"
       },
       {
-       "id": "e22",
-       "text": "Fixed Costs 200,000 200,000 200,000"
+       "id": "e12",
+       "text": "Variable Costs (€5) · 0 · 100,000 · 150,000"
       },
       {
-       "id": "e23",
-       "text": "Total Costs 200,000 300,000 350,000"
+       "id": "e13",
+       "text": "Fixed Costs · 200,000 · 200,000 · 200,000"
       },
       {
-       "id": "e24",
-       "text": "Total Revenue (€15) 0 300,000 450,000"
+       "id": "e14",
+       "text": "Total Costs · 200,000 · 300,000 · 350,000"
       },
       {
-       "id": "e25",
-       "text": "Profit 0 0 100,000"
+       "id": "e15",
+       "text": "Total Revenue (€15) · 0 · 300,000 · 450,000"
+      },
+      {
+       "id": "e16",
+       "text": "Profit · 0 · 0 · 100,000"
       }
      ],
-     "lifted": "geometry"
+     "lifted": "slice",
+     "presentation": "reference",
+     "lastPage": 53
     }
    }
   },
@@ -165326,19 +165286,19 @@
       },
       {
        "id": "e2",
-       "text": "36,800 x0.20 = 7,360 ◆"
+       "text": "36,800 x0.20 = 7,360 ❶"
       },
       {
        "id": "e3",
-       "text": "Balance = (42,600-36,800) = 5,800◆"
+       "text": "Balance = (42,600-36,800) = 5,800 ❶"
       },
       {
        "id": "e4",
-       "text": "5,800x0.40 = 2,320◆"
+       "text": "5,800x0.40 = 2,320 ❶"
       },
       {
        "id": "e5",
-       "text": "TOTAL GROSS PAYE = 9,680◆"
+       "text": "TOTAL GROSS PAYE = 9,680 ❶"
       },
       {
        "id": "e6",
@@ -165346,18 +165306,23 @@
       },
       {
        "id": "e7",
-       "text": "1700+1700 = 3,400"
+       "text": "1700+1700 = 3,400 ❹"
       },
       {
        "id": "e8",
-       "text": "PAYE Due"
+       "text": "Award 2 marks if a candidate just uses ‘1700’"
       },
       {
        "id": "e9",
-       "text": "9,680 – 3400 = €6280 •"
+       "text": "PAYE Due"
+      },
+      {
+       "id": "e10",
+       "text": "9,680 – 3400 = €6280 ❷"
       }
      ],
-     "lifted": "slice"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -166354,7 +166319,7 @@
      "items": [
       {
        "id": "e1",
-       "text": "Total Revenue at forecasted output",
+       "text": "(a) Total Revenue at forecasted output",
        "detail": [
         "75000 x 6",
         "€450,000"
@@ -166362,30 +166327,34 @@
       },
       {
        "id": "e2",
-       "text": "Total Costs of Production at forecasted output",
+       "text": "(b) Total Costs of Production at forecasted output",
        "detail": [
-        "Fixed C + Variable Costs 55,000 + (75,000x2.5)",
+        "Fixed C + Variable Costs",
+        "55,000 + (75,000x2.5)",
         "€ 242,500"
        ]
       },
       {
        "id": "e3",
-       "text": "Profit at forecasted output",
+       "text": "(c) Profit at forecasted output",
        "detail": [
-        "Total Revenue – Total Costs 450,000-242,500",
+        "Total Revenue – Total Costs",
+        "450,000-242,500",
         "€207,500"
        ]
       },
       {
        "id": "e4",
-       "text": "Break-even point (BEP) in units (It is not necessary to draw a break- even chart)",
+       "text": "(d) Break-even point (BEP) in units (It is not necessary to draw a break-even chart)",
        "detail": [
-        "FC CPU 55,000 3.5",
+        "FC / CPU",
+        "55,000 / 3.5",
         "15,714.2"
        ]
       }
      ],
-     "lifted": "slice"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -169407,17 +169376,23 @@
      "items": [
       {
        "id": "e1",
-       "text": "Higher taxes on company profits may discourage enterprise and investment in Ireland."
+       "text": "An increase in corporation tax means business would keep less profit which could lead to an increase in prices."
       },
       {
        "id": "e2",
-       "text": "An increase in corporation tax could result in owners/shareholders less likely to reinvest and expand their businesses."
+       "text": "Higher taxes on company profits may discourage enterprise and investment in Ireland."
       },
       {
        "id": "e3",
+       "text": "An increase in corporation tax could result in owners/shareholders less likely to reinvest and expand their businesses."
+      },
+      {
+       "id": "e4",
        "text": "It may result in some transnationals deciding to relocate their business out of Ireland."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -170999,42 +170974,23 @@
      "items": [
       {
        "id": "e1",
-       "text": "Explain, with reference to supplied text, three elements of a valid contract."
+       "text": "(Offer and Acceptance (Agreement) – one party makes an offer to another party. This offer is accepted unconditionally by the other party. Sinead and Patrick offered €320,000 for the house and Eamonn Lynch, the seller, accepted the offer. He agreed to transfer ownership of the house to Sinead and Patrick on receipt of the money offered."
       },
       {
        "id": "e2",
-       "text": "(Offer and Acceptance (Agreement) – one party makes an offer to another party. This offer is accepted unconditionally by the other party.",
-       "detail": [
-        "Sinead and Patrick offered €320,000 for the house and Eamonn",
-        "Lynch, the seller, accepted the offer. He agreed to transfer",
-        "ownership of the house to Sinead and Patrick on receipt of the",
-        "money offered."
-       ]
+       "text": "Capacity to Contract – all parties entering into the contract must have the ability to do so. They be over 18, of sound mind, and not under the influence of alcohol/drugs. Sinead and Patrick are both aged 31."
       },
       {
        "id": "e3",
-       "text": "Capacity to Contract – all parties entering into the contract must have the ability to do so. They be over 18, of sound mind, and not under the influence of alcohol/drugs.",
-       "detail": [
-        "Sinead and Patrick are both aged 31."
-       ]
+       "text": "Consideration – this is the item of value that must pass between both parties to a contract. Usually, one party exchanges an asset or service for the other party’s money. Sinead and Patrick will give €320,000 to Eamonn Lynch, who will sell them the house."
       },
       {
        "id": "e4",
-       "text": "Consideration – this is the item of value that must pass between both parties to a contract. Usually, one party exchanges an asset or service for the other party’s money.",
-       "detail": [
-        "Sinead and Patrick will give €320,000 to Eamonn Lynch, who will",
-        "sell them the house."
-       ]
-      },
-      {
-       "id": "e5",
-       "text": "Consent to Contract – both parties must enter into the contract of their own free will, under no pressure.",
-       "detail": [
-        "Sinead and Patrick want to buy the house, the seller had invited",
-        "people to buy it."
-       ]
+       "text": "Consent to Contract – both parties must enter into the contract of their own free will, under no pressure. Sinead and Patrick want to buy the house, the seller had invited people to buy it."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -172079,22 +172035,19 @@
      "items": [
       {
        "id": "e1",
-       "text": "Explain two of the supplied medium-term sources of finance for the purchase of a van.",
-       "detail": [
-        "Medium Term Loan – a loan from financial institution taken",
-        "out over a 1–5-year period, which must be repaid in equal",
-        "instalments with interest. Collateral may be required.",
-        "Hire Purchase – allows a business to purchase an item/asset via",
-        "a finance company. A deposit is paid and equal instalments",
-        "with interest are paid over a 1 to 5-year period. Ownership of",
-        "the item is not transferred to the hirer until the final instalment",
-        "is paid.",
-        "Leasing – this involves renting/hiring an asset over a 1 to 5-year",
-        "period and making monthly payments for the item. The hirer",
-        "never gains ownership of the asset."
-       ]
+       "text": "Medium Term Loan – a loan from financial institution taken out over a 1–5-year period, which must be repaid in equal instalments with interest. Collateral may be required."
+      },
+      {
+       "id": "e2",
+       "text": "Hire Purchase – allows a business to purchase an item/asset via a finance company. A deposit is paid and equal instalments with interest are paid over a 1 to 5-year period. Ownership of the item is not transferred to the hirer until the final instalment is paid."
+      },
+      {
+       "id": "e3",
+       "text": "Leasing – this involves renting/hiring an asset over a 1 to 5-year period and making monthly payments for the item. The hirer never gains ownership of the asset."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -172551,18 +172504,35 @@
      "items": [
       {
        "id": "e1",
-       "text": "Title"
+       "text": "Net Profit for the years 2017-2021"
       },
       {
        "id": "e2",
-       "text": "Labelled Axis"
+       "text": "2017 · €35,000"
       },
       {
        "id": "e3",
-       "text": "Bars"
+       "text": "2018 · €45,000"
+      },
+      {
+       "id": "e4",
+       "text": "2019 · €40,000"
+      },
+      {
+       "id": "e5",
+       "text": "2020 · €55,000"
+      },
+      {
+       "id": "e6",
+       "text": "2021 · €60,000"
+      },
+      {
+       "id": "e7",
+       "text": "Year"
       }
      ],
-     "lifted": "slice"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "additionalTopicIds": [
@@ -173323,28 +173293,23 @@
      "items": [
       {
        "id": "e1",
-       "text": "Outline two reasons why maintaining good Employer/Employee relations is an important role of the Human Resource Manager."
-      },
-      {
-       "id": "e2",
        "text": "Motivated workforce – employees who are happy in their workplace and have a good relationship with management are more motivated and productive."
       },
       {
-       "id": "e3",
-       "text": "Good industrial relations – the relationship with management and employees is positive and there is less chance of industrial dispute.",
-       "detail": [
-        "Problems are resolved quickly due to agreed procedures."
-       ]
+       "id": "e2",
+       "text": "Good industrial relations – the relationship with management and employees is positive and there is less chance of industrial dispute. Problems are resolved quickly due to agreed procedures."
       },
       {
-       "id": "e4",
+       "id": "e3",
        "text": "Low labour turnover – if there is a positive relationship between HR manager and staff there is less chance of employees leaving the organisation."
       },
       {
-       "id": "e5",
+       "id": "e4",
        "text": "Less absenteeism – the good relationship between management staff ensures employees are happier in their jobs and less likely to miss workdays."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -178066,9 +178031,39 @@
      "items": [
       {
        "id": "e1",
-       "text": "Outline three methods, management in a business could use to encourage intrapreneurship."
+       "text": "Provide resources – Time and capital"
+      },
+      {
+       "id": "e2",
+       "text": "Make resources available to help employees to pursue their ideas (e.g. finance, time)."
+      },
+      {
+       "id": "e3",
+       "text": "Financial rewards for effort and creativity"
+      },
+      {
+       "id": "e4",
+       "text": "These rewards could involve a mixture of pay, incentives and benefits."
+      },
+      {
+       "id": "e5",
+       "text": "Adopt a matrix organisational structure/arrange staff into teams/brainstorming sessions"
+      },
+      {
+       "id": "e6",
+       "text": "Teamwork encourages creativity among employees as it facilitates brain storming sessions as part of the product development process etc."
+      },
+      {
+       "id": "e7",
+       "text": "Adopt a facilitative approach to management"
+      },
+      {
+       "id": "e8",
+       "text": "Manager could adopt a facilitative approach to management."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -179023,10 +179018,7 @@
      "items": [
       {
        "id": "e1",
-       "text": "Formula: Debt Capital : Equity Capital",
-       "detail": [
-        "(Long-term Loan) : (Issued Share Capital + Reserves)"
-       ]
+       "text": "Formula: Debt Capital : Equity Capital (Long-term Loan) : (Issued Share Capital + Reserves)"
       },
       {
        "id": "e2",
@@ -179051,13 +179043,10 @@
       {
        "id": "e7",
        "text": "0.6 : 1 •"
-      },
-      {
-       "id": "e8",
-       "text": "The Debt/Equity Ratio for The Cleaning Crew of 0.25: 1 shows that the business is low geared. The gearing ratio improved from 0.6:1 in 2020 to 0.25:1in 2021."
       }
      ],
-     "lifted": "geometry"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -179130,15 +179119,15 @@
      "items": [
       {
        "id": "e1",
-       "text": "to 0.25:1in 2021.",
-       "detail": [
-        "Financial institutions would look favourably on any application for",
-        "finance as they are in such a good position. This gives the business",
-        "more freedom as they now have more finance options for expansion",
-        "available to them."
-       ]
+       "text": "The Debt/Equity Ratio for The Cleaning Crew of 0.25: 1 shows that the business is low geared. The gearing ratio improved from 0.6:1 in 2020 to 0.25:1in 2021."
+      },
+      {
+       "id": "e2",
+       "text": "Financial institutions would look favourably on any application for finance as they are in such a good position. This gives the business more freedom as they now have more finance options for expansion available to them."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -179657,12 +179646,10 @@
       {
        "id": "e4",
        "text": "Consumer"
-      },
-      {
-       "id": "e5",
-       "text": "Increased sales/reach a wider audience:"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -181219,9 +181206,7 @@
     "taskRequirements": [
      "This card scores only the two components the scheme names, the title (2) and the production department (2), of the 6-mark structure. Practise the complete diagram on the Q5(a) card."
     ],
-    "guidance": [
-     "Scheme: “Title: Functional Structure of a manufacturing firm.” and “Production dept required.”"
-    ],
+    "guidance": [],
     "responses": [
      {
       "id": "response-1",
@@ -181267,7 +181252,9 @@
        "id": "e2",
        "text": "Production dept required."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -181353,9 +181340,27 @@
       },
       {
        "id": "e2",
+       "text": "Managing Director"
+      },
+      {
+       "id": "e3",
+       "text": "Production Department → Production Employees"
+      },
+      {
+       "id": "e4",
+       "text": "Finance Department → Finance Employees"
+      },
+      {
+       "id": "e5",
+       "text": "Marketing Department → Marketing Employees"
+      },
+      {
+       "id": "e6",
        "text": "Production dept required."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -181720,10 +181725,7 @@
      "items": [
       {
        "id": "e1",
-       "text": "Liabilities",
-       "detail": [
-        "Formula: (Current Assets – closing stock) : Current"
-       ]
+       "text": "Formula: (Current Assets – closing stock) : Current Liabilities ❷"
       },
       {
        "id": "e2",
@@ -181731,7 +181733,7 @@
       },
       {
        "id": "e3",
-       "text": "(€93,200 €14,000) €72,000"
+       "text": "( ❶ €93,200 - ❶ €14,000) : ❶ €72,000"
       },
       {
        "id": "e4",
@@ -181739,10 +181741,11 @@
       },
       {
        "id": "e5",
-       "text": "1.1:1"
+       "text": "❶ 1.1:1"
       }
      ],
-     "lifted": "geometry"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -184609,7 +184612,6 @@
      "Complete every row. The published sequence is 3 + 3 + 3 + 3 + 3."
     ],
     "guidance": [
-     "Scheme examples include Owner/Entrepreneur/Employer, investors, employees, consumers, government, local community and suppliers.",
      "For 0, 1, 2, 3, 4 or 5 correct stakeholders, record 0, 3, 6, 9, 12 or 15 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -184644,25 +184646,47 @@
      "items": [
       {
        "id": "e1",
-       "text": "Owner/Entrepreneur/Employer • Local Community"
+       "text": "Owner/Entrepreneur/Employer"
       },
       {
        "id": "e2",
-       "text": "Investors /Shareholders • Creditors"
+       "text": "Investors /Shareholders"
       },
       {
        "id": "e3",
-       "text": "Employee/Manager • Interest Groups"
+       "text": "Employee/Manager"
       },
       {
        "id": "e4",
-       "text": "Consumers • Service Providers"
+       "text": "Consumers"
       },
       {
        "id": "e5",
-       "text": "Government • Suppliers"
+       "text": "Government"
+      },
+      {
+       "id": "e6",
+       "text": "Local Community"
+      },
+      {
+       "id": "e7",
+       "text": "Creditors"
+      },
+      {
+       "id": "e8",
+       "text": "Interest Groups"
+      },
+      {
+       "id": "e9",
+       "text": "Service Providers"
+      },
+      {
+       "id": "e10",
+       "text": "Suppliers"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -185613,9 +185637,7 @@
     "taskRequirements": [
      "Name the region for 5 marks."
     ],
-    "guidance": [
-     "Answer: European Union."
-    ],
+    "guidance": [],
     "responses": [
      {
       "id": "response-1",
@@ -185644,13 +185666,11 @@
      "items": [
       {
        "id": "e1",
-       "text": "Using the information supplied, identify the region to which Ireland exports the most."
-      },
-      {
-       "id": "e2",
        "text": "European Union"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -190655,42 +190675,15 @@
       },
       {
        "id": "e2",
-       "text": "An employer and employee could have a cooperative relationship when the employer invests in training for the employee. This up skills the employee, improves their motivation and increases productivity for the business."
+       "text": "An employer and employee could have a cooperative relationship when the employer invests in training for the employee. This up skills the employee, improves their motivation and increases productivity for the business. The employer agrees a pay rise for the employee in return for productivity. The employer gains productivity and the employee gains extra income."
       },
       {
        "id": "e3",
-       "text": "The employer agrees a pay rise for the employee in return for productivity. The employer gains productivity and the employee gains extra income."
-      },
-      {
-       "id": "e4",
-       "text": "The investor and the manager of a business might have a cooperative relationship when they are both trying to grow the business.",
-       "detail": [
-        "The investor can provide capital and the manager works to achieve results for the business, so the investor can get a dividend."
-       ]
-      },
-      {
-       "id": "e5",
-       "text": "A competitive relationship exists where both parties work towards a mutually exclusive goal.",
-       "detail": [
-        "It is a win-lose situation The employer and the employee might have a competitive relationship over pay increases. The employer might want to decrease pay, in order to maximise the business profitability whereas the employee might want a pay increase."
-       ]
-      },
-      {
-       "id": "e6",
-       "text": "The employee and employer may have a competitive relationship over changes to working conditions.",
-       "detail": [
-        "The employer may want all employees to take a shared lunch break to keep the business open, whereas the employees want a common lunch break to spend time with their colleagues."
-       ]
-      },
-      {
-       "id": "e7",
-       "text": "The investor and manager may have a competitive relationship when deciding on a dividend.",
-       "detail": [
-        "The manager might want to reinvest the profits and minimise the dividend to be paid to investors whereas the investor might want to maximise the dividend paid to investors."
-       ]
+       "text": "The investor and the manager of a business might have a cooperative relationship when they are both trying to grow the business. The investor can provide capital and the manager works to achieve results for the business, so the investor can get a dividend."
       }
      ],
-     "lifted": "slice"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -190801,50 +190794,23 @@
     ],
     "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
     "expected": {
-     "page": 30,
+     "page": 31,
      "items": [
       {
        "id": "e1",
-       "text": "A co-operative relationship exists where both parties work towards a common goal. It is a win-win situation."
+       "text": "A competitive relationship exists where both parties work towards a mutually exclusive goal. It is a win-lose situation The employer and the employee might have a competitive relationship over pay increases. The employer might want to decrease pay, in order to maximise the business profitability whereas the employee might want a pay increase."
       },
       {
        "id": "e2",
-       "text": "An employer and employee could have a cooperative relationship when the employer invests in training for the employee. This up skills the employee, improves their motivation and increases productivity for the business."
+       "text": "The employee and employer may have a competitive relationship over changes to working conditions. The employer may want all employees to take a shared lunch break to keep the business open, whereas the employees want a common lunch break to spend time with their colleagues."
       },
       {
        "id": "e3",
-       "text": "The employer agrees a pay rise for the employee in return for productivity. The employer gains productivity and the employee gains extra income."
-      },
-      {
-       "id": "e4",
-       "text": "The investor and the manager of a business might have a cooperative relationship when they are both trying to grow the business.",
-       "detail": [
-        "The investor can provide capital and the manager works to achieve results for the business, so the investor can get a dividend."
-       ]
-      },
-      {
-       "id": "e5",
-       "text": "A competitive relationship exists where both parties work towards a mutually exclusive goal.",
-       "detail": [
-        "It is a win-lose situation The employer and the employee might have a competitive relationship over pay increases. The employer might want to decrease pay, in order to maximise the business profitability whereas the employee might want a pay increase."
-       ]
-      },
-      {
-       "id": "e6",
-       "text": "The employee and employer may have a competitive relationship over changes to working conditions.",
-       "detail": [
-        "The employer may want all employees to take a shared lunch break to keep the business open, whereas the employees want a common lunch break to spend time with their colleagues."
-       ]
-      },
-      {
-       "id": "e7",
-       "text": "The investor and manager may have a competitive relationship when deciding on a dividend.",
-       "detail": [
-        "The manager might want to reinvest the profits and minimise the dividend to be paid to investors whereas the investor might want to maximise the dividend paid to investors."
-       ]
+       "text": "The investor and manager may have a competitive relationship when deciding on a dividend. The manager might want to reinvest the profits and minimise the dividend to be paid to investors whereas the investor might want to maximise the dividend paid to investors."
       }
      ],
-     "lifted": "slice"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -195348,46 +195314,55 @@
      "items": [
       {
        "id": "e1",
-       "text": "40,000 x 0.20 8,000"
+       "text": "Gross Salary 85,000"
       },
       {
        "id": "e2",
-       "text": "28,000"
+       "text": "Benefit in Kind 25,000"
       },
       {
        "id": "e3",
-       "text": "70,000 x 0.40"
+       "text": "Taxable Income ❷ 110,000"
       },
       {
        "id": "e4",
-       "text": "36,000"
+       "text": "(i) The PAYE which Tommy has to pay"
       },
       {
        "id": "e5",
-       "text": "Gross PAYE"
+       "text": "40,000 x 0.20 ❸ 8,000"
       },
       {
        "id": "e6",
-       "text": "Less Tax Credits:"
+       "text": "❶ 70,000 x 0.40 ❶ 28,000"
       },
       {
        "id": "e7",
-       "text": "Single Person 1,700"
+       "text": "Gross PAYE ❶ 36,000"
       },
       {
        "id": "e8",
-       "text": "PAYE 1,700"
+       "text": "Less Tax Credits:"
       },
       {
        "id": "e9",
-       "text": "Dependent Relative 245 (3645)"
+       "text": "Single Person 1,700"
       },
       {
        "id": "e10",
-       "text": "PAYE Tommy has to Pay €32,355"
+       "text": "PAYE 1,700"
+      },
+      {
+       "id": "e11",
+       "text": "Dependent Relative 245 ❶ (3645)"
+      },
+      {
+       "id": "e12",
+       "text": "PAYE Tommy has to Pay ❶ €32,355"
       }
      ],
-     "lifted": "slice"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -195486,26 +195461,23 @@
      "items": [
       {
        "id": "e1",
-       "text": "12,012 x 0.005 60.06"
+       "text": "12,012 x 0.005 ❸ 60.06"
       },
       {
        "id": "e2",
-       "text": "9,281 x 0.02 185.62"
+       "text": "9,281 x 0.02 ❶ 185.62"
       },
       {
        "id": "e3",
-       "text": "88,707 3,991.82*"
+       "text": "❶ 88,707 x 0.045 ❶ 3,991.82*"
       },
       {
        "id": "e4",
-       "text": "x 0.045"
-      },
-      {
-       "id": "e5",
-       "text": "Total amount of USC €4,237.50"
+       "text": "Total amount of USC ❶ €4,237.50"
       }
      ],
-     "lifted": "slice"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -195632,9 +195604,35 @@
      "items": [
       {
        "id": "e1",
-       "text": "Gross Salary 85,000 Benefit in Kind 25,000 Taxable Income ❷110,000"
+       "text": "(iv) Tommy’s annual take-home pay"
+      },
+      {
+       "id": "e2",
+       "text": "Gross Salary 85,000"
+      },
+      {
+       "id": "e3",
+       "text": "Less deductions:"
+      },
+      {
+       "id": "e4",
+       "text": "PAYE 32,355.00"
+      },
+      {
+       "id": "e5",
+       "text": "USC 4,237.50"
+      },
+      {
+       "id": "e6",
+       "text": "PRSI 4,400.00 40,992.50"
+      },
+      {
+       "id": "e7",
+       "text": "Annual Net Pay ❷ €44,007.50"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -196777,32 +196775,15 @@
      "items": [
       {
        "id": "e1",
-       "text": "Break Even Point",
-       "detail": [
-        "=",
-        "Fixed Costs/Contribution per unit",
-        "= 40,000/10 = 4,000 units"
-       ]
+       "text": "MJ Sports Breakeven Chart"
       },
       {
        "id": "e2",
-       "text": "Margin of Safety",
-       "detail": [
-        "=",
-        "Forecast output in units – BEP in units",
-        "= 8,000 - 4,000 = 4,000 units"
-       ]
-      },
-      {
-       "id": "e3",
-       "text": "Profit at forecast output",
-       "detail": [
-        "= TR-TC",
-        "= €160,000 – €120,000 = €40,000"
-       ]
+       "text": "Fixed costs"
       }
      ],
-     "lifted": "slice"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -196912,32 +196893,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "Break Even Point",
-       "detail": [
-        "=",
-        "Fixed Costs/Contribution per unit",
-        "= 40,000/10 = 4,000 units"
-       ]
+       "text": "TR"
       },
       {
        "id": "e2",
-       "text": "Margin of Safety",
-       "detail": [
-        "=",
-        "Forecast output in units – BEP in units",
-        "= 8,000 - 4,000 = 4,000 units"
-       ]
+       "text": "Total cost"
       },
       {
        "id": "e3",
-       "text": "Profit at forecast output",
-       "detail": [
-        "= TR-TC",
-        "= €160,000 – €120,000 = €40,000"
-       ]
+       "text": "BE point"
+      },
+      {
+       "id": "e4",
+       "text": "MoS"
+      },
+      {
+       "id": "e5",
+       "text": "Profit at forecast output"
       }
      ],
-     "lifted": "slice"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -197147,54 +197123,26 @@
      "items": [
       {
        "id": "e1",
-       "text": "Public Relations Method Examples"
+       "text": "1. Celebrity Endorsements/Social Media Influencers — Adidas paying David Beckham to wear their sportswear."
       },
       {
        "id": "e2",
-       "text": "Celebrity Adidas paying David Beckham to Endorsements/Social Media wear their sportswear."
+       "text": "2. Sponsorship — Allianz sponsoring the GAA National League."
       },
       {
        "id": "e3",
-       "text": "Influencers"
+       "text": "3. Press Release/News Conference — Car manufacturer such as Volkswagen issuing publicity information about a new product."
       },
       {
        "id": "e4",
-       "text": "Sponsorship Allianz sponsoring the GAA National League."
-      },
-      {
-       "id": "e5",
-       "text": "Press Release/News Car manufacturer such as"
-      },
-      {
-       "id": "e6",
-       "text": "Conference Volkswagen issuing publicity",
-       "detail": [
-        "information about a new product."
-       ]
-      },
-      {
-       "id": "e8",
-       "text": "Public Service"
-      },
-      {
-       "id": "e9",
-       "text": "Activities/Charity",
-       "detail": [
-        "Partnerships,"
-       ]
-      },
-      {
-       "id": "e10",
-       "text": "Roadshow/Exhibition/Open"
-      },
-      {
-       "id": "e11",
-       "text": "Day"
+       "text": "Other relevant methods with appropriate examples – Public Service Activities/Charity Partnerships, Roadshow/Exhibition/Open Day"
       }
      ],
      "notes": [
       "Other relevant methods with appropriate examples –"
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -202306,33 +202254,39 @@
      "items": [
       {
        "id": "e1",
-       "text": "Using the figures provided, calculate the Balance of Payments for Q1 2023. Show your workings."
+       "text": "Balance of Payments = Total Exports (visible + invisible) – Total Imports (visible + invisible)"
       },
       {
        "id": "e2",
-       "text": "Balance of Payments =",
-       "detail": [
-        "Total Exports (visible + invisible) – Total Imports (visible + invisible)",
-        "Total Exports = €89bn + €83bn = €172bn",
-        "Total Imports = €33bn + €85bn = €118bn",
-        "Balance of Payments = €172bn – €118bn = €54bn"
-       ]
+       "text": "Total Exports = €89bn + €83bn = €172bn"
       },
       {
        "id": "e3",
-       "text": "OR",
-       "detail": [
-        "(€89bn - €33bn = €56bn) + (€83bn - €85bn = – € 2bn) = €54bn [same]"
-       ]
+       "text": "Total Imports = €33bn + €85bn = €118bn"
       },
       {
        "id": "e4",
-       "text": "OR",
-       "detail": [
-        "€172bn – €118bn = €54bn [3 + 3 + 4(2+2)]"
-       ]
+       "text": "Balance of Payments = €172bn – €118bn = €54bn"
+      },
+      {
+       "id": "e5",
+       "text": "OR"
+      },
+      {
+       "id": "e6",
+       "text": "(€89bn - €33bn = €56bn) + (€83bn - €85bn = – € 2bn) = €54bn [same]"
+      },
+      {
+       "id": "e7",
+       "text": "OR"
+      },
+      {
+       "id": "e8",
+       "text": "€172bn – €118bn = €54bn [3 + 3 + 4(2+2)]"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -213286,7 +213240,7 @@
      "Name two examples at 2 marks each."
     ],
     "guidance": [
-     "Scheme: “Examples of global businesses include Coca Cola, Dell, Nike, Toyota, Microsoft, Intel, HP, Google, Apple, McDonalds and Nokia.” These are open examples."
+     "These are open examples."
     ],
     "responses": [
      {
@@ -213333,9 +213287,11 @@
      "items": [
       {
        "id": "e1",
-       "text": "Toyota, Microsoft, Intel, HP, Google, Apple, McDonalds and Nokia."
+       "text": "Examples of global businesses include Coca Cola, Dell, Nike, Toyota, Microsoft, Intel, HP, Google, Apple, McDonalds and Nokia."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -213924,18 +213880,11 @@
       },
       {
        "id": "e2",
-       "text": "300,000"
-      },
-      {
-       "id": "e3",
-       "text": "= 0. 5: 1"
-      },
-      {
-       "id": "e4",
-       "text": "550,000 + 50,000"
+       "text": "300,000 / (550,000 + 50,000) = 0.5: 1"
       }
      ],
-     "lifted": "geometry"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -221685,58 +221634,63 @@
      "items": [
       {
        "id": "e1",
-       "text": "Gross Pay 46,000"
+       "text": "Name: David Mulroy"
       },
       {
        "id": "e2",
-       "text": "PAYE :"
+       "text": "Gross Pay 46,000"
       },
       {
        "id": "e3",
-       "text": "20% @ 42,000 8,400"
+       "text": "PAYE :"
       },
       {
        "id": "e4",
-       "text": "40% @ 4,000 +1,600"
+       "text": "20% @ 42,000 8,400"
       },
       {
        "id": "e5",
-       "text": "Gross PAYE 10,000"
+       "text": "40% @ 4,000 +1,600"
       },
       {
        "id": "e6",
-       "text": "Less Tax Credit 3,750 -3,750"
+       "text": "Gross PAYE 10,000"
       },
       {
        "id": "e7",
-       "text": "Net PAYE 6,250"
+       "text": "Less Tax Credit 3,750 -3,750"
       },
       {
        "id": "e8",
-       "text": "PRSI:"
+       "text": "Net PAYE 6,250"
       },
       {
        "id": "e9",
-       "text": "46,000@4.1% 1,886"
+       "text": "PRSI:"
       },
       {
        "id": "e10",
-       "text": "USC"
+       "text": "46,000@4.1% 1,886"
       },
       {
        "id": "e11",
-       "text": "46,000@3.0% 1,380"
+       "text": "USC"
       },
       {
        "id": "e12",
-       "text": "Total Annual Deductions 9,516"
+       "text": "46,000@3.0% 1,380"
       },
       {
        "id": "e13",
+       "text": "Total Annual Deductions 9,516"
+      },
+      {
+       "id": "e14",
        "text": "Net Annual Salary 36,484"
       }
      ],
-     "lifted": "geometry"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -222433,33 +222387,23 @@
      "items": [
       {
        "id": "e1",
-       "text": "Title:"
+       "text": "PRODUCT LIFE CYCLE"
       },
       {
        "id": "e2",
-       "text": "Sales:"
+       "text": "SALES"
       },
       {
        "id": "e3",
-       "text": "Time:"
+       "text": "Introduction/Launch → Growth → Maturity → Saturation → Decline"
       },
       {
        "id": "e4",
-       "text": "Curved"
-      },
-      {
-       "id": "e5",
-       "text": "Line:"
-      },
-      {
-       "id": "e6",
-       "text": "Labels:",
-       "detail": [
-        "(in",
-        "order)"
-       ]
+       "text": "TIME"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -224103,100 +224047,31 @@
     "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
     "expected": {
      "page": 29,
+     "lastPage": 30,
      "items": [
       {
        "id": "e1",
-       "text": "Benefits"
+       "text": "Benefits",
+       "detail": [
+        "Increase sales Increasing employment levels has facilitated sustained economic growth. High employment leads to an increase in consumption and this has led to increased sales of everyday goods and services",
+        "Increase spending on premium products and services and price increases for consumers As people have more discretionary income, people will spend more on luxury items leading to e.g. more new cars, foreign holidays being purchased. The Society of the Irish Motor Industry (SIMI ) official statistics show that new car registrations increase during periods of high employment",
+        "Business confidence/growth of enterprise The demand for goods and services has increased and new businesses open or expand due to increased business profits. There is more enterprise in the economy as people’s self-esteem and confidence increases.",
+        "Increased sales/profits caused by increased government spending The government has increased revenue from employment and consumption taxes. This could lead to an increase in capital expenditure which creates new opportunities for business, resulting in increased sales and profits.",
+        "Limits the brain drain There will be more Government finance to invest in the Irish economy. High employment rates can minimise emigration levels and the ‘Brain drain’ (Exporting of skilled labour) should reverse. This means more access to skilled labour for the business. The business can also benefit from government spending facilitated by the increased tax take."
+       ]
       },
       {
        "id": "e2",
-       "text": "Increase sales",
+       "text": "Challenges",
        "detail": [
-        "Increasing employment levels has facilitated sustained economic",
-        "growth. High employment leads to an increase in consumption and",
-        "this has led to increased sales of everyday goods and services"
-       ]
-      },
-      {
-       "id": "e3",
-       "text": "Increase spending on premium products and services and price increases for consumers",
-       "detail": [
-        "As people have more discretionary income, people will spend more",
-        "on luxury items leading to e.g. more new cars, foreign holidays being",
-        "purchased. The Society of the Irish Motor Industry (SIMI ) official",
-        "statistics show that new car registrations increase during periods of",
-        "high employment"
-       ]
-      },
-      {
-       "id": "e4",
-       "text": "Business confidence/growth of enterprise",
-       "detail": [
-        "The demand for goods and services has increased and new",
-        "businesses open or expand due to increased business profits. There",
-        "is more enterprise in the economy as people’s self-esteem and",
-        "confidence increases."
-       ]
-      },
-      {
-       "id": "e5",
-       "text": "Increased sales/profits caused by increased government spending",
-       "detail": [
-        "The government has increased revenue from employment and",
-        "consumption taxes. This could lead to an increase in capital",
-        "expenditure which creates new opportunities for business, resulting",
-        "in increased sales and profits."
-       ]
-      },
-      {
-       "id": "e6",
-       "text": "Challenges"
-      },
-      {
-       "id": "e7",
-       "text": "Shortage of staff",
-       "detail": [
-        "Shortage of the availability of the type of staff employers need. The",
-        "overall employment numbers in tertiary sector have increased but",
-        "the number of people employed in the services industry continues to",
-        "grow. However, many businesses in the services industry are",
-        "struggling to recruit staff"
-       ]
-      },
-      {
-       "id": "e8",
-       "text": "Price increases",
-       "detail": [
-        "High employment can lead to an increased demand on services.",
-        "Discretionary services such as hospitality can experience a surge in",
-        "demand and prices can rise. Hotel prices in Ireland increasing and or",
-        "the demand for tradespeople outweighing the supply of",
-        "tradespeople available."
-       ]
-      },
-      {
-       "id": "e9",
-       "text": "High costs/wage demands/pay increases",
-       "detail": [
-        "High employment leads to a labour market where employees can",
-        "seek pay increases more readily. This can increase employer costs",
-        "and reduce profitability."
-       ]
-      },
-      {
-       "id": "e10",
-       "text": "Limits the brain drain",
-       "detail": [
-        "There will be more Government finance to invest in the Irish",
-        "economy. High employment rates can minimise emigration levels",
-        "and the ‘Brain drain’ (Exporting of skilled labour) should reverse.",
-        "This means more access to skilled labour for the business. The",
-        "business can also benefit from government spending facilitated by",
-        "the increased tax take."
+        "Shortage of staff Shortage of the availability of the type of staff employers need. The overall employment numbers in tertiary sector have increased but the number of people employed in the services industry continues to grow. However, many businesses in the services industry are struggling to recruit staff",
+        "Price increases High employment can lead to an increased demand on services. Discretionary services such as hospitality can experience a surge in demand and prices can rise. Hotel prices in Ireland increasing and or the demand for tradespeople outweighing the supply of tradespeople available.",
+        "High costs/wage demands/pay increases High employment leads to a labour market where employees can seek pay increases more readily. This can increase employer costs and reduce profitability."
        ]
       }
      ],
-     "lifted": "slice"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -227045,26 +226920,43 @@
      "items": [
       {
        "id": "e1",
-       "text": "PAYE which Gemma has to pay: 17,325❷"
+       "text": "Gross Salary 55,000"
       },
       {
        "id": "e2",
-       "text": "USC"
+       "text": "Benefit in Kind 20,000"
       },
       {
        "id": "e3",
-       "text": "0·005 x 12,012 60·06❶"
+       "text": "Total taxable income 75,000 ❶"
       },
       {
        "id": "e4",
-       "text": "0·02 x 9,281 185·62❶"
+       "text": "PAYE"
       },
       {
        "id": "e5",
-       "text": "0·03 x 53,707❶ 1,611·21❶"
+       "text": "0·20 x 44,000 8,800 ❶"
+      },
+      {
+       "id": "e6",
+       "text": "0·40 x 31,000 ❶ 12,400 ❶ 21,200 ❶"
+      },
+      {
+       "id": "e7",
+       "text": "Single Person Tax Credit 1,875 ❶"
+      },
+      {
+       "id": "e8",
+       "text": "Employee Tax Credit 2,000 ❶ (3,875) ❶"
+      },
+      {
+       "id": "e9",
+       "text": "PAYE which Gemma has to pay: 17,325 ❷"
       }
      ],
-     "lifted": "geometry"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -227162,16 +227054,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "The total amount of USC paid: 1,856·89❷"
+       "text": "USC"
       },
       {
        "id": "e2",
-       "text": "PRSI",
-       "detail": [
-        "0·04 x 75,000 3,000"
-       ]
+       "text": "0·005 x 12,012 60·06 ❶"
+      },
+      {
+       "id": "e3",
+       "text": "0·02 x 9,281 185·62 ❶"
+      },
+      {
+       "id": "e4",
+       "text": "0·03 x 53,707 ❶ 1,611·21 ❶"
+      },
+      {
+       "id": "e5",
+       "text": "The total amount of USC paid: 1,856·89 ❷"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -227358,38 +227261,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "Gross Salary 55,000"
+       "text": "Gemma’s net annual take home pay"
       },
       {
        "id": "e2",
-       "text": "Benefit in Kind 20,000"
+       "text": "Total deductions: 22,181·89 ❶"
       },
       {
        "id": "e3",
-       "text": "Total taxable income 75,000❶"
+       "text": "Gross Salary 55,000"
       },
       {
        "id": "e4",
-       "text": "PAYE"
+       "text": "Less Total Deductions 22,181·89"
       },
       {
        "id": "e5",
-       "text": "0·20 x 44,000 8,800❶"
-      },
-      {
-       "id": "e6",
-       "text": "0·40 x 31,000❶ 12,400❶ 21,200❶"
-      },
-      {
-       "id": "e7",
-       "text": "Single Person Tax Credit 1,875❶"
-      },
-      {
-       "id": "e8",
-       "text": "Employee Tax Credit 2,000❶ (3,875) ❶"
+       "text": "(iv) Net annual take-home pay €32,818·11 ❶"
       }
      ],
-     "lifted": "geometry"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -228620,18 +228512,23 @@
      "items": [
       {
        "id": "e1",
-       "text": "Break Even Point = 600,000 ÷ (10-5) = 120,000 units or €1,200,000 sales"
+       "text": "Calculations only"
       },
       {
        "id": "e2",
-       "text": "Margin of Safety = 200,000 – 120,000 = 80,000 units"
+       "text": "Break Even Point = 600,000 ÷ (10-5) = 120,000 units or €1,200,000 sales"
       },
       {
        "id": "e3",
+       "text": "Margin of Safety = 200,000 – 120,000 = 80,000 units"
+      },
+      {
+       "id": "e4",
        "text": "Profit at forecast output = 2,000,000 - (600,000 + 1,000,000) = €400,000"
       }
      ],
-     "lifted": "slice"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -229251,17 +229148,15 @@
      "items": [
       {
        "id": "e1",
-       "text": "Fixed Costs"
+       "text": "Fixed Costs / (Selling Price − Variable cost per unit)"
       },
       {
        "id": "e2",
-       "text": "Selling Price−Variable cost per unit",
-       "detail": [
-        "300,000 30,000 units",
-        "20 −10 ="
-       ]
+       "text": "300,000 / (20 − 10) = 30,000 units"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -238391,59 +238286,39 @@
      "items": [
       {
        "id": "e1",
-       "text": "Outline how festivals like the Tradfest and Sea Sessions benefit community development in Ireland."
+       "text": "Boost Local Employment – Festivals create temporary and permanent jobs in areas such as security, staging, catering, transport, and event management. This gives local people extra income and work experience."
       },
       {
        "id": "e2",
-       "text": "Boost Local Employment – Festivals create temporary and permanent jobs in areas such as security, staging, catering, transport, and event management. This gives local people extra",
-       "detail": [
-        "income and work experience."
-       ]
+       "text": "Increase Spending in Local Businesses – Spin-off effects – Visitors spend money on hotels, restaurants, cafés, pubs, taxis, and shops. This injects cash directly into the local economy and supports small businesses."
       },
       {
        "id": "e3",
-       "text": "Increase Spending in Local Businesses – Spin-off effects – Visitors spend money on hotels, restaurants, cafés, pubs, taxis, and shops. This injects cash directly into the local economy and",
-       "detail": [
-        "supports small businesses."
-       ]
-      },
-      {
-       "id": "e4",
        "text": "Promote Tourism and Attract New Visitors – Festivals draw tourists from across Ireland and abroad. Many visitors return later for holidays, boosting long-term tourism in the region."
       },
       {
-       "id": "e5",
+       "id": "e4",
        "text": "Strengthen Community Identity and Pride – Events like Tradfest celebrate Irish culture, music, and heritage. This builds a strong sense of pride and belonging among local residents."
       },
       {
+       "id": "e5",
+       "text": "Encourage Social Interaction and Community Spirit – Festivals bring people together — families, neighbours, volunteers, and visitors. This strengthens social bonds and reduces isolation in rural and urban communities."
+      },
+      {
        "id": "e6",
-       "text": "Encourage Social Interaction and Community Spirit – Festivals bring people together — families, neighbours, volunteers, and visitors. This strengthens social bonds and reduces isolation in",
-       "detail": [
-        "rural and urban communities."
-       ]
+       "text": "Support Local Artists, Musicians, and Creatives – Festivals provide a platform for performers to showcase their talent. This helps develop Ireland’s cultural sector and supports creative careers."
       },
       {
        "id": "e7",
-       "text": "Support Local Artists, Musicians, and Creatives – Festivals provide a platform for performers to showcase their talent. This helps develop Ireland’s cultural sector and supports creative",
-       "detail": [
-        "careers."
-       ]
+       "text": "Improve Local Infrastructure – To host large events, communities often upgrade facilities such as roads, signage, public spaces, and transport links. These improvements benefit residents long after the festival ends."
       },
       {
        "id": "e8",
-       "text": "Improve Local Infrastructure – To host large events, communities often upgrade facilities such as roads, signage, public spaces, and transport links. These improvements benefit",
-       "detail": [
-        "residents long after the festival ends."
-       ]
-      },
-      {
-       "id": "e9",
-       "text": "Attract Investment and Media Attention – High-profile festivals generate national and international media coverage. This raises the profile of the town or region and can attract future",
-       "detail": [
-        "investment and sponsorship."
-       ]
+       "text": "Attract Investment and Media Attention – High-profile festivals generate national and international media coverage. This raises the profile of the town or region and can attract future investment and sponsorship."
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -238824,24 +238699,35 @@
      "items": [
       {
        "id": "e1",
-       "text": "Draft two channels of distribution that Sports Direct could use to distribute their products."
+       "text": "Manufacturer/Producer"
       },
       {
        "id": "e2",
-       "text": "Manufacturer/Producer Manufacturer/Producer"
-      },
-      {
-       "id": "e3",
        "text": "Retailer"
       },
       {
+       "id": "e3",
+       "text": "Consumer"
+      },
+      {
        "id": "e4",
-       "text": "Consumer Consumer",
-       "detail": [
-        "e.g. Sports Direct Galway e.g. online -sportsdirect.com"
-       ]
+       "text": "e.g. Sports Direct Galway"
+      },
+      {
+       "id": "e5",
+       "text": "Manufacturer/Producer"
+      },
+      {
+       "id": "e6",
+       "text": "Consumer"
+      },
+      {
+       "id": "e7",
+       "text": "e.g. online -sportsdirect.com"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },

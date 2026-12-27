@@ -171,7 +171,7 @@ def build():
                 source['pageRotations'] = rotations
             card = dict(id=ident, source='sec', kind='rubric', subjectId='physical-education',
                         level=level, year=year, topicId='physical-education-'+topic,
-                        conceptId=previous.get(ident,{}).get('conceptId') or f'pe-{topic}-'+hashlib.sha256((question_text+' '+review.CONTEXT.get(part,'')).encode()).hexdigest()[:12],
+                        conceptId=getattr(review, 'RETAINED_CONCEPT_IDS', {}).get(part) or previous.get(ident,{}).get('conceptId') or f'pe-{topic}-'+hashlib.sha256((question_text+' '+review.CONTEXT.get(part,'')).encode()).hexdigest()[:12],
                         paperFileid=fileid.removesuffix('.pdf'),
                         section='A' if number<review.CASE_STUDY_QUESTION else 'B' if number==review.CASE_STUDY_QUESTION else 'C',
                         questionRef=question_ref, questionText=question_text, totalMarks=total,

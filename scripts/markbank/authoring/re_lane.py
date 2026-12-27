@@ -107,7 +107,11 @@ HELD = []
 # now read down its columns (2014 Higher B(b): "THE EVANGELICAL MOVEMENT OF
 # EARLY 19TH CENTURY PROTESTANTISM"; 2017 Higher B(a): "AN EVANGELIST
 # (Matthew or Mark or Luke or John)").
-QUESTION_FIXED = {'re-2014-hl-b-b', 're-2017-hl-b-a'}
+with open(os.path.join(HERE, 'religious-education-printed.json'), encoding='utf8') as fh:
+    PRINTED = json.load(fh)
+QUESTION_FIXED = {'re-2014-hl-b-b', 're-2017-hl-b-a'} | {
+    cid for cid, item in PRINTED.items() if 'questionText' in item
+}
 
 
 HEAD_TIMES = []        # asks whose "x 2" is read off the ask's head, not the grid
@@ -1018,6 +1022,13 @@ def build_sitting(year, level, shipped=None, survey=None):
             if not ask.lead:
                 raise LaneError(f'{where}: the scheme prints no "An excellent answer" criteria')
             ceilings, directions = split_notes(ask.notes, grid.times, where)
+            # Some instructions are in a different column or below the table.
+            # Only attach a ceiling where the scheme specifies its scope.
+            printed = PRINTED.get(cid, {})
+            if 'direction' in printed and printed['direction'] not in directions:
+                directions.append(printed['direction'])
+            if 'ceiling' in printed and printed['ceiling'] not in ceilings:
+                ceilings.append(printed['ceiling'])
             if other_way and ceilings:
                 raise LaneError(f'{where}: STOP: a ceiling on a grid with two marks rows')
             for c in ceilings:
@@ -1069,6 +1080,11 @@ def build_sitting(year, level, shipped=None, survey=None):
                 'rubric': rubric,
             })
             card = repair_all(card, where)
+            # Restore the paper's column and quotation order. Do not mix the
+            # speaker or the listed choices into the middle of the question.
+            for field in ('questionText', 'stem'):
+                if field in printed:
+                    card[field] = printed[field]
             if old and old['questionText'] != card['questionText'] and cid not in QUESTION_FIXED:
                 raise LaneError(f'{where}: the shipped card\'s question differs from the paper reading')
             words = LIGATURE_WORDS.get(SUBJECT, {})

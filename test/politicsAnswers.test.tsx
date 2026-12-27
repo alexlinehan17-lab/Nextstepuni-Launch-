@@ -133,13 +133,27 @@ describe('Politics scheme blocks become ladders and rows', () => {
     ]);
   });
 
+  it('prices the answer on this part, with no neighbouring claims', () => {
+    const row = (id: string) => allocationOf('politics-' + id).parts.flatMap(p => p.rows?.map(r => [r.text, r.marks]) ?? []);
+    expect(row('2026-ol-q1-d-i')).toEqual([['22%', 4]]);
+    expect(row('2026-ol-q2-c-2024')).toEqual([['2024: A', 5]]);
+    expect(row('2026-ol-q2-c-2025')).toEqual([['2025: B-', 5]]);
+    expect(row('2018-hl-q1-a-philosophy')).toEqual([['Libertarianism', 2]]);
+    expect(row('2018-hl-q1-a-thinker')).toEqual([['Robert Nozick', 2]]);
+    expect(row('2019-ol-q2-e').slice(0, 5).map(r => r[1])).toEqual([1, 1, 1, 1, 1]);
+    expect(allocationOf('politics-2026-hl-q1-h').examples).toHaveLength(5);
+    expect(row('2026-hl-q1-h')).toEqual([]);
+  });
+
   it('starts a shared block at the card’s own ask when a sibling’s answer and tariff come first', () => {
     const observations = allocationOf('politics-2021-ol-q1-q-iii');
     expect(observations.parts.map(part => [part.label, part.rows![0].text, part.rows![0].tariffOnly])).toEqual([
       ['First observation', 'Two observations about the presentation of data in the graphic.', true],
       ['Second observation', 'Two observations about the presentation of data in the graphic.', true],
     ]);
-    expect(observations.directions).toContain('71.5% think Level 5 restrictions are appropriate.');
+    expect(observations.directions).not.toContain('71.5% think Level 5 restrictions are appropriate.');
+    expect(allocationOf('politics-2021-ol-q1-q-i').parts[0].rows![0].text)
+      .toBe('71.5% think Level 5 restrictions are appropriate.');
     // The sibling's answer no longer scores the advantage card, and the strength card no longer wears the sibling's caption.
     expect(allocationOf('politics-2021-ol-q1-q-ii-advantage').parts[0].rows).toEqual([{ id: 'r1', text: 'Advantage', marks: 2, tariffOnly: true }]);
     expect(allocationOf('politics-2018-ol-q1-e-ii-strength').parts[0].caption).toBeUndefined();

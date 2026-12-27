@@ -1365,6 +1365,10 @@ def author(bind_figures=True):
                     for r in rows:
                         if r.get('ask'):
                             r['verbatim'], _n = TD.repair(r['verbatim'], degree_proofs)
+                if card_id(year, level, section, q, letter, roman) == 'tech-2023-hl-b2d':
+                    # On paper p. 2 these are labels from the preceding drawings.
+                    assert show_stem == 'Replaceable battery pack 1 2 3 4 Sales Time'
+                    show_stem = ''
                 card = {
                     'id': card_id(year, level, section, q, letter, roman),
                     'topicId': topic,

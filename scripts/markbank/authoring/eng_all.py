@@ -1110,6 +1110,7 @@ def main():
     # + 11" price, a reading of the scheme, scheme text no row carries, a
     # misprint) goes on the row it qualifies, as the row's contextNote.
     eng_rownotes.promote(cards)
+    eng_lists.ordinary_lathe_answers(cards)
     # A part's tariff is never an answer. "(Any three) 6 + 6 + 6", printed under
     # (b)'s last roman, shipped as a claimable row on four 2021-2022 Higher cards.
     for c in cards:

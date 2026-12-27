@@ -15,6 +15,7 @@ import type {
   IrishCriterion,
   SecRubricCard,
 } from '../../../../types/markBank';
+import { withPrintedSupport } from './printedSupport';
 import authored from './authored.json';
 import higher2026P1 from './higher-2026-p1-authored.json';
 import higher2026P2 from './higher-2026-p2-authored.json';
@@ -359,7 +360,8 @@ const cloneCriteria = (card: AuthoredIrishCard): IrishCriterion[] =>
       stepPrintedPartials(closeBrackets(stepPrintedScales(stepSingleAnswerLadders(found), criterion.guidance,
         card.criteria.flatMap(sibling => sibling.guidance)), criterion.guidance), criterion.guidance, criterion.permittedMarks,
       criterion.maxMarks)));
-    const allocation = placed && withHeadedAnswers(withPrintedAnswers(placed, criterion));
+    const allocation = placed && withPrintedSupport(card.id, criterion,
+      withHeadedAnswers(withPrintedAnswers(placed, criterion)));
     return {
       ...criterion,
       permittedMarks: [...criterion.permittedMarks],

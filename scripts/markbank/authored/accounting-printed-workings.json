@@ -1,0 +1,2677 @@
+{
+  "acc-2010-hl-q5(a)(i)": {
+    "source": "paper-trail-corpus/markingschemes/2010/LC032ALP000EV.pdf",
+    "sha256": "e466b34661c2ede96101139379be3de5ae6a24687337bfda84a553d95751a602",
+    "pages": [
+      13
+    ],
+    "rowsSha256": "e2612a14e103de5efb3d53b0944706c20c0c3a4ca60d5ca87a2652eb88c453c6",
+    "text": [
+      "(i) Interest Cover\nNet Profit before interest / Interest\n(65,000 + 30,000) / 30,000 = 3.17 times"
+    ]
+  },
+  "acc-2010-hl-q5(a)(ii)": {
+    "source": "paper-trail-corpus/markingschemes/2010/LC032ALP000EV.pdf",
+    "sha256": "e466b34661c2ede96101139379be3de5ae6a24687337bfda84a553d95751a602",
+    "pages": [
+      13
+    ],
+    "rowsSha256": "45cee160f281767ef2c292c982883a513678475dd04f973cb6ba8ca3cde34996",
+    "text": [
+      "(ii) Cash Purchases\nCreditors / Credit Purchases x 12 = 2\n(77,000 x 12) / 2 = 462,000\n(opening stock + purchases – closing stock = cost of sales)\n(Purchases = 725,000 – 60,000 + 65,000 = 730,000)\nCash Purchases 730,000 – 462,000 = 268,000"
+    ]
+  },
+  "acc-2010-hl-q5(a)(iii)": {
+    "source": "paper-trail-corpus/markingschemes/2010/LC032ALP000EV.pdf",
+    "sha256": "e466b34661c2ede96101139379be3de5ae6a24687337bfda84a553d95751a602",
+    "pages": [
+      13
+    ],
+    "rowsSha256": "9bee00da21e2757a39c5f13987c91e7376f03bb30ca3caad22246258bdf60c79",
+    "text": [
+      "(iii) Dividend Cover\nNet Profit after Preference Dividend / Ordinary Dividend\n(65,000 – 5,000) / 45,000 = 1.33 times"
+    ]
+  },
+  "acc-2010-hl-q5(a)(iv)": {
+    "source": "paper-trail-corpus/markingschemes/2010/LC032ALP000EV.pdf",
+    "sha256": "e466b34661c2ede96101139379be3de5ae6a24687337bfda84a553d95751a602",
+    "pages": [
+      13
+    ],
+    "rowsSha256": "ae44491bd626fb4412340ab485a736c60c136d14a3cfa500d77dda4ef98f1d74",
+    "text": [
+      "(iv) Market Price\nMarket Price / EPS = 10\nMarket Price / 15 = 10\n= 150 cent"
+    ]
+  },
+  "acc-2010-hl-q5(a)(v)": {
+    "source": "paper-trail-corpus/markingschemes/2010/LC032ALP000EV.pdf",
+    "sha256": "e466b34661c2ede96101139379be3de5ae6a24687337bfda84a553d95751a602",
+    "pages": [
+      13
+    ],
+    "rowsSha256": "cc7a4f491f4e97134666c940f207fe6f0c792dfc45d872e850deccc9a5c05de8",
+    "text": [
+      "(v) Dividend Yield\nDividend per share / Market Price x 100\n(11.25 x 100) / 150 = 7.5%"
+    ]
+  },
+  "acc-2010-hl-q8(c)(i)-department-x": {
+    "source": "paper-trail-corpus/markingschemes/2010/LC032ALP000EV.pdf",
+    "sha256": "e466b34661c2ede96101139379be3de5ae6a24687337bfda84a553d95751a602",
+    "pages": [
+      22
+    ],
+    "rowsSha256": "ba3b729003ef39da8d85c86b6af24fea64c175932c19dd5820b95a1b139749d7",
+    "text": [
+      "Dept X 140,000 / 35,000 = €4 per M.H"
+    ]
+  },
+  "acc-2010-hl-q8(c)(i)-department-y": {
+    "source": "paper-trail-corpus/markingschemes/2010/LC032ALP000EV.pdf",
+    "sha256": "e466b34661c2ede96101139379be3de5ae6a24687337bfda84a553d95751a602",
+    "pages": [
+      22
+    ],
+    "rowsSha256": "a702889b41676f0b29e4baa4323317f4e049beb196a9d04c3baa79725adb0c1a",
+    "text": [
+      "Dept Y 36,000 / 45,000 = €0.80 per L.H"
+    ]
+  },
+  "acc-2010-hl-q8(c)(i)-department-z": {
+    "source": "paper-trail-corpus/markingschemes/2010/LC032ALP000EV.pdf",
+    "sha256": "e466b34661c2ede96101139379be3de5ae6a24687337bfda84a553d95751a602",
+    "pages": [
+      22
+    ],
+    "rowsSha256": "13058ebd83668bad8a063572e0f393f395eaaf93138e6d9e92036bc143fe9472",
+    "text": [
+      "Dept Z 40,000 / 20,000 = €2 per L.H."
+    ]
+  },
+  "acc-2010-ol-q3(b)": {
+    "source": "paper-trail-corpus/markingschemes/2010/LC032GLP000EV.pdf",
+    "sha256": "d34654c64b3ab119a8ebba0bd93558ebaf724906c786c9edc82338ca37130cd1",
+    "pages": [
+      7
+    ],
+    "rowsSha256": "99bf590800e7e48335b5ea5415f01584e9e362912bc9ce2740a5b9a29db5a11a",
+    "text": [
+      "Adjusted Cash Book Balance 7,455",
+      "Add: Cheques drawn not yet cashed\n400103 G. Mitchell 1,200",
+      "Add: Cheques drawn not yet cashed\n400104 T. Reid 500",
+      "Add: Cheques drawn not yet cashed\n400105 P. Clarke 1,840",
+      "Less: Lodgement not yet credited 3,500",
+      "Less Bank error 290",
+      "Balance as on the Bank Statement 7,205"
+    ],
+    "alternative": [
+      {
+        "id": "a1",
+        "text": "Balance as per Bank Statement 7,205",
+        "marks": 2,
+        "page": 7
+      },
+      {
+        "id": "a2",
+        "text": "Add Lodgement not yet credited 3,500",
+        "marks": 3,
+        "page": 7
+      },
+      {
+        "id": "a3",
+        "text": "Less Cheques drawn not yet cashed\n400103 G. Mitchell 1,200",
+        "marks": 3,
+        "page": 7
+      },
+      {
+        "id": "a4",
+        "text": "Less Cheques drawn not yet cashed\n400104 T. Reid 500",
+        "marks": 3,
+        "page": 7
+      },
+      {
+        "id": "a5",
+        "text": "Less Cheques drawn not yet cashed\n400105 P. Clarke 1,840",
+        "marks": 3,
+        "page": 7
+      },
+      {
+        "id": "a6",
+        "text": "Add Bank error 290",
+        "marks": 8,
+        "page": 7
+      },
+      {
+        "id": "a7",
+        "text": "Balance as per adjusted Bank Account 7,455",
+        "marks": 3,
+        "page": 7
+      }
+    ]
+  },
+  "acc-2010-ol-q5(a)(iii)": {
+    "source": "paper-trail-corpus/markingschemes/2010/LC032GLP000EV.pdf",
+    "sha256": "d34654c64b3ab119a8ebba0bd93558ebaf724906c786c9edc82338ca37130cd1",
+    "pages": [
+      9
+    ],
+    "rowsSha256": "d1cc4716c6574c22bea794fed997f3f85c137283d4ab8e22093664af6a5d9d33",
+    "text": [
+      "(iii) Rate of stock turnover\nCost of goods sold / Average Stock\n498,000 / 52,000 = 9.57 times\n1⁄2 (46,000 + 58,000) = 52,000"
+    ]
+  },
+  "acc-2010-ol-q5(a)(iv)": {
+    "source": "paper-trail-corpus/markingschemes/2010/LC032GLP000EV.pdf",
+    "sha256": "d34654c64b3ab119a8ebba0bd93558ebaf724906c786c9edc82338ca37130cd1",
+    "pages": [
+      9
+    ],
+    "rowsSha256": "16decb587dadb95e45c96068d38339fc783e9ce8f5b27a80a9e929587757c490",
+    "text": [
+      "(iv) Period of credit received from Creditors\n(Creditors x 365) / Credit Purchases = (64,000 x 365) / 510,000 = 45.8 days"
+    ]
+  },
+  "acc-2010-ol-q8(a)": {
+    "source": "paper-trail-corpus/markingschemes/2010/LC032GLP000EV.pdf",
+    "sha256": "d34654c64b3ab119a8ebba0bd93558ebaf724906c786c9edc82338ca37130cd1",
+    "pages": [
+      13
+    ],
+    "rowsSha256": "8d8f55ef9a0167c74b9adcc4eca66dfd57a7bb61826345515ce624e7794c2cb9",
+    "text": [
+      "(a) Selling Price per unit = 480,000 / 40,000 = €12 per unit"
+    ]
+  },
+  "acc-2010-ol-q8(b)": {
+    "source": "paper-trail-corpus/markingschemes/2010/LC032GLP000EV.pdf",
+    "sha256": "d34654c64b3ab119a8ebba0bd93558ebaf724906c786c9edc82338ca37130cd1",
+    "pages": [
+      13
+    ],
+    "rowsSha256": "9e8265f1c84c390dfe432446f35e8a66e2b385231cb96cc4eab61d5c885c3ade",
+    "text": [
+      "(b) Variable cost per unit = 160,000 / 40,000 = €4 per unit"
+    ]
+  },
+  "acc-2010-ol-q8(c)": {
+    "source": "paper-trail-corpus/markingschemes/2010/LC032GLP000EV.pdf",
+    "sha256": "d34654c64b3ab119a8ebba0bd93558ebaf724906c786c9edc82338ca37130cd1",
+    "pages": [
+      13
+    ],
+    "rowsSha256": "a1559b663b1b45e1902ed0cf0c4f98f31daa9db2f30b3f0b4035384cc3a5ec9d",
+    "text": [
+      "(c) Contributions per unit\nSelling price 12.00\nLess Variable cost 4.00\nContribution 8.00 = €8 per unit"
+    ]
+  },
+  "acc-2010-ol-q8(d)": {
+    "source": "paper-trail-corpus/markingschemes/2010/LC032GLP000EV.pdf",
+    "sha256": "d34654c64b3ab119a8ebba0bd93558ebaf724906c786c9edc82338ca37130cd1",
+    "pages": [
+      13
+    ],
+    "rowsSha256": "5d33a9a16efc1fcda5617382756b1ad3178c3b4d8dd4e5a6bb5b6e20b6827f28",
+    "text": [
+      "(d) Break-even point in units = Fixed Cost / Contribution = 64,000 / 8 = 8,000 units\nSales Value = 8,000 units × €12 = €96,000"
+    ]
+  },
+  "acc-2010-ol-q8(e)": {
+    "source": "paper-trail-corpus/markingschemes/2010/LC032GLP000EV.pdf",
+    "sha256": "d34654c64b3ab119a8ebba0bd93558ebaf724906c786c9edc82338ca37130cd1",
+    "pages": [
+      13
+    ],
+    "rowsSha256": "8f57d4d9bfd91b390937255e1df5e705309e7a06ee17bb8b62e3e69b859b4f32",
+    "text": [
+      "(e) Margin of safety = Budgeted Sales\nBreak –even point = 40,000 – 8,000 = 32,000 units\nSales Value = 32,000 × €12 = €384,000"
+    ]
+  },
+  "acc-2010-ol-q8(f)": {
+    "source": "paper-trail-corpus/markingschemes/2010/LC032GLP000EV.pdf",
+    "sha256": "d34654c64b3ab119a8ebba0bd93558ebaf724906c786c9edc82338ca37130cd1",
+    "pages": [
+      13
+    ],
+    "rowsSha256": "16c3910711bf3d5dc56830430e30ece5db281dd598918733c6de1bcbef91dfb2",
+    "text": [
+      "(f) To achieve a net profit of 120,000\n(FC + TP) / 8 = (64,000 + 120,000) / 8 = 184,000 / 8 = 23,000 units"
+    ]
+  },
+  "acc-2010-ol-q9(e)": {
+    "source": "paper-trail-corpus/markingschemes/2010/LC032GLP000EV.pdf",
+    "sha256": "d34654c64b3ab119a8ebba0bd93558ebaf724906c786c9edc82338ca37130cd1",
+    "pages": [
+      14
+    ],
+    "rowsSha256": "02a42219c13ccb78b9abcdc57479ddebbe47bb7ce190ef9820a85572d80d0f3c",
+    "text": [
+      "Goldstar\nUnits 1,430",
+      "Silverstar\nUnits 1,740",
+      "Goldstar\nLabour hour per unit 8 hrs",
+      "Silverstar\nLabour hour per unit 5 hrs",
+      "Goldstar 11,440 hrs",
+      "Silverstar 8,700 hrs",
+      "Goldstar\nWage rate per hour €9",
+      "Silverstar\nWage rate per hour €9",
+      "Total = €181,260"
+    ],
+    "alternative": [
+      {
+        "id": "a1",
+        "text": "Goldstar (1,430 units × 8 hrs) = 11,440 hrs",
+        "marks": 3,
+        "page": 14
+      },
+      {
+        "id": "a2",
+        "text": "Silverstar (1,740 units x 5 hrs) = 8,700 hrs",
+        "marks": 3,
+        "page": 14
+      },
+      {
+        "id": "a3",
+        "text": "Budgeted direct labour hrs 20,140 hrs\nLabour rate per hour = €9",
+        "marks": 2,
+        "page": 14
+      },
+      {
+        "id": "a4",
+        "text": "Total = €181,260",
+        "marks": 4,
+        "page": 14
+      }
+    ]
+  },
+  "acc-2011-hl-q5(a)(i)": {
+    "source": "paper-trail-corpus/markingschemes/2011/LC032ALP000EV.pdf",
+    "sha256": "88946d77c1714e98a54b87937b96a28fe2889f76c2b2b2cb2c78127da1b44902",
+    "pages": [
+      12
+    ],
+    "rowsSha256": "2e0dbb9e12cb884f56326b7b6805c03361a7eb81e9eaf3ff09f9a338f99e4ef9",
+    "text": [
+      "(i) Opening Stock\nCost of Sales / Average stock = 10\n875,000 / (10 x Average Stock)\nAverage Stock = 87,500\nOpening Stock = (87,500 x 2) less 80,400\n€94,600"
+    ]
+  },
+  "acc-2011-hl-q5(a)(ii)": {
+    "source": "paper-trail-corpus/markingschemes/2011/LC032ALP000EV.pdf",
+    "sha256": "88946d77c1714e98a54b87937b96a28fe2889f76c2b2b2cb2c78127da1b44902",
+    "pages": [
+      12
+    ],
+    "rowsSha256": "c27a17058f870a5c649e9ea76b0735ee0bfe384a6d0c78d821c07a429d374d64",
+    "text": [
+      "(ii) Gearing\nDebt Capital / Capital employed x 100 = (240,000 + 100,000) / 932,800 x 100 = 36.45%\n0.364 5to 1\n0.574 to 1"
+    ]
+  },
+  "acc-2011-hl-q5(a)(iii)": {
+    "source": "paper-trail-corpus/markingschemes/2011/LC032ALP000EV.pdf",
+    "sha256": "88946d77c1714e98a54b87937b96a28fe2889f76c2b2b2cb2c78127da1b44902",
+    "pages": [
+      12
+    ],
+    "rowsSha256": "7614f4f49b53976b24849ec7dd9f850590b5c9e1edda327980872c9489f8391d",
+    "text": [
+      "(iii) Earnings per share\nNet profit after preference dividend / Number of ordinary shares = 40,800 / 550,000 = 7.42c"
+    ]
+  },
+  "acc-2011-hl-q5(a)(iv)": {
+    "source": "paper-trail-corpus/markingschemes/2011/LC032ALP000EV.pdf",
+    "sha256": "88946d77c1714e98a54b87937b96a28fe2889f76c2b2b2cb2c78127da1b44902",
+    "pages": [
+      12
+    ],
+    "rowsSha256": "1c83682e2d57b846fa311a312e3f417caf2e2a1c25261d3e002d2f9760a5eccc",
+    "text": [
+      "(iv) Dividend Yield\nDividend per share / Market Price x 100 = 4.55 / 90 x 100 = 5.05%"
+    ]
+  },
+  "acc-2011-hl-q5(a)(v)": {
+    "source": "paper-trail-corpus/markingschemes/2011/LC032ALP000EV.pdf",
+    "sha256": "88946d77c1714e98a54b87937b96a28fe2889f76c2b2b2cb2c78127da1b44902",
+    "pages": [
+      12
+    ],
+    "rowsSha256": "df1f7c40d919ef4085c20b52f42a1e7901a0cdd16d3c8e4687fc3465832efb52",
+    "text": [
+      "(v) Period to recoup share price\nMarket price / Dividend per Share = 90 / 4.55c = 19.78 years"
+    ]
+  },
+  "acc-2011-hl-q8(b)": {
+    "source": "paper-trail-corpus/markingschemes/2011/LC032ALP000EV.pdf",
+    "sha256": "88946d77c1714e98a54b87937b96a28fe2889f76c2b2b2cb2c78127da1b44902",
+    "pages": [
+      18
+    ],
+    "rowsSha256": "08c0e5a00141375b0096cddbc01c5d36cfeaed67b44db5181bdb99b7fa6fea90",
+    "text": [
+      "Fixed Costs 225,700",
+      "Target Profit 272,400",
+      "(Fixed Costs + Target Profit) / CPU = (225,700 + 272,400) / 5.03 = 99,026 units",
+      "CPU 5.03"
+    ]
+  },
+  "acc-2011-ol-q5(a)(iii)": {
+    "source": "paper-trail-corpus/markingschemes/2011/LC032GLP000EV.pdf",
+    "sha256": "6cc1e4f7659e1f54e4087080282effcd26a5bd43aadf37573db8f594ff27dc64",
+    "pages": [
+      10
+    ],
+    "rowsSha256": "673c81840b58bed72d531fbd97c378627b17dd9ecf48d5209c49fe7483263f3c",
+    "text": [
+      "(iii) Period of Credit given to Debtors\n(Debtors × 365) / Credit Sales = (58,000 × 365) / 920,000 = 23.01 days"
+    ]
+  },
+  "acc-2011-ol-q5(a)(iv)": {
+    "source": "paper-trail-corpus/markingschemes/2011/LC032GLP000EV.pdf",
+    "sha256": "6cc1e4f7659e1f54e4087080282effcd26a5bd43aadf37573db8f594ff27dc64",
+    "pages": [
+      10
+    ],
+    "rowsSha256": "3d063d4551d6d5ac5df39b303c773d51e1faaac021d93a4c2316de0da28bdb59",
+    "text": [
+      "(iv) Return on Capital Employed\n(Net Profit + Interest) / Capital Employed × 100 / 1 = (214,000 + 8,400) / 1,023,000 × 100 / 1 = 21.74%\nNote: for parts (iii) and (iv) if there are no labels for answer deduct 1m in each case."
+    ]
+  },
+  "acc-2011-ol-q8(a)(i)": {
+    "source": "paper-trail-corpus/markingschemes/2011/LC032GLP000EV.pdf",
+    "sha256": "6cc1e4f7659e1f54e4087080282effcd26a5bd43aadf37573db8f594ff27dc64",
+    "pages": [
+      14
+    ],
+    "rowsSha256": "8fea7ad6537a8648544064cb848474b8ad207104e8fc5f85ea1ce2334e00b79b",
+    "text": [
+      "(a) (i) Overhead absorption rate per Direct Labour Hour\nDirect Labour Hour rate: Budget factory overheads / Budgeted Direct labour hours = 108000 / 15000hrs = €7.20 per labour hour"
+    ]
+  },
+  "acc-2012-hl-q5(a)(i)": {
+    "source": "paper-trail-corpus/markingschemes/2012/LC032ALP000EV.pdf",
+    "sha256": "a7796475e0fcf3f5dde412581166cca04c31c629e947e3dc3436a34138af7863",
+    "pages": [
+      13
+    ],
+    "rowsSha256": "0fbcd96025809c625451506a4a6ceb3cde9cf469f3ca41184102f8937ebf2c29",
+    "text": [
+      "(i) Cash Purchases: = Total purchases less credit purchases\nCredit purchases = (98,000 x 12) / 2.5 = 470,400\nCash purchases = 600,000 – 470,400 = 129,600\n129,600"
+    ]
+  },
+  "acc-2012-hl-q5(a)(ii)": {
+    "source": "paper-trail-corpus/markingschemes/2012/LC032ALP000EV.pdf",
+    "sha256": "a7796475e0fcf3f5dde412581166cca04c31c629e947e3dc3436a34138af7863",
+    "pages": [
+      13
+    ],
+    "rowsSha256": "a60404dcf75913a31534a3cbe7537f297c61711dcaab22130089c99c2fd1cea1",
+    "text": [
+      "(ii) Interest Cover\nProfit before interest / Interest = 63,000 / 20,000 = 3.15 times"
+    ]
+  },
+  "acc-2012-hl-q5(a)(iii)": {
+    "source": "paper-trail-corpus/markingschemes/2012/LC032ALP000EV.pdf",
+    "sha256": "a7796475e0fcf3f5dde412581166cca04c31c629e947e3dc3436a34138af7863",
+    "pages": [
+      13
+    ],
+    "rowsSha256": "74803fbb76c9cba4e7ccbae14bd71a8daf024e1f863aab511c23e904bbca3abb",
+    "text": [
+      "(iii) Dividend Cover\nProfit after (Interest and Pref Dividend) / Ordinary dividend = (43,000 - 15,000) / 10,000 = 2.8 times"
+    ]
+  },
+  "acc-2012-hl-q5(a)(iv)": {
+    "source": "paper-trail-corpus/markingschemes/2012/LC032ALP000EV.pdf",
+    "sha256": "a7796475e0fcf3f5dde412581166cca04c31c629e947e3dc3436a34138af7863",
+    "pages": [
+      13
+    ],
+    "rowsSha256": "e04f80fc019bc7255ca39ff8814392db87f5f8af8bdd0801bffee7952879961d",
+    "text": [
+      "(iv) Period to recoup price\nMarket price / Dividend per share = 115 / 3.333 = 34.50 years"
+    ]
+  },
+  "acc-2012-hl-q8(a)(iii)-department-1": {
+    "source": "paper-trail-corpus/markingschemes/2012/LC032ALP000EV.pdf",
+    "sha256": "a7796475e0fcf3f5dde412581166cca04c31c629e947e3dc3436a34138af7863",
+    "pages": [
+      20
+    ],
+    "rowsSha256": "b9d089babec002ab85a0c3ba2a6fe3af17444e11ac69121166fd3864c42de841",
+    "text": [
+      "Machine hour absorption rate Dept 1 36,060 / 4,000 = €9.015 per machine hour"
+    ]
+  },
+  "acc-2012-hl-q8(a)(iii)-department-2": {
+    "source": "paper-trail-corpus/markingschemes/2012/LC032ALP000EV.pdf",
+    "sha256": "a7796475e0fcf3f5dde412581166cca04c31c629e947e3dc3436a34138af7863",
+    "pages": [
+      20
+    ],
+    "rowsSha256": "eb5c59ca8681dfc3850d592f42ba6b32f0992ed2b5d91fcbcca08b6651e7ad64",
+    "text": [
+      "Machine hour absorption rate Dept 2 25,340 / 1,000 = €25.34 per machine hour"
+    ]
+  },
+  "acc-2012-ol-q5(a)(ii)": {
+    "source": "paper-trail-corpus/markingschemes/2012/LC032GLP000EV.pdf",
+    "sha256": "dd319928b4a3c600d9c1126f22c419ba20ac202cacec55a4e54c32015f57ee4a",
+    "pages": [
+      9
+    ],
+    "rowsSha256": "aee7238848513645949a20b79a28595620ff29b73190af25483ac81d160a4401",
+    "text": [
+      "(ii) Gross Profit Margin\n740,000 - 490,000 = 250,000\nGross Profit / Sales × 100 / 1\n250,000 / □ × 100 / 1 = 33.78%"
+    ]
+  },
+  "acc-2012-ol-q5(a)(iii)": {
+    "source": "paper-trail-corpus/markingschemes/2012/LC032GLP000EV.pdf",
+    "sha256": "dd319928b4a3c600d9c1126f22c419ba20ac202cacec55a4e54c32015f57ee4a",
+    "pages": [
+      9
+    ],
+    "rowsSha256": "7e30f8eda0695baaa47719e547fe0ec3fc45893a5b0f8dbb79dc1beada587916",
+    "text": [
+      "(iii) Credit Period received from Creditors\n(Creditors x 365) / Credit Purchases = (75,000 × 365) / 456,000 = 60.03 days"
+    ]
+  },
+  "acc-2012-ol-q5(d)": {
+    "source": "paper-trail-corpus/markingschemes/2012/LC032GLP000EV.pdf",
+    "sha256": "dd319928b4a3c600d9c1126f22c419ba20ac202cacec55a4e54c32015f57ee4a",
+    "pages": [
+      9
+    ],
+    "rowsSha256": "820c4fa05c3dbc09757415073a9434b73e92dd20e30a922edc8c62e6771abd3a",
+    "text": [
+      "(d) (i) ((Net Profit + Interest) x 100) / Capital Employed\n((106,000 + 7,000) x 100) / 510,000 = 22.15%\n(ii) 2010 - 18% 2011 - 22% Return on Capital Employed has increased by approx 4%. This is an excellent return as they would only have received about 3% from a bank."
+    ]
+  },
+  "acc-2012-ol-q8(a)": {
+    "source": "paper-trail-corpus/markingschemes/2012/LC032GLP000EV.pdf",
+    "sha256": "dd319928b4a3c600d9c1126f22c419ba20ac202cacec55a4e54c32015f57ee4a",
+    "pages": [
+      13
+    ],
+    "rowsSha256": "7f6bddccd5a763d82c85184a1fd04d927cbcfeb33ae47bf5a8751ab00804c2fb",
+    "text": [
+      "(a) Selling Price = €400,000 / 50,000 = €8 per unit"
+    ]
+  },
+  "acc-2012-ol-q8(b)": {
+    "source": "paper-trail-corpus/markingschemes/2012/LC032GLP000EV.pdf",
+    "sha256": "dd319928b4a3c600d9c1126f22c419ba20ac202cacec55a4e54c32015f57ee4a",
+    "pages": [
+      13
+    ],
+    "rowsSha256": "e5dd6e9304966be89565b535c2cd095f8c9dace16e89744df47176e087debdb4",
+    "text": [
+      "(b) Variable Cost per unit = €170,000 / 50,000 = €3.40 per unit"
+    ]
+  },
+  "acc-2012-ol-q8(d)": {
+    "source": "paper-trail-corpus/markingschemes/2012/LC032GLP000EV.pdf",
+    "sha256": "dd319928b4a3c600d9c1126f22c419ba20ac202cacec55a4e54c32015f57ee4a",
+    "pages": [
+      13
+    ],
+    "rowsSha256": "8dde475d53598e49a2e200c103c8371924292d7165ebe71e2e750316441ff626",
+    "text": [
+      "(d) Break- even -point Fixed costs / C.P.U. = 36,000 / €4.60 = 7,827 units"
+    ]
+  },
+  "acc-2013-hl-q5(a)(i)": {
+    "source": "paper-trail-corpus/markingschemes/2013/LC032ALP000EV.pdf",
+    "sha256": "a3fc188d93315325481bf4da936a6bfa9f467a831d75163c74651c161de0e2bd",
+    "pages": [
+      11
+    ],
+    "rowsSha256": "6f2b6ae09882bc866808f185bd1e63712c53b8b59e02bee7351a35c85e45b939",
+    "text": [
+      "(i) Opening stock\nCost of sales / Average stock = 10 = 852,000 / (10 x Av stock)\nAverage stock = 85,200\nOpening stock = (85,200 x 2) less 31,500 = €138,900"
+    ]
+  },
+  "acc-2013-hl-q5(a)(ii)": {
+    "source": "paper-trail-corpus/markingschemes/2013/LC032ALP000EV.pdf",
+    "sha256": "a3fc188d93315325481bf4da936a6bfa9f467a831d75163c74651c161de0e2bd",
+    "pages": [
+      11
+    ],
+    "rowsSha256": "48ace755830a0667f4c19b3dae41452182c07a34fd22c8a88e46a4e7013de594",
+    "text": [
+      "(ii) Earnings per share\nNet profit after preference dividend / Number of ordinary shares = 26,000 / 550,000\n4.73c"
+    ]
+  },
+  "acc-2013-hl-q5(a)(iii)": {
+    "source": "paper-trail-corpus/markingschemes/2013/LC032ALP000EV.pdf",
+    "sha256": "a3fc188d93315325481bf4da936a6bfa9f467a831d75163c74651c161de0e2bd",
+    "pages": [
+      11
+    ],
+    "rowsSha256": "9373a74c1cc9a5fda5549b05fd4005c7c0388c781e329b775af6c74521e3ac29",
+    "text": [
+      "(iii) Dividend Yield\n(Dividend Per Share x 100) / Market price = (3.64c x 100) / 85c\n4.28%"
+    ]
+  },
+  "acc-2013-hl-q5(a)(iv)": {
+    "source": "paper-trail-corpus/markingschemes/2013/LC032ALP000EV.pdf",
+    "sha256": "a3fc188d93315325481bf4da936a6bfa9f467a831d75163c74651c161de0e2bd",
+    "pages": [
+      11
+    ],
+    "rowsSha256": "2e8e85634ae98fa03f4f62e1a7b72a839dcd8332211de883ac7e2e28fd64dc17",
+    "text": [
+      "(iv) Period to recoup share\nMarket price / Earnings per share = 85c / 4.73c\n18 years\n17.97 years"
+    ]
+  },
+  "acc-2013-hl-q5(a)(v)": {
+    "source": "paper-trail-corpus/markingschemes/2013/LC032ALP000EV.pdf",
+    "sha256": "a3fc188d93315325481bf4da936a6bfa9f467a831d75163c74651c161de0e2bd",
+    "pages": [
+      11
+    ],
+    "rowsSha256": "8c588bc5c3d1547a0ebec2fd93039f918377327bfc358fec249d5099d7625655",
+    "text": [
+      "(v) Interest Cover\nNet profit before interest / Debenture Interest = (31,000 + 16,000) / 16,000\n= 47,000 / 16,000\n2.94 times"
+    ]
+  },
+  "acc-2013-hl-q8(c)(i)-department-a": {
+    "source": "paper-trail-corpus/markingschemes/2013/LC032ALP000EV.pdf",
+    "sha256": "a3fc188d93315325481bf4da936a6bfa9f467a831d75163c74651c161de0e2bd",
+    "pages": [
+      20
+    ],
+    "rowsSha256": "e15c85c3fe75e1d845cf9604cfddaf8e08f6436508fd4aa1ac516e1ec522cfd7",
+    "text": [
+      "Dept A €160,000 / 32,000 = € 5 per M.H"
+    ]
+  },
+  "acc-2013-hl-q8(c)(i)-department-b": {
+    "source": "paper-trail-corpus/markingschemes/2013/LC032ALP000EV.pdf",
+    "sha256": "a3fc188d93315325481bf4da936a6bfa9f467a831d75163c74651c161de0e2bd",
+    "pages": [
+      20
+    ],
+    "rowsSha256": "51e23809f95917c1cdbc6a0f0bc6b87d7b4afbdfb907015c2d6cf890a2550581",
+    "text": [
+      "Dept B €33,600 / 48,000 = €0.70 per L.H"
+    ]
+  },
+  "acc-2013-hl-q8(c)(i)-department-c": {
+    "source": "paper-trail-corpus/markingschemes/2013/LC032ALP000EV.pdf",
+    "sha256": "a3fc188d93315325481bf4da936a6bfa9f467a831d75163c74651c161de0e2bd",
+    "pages": [
+      20
+    ],
+    "rowsSha256": "908b40793c1ee65857698f5406c86a0e04e4f557decaa72b85c6c6d67054c059",
+    "text": [
+      "Dept C 46,200 / 22,000 = €2.10 per LH"
+    ]
+  },
+  "acc-2013-ol-q3(b)": {
+    "source": "paper-trail-corpus/markingschemes/2013/LC032GLP000EV.pdf",
+    "sha256": "2c41818f4ff2b45bc3410e4c4414a4d6aa3b9bd3d614d3cc206dfb84a26c57fe",
+    "pages": [
+      8
+    ],
+    "rowsSha256": "3fbc55b11fa907cd0f8976823621c93091a0e775ef10ffe0d29262e2b5928d95",
+    "text": [
+      "Adjusted Cash Book Balance 17,676",
+      "Add: Cheques drawn not yet cashed\n432107 Insurance 4,900",
+      "Add: Cheques drawn not yet cashed\n432109 T. Fallon 2,300",
+      "Less: Lodgement not yet credited\nUnrecorded Lodgement 13,500",
+      "Less: Bank Error 190",
+      "Balance as per Bank Statement 11,186"
+    ],
+    "alternative": [
+      {
+        "id": "a1",
+        "text": "Balance as per Bank Statement 11,186",
+        "marks": 3,
+        "page": 8
+      },
+      {
+        "id": "a2",
+        "text": "Add: Lodgement not yet credited\nUnrecorded Lodgement 13,500",
+        "marks": 4,
+        "page": 8
+      },
+      {
+        "id": "a3",
+        "text": "Less: Cheques drawn not yet cashed\n432107 Insurance 4,900",
+        "marks": 4,
+        "page": 8
+      },
+      {
+        "id": "a4",
+        "text": "Less: Cheques drawn not yet cashed\n432109 T. Fallon 2,300",
+        "marks": 4,
+        "page": 8
+      },
+      {
+        "id": "a5",
+        "text": "Add: Bank Error 190",
+        "marks": 8,
+        "page": 8
+      },
+      {
+        "id": "a6",
+        "text": "Balance as per Adjusted Bank Account 17,676",
+        "marks": 2,
+        "page": 8
+      }
+    ]
+  },
+  "acc-2013-ol-q5(a)(ii)": {
+    "source": "paper-trail-corpus/markingschemes/2013/LC032GLP000EV.pdf",
+    "sha256": "2c41818f4ff2b45bc3410e4c4414a4d6aa3b9bd3d614d3cc206dfb84a26c57fe",
+    "pages": [
+      10
+    ],
+    "rowsSha256": "8d88a3399efc6132738ccd5a4dab5712fd36755f28b80588cbfdc1601e9888d0",
+    "text": [
+      "(ii) Period of Credit given to Debtors\nDebtors / Credit Sales x 365 / 1 = 24,000 / 420,000 x 365 / 1 = 21 days"
+    ]
+  },
+  "acc-2013-ol-q5(a)(iii)": {
+    "source": "paper-trail-corpus/markingschemes/2013/LC032GLP000EV.pdf",
+    "sha256": "2c41818f4ff2b45bc3410e4c4414a4d6aa3b9bd3d614d3cc206dfb84a26c57fe",
+    "pages": [
+      10
+    ],
+    "rowsSha256": "989213e95b1254bf84bea47a70dfb94e2b0e160dc1b16f62da518a1914ebdfe7",
+    "text": [
+      "(iii) Return on Capital Employed\n(Net Profit x Interest) / Capital Employed = (76,000 + 5,400) / 756,000 x 100 / 1 = 10.77%"
+    ]
+  },
+  "acc-2013-ol-q5(a)(iv)": {
+    "source": "paper-trail-corpus/markingschemes/2013/LC032GLP000EV.pdf",
+    "sha256": "2c41818f4ff2b45bc3410e4c4414a4d6aa3b9bd3d614d3cc206dfb84a26c57fe",
+    "pages": [
+      10
+    ],
+    "rowsSha256": "28004da6f4eef0799ac5978773bfba65c8de976e1895b79b87f3d7721629c8c2",
+    "text": [
+      "(iv) % Mark up on cost\nGross Profit / Cost of Sales x 100 / 1 = 178,000 / 242,000 x 100 / 1 = 73.55%"
+    ]
+  },
+  "acc-2013-ol-q8(c)": {
+    "source": "paper-trail-corpus/markingschemes/2013/LC032GLP000EV.pdf",
+    "sha256": "2c41818f4ff2b45bc3410e4c4414a4d6aa3b9bd3d614d3cc206dfb84a26c57fe",
+    "pages": [
+      14
+    ],
+    "rowsSha256": "315bde7760f7ac2f1f6012a99430c2f8d5c49a62de0e38ae5d67c9d57fa6448b",
+    "text": [
+      "(c) Overhead absorption Dept A - Machine hours\nBudgeted Overheads / Budgeted Machine hours = 98,000 / 2,500 = €39.20 per machine hour"
+    ]
+  },
+  "acc-2013-ol-q8(d)": {
+    "source": "paper-trail-corpus/markingschemes/2013/LC032GLP000EV.pdf",
+    "sha256": "2c41818f4ff2b45bc3410e4c4414a4d6aa3b9bd3d614d3cc206dfb84a26c57fe",
+    "pages": [
+      14
+    ],
+    "rowsSha256": "3c03f6a8b01f63b5fdd90990047cafa11ea770cc0db8c5b9c5fd32c0c5a2a37a",
+    "text": [
+      "(d) Overhead absorption rate for Dept B - Labour hours\nBudgeted Overheads / Budgeted Labour hrs = €66,000 / 1,200 = €55.00 per Labour hour"
+    ]
+  },
+  "acc-2014-hl-q5(a)(i)": {
+    "source": "paper-trail-corpus/markingschemes/2014/LC032ALP000EV.pdf",
+    "sha256": "c73094b35449abb3a8be7c5429d0b415624c7da853ac00b3aa84728597136f5c",
+    "pages": [
+      12
+    ],
+    "rowsSha256": "8ec71f3fa0772c7c603d799551903e211e73e9a1580bbb7deedd24f1f95e66ce",
+    "text": [
+      "(i) Cash Sales\n(Debtors x 12) / Credit sales = 2\nCredit sales = (43,000 x 12) / 2\nCredit Sales = €258,000\nCash sales = €950,000 – €258,000 = €692,000"
+    ]
+  },
+  "acc-2014-hl-q5(a)(ii)": {
+    "source": "paper-trail-corpus/markingschemes/2014/LC032ALP000EV.pdf",
+    "sha256": "c73094b35449abb3a8be7c5429d0b415624c7da853ac00b3aa84728597136f5c",
+    "pages": [
+      12
+    ],
+    "rowsSha256": "fe9105289322d8d8d3708ce3aaa3f8d638954e8dc6734fa02c91e3e4565b1891",
+    "text": [
+      "(ii) Return on Capital Employed\n(Profit before interest x 100) / Capital employed = (€65,000 x 100) / €792,000 = 8.21%"
+    ]
+  },
+  "acc-2014-hl-q5(a)(iii)": {
+    "source": "paper-trail-corpus/markingschemes/2014/LC032ALP000EV.pdf",
+    "sha256": "c73094b35449abb3a8be7c5429d0b415624c7da853ac00b3aa84728597136f5c",
+    "pages": [
+      12
+    ],
+    "rowsSha256": "ad0f55a7d33b8f848fb50a09b7152233b55543d29f469d240bf71239c88d363f",
+    "text": [
+      "(iii) Earnings per share\nNet profit after pref. dividend / Number of ordinary shares = (€47,000 – €5,000) / €350,000 = 12 cent"
+    ]
+  },
+  "acc-2014-hl-q5(a)(iv)": {
+    "source": "paper-trail-corpus/markingschemes/2014/LC032ALP000EV.pdf",
+    "sha256": "c73094b35449abb3a8be7c5429d0b415624c7da853ac00b3aa84728597136f5c",
+    "pages": [
+      12
+    ],
+    "rowsSha256": "a3c47c8d8326bdeb5ba82d550a78a7999c51f2d7e9257f651cc48e7cd347abd2",
+    "text": [
+      "(iv) Dividend Yield\n(Dividend per share x 100) / Market Price = (10c x 100) / 130c = 7.69 %"
+    ]
+  },
+  "acc-2014-hl-q5(a)(v)": {
+    "source": "paper-trail-corpus/markingschemes/2014/LC032ALP000EV.pdf",
+    "sha256": "c73094b35449abb3a8be7c5429d0b415624c7da853ac00b3aa84728597136f5c",
+    "pages": [
+      12
+    ],
+    "rowsSha256": "f6f01ecf875a48bf7993715f4b1b3c03532a8f81218b1cd69ae9107fa497f075",
+    "text": [
+      "(v) Period to recoup price\nMarket price / Dividend per share = 130 / 10c = 13 years"
+    ]
+  },
+  "acc-2014-ol-q5(a)(iii)": {
+    "source": "paper-trail-corpus/markingschemes/2014/LC032GLP000EV.pdf",
+    "sha256": "c26c0caed026685da4f57ea1d32209126a12e786cfab625ae8b475a43ea978db",
+    "pages": [
+      8
+    ],
+    "rowsSha256": "eadfa5d4982cb52c0c042237b1b1d776064ee413fe4883e0a7a77e68cf0877d7",
+    "text": [
+      "(iii) Rate of Stock Turnover\n(Opening Stock + Closing Stock) / 2\n(98,000 + 22,000) / 2 = 60,000\nCost of Sales / Average Stock\n336,000 / 60,000 = 5.6 times"
+    ]
+  },
+  "acc-2014-ol-q5(a)(iv)": {
+    "source": "paper-trail-corpus/markingschemes/2014/LC032GLP000EV.pdf",
+    "sha256": "c26c0caed026685da4f57ea1d32209126a12e786cfab625ae8b475a43ea978db",
+    "pages": [
+      8
+    ],
+    "rowsSha256": "f7c88df12e13996accc72f61bb265aa1a1fb7b4c412398d5c33ecee413f557ae",
+    "text": [
+      "(iv) Period of Credit received from Creditors\nCreditors / Credit Purchases × 365 / 1\n36,000 / 260,000 × 365 / 1 = 50.54 days"
+    ]
+  },
+  "acc-2014-ol-q5(d)": {
+    "source": "paper-trail-corpus/markingschemes/2014/LC032GLP000EV.pdf",
+    "sha256": "c26c0caed026685da4f57ea1d32209126a12e786cfab625ae8b475a43ea978db",
+    "pages": [
+      8
+    ],
+    "rowsSha256": "70174039289c79557802af5e111f5a636c65da4aa753eebe18d6f8a377b9b952",
+    "text": [
+      "(d) (Net Profit + Interest) / Capital Employed × 100 / 1 = (80,000 + 4,000) / 580,000 × 100 / 1 = 14.48%\nReturn on Capital Employed has gone from 12% to 14.48% an increase of 2.28%. This is a good return, the business is profitable, you would only get a return of about 3% from a Bank."
+    ]
+  },
+  "acc-2014-ol-q8(a)": {
+    "source": "paper-trail-corpus/markingschemes/2014/LC032GLP000EV.pdf",
+    "sha256": "c26c0caed026685da4f57ea1d32209126a12e786cfab625ae8b475a43ea978db",
+    "pages": [
+      13
+    ],
+    "rowsSha256": "da58b33180e6f1c93f44fb9e225049dcd7188d4f623b275c7903d44f79bb717c",
+    "text": [
+      "(a) Selling Price per Unit = 960,000 / 80,000 units = €12 per unit"
+    ]
+  },
+  "acc-2014-ol-q8(b)": {
+    "source": "paper-trail-corpus/markingschemes/2014/LC032GLP000EV.pdf",
+    "sha256": "c26c0caed026685da4f57ea1d32209126a12e786cfab625ae8b475a43ea978db",
+    "pages": [
+      13
+    ],
+    "rowsSha256": "c852993c05ac0375cfb53e0eb882a24c29c0892246dc2c897c7dcd6cb6071c2b",
+    "text": [
+      "(b) Variable cost per unit = 400,000 / 80,000 = €5 per unit"
+    ]
+  },
+  "acc-2014-ol-q8(d)": {
+    "source": "paper-trail-corpus/markingschemes/2014/LC032GLP000EV.pdf",
+    "sha256": "c26c0caed026685da4f57ea1d32209126a12e786cfab625ae8b475a43ea978db",
+    "pages": [
+      13
+    ],
+    "rowsSha256": "de28ab04c6a30186d14175695ac281cf29ba423670cd96aeaeb1a07b4fdc7a33",
+    "text": [
+      "(d) Break-even point = Fixed Costs / C.P.U. = 73,000 / 7 = 10,429 units"
+    ]
+  },
+  "acc-2014-ol-q8(f)": {
+    "source": "paper-trail-corpus/markingschemes/2014/LC032GLP000EV.pdf",
+    "sha256": "c26c0caed026685da4f57ea1d32209126a12e786cfab625ae8b475a43ea978db",
+    "pages": [
+      13
+    ],
+    "rowsSha256": "8686c2950f6ae7b6d0cc6e47d10facca0c7683936561b9577e5100dd874e24fb",
+    "text": [
+      "(f) To achieve a profit of €300,000\n(FC + TP) / C.P.U = (73,000 + 300,000) / 7 = 373,000 / 7 = 53,286 units\nSales Value = 53,286 x €12 = €639,432"
+    ]
+  },
+  "acc-2015-hl-q5(a)(i)": {
+    "source": "paper-trail-corpus/markingschemes/2015/LC032ALP000EV.pdf",
+    "sha256": "dcbcd9be3fb823933ee4e3115015e03bf713072cc2bad312dbc42c8a0e7b029e",
+    "pages": [
+      12
+    ],
+    "rowsSha256": "4af7c0d85904f7c9fbc520cf0ed8d65de67224bae7d7e2ed3f2afd76dc9590bd",
+    "text": [
+      "(i) Opening stock\nCost of sales / Average stock = 12\nAverage stock × 12 = 720,000\nAverage stock = 720,000 / 12\nAverage stock = 60,000\nOpening stock = (60,000 × 2) less 51,500 = €68,500"
+    ]
+  },
+  "acc-2015-hl-q5(a)(ii)": {
+    "source": "paper-trail-corpus/markingschemes/2015/LC032ALP000EV.pdf",
+    "sha256": "dcbcd9be3fb823933ee4e3115015e03bf713072cc2bad312dbc42c8a0e7b029e",
+    "pages": [
+      12
+    ],
+    "rowsSha256": "9157372fbde0e4c80b20afffd0074e5f887c1692b4c17505e8361ac1736d50f3",
+    "text": [
+      "(ii) Earnings per share\nNet profit after preference dividend / Number of ordinary shares = 49,000 / 650,000\n7.54c"
+    ]
+  },
+  "acc-2015-hl-q5(a)(iii)": {
+    "source": "paper-trail-corpus/markingschemes/2015/LC032ALP000EV.pdf",
+    "sha256": "dcbcd9be3fb823933ee4e3115015e03bf713072cc2bad312dbc42c8a0e7b029e",
+    "pages": [
+      12
+    ],
+    "rowsSha256": "4f6baa5d7fc729aa20c8f9f6d5baf2e092e944d4b719400db0dddb1f3ae2be29",
+    "text": [
+      "(iii) Dividend Yield\n(Dividend per share × 100) / Market price = (6c × 100) / 95c\n6.32%"
+    ]
+  },
+  "acc-2015-hl-q5(a)(iv)": {
+    "source": "paper-trail-corpus/markingschemes/2015/LC032ALP000EV.pdf",
+    "sha256": "dcbcd9be3fb823933ee4e3115015e03bf713072cc2bad312dbc42c8a0e7b029e",
+    "pages": [
+      12
+    ],
+    "rowsSha256": "45f9fb8cc8a5dd2489d734ee8232295b43d76ca5279e1255cbc8828549b27806",
+    "text": [
+      "(iv) Price earnings ratio\nMarket price / Earnings per share = 95c / 7.54c\n12.60 years"
+    ]
+  },
+  "acc-2015-hl-q5(a)(v)": {
+    "source": "paper-trail-corpus/markingschemes/2015/LC032ALP000EV.pdf",
+    "sha256": "dcbcd9be3fb823933ee4e3115015e03bf713072cc2bad312dbc42c8a0e7b029e",
+    "pages": [
+      12
+    ],
+    "rowsSha256": "b06d117baa255b1c021a67cabfa8ebf268c8bbc1abb34e6114b59baf8003c92d",
+    "text": [
+      "(v) Interest Cover\nNet profit before interest / Debenture Interest = (54,000 + 14,000) / 14,000\n= 68,000 / 14,000\n4.86 times"
+    ]
+  },
+  "acc-2015-ol-q3(b)": {
+    "source": "paper-trail-corpus/markingschemes/2015/LC032GLP000EV.pdf",
+    "sha256": "63beddacd17fd2871db95119e1337d2b23ee2e5f65c0f49dffaca252e298e815",
+    "pages": [
+      7
+    ],
+    "rowsSha256": "92be5d9fe1fd7b7fb246a422b6dc368be72401ae7739d9743c4f2b50e672a64e",
+    "text": [
+      "Adjusted Cash Book Balance 33,505",
+      "Add: Cheques drawn not yet cashed\n0017 T. Mulvey 1,800",
+      "Add: Cheques drawn not yet cashed\n0020 Wages 1,400",
+      "Less: Lodgement not yet credited\nSales 9,450",
+      "Less: Bank Error 160",
+      "27,095"
+    ],
+    "alternative": [
+      {
+        "id": "a1",
+        "text": "Balance as per Bank Statement 27,095",
+        "marks": 3,
+        "page": 7
+      },
+      {
+        "id": "a2",
+        "text": "Add: Lodgement not yet credited\nSales 9,450",
+        "marks": 4,
+        "page": 7
+      },
+      {
+        "id": "a3",
+        "text": "Less: Cheques drawn not yet cashed\n0017 T. Mulvey 1,800",
+        "marks": 4,
+        "page": 7
+      },
+      {
+        "id": "a4",
+        "text": "Less: Cheques drawn not yet cashed\n0020 Wages 1,400",
+        "marks": 4,
+        "page": 7
+      },
+      {
+        "id": "a5",
+        "text": "Add: Bank Error 160",
+        "marks": 8,
+        "page": 7
+      },
+      {
+        "id": "a6",
+        "text": "33,505",
+        "marks": 2,
+        "page": 7
+      }
+    ]
+  },
+  "acc-2015-ol-q5(a)": {
+    "source": "paper-trail-corpus/markingschemes/2015/LC032GLP000EV.pdf",
+    "sha256": "63beddacd17fd2871db95119e1337d2b23ee2e5f65c0f49dffaca252e298e815",
+    "pages": [
+      9
+    ],
+    "rowsSha256": "140ba032f7c4328425c0a3c00c0627a99da3ecdc32d0f23fe12a2624e344eddd",
+    "text": [
+      "(a) (i) Sales – Cost of Sales = Gross Profit\n640,000 – 380,000 = 260,000\nGross Profit / Sales × 100 / 1\n260,000 / 640,000 × 100 / 1 = 40.63%\n(ii) Rate of Stock Turnover\n(Opening Stock + Closing Stock) / 2\n(28,000 + 16,000) / 2\nCost of Sales / Average Stock\n380,000 / 22,000 = 17.27 times\n(iii) Return on Capital Employed\n(Net Profit + Interest) / Capital Employed × 100 / 1\n(148,000 + 7,200) / 948,000 × 100 / 1 = 16.37%\n(iv) How many more shares can Springfield Ltd issue/sell?\nAuthorised - Issued 800,000 – 720,000 = 80,000 shares"
+    ]
+  },
+  "acc-2015-ol-q8(a)-production-fixed": {
+    "source": "paper-trail-corpus/markingschemes/2015/LC032GLP000EV.pdf",
+    "sha256": "63beddacd17fd2871db95119e1337d2b23ee2e5f65c0f49dffaca252e298e815",
+    "pages": [
+      13
+    ],
+    "rowsSha256": "562e39f986df2589e5ee63abef23ffcc1c62f8bf080bf272e06e84db1b1a4b7d",
+    "text": [
+      "(a) Production Dept: Fixed 30,000 / 5,000 = €6 per hour"
+    ]
+  },
+  "acc-2015-ol-q8(a)-production-variable": {
+    "source": "paper-trail-corpus/markingschemes/2015/LC032GLP000EV.pdf",
+    "sha256": "63beddacd17fd2871db95119e1337d2b23ee2e5f65c0f49dffaca252e298e815",
+    "pages": [
+      13
+    ],
+    "rowsSha256": "520165ed86dd065643c392dae259530b7167227b8350513a08f1a97779cfff13",
+    "text": [
+      "(a) Production Dept: Variable 18,000 / 5,000 = €3.60 per hour"
+    ]
+  },
+  "acc-2016-hl-q5(a)(i)": {
+    "source": "paper-trail-corpus/markingschemes/2016/LC032ALP000EV.pdf",
+    "sha256": "d41d629cfdb0997478995591872687f888c184d67736cae5c9fa14e13691a681",
+    "pages": [
+      11
+    ],
+    "rowsSha256": "be887e9cbe1098c9c7cd631a59df6d10e1f2b5000c86870efa24cd793375926a",
+    "text": [
+      "(i) Cash Purchases = total purchases less credit purchases\nTotal purchases = cost of sales + closing stock - opening stock\nTotal purchases = 752,000 + 65,000 - 55,000\nTotal purchases = 762,000\nCredit purchases = (90,000 × 12) / 2 = 540,000\nCash purchases = 762,000 - 540,000 = 222,000"
+    ]
+  },
+  "acc-2016-hl-q5(a)(ii)": {
+    "source": "paper-trail-corpus/markingschemes/2016/LC032ALP000EV.pdf",
+    "sha256": "d41d629cfdb0997478995591872687f888c184d67736cae5c9fa14e13691a681",
+    "pages": [
+      11
+    ],
+    "rowsSha256": "be190aa4e946fbd8fa9b5a8bb70d5d6880bd07fbfbb7fa577e0ab8ee474f33c5",
+    "text": [
+      "(ii) Dividend Yield\n(Dividend per share × 100) / Market price = (7 × 100) / 125 = 5.6%"
+    ]
+  },
+  "acc-2016-hl-q5(a)(iii)": {
+    "source": "paper-trail-corpus/markingschemes/2016/LC032ALP000EV.pdf",
+    "sha256": "d41d629cfdb0997478995591872687f888c184d67736cae5c9fa14e13691a681",
+    "pages": [
+      11
+    ],
+    "rowsSha256": "0866ea7eea929261e330c76f505dc7e08148932d01a8e7e64be69fca74ba4812",
+    "text": [
+      "(iii) Price earnings ratio\nMarket price / EPS = 125 / 23.6 = 5.3 to 1\n5.3 years"
+    ]
+  },
+  "acc-2016-hl-q5(a)(iv)": {
+    "source": "paper-trail-corpus/markingschemes/2016/LC032ALP000EV.pdf",
+    "sha256": "d41d629cfdb0997478995591872687f888c184d67736cae5c9fa14e13691a681",
+    "pages": [
+      11
+    ],
+    "rowsSha256": "e674390a8d9732738261cde3a4b580689f17d38916d29ce652b301fef5d3b8d0",
+    "text": [
+      "(iv) Return on Capital Employed\n(Operating profit × 100) / Capital employed = (145,000 × 100) / 1,128,000 = 12.85%"
+    ]
+  },
+  "acc-2016-hl-q5(a)(v)": {
+    "source": "paper-trail-corpus/markingschemes/2016/LC032ALP000EV.pdf",
+    "sha256": "d41d629cfdb0997478995591872687f888c184d67736cae5c9fa14e13691a681",
+    "pages": [
+      11
+    ],
+    "rowsSha256": "ae831e1727508bc94905dcaac7868147fe864c430019915750cc4eb373470bfd",
+    "text": [
+      "(v) Dividend Cover\n(Net profit - preference dividend) / Ordinary dividend = (133,000 - 15,000) / 35,000 = 3.37 times"
+    ]
+  },
+  "acc-2016-hl-q8(c)-production-1": {
+    "source": "paper-trail-corpus/markingschemes/2016/LC032ALP000EV.pdf",
+    "sha256": "d41d629cfdb0997478995591872687f888c184d67736cae5c9fa14e13691a681",
+    "pages": [
+      18
+    ],
+    "rowsSha256": "1a18a3d846d72bd60f89c65687b62af4bcac2fcec8e46ac7b03d7d2446037c96",
+    "text": [
+      "Overhead Rate Production 1 - (Machine Hours) 572,760 / 30,000 hours = €19.09 per machine hour"
+    ]
+  },
+  "acc-2016-hl-q8(c)-production-2": {
+    "source": "paper-trail-corpus/markingschemes/2016/LC032ALP000EV.pdf",
+    "sha256": "d41d629cfdb0997478995591872687f888c184d67736cae5c9fa14e13691a681",
+    "pages": [
+      18
+    ],
+    "rowsSha256": "9cb3354ee555dbe0d3410a58bba96668a4d562063d599587a05c132b061978a6",
+    "text": [
+      "Overhead Rate Production 2 - (Labour Hours) 280,840 / 45,000 hours = €6.24 per labour hour"
+    ]
+  },
+  "acc-2016-ol-q5(a)(ii)": {
+    "source": "paper-trail-corpus/markingschemes/2016/LC032GLP000EV.pdf",
+    "sha256": "4c58907dbef0d6e1bddd85cbb1c826dd71fa1b334e6a34fe1a8670983468e736",
+    "pages": [
+      9
+    ],
+    "rowsSha256": "688dbb7f7d09595f087e73625d9e333410e188189f7e654d03377ba03be4bcae",
+    "text": [
+      "(ii) Percentage Mark up on cost\nGross profit / Cost of sales × 100 / 1\n300,000 / 380,000 × 100 / 1 = 78.95%"
+    ]
+  },
+  "acc-2016-ol-q5(a)(iii)": {
+    "source": "paper-trail-corpus/markingschemes/2016/LC032GLP000EV.pdf",
+    "sha256": "4c58907dbef0d6e1bddd85cbb1c826dd71fa1b334e6a34fe1a8670983468e736",
+    "pages": [
+      9
+    ],
+    "rowsSha256": "30437cc82d4c2ab7b08eeccef305acb7fc3c9cb4a4caa3a0ed574d9312b6d8f4",
+    "text": [
+      "(iii) Net Profit Margin\nNet profit / Sales × 100 / 1\n80,000 / 680,000 × 100 / 1 = 11.76%"
+    ]
+  },
+  "acc-2016-ol-q5(a)(iv)": {
+    "source": "paper-trail-corpus/markingschemes/2016/LC032GLP000EV.pdf",
+    "sha256": "4c58907dbef0d6e1bddd85cbb1c826dd71fa1b334e6a34fe1a8670983468e736",
+    "pages": [
+      9
+    ],
+    "rowsSha256": "158c05c5da162ac01eedc6450f9f9669f8b6bc8c5eb51018d116aa49d35dc906",
+    "text": [
+      "(iv) Period of credit given to debtors\nDebtors / Credit sales × 365 / 1\n20,000 / 680,000 × 365 / 1 = 10.73 days"
+    ]
+  },
+  "acc-2016-ol-q5(d)": {
+    "source": "paper-trail-corpus/markingschemes/2016/LC032GLP000EV.pdf",
+    "sha256": "4c58907dbef0d6e1bddd85cbb1c826dd71fa1b334e6a34fe1a8670983468e736",
+    "pages": [
+      9
+    ],
+    "rowsSha256": "77d718d8999bef834e3b001bd399163e2a0c3437e53c5f6a165769d3c6f5b7bd",
+    "text": [
+      "(d) Return on Capital Employed:\n(Net profit + interest) / Capital employed × 100 / 1 = (80,000 + 9,000) / 572,000 × 100 / 1 = 15.56%\nReturn on capital employed has decreased from 18% in 2014 to 15.56% in 2015. This is a decrease of 2.44%. This is a good return, the business is profitable, and you would only get a return of about 2/3% from a bank or risk free investment."
+    ]
+  },
+  "acc-2016-ol-q8(a)": {
+    "source": "paper-trail-corpus/markingschemes/2016/LC032GLP000EV.pdf",
+    "sha256": "4c58907dbef0d6e1bddd85cbb1c826dd71fa1b334e6a34fe1a8670983468e736",
+    "pages": [
+      13
+    ],
+    "rowsSha256": "d1d73e7b56eda497d89a5e4f188a6820cf3080a1088d9e106515f55cb03f25e4",
+    "text": [
+      "(a) Selling Price per unit = 770,000 / 55,000 units = €14 per unit"
+    ]
+  },
+  "acc-2016-ol-q8(b)": {
+    "source": "paper-trail-corpus/markingschemes/2016/LC032GLP000EV.pdf",
+    "sha256": "4c58907dbef0d6e1bddd85cbb1c826dd71fa1b334e6a34fe1a8670983468e736",
+    "pages": [
+      13
+    ],
+    "rowsSha256": "e01a32bce34c3069aade5f883a59baddcef8b8bf20d2a00a5d9c4fb911e9d333",
+    "text": [
+      "(b) Variable cost per unit = 467,500 / 55,000 units = €8.50 per unit"
+    ]
+  },
+  "acc-2016-ol-q8(d)": {
+    "source": "paper-trail-corpus/markingschemes/2016/LC032GLP000EV.pdf",
+    "sha256": "4c58907dbef0d6e1bddd85cbb1c826dd71fa1b334e6a34fe1a8670983468e736",
+    "pages": [
+      13
+    ],
+    "rowsSha256": "e9095f0e80e54f75a941a8c5e23a541534f1f31f1529729b97c73dd39bdaaa5f",
+    "text": [
+      "(d) Break-even point = fixed costs / C.P.U. = 137,500 / 5.50 = 25,000 units\nSales value = 25,000 × €14 = €350,000"
+    ]
+  },
+  "acc-2016-ol-q8(f)": {
+    "source": "paper-trail-corpus/markingschemes/2016/LC032GLP000EV.pdf",
+    "sha256": "4c58907dbef0d6e1bddd85cbb1c826dd71fa1b334e6a34fe1a8670983468e736",
+    "pages": [
+      13
+    ],
+    "rowsSha256": "4f4bf44af306c21b636539df60dfef6aa4dcb1fd191302abc24e79c2ab814203",
+    "text": [
+      "(f) To achieve a profit of €400,000\n(FC + TP) / 5.50 = (137,500 + 400,000) / 5.50 = 537,500 / 5.50 = 97,728 units\nSales value = 97,728 units × €14 = €1,368,192\nAlternative\nLet N = number of units\nSP – VC – FC = profit\n14N – 8.5N – 137,500 = 400,000\n5.5N = 537,500\nN = 537,500 / 5.50 = 97,728 units\nSales value = 97,728 units × €14 = €1,368,192"
+    ]
+  },
+  "acc-2017-hl-q5(a)(i)": {
+    "source": "paper-trail-corpus/markingschemes/2017/LC032ALP000EV.pdf",
+    "sha256": "046911e90e29595c53673aa4cc9fa8400063558a5fa07114aabec2a2540f1783",
+    "pages": [
+      11
+    ],
+    "rowsSha256": "92249023e37e9c2d23911a4adfff1db046dea89a722d91d739165ef5eea98778",
+    "text": [
+      "(i) Closing Stock\nCost of sales / Average stock = 10\nAverage stock × 10 = 565,000\nAverage stock = 565,000 / 10\nAverage stock = 56,500\nClosing stock = (56,500 × 2) less 73,000 = €40,000"
+    ]
+  },
+  "acc-2017-hl-q5(a)(ii)": {
+    "source": "paper-trail-corpus/markingschemes/2017/LC032ALP000EV.pdf",
+    "sha256": "046911e90e29595c53673aa4cc9fa8400063558a5fa07114aabec2a2540f1783",
+    "pages": [
+      11
+    ],
+    "rowsSha256": "1b2a42eefa06504374c86979fa3b22a79cf1939f4f6a95b14ae82c000bee04f2",
+    "text": [
+      "(ii) Dividend Yield\n(Dividend per share × 100) / Market price = (9.44c × 100) / 135c = 6.99%"
+    ]
+  },
+  "acc-2017-hl-q5(a)(iii)": {
+    "source": "paper-trail-corpus/markingschemes/2017/LC032ALP000EV.pdf",
+    "sha256": "046911e90e29595c53673aa4cc9fa8400063558a5fa07114aabec2a2540f1783",
+    "pages": [
+      11
+    ],
+    "rowsSha256": "f0a406396ea3e6e193e99b16c54da87e5d814298424b1b7c2b203cdb5d41c7a4",
+    "text": [
+      "(iii) Earnings per Ordinary Share\nNet profit after preference dividend / Number of ordinary shares = (114,000 – 7,500) / 450,000 = 23.67c"
+    ]
+  },
+  "acc-2017-hl-q5(a)(iv)": {
+    "source": "paper-trail-corpus/markingschemes/2017/LC032ALP000EV.pdf",
+    "sha256": "046911e90e29595c53673aa4cc9fa8400063558a5fa07114aabec2a2540f1783",
+    "pages": [
+      11
+    ],
+    "rowsSha256": "f8d69d6b113957dd9345e1460a306623372d11dc537ae5a989b6a124bafe06e0",
+    "text": [
+      "(iv) Return on Equity Funds\nNet profit after tax and dividends / Equity funds = ((114,000 – 7,500) × 100) / (450,000 + 79,000) = 20.13%"
+    ]
+  },
+  "acc-2017-hl-q5(a)(v)": {
+    "source": "paper-trail-corpus/markingschemes/2017/LC032ALP000EV.pdf",
+    "sha256": "046911e90e29595c53673aa4cc9fa8400063558a5fa07114aabec2a2540f1783",
+    "pages": [
+      11
+    ],
+    "rowsSha256": "1c9f68b9f34587fc22a01b4eb39d05947d0f14b4d8af7b2beed4b3568a61a804",
+    "text": [
+      "(v) Interest Cover\nOperating Profit / Interest = 130,000 / 16,000 = 8.13 times"
+    ]
+  },
+  "acc-2017-hl-q8(a)": {
+    "source": "paper-trail-corpus/markingschemes/2017/LC032ALP000EV.pdf",
+    "sha256": "046911e90e29595c53673aa4cc9fa8400063558a5fa07114aabec2a2540f1783",
+    "pages": [
+      17
+    ],
+    "rowsSha256": "b87570854451865f960ce49566376a13d8d87b592cdad9558c27e2c4e969a6ce",
+    "text": [
+      "Variable cost per unit = 180,000 / 60,000 = €3 per unit",
+      "Total cost of 90,000 units = 330,000 Less variable cost (90,000 × €3) = 270,000 Fixed cost = 60,000 €60,000"
+    ]
+  },
+  "acc-2017-ol-q5(a)(ii)": {
+    "source": "paper-trail-corpus/markingschemes/2017/LC032GLP000EV.pdf",
+    "sha256": "b889d3c056fc38cce9b3ce76a83e4f24773ff2ef3316ce57ed3d461d22fdd473",
+    "pages": [
+      10
+    ],
+    "rowsSha256": "8c4db7ff69d6b95d3cd2acd198c8cae1d67651aa942ae1d595d02a5ab39b175c",
+    "text": [
+      "(ii) Rate of Stock Turnover\n(opening stock + closing stock) / 2\ncost of sales / average stock\n(24,000 + 16,000) / 2 = 368,000 / 20,000 = 18.4 times"
+    ]
+  },
+  "acc-2017-ol-q5(a)(iii)": {
+    "source": "paper-trail-corpus/markingschemes/2017/LC032GLP000EV.pdf",
+    "sha256": "b889d3c056fc38cce9b3ce76a83e4f24773ff2ef3316ce57ed3d461d22fdd473",
+    "pages": [
+      10
+    ],
+    "rowsSha256": "917665a07c628bf9604fd3418e5a6105b2de48b5ddf998529c4c97d236fcea14",
+    "text": [
+      "(iii) Return on Capital Employed\n(net profit + interest) / capital employed × 100 / 1 = (171,000 + 8,000) / 991,000 × 100 / 1 = 18.06%"
+    ]
+  },
+  "acc-2017-ol-q5(a)(iv)": {
+    "source": "paper-trail-corpus/markingschemes/2017/LC032GLP000EV.pdf",
+    "sha256": "b889d3c056fc38cce9b3ce76a83e4f24773ff2ef3316ce57ed3d461d22fdd473",
+    "pages": [
+      10
+    ],
+    "rowsSha256": "a6a01a3a4cb09d8dfd222e165343e8fee4b357e5f1bbd92fd20b3099aa9bac03",
+    "text": [
+      "(iv) Period of Credit received from Creditors\ncreditors / credit purchases × 365 / 1\n53,000 / 360,000 × 365 / 1 = 53.74 days or 54 days or 1.77 months"
+    ]
+  },
+  "acc-2017-ol-q8(a)(i)": {
+    "source": "paper-trail-corpus/markingschemes/2017/LC032GLP000EV.pdf",
+    "sha256": "b889d3c056fc38cce9b3ce76a83e4f24773ff2ef3316ce57ed3d461d22fdd473",
+    "pages": [
+      14
+    ],
+    "rowsSha256": "53be2f249fcfe0886b12c2be1f51b5b3e569bcad3824aa7547601d4a021dc951",
+    "text": [
+      "Direct labour hour rate = Budget factory overheads / Budgeted direct labour hours = €120,000 / 16,000 hrs = €7.50 per labour hour"
+    ]
+  },
+  "acc-2017-ol-q8(a)(ii)": {
+    "source": "paper-trail-corpus/markingschemes/2017/LC032GLP000EV.pdf",
+    "sha256": "b889d3c056fc38cce9b3ce76a83e4f24773ff2ef3316ce57ed3d461d22fdd473",
+    "pages": [
+      14
+    ],
+    "rowsSha256": "fad56d66fc0ddb223db623f9e7cc054aba7a4b09f2bf133e35f18ffbe3dc360d",
+    "text": [
+      "(ii) Overhead absorption rate per Machine Hour\nMachine hour rate = Budgeted factory overheads / Budgeted machine hours = €120,000 / 8,000 hrs = €15 per machine hour"
+    ]
+  },
+  "acc-2018-hl-q5(a)(i)": {
+    "source": "paper-trail-corpus/markingschemes/2018/LC032ALP000EV.pdf",
+    "sha256": "5722db50dd1277f45a23191d454924b848d5715b4c0e1bd32668a430e4916de8",
+    "pages": [
+      14
+    ],
+    "rowsSha256": "49dbfd2d0596d3791a914245e79c18d423547daae88a5bcfb5b3b5fd7353691c",
+    "text": [
+      "(i) Cash purchases if the period of credit received from trade creditors is 2½ months\nCreditors / Credit purchases × 12 = 2½ months\n80,000 / X × 12 = 2½\n960,000 = 2½x\nx = 384,000\nTotal purchases = cost of sales + closing stock – opening stock\n560,000 + 90,000 – 60,000 = 590,000\nCash purchases = total purchases – credit purchases\n590,000 – 384,000 = €206,000"
+    ]
+  },
+  "acc-2018-hl-q5(a)(ii)": {
+    "source": "paper-trail-corpus/markingschemes/2018/LC032ALP000EV.pdf",
+    "sha256": "5722db50dd1277f45a23191d454924b848d5715b4c0e1bd32668a430e4916de8",
+    "pages": [
+      14
+    ],
+    "rowsSha256": "c451518e1579a8d0298443be731a9e86f1c97eeecb9149e83858efd610ee5d7e",
+    "text": [
+      "(ii) Dividend yield = dividend per share / market value × 100 = x%\nDPS = ordinary dividend / market value × 100 = 29,000 / 350,000 × 100 = 8.29 cent\nDividend yield = dividend per share / market value × 100 = 8.29 / 135 × 100 = 6.14%"
+    ]
+  },
+  "acc-2018-hl-q5(a)(iii)": {
+    "source": "paper-trail-corpus/markingschemes/2018/LC032ALP000EV.pdf",
+    "sha256": "5722db50dd1277f45a23191d454924b848d5715b4c0e1bd32668a430e4916de8",
+    "pages": [
+      14
+    ],
+    "rowsSha256": "52c30d6ae122ba8b03b81049805fa24566ba1a936d2d0eadd706452a0b40ed06",
+    "text": [
+      "(iii) Price earnings ratio = market value / earnings per share = x years\nEarnings per share = (net profit – preference dividend) / no. of issued ordinary shares × 100 = x cent\nEPS = (82,000 – 16,000) / 350,000 = 66,000 / 350,000 × 100 = 18.86 cent\nP/E Ratio = market value / earnings per share\n135 / 18.86 = 7.16 years"
+    ]
+  },
+  "acc-2018-hl-q5(a)(iv)": {
+    "source": "paper-trail-corpus/markingschemes/2018/LC032ALP000EV.pdf",
+    "sha256": "5722db50dd1277f45a23191d454924b848d5715b4c0e1bd32668a430e4916de8",
+    "pages": [
+      14
+    ],
+    "rowsSha256": "50cf53627bd402c129fc81b12c3db0965d1463fa2baaa6518b53f87dd7c5fd49",
+    "text": [
+      "(iv) Return on capital employed = (net profit + interest) / capital employed × 100 = x%\n(82,000 + 18,000) / 930,000 × 100 = 10.75%"
+    ]
+  },
+  "acc-2018-hl-q5(a)(v)": {
+    "source": "paper-trail-corpus/markingschemes/2018/LC032ALP000EV.pdf",
+    "sha256": "5722db50dd1277f45a23191d454924b848d5715b4c0e1bd32668a430e4916de8",
+    "pages": [
+      15
+    ],
+    "rowsSha256": "84af12f6c4a8de76bcd3bd1a9ecd876d0711cdbfd57a8a2417b51d349e6d9bec",
+    "text": [
+      "(v) Interest cover = (net profit + interest) / interest\n(82,000 + 18,000) / 18,000 = 5.56 times"
+    ]
+  },
+  "acc-2018-ol-q3(b)": {
+    "source": "paper-trail-corpus/markingschemes/2018/LC032GLP000EV.pdf",
+    "sha256": "4c96cf590a24610e754958fe277c0918516e0f043efbbf27e02b61d6cf08437e",
+    "pages": [
+      7
+    ],
+    "rowsSha256": "94ab93896423e15ad487377d5187b797226c68d7e74e3c70af1f2a36993d88cb",
+    "text": [
+      "Adjusted cash book balance 3,385",
+      "Add: cheques drawn not yet cashed\n400104 C. Quigley 2,720",
+      "Add: cheques drawn not yet cashed\n400107 T. Walsh 450",
+      "Less: lodgement not yet credited\nSales 5,600",
+      "Less: bank error 240",
+      "Balance as per bank statement 715"
+    ],
+    "alternative": [
+      {
+        "id": "a1",
+        "text": "Balance as per bank statement 715",
+        "marks": 3,
+        "page": 7
+      },
+      {
+        "id": "a2",
+        "text": "Add: lodgement not yet credited\nSales 5,600",
+        "marks": 4,
+        "page": 7
+      },
+      {
+        "id": "a3",
+        "text": "Less: cheques drawn not yet cashed\n400104 C. Quigley 2,720",
+        "marks": 4,
+        "page": 7
+      },
+      {
+        "id": "a4",
+        "text": "Less: cheques drawn not yet cashed\n400107 T. Walsh 450",
+        "marks": 4,
+        "page": 7
+      },
+      {
+        "id": "a5",
+        "text": "Add: bank error 240",
+        "marks": 8,
+        "page": 7
+      },
+      {
+        "id": "a6",
+        "text": "Balance as per adjusted cash book 3,385",
+        "marks": 2,
+        "page": 7
+      }
+    ]
+  },
+  "acc-2018-ol-q5(a)(ii)": {
+    "source": "paper-trail-corpus/markingschemes/2018/LC032GLP000EV.pdf",
+    "sha256": "4c96cf590a24610e754958fe277c0918516e0f043efbbf27e02b61d6cf08437e",
+    "pages": [
+      9
+    ],
+    "rowsSha256": "fb914e1351eeace157570570dd7c6349a16520cf7d20e64a5e7832cebafe2976",
+    "text": [
+      "(ii) Net Profit Margin\nNet profit / Sales × 100 / 1 = 254,000 / 660,000 × 100 / 1 = 38.48%"
+    ]
+  },
+  "acc-2018-ol-q5(a)(iii)": {
+    "source": "paper-trail-corpus/markingschemes/2018/LC032GLP000EV.pdf",
+    "sha256": "4c96cf590a24610e754958fe277c0918516e0f043efbbf27e02b61d6cf08437e",
+    "pages": [
+      9
+    ],
+    "rowsSha256": "8749eab380150206c3f64478534c32817ad94f65250018ae4da7de260a6cbaff",
+    "text": [
+      "(iii) Period of Credit given to Debtors\nDebtors / Credit sales × 365 / 1 = 65,000 / 660,000 × 365 / 1 = 35.95 days"
+    ]
+  },
+  "acc-2018-ol-q5(d)": {
+    "source": "paper-trail-corpus/markingschemes/2018/LC032GLP000EV.pdf",
+    "sha256": "4c96cf590a24610e754958fe277c0918516e0f043efbbf27e02b61d6cf08437e",
+    "pages": [
+      10
+    ],
+    "rowsSha256": "2f6537b601129c14bb4e632749bae5f4f0f248ee6dd8590d7bcf3eb70b77fc12",
+    "text": [
+      "(d) (Net profit + interest) / Capital employed × 100 / 1 = (254,000 + 5,400) / 958,000 × 100 / 1 = 27.08%\nReturn on capital employed for 2017 was 27.08% which marks an increase from 19% in 2016. This is a good return, the business is profitable as the return currently available from the banks is less than 2%. Overall Larchfield Ltd is therefore performing well and is profitable."
+    ]
+  },
+  "acc-2018-ol-q8(a)": {
+    "source": "paper-trail-corpus/markingschemes/2018/LC032GLP000EV.pdf",
+    "sha256": "4c96cf590a24610e754958fe277c0918516e0f043efbbf27e02b61d6cf08437e",
+    "pages": [
+      15
+    ],
+    "rowsSha256": "70f323aba3c3e6ba1672529d01efa2c6c2fa4a5543c7fc96229a7edad133ec08",
+    "text": [
+      "(a) Selling price per unit = 880,000 / 44,000 units = €20 per unit"
+    ]
+  },
+  "acc-2018-ol-q8(b)": {
+    "source": "paper-trail-corpus/markingschemes/2018/LC032GLP000EV.pdf",
+    "sha256": "4c96cf590a24610e754958fe277c0918516e0f043efbbf27e02b61d6cf08437e",
+    "pages": [
+      15
+    ],
+    "rowsSha256": "749e93f75076ac6afbcea6e5d4514a3eac64d79cc9f51ebd020b6ba529b0e8d9",
+    "text": [
+      "(b) Variable cost per unit = 440,000 / 44,000 units = €10 per unit"
+    ]
+  },
+  "acc-2018-ol-q8(d)": {
+    "source": "paper-trail-corpus/markingschemes/2018/LC032GLP000EV.pdf",
+    "sha256": "4c96cf590a24610e754958fe277c0918516e0f043efbbf27e02b61d6cf08437e",
+    "pages": [
+      15
+    ],
+    "rowsSha256": "efb9ca498d060711c39020b8cbd7b6d79e7cff63ce4d41a9fa4cd5925445e327",
+    "text": [
+      "(d) Break‐even point = fixed costs / C.P.U. = 141,500 / 10 = 14,150 units\nSales value = 14,150 × €20 = €283,000"
+    ]
+  },
+  "acc-2019-hl-q5(a)(i)": {
+    "source": "paper-trail-corpus/markingschemes/2019/LC032ALP000EV.pdf",
+    "sha256": "16d788b7351d92dee57d4367b5d7ee3284e56c5c9b9da09a5d7110f27b8de3fd",
+    "pages": [
+      11
+    ],
+    "rowsSha256": "45754733327fef7373f0f7d20f1c937b6360c6c31574a2cf93900fdc39747b5f",
+    "text": [
+      "(i) Cash sales if the average period of credit given to debtors is 1.5 months\nDebtors / Credit sales × 12 = 1.5 months\n78,000 / X × 12 = 1.5\n936,000 = 1.5x\nx = 624,000\nCash sales = total sales–credit sales\n960,000 – 624,000 = €336,000"
+    ]
+  },
+  "acc-2019-hl-q5(a)(ii)": {
+    "source": "paper-trail-corpus/markingschemes/2019/LC032ALP000EV.pdf",
+    "sha256": "16d788b7351d92dee57d4367b5d7ee3284e56c5c9b9da09a5d7110f27b8de3fd",
+    "pages": [
+      11
+    ],
+    "rowsSha256": "d2a024ab7d0f4d97d46a307e481b4834b0a321bf766c5d92e3c19e7f8e418844",
+    "text": [
+      "(ii) Dividend yield = dividend per share / market value × 100\nDPS = Ordinary dividend / Issued ord. shares × 100 = 35,000 / 500,000 × 100 = 7 cent\nDividend yield = dividend per share / market value × 100 = 7 / 135 × 100 = 5.19%"
+    ]
+  },
+  "acc-2019-hl-q5(a)(iii)": {
+    "source": "paper-trail-corpus/markingschemes/2019/LC032ALP000EV.pdf",
+    "sha256": "16d788b7351d92dee57d4367b5d7ee3284e56c5c9b9da09a5d7110f27b8de3fd",
+    "pages": [
+      11
+    ],
+    "rowsSha256": "a1da736cb56e9dc540aa8b2f1c265765f6f8422f68901ffd8a49752195248deb",
+    "text": [
+      "(iii) Dividend cover\n(net profit – preference dividend) / Ordinary dividend\n(90,000 - 20,000) / 35,000 = 2 times"
+    ]
+  },
+  "acc-2019-hl-q5(a)(iv)": {
+    "source": "paper-trail-corpus/markingschemes/2019/LC032ALP000EV.pdf",
+    "sha256": "16d788b7351d92dee57d4367b5d7ee3284e56c5c9b9da09a5d7110f27b8de3fd",
+    "pages": [
+      11
+    ],
+    "rowsSha256": "370022faa7932b226b74fadb16a5597384cdbf215b93d3a807f6675cff0c9dae",
+    "text": [
+      "(iv) Return on capital employed = (net profit + interest) / capital employed × 100\n(90,000 + 15,000) / 1,087,000 × 100 = 9.66%"
+    ]
+  },
+  "acc-2019-hl-q5(a)(v)": {
+    "source": "paper-trail-corpus/markingschemes/2019/LC032ALP000EV.pdf",
+    "sha256": "16d788b7351d92dee57d4367b5d7ee3284e56c5c9b9da09a5d7110f27b8de3fd",
+    "pages": [
+      11
+    ],
+    "rowsSha256": "2f8ab8a54e4ff6a29fa1dbea37b5476fa258372256baf3f4e465a1f2226b7129",
+    "text": [
+      "(v) EPS = (90,000 – 20,000) / 500,000 = 70,000 / 500,000 × 100 = 14 cent\nMarket value / EPS = 135 / 14 = 9.64 years"
+    ]
+  },
+  "acc-2019-hl-q8(c)-x": {
+    "source": "paper-trail-corpus/markingschemes/2019/LC032ALP000EV.pdf",
+    "sha256": "16d788b7351d92dee57d4367b5d7ee3284e56c5c9b9da09a5d7110f27b8de3fd",
+    "pages": [
+      22
+    ],
+    "rowsSha256": "7e302f4d95d202589d1f981ad0e06e65d4d1d1df27a8599d56d46e9460ce5db6",
+    "text": [
+      "Overhead Rate Production X ‐ (Machine Hours) 605,200 / 48,000 hours = €12.61 per machine hour"
+    ]
+  },
+  "acc-2019-hl-q8(c)-y": {
+    "source": "paper-trail-corpus/markingschemes/2019/LC032ALP000EV.pdf",
+    "sha256": "16d788b7351d92dee57d4367b5d7ee3284e56c5c9b9da09a5d7110f27b8de3fd",
+    "pages": [
+      22
+    ],
+    "rowsSha256": "c5290fdde2d13edddc38e9f9a8c750c8d57a938b474dff72eaf85444ac83340c",
+    "text": [
+      "Overhead Rate Production Y ‐ (Labour Hours)\n391,550 / 30,000 hours = €13.05 per labour hour\nOr based on Machine Hours\n391,550 / 32,000 hours = €12.24 per machine hour"
+    ]
+  },
+  "acc-2019-ol-q5(a)(i)": {
+    "source": "paper-trail-corpus/markingschemes/2019/LC032GLP000EV.pdf",
+    "sha256": "c667cd4a1fe025e9b9cbe7c38c459f2750f134be3857489c3d4bcd6a3ddd0c1d",
+    "pages": [
+      9
+    ],
+    "rowsSha256": "0e0d8675da4a93cb7f91e43ba338613090ca19286934d0ebe2c08488b7f8b079",
+    "text": [
+      "(a) (i) Gross Profit Margin\nGross profit / sales × 100 / 1\n305,000 / 650,000 × 100 / 1 = 46.92%"
+    ]
+  },
+  "acc-2019-ol-q5(a)(iii)": {
+    "source": "paper-trail-corpus/markingschemes/2019/LC032GLP000EV.pdf",
+    "sha256": "c667cd4a1fe025e9b9cbe7c38c459f2750f134be3857489c3d4bcd6a3ddd0c1d",
+    "pages": [
+      9
+    ],
+    "rowsSha256": "d74e30ee03d1fd4baeae83dabd84504bdca2ef13007e17c353b62fdddbceed5f",
+    "text": [
+      "(iii) Period of Credit given to Creditors\nCreditors / Credit purchases × 365 / 1\n33,000 / 342,000 × 365 / 1 = 35.22 days"
+    ]
+  },
+  "acc-2019-ol-q5(a)(iv)": {
+    "source": "paper-trail-corpus/markingschemes/2019/LC032GLP000EV.pdf",
+    "sha256": "c667cd4a1fe025e9b9cbe7c38c459f2750f134be3857489c3d4bcd6a3ddd0c1d",
+    "pages": [
+      9
+    ],
+    "rowsSha256": "ed627096301972488ef210438500d8b23491234fd203d6a497dccf13b3e62b20",
+    "text": [
+      "(iv) Rate of Stock Turnover\nCost of sales / Average stock\nAverage stock\n(Opening stock + closing stock) / 2 = (33,000 + 30,000) / 2 = 31,500\n345,000 / 31,500 = 10.95 times"
+    ]
+  },
+  "acc-2019-ol-q5(d)": {
+    "source": "paper-trail-corpus/markingschemes/2019/LC032GLP000EV.pdf",
+    "sha256": "c667cd4a1fe025e9b9cbe7c38c459f2750f134be3857489c3d4bcd6a3ddd0c1d",
+    "pages": [
+      10
+    ],
+    "rowsSha256": "215ea1e448e59caaeedd919ea50bcd417d2074620b2c64c491f90e1e71f98fa6",
+    "text": [
+      "(d) (i) Return on Capital Employed:\n(Net profit + interest) / Capital employed × 100 / 1 = (155,000 + 7,000) / 975,000 × 100 / 1 = 16.62%\n(ii) Return on capital employed has increased from 12% in 2017 to 16.62% in 2018. This is an increase of 4.62%. This is a good return, the business is profitable, and you would only get a return of about 2/3% from a bank or risk free investment."
+    ]
+  },
+  "acc-2020-hl-q5(a)(ii)": {
+    "source": "paper-trail-corpus/markingschemes/2020/LC032ALP000EV.pdf",
+    "sha256": "abc1e2369a5f6c6bd0db9a7c439a4ee3bcc31105c8503b3f9c3add673b6b8f6b",
+    "pages": [
+      15
+    ],
+    "rowsSha256": "39714889db4b252e31ca017067914ab6ee249a98e93ecbd688a6d61f47d9d346",
+    "text": [
+      "(ii) Interest cover\nProfit before interest & tax / Interest = 120,000 / 16,000 = 7.5 times"
+    ]
+  },
+  "acc-2020-hl-q5(a)(iii)": {
+    "source": "paper-trail-corpus/markingschemes/2020/LC032ALP000EV.pdf",
+    "sha256": "abc1e2369a5f6c6bd0db9a7c439a4ee3bcc31105c8503b3f9c3add673b6b8f6b",
+    "pages": [
+      15
+    ],
+    "rowsSha256": "ad016422371bce12337970ca9f6fbbd97c5a9c1e405b8030ab9b0b23f9a36d66",
+    "text": [
+      "(iii) Return on Shareholders’ funds\n(Net profit – preference dividend) / Shareholders’ funds = ((104,000 – 12,000) × 100) / 582,000 = 15.81%"
+    ]
+  },
+  "acc-2020-hl-q5(a)(v)": {
+    "source": "paper-trail-corpus/markingschemes/2020/LC032ALP000EV.pdf",
+    "sha256": "abc1e2369a5f6c6bd0db9a7c439a4ee3bcc31105c8503b3f9c3add673b6b8f6b",
+    "pages": [
+      15
+    ],
+    "rowsSha256": "7613af48bb7feb648b3c4c7eeb043e0accec4fcd438353642febb4d3524ed843",
+    "text": [
+      "(v) Dividend yield\nDividend per share / Market price per share × 100 = 7.83 / 120 × 100 = 6.53%\n48-12 =36\n36/460 =7.83"
+    ]
+  },
+  "acc-2020-hl-q8(a)(i)": {
+    "source": "paper-trail-corpus/markingschemes/2020/LC032ALP000EV.pdf",
+    "sha256": "abc1e2369a5f6c6bd0db9a7c439a4ee3bcc31105c8503b3f9c3add673b6b8f6b",
+    "pages": [
+      26
+    ],
+    "rowsSha256": "5c065f64b53c56e3f2b11bbe54722a9e882fffa4690ef3cd203dcee4b0c620c7",
+    "text": [
+      "Variable Cost per Unit = 25,200 / 7,200 = €3.50",
+      "Total cost at 21,000 Units = 148,500 Less variable cost (21,000 × €3.50) 73,500 Fixed cost €75,000"
+    ]
+  },
+  "acc-2020-ol-q5(a)(i)": {
+    "source": "paper-trail-corpus/markingschemes/2020/LC032GLP000EV.pdf",
+    "sha256": "21ed2602ffcd7fd65c3e788da9099b8cdb6e22f77c65a25f8e66db327ad71d54",
+    "pages": [
+      9
+    ],
+    "rowsSha256": "0919c5d9bf2834f0c52878a2770a2b22e1223d56603df69311b3de6117676903",
+    "text": [
+      "(a) (i) Gross Profit Margin\nGross profit / Sales × 100 / 1\n138,500 / 690,000 × 100 / 1 = 20.07%"
+    ]
+  },
+  "acc-2020-ol-q5(a)(iii)": {
+    "source": "paper-trail-corpus/markingschemes/2020/LC032GLP000EV.pdf",
+    "sha256": "21ed2602ffcd7fd65c3e788da9099b8cdb6e22f77c65a25f8e66db327ad71d54",
+    "pages": [
+      9
+    ],
+    "rowsSha256": "2a0927b396689eecb08fac08c49e08744a8f6e427fa818b41d47b3cb00b9a6f3",
+    "text": [
+      "(iii) Period of Credit given to Debtors\nDebtors / Credit sales × 365 / 1\n50,000 / 690,000 × 365 / 1 = 26.45 days"
+    ]
+  },
+  "acc-2020-ol-q8(a)": {
+    "source": "paper-trail-corpus/markingschemes/2020/LC032GLP000EV.pdf",
+    "sha256": "21ed2602ffcd7fd65c3e788da9099b8cdb6e22f77c65a25f8e66db327ad71d54",
+    "pages": [
+      16
+    ],
+    "rowsSha256": "a8502b85455c9e92d8d1e3ce659e8c4b717600fabc094e6a99587ea83cfff187",
+    "text": [
+      "(a) Selling price per Unit = 750,000 / 50,000 units = €15 per unit"
+    ]
+  },
+  "acc-2020-ol-q8(b)": {
+    "source": "paper-trail-corpus/markingschemes/2020/LC032GLP000EV.pdf",
+    "sha256": "21ed2602ffcd7fd65c3e788da9099b8cdb6e22f77c65a25f8e66db327ad71d54",
+    "pages": [
+      16
+    ],
+    "rowsSha256": "715247184983b48af0650ec538e440878c533108cb002fc7e6bd14df565a2411",
+    "text": [
+      "(b) Variable cost per unit = 475,000 / 50,000 = €9.50 per unit"
+    ]
+  },
+  "acc-2020-ol-q8(c)": {
+    "source": "paper-trail-corpus/markingschemes/2020/LC032GLP000EV.pdf",
+    "sha256": "21ed2602ffcd7fd65c3e788da9099b8cdb6e22f77c65a25f8e66db327ad71d54",
+    "pages": [
+      16
+    ],
+    "rowsSha256": "66e6089469eef4210e81398d572c70daad1524051484f423c234fa0cf2374255",
+    "text": [
+      "(c) Contribution per unit = SP - VC = C\n€15 - €9.50 = €5.50 per unit"
+    ]
+  },
+  "acc-2020-ol-q8(d)": {
+    "source": "paper-trail-corpus/markingschemes/2020/LC032GLP000EV.pdf",
+    "sha256": "21ed2602ffcd7fd65c3e788da9099b8cdb6e22f77c65a25f8e66db327ad71d54",
+    "pages": [
+      16
+    ],
+    "rowsSha256": "d040245072a53429553e60fd4f75217d5b90565ccd82664470dc95af88fe8763",
+    "text": [
+      "(d) Break-even point = Fixed Costs / C.P.U. = 81,000 / 5.50\n14727.27 × 15 = €220,909.09\n14728 x 15 = €220,920"
+    ]
+  },
+  "acc-2021-hl-q5(a)(i)": {
+    "source": "paper-trail-corpus/markingschemes/2021/LC032ALP000EV.pdf",
+    "sha256": "f17fe7a03fd8768deec36dc872bc2425715a47730f217830446265a440e732a9",
+    "pages": [
+      14
+    ],
+    "rowsSha256": "2e06421223785ad1fd43f6bac1fb34d36282ed6d4c592cf17245be86c4e1664c",
+    "text": [
+      "(i) Cash sales if the period of credit given to debtors is 3 months.\n(Debtors X 12) / Credit sales = 3\n(174,000 X 12) / Credit sales = 3\n(174,000 X 12) / 3 = 696,000\nTotal sales less credit sales = cash sales\n908,000 - 696,000 = 212,000"
+    ]
+  },
+  "acc-2021-hl-q5(a)(ii)": {
+    "source": "paper-trail-corpus/markingschemes/2021/LC032ALP000EV.pdf",
+    "sha256": "f17fe7a03fd8768deec36dc872bc2425715a47730f217830446265a440e732a9",
+    "pages": [
+      14
+    ],
+    "rowsSha256": "a62069d0f1636a2fd45edf4c8ce95345e5c17b786fcd90450ac99a5b334a570d",
+    "text": [
+      "(ii) Return on capital employed.\n(Operating profit X100) / Capital Employed\n((39,000 + 20,000) X 100) / 621,000 = 9.5%"
+    ]
+  },
+  "acc-2021-hl-q5(a)(iii)": {
+    "source": "paper-trail-corpus/markingschemes/2021/LC032ALP000EV.pdf",
+    "sha256": "f17fe7a03fd8768deec36dc872bc2425715a47730f217830446265a440e732a9",
+    "pages": [
+      14
+    ],
+    "rowsSha256": "0fe7de680cb5e41aaae9ce0ccf1563acf913dd284ce2c1b23a357e9e9cff1ddd",
+    "text": [
+      "(iii) The Current Market Price if the Price Earnings Ratio is 12 times\nEPS = (Net profit – preference dividend) / No of ordinary shares\n(39,000 - 9,000) / 200,000 = 15 c\nPrice Earnings Ratio x Earnings Per Share\n12 x 15c = 180c"
+    ]
+  },
+  "acc-2021-hl-q5(a)(iv)": {
+    "source": "paper-trail-corpus/markingschemes/2021/LC032ALP000EV.pdf",
+    "sha256": "f17fe7a03fd8768deec36dc872bc2425715a47730f217830446265a440e732a9",
+    "pages": [
+      14
+    ],
+    "rowsSha256": "bf94b83842c5b0a8e2be5d0c752a0eb09e53765b0d94d299dfd65d415f796668",
+    "text": [
+      "(iv) Dividend Cover\n(Net Profit – Preference Dividend) / Ordinary Dividend = 30,000 / 4,000 = 7.5 times"
+    ]
+  },
+  "acc-2021-hl-q5(a)(v)": {
+    "source": "paper-trail-corpus/markingschemes/2021/LC032ALP000EV.pdf",
+    "sha256": "f17fe7a03fd8768deec36dc872bc2425715a47730f217830446265a440e732a9",
+    "pages": [
+      14
+    ],
+    "rowsSha256": "faa6b2bf085fcaac4e3ba3e083f749f4d49973c6bbccf51d8a61d82bd069311a",
+    "text": [
+      "(v) Interest Cover\nOperating Profit / Debenture Interest = (39,000 + 20,000) / 20,000 = 2.95 times"
+    ]
+  },
+  "acc-2021-hl-q8(c)(i)-department-a": {
+    "source": "paper-trail-corpus/markingschemes/2021/LC032ALP000EV.pdf",
+    "sha256": "f17fe7a03fd8768deec36dc872bc2425715a47730f217830446265a440e732a9",
+    "pages": [
+      27
+    ],
+    "rowsSha256": "fc7ee867b8504ae39315a0b9fab749768ae894ee3e585a7d2ef5dd7e90169f1f",
+    "text": [
+      "Dept A €234,000 / 36,000 = € 6.50 per M.H"
+    ]
+  },
+  "acc-2021-hl-q8(c)(i)-department-b": {
+    "source": "paper-trail-corpus/markingschemes/2021/LC032ALP000EV.pdf",
+    "sha256": "f17fe7a03fd8768deec36dc872bc2425715a47730f217830446265a440e732a9",
+    "pages": [
+      27
+    ],
+    "rowsSha256": "bff152cdd1c6bbf511bec4648bd72cf9b3639ca57bed366a0f25a9c41d61e034",
+    "text": [
+      "Dept B €64,800 / 54,000 = €1.20 per L.H"
+    ]
+  },
+  "acc-2021-hl-q8(c)(i)-department-c": {
+    "source": "paper-trail-corpus/markingschemes/2021/LC032ALP000EV.pdf",
+    "sha256": "f17fe7a03fd8768deec36dc872bc2425715a47730f217830446265a440e732a9",
+    "pages": [
+      27
+    ],
+    "rowsSha256": "2b4ac533e6d9030d82928738226af2b54478f581be1ce7ea8504e4c34937f197",
+    "text": [
+      "Dept C €88,400 / 26,000 = €3.40 per LH"
+    ]
+  },
+  "acc-2021-ol-q5(a)(ii)": {
+    "source": "paper-trail-corpus/markingschemes/2021/LC032GLP000EV.pdf",
+    "sha256": "48e18cbbdfc6b478d5c79b892060dd1a94af66078e681602e9118271b59e35c1",
+    "pages": [
+      11
+    ],
+    "rowsSha256": "edd77b1c5e93dc720fcffab1f442a4e07c43301855d37e48748e5fcbc663a6e2",
+    "text": [
+      "(ii) Return on Capital Employed\n(Net profit + Interest) / Capital Employed × 100 / 1 = (157,000 + 18,000) / 997,000 × 100 / 1 = 17.55%"
+    ]
+  },
+  "acc-2021-ol-q5(a)(iii)": {
+    "source": "paper-trail-corpus/markingschemes/2021/LC032GLP000EV.pdf",
+    "sha256": "48e18cbbdfc6b478d5c79b892060dd1a94af66078e681602e9118271b59e35c1",
+    "pages": [
+      11
+    ],
+    "rowsSha256": "0e01dec1f7540a7305643a01326c076c8eeb37f8bd518ff8e45e6b020074fd76",
+    "text": [
+      "(iii) Period of credit given to debtors\nDebtors / Credit Sales × 365 / 1 = 75,000 / 850,000 × 365 / 1 = 32.21 days or 1.06 months"
+    ]
+  },
+  "acc-2021-ol-q5(a)(iv)": {
+    "source": "paper-trail-corpus/markingschemes/2021/LC032GLP000EV.pdf",
+    "sha256": "48e18cbbdfc6b478d5c79b892060dd1a94af66078e681602e9118271b59e35c1",
+    "pages": [
+      11
+    ],
+    "rowsSha256": "3a3348ee0ad1b3ec8f50a87aa1562977975c3e15071128db81bd64a7c47707db",
+    "text": [
+      "(iv) Percentage mark up on cost\nGross Profit / Cost of Sales x 100 / 1\n417,000 / 433,000 x 100 = 96.30%"
+    ]
+  },
+  "acc-2021-ol-q8(a)(i)": {
+    "source": "paper-trail-corpus/markingschemes/2021/LC032GLP000EV.pdf",
+    "sha256": "48e18cbbdfc6b478d5c79b892060dd1a94af66078e681602e9118271b59e35c1",
+    "pages": [
+      15
+    ],
+    "rowsSha256": "4b67653203306fb94fb930ebd8edfdb911f9ed9ba0d269bcc30d60d7927d468a",
+    "text": [
+      "Direct Labour Hour rate = Budget Factory overheads / Budgeted Direct labour hours = 120,000 / 15,000hrs = €8 per labour hour"
+    ]
+  },
+  "acc-2021-ol-q8(a)(ii)": {
+    "source": "paper-trail-corpus/markingschemes/2021/LC032GLP000EV.pdf",
+    "sha256": "48e18cbbdfc6b478d5c79b892060dd1a94af66078e681602e9118271b59e35c1",
+    "pages": [
+      15
+    ],
+    "rowsSha256": "938ac8a7de38e6fcbd02ecf39f0dde6c0382fd4c13e4b9df8591ae4b9b627e81",
+    "text": [
+      "(ii) Overhead absorption rate per Machine Hour\nMachine Hour rate = Budgeted factory Overheads / Budgeted Machinery Hours = 120,000 / 12,000hrs = €10 per machine hour"
+    ]
+  },
+  "acc-2022-hl-deferred-q5(a)(i)": {
+    "source": "paper-trail-corpus/deferredmarkingschemes/2022/LC032ALP000EV.pdf",
+    "sha256": "16f6d9952ff81824f30231da26cef915ca9b361521322190a74df22681602fe3",
+    "pages": [
+      16
+    ],
+    "rowsSha256": "88c7218bde41aafff4c49618c33c6f1368d98bdf61a14ec9b80577bae68cc7bf",
+    "text": [
+      "(i) The Opening Stock if the Rate of Stock Turnover is 8 based on Average Stock\nCost of Sales / Average Stock = 8 times\nAverage Stock x 8 = 790,000\nAverage Stock = 790,000 / 8 = 98,750\nAverage Stock = (? + 50,000) / 2 = 98,750\nOpening stock = €197,500 - €50,000 = €147,500\nOpening Stock = €147,500"
+    ]
+  },
+  "acc-2022-hl-deferred-q5(a)(ii)": {
+    "source": "paper-trail-corpus/deferredmarkingschemes/2022/LC032ALP000EV.pdf",
+    "sha256": "16f6d9952ff81824f30231da26cef915ca9b361521322190a74df22681602fe3",
+    "pages": [
+      16
+    ],
+    "rowsSha256": "2eed896a5894f296239b53d3561994e1a936a6ceffbccbc55749c6b817cdf6f2",
+    "text": [
+      "(ii) Interest Cover = (Net profit + interest) / Interest\n(50,000 + 30,000) / 30,000 = 2.67 times"
+    ]
+  },
+  "acc-2022-hl-deferred-q5(a)(iii)": {
+    "source": "paper-trail-corpus/deferredmarkingschemes/2022/LC032ALP000EV.pdf",
+    "sha256": "16f6d9952ff81824f30231da26cef915ca9b361521322190a74df22681602fe3",
+    "pages": [
+      16
+    ],
+    "rowsSha256": "7f5cc852d96dd4681738d0b873ddcc29d4acc647b47df0e9295c376ffd8d02c3",
+    "text": [
+      "(iii) Dividend Cover\n((Net profit – Preference dividend) X100) / Ordinary dividend = (50,000 – 10,500) / 34,500 = 1.15 times"
+    ]
+  },
+  "acc-2022-hl-deferred-q5(a)(iv)": {
+    "source": "paper-trail-corpus/deferredmarkingschemes/2022/LC032ALP000EV.pdf",
+    "sha256": "16f6d9952ff81824f30231da26cef915ca9b361521322190a74df22681602fe3",
+    "pages": [
+      16
+    ],
+    "rowsSha256": "4b031d854eb815a7f434ab024fe244c399a19030d46e3554d203157841c0553d",
+    "text": [
+      "(iv) Return on shareholders funds\n((Net profit – Preference dividend) X 100) / (Ordinary shares + Reserves)\n((50,000 – 10,500) X 100) / (350,000 + 80,000) = 9.19%"
+    ]
+  },
+  "acc-2022-hl-deferred-q5(a)(v)": {
+    "source": "paper-trail-corpus/deferredmarkingschemes/2022/LC032ALP000EV.pdf",
+    "sha256": "16f6d9952ff81824f30231da26cef915ca9b361521322190a74df22681602fe3",
+    "pages": [
+      16
+    ],
+    "rowsSha256": "fc028a858945f9dacd0c54a23498edaa66d0ef0c4b10ea79ca1ecf5cdcb2ae24",
+    "text": [
+      "(v) Price Earnings Ratio = Market price / EPS = 160c / 11.29c\n14.17 years\nEPS\n((Net profit – preference dividend) X100) / Ordinary Share capital = (50,000 – 10,500) / 350,000 = 11.29 C"
+    ]
+  },
+  "acc-2022-hl-q5(a)(i)": {
+    "source": "paper-trail-corpus/markingschemes/2022/LC032ALP000EV.pdf",
+    "sha256": "36aa9eaa05422a41977fd4d88d8df4a31fbe751effe106ec978aa6299c2b4487",
+    "pages": [
+      19
+    ],
+    "rowsSha256": "7b901d988282b5829d782de69be7d1c364f32864b45e66e5544ef057e16d6027",
+    "text": [
+      "(i) Cash Purchases if the period of credit received from trade creditors is 3.6 months and 20% of total purchase are cash purchases.\nCredit Purchases\n(Creditors X 12) / Credit purchases = 3.6 months\n(21,000 X 12) / 3.6 = €70,000\nCash Purchases\n70,000 = 80% of total purchases\n70,000 / 80 X 20 = €17,500"
+    ]
+  },
+  "acc-2022-hl-q5(a)(ii)": {
+    "source": "paper-trail-corpus/markingschemes/2022/LC032ALP000EV.pdf",
+    "sha256": "36aa9eaa05422a41977fd4d88d8df4a31fbe751effe106ec978aa6299c2b4487",
+    "pages": [
+      19
+    ],
+    "rowsSha256": "80ef00da9fbf558435f8f7fad381c7d1275728c80c47681b32ff5408dd58d58d",
+    "text": [
+      "(ii) Price earnings Ratio\nMarket Price / Earnings Per Share = 140c / 8.77c = 15.96 years\nEPS = (Np – preference dividend) / Number of ordinary shares = (41,000 - 9,000) / 365,000 = 8.77 cent"
+    ]
+  },
+  "acc-2022-hl-q5(a)(iii)": {
+    "source": "paper-trail-corpus/markingschemes/2022/LC032ALP000EV.pdf",
+    "sha256": "36aa9eaa05422a41977fd4d88d8df4a31fbe751effe106ec978aa6299c2b4487",
+    "pages": [
+      19
+    ],
+    "rowsSha256": "869a084dad464f3f535b9f9a8091813d4c5830b2f0929310d004a204772c8538",
+    "text": [
+      "(iii) Return on Shareholder Funds\n(Net profit – preference dividend) / Shareholders Funds\n(41,000 – 9,000) / (365,000 + 101,000) x 100 = 6.87%"
+    ]
+  },
+  "acc-2022-hl-q5(a)(iv)": {
+    "source": "paper-trail-corpus/markingschemes/2022/LC032ALP000EV.pdf",
+    "sha256": "36aa9eaa05422a41977fd4d88d8df4a31fbe751effe106ec978aa6299c2b4487",
+    "pages": [
+      19
+    ],
+    "rowsSha256": "e17f371158e1966019918adbf1d7798deabd2bf8a9530cd6800496d80203512c",
+    "text": [
+      "(iv) Dividend Cover\n(Net profit – preference dividend) / Ordinary Share Dividend OR EPS / DPS\n(41,000 – 9,000) / 9,000 = 3.56 times OR 8.77 cent / 2.47 cent = 3.55 times"
+    ]
+  },
+  "acc-2022-hl-q5(a)(v)": {
+    "source": "paper-trail-corpus/markingschemes/2022/LC032ALP000EV.pdf",
+    "sha256": "36aa9eaa05422a41977fd4d88d8df4a31fbe751effe106ec978aa6299c2b4487",
+    "pages": [
+      20
+    ],
+    "rowsSha256": "25e84a7e66e1d2c18fe925ef198fccf13411bc7c266a29cd061fbcaef0c8640a",
+    "text": [
+      "(v) Gearing - Debt to Capital Employed -\n((500,000 + 150,000) x 100) / 1,116,000 = 58.24%\nDebt to Equity -\n((500,000 + 150,000) x 100) / 466,000 = 139.48%"
+    ]
+  },
+  "acc-2022-hl-q9(d)-unit-cost": {
+    "source": "paper-trail-corpus/markingschemes/2022/LC032ALP000EV.pdf",
+    "sha256": "36aa9eaa05422a41977fd4d88d8df4a31fbe751effe106ec978aa6299c2b4487",
+    "pages": [
+      37,
+      38
+    ],
+    "rowsSha256": "5e7f4ea0da2d9443024a08e998953a771b3b9f1bc02b0ba963da3a0009328741",
+    "text": [
+      "Material A (6 Kgs x €5.50) 33.00",
+      "Material A (8 Kgs x €5.50) 44.00",
+      "Material B (9 Kgs x €7.00) 63.00",
+      "Material B (12 Kgs x €7.00) 84.00",
+      "Direct Labour (6 hours x €18.00) 108.00",
+      "Direct Labour (9 hours x €18.00) 162.00",
+      "Variable Overheads (6 hours x €12.00) 72.00",
+      "Variable Overheads (9 hours x €12.00) 108.00",
+      "Fixed Overheads (6 hours x €3.50) 21.00",
+      "Fixed Overheads (9 hours x €3.50) 31.50",
+      "Fixed Overheads per Direct Labour Hour\n= €579,550 / ((15,110x6 hrs) + (8,325 unitsx9 hrs))\n= €579,550 / 165,585 hrs\n= €3.50"
+    ],
+    "result": "Cost per Unit\nGolden 297\nPortland 429.50"
+  },
+  "acc-2022-ol-q5(a)(iv)": {
+    "source": "paper-trail-corpus/markingschemes/2022/LC032GLP000EV.pdf",
+    "sha256": "f4c863c68cd49c798e4df73d0c0afd6c38c104784885657f37cf3a146bd822f6",
+    "pages": [
+      11
+    ],
+    "rowsSha256": "7f313e212bc7437f9ce5ff5b2f85fd6dcdcb852ac5137a61a7421412cb2f5c06",
+    "text": [
+      "(iv) Rate of Stock Turnover\n(Opening Stock + Closing Stock) / 2\n(44,000 + 40,000) / 2 = €42,000\nCost of Sales / Average Stock\n390,000 / 42,000 = 9.29 times"
+    ]
+  },
+  "acc-2022-ol-q8(a)": {
+    "source": "paper-trail-corpus/markingschemes/2022/LC032GLP000EV.pdf",
+    "sha256": "f4c863c68cd49c798e4df73d0c0afd6c38c104784885657f37cf3a146bd822f6",
+    "pages": [
+      16
+    ],
+    "rowsSha256": "d8bc2d0c4d093a882b7e43c45cc83c7f11f87e5d711fedd56a8ccad06aa2ae01",
+    "text": [
+      "(a) Selling price per unit = 800,000 / 40,000 units = €20 per unit"
+    ]
+  },
+  "acc-2022-ol-q8(b)": {
+    "source": "paper-trail-corpus/markingschemes/2022/LC032GLP000EV.pdf",
+    "sha256": "f4c863c68cd49c798e4df73d0c0afd6c38c104784885657f37cf3a146bd822f6",
+    "pages": [
+      16
+    ],
+    "rowsSha256": "cad8c20c1430987a5dbed31bdced0aafb8e9236f21c995038078a7f6b95bc665",
+    "text": [
+      "(b) Variable cost per unit = 360,000 / 40,000 units = €9.00 per unit"
+    ]
+  },
+  "acc-2022-ol-q8(d)": {
+    "source": "paper-trail-corpus/markingschemes/2022/LC032GLP000EV.pdf",
+    "sha256": "f4c863c68cd49c798e4df73d0c0afd6c38c104784885657f37cf3a146bd822f6",
+    "pages": [
+      16
+    ],
+    "rowsSha256": "a5a085b95d03452e5d7416baa8f5000f677c6cf57ad269cec46633542b8d1a2b",
+    "text": [
+      "(d) Break-even point = Fixed Costs / C.P.U\n€209,000 / €11 = 19,000 units\nSales Value 19,000 x €20 = €380,000"
+    ]
+  },
+  "acc-2023-hl-deferred-q5(a)(i)": {
+    "source": "paper-trail-corpus/deferredmarkingschemes/2023/LC032ALP000EV.pdf",
+    "sha256": "e20f69d5023a0ce45d903f18199a100cf216ee29e336e36fcf2547bace956f8d",
+    "pages": [
+      6
+    ],
+    "rowsSha256": "d373b1556bba76c5b127c3650ca6f3fb43b2a2955b7cc2a48d244ad2c5986764",
+    "text": [
+      "(i) Cash Sales if the average period of credit given to debtors is 1.5 months.\nDebtorsX12 / Credit sales\n(42,000 x 12 months) / 1.5 (months) = €336,000 (credit purchases)\nTotal sales – credit sales = cash purchases\n€580,000 - €336,000 = €244,000"
+    ]
+  },
+  "acc-2023-hl-deferred-q5(a)(ii)": {
+    "source": "paper-trail-corpus/deferredmarkingschemes/2023/LC032ALP000EV.pdf",
+    "sha256": "e20f69d5023a0ce45d903f18199a100cf216ee29e336e36fcf2547bace956f8d",
+    "pages": [
+      6
+    ],
+    "rowsSha256": "22b5f9af1080538276d9a3f6cc1e1d92fa3afad946659ac5672d5f540a307195",
+    "text": [
+      "(ii) Return on Capital Employed.\n(Operating Profit x 100) / Capital Employed = (87,500 + 22,400) / 1,180,500 x 100 = 9.31%"
+    ]
+  },
+  "acc-2023-hl-deferred-q5(a)(iii)": {
+    "source": "paper-trail-corpus/deferredmarkingschemes/2023/LC032ALP000EV.pdf",
+    "sha256": "e20f69d5023a0ce45d903f18199a100cf216ee29e336e36fcf2547bace956f8d",
+    "pages": [
+      6
+    ],
+    "rowsSha256": "153d9bbe5d22983ecccd03dc922ffab38909789d95e6e5ce49caa7404898149d",
+    "text": [
+      "(iii) Dividend Yield.\n(*Dividend per Share x 100) / Market Price per Share = (4.34 cent x 100) / 135 cent = 3.21%\n*DPS = (Total dividend– preference dividend) / Number of ordinary shares\n(€35,000-€6,800) / 650,000 x 100 = 4.34 cent"
+    ]
+  },
+  "acc-2023-hl-deferred-q5(a)(iv)": {
+    "source": "paper-trail-corpus/deferredmarkingschemes/2023/LC032ALP000EV.pdf",
+    "sha256": "e20f69d5023a0ce45d903f18199a100cf216ee29e336e36fcf2547bace956f8d",
+    "pages": [
+      6
+    ],
+    "rowsSha256": "7fb7ee4e28bf5f661ecbadcd681539332525d0d18fbd483cb1ef86b7e9f0b938",
+    "text": [
+      "(iv) Price Earnings Ratio .\nMarket Price per Share / *Earnings per Share = 135 cent / 12.42 cent = 10.87 years\n*EPS = Profit after interest/tax/pref divs / Number of Ordinary Shares = (87,500 – 6,800) / 650,000 x 100 = 12.42 cent"
+    ]
+  },
+  "acc-2023-hl-deferred-q5(a)(v)": {
+    "source": "paper-trail-corpus/deferredmarkingschemes/2023/LC032ALP000EV.pdf",
+    "sha256": "e20f69d5023a0ce45d903f18199a100cf216ee29e336e36fcf2547bace956f8d",
+    "pages": [
+      6
+    ],
+    "rowsSha256": "77462c7ef9887f87aa3e852bd8bad7e595e15863152be2f631ff7de639b1f59c",
+    "text": [
+      "(v) Interest Cover.\nOperating profit / Interest charges = (87,500 + 22,400) / 22,400 = 4.91 times"
+    ]
+  },
+  "acc-2023-hl-q5(a)(i)": {
+    "source": "paper-trail-corpus/markingschemes/2023/LC032ALP000EV.pdf",
+    "sha256": "16fe9daa5704df676be10db014580e093464a61503fb95f010c94891f970452a",
+    "pages": [
+      14
+    ],
+    "rowsSha256": "36559da02a7f461033eab7640261ae7ce2650330d28dfa3c2071ab590ac80c5e",
+    "text": [
+      "(i) Opening Stock\nCost of Sales / Average Stock = 14\n€560,000 / 14 = €40,000\n(€40,000 x 2) = €80,000\n€80,000 – €42,000 = €38,000"
+    ]
+  },
+  "acc-2023-hl-q5(a)(iii)": {
+    "source": "paper-trail-corpus/markingschemes/2023/LC032ALP000EV.pdf",
+    "sha256": "16fe9daa5704df676be10db014580e093464a61503fb95f010c94891f970452a",
+    "pages": [
+      14
+    ],
+    "rowsSha256": "35c28e4799d5bf107379b8a33b6a74973afc3f8fbc179a4cea9a47f908d0368c",
+    "text": [
+      "(iii) Price Earnings Ratio\nMarket Price / Earnings Per Share = 130c / 22.22c = 5.85 years\nEPS = (Net profit - Preference dividend) / Number of ordinary shares\n(€104,000 - €4,000) / 450,000 = 22.22 cent"
+    ]
+  },
+  "acc-2023-hl-q5(a)(iv)": {
+    "source": "paper-trail-corpus/markingschemes/2023/LC032ALP000EV.pdf",
+    "sha256": "16fe9daa5704df676be10db014580e093464a61503fb95f010c94891f970452a",
+    "pages": [
+      14
+    ],
+    "rowsSha256": "3052c88312f130eed50ee101977c7519ff81b8f3598e4647f887446e99f14588",
+    "text": [
+      "(iv) Dividend Cover\n(Net profit - Preference dividend) / Ordinary dividend\n(€104,000 - €4,000) / €36,000 = 2.78 times\nOR\nEPS / DPS\n22.22 cent / 8 cent = 2.78 times\nDividend per share = €36,000 / 450,000 = 8 cent per share"
+    ]
+  },
+  "acc-2023-hl-q5(a)(v)": {
+    "source": "paper-trail-corpus/markingschemes/2023/LC032ALP000EV.pdf",
+    "sha256": "16fe9daa5704df676be10db014580e093464a61503fb95f010c94891f970452a",
+    "pages": [
+      15
+    ],
+    "rowsSha256": "ad4689057390c962fd94461f6f1bb908d6a3f27d53e0c9a9af28d61ce2b03b70",
+    "text": [
+      "(v) Dividend Yield\nDividend per share / Market price x 100\n8 cent / 130 cent x 100 = 6.15%\nDPS = Ordinary Dividend / No of Ordinary Shares\n€36,000 / 450,000 = 8 cent"
+    ]
+  },
+  "acc-2023-hl-q8(a)(i)": {
+    "source": "paper-trail-corpus/markingschemes/2023/LC032ALP000EV.pdf",
+    "sha256": "16fe9daa5704df676be10db014580e093464a61503fb95f010c94891f970452a",
+    "pages": [
+      27
+    ],
+    "rowsSha256": "6dc35e6367195953c6691b1ecf22b3b55f62dbd5130c49609d285820d2a1a627",
+    "text": [
+      "100,000  420,000\n25,000  120,000\n75,000  300,000\n300,000 / 75,000 = €4 per unit variable cost\n\nUnits 25,000\nFactory overheads 120,000\nVariable Cost (100,000)\nFixed Cost 20,000\n\nUnits 70,000\nFactory overheads 300,000\nVariable Cost (280,000)\nFixed Cost 20,000\n\nUnits 100,000\nFactory overheads 420,000\nVariable Cost (400,000)\nFixed Cost 20,000\n\nFixed Costs are €20,000"
+    ]
+  },
+  "acc-2023-hl-q8(a)(ii)(a)": {
+    "source": "paper-trail-corpus/markingschemes/2023/LC032ALP000EV.pdf",
+    "sha256": "16fe9daa5704df676be10db014580e093464a61503fb95f010c94891f970452a",
+    "pages": [
+      27
+    ],
+    "rowsSha256": "51538137b95aad5a96bcf5d300ca1d24ce02ee9ce20010f736e3aa2bd3452400",
+    "text": [
+      "(ii) (a) Break-even point 247,250 / (27-15.3) = 21,133 units\nMargin of Safety 80,000 -21,133 = 58,867 units"
+    ]
+  },
+  "acc-2023-hl-q8(a)(iii)": {
+    "source": "paper-trail-corpus/markingschemes/2023/LC032ALP000EV.pdf",
+    "sha256": "16fe9daa5704df676be10db014580e093464a61503fb95f010c94891f970452a",
+    "pages": [
+      28
+    ],
+    "rowsSha256": "a19486df95a7cc12119b9ef38ed77000ba5f64a8548695f9c7ccf8a2316fcf11",
+    "text": [
+      "(iii) Let X = the number of units\n30X - (13.95X +1.50X) - 247,250 = 3X\n30X - 13.95X - 1.5X – 3X = 247,250\n11.55X = 247,250\nX = 21,407 units\nAlternative answer -\nFixed Costs / (CPU – 10%sp) = 247,250 / (30 –(13.95 + 1.5) -3) = 21,407 units"
+    ]
+  },
+  "acc-2023-hl-q8(a)(iv)": {
+    "source": "paper-trail-corpus/markingschemes/2023/LC032ALP000EV.pdf",
+    "sha256": "16fe9daa5704df676be10db014580e093464a61503fb95f010c94891f970452a",
+    "pages": [
+      28
+    ],
+    "rowsSha256": "0e4c3dd16bdc0db5892cb91f8832ad3417bf03eaf1b093a84afa282e5ecc9c0f",
+    "text": [
+      "(iv) Let S = Selling price\n80,000S - 80,000(13.95 + 0.06S) - 271,975 = 688,750\n80000S - 1,116,000 - 4,800S - 271,975 = 688,750\n80,000S - 4,800S = 1,116,000 + 271,975 + 688,750\n75,200S = 2,076,725\nS = €27.62\nAlternative answer\n80,000 = (271,975 + 688,750) / (S – (13.95+ 0.06S))\nS = €27.62"
+    ]
+  },
+  "acc-2023-ol-q5(a)(i)": {
+    "source": "paper-trail-corpus/markingschemes/2023/LC032GLP000EV.pdf",
+    "sha256": "f86ead328380d5c1c4b3711876ba2f3c6abd94377c86f7bd8f51f9bc812f1a59",
+    "pages": [
+      13
+    ],
+    "rowsSha256": "b343496c39255ff79824a3e9baf4b9efd3a134e22ffc605e540f632c61fe4344",
+    "text": [
+      "(i) Percentage mark up on cost\nGross profit / Cost of sales x 100 / 1\n225,000 / 450,000 x 100 / 1 = 50%"
+    ]
+  },
+  "acc-2023-ol-q5(a)(ii)": {
+    "source": "paper-trail-corpus/markingschemes/2023/LC032GLP000EV.pdf",
+    "sha256": "f86ead328380d5c1c4b3711876ba2f3c6abd94377c86f7bd8f51f9bc812f1a59",
+    "pages": [
+      13
+    ],
+    "rowsSha256": "4ae34cd38a6203eb7ef9249809757565f69606adfcf4adabb9d071570b561328",
+    "text": [
+      "(ii) Return on capital employed\n(Net profit + interest) / Capital employed = (95,000 + 15,000) / 665,000 X 100 / 1 = 16.54%"
+    ]
+  },
+  "acc-2023-ol-q5(a)(iii)": {
+    "source": "paper-trail-corpus/markingschemes/2023/LC032GLP000EV.pdf",
+    "sha256": "f86ead328380d5c1c4b3711876ba2f3c6abd94377c86f7bd8f51f9bc812f1a59",
+    "pages": [
+      13
+    ],
+    "rowsSha256": "564baf4ff44e0ede1c589bc18b9b1f67590f615490838a073cbee73fa8be8aab",
+    "text": [
+      "(iii) Period of credit given to debtors\nDebtors / Credit sales × 365 / 1 = 55,000 / 675,000 × 365 / 1 = 29.74 days"
+    ]
+  },
+  "acc-2023-ol-q5(a)(iv)": {
+    "source": "paper-trail-corpus/markingschemes/2023/LC032GLP000EV.pdf",
+    "sha256": "f86ead328380d5c1c4b3711876ba2f3c6abd94377c86f7bd8f51f9bc812f1a59",
+    "pages": [
+      13
+    ],
+    "rowsSha256": "29c84f4b5a349d93077f1ae109ae2d3d313be91038c81da7b9ec898615a88fe2",
+    "text": [
+      "(iv) Net profit margin (percentage)\nNet profit / Sales x 100 / 1 = 95,000 / 675,000 x 100 = 14.07%"
+    ]
+  },
+  "acc-2023-ol-q8(a)-production": {
+    "source": "paper-trail-corpus/markingschemes/2023/LC032GLP000EV.pdf",
+    "sha256": "f86ead328380d5c1c4b3711876ba2f3c6abd94377c86f7bd8f51f9bc812f1a59",
+    "pages": [
+      19
+    ],
+    "rowsSha256": "3540ba4acd5c56006fa019ae2e74ff38631637ba42348572c2088a2afd830d45",
+    "text": [
+      "Overhead absorption rates per direct labour hour\nProduction department\nBudgeted Overheads / Budgeted labour hours\nFixed 45,000 / 9,000 = €5 per direct labour hour\nVariable 18,000 / 9,000 = €2 per direct labour hour"
+    ]
+  },
+  "acc-2023-ol-q8(a)-servicing": {
+    "source": "paper-trail-corpus/markingschemes/2023/LC032GLP000EV.pdf",
+    "sha256": "f86ead328380d5c1c4b3711876ba2f3c6abd94377c86f7bd8f51f9bc812f1a59",
+    "pages": [
+      19
+    ],
+    "rowsSha256": "ef83a0966c989c6934aa783a095babef11feab89b9b93f078fef75b481066865",
+    "text": [
+      "Service department\nBudgeted Overheads / Budgeted labour hours\nFixed 11,000 / 5,000 = €2.20 per direct labour hour\nVariable 16,000 / 5,000 = €3.20 per direct labour hour"
+    ]
+  },
+  "acc-2024-hl-q5(a)(i)": {
+    "source": "paper-trail-corpus/markingschemes/2024/LC032ALP000EV.pdf",
+    "sha256": "0a37ff4e3f89a02681473d4fab5d5d9e0f91c08b871ea7f82710221e40a21816",
+    "pages": [
+      18
+    ],
+    "rowsSha256": "7a848b9aada07b748eb8719ce52fb173872e03994bedb931e84efdc259aa8a01",
+    "text": [
+      "(i) 605,000 / 10 = 60,500 x 2 = 121,000\n121,000 - 65,000 = 56,000"
+    ]
+  },
+  "acc-2024-hl-q5(a)(ii)": {
+    "source": "paper-trail-corpus/markingschemes/2024/LC032ALP000EV.pdf",
+    "sha256": "0a37ff4e3f89a02681473d4fab5d5d9e0f91c08b871ea7f82710221e40a21816",
+    "pages": [
+      18
+    ],
+    "rowsSha256": "784c9c271e74962e57bc4b436cf2f409c864794f41ec4a50c74eb433bec43a8a",
+    "text": [
+      "(ii) Return on Capital Employed = Operating Profit / Capital Employed x 100\n(110,000 + 12,000) / 705,000 x 100 = 17.3%"
+    ]
+  },
+  "acc-2024-hl-q5(a)(iii)": {
+    "source": "paper-trail-corpus/markingschemes/2024/LC032ALP000EV.pdf",
+    "sha256": "0a37ff4e3f89a02681473d4fab5d5d9e0f91c08b871ea7f82710221e40a21816",
+    "pages": [
+      18
+    ],
+    "rowsSha256": "2890829ff327a0771412ee1a8dcb340b1805f5d423a85167100da52fc1d81ed4",
+    "text": [
+      "(iii) P/E ratio = Market Price / EPS\n125c / 27.1c = 4.61 years\nEPS = (110,000 - 1,600) / 400,000 = 27.1c"
+    ]
+  },
+  "acc-2024-hl-q5(a)(iv)": {
+    "source": "paper-trail-corpus/markingschemes/2024/LC032ALP000EV.pdf",
+    "sha256": "0a37ff4e3f89a02681473d4fab5d5d9e0f91c08b871ea7f82710221e40a21816",
+    "pages": [
+      18
+    ],
+    "rowsSha256": "d98d1e595524d1777c2cd0e5c5eb87b148e6ce24b02345d408776b83392e0342",
+    "text": [
+      "(iv) Gearing = Fixed Interest Debt / Capital Employed x 100\n190,000 / 705,000 x 100 = 26.95%\nAs an alternative Debt to Equity is fully acceptable here and the student should arrive at an answer of 36.89% for full marks."
+    ]
+  },
+  "acc-2024-hl-q5(a)(v)": {
+    "source": "paper-trail-corpus/markingschemes/2024/LC032ALP000EV.pdf",
+    "sha256": "0a37ff4e3f89a02681473d4fab5d5d9e0f91c08b871ea7f82710221e40a21816",
+    "pages": [
+      18
+    ],
+    "rowsSha256": "a80a9cba887b051d88bebe8d68995f8c2351de6a1b6e1a32d8cd7e48d4f0cd73",
+    "text": [
+      "(v) Dividend Yield\nDPS / MP x 100\n4.6c / 125c x 100 = 3.68%\nDPS = (20,000 - 1,600) / 400,000 = 4.6cent"
+    ]
+  },
+  "acc-2024-hl-q8(a)(iv)-breakeven": {
+    "source": "paper-trail-corpus/markingschemes/2024/LC032ALP000EV.pdf",
+    "sha256": "0a37ff4e3f89a02681473d4fab5d5d9e0f91c08b871ea7f82710221e40a21816",
+    "pages": [
+      29
+    ],
+    "rowsSha256": "a51c9e89f01fbf8519a47a895b22ae7cc737935d1c474a858491fed002f1d3a0",
+    "text": [
+      "(iv) Break Even Point = 115,600 / 12.20 = 9,476 units"
+    ]
+  },
+  "acc-2024-ol-q3(b)": {
+    "source": "paper-trail-corpus/markingschemes/2024/LC032GLP000EV.pdf",
+    "sha256": "ce810360d581e0f5f7c5a26cbebed775ab08883250a2c992ad4b301ddbf8c3cf",
+    "pages": [
+      10
+    ],
+    "rowsSha256": "2d5ce170820db40b000c74c53b194e94fb8496a19df71ccb1ecacd9e3043c4d1",
+    "text": [
+      "Adjusted Bank Account Balance 3,760",
+      "Add: Cheques drawn not yet cashed\n300104 C. Connolly 2,270",
+      "Add: Cheques drawn not yet cashed\n300107 T.Williams 290",
+      "Less: Lodgement not yet credited\nSales 3,600",
+      "Less: Bank Error 420",
+      "Balance as per bank statement 2,300"
+    ],
+    "alternative": [
+      {
+        "id": "a1",
+        "text": "Balance as per Bank statement 2,300",
+        "marks": 3,
+        "page": 10
+      },
+      {
+        "id": "a2",
+        "text": "Add: Lodgement not yet credited\nSales 3,600",
+        "marks": 4,
+        "page": 10
+      },
+      {
+        "id": "a3",
+        "text": "Less: Cheques drawn not yet cashed\n300104 C. Connolly 2,270",
+        "marks": 4,
+        "page": 10
+      },
+      {
+        "id": "a4",
+        "text": "Less: Cheques drawn not yet cashed\n300107 T. Williams 290",
+        "marks": 4,
+        "page": 10
+      },
+      {
+        "id": "a5",
+        "text": "Add: Bank Error 420",
+        "marks": 8,
+        "page": 10
+      },
+      {
+        "id": "a6",
+        "text": "Balance as per Adjusted bank account 3,760",
+        "marks": 2,
+        "page": 10
+      }
+    ]
+  },
+  "acc-2024-ol-q5(a)(i)": {
+    "source": "paper-trail-corpus/markingschemes/2024/LC032GLP000EV.pdf",
+    "sha256": "ce810360d581e0f5f7c5a26cbebed775ab08883250a2c992ad4b301ddbf8c3cf",
+    "pages": [
+      12
+    ],
+    "rowsSha256": "1724abd025748041d17cae0108fc7cb24eb72ad17ff196da124f69e150be50bb",
+    "text": [
+      "(a) (i) Gross profit margin\nGross Profit / Sales x 100 / 1\n280,000 / 750,000 x 100 / 1 = 37.33%"
+    ]
+  },
+  "acc-2024-ol-q5(a)(iv)": {
+    "source": "paper-trail-corpus/markingschemes/2024/LC032GLP000EV.pdf",
+    "sha256": "ce810360d581e0f5f7c5a26cbebed775ab08883250a2c992ad4b301ddbf8c3cf",
+    "pages": [
+      12
+    ],
+    "rowsSha256": "c5fe96d0b8884bb9ddeda8d892351aca99066d4012512ea174baabaa0f0a7469",
+    "text": [
+      "(iv) Rate of Stock Turnover\nCost of Sales / Average Stock\n470,000 / 58,500 = 8.03 times\nAverage Stock\n(Opening Stock + Closing Stock) / 2\n(57,000 + 60,000) / 2 = €58,500"
+    ]
+  },
+  "acc-2024-ol-q8(a)": {
+    "source": "paper-trail-corpus/markingschemes/2024/LC032GLP000EV.pdf",
+    "sha256": "ce810360d581e0f5f7c5a26cbebed775ab08883250a2c992ad4b301ddbf8c3cf",
+    "pages": [
+      17
+    ],
+    "rowsSha256": "88ceb8c5e9af0445d8e311321451ca170418c938cad016cd273cce8e1e0fba6a",
+    "text": [
+      "Selling price per unit = 600,000 / 40,000 units = €15 per unit"
+    ]
+  },
+  "acc-2024-ol-q8(b)": {
+    "source": "paper-trail-corpus/markingschemes/2024/LC032GLP000EV.pdf",
+    "sha256": "ce810360d581e0f5f7c5a26cbebed775ab08883250a2c992ad4b301ddbf8c3cf",
+    "pages": [
+      17
+    ],
+    "rowsSha256": "692729b5016c07355ed20a5c627bced416b3fd2a0a2be6f72a7587f194609a44",
+    "text": [
+      "Variable cost per unit = 320,000 / 40,000 units = €8.00 per unit"
+    ]
+  },
+  "acc-2024-ol-q8(d)": {
+    "source": "paper-trail-corpus/markingschemes/2024/LC032GLP000EV.pdf",
+    "sha256": "ce810360d581e0f5f7c5a26cbebed775ab08883250a2c992ad4b301ddbf8c3cf",
+    "pages": [
+      17
+    ],
+    "rowsSha256": "51172085fc3c3f347e36957fd8cefc7b9b2ba7c185d6cc27095bac0c9403ab0a",
+    "text": [
+      "Break-even point = Fixed Costs / C.P.U\n€143,185 / €7 = 20,455 units\nSales Value 20,455 x €15 = €306,825"
+    ]
+  },
+  "acc-2025-hl-q5(a)(i)": {
+    "source": "paper-trail-corpus/markingschemes/2025/LC032ALP000EV.pdf",
+    "sha256": "fd38427485d093c767ef2891feed8dcaa1d115d0402ec8c95eb940e4db39abc6",
+    "pages": [
+      18
+    ],
+    "rowsSha256": "1b0c89e7668d7789176dea6053dab7aa1e6ac365910f66b5c48d3daec22fc051",
+    "text": [
+      "(a) (i) Cash sales:\n(Debtors x 12) / Credit sales = 2 months\n(€103,000 x 12) / x = 2\nx = €618,000\nCash sales = €1,898,000 - €618,000 = €1,280,000"
+    ]
+  },
+  "acc-2025-hl-q5(a)(ii)": {
+    "source": "paper-trail-corpus/markingschemes/2025/LC032ALP000EV.pdf",
+    "sha256": "fd38427485d093c767ef2891feed8dcaa1d115d0402ec8c95eb940e4db39abc6",
+    "pages": [
+      18
+    ],
+    "rowsSha256": "ca8859ae742ec52b4728b3737316ecc3794b45e686c9855478b5ca065f844e2f",
+    "text": [
+      "(ii) ROCE:\n(Operating profit x 100) / Capital employed\n((€232,000 + €14,000) x 100) / €1,885,000 = 13.05%"
+    ]
+  },
+  "acc-2025-hl-q5(a)(iii)": {
+    "source": "paper-trail-corpus/markingschemes/2025/LC032ALP000EV.pdf",
+    "sha256": "fd38427485d093c767ef2891feed8dcaa1d115d0402ec8c95eb940e4db39abc6",
+    "pages": [
+      18
+    ],
+    "rowsSha256": "15b7be969450481ecf489b922aba35aeba6d87c6b34a9ea503a9d4de019995ae",
+    "text": [
+      "(iii) Interest cover:\nOperating profit / Interest\n(€232,000 + €14,000) / €14,000 = 17.57 times"
+    ]
+  },
+  "acc-2025-hl-q5(a)(iv)": {
+    "source": "paper-trail-corpus/markingschemes/2025/LC032ALP000EV.pdf",
+    "sha256": "fd38427485d093c767ef2891feed8dcaa1d115d0402ec8c95eb940e4db39abc6",
+    "pages": [
+      18
+    ],
+    "rowsSha256": "74e1eb01d23e1d3cd0d93901891a08f19180451c2e6b25ddd1afd4f9a805e8fa",
+    "text": [
+      "(iv) Price earnings ratio:\nMarket price / EPS\n160 cent / 22.11 cent = 7.24 years\nEPS = (€232,000 - €33,000) / 900,000"
+    ]
+  },
+  "acc-2025-hl-q5(a)(v)": {
+    "source": "paper-trail-corpus/markingschemes/2025/LC032ALP000EV.pdf",
+    "sha256": "fd38427485d093c767ef2891feed8dcaa1d115d0402ec8c95eb940e4db39abc6",
+    "pages": [
+      18
+    ],
+    "rowsSha256": "c9fbdf8dd9aa873c4ad6cc3eb4b3354ebe6af9e0850ba35a6846f085f8879393",
+    "text": [
+      "(v) Dividend cover:\n(Net profit – Preference dividend) / Ordinary dividend\n(€232,000 - €33,000) / €89,000 = 2.24 times\nAlternative method:\nEPS / DPS\n22.11 cent / 9.89 cent = 2.24 times"
+    ]
+  },
+  "acc-2025-hl-q8(a)": {
+    "source": "paper-trail-corpus/markingschemes/2025/LC032ALP000EV.pdf",
+    "sha256": "fd38427485d093c767ef2891feed8dcaa1d115d0402ec8c95eb940e4db39abc6",
+    "pages": [
+      26
+    ],
+    "rowsSha256": "56a4932a2f532a3d2080f4e36270a42bef17c2185bcf8bd68384e7aa90f11b06",
+    "text": [
+      "(a) Break Even Point\nFixed Costs / CPU\n218,460 / (36.4 -23.87) = 17,435 Units\nMargin of Safety\nBudgeted Sales – Break Even Point\n42,000 - 17,435 = 24,565 units"
+    ]
+  },
+  "acc-2025-hl-q8(b)": {
+    "source": "paper-trail-corpus/markingschemes/2025/LC032ALP000EV.pdf",
+    "sha256": "fd38427485d093c767ef2891feed8dcaa1d115d0402ec8c95eb940e4db39abc6",
+    "pages": [
+      26
+    ],
+    "rowsSha256": "2bc476fc062a26159ba20e15bc1ebba04f3160ad3ce8ac4d3616a7ca74466ce8",
+    "text": [
+      "(b) Net Profit 2024 307,800\nIncrease in net profit by 25% 76,950\nNet Profit for 2025 384,750\n(Fixed Costs + Target Profit) / CPU = (218,460 +384,750) / (36.4 – 23.87) = 48,142 units"
+    ]
+  },
+  "acc-2025-hl-q8(c)": {
+    "source": "paper-trail-corpus/markingschemes/2025/LC032ALP000EV.pdf",
+    "sha256": "fd38427485d093c767ef2891feed8dcaa1d115d0402ec8c95eb940e4db39abc6",
+    "pages": [
+      26
+    ],
+    "rowsSha256": "58a2d123f8cf8dbefe14a23a1c5e8af6c27bd429ab540b50fd5ce605bdfc6c3c",
+    "text": [
+      "(c) 45,000 = (231,460 + N) / (34 - (22.05 + 1.7))\nProfit = €229,790"
+    ]
+  },
+  "acc-2025-hl-q8(d)": {
+    "source": "paper-trail-corpus/markingschemes/2025/LC032ALP000EV.pdf",
+    "sha256": "fd38427485d093c767ef2891feed8dcaa1d115d0402ec8c95eb940e4db39abc6",
+    "pages": [
+      27
+    ],
+    "rowsSha256": "8209a55784ebc0fc47f6300c693e98c54a180ede75d7ac985a6d5fd846671836",
+    "text": [
+      "(d) 42,000 = (240,306 + 307,800) / (X – (22.05+ 0.05X))\nSelling price = €36.95"
+    ]
+  },
+  "acc-2025-hl-q8(e)": {
+    "source": "paper-trail-corpus/markingschemes/2025/LC032ALP000EV.pdf",
+    "sha256": "fd38427485d093c767ef2891feed8dcaa1d115d0402ec8c95eb940e4db39abc6",
+    "pages": [
+      27
+    ],
+    "rowsSha256": "48f359f70eed129f84519ec62c12f8a59f19afb2fe54ac07b52942a7d2b85385",
+    "text": [
+      "(e) X = (218,460 + 3.5X) / (35 – (22.05 + 1.75))\n28,372 units"
+    ]
+  },
+  "acc-2025-hl-q9(d)-unit-cost": {
+    "source": "paper-trail-corpus/markingschemes/2025/LC032ALP000EV.pdf",
+    "sha256": "fd38427485d093c767ef2891feed8dcaa1d115d0402ec8c95eb940e4db39abc6",
+    "pages": [
+      29
+    ],
+    "rowsSha256": "df3cd51036016ac847f724a1ff2b5e02dec447c631622ff658929363e1f33b31",
+    "text": [
+      "(d) Unit Cost of budgeted Closing Stock\n\nShaded  €\nMaterial X (4*3.50) 14\nMaterial Y (5*6.50) 32.50\nWages (6*17) 102\nVariable Costs (6*8.50) 51\nFixed Costs (6*4) 24\n223.50\n\nClear  €\nMaterial X (6*3.50) 21\nMaterial Y (3*6.50) 19.50\nWages (9*17) 153\nVariable Costs (9*8.50) 76.50\nFixed Costs (9*4) 36\n306\n\nFixed Overheads per Direct Labour Hour\n656,616 / ((12,872 x 6) + (9,658 x 9)) = €4 per LH"
+    ]
+  },
+  "acc-2025-ol-q5(a)(ii)": {
+    "source": "paper-trail-corpus/markingschemes/2025/LC032GLP000EV.pdf",
+    "sha256": "7de03dd7220ae1b35718a381d443f0c4d5ded5db25d82175d4f9b546469defb1",
+    "pages": [
+      12
+    ],
+    "rowsSha256": "c73cd41fe4dca5065467bb52111e4554d0117f1f91af4923aab6e100861353df",
+    "text": [
+      "Net profit margin (percentage)\nNet profit / Sales x 100 / 1 = 36,000 / 846,000 x 100 = 4.26%"
+    ]
+  },
+  "acc-2025-ol-q5(a)(iii)": {
+    "source": "paper-trail-corpus/markingschemes/2025/LC032GLP000EV.pdf",
+    "sha256": "7de03dd7220ae1b35718a381d443f0c4d5ded5db25d82175d4f9b546469defb1",
+    "pages": [
+      12
+    ],
+    "rowsSha256": "2fe0ddc2eff150dddf112e48840d31b981d173886f509bcbb150118838dbb3ab",
+    "text": [
+      "Return on capital employed\n(Net profit + interest) / Capital employed = (36,000 + 9,600) / 756,000 X 100 / 1 = 6.03%"
+    ]
+  },
+  "acc-2025-ol-q5(a)(iv)": {
+    "source": "paper-trail-corpus/markingschemes/2025/LC032GLP000EV.pdf",
+    "sha256": "7de03dd7220ae1b35718a381d443f0c4d5ded5db25d82175d4f9b546469defb1",
+    "pages": [
+      12
+    ],
+    "rowsSha256": "98eaec2e18d4f182ec2cada16e213435c94e4f3954d857096374adeb5a686876",
+    "text": [
+      "(iv) Period of credit received from creditors\nCreditors / Credit Purchases × 365 / 1 = 67,000 / 641,600 × 365 / 1 = 38.12 days"
+    ]
+  },
+  "acc-2025-ol-q8(a)(i)": {
+    "source": "paper-trail-corpus/markingschemes/2025/LC032GLP000EV.pdf",
+    "sha256": "7de03dd7220ae1b35718a381d443f0c4d5ded5db25d82175d4f9b546469defb1",
+    "pages": [
+      17
+    ],
+    "rowsSha256": "7eeb748ecf5417d753b32c8dc94987fcac6e43320b22a56960d7d88fa14bac50",
+    "text": [
+      "(a) Overhead absorption rates per direct labour hour\nBudgeted Overheads / Budgeted labour hours\n210,000 / 12,000 = €17.50 per labour hour"
+    ]
+  },
+  "acc-2025-ol-q8(a)(ii)": {
+    "source": "paper-trail-corpus/markingschemes/2025/LC032GLP000EV.pdf",
+    "sha256": "7de03dd7220ae1b35718a381d443f0c4d5ded5db25d82175d4f9b546469defb1",
+    "pages": [
+      17
+    ],
+    "rowsSha256": "f1eb719ecdc5934c6f731f0d020281d575aff49ced52794250b2bb22ad8a393e",
+    "text": [
+      "Overhead absorption rates per machine hour\nBudgeted Overheads / Budgeted labour hours\n210,000 / 24,000 = €8.75 per machine hour"
+    ]
+  },
+  "acc-2026-hl-q5(a)(i)": {
+    "source": "paper-trail-corpus/markingschemes/2026/LC032ALP000EV.pdf",
+    "sha256": "4a31bff8ba9127b0051c41ee81165cad7b46634e739e9f0643082b08c1e7b59b",
+    "pages": [
+      17
+    ],
+    "rowsSha256": "1e31831e5a8351fc3f21b295f16f55ae84061d075bd78c5085530f143b4b9bf5",
+    "text": [
+      "(i) Creditors / Credit purchases x 12 / 1 = 2 Months\n28,000 / Credit Purch x 12 = 2\n(28,000 x 12) / x = 2\nx = 168,000 = Credit purchases\nCredit purchases = 30% of total purchases\nCash purchases = 70% of total purchases\n168,000 ÷ 30 x 70 = €392,000 = Cash purchases"
+    ]
+  },
+  "acc-2026-hl-q5(a)(ii)": {
+    "source": "paper-trail-corpus/markingschemes/2026/LC032ALP000EV.pdf",
+    "sha256": "4a31bff8ba9127b0051c41ee81165cad7b46634e739e9f0643082b08c1e7b59b",
+    "pages": [
+      17
+    ],
+    "rowsSha256": "d163d8e5fd22d04a9f75479a76221e8b2c22e0c14782aeb64dd1d6e144a187b3",
+    "text": [
+      "(ii) Return on Capital Employed = (Net Profit + interest – investment income) / Capital Employed x 100 / 1\n((121,500 + 17,500 – 6,000) x 100) / 871,000 = (133,000 x 100) / 871,000 = 15.27%"
+    ]
+  },
+  "acc-2026-hl-q5(a)(iii)": {
+    "source": "paper-trail-corpus/markingschemes/2026/LC032ALP000EV.pdf",
+    "sha256": "4a31bff8ba9127b0051c41ee81165cad7b46634e739e9f0643082b08c1e7b59b",
+    "pages": [
+      17
+    ],
+    "rowsSha256": "51d60686cc6f8d58b6b79e210f249f8fb10398e2c2461a82156e176b491dcb67",
+    "text": [
+      "(iii) P/E ratio = Market Price / EPS\n125c / 27.74c = 4.51 years\nEPS = (121,500 - 5,000) / 420,000 = 27.74 cent"
+    ]
+  },
+  "acc-2026-hl-q5(a)(iv)": {
+    "source": "paper-trail-corpus/markingschemes/2026/LC032ALP000EV.pdf",
+    "sha256": "4a31bff8ba9127b0051c41ee81165cad7b46634e739e9f0643082b08c1e7b59b",
+    "pages": [
+      17
+    ],
+    "rowsSha256": "0f83087ca962fe2177e7814061639d8ca203c104f91c418780e327f47bcacf8d",
+    "text": [
+      "(iv) Gearing = ((Debentures + Preference shares) x 100) / Capital Employed =\n((250,000 + 100,000) x 100) / 871,000 = 40.18% or Debt to Equity = 67.18%"
+    ]
+  },
+  "acc-2026-hl-q8(c)": {
+    "source": "paper-trail-corpus/markingschemes/2026/LC032ALP000EV.pdf",
+    "sha256": "4a31bff8ba9127b0051c41ee81165cad7b46634e739e9f0643082b08c1e7b59b",
+    "pages": [
+      30
+    ],
+    "rowsSha256": "fdf3fd5600ab0ffba6fad0220d65eeac894edeb076141dcafc0a13498b1e9319",
+    "text": [
+      "Production 1 (Machine Hours)\nBudgeted Overheads 570,280",
+      "Production 2 (Labour Hours)\nBudgeted Overheads 507,720",
+      "Production 1 (Machine Hours)\nBudgeted Hours 90,000",
+      "Production 2 (Labour Hours)\nBudgeted Hours 105,000"
+    ],
+    "result": "Production 1 (Machine Hours)\n€6.34 per machine hour\nProduction 2 (Labour Hours)\n€4.84 per labour hour"
+  },
+  "acc-2026-ol-q5(a)(i)": {
+    "source": "paper-trail-corpus/markingschemes/2026/LC032GLP000EV.pdf",
+    "sha256": "2b5523f78708efbcf689b5553945d7d1369cc77dc87f56aaa219facd282cbc5b",
+    "pages": [
+      13
+    ],
+    "rowsSha256": "c512efc995a20f26304ef33caa4474dd811f06d86fb3b3bea9bcfc9bdf63c7e9",
+    "text": [
+      "(i) Net Profit Margin\nNet profit / Sales x 100 / 1\n150,000 / 660,000 x 100 / 1 = 22.73%"
+    ]
+  },
+  "acc-2026-ol-q5(a)(iii)": {
+    "source": "paper-trail-corpus/markingschemes/2026/LC032GLP000EV.pdf",
+    "sha256": "2b5523f78708efbcf689b5553945d7d1369cc77dc87f56aaa219facd282cbc5b",
+    "pages": [
+      13
+    ],
+    "rowsSha256": "341c4094dc5ac836a70369d5d5735d7f33d0fe52a2ca9fee12747ff474ef0a65",
+    "text": [
+      "(iii) Period of Credit given to Debtors\nDebtors / Credit sales × 365 / 1 = 36,000 / 660,000 × 365 / 1 = 19.91 days"
+    ]
+  },
+  "acc-2026-ol-q8(a)": {
+    "source": "paper-trail-corpus/markingschemes/2026/LC032GLP000EV.pdf",
+    "sha256": "2b5523f78708efbcf689b5553945d7d1369cc77dc87f56aaa219facd282cbc5b",
+    "pages": [
+      18
+    ],
+    "rowsSha256": "a2194275307b5aba5ec51b006c5cc836a936a22e3cb89f2f8d857d8aca967bbf",
+    "text": [
+      "(a) Selling price per unit = 900,000 / 60,000 units = €15 per unit"
+    ]
+  },
+  "acc-2026-ol-q8(b)": {
+    "source": "paper-trail-corpus/markingschemes/2026/LC032GLP000EV.pdf",
+    "sha256": "2b5523f78708efbcf689b5553945d7d1369cc77dc87f56aaa219facd282cbc5b",
+    "pages": [
+      18
+    ],
+    "rowsSha256": "5af1e518000b1b7c9eb5e6d2314ad704360e62058c95987e294d0dc1df0ca833",
+    "text": [
+      "(b) Variable cost per unit = 540,000 / 60,000 units = €9.00 per unit"
+    ]
+  },
+  "acc-2026-ol-q8(d)": {
+    "source": "paper-trail-corpus/markingschemes/2026/LC032GLP000EV.pdf",
+    "sha256": "2b5523f78708efbcf689b5553945d7d1369cc77dc87f56aaa219facd282cbc5b",
+    "pages": [
+      18
+    ],
+    "rowsSha256": "c79511e6bbf858cf01ff9982dbdfeb316063046bfe38a4b553d74b4725cf8943",
+    "text": [
+      "(d) Break-even point = Fixed Costs / C.P.U\n€159,540 / €6 = 26,590 units\nSales Value 26,590 x €15 = €398,850"
+    ]
+  }
+}

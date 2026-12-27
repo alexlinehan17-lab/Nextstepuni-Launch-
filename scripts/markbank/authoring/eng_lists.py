@@ -545,3 +545,49 @@ if __name__ == '__main__':
     print(f'{len(v)} cards set lists on lines; {len(t)} cards joined table cells; '
           f'{len(g)} cards read a raised o as a degree sign; '
           f'{len(m)} cards set alternatives as menus')
+
+def ordinary_lathe_answers(cards):
+    """Match Q6(c) to the same side of OR in the paper and the scheme."""
+    by_id = {card['id']: card for card in cards}
+
+    def point(index, text, marks, branch=None):
+        row = dict(id=f'r-{index}', kind='point', verbatim=text, marks=marks)
+        if branch:
+            row['route'] = branch
+        return row
+
+    # 2021 Ordinary, scheme p20. Only the tool branch is asked on the
+    # three cards. The alternative below OR concerns a CNC lathe.
+    drill = [
+        [point(1, 'Slocombe or centre drill bit', 6)],
+        [point(1, 'A slocombe or centre drill bit is used for drilling countersunk holes to accommodate lathe centres and for starting the holes on centre when drilling on the lathe.', 6)],
+        [point(1, 'Wear correct PPE i.e. goggles.', 3),
+         point(2, 'Ensure the drill is secured correctly before drilling.', 3)],
+    ]
+    for roman, rows in zip(('i', 'ii', 'iii'), drill):
+        card = by_id[f'eng-2021-ol-q6-c-{roman}']
+        if ' OR ' in card['questionText'] or card['totalMarks'] != 6:
+            raise SystemExit(f"Unexpected tool question: {card['id']}")
+        card['rows'] = rows
+        card['tariffModel'] = {'kind': 'fixed'}
+
+    # In 2023 and 2025 the questions do offer both routes. A description
+    # of a process and the name of a CNC machine are different tasks.
+    for year, roman, count in [(2023, 'ii', 3), (2023, 'iii', 4), (2025, 'ii', 2)]:
+        card = by_id[f'eng-{year}-ol-q6-c-{roman}']
+        menu, = card['rows']
+        options = menu['group']['options']
+        if ' OR ' not in card['questionText'] or len(options) != count:
+            raise SystemExit(f"Unexpected lathe choices: {card['id']}")
+        if roman == 'iii':
+            # Name two items of PPE OR give two advantages of CNC.
+            card['rows'] = [point(i + 1, text, 4, 'a' if i < 2 else 'b')
+                            for i, text in enumerate(options)]
+        elif year == 2023:
+            card['rows'] = [
+                dict(id='r-1', kind='anyN', route='a', verbatim='Knurling / Parting off.',
+                     marks=6, group=dict(options=options[:2], claimMax=1, perOption=6)),
+                point(2, options[2], 6, 'b'),
+            ]
+        else:
+            card['rows'] = [point(1, options[0], 6, 'a'), point(2, options[1], 6, 'b')]

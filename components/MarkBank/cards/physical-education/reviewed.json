@@ -47933,7 +47933,7 @@
       "paperFileid": "LC225GLP000EV",
       "section": "A",
       "questionRef": "2025 OL Q7(b)",
-      "questionText": "Explain your classification of the statement in Question 7(a).",
+      "questionText": "(b) Explain your answer.",
       "totalMarks": 6,
       "sourceMaterial": {
         "kind": "exam-material",
@@ -47945,7 +47945,7 @@
         "attribution": "© State Examinations Commission. Third-party sources are acknowledged on paper page 35.",
         "presentationNote": "The original examination pages, including all printed text, figures and tables."
       },
-      "stem": "South American soccer players are seen as passionate, skilful and flair-oriented but sometimes lack discipline. European players are tactical, team-oriented and more disciplined. Classify the statement using the choices in 7(a), then explain that same classification.",
+      "stem": "South American soccer players are seen as passionate, skilful and flair-oriented but sometimes lack discipline. European players are tactical, team-oriented and more disciplined.\n(a) Is the statement above an example of discrimination, prejudice, stereotyping or inclusion?",
       "schemeCitation": "SEC Physical Education 2025 OL, Q7(b), PDF pages 7 — © State Examinations Commission.",
       "specVersion": "physical-education:outgoing",
       "qa": {
@@ -50684,7 +50684,7 @@
         "presentationNote": "The original examination pages, including all printed text, figures and tables."
       },
       "stem": "Use Result 3 in the original Figure 9 on page 23, including year groups and participation levels.",
-      "schemeCitation": "SEC Physical Education 2025 OL, Q16(a)(iii), PDF pages 21 — © State Examinations Commission.",
+      "schemeCitation": "SEC Physical Education 2025 OL, Q16(a)(iii), PDF pages 22 — © State Examinations Commission.",
       "specVersion": "physical-education:outgoing",
       "qa": {
         "gates": [
@@ -50726,7 +50726,7 @@
           "label": "Q16(a)(iii) · published marking guide",
           "title": "2025 OL Q16(a)(iii) · marking scheme",
           "pages": [
-            21
+            22
           ],
           "sourceFileid": "LC225GLP000EV.pdf",
           "attribution": "© State Examinations Commission.",

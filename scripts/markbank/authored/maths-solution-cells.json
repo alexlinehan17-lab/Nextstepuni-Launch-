@@ -1,0 +1,2849 @@
+[
+  {
+    "path": "markingschemes/2021/LC003GLP000EV.pdf",
+    "sha256": "47f1e8757908dfd55fa946d1fca4b7c3e338cebc3f2d8ed4e0ba9f68dc467eee",
+    "tasks": [
+      {
+        "id": "maths-2021-ol-p1-q1-c",
+        "file": "maths-2021-OL-paper-p008-i0.png",
+        "cells": [
+          [
+            9,
+            87.1,
+            58.56,
+            310.16,
+            277.68
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p1-q1-d",
+        "file": "maths-2021-OL-paper-p008-i1.png",
+        "cells": [
+          [
+            9,
+            87.1,
+            280.62,
+            310.16,
+            519.18
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p1-q2-a",
+        "file": "maths-2021-OL-paper-p009-i0.png",
+        "cells": [
+          [
+            10,
+            86.86,
+            79.38,
+            310.58,
+            417.54
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p1-q2-b",
+        "file": "maths-2021-OL-paper-p009-i1.png",
+        "cells": [
+          [
+            10,
+            86.86,
+            420.18,
+            310.58,
+            615.0
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p1-q6-a-iii",
+        "file": "maths-2021-OL-paper-p016-i0.png",
+        "cells": [
+          [
+            17,
+            86.86,
+            58.26,
+            310.52,
+            311.52
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p1-q6-b",
+        "file": "maths-2021-OL-paper-p016-i1.png",
+        "cells": [
+          [
+            17,
+            86.86,
+            314.16,
+            310.52,
+            541.44
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p1-q7-a",
+        "file": "maths-2021-OL-paper-p017-i0.png",
+        "cells": [
+          [
+            18,
+            86.86,
+            98.94,
+            310.52,
+            273.84
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p1-q7-b",
+        "file": "maths-2021-OL-paper-p017-i1.png",
+        "cells": [
+          [
+            18,
+            86.86,
+            276.48,
+            310.52,
+            467.34
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p1-q7-c",
+        "file": "maths-2021-OL-paper-p017-i2.png",
+        "cells": [
+          [
+            18,
+            86.86,
+            469.98,
+            310.52,
+            694.32
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p1-q7-d",
+        "file": "maths-2021-OL-paper-p018-i0.png",
+        "cells": [
+          [
+            19,
+            86.86,
+            58.26,
+            310.52,
+            253.98
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p1-q8-a",
+        "file": "maths-2021-OL-paper-p019-i0.png",
+        "cells": [
+          [
+            20,
+            86.86,
+            79.38,
+            310.52,
+            210.36
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p1-q8-c",
+        "file": "maths-2021-OL-paper-p019-i2.png",
+        "cells": [
+          [
+            20,
+            86.86,
+            436.44,
+            310.52,
+            514.68
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p1-q9-a-i",
+        "file": "maths-2021-OL-paper-p022-i0.png",
+        "cells": [
+          [
+            23,
+            86.86,
+            79.38,
+            310.52,
+            226.32
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p1-q9-a-iii",
+        "file": "maths-2021-OL-paper-p022-i2.png",
+        "cells": [
+          [
+            23,
+            86.86,
+            407.16,
+            310.52,
+            646.74
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p1-q9-a-iv",
+        "file": "maths-2021-OL-paper-p023-i0.png",
+        "cells": [
+          [
+            24,
+            86.86,
+            58.26,
+            310.52,
+            249.72
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p2-q1-c-i",
+        "file": "maths-2021-OL-paper-p033-i0.png",
+        "cells": [
+          [
+            34,
+            86.98,
+            58.56,
+            310.4,
+            347.64
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p2-q1-c-ii",
+        "file": "maths-2021-OL-paper-p033-i1.png",
+        "cells": [
+          [
+            34,
+            86.98,
+            350.58,
+            310.4,
+            690.9
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p2-q4-a-i",
+        "file": "maths-2021-OL-paper-p037-i0.png",
+        "cells": [
+          [
+            38,
+            86.86,
+            79.38,
+            310.58,
+            290.88
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p2-q4-a-ii",
+        "file": "maths-2021-OL-paper-p037-i1.png",
+        "cells": [
+          [
+            38,
+            86.86,
+            293.52,
+            310.58,
+            639.3
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p2-q9-a-i",
+        "file": "maths-2021-OL-paper-p050-i0.png",
+        "cells": [
+          [
+            51,
+            86.86,
+            79.38,
+            310.58,
+            314.28
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p2-q9-a-ii",
+        "file": "maths-2021-OL-paper-p050-i1.png",
+        "cells": [
+          [
+            51,
+            86.86,
+            316.92,
+            310.58,
+            510.6
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p2-q9-b-i",
+        "file": "maths-2021-OL-paper-p052-i0.png",
+        "cells": [
+          [
+            53,
+            86.86,
+            58.26,
+            310.58,
+            448.14
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p2-q9-b-ii",
+        "file": "maths-2021-OL-paper-p052-i1.png",
+        "cells": [
+          [
+            53,
+            86.86,
+            450.78,
+            310.58,
+            744.96
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p1-q7-e",
+        "file": "maths-2021-OL-paper-p018-i1.png",
+        "cells": [
+          [
+            19,
+            86.86,
+            256.62,
+            310.52,
+            526.14
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p1-q8-b",
+        "file": "maths-2021-OL-paper-p019-i1.png",
+        "cells": [
+          [
+            20,
+            86.86,
+            213.0,
+            310.52,
+            433.8
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p1-q9-a-ii",
+        "file": "maths-2021-OL-paper-p022-i1.png",
+        "cells": [
+          [
+            23,
+            86.86,
+            228.96,
+            310.52,
+            404.52
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p1-q9-a-v",
+        "file": "maths-2021-OL-paper-p023-i1.png",
+        "cells": [
+          [
+            24,
+            86.86,
+            252.36,
+            310.52,
+            448.68
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p1-q9-b-i",
+        "file": "maths-2021-OL-paper-p024-i0.png",
+        "cells": [
+          [
+            25,
+            86.86,
+            58.26,
+            310.52,
+            174.6
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p2-q10-b-i",
+        "file": "maths-2021-OL-paper-p054-i0.png",
+        "cells": [
+          [
+            55,
+            86.86,
+            58.26,
+            310.52,
+            241.98
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p2-q10-c-i",
+        "file": "maths-2021-OL-paper-p055-i0.png",
+        "cells": [
+          [
+            56,
+            86.86,
+            58.26,
+            310.52,
+            236.16
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p2-q5-a",
+        "file": "maths-2021-OL-paper-p040-i0.png",
+        "cells": [
+          [
+            41,
+            86.8,
+            79.38,
+            310.52,
+            276.9
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p2-q5-b-i",
+        "file": "maths-2021-OL-paper-p040-i1.png",
+        "cells": [
+          [
+            41,
+            86.8,
+            279.54,
+            310.52,
+            479.94
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p2-q5-b-ii",
+        "file": "maths-2021-OL-paper-p040-i2.png",
+        "cells": [
+          [
+            41,
+            86.8,
+            482.58,
+            310.52,
+            568.98
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p2-q7-a-ii",
+        "file": "maths-2021-OL-paper-p043-i1.png",
+        "cells": [
+          [
+            44,
+            100.54,
+            278.28,
+            310.34,
+            482.52
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p2-q8-a-i",
+        "file": "maths-2021-OL-paper-p047-i0.png",
+        "cells": [
+          [
+            48,
+            86.86,
+            79.38,
+            310.58,
+            377.22
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p2-q8-b-ii",
+        "file": "maths-2021-OL-paper-p049-i0.png",
+        "cells": [
+          [
+            50,
+            86.86,
+            58.26,
+            310.52,
+            338.58
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p1-q1-a",
+        "file": "maths-2021-OL-paper-p007-i0.png",
+        "cells": [
+          [
+            8,
+            87.1,
+            158.1,
+            310.16,
+            362.4
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p1-q1-b",
+        "file": "maths-2021-OL-paper-p007-i1.png",
+        "cells": [
+          [
+            8,
+            87.1,
+            365.34,
+            310.16,
+            603.48
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p1-q4-b",
+        "file": "maths-2021-OL-paper-p012-i1.png",
+        "cells": [
+          [
+            13,
+            86.86,
+            257.04,
+            310.52,
+            478.32
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p1-q8-d",
+        "file": "maths-2021-OL-paper-p020-i0.png",
+        "cells": [
+          [
+            21,
+            86.86,
+            58.08,
+            535.7,
+            439.92
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p1-q8-f-i",
+        "file": "maths-2021-OL-paper-p021-i0.png",
+        "cells": [
+          [
+            22,
+            86.86,
+            58.26,
+            310.82,
+            334.74
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p2-q1-b-ii",
+        "file": "maths-2021-OL-paper-p032-i1.png",
+        "cells": [
+          [
+            33,
+            86.98,
+            340.56,
+            310.4,
+            655.44
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p2-q10-a-i",
+        "file": "maths-2021-OL-paper-p053-i0.png",
+        "cells": [
+          [
+            54,
+            86.86,
+            79.38,
+            310.52,
+            270.96
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p2-q10-a-ii",
+        "file": "maths-2021-OL-paper-p053-i1.png",
+        "cells": [
+          [
+            54,
+            86.86,
+            273.6,
+            310.52,
+            663.96
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p2-q10-b-ii",
+        "file": "maths-2021-OL-paper-p054-i1.png",
+        "cells": [
+          [
+            55,
+            86.86,
+            244.62,
+            310.52,
+            610.14
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p2-q10-c-ii",
+        "file": "maths-2021-OL-paper-p055-i1.png",
+        "cells": [
+          [
+            56,
+            86.86,
+            238.8,
+            310.52,
+            579.6
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p2-q3-a",
+        "file": "maths-2021-OL-paper-p035-i1.png",
+        "cells": [
+          [
+            36,
+            86.86,
+            79.38,
+            310.52,
+            582.9
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p2-q3-b-ii",
+        "file": "maths-2021-OL-paper-p036-i1.png",
+        "cells": [
+          [
+            37,
+            86.86,
+            321.48,
+            310.52,
+            747.78
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p2-q4-a-iii",
+        "file": "maths-2021-OL-paper-p038-i0.png",
+        "cells": [
+          [
+            39,
+            86.86,
+            58.26,
+            310.58,
+            287.94
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p2-q4-b",
+        "file": "maths-2021-OL-paper-p039-i0.png",
+        "cells": [
+          [
+            40,
+            86.86,
+            58.26,
+            310.58,
+            506.22
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p2-q6-a-i",
+        "file": "maths-2021-OL-paper-p041-i0.png",
+        "cells": [
+          [
+            42,
+            100.78,
+            79.38,
+            310.58,
+            387.48
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p2-q6-a-ii",
+        "file": "maths-2021-OL-paper-p041-i1.png",
+        "cells": [
+          [
+            42,
+            100.78,
+            390.12,
+            310.58,
+            678.12
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p2-q6-b-ii",
+        "file": "maths-2021-OL-paper-p042-i0.png",
+        "cells": [
+          [
+            43,
+            100.78,
+            206.52,
+            310.58,
+            385.08
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p2-q7-a-i",
+        "file": "maths-2021-OL-paper-p043-i0.png",
+        "cells": [
+          [
+            44,
+            86.62,
+            100.08,
+            310.34,
+            275.64
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-ol-p2-q8-b-i",
+        "file": "maths-2021-OL-paper-p048-i0.png",
+        "cells": [
+          [
+            49,
+            86.86,
+            58.26,
+            310.58,
+            350.1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "path": "markingschemes/2022/LC003GLP000EV.pdf",
+    "sha256": "03b6d60f182e4ec188d889171b072c463e7c1731b865c3c7f0f7fe1c57c73ab2",
+    "tasks": [
+      {
+        "id": "maths-2022-ol-p1-q10-c-i",
+        "file": "maths-2022-OL-paper-p027-i0.png",
+        "cells": [
+          [
+            28,
+            87.88,
+            324.96,
+            304.52,
+            468.48
+          ]
+        ]
+      },
+      {
+        "id": "maths-2022-ol-p1-q7-d",
+        "file": "maths-2022-OL-paper-p019-i0.png",
+        "cells": [
+          [
+            20,
+            81.04,
+            337.14,
+            339.98,
+            415.26
+          ]
+        ]
+      },
+      {
+        "id": "maths-2022-ol-p1-q10-b",
+        "file": "maths-2022-OL-paper-p026-i1.png",
+        "cells": [
+          [
+            27,
+            87.88,
+            290.28,
+            304.52,
+            653.82
+          ],
+          [
+            28,
+            59.3,
+            80.08,
+            535.7,
+            321.92
+          ]
+        ]
+      },
+      {
+        "id": "maths-2022-ol-p1-q2-b",
+        "file": "maths-2022-OL-paper-p009-i1.png",
+        "cells": [
+          [
+            10,
+            81.04,
+            232.8,
+            269.12,
+            435.72
+          ]
+        ]
+      },
+      {
+        "id": "maths-2022-ol-p1-q4-b-i",
+        "file": "maths-2022-OL-paper-p012-i3.png",
+        "cells": [
+          [
+            13,
+            81.04,
+            516.06,
+            339.98,
+            667.14
+          ],
+          [
+            14,
+            59.3,
+            80.08,
+            535.7,
+            292.92
+          ]
+        ]
+      },
+      {
+        "id": "maths-2022-ol-p1-q7-a-i",
+        "file": "maths-2022-OL-paper-p018-i0.png",
+        "cells": [
+          [
+            19,
+            81.16,
+            79.98,
+            339.86,
+            369.06
+          ],
+          [
+            19,
+            60.3,
+            372.08,
+            535.7,
+            478.92
+          ],
+          [
+            20,
+            58,
+            80.08,
+            336.5,
+            334.92
+          ]
+        ]
+      },
+      {
+        "id": "maths-2022-ol-p1-q7-c",
+        "file": "maths-2022-OL-paper-p018-i2.png",
+        "cells": [
+          [
+            19,
+            81.04,
+            577.2,
+            339.98,
+            756.96
+          ],
+          [
+            20,
+            59.3,
+            80.08,
+            535.7,
+            334.92
+          ]
+        ]
+      },
+      {
+        "id": "maths-2022-ol-p1-q8-a-i",
+        "file": "maths-2022-OL-paper-p021-i0.png",
+        "cells": [
+          [
+            22,
+            81.16,
+            79.98,
+            339.86,
+            210.6
+          ]
+        ]
+      },
+      {
+        "id": "maths-2022-ol-p2-q1-a-i",
+        "file": "maths-2022-OL-paper-p032-i0.png",
+        "cells": [
+          [
+            33,
+            86.98,
+            243.12,
+            296.06,
+            414.72
+          ]
+        ]
+      },
+      {
+        "id": "maths-2022-ol-p2-q1-b-iii",
+        "file": "maths-2022-OL-paper-p033-i1.png",
+        "cells": [
+          [
+            34,
+            86.86,
+            274.02,
+            296.18,
+            512.88
+          ]
+        ]
+      },
+      {
+        "id": "maths-2022-ol-p2-q4-b-i",
+        "file": "maths-2022-OL-paper-p039-i0.png",
+        "cells": [
+          [
+            40,
+            86.86,
+            100.62,
+            345.74,
+            504.12
+          ]
+        ]
+      },
+      {
+        "id": "maths-2022-ol-p2-q6-a-ii",
+        "file": "maths-2022-OL-paper-p043-i1.png",
+        "cells": [
+          [
+            44,
+            86.86,
+            453.9,
+            345.74,
+            701.7
+          ]
+        ]
+      },
+      {
+        "id": "maths-2022-ol-p2-q7-a-i",
+        "file": "maths-2022-OL-paper-p045-i0.png",
+        "cells": [
+          [
+            46,
+            86.98,
+            79.98,
+            345.62,
+            360.42
+          ]
+        ]
+      },
+      {
+        "id": "maths-2022-ol-p2-q9-a",
+        "file": "maths-2022-OL-paper-p051-i0.png",
+        "cells": [
+          [
+            52,
+            86.98,
+            79.98,
+            345.62,
+            202.56
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "path": "markingschemes/2023/LC003ALP000EV.pdf",
+    "sha256": "c552c4050776073e91027ecfb5199ad66805464119c425592bfff463a357e130",
+    "tasks": [
+      {
+        "id": "maths-2023-hl-p1-q6-b",
+        "file": "maths-2023-HL-paper-p020-i0.png",
+        "cells": [
+          [
+            21,
+            88.18,
+            79.38,
+            335.54,
+            301.14
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-hl-p1-q7-a",
+        "file": "maths-2023-HL-paper-p020-i1.png",
+        "cells": [
+          [
+            21,
+            93.22,
+            347.4,
+            333.02,
+            480.0
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-hl-p2-q7-c",
+        "file": "maths-2023-HL-paper-p051-i0.png",
+        "cells": [
+          [
+            52,
+            95.56,
+            73.38,
+            317.42,
+            356.46
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-hl-p1-q10-a",
+        "file": "maths-2023-HL-paper-p030-i0.png",
+        "cells": [
+          [
+            31,
+            91.36,
+            78.65,
+            310.04,
+            195.73
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-hl-p1-q10-e-i",
+        "file": "maths-2023-HL-paper-p032-i1.png",
+        "cells": [
+          [
+            33,
+            91.36,
+            411.6,
+            310.04,
+            575.1
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-hl-p1-q10-e-ii",
+        "file": "maths-2023-HL-paper-p033-i0.png",
+        "cells": [
+          [
+            34,
+            91.36,
+            79.38,
+            310.04,
+            413.28
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-hl-p1-q4-b",
+        "file": "maths-2023-HL-paper-p014-i0.png",
+        "cells": [
+          [
+            15,
+            81.22,
+            79.38,
+            311.78,
+            734.46
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-hl-p1-q4-c-i",
+        "file": "maths-2023-HL-paper-p015-i0.png",
+        "cells": [
+          [
+            16,
+            81.22,
+            79.38,
+            311.78,
+            569.94
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-hl-p1-q5-a",
+        "file": "maths-2023-HL-paper-p016-i0.png",
+        "cells": [
+          [
+            17,
+            81.22,
+            79.38,
+            304.82,
+            317.76
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-hl-p1-q9-b-i",
+        "file": "maths-2023-HL-paper-p027-i1.png",
+        "cells": [
+          [
+            28,
+            95.48,
+            385.44,
+            362.74,
+            718.38
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-hl-p1-q9-c-i",
+        "file": "maths-2023-HL-paper-p028-i0.png",
+        "cells": [
+          [
+            29,
+            90.16,
+            58.26,
+            361.88,
+            767.82
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-hl-p2-q10-a-iii",
+        "file": "maths-2023-HL-paper-p064-i0.png",
+        "cells": [
+          [
+            65,
+            97.0,
+            79.38,
+            315.68,
+            357.6
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-hl-p2-q10-b-ii",
+        "file": "maths-2023-HL-paper-p065-i1.png",
+        "cells": [
+          [
+            66,
+            96.94,
+            192.84,
+            315.44,
+            446.64
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-hl-p2-q2-a",
+        "file": "maths-2023-HL-paper-p040-i0.png",
+        "cells": [
+          [
+            41,
+            86.86,
+            79.08,
+            535.7,
+            306.92
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-hl-p2-q3-b-i",
+        "file": "maths-2023-HL-paper-p043-i0.png",
+        "cells": [
+          [
+            44,
+            94.36,
+            79.38,
+            314.42,
+            294.42
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-hl-p2-q9-b-i",
+        "file": "maths-2023-HL-paper-p060-i0.png",
+        "cells": [
+          [
+            61,
+            98.86,
+            79.38,
+            338.66,
+            237.84
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-hl-p1-q10-b",
+        "file": "maths-2023-HL-paper-p030-i1.png",
+        "cells": [
+          [
+            31,
+            91.36,
+            197.64,
+            310.04,
+            707.88
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-hl-p1-q2-b",
+        "file": "maths-2023-HL-paper-p009-i1.png",
+        "cells": [
+          [
+            10,
+            80.74,
+            457.5,
+            340.1,
+            716.28
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-hl-p1-q3-b",
+        "file": "maths-2023-HL-paper-p011-i1.png",
+        "cells": [
+          [
+            12,
+            81.22,
+            347.34,
+            304.64,
+            783.54
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-hl-p1-q5-b",
+        "file": "maths-2023-HL-paper-p016-i1.png",
+        "cells": [
+          [
+            17,
+            81.22,
+            320.4,
+            304.82,
+            593.16
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-hl-p1-q8-b-i",
+        "file": "maths-2023-HL-paper-p025-i1.png",
+        "cells": [
+          [
+            26,
+            89.92,
+            153.78,
+            311.78,
+            382.68
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-hl-p1-q8-c",
+        "file": "maths-2023-HL-paper-p025-i2.png",
+        "cells": [
+          [
+            26,
+            89.92,
+            385.32,
+            311.78,
+            611.58
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-hl-p1-q8-e",
+        "file": "maths-2023-HL-paper-p026-i1.png",
+        "cells": [
+          [
+            27,
+            89.92,
+            426.42,
+            311.78,
+            522.48
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-hl-p1-q8-f",
+        "file": "maths-2023-HL-paper-p026-i2.png",
+        "cells": [
+          [
+            27,
+            89.92,
+            525.12,
+            311.78,
+            770.04
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-hl-p2-q2-c",
+        "file": "maths-2023-HL-paper-p041-i0.png",
+        "cells": [
+          [
+            42,
+            86.86,
+            58.26,
+            303.26,
+            778.92
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "path": "markingschemes/2023/LC003GLP000EV.pdf",
+    "sha256": "f002a1a1573c51aa6c33a551b33c93eaa654ae9d4b764fd942a131ed7fc8a9ca",
+    "tasks": [
+      {
+        "id": "maths-2023-ol-p1-q2-a-i",
+        "file": "maths-2023-OL-paper-p008-i0.png",
+        "cells": [
+          [
+            9,
+            60.3,
+            379.08,
+            535.7,
+            618.92
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-ol-p1-q10-b-i",
+        "file": "maths-2023-OL-paper-p024-i2.png",
+        "cells": [
+          [
+            25,
+            93.7,
+            492.18,
+            310.34,
+            746.1
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-ol-p1-q3-a",
+        "file": "maths-2023-OL-paper-p010-i0.png",
+        "cells": [
+          [
+            11,
+            86.98,
+            79.98,
+            310.22,
+            275.46
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-ol-p1-q3-c",
+        "file": "maths-2023-OL-paper-p011-i0.png",
+        "cells": [
+          [
+            12,
+            86.86,
+            79.98,
+            310.34,
+            466.8
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-ol-p1-q5-a-i",
+        "file": "maths-2023-OL-paper-p014-i0.png",
+        "cells": [
+          [
+            15,
+            86.98,
+            79.98,
+            303.14,
+            200.94
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-ol-p1-q5-b-i",
+        "file": "maths-2023-OL-paper-p014-i2.png",
+        "cells": [
+          [
+            15,
+            86.86,
+            412.5,
+            303.26,
+            527.04
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-ol-p1-q5-b-ii",
+        "file": "maths-2023-OL-paper-p015-i0.png",
+        "cells": [
+          [
+            16,
+            86.86,
+            79.98,
+            303.26,
+            371.88
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-ol-p1-q7-a-i",
+        "file": "maths-2023-OL-paper-p018-i0.png",
+        "cells": [
+          [
+            19,
+            86.98,
+            94.62,
+            331.52,
+            279.84
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-ol-p1-q7-a-iii",
+        "file": "maths-2023-OL-paper-p018-i2.png",
+        "cells": [
+          [
+            19,
+            86.86,
+            421.44,
+            331.64,
+            615.24
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-ol-p1-q9-b-i",
+        "file": "maths-2023-OL-paper-p023-i0.png",
+        "cells": [
+          [
+            24,
+            86.86,
+            58.08,
+            535.7,
+            134.92
+          ],
+          [
+            24,
+            86.86,
+            137.16,
+            345.74,
+            406.62
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-ol-p2-q1-c-i",
+        "file": "maths-2023-OL-paper-p032-i0.png",
+        "cells": [
+          [
+            33,
+            86.86,
+            79.98,
+            296.18,
+            617.52
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-ol-p2-q10-c-i",
+        "file": "maths-2023-OL-paper-p053-i0.png",
+        "cells": [
+          [
+            54,
+            93.7,
+            79.98,
+            310.34,
+            411.42
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-ol-p2-q10-c-iii",
+        "file": "maths-2023-OL-paper-p054-i0.png",
+        "cells": [
+          [
+            55,
+            93.7,
+            79.98,
+            310.34,
+            306.48
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-ol-p2-q3-a-i",
+        "file": "maths-2023-OL-paper-p035-i0.png",
+        "cells": [
+          [
+            36,
+            86.86,
+            100.62,
+            296.18,
+            307.08
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-ol-p2-q3-a-ii",
+        "file": "maths-2023-OL-paper-p035-i1.png",
+        "cells": [
+          [
+            36,
+            86.86,
+            309.72,
+            296.18,
+            516.3
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-ol-p2-q3-a-iii",
+        "file": "maths-2023-OL-paper-p035-i2.png",
+        "cells": [
+          [
+            36,
+            86.86,
+            518.94,
+            296.18,
+            756.72
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-ol-p2-q3-b-i",
+        "file": "maths-2023-OL-paper-p036-i0.png",
+        "cells": [
+          [
+            37,
+            86.86,
+            80.08,
+            535.7,
+            147.92
+          ],
+          [
+            37,
+            86.86,
+            150.54,
+            296.18,
+            357.6
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-ol-p2-q4-a-i",
+        "file": "maths-2023-OL-paper-p037-i0.png",
+        "cells": [
+          [
+            38,
+            86.86,
+            141.9,
+            296.18,
+            375.54
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-ol-p2-q6-a",
+        "file": "maths-2023-OL-paper-p041-i0.png",
+        "cells": [
+          [
+            42,
+            86.86,
+            100.62,
+            296.18,
+            363.66
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-ol-p2-q6-c",
+        "file": "maths-2023-OL-paper-p042-i0.png",
+        "cells": [
+          [
+            43,
+            86.86,
+            79.98,
+            296.18,
+            288.72
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-ol-p2-q9-a-i",
+        "file": "maths-2023-OL-paper-p049-i0.png",
+        "cells": [
+          [
+            50,
+            86.98,
+            94.62,
+            345.62,
+            319.56
+          ]
+        ]
+      },
+      {
+        "id": "maths-2023-ol-p2-q9-a-iv",
+        "file": "maths-2023-OL-paper-p050-i0.png",
+        "cells": [
+          [
+            51,
+            86.86,
+            79.98,
+            345.74,
+            573.78
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "path": "markingschemes/2021/LC003ALP000EV.pdf",
+    "sha256": "922339c8452f8bb99b2fc80718df5e397ef7a7742e22c1abdf6945cb98b9d830",
+    "tasks": [
+      {
+        "id": "maths-2021-hl-p1-q3-b-i",
+        "file": "maths-2021-HL-paper-p011-i1.png",
+        "cells": [
+          [
+            12,
+            87.1,
+            531.12,
+            310.22,
+            730.92
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-hl-p1-q6-c",
+        "file": "maths-2021-HL-paper-p018-i1.png",
+        "cells": [
+          [
+            19,
+            87.1,
+            423.9,
+            310.22,
+            620.22
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-hl-p1-q7-b-ii",
+        "file": "maths-2021-HL-paper-p021-i0.png",
+        "cells": [
+          [
+            22,
+            87.1,
+            79.98,
+            310.52,
+            322.02
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-hl-p1-q8-a-ii",
+        "file": "maths-2021-HL-paper-p022-i1.png",
+        "cells": [
+          [
+            23,
+            92.62,
+            204.36,
+            310.52,
+            495.6
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-hl-p1-q8-c",
+        "file": "maths-2021-HL-paper-p024-i0.png",
+        "cells": [
+          [
+            25,
+            87.1,
+            80.08,
+            535.7,
+            160.92
+          ],
+          [
+            25,
+            87.1,
+            163.86,
+            310.52,
+            378.48
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-hl-p1-q9-d",
+        "file": "maths-2021-HL-paper-p027-i0.png",
+        "cells": [
+          [
+            28,
+            87.1,
+            79.98,
+            310.58,
+            488.4
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-hl-p2-q6-a",
+        "file": "maths-2021-HL-paper-p044-i0.png",
+        "cells": [
+          [
+            45,
+            93.82,
+            79.98,
+            324.38,
+            709.56
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-hl-p2-q8-c-ii",
+        "file": "maths-2021-HL-paper-p050-i1.png",
+        "cells": [
+          [
+            51,
+            86.44,
+            328.74,
+            303.14,
+            595.92
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-hl-p2-q9-a-i",
+        "file": "maths-2021-HL-paper-p051-i0.png",
+        "cells": [
+          [
+            52,
+            87.1,
+            100.62,
+            317.3,
+            398.46
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-hl-p2-q9-b-ii",
+        "file": "maths-2021-HL-paper-p052-i1.png",
+        "cells": [
+          [
+            53,
+            87.1,
+            261.18,
+            317.3,
+            557.28
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-hl-p1-q9-a-ii",
+        "file": "maths-2021-HL-paper-p025-i1.png",
+        "cells": [
+          [
+            26,
+            87.1,
+            218.16,
+            310.58,
+            375.18
+          ]
+        ]
+      },
+      {
+        "id": "maths-2021-hl-p1-q9-c",
+        "file": "maths-2021-HL-paper-p026-i1.png",
+        "cells": [
+          [
+            27,
+            87.1,
+            262.44,
+            310.58,
+            504.96
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "path": "markingschemes/2022/LC003ALP000EV.pdf",
+    "sha256": "e29a0c5bbc7174e05070790de76ff1438f52441bfc3b2325ed28aad4f51d1ce0",
+    "tasks": [
+      {
+        "id": "maths-2022-hl-p1-q10-e-i",
+        "file": "maths-2022-HL-paper-p029-i1.png",
+        "cells": [
+          [
+            30,
+            93.82,
+            245.46,
+            317.3,
+            490.86
+          ]
+        ]
+      },
+      {
+        "id": "maths-2022-hl-p1-q2-a",
+        "file": "maths-2022-HL-paper-p009-i0.png",
+        "cells": [
+          [
+            10,
+            86.98,
+            79.98,
+            324.38,
+            229.86
+          ]
+        ]
+      },
+      {
+        "id": "maths-2022-hl-p1-q4-a",
+        "file": "maths-2022-HL-paper-p013-i0.png",
+        "cells": [
+          [
+            14,
+            86.98,
+            79.98,
+            324.38,
+            270.54
+          ]
+        ]
+      },
+      {
+        "id": "maths-2022-hl-p1-q9-f-i",
+        "file": "maths-2022-HL-paper-p027-i1.png",
+        "cells": [
+          [
+            28,
+            86.98,
+            176.22,
+            324.38,
+            355.44
+          ]
+        ]
+      },
+      {
+        "id": "maths-2022-hl-p1-q9-f-ii",
+        "file": "maths-2022-HL-paper-p027-i2.png",
+        "cells": [
+          [
+            28,
+            86.98,
+            358.38,
+            324.38,
+            564.3
+          ]
+        ]
+      },
+      {
+        "id": "maths-2022-hl-p2-q7-b",
+        "file": "maths-2022-HL-paper-p047-i1.png",
+        "cells": [
+          [
+            48,
+            86.98,
+            360.6,
+            345.62,
+            609.78
+          ]
+        ]
+      },
+      {
+        "id": "maths-2022-hl-p2-q9-d-ii",
+        "file": "maths-2022-HL-paper-p055-i0.png",
+        "cells": [
+          [
+            56,
+            86.86,
+            79.98,
+            317.42,
+            312.84
+          ]
+        ]
+      },
+      {
+        "id": "maths-2022-hl-p2-q2-b",
+        "file": "maths-2022-HL-paper-p037-i1.png",
+        "cells": [
+          [
+            38,
+            86.86,
+            307.62,
+            281.96,
+            633.42
+          ]
+        ]
+      },
+      {
+        "id": "maths-2022-hl-p2-q3-b",
+        "file": "maths-2022-HL-paper-p039-i1.png",
+        "cells": [
+          [
+            40,
+            86.86,
+            256.98,
+            310.34,
+            541.38
+          ]
+        ]
+      },
+      {
+        "id": "maths-2022-hl-p2-q8-a-iii",
+        "file": "maths-2022-HL-paper-p050-i1.png",
+        "cells": [
+          [
+            51,
+            86.86,
+            356.7,
+            331.64,
+            598.98
+          ]
+        ]
+      },
+      {
+        "id": "maths-2022-hl-p2-q8-c",
+        "file": "maths-2022-HL-paper-p051-i1.png",
+        "cells": [
+          [
+            52,
+            86.86,
+            287.58,
+            331.64,
+            660.36
+          ]
+        ]
+      },
+      {
+        "id": "maths-2022-hl-p2-q8-d-ii",
+        "file": "maths-2022-HL-paper-p052-i1.png",
+        "cells": [
+          [
+            53,
+            86.86,
+            324.12,
+            331.64,
+            472.62
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "path": "markingschemes/2024/LC003ALP000EV.pdf",
+    "sha256": "4f0b93a5830b420ab1773579f411f044d8a068791ae911864a5b01a45b1fdd97",
+    "tasks": [
+      {
+        "id": "maths-2024-hl-p1-q10-c-i",
+        "file": "maths-2024-HL-paper-p026-i0.png",
+        "cells": [
+          [
+            27,
+            99.1,
+            79.44,
+            317.3,
+            710.28
+          ]
+        ]
+      },
+      {
+        "id": "maths-2024-hl-p1-q2-c-i",
+        "file": "maths-2024-HL-paper-p009-i0.png",
+        "cells": [
+          [
+            10,
+            86.74,
+            79.44,
+            317.3,
+            498.48
+          ]
+        ]
+      },
+      {
+        "id": "maths-2024-hl-p1-q3-a",
+        "file": "maths-2024-HL-paper-p010-i0.png",
+        "cells": [
+          [
+            11,
+            86.62,
+            79.44,
+            331.58,
+            180.84
+          ]
+        ]
+      },
+      {
+        "id": "maths-2024-hl-p1-q3-b-ii",
+        "file": "maths-2024-HL-paper-p011-i0.png",
+        "cells": [
+          [
+            12,
+            86.62,
+            79.44,
+            331.58,
+            448.56
+          ]
+        ]
+      },
+      {
+        "id": "maths-2024-hl-p1-q4-b",
+        "file": "maths-2024-HL-paper-p012-i1.png",
+        "cells": [
+          [
+            13,
+            86.74,
+            299.04,
+            310.22,
+            663.48
+          ]
+        ]
+      },
+      {
+        "id": "maths-2024-hl-p1-q5-b",
+        "file": "maths-2024-HL-paper-p013-i1.png",
+        "cells": [
+          [
+            14,
+            86.74,
+            331.2,
+            310.22,
+            508.2
+          ]
+        ]
+      },
+      {
+        "id": "maths-2024-hl-p1-q9-a",
+        "file": "maths-2024-HL-paper-p023-i0.png",
+        "cells": [
+          [
+            24,
+            93.58,
+            79.44,
+            315.02,
+            181.44
+          ]
+        ]
+      },
+      {
+        "id": "maths-2024-hl-p1-q9-c",
+        "file": "maths-2024-HL-paper-p023-i2.png",
+        "cells": [
+          [
+            24,
+            93.58,
+            437.64,
+            315.02,
+            643.56
+          ]
+        ]
+      },
+      {
+        "id": "maths-2024-hl-p1-q9-e",
+        "file": "maths-2024-HL-paper-p024-i1.png",
+        "cells": [
+          [
+            25,
+            93.58,
+            362.16,
+            315.02,
+            600.24
+          ]
+        ]
+      },
+      {
+        "id": "maths-2024-hl-p2-q6-c-i",
+        "file": "maths-2024-HL-paper-p038-i0.png",
+        "cells": [
+          [
+            39,
+            86.38,
+            79.44,
+            338.9,
+            490.68
+          ]
+        ]
+      },
+      {
+        "id": "maths-2024-hl-p2-q8-c-iv",
+        "file": "maths-2024-HL-paper-p043-i2.png",
+        "cells": [
+          [
+            44,
+            95.74,
+            595.68,
+            317.54,
+            774.24
+          ],
+          [
+            45,
+            95.74,
+            79.08,
+            317.54,
+            132.92
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "path": "markingschemes/2024/LC003GLP000EV.pdf",
+    "sha256": "c856460b3a5a9b69a4ee84eb9661cfc32a76489fc5dc5c9a52b6dfc7176490d3",
+    "tasks": [
+      {
+        "id": "maths-2024-ol-p1-q1-c",
+        "file": "maths-2024-OL-paper-p007-i0.png",
+        "cells": [
+          [
+            8,
+            86.74,
+            79.92,
+            296.06,
+            346.56
+          ]
+        ]
+      },
+      {
+        "id": "maths-2024-ol-p1-q10-b-iii",
+        "file": "maths-2024-OL-paper-p021-i0.png",
+        "cells": [
+          [
+            22,
+            93.7,
+            79.92,
+            310.1,
+            204.84
+          ]
+        ]
+      },
+      {
+        "id": "maths-2024-ol-p1-q3-a",
+        "file": "maths-2024-OL-paper-p009-i0.png",
+        "cells": [
+          [
+            10,
+            86.86,
+            79.92,
+            281.78,
+            331.68
+          ]
+        ]
+      },
+      {
+        "id": "maths-2024-ol-p1-q4-a",
+        "file": "maths-2024-OL-paper-p011-i0.png",
+        "cells": [
+          [
+            12,
+            86.62,
+            79.92,
+            288.86,
+            296.28
+          ]
+        ]
+      },
+      {
+        "id": "maths-2024-ol-p1-q5-a",
+        "file": "maths-2024-OL-paper-p012-i0.png",
+        "cells": [
+          [
+            13,
+            86.86,
+            79.92,
+            303.14,
+            289.2
+          ]
+        ]
+      },
+      {
+        "id": "maths-2024-ol-p1-q5-c",
+        "file": "maths-2024-OL-paper-p012-i2.png",
+        "cells": [
+          [
+            13,
+            86.74,
+            576.0,
+            303.26,
+            764.04
+          ]
+        ]
+      },
+      {
+        "id": "maths-2024-ol-p1-q7-a-i",
+        "file": "maths-2024-OL-paper-p014-i0.png",
+        "cells": [
+          [
+            15,
+            86.06,
+            79.92,
+            325.18,
+            416.76
+          ]
+        ]
+      },
+      {
+        "id": "maths-2024-ol-p1-q8-a-iii",
+        "file": "maths-2024-OL-paper-p016-i2.png",
+        "cells": [
+          [
+            17,
+            86.74,
+            540.24,
+            338.66,
+            750.0
+          ]
+        ]
+      },
+      {
+        "id": "maths-2024-ol-p2-q2-b",
+        "file": "maths-2024-OL-paper-p027-i1.png",
+        "cells": [
+          [
+            28,
+            86.86,
+            256.56,
+            295.94,
+            409.56
+          ]
+        ]
+      },
+      {
+        "id": "maths-2024-ol-p2-q2-c",
+        "file": "maths-2024-OL-paper-p027-i2.png",
+        "cells": [
+          [
+            28,
+            86.86,
+            412.44,
+            295.94,
+            707.16
+          ]
+        ]
+      },
+      {
+        "id": "maths-2024-ol-p2-q3-a-i",
+        "file": "maths-2024-OL-paper-p028-i0.png",
+        "cells": [
+          [
+            29,
+            86.74,
+            79.92,
+            303.26,
+            445.08
+          ]
+        ]
+      },
+      {
+        "id": "maths-2024-ol-p2-q4-b",
+        "file": "maths-2024-OL-paper-p030-i2.png",
+        "cells": [
+          [
+            31,
+            86.74,
+            546.72,
+            296.06,
+            764.28
+          ]
+        ]
+      },
+      {
+        "id": "maths-2024-ol-p2-q5-a-i",
+        "file": "maths-2024-OL-paper-p032-i0.png",
+        "cells": [
+          [
+            33,
+            86.5,
+            79.92,
+            296.06,
+            459.24
+          ]
+        ]
+      },
+      {
+        "id": "maths-2024-ol-p2-q6-a-i",
+        "file": "maths-2024-OL-paper-p034-i0.png",
+        "cells": [
+          [
+            35,
+            86.74,
+            79.92,
+            296.06,
+            324.6
+          ]
+        ]
+      },
+      {
+        "id": "maths-2024-ol-p2-q7-a-i",
+        "file": "maths-2024-OL-paper-p035-i0.png",
+        "cells": [
+          [
+            36,
+            86.86,
+            79.92,
+            303.14,
+            290.4
+          ]
+        ]
+      },
+      {
+        "id": "maths-2024-ol-p2-q8-a-iii",
+        "file": "maths-2024-OL-paper-p038-i2.png",
+        "cells": [
+          [
+            39,
+            86.74,
+            518.76,
+            296.06,
+            728.4
+          ]
+        ]
+      },
+      {
+        "id": "maths-2024-ol-p2-q9-b-i",
+        "file": "maths-2024-OL-paper-p040-i1.png",
+        "cells": [
+          [
+            41,
+            86.74,
+            405.48,
+            303.26,
+            650.52
+          ]
+        ]
+      },
+      {
+        "id": "maths-2024-ol-p1-q4-b",
+        "file": "maths-2024-OL-paper-p011-i1.png",
+        "cells": [
+          [
+            12,
+            86.5,
+            299.16,
+            288.98,
+            459.12
+          ]
+        ]
+      },
+      {
+        "id": "maths-2024-ol-p2-q7-a-iii",
+        "file": "maths-2024-OL-paper-p035-i2.png",
+        "cells": [
+          [
+            36,
+            86.74,
+            533.04,
+            303.26,
+            637.56
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "path": "markingschemes/2025/LC003ALP000EV.pdf",
+    "sha256": "c929568eaab7745c3601b9c694059a019b3c80319f398604f6960e9b7ef8fae2",
+    "tasks": [
+      {
+        "id": "maths-2025-hl-p1-q1-a",
+        "file": "maths-2025-HL-paper-p006-i0.png",
+        "cells": [
+          [
+            7,
+            86.62,
+            160.32,
+            295.94,
+            559.44
+          ]
+        ]
+      },
+      {
+        "id": "maths-2025-hl-p1-q1-b",
+        "file": "maths-2025-HL-paper-p007-i0.png",
+        "cells": [
+          [
+            8,
+            86.62,
+            79.8,
+            295.94,
+            358.8
+          ]
+        ]
+      },
+      {
+        "id": "maths-2025-hl-p1-q10-a",
+        "file": "maths-2025-HL-paper-p033-i0.png",
+        "cells": [
+          [
+            34,
+            89.86,
+            79.8,
+            324.38,
+            278.04
+          ]
+        ]
+      },
+      {
+        "id": "maths-2025-hl-p1-q10-d-i",
+        "file": "maths-2025-HL-paper-p033-i2.png",
+        "cells": [
+          [
+            34,
+            89.86,
+            543.0,
+            324.38,
+            612.72
+          ]
+        ]
+      },
+      {
+        "id": "maths-2025-hl-p1-q2-b-i",
+        "file": "maths-2025-HL-paper-p010-i0.png",
+        "cells": [
+          [
+            11,
+            84.94,
+            79.8,
+            324.38,
+            515.1
+          ]
+        ]
+      },
+      {
+        "id": "maths-2025-hl-p1-q3-c",
+        "file": "maths-2025-HL-paper-p012-i0.png",
+        "cells": [
+          [
+            13,
+            99.58,
+            79.8,
+            310.1,
+            354.72
+          ]
+        ]
+      },
+      {
+        "id": "maths-2025-hl-p1-q4-a",
+        "file": "maths-2025-HL-paper-p013-i0.png",
+        "cells": [
+          [
+            14,
+            98.5,
+            79.8,
+            324.38,
+            707.16
+          ]
+        ]
+      },
+      {
+        "id": "maths-2025-hl-p1-q7-a-ii",
+        "file": "maths-2025-HL-paper-p020-i1.png",
+        "cells": [
+          [
+            21,
+            97.3,
+            252.48,
+            324.38,
+            515.64
+          ]
+        ]
+      },
+      {
+        "id": "maths-2025-hl-p1-q7-b-i",
+        "file": "maths-2025-HL-paper-p022-i1.png",
+        "cells": [
+          [
+            23,
+            97.3,
+            488.04,
+            324.38,
+            781.68
+          ]
+        ]
+      },
+      {
+        "id": "maths-2025-hl-p1-q7-b-iii",
+        "file": "maths-2025-HL-paper-p023-i0.png",
+        "cells": [
+          [
+            24,
+            97.3,
+            79.8,
+            324.38,
+            528.96
+          ]
+        ]
+      },
+      {
+        "id": "maths-2025-hl-p1-q8-e-i",
+        "file": "maths-2025-HL-paper-p025-i1.png",
+        "cells": [
+          [
+            26,
+            98.5,
+            362.4,
+            303.14,
+            622.8
+          ]
+        ]
+      },
+      {
+        "id": "maths-2025-hl-p1-q9-a-iv",
+        "file": "maths-2025-HL-paper-p029-i1.png",
+        "cells": [
+          [
+            30,
+            100.42,
+            507.84,
+            329.66,
+            705.0
+          ]
+        ]
+      },
+      {
+        "id": "maths-2025-hl-p1-q9-b-i",
+        "file": "maths-2025-HL-paper-p031-i0.png",
+        "cells": [
+          [
+            32,
+            100.42,
+            79.8,
+            329.66,
+            393.6
+          ]
+        ]
+      },
+      {
+        "id": "maths-2025-hl-p2-q2-a-i",
+        "file": "maths-2025-HL-paper-p044-i0.png",
+        "cells": [
+          [
+            45,
+            84.82,
+            76.8,
+            317.18,
+            268.44
+          ]
+        ]
+      },
+      {
+        "id": "maths-2025-hl-p2-q3-a-i",
+        "file": "maths-2025-HL-paper-p047-i0.png",
+        "cells": [
+          [
+            48,
+            100.9,
+            76.8,
+            317.18,
+            273.36
+          ]
+        ]
+      },
+      {
+        "id": "maths-2025-hl-p2-q3-b",
+        "file": "maths-2025-HL-paper-p049-i0.png",
+        "cells": [
+          [
+            50,
+            100.9,
+            76.8,
+            317.18,
+            429.24
+          ]
+        ]
+      },
+      {
+        "id": "maths-2025-hl-p2-q6-c",
+        "file": "maths-2025-HL-paper-p055-i0.png",
+        "cells": [
+          [
+            56,
+            86.62,
+            76.8,
+            310.1,
+            370.8
+          ]
+        ]
+      },
+      {
+        "id": "maths-2025-hl-p2-q8-a-i",
+        "file": "maths-2025-HL-paper-p060-i0.png",
+        "cells": [
+          [
+            61,
+            98.5,
+            76.8,
+            304.34,
+            341.88
+          ]
+        ]
+      },
+      {
+        "id": "maths-2025-hl-p2-q9-c-i",
+        "file": "maths-2025-HL-paper-p066-i0.png",
+        "cells": [
+          [
+            67,
+            87.82,
+            76.8,
+            338.54,
+            206.88
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "path": "markingschemes/2025/LC003GLP000EV.pdf",
+    "sha256": "c1fda1631ad49b1d83dfd60605c5c296f5627e5bd5790f7c9aec3af45b51daab",
+    "tasks": [
+      {
+        "id": "maths-2025-ol-p1-q1-a-ii",
+        "file": "maths-2025-OL-paper-p006-i1.png",
+        "cells": [
+          [
+            7,
+            86.76,
+            318.53,
+            296.11,
+            461.11
+          ]
+        ]
+      },
+      {
+        "id": "maths-2025-ol-p1-q10-a-i",
+        "file": "maths-2025-OL-paper-p020-i0.png",
+        "cells": [
+          [
+            21,
+            93.72,
+            79.95,
+            310.15,
+            275.81
+          ]
+        ]
+      },
+      {
+        "id": "maths-2025-ol-p1-q2-a-i",
+        "file": "maths-2025-OL-paper-p007-i0.png",
+        "cells": [
+          [
+            8,
+            86.88,
+            79.95,
+            317.25,
+            247.61
+          ]
+        ]
+      },
+      {
+        "id": "maths-2025-ol-p1-q4-a",
+        "file": "maths-2025-OL-paper-p010-i0.png",
+        "cells": [
+          [
+            11,
+            86.64,
+            79.95,
+            317.25,
+            264.53
+          ]
+        ]
+      },
+      {
+        "id": "maths-2025-ol-p1-q6-a-i",
+        "file": "maths-2025-OL-paper-p013-i0.png",
+        "cells": [
+          [
+            14,
+            86.88,
+            79.95,
+            288.91,
+            349.37
+          ]
+        ]
+      },
+      {
+        "id": "maths-2025-ol-p1-q7-b",
+        "file": "maths-2025-OL-paper-p014-i1.png",
+        "cells": [
+          [
+            15,
+            86.76,
+            322.37,
+            338.73,
+            529.63
+          ]
+        ]
+      },
+      {
+        "id": "maths-2025-ol-p1-q7-d-i",
+        "file": "maths-2025-OL-paper-p015-i0.png",
+        "cells": [
+          [
+            16,
+            86.76,
+            79.95,
+            338.73,
+            353.93
+          ]
+        ]
+      },
+      {
+        "id": "maths-2025-ol-p1-q8-a-ii",
+        "file": "maths-2025-OL-paper-p016-i1.png",
+        "cells": [
+          [
+            17,
+            86.76,
+            218.18,
+            324.57,
+            496.03
+          ]
+        ]
+      },
+      {
+        "id": "maths-2025-ol-p1-q8-a-iv",
+        "file": "maths-2025-OL-paper-p016-i2.png",
+        "cells": [
+          [
+            17,
+            86.76,
+            498.68,
+            324.57,
+            717.82
+          ]
+        ]
+      },
+      {
+        "id": "maths-2025-ol-p1-q8-c-i",
+        "file": "maths-2025-OL-paper-p017-i1.png",
+        "cells": [
+          [
+            18,
+            86.76,
+            389.45,
+            324.57,
+            698.98
+          ]
+        ]
+      },
+      {
+        "id": "maths-2025-ol-p1-q9-b-i",
+        "file": "maths-2025-OL-paper-p018-i1.png",
+        "cells": [
+          [
+            19,
+            86.88,
+            370.13,
+            317.25,
+            521.83
+          ]
+        ]
+      },
+      {
+        "id": "maths-2025-ol-p2-q1-a-i",
+        "file": "maths-2025-OL-paper-p026-i0.png",
+        "cells": [
+          [
+            27,
+            86.88,
+            178.47,
+            295.99,
+            310.01
+          ]
+        ]
+      },
+      {
+        "id": "maths-2025-ol-p2-q3-c-i",
+        "file": "maths-2025-OL-paper-p028-i2.png",
+        "cells": [
+          [
+            29,
+            87.0,
+            361.85,
+            296.35,
+            696.94
+          ]
+        ]
+      },
+      {
+        "id": "maths-2025-ol-p2-q4-a-i",
+        "file": "maths-2025-OL-paper-p029-i0.png",
+        "cells": [
+          [
+            30,
+            86.76,
+            79.95,
+            296.11,
+            244.01
+          ]
+        ]
+      },
+      {
+        "id": "maths-2025-ol-p2-q4-b",
+        "file": "maths-2025-OL-paper-p030-i0.png",
+        "cells": [
+          [
+            31,
+            86.76,
+            79.95,
+            296.11,
+            256.85
+          ]
+        ]
+      },
+      {
+        "id": "maths-2025-ol-p2-q6-a-i",
+        "file": "maths-2025-OL-paper-p032-i0.png",
+        "cells": [
+          [
+            33,
+            86.76,
+            79.94,
+            296.11,
+            211.22
+          ]
+        ]
+      },
+      {
+        "id": "maths-2025-ol-p2-q6-b",
+        "file": "maths-2025-OL-paper-p032-i2.png",
+        "cells": [
+          [
+            33,
+            86.76,
+            420.2,
+            296.11,
+            673.42
+          ]
+        ]
+      },
+      {
+        "id": "maths-2025-ol-p2-q7-a-i",
+        "file": "maths-2025-OL-paper-p033-i0.png",
+        "cells": [
+          [
+            34,
+            86.88,
+            79.94,
+            303.19,
+            236.18
+          ],
+          [
+            34,
+            60.3,
+            239.08,
+            535.7,
+            439.92
+          ]
+        ]
+      },
+      {
+        "id": "maths-2025-ol-p2-q8-a-ii",
+        "file": "maths-2025-OL-paper-p036-i1.png",
+        "cells": [
+          [
+            37,
+            86.76,
+            341.69,
+            303.31,
+            594.46
+          ]
+        ]
+      },
+      {
+        "id": "maths-2025-ol-p2-q9-a-i",
+        "file": "maths-2025-OL-paper-p039-i0.png",
+        "cells": [
+          [
+            40,
+            93.72,
+            79.95,
+            303.19,
+            393.65
+          ]
+        ]
+      }
+    ]
+  }
+]

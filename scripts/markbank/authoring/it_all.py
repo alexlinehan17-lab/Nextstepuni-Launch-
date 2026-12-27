@@ -630,6 +630,10 @@ def _matching_card(P, S, pp, ss, token, year, level, cards, refuse):
         rows = []
         for n, ((_s, _i, letter, text, _page), ask) in enumerate(chunk, start=1):
             answer = ask.parts[0].answers[0]
+            if (year, level, token) == (2018, 'ol', 'B5'):
+                # The scheme repeats the statement after the matched number.
+                # Use the wording on the question paper once.
+                answer = re.fullmatch(r'([1-8]) .+', answer).group(1)
             rows.append({'id': f'r-{n}', 'kind': 'point',
                          'verbatim': f'({letter}) {" ".join(text.split())} — {answer}',
                          'marks': per})

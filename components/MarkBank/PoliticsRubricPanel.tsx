@@ -121,9 +121,9 @@ const StructuredPanel: React.FC<{
   <div className="mb-politics-parts">
     {allocation.examples.length > 0 && (
       <section className="mb-politics-examples" aria-label="Points the scheme lists">
-        <strong>Points the scheme lists</strong>
+        <strong>{allocation.exampleLead ?? 'Points the scheme lists'}</strong>
         <ul>{allocation.examples.map((text, index) => <li key={index}>{text}</li>)}</ul>
-        <small>Indicative, not a checklist: any valid point earns credit under the bands below.</small>
+        {!allocation.exampleLead && <small>Indicative, not a checklist: any valid point earns credit under the bands below.</small>}
       </section>
     )}
     {allocation.parts.map(part => <PartSection key={part.id} part={part} scores={scores} onScore={onScore} />)}

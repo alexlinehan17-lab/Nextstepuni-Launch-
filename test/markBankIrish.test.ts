@@ -1,4 +1,6 @@
 /** @license SPDX-License-Identifier: Apache-2.0 */
+import { createHash } from 'node:crypto';
+import support from '../components/MarkBank/cards/irish/printedSupport.json';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
@@ -501,5 +503,51 @@ describe('Irish marking grammar', () => {
       ...Object.fromEntries(awards.map(criterion => [irishScoreId(criterion.id), 0])),
       [irishScoreId('gaeilge-deduction')]: 4,
     })).toBe(0);
+  });
+});
+
+describe('printed Irish support in the marking panel', () => {
+  const decks = new Map([...HIGHER_DECK, ...ORDINARY_DECK].map(card => [card.id, irishRubric(card)]));
+  const digest = (items: unknown[]) => createHash('sha256').update(JSON.stringify(items)).digest('hex');
+
+  it('keeps the reviewed spans tied to their sources and the correct part', () => {
+    const source: unknown[] = [];
+    const shown: unknown[] = [];
+    for (const id of Object.keys(support).sort()) {
+      const byCriterion: Record<string, { part: string }> = support[id as keyof typeof support];
+      const rubric = decks.get(id)!;
+      for (const criterion of rubric.criteria) {
+        const job = byCriterion[criterion.id];
+        if (!job) continue;
+        const allocation = criterion.allocation!;
+        const part = allocation.parts.find(p => p.id === job.part)!;
+        source.push([id, criterion.id, criterion.guidance]);
+        shown.push([id, criterion.id, part.prompt ?? null, part.rows.map(r => r.text),
+          part.samples ?? [], allocation.directions]);
+        for (const text of part.samples ?? []) {
+          expect(text, id).not.toMatch(/Catagóir|Ní freagraí eiseamláireacha|Fáth Marc as|\bLTA \(50\)|\bLTB \(50\)/);
+        }
+      }
+    }
+    expect(Object.keys(support)).toHaveLength(368);
+    expect(shown).toHaveLength(445);
+    // Compare the literal guidance and its reviewed transcription after allocating marks.
+    expect(digest(source)).toBe('e4f15efd433fe4cdef824f42de2a519286c9e6156d6e81039556c6fe1c313628');
+    expect(digest(shown)).toBe('68c86d82710fc387023a7a9136083339af1f7abda3d171651990e83d3ff1a944');
+  });
+
+  it('keeps examples unpriced and the two best responses open to any of the three headings', () => {
+    const caca = decks.get('irish-2026-ol-p2-prose-2a-a-caca-milis-i')!.criteria[0].allocation!;
+    expect(caca.parts[0].samples).toHaveLength(5);
+    expect(caca.parts[0].samples![0]).toContain('Caithfidh sí dul go dtí an leithreas');
+    expect(caca.directions.join(' ')).not.toContain('Caithfidh sí dul go dtí an leithreas');
+    const prose = decks.get('irish-2022-hl-deferred-p2-prose-2a-b')!.criteria.slice(0, 2);
+    expect(prose.map(c => c.maxMarks)).toEqual([13, 12]);
+    for (const criterion of prose) {
+      expect(criterion.allocation!.parts[0].prompt).toMatch(/rogha dhá cheann.*\(i\).*\(ii\).*\(iii\)/);
+    }
+    const opinion = decks.get('irish-2026-hl-p2-reading-b-q6-b')!.criteria[0].allocation!;
+    expect(opinion.directions.join(' ')).toContain('Fáth Marc as 5');
+    expect(opinion.parts[0].samples?.join(' ')).toContain('Rediscover Fashion');
   });
 });

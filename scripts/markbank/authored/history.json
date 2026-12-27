@@ -9147,7 +9147,7 @@
      9,
      10
     ],
-    "contextNote": "The scheme prints no answer here: any correct one earns the marks."
+    "contextNote": "Mark each 0-5 according to quality.\nExcellent = 5 mks\nVery good = 4 mks\nGood = 3 mks\nFair = 2 mks\nWeak = 0-1 mk\nAnswer referring to one document only = 5M max"
    }
   ],
   "notes": "Early Modern field of study. The scheme prints '10M' for this ask.",
@@ -9196,7 +9196,7 @@
      9,
      10
     ],
-    "contextNote": "The scheme prints no answer here: any correct one earns the marks."
+    "contextNote": "Mark each 0-5 according to quality\nExcellent = 5 mks\nVery good = 4 mks\nGood = 3 mks\nFair = 2 mks\nWeak = 0-1 mk\nAnswer referring to one document only = 5M max"
    }
   ],
   "notes": "Early Modern field of study. The scheme prints '10M' for this ask.",
@@ -9245,7 +9245,7 @@
      9,
      10
     ],
-    "contextNote": "The scheme prints no answer here: any correct one earns the marks."
+    "contextNote": "Comment on each document. Mark each 0-5 according to quality\nExcellent = 5 mks\nVery good = 4 mks\nGood = 3 mks\nFair = 2 mks\nWeak = 0-1 mk\nAnswer referring to one document only = 5M max"
    }
   ],
   "notes": "Early Modern field of study. The scheme prints '10M' for this ask.",
@@ -9294,7 +9294,7 @@
      9,
      10
     ],
-    "contextNote": "The scheme prints no answer here: any correct one earns the marks."
+    "contextNote": "Comment on each document. Mark each 0-5 according to quality\nExcellent = 5 mks\nVery good = 4 mks\nGood = 3 mks\nFair = 2 mks\nWeak = 0-1 mk\nAnswer referring to one document only = 5M max"
    }
   ],
   "notes": "Early Modern field of study. The scheme prints '10M' for this ask.",
@@ -22819,7 +22819,7 @@
      9,
      10
     ],
-    "contextNote": "The scheme prints no answer here: any correct one earns the marks."
+    "contextNote": "Mark quality of answer on its merits.\nExcellent = 9-10 mks\nVery good = 7-8 mks\nGood = 5-6 mks\nFair = 3-4 mks\nWeak = 0-2 mk\nAnswer referring to one document only = 5M max"
    }
   ],
   "notes": "Early Modern field of study. The scheme prints '10M' for this ask.",
@@ -22868,7 +22868,7 @@
      9,
      10
     ],
-    "contextNote": "The scheme prints no answer here: any correct one earns the marks."
+    "contextNote": "Mark quality of answer on its merits.\nExcellent = 9-10 mks\nVery good = 7-8 mks\nGood = 5-6 mks\nFair = 3-4 mks\nWeak = 0-2 mk\nAnswer referring to one document only = 5M max"
    }
   ],
   "notes": "Early Modern field of study. The scheme prints '10M' for this ask.",
@@ -22917,7 +22917,7 @@
      9,
      10
     ],
-    "contextNote": "The scheme prints no answer here: any correct one earns the marks."
+    "contextNote": "Mark quality of answer on its merits.\nExcellent = 9-10 mks\nVery good = 7-8 mks\nGood = 5-6 mks\nFair = 3-4 mks\nWeak = 0-2 mk"
    }
   ],
   "notes": "Early Modern field of study. The scheme prints '10M' for this ask.",
@@ -22966,7 +22966,7 @@
      9,
      10
     ],
-    "contextNote": "The scheme prints no answer here: any correct one earns the marks."
+    "contextNote": "Mark quality of answer on its merits.\nExcellent = 9-10 mks\nVery good = 7-8 mks\nGood = 5-6 mks\nFair = 3-4 mks\nWeak = 0-2 mk"
    }
   ],
   "notes": "Early Modern field of study. The scheme prints '10M' for this ask.",
@@ -36518,7 +36518,7 @@
      9,
      10
     ],
-    "contextNote": "The scheme prints no answer here: any correct one earns the marks."
+    "contextNote": "Comment on each document. Mark each reason 0-5 according to quality\nExcellent = 5 mks\nVery good = 4 mks\nGood = 3 mks\nFair = 2 mks\nWeak = 0-1 mk\nAnswer referring to one document only = 5M max"
    }
   ],
   "notes": "Early Modern field of study. The scheme prints '10M' for this ask.",
@@ -50148,7 +50148,7 @@
      9,
      10
     ],
-    "contextNote": "The scheme prints no answer here: any correct one earns the marks."
+    "contextNote": "Mark quality of answer on its merits.\nExcellent = 9-10 mks\nVery good = 7-8 mks\nGood = 5-6 mks\nFair = 3-4 mks\nWeak = 0-2 mk\nAnswer referring to one document only = 5M max"
    }
   ],
   "notes": "Early Modern field of study. The scheme prints '10M' for this ask.",
@@ -50197,7 +50197,7 @@
      9,
      10
     ],
-    "contextNote": "The scheme prints no answer here: any correct one earns the marks."
+    "contextNote": "Mark quality of answer on its merits.\nExcellent = 9-10 mks\nVery good = 7-8 mks\nGood = 5-6 mks\nFair = 3-4 mks\nWeak = 0-2 mk\nAnswer referring to one document only = 5M max"
    }
   ],
   "notes": "Early Modern field of study. The scheme prints '10M' for this ask.",
@@ -50246,7 +50246,7 @@
      9,
      10
     ],
-    "contextNote": "The scheme prints no answer here: any correct one earns the marks."
+    "contextNote": "Mark quality of answer on its merits.\nExcellent = 9-10 mks\nVery good = 7-8 mks\nGood = 5-6 mks\nFair = 3-4 mks\nWeak = 0-2 mk"
    }
   ],
   "notes": "Early Modern field of study. The scheme prints '10M' for this ask.",
@@ -159439,7 +159439,7 @@
     "verbatim": "The scheme prints no answer for this part.",
     "marks": 10,
     "unprinted": true,
-    "contextNote": "The scheme prints one Criticism answer, under (a), and it is about the King’s proclamation (document B), which part (b) asks about. It prints nothing for this part."
+    "contextNote": "Document A describes Hugh O’Neill’s preparations. The only answer printed under (a) describes the King’s proclamation in document B, which the paper asks about in (b)."
    }
   ],
   "notes": "Early Modern field of study. The paper prices question 3 at (20) and the scheme prices its other part at 10M, so this part is worth 10; the scheme prints no answer for it.",
@@ -159474,7 +159474,8 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "Document A is a proclamation by the King in which he pardons O’Neill and accepts him as a “good subject” and restores his “rank and dignity” as Earl",
-    "marks": null
+    "marks": null,
+    "contextNote": "The paper calls the proclamation document B. The scheme calls it document A and prints this answer under (a)."
    },
    {
     "id": "r-2",
@@ -159486,7 +159487,8 @@
     "id": "r-3",
     "kind": "point",
     "verbatim": "He offers him royal protection.",
-    "marks": null
+    "marks": null,
+    "contextNote": "Mark quality of answer on its merits.\nAnswer to be marked on a sliding scale out of 10:\nExcellent = 9-10 mks\nVery good = 7-8 mks\nGood = 5-6 mks\nFair = 3-4 mks\nWeak = 0-2 mks"
    }
   ],
   "notes": "Early Modern field of study. The scheme prints '10M' for this ask and divides it between no marking point, so the rows carry no marks of their own.",

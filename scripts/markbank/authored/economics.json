@@ -1470,7 +1470,6 @@
     "kind": "point",
     "verbatim": "It is a regressive tax",
     "marks": 2,
-    "openList": true,
     "contextNote": "Stating it, 2 marks, and explaining it, 3 (the scheme prints 5 marks: State: 2 marks. Explain: 3 marks)."
    },
    {
@@ -8414,7 +8413,6 @@
     "kind": "point",
     "verbatim": "1 — PRICE",
     "marks": 2,
-    "openList": true,
     "contextNote": "Line 1, 2 marks."
    },
    {
@@ -8422,7 +8420,6 @@
     "kind": "point",
     "verbatim": "2 — MARGINAL COST",
     "marks": 3,
-    "openList": true,
     "contextNote": "Line 2, 3 marks (2 + 1)."
    },
    {
@@ -8430,7 +8427,6 @@
     "kind": "point",
     "verbatim": "3 — AVERAGE COST",
     "marks": 3,
-    "openList": true,
     "contextNote": "Line 3, 3 marks (2 + 1)."
    },
    {
@@ -8438,7 +8434,6 @@
     "kind": "point",
     "verbatim": "4 — DEMAND / AR / MR",
     "marks": 3,
-    "openList": true,
     "contextNote": "Line 4, 3 marks (2 + 1)."
    },
    {
@@ -8446,7 +8441,6 @@
     "kind": "point",
     "verbatim": "5 — QUANTITY",
     "marks": 2,
-    "openList": true,
     "contextNote": "Line 5, 2 marks."
    }
   ],
@@ -8515,7 +8509,6 @@
     "kind": "anyN",
     "verbatim": "Each barrier matched",
     "marks": 16,
-    "openList": true,
     "contextNote": "The four the paper leaves open (D, Subsidy, is matched for illustration): 1st and 2nd correct response: 2 x 6 marks each. 3rd and 4th correct responses: 2 x 2 marks each.",
     "group": {
      "claimMax": 4,
@@ -8627,7 +8620,6 @@
     "kind": "anyN",
     "verbatim": "Each sentence marked true or false",
     "marks": 17,
-    "openList": true,
     "contextNote": "All four: 1st and 2nd correct responses: 2 x 6 marks, the 3rd 3 and the 4th 2.",
     "group": {
      "claimMax": 4,
@@ -9173,7 +9165,6 @@
     "kind": "point",
     "verbatim": "Unexpected heavy rainfall — Demand Curve",
     "marks": 3,
-    "openList": true,
     "contextNote": "Heavy rainfall: (i) the demand curve, 3 marks."
    },
    {
@@ -9181,7 +9172,6 @@
     "kind": "point",
     "verbatim": "Unexpected heavy rainfall — Right",
     "marks": 3,
-    "openList": true,
     "contextNote": "Heavy rainfall: (ii) to the right, 3 marks."
    },
    {
@@ -9197,7 +9187,6 @@
     "kind": "point",
     "verbatim": "Breakdown of the main supply truck — Supply Curve",
     "marks": 3,
-    "openList": true,
     "contextNote": "The supply truck: (i) the supply curve, 3 marks."
    },
    {
@@ -9205,7 +9194,6 @@
     "kind": "point",
     "verbatim": "Breakdown of the main supply truck — Left",
     "marks": 3,
-    "openList": true,
     "contextNote": "The supply truck: (ii) to the left, 3 marks."
    },
    {
@@ -9505,7 +9493,6 @@
     "kind": "point",
     "verbatim": "Rent — Fixed Costs",
     "marks": 3,
-    "openList": true,
     "contextNote": "Rent, a fixed cost: 3 marks."
    },
    {
@@ -9513,7 +9500,6 @@
     "kind": "point",
     "verbatim": "Stock — Variable Costs",
     "marks": 3,
-    "openList": true,
     "contextNote": "Stock, a variable cost: 3 marks."
    },
    {
@@ -9521,7 +9507,6 @@
     "kind": "point",
     "verbatim": "Wages — Variable Costs",
     "marks": 3,
-    "openList": true,
     "contextNote": "Wages, a variable cost: 3 marks."
    }
   ],
@@ -11901,7 +11886,6 @@
     "kind": "point",
     "verbatim": "Repetitive tasks, workers are bored — (b) Diseconomy of Scale — Internal",
     "marks": 4,
-    "openList": true,
     "contextNote": "Ticked internal, under diseconomy of scale: 4 marks. 4 correct answers at 4 marks each."
    },
    {
@@ -11909,7 +11893,6 @@
     "kind": "point",
     "verbatim": "R&D costs are shared by many firms — (a) Economy of Scale — External",
     "marks": 4,
-    "openList": true,
     "contextNote": "Ticked external, under economy of scale: 4 marks. 4 correct answers at 4 marks each."
    },
    {
@@ -11917,7 +11900,6 @@
     "kind": "point",
     "verbatim": "Discounts are available for bulk buying — (a) Economy of Scale — Internal",
     "marks": 4,
-    "openList": true,
     "contextNote": "Ticked internal, under economy of scale: 4 marks. 4 correct answers at 4 marks each."
    },
    {
@@ -11925,7 +11907,6 @@
     "kind": "point",
     "verbatim": "Inadequate infrastructure — (b) Diseconomy of Scale — External",
     "marks": 4,
-    "openList": true,
     "contextNote": "Ticked external, under diseconomy of scale: 4 marks. 4 correct answers at 4 marks each."
    }
   ],
@@ -12296,7 +12277,6 @@
     "kind": "point",
     "verbatim": "Regressive.",
     "marks": null,
-    "openList": true,
     "contextNote": "The answer: regressive."
    },
    {
@@ -14596,7 +14576,6 @@
     "kind": "point",
     "verbatim": "Adam Smith",
     "marks": 2,
-    "openList": true,
     "contextNote": "The economist, 2 marks."
    }
   ],
@@ -14629,7 +14608,6 @@
     "kind": "anyN",
     "verbatim": "Each canon matched",
     "marks": 14,
-    "openList": true,
     "contextNote": "All four (the scheme’s answer row: A 3, B 4, C 2, D 1): the first two correct responses 4 marks each, the 3rd and 4th 3 each.",
     "group": {
      "claimMax": 4,
@@ -17190,7 +17168,6 @@
     "kind": "point",
     "verbatim": "It should produce Cars.",
     "marks": 4,
-    "openList": true,
     "contextNote": "The good, 4 marks."
    },
    {
@@ -17231,7 +17208,6 @@
     "kind": "point",
     "verbatim": "It should produce Wine.",
     "marks": 4,
-    "openList": true,
     "contextNote": "The good, 4 marks."
    },
    {
@@ -17935,7 +17911,6 @@
     "kind": "anyN",
     "verbatim": "Each statement ticked",
     "marks": 16,
-    "openList": true,
     "contextNote": "4 at 4 marks each.",
     "group": {
      "claimMax": 4,
@@ -20744,7 +20719,6 @@
     "kind": "anyN",
     "verbatim": "Each sentence marked",
     "marks": 16,
-    "openList": true,
     "contextNote": "All four: 2 at 6 marks + 2 at 2 marks, the first two correct 6 each. The scheme prints (iv) as “the company’s production technology”.",
     "group": {
      "claimMax": 4,
@@ -21143,7 +21117,6 @@
     "kind": "point",
     "verbatim": "1 — Marginal Cost",
     "marks": 5,
-    "openList": true,
     "contextNote": "Curve 1, 5 (3+2) marks."
    },
    {
@@ -21151,7 +21124,6 @@
     "kind": "point",
     "verbatim": "2 — Average Cost",
     "marks": 5,
-    "openList": true,
     "contextNote": "Curve 2, 5 (3+2) marks."
    },
    {
@@ -21159,7 +21131,6 @@
     "kind": "point",
     "verbatim": "3 — Marginal Revenue",
     "marks": 5,
-    "openList": true,
     "contextNote": "Curve 3, 5 (3+2) marks."
    }
   ],
@@ -24183,7 +24154,6 @@
     "kind": "point",
     "verbatim": "YES",
     "marks": 1,
-    "openList": true,
     "contextNote": "The circled answer, 1 mark: the scheme circles YES."
    }
   ],
@@ -26616,7 +26586,6 @@
     "kind": "anyN",
     "verbatim": "Each statement ticked",
     "marks": 16,
-    "openList": true,
     "contextNote": "All four: the first correct response 10 marks, the 2nd, 3rd and 4th 2 each.",
     "group": {
      "claimMax": 4,
@@ -26800,7 +26769,6 @@
     "kind": "anyN",
     "verbatim": "Each statement marked",
     "marks": 17,
-    "openList": true,
     "contextNote": "All three: the 1st and 2nd correct responses 7 marks each, the 3rd 3. The scheme prints the third statement as “Above W1, as the wage rate increases, …”.",
     "group": {
      "claimMax": 3,
@@ -26899,7 +26867,6 @@
     "kind": "anyN",
     "verbatim": "Each idea matched",
     "marks": 17,
-    "openList": true,
     "contextNote": "All four: the 1st correct response 8 marks, the 2nd, 3rd and 4th 3 each.",
     "group": {
      "claimMax": 4,
@@ -26997,7 +26964,6 @@
     "kind": "point",
     "verbatim": "P — Price",
     "marks": 4,
-    "openList": true,
     "contextNote": "P, 4 marks."
    },
    {
@@ -27005,7 +26971,6 @@
     "kind": "point",
     "verbatim": "AC — Average Cost",
     "marks": 4,
-    "openList": true,
     "contextNote": "AC, 4 marks."
    },
    {
@@ -27013,7 +26978,6 @@
     "kind": "point",
     "verbatim": "MC — Marginal Cost",
     "marks": 4,
-    "openList": true,
     "contextNote": "MC, 4 marks."
    },
    {
@@ -27021,7 +26985,6 @@
     "kind": "point",
     "verbatim": "AR — Average Revenue",
     "marks": 4,
-    "openList": true,
     "contextNote": "AR, 4 marks."
    },
    {
@@ -27029,7 +26992,6 @@
     "kind": "point",
     "verbatim": "MR — Marginal Revenue",
     "marks": 4,
-    "openList": true,
     "contextNote": "MR, 4 marks."
    }
   ],
@@ -30090,7 +30052,6 @@
     "kind": "anyN",
     "verbatim": "Each statement ticked correctly",
     "marks": 17,
-    "openList": true,
     "contextNote": "All four: the 1st correct response 5 marks, the other three 4 each.",
     "group": {
      "claimMax": 4,
@@ -32557,7 +32518,6 @@
     "kind": "anyN",
     "verbatim": "Each sentence marked correctly",
     "marks": 16,
-    "openList": true,
     "contextNote": "All four: the first correct response 8 marks, the 2nd 4, the 3rd and 4th 2 each.",
     "group": {
      "claimMax": 4,
@@ -32849,7 +32809,6 @@
     "kind": "anyN",
     "verbatim": "Each circled answer",
     "marks": 7,
-    "openList": true,
     "contextNote": "Both circled answers, as the scheme boxes them: a rise, by 28%. The first correct 4 marks, the second 3.",
     "group": {
      "claimMax": 2,
@@ -33030,7 +32989,6 @@
     "kind": "point",
     "verbatim": "P — Price",
     "marks": 5,
-    "openList": true,
     "contextNote": "P, 5 marks."
    },
    {
@@ -33038,7 +32996,6 @@
     "kind": "point",
     "verbatim": "Q — Quantity",
     "marks": 5,
-    "openList": true,
     "contextNote": "Q, 5 marks."
    },
    {
@@ -33046,7 +33003,6 @@
     "kind": "point",
     "verbatim": "AC — Average Cost",
     "marks": 5,
-    "openList": true,
     "contextNote": "AC, 5 marks (3 + 2)."
    },
    {
@@ -33054,7 +33010,6 @@
     "kind": "point",
     "verbatim": "MC — Marginal Cost",
     "marks": 5,
-    "openList": true,
     "contextNote": "MC, 5 marks (3 + 2)."
    },
    {
@@ -33062,7 +33017,6 @@
     "kind": "point",
     "verbatim": "AR — Average Revenue",
     "marks": 5,
-    "openList": true,
     "contextNote": "AR, 5 marks (3 + 2)."
    }
   ],
@@ -34600,7 +34554,6 @@
     "kind": "point",
     "verbatim": "Answer: Visible export",
     "marks": 3,
-    "openList": true,
     "contextNote": "The answer, 3 marks."
    },
    {
@@ -34923,7 +34876,6 @@
     "kind": "point",
     "verbatim": "Answer: Direct tax.",
     "marks": 3,
-    "openList": true,
     "contextNote": "The answer, 3 marks."
    },
    {
@@ -35159,7 +35111,6 @@
     "kind": "point",
     "verbatim": "Answer: Capital expenditure",
     "marks": 3,
-    "openList": true,
     "contextNote": "The answer, 3 marks."
    },
    {
@@ -35837,7 +35788,6 @@
     "kind": "point",
     "verbatim": "1 — Marginal cost",
     "marks": 3,
-    "openList": true,
     "contextNote": "Line 1, 3 marks."
    },
    {
@@ -35845,7 +35795,6 @@
     "kind": "point",
     "verbatim": "2 — Average costs",
     "marks": 3,
-    "openList": true,
     "contextNote": "Line 2, 3 marks."
    },
    {
@@ -35853,7 +35802,6 @@
     "kind": "point",
     "verbatim": "3 — Average Revenue / Marginal Revenue / Demand",
     "marks": 3,
-    "openList": true,
     "contextNote": "Line 3, 3 marks."
    }
   ],
@@ -38813,7 +38761,6 @@
     "kind": "anyN",
     "verbatim": "Each statement ticked correctly",
     "marks": 16,
-    "openList": true,
     "contextNote": "All four: the first correct response 8 marks, the 2nd 4, the 3rd and 4th 2 each.",
     "group": {
      "claimMax": 4,
@@ -39107,7 +39054,6 @@
     "kind": "anyN",
     "verbatim": "Each idea matched",
     "marks": 16,
-    "openList": true,
     "contextNote": "All four (the scheme’s answer row: A 3, B 4, C 2, D 1): the first correct response 8 marks, the 2nd 4, the 3rd and 4th 2 each.",
     "group": {
      "claimMax": 4,
@@ -42477,7 +42423,6 @@
     "kind": "anyN",
     "verbatim": "Each statement ticked correctly",
     "marks": 16,
-    "openList": true,
     "contextNote": "All four: the 1st correct response 6 marks, the 2nd 4, the 3rd and 4th 3 each. The completed table is shown with the answer.",
     "group": {
      "claimMax": 4,
@@ -42874,7 +42819,6 @@
     "kind": "point",
     "verbatim": "Good A is a Complement.",
     "marks": 2,
-    "openList": true,
     "contextNote": "Complement, 2 marks."
    },
    {
@@ -43994,7 +43938,7 @@
    {
     "id": "r-explanation",
     "kind": "point",
-    "verbatim": "The marginal revenue product of labour is the additional revenue earned from the employment of one additional worker. It is computed by multiplying the product price by the MPPL . 5 marks and 1 other of the following points: For a competitive profit-maximising firm the MRPL curve is the firm’s demand curve for labour: A firm will employ the quantity of labour at which the wage rate equals the marginal productivity of labour/A profit-maximising level of employment is given where a firm hires up to a point where the wage paid to the last worker employed equals his/her marginal revenue productivity of labour/Therefore the MRP curve is the demand curve for labour because it shows the quantity of labour demanded at each price or wage rate. OR The reasons why MRPL slopes downwards: The MRPL usually slope downwards from left to right, showing the lower the wage rate, the larger the number of workers employed. It slopes downward due to the following: The Law of diminishing returns: as more and more workers are employed, their marginal product begins to decline as each worker adds less to production. Hence the MRP of each extra unit of labour is less than the previous unit. The law of demand: to sell a greater output a firm will have to reduce the price of its product. As a greater number of units are produced, they can only be sold at lower prices. Hence the MRP of each extra unit of labour declines. 5 marks Diagram + explanation of MRPL + one other point at",
+    "verbatim": "The marginal revenue product of labour is the additional revenue earned from the employment of one additional worker. It is computed by multiplying the product price by the MPPL.",
     "marks": 5,
     "openList": true,
     "contextNote": "The explanation of MRPL, 5 marks."
@@ -45529,7 +45473,6 @@
     "kind": "point",
     "verbatim": "A VAT — 5 A tax on purchases and services.",
     "marks": 4,
-    "openList": true,
     "contextNote": "VAT, 4 marks: the scheme’s answer row puts 5 under A."
    },
    {
@@ -45537,7 +45480,6 @@
     "kind": "point",
     "verbatim": "B DIRT — 4 A tax on interest earned on deposits in financial institutions.",
     "marks": 4,
-    "openList": true,
     "contextNote": "DIRT, 4 marks: the scheme’s answer row puts 4 under B."
    },
    {
@@ -45545,7 +45487,6 @@
     "kind": "point",
     "verbatim": "C PAYE — 1 A tax on income.",
     "marks": 4,
-    "openList": true,
     "contextNote": "PAYE, 4 marks: the scheme’s answer row puts 1 under C."
    },
    {
@@ -45553,7 +45494,6 @@
     "kind": "point",
     "verbatim": "D Customs duty — 2 A tax on goods imported into a country.",
     "marks": 4,
-    "openList": true,
     "contextNote": "Customs duty, 4 marks: the scheme’s answer row puts 2 under D."
    }
   ],
@@ -45738,7 +45678,6 @@
     "kind": "point",
     "verbatim": "Expenditure of Irish soccer supporters having travelled to Austria. — Invisible imports",
     "marks": 4,
-    "openList": true,
     "contextNote": "Invisible imports, 4 marks."
    },
    {
@@ -45746,7 +45685,6 @@
     "kind": "point",
     "verbatim": "Irish firms selling cheese in Germany. — Visible exports",
     "marks": 4,
-    "openList": true,
     "contextNote": "Visible exports, 4 marks."
    },
    {
@@ -45754,7 +45692,6 @@
     "kind": "point",
     "verbatim": "Foreign tourists using Ryanair to travel to Ireland. — Invisible exports",
     "marks": 4,
-    "openList": true,
     "contextNote": "Invisible exports, 4 marks."
    },
    {
@@ -45762,7 +45699,6 @@
     "kind": "point",
     "verbatim": "Irish consumers buying cars in the UK and bringing them back to Ireland. — Visible imports",
     "marks": 4,
-    "openList": true,
     "contextNote": "Visible imports, 4 marks."
    }
   ],
@@ -46031,7 +45967,6 @@
     "kind": "point",
     "verbatim": "1 — Marginal Cost",
     "marks": 4,
-    "openList": true,
     "contextNote": "Line 1, 4 marks."
    },
    {
@@ -46039,7 +45974,6 @@
     "kind": "point",
     "verbatim": "2 — Average Cost",
     "marks": 4,
-    "openList": true,
     "contextNote": "Line 2, 4 marks."
    },
    {
@@ -46047,7 +45981,6 @@
     "kind": "point",
     "verbatim": "3 — Average revenue / marginal revenue / demand",
     "marks": 4,
-    "openList": true,
     "contextNote": "Line 3, 4 marks."
    }
   ],
@@ -48630,7 +48563,6 @@
     "kind": "point",
     "verbatim": "It applies in the short run only.",
     "marks": null,
-    "openList": true,
     "contextNote": "The scheme prices the answer and its reason 6 (2 + 4) together and does not say which earns which."
    },
    {
@@ -48671,7 +48603,6 @@
     "kind": "anyN",
     "verbatim": "Each statement ticked correctly",
     "marks": 16,
-    "openList": true,
     "contextNote": "All four: the first two correct 6 marks each, the other two 2 each. The completed table is shown with the answer.",
     "group": {
      "claimMax": 4,
@@ -49483,7 +49414,7 @@
      "claimMax": 4,
      "perOption": 2,
      "options": [
-      "Equilibrium occurs where",
+      "Equilibrium occurs where (a) MC = MR & (b) MC is rising.",
       "The firm will produce Q1 and sell this output at price P1",
       "The firm’s cost of production is shown at point G.",
       "Should costs rise between points E and D then market price tends to remain constant at P1.",
@@ -51789,7 +51720,6 @@
     "kind": "point",
     "verbatim": "1 — Marginal cost",
     "marks": 4,
-    "openList": true,
     "contextNote": "Line 1, 4 marks."
    },
    {
@@ -51797,7 +51727,6 @@
     "kind": "point",
     "verbatim": "2 — Average cost",
     "marks": 4,
-    "openList": true,
     "contextNote": "Line 2, 4 marks."
    },
    {
@@ -51805,7 +51734,6 @@
     "kind": "point",
     "verbatim": "3 — Average revenue",
     "marks": 4,
-    "openList": true,
     "contextNote": "Line 3, 4 marks."
    }
   ],
@@ -51883,7 +51811,6 @@
     "kind": "anyN",
     "verbatim": "Each sentence marked correctly",
     "marks": 16,
-    "openList": true,
     "contextNote": "All four: the first two correct 6 marks each, the other two 2 each.",
     "group": {
      "claimMax": 4,
@@ -52229,7 +52156,6 @@
     "kind": "point",
     "verbatim": "Substitute goods — BUS",
     "marks": 4,
-    "openList": true,
     "contextNote": "Substitute goods, 4 marks."
    },
    {
@@ -52237,7 +52163,6 @@
     "kind": "point",
     "verbatim": "Substitute goods — TRAIN",
     "marks": 4,
-    "openList": true,
     "contextNote": "Substitute goods, 4 marks."
    },
    {
@@ -52245,7 +52170,6 @@
     "kind": "point",
     "verbatim": "Complementary goods — WINDSCREEN WIPERS",
     "marks": 4,
-    "openList": true,
     "contextNote": "Complementary goods, 4 marks."
    },
    {
@@ -52253,7 +52177,6 @@
     "kind": "point",
     "verbatim": "Complementary goods — DIESEL",
     "marks": 4,
-    "openList": true,
     "contextNote": "Complementary goods, 4 marks."
    }
   ],
@@ -53708,7 +53631,6 @@
     "kind": "point",
     "verbatim": "A budget deficit.",
     "marks": null,
-    "openList": true,
     "contextNote": "Part of the answer."
    },
    {
@@ -55105,7 +55027,6 @@
     "kind": "point",
     "verbatim": "TRUE — The demand for labour is a derived demand.",
     "marks": 4,
-    "openList": true,
     "contextNote": "TRUE, 4 marks."
    },
    {
@@ -55113,7 +55034,6 @@
     "kind": "point",
     "verbatim": "FALSE — The Live Register is the most accurate measure of Ireland’s unemployment rate.",
     "marks": 4,
-    "openList": true,
     "contextNote": "FALSE, 4 marks."
    },
    {
@@ -55121,7 +55041,6 @@
     "kind": "point",
     "verbatim": "TRUE — Cyclical unemployment is caused by a recession.",
     "marks": 4,
-    "openList": true,
     "contextNote": "TRUE, 4 marks."
    },
    {
@@ -55129,7 +55048,6 @@
     "kind": "point",
     "verbatim": "TRUE — The backward bending labour supply curve illustrates the concept that workers substitute leisure for work as wages rise beyond a certain level.",
     "marks": 4,
-    "openList": true,
     "contextNote": "TRUE, 4 marks. The completed table is shown in the figure."
    }
   ],
@@ -55249,7 +55167,6 @@
     "kind": "point",
     "verbatim": "1 — Marginal Cost",
     "marks": 2,
-    "openList": true,
     "contextNote": "Line 1, 2 marks."
    },
    {
@@ -55257,7 +55174,6 @@
     "kind": "point",
     "verbatim": "2 — Average Cost",
     "marks": 2,
-    "openList": true,
     "contextNote": "Line 2, 2 marks."
    },
    {
@@ -55265,7 +55181,6 @@
     "kind": "point",
     "verbatim": "3 — Marginal Revenue",
     "marks": 2,
-    "openList": true,
     "contextNote": "Line 3, 2 marks."
    },
    {
@@ -55273,7 +55188,6 @@
     "kind": "point",
     "verbatim": "4 — Demand / Average Revenue",
     "marks": 2,
-    "openList": true,
     "contextNote": "Line 4, 2 marks."
    }
   ],
@@ -55438,7 +55352,6 @@
     "kind": "point",
     "verbatim": "Approximate debt to GDP ratio 70%",
     "marks": null,
-    "openList": true,
     "contextNote": "The scheme prices the two ticks 5 + 4 and does not say which earns which."
    },
    {
@@ -55446,7 +55359,6 @@
     "kind": "point",
     "verbatim": "Approximate unemployment rate 6%",
     "marks": null,
-    "openList": true,
     "contextNote": "Claim both: 9 marks in all."
    }
   ],
@@ -58296,7 +58208,6 @@
     "kind": "point",
     "verbatim": "1 Marginal cost",
     "marks": 6,
-    "openList": true,
     "contextNote": "Line 1, 6 marks."
    },
    {
@@ -58304,7 +58215,6 @@
     "kind": "point",
     "verbatim": "2 Average cost",
     "marks": 6,
-    "openList": true,
     "contextNote": "Line 2, 6 marks."
    }
   ],
@@ -58796,7 +58706,6 @@
     "kind": "point",
     "verbatim": "P Price",
     "marks": 4,
-    "openList": true,
     "contextNote": "4 marks."
    },
    {
@@ -58804,7 +58713,6 @@
     "kind": "point",
     "verbatim": "Q Quantity",
     "marks": 4,
-    "openList": true,
     "contextNote": "4 marks."
    },
    {
@@ -58812,7 +58720,6 @@
     "kind": "point",
     "verbatim": "AC Average Cost",
     "marks": 4,
-    "openList": true,
     "contextNote": "4 marks."
    },
    {
@@ -58820,7 +58727,6 @@
     "kind": "point",
     "verbatim": "AR Average Revenue",
     "marks": 4,
-    "openList": true,
     "contextNote": "4 marks."
    },
    {
@@ -58828,7 +58734,6 @@
     "kind": "point",
     "verbatim": "MR Marginal Revenue",
     "marks": 4,
-    "openList": true,
     "contextNote": "4 marks."
    }
   ],
@@ -60413,7 +60318,6 @@
     "kind": "point",
     "verbatim": "It is an indirect tax.",
     "marks": 3,
-    "openList": true,
     "contextNote": "The answer, 3 marks."
    },
    {
@@ -61426,7 +61330,6 @@
     "kind": "point",
     "verbatim": "(b) An increase in a subsidy from the Irish government for beef farmers.",
     "marks": 4,
-    "openList": true,
     "contextNote": "The tick, 4 marks."
    },
    {
@@ -61794,7 +61697,6 @@
     "kind": "point",
     "verbatim": "1 — Marginal Cost",
     "marks": 3,
-    "openList": true,
     "contextNote": "Line 1, 3 marks."
    },
    {
@@ -61802,7 +61704,6 @@
     "kind": "point",
     "verbatim": "2 — Demand/ Average Revenue",
     "marks": 3,
-    "openList": true,
     "contextNote": "Line 2, 3 marks."
    },
    {
@@ -61810,7 +61711,6 @@
     "kind": "point",
     "verbatim": "3 — Marginal Revenue",
     "marks": 3,
-    "openList": true,
     "contextNote": "Line 3, 3 marks."
    }
   ],
@@ -64521,7 +64421,6 @@
     "kind": "point",
     "verbatim": "Positive — If the Irish government increase jobseeker’s allowance by 5% in the 2022 budget, unemployment in Ireland will increase by at least 2% by 2023.",
     "marks": null,
-    "openList": true,
     "contextNote": "POSITIVE: a prediction that evidence could test, whether or not it comes true."
    },
    {
@@ -64529,7 +64428,6 @@
     "kind": "point",
     "verbatim": "Normative — We have to do more for the less well off in society.",
     "marks": null,
-    "openList": true,
     "contextNote": "NORMATIVE: “have to” says what ought to happen."
    },
    {
@@ -64537,7 +64435,6 @@
     "kind": "point",
     "verbatim": "Normative — The government should have increased unemployment benefit by more than €0.10 this year.",
     "marks": null,
-    "openList": true,
     "contextNote": "NORMATIVE: “should” is a value judgement."
    },
    {
@@ -64545,7 +64442,6 @@
     "kind": "point",
     "verbatim": "Positive — Sales of new cars in Ireland decreased during 2020.",
     "marks": null,
-    "openList": true,
     "contextNote": "POSITIVE: a statement of fact that the figures can check. The scheme prices the four ticks together as 4 + 4, 4 + 3 without naming which row earns which; the completed table is shown in the figure."
    }
   ],
@@ -65358,7 +65254,6 @@
     "kind": "point",
     "verbatim": "Highly concentrated",
     "marks": 3,
-    "openList": true,
     "contextNote": "The answer, 3 marks: the HHI of 4,262 is above 2,500."
    },
    {
@@ -67340,7 +67235,6 @@
     "kind": "point",
     "verbatim": "Positive — In 2022 exports in Ireland will grow by 10% due to Brexit.",
     "marks": null,
-    "openList": true,
     "contextNote": "POSITIVE: a forecast the figures can check once 2022 has happened."
    },
    {
@@ -67348,7 +67242,6 @@
     "kind": "point",
     "verbatim": "Normative — Increased government expenditure on drug abuse will reduce the number of deaths.",
     "marks": null,
-    "openList": true,
     "contextNote": "NORMATIVE: a judgement about what a policy will achieve. The scheme prices the two ticks together, the first correct 9 and the second 6; the completed table is shown in the figure."
    }
   ],
@@ -67382,7 +67275,6 @@
     "kind": "point",
     "verbatim": "Answer: - 4.71",
     "marks": null,
-    "openList": true,
     "contextNote": "PED = (ΔQ ÷ ΔP) × ((P1 + P2) ÷ (Q1 + Q2)) = (−250 ÷ +50) × (1,650 ÷ 1,750) = −4.71. The working is worth 6 @ 2 and the answer 1 @ 2; the official working is shown in the figure."
    },
    {
@@ -67390,7 +67282,6 @@
     "kind": "point",
     "verbatim": "It is elastic (the PED is greater than 1 in absolute terms).",
     "marks": null,
-    "openList": true,
     "contextNote": "Elastic: −4.71 is greater than 1 in absolute terms. The scheme prints its last 1 @ 1 before (ii) and totals the question at 15, so the calculation and the answer are one card."
    }
   ],
@@ -68825,7 +68716,6 @@
     "kind": "point",
     "verbatim": "Capital expenditure.",
     "marks": 7,
-    "openList": true,
     "contextNote": "The answer, 7 marks."
    },
    {
@@ -69060,7 +68950,6 @@
     "kind": "point",
     "verbatim": "Indirect Tax.",
     "marks": 5,
-    "openList": true,
     "contextNote": "The answer, 5 marks."
    },
    {
@@ -69194,7 +69083,7 @@
    {
     "id": "r-explanation",
     "kind": "point",
-    "verbatim": "The Law of Supply states that as prices rise the quantity supplied will rise and as prices falls the quantity supplied will fall. This was the case in 2021 as the price consumers were willing to pay increased supply increased (Many new producers entered the market and supply increased). (b) Nike is famous for its ‘Just do it’ advertising campaign. (i) Indicate by means of a tick (✓) which diagram accurately reflects the impact this highly successful advertising campaign had on the equilibrium of Nike products. Diagram A Diagram B Diagram B √",
+    "verbatim": "The Law of Supply states that as prices rise the quantity supplied will rise and as prices falls the quantity supplied will fall. This was the case in 2021 as the price consumers were willing to pay increased supply increased (Many new producers entered the market and supply increased).",
     "marks": null,
     "openList": true,
     "contextNote": "Explain: as the price consumers were willing to pay rose, supply rose. The scheme gives one 7 for the answer and its explanation, with no published split."
@@ -69229,7 +69118,6 @@
     "kind": "point",
     "verbatim": "Diagram B √",
     "marks": 10,
-    "openList": true,
     "contextNote": "Diagram B, 10 marks: a successful campaign raises demand at every price, so D2 lies to the right of D1."
    }
   ],
@@ -69262,7 +69150,6 @@
     "kind": "point",
     "verbatim": "Supply curve.",
     "marks": 8,
-    "openList": true,
     "contextNote": "The answer, 8 marks."
    },
    {
@@ -69970,7 +69857,6 @@
     "kind": "point",
     "verbatim": "Injection — The Irish government increases public sector salaries by 1% in 2023.",
     "marks": null,
-    "openList": true,
     "contextNote": "Government spending on pay is an INJECTION."
    },
    {
@@ -69978,7 +69864,6 @@
     "kind": "point",
     "verbatim": "Injection — Irish exports increase to record €160 bn despite the Covid 19 Pandemic.",
     "marks": null,
-    "openList": true,
     "contextNote": "Exports are an INJECTION: money from outside the circular flow."
    },
    {
@@ -69986,7 +69871,6 @@
     "kind": "point",
     "verbatim": "Leakage — Irish consumers saved more than €10bn in first quarter of 2021.",
     "marks": null,
-    "openList": true,
     "contextNote": "Saving is a LEAKAGE: income not spent. The scheme prices the three 3 + 3 + 2 without naming which row earns which; the completed table is shown in the figure."
    }
   ],
@@ -70358,7 +70242,6 @@
     "kind": "point",
     "verbatim": "Figure B",
     "marks": 1,
-    "openList": true,
     "contextNote": "Tick FIGURE B, 1 mark: the ECB rate fell after 2008 and sat at zero; Figure A has it rising through the 2010s. The scheme writes “2000 to 2021”; the paper says 2020."
    }
   ],
@@ -72367,9 +72250,9 @@
      "claimMax": 1,
      "perOption": 8,
      "options": [
-      "During the period December 2013 to December 2015. This can be seen as the amount of Sterling which can be bought per Euro",
-      "During the period December 2018 to December 2019. This can be seen as the amount of Sterling which can be bought per Euro",
-      "During the period December 2020 to December 2021. This can be seen as the amount of Sterling which can be bought per Euro"
+      "During the period December 2013 to December 2015. This can be seen as the amount of Sterling which can be bought per Euro declines.",
+      "During the period December 2018 to December 2019. This can be seen as the amount of Sterling which can be bought per Euro declines.",
+      "During the period December 2020 to December 2021. This can be seen as the amount of Sterling which can be bought per Euro declines."
      ]
     }
    }
@@ -72481,7 +72364,6 @@
     "kind": "point",
     "verbatim": "Largest EU Contributor: GERMANY",
     "marks": null,
-    "openList": true,
     "contextNote": "Germany: the deepest bar below zero (net contributor)."
    },
    {
@@ -72489,7 +72371,6 @@
     "kind": "point",
     "verbatim": "Largest EU Beneficiary: POLAND",
     "marks": null,
-    "openList": true,
     "contextNote": "Poland: the tallest bar above zero. The scheme prices the two together as 4 + 3, the first correct answer 4 and the second 3."
    }
   ],
@@ -73846,7 +73727,6 @@
     "kind": "point",
     "verbatim": "True",
     "marks": 2,
-    "openList": true,
     "contextNote": "Tick TRUE, 2 marks: the scheme ticks True."
    },
    {
@@ -74120,7 +74000,6 @@
     "kind": "point",
     "verbatim": "Year 1 — 2018",
     "marks": 4,
-    "openList": true,
     "contextNote": "The scheme prints 4 beside 2018 and 3 beside 2019."
    },
    {
@@ -74128,7 +74007,6 @@
     "kind": "point",
     "verbatim": "Year 2 — 2019",
     "marks": 3,
-    "openList": true,
     "contextNote": "The second year of surplus."
    }
   ],
@@ -74218,7 +74096,6 @@
     "kind": "point",
     "verbatim": "Expansionary",
     "marks": 1,
-    "openList": true,
     "contextNote": "Tick EXPANSIONARY, 1 mark: the scheme ticks Expansionary."
    },
    {
@@ -76577,7 +76454,6 @@
     "kind": "point",
     "verbatim": "Substitute — Samsung S21",
     "marks": null,
-    "openList": true,
     "contextNote": "Samsung S21: SUBSTITUTE, a rival phone."
    },
    {
@@ -76585,7 +76461,6 @@
     "kind": "point",
     "verbatim": "Complementary — iPhone 13 case",
     "marks": null,
-    "openList": true,
     "contextNote": "iPhone 13 case: COMPLEMENTARY, used with the phone."
    },
    {
@@ -76593,7 +76468,6 @@
     "kind": "point",
     "verbatim": "Complementary — iPhone charging plug",
     "marks": null,
-    "openList": true,
     "contextNote": "iPhone charging plug: COMPLEMENTARY."
    },
    {
@@ -76601,7 +76475,6 @@
     "kind": "point",
     "verbatim": "Substitute — Google Pixel 4A smartphone",
     "marks": null,
-    "openList": true,
     "contextNote": "Google Pixel 4A: SUBSTITUTE. The scheme prices the four ticks together as 15, the first correct 9 and the other three 2 each; the completed table is shown in the figure."
    }
   ],
@@ -76838,7 +76711,6 @@
     "kind": "point",
     "verbatim": "Variable — Wages €1,000",
     "marks": null,
-    "openList": true,
     "contextNote": "Wages: VARIABLE, they rise with output."
    },
    {
@@ -76846,7 +76718,6 @@
     "kind": "point",
     "verbatim": "Variable — Raw Materials €1,500",
     "marks": null,
-    "openList": true,
     "contextNote": "Raw materials: VARIABLE."
    },
    {
@@ -76854,7 +76725,6 @@
     "kind": "point",
     "verbatim": "Variable — Light & Heat €300",
     "marks": null,
-    "openList": true,
     "contextNote": "Light and heat: VARIABLE."
    },
    {
@@ -76862,7 +76732,6 @@
     "kind": "point",
     "verbatim": "Fixed — Rent of the premises €750",
     "marks": null,
-    "openList": true,
     "contextNote": "Rent: FIXED, owed whatever the output. The scheme prices the four together as 4 + 4 + 1 + 1 without naming which row earns which; the completed table is shown in the figure."
    }
   ],
@@ -77038,7 +76907,6 @@
     "kind": "point",
     "verbatim": "UNIT ELASTIC",
     "marks": 2,
-    "openList": true,
     "contextNote": "Unit elastic, 2 marks: the PED from (i) is exactly −1."
    }
   ],
@@ -77145,7 +77013,6 @@
     "kind": "point",
     "verbatim": "YouTube",
     "marks": null,
-    "openList": true,
     "contextNote": "Highest: YouTube, about 164 million users."
    },
    {
@@ -77153,7 +77020,6 @@
     "kind": "point",
     "verbatim": "Vimeo",
     "marks": null,
-    "openList": true,
     "contextNote": "Lowest: Vimeo, about 15 million, just below Amazon Prime Video. The scheme prices the two together as 9 + 3, the first correct answer 9 and the second 3."
    }
   ],
@@ -79250,7 +79116,6 @@
     "kind": "point",
     "verbatim": "Price inelastic",
     "marks": 1,
-    "openList": true,
     "contextNote": "Tick PRICE INELASTIC, 1 mark."
    },
    {
@@ -79599,7 +79464,6 @@
     "kind": "point",
     "verbatim": "Efficient Production Point C",
     "marks": null,
-    "openList": true,
     "contextNote": "Efficient: C, on the frontier."
    },
    {
@@ -79607,7 +79471,6 @@
     "kind": "point",
     "verbatim": "Inefficient Production Point A",
     "marks": null,
-    "openList": true,
     "contextNote": "Inefficient: A, inside the frontier."
    },
    {
@@ -79615,7 +79478,6 @@
     "kind": "point",
     "verbatim": "Impossible Production Point B",
     "marks": null,
-    "openList": true,
     "contextNote": "Impossible: B, outside the frontier. The scheme gives one 6 for the three letters."
    }
   ],
@@ -79679,9 +79541,8 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "Tax Direct Tax Indirect Tax VAT ✓ PAYE ✓ Customs and Excise Duty ✓",
+    "verbatim": "VAT — Indirect Tax\nPAYE — Direct Tax\nCustoms and Excise Duty — Indirect Tax",
     "marks": 6,
-    "openList": true,
     "contextNote": "VAT: INDIRECT; PAYE: DIRECT; Customs and Excise Duty: INDIRECT. The scheme gives 6 for the three ticks; the completed table is shown in the figure."
    }
   ],
@@ -81087,7 +80948,7 @@
   "figureKey": "",
   "labelKey": [],
   "tariffModel": {
-   "kind": "questionTotal",
+   "kind": "fixed",
    "notation": "4",
    "answer": null,
    "ofParts": null,
@@ -81098,18 +80959,9 @@
    {
     "id": "r-credit",
     "kind": "point",
-    "verbatim": "Award 4 marks to all candidates who attempted this question. Question should have stated Labour Force Survey and not Quarterly National Household Survey.",
-    "marks": null,
-    "openList": true,
-    "contextNote": "The SEC gave all 4 marks for any attempt: the question should have named the Labour Force Survey."
-   },
-   {
-    "id": "r-reasons",
-    "kind": "point",
-    "verbatim": "The Live Register includes those who receive a partial social welfare payment: Some people on the Live Register are in employment but part time and are still eligible for social welfare payments. Technically, they are not out of work but are included as being fully unemployed.\n\nFull-time employment in the hidden or shadow economy: Some people on the Live Register work full time in the hidden/shadow economy and illegally receive a social welfare payment. As they receive a social welfare payment, they are counted as unemployed.\n\nVoluntarily unemployed: Some people on the Live Register are not actively seeking work.\n\nLabour Force Survey surveys a large sample size: The CSO surveys a large number of households each quarter. Statistically, the larger the sample size, the more accurate the results.",
-    "marks": null,
-    "openList": true,
-    "contextNote": "The scheme’s reasons the survey is more accurate, for practice."
+    "verbatim": "Award 4 marks to all candidates who attempted this question.",
+    "marks": 4,
+    "contextNote": "Question should have stated Labour Force Survey and not Quarterly National Household Survey.\n\nThe Live Register includes those who receive a partial social welfare payment: Some people on the Live Register are in employment but part time and are still eligible for social welfare payments. Technically, they are not out of work but are included as being fully unemployed.\n\nFull-time employment in the hidden or shadow economy: Some people on the Live Register work full time in the hidden/shadow economy and illegally receive a social welfare payment. As they receive a social welfare payment, they are counted as unemployed.\n\nVoluntarily unemployed: Some people on the Live Register are not actively seeking work.\n\nLabour Force Survey surveys a large sample size: The CSO surveys a large number of households each quarter. Statistically, the larger the sample size, the more accurate the results."
    }
   ],
   "notes": ""
@@ -81509,7 +81361,7 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "Cost-push inflation occurs when increases in cost of production",
+    "verbatim": "Cost-push inflation occurs when increases in cost of production² are passed on to the consumer of the finished product in the form of higher prices².",
     "marks": 4,
     "openList": true,
     "contextNote": "Cost-push, 4 marks: higher costs of production passed on as higher prices."
@@ -81517,7 +81369,7 @@
    {
     "id": "r-2",
     "kind": "point",
-    "verbatim": "Demand-pull inflation occurs when (aggregate) demand is greater than",
+    "verbatim": "Demand-pull inflation occurs when (aggregate) demand is greater than (aggregate) supply² of goods and services in the economy leading to upward pressure on prices².",
     "marks": 4,
     "openList": true,
     "contextNote": "Demand-pull, 4 marks: aggregate demand greater than aggregate supply pulls prices up. The scheme’s small 2s mark the split within each."
@@ -81617,7 +81469,7 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "Answer: Depreciation Explanation: Between 01/09/2022 and 01/11/2022 the conversion rate of the Euro to Pound Sterling falls from 0.90 to 0.86. This means that every Euro is now worth less i.e. 86 pence instead of 90 pence. (iii) Should the Irish government be concerned if the Euro to Dollar exchange rate is appreciating? Yes: No: Justify your answer.",
+    "verbatim": "Answer: Depreciation Explanation: Between 01/09/2022 and 01/11/2022 the conversion rate of the Euro to Pound Sterling falls from 0.90 to 0.86. This means that every Euro is now worth less i.e. 86 pence instead of 90 pence.",
     "marks": 6,
     "openList": true,
     "contextNote": "DEPRECIATION, 6 marks with the explanation: from 01/09/2022 to 01/11/2022 the euro falls from £0.90 to £0.86, so each euro buys less sterling."
@@ -81902,7 +81754,7 @@
    {
     "id": "r-explanation",
     "kind": "point",
-    "verbatim": "• The demand curve will shift to the left from D1 to D2. • Why? Buses are substitute goods for cars. Some households will feel reduced need for a car as school transport has been provided. They will switch to the free transport. • The equilibrium price will decrease from P1 to P2. • The equilibrium quantity will decrease from Q1 to Q2. (iii) The rapid introduction of this scheme created an additional demand of 6,000 bus tickets in late September 2022 after schools had opened.",
+    "verbatim": "• The demand curve will shift to the left from D1 to D2. • Why? Buses are substitute goods for cars. Some households will feel reduced need for a car as school transport has been provided. They will switch to the free transport. • The equilibrium price will decrease from P1 to P2. • The equilibrium quantity will decrease from Q1 to Q2.",
     "marks": 8,
     "openList": true,
     "contextNote": "Explanation, 8 marks: free school buses are a substitute for cars, so demand for cars falls and the equilibrium price and quantity fall."
@@ -81968,7 +81820,7 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "Explanation: Market failure occurs when the price mechanism in the free market leads to an inefficient / inequitable allocation of resources. The production of these goods has led to negative externalities for third parties such as individuals who aren’t involved in the production or consumption of these goods have suffered the negative consequences of pollution and ill health. (ii) The Circular Economy and Miscellaneous Provisions Act 2022 became law in Ireland in",
+    "verbatim": "Answer: Yes\nExplanation: Market failure occurs when the price mechanism in the free market leads to an inefficient / inequitable allocation of resources. The production of these goods has led to negative externalities for third parties such as individuals who aren’t involved in the production or consumption of these goods have suffered the negative consequences of pollution and ill health.",
     "marks": 5,
     "openList": true,
     "contextNote": "Answer YES: the scheme credits no no answer. Justify, 5 marks: dumping imposed negative externalities (pollution, ill health) on third parties."
@@ -82667,7 +82519,6 @@
     "kind": "point",
     "verbatim": "Iarnród Eireann (Irish Rail)",
     "marks": 8,
-    "openList": true,
     "contextNote": "Tick IARNRÓD ÉIREANN (IRISH RAIL), 8 marks: the sole provider of rail services in the State. Aer Lingus competes with other airlines and VHI with other health insurers."
    }
   ],
@@ -87564,11 +87415,27 @@
   "rows": [
    {
     "id": "r-diagram",
-    "kind": "point",
-    "verbatim": "Price P C Q Qty MR AR AC MC E T A",
+    "kind": "anyN",
+    "verbatim": "Diagram",
     "marks": 12,
-    "openList": true,
-    "contextNote": "Twelve labels at 1 mark each: Price axis, P, C, Q, Quantity axis, MR, AR, AC, MC, E, T (or a dot) and A. MC = MR at E sets output Q; AR is tangent to AC at T, so price P equals cost C; A marks the minimum of AC. The official diagram is shown in the figure."
+    "group": {
+     "claimMax": 12,
+     "perOption": 1,
+     "options": [
+      "Price axis",
+      "P",
+      "C",
+      "Q",
+      "Qty axis",
+      "MR",
+      "AR",
+      "AC",
+      "MC",
+      "E",
+      "T or •",
+      "A"
+     ]
+    }
    }
   ],
   "notes": "The diagram (12) and the written explanation (9) are separately priced in the scheme."
@@ -88972,7 +88839,6 @@
     "kind": "point",
     "verbatim": "Non-price competition ✔",
     "marks": null,
-    "openList": true,
     "contextNote": "Tick NON-PRICE COMPETITION: the scheme credits no price-competition answer for this app-based offer. The completed table is shown in the figure."
    },
    {
@@ -89056,17 +88922,15 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "Barriers to entry exist in the Irish coffee shop market.",
+    "verbatim": "False — Barriers to entry exist in the Irish coffee shop market.",
     "marks": null,
-    "openList": true,
     "contextNote": "Statement 1 is FALSE: firms in monopolistic competition are free to enter and leave the market."
    },
    {
     "id": "r-2",
     "kind": "point",
-    "verbatim": "Irish coffee shop is downward-sloping from left to right.",
+    "verbatim": "True — The demand curve / average revenue curve for coffee in an Irish coffee shop is downward-sloping from left to right.",
     "marks": null,
-    "openList": true,
     "contextNote": "Statement 2 is TRUE: each shop’s product is differentiated, so it faces a downward-sloping demand / average revenue curve. The scheme prices the two together as one 12 (first correct answer 8, second 4); the completed table is shown in the figure. Answer either (a) or (b)."
    }
   ],
@@ -89232,7 +89096,7 @@
    {
     "id": "r-beef",
     "kind": "point",
-    "verbatim": "This is a visible export.",
+    "verbatim": "Export — This is a visible export. The money leaves Germany and goes into the Irish economy / it is an inflow of funds to Ireland.",
     "marks": 6,
     "openList": true,
     "contextNote": "Tick EXPORT: a good sold from Ireland to Germany, so money flows into Ireland. The choice and its reason, 6 marks."
@@ -89240,7 +89104,7 @@
    {
     "id": "r-hotel",
     "kind": "point",
-    "verbatim": "This is an invisible import.",
+    "verbatim": "Import — This is an invisible import. The sale of an intangible foreign service (hotels) to Irish citizens. The payments for the hotels go into the French economy / they are an outflow of funds from Ireland to France.",
     "marks": 6,
     "openList": true,
     "contextNote": "Tick IMPORT: Irish residents buy a service (hotels) in France, so money flows out of Ireland. The choice and its reason, 6 marks. The completed table is shown in the figure."
@@ -89321,17 +89185,15 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "The introduction of the plastic bag levy has led to a decrease",
+    "verbatim": "Positive — The introduction of the plastic bag levy has led to a decrease in the number of plastic bags being bought by consumers when shopping.",
     "marks": null,
-    "openList": true,
     "contextNote": "Statement 1 is POSITIVE: a claim about what happened, which data could test."
    },
    {
     "id": "r-2",
     "kind": "point",
-    "verbatim": "The government should increase the amount of the",
+    "verbatim": "Normative — The government should increase the amount of the old age pension to reduce poverty levels.",
     "marks": null,
-    "openList": true,
     "contextNote": "Statement 2 is NORMATIVE: “should” is a value judgement. The scheme prices the two together as one 12 (first correct answer 8, second 4); the completed table is shown in the figure."
    }
   ],
@@ -89364,7 +89226,6 @@
     "kind": "point",
     "verbatim": "Slovakia",
     "marks": null,
-    "openList": true,
     "contextNote": "(i) Lowest inequality: Slovakia, the smallest coefficient, 0.22."
    },
    {
@@ -89372,7 +89233,6 @@
     "kind": "point",
     "verbatim": "USA",
     "marks": null,
-    "openList": true,
     "contextNote": "(ii) Highest inequality: USA, the largest coefficient, 0.38. The scheme prices the two together as one 12: the first correct answer 8 and the second 4."
    }
   ],
@@ -89462,7 +89322,6 @@
     "kind": "point",
     "verbatim": "Diagram A ✔",
     "marks": 8,
-    "openList": true,
     "contextNote": "Tick DIAGRAM A, 8 marks: favourable media coverage changes tastes, so DEMAND shifts right to D2. Diagram B moves supply."
    },
    {
@@ -89503,7 +89362,6 @@
     "kind": "point",
     "verbatim": "Flogas",
     "marks": null,
-    "openList": true,
     "contextNote": "Highest: Flogas, the tallest bar."
    },
    {
@@ -89511,7 +89369,6 @@
     "kind": "point",
     "verbatim": "Electric Ireland",
     "marks": null,
-    "openList": true,
     "contextNote": "Lowest: Electric Ireland, the shortest bar. The scheme prices the two together as one 12: the first correct answer 8 and the second 4. The chart compares percentage increases, not price levels."
    }
   ],
@@ -90308,7 +90165,6 @@
     "kind": "point",
     "verbatim": "Switzerland",
     "marks": null,
-    "openList": true,
     "contextNote": "Lowest: Switzerland, the shortest bar."
    },
    {
@@ -90316,7 +90172,6 @@
     "kind": "point",
     "verbatim": "Turkey",
     "marks": null,
-    "openList": true,
     "contextNote": "Highest: Turkey, the longest bar. The scheme prices the two together as one 13: the first correct answer 8 and the second 5."
    }
   ],
@@ -90747,7 +90602,6 @@
     "kind": "point",
     "verbatim": "Indirect tax ✔",
     "marks": null,
-    "openList": true,
     "contextNote": "Tick INDIRECT TAX: the scheme credits no direct-tax answer."
    },
    {
@@ -90967,7 +90821,6 @@
     "kind": "point",
     "verbatim": "Capital",
     "marks": null,
-    "openList": true,
     "contextNote": "Farm Machinery: name the factor, Capital."
    },
    {
@@ -90975,7 +90828,6 @@
     "kind": "point",
     "verbatim": "Labour",
     "marks": null,
-    "openList": true,
     "contextNote": "Farm Workers: name the factor, Labour."
    },
    {
@@ -90983,7 +90835,6 @@
     "kind": "point",
     "verbatim": "Enterprise",
     "marks": null,
-    "openList": true,
     "contextNote": "Farm Owners: name the factor, Enterprise."
    },
    {
@@ -90997,7 +90848,7 @@
    {
     "id": "r-land-explanation",
     "kind": "point",
-    "verbatim": "Anything supplied by nature which helps in producing the output from the farm.",
+    "verbatim": "Anything supplied by nature which helps in producing the output from the farm.\nThe ground on which the farm is located / is built.",
     "marks": null,
     "openList": true,
     "contextNote": "Farm Land: explain Land, anything supplied by nature (the scheme also accepts “The ground on which the farm is located / is built.”). The scheme prices the five blanks as 3 @ 5 and 1 @ 3, 1 @ 2 (20) without naming which cell earns which; the completed table is shown in the figure."
@@ -91031,10 +90882,9 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "S2 Price S1 E2 Pe2 E1 Pe1 D Qe2 Qe1 Quantity",
+    "verbatim": "S₂ · Price · S₁\nE₂ · Pe₂\nE₁ · Pe₁\nD\nQe₂ · Qe₁ · Quantity",
     "marks": 15,
-    "openList": true,
-    "contextNote": "Shift supply LEFT from S1 to S2: dearer fertiliser means less is supplied at every price. Mark the new equilibrium E2, the higher price Pe2 and the lower quantity Qe2. The scheme gives 3 @ 5 for the diagram without naming the three; the official diagram is shown in the figure."
+    "contextNote": "S₁ → S₂\nE₁ → E₂\nPe₁ → Pe₂\nQe₁ → Qe₂\n3 @ 5"
    }
   ],
   "notes": "",
@@ -91178,7 +91028,6 @@
     "kind": "point",
     "verbatim": "Answer: Price elastic demand",
     "marks": null,
-    "openList": true,
     "contextNote": "Price ELASTIC: the PED of −1.71 is greater than 1 in absolute value."
    },
    {
@@ -91856,7 +91705,7 @@
       "Levels of household debt – if a household has high levels of debt (e.g. mortgage, car loan, personal loan), it may focus on repaying debt(s) rather than saving. If debt levels are low / non-existent, households may feel they can save more.",
       "Demographics / life stage – Younger households may save less to prioritise major expenses such as buying a home or raising children. Households near retirement may save more as they shift focus towards financial security and future planning.",
       "Availability / reliability of social protection benefits – if households are confident that state pensions / social welfare benefits will provide for their needs, they may feel less need to save. However, if households are uncertain about the future sustainability of these supports, they may choose to save more as a precaution.",
-      "Security of savings – if households trust that their savings are safe in banks, they are more likely to save. However, if they fear banking failures / instability, they may withdraw funds and invest elsewhere or spend it. OR"
+      "Security of savings – if households trust that their savings are safe in banks, they are more likely to save. However, if they fear banking failures / instability, they may withdraw funds and invest elsewhere or spend it."
      ]
     }
    }
@@ -92314,17 +92163,15 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "All citizens in Ireland deserve free healthcare to",
+    "verbatim": "Normative Statement — All citizens in Ireland deserve free healthcare to ensure equal access to medical services.",
     "marks": 3,
-    "openList": true,
     "contextNote": "Statement 1 is NORMATIVE: a value judgement (“deserve”), 3 marks."
    },
    {
     "id": "r-2",
     "kind": "point",
-    "verbatim": "If the Irish government were to raise the",
+    "verbatim": "Positive Statement — If the Irish government were to raise the corporation tax rate by 3%, it would reduce foreign direct investment in the country by at least 25%.",
     "marks": 3,
-    "openList": true,
     "contextNote": "Statement 2 is POSITIVE: a prediction that can be tested against evidence, 3 marks."
    }
   ],
@@ -92612,7 +92459,6 @@
     "kind": "point",
     "verbatim": "Marginal cost",
     "marks": null,
-    "openList": true,
     "contextNote": "Item 1, the green curve through E."
    },
    {
@@ -92620,7 +92466,6 @@
     "kind": "point",
     "verbatim": "Average revenue = Demand",
     "marks": null,
-    "openList": true,
     "contextNote": "Item 2, the kinked yellow curve."
    },
    {
@@ -92628,7 +92473,6 @@
     "kind": "point",
     "verbatim": "Marginal revenue",
     "marks": null,
-    "openList": true,
     "contextNote": "Item 3, the red line with the vertical gap. The scheme gives one 6 for the three labels, with no published per-label split."
    }
   ],
@@ -96372,7 +96216,6 @@
     "kind": "point",
     "verbatim": "An Post (mail service for letter post) ✔",
     "marks": null,
-    "openList": true,
     "contextNote": "(i) Tick An Post: the mail service for letter post is the monopoly."
    },
    {
@@ -96412,7 +96255,7 @@
    {
     "id": "r-iphone",
     "kind": "point",
-    "verbatim": "The apple iPhone can be used along with",
+    "verbatim": "Apple iPhone 16 · Complement — The apple iPhone can be used along with the apple watch. Having one good allows you to use the other good.",
     "marks": 6,
     "openList": true,
     "contextNote": "Apple iPhone 16: COMPLEMENT, with the reason (used along with the watch), 6 marks."
@@ -96420,7 +96263,7 @@
    {
     "id": "r-samsung",
     "kind": "point",
-    "verbatim": "The Samsung watch would be purchased",
+    "verbatim": "Samsung Galaxy Watch 7 · Substitute — The Samsung watch would be purchased instead of the apple watch, making it a substitute.",
     "marks": 6,
     "openList": true,
     "contextNote": "Samsung Galaxy Watch 7: SUBSTITUTE, with the reason (bought instead of the Apple watch), 6 marks."
@@ -98983,7 +98826,7 @@
       "To ensure long-run survival and growth – streaming companies often operate in a highly competitive market with high fixed costs. So, they may accept low profits in the short run to remain in business / grow their operations / secure their long-term future.",
       "To discourage the entry of new firms / barrier to entry / limit pricing – streaming companies may keep subscription prices low, even if profits are reduced. This is to make the market less attractive to potential new competitors. By doing so, firms aim to protect their position and future profits.",
       "To prevent government intervention – a firm focused only on profit maximisation may take actions that could increase the risk of government intervention. To avoid this government intervention, the business may choose to balance profit maximisation with compliance and responsible business practices.",
-      "To uphold ethical and social responsibility – a steaming company may avoid extreme profit maximisation to uphold ethical business practices and maintain a positive public image. This may lead to steady long-term sales rather than short-term spikes in profits. OR"
+      "To uphold ethical and social responsibility – a steaming company may avoid extreme profit maximisation to uphold ethical business practices and maintain a positive public image. This may lead to steady long-term sales rather than short-term spikes in profits."
      ]
     }
    }
@@ -99118,7 +98961,7 @@
       "Capacity constraints and overcrowding – public transport services may struggle to meet the sharp increase in demand on match days. Without sufficient additional capacity, subsidies could lead to overcrowding / reduced service quality / inconvenience for regular commuters who rely on public transport for work or essential travel.",
       "Limited impact on overall attendance decisions – travel costs may represent only a small proportion of the total cost of attending an All-Ireland final when ticket prices, accommodation and food are considered. As a result, subsidised transport may have little effect on actual attendances, which would reduce the effectiveness of the policy.",
       "It sets a risky precedent – subsidising transport for major sporting events could create pressure for similar subsidies to be paid for concerts, festivals or other large events. This may make it difficult for the government to apply a consistent / economically sustainable public transport subsidy policy.",
-      "Lack of fairness across sports – taxpayers would fund transport subsidies for one sporting event, while supporters of other sports would not receive similar support. This may raise concerns about the fair use of public funds. 3 Answer either"
+      "Lack of fairness across sports – taxpayers would fund transport subsidies for one sporting event, while supporters of other sports would not receive similar support. This may raise concerns about the fair use of public funds."
      ]
     }
    }
@@ -100395,7 +100238,7 @@
       "Improves mental health outcomes – increased participation in exercise may reduce stress, anxiety and depression and reduce reliance on mental health services.",
       "Encourages active ageing – tax relief may incentivise older age groups to remain physically active, which improves their mobility and independence and may reduce their need for care services and nursing home provision.",
       "Supports national physical activity targets – the tax relief proposal would help the government meet its national physical activity targets, such as increasing participation levels under the National Sports Policy.",
-      "Corrects market failure caused by positive externalities – gym participation creates positive externalities as it benefits not only the gymgoer but also society through improved public health. As the social benefits are not reflected in the gym membership price, participation may be underprovided. Tax relief would act like a (Pigouvian) subsidy in that it reduces the cost of gym membership and encourages greater participation where positive externalities exist. OR"
+      "Corrects market failure caused by positive externalities – gym participation creates positive externalities as it benefits not only the gymgoer but also society through improved public health. As the social benefits are not reflected in the gym membership price, participation may be underprovided. Tax relief would act like a (Pigouvian) subsidy in that it reduces the cost of gym membership and encourages greater participation where positive externalities exist."
      ]
     }
    }
@@ -103271,7 +103114,6 @@
     "kind": "point",
     "verbatim": "Capital",
     "marks": null,
-    "openList": true,
     "contextNote": "Tick CAPITAL: the scheme ticks Capital only."
    },
    {
@@ -103532,7 +103374,6 @@
     "kind": "point",
     "verbatim": "3. The amount paid should be clear and straightforward.",
     "marks": null,
-    "openList": true,
     "contextNote": "B. Certainty matches explanation 3."
    },
    {
@@ -103540,7 +103381,6 @@
     "kind": "point",
     "verbatim": "4. The amount of revenue collected should be greater than the cost of collection.",
     "marks": null,
-    "openList": true,
     "contextNote": "C. Economy matches explanation 4."
    },
    {
@@ -103548,7 +103388,6 @@
     "kind": "point",
     "verbatim": "1. The system of taxation should take a higher proportion of income in tax as income rises/the ability of each person to pay tax must be considered.",
     "marks": null,
-    "openList": true,
     "contextNote": "D. Equity matches explanation 1."
    }
   ],
@@ -103704,7 +103543,6 @@
     "kind": "point",
     "verbatim": "Social Protection",
     "marks": null,
-    "openList": true,
     "contextNote": "Highest: Social Protection, €27bn."
    },
    {
@@ -103712,7 +103550,6 @@
     "kind": "point",
     "verbatim": "Transport/Justice",
     "marks": null,
-    "openList": true,
     "contextNote": "Lowest: Transport or Justice, €4bn each. First correct 4 marks, second 2."
    }
   ],

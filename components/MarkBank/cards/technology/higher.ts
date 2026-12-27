@@ -19789,7 +19789,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Technology 2023 Higher Level — © State Examinations Commission.",
     id: "tech-2023-hl-b2d", topicId: "tech-core-energy", conceptId: "core-energy",
     section: "B", questionRef: "2023 HL Section B Q2(d)",
-    stem: "Replaceable battery pack 1 2 3 4 Sales Time",
     questionText: "The properties of smart materials may be modified in a controllable and reversible way. Describe, with examples, each of the following smart materials: • Shape memory materials • Piezoelectric materials.",
     tariffModel: {"kind":"questionTotal","notation":"(6 marks, 3 + 3)"}, totalMarks: 6,
     rows: [

@@ -32,6 +32,26 @@ const allocationOf = (id: string, label: string) => {
 };
 
 describe('PE guidance becomes bands and rows', () => {
+  it('keeps decimals intact and assigns the time, calculation and unit their respective marks', () => {
+    const row = byId('pe-2024-hl-q13cii').rubric.criteria[0];
+    const parsed = parsePhysicalEducationAnswers(row);
+    expect(parsed.ok && parsed.allocation.bands?.[0].label).toBe('49.2 seconds');
+    expect(row.allocation?.caption).toBeUndefined();
+    expect(row.allocation?.bands).toEqual([
+      { label: '49.2 seconds', marks: [3] },
+      { label: '49.2/ calculation correct (400⁄8.13 / 400 ÷8.13)', marks: [2] },
+      { label: 'correct unit of measurement ie seconds', marks: [1] },
+    ]);
+  });
+
+  it('joins the rule list across the page turn without making examples separate claims', () => {
+    const allocation = byId('pe-2020-hl-q8a').rubric.criteria[0].allocation;
+    expect(allocation?.published?.examples).toHaveLength(10);
+    expect(allocation?.published?.examples[7]).toContain('Out-of-Competition');
+    expect(allocation?.rows).toHaveLength(1);
+    expect(allocation?.notes).toEqual([]);
+  });
+
   it('reads a quality ladder with ranges and keeps the rule after it as a note', () => {
     const allocation = allocationOf('pe-2020-hl-q11d', 'Discussion');
     expect(allocation.bands).toEqual([
@@ -67,7 +87,10 @@ describe('PE guidance becomes bands and rows', () => {
 
   it('makes a one-sentence criterion a single row at its maximum, and names published ranges', () => {
     expect(allocationOf('pe-2022-hl-q8c', 'Velocity').rows).toEqual([{ id: 'r1', text: 'Vector', marks: 1 }]);
-    expect(allocationOf('pe-2020-hl-q10', 'Analysis').bands!.map(band => band.label)).toEqual(['10–12', '7–9', '4–6', '1–3']);
+    const bands = allocationOf('pe-2020-hl-q10', 'Analysis').bands!;
+    expect(bands.map(band => band.marks)).toEqual([[10, 11, 12], [7, 8, 9], [4, 5, 6], [1, 2, 3]]);
+    expect(bands[0].label).toContain('well detailed\nAnalysis is coherently');
+    expect(bands[3].label).toContain('Basic knowledge and little understanding');
   });
 
   it('reads "one mark per …" as a counted row, or as a row per listed name', () => {
@@ -83,7 +106,7 @@ describe('PE guidance becomes bands and rows', () => {
   it('reads labels priced without a colon as bands, an extra "+1" as a step, and ordinal responses as one counted row', () => {
     expect(allocationOf('pe-2020-hl-q15ai', 'First principle')).toEqual({ caption: 'Respect, integrity, fairness or equity', bands: [{ label: 'definition', marks: [1] }, { label: 'detailed definition', marks: [2] }], notes: [] });
     expect(allocationOf('pe-2021-hl-q15bii', 'Discussion').bands).toEqual([{ label: 'fair discussion', marks: [4] }, { label: 'poor discussion', marks: [2] }]);
-    expect(allocationOf('pe-2021-hl-q13c', 'Explanation and evidence')).toEqual({ rows: [{ id: 'r1', text: 'Accurate movement-economy explanation with one case-study example', marks: 6, steps: [5, 6] }], notes: ['Additional case-study example: +1'] });
+    expect(allocationOf('pe-2021-hl-q13c', 'Explanation and evidence')).toEqual({ rows: [{ id: 'r1', text: 'Accurate movement-economy explanation with one case-study example', marks: 6, steps: [5, 6] }], notes: ['Additional case-study example: +1'], published: { examples: [expect.stringContaining('Elite rowers rely on having excellent technique')] } });
     expect(allocationOf('pe-2026-hl-q12', 'Three regulations and officials').rows![0].steps).toEqual([3, 6, 8]);
   });
 

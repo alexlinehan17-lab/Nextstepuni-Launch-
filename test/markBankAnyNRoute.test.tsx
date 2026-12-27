@@ -3,11 +3,32 @@ import { expect, test, vi } from 'vitest';
 import { fireEvent, render, screen, waitFor } from '@testing-library/react';
 import SessionScreen, { committedRoute, marksClaimed, type SessionResponse } from '@/components/MarkBank/SessionScreen';
 import { emptyWaysInWork } from '@/components/MarkBank/WaysInPanel';
+import { CARDS as ENGINEERING } from '@/components/MarkBank/cards/engineering/ordinary';
 import { CARDS as PHYSICS } from '@/components/MarkBank/cards/physics/higher';
 import { REVIEWED_CARDS as JAPANESE } from '@/components/MarkBank/cards/japanese/reviewed';
 import { isPointCard, type SecQuestionCard } from '@/types/markBank';
 
 vi.mock('@/components/PaperTrail/vaultDocs', () => ({ vaultPdf: vi.fn(() => new Promise(() => {})) }));
+
+test('Engineering Q6(c) keeps each lathe route and its marks together', () => {
+  const part = (id: string) => {
+    const card = ENGINEERING.find(item => item.id === id);
+    if (!card || !isPointCard(card)) throw new Error(id);
+    return card;
+  };
+  expect(part('eng-2021-ol-q6-c-i').rows[0].verbatim).toBe('Slocombe or centre drill bit');
+  expect(part('eng-2021-ol-q6-c-ii').rows[0].verbatim).toContain('drilling countersunk holes');
+  const drill = part('eng-2021-ol-q6-c-iii');
+  expect(drill.rows.map(row => row.marks)).toEqual([3, 3]);
+  expect(marksClaimed(drill, { 'r-1': 'yes' }, {})).toBe(3);
+  const process = part('eng-2023-ol-q6-c-ii');
+  expect(process.rows[0].group?.options).toHaveLength(2);
+  expect(marksClaimed(process, { 'r-2': 'yes' }, { 'r-1': [1] })).toBe(6);
+  const safety = part('eng-2023-ol-q6-c-iii');
+  expect(marksClaimed(safety, { 'r-1': 'yes', 'r-3': 'yes' }, {})).toBe(4);
+  expect(marksClaimed(safety, { 'r-3': 'yes', 'r-4': 'yes' }, {})).toBe(8);
+  expect(part('eng-2025-ol-q6-c-ii').rows.map(row => row.route)).toEqual(['a', 'b']);
+});
 
 const japanese = JAPANESE.find(card => card.id === 'ja-2016-hl-3a-2')!;
 if (japanese.kind !== 'question') throw new Error('Expected original Japanese point question');

@@ -8,6 +8,8 @@
 .mb-pe-criterion { display: grid; gap: var(--space-2); padding: var(--space-4) 0; border-top: 1px solid var(--hairline); }
 .mb-pe-criterion-title, .mb-pe-total { display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-4); }
 .mb-pe-criterion-title strong { color: var(--ink-primary); font: 400 15px/21px var(--font-ui); }
+.mb-pe-rubric .mb-claim-text > span,
+.mb-pe-caption { white-space: pre-line; }
 .mb-pe-caption { margin: 0; color: var(--ink-secondary); font: 400 13px/18px var(--font-ui); }
 .mb-pe-guidance { margin: 0; color: var(--ink-secondary); font: 400 13px/18px var(--font-ui); }
 .mb-pe-notes { margin: 2px 0 0; color: var(--ink-muted); font: 400 13px/18px var(--font-ui); }

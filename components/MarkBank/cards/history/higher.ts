@@ -5905,7 +5905,7 @@ export const CARDS: SecCard[] = [
     questionText: "Do the documents agree about Irish attitudes to divorce? Refer to both documents in your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "criterion", verbatim: "Do the documents agree about Irish attitudes to divorce? Yes or no, with supporting points from each document.", marks: 10, contextNote: "The scheme prints no answer here: any correct one earns the marks.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    { id: "r-1", kind: "criterion", verbatim: "Do the documents agree about Irish attitudes to divorce? Yes or no, with supporting points from each document.", marks: 10, contextNote: "Mark each 0-5 according to quality.\nExcellent = 5 mks\nVery good = 4 mks\nGood = 3 mks\nFair = 2 mks\nWeak = 0-1 mk\nAnswer referring to one document only = 5M max", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -5929,7 +5929,7 @@ export const CARDS: SecCard[] = [
     questionText: "Apart from divorce, do the documents agree about Irish attitudes to marriage? Explain your answer, referring to both documents.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "criterion", verbatim: "Do the documents agree about Irish attitudes to marriage? Yes or no, with supporting points from each document.", marks: 10, contextNote: "The scheme prints no answer here: any correct one earns the marks.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    { id: "r-1", kind: "criterion", verbatim: "Do the documents agree about Irish attitudes to marriage? Yes or no, with supporting points from each document.", marks: 10, contextNote: "Mark each 0-5 according to quality\nExcellent = 5 mks\nVery good = 4 mks\nGood = 3 mks\nFair = 2 mks\nWeak = 0-1 mk\nAnswer referring to one document only = 5M max", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -5953,7 +5953,7 @@ export const CARDS: SecCard[] = [
     questionText: "Which document, A or B, offers the more valuable depiction of life in Gaelic Ireland? Refer to both documents in your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "criterion", verbatim: "A or B – which offers more valuable depiction of life in Gaelic Ireland?", marks: 10, contextNote: "The scheme prints no answer here: any correct one earns the marks.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    { id: "r-1", kind: "criterion", verbatim: "A or B – which offers more valuable depiction of life in Gaelic Ireland?", marks: 10, contextNote: "Comment on each document. Mark each 0-5 according to quality\nExcellent = 5 mks\nVery good = 4 mks\nGood = 3 mks\nFair = 2 mks\nWeak = 0-1 mk\nAnswer referring to one document only = 5M max", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -5977,7 +5977,7 @@ export const CARDS: SecCard[] = [
     questionText: "Which document, A or B, is the more objective source? Explain your answer, referring to both documents.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "criterion", verbatim: "A or B – which is the more objective historical source?", marks: 10, contextNote: "The scheme prints no answer here: any correct one earns the marks.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    { id: "r-1", kind: "criterion", verbatim: "A or B – which is the more objective historical source?", marks: 10, contextNote: "Comment on each document. Mark each 0-5 according to quality\nExcellent = 5 mks\nVery good = 4 mks\nGood = 3 mks\nFair = 2 mks\nWeak = 0-1 mk\nAnswer referring to one document only = 5M max", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7429,7 +7429,7 @@ export const CARDS: SecCard[] = [
     questionText: "Which document, A or B, is more valuable as a source about bardic schools and poets? Give reasons for your choice and refer to both documents in your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "criterion", verbatim: "A or B – which is the more valuable source about bardic schools and poets?", marks: 10, contextNote: "The scheme prints no answer here: any correct one earns the marks.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    { id: "r-1", kind: "criterion", verbatim: "A or B – which is the more valuable source about bardic schools and poets?", marks: 10, contextNote: "Comment on each document. Mark each reason 0-5 according to quality\nExcellent = 5 mks\nVery good = 4 mks\nGood = 3 mks\nFair = 2 mks\nWeak = 0-1 mk\nAnswer referring to one document only = 5M max", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
     ],
     sourceMaterial: {
           "kind": "source-text",
