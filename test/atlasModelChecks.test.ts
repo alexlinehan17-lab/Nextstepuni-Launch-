@@ -20,10 +20,10 @@ import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { isWrittenPracticeCard } from '../types/markBank';
 import { sources } from '../scripts/atlas-model/studyTopics';
-import { levelsFor, loadAuthoredCards } from '../components/MarkBank/deck';
+import { levelsFor, loadAuthoredCards, markBankSubjectsForCycle, type MarkBankCycle } from '../components/MarkBank/deck';
 import { markBankCurriculumMenu, menuTopicIds } from '../components/MarkBank/curriculumMenu';
 import { atlasOnlyQuestion, askRecord, asksForQuestion, isPageCounter, isListeningHeading, hasFormerParts, hasPreviousTopic, isCurrentCard, isFormerTopic, loadAtlasModel, previousTopicParts } from '../components/PaperTrail/atlasModel';
-import { subjectAtlasStats, topicsForSubject, questionsForTopics, taggedEditions, browseTopicIdsForQuestion } from '../components/PaperTrail/topics';
+import { subjectAtlasStats, topicsForSubject, questionsForTopics, taggedEditions, taggedSubjects, browseTopicIdsForQuestion } from '../components/PaperTrail/topics';
 import { defaultOrder, topicMap } from '../components/PaperTrail/topicMap';
 import { runAtlasModelChecks, type CheckResult } from '../scripts/atlas-model/checks';
 import { deriveAskTopics, MODEL_SUBJECTS, type AskTopicFile } from '../scripts/atlas-model/askTopics';
@@ -139,6 +139,18 @@ describe('the single model: Mark Bank and Topic Atlas, both ways', () => {
 // A change to either requires a new review, even if a rebuild is self-consistent.
 const reviewed: Record<string, string> = JSON.parse(fs.readFileSync(path.join(__dirname, 'fixtures', 'reviewedTopicLists.json'), 'utf8'));
 describe('course headings and part assignments', () => {
+  it('covers the whole Mark Bank and Topic Atlas catalogues with reviewed course lists', () => {
+    const cycles: MarkBankCycle[] = ['senior', 'junior', 'lca'];
+    const offered = new Set(cycles.flatMap(cycle => markBankSubjectsForCycle(cycle).map(course => course.id)));
+    const subjects = Object.keys(reviewed).sort();
+    expect([...offered].sort()).toEqual(subjects);
+    expect(headings.subjects.map(course => course.subjectId).sort()).toEqual(subjects);
+    expect(headings.subjects.flatMap(course => course.atlasIds).sort()).toEqual(taggedSubjects().sort());
+    for (const { subjectId, headingSource } of headings.subjects) {
+      expect(headingSource.endsWith('data/curriculum/studyTopics/' + subjectId + '.json'), subjectId).toBe(true);
+    }
+  });
+
   it('keeps the approved source and per-part decisions paired', () => {
     expect(Object.values(sources).map(s => s.subjectId).sort()).toEqual(Object.keys(reviewed).sort());
     for (const [subject, expected] of Object.entries(reviewed)) {

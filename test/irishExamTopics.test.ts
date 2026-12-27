@@ -7,7 +7,9 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { expectFiledAndGetArchiveIds } from './atlasFilingAssertions';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
 import { CURRICULUM } from '../curriculum';
 import irishReference from '../data/examTopics/irish.json';
 import irishCrosswalk from '../data/examTopics/irish-local-crosswalk.json';
@@ -16,7 +18,6 @@ import preservationBaseline from './fixtures/irishTopicQuestionBaseline.json';
 import { PAPER_TOPIC_TAGS } from '../data/paperTrail/topicTags';
 import { reviewedArchiveEntries } from '../components/PaperTrail/indexLookup';
 import {
-  browseTopicIdsForQuestion,
   strandsFor,
   subjectAtlasStats,
   topicsForPaper,
@@ -54,10 +55,12 @@ const paperIdentity = (paper: { level: string; lang: string; year: number; filei
   `${paper.level}|${paper.lang}|${paper.year}|${paper.fileid}`
 );
 
+beforeAll(() => loadAtlasModel('irish'));
+
 describe('Irish exam-topic registry', () => {
   const taxonomy = examTopicTaxonomyFor('irish')!;
 
-  it('pins the exact three reference menus and appends four labelled preservation shelves', () => {
+  it('pins the exact three reference menus and appends six labelled preservation shelves', () => {
     expect(taxonomy).not.toBeNull();
     expect(taxonomy.groups.map(group => ({ id: group.id, label: group.label, level: group.level })))
       .toEqual([
@@ -99,8 +102,27 @@ describe('Irish exam-topic registry', () => {
         },
       ]);
     expect(taxonomy.groups.map(group => group.topicIds.length)).toEqual([28, 28, 12]);
-    expect(strandsFor('irish', taxonomy.topics.map(topic => topic.id)).map(group => group.name))
-      .toEqual(['Higher Level', 'Ordinary Level', 'Foundation Level']);
+  });
+
+  it('orders the current syllabus by level, with the former material last', () => {
+    const ids = topicsForSubject('irish').map(topic => topic.subtopicId);
+    const strands = strandsFor('irish', ids);
+    expect(strands.map(group => group.name)).toEqual([
+      'Higher Level · Cuspóirí Múinteoireachta',
+      'Higher Level · Topaicí',
+      'Higher Level · PRÓS: Gnáthleibhéal agus Ardleibhéal',
+      'Higher Level · FILÍOCHT: Gnáthleibhéal agus Ardleibhéal',
+      'Higher Level · Prós Breise',
+      'Higher Level · Dánta Breise',
+      'Ordinary Level · Cuspóirí Múinteoireachta',
+      'Ordinary Level · Liosta na dTopaicí',
+      'Ordinary Level · PRÓS: Gnáthleibhéal agus Ardleibhéal',
+      'Ordinary Level · FILÍOCHT: Gnáthleibhéal agus Ardleibhéal',
+      'Foundation Level · CUSPÓIRÍ MÚINTEOIREACHTA',
+      'Foundation Level · LIOSTA NA dTOPAICÍ',
+      'Former syllabus',
+    ]);
+    expect(strands.flatMap(group => group.subtopicIds).sort()).toEqual([...ids].sort());
   });
 
   it('bridges every reference and preservation topic to official Irish curriculum nodes', () => {
@@ -222,7 +244,7 @@ describe('Irish exam-topic registry', () => {
       .toHaveLength(IRISH_ATLAS.questions);
     for (const paper of papers) {
       for (const question of paper.q) {
-        const ids = browseTopicIdsForQuestion(paper, question);
+        const ids = expectFiledAndGetArchiveIds(paper, question);
         expect(ids.length, `${paperIdentity(paper)} Q${question.n}`).toBeGreaterThan(0);
         expect(ids.every(id => topics.get(id)?.level === paper.level), (
           `${paperIdentity(paper)} Q${question.n}: ${ids.join(', ')}`
@@ -286,19 +308,56 @@ describe('Irish exam-topic registry', () => {
     }
   });
 
-  it('surfaces every question while keeping provider-only and oral buckets visibly empty', () => {
+  it('counts current Irish questions separately from the former syllabus', () => {
     expect(subjectAtlasStats('irish')).toMatchObject({
-      questions: IRISH_ATLAS.questions,
-      topics: 68,
+      questions: 4306,
+      topics: 128,
       yearMin: 2010,
       yearMax: 2026,
     });
-    const empty = topicsForSubject('irish').filter(topic => topic.count === 0).map(topic => topic.subtopicId);
-    expect(empty).toContain('irish-higher-oral-exam');
-    expect(empty).toContain('irish-ordinary-oral-exam');
-    expect(empty).toContain('irish-ordinary-write-a-debate');
-    expect(empty).toContain('irish-higher-poetry-inion');
-    expect(empty).not.toContain('irish-higher-historic-additional-literature');
-    expect(empty).not.toContain('irish-foundation-aural-cluastuiscint');
+    const topics = topicsForSubject('irish');
+    expect(topics).toHaveLength(133);
+    expect(topics.filter(topic => topic.count === 0).map(topic => topic.subtopicId)).toEqual([
+      'irish-higher-danta-ag-tiomaint-siar',
+      'irish-higher-prose-an-bothar-go-santiago',
+      'irish-ordinary-prose-an-bothar-go-santiago',
+      'irish-higher-prose-an-feileacan-agus-an-crann-ull',
+      'irish-ordinary-prose-an-feileacan-agus-an-crann-ull',
+      'irish-ordinary-grammar',
+      'irish-higher-prose-an-nollaig-thiar',
+      'irish-higher-prose-an-tiriseoir',
+      'irish-ordinary-prose-an-tiriseoir',
+      'irish-higher-danta-anthony-daly',
+      'irish-higher-prose-athair',
+      'irish-ordinary-prose-athair',
+      'irish-higher-prose-blath-na-dtulach',
+      'irish-higher-prose-clann-lir',
+      'irish-ordinary-prose-clann-lir',
+      'irish-higher-prose-coirin-na-dtonn',
+      'irish-higher-prose-cuairteoir',
+      'irish-ordinary-prose-cuairteoir',
+      'irish-higher-prose-deirdre',
+      'irish-higher-poetry-deireadh-na-feide',
+      'irish-ordinary-poetry-deireadh-na-feide',
+      'irish-higher-danta-dijeridiu',
+      'irish-higher-poetry-dinit-an-bhroin',
+      'irish-ordinary-poetry-dinit-an-bhroin',
+      'irish-higher-prose-dordan',
+      'irish-higher-danta-eanair-1991',
+      'irish-higher-prose-eoinin-na-nean',
+      'irish-ordinary-prose-eoinin-na-nean',
+      'irish-higher-prose-an-glantoir',
+      'irish-ordinary-prose-an-glantoir',
+      'irish-higher-poetry-glaoch-abhaile',
+      'irish-ordinary-poetry-glaoch-abhaile',
+      'irish-higher-poetry-inion',
+      'irish-ordinary-poetry-inion',
+      'irish-higher-oral-exam',
+      'irish-ordinary-oral-exam',
+      'irish-foundation-labhairt',
+      'irish-foundation-topic-6',
+      'irish-higher-danta-tren-bhfearann-breac',
+      'irish-ordinary-poetry-uirchill-an-chreagain',
+    ]);
   });
 });
