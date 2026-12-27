@@ -20,6 +20,17 @@ it('every topic lists the number of questions its page shows', () => {
   expect(wrong).toEqual([]);
 }, 120_000);
 
+it('keeps the two Home Economics Q2s in a saved topic and collapses only their translations', () => {
+  const subjectId = 'home-economics-s-and-s';
+  const matches = siblingsFor(subjectId, 'home-economics-s-and-s-ordinary-meal-planning-preparation')
+    .filter(q => q.year === 2026 && q.level === 'ordinary' && q.n === '2');
+  expect(matches.map(q => q.fileid).sort()).toEqual(['LC098GLP014EV.pdf', 'LC098GLP014IV.pdf', 'LC098GLP039EV.pdf']);
+  expect(new Set(matches.map(logicalQuestionIdentity)).size).toBe(2);
+  expect(matches.map(q => questionLabel(q)).sort()).toEqual(['Roinn A · Ceist 2', 'Section A · Question 2', 'Section B · Question 2']);
+  expect(questionLabel({ subjectId, fileid: 'LC098ALP039EV-deferred.pdf', n: '6' })).toBe('Section C · Question 1');
+  expect(questionLabel({ subjectId, fileid: 'LC098ALP000EV.pdf', n: '18' }, { short: true })).toBe('Section C Q1');
+});
+
 it('counts a multi-topic question once in a group and keeps its exact parts under each heading', () => {
   const subjectId = 'lca-mathematical-applications';
   const topics = topicsForSubject(subjectId);

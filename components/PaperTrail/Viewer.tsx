@@ -2247,7 +2247,7 @@ const TopicContent: React.FC<{
       <List label={`${topicLabel(subtopicId)} across the years`}>
         {siblings.map(s => {
           const here = isCurrent(s);
-          const detail = `${LVL_ABBR[s.level] ?? s.level}${paperAbbr(s.paperKey) ? ` · ${paperAbbr(s.paperKey)}` : ''}${s.lang === 'iv' ? ' · Gaeilge' : ''} · Question ${s.n}`;
+          const detail = `${LVL_ABBR[s.level] ?? s.level}${paperAbbr(s.paperKey) ? ` · ${paperAbbr(s.paperKey)}` : ''}${s.lang === 'iv' ? ' · Gaeilge' : ''} · ${questionLabel(s)}`;
           return (
             <Row
               key={`${s.year}-${s.level}-${s.lang}-${s.fileid}-${s.n}`}
@@ -2463,7 +2463,7 @@ export const RevealContent: React.FC<{
               <p className="pv-selfmark-ask">Next reps — the same topic came up in other years:</p>
               <div className="pv-reps">
                 {siblings.map(s => (
-                  <TextButton key={s.paperKey + s.n} arrow="forward" onClick={() => onJumpSibling(s)}>
+                  <TextButton key={`${s.year}-${s.fileid}-${s.n}`} arrow="forward" onClick={() => onJumpSibling(s)}>
                     {s.year} · {questionLabel(s, { short: true })}
                   </TextButton>
                 ))}
