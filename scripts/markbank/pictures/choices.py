@@ -9,7 +9,8 @@ page-choices.json maps a card id to
       left blank because the print there belongs to another part (a line's last characters printed under a
       diagram's label). A hole is blank paper on the card; nothing is drawn in its place;
   {"add": [[page, x0, y0, x1, y1]]}       a picture on another page, shown with the cut the rules make;
-each with "why", and "source" when it is not the card's first source. This file is written by hand from the paper;
+"contextOnly": true keeps the typed question when a region holds its stimulus alone, even if the same
+words occur there. Supply each with "why", and "source" when it is not the card's first source. This file is written by hand from the paper;
 the cut files are still generated from it by build.py.
 """
 import json, os

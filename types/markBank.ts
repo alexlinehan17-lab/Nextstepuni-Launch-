@@ -1542,6 +1542,8 @@ export interface BusinessExpectedItem {
 export interface BusinessExpected {
   /** The scheme page the items were read from. */
   page: number;
+  /** Last scheme page when a single key continues across a page break. */
+  lastPage?: number;
   items: BusinessExpectedItem[];
   /** What the scheme tells the examiner about the list ("Accept all relevant answers"): shown under the rows, never a row. */
   notes?: string[];

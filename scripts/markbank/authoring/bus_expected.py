@@ -41,6 +41,7 @@ holds nothing to lift (an image, a drawn chart). Nothing is typed in its place.
 
 Re-running changes nothing: `expected` is a function of the scheme pages.
 """
+import hashlib
 import json
 import collections
 import os
@@ -352,8 +353,43 @@ def under_parent(card, roman):
     return block, page
 
 
+# Reviewed keys are indexed by question. On many of these pages the "Possible
+# Responses" column contains a drawing, tick, circled alternative, shaded cell
+# or series of labels. Reading until the next marker can yield a neighbouring key.
+with open(os.path.join(ROOT, 'scripts/markbank/authored/business-printed-keys.json'), encoding='utf-8') as fh:
+    PRINTED_KEYS = json.load(fh)
+
+_source_digests = {}
+
+
+def printed_key(card, spec):
+    pages = spec['pages']
+    if not pages or pages != list(range(pages[0], pages[-1] + 1)) or not set(pages) <= set(card['rubric']['schemePages']):
+        raise ValueError(f"{card['id']}: key outside the cited pages")
+    for folder, fid, field in [('markingschemes', card['rubric']['schemeFileid'], 'schemeSha256'),
+                               ('exampapers', card['paperFileid'], 'paperSha256')]:
+        if field == 'paperSha256' and field not in spec:
+            continue
+        path = os.path.join(ROOT, 'paper-trail-corpus', folder, str(card['year']), fid + '.pdf')
+        if path not in _source_digests:
+            with open(path, 'rb') as fh:
+                _source_digests[path] = hashlib.sha256(fh.read()).hexdigest()
+        if spec[field] != _source_digests[path]:
+            raise ValueError(f"{card['id']}: check the printed key against {fid} again")
+    items = [{'id': f'e{i}', 'text': text} for i, text in enumerate(spec['answers'], 1)]
+    if not items or any(not item['text'].strip() for item in items):
+        raise ValueError(f"{card['id']}: missing answer")
+    # Marks belong to the published allocation. No single key cell is a claim for the full award.
+    result = {'page': pages[0], 'items': items, 'lifted': 'slice', 'presentation': 'reference'}
+    if len(pages) > 1:
+        result['lastPage'] = pages[-1]
+    return result
+
+
 def expected_for(card):
     """(expected, None) or (None, reason) for one authored card."""
+    if card['id'] in PRINTED_KEYS:
+        return printed_key(card, PRINTED_KEYS[card['id']]), None
     block, why, page, bounded = locate(card)
     if not block:
         return None, why
@@ -1220,6 +1256,8 @@ def main():
     sliced = 0
     for card in data['cards']:
         expected, why = expected_for(card)
+        if card['id'] in PRINTED_KEYS:
+            sliced += 1
         if slice_mode(card['id']) in ('column','chosen','cells'): expected, why = None, 'read from its column'
         if expected and slice_excluded(card['id']): expected, why = None, 'a drawing whose labels the text layer holds'
         card['rubric'].pop('expected', None)

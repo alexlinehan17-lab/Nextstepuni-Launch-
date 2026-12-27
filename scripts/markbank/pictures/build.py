@@ -296,6 +296,7 @@ def inside(r, s):
 def build_subject(job):
     import sheets, verify
     from choices import PAGE_CHOICES
+    from layout import is_scheme
     subject, cards, faults, shown, dry = job
     cuts, index, out, modes, detail = [], {}, {}, collections.Counter(), {}
     previews, preview_index = [], {}
@@ -305,12 +306,17 @@ def build_subject(job):
         c['subjectId'] = subject
         fault = faults.get(c['id'])
         flagged = bool(fault and fault['fault'] == 'button')
-        nothing = bool(fault and fault['fault'] == 'nothing')
+        # A reviewed cut can name a figure that the wording detector missed.
+        # With no question source to attach it to, use the card's own paper.
+        choice = PAGE_CHOICES.get(c['id']) or {}
+        hand = choice.get('regions')
+        nothing = bool(fault and fault['fault'] == 'nothing') or (
+            bool(hand) and not any(s and not is_scheme(s) for s in sources_of(c)))
         try:
             if nothing:
                 regions, info = find_printed_question(c, fault)
                 made = [(-1, regions, info if regions else dict(fail=info))]
-                flagged = True
+                flagged = bool(fault)
             else:
                 made = cut_card(c, fault if flagged else None)
         except Exception as e:                              # one unreadable paper must not lose the subject
@@ -401,7 +407,8 @@ def build_subject(job):
             rows.append(row)
         if entry:
             out[c['id']] = entry
-            if printed_words(c, pieces, typed_for_print(c) if own_figures else ('questionText', 'stem')):
+            # A passage can share all the words of a short question without printing the question.
+            if not choice.get('contextOnly') and printed_words(c, pieces, typed_for_print(c) if own_figures else ('questionText', 'stem')):
                 words_on_print.append(c['id'])
             if flagged and fault.get('kind') in ('picture', 'table') and not any(
                     r.get('picture') or r.get('mode') in SHEET_MODES or r.get('mode') in ('as it stands', 'read off the paper', 'printed question added: read off the paper') for r in rows if 'fail' not in r):

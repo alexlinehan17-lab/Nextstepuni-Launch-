@@ -292,12 +292,14 @@ describe('Mark Bank: the picture cut files', () => {
   });
 
   test('every choice read off the paper by hand names a real card', () => {
-    const choices = readJson<Record<string, { why?: string }>>(join(TOOLS, 'page-choices.json'));
+    const choices = readJson<Record<string, { why?: string; contextOnly?: boolean }>>(join(TOOLS, 'page-choices.json'));
+    const onPaper = new Set([...files.values()].flatMap(file => file.printedWords ?? []));
     const all = new Set([...found.seen.values()].flatMap(ids => [...ids]));
     for (const [id, choice] of Object.entries(choices)) {
       if (id.startsWith('_')) continue;
       expect(all.has(id), id).toBe(true);
       expect((choice.why ?? '').length, id).toBeGreaterThan(10);
+      if (choice.contextOnly) expect(onPaper.has(id), id).toBe(false);
     }
   });
 });

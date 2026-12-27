@@ -144,6 +144,47 @@ describe('the responses a Business scheme prints', () => {
     expect(businessScoreId('r', 'a')).toBe('business:r:a');
   });
 
+  test('keeps neighbouring keys separate and scores the published count, even for a repeated answer', () => {
+    const factors = byId('bus-2025-ol-s1-q2');
+    expect(factors.rubric.expected!.items.map(row => row.text)).toEqual(['2 — Labour', '3 — Capital', '4 — Enterprise']);
+    const card = byId('bus-2025-ol-s1-q3');
+    render(<SessionScreen cards={[card]} subjectLabel="Business" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
+    fireEvent.click(screen.getByRole('button', { name: /Reveal the marking scheme/i }));
+    const rows = screen.getByRole('region', { name: 'Scheme responses, page 8' });
+    expect(within(rows).getAllByRole('listitem').map(item => item.textContent))
+      .toEqual(['(i) — False', '(ii) — True', '(iii) — True', '(iv) — False']);
+    expect(within(rows).queryByRole('button')).not.toBeInTheDocument();
+    expect(screen.queryByText(/Capital|Another valid response/)).not.toBeInTheDocument();
+    for (const marks of [3, 6, 8, 10, 0]) {
+      fireEvent.click(screen.getByRole('button', { name: new RegExp(`^Set .* to ${marks} marks$`) }));
+      expect(screen.getByText(`${marks} / 10`)).toBeInTheDocument();
+    }
+  });
+
+  test('preserves the paper alternatives and binds the choices to their own printed positions', () => {
+    const tax = byId('bus-2020-hl-s1-q4');
+    expect(tax.questionText).toContain('capital acquisitions tax / capital gains tax');
+    expect(tax.questionText).toContain('is / is not treated as taxable income');
+    expect(tax.rubric.expected!.items.map(row => row.text))
+      .toEqual(['(i) — capital gains tax', '(ii) — progressive tax', '(iii) — reduce', '(iv) — an indirect tax', '(v) — is']);
+    expect(byId('bus-2016-hl-s1-q3').rubric.expected!.items.map(row => row.text))
+      .toEqual(['1 — FALSE', '2 — TRUE', '3 — TRUE', '4 — FALSE', '5 — FALSE']);
+    const card = byId('bus-2019-hl-s1-q4');
+    render(<SessionScreen cards={[card]} subjectLabel="Business" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
+    fireEvent.click(screen.getByRole('button', { name: /Reveal the marking scheme/i }));
+    const rows = screen.getByRole('region', { name: 'Scheme responses, pages 14–15' });
+    expect(within(rows).getAllByRole('listitem').map(item => item.textContent))
+      .toEqual(['(i) — increase', '(ii) — European Central Bank', '(iii) — increases', '(iv) — more', '(v) — more']);
+  });
+
+  test('finds matching grids split into a row of numbers and a second row of letters', () => {
+    for (const card of [...BUSINESS_HIGHER, ...BUSINESS_ORDINARY]) {
+      if (!isRubricCard(card) || card.rubric.system !== 'business' || card.section !== '1') continue;
+      const rows = card.rubric.expected?.items.map(item => item.text) ?? [];
+      expect(rows.some(row => /^(?:[A-F]\s+){4}[A-F]$/.test(row.trim())), card.id).toBe(false);
+    }
+  });
+
   test('stage B reads the rows the text layer flattened from the page geometry: a workings table, a matching grid, a True/False column', () => {
     const payroll = byId('bus-2010-hl-s1-q10a');
     expect(payroll.rubric.expected?.lifted).toBe('geometry');
