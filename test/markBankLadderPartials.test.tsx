@@ -96,8 +96,13 @@ describe('every shipped step menu without option prices scores as before', () =>
             menus++;
             for (let k = 0; k <= g.options.length; k++) {
               const picked = g.options.map((_o, j) => j).slice(0, k);
+              // These picks are the first k options. A printed limit within one
+              // section (e.g. at most two details about Venice) still applies.
+              const excess = (g.subsets ?? []).reduce((sum, section) =>
+                sum + Math.max(0, section.options.filter(index => index < k).length - section.claimMax), 0);
+              const expected = before(g.perOptionSteps, g.claimMax, k - excess);
               expect(ladderGroupMarks({ ...g, perOptionSteps: g.perOptionSteps }, picked), `${card.id} ${row.id} k=${k}`)
-                .toBe(before(g.perOptionSteps, g.claimMax, k));
+                .toBe(expected);
               // A Mathematics scale card is scored by its SEC scale, not by row picks.
               if ((card as SecQuestionCard).tariffModel?.kind === 'fixed' && !(card as SecQuestionCard).mathematicsScale) {
                 const solo = { ...card, rows: [row] } as SecQuestionCard;
@@ -108,7 +113,7 @@ describe('every shipped step menu without option prices scores as before', () =>
                 }
                 const satisfied = row.dependsOn ? { [row.dependsOn]: 'yes' as const } : {};
                 expect(marksClaimed(solo, satisfied, picks), `${card.id} ${row.id} k=${k} on screen`)
-                  .toBe(before(g.perOptionSteps, g.claimMax, k));
+                  .toBe(expected);
               }
             }
           });
