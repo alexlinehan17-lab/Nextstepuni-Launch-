@@ -35,9 +35,20 @@ describe('an instruction to the examiner is never an answer to claim', () => {
       const allocation = card.rubric.allocation!;
       expect(card.rubric.answerGuide!.join(' '), card.id).not.toMatch(/partially correct/);
       expect(allocation.directions.some(note => /partially correct/.test(note)), card.id).toBe(true);
-      expect(allocation.rows.every(row => row.marks === 4 && row.steps?.join() === '2,4'), card.id).toBe(true);
-      const claims = Object.fromEntries(allocation.rows.map(row => [frenchRowScoreId(row.id), 4]));
+      const answers = allocation.rows.filter(row => row.marks >= 0);
+      const deductions = allocation.rows.filter(row => row.marks < 0);
+      expect(answers.every(row => row.marks === 4 && row.steps?.join() === '2,4'), card.id).toBe(true);
+      const claims = Object.fromEntries(answers.map(row => [frenchRowScoreId(row.id), 4]));
       expect(frenchAllocationMarks(card.totalMarks, allocation, claims), card.id).toBe(card.totalMarks);
+      if (card.id === 'fr-2018-ol-reading-a3-q8' || card.id === 'fr-2018-ol-reading-a4-q8') {
+        expect(deductions, card.id).toEqual([
+          { id: 'deduction-1', text: 'Penalise incorrect gender to a maximum of -1 mark.', marks: -1 },
+        ]);
+        const penalty = { [frenchRowScoreId('deduction-1')]: 1 };
+        expect(frenchAllocationMarks(card.totalMarks, allocation, { ...claims, ...penalty }), card.id).toBe(card.totalMarks - 1);
+      } else {
+        expect(deductions, card.id).toEqual([]);
+      }
       expect(frenchAllocationMarks(card.totalMarks, allocation, { [frenchRowScoreId('r1')]: 2 }), card.id).toBe(2);
     }
   });

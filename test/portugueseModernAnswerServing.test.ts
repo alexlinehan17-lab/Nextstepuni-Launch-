@@ -1,4 +1,4 @@
-import { createHash } from 'node:crypto';
+import { expectPortugueseMarkBank } from './helpers/portugueseMarkBank';
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { answerMapUrls, preferredAnswersUrl, resolveSibling } from '../components/PaperTrail/vaultResolve';
@@ -81,9 +81,6 @@ it('retains the 2023 Ordinary language continuation without leaking the next tas
   expect(map.q[4].region.find(s => s.p === 10)).toEqual({ p: 10, r: [0, 0.08, 1, 0.262] });
 });
 
-it('preserves Portuguese authored cards, generated decks and established topic tags byte-for-byte', () => {
-  const receipt = JSON.parse(readFileSync(`${packet}/source.json`, 'utf8')) as { preservedFilesSha256: Record<string, string> };
-  for (const [file, hash] of Object.entries(receipt.preservedFilesSha256)) {
-    expect(createHash('sha256').update(readFileSync(file)).digest('hex')).toBe(hash);
-  }
+it('preserves the original Paper Trail receipt and the reviewed Portuguese cards, decks and topic tags', () => {
+  expectPortugueseMarkBank(packet);
 });

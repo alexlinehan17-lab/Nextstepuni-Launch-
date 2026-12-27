@@ -101,7 +101,13 @@ describe('every shipped step menu without option prices scores as before', () =>
               // A Mathematics scale card is scored by its SEC scale, not by row picks.
               if ((card as SecQuestionCard).tariffModel?.kind === 'fixed' && !(card as SecQuestionCard).mathematicsScale) {
                 const solo = { ...card, rows: [row] } as SecQuestionCard;
-                expect(marksClaimed(solo, {}, { [rowId(row, i)]: picked }), `${card.id} ${row.id} k=${k} on screen`)
+                const picks = { [rowId(row, i)]: picked };
+                if (row.dependsOn) {
+                  expect((card.rows as MarkRow[]).some((r, j) => rowId(r, j) === row.dependsOn), card.id).toBe(true);
+                  expect(marksClaimed(solo, {}, picks), `${card.id} ${row.id} k=${k} before prerequisite`).toBe(0);
+                }
+                const satisfied = row.dependsOn ? { [row.dependsOn]: 'yes' as const } : {};
+                expect(marksClaimed(solo, satisfied, picks), `${card.id} ${row.id} k=${k} on screen`)
                   .toBe(before(g.perOptionSteps, g.claimMax, k));
               }
             }
