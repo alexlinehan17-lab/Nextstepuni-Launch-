@@ -1100,4 +1100,5 @@ def cards(year, level):
             card['sourceMaterial'] = source
         with_instruction(card, ask)
         out.append(card)
-    return out
+    from eu_answer_rules import apply_rules
+    return apply_rules(out)

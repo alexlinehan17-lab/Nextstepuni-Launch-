@@ -1577,6 +1577,11 @@ function mangledText(card) {
   // Author notes may quote a corrupt extraction specifically to document why
   // it was rejected; notes never ship, so police only the card students see.
   const { notes, ...shipped } = card;
+  // German Higher 2021 p8 crosses out the worked example in the word bank.
+  // Ignore only those three combining strokes when checking for broken fonts.
+  if (SUBJECT_ID === 'german' && card.id === 'de-2021-hl-ag-2') {
+    shipped.questionText = shipped.questionText.replace('d\u0336a\u0336s\u0336', 'das');
+  }
   walkStrings(shipped, (v) => { seen.push(v); return v; });
   return brokenGlyphs(seen.join(' '));
 }

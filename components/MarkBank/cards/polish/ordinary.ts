@@ -510,7 +510,7 @@ export const CARDS: SecCard[] = [
     questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (sections: 3, 6) Studying in Poland is dearer than in other parts of Europe.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 2, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 2 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -536,7 +536,7 @@ export const CARDS: SecCard[] = [
     questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (sections: 3, 6) There is no meat in Polish cuisine.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 2, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 2 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -562,7 +562,7 @@ export const CARDS: SecCard[] = [
     questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (sections: 3, 6) Polish food is rich in eco products.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 2, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 2 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -588,7 +588,7 @@ export const CARDS: SecCard[] = [
     questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (sections: 3, 6) Polish people are very hospitable.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 2, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 2 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2881,10 +2881,10 @@ export const CARDS: SecCard[] = [
     id: "pl-2023-ol-a-1-f-ii", topicId: "polish-3-1", conceptId: "indicate-whether-following-statements-true-false",
     section: "A", questionRef: "2023 OL Section A Q1(f)(ii)",
     stem: "Zadanie 1: Tekst 1",
-    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 4, 5) True False ✓ Krzysiek was taking photos while in the café with the girl.",
+    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 4, 5) (i) There was a waiter serving in the café. False (ii) Krzysiek was taking photos while in the café with the girl.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 2, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 2 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2906,10 +2906,10 @@ export const CARDS: SecCard[] = [
     id: "pl-2023-ol-a-1-f-iii", topicId: "polish-3-1", conceptId: "there-doughnut-picture-girl-doughnut",
     section: "A", questionRef: "2023 OL Section A Q1(f)(iii)",
     stem: "Zadanie 1: Tekst 1",
-    questionText: "There was no doughnut in the picture “The Girl with a Doughnut”.",
+    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 4, 5) (i) There was a waiter serving in the café. False (iii) There was no doughnut in the picture “The Girl with a Doughnut”.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 2, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 2 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -3031,10 +3031,10 @@ export const CARDS: SecCard[] = [
     id: "pl-2023-ol-a-2-e-i", topicId: "polish-3-1", conceptId: "visitors-see-buttons-belonging-famous-polish",
     section: "A", questionRef: "2023 OL Section A Q2(e)(i)",
     stem: "Zadanie 2: Tekst 2",
-    questionText: "Visitors can see buttons belonging to famous Polish people in the Museum of Buttons in Łowicz.",
+    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (sections: 3, 4) Visitors can see buttons belonging to famous Polish people in the Museum of Buttons in Łowicz.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 2, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 2 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -3056,10 +3056,10 @@ export const CARDS: SecCard[] = [
     id: "pl-2023-ol-a-2-e-ii", topicId: "polish-3-1", conceptId: "there-only-fancy-buttons-museum-buttons",
     section: "A", questionRef: "2023 OL Section A Q2(e)(ii)",
     stem: "Zadanie 2: Tekst 2",
-    questionText: "There are only fancy buttons in the Museum of Buttons in Łowicz.",
+    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (sections: 3, 4) There are only fancy buttons in the Museum of Buttons in Łowicz.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 2, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 2 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -3084,7 +3084,7 @@ export const CARDS: SecCard[] = [
     questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (sections: 3, 4) Polish croissants are stuffed with black poppy seeds.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 2, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 2 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -3109,7 +3109,7 @@ export const CARDS: SecCard[] = [
     questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (sections: 3, 4) Poznań and Toruń are famous for their gingerbreads.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 2, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 2 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4011,7 +4011,7 @@ export const CARDS: SecCard[] = [
     questionText: "Tick (✓) true or false. The bear’s paw is the symbol of Mrągowo.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 3 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4153,7 +4153,7 @@ export const CARDS: SecCard[] = [
     questionText: "Tick (✓) true or false. The building is like a small town.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 3 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7465,10 +7465,10 @@ export const CARDS: SecCard[] = [
     id: "pl-2025-ol-a-1-e-ii", topicId: "polish-3-1", conceptId: "indicate-whether-following-statements-true-false",
     section: "A", questionRef: "2025 OL Section A Q1(e)(ii)",
     stem: "Zadanie 1: Tekst 1",
-    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 3, 4, 5) There was fish on the table during the festive supper.",
+    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 3, 4, 5) (i) Ania’s family shared a holy wafer. True (ii) There was fish on the table during the festive supper.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 2, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 2 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7490,10 +7490,10 @@ export const CARDS: SecCard[] = [
     id: "pl-2025-ol-a-1-e-iii", topicId: "polish-3-1", conceptId: "indicate-whether-following-statements-true-false",
     section: "A", questionRef: "2025 OL Section A Q1(e)(iii)",
     stem: "Zadanie 1: Tekst 1",
-    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 3, 4, 5) Ania felt great.",
+    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 3, 4, 5) (i) Ania’s family shared a holy wafer. True (iii) Ania felt great.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 2, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 2 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7515,10 +7515,10 @@ export const CARDS: SecCard[] = [
     id: "pl-2025-ol-a-1-e-iv", topicId: "polish-3-1", conceptId: "indicate-whether-following-statements-true-false",
     section: "A", questionRef: "2025 OL Section A Q1(e)(iv)",
     stem: "Zadanie 1: Tekst 1",
-    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 3, 4, 5) Ania’s mother and grandfather quarrelled a bit.",
+    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 3, 4, 5) (i) Ania’s family shared a holy wafer. True (iv) Ania’s mother and grandfather quarrelled a bit.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 2, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 2 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7540,10 +7540,10 @@ export const CARDS: SecCard[] = [
     id: "pl-2025-ol-a-1-e-v", topicId: "polish-3-1", conceptId: "indicate-whether-following-statements-true-false",
     section: "A", questionRef: "2025 OL Section A Q1(e)(v)",
     stem: "Zadanie 1: Tekst 1",
-    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 3, 4, 5) Ania opened her present quickly.",
+    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 3, 4, 5) (i) Ania’s family shared a holy wafer. True (v) Ania opened her present quickly.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 2, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 2 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7565,10 +7565,10 @@ export const CARDS: SecCard[] = [
     id: "pl-2025-ol-a-1-e-vi", topicId: "polish-3-1", conceptId: "indicate-whether-following-statements-true-false",
     section: "A", questionRef: "2025 OL Section A Q1(e)(vi)",
     stem: "Zadanie 1: Tekst 1",
-    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 3, 4, 5) Ania’s father was playing a Christmas carol on the flute.",
+    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 3, 4, 5) (i) Ania’s family shared a holy wafer. True (vi) Ania’s father was playing a Christmas carol on the flute.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 2, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 2 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -8068,7 +8068,7 @@ export const CARDS: SecCard[] = [
     questionText: "Poprzez poprawność językową wyrażamy _________________ do innych użytkowników języka polskiego.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Poprzez poprawność językową wyrażamy szacunek do innych użytkowników języka polskiego.", marks: 2, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "Poprzez poprawność językową wyrażamy szacunek do innych użytkowników języka polskiego.", marks: 2, contextNote: "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language." },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -8667,7 +8667,7 @@ export const CARDS: SecCard[] = [
     questionText: "Tick (✓) true or false. The students are also the authors of the book Jowita zostaje.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 3 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -8912,7 +8912,7 @@ export const CARDS: SecCard[] = [
     questionText: "Tick (✓) true or false. There is only silver furniture available.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 3 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10014,10 +10014,10 @@ export const CARDS: SecCard[] = [
     id: "pl-2026-ol-a-1-g-ii", topicId: "polish-3-1", conceptId: "indicate-whether-following-statements-true-false",
     section: "A", questionRef: "2026 OL Section A Q1(g)(ii)",
     stem: "Zadanie 1: Tekst 1",
-    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 4, 5, 6) The family climbed the top of Śnieżka very quickly.",
+    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 4, 5, 6) (i) There was a pond in the valley. True (ii) The family climbed the top of Śnieżka very quickly.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 2, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 2 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10039,10 +10039,10 @@ export const CARDS: SecCard[] = [
     id: "pl-2026-ol-a-1-g-iii", topicId: "polish-3-1", conceptId: "father-wanted-choose-easier-route-top",
     section: "A", questionRef: "2026 OL Section A Q1(g)(iii)",
     stem: "Zadanie 1: Tekst 1",
-    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 4, 5, 6) The father wanted to choose an easier route to the top of Śnieżka.",
+    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 4, 5, 6) (i) There was a pond in the valley. True (iii) The father wanted to choose an easier route to the top of Śnieżka.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 2, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 2 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10064,10 +10064,10 @@ export const CARDS: SecCard[] = [
     id: "pl-2026-ol-a-1-g-iv", topicId: "polish-3-1", conceptId: "indicate-whether-following-statements-true-false",
     section: "A", questionRef: "2026 OL Section A Q1(g)(iv)",
     stem: "Zadanie 1: Tekst 1",
-    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 4, 5, 6) The granny was in a bad physical condition.",
+    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 4, 5, 6) (i) There was a pond in the valley. True (iv) The granny was in a bad physical condition.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 2, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 2 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10089,10 +10089,10 @@ export const CARDS: SecCard[] = [
     id: "pl-2026-ol-a-1-g-v", topicId: "polish-3-1", conceptId: "indicate-whether-following-statements-true-false",
     section: "A", questionRef: "2026 OL Section A Q1(g)(v)",
     stem: "Zadanie 1: Tekst 1",
-    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 4, 5, 6) The views were lovely.",
+    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 4, 5, 6) (i) There was a pond in the valley. True (v) The views were lovely.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 2, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 2 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10114,10 +10114,10 @@ export const CARDS: SecCard[] = [
     id: "pl-2026-ol-a-1-g-vi", topicId: "polish-3-1", conceptId: "indicate-whether-following-statements-true-false",
     section: "A", questionRef: "2026 OL Section A Q1(g)(vi)",
     stem: "Zadanie 1: Tekst 1",
-    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 4, 5, 6) The hats came in handy on the top of Śnieżka.",
+    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 4, 5, 6) (i) There was a pond in the valley. True (vi) The hats came in handy on the top of Śnieżka.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 2, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 2 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10464,10 +10464,10 @@ export const CARDS: SecCard[] = [
     id: "pl-2026-ol-a-3-e-ii", topicId: "polish-3-1", conceptId: "indicate-whether-following-statements-true-false",
     section: "A", questionRef: "2026 OL Section A Q3(e)(ii)",
     stem: "Zadanie 3: Tekst 3",
-    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (sections: 4, 5, 6) Maja listens to pop and hip hop.",
+    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (sections: 4, 5, 6) (i) Maja goes to the philharmonic in her free time. True (ii) Maja listens to pop and hip hop.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 2, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 2 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10489,10 +10489,10 @@ export const CARDS: SecCard[] = [
     id: "pl-2026-ol-a-3-e-iii", topicId: "polish-3-1", conceptId: "indicate-whether-following-statements-true-false",
     section: "A", questionRef: "2026 OL Section A Q3(e)(iii)",
     stem: "Zadanie 3: Tekst 3",
-    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (sections: 4, 5, 6) Bartek plays computer games once a week.",
+    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (sections: 4, 5, 6) (i) Maja goes to the philharmonic in her free time. True (iii) Bartek plays computer games once a week.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 2, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 2 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10514,10 +10514,10 @@ export const CARDS: SecCard[] = [
     id: "pl-2026-ol-a-3-e-iv", topicId: "polish-3-1", conceptId: "indicate-whether-following-statements-true-false",
     section: "A", questionRef: "2026 OL Section A Q3(e)(iv)",
     stem: "Zadanie 3: Tekst 3",
-    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (sections: 4, 5, 6) Bartek is going to study IT.",
+    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (sections: 4, 5, 6) (i) Maja goes to the philharmonic in her free time. True (iv) Bartek is going to study IT.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 2, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 2 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10539,10 +10539,10 @@ export const CARDS: SecCard[] = [
     id: "pl-2026-ol-a-3-e-v", topicId: "polish-3-1", conceptId: "indicate-whether-following-statements-true-false",
     section: "A", questionRef: "2026 OL Section A Q3(e)(v)",
     stem: "Zadanie 3: Tekst 3",
-    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (sections: 4, 5, 6) Lucyna goes to museums and art galleries.",
+    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (sections: 4, 5, 6) (i) Maja goes to the philharmonic in her free time. True (v) Lucyna goes to museums and art galleries.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 2, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 2 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10564,10 +10564,10 @@ export const CARDS: SecCard[] = [
     id: "pl-2026-ol-a-3-e-vi", topicId: "polish-3-1", conceptId: "indicate-whether-following-statements-true-false",
     section: "A", questionRef: "2026 OL Section A Q3(e)(vi)",
     stem: "Zadanie 3: Tekst 3",
-    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (sections: 4, 5, 6) Lucyna wants to study architecture.",
+    questionText: "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (sections: 4, 5, 6) (i) Maja goes to the philharmonic in her free time. True (vi) Lucyna wants to study architecture.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 2, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 2 },
     ],
     sourceMaterial: {
           "kind": "source-text",

@@ -419,7 +419,8 @@ def build(year):
                     refusals.append(f'{cid}: an ask row must restate the card\'s question and carry the scheme\'s drawing')
                 rows.append(row)
                 continue
-            claims = [r['verbatim']] if r['kind'] != 'anyN' else list(r['group']['options'])
+            # Response slots keep the full printed requirement above the claims.
+            claims = [r['verbatim']] if r['kind'] != 'anyN' or r['group'].get('responseSlotsOnly') else list(r['group']['options'])
             if r.get('route') and SEP in r['verbatim']:
                 # A route's heading is the scheme's own ("Pooter", "Line graph"), printed above its points rather than
                 # beside each one, so heading and point are each found in the scheme, not as one run.

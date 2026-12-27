@@ -52,6 +52,7 @@ import { CARDS as HISTORY_HIGHER } from '../components/MarkBank/cards/history/hi
 import { CARDS as HISTORY_ORDINARY } from '../components/MarkBank/cards/history/ordinary';
 import { CARDS as ART_ORDINARY } from '../components/MarkBank/cards/art/ordinary';
 import { CARDS as ITALIAN_HIGHER } from '../components/MarkBank/cards/italian/higher';
+import italianAwards from '../scripts/markbank/authoring/it-row-awards.json';
 import { CARDS as ITALIAN_ORDINARY } from '../components/MarkBank/cards/italian/ordinary';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
@@ -206,17 +207,24 @@ describe('answer clarity: priced answers are rows, not prose', () => {
         if (!allocation) continue;
         structured[name] += 1;
         const corpus = (card.rubric.answerGuide ?? []).map(normalise);
+        const rules = [...corpus, ...card.rubric.taskRequirements.map(normalise)];
         expect(allocation.rows.length, `${card.id}: no rows`).toBeGreaterThan(0);
         for (const row of allocation.rows) {
           expect(row.text.length, `${card.id}: empty row`).toBeGreaterThan(0);
-          expect(corpus.some(line => line.includes(normalise(row.text))), `${card.id}: row "${row.text}" is not lifted`).toBe(true);
+          // A negative award can come from the question's printed instructions
+          // (2018 Ordinary Q3 and Q4). Positive answers must come from the guide.
+          const source = row.marks < 0 ? rules : corpus;
+          expect(source.some(line => line.includes(normalise(row.text))), `${card.id}: row "${row.text}" is not lifted`).toBe(true);
           if (row.part) expect(corpus.some(line => line.includes(normalise(row.part!))), `${card.id}: part "${row.part}" is not lifted`).toBe(true);
           for (const step of row.steps ?? []) expect(step, card.id).toBeLessThanOrEqual(row.marks);
         }
         // "Award 2 marks if answer is partially correct." is printed among the marking rules of the 2011 to 2019 Ordinary Q8 cards.
-        const rules = [...corpus, ...card.rubric.taskRequirements.map(normalise)];
         for (const note of allocation.directions) {
-          expect(rules.some(line => line.includes(normalise(note))), `${card.id}: direction "${note.slice(0, 40)}" is not lifted`).toBe(true);
+          // A printed part heading can precede a separate direction. Check both lifts.
+          const heading = allocation.rows.find(r => r.part && note.startsWith(r.part + ' '))?.part;
+          const instruction = heading ? note.slice(heading.length).trim() : note;
+          expect(instruction.length).toBeGreaterThan(0);
+          expect(rules.some(line => line.includes(normalise(instruction))), `${card.id}: direction "${note.slice(0, 40)}" is not lifted`).toBe(true);
         }
         const max = Math.max(0, ...allocation.rows.filter(row => row.marks > 0).map(row => row.marks));
         if (allocation.ladder) expect(allocation.ladder.at(-1), card.id).toBe(card.totalMarks);
@@ -897,11 +905,41 @@ describe('answer clarity: priced answers are rows, not prose', () => {
     const rows = cards.flatMap(card => card.rows.map(row => ({ card, row })));
     // "Erano stati compagni (1m) di scuola (4m)", "By summer [2] 2022 [1]" were one row each; it_rows.py cuts them at the printed prices.
     const inline = /\(\s*\d+\s*m?\s*\)|\[\s*\d+\s*\]/g;
-    expect(rows.filter(({ row }) => row.kind !== 'anyN' && (row.verbatim.match(inline) ?? []).length >= 2).map(({ card }) => card.id)).toEqual([]);
+    // When the scheme also prices a shorter reply to the WHOLE answer,
+    // a student must choose one score. Check every component subset against
+    // the legal steps so the shorter reply cannot be added a second time.
+    const short = new Map(Object.entries(italianAwards.shorter));
+    const details = new Map(Object.entries(italianAwards.details));
+    const reviewed = rows.filter(({ card, row }) => row.kind === 'criterion' && (short.has(card.id) || details.has(card.id)));
+    expect(reviewed).toHaveLength(148);
+    for (const { card, row } of reviewed) {
+      const rule = short.get(card.id)?.find(item => item.start === card.rows.indexOf(row));
+      const detail = details.get(card.id)?.find(item => item.id === row.id);
+      const awards = rule?.steps ?? (detail && 'permittedMarks' in detail ? detail.permittedMarks : undefined);
+      const where = `${card.id}/${row.id}`;
+      expect(awards, where).toBeDefined();
+      expect(row.permittedMarks, where).toEqual(awards);
+      expect(awards?.[0], where).toBe(0);
+      expect(awards?.at(-1), where).toBe(row.marks);
+      if (rule) {
+        expect(rule.prices.reduce((n, m) => n + m, 0), where).toBe(row.marks);
+        const sums = rule.prices.reduce<number[]>((s, p) => [...s, ...s.map(n => n + p)], [0]);
+        for (const n of new Set(sums)) expect(awards, where).toContain(n);
+        if ('verbatim' in rule) expect(row.verbatim, where).toBe(rule.verbatim);
+      } else {
+        expect(row.verbatim, where).toBe(detail?.verbatim);
+        expect(row.marks, where).toBe(detail?.marks);
+      }
+    }
+    const split = rows.filter(({ row }) => row.kind !== 'anyN' && (row.verbatim.match(inline) ?? []).length >= 2);
+    expect(split).toHaveLength(41);
+    for (const item of split) expect(reviewed.includes(item), item.card.id).toBe(true);
     const pieces = rows.filter(({ row }) => /^r-\d+-\d+$/.test(row.id));
-    expect([pieces.length, new Set(pieces.map(({ card }) => card.id)).size]).toEqual([421, 153]);
-    for (const { card, row } of pieces) {
-      expect(row.kind, `${card.id}/${row.id}`).toBe('point');
+    expect([pieces.length, new Set(pieces.map(({ card }) => card.id)).size]).toEqual([381, 153]);
+    expect(pieces.filter(item => reviewed.includes(item))).toHaveLength(28);
+    for (const item of pieces) {
+      const { card, row } = item;
+      if (!reviewed.includes(item)) expect(row.kind, `${card.id}/${row.id}`).toBe('point');
       expect(/[\p{L}\p{N}]/u.test(row.verbatim), `${card.id}/${row.id}: "${row.verbatim}"`).toBe(true);
       expect(row.marks, `${card.id}/${row.id}`).toBeGreaterThan(0);
     }
@@ -920,7 +958,7 @@ describe('answer clarity: priced answers are rows, not prose', () => {
     // a split it does not price per answer) lists the scheme's answers as
     // unpriced criteria the student judges against the printed total; it has
     // no printed steps to check.
-    const stepped = rows.filter(({ card, row }) => row.kind === 'criterion' && card.tariffModel.kind !== 'questionTotal');
+    const stepped = rows.filter(item => item.row.kind === 'criterion' && item.card.tariffModel.kind !== 'questionTotal' && !reviewed.includes(item));
     expect(stepped).toHaveLength(124);
     for (const { card, row } of stepped) {
       const where = `${card.id}/${row.id}`;
@@ -933,7 +971,7 @@ describe('answer clarity: priced answers are rows, not prose', () => {
     // options (the group has no per-option steps). Model one of those and lower its number here.
     const noted = rows.filter(({ row }) => row.kind !== 'criterion' && (row.contextNote ?? '').includes(lesser));
     expect(noted.filter(({ row }) => row.kind === 'point').every(({ row }) => /^r-\d+-\d+$/.test(row.id))).toBe(true);
-    expect([noted.filter(({ row }) => row.kind === 'point').length, noted.filter(({ row }) => row.kind === 'anyN').length]).toEqual([40, 263]);
+    expect([noted.filter(({ row }) => row.kind === 'point').length, noted.filter(({ row }) => row.kind === 'anyN').length]).toEqual([20, 257]);
   });
 
   it('Technology: a drawn answer is the ask as its one row behind the scheme\'s own print; every printed 2026 Higher ask is a card', () => {

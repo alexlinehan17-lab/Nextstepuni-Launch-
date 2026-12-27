@@ -3784,7 +3784,7 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2024 HL Paper 1 Q9(b)(i), (ii)",
-  "description": "The question as printed on the paper \u2014 A sphere has a radius of R units. The part of the sphere that is cut off by a flat surface is called a \u201ccap\u201d, and has a volume of: CC = (\ud835\udf0b\ud835\udf0b kk\u00b2)/3 k\u00b2 (3R\u2212k) Here, C is the volume of the cap and k is the height of the cap"
+  "description": "The question as printed on the paper — Question 9 (50 marks) A sphere has a radius of R units. The part of the sphere that is cut off by a flat surface is called a “cap”, and has a volume of: C = (π k²/3)(3R − k). Here, C is the volume of the cap and k is the height of the cap, with 0 < k ≤ R. (b) A different sphere has a radius of 8 units and a cap with a height of y units, with 0 < y ≤ 8. The volume of this cap is (36π y) units³. (i) Use this, and the expression for C above, to show that: (y/3)(24 − y) = 36. (ii) Multiply out and solve the equation (y/3)(24 − y) = 36 to find the height of this cap."
  },
  {
   "file": "maths-2024-HL-ask-p1-q9-c.png",
@@ -4757,7 +4757,7 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2025 HL Paper 1 Q4(a)",
-  "description": "The question as printed on the paper \u2014 In this question, i\u00b2 = \u22121. (a) Write the complex number (2 + 3ii)/(4\u22125ii) in the form in the form a + b, where a, b\u2208\u211d."
+  "description": "The question as printed on the paper — Question 4 (30 marks) In this question, i² = −1. (a) Write the complex number (2 + 3i)/(4 − 5i) in the form a + bi, where a, b ∈ ℝ."
  },
  {
   "file": "maths-2025-HL-ask-p1-q4-b.png",

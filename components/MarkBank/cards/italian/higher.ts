@@ -2039,7 +2039,7 @@ export const CARDS: SecCard[] = [
     questionText: "Come reagisce Leo quando entra il Sognatore?\n(i)\n(ii)",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian.", group: {"claimMax":1,"perOption":5,"options":["Non ci può credere/È sorpreso.","Si sente un re che tocca il cielo con un dito (o qualcosa del genere) / è contentissimo/ è euforico /è felice/Si sente come un re"]} },
+    { id: "r-1", kind: "criterion", verbatim: "(3+2)\nNon ci può credere/È sorpreso.\nSi sente un re che tocca il cielo con un dito (o qualcosa del genere) / è contentissimo/ è euforico /è felice/Si sente come un re", marks: 5, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian.", permittedMarks: [0,3,5] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2085,8 +2085,7 @@ export const CARDS: SecCard[] = [
     questionText: "Cosa è successo al Sognatore quando aveva l’età di Leo?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1-1", kind: "point", verbatim: "Si è spaccato un braccio", marks: 3, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “Operazione” 1 mark." },
-    { id: "r-1-2", kind: "point", verbatim: "giocando a calcio", marks: 2 },
+    { id: "r-1-1", kind: "criterion", verbatim: "Si è spaccato un braccio (3m)\ngiocando a calcio (2m)", marks: 5, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “Operazione” 1 mark.", permittedMarks: [0,1,2,3,5] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2178,7 +2177,7 @@ export const CARDS: SecCard[] = [
     questionText: "Perché, secondo il Sognatore, Leo sta in quel letto?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian.", group: {"claimMax":1,"perOption":5,"options":["Perché stava facendo qualcosa di speciale.","Stava realizzando il suo sogno portando la lettera."]} },
+    { id: "r-1", kind: "criterion", verbatim: "(3+2)\nPerché stava facendo qualcosa di speciale.\nStava realizzando il suo sogno portando la lettera.", marks: 5, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian.", permittedMarks: [0,3,5] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2527,8 +2526,7 @@ export const CARDS: SecCard[] = [
     questionText: "Dite con le vostre parole quali sono i benefici delle Aree Marine Protette.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1-1", kind: "point", verbatim: "Gli ecosistemi hanno la possibilità di rigenerarsi", marks: 3, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “Beneficia l’ambiente, la vita e la gente” 2 marks; “Siccome la legge limita molto le attività umane che ne alterano/cambiano l’ambiente/grazie alla legge che limita/che protegge” 1 mark; “Benefici ambientali” 1 mark; “Fermano attività umane che alterano l’ambiente” 1 mark." },
-    { id: "r-1-2", kind: "point", verbatim: "producendo molti benefici ambientali, sociali ed economici per le comunità locali", marks: 3 },
+    { id: "r-1-1", kind: "criterion", verbatim: "Gli ecosistemi hanno la possibilità di rigenerarsi (3),\nproducendo molti benefici ambientali, sociali ed economici per le comunità locali (3)", marks: 6, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “Beneficia l’ambiente, la vita e la gente” 2 marks; “Siccome la legge limita molto le attività umane che ne alterano/cambiano l’ambiente/grazie alla legge che limita/che protegge” 1 mark; “Benefici ambientali” 1 mark; “Fermano attività umane che alterano l’ambiente” 1 mark.", permittedMarks: [0,1,2,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2666,8 +2664,7 @@ export const CARDS: SecCard[] = [
     questionText: "Riferendovi alla prima sezione, spiegate con le vostre parole quale problema incontra\nKreshnik quando arriva nella nuova scuola.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1-1", kind: "point", verbatim: "Non sapeva dov’era la sua aula (quindi ha chiesto informazioni a due persone)", marks: 4, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “Si era trovato nel cortile (non nell’aula” 3 marks; “L’aula era dalla parte opposta” 3 marks; “Era andato troppo avanti” 3 marks; “Era andato in portineria a chiedere dove si trovava l’aula della quarta” 2 marks; “non sa dove andare” 3 marks." },
-    { id: "r-1-2", kind: "point", verbatim: "si è perso (in entrambi i casi)", marks: 1 },
+    { id: "r-1-1", kind: "criterion", verbatim: "Non sapeva dov’era la sua aula (quindi ha chiesto informazioni a due persone) (4m)\nma si è perso (in entrambi i casi) (1m)", marks: 5, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “Si era trovato nel cortile (non nell’aula)” 3 marks; “L’aula era dalla parte opposta” 3 marks; “Era andato troppo avanti” 3 marks; “Era andato in portineria a chiedere dove si trovava l’aula della quarta” 2 marks; “non sa dove andare” 3 marks.", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2783,8 +2780,7 @@ export const CARDS: SecCard[] = [
     questionText: "Spiegate con le vostre parole in che modo Andrea sorprende Kreshnik.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1-1", kind: "point", verbatim: "Non gli fa le solite domande [che si aspettava]", marks: 3, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “Andrea gli chiede un’altra cosa” 3 marks; “Non gli chiede la stessa cosa” 3 marks; “È molto curioso” 1 mark." },
-    { id: "r-1-2", kind: "point", verbatim: "gli chiede invece una cosa diversa / chiede cosa fa qui da solo", marks: 3 },
+    { id: "r-1-1", kind: "criterion", verbatim: "Non gli fa le solite domande [che si aspettava] (3)\ngli chiede invece una cosa diversa / chiede cosa fa qui da solo (3m)", marks: 6, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “Andrea gli chiede un’altra cosa” 3 marks; “Non gli chiede la stessa cosa” 3 marks; “È molto curioso” 1 mark.", permittedMarks: [0,1,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2877,8 +2873,7 @@ export const CARDS: SecCard[] = [
     questionText: "Quale, tra le altre incombenze, toccava a Marcovaldo?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1-1", kind: "point", verbatim: "(Quella d') innaffiare ogni mattina la pianta", marks: 4, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “La pianta in vaso dell’ingresso” 1 mark." },
-    { id: "r-1-2", kind: "point", verbatim: "in vaso dell'ingresso", marks: 1 },
+    { id: "r-1-1", kind: "criterion", verbatim: "(Quella d') innaffiare ogni mattina la pianta (4)\nin vaso dell'ingresso (1)", marks: 5, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “La pianta in vaso dell’ingresso” 1 mark.", permittedMarks: [0,1,4,5] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2970,8 +2965,7 @@ export const CARDS: SecCard[] = [
     questionText: "Con quale sguardo Marcovaldo scrutava il cielo?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1-1", kind: "point", verbatim: "con quello/lo sguardo dell'agricoltore", marks: 3, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “Lo sguardo non era più quello del cittadino” 1 mark." },
-    { id: "r-1-2", kind: "point", verbatim: "che (di giorno in giorno) aspetta la fine della siccità", marks: 2 },
+    { id: "r-1-1", kind: "criterion", verbatim: "con quello/lo sguardo dell'agricoltore (3m)\nche (di giorno in giorno) aspetta la fine della siccità (2m)", marks: 5, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “Lo sguardo non era più quello del cittadino” 1 mark.", permittedMarks: [0,1,2,3,5] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -3040,8 +3034,7 @@ export const CARDS: SecCard[] = [
     questionText: "Dite con le vostre parole perché Marcovaldo tornava al coperto.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1-1", kind: "point", verbatim: "Perché con la pioggia si ricordava/gli ricordava/gli faceva venire in mente", marks: 2, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “per i reumatismi/perché era malato” 3 marks; “per la pioggia” 1 mark." },
-    { id: "r-1-2", kind: "point", verbatim: "di soffrire di reumatismi / reumatismi/ essere malato", marks: 3 },
+    { id: "r-1-1", kind: "criterion", verbatim: "Perché con la pioggia si ricordava/gli ricordava/gli faceva venire in mente (2)\ndi soffrire di reumatismi / reumatismi/ essere malato (3)", marks: 5, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “per i reumatismi/perché era malato” 3 marks; “per la pioggia” 1 mark.", permittedMarks: [0,1,2,3,5] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -3318,7 +3311,7 @@ export const CARDS: SecCard[] = [
     questionText: "Spiegate con le vostre parole, qual è l’opinione di Etta Polico?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Non è contro la rimozione delle scritte in generale ma pensa che l’amministrazione avrebbe dovuto organizzare un incontro con artisti di strada prima di agire / pulire / cancellare", marks: 5, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme prints “(c) 5 marks (0,1,3,5)*”; its key reads “B-scale / C- scale (four categories)”: “response of no substantial merit (no credit)”, “response with some merit (low partial credit)”, “almost correct response (high partial credit)”, “correct response (full credit)”; and “An asterisk * indicates elements required.”" },
+    { id: "r-1", kind: "criterion", verbatim: "Non è contro la rimozione delle scritte in generale ma pensa che l’amministrazione avrebbe dovuto organizzare un incontro con artisti di strada prima di agire / pulire / cancellare", marks: 5, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme prints “(c) 5 marks (0,1,3,5)*”; its key reads “B-scale / C- scale (four categories)”: “response of no substantial merit (no credit)”, “response with some merit (low partial credit)”, “almost correct response (high partial credit)”, “correct response (full credit)”; and “An asterisk * indicates elements required.”", permittedMarks: [0,1,3,5] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -3410,7 +3403,7 @@ export const CARDS: SecCard[] = [
     questionText: "Spiegate con le vostre parole cosa prospetta di fare l’associazione Serendippo?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "L’obiettivo è una mostra / galleria / esibizione sull’arte di strada (aperta al pubblico per dimostrare alla gente che fare graffiti aiuta a costruire l’identità della città", marks: 5, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme prints “4. 5 marks (0,1,3,5)*”; its key reads “B-scale / C- scale (four categories)”: “response of no substantial merit (no credit)”, “response with some merit (low partial credit)”, “almost correct response (high partial credit)”, “correct response (full credit)”; and “An asterisk * indicates elements required.”" },
+    { id: "r-1", kind: "criterion", verbatim: "L’obiettivo è una mostra / galleria / esibizione sull’arte di strada (aperta al pubblico per dimostrare alla gente che fare graffiti aiuta a costruire l’identità della città", marks: 5, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme prints “4. 5 marks (0,1,3,5)*”; its key reads “B-scale / C- scale (four categories)”: “response of no substantial merit (no credit)”, “response with some merit (low partial credit)”, “almost correct response (high partial credit)”, “correct response (full credit)”; and “An asterisk * indicates elements required.”", permittedMarks: [0,1,3,5] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -3665,7 +3658,7 @@ export const CARDS: SecCard[] = [
     questionText: "Spiegate con le vostre parole in che cosa consiste la “controcittà”.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "È una città negativa, che consiste di parti vuote tra muro e muro, di piccoli spazi prescritte tra due costruzioni dove vivono i gatti", marks: 7, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme prints “(b) 7 marks (0,3,5,7)*”; its key reads “B-scale / C- scale (four categories)”: “response of no substantial merit (no credit)”, “response with some merit (low partial credit)”, “almost correct response (high partial credit)”, “correct response (full credit)”; and “An asterisk * indicates elements required.”" },
+    { id: "r-1", kind: "criterion", verbatim: "È una città negativa, che consiste di parti vuote tra muro e muro, di piccoli spazi prescritte tra due costruzioni dove vivono i gatti", marks: 7, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme prints “(b) 7 marks (0,3,5,7)*”; its key reads “B-scale / C- scale (four categories)”: “response of no substantial merit (no credit)”, “response with some merit (low partial credit)”, “almost correct response (high partial credit)”, “correct response (full credit)”; and “An asterisk * indicates elements required.”", permittedMarks: [0,3,5,7] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4058,7 +4051,7 @@ export const CARDS: SecCard[] = [
     questionText: "Con le vostre parole, qual è la differenza tra questo programma e i soliti chatbot?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Si basa su una banca dati fatta dai professori non ci sono problemi di fonti, di problemi di rispetto della privacy, o problemi di pregiudizi e preconcetti (a differenza dei comuni chatbot)", marks: 5, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme prints “2. (a) 5 marks (0,1,3,5) *”; its key reads “B-scale / C- scale (four categories)”: “response of no substantial merit (no credit)”, “response with some merit (low partial credit)”, “almost correct response (high partial credit)”, “correct response (full credit)”; and “An asterisk * indicates elements required.”" },
+    { id: "r-1", kind: "criterion", verbatim: "Si basa su una banca dati fatta dai professori non ci sono problemi di fonti, di problemi di rispetto della privacy, o problemi di pregiudizi e preconcetti (a differenza dei comuni chatbot)", marks: 5, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme prints “2. (a) 5 marks (0,1,3,5) *”; its key reads “B-scale / C- scale (four categories)”: “response of no substantial merit (no credit)”, “response with some merit (low partial credit)”, “almost correct response (high partial credit)”, “correct response (full credit)”; and “An asterisk * indicates elements required.”", permittedMarks: [0,1,3,5] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4173,7 +4166,8 @@ export const CARDS: SecCard[] = [
     questionText: "Secondo Giuliano, quali sono i doveri della scuola?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian.", group: {"claimMax":1,"perOption":5,"options":["L’apertura al presente","Superare la tecnofobia"]} },
+    { id: "r-1", kind: "point", verbatim: "L’apertura al presente", marks: 2, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian." },
+    { id: "r-2", kind: "point", verbatim: "Superare la tecnofobia", marks: 3 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4404,7 +4398,8 @@ export const CARDS: SecCard[] = [
     questionText: "Cosa raccontò Bruno di suo zio?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian.", group: {"claimMax":1,"perOption":5,"options":["Che in alpeggio negli ultimi tempi non riparava più niente","Plus one example: se una sedia si rompeva la bruciava nella stufa/se vedeva una pianta non la strappava"]} },
+    { id: "r-1", kind: "point", verbatim: "Che in alpeggio negli ultimi tempi non riparava più niente", marks: 3, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian." },
+    { id: "r-2", kind: "point", verbatim: "Plus one example: se una sedia si rompeva la bruciava nella stufa/se vedeva una pianta non la strappava", marks: 2 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4521,7 +4516,8 @@ export const CARDS: SecCard[] = [
     questionText: "Come descrive Pietro il carattere di suo padre?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “Egocentrico, prepotente, faticoso” 3 marks.", group: {"claimMax":1,"perOption":7,"options":["Ingombrante, prepotente, faticoso (3)","Esisteva solo lui/egocentrico (2) (il suo carattere) esigeva che le loro vite gravitassero tutte intorno alla sua (2)"]} },
+    { id: "r-1", kind: "point", verbatim: "Ingombrante, prepotente, faticoso (3)", marks: 3, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. Egocentrico, prepotente, faticoso 3m" },
+    { id: "r-2", kind: "criterion", verbatim: "Esisteva solo lui/egocentrico (2) (il suo carattere) esigeva che le loro vite gravitassero tutte intorno alla sua (2)", marks: 4, permittedMarks: [0,2,4] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4614,7 +4610,8 @@ export const CARDS: SecCard[] = [
     questionText: "Quali differenze ci sono tra la gente e la madre del narratore?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian.", group: {"claimMax":1,"perOption":5,"options":["La gente parla sempre un sacco e poi si scorda subito","Sua mamma parla poco ma non si scorda mai niente"]} },
+    { id: "r-1", kind: "point", verbatim: "La gente parla sempre un sacco e poi si scorda subito", marks: 3, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian." },
+    { id: "r-2", kind: "point", verbatim: "Sua mamma parla poco ma non si scorda mai niente", marks: 2 },
     ],
   } as SecCard,
   {
@@ -4666,10 +4663,7 @@ export const CARDS: SecCard[] = [
     questionText: "Perché vanno all’Albergo dei Poveri prima di partire per il Settentrione?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1-1", kind: "point", verbatim: "(Perché prima di mandarli nel Settentrione) devono visitarli", marks: 2, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “Ci devono dare dei vistiti (pesanti” 1 mark." },
-    { id: "r-1-2", kind: "point", verbatim: "se sono sani", marks: 1 },
-    { id: "r-1-3", kind: "point", verbatim: "malati", marks: 1 },
-    { id: "r-1-4", kind: "point", verbatim: "infettivi", marks: 1 },
+    { id: "r-1-1", kind: "criterion", verbatim: "(Perché prima di mandarli nel Settentrione) devono visitarli (2),\nse sono sani (1),\nmalati (1),\ninfettivi (1)", marks: 5, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “Ci devono dare dei vistiti (pesanti)” 1 mark.", permittedMarks: [0,1,2,3,4,5] },
     ],
   } as SecCard,
   {
@@ -4682,7 +4676,8 @@ export const CARDS: SecCard[] = [
     questionText: "Come devono vestirsi e perché?\nCome:\nPerché:",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian.", group: {"claimMax":1,"perOption":5,"options":["Come: Con vestiti pesanti (1), i cappotti (1) e le scarpe (1)","Perché: al Nord/la sopra (1) fa freddo / è inverno (1)"]} },
+    { id: "r-1", kind: "criterion", verbatim: "Come: Con vestiti pesanti (1), i cappotti (1) e le scarpe (1)", marks: 3, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian.", permittedMarks: [0,1,2,3] },
+    { id: "r-2", kind: "criterion", verbatim: "Perché: al Nord/la sopra (1) fa freddo / è inverno (1)", marks: 2, permittedMarks: [0,1,2] },
     ],
   } as SecCard,
   {
@@ -5367,8 +5362,7 @@ export const CARDS: SecCard[] = [
     questionText: "What did Paolo do up until the age of twenty‐two?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1-1", kind: "point", verbatim: "He was a semi-professional", marks: 2, contextNote: "The scheme also prints, for shorter answers: “He was a soccer player for fun 2m”; “He was a professional soccer player 2m”; “Worked in the airport 1m”; “He trained all the time 1m”. Answer in English or Irish." },
-    { id: "r-1-2", kind: "point", verbatim: "soccer player", marks: 2 },
+    { id: "r-1-1", kind: "criterion", verbatim: "He was a semi-professional (2)\nsoccer player (2)", marks: 4, contextNote: "The scheme also prints, for shorter answers: “He was a soccer player for fun 2m”; “He was a professional soccer player 2m”; “Worked in the airport 1m”; “He trained all the time 1m”. Answer in English or Irish.", permittedMarks: [0,1,2,4] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -5473,8 +5467,7 @@ export const CARDS: SecCard[] = [
     questionText: "What did Paolo do during his holidays?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1-1", kind: "point", verbatim: "He had to study", marks: 2, contextNote: "The scheme also prints, for shorter answers: “Study for exams 2m”; “He never rested 1m”; “Exam 1m”. The scheme also prints, for full marks: “Study for exams and sit exams 4m”. Answer in English or Irish." },
-    { id: "r-1-2", kind: "point", verbatim: "sit exams", marks: 2 },
+    { id: "r-1-1", kind: "criterion", verbatim: "He had to study (2)\nor sit exams (2)", marks: 4, contextNote: "The scheme also prints, for shorter answers: “Study for exams 2m”; “He never rested 1m”; “Exam 1m”. The scheme also prints, for full marks: “Study for exams and sit exams 4m”. Answer in English or Irish.", permittedMarks: [0,1,2,4] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -5580,7 +5573,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why does Paolo need his friend’s help to create a podcast?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "He has no experience (in the field)", marks: 4, contextNote: "The scheme also prints, for shorter answers: “He hasn’t much experience 3m”; “His friend is a journalist 1m”; “His friend the journalist has experience 1m”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "He has no experience (in the field)", marks: 4, contextNote: "The scheme also prints, for shorter answers: “He hasn’t much experience 3m”; “His friend is a journalist 1m”; “His friend the journalist has experience 1m”. Answer in English or Irish.", permittedMarks: [0,1,3,4] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -6253,16 +6246,25 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2026, level: "higher",
     paperFileid: "LC013ALP000BV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2026 Higher Level, pp.30-31 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2026 Higher Level, pp.23-31 — © State Examinations Commission.",
     id: "it-2026-hl-b3a-1", topicId: "italian-5-2", conceptId: "pietro-and-bruno-develop-a-genuine-and-enduring-",
     section: "B", questionRef: "2026 HL Section B3A Q1",
-    questionText: "Pietro and Bruno develop a genuine and enduring friendship in Le Otto Montagne. Discuss this view with reference to the novel.",
+    questionText: "Answer A or B in Italian or in English. At least three points to be made in each question. Accurate references and examples from the novel are expected in support of the points you make.\n\nA. Le otto montagne\n\nPietro and Bruno develop a genuine and enduring friendship in Le Otto Montagne. Discuss this view with reference to the novel.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "● Reference to the text is important",
+                "● Knowledge of the text to be rewarded",
+                "● Quality and NOT quantity is important",
+                "● Three relevant points, well-argued and supported from the text, are sufficient.",
+                "● Title and characters’ names translated into English will be penalised.",
+                "● A short introduction and conclusion are required.",
+                "● Factual errors will be penalised",
+                "● -1 overall for Italian title and names spelled wrongly",
+                "● The points listed below for each essay is not exhaustive"
           ],
           "criteria": [
                 {
@@ -6271,6 +6273,13 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "A. Le otto montagne",
+                            "1. Pietro and Bruno develop a genuine and enduring friendship in Le otto montagne",
+                            "In Paolo Cognetti’s Le otto montagne the friendship between Pietro and Bruno is less of a typical social bond and more of a quiet, tectonic force that spans decades. It is an imperfect relationship marked by distance and defined by the rugged landscape of the Italian Alps and the unspoken language of shared labour and mutual respect. They do not always fully understand each other, as they choose very different ways of life, but they are always drawn back together, like brothers.",
+                            "Examples:",
+                            "• Pietro and Bruno’s is a childhood friendship (This early stage) shows the genuineness of their friendship",
+                            "• Bruno enjoyed time with Pietro's family In later years",
+                            "• As the years progress and their lives diverge, the differences between them create tension and silence.",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of text as a whole",
@@ -6319,8 +6328,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -6332,16 +6341,25 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2026, level: "higher",
     paperFileid: "LC013ALP000BV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2026 Higher Level, pp.30-31 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2026 Higher Level, pp.23-31 — © State Examinations Commission.",
     id: "it-2026-hl-b3a-2", topicId: "italian-5-2", conceptId: "discuss-the-impact-of-the-mountains-on-three-cha",
     section: "B", questionRef: "2026 HL Section B3A Q2",
-    questionText: "Discuss the impact of the mountains on three characters in Le otto montagne. Explain your answer with reference to the novel.",
+    questionText: "Answer A or B in Italian or in English. At least three points to be made in each question. Accurate references and examples from the novel are expected in support of the points you make.\n\nA. Le otto montagne\n\nDiscuss the impact of the mountains on three characters in Le otto montagne. Explain your answer with reference to the novel.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "● Reference to the text is important",
+                "● Knowledge of the text to be rewarded",
+                "● Quality and NOT quantity is important",
+                "● Three relevant points, well-argued and supported from the text, are sufficient.",
+                "● Title and characters’ names translated into English will be penalised.",
+                "● A short introduction and conclusion are required.",
+                "● Factual errors will be penalised",
+                "● -1 overall for Italian title and names spelled wrongly",
+                "● The points listed below for each essay is not exhaustive"
           ],
           "criteria": [
                 {
@@ -6350,6 +6368,26 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "A. Le otto montagne",
+                            "2. Discuss the impact of the mountains on three characters in Le otto montagne",
+                            "Examples of characters and possible points to be developed:",
+                            "Pietro’s father",
+                            "• Struggled living in the city, overwhelmed by the noise.",
+                            "• The mountains allow him to express love indirectly, through walking, climbing, and practical acts rather than open emotion.",
+                            "• The world of the mountains was the only thing to fill him with joy",
+                            "• Higher altitudes were where his father felt his best, was rejuvenated.",
+                            "Pietro’s mother",
+                            "• Loves to sit and enjoy nature, where life could flourish.",
+                            "• In Milan, she always grew flowers on the balcony blackened by the exhaust fumes",
+                            "• Remembers her past and those who formed part of it.",
+                            "Pietro",
+                            "• Out adventuring with Bruno in the mountain of his childhood was of immeasurable importance in his formative years.",
+                            "• The mountains represent the physical and emotional distance between him and his father.",
+                            "• On observing the first signs of spring in the city, his nostalgia soon turned to anticipation of his return to Grana.",
+                            "Bruno",
+                            "• The mountains are his true home and form the centre of his identity",
+                            "• He had a grown-up demeanour, with seriousness in his voice and gestures,",
+                            "• He embodied the mountains, he is deeply rooted in the soil and the stone",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of text as a whole",
@@ -6398,8 +6436,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -6411,16 +6449,25 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2026, level: "higher",
     paperFileid: "LC013ALP000BV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2026 Higher Level, pp.30-31 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2026 Higher Level, pp.23-31 — © State Examinations Commission.",
     id: "it-2026-hl-b3b-1", topicId: "italian-5-2", conceptId: "examine-the-contrast-between-amerigo-s-experienc",
     section: "B", questionRef: "2026 HL Section B3B Q1",
-    questionText: "Examine the contrast between Amerigo’s experience living in the north of Italy and the life he leaves behind in the South. Explain your answer with reference to the novel.",
+    questionText: "Answer A or B in Italian or in English. At least three points to be made in each question. Accurate references and examples from the novel are expected in support of the points you make.\n\nB. Il treno dei bambini\n\nExamine the contrast between Amerigo’s experience living in the north of Italy and the life he leaves behind in the South. Explain your answer with reference to the novel.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "● Reference to the text is important",
+                "● Knowledge of the text to be rewarded",
+                "● Quality and NOT quantity is important",
+                "● Three relevant points, well-argued and supported from the text, are sufficient.",
+                "● Title and characters’ names translated into English will be penalised.",
+                "● A short introduction and conclusion are required.",
+                "● Factual errors will be penalised",
+                "● -1 overall for Italian title and names spelled wrongly",
+                "● The points listed below for each essay is not exhaustive"
           ],
           "criteria": [
                 {
@@ -6429,6 +6476,15 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "B. Il treno dei bambini",
+                            "1. Examine the contrast between Amerigo’s experience living in the north of Italy and the life he leaves behind in the South. Explain your answer with reference to the novel.",
+                            "As Amerigo is introduced to a completely different way of living in the North, through his contrasting experiences Ardone explores the inequalities of Italy in the post-World War II period. Not only are material differences highlighted between North and South, but we also see deeper contrasts in dignity, affection, and opportunity. The wealthier North represents order, stability, and opportunity and Amerigo quickly realises that life does not have to be a constant struggle.",
+                            "Examples:",
+                            "• Poverty In Naples - Amerigo grows up in extreme poverty. (Plus example)",
+                            "• Food – Hunger is a constant presence",
+                            "• Country life – animals, farm work",
+                            "• Social roles/Fitting in/belonging – i.e. He doesn’t know anybody initially, he is a fish out of water.",
+                            "• School",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of text as a whole",
@@ -6477,8 +6533,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -6490,16 +6546,25 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2026, level: "higher",
     paperFileid: "LC013ALP000BV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2026 Higher Level, pp.30-31 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2026 Higher Level, pp.23-31 — © State Examinations Commission.",
     id: "it-2026-hl-b3b-2", topicId: "italian-5-2", conceptId: "discuss-how-the-characters-in-il-treno-dei-bambi",
     section: "B", questionRef: "2026 HL Section B3B Q2",
-    questionText: "Discuss how the characters in Il treno dei bambini are shaped by their environment and circumstances. Identify three characters and explain your answer with reference to the novel.",
+    questionText: "Answer A or B in Italian or in English. At least three points to be made in each question. Accurate references and examples from the novel are expected in support of the points you make.\n\nB. Il treno dei bambini\n\nDiscuss how the characters in Il treno dei bambini are shaped by their environment and circumstances. Identify three characters and explain your answer with reference to the novel.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "● Reference to the text is important",
+                "● Knowledge of the text to be rewarded",
+                "● Quality and NOT quantity is important",
+                "● Three relevant points, well-argued and supported from the text, are sufficient.",
+                "● Title and characters’ names translated into English will be penalised.",
+                "● A short introduction and conclusion are required.",
+                "● Factual errors will be penalised",
+                "● -1 overall for Italian title and names spelled wrongly",
+                "● The points listed below for each essay is not exhaustive"
           ],
           "criteria": [
                 {
@@ -6508,6 +6573,29 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "B. Il treno dei bambini",
+                            "2. Discuss how the characters in Il treno dei bambini are shaped by their environment and circumstances. Identify three characters and explain your answer with reference to the novel.",
+                            "Examples of characters and possible points to be developed:",
+                            "Amerigo grows up in an impoverished neighbourhood",
+                            "● Resilient character, determined",
+                            "● Not spoiled or entitled, appreciative",
+                            "● Strong personality, defensive",
+                            "Mamma Antonietta lives a life of poverty",
+                            "● Volatile character",
+                            "● Suspicious",
+                            "● Resilient",
+                            "Tommasino",
+                            "● Astute, intelligent",
+                            "● Sensitive, kind",
+                            "● Brave",
+                            "Maddalena",
+                            "● Strong character, brave and fearless woman",
+                            "● Involved in the war",
+                            "● Solidarity",
+                            "Derna",
+                            "● Derna is shaped by a more supportive and politically conscious northern environment where solidarity and collective responsibility are stronger.",
+                            "● Derna represents how a different environment can produce a different outlook.",
+                            "● The contrast between Antonietta and Derna is especially important.",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of text as a whole",
@@ -6556,8 +6644,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -6992,8 +7080,8 @@ export const CARDS: SecCard[] = [
     questionText: "What is provided by the organisation for those who get through to the international competition?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Travel / Trip / Food / Accommodation (2)", marks: 2, contextNote: "The scheme also prints, for shorter answers: “Gift card of 50 euros for a bookshop 1m”; “100 euros for a bookshop 1m”; “100 euros for books 1m”; “Coupon to spend in a bookshop 1m”; “Gift card 100 euros for library 1m”. Answer in English or Irish." },
-    { id: "r-2", kind: "point", verbatim: "€100 voucher for a bookshop/books (4)", marks: 4 },
+    { id: "r-1", kind: "point", verbatim: "Travel / Trip / Food / Accommodation (2)", marks: 2 },
+    { id: "r-2", kind: "criterion", verbatim: "€100 voucher for a bookshop/books (4)", marks: 4, contextNote: "The scheme also prints, for shorter answers: “Gift card of 50 euros for a bookshop 1m”; “100 euros for a bookshop 1m”; “100 euros for books 1m”; “Coupon to spend in a bookshop 1m”; “Gift card 100 euros for library 1m”. Answer in English or Irish.", permittedMarks: [0,1,4] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7098,10 +7186,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does Samuele say about the mornings?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1-1", kind: "point", verbatim: "Four hours of classes", marks: 3, contextNote: "The scheme also prints, for shorter answers: “Four classes 2m”; “Four hours 2m”; “Classes 1m”. Answer in English or Irish." },
-    { id: "r-1-2", kind: "point", verbatim: "of grammar", marks: 1 },
-    { id: "r-1-3", kind: "point", verbatim: "conversation", marks: 1 },
-    { id: "r-1-4", kind: "point", verbatim: "(creative) writing", marks: 1 },
+    { id: "r-1-1", kind: "criterion", verbatim: "Four hours of classes (3)\nof grammar (1)\nconversation (1)\n(creative) writing (1)", marks: 6, contextNote: "The scheme also prints, for shorter answers: “Four classes 2m”; “Four hours 2m”; “Classes 1m”. Answer in English or Irish.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7206,7 +7291,7 @@ export const CARDS: SecCard[] = [
     questionText: "In which months will the event take place?",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "May, June and July", marks: 2, contextNote: "The scheme also prints, for shorter answers: “If one month is missing 1m”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "May, June and July", marks: 2, contextNote: "The scheme also prints, for shorter answers: “If one month is missing 1m”. Answer in English or Irish.", permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7276,8 +7361,8 @@ export const CARDS: SecCard[] = [
     questionText: "Who can partake in the event for free? Give full details.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Under 15", marks: 3, contextNote: "Under 15 and (3) over 60 (3) years of age The scheme also prints, for shorter answers: “Under/15 2m”; “Over/60 2m”. Answer in English or Irish." },
-    { id: "r-2", kind: "point", verbatim: "over 60", marks: 3 },
+    { id: "r-1", kind: "criterion", verbatim: "Under 15", marks: 3, contextNote: "Under 15 and (3) over 60 (3) years of age\nUnder/15 2m\nAnswer in English or Irish.", permittedMarks: [0,2,3] },
+    { id: "r-2", kind: "criterion", verbatim: "over 60", marks: 3, contextNote: "Over/60 2m", permittedMarks: [0,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7417,7 +7502,7 @@ export const CARDS: SecCard[] = [
     questionText: "Which languages are mentioned?",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "English, French, Spanish, German", marks: 2, contextNote: "The scheme also prints, for shorter answers: “Any two languages 1m”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "English, French, Spanish, German", marks: 2, contextNote: "The scheme also prints, for shorter answers: “Any two languages 1m”. Answer in English or Irish.", permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -8066,16 +8151,24 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2025, level: "higher",
     paperFileid: "LC013ALP000BV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2025 Higher Level, pp.29-30 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2025 Higher Level, pp.21-30 — © State Examinations Commission.",
     id: "it-2025-hl-b3a-1", topicId: "italian-5-2", conceptId: "in-your-opinion-which-three-stories-best-succeed",
     section: "B", questionRef: "2025 HL Section B3A Q1",
-    questionText: "In your opinion, which three stories best succeed in demonstrating Marcovaldo’s character? Explain the reasons for your choice of stories.",
+    questionText: "Answer A or B in Italian or in English. At least three points to be made in each question. Accurate references and examples from the novel are expected in support of the points you make.\n\nA. Marcovaldo\n\nIn your opinion, which three stories best succeed in demonstrating Marcovaldo’s character? Explain the reasons for your choice of stories.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important.",
+                "• Knowledge of the text to be rewarded.",
+                "• Quality and NOT quantity is important.",
+                "• Three relevant points, well-argued and supported from the text, are sufficient.",
+                "• Title and characters’ names translated into English will be penalised.",
+                "• A short introduction and conclusion are required.",
+                "• Factual errors will be penalised.",
+                "• -1 overall for Italian title and names spelled incorrectly."
           ],
           "criteria": [
                 {
@@ -8084,6 +8177,52 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "A. Marcovaldo",
+                            "1. Three stories which best succeed in demonstrating Marcovaldo’s character. Examples must be given.",
+                            "Marcovaldo is naïve, sensitive, inventive, interested in his environment, funny and melancholic; he can't seem to get anything right.",
+                            "• Marcovaldo is a good family man; takes advantage of every opportunity to provide for his family, but each time, he comes out defeated:",
+                            "• Funghi in città - desperate to provide food for his family, keeps a close eye on the mushrooms growing wild in the city, “Erano funghi, veri funghi\".",
+                            "• Il coniglio velenoso - efforts to provide the family with rabbit for Christmas dinner fail as the stolen rabbit has been infected with a contagious disease.",
+                            "• Il piccione comunale - tries to catch woodcock for family dinner.",
+                            "• Dov'è più azzurro il fiume - wants to provide family with a healthy food, but the fish he catches is contaminated by pollution from a nearby paint factory.",
+                            "• Il bosco sull'autostrada - he tries to provide firewood for his freezing family.",
+                            "• L'aria buona - the children are weak, need “aria buona” to help them recover so he brings them into the hills for some restorative fresh air.",
+                            "• La cura delle vespe - he attempts the wasp cure in an effort to earn money.",
+                            "• He is an unskilled, low paid manual labourer who works hard at a job he hates in the company SBAV in order to keep his family with a roof over their heads.",
+                            "• Marcovaldo loves nature and is constantly searching for any glimpse of the natural world he can find in his harsh urban environment:",
+                            "• Funghi in città - the unusual appearance of mushrooms doesn't escape his notice.",
+                            "• La villeggiatura in panchina - he longs for meaningful contact with nature to provide relief from his dreary existence.",
+                            "• Luna e Gnac –MV tries to pass on his passion for the night sky to his children.",
+                            "• La pioggia e le foglie - devoted all his efforts into trying to save the plant.",
+                            "• Un viaggio con le mucche - MV excited to see the herd of cows through the city, envies his son Michelino’s escape to the countryside, wishes he could join him.",
+                            "• La città tutta per lui - imagines the deserted city in a whole new light; the streets, houses transformed into a nature setting thus creating \"una città diversa\".",
+                            "• La città smarrita nella neve - imagines walking freely in the city without confines",
+                            "• La fermata sbagliata – link with naïve and gullible.",
+                            "He is a simple, naïve / gullible / daydreaming and innocent character:",
+                            "• Funghi in città - doesn't consider that the wild mushrooms could be poisonous.",
+                            "• La villeggiatura in panchina - believes he will find peace in the middle of the city.",
+                            "• La cura delle vespe - his attempts to cure pain through wasp stings - painfully naïve.",
+                            "• Dov'è più azzurro il fiume - oblivious to reality, thinks he has found a part of the river that is clear blue, doesn't realise it is polluted because of the paint factory nearby.",
+                            "• Un viaggio con le mucche - thinks life in the countryside is idyllic, doesn't realise that life on a farm is hard work.",
+                            "• Il giardino dei gatti ostinati - made friends with a cat who betrayed him for a trout.",
+                            "• La fermata sbagliata – link with naïve and gullible, link with nature",
+                            "• He is an enthusiastic character, throws himself wholeheartedly into all his adventures:",
+                            "• L'aria buona - goes on an adventure with the children into the hills for fresh air.",
+                            "• Il bosco sull’autostrada - chops down some motorway billboards for the firewood.",
+                            "• La città tutta per lui - helps out the TV crew in a square in the abandoned city.",
+                            "• Il piccione comunale - sets an elaborate trap to catch the pigeon with bird lime.",
+                            "• La cura delle vespe - sets up a doctor's office at home to administer wasp sting shots, involves the whole family in the escapade.",
+                            "• Il coniglio velenoso - he puts a lot of energy into fattening up the rabbit he has stolen, picking up leaves, petals and fruit skins, to get the rabbit ready for Christmas.",
+                            "• Un sabato di sole, sabbia e sonno - he brings the children on another adventure by the river in order to indulge in a sand bath to improve his health.",
+                            "• Dov'è più azzurro il fiume - goes to find a perfect fishing spot to bring home good food.",
+                            "• La pioggia e le foglie - dedicates himself wholeheartedly to the care and protection of the plant.",
+                            "• He seeks solitude/loner:",
+                            "• La villeggiatura in panchina - wants to be on his own, escape his suffocating reality by sleeping peacefully on a park bench. Cannot adapt to city life.",
+                            "• La città smarrita nella neve - imagines creating his own world, just for him.",
+                            "• L'aria buona - feels trapped in the grey, overcrowded city, like a spider caught in a web.",
+                            "• La pietanziera - he finds pleasure in the simple solitary things in life, \"mangia all'aperto, guardando passare la gente, e poi beve a una fontana\".",
+                            "• Il piccione comunale - \"camminava sempre a naso in aria\", \"testavuota\", he is different to other people in the city, he is a unique character.",
+                            "• La città tutta per lui - he loves when everybody gets out of the city, leaving it deserted and free for him to explore alone.",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of text as a whole",
@@ -8132,8 +8271,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -8145,16 +8284,24 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2025, level: "higher",
     paperFileid: "LC013ALP000BV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2025 Higher Level, pp.29-30 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2025 Higher Level, pp.21-30 — © State Examinations Commission.",
     id: "it-2025-hl-b3a-2", topicId: "italian-5-2", conceptId: "the-children-in-marcovaldo-are-portrayed-as-inno",
     section: "B", questionRef: "2025 HL Section B3A Q2",
-    questionText: "The children in Marcovaldo are portrayed as innocent. Discuss this statement identifying three stories which best support your answer.",
+    questionText: "Answer A or B in Italian or in English. At least three points to be made in each question. Accurate references and examples from the novel are expected in support of the points you make.\n\nA. Marcovaldo\n\nThe children in Marcovaldo are portrayed as innocent. Discuss this statement identifying three stories which best support your answer.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important.",
+                "• Knowledge of the text to be rewarded.",
+                "• Quality and NOT quantity is important.",
+                "• Three relevant points, well-argued and supported from the text, are sufficient.",
+                "• Title and characters’ names translated into English will be penalised.",
+                "• A short introduction and conclusion are required.",
+                "• Factual errors will be penalised.",
+                "• -1 overall for Italian title and names spelled incorrectly."
           ],
           "criteria": [
                 {
@@ -8163,6 +8310,18 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "A. Marcovaldo",
+                            "2. The children in Marcovaldo are portrayed as innocent. Examples must be given.",
+                            "• L’aria buona - They ask if the mountains are skyscrapers and the fields flowerbeds in the square, totally unfamiliar with anything outside of the urban environment.",
+                            "• Luna e GNAC - Detachment from nature; they think the moon is a neon advert in the sky, that a building could be higher than the moon.",
+                            "• Il bosco sull’autostrada – They have only read about forests in fairytales, have no idea what they look like; they pause to admire the beauty of 'nature' before chopping down the billboards, which they have mistaken for unusual trees.",
+                            "• La cura delle vespe - they misinterpret the signs of nature and don't realise that the wasps are chasing them.",
+                            "• Un sabato di sole, sabbia e sonno - they are very easily entertained.",
+                            "• Il coniglio velenoso - The children are clueless about the rabbit; they tie a lead around its neck and take it for a walk. They don't suspect it might be carrying a disease.",
+                            "• Un viaggio con le mucche – Michelino has an innocent, idealised view of countryside, like his father. Expected a place of peace and serenity but instead finds it exhausting.",
+                            "• Fumo, vento e bolle di sapone - Innocence in that they did not realise that throwing the large amount of washing detergent into the river would create big soap bubbles.",
+                            "• I figli di Babbo Natale - the children unwittingly start a new trend in gifts. They think the rich boy is poor and they are naive to think they are better off than him.",
+                            "• Marcovaldo al supermarket - M's family can only watch others do their shopping, they don't/can't participate in the consumer frenzy that seems to pervade the city.",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of text as a whole",
@@ -8211,8 +8370,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -8224,16 +8383,24 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2025, level: "higher",
     paperFileid: "LC013ALP000BV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2025 Higher Level, pp.29-30 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2025 Higher Level, pp.21-30 — © State Examinations Commission.",
     id: "it-2025-hl-b3b-1", topicId: "italian-5-2", conceptId: "laurana-s-investigation-is-both-a-successful-and",
     section: "B", questionRef: "2025 HL Section B3B Q1",
-    questionText: "Laurana’s investigation is both a successful and unsuccessful one. Do you agree with this statement? Explain your answer with reference to the novel.",
+    questionText: "Answer A or B in Italian or in English. At least three points to be made in each question. Accurate references and examples from the novel are expected in support of the points you make.\n\nB. A ciascuno il suo\n\nLaurana’s investigation is both a successful and unsuccessful one. Do you agree with this statement? Explain your answer with reference to the novel.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important.",
+                "• Knowledge of the text to be rewarded.",
+                "• Quality and NOT quantity is important.",
+                "• Three relevant points, well-argued and supported from the text, are sufficient.",
+                "• Title and characters’ names translated into English will be penalised.",
+                "• A short introduction and conclusion are required.",
+                "• Factual errors will be penalised.",
+                "• -1 overall for Italian title and names spelled incorrectly."
           ],
           "criteria": [
                 {
@@ -8242,6 +8409,19 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "B. A ciascuno il suo",
+                            "1. Laurana’s investigation is both a successful and unsuccessful one. Examples must be given.",
+                            "Unsuccessful because:",
+                            "• He is a terribly incompetent investigator; careless, naive, not astute, self-important, not half as clever as he thinks. He doesn't conceal his intentions, gives away too much.",
+                            "• He is ill suited to investigative work: he is a quiet, solitary and reflective man who has no real friends, no meaningful relationships, and no social life outside of his club.",
+                            "• He is a laughingstock: everyone knows the truth except for the investigator himself. He is incredulous that Rosello could be so corrupt even when the facts are handed to him.",
+                            "• His infatuation with Luisa Roscio clouds his judgement. Although he is suspicious that she is involved in the murders, he still plans to meet her, such is his fascination with her.",
+                            "• Omertà - renders any genuine investigation impossible. Laurana is unable to change the culture which means that no one will share any real information with him.",
+                            "• Systemic corruption complicit in society; the investigation never stood a chance; the police were not investigating it properly as they were all in Rosello’s pocket.",
+                            "• Laurana’s investigation gets him killed.",
+                            "• Justice is not achieved in the end. Successful because:",
+                            "• He did actually do some good detective work and figured out who the murderer was (good development of details of investigation)",
+                            "• He keeps investigating until he finds out the truth.",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of text as a whole",
@@ -8290,8 +8470,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -8303,16 +8483,24 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2025, level: "higher",
     paperFileid: "LC013ALP000BV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2025 Higher Level, pp.29-30 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2025 Higher Level, pp.21-30 — © State Examinations Commission.",
     id: "it-2025-hl-b3b-2", topicId: "italian-5-2", conceptId: "discuss-what-role-religion-plays-in-the-novel-a-",
     section: "B", questionRef: "2025 HL Section B3B Q2",
-    questionText: "Discuss what role religion plays in the novel A ciascuno il suo.",
+    questionText: "Answer A or B in Italian or in English. At least three points to be made in each question. Accurate references and examples from the novel are expected in support of the points you make.\n\nB. A ciascuno il suo\n\nDiscuss what role religion plays in the novel A ciascuno il suo.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important.",
+                "• Knowledge of the text to be rewarded.",
+                "• Quality and NOT quantity is important.",
+                "• Three relevant points, well-argued and supported from the text, are sufficient.",
+                "• Title and characters’ names translated into English will be penalised.",
+                "• A short introduction and conclusion are required.",
+                "• Factual errors will be penalised.",
+                "• -1 overall for Italian title and names spelled incorrectly."
           ],
           "criteria": [
                 {
@@ -8321,6 +8509,19 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "B. A ciascuno il suo",
+                            "2. Discuss what role religion plays in the novel A ciascuno il suo. Examples must be given.",
+                            "• Sicily has its own religion - Corruption / Cover up in the church In this criminal underworld, the church plays a preponderant role and religious figures work in this system of containment. Devoted followers of the Catholic faith should lead pious and virtuous lives; Catholics in Sicily are faced with a contradictory reality where an immoral world full of suspicion, fear, secrets, violence and revenge prevails due to the systemic corruption of daily life.",
+                            "• Omertà - we see a dilution of religious morals in Sicilian society regarding those who purport to live good Christian lives while at the same time hypocritically remaining inert bystanders. They effectively cover up for abusers of power, infidelities, and even murderers by refusing to give information, making them complicit in the criminality.",
+                            "• Power / Appearance / Gather wealth",
+                            "• Lack of spirituality",
+                            "• Hypocrisy",
+                            "• It is subtly suggested that religious institutions and political power are closely intertwined - the Christian Democrat Party (Rosello) strongly linked to Mafia activity.",
+                            "• Don Luigi Corvaia, parish priest of Sant'Anna and friend of the pharmacist Manno, is one of the two people who receive the Osservatore Romano in the village.",
+                            "• Il Parocco di Sant'Anna - the role of priest in a morally and politically corrupt society. A dispenser of unconfessed secrets; unusual language and approach for one who wears the cassock. Despised by his superiors, he is a freethinker and not afraid to speak out.",
+                            "• Parroco / Art Dealer / Does not observe act of Charity - He is resigned to accepting the reality of Mafia culture and criminality as a part of life, \"ma il fatto è che in questa veste ormai ci sto comodo\"; even the Catholic Church has admitted defeat, it has lost its role as the most powerful force in society.",
+                            "• Arciprete Rosello - in him is depicted the corruption of the clergy, pretends not to know about the affair, in fact he is very well informed but turns a blind eye. He is the uncle of Luisa and the lawyer Rosello; Laurana turns to him for the paper,",
+                            "• The pharmacist’s maid is forced to accuse a local girl of an affair with the pharmacist, for which she gets beaten up. She is seen as responsible for her family's dishonour in this religious society.",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of text as a whole",
@@ -8369,8 +8570,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -8738,8 +8939,8 @@ export const CARDS: SecCard[] = [
     questionText: "Why did Giulia not hear her phone?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "(The phone had little battery) the volume was low", marks: 2, contextNote: "The scheme also prints, for shorter answers: “The phone was in her backpack/bag/ etc 1m”. Answer in English or Irish." },
-    { id: "r-2", kind: "point", verbatim: "The phone was in an (internal) pocket of the bag", marks: 2 },
+    { id: "r-1", kind: "point", verbatim: "(The phone had little battery) the volume was low", marks: 2 },
+    { id: "r-2", kind: "criterion", verbatim: "The phone was in an (internal) pocket of the bag", marks: 2, contextNote: "The scheme also prints, for shorter answers: “The phone was in her backpack/bag/ etc 1m”. Answer in English or Irish.", permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -9238,8 +9439,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why is Riccardo looking forward to visiting the West of Ireland?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1-1", kind: "point", verbatim: "He has never been in smaller towns", marks: 3, contextNote: "The scheme also prints, for shorter answers: “He has never been 1m”; “He wants to discover ireland 1m”. Answer in English or Irish." },
-    { id: "r-1-2", kind: "point", verbatim: "He wants to discover Ireland outside Dublin", marks: 3 },
+    { id: "r-1-1", kind: "criterion", verbatim: "He has never been in smaller towns (3),\nHe wants to discover Ireland outside Dublin (3)", marks: 6, contextNote: "The scheme also prints, for shorter answers: “He has never been 1m”; “He wants to discover ireland 1m”. Answer in English or Irish.", permittedMarks: [0,1,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -9872,16 +10072,23 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2024, level: "higher",
     paperFileid: "LC013ALP000BV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2024 Higher Level, pp.22-23 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2024 Higher Level, pp.17-23 — © State Examinations Commission.",
     id: "it-2024-hl-b3a-1", topicId: "italian-5-2", conceptId: "marcovaldo-sees-the-city-as-a-hostile-environmen",
     section: "B", questionRef: "2024 HL Section B3A Q1",
-    questionText: "Marcovaldo sees the city as a hostile environment in which to live. Do you agree with this statement? Discuss with reference to the novel. At least three points to be made.",
+    questionText: "Answer A or B in Italian or in English. Accurate references and examples to the novel are expected in support of the points you make.\n\nA. Marcovaldo\n\nMarcovaldo sees the city as a hostile environment in which to live. Do you agree with this statement? Discuss with reference to the novel. At least three points to be made.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "● Reference to the text is important.",
+                "● Knowledge of the text to be rewarded.",
+                "● Quality and NOT quantity is important.",
+                "● Three relevant points, well-argued and supported from the text, are sufficient.",
+                "● Title/Story titles and characters’ names, translated into English will be penalised.",
+                "● A short introduction and conclusion are required.",
+                "● Factual errors will be penalised."
           ],
           "criteria": [
                 {
@@ -9890,6 +10097,18 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "A.",
+                            "1. He is naïve and falls always in misadventures trying to improve his life and the one of his family, but it seems the world always goes against him, confirming the wrong and naïve choices he makes and leading his family into making, including the choices made by his children. Some examples include:",
+                            "• “La villeggiatura in panchina” - Marcovaldo's planned rejection of the hostility of city life; it is imposing and nearly uninhabitable. He wants to escape his suffocating reality by sleeping peacefully on a park bench but an arguing couple, flashing traffic lights, workers, smells, noise, and body discomfort all ruin his plans. There is no escape.",
+                            "• “Il giardino dei gatti ostinati” – City development has enveloped every part of the city that it possibly can, it has become a hostile environment in which to live “sopraelevamento ovunque”, “cemento”.",
+                            "• “Un sabato di sole, sabbia e sonno” - Industrialisation, pollution - the city's construction companies consume/defile the last vestiges of man's natural environment, “fiume” (tinche), “fumo nero” which is bellowed out of the chimneys every day.",
+                            "• “La città tutta per lui” – the elements of the city are hostile and eventually become “antipatici e irritanti” to all inhabitants.",
+                            "• “La città smarrita nella neve” - he is imprisoned in “i grigi muri” (grey walls)",
+                            "• “L'aria buona” - City described as a “grigia ragnatela”, “una landa plumbea…” There is no fresh air, it is impossible to live well.",
+                            "• “Il bosco sull’autostrada” – description of poverty; they are cold and miserable in the city. He tries to find an alternative heating source, but it leads to trouble.",
+                            "• “La fermata sbagliata” – the fog permeates the city and the grimness of the story. Marcovaldo feels “una tristezza sbiadita e grigia”. Escape from his home, escape from the city",
+                            "• “Luna e Gnac” - we see the moon and the stars obscured by flashing neon signs, the city is imposing and hostile. “Non c’erano più luna né firmamento né cielo né notte”. Calvino seems to suggest that city-dwellers cannot escape from the clutches of consumerism or the lure of advertisements; even if one is broken, another will replace it.",
+                            "• “La cura delle vespe”: trying to find another support for his family, another source of income Lesser examples:",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of the text as a whole",
@@ -9936,8 +10155,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -9949,16 +10168,23 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2024, level: "higher",
     paperFileid: "LC013ALP000BV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2024 Higher Level, pp.22-23 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2024 Higher Level, pp.17-23 — © State Examinations Commission.",
     id: "it-2024-hl-b3a-2", topicId: "italian-5-2", conceptId: "marcovaldo-tries-to-improve-his-health-and-that-",
     section: "B", questionRef: "2024 HL Section B3A Q2",
-    questionText: "Marcovaldo tries to improve his health and that of his children by resorting to the help of Nature, but his attempts always fail. In your opinion, which three stories best illustrate this statement?",
+    questionText: "Answer A or B in Italian or in English. Accurate references and examples to the novel are expected in support of the points you make.\n\nA. Marcovaldo\n\nMarcovaldo tries to improve his health and that of his children by resorting to the help of Nature, but his attempts always fail. In your opinion, which three stories best illustrate this statement?",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "● Reference to the text is important.",
+                "● Knowledge of the text to be rewarded.",
+                "● Quality and NOT quantity is important.",
+                "● Three relevant points, well-argued and supported from the text, are sufficient.",
+                "● Title/Story titles and characters’ names, translated into English will be penalised.",
+                "● A short introduction and conclusion are required.",
+                "● Factual errors will be penalised."
           ],
           "criteria": [
                 {
@@ -9967,6 +10193,16 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "A.",
+                            "2. Marcovaldo tries to improve his health and that of his children by resorting to the help of Nature, but his attempts always fail.",
+                            "Some examples include:",
+                            "• “L’aria buona”, The children are sallow and frail, need “aria buona” to help them recover and are taken for a walk in the hills to help in their recovery. They ask whether the mountains are like skyscrapers and the fields like the flowerbeds in the city square. They are ultimately disappointed in their experience.",
+                            "• \"Dov'è più azzurro il fiume\"- he goes to where the water is blue and clear to find fresh and healthy fish to feed them, but the water is so blue as it is so polluted, and they cannot eat the fish he has caught.",
+                            "• \"I funghi in città\" - Tries to improve their health by providing them with food, but nature has become contaminated in the city. His attempt fails.",
+                            "• \"Il piccione comunale\" - He and his family are starving, he tries to provide for them but he catches one measly pidgeon that they cannot consume, his attempt ends in disappointment.",
+                            "• \"Il coniglio velenoso\" – Marcovaldo steals a rabbit from a hospital to provide for his family to fatten up and eat at Christmas; the rabbit is contaminated by a virus and the family have to be vaccinated, his attempt has failed.",
+                            "• \"Un viaggio con le mucche\" – Marcovaldo has an idealised view of countryside, sees it as a paradise of harmony and serenity that his son will live a better life, but he is mistaken. Michelino finds life in the countryside hard work and exhausting. Has the opposite effect than MV's intention, disappointment.",
+                            "• “Il bosco sull’autostrada” – He tries to keep his family warm by finding firewood, they are cold and miserable.",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of the text as a whole",
@@ -10013,8 +10249,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -10026,16 +10262,23 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2024, level: "higher",
     paperFileid: "LC013ALP000BV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2024 Higher Level, pp.22-23 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2024 Higher Level, pp.17-23 — © State Examinations Commission.",
     id: "it-2024-hl-b3b-1", topicId: "italian-5-2", conceptId: "professor-laurana-is-a-na-ve-character-in-the-no",
     section: "B", questionRef: "2024 HL Section B3B Q1",
-    questionText: "Professor Laurana is a naïve character in the novel A ciascuno il suo. Discuss this statement with reference to the novel. At least three points to be made.",
+    questionText: "Answer A or B in Italian or in English. Accurate references and examples to the novel are expected in support of the points you make.\n\nB. A ciascuno il suo\n\nProfessor Laurana is a naïve character in the novel A ciascuno il suo. Discuss this statement with reference to the novel. At least three points to be made.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "● Reference to the text is important.",
+                "● Knowledge of the text to be rewarded.",
+                "● Quality and NOT quantity is important.",
+                "● Three relevant points, well-argued and supported from the text, are sufficient.",
+                "● Title/Story titles and characters’ names, translated into English will be penalised.",
+                "● A short introduction and conclusion are required.",
+                "● Factual errors will be penalised."
           ],
           "criteria": [
                 {
@@ -10044,6 +10287,17 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "B.",
+                            "1.",
+                            "• Laurana naively believes that he is capable of doing an excellent job at investigating on account of his superior intellect. He is quite arrogant and vain.",
+                            "• Laurana is incredibly naïve; he completely ignores the suffocating ethos of secrecy that is the reality of Omertà and pays no heed to the systemic corruption complicit in society.",
+                            "• Everyone knows who is responsible for the murder and the reasons for it except for Laurana, but they remain inert spectators. Even when he is told who the murderer is, he is slow to believe the truth.",
+                            "• Laurana, on the other hand talks too much, asks too many questions, gets too involved, is too trusting and doesn’t realise that his detective activities will lead to his death.",
+                            "• We see his naivety clearly when he discusses his theory about the double murder and the fact that Manno wasn't the intended target with Rosello, the perpetrator of the crime.",
+                            "• Laurana is a poor detective.",
+                            "• He doesn’t understand people around him – they don’t see him as a serious detective but as a bit of a joke. He is a quiet, solitary and reflective man who is not suited to investigative work. This can partly be attributed to his mother who has had a terrible and far-reaching influence on him.",
+                            "• His vanity and infatuation with Luisa Roscio clouds his judgement. She is shrewdly manipulative and uses her femininity to influence and manipulate him easily.",
+                            "• He is afraid of his mother's possible judgement on his relationship with any women.",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of the text as a whole",
@@ -10090,8 +10344,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -10103,16 +10357,23 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2024, level: "higher",
     paperFileid: "LC013ALP000BV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2024 Higher Level, pp.22-23 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2024 Higher Level, pp.17-23 — © State Examinations Commission.",
     id: "it-2024-hl-b3b-2", topicId: "italian-5-2", conceptId: "political-corruption-is-portrayed-as-being-a-wel",
     section: "B", questionRef: "2024 HL Section B3B Q2",
-    questionText: "Political corruption is portrayed as being a well‐established and an intrinsic part of Sicilian society at that time. Discuss this statement with reference to the novel At least three points to be made.",
+    questionText: "Answer A or B in Italian or in English. Accurate references and examples to the novel are expected in support of the points you make.\n\nB. A ciascuno il suo\n\nPolitical corruption is portrayed as being a well‐established and an intrinsic part of Sicilian society at that time. Discuss this statement with reference to the novel At least three points to be made.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "● Reference to the text is important.",
+                "● Knowledge of the text to be rewarded.",
+                "● Quality and NOT quantity is important.",
+                "● Three relevant points, well-argued and supported from the text, are sufficient.",
+                "● Title/Story titles and characters’ names, translated into English will be penalised.",
+                "● A short introduction and conclusion are required.",
+                "● Factual errors will be penalised."
           ],
           "criteria": [
                 {
@@ -10121,6 +10382,14 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "B.",
+                            "2.",
+                            "• Political Corruption: the silence that hangs around the investigation, as opposed to the deafening chatter of the people who circumvent the incident without centring it, as if everyone is aware of the culprit and his motive but prefers not to look.",
+                            "• Point out someone to act as a martyr; persuade sceptics about the most convincing version of the facts.",
+                            "• The supervision of the Church at the crossroads of news within the confessionals (and not); Don Benito tells us that the mafiosi are in cahoots with the politicians and gives us an alarming example of how the \"respectable, unpunished, untouchable criminals” operate, citing the dam project which killed 2000 people.",
+                            "• The presence of a politics that would otherwise be said to be corrupt, if corruption were not inherent in the very fabric of the village which maintains ancient and current logics in its stronghold. In other words, the silence of a large mafia association that does not make the weapons of the mafia its own, except in some hints, but essentially mental architecture, an attitude to life and social relations.",
+                            "• People refuses to cooperate",
+                            "• Lack of police involvement in the murder, surrounded by people who protect and conceal each other.",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of the text as a whole",
@@ -10167,8 +10436,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -10713,7 +10982,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does Anna find difficult?",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Running fast/quick", marks: 2, contextNote: "The scheme also prints, for shorter answers: “Running/run 1m”; “Headaches 1m”; “loss of appetite 1m”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "Running fast/quick", marks: 2, contextNote: "The scheme also prints, for shorter answers: “Running/run 1m”; “Headaches 1m”; “loss of appetite 1m”. Answer in English or Irish.", permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10962,7 +11231,7 @@ export const CARDS: SecCard[] = [
     questionText: "What did Sabrina do in her free time? Give full details.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "She learnt/ to play/playing/ camogie/one of the national sports", marks: 2, contextNote: "The scheme also prints, under “If only point”, for shorter answers: “She played 1m”; “Camogie/ national sport 1m”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "She learnt/ to play/playing/ camogie/one of the national sports", marks: 2, contextNote: "The scheme also prints, under “If only point”, for shorter answers: “She played 1m”; “Camogie/ national sport 1m”. Answer in English or Irish.", permittedMarks: [0,1,2] },
     { id: "r-2", kind: "point", verbatim: "She took part in a choir", marks: 1 },
     { id: "r-3", kind: "point", verbatim: "She went to Irish dances/balls (lesson)", marks: 1 },
     ],
@@ -10999,7 +11268,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does Sabrina say about fruit and vegetables in Ireland. Give full details.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Potatoes/strawberries are superior/unbeatable/excellent, • there is not much variety/choice/types/not as much as in Italy, • and (a lot) is imported/exported (from abroad)", marks: 6, contextNote: "The scheme also prints, for shorter answers: “Food is good 1m”; “quality is excellent 1m”; “strawberries/potatoes are mentioned 1m”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "Potatoes/strawberries are superior/unbeatable/excellent, • there is not much variety/choice/types/not as much as in Italy, • and (a lot) is imported/exported (from abroad)", marks: 6, contextNote: "The scheme also prints, for shorter answers: “Food is good 1m”; “quality is excellent 1m”; “strawberries/potatoes are mentioned 1m”. Answer in English or Irish.", permittedMarks: [0,1,6] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -11672,16 +11941,24 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2023, level: "higher",
     paperFileid: "LC013ALP000BV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2023 Higher Level, pp.24-25 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2023 Higher Level, pp.19-25 — © State Examinations Commission.",
     id: "it-2023-hl-b3a-1", topicId: "italian-5-2", conceptId: "what-are-beatrice-s-qualities-that-leo-discovers",
     section: "B", questionRef: "2023 HL Section B3A Q1",
-    questionText: "What are Beatrice’s qualities that Leo discovers when he finally gets to know her? Discuss with reference to Bianca come il latte, rossa come il sangue. At least three points to be made.",
+    questionText: "Answer A or B in Italian or in English. Accurate references and examples to the novel are expected in support of the points you make.\n\nA. Bianca come il latte, rossa come il sangue\n\nWhat are Beatrice’s qualities that Leo discovers when he finally gets to know her? Discuss with reference to Bianca come il latte, rossa come il sangue. At least three points to be made.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "● Reference to the text is important.",
+                "● Knowledge of the text to be rewarded.",
+                "● Quality and NOT quantity is important.",
+                "● Three relevant points, well-argued and supported from the text, are sufficient.",
+                "● Title and characters’ names translated into English will be penalised.",
+                "● A short introduction and conclusion are required.",
+                "● Quotes are expected to be in Italian and pertinent, and will be penalised if in English",
+                "● Factual errors and clear reference to cinematic productions will be penalised."
           ],
           "criteria": [
                 {
@@ -11690,6 +11967,19 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "A. Bianca come il latte, rossa come il sangue – D’Avenia",
+                            "1.",
+                            "• Apparition/Dream: When we are first introduced to the character of Beatrice, she is only an “apparition” (Leo’s dream), and Leo is smitten by this beautiful girl, and is “in love with her”.",
+                            "• Unselfish and caring/Altruistic In spite of her obvious suffering, she is more concerned for her guest(s) than for herself: “Beatrice si preoccupa per noi e dovrebbe essere il contrario”.",
+                            "• Resigned to her fate/Realistic When Leo declares his love for her, she is grateful for his declaration.",
+                            "• Positive/Curious/Inquisitive In spite of her failing health, Beatrice encourages Leo to share his love for music with her which is a sign of positivity and a desire to make a meaningful connection with Leo.",
+                            "• Inspirational Even though the time spent with Beatrice is short, for Leo it’s the lesson of a lifetime.",
+                            "• Perceptive Showing great perception, Beatrice has noticed the special connection Leo has with Silvia and is not afraid to tell him that thus showing him his real love.",
+                            "• Generous The gift of her diary to Leo, is another sign of her generosity, and makes Leo appreciate her even more.",
+                            "• Faith in God Her diary is made of up her letters to God, she trusts she will wake up with God, it helps her to be less fearful.",
+                            "• Frail She is so weak and frail, it brings out Leo’s tenderness, he has her life in his hands, and it gives him strength.",
+                            "• Encouraging She helps him to bring out the best in himself, believe in himself, be confident",
+                            "• Loving She teaches him what love is - and how love really is/ The tender dance",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of the text as a whole",
@@ -11736,8 +12026,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -11749,16 +12039,24 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2023, level: "higher",
     paperFileid: "LC013ALP000BV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2023 Higher Level, pp.24-25 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2023 Higher Level, pp.19-25 — © State Examinations Commission.",
     id: "it-2023-hl-b3a-2", topicId: "italian-5-2", conceptId: "in-the-novel-bianca-come-il-latte-rossa-come-il-",
     section: "B", questionRef: "2023 HL Section B3A Q2",
-    questionText: "In the novel Bianca come il latte, rossa come il sangue, the contrast between the colour white and the colour red is significant. Discuss with reference to the novel. At least three points to be made.",
+    questionText: "Answer A or B in Italian or in English. Accurate references and examples to the novel are expected in support of the points you make.\n\nA. Bianca come il latte, rossa come il sangue\n\nIn the novel Bianca come il latte, rossa come il sangue, the contrast between the colour white and the colour red is significant. Discuss with reference to the novel. At least three points to be made.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "● Reference to the text is important.",
+                "● Knowledge of the text to be rewarded.",
+                "● Quality and NOT quantity is important.",
+                "● Three relevant points, well-argued and supported from the text, are sufficient.",
+                "● Title and characters’ names translated into English will be penalised.",
+                "● A short introduction and conclusion are required.",
+                "● Quotes are expected to be in Italian and pertinent, and will be penalised if in English",
+                "● Factual errors and clear reference to cinematic productions will be penalised."
           ],
           "criteria": [
                 {
@@ -11767,6 +12065,17 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "A. Bianca come il latte, rossa come il sangue – D’Avenia",
+                            "2.",
+                            "• Nothingness v. Passion/Love: The novel opens with a reflection on the colour white, which Leo can’t stand. It’s the colour of silence, of boundlessness, of nothingness, of emptiness. As such it shouldn’t even be considered a colour. Red, on the other hand, is the colour of Beatrice’s hair and, being associated to his beloved, has a positive connotation, contrary to the colour white.",
+                            "• White days/ Red strong events: White is the colour associated to those moments when Leo feels nothing, when his mind and soul are ‘empty’, when he feels no energy to do anything.",
+                            "• Blood/Sickness: Also studying Ancient Greek in school, he learns that Beatrice’s disease, leukaemia, come from the Greek words for “white” and “blood”. This confirms the negativity and ill omen the colour white carries with itself.",
+                            "• Fear v. courage: In a situation in which he wants to give himself courage he says “Fear is white. Courage is red.",
+                            "• Abandonment / rejections / loneliness (to contrast with red/passion/ feeling love) At a moment when he feels low and helpless, he describes himself as “floating in a white desert”, in fact all such moments in the novel are “white” Red, on the other hand, is the colour of Beatrice’s hair and, being associated to his beloved, has a positive connotation, contrary to the colour white.",
+                            "• Stimulation of the senses/descriptive: Red: powerful when describing emotions and feeling, of all strong emotions, even those that bring you down. White: sense of nothingness, nothing to say, “pagine bianche”.",
+                            "• Dreams: His dreams are tinted in red - positive. His dreams turn white when he is not with her, he is left with no dreams if she is gone.",
+                            "• Tenderness/loving mother: Red are his mother’s eyes (a loving mother) after his accident.",
+                            "• Silvia/Bea: Smile is red and white page 200 / Bea’s smile is not red as usual, it is white. Intro – Silvia white / Bea passion",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of the text as a whole",
@@ -11813,8 +12122,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -11826,16 +12135,24 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2023, level: "higher",
     paperFileid: "LC013ALP000BV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2023 Higher Level, pp.24-25 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2023 Higher Level, pp.19-25 — © State Examinations Commission.",
     id: "it-2023-hl-b3b-1", topicId: "italian-5-2", conceptId: "discuss-the-view-that-in-a-ciascuno-il-suo-laura",
     section: "B", questionRef: "2023 HL Section B3B Q1",
-    questionText: "Discuss the view that, in A ciascuno il suo, Laurana’s death at the end of the novel was to be expected. At least three points to be made.",
+    questionText: "Answer A or B in Italian or in English. Accurate references and examples to the novel are expected in support of the points you make.\n\nB. A ciascuno il suo\n\nDiscuss the view that, in A ciascuno il suo, Laurana’s death at the end of the novel was to be expected. At least three points to be made.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "● Reference to the text is important.",
+                "● Knowledge of the text to be rewarded.",
+                "● Quality and NOT quantity is important.",
+                "● Three relevant points, well-argued and supported from the text, are sufficient.",
+                "● Title and characters’ names translated into English will be penalised.",
+                "● A short introduction and conclusion are required.",
+                "● Quotes are expected to be in Italian and pertinent, and will be penalised if in English",
+                "● Factual errors and clear reference to cinematic productions will be penalised."
           ],
           "criteria": [
                 {
@@ -11844,6 +12161,18 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "B. A ciascuno il suo – Sciascia",
+                            "1.",
+                            "• From his first reaction to the newspaper, we see that Laurana’s death was to be expected.",
+                            "• He fails to understand that the concept of Omertà is the bible by which everybody around him lives.",
+                            "• He is naïve. He does not heed the warnings given to him during his investigation.",
+                            "• He is infatuated with Luisa.",
+                            "• He is careless. He talks too much in a society where silence is the rule and those who talk are punished.",
+                            "• He is an unlikely investigator.",
+                            "• He thinks he sees things that other people don't - he thinks he is more qualified than others to investigate, feels an intellectual superiority. He is vane and arrogant, as he thinks he can conduct the investigation properly, while lesser people, even people in the business, cannot.",
+                            "• Once he told Rosello about his theory on the investigation, we know he is doomed/death to be expected- Rosello has to get rid of/conceal/destroy any evidence against him.",
+                            "• Luisa is corrupt - she leads him to his death.",
+                            "• The reader knows that there is no justice in that corrupt society/world of the Mafia.",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of the text as a whole",
@@ -11890,8 +12219,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -11903,16 +12232,24 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2023, level: "higher",
     paperFileid: "LC013ALP000BV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2023 Higher Level, pp.24-25 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2023 Higher Level, pp.19-25 — © State Examinations Commission.",
     id: "it-2023-hl-b3b-2", topicId: "italian-5-2", conceptId: "discuss-the-view-that-neither-il-parroco-di-sant",
     section: "B", questionRef: "2023 HL Section B3B Q2",
-    questionText: "Discuss the view that neither Il parroco di Sant’Anna nor Arciprete Rosello provide a positive image of the Church in A ciascuno il suo. At least three points to be made.",
+    questionText: "Answer A or B in Italian or in English. Accurate references and examples to the novel are expected in support of the points you make.\n\nB. A ciascuno il suo\n\nDiscuss the view that neither Il parroco di Sant’Anna nor Arciprete Rosello provide a positive image of the Church in A ciascuno il suo. At least three points to be made.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "● Reference to the text is important.",
+                "● Knowledge of the text to be rewarded.",
+                "● Quality and NOT quantity is important.",
+                "● Three relevant points, well-argued and supported from the text, are sufficient.",
+                "● Title and characters’ names translated into English will be penalised.",
+                "● A short introduction and conclusion are required.",
+                "● Quotes are expected to be in Italian and pertinent, and will be penalised if in English",
+                "● Factual errors and clear reference to cinematic productions will be penalised."
           ],
           "criteria": [
                 {
@@ -11921,6 +12258,19 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "B. A ciascuno il suo – Sciascia",
+                            "2. Neither Il parroco di sant’anna nor Arciprete Rosello project a good image of the church.",
+                            "• Il parroco di sant’Anna became a priest because his uncle was a priest who left him his wealth provided, he became a priest.",
+                            "• His remains a priest because it suits him because of the privileges it brings.",
+                            "• He boasts of the fact that the church authorities cannot touch him, because he has “something” on everyone.",
+                            "• His main interest is collecting and selling all forms of art, religion is a nonrunner.",
+                            "• His dislike/hatred for Arciprete Rosello is remarkable.",
+                            "• He knows who does what in the town but is prepared to accept it and do nothing about it showing signs of cynicism.",
+                            "• Self-preservation is his main driving force.",
+                            "• Arciprete Rosello appears to be a saintly man, but he too is more concerned with earthly matters.",
+                            "• He cherishes and plays out his role as the head of the Rosello household, particularly concerned with keeping the name and the property “ne era il capo non soltanto spirituale”.",
+                            "• Like his fellow citizens he conveniently prefers to point the finger at Manno as the instigator of the double murder through his “indiscretions”, not wanting to entertain the idea that any member of the Rosello family was involved.",
+                            "• His objective is the reunification of the property through the marriage of Luisa and avvocato Rosello.",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of the text as a whole",
@@ -11967,8 +12317,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -13466,16 +13816,24 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2022, level: "higher",
     paperFileid: "LC013ALP000BV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2022 Higher Level, pp.24-25 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2022 Higher Level, pp.19-25 — © State Examinations Commission.",
     id: "it-2022-hl-b3a-1", topicId: "italian-5-2", conceptId: "discuss-how-the-bond-between-leo-and-niko-change",
     section: "B", questionRef: "2022 HL Section B3A Q1",
-    questionText: "Discuss how the bond between Leo and Niko changes as the novel develops. At least three points to be made.",
+    questionText: "Answer A or B in Italian or in English. Accurate references and examples to the novel are expected in support of the points you make.\n\nA. Bianca come il latte, rossa come il sangue\n\nDiscuss how the bond between Leo and Niko changes as the novel develops. At least three points to be made.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text (60 marks)",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well-argued and supported from the text, are sufficient",
+                "• Title and characters’ names translated into English will be penalised",
+                "• A short introduction and conclusion are required for full marks",
+                "• Quotes are expected to be in Italian and pertinent, and will be penalised if in English",
+                "• Factual errors and clear reference to cinematic productions will be penalised"
           ],
           "criteria": [
                 {
@@ -13484,6 +13842,16 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "A. Bianca come il latte, rossa come il sangue – D’Avenia",
+                            "1. The bond between Leo and Niko changes as the novel develops",
+                            "• Niko represents the feeling of true friendship amongst two teenagers; a funny, jokey and easy friendship made of lazy afternoons",
+                            "• They are like two brothers, they always know where the other one is.",
+                            "• Leo doesn’t have explain anything when he is with Niko; he never feels judged by him",
+                            "• Niko has always the right answer to anything the right ‘recipes’ for the right situations.",
+                            "• Leo would like to be like Niko and have clear and strong points of reference.",
+                            "• They can always pick up where they left off “come solo i veri amici sanno fare”",
+                            "• Niko e Leo share a lot of things together but we see the demise of their relationship quite clearly as events unfold and they lose touch with one another",
+                            "• As Leo’s complete focus on Beatrice grows he doesn’t confide in Niko.",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of text as a whole",
@@ -13530,8 +13898,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -13543,16 +13911,24 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2022, level: "higher",
     paperFileid: "LC013ALP000BV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2022 Higher Level, pp.24-25 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2022 Higher Level, pp.19-25 — © State Examinations Commission.",
     id: "it-2022-hl-b3a-2", topicId: "italian-5-2", conceptId: "discuss-the-impact-that-il-sognatore-has-on-leo-",
     section: "B", questionRef: "2022 HL Section B3A Q2",
-    questionText: "Discuss the impact that Il Sognatore has on Leo’s life. At least three points to be made.",
+    questionText: "Answer A or B in Italian or in English. Accurate references and examples to the novel are expected in support of the points you make.\n\nA. Bianca come il latte, rossa come il sangue\n\nDiscuss the impact that Il Sognatore has on Leo’s life. At least three points to be made.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text (60 marks)",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well-argued and supported from the text, are sufficient",
+                "• Title and characters’ names translated into English will be penalised",
+                "• A short introduction and conclusion are required for full marks",
+                "• Quotes are expected to be in Italian and pertinent, and will be penalised if in English",
+                "• Factual errors and clear reference to cinematic productions will be penalised"
           ],
           "criteria": [
                 {
@@ -13561,6 +13937,17 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "A. Bianca come il latte, rossa come il sangue – D’Avenia",
+                            "2. The impact that the Sognatore has on Leo’s life",
+                            "• At the beginning Leo tries to make fun of il Sognatore",
+                            "• He has a preconceived negative opinion of il Sognatore",
+                            "• What follows is a slow but steady crumbling of Leo’s view of teachers as being negative",
+                            "• In spite of himself, Leo is actually listening to what il Sognatore says, which is not what he did with the other teachers",
+                            "• With each passing lesson, Leo starts to take an interest in what il Sognatore is trying to teach him, thus overturning another one of Leo’s long held views on teachers",
+                            "• Leo is then inspired by il Sognatore to look for his dream thus becoming the motivational tool that the other teachers had failed to",
+                            "• Having a dream is in and of itself extremely significant and the tenacious and passionate pursuit of that dream is of immeasurable importance",
+                            "• His teenage angst is alleviated a little as he has a sense of purpose; he is inspire to improve his life.",
+                            "• Il Sognatore is also at hand when he explains to Leo that life needs to be accepted for what it is.",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of text as a whole",
@@ -13607,8 +13994,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -13620,16 +14007,24 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2022, level: "higher",
     paperFileid: "LC013ALP000BV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2022 Higher Level, pp.24-25 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2022 Higher Level, pp.19-25 — © State Examinations Commission.",
     id: "it-2022-hl-b3b-1", topicId: "italian-5-2", conceptId: "explain-how-the-meetings-between-luisa-roscio-an",
     section: "B", questionRef: "2022 HL Section B3B Q1",
-    questionText: "Explain how the meetings between Luisa Roscio and Professor Laurana are crucial for the development of the novel. At least three points to be made.",
+    questionText: "Answer A or B in Italian or in English. Accurate references and examples to the novel are expected in support of the points you make.\n\nB. A ciascuno il suo\n\nExplain how the meetings between Luisa Roscio and Professor Laurana are crucial for the development of the novel. At least three points to be made.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text (60 marks)",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well-argued and supported from the text, are sufficient",
+                "• Title and characters’ names translated into English will be penalised",
+                "• A short introduction and conclusion are required for full marks",
+                "• Quotes are expected to be in Italian and pertinent, and will be penalised if in English",
+                "• Factual errors and clear reference to cinematic productions will be penalised"
           ],
           "criteria": [
                 {
@@ -13638,6 +14033,15 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "B. A ciascuno il suo – Sciascia",
+                            "1. The importance of the meetings between Luisa and Laurana",
+                            "• Luisa Roscio is without a doubt an important character in A ciascuno il suo, and it is the assassination of her husband alongside Manno’s, which prompts Professor Laurana to undertake an investigation of the crime",
+                            "• The first meeting between Professor Laurana and Luisa Roscio, takes place when under the guise of accompanying his mother, Professor Laurana pays a visit to the two wives of the murder victims, Luisa Roscio and Signora Manno",
+                            "• With this first meeting, Luisa has already started “working” on Professor Laurana, having realised the effect her beauty has on him, and that he can be manipulated",
+                            "• The second meeting between Professor Laurana and Luisa takes place following Professor Laurana’s discovery of a meeting between Roscio and a politician friend of his in Rome during which Roscio had sought his help in exposing a “notabile”, on whom he (Roscio) had incriminating evidence (documents).",
+                            "• Another important element of this meeting which is crucial for the development of the story is that for the first time, there is a suggestion (by Professor Laurana), that the letter to Manno might have been a smoke screen. As a result of this meeting, we can safely assume that Rosello (and Luisa) has finally come to the conclusion that Professor Laurana was a danger to their plan.",
+                            "• The next meeting between Professor Laurana and Luisa takes place at the graveyard where he had gone with his mother to visit the graves of old relatives.",
+                            "• The next and final meeting between Professor Laurana and Luisa takes place on his return to his teaching job after the summer holidays.",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of text as a whole",
@@ -13684,8 +14088,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -13697,16 +14101,24 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2022, level: "higher",
     paperFileid: "LC013ALP000BV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2022 Higher Level, pp.24-25 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2022 Higher Level, pp.19-25 — © State Examinations Commission.",
     id: "it-2022-hl-b3b-2", topicId: "italian-5-2", conceptId: "discuss-the-significance-of-omert-and-how-it-inf",
     section: "B", questionRef: "2022 HL Section B3B Q2",
-    questionText: "Discuss the significance of Omertà and how it influences the behaviour of the people of the society portrayed by Sciascia. At least three points to be made.",
+    questionText: "Answer A or B in Italian or in English. Accurate references and examples to the novel are expected in support of the points you make.\n\nB. A ciascuno il suo\n\nDiscuss the significance of Omertà and how it influences the behaviour of the people of the society portrayed by Sciascia. At least three points to be made.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text (60 marks)",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well-argued and supported from the text, are sufficient",
+                "• Title and characters’ names translated into English will be penalised",
+                "• A short introduction and conclusion are required for full marks",
+                "• Quotes are expected to be in Italian and pertinent, and will be penalised if in English",
+                "• Factual errors and clear reference to cinematic productions will be penalised"
           ],
           "criteria": [
                 {
@@ -13715,6 +14127,17 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "B. A ciascuno il suo – Sciascia",
+                            "The significance of Omertà",
+                            "The novel is a commentary on mentality and behaviour of the Sicilian society:",
+                            "• Omertà hinders the investigation- No-one will cooperate with the investigation, no- one is willing to help the authorities, people are afraid of the consequences if they speak.",
+                            "• Professor Laurana has very little life experience and is not cognisant of the reality of life in the society in which he lives, and so he pushes on with the investigation.",
+                            "• The existence of omertà and its role within the society is clearly expressed on many occasions by the several characters in the novel",
+                            "• Professor Laurana fails to understand that everybody knows the real target of the killer",
+                            "• Professor Laurana completely ignores the suffocating ethos of secrecy that is the reality of Omertà and pays no heed to the systemic corruption complicit in society.",
+                            "• People’s acceptance of the murder and the reason behind it: “il morto è morto, diamo aiuto al vivo”",
+                            "• People don’t want to seek justice, cooperating with the police is seen as a considerable threat to oneself",
+                            "• When Don Luigi says about Professor Laurana “era un cretino”, Sciascia is really pointing out the mentality and the behaviour, which dominates such a town.",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of text as a whole",
@@ -13761,8 +14184,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -14198,7 +14621,8 @@ export const CARDS: SecCard[] = [
     questionText: "Why is Davide going to Calabria? Give full details.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Answer in English or Irish.", group: {"claimMax":1,"perOption":4,"options":["He is going to visit his grandmother (1) who will be 80 years old (1) (1+1+1+1)","He will celebrate/he will have a party (1) with his relatives/family (1)"]} },
+    { id: "r-1", kind: "criterion", verbatim: "He is going to visit his grandmother (1) who will be 80 years old (1)", marks: 2, contextNote: "Answer in English or Irish.", permittedMarks: [0,1,2] },
+    { id: "r-2", kind: "criterion", verbatim: "He will celebrate/he will have a party (1) with his relatives/family (1)", marks: 2, permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -15222,16 +15646,23 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2021, level: "higher",
     paperFileid: "LC013ALP000BV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2021 Higher Level, p.22 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2021 Higher Level, pp.18-22 — © State Examinations Commission.",
     id: "it-2021-hl-b3a-1", topicId: "italian-5-2", conceptId: "discuss-the-view-that-the-novel-bianca-come-il-l",
     section: "B", questionRef: "2021 HL Section B3A Q1",
-    questionText: "Discuss the view that the novel Bianca come il latte, rossa come il sangue is about Leo’s personal growth. At least three points to be made.",
+    questionText: "Answer A or B in Italian or in English. Accurate references and examples to the novel are expected in support of the points you make.\n\nA. Bianca come il latte, rossa come il sangue\n\nDiscuss the view that the novel Bianca come il latte, rossa come il sangue is about Leo’s personal growth. At least three points to be made.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well-argued and supported from the text, are sufficient",
+                "• Title and characters’ names translated into English will be penalised",
+                "• A short introduction and conclusion are required.",
+                "• Factual errors will be penalised"
           ],
           "criteria": [
                 {
@@ -15240,6 +15671,13 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "A. Bianca come il latte, rossa come il sangue – D’Avenia",
+                            "1. Leo’s personal growth",
+                            "This is a novel about growing up because it tells the story of a carefree sixteen year old whose life revolves around his friends, football and music, who resents adults and hates school. The author also shows us that Leo is afflicted by a sense of insecurity. When faced with the painful experience of seeing a loved one die, he is forced to reassess his life and in the process he grows up to become a more mature, independent and understanding individual.",
+                            "• Meeting il Sognatore and the impact on Leo’s life +examples",
+                            "• Meeting Beatrice and the impact on Leo’s life +examples",
+                            "• Silvia and the impact on Leo’s life +examples",
+                            "• The relationship with his parents and the impact of this relationship on Leo’s life +examples",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of the text as a whole",
@@ -15273,8 +15711,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -15286,16 +15724,23 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2021, level: "higher",
     paperFileid: "LC013ALP000BV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2021 Higher Level, p.22 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2021 Higher Level, pp.18-22 — © State Examinations Commission.",
     id: "it-2021-hl-b3a-2", topicId: "italian-5-2", conceptId: "discuss-the-character-of-leo-s-father-showing-al",
     section: "B", questionRef: "2021 HL Section B3A Q2",
-    questionText: "Discuss the character of Leo’s father, showing also how the relationship between father and son changes as the story develops. At least three points to be made.",
+    questionText: "Answer A or B in Italian or in English. Accurate references and examples to the novel are expected in support of the points you make.\n\nA. Bianca come il latte, rossa come il sangue\n\nDiscuss the character of Leo’s father, showing also how the relationship between father and son changes as the story develops. At least three points to be made.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well-argued and supported from the text, are sufficient",
+                "• Title and characters’ names translated into English will be penalised",
+                "• A short introduction and conclusion are required.",
+                "• Factual errors will be penalised"
           ],
           "criteria": [
                 {
@@ -15304,6 +15749,14 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "A. Bianca come il latte, rossa come il sangue – D’Avenia",
+                            "2. The character of Leo’s father and how the relationship between father and son changes",
+                            "• Leo’s Father +examples describing his personality and the impact on Leo’s life",
+                            "Relationship",
+                            "• At the beginning of the novel, the negative role of the adults in general; Leo’s dad does not understand him, does not agree with his choices",
+                            "• Leo’s view of his own parents changes as the story progresses. His father becomes less scathing in his opinion. Leo starts seeing him in a different way",
+                            "• They begin to have a better relationship",
+                            "• After Beatrice’s funeral, Leo bonds with his parents, he appreciates the essential things and the people in his life.",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of the text as a whole",
@@ -15337,8 +15790,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -15350,16 +15803,23 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2021, level: "higher",
     paperFileid: "LC013ALP000BV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2021 Higher Level, p.22 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2021 Higher Level, pp.18-22 — © State Examinations Commission.",
     id: "it-2021-hl-b3b-1", topicId: "italian-5-2", conceptId: "in-the-novel-a-ciascuno-il-suo-discuss-the-view-",
     section: "B", questionRef: "2021 HL Section B3B Q1",
-    questionText: "In the novel A ciascuno il suo discuss the view that Professor Laurana does not fit into his society. At least three points to be made.",
+    questionText: "Answer A or B in Italian or in English. Accurate references and examples to the novel are expected in support of the points you make.\n\nB. A ciascuno il suo\n\nIn the novel A ciascuno il suo discuss the view that Professor Laurana does not fit into his society. At least three points to be made.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well-argued and supported from the text, are sufficient",
+                "• Title and characters’ names translated into English will be penalised",
+                "• A short introduction and conclusion are required.",
+                "• Factual errors will be penalised"
           ],
           "criteria": [
                 {
@@ -15368,6 +15828,15 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "B A ciascuno il suo – Sciascia",
+                            "1. Prof. Laurana does not fit into his society",
+                            "• The code of secrecy involving silence, non-cooperation with authorities, and non- interference i.e. omertà, is one of the main themes of A Ciascuno il Suo, where a serious crime has been committed and everybody knows who is responsible and why, but no-one is prepared to talk. Examples required.",
+                            "• Prof. Laurana does not fit into his society because he is not very careful with his investigation (hints, clues, suspicions) +examples",
+                            "• Prof. Laurana does not fit into his society because he puts his complete trust in everyone/he talks too much +examples",
+                            "• Prof. Laurana does not fit into his society because he is very naive as he is not afraid of the reactions/the revenge of the killer +examples",
+                            "• Everyone knows who is responsible for the murder and the reasons for it except for Prof. Laurana, but they remain inert spectators +examples",
+                            "• Prof. Laurana does not take into consideration the common thinking in favour of the killers, that will hinder the investigation and will cover up their crime +examples",
+                            "• Prof. Laurana believes that he is capable of doing an excellent job at investigating account of his superior intellect.",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of the text as a whole",
@@ -15401,8 +15870,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -15414,16 +15883,23 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2021, level: "higher",
     paperFileid: "LC013ALP000BV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2021 Higher Level, p.22 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2021 Higher Level, pp.18-22 — © State Examinations Commission.",
     id: "it-2021-hl-b3b-2", topicId: "italian-5-2", conceptId: "discuss-how-both-signora-laurana-and-luisa-rosci",
     section: "B", questionRef: "2021 HL Section B3B Q2",
-    questionText: "Discuss how both Signora Laurana and Luisa Roscio are responsible for Professor Laurana’s downfall. At least three points to be made.",
+    questionText: "Answer A or B in Italian or in English. Accurate references and examples to the novel are expected in support of the points you make.\n\nB. A ciascuno il suo\n\nDiscuss how both Signora Laurana and Luisa Roscio are responsible for Professor Laurana’s downfall. At least three points to be made.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well-argued and supported from the text, are sufficient",
+                "• Title and characters’ names translated into English will be penalised",
+                "• A short introduction and conclusion are required.",
+                "• Factual errors will be penalised"
           ],
           "criteria": [
                 {
@@ -15432,6 +15908,14 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "B A ciascuno il suo – Sciascia",
+                            "2. Signora Laurana and Luisa Roscio are responsible for Prof. Laurana’s downfall",
+                            "• Both signora Laurana and Luisa Roscio have a role in Laurana’s downfall since both have considerable influence regarding what happens to him + examples",
+                            "• Signora Laurana is indirectly responsible insofar as being very controlling and domineering +examples",
+                            "• Luisa Roscio is a pivotal character in the novel + examples",
+                            "• Luisa Roscio, on the surface is a frail character, but is in fact a very strong character who can easily manipulate Prof. Laurana",
+                            "• Prof. Laurana’s infatuation with Luisa clouds his judgement",
+                            "• Luisa Roscio is directly responsible for Prof. Laurana’s death and plots his “disappearance” when she and Avvocato Rosello realise the danger he represents to their plan.",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of the text as a whole",
@@ -15465,8 +15949,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -15659,9 +16143,7 @@ export const CARDS: SecCard[] = [
     questionText: "Con le vostre parole, dite quale merito ha il Liceo dal marzo 2019.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1-1", kind: "point", verbatim: "(Dal marzo 2019) il Liceo G. Ulivi è una delle due scuole a far parte", marks: 2, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “Inquina di meno grazie alle scelte adottate” 3 marks; “Le persone possono prendere l’acqua senza bottiglie usa e getta” 3 marks." },
-    { id: "r-1-2", kind: "point", verbatim: "ad adottare/ ad avere una campagna/ un programma", marks: 2 },
-    { id: "r-1-3", kind: "point", verbatim: "contro l’uso della plastica monouso", marks: 2 },
+    { id: "r-1-1", kind: "criterion", verbatim: "(Dal marzo 2019) il Liceo G. Ulivi è una delle due scuole a far parte (2m)\nad adottare/ ad avere una campagna/ un programma (2m)\ncontro l’uso della plastica monouso (2m)", marks: 6, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “Inquina di meno grazie alle scelte adottate” 3 marks; “Le persone possono prendere l’acqua senza bottiglie usa e getta” 3 marks.", permittedMarks: [0,2,3,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -15876,8 +16358,7 @@ export const CARDS: SecCard[] = [
     questionText: "Quale storia in particolare racconta il padre a Leo una sera?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1-1", kind: "point", verbatim: "La storia della stella", marks: 2, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “La storia della stella (2m) che ho regalato a Silvia (” 2 marks; “Storie di stelle” 2 marks." },
-    { id: "r-1-2", kind: "point", verbatim: "che Leo ha regalato a Silvia", marks: 3 },
+    { id: "r-1-1", kind: "criterion", verbatim: "La storia della stella (2m)\nche Leo ha regalato a Silvia (3m)", marks: 5, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “La storia della stella (2m) che ho regalato a Silvia (2m)”; “Storie di stelle” 2 marks.", permittedMarks: [0,2,3,4,5] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -16114,8 +16595,7 @@ export const CARDS: SecCard[] = [
     questionText: "Perché secondo l’Arciprete Rosello è chiaro che Manno muore per vendetta?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1-1", kind: "point", verbatim: "Perché è stato prima avvisato", marks: 3, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “Perché è il tipico procedimento della vendetta” 2 marks; “Non resta che pensare a una tresca/ E a un padre, a un fratello, a un fidanzato che ad un certo punto l'offesa gli brucia e la fa finita” 2 marks." },
-    { id: "r-1-2", kind: "point", verbatim: "poi ammazzato", marks: 2 },
+    { id: "r-1-1", kind: "criterion", verbatim: "Perché è stato prima avvisato (3m)\ne poi ammazzato (2m)", marks: 5, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “Perché è il tipico procedimento della vendetta” 2 marks; “Non resta che pensare a una tresca/ E a un padre, a un fratello, a un fidanzato che ad un certo punto l'offesa gli brucia e la fa finita” 2 marks.", permittedMarks: [0,2,3,5] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -16138,7 +16618,7 @@ export const CARDS: SecCard[] = [
     questionText: "Secondo l’Arciprete Rosello, cosa c’è di certo nella vita?\n(i) (ii)",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian.", group: {"claimMax":1,"perOption":5,"options":["Dio","La morte"]} },
+    { id: "r-1", kind: "criterion", verbatim: "Dio\n(3+2)\nLa morte", marks: 5, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian.", permittedMarks: [0,3,5] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -16929,7 +17409,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why do volunteers offer their service?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "To gain work experience", marks: 3, contextNote: "The scheme also prints, for shorter answers: “Because they can speak English/ Russian/ Japanese 1m”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "To gain work experience", marks: 3, contextNote: "The scheme also prints, for shorter answers: “Because they can speak English/ Russian/ Japanese 1m”. Answer in English or Irish.", permittedMarks: [0,1,3] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -17751,16 +18231,23 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2020, level: "higher",
     paperFileid: "LC013ALP000BV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2020 Higher Level, p.22 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2020 Higher Level, pp.17-22 — © State Examinations Commission.",
     id: "it-2020-hl-b3a-1", topicId: "italian-5-2", conceptId: "discuss-how-parents-are-portrayed-by-their-own-c",
     section: "B", questionRef: "2020 HL Section B3A Q1",
-    questionText: "Discuss how parents are portrayed by their own children in Bianca come il latte, rossa come il sangue. At least three points to be made.",
+    questionText: "Answer A or B in Italian or in English. Accurate references and examples from the novel are expected in support of the points you make.\n\nA. Bianca come il latte, rossa come il sangue\n\nDiscuss how parents are portrayed by their own children in Bianca come il latte, rossa come il sangue. At least three points to be made.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text (60 marks)",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well argued and supported from the text, are sufficient.",
+                "• Characters’ names translated into English will be penalised.",
+                "• A short introduction and conclusion are required.",
+                "• Factual errors will be penalised"
           ],
           "criteria": [
                 {
@@ -17769,6 +18256,19 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "A Bianca come il latte, rossa come il sangue",
+                            "1. Leo and his friends’ view of their parents",
+                            "At the beginning of the novel, Leo is very explicit in describing their negative role:",
+                            "• Leo sees them as unapproachable beings unable to connect with young people",
+                            "• Leo sees an unsurmountable gap between himself and his parents",
+                            "• Leo’s parents make some of his choices for him",
+                            "• Leo’s parents do not understand him, they do not agree with his choices",
+                            "Leo’s view of his own parents changes as the story progresses:",
+                            "• Leo becomes less scathing in his opinion of his father and he starts to see him in a different way",
+                            "• Leo identifies that his parents are essential in his life",
+                            "• Silvia’s parents are preventing her from pursuing her dream",
+                            "• Beatrice’s mother is an exception; she is supportive of Beatrice",
+                            "• Niko will follow his father’s example",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of text as a whole",
@@ -17802,8 +18302,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -17815,16 +18315,23 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2020, level: "higher",
     paperFileid: "LC013ALP000BV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2020 Higher Level, p.22 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2020 Higher Level, pp.17-22 — © State Examinations Commission.",
     id: "it-2020-hl-b3a-2", topicId: "italian-5-2", conceptId: "in-bianca-come-il-latte-rossa-come-il-sangue-leo",
     section: "B", questionRef: "2020 HL Section B3A Q2",
-    questionText: "In Bianca come il latte, rossa come il sangue Leo and Niko are connected by a strong and genuine friendship. Do you agree with this statement? At least three points to be made.",
+    questionText: "Answer A or B in Italian or in English. Accurate references and examples from the novel are expected in support of the points you make.\n\nA. Bianca come il latte, rossa come il sangue\n\nIn Bianca come il latte, rossa come il sangue Leo and Niko are connected by a strong and genuine friendship. Do you agree with this statement? At least three points to be made.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text (60 marks)",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well argued and supported from the text, are sufficient.",
+                "• Characters’ names translated into English will be penalised.",
+                "• A short introduction and conclusion are required.",
+                "• Factual errors will be penalised"
           ],
           "criteria": [
                 {
@@ -17833,6 +18340,18 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "A Bianca come il latte, rossa come il sangue",
+                            "2. Leo and Niko’s friendship",
+                            "Leo and Niko’s friendship represents the feeling of true friendship amongst two teenagers:",
+                            "• They are like two brothers; they always know where the other one is",
+                            "• Leo doesn’t have to explain anything when he is with Niko, he never feels judged by him",
+                            "• Niko always has the right answer to everything",
+                            "• Leo would like to be more like Niko",
+                            "• As friends they can always pick up where they left off We see the demise of their relationship quite clearly, as events unfold and they lose touch with one another:",
+                            "• As Leo’s completely focus on Beatrice grows, he doesn’t confide in Niko",
+                            "• Niko does not understand some of the choices that Leo makes",
+                            "• As the story progresses they become less interested in each other’s personal life",
+                            "• As the story progresses Leo and Niko matures at a different rate",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of text as a whole",
@@ -17866,8 +18385,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -17879,16 +18398,23 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2020, level: "higher",
     paperFileid: "LC013ALP000BV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2020 Higher Level, p.22 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2020 Higher Level, pp.17-22 — © State Examinations Commission.",
     id: "it-2020-hl-b3b-1", topicId: "italian-5-2", conceptId: "discuss-the-view-that-a-ciascuno-il-suo-is-a-pow",
     section: "B", questionRef: "2020 HL Section B3B Q1",
-    questionText: "Discuss the view that A ciascuno il suo is a powerful examination of Italian society at that time. At least three points to be made.",
+    questionText: "Answer A or B in Italian or in English. Accurate references and examples from the novel are expected in support of the points you make.\n\nB. A ciascuno il suo\n\nDiscuss the view that A ciascuno il suo is a powerful examination of Italian society at that time. At least three points to be made.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text (60 marks)",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well argued and supported from the text, are sufficient.",
+                "• Characters’ names translated into English will be penalised.",
+                "• A short introduction and conclusion are required.",
+                "• Factual errors will be penalised"
           ],
           "criteria": [
                 {
@@ -17897,6 +18423,15 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "B A ciascuno il suo",
+                            "1. An examination of Italian society at that time",
+                            "The novel is a commentary on mentality and behaviour more than a detective story:",
+                            "• The code of silence (omertà). No-one will cooperate with the investigation, no-one is willing to help the authorities",
+                            "• Professor Laurana is convinced that there must be somebody who saw or knows something,",
+                            "• The existence of omertà and its role within the society is clearly expressed on many occasions by the several characters in the novel",
+                            "• Professor Laurana fails to understand that everybody knows the real target of the killer",
+                            "• People’s acceptance of the murder and the reason behind it: “il morto è morto, diamo aiuto al vivo”",
+                            "• When Don Luigi says about Professor Laurana “era un cretino”, Sciascia is really pointing out the mentality and the behaviour, which dominate such a town",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of text as a whole",
@@ -17930,8 +18465,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -17943,16 +18478,23 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2020, level: "higher",
     paperFileid: "LC013ALP000BV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2020 Higher Level, p.22 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2020 Higher Level, pp.17-22 — © State Examinations Commission.",
     id: "it-2020-hl-b3b-2", topicId: "italian-5-2", conceptId: "d-an-pl-ar-an-gcarachtar-avv-rosello-agus-luaigh",
     section: "B", questionRef: "2020 HL Section B3B Q2",
-    questionText: "Déan plé ar an gcarachtar Avv. Rosello agus luaigh na botúin a rinne sé a thug ar Prof. Laurana a cheapadh go raibh baint aige leis na maruithe. Ní mór trí phointe ar a laghad a dhéanamh.",
+    questionText: "Answer A or B in Italian or in English. Accurate references and examples from the novel are expected in support of the points you make.\n\nB. A ciascuno il suo\n\nDéan plé ar an gcarachtar Avv. Rosello agus luaigh na botúin a rinne sé a thug ar Prof. Laurana a cheapadh go raibh baint aige leis na maruithe. Ní mór trí phointe ar a laghad a dhéanamh.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text (60 marks)",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well argued and supported from the text, are sufficient.",
+                "• Characters’ names translated into English will be penalised.",
+                "• A short introduction and conclusion are required.",
+                "• Factual errors will be penalised"
           ],
           "criteria": [
                 {
@@ -17961,6 +18503,22 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "B A ciascuno il suo",
+                            "2. The character of Avv. Rosello and the mistakes he made",
+                            "Rosello was foolish yet cunning:",
+                            "Mistakes",
+                            "• The paper Osservatore Romano is a paper like any other",
+                            "• He lets enough time pass for Roscio to make a move",
+                            "• The Branca cigar - He appears in public with the assassin",
+                            "• His reaction when Prof. Laurana continued to question him about the time they met at the steps of the Palazzo di Giustizia Rosello’s character",
+                            "• A prominent and personal person in town",
+                            "• Rosello pretends that he is taking part in the investigations",
+                            "• Rosello’s ultimate goal is to marry his cousin Luisa",
+                            "• Rosello was possibly caught by Roscio in flagrante delicto",
+                            "• Rosello is aware of the fact that Roscio wanted to humiliate him",
+                            "• Rosello has always been in love with Luisa, since they were young",
+                            "• Rosello plays the role of outstanding citizen by marrying Luisa",
+                            "• Rosello’s reaction to his young assistant in his office",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of text as a whole",
@@ -17994,8 +18552,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -18039,7 +18597,8 @@ export const CARDS: SecCard[] = [
     questionText: "Spiegate con le vostre parole, cosa fa chi vuole iniziare una corrispondenza scritta.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “Scrivono un messaggio su Facebook/un post” 1 mark.", group: {"claimMax":1,"perOption":4,"options":["Si iscrivono /Scrivono un messaggio/scrivono un post al gruppo Facebook (2+2)","(Corrispondenza Italia) e raccontano di loro/ parlano della propria vita/ si presentano/confidano nel destino/confidano nel loro istinto"]} },
+    { id: "r-1", kind: "criterion", verbatim: "Si iscrivono /Scrivono un messaggio/scrivono un post al gruppo Facebook (Corrispondenza Italia)", marks: 2, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “Scrivono un messaggio su Facebook/un post” 1 mark.", permittedMarks: [0,1,2] },
+    { id: "r-2", kind: "point", verbatim: "e raccontano di loro/ parlano della propria vita/ si presentano/confidano nel destino/confidano nel loro istinto", marks: 2 },
     ],
   } as SecCard,
   {
@@ -18133,7 +18692,7 @@ export const CARDS: SecCard[] = [
     questionText: "Cosa non era permesso fare con il padre del narratore?\n•\n•",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian.", group: {"claimMax":1,"perOption":5,"options":["Era vietato fermarsi (3+2)","Era vietato lamentarsi per la fame/fatica/freddo"]} },
+    { id: "r-1", kind: "criterion", verbatim: "Era vietato fermarsi\n(3+2)\nEra vietato lamentarsi per la fame/fatica/freddo", marks: 5, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian.", permittedMarks: [0,3,5] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -18182,8 +18741,7 @@ export const CARDS: SecCard[] = [
     questionText: "Cosa succedeva al padre del narratore quando arrivava in vetta?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1-1", kind: "point", verbatim: "Veniva invaso", marks: 2, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “Voleva tornarsene a casa” 3 marks." },
-    { id: "r-1-2", kind: "point", verbatim: "dalla delusione", marks: 3 },
+    { id: "r-1-1", kind: "criterion", verbatim: "Veniva invaso (2m)\ndalla delusione (3m)", marks: 5, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “Voleva tornarsene a casa” 3 marks.", permittedMarks: [0,2,3,5] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -18444,9 +19002,7 @@ export const CARDS: SecCard[] = [
     questionText: "Perché alla fine della conversazione con suo padre Leo è contento?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1-1", kind: "point", verbatim: "Perché il padre gli da il permesso", marks: 2, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “Perché suo padre lo tratta da uomo/Perché hanno una conversazione da uomo a uomo” 3 marks; “Perché parlerà con la madre” 2 marks." },
-    { id: "r-1-2", kind: "point", verbatim: "di andare a trovare Beatrice", marks: 2 },
-    { id: "r-1-3", kind: "point", verbatim: "anche se è in punizione", marks: 1 },
+    { id: "r-1-1", kind: "criterion", verbatim: "Perché il padre gli da il permesso (2m)\ndi andare a trovare Beatrice (2m)\nanche se è in punizione (1m)", marks: 5, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “Perché suo padre lo tratta da uomo/Perché hanno una conversazione da uomo a uomo” 3 marks; “Perché parlerà con la madre” 2 marks.", permittedMarks: [0,1,2,3,4,5] },
     ],
   } as SecCard,
   {
@@ -18986,7 +19542,7 @@ export const CARDS: SecCard[] = [
     questionText: "How does Daniele describe his teacher? Give full details.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Answer in English or Irish.", group: {"claimMax":1,"perOption":4,"options":["He is strict","He is demanding","He is funny","He has a big heart"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Answer in English or Irish.", group: {"claimMax":3,"perOption":2,"options":["He is strict","He is demanding","He is funny","He has a big heart"],"perOptionSteps":[2,1,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -20053,16 +20609,23 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2019, level: "higher",
     paperFileid: "LC013ALP000BV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2019 Higher Level, p.25 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2019 Higher Level, pp.20-25 — © State Examinations Commission.",
     id: "it-2019-hl-b3a-1", topicId: "italian-5-2", conceptId: "discuss-the-view-that-bianca-come-il-latte-rossa",
     section: "B", questionRef: "2019 HL Section B3A Q1",
-    questionText: "Discuss the view that Bianca come il latte, rossa come il sangue is about the importance of having a dream and pursuing it. At least three points to be made.",
+    questionText: "Answer A or B in Italian or in English. Accurate references and examples to the novel are expected in support of the points you make.\n\nA. Bianca come il latte, rossa come il sangue\n\nDiscuss the view that Bianca come il latte, rossa come il sangue is about the importance of having a dream and pursuing it. At least three points to be made.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well-argued and supported from the text, are sufficient.",
+                "• Title and characters’ names translated into English will be penalised.",
+                "• A short introduction and conclusion are required.",
+                "• Factual errors will be penalised"
           ],
           "criteria": [
                 {
@@ -20071,6 +20634,14 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "A Bianca come il latte, rossa come il sangue",
+                            "1. The importance of having a dream and pursuing it is one of the main themes of the novel:",
+                            "• This concept is promoted by il Sognatore and is readily accepted by Leo.",
+                            "• Il Sognatore reinforces his message at every opportunity, also warning Leo that sacrifices need to be made because of it and setbacks are to be expected. It is in overcoming and conquering difficulties that we transform our dreams into reality; we grow stronger, use courage and achieve great things.",
+                            "• It takes time for Leo to accept the concept; he becomes excited and intrigued at the idea of having a dream of his own.",
+                            "• Slowly but surely he becomes focused on his dream “Beatrice”; the pursuit of his dream leads Leo through the painful loss of Beatrice and the discovery of true love with Silvia.",
+                            "• Having a dream is in and of itself extremely significant and the tenacious and passionate pursuit of that dream is of immeasurable importance: his teenage angst is alleviated a little as he has a sense of purpose; he is inspired to improve his life.",
+                            "• Helping Bea write in her diary Leo realises that his dream is to be a writer. He uses his love and appreciation of Beatrice to write a manuscript.",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of text as a whole",
@@ -20104,8 +20675,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -20117,16 +20688,23 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2019, level: "higher",
     paperFileid: "LC013ALP000BV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2019 Higher Level, p.25 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2019 Higher Level, pp.20-25 — © State Examinations Commission.",
     id: "it-2019-hl-b3a-2", topicId: "italian-5-2", conceptId: "in-bianca-come-il-latte-rossa-come-il-sangue-dis",
     section: "B", questionRef: "2019 HL Section B3A Q2",
-    questionText: "In Bianca come il latte, rossa come il sangue discuss the significance of the character of Beatrice in Leo’s life. At least three points to be made.",
+    questionText: "Answer A or B in Italian or in English. Accurate references and examples to the novel are expected in support of the points you make.\n\nA. Bianca come il latte, rossa come il sangue\n\nIn Bianca come il latte, rossa come il sangue discuss the significance of the character of Beatrice in Leo’s life. At least three points to be made.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well-argued and supported from the text, are sufficient.",
+                "• Title and characters’ names translated into English will be penalised.",
+                "• A short introduction and conclusion are required.",
+                "• Factual errors will be penalised"
           ],
           "criteria": [
                 {
@@ -20135,6 +20713,12 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "A Bianca come il latte, rossa come il sangue",
+                            "2. Beatrice’s significance in Leo’s life: Beatrice, from when Leo first fell in love with her, throughout her illness and subsequently her death, has a huge impact on his life and is an enormous influence on the character of Leo.",
+                            "• Their friendship plays an important part in Leo’s life as it brings out the best in him and he matures significantly; he becomes more loyal, stronger, kinder, more compassionate and less self-centred.",
+                            "• She makes him aware of his feelings for Silvia. She teaches him what love is and how to really love.",
+                            "• She renews some of his faith in God",
+                            "• Beatrice is Leo’s saviour – he finds in her the true value of life, she helps Leo to evaluate his whole life.",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of text as a whole",
@@ -20168,8 +20752,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -20181,16 +20765,23 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2019, level: "higher",
     paperFileid: "LC013ALP000BV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2019 Higher Level, p.25 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2019 Higher Level, pp.20-25 — © State Examinations Commission.",
     id: "it-2019-hl-b3b-1", topicId: "italian-5-2", conceptId: "discuss-the-character-of-the-parish-priest-of-sa",
     section: "B", questionRef: "2019 HL Section B3B Q1",
-    questionText: "Discuss the character of the parish priest of Sant’Anna and what he represents in the novel A ciascuno il suo. At least three points to be made.",
+    questionText: "Answer A or B in Italian or in English. Accurate references and examples to the novel are expected in support of the points you make.\n\nB. A ciascuno il suo\n\nDiscuss the character of the parish priest of Sant’Anna and what he represents in the novel A ciascuno il suo. At least three points to be made.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well-argued and supported from the text, are sufficient.",
+                "• Title and characters’ names translated into English will be penalised.",
+                "• A short introduction and conclusion are required.",
+                "• Factual errors will be penalised"
           ],
           "criteria": [
                 {
@@ -20199,6 +20790,15 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "B A ciascuno il suo",
+                            "1. A minor character but of great significance in the novel",
+                            "• He represents the shady position of the Church in their society We come to learn that he became a priest not for devotion",
+                            "• He is described as a freethinking man who was detested by his superiors and cherished by the people. In this way he represents the common man.",
+                            "• He is an avid art collector and also makes a profit from this. He represents the sin of greed and the desire for money and material things greed and the desire for money and material things.",
+                            "• He profoundly despises Arciprete Rosello and he would be delighted to hear and spread any rumors that would cast the Rosellos in a bad light.",
+                            "• He is a very knowledgeable man who understands and acts as the conduit to give us inside information on how Sicilian society works at that time; the corruption endemic in it and the fact that mafia culture is a part of life.",
+                            "• He talks to naive Prof. Laurana “debbo dirle che lei campa con la testa nel sacco” and guides him in this search for the truth.",
+                            "• After his conversation with Prof Laurana/the phone call to the chaplain, we come to know that the anonymous letter wasn’t sent by someone from the parish of Sant’Anna but by someone close to the Arciprete Rosello.",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of text as a whole",
@@ -20232,8 +20832,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -20245,16 +20845,23 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2019, level: "higher",
     paperFileid: "LC013ALP000BV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2019 Higher Level, p.25 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2019 Higher Level, pp.20-25 — © State Examinations Commission.",
     id: "it-2019-hl-b3b-2", topicId: "italian-5-2", conceptId: "discuss-the-view-that-justice-cannot-be-done-in-",
     section: "B", questionRef: "2019 HL Section B3B Q2",
-    questionText: "Discuss the view that justice cannot be done in the novel A ciascuno il suo. At least three points to be made.",
+    questionText: "Answer A or B in Italian or in English. Accurate references and examples to the novel are expected in support of the points you make.\n\nB. A ciascuno il suo\n\nDiscuss the view that justice cannot be done in the novel A ciascuno il suo. At least three points to be made.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well-argued and supported from the text, are sufficient.",
+                "• Title and characters’ names translated into English will be penalised.",
+                "• A short introduction and conclusion are required.",
+                "• Factual errors will be penalised"
           ],
           "criteria": [
                 {
@@ -20263,6 +20870,13 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "B A ciascuno il suo",
+                            "2. Justice cannot be done in the novel because:",
+                            "• The guilty party is free, there is no sense of retribution as the guilty party goes unpunished",
+                            "• A false sense of equilibrium/ balance was established instead, a cover-up",
+                            "• People refuse to cooperate with the investigation/they don’t want to seek justice. Most people are afraid and say nothing; they respect the code of Omertà and in doing so prevent any chance of justice being done.",
+                            "• The lack of police involvement in the murder; they are helpless in against a circle of people who protect and conceal each other.",
+                            "• Prof. Laurana’s investigation is not dictated by the will to restore justice; he sees his investigative adventure as an intellectual challenge, one at which he believes he will excel. He has no intention of denouncing the crimes to the authorities when he solves the murders.",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of text as a whole",
@@ -20296,8 +20910,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -20344,7 +20958,8 @@ export const CARDS: SecCard[] = [
     questionText: "Spiegate con le vostre parole, cosa dice Davide Chiarelli di cosa fanno i pattinatori e\nperché.\n(i) (ii)\nPerché",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “Per permettersi un posto per pattinare più pulito” 1 mark; “Per rendere più accogliente la struttura” 1 mark.", group: {"claimMax":1,"perOption":5,"options":["Any two of (1+1+3) si riuniscono nella pineta (San Francesco)/ sempre nello stesso posto (1m) si ritrovano due volte a settimana (1m) pagano un contributo/ una spesa al mese/ mensilmente (1m) pagano (spontaneamente) una tessera di 20 € / annualmente 20 € (1m)","Perché la pista coperta/ al coperto (2m) è troppo cara/costosa/ (1m)","Non hanno la possibilità di pagare l’abbonamento (1m) in una pista coperta (2m)/ È più piacevole (1m) fare gli allenamenti (1m) all’aria aperta(1m) / È più piacevole (1m) stare all’aria aperta (1m) piuttosto che al chiuso (1m)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "Any two of", marks: null, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian.", group: {"options":["si riuniscono nella pineta (San Francesco)/ sempre nello stesso posto (1m)","si ritrovano due volte a settimana (1m)","pagano un contributo/ una spesa al mese/ mensilmente (1m)","pagano (spontaneamente) una tessera di 20 € / annualmente 20 € (1m)"],"claimMax":2,"perOption":1} },
+    { id: "r-2", kind: "criterion", verbatim: "Perché la pista coperta/ al coperto (2m) è troppo cara/costosa/ (1m)\nNon hanno la possibilità di pagare l’abbonamento (1m) in una pista coperta (2m)/\nÈ più piacevole (1m) fare gli allenamenti (1m) all’aria aperta(1m) /\nÈ più piacevole (1m) stare all’aria aperta (1m) piuttosto che al chiuso (1m)", marks: 3, contextNote: "The scheme also pays part marks for a shorter answer: “Per permettersi un posto per pattinare più pulito” 1 mark; “Per rendere più accogliente la struttura” 1 mark.", permittedMarks: [0,1,2,3] },
     ],
   } as SecCard,
   {
@@ -20848,8 +21463,7 @@ export const CARDS: SecCard[] = [
     questionText: "Da cosa capiamo che Manno e Roscio sono esperti cacciatori?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1-1", kind: "point", verbatim: "Erano tiratori piuttosto veloci", marks: 3, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “Che in quel momento avevano il fucile in mano/carico/pronto” 2 marks; “Due persone armate” 1 mark." },
-    { id: "r-1-2", kind: "point", verbatim: "piuttosto precisi", marks: 2 },
+    { id: "r-1-1", kind: "criterion", verbatim: "Erano tiratori piuttosto veloci (3m)\npiuttosto precisi (2m)", marks: 5, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “Che in quel momento avevano il fucile in mano/carico/pronto” 2 marks; “Due persone armate” 1 mark.", permittedMarks: [0,1,2,3,5] },
     ],
   } as SecCard,
   {
@@ -21354,7 +21968,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why does Laura prefer to study English and Spanish? Give full details.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The scheme also prints, for shorter answers: “Because they are easier (to learn) (2m)”. Answer in English or Irish.", group: {"claimMax":1,"perOption":4,"options":["Because the grammar (1m) is easier (1m)","She is more motivated (1m) to learn them (1m)","Because languages are essential (1m) to get a job (1m)"]} },
+    { id: "r-1", kind: "criterion", verbatim: "Because they are easier (to learn) (2m)\nBecause the grammar (1m) is easier (1m)\nShe is more motivated (1m) to learn them (1m)\nBecause languages are essential (1m) to get a job (1m)", marks: 4, contextNote: "Answer in English or Irish.", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -21389,7 +22003,8 @@ export const CARDS: SecCard[] = [
     questionText: "Name two tasks that Laura is expected to do while on work experience.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The scheme also prints, for shorter answers: “400 hours work experience 1m”. Answer in English or Irish.", group: {"claimMax":1,"perOption":4,"options":["Gives information (1m) on places of interest (1m) (2+2)","She books (1m) city guided tours (1m)"]} },
+    { id: "r-1", kind: "criterion", verbatim: "Gives information (1m) on places of interest (1m)", marks: 2, contextNote: "The scheme also prints, for shorter answers: “400 hours work experience 1m”. Answer in English or Irish.", permittedMarks: [0,1,2] },
+    { id: "r-2", kind: "criterion", verbatim: "She books (1m) city guided tours (1m)", marks: 2, permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -21424,7 +22039,8 @@ export const CARDS: SecCard[] = [
     questionText: "What does Laura suggest doing on Saturday afternoon? Give full details.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Answer in English or Irish.", group: {"claimMax":1,"perOption":4,"options":["Meet/to go/ in the centre (1m) to have/for/to get a hot chocolate (2+2) /a slice of cake (1m)","Go to the market (1m) to see the stalls (1m)"]} },
+    { id: "r-1", kind: "criterion", verbatim: "Meet/to go/ in the centre (1m) to have/for/to get a hot chocolate /a slice of cake (1m)", marks: 2, contextNote: "Answer in English or Irish.", permittedMarks: [0,1,2] },
+    { id: "r-2", kind: "criterion", verbatim: "Go to the market (1m) to see the stalls (1m)", marks: 2, permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -21494,7 +22110,8 @@ export const CARDS: SecCard[] = [
     questionText: "What challenges did Sergio encounter when he first started working?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Answer in English or Irish.", group: {"claimMax":1,"perOption":5,"options":["The pay (1m) as a stage actor (1m) was low (1m)","The work (1m) was uncertain (1m)"]} },
+    { id: "r-1", kind: "criterion", verbatim: "The pay (1m) as a stage actor (1m) was low (1m)", marks: 3, contextNote: "Answer in English or Irish.", permittedMarks: [0,1,2,3] },
+    { id: "r-2", kind: "criterion", verbatim: "The work (1m) was uncertain (1m)", marks: 2, permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -21529,7 +22146,8 @@ export const CARDS: SecCard[] = [
     questionText: "What advice does Sergio give to young journalists? Give two details.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Answer in English or Irish.", group: {"claimMax":1,"perOption":4,"options":["Tell/talk about (1m) good news (1m) (2+2)","Fight against (1m) fake news (1m)"]} },
+    { id: "r-1", kind: "criterion", verbatim: "Tell/talk about (1m) good news (1m)", marks: 2, contextNote: "Answer in English or Irish.", permittedMarks: [0,1,2] },
+    { id: "r-2", kind: "criterion", verbatim: "Fight against (1m) fake news (1m)", marks: 2, permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -22351,16 +22969,23 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2018, level: "higher",
     paperFileid: "LC013ALP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2018 Higher Level, p.24 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2018 Higher Level, pp.18-24 — © State Examinations Commission.",
     id: "it-2018-hl-b3a-1", topicId: "italian-5-2", conceptId: "discuss-how-leo-s-initial-opinion-of-his-substit",
     section: "B", questionRef: "2018 HL Section B3A Q1",
-    questionText: "Discuss how Leo’s initial opinion of his substitute teacher gradually changes as the story develops.",
+    questionText: "Answer A or B in Italian or in English. At least three points to be made in each question. Accurate references and examples from the novel are expected in support of the points you make.\n\nA. Bianca come il latte, rossa come il sangue\n\nDiscuss how Leo’s initial opinion of his substitute teacher gradually changes as the story develops.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well-argued and supported from the text, are sufficient.",
+                "• Characters’ names translated into English will be penalised.",
+                "• A short introduction and conclusion are required.",
+                "• Factual errors will be penalised"
           ],
           "criteria": [
                 {
@@ -22369,6 +22994,11 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "A Bianca come il latte, rossa come il sangue",
+                            "1. Il prof/Sognatore è la chiave di volta del romanzo: da bersaglio degli scherzi di Leo diventa il suo consigliere e salvatore;",
+                            "• At the beginning Leo doesn’t like him (+ examples supporting his initial opinion).",
+                            "• Leo is intrigued by him and by about what he says/ he starts to get to know him a bit better (+ examples supporting his gradual change of opinion).",
+                            "• Leo has come full circle from dislike to respect (+ examples supporting his final opinion).",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of text as a whole",
@@ -22402,8 +23032,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -22415,16 +23045,23 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2018, level: "higher",
     paperFileid: "LC013ALP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2018 Higher Level, p.24 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2018 Higher Level, pp.18-24 — © State Examinations Commission.",
     id: "it-2018-hl-b3a-2", topicId: "italian-5-2", conceptId: "leo-values-friendship-choose-three-characters-an",
     section: "B", questionRef: "2018 HL Section B3A Q2",
-    questionText: "Leo values friendship. Choose three characters and explain how they play an important role in his life.",
+    questionText: "Answer A or B in Italian or in English. At least three points to be made in each question. Accurate references and examples from the novel are expected in support of the points you make.\n\nA. Bianca come il latte, rossa come il sangue\n\nLeo values friendship. Choose three characters and explain how they play an important role in his life.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well-argued and supported from the text, are sufficient.",
+                "• Characters’ names translated into English will be penalised.",
+                "• A short introduction and conclusion are required.",
+                "• Factual errors will be penalised"
           ],
           "criteria": [
                 {
@@ -22433,6 +23070,13 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "A Bianca come il latte, rossa come il sangue",
+                            "2. NB three characters must be discussed",
+                            "• Niko pura amicizia fra ragazzi adolescenti, amicizia scherzosa leggera fatta di pomeriggi oziosi === Niko represents the feeling of true friendship amongst two teenagers; a funny, jokey and easy friendship made of lazy afternoons (+ explanation of the role played in Leo’s life and examples supporting it).",
+                            "• Silvia: amica e poi fidanzata è la realtà più affidabile e serena === friend and then girlfriend, she represents reality and reliability (+ explanation of the role played in Leo’s life and examples supporting it).",
+                            "• Prof/Sognatore: vera chiave di volta da bersaglio di scherzi a consigliere salvatore ==== he is the keystone of the novel; in Leo’s perception he is initially the target of Leo’s jokes and disrespect but gradually he becomes his advisor/confidant and saviour. (+ explanation of the role played in Leo’s life and examples supporting it).",
+                            "• Beatrice: Leo la definisce il suo amore o piuttosto un’idealizzazione dell’amore. ==== Leo calls her his love or rather an idealisation of love (+explanation of the role played in Leo’s life and examples supporting it).",
+                            "• I genitori: il suo rapporto cambia con i genitori e migliora nel tempo a indicare lo sviluppo verso l’uomo che sarà ==== his relationship with his parents changes constantly and improves with the passing of time; his relationship with them is the indication of his growth (+ explanation of the role played in Leo’s life and examples supporting it).",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of text as a whole",
@@ -22466,8 +23110,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -22479,16 +23123,23 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2018, level: "higher",
     paperFileid: "LC013ALP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2018 Higher Level, p.24 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2018 Higher Level, pp.18-24 — © State Examinations Commission.",
     id: "it-2018-hl-b3b-1", topicId: "italian-5-2", conceptId: "discuss-the-view-that-laurana-shows-himself-to-b",
     section: "B", questionRef: "2018 HL Section B3B Q1",
-    questionText: "Discuss the view that Laurana shows himself to be a poor detective.",
+    questionText: "Answer A or B in Italian or in English. At least three points to be made in each question. Accurate references and examples from the novel are expected in support of the points you make.\n\nB. A ciascuno il suo\n\nDiscuss the view that Laurana shows himself to be a poor detective.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well-argued and supported from the text, are sufficient.",
+                "• Characters’ names translated into English will be penalised.",
+                "• A short introduction and conclusion are required.",
+                "• Factual errors will be penalised"
           ],
           "criteria": [
                 {
@@ -22497,6 +23148,15 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "B A ciascuno il suo",
+                            "1. Prof. Laurana è un investigatore improvvisato, non incarna il classico paladino della giustizia. Professore di lettere impacciato con le donne e succube della madre molto acculturato ma non si distingue nella sua attività di letterato. Non è un detective vincente e astuto; scioglie l’enigma grazie alla propria intuizione superiore, ma è solo un ingenuo e uno sconfitto. È un pessimo detective perché ==== He is a poor detective because:",
+                            "• È poco attento a non lasciare tracce nel corso delle sue ricerche ==== He is not very careful with his investigation: hints, clues, suspicions (+ examples supporting this point).",
+                            "• Si fida ciecamente delle persone e ha il difetto di parlare troppo: ==== He puts his complete trust in everyone and he talks too much (+ examples supporting this point).",
+                            "• È ingenuo a non temere le reazioni dell’assassino ==== He is very naive as he is not afraid of the reaction, the revenge of the killer (+ examples supporting this point).",
+                            "• Non vede gli indizi che potrebbero portarlo sulla strada della verità ==== He doesn’t take any notice of the signs that could lead him to discover the truth (+ examples supporting this point).",
+                            "• Non vede che l’identità dell’assassino e i moventi sono noti fin dall’inizio del romanzo; ==== Everyone knows who is responsible for the murder and the reasons for it except for Prof. Laurana, but they remain inert spectators. (+ examples supporting this point).",
+                            "• Prof. Laurana non si identifica con la società a cui appartiene ==== Prof. Laurana doesn’t take into consideration the common thinking of the society he lives in (+ examples supporting this point).",
+                            "• È ingenuo nelle motivazioni che lo portano a effettuare le indagini; le sue ricerche nascono da una curiosità intellettuale. ==== He sees his investigative adventure as an intellectual challenge, one at which he believes he will excel (+ examples supporting this point).",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of text as a whole",
@@ -22530,8 +23190,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -22543,16 +23203,23 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2018, level: "higher",
     paperFileid: "LC013ALP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2018 Higher Level, p.24 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2018 Higher Level, pp.18-24 — © State Examinations Commission.",
     id: "it-2018-hl-b3b-2", topicId: "italian-5-2", conceptId: "discuss-how-rosello-benefits-from-laurana-s-disa",
     section: "B", questionRef: "2018 HL Section B3B Q2",
-    questionText: "Discuss how Rosello benefits from Laurana’s disappearance and Roscio’s death. Give three reasons.",
+    questionText: "Answer A or B in Italian or in English. At least three points to be made in each question. Accurate references and examples from the novel are expected in support of the points you make.\n\nB. A ciascuno il suo\n\nDiscuss how Rosello benefits from Laurana’s disappearance and Roscio’s death. Give three reasons.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well-argued and supported from the text, are sufficient.",
+                "• Characters’ names translated into English will be penalised.",
+                "• A short introduction and conclusion are required.",
+                "• Factual errors will be penalised"
           ],
           "criteria": [
                 {
@@ -22561,6 +23228,18 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "B A ciascuno il suo",
+                            "2. L’avvocato Rosello era stato individuato da Laurana come il mandante del duplice delitto del farmacista Manno e del medico Roscio. Grazie al muro di omertà e vigliaccheria che regna nel paese, Rosello sarà in grado di raggiungere i suoi scopi:",
+                            "Uccisione del medico Roscio:",
+                            "• Roscio minaccia di svelare a un deputato i loschi affari dell’avvocato Rosello. ==== Roscio threatens Rosello to reveal his shady/dubious business to a Member of Parliament (+ explanation supporting this point).",
+                            "• Può sposare Luisa e far finta di essere il cugino virtuoso ==== He can marry Luisa and he can play the role of the upstanding cousin (+ explanation supporting this point).",
+                            "• Sposando Luisa il patrimonio di famiglia viene rimesso insieme ==== Marrying Luisa the family property will be reunited again (+ explanation supporting this point).",
+                            "• Può continuare le sue tresche indisturbato: i suoi rapporti con la politica collusa possono continuare a proliferare. ==== He can continue his shady business and his links with corrupt politics can grow untroubled (+ explanation supporting this point).",
+                            "• Con la morte di Roscio, l’avvocato Rosello può sviare i sospetti della polizia ====With Roscio dead, Rosello can divert suspicion and attention from himself (+ explanation supporting this point).",
+                            "• Con la morte di Roscio, l’avvocato può mostrarsi molto collaborativo e amichevole nei confronti di Prof Laurana ==== After Roscio’s death, Rosello can pretend to act friendly with Prof Laurana (+ explanation supporting this point).",
+                            "Scomparsa del Prof. Laurana:",
+                            "• Disfacendosi del Prof. Laurana può salvaguardare il suo nome ==== Prof. Laurana’s disappearance implies that he can safeguard his name and his honour (+explanation supporting this point).",
+                            "• L’avvocato Rosello impedisce agli altri di potergli arrecare danno ==== Rosello knows that Prof. Laurana’s disappearance will prevent other people to try and challenge him (+ explanation supporting this point).",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of text as a whole",
@@ -22594,8 +23273,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -22629,7 +23308,8 @@ export const CARDS: SecCard[] = [
     questionText: "Quali sono i requisiti che devono avere i figli degli immigrati? Menzionatene due.\nSeconda sezione",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “Siano in possesso di permesso” 2 marks.", group: {"claimMax":1,"perOption":8,"options":["Devono essere residenti in Italia (4+4)","Devono avere il permesso di soggiorno","Devono avere il permesso di soggiorno valido/non scaduto"]} },
+    { id: "r-1", kind: "point", verbatim: "Devono essere residenti in Italia", marks: 4, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian." },
+    { id: "r-2", kind: "criterion", verbatim: "Devono avere il permesso di soggiorno\nDevono avere il permesso di soggiorno valido/non scaduto", marks: 4, contextNote: "The scheme also pays part marks for a shorter answer: “Siano in possesso di permesso” 2 marks.", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -22708,9 +23388,7 @@ export const CARDS: SecCard[] = [
     questionText: "Spiegate con le vostre parole, come le amiche di Angelica potrebbero usare il bonus e perché.\nCome\nPerché",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1-1", kind: "point", verbatim: "Potrebbero usare il bonus per recarsi a teatro", marks: 2, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “Perché è caro” 2 marks." },
-    { id: "r-1-2", kind: "point", verbatim: "e assistere ai balletti", marks: 1 },
-    { id: "r-1-3", kind: "point", verbatim: "Perché i biglietti sono cari", marks: 2 },
+    { id: "r-1-1", kind: "criterion", verbatim: "Potrebbero usare il bonus per recarsi a teatro (2)\ne assistere ai balletti (1)\nPerché i biglietti sono cari (2)", marks: 5, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “Perché è caro” 2 marks.", permittedMarks: [0,1,2,3,4,5] },
     ],
   } as SecCard,
   {
@@ -22764,7 +23442,7 @@ export const CARDS: SecCard[] = [
     questionText: "Cosa fa Rino dato che è allarmato per la situazione?\n•\n•\n•",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “Ha fatto una telefonata alla protagonista” 2 marks.", group: {"claimMax":1,"perOption":9,"options":["Aveva chiesto a tutti (3+3+3)","Aveva fatto il giro degli ospedali","Si era rivolto alla polizia"]} },
+    { id: "r-1", kind: "criterion", verbatim: "Aveva chiesto a tutti\n(3+3+3)\nAveva fatto il giro degli ospedali\nSi era rivolto alla polizia", marks: 9, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “Ha fatto una telefonata alla protagonista” 2 marks.", permittedMarks: [0,2,3,5,6,8,9] },
     ],
   } as SecCard,
   {
@@ -23042,7 +23720,8 @@ export const CARDS: SecCard[] = [
     questionText: "Perché Marcovaldo è turbato quando vede la cameriera della signora?\n•\n•",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian.", group: {"claimMax":1,"perOption":6,"options":["Perché era indietro di 6 mesi con l’affitto (3+3)","Perché ha paura di essere sfrattato/ temeva lo sfratto"]} },
+    { id: "r-1", kind: "point", verbatim: "Perché era indietro di 6 mesi con l’affitto", marks: 3, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian." },
+    { id: "r-2", kind: "point", verbatim: "Perché ha paura di essere sfrattato/ temeva lo sfratto", marks: 3 },
     ],
   } as SecCard,
   {
@@ -23772,7 +24451,7 @@ export const CARDS: SecCard[] = [
     questionText: "How did Daniela’s friends and acquaintances help her during her journey?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "They helped her to find free accommodation", marks: 2, contextNote: "The scheme also prints, for shorter answers: “They gave her a place to stay for free 1m”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "They helped her to find free accommodation", marks: 2, contextNote: "The scheme also prints, for shorter answers: “They gave her a place to stay for free 1m”. Answer in English or Irish.", permittedMarks: [0,1,2] },
     { id: "r-2-1", kind: "point", verbatim: "They offered her food in exchange", marks: 1 },
     { id: "r-2-2", kind: "point", verbatim: "for listening to her recount her adventures", marks: 1 },
     ],
@@ -24302,16 +24981,23 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2017, level: "higher",
     paperFileid: "LC013ALP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2017 Higher Level, p.25 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2017 Higher Level, pp.19-25 — © State Examinations Commission.",
     id: "it-2017-hl-b3a-1", topicId: "italian-5-2", conceptId: "michele-displays-strong-protective-qualities-of-",
     section: "B", questionRef: "2017 HL Section B3A Q1",
-    questionText: "Michele displays strong protective qualities. Of whom is he protective and how does he show this side of his personality. Accurate references to the novel are expected in support of the points you make. At least three points to be made.",
+    questionText: "Answer A or B in Italian or in English.\n\nA. lo non ho paura\n\nMichele displays strong protective qualities. Of whom is he protective and how does he show this side of his personality. Accurate references to the novel are expected in support of the points you make. At least three points to be made.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well-argued and supported from the text, are sufficient.",
+                "Titles of the stories, characters’ names and quotes translated into English will be penalised.",
+                "• A short introduction and conclusion are required.",
+                "• Factual errors will be penalised"
           ],
           "criteria": [
                 {
@@ -24320,6 +25006,12 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "A Io non ho paura",
+                            "1. Michele is very protective towards",
+                            "• His mother Teresa: la protegge da Felice il quale, dopo avere scoperto che Michele è a conoscenza di tutta la situazione, lo picchia, gli da calci e lo strattona; la madre attacca Felice minacciandolo di non toccarlo più e colpendolo; Felice reagisce agli attacchi; Michele si avventa su Felice per proteggere la madre. Michele è abbastanza possessivo e a suo modo protettivo nei confronti della madre perché consapevole della sua bellezza e così quando altri uomini al mercato le prestano troppe attenzioni (fruttivendolo e l’uomo al suo banco, i commenti dell’uomo che portava l’autocisterna “Teresa, tu fai venire i cattivi pensieri, o le sbirciate nella scollatura del suo vestito) Michele la teneva per mano e le si attaccava alla gonna e quasi avrebbe voluto dire “È mia, lasciatela in pace”. Michele protects his mother from Felice, who after finding out that Michele is aware of the whole situation/the kidnapping, hits him, kicks him and tugs at him in a forceful way. Michele is very jealous and very protective of his mother as he is aware of Teresa’s beauty (reference to the men at the market, the fruit vendor’s episode, the man of the tanker truck).",
+                            "• His sister Maria: si prende cura di lei e fa il bravo fratello maggiore l’aspetta nelle gare, torna a recuperare gli occhiali persi, cerca di sistemare gli occhiali rotti altrimenti la madre li sgrida, ricorda al padre che la sorella ha bisogno degli occhiali altrimenti non ci vede bene, non vuole che lei partecipi alle gare perché significherebbe perdere e quindi fare la penitenza, le fascia il ginocchio e la consola quando si fa male; vuole proteggere Maria dal conoscere la terribile realtà che li circonda e la verità su loro padre “se dicevo a Maria che papà era l’uomo nero poteva pure impazzire”. He looks after her and he tries to be a good older brother; he waits for her during their competitions, he goes back to get her glasses, tries to fix her broken glasses otherwise their mother will give out to them. He does not want her to take part in the competitions as she is too young, she would definitely lose and he should do the dare on her behalf, he puts some bandages around her knee and tries to comfort her. He wants to protect her from the horrible reality of his parents’ involvement in such a horrendous crime.",
+                            "• Filippo: si prende cura di lui, lo nutre, lo fa svagare portandolo fuori dal buco e giocando con lui, gli fa compagnia parlandogli e cercando di conoscerlo sempre di più, lo conforta e gli promette che andrà a trovarlo di nuovo nonostante fosse stato appena scoperto da Felice, lo fa addirittura scappare salvandogli la vita sfidando le sue paure (il buio, i mostri, i maiali di Micheletti) e sfidando l’ira e le imposizioni di suo padre che gli aveva proibito di andare da Filippo; è il suo angelo custode, lo rassicura parlandogli della sua famiglia, del fatto che ce la farà a uscire dal buco (scena finale:lo spinge con tutte le sue forze ecc.) He takes care of him, he feeds him, distracts him by bringing him outside the hole where he is kept captive, he saves his life by giving him the chance to escape, he plays with him.",
+                            "• Barbara: Michele ammette di essere arrivato ultimo e la salva dalla squallida e imbarazzante penitenza imposta da Teschio. (He admits that he lost the competition so he saves her from the humiliating dare imposed by Teschio)",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of the text as a whole",
@@ -24353,8 +25045,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -24366,16 +25058,23 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2017, level: "higher",
     paperFileid: "LC013ALP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2017 Higher Level, p.25 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2017 Higher Level, pp.19-25 — © State Examinations Commission.",
     id: "it-2017-hl-b3a-2", topicId: "italian-5-2", conceptId: "in-io-non-ho-paura-as-the-story-progresses-miche",
     section: "B", questionRef: "2017 HL Section B3A Q2",
-    questionText: "In Io non ho paura, as the story progresses Michele loses his innocence and becomes more aware of the sinister side of mankind. Mention three episodes where this is evident. Accurate references to the novel are expected in support of the points you make.",
+    questionText: "Answer A or B in Italian or in English.\n\nA. lo non ho paura\n\nIn Io non ho paura, as the story progresses Michele loses his innocence and becomes more aware of the sinister side of mankind. Mention three episodes where this is evident. Accurate references to the novel are expected in support of the points you make.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well-argued and supported from the text, are sufficient.",
+                "Titles of the stories, characters’ names and quotes translated into English will be penalised.",
+                "• A short introduction and conclusion are required.",
+                "• Factual errors will be penalised"
           ],
           "criteria": [
                 {
@@ -24384,6 +25083,18 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "A Io non ho paura",
+                            "2. Discovery of Filippo",
+                            "• Michele knows that it is wrong and cruel to keep a child his own age in a hole, that is why he feeds him and keeps him company, despite his father’s impositions and request not to go to him. Michele forgets and overcomes his fear of the dark, the monsters and tries to be like his heroes: brave and fair.",
+                            "• The notion that a boy’s life can be traded for money is something that Michele cannot approve of.",
+                            "Community – Adults",
+                            "• Discovery that the entire community is involved with the kidnapping of Filippo because the kidnapping becomes for them a lucrative opportunity.",
+                            "Family",
+                            "• He is truly disappointed, let down and disgusted by the behaviour and actions of his parents in relation to the kidnapping, particularly his father’s- discovering that his father is “l’uomo nero”",
+                            "• He is disappointed by his mother, because by helping and keeping the secret she becomes an accomplice “l’angoscia, il peso della cattiva azione, il rimorso per un reato che suo malgrado si rende conto di compiere”",
+                            "Friends",
+                            "• Salvatore’s betrayal – his best friend betraying him/ trading his best friend’s secret for a driving lesson.",
+                            "• Teschio’s bullying of the others - especially the cruel and unnecessary treatment of Barbara.",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of the text as a whole",
@@ -24417,8 +25128,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -24430,16 +25141,23 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2017, level: "higher",
     paperFileid: "LC013ALP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2017 Higher Level, p.25 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2017 Higher Level, pp.19-25 — © State Examinations Commission.",
     id: "it-2017-hl-b3b-1", topicId: "italian-5-2", conceptId: "nature-plays-tricks-on-marcovaldo-and-his-family",
     section: "B", questionRef: "2017 HL Section B3B Q1",
-    questionText: "Nature plays tricks on Marcovaldo and his family. Choose the three stories that best illustrate this statement in your opinion. Accurate references and examples from the text are expected in support of the points you make.",
+    questionText: "Answer A or B in Italian or in English.\n\nB. Marcovaldo\n\nNature plays tricks on Marcovaldo and his family. Choose the three stories that best illustrate this statement in your opinion. Accurate references and examples from the text are expected in support of the points you make.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well-argued and supported from the text, are sufficient.",
+                "Titles of the stories, characters’ names and quotes translated into English will be penalised.",
+                "• A short introduction and conclusion are required.",
+                "• Factual errors will be penalised"
           ],
           "criteria": [
                 {
@@ -24448,6 +25166,14 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "B Marcovaldo Titles of the stories chosen must be in Italian.",
+                            "1. La natura sembra all’apparenza aiutare Marcovaldo ma poi si rivela dispettosa e ingannevole",
+                            "• Funghi in città: sembra la soluzione per sfamare la sua famiglia, ma i funghi sono velenosi e la famiglia deve andare in ospedale. When Marcovaldo sees the mushrooms in the city he thinks that it is the perfect opportunity to feed his family, but the mushrooms are poisonous; he is misled by nature and they all end up in the hospital.",
+                            "• In viaggio con le mucche: stare a contatto con la natura (che dovrebbe essere il sogno diventato realtà) si traduce in duro lavoro per Michelino infatti non ha tempo di godere della bellezza della natura perché lavora costantemente e in più è sottopagato quindi non è nemmeno una buona soluzione ai problemi finanziari della famiglia . As soon as he hears a herd of cows crossing the city Marcovaldo dreams of a life in touch with nature. Michelino decides to spend the summer in the mountains after following at night the cows on their way to their alpine pastures, but Nature deceives him: he was working all the time, very hard and he did not get enough money for it.",
+                            "• Il coniglio velenoso: il coniglio potrebbe essere una potenziale cena, ma il coniglio è contagioso/infetto perché si trovava in un laboratorio che conduceva esperimenti sugli animali e la famiglia deve andare in ospedale e stare sotto osservazione. The rabbit that was supposed to be a proper dinner for the family (he tries to fatten it up for Christmas, he plans to start a small rabbit farm) but the rabbit is poisonous and the whole family has to go to the hospital.",
+                            "• Dov’è più azzurro il fiume: M. va alla ricerca di cibo genuino pensa di trovare il paradiso dei pescatori perché ci sono pesci in abbondanza e l’acqua è azzurra, ha un colore puro ma i pesci e l’acqua sono inquinati. Marcovaldo is looking for genuine food, attempts to feed his family fresh fish; he discovers what he thinks is a true paradise for fishermen. Nature deceives him because what apparently seems to be an untouched, undiscovered section of the river is the most polluted section.",
+                            "• La pioggia e le foglie: si prende cura di una pianta, ma la natura dispettosa gli si rivolta contro e le foglie dopo essere cresciute ingialliscono e cadono e l’abero si trasforma in uno smilzo stecco. He looks after a plant, he tries to nurse a potted plant to health; he gets the impression he has succeeded but mischievous Nature tricks him suddenly the tree was gone, only one stick remained, from which extended a bare stem with only one last yellow leaf at the top.",
+                            "• Il piccione comunale: M. vede le beccacce nel cielo, le segue e si ritrova multato perché passa con il rosso. Lo stormo di beccacce gli dà l’idea di architettare un piano sul suo terrazzo, ma prende uno smilzo piccione e in piu’ si ritrova nei guai perché la guardia lo vuole perseguire per caccia illegale. – Seeing a rare flight of autumn woodcock flying over the city, Marcovaldo schemes to lure and catch them on the roof of his building, but he manages to catch a pigeon instead. He gets himself into trouble for illegal hunting of pigeons; a warden is in Marcovaldo’s landlady’s living room enquiring about suspicious activity going on in that building.",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of the text as a whole",
@@ -24481,8 +25207,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -24494,16 +25220,23 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2017, level: "higher",
     paperFileid: "LC013ALP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2017 Higher Level, p.25 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2017 Higher Level, pp.19-25 — © State Examinations Commission.",
     id: "it-2017-hl-b3b-2", topicId: "italian-5-2", conceptId: "which-three-stories-best-illustrate-marcovaldo-s",
     section: "B", questionRef: "2017 HL Section B3B Q2",
-    questionText: "Which three stories best illustrate Marcovaldo’s concern for pollution? Accurate references to the stories chosen are expected in support of the points you make.",
+    questionText: "Answer A or B in Italian or in English.\n\nB. Marcovaldo\n\nWhich three stories best illustrate Marcovaldo’s concern for pollution? Accurate references to the stories chosen are expected in support of the points you make.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well-argued and supported from the text, are sufficient.",
+                "Titles of the stories, characters’ names and quotes translated into English will be penalised.",
+                "• A short introduction and conclusion are required.",
+                "• Factual errors will be penalised"
           ],
           "criteria": [
                 {
@@ -24512,6 +25245,16 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "B Marcovaldo Titles of the stories chosen must be in Italian.",
+                            "2. Pollution in all its forms is a big concern for Marcovaldo and it is a theme, which appears often in the stories.",
+                            "Air pollution:",
+                            "In L’aria buona, we see Marcovaldo bringing his children away from city (pollution) in order to recover from what seems permanent ill health. As they move further away from the city, they all seem to be regenerated: “Man mano che saliva, a Marcovaldo pareva di staccarsi di dosso l’odore di muffa del magazzino in cui spostava pacchi per otto ore al giorno e le macchie d’umido sui muri del suo alloggio, e la polvere che calava, dorata, nel cono di luce della finestrella, e i colpi di tosse nella notte. I figli ora gli parevano meno giallini e gracili, già quasi immedesimati di quella luce e di quel verde”. Looking at the city from outside, the grip that pollution has on it is vividly depicted “una landa plumbea, stagnante”. Marcovaldo is obviously concerned at the effect such an unhealthy environment is having on all of them. Fumo vento e bolle (description of the industrial city) Un sabato di sole, sabbia e sonno (dirty chains, river ruined by dredgers)",
+                            "Food and water pollution:",
+                            "In Dov’è più azzurro il fiume, Marcovaldo is concerned with the pollution of food: “il formaggio era fatto di materia plastica, il burro con le candele steariche, nella frutta e verdura l’arsenico degli insetticidi era concentrato in percentuali più forti che non le vitamine, i polli per ingrassarli li imbottivano di certe pillole sintetiche che potevano trasformare in pollo chi ne mangiava un cosciotto. Il pesce fresco era stato pescato l’anno scorso in Islanda e gli truccavano gli occhi perché sembrasse di ieri. Da certe bottiglie di latte era saltato fuori un sorcio, non si sa se vivo o morto. Da quelle d’olio non colava il dorato succo dell’oliva, ma grasso di vecchi muli, opportunamente distillato”. This leads him to look for “fresh fish” which eventually turns out to be polluted because the water is also polluted. Un sabato di sole, sabbia e sonno (dirty chains, river ruined by dredgers)",
+                            "Noise pollution:",
+                            "In La villeggiatura in panchina, we find Marcovaldo trying to escape the noise and the oppressive environment which prevents him from having a good sleep, “potessi destarmi una volta al cinguettare degli uccelli e non al suono della sveglia e allo strillo del neonato Paolino e all’inveire di mia moglie Domitilla!.. potessi vedere foglie e cielo aprendo gli occhi!”, and seeking to find peace and solace on a bench in a public park. This silent kingdom does not last too long as he is woken up in the morning by a cacophony of unwelcome sounds, “E intorno scalpitavano i tram, i camion dei mercati, i carretti a mano, I furgoncini, e gli operai sulle biciclette a motore correvano alle fabbriche e le saracinesche dei negozi precipitavano verso l’alto, e le finestre delle case arrotolavano le persiane, e i vetri sfavillavano”.",
+                            "Light pollution:",
+                            "Luna e Gnac (moon obscured by light pollution, by the end there was no longer sky or night, only the neon signs)",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates excellent knowledge of the text as a whole",
@@ -24545,8 +25288,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -26277,16 +27020,22 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2016, level: "higher",
     paperFileid: "LC013ALP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2016 Higher Level, p.23 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2016 Higher Level, pp.18-23 — © State Examinations Commission.",
     id: "it-2016-hl-b3a-1", topicId: "italian-5-2", conceptId: "in-the-novel-io-non-ho-paura-michele-has-a-true-",
     section: "B", questionRef: "2016 HL Section B3A Q1",
-    questionText: "In the novel Io non ho paura, Michele has a true understanding of what is morally correct. Discuss this statement with accurate references to the novel in support of the points you make. (At least three points to be made.)",
+    questionText: "Answer A or B in Italian or in English.\n\nA. Io non ho paura\n\nIn the novel Io non ho paura, Michele has a true understanding of what is morally correct. Discuss this statement with accurate references to the novel in support of the points you make. (At least three points to be made.)",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well-argued and supported from the text, are sufficient.",
+                "• Titles of the stories and characters’ names translated into English will be penalised.",
+                "• A short introduction and conclusion are required."
           ],
           "criteria": [
                 {
@@ -26295,6 +27044,15 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "A Io non ho paura",
+                            "1.",
+                            "• Michele knows that it wasn’t fair or right to ask Barbara to do those embarrassing and humiliating dares imposed by Teschio. “Mostrare le tette era davvero troppo, era una penitenza esagerata”. That is why he accepted to do the dare for her.",
+                            "• Michele knows that is wrong and cruel to keep a child his own age in a hole, that is why he feeds him and keeps him company, despite his father’s impositions and request not to go to him. Michele forgets and overcomes his fear of the dark, the monsters and tries to be like his heroes: brave and fair.",
+                            "• Michele wants to keep his promise/his word to Filippo so he goes to him, he doesn’t want to abandon him.",
+                            "• The notion that a boy’s life can be traded for money is something that Michele cannot approve of.",
+                            "• Michele knows that his tasks as an elder brother is to look after his young sister and to protect her; even though this means getting into trouble (ex: going to get her hence he loses the race, trying to fix her broken glasses, knowing that his mom was going to blame him and possibly hit and punish him).",
+                            "• It’s because he cares and believes in certain values that Michele goes against his father and the entire community in his effort to save Filippo to the point of risking his life in the final scene in Melichetti’s farm (“perché glielo avevo promesso”).",
+                            "• He is truly disappointed, let down and disgusted by the behaviour and actions of his parents in relation to the kidnapping, particularly his father’s.",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates very good knowledge of text as a whole",
@@ -26333,8 +27091,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -26346,16 +27104,22 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2016, level: "higher",
     paperFileid: "LC013ALP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2016 Higher Level, p.23 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2016 Higher Level, pp.18-23 — © State Examinations Commission.",
     id: "it-2016-hl-b3a-2", topicId: "italian-5-2", conceptId: "discuss-the-role-that-teresa-amitrano-plays-in-t",
     section: "B", questionRef: "2016 HL Section B3A Q2",
-    questionText: "Discuss the role that Teresa Amitrano plays in the novel. Also, describe how and why her personality changes as the story progresses. Accurate references to the novel are expected in support of the points you make. (At least three points to be made.)",
+    questionText: "Answer A or B in Italian or in English.\n\nA. Io non ho paura\n\nDiscuss the role that Teresa Amitrano plays in the novel. Also, describe how and why her personality changes as the story progresses. Accurate references to the novel are expected in support of the points you make. (At least three points to be made.)",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well-argued and supported from the text, are sufficient.",
+                "• Titles of the stories and characters’ names translated into English will be penalised.",
+                "• A short introduction and conclusion are required."
           ],
           "criteria": [
                 {
@@ -26364,6 +27128,17 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "A Io non ho paura",
+                            "2.",
+                            "• Teresa Amitrano has a predominant role in this matriarchal family, She is a strong woman who is left looking after her two children as her husband is away working. She hates him being away and is very affected by his absence.",
+                            "• She is subservient, She takes good care of the home and is always cooking, cleaning, ironing, making coffee and generally being subservient to her husband she is constantly working within the household; “non sedeva mai a tavola con noi”",
+                            "• She is a good role model/influential, She therefore instils a moral compass within her children and this has a very strong influence on their actions.",
+                            "• She is an authoritative and very strict mother, She punishes her children when they break things, when they get home late for dinner, she always tells Michele off as he is the eldest and therefore responsible for his younger sister. È severa e autoritaria- punisce i figli quando rompono le cose, quando fanno tardi, rimprovera michele perché è responabile di sua sorella più piccola,",
+                            "• She is protective, eg when Felice hits Michele after he had found him with Filippo. È pronta a difendere il figlio Michele quando Felice lo picchia dopo averlo trovato insime a Filippo. She is very defensive of her children and does not tolerate any violence against them, as shown when she tackles Felice, guilty of an attack on Michele: “Mamma ha cercato di schiaffeggiarlo. Felice le ha serrato i polsi per tenerla lontana, ma lei era una leonessa”.",
+                            "• She is a victim, as she is subject to her husband and his accomplices’ decisions; she can’t tell the truth, she cries very often and in a bad mood. È vittima perché subisce le decisioni del marito e dei complici, non puo`dire la verità e spesso piange ed è di cattivo umore.",
+                            "• She is supportive, She offers strength and support to her children, as we see when Michele is in trouble with Pino, although this is evident throughout the novel.",
+                            "How and why her personality changed",
+                            "• At the beginning she is happy, she laughs and plays with her children but subsequently the burden of the malicious action, the anguish, the feeling of regret and contrition for the committed crime prevails and she changes and becomes a violent, sad, anxious and tense person. All’inizio era gioiosa, scherza e ride con i figli. Successivamente prevale in lei l’angoscia, il peso della cattiva azione, il rimorso per il reato commesso e quindi cambia e diventa una persona violenta, triste, nervosa e tesa.",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates very good knowledge of text as a whole",
@@ -26402,8 +27177,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -26415,16 +27190,22 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2016, level: "higher",
     paperFileid: "LC013ALP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2016 Higher Level, p.23 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2016 Higher Level, pp.18-23 — © State Examinations Commission.",
     id: "it-2016-hl-b3b-1", topicId: "italian-5-2", conceptId: "marcovaldo-s-unsatisfactory-life-pushes-him-to-l",
     section: "B", questionRef: "2016 HL Section B3B Q1",
-    questionText: "Marcovaldo’s unsatisfactory life pushes him to look for anything that can improve his family’s wellbeing, but every effort turns into misadventure. Discuss this view providing accurate references to the novel in support of the points you make. (At least three points to be made.)",
+    questionText: "Answer A or B in Italian or in English.\n\nB. Marcovaldo\n\nMarcovaldo’s unsatisfactory life pushes him to look for anything that can improve his family’s wellbeing, but every effort turns into misadventure. Discuss this view providing accurate references to the novel in support of the points you make. (At least three points to be made.)",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well-argued and supported from the text, are sufficient.",
+                "• Titles of the stories and characters’ names translated into English will be penalised.",
+                "• A short introduction and conclusion are required."
           ],
           "criteria": [
                 {
@@ -26433,6 +27214,15 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "B Marcovaldo Titles of the stories chosen must be in Italian",
+                            "1. Misadventure in his efforts to improve his family’s wellbeing:",
+                            "• Endlessly thwarted in his attempts to feed his family – “Funghi in città”, “Il piccione comunale”, “Il coniglio velenoso”, “Dov’è più azzurro il fiume”",
+                            "• His concern for his children means he wants to shield them from the harmful effects of produced foods, and so goes in search of fresh fish for dinner, leading to trouble",
+                            "• His efforts to finds an alternative source of income leads to misadventure in “ La cura delle vespe”",
+                            "• He tries to find a source of fuel to keep his family warm during the winter in “Il bosco sull’autostrada ”, which leads to a close brush with the law",
+                            "• He attempts to improve the health and well-being of his children in “L’aria buona” when he takes them out of the polluted city to get some fresh air in the countryside, again ending in misadventure",
+                            "• He doesn’t want his children to get into trouble with the law and so insists that they get rid of all the laundry detergent samples they have in “Fumo, vento e bolle di sapone”",
+                            "Consequences/Misadventures of his efforts must be listed and expanded",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates very good knowledge of text as a whole",
@@ -26471,8 +27261,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -26484,16 +27274,22 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2016, level: "higher",
     paperFileid: "LC013ALP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2016 Higher Level, p.23 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2016 Higher Level, pp.18-23 — © State Examinations Commission.",
     id: "it-2016-hl-b3b-2", topicId: "italian-5-2", conceptId: "which-three-stories-best-illustrate-how-marcoval",
     section: "B", questionRef: "2016 HL Section B3B Q2",
-    questionText: "Which three stories best illustrate how Marcovaldo’s children, born and raised in an urban environment, lack contact with nature and awareness of the natural world? Accurate references to the stories are expected in support of the points you make.",
+    questionText: "Answer A or B in Italian or in English.\n\nB. Marcovaldo\n\nWhich three stories best illustrate how Marcovaldo’s children, born and raised in an urban environment, lack contact with nature and awareness of the natural world? Accurate references to the stories are expected in support of the points you make.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well-argued and supported from the text, are sufficient.",
+                "• Titles of the stories and characters’ names translated into English will be penalised.",
+                "• A short introduction and conclusion are required."
           ],
           "criteria": [
                 {
@@ -26502,6 +27298,12 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "B Marcovaldo Titles of the stories chosen must be in Italian",
+                            "2.",
+                            "• Un viaggio con le mucche: Michelino asks if the cows are like trams, if they have stops, and where is the last stop chiede- Le mucche sono come i tram? Fanno le fermate? Dov’è il capolinea delle mucche?",
+                            "• Luna e Gnac: Marcovaldo explains to his children that the signs that they can see above the roofs were put there by commercial firms. His kids ask him who had put the moon there. Spiega ai suoi figli che le insegne luminose che affollano i tetti della città sono state messe da ditte commerciali. I figli chiedono a Marcovaldo “ E la luna che ditta l’ha messa?”",
+                            "• Il bosco sull’autostrada: Marcovaldo’s children thought that the wood was the long series of advertisements signs near the motorway; il bosco per i bambini era la fitta serie di cartelli pubblicitari al limite dell’autostrada",
+                            "• L’aria buona: Marcovaldo’s children are confused and disoriented when they are in the park they ask odd questions they believed the garden was a series of unusual walls with no roof, they were wondering how the cars could be in a road with steps . Teresina is wondering if those gardens where the trees houses. Marcovaldo tells them that “l’aria è buona” buona = tasty so they try to taste it, but they complain that it doesn’t taste of anything.",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates very good knowledge of text as a whole",
@@ -26540,8 +27342,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -27566,8 +28368,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why does Carlo encourage Silvia to speak to her boss?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "She seems upset", marks: 2, contextNote: "The scheme also prints, for shorter answers: “She can’t work (1 mark)”. Answer in English or Irish." },
-    { id: "r-2", kind: "point", verbatim: "She should ask her boss to go home", marks: 1 },
+    { id: "r-1", kind: "criterion", verbatim: "She seems upset\n3 marks (2+1)\nShe should ask her boss to go home", marks: 3, contextNote: "The scheme also prints, for shorter answers: “She can’t work (1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -27742,7 +28543,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does Sofia say about releasing the documentary in the cinemas? Give full details.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Answer in English or Irish.", group: {"claimMax":1,"perOption":7,"options":["They are still working on the distribution in Italy","It is not easy to get it to the big screen/cinema/to have the film screened on a national level"]} },
+    { id: "r-1", kind: "criterion", verbatim: "They are still working on the distribution in Italy\n7 marks (3+2+2)\nIt is not easy to get it to the big screen/cinema/to have the film screened on a national level", marks: 7, contextNote: "Answer in English or Irish.", permittedMarks: [0,3,5,7] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -28243,16 +29044,22 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2015, level: "higher",
     paperFileid: "LC013ALP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2015 Higher Level, p.24 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2015 Higher Level, pp.19-24 — © State Examinations Commission.",
     id: "it-2015-hl-b3a-1", topicId: "italian-5-2", conceptId: "in-io-non-ho-paura-michele-experiences-different",
     section: "B", questionRef: "2015 HL Section B3A Q1",
-    questionText: "In Io non ho paura Michele experiences different types of fear and courage at various stages in the novel. Discuss this statement. Accurate references are expected in support of the points you make. (At least three points to be made.)",
+    questionText: "Answer A or B in Italian or in English.\n\nA. Io non ho paura\n\nIn Io non ho paura Michele experiences different types of fear and courage at various stages in the novel. Discuss this statement. Accurate references are expected in support of the points you make. (At least three points to be made.)",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well-argued and supported from the text, are sufficient.",
+                "• Titles of the stories and characters’ names translated into English will be penalised.",
+                "A short introduction and conclusion are required"
           ],
           "criteria": [
                 {
@@ -28261,6 +29068,16 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "A Io non ho paura",
+                            "1",
+                            "• Fear of Teschio/ dares punishments after the games",
+                            "• Fear of his parents’ reaction when Michele and his sister were in trouble (Michele’s sister’s glasses are broken, Michele going back home late)",
+                            "• Fear of the unknown and to discover things that he might not like (entering the house, discovering Filippo ect.)",
+                            "• Fear of the dark of the “Uomo nero” the witches and the ogres. (ex. He is scared to go back to the house as the witches and the ogres were there and they were going to kill him)",
+                            "• Fear of certain adults like Sergio, Felice.",
+                            "• Courage – Tiger Jack and other heroes were giving him the courage to do things",
+                            "• Courage – he disobeys his father and decides to face the biggest challenge of all - he decides to go and look for Filippo – even passing Micheletti’s farm – and save him.",
+                            "• Brave to stand up to Teschio/going back to help his sister (knowing what this implies), to act on behalf of others",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates very good knowledge of text as a whole",
@@ -28299,8 +29116,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -28312,16 +29129,22 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2015, level: "higher",
     paperFileid: "LC013ALP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2015 Higher Level, p.24 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2015 Higher Level, pp.19-24 — © State Examinations Commission.",
     id: "it-2015-hl-b3a-2", topicId: "italian-5-2", conceptId: "the-sense-of-betrayal-is-a-strong-theme-in-the-n",
     section: "B", questionRef: "2015 HL Section B3A Q2",
-    questionText: "The sense of betrayal is a strong theme in the novel Io non ho paura. Do you agree with this statement? Discuss this view with accurate references to the novel in support of the points you make. (At least three points to be made.)",
+    questionText: "Answer A or B in Italian or in English.\n\nA. Io non ho paura\n\nThe sense of betrayal is a strong theme in the novel Io non ho paura. Do you agree with this statement? Discuss this view with accurate references to the novel in support of the points you make. (At least three points to be made.)",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well-argued and supported from the text, are sufficient.",
+                "• Titles of the stories and characters’ names translated into English will be penalised.",
+                "A short introduction and conclusion are required"
           ],
           "criteria": [
                 {
@@ -28330,6 +29153,16 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "A Io non ho paura",
+                            "2.",
+                            "• Michele is betrayed by his friend Salvatore. Salvatore decides to confess Michele’s secret -i.e. the discovering of Filippo held captive - to Felice Natale (Teschio’s brother) for a driving lesson from him",
+                            "• Michele betrayed by the adults of the town where he lives and above all by his dad, as he is one of the main people involved in Filippo’s kidnapping. Michele figures that his dad is l’uomo nero",
+                            "• Filippo Carducci feels he was betrayed by his parents/family as they are not looking for him, they are not rescuing him. He prefers to think of them like they are dead.",
+                            "• Filippo feels betrayed by Michele as well when he realises that Michele (grounded by his dad) doesn’t visit him anymore.",
+                            "• Michele feels guilty as he is aware that he let down Filippo by not visiting him anymore, Michele feels he didn’t keep his promise to visit Filippo the following day.",
+                            "• Michele disobeys his father and decides to go and look for Filippo and save him.",
+                            "• Michele trades his own secret for a toy from Salvatore (weak point)",
+                            "• Pino betrays the idea of family by denying Filippo being with his family",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates very good knowledge of text as a whole",
@@ -28368,8 +29201,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -28381,16 +29214,22 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2015, level: "higher",
     paperFileid: "LC013ALP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2015 Higher Level, p.24 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2015 Higher Level, pp.19-24 — © State Examinations Commission.",
     id: "it-2015-hl-b3b-1", topicId: "italian-5-2", conceptId: "marcovaldo-just-sees-the-greyness-and-the-misery",
     section: "B", questionRef: "2015 HL Section B3B Q1",
-    questionText: "Marcovaldo just sees the greyness and the misery of the city around him. Discuss this view with accurate references to the novel in support of the points you make. (At least three points to be made.)",
+    questionText: "Answer A or B in Italian or in English.\n\nB. Marcovaldo\n\nMarcovaldo just sees the greyness and the misery of the city around him. Discuss this view with accurate references to the novel in support of the points you make. (At least three points to be made.)",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well-argued and supported from the text, are sufficient.",
+                "• Titles of the stories and characters’ names translated into English will be penalised.",
+                "A short introduction and conclusion are required"
           ],
           "criteria": [
                 {
@@ -28399,6 +29238,18 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "B Marcovaldo",
+                            "Possible short stories: Titles of the stories chosen should be in Italian",
+                            "1. The city is seen in a negative way and described as a combination of “cement and pollution”; Marcovaldo feels trapped by the greyness, the misery and the dreariness of the city he is forced to live in. He is restless at night as he feels that the ugliness and the noise of the city don’t give him the chance to sleep properly as he would if living in the countryside and in touch with nature. The desolation of the ugly buildings makes him feel claustrophobic. The city is perceived as an agglomerate of synthetic matter which restricts his very being.",
+                            "Novelle da potere usare come esempio:",
+                            "• Il giardino dei gatti ostinati: “an uninhabitable city, the streets are uninterruptedly overrun by the mortal traffic of cat-crushing automobiles…..”",
+                            "• La villeggiatura in panchina: he tries to escape the frustration of his own house and he hopes to get a bit of comfort by being in touch with nature, he hopes to rest on a bench near the park, next to the flowerbed and the trees, but he is disappointed to hear “all around trams were clamouring, trucks going to market, hand-carts, pickup and workers on motorbikes rushing to factories…”",
+                            "• Luna e Gnac: “the moon suddenly faded, the sky became flat, uniform black, the stars lost their radiance…..” he complains about the fact that the advertisement signs are hiding the lovely, pale light of the moon and the stars.",
+                            "• Fumo, vento e bolle di sapone: he highlights the pollution caused by the factories “from their smoke stacks the factories had begun belching forth black smoke…and the swarms of bubbles encountered the smoke-clouds and the sky was divided between currents of black smoke and current of rainbow foam …”",
+                            "• Un viaggio con le mucche: “ the city noises that on summer nights come through the open windows into the rooms of those who are made sleepless by the heat, the true noises of the night-time city, are audible at a certain hour …”",
+                            "• La fermata sbagliata: The fog surrounds the city and Marcovaldo is happy because the fog had erased the ugly world around him so he could keep the memory and the scenery that he had just experienced at the cinema.",
+                            "• La città smarrita nella neve: In this story he is happy to see the city covered in snow as he can now create a city he likes, he has the impression that the city is like a blank sheet of paper that he can transform and change according to his imagination.",
+                            "• La città tutta per lui: “nobody loved the city anymore even the skyscrapers and the pedestrian subways … had become disagreeable and tiresome…”",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates very good knowledge of text as a whole",
@@ -28437,8 +29288,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -28450,16 +29301,22 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2015, level: "higher",
     paperFileid: "LC013ALP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2015 Higher Level, p.24 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2015 Higher Level, pp.19-24 — © State Examinations Commission.",
     id: "it-2015-hl-b3b-2", topicId: "italian-5-2", conceptId: "consumerism-is-one-of-the-main-themes-in-marcova",
     section: "B", questionRef: "2015 HL Section B3B Q2",
-    questionText: "Consumerism is one of the main themes in Marcovaldo. Discuss this statement and give accurate references to the novel in support of the points you make. (At least three points to be made.)",
+    questionText: "Answer A or B in Italian or in English.\n\nB. Marcovaldo\n\nConsumerism is one of the main themes in Marcovaldo. Discuss this statement and give accurate references to the novel in support of the points you make. (At least three points to be made.)",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well-argued and supported from the text, are sufficient.",
+                "• Titles of the stories and characters’ names translated into English will be penalised.",
+                "A short introduction and conclusion are required"
           ],
           "criteria": [
                 {
@@ -28468,6 +29325,18 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "B Marcovaldo",
+                            "Possible short stories: Titles of the stories chosen should be in Italian",
+                            "2. The inequality caused by consumerism in Marcovaldo’s society is evident in",
+                            "• Marcovaldo al supermarket: Marcovaldo and his family cannot afford to buy anything but they all go to the supermarket to see what it feels like going shopping; they put things in their trolley but they can’t afford to pay so they abandon the trolley",
+                            "• Marcovaldo al supermarket: Loads of people in the supermarket are queuing at the till with huge trolleys",
+                            "• I figli di Babbo Natale: The son of a very rich family has 312 presents under the Christmas tree",
+                            "• I figli di Babbo Natale: Marcovaldo’s children ask their dad why he never brings them presents",
+                            "• I figli di Babbo Natale: People have to work overtime during the Christmas festivities as the entrepreneurs want the production to increase so people can buy more and spend more money, and they can make more profit.",
+                            "• I figli di Babbo Natale: Business people have just to think and get the most original and most expensive gift for their beloved.",
+                            "• La Pietanziera: Marcovaldo for his lunch break has to eat slowly because he doesn’t have a lot to eat.",
+                            "• La Pietanziera: He can’t afford to go back home and pay twice the bus ticket, so he prefers to eat his lunch on a bench in the park.",
+                            "• La Pietanziera: He sees a child that is complaining as he doesn’t want to eat fried brain; so they exchange their meals. The child is eating with silver spoon and maiolica plate while Marcovaldo has a tin fork and a tin container for his lunch.",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates very good knowledge of text as a whole",
@@ -28506,8 +29375,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text",
           "pages": [
                 10
           ],
@@ -29319,7 +30188,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why does Elena wish to live near the hospital? Give full details.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "She starts work early and there are no buses before 6.30", marks: 4, contextNote: "The scheme also prints, for shorter answers: “She will work in the Hospital (1 mark )”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "She starts work early and there are no buses before 6.30", marks: 4, contextNote: "The scheme also prints, for shorter answers: “She will work in the Hospital (1 mark )”. Answer in English or Irish.", permittedMarks: [0,1,4] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -29354,8 +30223,8 @@ export const CARDS: SecCard[] = [
     questionText: "Why does Elena’s roommate go home every weekend? Give full details.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Her boyfriend lives in her home town.", marks: 2, contextNote: "The scheme also prints, for shorter answers: “She works (1 mark)”. Answer in English or Irish." },
-    { id: "r-2", kind: "point", verbatim: "She works as an (Alpine) Guide (at the weekend)", marks: 2 },
+    { id: "r-1", kind: "point", verbatim: "Her boyfriend lives in her home town.", marks: 2 },
+    { id: "r-2", kind: "criterion", verbatim: "She works as an (Alpine) Guide (at the weekend)", marks: 2, contextNote: "The scheme also prints, for shorter answers: “She works (1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -29425,7 +30294,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why is Lidia feeling angry? Give full details.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "She failed her driving test for the second time", marks: 4, contextNote: "The scheme also prints, for shorter answers: “She failed her test/she didn’t get her licence (2 marks)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "She failed her driving test for the second time", marks: 4, contextNote: "The scheme also prints, for shorter answers: “She failed her test/she didn’t get her licence (2 marks)”. Answer in English or Irish.", permittedMarks: [0,2,4] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -29530,7 +30399,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why does Lidia need to get her driving licence soon? Give full details.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "At a job interview she said that she had it", marks: 2, contextNote: "The scheme also prints, for shorter answers: “She had a job interview (1 mark )”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "At a job interview she said that she had it", marks: 2, contextNote: "The scheme also prints, for shorter answers: “She had a job interview (1 mark )”. Answer in English or Irish.", permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -30221,16 +31090,21 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2014, level: "higher",
     paperFileid: "LC013ALP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2014 Higher Level, p.20 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2014 Higher Level, pp.15-20 — © State Examinations Commission.",
     id: "it-2014-hl-b3a-1", topicId: "italian-5-2", conceptId: "captain-bellodi-s-investigation-in-il-giorno-del",
     section: "B", questionRef: "2014 HL Section B3A Q1",
-    questionText: "Captain Bellodi’s investigation in Il giorno della civetta is both a successful and an unsuccessful one. Discuss this statement with accurate references and examples from the novel in support of the points you make. (At least three points to be made.)",
+    questionText: "Answer A or B in Italian or in English.\n\nA. Il giorno della civetta.\n\nCaptain Bellodi’s investigation in Il giorno della civetta is both a successful and an unsuccessful one. Discuss this statement with accurate references and examples from the novel in support of the points you make. (At least three points to be made.)",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well-argued and supported from the text, are sufficient.",
+                "A short introduction and conclusion are required."
           ],
           "criteria": [
                 {
@@ -30239,6 +31113,21 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "A Il giorno della civetta.",
+                            "1 Captain Bellodi’s investigation is indeed a successful one because of the following:",
+                            "• He immediately focuses on the real reason for Colasberna’s murder. This also applies to Nicolosi’s murder.",
+                            "• He wastes no time in channelling the investigation on the right track by interviewing the Colasberna brothers.",
+                            "• With his calm but determined style he manages to convince Dibella to provide vital information necessary to progress in the investigation.",
+                            "• The masterly “confession trick” on Pizzuco and Marchica brings him nearer to the truth.",
+                            "• Even his “dialogue” with Arena is further proof of his success as an investigator.",
+                            "• Proof that his investigation is leading in the right direction is the extreme concern of the “faceless politician” who protect the Mafiosi and who eventually manage to have him removed from his post.",
+                            "• The end of the novel with his removal from his post in Sicily and the acquittal of those he knew to be guilty is not a proof of his failure as an investigator; it is rather a damning indictment of the collusion between politics and the Mafia in the running of life in Sicily.",
+                            "Captain Bellodi’s investigation is unsuccessful because:",
+                            "• the culprit is not in jail",
+                            "• he was given sick leave and was replaced by another captain",
+                            "• the truth about the corruptive nature of the mafia, omertà, the corruption in politics never emerged",
+                            "• All of Captain Bellodi’s efforts are ultimately defeated by the fact that it is impossible for justice to prevail in these circumstances",
+                            "• Omertà hinders the investigation N.B. Mention must be made of the fact that captain Bellodi’s investigation is both successful and unsuccessful to fully answer the question (ex. 2 points why is successful + 1 point why is unsuccessful or vice versa)",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates very good knowledge of text as a whole",
@@ -30277,8 +31166,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text.",
           "pages": [
                 10
           ],
@@ -30290,16 +31179,21 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2014, level: "higher",
     paperFileid: "LC013ALP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2014 Higher Level, p.20 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2014 Higher Level, pp.15-20 — © State Examinations Commission.",
     id: "it-2014-hl-b3a-2", topicId: "italian-5-2", conceptId: "how-is-the-theme-of-contradiction-portrayed-in-t",
     section: "B", questionRef: "2014 HL Section B3A Q2",
-    questionText: "How is the theme of contradiction portrayed in the novel? Discuss the significance and relevance of the title of Sciascia’s novel Il giorno della civetta. Accurate references and examples from the novel are expected in support of the points you make. (At least three points to be made.)",
+    questionText: "Answer A or B in Italian or in English.\n\nA. Il giorno della civetta.\n\nHow is the theme of contradiction portrayed in the novel? Discuss the significance and relevance of the title of Sciascia’s novel Il giorno della civetta. Accurate references and examples from the novel are expected in support of the points you make. (At least three points to be made.)",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well-argued and supported from the text, are sufficient.",
+                "A short introduction and conclusion are required."
           ],
           "criteria": [
                 {
@@ -30308,6 +31202,25 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "A Il giorno della civetta.",
+                            "2. Sicily land of contradictions: (three points to be developed)",
+                            "Importance and significance of the title - a paradox",
+                            "• Sicily is a land of paradox, of an upturned system",
+                            "• Justice is not done",
+                            "• The owl comes out during the day (the owl can see in the dark)",
+                            "• The owl is an image of death and a metaphor for the Mafia",
+                            "• The DAY of the OWL",
+                            "Examples from within the novel",
+                            "• Mournful atmosphere vs the usual cheerfulness of sunny Sicily –",
+                            "• Not a stereotypical description of Sicily",
+                            "• Omertà vs Pettegolezzo– people refuse to cooperate and help out with the investigation, they prefer not to speak; but on the other hand, they write anonymous letters and tend to gossip and spread a lot of rumours.",
+                            "• There is no sense of retribution as the guilty party goes unpunished",
+                            "• The State hinders the investigation rather than help",
+                            "• A false sense of equilibrium/balance",
+                            "• Captain Bellodi can do nothing although he tries",
+                            "• The guilty party is free because of omertà",
+                            "• Captain Bellodi – a good man, a man of integrity – is not respected and in fact is regarded with suspicion by the local people",
+                            "• Don Arena- a mafioso, a corrupt person is respected and in fact is regarded with high esteem by the local people",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates very good knowledge of text as a whole",
@@ -30346,8 +31259,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text.",
           "pages": [
                 10
           ],
@@ -30359,16 +31272,21 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2014, level: "higher",
     paperFileid: "LC013ALP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2014 Higher Level, p.20 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2014 Higher Level, pp.15-20 — © State Examinations Commission.",
     id: "it-2014-hl-b3b-1", topicId: "italian-5-2", conceptId: "marcovaldo-sees-only-good-in-nature-however-thin",
     section: "B", questionRef: "2014 HL Section B3B Q1",
-    questionText: "Marcovaldo sees only good in nature. However things aren’t always as he expects. Choose three stories that best illustrate this statement in your opinion. Accurate references and examples from the text are expected in support of the points you make.",
+    questionText: "Answer A or B in Italian or in English.\n\nB. Marcovaldo.\n\nMarcovaldo sees only good in nature. However things aren’t always as he expects. Choose three stories that best illustrate this statement in your opinion. Accurate references and examples from the text are expected in support of the points you make.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well-argued and supported from the text, are sufficient.",
+                "A short introduction and conclusion are required."
           ],
           "criteria": [
                 {
@@ -30377,6 +31295,15 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "B Marcovaldo",
+                            "1. The stories chosen should illustrate how the good signs of Nature he imagines/ he sees, aren’t always as he expects; this causes a course of action that very often can only lead to disappointment",
+                            "Possible short stories: Titles of the stories chosen should be in Italian.",
+                            "• Funghi in città- he is delighted and very surprised he found them but when in hospital he realises they are poisonous.",
+                            "• La cura delle vespe- he thought it was going to be a natural remedy to cure arthritis but they all went to the hospital as they were bitten by a swarm of wasps.",
+                            "• Il coniglio velenoso- Marcovaldo stole a rabbit from the science lab, thinking that it was going to be a lovely dinner for him and his family. The rabbit was poisonous and contagious. Marcovaldo and his family had to be admitted to the hospital.",
+                            "• Dov’è più azzurro il fiume- Marcovaldo doesn’t realise that the river is polluted and so is the fish",
+                            "• Il piccione comunale- he thought it was a woodcock",
+                            "• In viaggio con le mucche- the life of a farmer is not the idyllic life he thought it was – it si hard, badly paid and there is no time to enjoy nature.",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates very good knowledge of text as a whole",
@@ -30415,8 +31342,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text.",
           "pages": [
                 10
           ],
@@ -30428,16 +31355,21 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2014, level: "higher",
     paperFileid: "LC013ALP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2014 Higher Level, p.20 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2014 Higher Level, pp.15-20 — © State Examinations Commission.",
     id: "it-2014-hl-b3b-2", topicId: "italian-5-2", conceptId: "marcovaldo-s-life-is-a-constant-struggle-to-prov",
     section: "B", questionRef: "2014 HL Section B3B Q2",
-    questionText: "Marcovaldo’s life is a constant struggle to provide for his family. Do you agree with this statement? Accurate references and examples from the text are expected in support of the points you make. (At least three points to be made.)",
+    questionText: "Answer A or B in Italian or in English.\n\nB. Marcovaldo.\n\nMarcovaldo’s life is a constant struggle to provide for his family. Do you agree with this statement? Accurate references and examples from the text are expected in support of the points you make. (At least three points to be made.)",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well-argued and supported from the text, are sufficient.",
+                "A short introduction and conclusion are required."
           ],
           "criteria": [
                 {
@@ -30446,6 +31378,13 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "B Marcovaldo",
+                            "2. Marcovaldo’s life is a constant struggle to provide for his family",
+                            "• Marcovaldo has a badly paid job; he tries so hard to provide for his family and anything he does or he sees around him is always meant to be a help or a solution to his problems. All the signs of nature are always perceived as a relief to his financial struggle:” i funghi, il piccione, i pesci, il coniglio” are going to be a nice dinner for his family.",
+                            "• When his land-lady knocks at his door to enquire about the piccione, he is afraid that she is going to ask about the overdue rent.",
+                            "• He can’t afford to shop in a supermarket, but he wants to try what it feels like; so the whole family pretends to be shopping, they fill in the trolley but when approaching the check out; they place everything back and leave without buying anything.",
+                            "• La cura delle vespe; it was going to be a way to earn extra money but as it didn’t work out as he was expecting",
+                            "• In viaggio con le mucche: As Marcovaldo’s family is struggling financially, the fact that Michelino is temporarily gone from the household is a bit of relief for them as this means one less person to provide for.",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates very good knowledge of text as a whole",
@@ -30484,8 +31423,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text.",
           "pages": [
                 10
           ],
@@ -30542,8 +31481,7 @@ export const CARDS: SecCard[] = [
     questionText: "Descrivete come e perché è cambiata la reazione dei ragazzi della quinta classe.\nCome\nPerché",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1-1", kind: "point", verbatim: "Come Inizialmente erano entusiati e poi sempre meno.", marks: 3, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also prints: “(1 mark for one element)”." },
-    { id: "r-1-2", kind: "point", verbatim: "Perché Usare i tablet significava maggior lavoro da fare.", marks: 2 },
+    { id: "r-1-1", kind: "criterion", verbatim: "Come Inizialmente erano entusiati e poi sempre meno.\n(3+2) 5 marks\n(1 mark for one element)\nPerché Usare i tablet significava maggior lavoro da fare.", marks: 5, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also prints: “(1 mark for one element)”.", permittedMarks: [0,1,2,3,5] },
     ],
   } as SecCard,
   {
@@ -31576,7 +32514,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why did Michela think she would have gone to Spain or France rather than Ireland?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Food, climate and culture are similar to Italy", marks: 4, contextNote: "The scheme prints “Food, climate and culture are similar to Italy (- one element 3 marks) 4 marks”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "Food, climate and culture are similar to Italy", marks: 4, contextNote: "The scheme prints “Food, climate and culture are similar to Italy (- one element 3 marks) 4 marks”. Answer in English or Irish.", permittedMarks: [0,3,4] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -32188,16 +33126,21 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2013, level: "higher",
     paperFileid: "LC013ALP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2013 Higher Level, p.21 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2013 Higher Level, pp.16-21 — © State Examinations Commission.",
     id: "it-2013-hl-b3a-1", topicId: "italian-5-2", conceptId: "captain-bellodi-and-don-mariano-arena-are-the-he",
     section: "B", questionRef: "2013 HL Section B3A Q1",
-    questionText: "Captain Bellodi and don Mariano Arena are the hero and the antihero of the novel. Do you agree with this statement? Accurate references to the novel are expected in support of the points you make. (At least three points to be made.)",
+    questionText: "Answer A or B in Italian or in English.\n\nA. Il giorno della civetta.\n\nCaptain Bellodi and don Mariano Arena are the hero and the antihero of the novel. Do you agree with this statement? Accurate references to the novel are expected in support of the points you make. (At least three points to be made.)",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well argued and supported from the text, are sufficient.",
+                "A short introduction and conclusion are required."
           ],
           "criteria": [
                 {
@@ -32206,6 +33149,23 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "A Il giorno della civetta.",
+                            "1. Bellodi",
+                            "• The mentality of a ‘continentale’/ an outsider",
+                            "• Symbol of the law",
+                            "• Sincere, a man of integrity",
+                            "• Idealistic",
+                            "• Respectful of other people",
+                            "• He is persuasive and polite",
+                            "• Represents reason and justice",
+                            "Don Mariano Arena",
+                            "• The mentality of a Sicilian don",
+                            "• Symbol of corruption and violence",
+                            "• Represents a certain section of Sicilian society",
+                            "• A great sense of power",
+                            "• On the outside he is jovial, pleasant and highly intelligent",
+                            "• It is impossible to prove that he is involved in Colasberna’s murder",
+                            "N.B. Significance of the conversation between Bellodi and Arena (i quaquaraquà....) Mention must be made of this conversation to fully answer the question",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates very good knowledge of text as a whole",
@@ -32244,8 +33204,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text.",
           "pages": [
                 10
           ],
@@ -32257,16 +33217,21 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2013, level: "higher",
     paperFileid: "LC013ALP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2013 Higher Level, p.21 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2013 Higher Level, pp.16-21 — © State Examinations Commission.",
     id: "it-2013-hl-b3a-2", topicId: "italian-5-2", conceptId: "discuss-the-view-that-il-giorno-della-civetta-is",
     section: "B", questionRef: "2013 HL Section B3A Q2",
-    questionText: "Discuss the view that Il giorno della civetta is about the impossibility of justice being done. Accurate references to the novel are expected in support of the points you make. (At least three points to be made.)",
+    questionText: "Answer A or B in Italian or in English.\n\nA. Il giorno della civetta.\n\nDiscuss the view that Il giorno della civetta is about the impossibility of justice being done. Accurate references to the novel are expected in support of the points you make. (At least three points to be made.)",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well argued and supported from the text, are sufficient.",
+                "A short introduction and conclusion are required."
           ],
           "criteria": [
                 {
@@ -32275,6 +33240,16 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "A Il giorno della civetta.",
+                            "2. When, at the beginning of Il giorno della civetta, a serious crime is committed, there is a legitimate expectation that justice will prevail and the culprit will be caught and punished accordingly. Captain Bellodi would seem to be the person with the right credentials to complete the assignment.",
+                            "• Omertà (No witnesses to Colasberna’s murder)",
+                            "• The killing of Colasberna in the square",
+                            "• Lack of cooperation from the locals whose concept of justice does not match Bellodi’s",
+                            "• The alliance between the Mafiosi and politicians",
+                            "• The importance and influence of don Mariano Arena",
+                            "• False alibi for Marchica",
+                            "• The fear of Di Bella",
+                            "• All of Captain Bellodi’s efforts are ultimately defeated by the fact that it is impossible for justice to prevail in these circumstances.",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates very good knowledge of text as a whole",
@@ -32313,8 +33288,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text.",
           "pages": [
                 10
           ],
@@ -32326,16 +33301,21 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2013, level: "higher",
     paperFileid: "LC013ALP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2013 Higher Level, p.21 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2013 Higher Level, pp.16-21 — © State Examinations Commission.",
     id: "it-2013-hl-b3b-1", topicId: "italian-5-2", conceptId: "disappointment-is-a-strong-theme-in-marcovaldo-d",
     section: "B", questionRef: "2013 HL Section B3B Q1",
-    questionText: "Disappointment is a strong theme in Marcovaldo. Do you agree with this statement? Accurate references to the stories are expected in support of the points you make. (At least three points to be made.)",
+    questionText: "Answer A or B in Italian or in English.\n\nB. Marcovaldo.\n\nDisappointment is a strong theme in Marcovaldo. Do you agree with this statement? Accurate references to the stories are expected in support of the points you make. (At least three points to be made.)",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well argued and supported from the text, are sufficient.",
+                "A short introduction and conclusion are required."
           ],
           "criteria": [
                 {
@@ -32344,6 +33324,13 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "B Marcovaldo",
+                            "1. The theme of disappointment is strongly linked to Marcovaldo’s character as he very often follows a course of action that can only lead to disappointment. Mention must be made of this point to fully answer the question",
+                            "• He is impractical and naive",
+                            "• He is over enthusiastic",
+                            "• He trusts too much",
+                            "• He is not realistic or shrewd",
+                            "• He is always looking for nature in the midst of a city landscape",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates very good knowledge of text as a whole",
@@ -32382,8 +33369,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text.",
           "pages": [
                 10
           ],
@@ -32395,16 +33382,21 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2013, level: "higher",
     paperFileid: "LC013ALP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2013 Higher Level, p.21 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2013 Higher Level, pp.16-21 — © State Examinations Commission.",
     id: "it-2013-hl-b3b-2", topicId: "italian-5-2", conceptId: "which-three-stories-best-illustrate-marcovaldo-s",
     section: "B", questionRef: "2013 HL Section B3B Q2",
-    questionText: "Which three stories best illustrate Marcovaldo’s simplicity and goodness. Accurate references to the stories are expected in support of the points you make.",
+    questionText: "Answer A or B in Italian or in English.\n\nB. Marcovaldo.\n\nWhich three stories best illustrate Marcovaldo’s simplicity and goodness. Accurate references to the stories are expected in support of the points you make.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well argued and supported from the text, are sufficient.",
+                "A short introduction and conclusion are required."
           ],
           "criteria": [
                 {
@@ -32413,6 +33405,17 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "B Marcovaldo",
+                            "2. The stories chosen should illustrate the qualities of simplicity and goodness",
+                            "Simplicity",
+                            "• He is impractical and naive",
+                            "• He always wants to find pure, good and simple things",
+                            "• He trusts too much",
+                            "• He is not realistic",
+                            "• He is very enthusiastic about nature and is always looking for it in the midst of a city landscape",
+                            "Goodness",
+                            "• He always wants the best for his family",
+                            "• He wants to help other people.",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates very good knowledge of text as a whole",
@@ -32451,8 +33454,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text.",
           "pages": [
                 10
           ],
@@ -32551,7 +33554,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
     { id: "r-1", kind: "anyN", verbatim: "Benefits — the answers the scheme accepts", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints “Three of the following (5+5+5) 15 marks” over these answers, under “Benefits”.", group: {"claimMax":3,"perOption":5,"options":["A way to enrich your life","A way to learn new cultures and an opportunity to learn languages","It looks good on a CV","An opportunity to reflect on life","An opportunity to make plans for the future","It opens up new prospects for a career","It makes you more mature/gives a greater sense of responsibility/makes you more independent","It changes young people’s perspectives on life."]} },
-    { id: "r-2", kind: "point", verbatim: "Riccardo — He worked in a bank and now he works in Human Resources.", marks: 5, contextNote: "The scheme prints this answer under “Riccardo 5 marks”. It also pays part marks for shorter answers: “It made him think about what he really wanted in life.” 3 marks; “He changed career.” 3 marks; “He works in Human Resources.” 1 mark; “He worked in a bank.” 1 mark." },
+    { id: "r-2", kind: "criterion", verbatim: "Riccardo — He worked in a bank and now he works in Human Resources.", marks: 5, contextNote: "The scheme prints this answer under “Riccardo 5 marks”. It also pays part marks for shorter answers: “It made him think about what he really wanted in life.” 3 marks; “He changed career.” 3 marks; “He works in Human Resources.” 1 mark; “He worked in a bank.” 1 mark.", permittedMarks: [0,1,3,5] },
     ],
   } as SecCard,
   {
@@ -33199,7 +34202,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does Pasquale usually do in his holidays? (b) What did he do in July?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "(a) — He goes walking in the mountains/Alps.", marks: 2, contextNote: "The scheme also prints, for shorter answers: “Mountains (1 mark)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "(a) — He goes walking in the mountains/Alps.", marks: 2, contextNote: "The scheme also prints, for shorter answers: “Mountains (1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,2] },
     { id: "r-2", kind: "point", verbatim: "(b) — He went to his grandparents’ village and helped organise a (2+2) (traditional) music festival.", marks: 4 },
     ],
     sourceMaterial: {
@@ -33591,7 +34594,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does Francesco say about Venice and the people there? Give three details. (i) (ii) (iii)",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The scheme also prints: “(One detail about the people and one about Venice must be mentioned)”. Answer in English or Irish.", group: {"claimMax":3,"perOption":2,"options":["It is very different","A damp climate","The sea is not clean","It rains often","The people are reserved","They speak dialect."],"perOptionSteps":[2,2,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Answer in English or Irish.", group: {"claimMax":3,"perOption":2,"options":["It is very different","A damp climate","The sea is not clean","It rains often","The people are reserved","They speak dialect."],"perOptionSteps":[2,2,1],"subsets":[{"options":[0,1,2,3],"claimMax":2,"label":"One detail about the people and one about Venice must be mentioned"}]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -34146,16 +35149,21 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2012, level: "higher",
     paperFileid: "LC013ALP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2012 Higher Level, p.21 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2012 Higher Level, pp.17-21 — © State Examinations Commission.",
     id: "it-2012-hl-b3a-1", topicId: "italian-5-2", conceptId: "discuss-the-character-of-parrinieddu-and-what-he",
     section: "B", questionRef: "2012 HL Section B3A Q1",
-    questionText: "Discuss the character of Parrinieddu and what he represents in Il giorno della civetta. Accurate references to the novel are expected in support of the points you make. (At least three points to be made.)",
+    questionText: "Answer A or B in Italian or in English.\n\nA. Il giorno della civetta.\n\nDiscuss the character of Parrinieddu and what he represents in Il giorno della civetta. Accurate references to the novel are expected in support of the points you make. (At least three points to be made.)",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well argued and supported from the text, are sufficient.",
+                "A short introduction and conclusion are required."
           ],
           "criteria": [
                 {
@@ -34164,6 +35172,19 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "A Il giorno della civetta.",
+                            "1. Parrinieddu",
+                            "Three of the following points to be developed",
+                            "• A minor character but of great significance in the novel",
+                            "• Significance of his nickname",
+                            "• He represents the shady side of Sicilian society",
+                            "• He is an ordinary man who gets caught in the world of the mafia",
+                            "• He is a police informant working for both sides",
+                            "• He is terrified mainly of the Mafia, but also of the police and he is in constant fear of his life.",
+                            "• After his interview with Bellodi he realises the danger he is in. - Letter to Bellodi, “sono morto”",
+                            "• He was a petty criminal",
+                            "• He dreams of setting up a business",
+                            "• He breaks the code of silence and pays the price.",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates very good knowledge of text as a whole",
@@ -34202,8 +35223,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text.",
           "pages": [
                 10
           ],
@@ -34215,16 +35236,21 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2012, level: "higher",
     paperFileid: "LC013ALP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2012 Higher Level, p.21 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2012 Higher Level, pp.17-21 — © State Examinations Commission.",
     id: "it-2012-hl-b3a-2", topicId: "italian-5-2", conceptId: "discuss-the-significance-of-omert-in-il-giorno-d",
     section: "B", questionRef: "2012 HL Section B3A Q2",
-    questionText: "Discuss the significance of omertà in Il giorno della civetta and how it determines the course of the actions in the novel. Accurate references to the novel are expected in support of the points you make. (At least three points to be made.)",
+    questionText: "Answer A or B in Italian or in English.\n\nA. Il giorno della civetta.\n\nDiscuss the significance of omertà in Il giorno della civetta and how it determines the course of the actions in the novel. Accurate references to the novel are expected in support of the points you make. (At least three points to be made.)",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well argued and supported from the text, are sufficient.",
+                "A short introduction and conclusion are required."
           ],
           "criteria": [
                 {
@@ -34233,6 +35259,13 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "A Il giorno della civetta.",
+                            "2. Omertà",
+                            "Three of the following points to be developed",
+                            "• Definition of omertà",
+                            "• Nobody is willing to give information on Colasberna’s killing.",
+                            "• No justice done because of ‘omertà/Killers not brought to justice because of omertà",
+                            "• The code of silence in Sicilian society e.g la vedova Nicolosi, Parrinieddu, the bus driver, the passengers on the bus, the silence of the Colasberna brothers",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates very good knowledge of text as a whole",
@@ -34271,8 +35304,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text.",
           "pages": [
                 10
           ],
@@ -34284,16 +35317,21 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2012, level: "higher",
     paperFileid: "LC013ALP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2012 Higher Level, p.21 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2012 Higher Level, pp.17-21 — © State Examinations Commission.",
     id: "it-2012-hl-b3b-1", topicId: "italian-5-2", conceptId: "religion-plays-a-fundamental-role-in-the-novel-u",
     section: "B", questionRef: "2012 HL Section B3B Q1",
-    questionText: "Religion plays a fundamental role in the novel Una bambina e basta. Describe the protagonist’s experience in the convent and the importance it has for her. Accurate references to the novel are expected in support of the points you make. (At least three points to be made.)",
+    questionText: "Answer A or B in Italian or in English.\n\nB. Una bambina e basta.\n\nReligion plays a fundamental role in the novel Una bambina e basta. Describe the protagonist’s experience in the convent and the importance it has for her. Accurate references to the novel are expected in support of the points you make. (At least three points to be made.)",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well argued and supported from the text, are sufficient.",
+                "A short introduction and conclusion are required."
           ],
           "criteria": [
                 {
@@ -34302,6 +35340,14 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "B Una bambina e basta",
+                            "1. Role of religion",
+                            "Three of the following points to be developed",
+                            "• Importance: religion is one of the main themes of the novel",
+                            "• Determination of the mother to preserve Jewish tradition in spite of extreme difficulties",
+                            "• Reaction of mother when protagonist shows an interest in the Catholic religion",
+                            "• Grandfather was a Patriarch",
+                            "• The importance of the celebration of Jewish feasts",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates very good knowledge of text as a whole",
@@ -34340,8 +35386,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text.",
           "pages": [
                 10
           ],
@@ -34353,16 +35399,21 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2012, level: "higher",
     paperFileid: "LC013ALP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2012 Higher Level, p.21 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2012 Higher Level, pp.17-21 — © State Examinations Commission.",
     id: "it-2012-hl-b3b-2", topicId: "italian-5-2", conceptId: "discuss-the-role-of-the-adults-in-una-bambina-e-",
     section: "B", questionRef: "2012 HL Section B3B Q2",
-    questionText: "Discuss the role of the adults in Una bambina e basta and how they are seen through the eyes of the protagonist. Accurate references to the novel are expected in support of the points you make. (At least three points to be made.)",
+    questionText: "Answer A or B in Italian or in English.\n\nB. Una bambina e basta.\n\nDiscuss the role of the adults in Una bambina e basta and how they are seen through the eyes of the protagonist. Accurate references to the novel are expected in support of the points you make. (At least three points to be made.)",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Use the descriptors in Appendix 1"
+                "Use the descriptors in Appendix 1",
+                "• Reference to the text is important",
+                "• Knowledge of the text to be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Three relevant points, well argued and supported from the text, are sufficient.",
+                "A short introduction and conclusion are required."
           ],
           "criteria": [
                 {
@@ -34371,6 +35422,14 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "B Una bambina e basta",
+                            "2. The Adults in the novel",
+                            "Three of the following points to be developed",
+                            "• Mother – a protective role, tiger, takes most decisions, safety anchor, fights against everything to save her daughters and preserve their Jewish identity. She defends them with courage.She is strict and expects the best behaviour from her girls.",
+                            "• Father - has a passive role. He is a lost man who is unable to fight for survival. He is weak, depressed, never takes the lead, does not make any decisions. The protagonist considers him ineffectual. He gambles. He does not interfere with the daughters’ education.",
+                            "• The aunt - character showing the political situation of the time. A bit naïve. She is loved by her family. Her ring will financially save the family. Her trial.",
+                            "• The nuns - very kind, tolerant and generous. They are very helpful to the Jewish community.",
+                            "• Maria - her role and behaviour",
                             "(51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates very good knowledge of text as a whole",
@@ -34409,8 +35468,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text.",
           "pages": [
                 10
           ],
@@ -35193,8 +36252,8 @@ export const CARDS: SecCard[] = [
     questionText: "Why did Chiara need to improve her English? (i) (ii)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "(i) Her results in English were poor/not brilliant", marks: 2, contextNote: "The scheme also prints, for shorter answers: “(To get a job 1 mark)”. Answer in English or Irish." },
-    { id: "r-2", kind: "point", verbatim: "(ii) She needs English to get a good job/for her career", marks: 2 },
+    { id: "r-1", kind: "point", verbatim: "(i) Her results in English were poor/not brilliant", marks: 2 },
+    { id: "r-2", kind: "criterion", verbatim: "(ii) She needs English to get a good job/for her career", marks: 2, contextNote: "The scheme also prints, for shorter answers: “(To get a job 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -35335,8 +36394,8 @@ export const CARDS: SecCard[] = [
     questionText: "Mention two things that happened to Carlo on Saturday. (i) (ii) Why was Carlo angry?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "(i) He hurt his leg/he went to hospital", marks: 2, contextNote: "The scheme also prints, for shorter answers: “(His phone was stolen 1 mark)”; “(His wallet was stolen 1 mark)”. Answer in English or Irish." },
-    { id: "r-2", kind: "point", verbatim: "(ii) His mobile phone and wallet were stolen/he was robbed", marks: 2 },
+    { id: "r-1", kind: "point", verbatim: "(i) He hurt his leg/he went to hospital", marks: 2 },
+    { id: "r-2", kind: "criterion", verbatim: "(ii) His mobile phone and wallet were stolen/he was robbed", marks: 2, contextNote: "The scheme also prints, for shorter answers: “(His phone was stolen 1 mark)”; “(His wallet was stolen 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -35406,7 +36465,7 @@ export const CARDS: SecCard[] = [
     questionText: "(Give full details.)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "He was going to have a (job) interview in a law firm in town", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(Interview in town 3 marks)”; “(Interview 2 marks)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "He was going to have a (job) interview in a law firm in town", marks: 4, contextNote: "The scheme also prints, for shorter answers: “(Interview in town 3 marks)”; “(Interview 2 marks)”. Answer in English or Irish.", permittedMarks: [0,2,3,4] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -35547,7 +36606,7 @@ export const CARDS: SecCard[] = [
     questionText: "What work did Giulia do in 2007?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "She worked with groups promoting women’s rights", marks: 3, contextNote: "The scheme also prints, for shorter answers: “(She worked with groups/ women 1 mark)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "She worked with groups promoting women’s rights", marks: 3, contextNote: "The scheme also prints, for shorter answers: “(She worked with groups/ women 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,3] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -35582,8 +36641,8 @@ export const CARDS: SecCard[] = [
     questionText: "What difficulties did Giulia have when opening the Information Centre? (i) (ii)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "(i) They had money problems/not enough money", marks: 2, contextNote: "The scheme also prints, for shorter answers: “(People 1 mark)”. Answer in English or Irish." },
-    { id: "r-2", kind: "point", verbatim: "(ii) It was difficult to get qualified people", marks: 2 },
+    { id: "r-1", kind: "point", verbatim: "(i) They had money problems/not enough money", marks: 2 },
+    { id: "r-2", kind: "criterion", verbatim: "(ii) It was difficult to get qualified people", marks: 2, contextNote: "The scheme also prints, for shorter answers: “(People 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -36140,16 +37199,21 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2011, level: "higher",
     paperFileid: "LC013ALP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2011 Higher Level, p.20 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2011 Higher Level, pp.15-20 — © State Examinations Commission.",
     id: "it-2011-hl-b3a-1", topicId: "italian-5-2", conceptId: "consider-the-suggestion-that-il-giorno-della-civ",
     section: "B", questionRef: "2011 HL Section B3A Q1",
-    questionText: "Consider the suggestion that Il giorno della civetta is both a detective story and a study of a mentality. Accurate references to the novel are expected in support of the points you make.",
+    questionText: "Answer A or B in Italian or in English.\n\nA. Il giorno della civetta.\n\nConsider the suggestion that Il giorno della civetta is both a detective story and a study of a mentality. Accurate references to the novel are expected in support of the points you make.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Mark according to the descriptors in Appendix 1, bearing in mind:"
+                "Mark according to the descriptors in Appendix 1, bearing in mind:",
+                "• Reference to the text is important",
+                "• Knowledge of the text must be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Two or three relevant points, well argued and supported from the text, are sufficient.",
+                "Candidates must show knowledge of the text. A short introduction and conclusion are required."
           ],
           "criteria": [
                 {
@@ -36158,6 +37222,14 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "A Il giorno della civetta",
+                            "1. A detective story:",
+                            "• It has a murder, a murderer, an investigation and an investigator",
+                            "• Unlike most detective stories the culprit is not brought to justice",
+                            "The study of a mentality:",
+                            "• The murderer is not brought to justice because of the power of the Mafia",
+                            "• Omertà/code of silence",
+                            "• Cooperating with the police is seen as a considerable threat to oneself",
                             "GRADE A - TOP (51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates very good knowledge of text as a whole",
@@ -36193,8 +37265,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text.",
           "pages": [
                 10
           ],
@@ -36206,16 +37278,21 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2011, level: "higher",
     paperFileid: "LC013ALP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2011 Higher Level, p.20 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2011 Higher Level, pp.15-20 — © State Examinations Commission.",
     id: "it-2011-hl-b3a-2", topicId: "italian-5-2", conceptId: "discuss-the-role-of-captain-bellodi-in-il-giorno",
     section: "B", questionRef: "2011 HL Section B3A Q2",
-    questionText: "Discuss the role of Captain Bellodi in Il giorno della civetta. Accurate references to the novel are expected in support of the points you make.",
+    questionText: "Answer A or B in Italian or in English.\n\nA. Il giorno della civetta.\n\nDiscuss the role of Captain Bellodi in Il giorno della civetta. Accurate references to the novel are expected in support of the points you make.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Mark according to the descriptors in Appendix 1, bearing in mind:"
+                "Mark according to the descriptors in Appendix 1, bearing in mind:",
+                "• Reference to the text is important",
+                "• Knowledge of the text must be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Two or three relevant points, well argued and supported from the text, are sufficient.",
+                "Candidates must show knowledge of the text. A short introduction and conclusion are required."
           ],
           "criteria": [
                 {
@@ -36224,6 +37301,12 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "A Il giorno della civetta",
+                            "2.",
+                            "• Captain Bellodi’s investigation is an example of how justice should be carried out",
+                            "• Captain Bellodi, who is not Sicilian, is seen as an outsider, somebody who does not fit in",
+                            "• His appearance, language and mentality are different",
+                            "• Although successful in his investigation of the crime, he was failed by local politics",
                             "GRADE A - TOP (51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates very good knowledge of text as a whole",
@@ -36259,8 +37342,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text.",
           "pages": [
                 10
           ],
@@ -36272,16 +37355,21 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2011, level: "higher",
     paperFileid: "LC013ALP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2011 Higher Level, p.20 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2011 Higher Level, pp.15-20 — © State Examinations Commission.",
     id: "it-2011-hl-b3b-1", topicId: "italian-5-2", conceptId: "what-do-we-learn-about-the-historical-background",
     section: "B", questionRef: "2011 HL Section B3B Q1",
-    questionText: "What do we learn about the historical background in which Una bambina e basta is set and the impact it has on the protagonist and her family? Accurate references to the novel are expected in support of the points you make.",
+    questionText: "Answer A or B in Italian or in English.\n\nB. Una bambina e basta.\n\nWhat do we learn about the historical background in which Una bambina e basta is set and the impact it has on the protagonist and her family? Accurate references to the novel are expected in support of the points you make.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Mark according to the descriptors in Appendix 1, bearing in mind:"
+                "Mark according to the descriptors in Appendix 1, bearing in mind:",
+                "• Reference to the text is important",
+                "• Knowledge of the text must be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Two or three relevant points, well argued and supported from the text, are sufficient.",
+                "Candidates must show knowledge of the text. A short introduction and conclusion are required."
           ],
           "criteria": [
                 {
@@ -36290,6 +37378,12 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "B. Una bambina e basta",
+                            "1.",
+                            "• The situation of Jewish people in Fascist Italy",
+                            "• The role of the “helpers” like the nuns at the convent in which the protagonist was hidden",
+                            "• It shows how historical events can affect a child",
+                            "• Need to move from a city or residence to another",
                             "GRADE A - TOP (51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates very good knowledge of text as a whole",
@@ -36325,8 +37419,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text.",
           "pages": [
                 10
           ],
@@ -36338,16 +37432,21 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2011, level: "higher",
     paperFileid: "LC013ALP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2011 Higher Level, p.20 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2011 Higher Level, pp.15-20 — © State Examinations Commission.",
     id: "it-2011-hl-b3b-2", topicId: "italian-5-2", conceptId: "discuss-the-role-of-the-protagonist-s-parents-in",
     section: "B", questionRef: "2011 HL Section B3B Q2",
-    questionText: "Discuss the role of the protagonist’s parents in Una bambina e basta. Accurate references to the novel are expected in support of the points you make.",
+    questionText: "Answer A or B in Italian or in English.\n\nB. Una bambina e basta.\n\nDiscuss the role of the protagonist’s parents in Una bambina e basta. Accurate references to the novel are expected in support of the points you make.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Mark according to the descriptors in Appendix 1, bearing in mind:"
+                "Mark according to the descriptors in Appendix 1, bearing in mind:",
+                "• Reference to the text is important",
+                "• Knowledge of the text must be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Two or three relevant points, well argued and supported from the text, are sufficient.",
+                "Candidates must show knowledge of the text. A short introduction and conclusion are required."
           ],
           "criteria": [
                 {
@@ -36356,6 +37455,12 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "B. Una bambina e basta",
+                            "2.",
+                            "• They fight to save their family and also to preserve the Jewish identity of their daughter",
+                            "• Her parents give her reassurance",
+                            "• Her mother has a very strong personality and is very protective of her",
+                            "• Inability of her father to deal with the situation",
                             "GRADE A - TOP (51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates very good knowledge of text as a whole",
@@ -36391,8 +37496,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text.",
           "pages": [
                 10
           ],
@@ -37292,8 +38397,8 @@ export const CARDS: SecCard[] = [
     questionText: "When and where did Anna and Roberta last see each other? When: Where:",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "(i) Before Easter", marks: 2, contextNote: "The scheme also prints, for shorter answers: “(Easter 1 mark)”; “(Wedding 1 mark)”. Answer in English or Irish." },
-    { id: "r-2", kind: "point", verbatim: "(ii) At Mario’s wedding", marks: 2 },
+    { id: "r-1", kind: "criterion", verbatim: "(i) Before Easter", marks: 2, contextNote: "(Easter 1 mark)\nAnswer in English or Irish.", permittedMarks: [0,1,2] },
+    { id: "r-2", kind: "criterion", verbatim: "(ii) At Mario’s wedding", marks: 2, contextNote: "(Wedding 1 mark)", permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -37435,7 +38540,7 @@ export const CARDS: SecCard[] = [
     questionText: "(i) How do we know that Alessio’s film has been successful? (ii) What does Alessio have in common with the film’s main character?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "(i) It won 3 prizes/awards", marks: 2, contextNote: "The scheme also prints, for shorter answers: “(It won prizes/awards 1 mark)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "(i) It won 3 prizes/awards", marks: 2, contextNote: "The scheme also prints, for shorter answers: “(It won prizes/awards 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,2] },
     { id: "r-2", kind: "point", verbatim: "(ii) He is also a great dreamer", marks: 2 },
     ],
     sourceMaterial: {
@@ -37471,7 +38576,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does Alessio say about Naples?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "It is a city that has had a lot of bad press/negative publicity", marks: 3, contextNote: "The scheme also prints, for shorter answers: “(Naples has a lot of problems 1 mark))”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "It is a city that has had a lot of bad press/negative publicity", marks: 3, contextNote: "The scheme also prints, for shorter answers: “(Naples has a lot of problems 1 mark))”. Answer in English or Irish.", permittedMarks: [0,1,3] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -37653,7 +38758,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does Alessio say about art? (Give full details.)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "He likes every kind of art", marks: 2, contextNote: "The scheme also prints, for shorter answers: “(It’s his greatest passion/he likes contemporary/art 1 mark)”. Answer in English or Irish." },
+    { id: "r-1", kind: "criterion", verbatim: "He likes every kind of art", marks: 2, contextNote: "The scheme also prints, for shorter answers: “(It’s his greatest passion/he likes contemporary/art 1 mark)”. Answer in English or Irish.", permittedMarks: [0,1,2] },
     { id: "r-2", kind: "point", verbatim: "(In particular) the French Impressionists", marks: 2 },
     ],
     sourceMaterial: {
@@ -38107,16 +39212,21 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2010, level: "higher",
     paperFileid: "LC013ALP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2010 Higher Level, p.23 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2010 Higher Level, pp.18-23 — © State Examinations Commission.",
     id: "it-2010-hl-b3a-1", topicId: "italian-5-2", conceptId: "discuss-how-michele-amitrano-fits-into-his-circl",
     section: "B", questionRef: "2010 HL Section B3A Q1",
-    questionText: "Discuss how Michele Amitrano fits into his circle of friends and how he differs from them at the same time. Accurate references to the novel are expected in support of the points you make.",
+    questionText: "Answer A or B in Italian or in English.\n\nA. Io non ho paura.\n\nDiscuss how Michele Amitrano fits into his circle of friends and how he differs from them at the same time. Accurate references to the novel are expected in support of the points you make.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Mark according to the descriptors in Appendix 1, bearing in mind:"
+                "Mark according to the descriptors in Appendix 1, bearing in mind:",
+                "• Reference to the text is important",
+                "• Knowledge of the text must be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Two or three relevant points, well argued and supported from the text, are sufficient.",
+                "Candidates must show knowledge of the text. A short introduction and conclusion are required."
           ],
           "criteria": [
                 {
@@ -38125,6 +39235,16 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "A Io non ho paura",
+                            "1. Michele fits very well into his circle of friends",
+                            "• He spends lots of time with his friends",
+                            "• They go out together",
+                            "• They explore the local area together",
+                            "• They play games etc",
+                            "• Michele differs from his friends because he is a sensitive boy with a strong sense of honour, friendship and compassion",
+                            "• He has a strong sense of right and wrong (unlike the adults in the novel)",
+                            "• He is very brave",
+                            "• He is caring and has a strong sense of responsibility",
                             "GRADE A - TOP (51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates very good knowledge of text as a whole",
@@ -38160,8 +39280,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text.",
           "pages": [
                 10
           ],
@@ -38173,16 +39293,21 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2010, level: "higher",
     paperFileid: "LC013ALP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2010 Higher Level, p.23 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2010 Higher Level, pp.18-23 — © State Examinations Commission.",
     id: "it-2010-hl-b3a-2", topicId: "italian-5-2", conceptId: "what-kind-of-society-does-ammaniti-portray-in-io",
     section: "B", questionRef: "2010 HL Section B3A Q2",
-    questionText: "What kind of society does Ammaniti portray in Io non ho paura? Accurate references to the novel are expected in support of the points you make.",
+    questionText: "Answer A or B in Italian or in English.\n\nA. Io non ho paura.\n\nWhat kind of society does Ammaniti portray in Io non ho paura? Accurate references to the novel are expected in support of the points you make.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Mark according to the descriptors in Appendix 1, bearing in mind:"
+                "Mark according to the descriptors in Appendix 1, bearing in mind:",
+                "• Reference to the text is important",
+                "• Knowledge of the text must be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Two or three relevant points, well argued and supported from the text, are sufficient.",
+                "Candidates must show knowledge of the text. A short introduction and conclusion are required."
           ],
           "criteria": [
                 {
@@ -38191,6 +39316,12 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "A Io non ho paura",
+                            "2.",
+                            "• A society that is corrupt, cruel and ruthless",
+                            "• It is a male dominated society",
+                            "• All the children, with the exception of Michele, mirror the behaviour of the adults",
+                            "• There is a great social divide between rich and poor.",
                             "GRADE A - TOP (51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates very good knowledge of text as a whole",
@@ -38226,8 +39357,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text.",
           "pages": [
                 10
           ],
@@ -38239,16 +39370,21 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2010, level: "higher",
     paperFileid: "LC013ALP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2010 Higher Level, p.23 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2010 Higher Level, pp.18-23 — © State Examinations Commission.",
     id: "it-2010-hl-b3b-1", topicId: "italian-5-2", conceptId: "discuss-the-view-that-una-bambina-e-basta-is-abo",
     section: "B", questionRef: "2010 HL Section B3B Q1",
-    questionText: "Discuss the view that Una bambina e basta is about a mother’s efforts to protect her daughter’s life and identity. Accurate references to the novel are expected in support of the points you make.",
+    questionText: "Answer A or B in Italian or in English.\n\nB. Una bambina e basta.\n\nDiscuss the view that Una bambina e basta is about a mother’s efforts to protect her daughter’s life and identity. Accurate references to the novel are expected in support of the points you make.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Mark according to the descriptors in Appendix 1, bearing in mind:"
+                "Mark according to the descriptors in Appendix 1, bearing in mind:",
+                "• Reference to the text is important",
+                "• Knowledge of the text must be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Two or three relevant points, well argued and supported from the text, are sufficient.",
+                "Candidates must show knowledge of the text. A short introduction and conclusion are required."
           ],
           "criteria": [
                 {
@@ -38257,6 +39393,13 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "B. Una bambina e basta",
+                            "1.",
+                            "• The mother is determined to preserve the daughter’s life and identity",
+                            "• She brings her to a convent to ensure her safety",
+                            "• She is single minded and does not waver under pressure",
+                            "• She has a strong personality",
+                            "• She is not giving in to social pressures to conform.",
                             "GRADE A - TOP (51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates very good knowledge of text as a whole",
@@ -38292,8 +39435,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text.",
           "pages": [
                 10
           ],
@@ -38305,16 +39448,21 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2010, level: "higher",
     paperFileid: "LC013ALP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2010 Higher Level, p.23 — © State Examinations Commission.",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2010 Higher Level, pp.18-23 — © State Examinations Commission.",
     id: "it-2010-hl-b3b-2", topicId: "italian-5-2", conceptId: "in-una-bambina-e-basta-how-significant-is-the-ti",
     section: "B", questionRef: "2010 HL Section B3B Q2",
-    questionText: "In Una bambina e basta how significant is the title in relation to the development of the story? Accurate references to the novel are expected in support of the points you make.",
+    questionText: "Answer A or B in Italian or in English.\n\nB. Una bambina e basta.\n\nIn Una bambina e basta how significant is the title in relation to the development of the story? Accurate references to the novel are expected in support of the points you make.",
     totalMarks: 60,
     rubric: {
           "system": "french",
           "taskRequirements": [
                 "B 3 Essay on prescribed text",
-                "Mark according to the descriptors in Appendix 1, bearing in mind:"
+                "Mark according to the descriptors in Appendix 1, bearing in mind:",
+                "• Reference to the text is important",
+                "• Knowledge of the text must be rewarded",
+                "• Quality and NOT quantity is important",
+                "• Two or three relevant points, well argued and supported from the text, are sufficient.",
+                "Candidates must show knowledge of the text. A short introduction and conclusion are required."
           ],
           "criteria": [
                 {
@@ -38323,6 +39471,15 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 60,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
                       "guidance": [
+                            "B. Una bambina e basta",
+                            "2",
+                            "• It is the story of a Jewish girl and her relationship with her mother",
+                            "• It shows how historical events can affect a child",
+                            "• The girl finds it difficult to understand adults",
+                            "• The mother fights to preserve the identity of the daughter",
+                            "• The child retains her innocence right till the end",
+                            "• Only when the war is over the mother says to her daughter: “non sei una bambina ebrea, sei una bambina”.",
+                            "• The significance of the final line of the book. Una bambina e basta.",
                             "GRADE A - TOP (51 - 60 marks)",
                             "Answers the question fully",
                             "Demonstrates very good knowledge of text as a whole",
@@ -38358,8 +39515,8 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
-          "label": "SECTION C",
-          "title": "Writing",
+          "label": "SECTION B",
+          "title": "Essay on prescribed text.",
           "pages": [
                 10
           ],

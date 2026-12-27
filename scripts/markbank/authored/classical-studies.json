@@ -4964,7 +4964,18 @@
         "marks": 5
       }
     ],
-    "notes": "The scheme prints 'One point. (5.) (5 marks)' for this ask."
+    "notes": "The scheme prints 'One point. (5.) (5 marks)' for this ask.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "PAPER X — Photograph D",
+      "title": "Paper X — the printed images",
+      "pages": [
+        4
+      ],
+      "sourceLabel": "Picture/Illustration",
+      "attribution": "SEC Classical Studies 2021 Higher Level Paper X — © State Examinations Commission.",
+      "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+    }
   },
   {
     "id": "clas-2021-hl-t8ivc",
@@ -4988,7 +4999,18 @@
         "marks": 5
       }
     ],
-    "notes": "The scheme prints 'One point. (5.) (5 marks)' for this ask."
+    "notes": "The scheme prints 'One point. (5.) (5 marks)' for this ask.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "PAPER X — Photograph D",
+      "title": "Paper X — the printed images",
+      "pages": [
+        4
+      ],
+      "sourceLabel": "Picture/Illustration",
+      "attribution": "SEC Classical Studies 2021 Higher Level Paper X — © State Examinations Commission.",
+      "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+    }
   },
   {
     "id": "clas-2021-hl-t8ivd",
@@ -5054,7 +5076,18 @@
         "marks": null
       }
     ],
-    "notes": "The scheme prints 'Three typical features. (7, 7, 6.) (20 marks)' for this ask."
+    "notes": "The scheme prints 'Three typical features. (7, 7, 6.) (20 marks)' for this ask.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "PAPER X — Photograph D",
+      "title": "Paper X — the printed images",
+      "pages": [
+        4
+      ],
+      "sourceLabel": "Picture/Illustration",
+      "attribution": "SEC Classical Studies 2021 Higher Level Paper X — © State Examinations Commission.",
+      "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+    }
   },
   {
     "id": "clas-2021-hl-t8ive",
@@ -5108,7 +5141,18 @@
         "marks": null
       }
     ],
-    "notes": "The scheme prints 'A coherent description of the method. (5, 5, 5.) (15 marks)' for this ask."
+    "notes": "The scheme prints 'A coherent description of the method. (5, 5, 5.) (15 marks)' for this ask.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "PAPER X — Photograph D",
+      "title": "Paper X — the printed images",
+      "pages": [
+        4
+      ],
+      "sourceLabel": "Picture/Illustration",
+      "attribution": "SEC Classical Studies 2021 Higher Level Paper X — © State Examinations Commission.",
+      "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+    }
   },
   {
     "id": "clas-2021-hl-t9ia",
@@ -9970,7 +10014,18 @@
         "marks": 10
       }
     ],
-    "notes": "The scheme prints 'One point. (10.) (10 marks)' for this ask."
+    "notes": "The scheme prints 'One point. (10.) (10 marks)' for this ask.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "PAPER X — Photograph A",
+      "title": "Paper X — the printed images",
+      "pages": [
+        1
+      ],
+      "sourceLabel": "Picture/Illustration",
+      "attribution": "SEC Classical Studies 2021 Ordinary Level Paper X — © State Examinations Commission.",
+      "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+    }
   },
   {
     "id": "clas-2021-ol-t8ic",
@@ -10054,7 +10109,18 @@
         "marks": null
       }
     ],
-    "notes": "The scheme prints 'A brief description. (7, 6, 6.) (20 marks)' for this ask."
+    "notes": "The scheme prints 'A brief description. (7, 6, 6.) (20 marks)' for this ask.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "PAPER X — Photograph A",
+      "title": "Paper X — the printed images",
+      "pages": [
+        1
+      ],
+      "sourceLabel": "Picture/Illustration",
+      "attribution": "SEC Classical Studies 2021 Ordinary Level Paper X — © State Examinations Commission.",
+      "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+    }
   },
   {
     "id": "clas-2021-ol-t8id",
@@ -10102,7 +10168,18 @@
         "marks": null
       }
     ],
-    "notes": "The scheme prints 'One reason. (10.) (10 marks)' for this ask."
+    "notes": "The scheme prints 'One reason. (10.) (10 marks)' for this ask.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "PAPER X — Photograph A",
+      "title": "Paper X — the printed images",
+      "pages": [
+        1
+      ],
+      "sourceLabel": "Picture/Illustration",
+      "attribution": "SEC Classical Studies 2021 Ordinary Level Paper X — © State Examinations Commission.",
+      "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+    }
   },
   {
     "id": "clas-2021-ol-t8iia",

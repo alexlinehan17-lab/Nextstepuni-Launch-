@@ -26,7 +26,9 @@ RECEIPT = os.path.join(os.path.dirname(__file__), 'jc_english_edges.json')
 ZOOM = 1300 / 595.28
 STRIP = 3          # outermost rows and columns looked at
 INK = 215          # grey below this is print (a pale table rule included)
-LOOKED_AT = {}     # 'year-lv-pN-top': why print at its edge is right (none yet)
+LOOKED_AT = {
+    '2022-hl-p11-0.1503': 'The complete cartoon border begins in the third row. Both white rows above it are included. A wider cut picks up descenders from the question.',
+}
 
 
 def regions():

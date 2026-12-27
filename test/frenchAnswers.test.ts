@@ -10,7 +10,7 @@ import { FRENCH_LISTENING_CARDS } from '../components/MarkBank/cards/french/list
 import { FRENCH_READING_CARDS } from '../components/MarkBank/cards/french/reading';
 import { FRENCH_CLOZE_CARDS } from '../components/MarkBank/cards/french/cloze';
 import { frenchAnswerSource, parseFrenchAnswers } from '../components/MarkBank/cards/french/answers';
-import { frenchAllocationMarks, frenchMarks, frenchRowScoreId } from '../components/MarkBank/frenchRubric';
+import { frenchAllocationMarks, frenchMarks, frenchRowScoreId, segmentDeductionId } from '../components/MarkBank/frenchRubric';
 import type { FrenchAllocation } from '../types/markBank';
 
 const cards = [...FRENCH_LISTENING_CARDS, ...FRENCH_READING_CARDS, ...FRENCH_CLOZE_CARDS];
@@ -48,8 +48,9 @@ describe('French scheme lines become claimable rows', () => {
     expect(allocation.count).toBe(2);
     expect(rowMarks(allocation)).toEqual([
       ['Have a lie-in', 3], ['Meet (up with) friends', 3], ['Visit (her) parents', 3],
-      ['(Go) visiting', 2], ['Friends', 0], ['(Her) parents', 0],
+      ['(Go) visiting', 2],
     ]);
+    expect(allocation.directions.join(' ')).toMatch(/Friends.*0 Marks.*parents.*0 Marks/i);
   });
 
   it('reads a header ladder: any two earn 5, any one earns 3', () => {
@@ -86,9 +87,12 @@ describe('French scheme lines become claimable rows', () => {
 
   it('takes the paper tariff for a stroke card that prints no price at all', () => {
     expect(rowMarks(allocationOf('fr-2012-ol-reading-a1-q1-i'))).toEqual([
-      ['Wear a tie / a jacket', 4], ['Do not have studs / piercings', 4], ['Do not wear earrings', 0],
+      ['Wear a tie / a jacket', 4], ['Do not have studs / piercings', 4],
     ]);
-    expect(rowMarks(allocationOf('fr-2026-ol-reading-a4-q3'))).toEqual([['Mon/Ma/Mes', 4]]);
+    expect(allocationOf('fr-2012-ol-reading-a1-q1-i').directions.join(' ')).toMatch(/Do not wear earrings.*0 mark\b/i);
+    expect(rowMarks(allocationOf('fr-2026-ol-reading-a4-q3'))).toEqual([
+      ['Mon/Ma/Mes', 4], ['Minus 1 mark for each extraneous element', -1],
+    ]);
   });
 
   it('keeps deductions and priced conditions as rows, and unpriced notes as directions', () => {
@@ -100,8 +104,8 @@ describe('French scheme lines become claimable rows', () => {
     const mcq = allocationOf('fr-2026-ol-reading-a4-q6');
     expect(rowMarks(mcq)).toEqual([
       ['Son père (troisième réponse)', 4],
-      ['If more than one answer offered', 0],
     ]);
+    expect(mcq.directions.join(' ')).toMatch(/If more than one answer offered.*0 Marks/i);
     // How the tick was made is a rule for the examiner, not a second answer.
     expect(mcq.directions.some(note => note.includes('clearly identifies / highlights correct answer'))).toBe(true);
     expect(rowMarks(allocationOf('fr-2024-hl-listening-la-q2'))).toEqual([
@@ -173,5 +177,47 @@ describe('French rows score', () => {
     const card = byId('fr-2026-hl-listening-la-q1');
     expect(frenchMarks(card, { [frenchRowScoreId('r1')]: 1 })).toBe(3);
     expect(frenchMarks(card, { 'french:response': 3 })).toBe(0);
+  });
+});
+
+describe('French printed answer boundaries', () => {
+  it('moves every explicitly uncredited answer out of the response count', () => {
+    for (const card of cards) {
+      const a = card.rubric.allocation;
+      if (!a || a.ladder) continue;
+      expect(a.rows.some(r => r.marks === 0), card.id).toBe(false);
+      expect(new Set(a.rows.map(r => r.id)).size, card.id).toBe(a.rows.length);
+    }
+  });
+
+  it('restores a missing verb and respects the three-mark extra-word cap', () => {
+    const a = allocationOf('fr-2011-ol-reading-a4-q4');
+    expect(a.rows.find(r => r.text === 'a semblé')?.marks).toBe(4);
+    expect(a.rows.at(-1)?.steps).toEqual([-1, -2, -3]);
+    expect(frenchAllocationMarks(4, a, { [frenchRowScoreId('verb')]: 1, [frenchRowScoreId('deduction-1')]: 3 })).toBe(1);
+  });
+
+  it('keeps the manipulation deduction separate from each printed price', () => {
+    const q1 = allocationOf('fr-2011-ol-reading-a4-q1');
+    expect(q1.rows.map(r => r.marks)).toEqual([4, 2, -1]);
+    expect(frenchAllocationMarks(4, q1, { [frenchRowScoreId('r2')]: 1, [frenchRowScoreId('deduction-1')]: 1 })).toBe(1);
+    const q7 = allocationOf('fr-2011-ol-reading-a4-q7');
+    expect(q7.count).toBe(1);
+    expect(q7.rows.map(r => r.marks)).toEqual([4, 4, 4, -1]);
+  });
+
+  it('lets the student claim two different items for four marks each', () => {
+    const a = allocationOf('fr-2012-ol-reading-a2-q3');
+    expect(rowMarks(a)).toEqual([['Bike', 4], ['helmet', 4], ['shoes', 4]]);
+    expect(frenchAllocationMarks(8, a, { [frenchRowScoreId('r2')]: 1, [frenchRowScoreId('r3')]: 1 })).toBe(8);
+  });
+
+  it('applies each deduction to the affected detail before doubling the better score', () => {
+    const a = allocationOf('fr-2011-hl-listening-ld-q3');
+    const one = { [frenchRowScoreId('r2')]: 1, [frenchRowScoreId(segmentDeductionId('r2', 'deduction-1'))]: 1 };
+    expect(frenchAllocationMarks(6, a, one)).toBe(4);
+    const both = { ...one, [frenchRowScoreId('r3')]: 1 };
+    expect(frenchAllocationMarks(6, a, both)).toBe(6);
+    expect(frenchAllocationMarks(6, a, { ...both, [frenchRowScoreId(segmentDeductionId('r3', 'deduction-1'))]: 1 })).toBe(4);
   });
 });

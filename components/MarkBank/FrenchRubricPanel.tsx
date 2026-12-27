@@ -17,6 +17,7 @@ import {
   frenchMarks,
   frenchRowClaimed,
   frenchRowScoreId,
+  segmentDeductionId,
   frenchRowValue,
   frenchScoreId,
   frenchShortId,
@@ -61,7 +62,9 @@ const FrenchAnswerRows: React.FC<{
 }> = ({ allocation, scores, onScore }) => {
   const positive = allocation.rows.filter(row => row.marks >= 0);
   const deductions = allocation.rows.filter(row => row.marks < 0);
-  const claimedCount = positive.filter(row => frenchRowClaimed(row, scores)).length;
+  const details = positive.filter(row => frenchRowClaimed(row, scores));
+  const perDetail = allocation.scoring === 'higher-segment-both' && deductions.length > 0;
+  const claimedCount = details.length;
   const full = claimedCount >= allocation.count;
   const groups: { part?: string; rows: FrenchAnswerRow[] }[] = [];
   for (const row of positive) {
@@ -84,7 +87,7 @@ const FrenchAnswerRows: React.FC<{
         tone={tone}
         disabled={tone !== 'deduction' && full && !claimed}
         onToggle={() => onScore(id, claimed ? 0 : 1)}
-        onStep={step => onScore(id, value === step ? 0 : step)}
+        onStep={step => onScore(id, value === step ? 0 : Math.abs(step))}
       />
     );
   };
@@ -97,7 +100,19 @@ const FrenchAnswerRows: React.FC<{
           {group.rows.map(row => renderRow(row, row.partial ? 'partial' : 'full'))}
         </div>
       ))}
-      {deductions.length > 0 && (
+      {perDetail && !details.length && (
+        <ClaimDirections title="Deductions for each detail" notes={deductions.map(row => row.text + ' (' + row.marks + ')')} />
+      )}
+      {perDetail && details.map(answer => (
+        <div className="mb-french-group" key={answer.id}>
+          <span className="mb-claim-tag">Deductions for this detail</span>
+          <ClaimPart prompt={answer.text} />
+          {deductions.map(row => renderRow({
+            ...row, id: segmentDeductionId(answer.id, row.id),
+          }, 'deduction'))}
+        </div>
+      ))}
+      {!perDetail && deductions.length > 0 && (
         <div className="mb-french-group">
           <span className="mb-claim-tag">Deductions the scheme prints</span>
           {deductions.map(row => renderRow(row, 'deduction'))}
@@ -214,7 +229,7 @@ export default function FrenchRubricPanel({ card, scores, onScore }: {
   const hasPlacement = allocation
     ? allocation.rows.some(row => {
       const placed = scores[frenchRowScoreId(row.id)];
-      return placed !== undefined && (row.steps ?? [0, 1]).includes(placed);
+      return placed !== undefined && (row.steps ?? [0, 1]).includes(row.steps && row.marks < 0 ? -placed : placed);
     })
     : rubric.criteria.some(criterion => selectedCriterionMark(criterion) !== undefined);
   return <div className="mb-french-rubric">

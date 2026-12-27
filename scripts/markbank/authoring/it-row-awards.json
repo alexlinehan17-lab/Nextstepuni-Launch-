@@ -1,0 +1,613 @@
+{
+  "shorter": {
+    "it-2010-hl-lb2-1": [{"start": 0, "from": 0, "prices": [2], "steps": [0, 1, 2], "note": "(Easter 1 mark)\nAnswer in English or Irish."}, {"start": 1, "from": 0, "prices": [2], "steps": [0, 1, 2], "note": "(Wedding 1 mark)"}],
+    "it-2010-hl-lb3-1": [{"start": 0, "from": 0, "prices": [2], "steps": [0, 1, 2]}],
+    "it-2010-hl-lb3-2": [{"start": 0, "from": 0, "prices": [3], "steps": [0, 1, 3]}],
+    "it-2010-hl-lb3-7": [{"start": 0, "from": 0, "prices": [2], "steps": [0, 1, 2]}],
+    "it-2010-ol-b1-a": [{"start": 0, "from": 0, "prices": [2, 2], "steps": [0, 1, 2, 4], "verbatim": "Making sandwiches and serving customers\n4 marks (2+2)"}],
+    "it-2010-ol-lb2-2": [{"start": 0, "from": 0, "prices": [2], "steps": [0, 1, 2], "note": "Abandoned animals (1 mark)\nAnswer in English or Irish."}, {"start": 1, "from": 0, "prices": [3], "steps": [0, 1, 3], "note": "Aunt/friend (1 mark)"}],
+    "it-2010-ol-lb3-2": [{"start": 0, "from": 0, "prices": [2], "steps": [0, 1, 2]}],
+    "it-2010-ol-lb3-5": [{"start": 0, "from": 0, "prices": [2], "steps": [0, 1, 2]}],
+    "it-2011-hl-lb1-1": [{"start": 1, "from": 0, "prices": [2], "steps": [0, 1, 2]}],
+    "it-2011-hl-lb2-1": [{"start": 1, "from": 0, "prices": [2], "steps": [0, 1, 2]}],
+    "it-2011-hl-lb2-3": [{"start": 0, "from": 0, "prices": [4], "steps": [0, 2, 3, 4]}],
+    "it-2011-hl-lb3-3": [{"start": 0, "from": 0, "prices": [3], "steps": [0, 1, 3]}],
+    "it-2011-hl-lb3-4": [{"start": 1, "from": 0, "prices": [2], "steps": [0, 1, 2]}],
+    "it-2011-ol-lb1-1": [{"start": 1, "from": 1, "prices": [2], "steps": [0, 1, 2]}],
+    "it-2011-ol-lb1-2": [{"start": 0, "from": 0, "prices": [2], "steps": [0, 1, 2]}],
+    "it-2011-ol-lb2-1": [{"start": 0, "from": 0, "prices": [4], "steps": [0, 2, 4]}],
+    "it-2011-ol-lb3-6": [{"start": 0, "from": 0, "prices": [3], "steps": [0, 1, 3], "note": "(9am 1 mark)\nAnswer in English or Irish."}, {"start": 1, "from": 0, "prices": [3], "steps": [0, 1, 3], "note": "(10am 1 mark)"}],
+    "it-2012-hl-a-5": [{"start": 1, "from": 1, "prices": [5], "steps": [0, 1, 3, 5]}],
+    "it-2012-hl-lb1-1": [{"start": 0, "from": 0, "prices": [2], "steps": [0, 1, 2]}],
+    "it-2012-ol-lb1-1": [{"start": 0, "from": 0, "prices": [2], "steps": [0, 1, 2]}, {"start": 1, "from": 1, "prices": [4], "steps": [0, 1, 4]}],
+    "it-2013-hl-a-2-b": [{"start": 0, "from": 0, "prices": [3, 2], "steps": [0, 1, 2, 3, 5], "verbatim": "Come Inizialmente erano entusiati e poi sempre meno.\n(3+2) 5 marks\n(1 mark for one element)\nPerché Usare i tablet significava maggior lavoro da fare."}],
+    "it-2013-hl-lb3-2": [{"start": 0, "from": 0, "prices": [4], "steps": [0, 3, 4]}],
+    "it-2013-ol-lb1-1": [{"start": 0, "from": 0, "prices": [2], "steps": [0, 1, 2]}],
+    "it-2013-ol-lb3-3": [{"start": 0, "from": 0, "prices": [3], "steps": [0, 1, 3], "note": "(She works in Dublin 1 mark)\nAnswer in English or Irish."}, {"start": 1, "from": 0, "prices": [2], "steps": [0, 2], "note": "(She accompanies tourists 2 marks)"}],
+    "it-2013-ol-lb3-8": [{"start": 0, "from": 0, "prices": [3], "steps": [0, 1, 3]}],
+    "it-2014-hl-lb1-2": [{"start": 0, "from": 0, "prices": [4], "steps": [0, 1, 4]}],
+    "it-2014-hl-lb1-3": [{"start": 1, "from": 0, "prices": [2], "steps": [0, 1, 2]}],
+    "it-2014-hl-lb2-1": [{"start": 0, "from": 0, "prices": [4], "steps": [0, 2, 4]}],
+    "it-2014-hl-lb2-4": [{"start": 0, "from": 0, "prices": [2], "steps": [0, 1, 2]}],
+    "it-2014-ol-lb3-6": [{"start": 0, "from": 0, "prices": [3], "steps": [0, 1, 3]}],
+    "it-2014-ol-lb3-7": [{"start": 0, "from": 0, "prices": [3], "steps": [0, 2, 3]}],
+    "it-2015-hl-lb2-4": [{"start": 0, "from": 0, "prices": [2, 1], "steps": [0, 1, 2, 3], "verbatim": "She seems upset\n3 marks (2+1)\nShe should ask her boss to go home"}],
+    "it-2015-ol-lb1-3": [{"start": 0, "from": 0, "prices": [4], "steps": [0, 1, 4]}],
+    "it-2015-ol-lb3-6": [{"start": 0, "from": 0, "prices": [4], "steps": [0, 2, 3, 4]}],
+    "it-2016-ol-lb2-1": [{"start": 0, "from": 0, "prices": [3], "steps": [0, 1, 3]}],
+    "it-2016-ol-lb2-2": [{"start": 0, "from": 0, "prices": [3], "steps": [0, 1, 3]}],
+    "it-2016-ol-lb2-3": [{"start": 0, "from": 0, "prices": [6], "steps": [0, 2, 4, 6]}],
+    "it-2016-ol-lb2-4": [{"start": 0, "from": 0, "prices": [6], "steps": [0, 1, 2, 3, 4, 5, 6]}],
+    "it-2016-ol-lb3-6": [{"start": 0, "from": 0, "prices": [4], "steps": [0, 3, 4]}],
+    "it-2016-ol-lb3-8": [{"start": 0, "from": 0, "prices": [4], "steps": [0, 1, 4]}],
+    "it-2017-hl-a-4-b": [{"start": 0, "from": 0, "prices": [2, 1, 2], "steps": [0, 1, 2, 3, 4, 5], "verbatim": "Potrebbero usare il bonus per recarsi a teatro (2)\ne assistere ai balletti (1)\nPerché i biglietti sono cari (2)"}],
+    "it-2017-hl-lb3-4": [{"start": 0, "from": 0, "prices": [2], "steps": [0, 1, 2]}],
+    "it-2017-ol-lb3-6": [{"start": 0, "from": 0, "prices": [2], "steps": [0, 1, 2]}],
+    "it-2017-ol-lb3-7": [{"start": 1, "from": 0, "prices": [2], "steps": [0, 1, 2]}],
+    "it-2018-hl-b2b-4-b": [{"start": 0, "from": 0, "prices": [3, 2], "steps": [0, 1, 2, 3, 5], "verbatim": "Erano tiratori piuttosto veloci (3m)\npiuttosto precisi (2m)"}],
+    "it-2018-ol-lb1-4": [{"start": 0, "from": 0, "prices": [6], "steps": [0, 1, 6]}],
+    "it-2018-ol-lb2-3": [{"start": 0, "from": 0, "prices": [4], "steps": [0, 2, 4]}],
+    "it-2018-ol-lb3-2": [{"start": 0, "from": 0, "prices": [3], "steps": [0, 1, 3]}],
+    "it-2019-hl-b1-2-a": [{"start": 0, "from": 0, "prices": [2, 3], "steps": [0, 2, 3, 5], "verbatim": "Veniva invaso (2m)\ndalla delusione (3m)"}],
+    "it-2019-hl-b2a-4-b": [{"start": 0, "from": 0, "prices": [2, 2, 1], "steps": [0, 1, 2, 3, 4, 5], "verbatim": "Perché il padre gli da il permesso (2m)\ndi andare a trovare Beatrice (2m)\nanche se è in punizione (1m)"}],
+    "it-2019-ol-a2-2-a": [{"start": 0, "from": 0, "prices": [2, 2, 1], "steps": [0, 1, 2, 3, 4, 5], "verbatim": "Insert [2]\nten items [2]\ninto the machine [1]"}],
+    "it-2019-ol-lb1-1": [{"start": 0, "from": 0, "prices": [2, 2, 1, 1], "steps": [0, 1, 2, 3, 4, 5, 6], "verbatim": "Teaching [2]\nItalian [2]\nto young [1]\nforeigners [1]"}],
+    "it-2019-ol-lb2-2": [{"start": 0, "from": 0, "prices": [4], "steps": [0, 2, 4]}],
+    "it-2019-ol-lb2-3": [{"start": 0, "from": 0, "prices": [4], "steps": [0, 1, 2, 4]}],
+    "it-2019-ol-lb2-4": [{"start": 0, "from": 0, "prices": [6], "steps": [0, 2, 3, 4, 6]}],
+    "it-2019-ol-lb3-1": [{"start": 0, "from": 0, "prices": [3], "steps": [0, 1, 3]}],
+    "it-2019-ol-lb3-3": [{"start": 0, "from": 0, "prices": [6], "steps": [0, 1, 6]}],
+    "it-2019-ol-lb3-4": [{"start": 0, "from": 0, "prices": [3], "steps": [0, 1, 3]}],
+    "it-2019-ol-lb3-7": [{"start": 0, "from": 0, "prices": [6], "steps": [0, 2, 4, 6]}],
+    "it-2020-hl-a-4-a": [{"start": 0, "from": 0, "prices": [2, 2, 2], "steps": [0, 2, 3, 4, 6], "verbatim": "(Dal marzo 2019) il Liceo G. Ulivi è una delle due scuole a far parte (2m)\nad adottare/ ad avere una campagna/ un programma (2m)\ncontro l’uso della plastica monouso (2m)"}],
+    "it-2020-hl-b2a-2-a": [{"start": 0, "from": 0, "prices": [2, 3], "steps": [0, 2, 3, 4, 5], "note": "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “La storia della stella (2m) che ho regalato a Silvia (2m)”; “Storie di stelle” 2 marks.", "verbatim": "La storia della stella (2m)\nche Leo ha regalato a Silvia (3m)"}],
+    "it-2020-hl-b2b-2-b": [{"start": 0, "from": 0, "prices": [3, 2], "steps": [0, 2, 3, 5], "verbatim": "Perché è stato prima avvisato (3m)\ne poi ammazzato (2m)"}],
+    "it-2020-hl-lb3-3": [{"start": 0, "from": 0, "prices": [3], "steps": [0, 1, 3]}],
+    "it-2021-ol-a2-1": [{"start": 0, "from": 0, "prices": [2, 1, 1], "steps": [0, 1, 2, 3, 4], "verbatim": "People can now shop from a virtual/online [2]\nsupermarket [1]\nwhich has over 10,000 - products listed (in one place)/ and have their groceries delivered to their home [1]"}],
+    "it-2021-ol-lb1-1": [{"start": 0, "from": 0, "prices": [4], "steps": [0, 1, 2, 4]}],
+    "it-2021-ol-lb2-2": [{"start": 0, "from": 0, "prices": [5], "steps": [0, 2, 5]}],
+    "it-2021-ol-lb2-4": [{"start": 0, "from": 0, "prices": [5], "steps": [0, 1, 2, 3, 5]}],
+    "it-2021-ol-lb3-1": [{"start": 0, "from": 0, "prices": [2], "steps": [0, 1, 2]}],
+    "it-2021-ol-lb3-6": [{"start": 0, "from": 0, "prices": [3, 3], "steps": [0, 1, 3, 6], "verbatim": "After work [3]\non Friday [3]"}],
+    "it-2021-ol-lb3-7": [{"start": 0, "from": 0, "prices": [4], "steps": [0, 1, 4]}],
+    "it-2021-ol-lb3-8": [{"start": 0, "from": 0, "prices": [2, 2], "steps": [0, 1, 2, 4], "verbatim": "The beaches/where they serve great fish [2]\non the Italian islands [2]"}],
+    "it-2022-ol-lb1-1": [{"start": 0, "from": 0, "prices": [4], "steps": [0, 2, 4]}],
+    "it-2022-ol-lb2-2": [{"start": 0, "from": 0, "prices": [4], "steps": [0, 2, 4]}],
+    "it-2022-ol-lb3-2": [{"start": 0, "from": 0, "prices": [4], "steps": [0, 3, 4]}],
+    "it-2022-ol-lb3-3": [{"start": 0, "from": 0, "prices": [6], "steps": [0, 2, 4, 6]}],
+    "it-2022-ol-lb3-8": [{"start": 0, "from": 0, "prices": [4], "steps": [0, 1, 2, 4]}],
+    "it-2023-hl-b2a-2-a": [{"start": 0, "from": 0, "prices": [3, 2], "steps": [0, 1, 2, 3, 5], "verbatim": "Si è spaccato un braccio (3m)\ngiocando a calcio (2m)"}],
+    "it-2023-hl-lb2-3": [{"start": 0, "from": 0, "prices": [2], "steps": [0, 1, 2]}],
+    "it-2023-hl-lb3-6": [{"start": 0, "from": 0, "prices": [2], "steps": [0, 1, 2]}],
+    "it-2023-hl-lb3-7": [{"start": 0, "from": 0, "prices": [6], "steps": [0, 1, 6]}],
+    "it-2023-ol-a2-4": [{"start": 0, "from": 0, "prices": [2, 2], "steps": [0, 1, 2, 4], "verbatim": "Green sustainability (2)\nfor the planet/people (2)"}],
+    "it-2023-ol-lb1-1": [{"start": 0, "from": 0, "prices": [4], "steps": [0, 1, 3, 4]}],
+    "it-2023-ol-lb2-1": [{"start": 0, "from": 0, "prices": [5], "steps": [0, 1, 3, 5]}],
+    "it-2023-ol-lb2-3": [{"start": 0, "from": 0, "prices": [6], "steps": [0, 1, 2, 6]}],
+    "it-2023-ol-lb3-2": [{"start": 0, "from": 0, "prices": [6], "steps": [0, 2, 6]}],
+    "it-2023-ol-lb3-5": [{"start": 0, "from": 0, "prices": [4], "steps": [0, 1, 4]}],
+    "it-2024-hl-a-2-b": [{"start": 0, "from": 0, "prices": [3, 3], "steps": [0, 1, 2, 3, 6], "verbatim": "Gli ecosistemi hanno la possibilità di rigenerarsi (3),\nproducendo molti benefici ambientali, sociali ed economici per le comunità locali (3)"}],
+    "it-2024-hl-b1-1-a": [{"start": 0, "from": 0, "prices": [4, 1], "steps": [0, 1, 2, 3, 4, 5], "note": "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “Si era trovato nel cortile (non nell’aula)” 3 marks; “L’aula era dalla parte opposta” 3 marks; “Era andato troppo avanti” 3 marks; “Era andato in portineria a chiedere dove si trovava l’aula della quarta” 2 marks; “non sa dove andare” 3 marks.", "verbatim": "Non sapeva dov’era la sua aula (quindi ha chiesto informazioni a due persone) (4m)\nma si è perso (in entrambi i casi) (1m)"}],
+    "it-2024-hl-b1-3-b": [{"start": 0, "from": 0, "prices": [3, 3], "steps": [0, 1, 3, 6], "verbatim": "Non gli fa le solite domande [che si aspettava] (3)\ngli chiede invece una cosa diversa / chiede cosa fa qui da solo (3m)"}],
+    "it-2024-hl-b2a-1-a": [{"start": 0, "from": 0, "prices": [4, 1], "steps": [0, 1, 4, 5], "verbatim": "(Quella d') innaffiare ogni mattina la pianta (4)\nin vaso dell'ingresso (1)"}],
+    "it-2024-hl-b2a-3-a": [{"start": 0, "from": 0, "prices": [3, 2], "steps": [0, 1, 2, 3, 5], "verbatim": "con quello/lo sguardo dell'agricoltore (3m)\nche (di giorno in giorno) aspetta la fine della siccità (2m)"}],
+    "it-2024-hl-b2a-4-b": [{"start": 0, "from": 0, "prices": [2, 3], "steps": [0, 1, 2, 3, 5], "verbatim": "Perché con la pioggia si ricordava/gli ricordava/gli faceva venire in mente (2)\ndi soffrire di reumatismi / reumatismi/ essere malato (3)"}],
+    "it-2024-hl-lb1-2": [{"start": 1, "from": 0, "prices": [2], "steps": [0, 1, 2]}],
+    "it-2024-hl-lb3-8": [{"start": 0, "from": 0, "prices": [3, 3], "steps": [0, 1, 3, 6], "verbatim": "He has never been in smaller towns (3),\nHe wants to discover Ireland outside Dublin (3)"}],
+    "it-2024-ol-lb1-1": [{"start": 0, "from": 0, "prices": [6], "steps": [0, 2, 4, 6]}],
+    "it-2024-ol-lb1-4": [{"start": 0, "from": 0, "prices": [4], "steps": [0, 2, 4]}],
+    "it-2024-ol-lb2-2": [{"start": 0, "from": 0, "prices": [6], "steps": [0, 1, 2, 3, 4, 6]}],
+    "it-2024-ol-lb3-1": [{"start": 0, "from": 0, "prices": [4], "steps": [0, 1, 4]}],
+    "it-2024-ol-lb3-2": [{"start": 0, "from": 0, "prices": [3], "steps": [0, 1, 3]}],
+    "it-2024-ol-lb3-3": [{"start": 0, "from": 0, "prices": [5], "steps": [0, 1, 5]}],
+    "it-2024-ol-lb3-5": [{"start": 0, "from": 0, "prices": [4], "steps": [0, 1, 4]}],
+    "it-2025-hl-a-1-c": [{"start": 0, "from": 0, "prices": [5], "steps": [0, 1, 3, 5]}],
+    "it-2025-hl-a-4": [{"start": 0, "from": 0, "prices": [5], "steps": [0, 1, 3, 5]}],
+    "it-2025-hl-b2a-1-b": [{"start": 0, "from": 0, "prices": [7], "steps": [0, 3, 5, 7]}],
+    "it-2025-hl-lb1-4": [{"start": 1, "from": 0, "prices": [4], "steps": [0, 1, 4]}],
+    "it-2025-hl-lb2-3": [{"start": 0, "from": 0, "prices": [3, 1, 1, 1], "steps": [0, 1, 2, 3, 4, 5, 6], "verbatim": "Four hours of classes (3)\nof grammar (1)\nconversation (1)\n(creative) writing (1)"}],
+    "it-2025-hl-lb3-2": [{"start": 0, "from": 0, "prices": [2], "steps": [0, 1, 2]}],
+    "it-2025-hl-lb3-4": [{"start": 0, "from": 0, "prices": [3], "steps": [0, 2, 3], "note": "Under 15 and (3) over 60 (3) years of age\nUnder/15 2m\nAnswer in English or Irish."}, {"start": 1, "from": 0, "prices": [3], "steps": [0, 2, 3], "note": "Over/60 2m"}],
+    "it-2025-hl-lb3-8": [{"start": 0, "from": 0, "prices": [2], "steps": [0, 1, 2]}],
+    "it-2025-ol-a2-2-a": [{"start": 0, "from": 0, "prices": [2, 2, 2], "steps": [0, 1, 2, 4, 6], "verbatim": "It is the colour that a person with a visual impairment recognises best (because it provides good colour contrast) (2)\nIt is a vital/energetic/key colour (2).\nIt is NoisyVision’s (campaign) colour (2)"}],
+    "it-2025-ol-lb3-2": [{"start": 0, "from": 0, "prices": [6], "steps": [0, 2, 3, 4, 6], "note": "The scheme also prints, for shorter answers: “(7:30 4 marks”; “(Afternoon/evening 3 marks)”; “(First Sunday in May/June/July 2 marks)”; “((Five)/Seven o’clock 2 marks)”. Answer in English or Irish."}],
+    "it-2025-ol-lb3-4": [{"start": 0, "from": 0, "prices": [2], "steps": [0, 1, 2]}],
+    "it-2025-ol-lb3-5": [{"start": 0, "from": 0, "prices": [2], "steps": [0, 1, 2]}],
+    "it-2026-hl-a-2-a": [{"start": 0, "from": 0, "prices": [5], "steps": [0, 1, 3, 5]}],
+    "it-2026-hl-b2b-3-a": [{"start": 0, "from": 0, "prices": [2, 1, 1, 1], "steps": [0, 1, 2, 3, 4, 5], "note": "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “Ci devono dare dei vistiti (pesanti)” 1 mark.", "verbatim": "(Perché prima di mandarli nel Settentrione) devono visitarli (2),\nse sono sani (1),\nmalati (1),\ninfettivi (1)"}],
+    "it-2026-hl-lb3-2": [{"start": 0, "from": 0, "prices": [2, 2], "steps": [0, 1, 2, 4], "verbatim": "He was a semi-professional (2)\nsoccer player (2)"}],
+    "it-2026-hl-lb3-5": [{"start": 0, "from": 0, "prices": [2, 2], "steps": [0, 1, 2, 4], "verbatim": "He had to study (2)\nor sit exams (2)"}],
+    "it-2026-hl-lb3-8": [{"start": 0, "from": 0, "prices": [4], "steps": [0, 1, 3, 4]}]
+  },
+  "details": {
+    "it-2012-hl-lb3-4": [
+      {
+        "id": "r-1",
+        "kind": "anyN",
+        "verbatim": "The answers the scheme accepts in full",
+        "marks": null,
+        "group": {
+          "claimMax": 3,
+          "perOption": 2,
+          "options": [
+            "It is very different",
+            "A damp climate",
+            "The sea is not clean",
+            "It rains often",
+            "The people are reserved",
+            "They speak dialect."
+          ],
+          "perOptionSteps": [
+            2,
+            2,
+            1
+          ],
+          "subsets": [
+            {
+              "options": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "claimMax": 2,
+              "label": "One detail about the people and one about Venice must be mentioned"
+            }
+          ]
+        },
+        "contextNote": "Answer in English or Irish."
+      }
+    ],
+    "it-2015-hl-lb3-5": [
+      {
+        "id": "r-1",
+        "kind": "criterion",
+        "verbatim": "They are still working on the distribution in Italy\n7 marks (3+2+2)\nIt is not easy to get it to the big screen/cinema/to have the film screened on a national level",
+        "marks": 7,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7
+        ],
+        "contextNote": "Answer in English or Irish."
+      }
+    ],
+    "it-2017-hl-a-1-b": [
+      {
+        "id": "r-1",
+        "kind": "point",
+        "verbatim": "Devono essere residenti in Italia",
+        "marks": 4,
+        "contextNote": "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian."
+      },
+      {
+        "id": "r-2",
+        "kind": "criterion",
+        "verbatim": "Devono avere il permesso di soggiorno\nDevono avere il permesso di soggiorno valido/non scaduto",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "contextNote": "The scheme also pays part marks for a shorter answer: “Siano in possesso di permesso” 2 marks."
+      }
+    ],
+    "it-2017-hl-b1-2-a": [
+      {
+        "id": "r-1",
+        "kind": "criterion",
+        "verbatim": "Aveva chiesto a tutti\n(3+3+3)\nAveva fatto il giro degli ospedali\nSi era rivolto alla polizia",
+        "marks": 9,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          8,
+          9
+        ],
+        "contextNote": "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “Ha fatto una telefonata alla protagonista” 2 marks."
+      }
+    ],
+    "it-2017-hl-b2b-4-a": [
+      {
+        "id": "r-1",
+        "kind": "point",
+        "verbatim": "Perché era indietro di 6 mesi con l’affitto",
+        "marks": 3,
+        "contextNote": "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian."
+      },
+      {
+        "id": "r-2",
+        "kind": "point",
+        "verbatim": "Perché ha paura di essere sfrattato/ temeva lo sfratto",
+        "marks": 3
+      }
+    ],
+    "it-2018-hl-a-2-a": [
+      {
+        "id": "r-1",
+        "kind": "anyN",
+        "verbatim": "Any two of",
+        "marks": null,
+        "group": {
+          "options": [
+            "si riuniscono nella pineta (San Francesco)/ sempre nello stesso posto (1m)",
+            "si ritrovano due volte a settimana (1m)",
+            "pagano un contributo/ una spesa al mese/ mensilmente (1m)",
+            "pagano (spontaneamente) una tessera di 20 € / annualmente 20 € (1m)"
+          ],
+          "claimMax": 2,
+          "perOption": 1
+        },
+        "contextNote": "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian."
+      },
+      {
+        "id": "r-2",
+        "kind": "criterion",
+        "verbatim": "Perché la pista coperta/ al coperto (2m) è troppo cara/costosa/ (1m)\nNon hanno la possibilità di pagare l’abbonamento (1m) in una pista coperta (2m)/\nÈ più piacevole (1m) fare gli allenamenti (1m) all’aria aperta(1m) /\nÈ più piacevole (1m) stare all’aria aperta (1m) piuttosto che al chiuso (1m)",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "contextNote": "The scheme also pays part marks for a shorter answer: “Per permettersi un posto per pattinare più pulito” 1 mark; “Per rendere più accogliente la struttura” 1 mark."
+      }
+    ],
+    "it-2018-hl-lb2-2": [
+      {
+        "id": "r-1",
+        "kind": "criterion",
+        "verbatim": "Because they are easier (to learn) (2m)\nBecause the grammar (1m) is easier (1m)\nShe is more motivated (1m) to learn them (1m)\nBecause languages are essential (1m) to get a job (1m)",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "contextNote": "Answer in English or Irish."
+      }
+    ],
+    "it-2018-hl-lb2-3": [
+      {
+        "id": "r-1",
+        "kind": "criterion",
+        "verbatim": "Gives information (1m) on places of interest (1m)",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "The scheme also prints, for shorter answers: “400 hours work experience 1m”. Answer in English or Irish."
+      },
+      {
+        "id": "r-2",
+        "kind": "criterion",
+        "verbatim": "She books (1m) city guided tours (1m)",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "it-2018-hl-lb2-4": [
+      {
+        "id": "r-1",
+        "kind": "criterion",
+        "verbatim": "Meet/to go/ in the centre (1m) to have/for/to get a hot chocolate /a slice of cake (1m)",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Answer in English or Irish."
+      },
+      {
+        "id": "r-2",
+        "kind": "criterion",
+        "verbatim": "Go to the market (1m) to see the stalls (1m)",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "it-2018-hl-lb3-2": [
+      {
+        "id": "r-1",
+        "kind": "criterion",
+        "verbatim": "The pay (1m) as a stage actor (1m) was low (1m)",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "contextNote": "Answer in English or Irish."
+      },
+      {
+        "id": "r-2",
+        "kind": "criterion",
+        "verbatim": "The work (1m) was uncertain (1m)",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "it-2018-hl-lb3-3": [
+      {
+        "id": "r-1",
+        "kind": "criterion",
+        "verbatim": "Tell/talk about (1m) good news (1m)",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Answer in English or Irish."
+      },
+      {
+        "id": "r-2",
+        "kind": "criterion",
+        "verbatim": "Fight against (1m) fake news (1m)",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "it-2019-hl-a-2-a": [
+      {
+        "id": "r-1",
+        "kind": "criterion",
+        "verbatim": "Si iscrivono /Scrivono un messaggio/scrivono un post al gruppo Facebook (Corrispondenza Italia)",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “Scrivono un messaggio su Facebook/un post” 1 mark."
+      },
+      {
+        "id": "r-2",
+        "kind": "point",
+        "verbatim": "e raccontano di loro/ parlano della propria vita/ si presentano/confidano nel destino/confidano nel loro istinto",
+        "marks": 2
+      }
+    ],
+    "it-2019-hl-b1-1-a": [
+      {
+        "id": "r-1",
+        "kind": "criterion",
+        "verbatim": "Era vietato fermarsi\n(3+2)\nEra vietato lamentarsi per la fame/fatica/freddo",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          3,
+          5
+        ],
+        "contextNote": "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian."
+      }
+    ],
+    "it-2019-hl-lb1-4": [
+      {
+        "id": "r-1",
+        "kind": "anyN",
+        "verbatim": "The answers the scheme accepts in full",
+        "marks": null,
+        "group": {
+          "claimMax": 3,
+          "perOption": 2,
+          "options": [
+            "He is strict",
+            "He is demanding",
+            "He is funny",
+            "He has a big heart"
+          ],
+          "perOptionSteps": [
+            2,
+            1,
+            1
+          ]
+        },
+        "contextNote": "Answer in English or Irish."
+      }
+    ],
+    "it-2020-hl-b2b-3-a": [
+      {
+        "id": "r-1",
+        "kind": "criterion",
+        "verbatim": "Dio\n(3+2)\nLa morte",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          3,
+          5
+        ],
+        "contextNote": "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian."
+      }
+    ],
+    "it-2021-hl-lb2-1": [
+      {
+        "id": "r-1",
+        "kind": "criterion",
+        "verbatim": "He is going to visit his grandmother (1) who will be 80 years old (1)",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Answer in English or Irish."
+      },
+      {
+        "id": "r-2",
+        "kind": "criterion",
+        "verbatim": "He will celebrate/he will have a party (1) with his relatives/family (1)",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "it-2023-hl-b2a-1-a": [
+      {
+        "id": "r-1",
+        "kind": "criterion",
+        "verbatim": "(3+2)\nNon ci può credere/È sorpreso.\nSi sente un re che tocca il cielo con un dito (o qualcosa del genere) / è contentissimo/ è euforico /è felice/Si sente come un re",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          3,
+          5
+        ],
+        "contextNote": "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian."
+      }
+    ],
+    "it-2023-hl-b2a-4-a": [
+      {
+        "id": "r-1",
+        "kind": "criterion",
+        "verbatim": "(3+2)\nPerché stava facendo qualcosa di speciale.\nStava realizzando il suo sogno portando la lettera.",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          3,
+          5
+        ],
+        "contextNote": "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian."
+      }
+    ],
+    "it-2026-hl-a-4-a": [
+      {
+        "id": "r-1",
+        "kind": "point",
+        "verbatim": "L’apertura al presente",
+        "marks": 2,
+        "contextNote": "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian."
+      },
+      {
+        "id": "r-2",
+        "kind": "point",
+        "verbatim": "Superare la tecnofobia",
+        "marks": 3
+      }
+    ],
+    "it-2026-hl-b2a-1-a": [
+      {
+        "id": "r-1",
+        "kind": "point",
+        "verbatim": "Che in alpeggio negli ultimi tempi non riparava più niente",
+        "marks": 3,
+        "contextNote": "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian."
+      },
+      {
+        "id": "r-2",
+        "kind": "point",
+        "verbatim": "Plus one example: se una sedia si rompeva la bruciava nella stufa/se vedeva una pianta non la strappava",
+        "marks": 2
+      }
+    ],
+    "it-2026-hl-b2a-3-b": [
+      {
+        "id": "r-1",
+        "kind": "point",
+        "verbatim": "Ingombrante, prepotente, faticoso (3)",
+        "marks": 3,
+        "contextNote": "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. Egocentrico, prepotente, faticoso 3m"
+      },
+      {
+        "id": "r-2",
+        "kind": "criterion",
+        "verbatim": "Esisteva solo lui/egocentrico (2) (il suo carattere) esigeva che le loro vite gravitassero tutte intorno alla sua (2)",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ]
+      }
+    ],
+    "it-2026-hl-b2b-1-a": [
+      {
+        "id": "r-1",
+        "kind": "point",
+        "verbatim": "La gente parla sempre un sacco e poi si scorda subito",
+        "marks": 3,
+        "contextNote": "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian."
+      },
+      {
+        "id": "r-2",
+        "kind": "point",
+        "verbatim": "Sua mamma parla poco ma non si scorda mai niente",
+        "marks": 2
+      }
+    ],
+    "it-2026-hl-b2b-3-b": [
+      {
+        "id": "r-1",
+        "kind": "criterion",
+        "verbatim": "Come: Con vestiti pesanti (1), i cappotti (1) e le scarpe (1)",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "contextNote": "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian."
+      },
+      {
+        "id": "r-2",
+        "kind": "criterion",
+        "verbatim": "Perché: al Nord/la sopra (1) fa freddo / è inverno (1)",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "it-2026-ol-a1-1-a": [
+      {
+        "id": "r-1",
+        "kind": "criterion",
+        "verbatim": "They are (very) different (sisters)\nNicole is 29 years old\nAurora is five years younger (than Nicole)\nNicole is a fashion designer/designs wedding dresses/ Nicole is passionate about fashion design\nNicole’s brand is called Nicole Milano\nAurora is an aspiring chef/Aurora is passionate about cooking\nAurora is very active on social media\nAurora’s name on Instagram is @cooker.girl\nThey were born in Piedmont/in the province of Cuneo\nNicole lives in Turin\nAurora lives in Milan\nThey are women of their time/of the moment\nThey are passionate about everything (which they recount in the interview)",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Nicole is a designer” 1 mark; “Aurora is a chef” 1 mark; “Aurora is on social media” 1 mark; “Aurora is younger/Nicole is older” 1 mark. The scheme prints: “One point for Nicole one point for Aurora”."
+      }
+    ]
+  }
+}

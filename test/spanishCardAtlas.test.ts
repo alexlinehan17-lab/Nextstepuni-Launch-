@@ -81,3 +81,14 @@ describe('Spanish cards in the Topic Atlas', () => {
     expect(missing).toEqual([]);
   });
 });
+
+it('keeps the ten examples and an open four-point answer on Higher 2014 A1(a) Q5', () => {
+  const card = SPANISH_HIGHER.find(c => c.id === 'es-2014-hl-a1a-5');
+  if (card?.kind !== 'question') throw new Error('Missing 2014 Barcelona task');
+  expect(card.rows).toHaveLength(1);
+  const [row] = card.rows;
+  expect(row).toMatchObject({ kind: 'anyN', openList: true, group: { claimMax: 4, perOption: 3 } });
+  expect(row.group?.options).toHaveLength(10);
+  expect(row.group?.options[9]).toBe('Rushed lifestyle,');
+  expect(row.contextNote).toBe('Any other relevant point is admissible.');
+});

@@ -23,13 +23,18 @@ export type FrenchScoreId = `french:${string}`;
 export type FrenchScores = Partial<Record<FrenchScoreId, number>>;
 export const frenchScoreId = (id: string): FrenchScoreId => `french:${id}`;
 export const frenchRowScoreId = (rowId: string): FrenchScoreId => `french:row:${rowId}`;
+// The same deduction can apply to one detail, both, or neither.
+export const segmentDeductionId = (answer: string, deduction: string): string => answer + ':' + deduction;
 export const FRENCH_ATTEMPT_ID: FrenchScoreId = 'french:communicative-task-attempted';
 
 /** A claimed plain row is stored as 1; a stepped row stores the step it sits on. */
 export const frenchRowValue = (row: FrenchAnswerRow, scores: FrenchScores): number => {
   const stored = scores[frenchRowScoreId(row.id)] ?? 0;
   if (stored <= 0) return 0;
-  if (row.steps) return row.steps.includes(stored) ? stored : 0;
+  if (row.steps) {
+    const value = row.marks < 0 ? -stored : stored;
+    return row.steps.includes(value) ? value : 0;
+  }
   return row.marks;
 };
 
@@ -44,16 +49,26 @@ export const frenchRowClaimed = (row: FrenchAnswerRow, scores: FrenchScores): bo
  */
 export function frenchAllocationMarks(total: number, allocation: FrenchAllocation, scores: FrenchScores): number {
   const claimed = allocation.rows.filter(row => frenchRowClaimed(row, scores));
-  const deductions = claimed.filter(row => row.marks < 0).reduce((sum, row) => sum - row.marks, 0);
+  if (allocation.scoring === 'higher-segment-both') {
+    // Adjust each detail first. A fault in the weaker answer cannot lower
+    // the stronger answer, and doubling the better score always gives an even result.
+    const penalties = allocation.rows.filter(row => row.marks < 0);
+    const details = claimed.filter(row => row.marks > 0).map(answer => {
+      const penalty = penalties.reduce((sum, row) => sum + frenchRowValue({
+        ...row, id: segmentDeductionId(answer.id, row.id),
+      }, scores), 0);
+      return frenchRowValue(answer, scores) + penalty;
+    });
+    return Math.min(total, 2 * Math.max(0, ...details));
+  }
+  const deductions = claimed.filter(row => row.marks < 0).reduce((sum, row) => sum - frenchRowValue(row, scores), 0);
   let earned: number;
   if (allocation.ladder) {
     const ticked = Math.min(claimed.filter(row => row.marks >= 0).length, allocation.count);
     earned = ticked > 0 ? allocation.ladder[ticked - 1] : 0;
   } else {
     const values = claimed.filter(row => row.marks >= 0).map(row => frenchRowValue(row, scores)).sort((a, b) => b - a);
-    earned = allocation.scoring === 'higher-segment-both'
-      ? 2 * (values[0] ?? 0)
-      : values.slice(0, allocation.count).reduce((sum, value) => sum + value, 0);
+    earned = values.slice(0, allocation.count).reduce((sum, value) => sum + value, 0);
   }
   return Math.max(0, Math.min(total, earned - deductions));
 }

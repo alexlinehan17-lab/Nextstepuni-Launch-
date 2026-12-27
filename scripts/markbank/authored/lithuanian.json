@@ -13577,8 +13577,7 @@
   },
   "schemePages": [
    12,
-   13,
-   14
+   13
   ],
   "sourceMaterial": {
    "kind": "source-text",
@@ -13729,8 +13728,7 @@
   },
   "schemePages": [
    12,
-   13,
-   14
+   13
   ],
   "sourceMaterial": {
    "kind": "source-text",
@@ -13881,8 +13879,7 @@
   },
   "schemePages": [
    12,
-   13,
-   14
+   13
   ],
   "sourceMaterial": {
    "kind": "source-text",
@@ -14550,8 +14547,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "False",
-    "marks": 5,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 5
    }
   ],
   "notes": "The scheme prices this listening ask 5 marks (scheme lines 384-385); the listening booklet prints it on page 6.",
@@ -14690,7 +14686,7 @@
   "topicId": "lithuanian-0-0",
   "conceptId": "ice-cream-first-appeared-lithuanian-cuisine",
   "questionRef": "2022 OL Section LD Q1(a)",
-  "questionText": "Ice cream first appeared in Lithuanian cuisine in the 8th century.",
+  "questionText": "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. Ice cream first appeared in Lithuanian cuisine in the 8th century.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -14701,7 +14697,7 @@
     "kind": "point",
     "verbatim": "False",
     "marks": 5,
-    "contextNote": "For “Ice cream first appeared in Lithuanian cuisine in the 8th century.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "For “Ice cream first appeared in Lithuanian cuisine in the 8th century.”"
    }
   ],
   "notes": "The scheme prices this listening ask 5 marks (scheme lines 399-400); the listening booklet prints it on page 7.",
@@ -14737,7 +14733,7 @@
   "topicId": "lithuanian-0-0",
   "conceptId": "first-lithuanian-dessert-cucumbers-honey",
   "questionRef": "2022 OL Section LD Q1(b)",
-  "questionText": "The first Lithuanian dessert was cucumbers with honey.",
+  "questionText": "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. The first Lithuanian dessert was cucumbers with honey.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -14748,7 +14744,7 @@
     "kind": "point",
     "verbatim": "True",
     "marks": 5,
-    "contextNote": "For “The first Lithuanian dessert was cucumbers with honey.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "For “The first Lithuanian dessert was cucumbers with honey.”"
    }
   ],
   "notes": "The scheme prices this listening ask 5 marks (scheme lines 401-402); the listening booklet prints it on page 7.",
@@ -14784,7 +14780,7 @@
   "topicId": "lithuanian-0-0",
   "conceptId": "tourists-spend-almost-half-budget-food",
   "questionRef": "2022 OL Section LD Q2(a)",
-  "questionText": "The tourists spend almost half of their budget on food.",
+  "questionText": "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. The tourists spend almost half of their budget on food.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -14795,7 +14791,7 @@
     "kind": "point",
     "verbatim": "True",
     "marks": 5,
-    "contextNote": "For “The tourists spend almost half of their budget on food.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "For “The tourists spend almost half of their budget on food.”"
    }
   ],
   "notes": "The scheme prices this listening ask 5 marks (scheme lines 403-404); the listening booklet prints it on page 7.",
@@ -14831,7 +14827,7 @@
   "topicId": "lithuanian-0-0",
   "conceptId": "colour-cold-beetroot-soup-centre-communication",
   "questionRef": "2022 OL Section LD Q2(b)",
-  "questionText": "The colour of the cold beetroot soup is at the centre of a communication campaign in Lithuania.",
+  "questionText": "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. The colour of the cold beetroot soup is at the centre of a communication campaign in Lithuania.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -14842,7 +14838,7 @@
     "kind": "point",
     "verbatim": "False",
     "marks": 5,
-    "contextNote": "For “The colour of the cold beetroot soup is at the centre of a communication campaign in Lithuania.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "For “The colour of the cold beetroot soup is at the centre of a communication campaign in Lithuania.”"
    }
   ],
   "notes": "The scheme prices this listening ask 5 marks (scheme lines 405-407); the listening booklet prints it on page 7.",
@@ -14888,8 +14884,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "True",
-    "marks": 5,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 5
    }
   ],
   "notes": "The scheme prices this listening ask 5 marks (scheme lines 409-410); the listening booklet prints it on page 8.",
@@ -18610,8 +18605,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "False",
-    "marks": 4,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 4
    }
   ],
   "notes": "The scheme prices this listening ask 4 marks (scheme lines 414-415); the listening booklet prints it on page 5.",
@@ -18766,7 +18760,7 @@
   "topicId": "lithuanian-0-0",
   "conceptId": "tomas-dirgela-not-big-reader",
   "questionRef": "2023 HL Section LD Q2",
-  "questionText": "Tomas Dirgėla was not a big reader.",
+  "questionText": "Tomas Dirgėla was not a big reader. True False",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -18776,8 +18770,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "True",
-    "marks": 3,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 3
    }
   ],
   "notes": "The scheme prices this listening ask 3 marks (scheme lines 426-427); the listening booklet prints it on page 6.",
@@ -18925,8 +18918,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "False",
-    "marks": 3,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 3
    }
   ],
   "notes": "The scheme prices this listening ask 3 marks (scheme lines 445-446); the listening booklet prints it on page 7.",
@@ -20790,8 +20782,7 @@
    ]
   },
   "schemePages": [
-   10,
-   11
+   10
   ],
   "sourceMaterial": {
    "kind": "source-text",
@@ -20974,8 +20965,7 @@
    ]
   },
   "schemePages": [
-   10,
-   11
+   10
   ],
   "sourceMaterial": {
    "kind": "source-text",
@@ -21158,8 +21148,7 @@
    ]
   },
   "schemePages": [
-   10,
-   11
+   10
   ],
   "sourceMaterial": {
    "kind": "source-text",
@@ -21330,7 +21319,7 @@
        "guidance": [
         "most verb endings, tenses, agreements incorrect;",
         "most words misspelt;",
-        "no sense of register. (b) Įstojote į kolegiją / universitetą ir esate kviečiami atvykti užpildyti studento registracijos anketą. (c) Susitikote su drauge / -u pasikalbėti. Užpildykite pokalbį įrašydami atsakymus į tam skirtas vietas."
+        "no sense of register."
        ]
       }
      ]
@@ -21342,8 +21331,7 @@
    ]
   },
   "schemePages": [
-   11,
-   12
+   11
   ],
   "sourceMaterial": {
    "kind": "source-text",
@@ -21373,13 +21361,30 @@
   "rubric": {
    "system": "french",
    "taskRequirements": [
-    "N.B. If the communicative task has not been carried out, no marks can be awarded for register, vocabulary or structures."
+    "N.B. If communicative task has not been carried out, no marks can be awarded for register, vocabulary or structures."
    ],
    "criteria": [
     {
-     "id": "communication",
-     "label": "Communication",
-     "maxMarks": 16,
+     "id": "communication-first",
+     "label": "Communication · first 3 tasks",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": [
+      "First 3 tasks @ 2 marks each = 6 marks."
+     ]
+    },
+    {
+     "id": "communication-tasks",
+     "label": "Communication · 4 communicative tasks",
+     "maxMarks": 12,
      "permittedMarks": [
       0,
       1,
@@ -21393,22 +21398,18 @@
       9,
       10,
       11,
-      12,
-      13,
-      14,
-      15,
-      16
+      12
      ],
      "guidance": [
-      "4 Communicative tasks @ 4 marks each = 16 marks.",
-      "1st Category 0 – 2 message not clear.",
-      "2nd Category 3 – 4 message clear."
+      "4 Communicative tasks @ 3 marks each = 12 marks.",
+      "1st Category 0 – 1 message not clear",
+      "2nd Category 2 – 3 message clear"
      ]
     },
     {
      "id": "language",
      "label": "Language",
-     "maxMarks": 14,
+     "maxMarks": 12,
      "permittedMarks": [
       0,
       1,
@@ -21422,9 +21423,7 @@
       9,
       10,
       11,
-      12,
-      13,
-      14
+      12
      ],
      "guidance": [],
      "bands": [
@@ -21433,9 +21432,7 @@
        "marks": [
         10,
         11,
-        12,
-        13,
-        14
+        12
        ],
        "guidance": [
         "verb endings, agreements, tenses nearly always correct;",
@@ -21472,7 +21469,7 @@
        "guidance": [
         "most verb endings, tenses, agreements incorrect;",
         "most words misspelt;",
-        "no sense of register. (b) Įstojote į kolegiją / universitetą ir esate kviečiami atvykti užpildyti studento registracijos anketą. (c) Susitikote su drauge / -u pasikalbėti. Užpildykite pokalbį įrašydami atsakymus į tam skirtas vietas."
+        "no sense of register."
        ]
       }
      ]
@@ -21484,7 +21481,6 @@
    ]
   },
   "schemePages": [
-   11,
    12
   ],
   "sourceMaterial": {
@@ -21515,13 +21511,30 @@
   "rubric": {
    "system": "french",
    "taskRequirements": [
-    "N.B. If the communicative task has not been carried out, no marks can be awarded for register, vocabulary or structures."
+    "N.B. If communicative task has not been carried out, no marks can be awarded for register, vocabulary or structures."
    ],
    "criteria": [
     {
-     "id": "communication",
-     "label": "Communication",
-     "maxMarks": 16,
+     "id": "communication-first",
+     "label": "Communication · first 3 tasks",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": [
+      "First 3 tasks @ 2 marks each = 6 marks."
+     ]
+    },
+    {
+     "id": "communication-tasks",
+     "label": "Communication · 4 communicative tasks",
+     "maxMarks": 12,
      "permittedMarks": [
       0,
       1,
@@ -21535,22 +21548,18 @@
       9,
       10,
       11,
-      12,
-      13,
-      14,
-      15,
-      16
+      12
      ],
      "guidance": [
-      "4 Communicative tasks @ 4 marks each = 16 marks.",
-      "1st Category 0 – 2 message not clear.",
-      "2nd Category 3 – 4 message clear."
+      "4 Communicative tasks @ 3 marks each = 12 marks.",
+      "1st Category 0 – 1 message not clear",
+      "2nd Category 2 – 3 message clear"
      ]
     },
     {
      "id": "language",
      "label": "Language",
-     "maxMarks": 14,
+     "maxMarks": 12,
      "permittedMarks": [
       0,
       1,
@@ -21564,9 +21573,7 @@
       9,
       10,
       11,
-      12,
-      13,
-      14
+      12
      ],
      "guidance": [],
      "bands": [
@@ -21575,9 +21582,7 @@
        "marks": [
         10,
         11,
-        12,
-        13,
-        14
+        12
        ],
        "guidance": [
         "verb endings, agreements, tenses nearly always correct;",
@@ -21614,7 +21619,7 @@
        "guidance": [
         "most verb endings, tenses, agreements incorrect;",
         "most words misspelt;",
-        "no sense of register. (b) Įstojote į kolegiją / universitetą ir esate kviečiami atvykti užpildyti studento registracijos anketą. (c) Susitikote su drauge / -u pasikalbėti. Užpildykite pokalbį įrašydami atsakymus į tam skirtas vietas."
+        "no sense of register."
        ]
       }
      ]
@@ -21626,7 +21631,6 @@
    ]
   },
   "schemePages": [
-   11,
    12
   ],
   "sourceMaterial": {
@@ -22397,7 +22401,7 @@
   "topicId": "lithuanian-0-0",
   "conceptId": "indicate-whether-following-statements-true-false",
   "questionRef": "2023 OL Section LC Q2",
-  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the relevant boxes. Martynas",
+  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the relevant boxes. (a) Martynas works in a fish farm. (b) Martynas had his first experience with bees as a teenager. (c) Martynas received a beehive as a present from a beekeeper.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -22408,7 +22412,7 @@
     "kind": "point",
     "verbatim": "False",
     "marks": 4,
-    "contextNote": "For “Martynas works in a fish farm.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "For “Martynas works in a fish farm.”"
    },
    {
     "id": "r-2",
@@ -22552,7 +22556,7 @@
   "topicId": "lithuanian-0-0",
   "conceptId": "dirgela-developed-interest-everything-detectives",
   "questionRef": "2023 OL Section LD Q3(a)",
-  "questionText": "T. Dirgėla developed an interest in everything to do with detectives.",
+  "questionText": "T. Dirgėla developed an interest in everything to do with detectives. True False",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -22562,8 +22566,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "True",
-    "marks": 4,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 4
    }
   ],
   "notes": "The scheme prices this listening ask 4 marks (scheme lines 458-459); the listening booklet prints it on page 7.",
@@ -22653,7 +22656,7 @@
   "topicId": "lithuanian-0-0",
   "conceptId": "meda-surdokaite-won-second-place",
   "questionRef": "2023 OL Section LE Q1(a)",
-  "questionText": "Meda Surdokaitė won second place.",
+  "questionText": "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. Meda Surdokaitė won second place.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -22664,7 +22667,7 @@
     "kind": "point",
     "verbatim": "False",
     "marks": 4,
-    "contextNote": "For “Meda Surdokaitė won second place.”: The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "For “Meda Surdokaitė won second place.”"
    }
   ],
   "notes": "The scheme prices this listening ask 4 marks (scheme lines 468-468); the listening booklet prints it on page 8.",
@@ -22700,7 +22703,7 @@
   "topicId": "lithuanian-0-0",
   "conceptId": "invention-help-treat-serious-illnesses",
   "questionRef": "2023 OL Section LE Q1(b)",
-  "questionText": "Her invention will help to treat serious illnesses.",
+  "questionText": "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. Her invention will help to treat serious illnesses.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -22711,7 +22714,7 @@
     "kind": "point",
     "verbatim": "True",
     "marks": 4,
-    "contextNote": "For “Her invention will help to treat serious illnesses.”: The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "For “Her invention will help to treat serious illnesses.”"
    }
   ],
   "notes": "The scheme prices this listening ask 4 marks (scheme lines 469-469); the listening booklet prints it on page 8.",
@@ -22747,7 +22750,7 @@
   "topicId": "lithuanian-0-0",
   "conceptId": "rimantas-picking-mushrooms-hours",
   "questionRef": "2023 OL Section LE Q2(a)",
-  "questionText": "Rimantas was picking mushrooms for two hours.",
+  "questionText": "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. Rimantas was picking mushrooms for two hours.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -22758,7 +22761,7 @@
     "kind": "point",
     "verbatim": "False",
     "marks": 4,
-    "contextNote": "For “Rimantas was picking mushrooms for two hours.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "For “Rimantas was picking mushrooms for two hours.”"
    }
   ],
   "notes": "The scheme prices this listening ask 4 marks (scheme lines 470-470); the listening booklet prints it on page 8.",
@@ -22794,7 +22797,7 @@
   "topicId": "lithuanian-0-0",
   "conceptId": "mushrooms-grow-beside-roads",
   "questionRef": "2023 OL Section LE Q2(b)",
-  "questionText": "Mushrooms grow beside the roads.",
+  "questionText": "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. Mushrooms grow beside the roads.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -22805,7 +22808,7 @@
     "kind": "point",
     "verbatim": "True",
     "marks": 4,
-    "contextNote": "For “Mushrooms grow beside the roads.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "For “Mushrooms grow beside the roads.”"
    }
   ],
   "notes": "The scheme prices this listening ask 4 marks (scheme lines 471-471); the listening booklet prints it on page 8.",
@@ -22841,7 +22844,7 @@
   "topicId": "lithuanian-0-0",
   "conceptId": "rimantas-picked-mushrooms-breakfast",
   "questionRef": "2023 OL Section LE Q2(c)",
-  "questionText": "Rimantas picked mushrooms for breakfast.",
+  "questionText": "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. Rimantas picked mushrooms for breakfast.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -22852,7 +22855,7 @@
     "kind": "point",
     "verbatim": "False",
     "marks": 4,
-    "contextNote": "For “Rimantas picked mushrooms for breakfast.”: The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "For “Rimantas picked mushrooms for breakfast.”"
    }
   ],
   "notes": "The scheme prices this listening ask 4 marks (scheme lines 472-472); the listening booklet prints it on page 8.",
@@ -26485,8 +26488,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "True",
-    "marks": 3,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 3
    }
   ],
   "notes": "The scheme prices this listening ask 3 marks (scheme lines 397-398); the listening booklet prints it on page 5.",
@@ -28783,8 +28785,7 @@
    ]
   },
   "schemePages": [
-   11,
-   12
+   11
   ],
   "sourceMaterial": {
    "kind": "source-text",
@@ -28967,8 +28968,7 @@
    ]
   },
   "schemePages": [
-   11,
-   12
+   11
   ],
   "sourceMaterial": {
    "kind": "source-text",
@@ -29151,8 +29151,7 @@
    ]
   },
   "schemePages": [
-   11,
-   12
+   11
   ],
   "sourceMaterial": {
    "kind": "source-text",
@@ -29301,8 +29300,7 @@
    ]
   },
   "schemePages": [
-   12,
-   13
+   12
   ],
   "sourceMaterial": {
    "kind": "source-text",
@@ -29452,8 +29450,7 @@
    ]
   },
   "schemePages": [
-   12,
-   13
+   12
   ],
   "sourceMaterial": {
    "kind": "source-text",
@@ -29603,8 +29600,7 @@
    ]
   },
   "schemePages": [
-   12,
-   13
+   12
   ],
   "sourceMaterial": {
    "kind": "source-text",
@@ -30241,7 +30237,7 @@
   "topicId": "lithuanian-0-0",
   "conceptId": "indicate-whether-following-statements-true-false",
   "questionRef": "2024 OL Section LC Q1",
-  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the relevant boxes.",
+  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the relevant boxes. (a) The invitation is to the cake baking festival. (b) The festival takes place in Radviliškiai. (c) Rye bread additives are natural.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -30252,7 +30248,7 @@
     "kind": "point",
     "verbatim": "False",
     "marks": 4,
-    "contextNote": "For “The invitation is to the cake baking festival.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "For “The invitation is to the cake baking festival.”"
    },
    {
     "id": "r-2",
@@ -30406,8 +30402,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "True",
-    "marks": 4,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 4
    }
   ],
   "notes": "The scheme prices this listening ask 4 marks (scheme lines 393-394); the listening booklet prints it on page 6.",
@@ -30453,8 +30448,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "True",
-    "marks": 4,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 4
    }
   ],
   "notes": "The scheme prices this listening ask 4 marks (scheme lines 400-401); the listening booklet prints it on page 7.",
@@ -30697,8 +30691,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "False",
-    "marks": 4,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 4
    }
   ],
   "notes": "The scheme prices this listening ask 4 marks (scheme lines 412-413); the listening booklet prints it on page 7.",
@@ -30734,7 +30727,7 @@
   "topicId": "lithuanian-0-0",
   "conceptId": "valujavicius-crossed-atlantic-ocean",
   "questionRef": "2024 OL Section LE Q1(a)",
-  "questionText": "A.Valujavičius crossed the Atlantic Ocean.",
+  "questionText": "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. A.Valujavičius crossed the Atlantic Ocean.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -30745,7 +30738,7 @@
     "kind": "point",
     "verbatim": "True",
     "marks": 4,
-    "contextNote": "For “A.Valujavičius crossed the Atlantic Ocean.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "For “A.Valujavičius crossed the Atlantic Ocean.”"
    }
   ],
   "notes": "The scheme prices this listening ask 4 marks (scheme lines 417-417); the listening booklet prints it on page 8.",
@@ -30781,7 +30774,7 @@
   "topicId": "lithuanian-0-0",
   "conceptId": "valujavicius-final-destination-spain",
   "questionRef": "2024 OL Section LE Q1(b)",
-  "questionText": "A.Valujavičius‘s final destination was Spain.",
+  "questionText": "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. A.Valujavičius‘s final destination was Spain.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -30792,7 +30785,7 @@
     "kind": "point",
     "verbatim": "False",
     "marks": 4,
-    "contextNote": "For “A.Valujavičius‘s final destination was Spain.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "For “A.Valujavičius‘s final destination was Spain.”"
    }
   ],
   "notes": "The scheme prices this listening ask 4 marks (scheme lines 418-418); the listening booklet prints it on page 8.",
@@ -30828,7 +30821,7 @@
   "topicId": "lithuanian-0-0",
   "conceptId": "six-bisons-released",
   "questionRef": "2024 OL Section LE Q2(a)",
-  "questionText": "Six bisons were released.",
+  "questionText": "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. Six bisons were released.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -30839,7 +30832,7 @@
     "kind": "point",
     "verbatim": "False",
     "marks": 4,
-    "contextNote": "For “Six bisons were released.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "For “Six bisons were released.”"
    }
   ],
   "notes": "The scheme prices this listening ask 4 marks (scheme lines 419-419); the listening booklet prints it on page 8.",
@@ -30875,7 +30868,7 @@
   "topicId": "lithuanian-0-0",
   "conceptId": "bisons-leave-habitat-within-weeks",
   "questionRef": "2024 OL Section LE Q2(b)",
-  "questionText": "The bisons will leave their habitat within two weeks.",
+  "questionText": "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. The bisons will leave their habitat within two weeks.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -30886,7 +30879,7 @@
     "kind": "point",
     "verbatim": "True",
     "marks": 4,
-    "contextNote": "For “The bisons will leave their habitat within two weeks.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "For “The bisons will leave their habitat within two weeks.”"
    }
   ],
   "notes": "The scheme prices this listening ask 4 marks (scheme lines 420-420); the listening booklet prints it on page 8.",
@@ -30922,7 +30915,7 @@
   "topicId": "lithuanian-0-0",
   "conceptId": "bisons-should-not-frightened-away",
   "questionRef": "2024 OL Section LE Q2(c)",
-  "questionText": "Bisons should not be frightened away.",
+  "questionText": "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. Bisons should not be frightened away.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -30933,7 +30926,7 @@
     "kind": "point",
     "verbatim": "True",
     "marks": 4,
-    "contextNote": "For “Bisons should not be frightened away.”: The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "For “Bisons should not be frightened away.”"
    }
   ],
   "notes": "The scheme prices this listening ask 4 marks (scheme lines 421-421); the listening booklet prints it on page 8.",
@@ -34681,8 +34674,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "True",
-    "marks": 3,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 3
    }
   ],
   "notes": "The scheme prices this listening ask 3 marks (scheme lines 379-380); the listening booklet prints it on page 5.",
@@ -34831,7 +34823,7 @@
   "topicId": "lithuanian-0-0",
   "conceptId": "birute-galdikas-still-working-island-borneo",
   "questionRef": "2025 HL Section LD Q1(b)",
-  "questionText": "Birutė Galdikas is still working on the island of Borneo.",
+  "questionText": "Birutė Galdikas is still working on the island of Borneo. True False",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -34841,8 +34833,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "True",
-    "marks": 3,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 3
    }
   ],
   "notes": "The scheme prices this listening ask 3 marks (scheme lines 393-394); the listening booklet prints it on page 6.",
@@ -36932,8 +36923,7 @@
    ]
   },
   "schemePages": [
-   10,
-   11
+   10
   ],
   "sourceMaterial": {
    "kind": "source-text",
@@ -37116,8 +37106,7 @@
    ]
   },
   "schemePages": [
-   10,
-   11
+   10
   ],
   "sourceMaterial": {
    "kind": "source-text",
@@ -37300,8 +37289,7 @@
    ]
   },
   "schemePages": [
-   10,
-   11
+   10
   ],
   "sourceMaterial": {
    "kind": "source-text",
@@ -37450,8 +37438,7 @@
    ]
   },
   "schemePages": [
-   11,
-   12
+   11
   ],
   "sourceMaterial": {
    "kind": "source-text",
@@ -37601,8 +37588,7 @@
    ]
   },
   "schemePages": [
-   11,
-   12
+   11
   ],
   "sourceMaterial": {
    "kind": "source-text",
@@ -37752,8 +37738,7 @@
    ]
   },
   "schemePages": [
-   11,
-   12
+   11
   ],
   "sourceMaterial": {
    "kind": "source-text",
@@ -38534,7 +38519,7 @@
   "topicId": "lithuanian-0-0",
   "conceptId": "egle-spent-summers-grandmother-town",
   "questionRef": "2025 OL Section LC Q1(a)",
-  "questionText": "Eglė spent her summers with her grandmother in the town.",
+  "questionText": "Eglė spent her summers with her grandmother in the town. True False",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -38544,8 +38529,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "False",
-    "marks": 3,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 3
    }
   ],
   "notes": "The scheme prices this listening ask 3 marks (scheme lines 377-378); the listening booklet prints it on page 6.",
@@ -38697,8 +38681,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "True",
-    "marks": 3,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 3
    }
   ],
   "notes": "The scheme prices this listening ask 3 marks (scheme lines 385-386); the listening booklet prints it on page 6.",
@@ -38734,7 +38717,7 @@
   "topicId": "lithuanian-0-0",
   "conceptId": "indicate-whether-following-statements-true-false",
   "questionRef": "2025 OL Section LC Q3",
-  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the relevant boxes.",
+  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the relevant boxes. (a) The shape of the cake resembles a tree. (b) Elena inherited the baking tradition from her parents. (c) Elena eats the cake at Easter.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -38745,7 +38728,7 @@
     "kind": "point",
     "verbatim": "True",
     "marks": 4,
-    "contextNote": "For “The shape of the cake resembles a tree.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "For “The shape of the cake resembles a tree.”"
    },
    {
     "id": "r-2",
@@ -38842,7 +38825,7 @@
   "topicId": "lithuanian-0-0",
   "conceptId": "birute-galdikas-still-working-island-borneo",
   "questionRef": "2025 OL Section LD Q1(b)",
-  "questionText": "Birutė Galdikas is still working on the island of Borneo.",
+  "questionText": "Birutė Galdikas is still working on the island of Borneo. True False",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -38852,8 +38835,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "True",
-    "marks": 3,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 3
    }
   ],
   "notes": "The scheme prices this listening ask 3 marks (scheme lines 401-402); the listening booklet prints it on page 7.",
@@ -39049,8 +39031,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "False",
-    "marks": 3,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 3
    }
   ],
   "notes": "The scheme prices this listening ask 3 marks (scheme lines 411-412); the listening booklet prints it on page 7.",
@@ -39086,7 +39067,7 @@
   "topicId": "lithuanian-0-0",
   "conceptId": "train-leave-vilnius-afternoon",
   "questionRef": "2025 OL Section LE Q1(a)",
-  "questionText": "The train will leave Vilnius in the afternoon.",
+  "questionText": "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. The train will leave Vilnius in the afternoon.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -39097,7 +39078,7 @@
     "kind": "point",
     "verbatim": "False",
     "marks": 4,
-    "contextNote": "For “The train will leave Vilnius in the afternoon.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "For “The train will leave Vilnius in the afternoon.”"
    }
   ],
   "notes": "The scheme prices this listening ask 4 marks (scheme lines 416-416); the listening booklet prints it on page 8.",
@@ -39133,7 +39114,7 @@
   "topicId": "lithuanian-0-0",
   "conceptId": "tickets-available-18th-september",
   "questionRef": "2025 OL Section LE Q1(b)",
-  "questionText": "Tickets are available from the 18th of September.",
+  "questionText": "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. Tickets are available from the 18th of September.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -39144,7 +39125,7 @@
     "kind": "point",
     "verbatim": "False",
     "marks": 4,
-    "contextNote": "For “Tickets are available from the 18th of September.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "For “Tickets are available from the 18th of September.”"
    }
   ],
   "notes": "The scheme prices this listening ask 4 marks (scheme lines 417-417); the listening booklet prints it on page 8.",
@@ -39180,7 +39161,7 @@
   "topicId": "lithuanian-0-0",
   "conceptId": "ticket-cost-euro",
   "questionRef": "2025 OL Section LE Q1(c)",
-  "questionText": "The ticket will cost 24 euro.",
+  "questionText": "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. The ticket will cost 24 euro.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -39191,7 +39172,7 @@
     "kind": "point",
     "verbatim": "True",
     "marks": 4,
-    "contextNote": "For “The ticket will cost 24 euro.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "For “The ticket will cost 24 euro.”"
    }
   ],
   "notes": "The scheme prices this listening ask 4 marks (scheme lines 418-418); the listening booklet prints it on page 8.",
@@ -39227,7 +39208,7 @@
   "topicId": "lithuanian-0-0",
   "conceptId": "less-than-1000-people-participated-night",
   "questionRef": "2025 OL Section LE Q2(a)",
-  "questionText": "Less than 1000 people participated in the night run.",
+  "questionText": "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. Less than 1000 people participated in the night run.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -39238,7 +39219,7 @@
     "kind": "point",
     "verbatim": "False",
     "marks": 4,
-    "contextNote": "For “Less than 1000 people participated in the night run.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "For “Less than 1000 people participated in the night run.”"
    }
   ],
   "notes": "The scheme prices this listening ask 4 marks (scheme lines 419-419); the listening booklet prints it on page 8.",
@@ -39274,7 +39255,7 @@
   "topicId": "lithuanian-0-0",
   "conceptId": "pets-allowed-run-distance",
   "questionRef": "2025 OL Section LE Q2(b)",
-  "questionText": "Pets were allowed to run a 2 km distance.",
+  "questionText": "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. Pets were allowed to run a 2 km distance.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -39285,7 +39266,7 @@
     "kind": "point",
     "verbatim": "True",
     "marks": 4,
-    "contextNote": "For “Pets were allowed to run a 2 km distance.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "For “Pets were allowed to run a 2 km distance.”"
    }
   ],
   "notes": "The scheme prices this listening ask 4 marks (scheme lines 420-420); the listening booklet prints it on page 8.",
@@ -42784,8 +42765,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "False",
-    "marks": 3,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 3
    }
   ],
   "notes": "The scheme prices this listening ask 3 marks (scheme lines 411-412); the listening booklet prints it on page 5.",
@@ -42900,8 +42880,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "True",
-    "marks": 3,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 3
    }
   ],
   "notes": "The scheme prices this listening ask 3 marks (scheme lines 418-419); the listening booklet prints it on page 5.",
@@ -43102,7 +43081,7 @@
   "topicId": "lithuanian-0-0",
   "conceptId": "dogs-developed-white-wolves",
   "questionRef": "2026 HL Section LD Q1(b)",
-  "questionText": "Dogs developed from white wolves.",
+  "questionText": "Dogs developed from white wolves. True False",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -43112,8 +43091,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "False",
-    "marks": 3,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 3
    }
   ],
   "notes": "The scheme prices this listening ask 3 marks (scheme lines 439-440); the listening booklet prints it on page 6.",
@@ -45338,8 +45316,7 @@
    ]
   },
   "schemePages": [
-   10,
-   11
+   10
   ],
   "sourceMaterial": {
    "kind": "source-text",
@@ -45522,8 +45499,7 @@
    ]
   },
   "schemePages": [
-   10,
-   11
+   10
   ],
   "sourceMaterial": {
    "kind": "source-text",
@@ -45706,8 +45682,7 @@
    ]
   },
   "schemePages": [
-   10,
-   11
+   10
   ],
   "sourceMaterial": {
    "kind": "source-text",
@@ -45856,8 +45831,7 @@
    ]
   },
   "schemePages": [
-   11,
-   12
+   11
   ],
   "sourceMaterial": {
    "kind": "source-text",
@@ -46007,8 +45981,7 @@
    ]
   },
   "schemePages": [
-   11,
-   12
+   11
   ],
   "sourceMaterial": {
    "kind": "source-text",
@@ -46158,8 +46131,7 @@
    ]
   },
   "schemePages": [
-   11,
-   12
+   11
   ],
   "sourceMaterial": {
    "kind": "source-text",
@@ -47014,7 +46986,7 @@
   "topicId": "lithuanian-0-0",
   "conceptId": "indicate-whether-following-statements-true-false",
   "questionRef": "2026 OL Section LC Q2(a)",
-  "questionText": "Indicate whether the following statements are True or False. Put a tick (✓) in the relevant boxes.",
+  "questionText": "Indicate whether the following statements are True or False. Put a tick (✓) in the relevant boxes. (i) Work will interfere with the preparation of the exams. (ii) The students worked until 5:30 am. (iii) The raft was lifted by six people.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -47025,7 +46997,7 @@
     "kind": "point",
     "verbatim": "False",
     "marks": 4,
-    "contextNote": "For “Work will interfere with preparation for the exams.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "For “Work will interfere with preparation for the exams.”"
    },
    {
     "id": "r-2",
@@ -47141,8 +47113,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "False",
-    "marks": 3,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 3
    }
   ],
   "notes": "The scheme prices this listening ask 3 marks (scheme lines 395-396); the listening booklet prints it on page 7.",
@@ -47235,8 +47206,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "True",
-    "marks": 3,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 3
    }
   ],
   "notes": "The scheme prices this listening ask 3 marks (scheme lines 399-400); the listening booklet prints it on page 7.",
@@ -47436,7 +47406,7 @@
   "topicId": "lithuanian-0-0",
   "conceptId": "juneta-years-old",
   "questionRef": "2026 OL Section LE Q1(a)",
-  "questionText": "Juneta was 20 years old.",
+  "questionText": "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. Juneta was 20 years old.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -47447,7 +47417,7 @@
     "kind": "point",
     "verbatim": "False",
     "marks": 4,
-    "contextNote": "For “Juneta was 20 years old.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "For “Juneta was 20 years old.”"
    }
   ],
   "notes": "The scheme prices this listening ask 4 marks (scheme lines 427-427); the listening booklet prints it on page 8.",
@@ -47483,7 +47453,7 @@
   "topicId": "lithuanian-0-0",
   "conceptId": "juneta-reached-shore-after-more-than",
   "questionRef": "2026 OL Section LE Q1(b)",
-  "questionText": "Juneta reached the shore after more than thirteen hours swimming.",
+  "questionText": "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. Juneta reached the shore after more than thirteen hours swimming.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -47494,7 +47464,7 @@
     "kind": "point",
     "verbatim": "True",
     "marks": 4,
-    "contextNote": "For “Juneta reached the shore after more than thirteen hours”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "For “Juneta reached the shore after more than thirteen hours”"
    }
   ],
   "notes": "The scheme prices this listening ask 4 marks (scheme lines 428-429); the listening booklet prints it on page 8.",
@@ -47530,7 +47500,7 @@
   "topicId": "lithuanian-0-0",
   "conceptId": "juneta-collected-thousand-fifteen-euros-charity",
   "questionRef": "2026 OL Section LE Q1(c)",
-  "questionText": "Juneta collected two thousand and fifteen euros for charity.",
+  "questionText": "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. Juneta collected two thousand and fifteen euros for charity.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -47541,7 +47511,7 @@
     "kind": "point",
     "verbatim": "False",
     "marks": 4,
-    "contextNote": "For “Juneta collected two thousand fifteen euros.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "For “Juneta collected two thousand fifteen euros.”"
    }
   ],
   "notes": "The scheme prices this listening ask 4 marks (scheme lines 430-430); the listening booklet prints it on page 8.",
@@ -47577,7 +47547,7 @@
   "topicId": "lithuanian-0-0",
   "conceptId": "bears-became-extinct-due-deforestation",
   "questionRef": "2026 OL Section LE Q2(a)",
-  "questionText": "Bears became extinct due to deforestation.",
+  "questionText": "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. Bears became extinct due to deforestation.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -47588,7 +47558,7 @@
     "kind": "point",
     "verbatim": "True",
     "marks": 4,
-    "contextNote": "For “Bears became extinct due to deforestation.”: The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "For “Bears became extinct due to deforestation.”"
    }
   ],
   "notes": "The scheme prices this listening ask 4 marks (scheme lines 431-431); the listening booklet prints it on page 8.",
@@ -47624,7 +47594,7 @@
   "topicId": "lithuanian-0-0",
   "conceptId": "bears-afraid-cities",
   "questionRef": "2026 OL Section LE Q2(b)",
-  "questionText": "Bears are afraid to go to the cities.",
+  "questionText": "Indicate whether the following statements are True or False. Put a tick (✓) in the appropriate boxes. Bears are afraid to go to the cities.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -47635,7 +47605,7 @@
     "kind": "point",
     "verbatim": "False",
     "marks": 4,
-    "contextNote": "For “Bears are afraid to go to cities.”: The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "For “Bears are afraid to go to cities.”"
    }
   ],
   "notes": "The scheme prices this listening ask 4 marks (scheme lines 432-432); the listening booklet prints it on page 8.",

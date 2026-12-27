@@ -646,7 +646,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give details of two of the medals Patrícia Mamona has won. (paragraphs 1 and 5) Year Place Medal",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Portuguese. The scheme awards half marks for an answer given in the wrong language. The scheme prices the table “6 marks: 6 x 1 marks” and prints “Any two lines” beside it: a mark for each detail (Year, Place, Medal) of two of its lines, “2021 Poland Gold”, “2012 Helsinki/ Finland Silver”, “2016 Amsterdam Gold”, “2020 Tokyo/Japan Silver”.", group: {"claimMax":6,"perOption":1,"options":["2021","Poland","Gold","2012","Helsinki/ Finland","Silver","2016","Amsterdam","Gold","2020","Tokyo/Japan","Silver"]} },
+    { id: "r-1", kind: "criterion", verbatim: "2021 Poland Gold\n2012 Helsinki/ Finland Silver\n2016 Amsterdam Gold\n2020 Tokyo/Japan Silver", marks: 6, contextNote: "6 marks: 6 x 1 marks\nAny two lines\nThe examination prints this question in English and it is answered in English or in Irish, not in Portuguese. The scheme awards half marks for an answer given in the wrong language.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -1952,7 +1952,7 @@ export const CARDS: SecCard[] = [
     questionText: "Guilherme moved to another school. True or False? Tick (✓) the correct answer. True False",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 4, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Portuguese. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 4 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2092,7 +2092,7 @@ export const CARDS: SecCard[] = [
     questionText: "On Saturday, the temperature in Lisbon will be between 16 and 25 degrees. True or False? Tick (✓) the correct answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 4, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Portuguese. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 4 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2127,7 +2127,7 @@ export const CARDS: SecCard[] = [
     questionText: "On Saturday, the sea will be rough. True or False? Tick (✓) the correct answer. True False",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 4, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Portuguese. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 4 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2303,7 +2303,7 @@ export const CARDS: SecCard[] = [
     questionText: "When Telma started practicing judo, she never thought it would be forever. True or False? Tick (✓) the correct answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 4, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Portuguese. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 4 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2927,7 +2927,7 @@ export const CARDS: SecCard[] = [
     questionText: "Tick (✓) the True (T) and False (F) answers below. (i) Pedro Barros wrote an open letter. (ii) The post delivers Pedro’s bank statements monthly. (iii) Pedro and Antônio live in the same city. (iv) Antônio keeps the letters.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 1, contextNote: "For “(i) Pedro Barros wrote an open letter.”: The examination prints this question in English and it is answered in English or in Irish, not in Portuguese. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 1, contextNote: "For “(i) Pedro Barros wrote an open letter.”" },
     { id: "r-2", kind: "point", verbatim: "True", marks: 1, contextNote: "For “(ii) The post delivers Pedro’s bank statements monthly.”" },
     { id: "r-3", kind: "point", verbatim: "False", marks: 1, contextNote: "For “(iii) Pedro and Antônio live in the same city.”" },
     { id: "r-4", kind: "point", verbatim: "True", marks: 1, contextNote: "For “(iv) Antônio keeps the letters.”" },
@@ -3005,7 +3005,7 @@ export const CARDS: SecCard[] = [
     questionText: "In Filipe’s opinion, the electric scooters should definitely be removed. (paragraph 5) Tick (✓) the correct answer. True",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 2, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Portuguese. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 2 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4407,7 +4407,7 @@ export const CARDS: SecCard[] = [
     questionText: "Dining out, meeting people and having fun are common night activities at the Passarela do Descobrimento. Tick (✓) the correct answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 4, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Portuguese. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 4 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4761,7 +4761,7 @@ export const CARDS: SecCard[] = [
     questionText: "The film can also be seen outside of Angola. Tick (✓) the correct answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Portuguese. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 3 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -6862,7 +6862,7 @@ export const CARDS: SecCard[] = [
     questionText: "Alice has been on a boat in Rio Douro. Tick (✓) the correct answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 4, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Portuguese. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 4 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7217,7 +7217,7 @@ export const CARDS: SecCard[] = [
     questionText: "Luiz invites Sara to a birthday party. Tick (✓) the correct answer. True False",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 2, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Portuguese. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 2 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7823,7 +7823,7 @@ export const CARDS: SecCard[] = [
     questionText: "True or False? Tick (✓) the correct answer. (paragraph 3) The owner of the company travelled to Africa. The owner of the company had private conversations with Google Pacheco. Some colleagues thought they were discussing current affairs. Everyone agreed that Google Pacheco made their lives better.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 1, contextNote: "For “The owner of the company travelled to Africa.”: The examination prints this question in English and it is answered in English or in Irish, not in Portuguese. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 1, contextNote: "For “The owner of the company travelled to Africa.”" },
     { id: "r-2", kind: "point", verbatim: "True", marks: 1, contextNote: "For “The owner of the company had private conversations with Google Pacheco.”" },
     { id: "r-3", kind: "point", verbatim: "True", marks: 1, contextNote: "For “Some colleagues thought they were discussing current affairs.”" },
     { id: "r-4", kind: "point", verbatim: "True", marks: 1, contextNote: "For “Everyone agreed that Google Pacheco made their lives better.”" },
@@ -7851,7 +7851,7 @@ export const CARDS: SecCard[] = [
     questionText: "True or False? Tick (✓) the correct answers and correct the false statements below. Tick (✓) the correct answers: 1. Lucas heard about the project on the news. (paragraph 2) 2. Lucas missed one and a half weeks of class. (paragraph 3) 3. Teresa Sousa was delighted with Lucas’s placement. (paragraph 4) 4. There are three students sharing a house. (paragraph 5)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "False", marks: 1, contextNote: "For “1. Lucas heard about the project on the news. (paragraph 2)”: The examination prints this question in English and it is answered in English or in Irish, not in Portuguese. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "False", marks: 1, contextNote: "For “1. Lucas heard about the project on the news. (paragraph 2)”" },
     { id: "r-2", kind: "point", verbatim: "True", marks: 1, contextNote: "For “2. Lucas missed one and a half weeks of class. (paragraph 3)”" },
     { id: "r-3", kind: "point", verbatim: "True", marks: 1, contextNote: "For “3. Teresa Sousa was delighted with Lucas’s placement. (paragraph 4)”" },
     { id: "r-4", kind: "point", verbatim: "False", marks: 1, contextNote: "For “4. There are three students sharing a house. (paragraph 5)”" },
@@ -9795,7 +9795,7 @@ export const CARDS: SecCard[] = [
     questionText: "Francisco is always on time for football. Tick (✓) the correct answer. True False",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: 2, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Portuguese. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 2 },
     ],
     sourceMaterial: {
           "kind": "source-text",

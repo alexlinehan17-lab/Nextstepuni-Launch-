@@ -198,7 +198,8 @@ def build():
                                  refuse)
                 continue
             _reading(P, S, priced, ask, year, level, ref, cards, refuse, pairs)
-    return cards, refused, examples, excluded, pairs
+    from eu_answer_rules import apply_rules
+    return apply_rules(cards), refused, examples, excluded, pairs
 
 
 def _choice_asks(S):

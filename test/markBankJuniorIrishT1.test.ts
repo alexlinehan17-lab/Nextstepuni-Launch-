@@ -13,6 +13,7 @@ import { describe, expect, it } from 'vitest';
 import { CARDS as HIGHER } from '../components/MarkBank/cards/jc-irish-t1/higher';
 import { CARDS as ORDINARY } from '../components/MarkBank/cards/jc-irish-t1/ordinary';
 import HOSTED from '../components/MarkBank/hostedAudio.json';
+import type { PictureCuts } from '../components/MarkBank/pictureCuts';
 import PICTURES from '../components/MarkBank/cards/pictures/jc-irish-t1.json';
 import { rubricLanguage } from '../components/MarkBank/frenchRubric';
 import { CURRICULUM } from '../curriculum';
@@ -334,12 +335,27 @@ describe('Junior Cycle Irish T1', () => {
     expect(q9?.practiceNotes?.[0]).toContain('which makes 9');
   });
 
-  it('draws on the card the picture a question asks about', () => {
-    expect(Object.keys(PICTURES.cards)).toEqual([
+  it('keeps the original full pages and shows each reviewed extract on its question', () => {
+    const whole = [
       'jc-irish-t1-2022-hl-q6-b', 'jc-irish-t1-2022-hl-q8',
       'jc-irish-t1-2023-hl-q6-b', 'jc-irish-t1-2023-hl-q8', 'jc-irish-t1-2024-hl-q8', 'jc-irish-t1-2025-hl-q8', 'jc-irish-t1-2026-hl-q8',
-    ]);
-    expect(PICTURES.cuts).toEqual([]);
+    ];
+    const extracts = {
+      2022: 'hl-q10-ab hl-q5 hl-q6-a hl-q7-abcd hl-q9-a hl-q9-b hl-q9-c ol-q10 ol-q5-abcd ol-q7 ol-q8-g ol-q8-h ol-q8-i ol-q9-a ol-q9-b',
+      2023: 'hl-q10-a hl-q5 hl-q6-a hl-q9-a ol-q10 ol-q7 ol-q8-h ol-q8-i ol-q9-a ol-q9-b',
+      2024: 'hl-q10-a hl-q4-e hl-q4-f hl-q5 hl-q6-a hl-q6-b hl-q9-a hl-q9-b ol-q10 ol-q8-h ol-q8-i ol-q9-a ol-q9-b',
+      2025: 'hl-q10-ab hl-q4-f hl-q5-ab hl-q6-a hl-q6-b hl-q9-a ol-q10 ol-q5-abcde ol-q8-i ol-q9-a ol-q9-b',
+      2026: 'hl-q10-a hl-q5-a hl-q6-a hl-q6-b hl-q9-a hl-q9-b ol-q10 ol-q5-abcd ol-q8-i ol-q9-a ol-q9-b',
+    };
+    const pieces = Object.entries(extracts).flatMap(([year, parts]) =>
+      parts.split(' ').map(part => `jc-irish-t1-${year}-${part}`));
+    const { cards, cuts } = PICTURES as unknown as PictureCuts;
+    expect(Object.keys(cards).sort()).toEqual([...whole, ...pieces].sort());
+    expect(cuts).toHaveLength(54);
+    for (const id of [...whole, ...pieces]) {
+      expect(cards[id], id).toHaveLength(1);
+      expect(cards[id][0][1], id).toHaveLength(whole.includes(id) ? 0 : 1);
+    }
   });
 
   it('files every card under a printed Irish T1 learning outcome', () => {
@@ -348,4 +364,13 @@ describe('Junior Cycle Irish T1', () => {
     expect(ids.size).toBe(52);
     for (const card of all) expect(ids.has(String(card.topicId)), card.id).toBe(true);
   });
+});
+
+it('pays one example of each requested property of the tomb from the shared list', () => {
+  const card = byId('jc-irish-t1-2022-hl-q4-d');
+  if (card.kind !== 'question') throw new Error('Missing tomb task');
+  expect(card.rows.map(r => r.verbatim)).toEqual(['sampla den tábhacht', 'den tsofaisticiúlacht']);
+  expect(card.rows[0].group).toMatchObject({ claimMax: 1, perOption: 5 });
+  expect(card.rows[0].group?.options).toHaveLength(6);
+  expect(card.rows[1].group).toEqual(card.rows[0].group);
 });

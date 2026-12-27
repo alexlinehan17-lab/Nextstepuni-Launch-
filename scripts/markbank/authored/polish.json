@@ -19,7 +19,7 @@
     "kind": "point",
     "verbatim": "przysmak, smakołyk, kawałek",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "The scheme prints the tariff as '(5) on the head of Q1'; the paper prints this ask on page 4 of the question booklet. Paper/scheme wording agreement 1.00.",
@@ -56,7 +56,7 @@
     "kind": "point",
     "verbatim": "posiadać, mieć w posiadaniu, mieć coś",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "The scheme prints the tariff as '(5) on the head of Q1'; the paper prints this ask on page 4 of the question booklet. Paper/scheme wording agreement 1.00.",
@@ -93,7 +93,7 @@
     "kind": "point",
     "verbatim": "zdeklarowany, konsekwentny, uparty",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "The scheme prints the tariff as '(5) on the head of Q1'; the paper prints this ask on page 4 of the question booklet. Paper/scheme wording agreement 1.00.",
@@ -130,7 +130,7 @@
     "kind": "point",
     "verbatim": "nie pasować, kłócić się z czymś",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "The scheme prints the tariff as '(5) on the head of Q1'; the paper prints this ask on page 4 of the question booklet. Paper/scheme wording agreement 1.00.",
@@ -167,7 +167,7 @@
     "kind": "point",
     "verbatim": "nacisk, namowa, parcie",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "The scheme prints the tariff as '(5) on the head of Q1'; the paper prints this ask on page 4 of the question booklet. Paper/scheme wording agreement 1.00.",
@@ -204,7 +204,7 @@
     "kind": "anyN",
     "verbatim": "The answers the scheme accepts in full",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme pays a descending ladder here, in its own words: \"3 punkty za jeden przykład, po 1 punkcie za każdy następny\" — 3, 1, 1 marks, in that order, to a printed total of 5.",
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme pays a descending ladder here, in its own words: \"3 punkty za jeden przykład, po 1 punkcie za każdy następny\" — 3, 1, 1 marks, in that order, to a printed total of 5.",
     "group": {
      "claimMax": 3,
      "perOption": 3,
@@ -256,7 +256,7 @@
     "kind": "anyN",
     "verbatim": "The answers the scheme accepts in full",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme pays a descending ladder here, in its own words: \"3 punkty za jeden przykład, po 1 punkcie za każdy następny\" — 3, 1, 1 marks, in that order, to a printed total of 5.",
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme pays a descending ladder here, in its own words: \"3 punkty za jeden przykład, po 1 punkcie za każdy następny\" — 3, 1, 1 marks, in that order, to a printed total of 5.",
     "group": {
      "claimMax": 3,
      "perOption": 3,
@@ -308,7 +308,7 @@
     "kind": "anyN",
     "verbatim": "The answers the scheme accepts in full",
     "marks": null,
-    "contextNote": "For “Korzyści:”: The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme notes: “Po 1 punkcie za podanie korzyści (3 pkt max), 2 punkty za wytłumaczenie”.",
+    "contextNote": "For “Korzyści:”: The examination prints this question in Polish and it is answered in POLISH. The scheme notes: “Po 1 punkcie za podanie korzyści (3 pkt max), 2 punkty za wytłumaczenie”.",
     "group": {
      "claimMax": 3,
      "perOption": 1,
@@ -363,7 +363,7 @@
     "kind": "anyN",
     "verbatim": "The answers the scheme accepts in full",
     "marks": null,
-    "contextNote": "For “Opinie ludzi inteligentnych:”: The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme notes: “Po 1 punkcie za podanie opinii z tekstu (3 punkty max), 2 punkty za podanie swojej opinii”.",
+    "contextNote": "For “Opinie ludzi inteligentnych:”: The examination prints this question in Polish and it is answered in POLISH. The scheme notes: “Po 1 punkcie za podanie opinii z tekstu (3 punkty max), 2 punkty za podanie swojej opinii”.",
     "group": {
      "claimMax": 3,
      "perOption": 1,
@@ -425,7 +425,7 @@
     "kind": "point",
     "verbatim": "Tytuł „ Pochwała samotności” sugeruje zachętę, jednak po przeczytaniu artykułu rozumiemy, że autor nie zachęca do bycia samotnym ani nie gani samotności, nie zgadza się jedynie ze stereotypowym podejściem pop ‐psychologii do samotności;",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    },
    {
     "id": "r-2",
@@ -468,7 +468,7 @@
     "kind": "point",
     "verbatim": "Czytelnie napisane wypracowanie na temat, przy użyciu minimum 300 słów, w którym treść przekazana jest w sposób przejrzysty, spójny i w miarę płynny",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme marks the essay as a whole, out of 40: its criterion, then under “Refleksje typu:” examples of what an essay may reflect on, not a checklist."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme marks the essay as a whole, out of 40: its criterion, then under “Refleksje typu:” examples of what an essay may reflect on, not a checklist."
    },
    {
     "id": "r-2",
@@ -571,7 +571,7 @@
     "kind": "point",
     "verbatim": "Czytelnie napisane wypracowanie na temat, przy użyciu minimum 300 słów, w którym treść przekazana jest w sposób przejrzysty, spójny i w miarę płynny",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme marks the essay as a whole, out of 40: its criterion, then under “Refleksje typu:” examples of what an essay may reflect on, not a checklist."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme marks the essay as a whole, out of 40: its criterion, then under “Refleksje typu:” examples of what an essay may reflect on, not a checklist."
    },
    {
     "id": "r-2",
@@ -1646,7 +1646,7 @@
   "topicId": "polish-3-1",
   "conceptId": "internet-narrowing-author-worldview-paragraph",
   "questionRef": "2022 HL Section A Q2(i)(i)",
-  "questionText": "Based on the text, indicate if the following statements are true or false. The Internet was narrowing the author’s worldview. (paragraph 5)",
+  "questionText": "Based on the text, indicate if the following statements are true or false. Put a tick (✓) in the appropriate boxes. The Internet was narrowing the author’s worldview. (paragraph 5)",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -1657,7 +1657,7 @@
     "kind": "point",
     "verbatim": "True",
     "marks": 1,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language. The scheme marks this row by ticking one of the two columns and prices the table '(4 x 1m)'; more than one answer offered scores zero."
+    "contextNote": "If the correct answer is clearly identified without using a tick = 1 mark If more than one answer offered = 0 marks"
    }
   ],
   "notes": "The scheme prices this table '(4 x 1m)' and answers this row by a tick in the True column; the paper prints the statement on page 11 of the question booklet. Paper/scheme wording agreement 1.00.",
@@ -1682,7 +1682,7 @@
   "topicId": "polish-3-1",
   "conceptId": "author-loved-unique-quality-pictures-taken",
   "questionRef": "2022 HL Section A Q2(i)(ii)",
-  "questionText": "Based on the text, indicate if the following statements are true or false. The author loved the unique quality of pictures taken with a dumbphone. (paragraph 7)",
+  "questionText": "Based on the text, indicate if the following statements are true or false. Put a tick (✓) in the appropriate boxes. The author loved the unique quality of pictures taken with a dumbphone. (paragraph 7)",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -1693,7 +1693,7 @@
     "kind": "point",
     "verbatim": "false",
     "marks": 1,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language. The scheme marks this row by ticking one of the two columns and prices the table '(4 x 1m)'; more than one answer offered scores zero."
+    "contextNote": "If the correct answer is clearly identified without using a tick = 1 mark If more than one answer offered = 0 marks"
    }
   ],
   "notes": "The scheme prices this table '(4 x 1m)' and answers this row by a tick in the false column; the paper prints the statement on page 11 of the question booklet. Paper/scheme wording agreement 1.00.",
@@ -1718,7 +1718,7 @@
   "topicId": "polish-3-1",
   "conceptId": "technology-important-author-professional-life-paragraph",
   "questionRef": "2022 HL Section A Q2(i)(iii)",
-  "questionText": "Based on the text, indicate if the following statements are true or false. The technology was important to the author’s professional life. (paragraph 8) After the experiment the author stopped using social media.",
+  "questionText": "Based on the text, indicate if the following statements are true or false. Put a tick (✓) in the appropriate boxes. The technology was important to the author’s professional life. (paragraph 8)",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -1729,7 +1729,7 @@
     "kind": "point",
     "verbatim": "True",
     "marks": 1,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language. The scheme marks this row by ticking one of the two columns and prices the table '(4 x 1m)'; more than one answer offered scores zero."
+    "contextNote": "If the correct answer is clearly identified without using a tick = 1 mark If more than one answer offered = 0 marks"
    }
   ],
   "notes": "The scheme prices this table '(4 x 1m)' and answers this row by a tick in the True column; the paper prints the statement on page 11 of the question booklet. Paper/scheme wording agreement 1.00.",
@@ -1754,7 +1754,7 @@
   "topicId": "polish-3-1",
   "conceptId": "after-experiment-author-stopped-using-social",
   "questionRef": "2022 HL Section A Q2(i)(iv)",
-  "questionText": "Based on the text, indicate if the following statements are true or false. After the experiment the author stopped using social media. (paragraph 10)",
+  "questionText": "Based on the text, indicate if the following statements are true or false. Put a tick (✓) in the appropriate boxes. After the experiment the author stopped using social media. (paragraph 10)",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -1765,7 +1765,7 @@
     "kind": "point",
     "verbatim": "false",
     "marks": 1,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language. The scheme marks this row by ticking one of the two columns and prices the table '(4 x 1m)'; more than one answer offered scores zero."
+    "contextNote": "If the correct answer is clearly identified without using a tick = 1 mark If more than one answer offered = 0 marks"
    }
   ],
   "notes": "The scheme prices this table '(4 x 1m)' and answers this row by a tick in the false column; the paper prints the statement on page 11 of the question booklet. Paper/scheme wording agreement 0.80.",
@@ -6053,8 +6053,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "False",
-    "marks": 2,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 2
    }
   ],
   "notes": "The scheme prints the tariff as '2 marks'; the paper prints this ask on page 11 of the question booklet. Paper/scheme wording agreement 0.89.",
@@ -6091,8 +6090,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "False",
-    "marks": 2,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 2
    }
   ],
   "notes": "The scheme prints the tariff as '2 marks'; the paper prints this ask on page 11 of the question booklet. Paper/scheme wording agreement 1.00.",
@@ -6129,8 +6127,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "True",
-    "marks": 2,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 2
    }
   ],
   "notes": "The scheme prints the tariff as '2 marks'; the paper prints this ask on page 11 of the question booklet. Paper/scheme wording agreement 1.00.",
@@ -6167,8 +6164,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "True",
-    "marks": 2,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 2
    }
   ],
   "notes": "The scheme prints the tariff as '2 marks'; the paper prints this ask on page 11 of the question booklet. Paper/scheme wording agreement 1.00.",
@@ -9959,7 +9955,7 @@
   "topicId": "polish-3-1",
   "conceptId": "narrator-very-happy-favourite-blogger-gaining",
   "questionRef": "2023 HL Section A Q1(h)(i)",
-  "questionText": "The narrator was very happy when her favourite blogger was gaining new followers. (paragraph 4)",
+  "questionText": "Based on the text, indicate if the following statements are true or false. Put a tick (✓) in the appropriate boxes. The narrator was very happy when her favourite blogger was gaining new followers. (paragraph 4)",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -9970,7 +9966,7 @@
     "kind": "point",
     "verbatim": "False",
     "marks": 2,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "When the correct answer is clearly identified without using a tick = 2 marks When more than one answer is offered = 0 marks"
    }
   ],
   "notes": "The scheme prints the tariff as '(2 x 2m) on the head of Q1, walked down to its 2 parts'; the paper prints this ask on page 7 of the question booklet. Paper/scheme wording agreement 1.00.",
@@ -9995,7 +9991,7 @@
   "topicId": "polish-3-1",
   "conceptId": "wasn-surprise-narrator-got-ticket-event",
   "questionRef": "2023 HL Section A Q1(h)(ii)",
-  "questionText": "It wasn’t a surprise for the narrator when she got a ticket for the event from her friend. (paragraph 5)",
+  "questionText": "Based on the text, indicate if the following statements are true or false. Put a tick (✓) in the appropriate boxes. It wasn’t a surprise for the narrator when she got a ticket for the event from her friend. (paragraph 5)",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -10006,7 +10002,7 @@
     "kind": "point",
     "verbatim": "False",
     "marks": 2,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "When the correct answer is clearly identified without using a tick = 2 marks When more than one answer is offered = 0 marks"
    }
   ],
   "notes": "The scheme prints the tariff as '(2 x 2m) on the head of Q, walked down to its 2 parts'; the paper prints this ask on page 7 of the question booklet. Paper/scheme wording agreement 1.00.",
@@ -10551,7 +10547,7 @@
   "topicId": "polish-3-1",
   "conceptId": "parocki-feels-after-years-intense-learning",
   "questionRef": "2023 HL Section A Q2(k)(i)",
-  "questionText": "K. Parocki feels that after 12 years of intense learning, a gap year should be a time for relaxation watching Netflix. (paragraph 3)",
+  "questionText": "Based on the text, indicate if the following statements are true or false. Put a tick (✓) in the appropriate boxes. K. Parocki feels that after 12 years of intense learning, a gap year should be a time for relaxation watching Netflix. (paragraph 3)",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -10562,7 +10558,7 @@
     "kind": "point",
     "verbatim": "False",
     "marks": 2,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "When the correct answer is clearly identified without using a tick = 2 marks When more than one answer is offered = 0 marks"
    }
   ],
   "notes": "The scheme prints the tariff as '(2 x 2m) on the head of Q2, walked down to its 2 parts'; the paper prints this ask on page 11 of the question booklet. Paper/scheme wording agreement 1.00.",
@@ -10587,7 +10583,7 @@
   "topicId": "polish-3-1",
   "conceptId": "parocki-not-ruling-out-another-gap",
   "questionRef": "2023 HL Section A Q2(k)(ii)",
-  "questionText": "K. Parocki is not ruling out another gap year in the future. (paragraph 9)",
+  "questionText": "Based on the text, indicate if the following statements are true or false. Put a tick (✓) in the appropriate boxes. K. Parocki is not ruling out another gap year in the future. (paragraph 9)",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -10598,7 +10594,7 @@
     "kind": "point",
     "verbatim": "True",
     "marks": 2,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "When the correct answer is clearly identified without using a tick = 2 marks When more than one answer is offered = 0 marks"
    }
   ],
   "notes": "The scheme prints the tariff as '(2 x 2m) on the head of Q, walked down to its 2 parts'; the paper prints this ask on page 11 of the question booklet. Paper/scheme wording agreement 0.44.",
@@ -11523,8 +11519,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "True",
-    "marks": 2,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 2
    }
   ],
   "notes": "The scheme prices this listening ask 2 marks; the listening booklet prints it on page 5.",
@@ -14379,7 +14374,7 @@
   "topicId": "polish-3-1",
   "conceptId": "indicate-whether-following-statements-true-false",
   "questionRef": "2023 OL Section A Q1(f)(ii)",
-  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 4, 5) True False ✓ Krzysiek was taking photos while in the café with the girl.",
+  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 4, 5) (i) There was a waiter serving in the café. False (ii) Krzysiek was taking photos while in the café with the girl.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -14389,8 +14384,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "False",
-    "marks": 2,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 2
    }
   ],
   "notes": "The scheme prints the tariff as '2 marks'; the paper prints this ask on page 6 of the question booklet. Paper/scheme wording agreement 1.00.",
@@ -14416,7 +14410,7 @@
   "topicId": "polish-3-1",
   "conceptId": "there-doughnut-picture-girl-doughnut",
   "questionRef": "2023 OL Section A Q1(f)(iii)",
-  "questionText": "There was no doughnut in the picture “The Girl with a Doughnut”.",
+  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 4, 5) (i) There was a waiter serving in the café. False (iii) There was no doughnut in the picture “The Girl with a Doughnut”.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -14426,8 +14420,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "True",
-    "marks": 2,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 2
    }
   ],
   "notes": "The scheme prints the tariff as '2 marks'; the paper prints this ask on page 6 of the question booklet. Paper/scheme wording agreement 1.00.",
@@ -14621,7 +14614,7 @@
   "topicId": "polish-3-1",
   "conceptId": "visitors-see-buttons-belonging-famous-polish",
   "questionRef": "2023 OL Section A Q2(e)(i)",
-  "questionText": "Visitors can see buttons belonging to famous Polish people in the Museum of Buttons in Łowicz.",
+  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (sections: 3, 4) Visitors can see buttons belonging to famous Polish people in the Museum of Buttons in Łowicz.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -14631,8 +14624,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "True",
-    "marks": 2,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 2
    }
   ],
   "notes": "The scheme prints the tariff as '2 marks'; the paper prints this ask on page 11 of the question booklet. Paper/scheme wording agreement 1.00.",
@@ -14658,7 +14650,7 @@
   "topicId": "polish-3-1",
   "conceptId": "there-only-fancy-buttons-museum-buttons",
   "questionRef": "2023 OL Section A Q2(e)(ii)",
-  "questionText": "There are only fancy buttons in the Museum of Buttons in Łowicz.",
+  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (sections: 3, 4) There are only fancy buttons in the Museum of Buttons in Łowicz.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -14668,8 +14660,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "False",
-    "marks": 2,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 2
    }
   ],
   "notes": "The scheme prints the tariff as '2 marks'; the paper prints this ask on page 11 of the question booklet. Paper/scheme wording agreement 1.00.",
@@ -14705,8 +14696,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "False",
-    "marks": 2,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 2
    }
   ],
   "notes": "The scheme prints the tariff as '2 marks'; the paper prints this ask on page 11 of the question booklet. Paper/scheme wording agreement 1.00.",
@@ -14742,8 +14732,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "False",
-    "marks": 2,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 2
    }
   ],
   "notes": "The scheme prints the tariff as '2 marks'; the paper prints this ask on page 11 of the question booklet. Paper/scheme wording agreement 1.00.",
@@ -16210,8 +16199,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "True",
-    "marks": 3,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 3
    }
   ],
   "notes": "The scheme prices this listening ask 3 marks; the listening booklet prints it on page 5.",
@@ -16429,8 +16417,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "True",
-    "marks": 3,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 3
    }
   ],
   "notes": "The scheme prices this listening ask 3 marks; the listening booklet prints it on page 6.",
@@ -18940,7 +18927,7 @@
   "topicId": "polish-3-1",
   "conceptId": "our-level-happiness-depends-number-friends",
   "questionRef": "2024 HL Section A Q2(i)(i)",
-  "questionText": "Our level of happiness depends on the number of friends we have. (paragraph 4)",
+  "questionText": "Based on the text, indicate if the following statements are true or false. Put a tick (✓) in the appropriate boxes. Our level of happiness depends on the number of friends we have. (paragraph 4)",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -18951,7 +18938,7 @@
     "kind": "point",
     "verbatim": "False",
     "marks": 1,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "When the correct answer is clearly identified without using a tick = 1 mark When more than one answer is offered = 0 marks"
    }
   ],
   "notes": "The scheme prints the tariff as '(2 x 1m) on the head of Q2, walked down to its 2 parts'; the paper prints this ask on page 9 of the question booklet. Paper/scheme wording agreement 1.00.",
@@ -18976,7 +18963,7 @@
   "topicId": "polish-3-1",
   "conceptId": "people-big-families-also-lots-friends",
   "questionRef": "2024 HL Section A Q2(i)(ii)",
-  "questionText": "People from big families also have lots of friends. (paragraph 4)",
+  "questionText": "Based on the text, indicate if the following statements are true or false. Put a tick (✓) in the appropriate boxes. People from big families also have lots of friends. (paragraph 4)",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -18987,7 +18974,7 @@
     "kind": "point",
     "verbatim": "False",
     "marks": 1,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "When the correct answer is clearly identified without using a tick = 1 mark When more than one answer is offered = 0 marks"
    }
   ],
   "notes": "The scheme prints the tariff as '(2 x 1m) on the head of Q, walked down to its 2 parts'; the paper prints this ask on page 9 of the question booklet. Paper/scheme wording agreement 1.00.",
@@ -27459,7 +27446,7 @@
   "topicId": "polish-3-1",
   "conceptId": "beginning-art-tattoo-strictly-reserved-priests",
   "questionRef": "2025 HL Section A Q2(h)(i)",
-  "questionText": "Based on the text, indicate if the following statements are true or false. Put a tick (✓) in the appropriate boxes. True False In the beginning the art of tattoo was strictly reserved for priests and rulers of countries. (paragraph 2)",
+  "questionText": "Based on the text, indicate if the following statements are true or false. Put a tick (✓) in the appropriate boxes. In the beginning the art of tattoo was strictly reserved for priests and rulers of countries. (paragraph 2)",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -27470,7 +27457,7 @@
     "kind": "point",
     "verbatim": "False",
     "marks": 1,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language. The scheme notes: “If candidate clearly identifies correct answer, without using a tick = 1 mark”. The scheme notes: “If more than one answer offered = 0 marks”."
+    "contextNote": "If candidate clearly identifies correct answer, without using a tick = 1 mark If more than one answer offered = 0 marks"
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 10 of the question booklet. The tick stands in the False column (scheme p7, rendered).",
@@ -27495,7 +27482,7 @@
   "topicId": "polish-3-1",
   "conceptId": "knowledge-anatomy-important-magdalena-sawicka-work",
   "questionRef": "2025 HL Section A Q2(h)(ii)",
-  "questionText": "Based on the text, indicate if the following statements are true or false. Put a tick (✓) in the appropriate boxes. True False A knowledge of anatomy is important for Magdalena Sawicka’s work. (paragraph 6)",
+  "questionText": "Based on the text, indicate if the following statements are true or false. Put a tick (✓) in the appropriate boxes. A knowledge of anatomy is important for Magdalena Sawicka’s work. (paragraph 6)",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -27506,7 +27493,7 @@
     "kind": "point",
     "verbatim": "True",
     "marks": 1,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language. The scheme notes: “If candidate clearly identifies correct answer, without using a tick = 1 mark”. The scheme notes: “If more than one answer offered = 0 marks”."
+    "contextNote": "If candidate clearly identifies correct answer, without using a tick = 1 mark If more than one answer offered = 0 marks"
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 10 of the question booklet. The tick stands in the True column (scheme p7, rendered).",
@@ -32189,7 +32176,7 @@
     "kind": "point",
     "verbatim": "False",
     "marks": 1,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language. The scheme notes: “If candidate clearly identifies correct answer, without using a tick = 1 mark”. The scheme notes: “If more than one answer offered = 0 marks”."
+    "contextNote": "If candidate clearly identifies correct answer, without using a tick = 1 mark If more than one answer offered = 0 marks"
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 6 of the question booklet. The tick stands in the False column (scheme p6, rendered).",
@@ -32225,7 +32212,7 @@
     "kind": "point",
     "verbatim": "True",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme notes: “If candidate clearly identifies correct answer, without using a tick = 1 mark”. The scheme notes: “If more than one answer offered = 0 marks”."
+    "contextNote": "If candidate clearly identifies correct answer, without using a tick = 1 mark If more than one answer offered = 0 marks"
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 6 of the question booklet. The tick stands in the True column (scheme p6, rendered).",
@@ -36165,7 +36152,7 @@
   "topicId": "polish-3-1",
   "conceptId": "indicate-whether-following-statements-true-false",
   "questionRef": "2025 OL Section A Q1(e)(ii)",
-  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 3, 4, 5) There was fish on the table during the festive supper.",
+  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 3, 4, 5) (i) Ania’s family shared a holy wafer. True (ii) There was fish on the table during the festive supper.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -36175,8 +36162,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "False",
-    "marks": 2,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 2
    }
   ],
   "notes": "The scheme prints the tariff as '2 marks'; the paper prints this ask on page 6 of the question booklet. Paper/scheme wording agreement 1.00.",
@@ -36202,7 +36188,7 @@
   "topicId": "polish-3-1",
   "conceptId": "indicate-whether-following-statements-true-false",
   "questionRef": "2025 OL Section A Q1(e)(iii)",
-  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 3, 4, 5) Ania felt great.",
+  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 3, 4, 5) (i) Ania’s family shared a holy wafer. True (iii) Ania felt great.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -36212,8 +36198,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "True",
-    "marks": 2,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 2
    }
   ],
   "notes": "The scheme prints the tariff as '2 marks'; the paper prints this ask on page 6 of the question booklet. Paper/scheme wording agreement 1.00.",
@@ -36239,7 +36224,7 @@
   "topicId": "polish-3-1",
   "conceptId": "indicate-whether-following-statements-true-false",
   "questionRef": "2025 OL Section A Q1(e)(iv)",
-  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 3, 4, 5) Ania’s mother and grandfather quarrelled a bit.",
+  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 3, 4, 5) (i) Ania’s family shared a holy wafer. True (iv) Ania’s mother and grandfather quarrelled a bit.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -36249,8 +36234,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "True",
-    "marks": 2,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 2
    }
   ],
   "notes": "The scheme prints the tariff as '2 marks'; the paper prints this ask on page 6 of the question booklet. Paper/scheme wording agreement 1.00.",
@@ -36276,7 +36260,7 @@
   "topicId": "polish-3-1",
   "conceptId": "indicate-whether-following-statements-true-false",
   "questionRef": "2025 OL Section A Q1(e)(v)",
-  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 3, 4, 5) Ania opened her present quickly.",
+  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 3, 4, 5) (i) Ania’s family shared a holy wafer. True (v) Ania opened her present quickly.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -36286,8 +36270,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "False",
-    "marks": 2,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 2
    }
   ],
   "notes": "The scheme prints the tariff as '2 marks'; the paper prints this ask on page 6 of the question booklet. Paper/scheme wording agreement 1.00.",
@@ -36313,7 +36296,7 @@
   "topicId": "polish-3-1",
   "conceptId": "indicate-whether-following-statements-true-false",
   "questionRef": "2025 OL Section A Q1(e)(vi)",
-  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 3, 4, 5) Ania’s father was playing a Christmas carol on the flute.",
+  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 3, 4, 5) (i) Ania’s family shared a holy wafer. True (vi) Ania’s father was playing a Christmas carol on the flute.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -36323,8 +36306,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "False",
-    "marks": 2,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 2
    }
   ],
   "notes": "The scheme prints the tariff as '2 marks'; the paper prints this ask on page 6 of the question booklet. Paper/scheme wording agreement 1.00.",
@@ -37155,7 +37137,7 @@
     "kind": "point",
     "verbatim": "Poprzez poprawność językową wyrażamy szacunek do innych użytkowników języka polskiego.",
     "marks": 2,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
    }
   ],
   "notes": "The scheme prints the tariff as '1 × 2 marks, priced line by line'; the paper prints this ask on page 14 of the question booklet. Paper/scheme wording agreement 0.86.",
@@ -38135,8 +38117,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "True",
-    "marks": 3,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 3
    }
   ],
   "notes": "The scheme prices this listening ask 3 marks; the listening booklet prints it on page 5.",
@@ -38488,8 +38469,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "False",
-    "marks": 3,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 3
    }
   ],
   "notes": "The scheme prices this listening ask 3 marks; the listening booklet prints it on page 6.",
@@ -40309,7 +40289,7 @@
   "topicId": "polish-3-1",
   "conceptId": "indicate-whether-following-statements-true-false",
   "questionRef": "2026 OL Section A Q1(g)(ii)",
-  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 4, 5, 6) The family climbed the top of Śnieżka very quickly.",
+  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 4, 5, 6) (i) There was a pond in the valley. True (ii) The family climbed the top of Śnieżka very quickly.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -40319,8 +40299,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "False",
-    "marks": 2,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 2
    }
   ],
   "notes": "The scheme prints the tariff as '2 marks'; the paper prints this ask on page 7 of the question booklet. Paper/scheme wording agreement 1.00.",
@@ -40346,7 +40325,7 @@
   "topicId": "polish-3-1",
   "conceptId": "father-wanted-choose-easier-route-top",
   "questionRef": "2026 OL Section A Q1(g)(iii)",
-  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 4, 5, 6) The father wanted to choose an easier route to the top of Śnieżka.",
+  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 4, 5, 6) (i) There was a pond in the valley. True (iii) The father wanted to choose an easier route to the top of Śnieżka.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -40356,8 +40335,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "True",
-    "marks": 2,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 2
    }
   ],
   "notes": "The scheme prints the tariff as '2 marks'; the paper prints this ask on page 7 of the question booklet. Paper/scheme wording agreement 1.00.",
@@ -40383,7 +40361,7 @@
   "topicId": "polish-3-1",
   "conceptId": "indicate-whether-following-statements-true-false",
   "questionRef": "2026 OL Section A Q1(g)(iv)",
-  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 4, 5, 6) The granny was in a bad physical condition.",
+  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 4, 5, 6) (i) There was a pond in the valley. True (iv) The granny was in a bad physical condition.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -40393,8 +40371,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "False",
-    "marks": 2,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 2
    }
   ],
   "notes": "The scheme prints the tariff as '2 marks'; the paper prints this ask on page 7 of the question booklet. Paper/scheme wording agreement 1.00.",
@@ -40420,7 +40397,7 @@
   "topicId": "polish-3-1",
   "conceptId": "indicate-whether-following-statements-true-false",
   "questionRef": "2026 OL Section A Q1(g)(v)",
-  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 4, 5, 6) The views were lovely.",
+  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 4, 5, 6) (i) There was a pond in the valley. True (v) The views were lovely.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -40430,8 +40407,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "True",
-    "marks": 2,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 2
    }
   ],
   "notes": "The scheme prints the tariff as '2 marks'; the paper prints this ask on page 7 of the question booklet. Paper/scheme wording agreement 1.00.",
@@ -40457,7 +40433,7 @@
   "topicId": "polish-3-1",
   "conceptId": "indicate-whether-following-statements-true-false",
   "questionRef": "2026 OL Section A Q1(g)(vi)",
-  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 4, 5, 6) The hats came in handy on the top of Śnieżka.",
+  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (paragraphs: 4, 5, 6) (i) There was a pond in the valley. True (vi) The hats came in handy on the top of Śnieżka.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -40467,8 +40443,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "True",
-    "marks": 2,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 2
    }
   ],
   "notes": "The scheme prints the tariff as '2 marks'; the paper prints this ask on page 7 of the question booklet. Paper/scheme wording agreement 1.00.",
@@ -41064,7 +41039,7 @@
   "topicId": "polish-3-1",
   "conceptId": "indicate-whether-following-statements-true-false",
   "questionRef": "2026 OL Section A Q3(e)(ii)",
-  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (sections: 4, 5, 6) Maja listens to pop and hip hop.",
+  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (sections: 4, 5, 6) (i) Maja goes to the philharmonic in her free time. True (ii) Maja listens to pop and hip hop.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -41074,8 +41049,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "False",
-    "marks": 2,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 2
    }
   ],
   "notes": "The scheme prints the tariff as '2 marks'; the paper prints this ask on page 15 of the question booklet. Paper/scheme wording agreement 1.00.",
@@ -41101,7 +41075,7 @@
   "topicId": "polish-3-1",
   "conceptId": "indicate-whether-following-statements-true-false",
   "questionRef": "2026 OL Section A Q3(e)(iii)",
-  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (sections: 4, 5, 6) Bartek plays computer games once a week.",
+  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (sections: 4, 5, 6) (i) Maja goes to the philharmonic in her free time. True (iii) Bartek plays computer games once a week.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -41111,8 +41085,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "False",
-    "marks": 2,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 2
    }
   ],
   "notes": "The scheme prints the tariff as '2 marks'; the paper prints this ask on page 15 of the question booklet. Paper/scheme wording agreement 1.00.",
@@ -41138,7 +41111,7 @@
   "topicId": "polish-3-1",
   "conceptId": "indicate-whether-following-statements-true-false",
   "questionRef": "2026 OL Section A Q3(e)(iv)",
-  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (sections: 4, 5, 6) Bartek is going to study IT.",
+  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (sections: 4, 5, 6) (i) Maja goes to the philharmonic in her free time. True (iv) Bartek is going to study IT.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -41148,8 +41121,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "True",
-    "marks": 2,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 2
    }
   ],
   "notes": "The scheme prints the tariff as '2 marks'; the paper prints this ask on page 15 of the question booklet. Paper/scheme wording agreement 1.00.",
@@ -41175,7 +41147,7 @@
   "topicId": "polish-3-1",
   "conceptId": "indicate-whether-following-statements-true-false",
   "questionRef": "2026 OL Section A Q3(e)(v)",
-  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (sections: 4, 5, 6) Lucyna goes to museums and art galleries.",
+  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (sections: 4, 5, 6) (i) Maja goes to the philharmonic in her free time. True (v) Lucyna goes to museums and art galleries.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -41185,8 +41157,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "True",
-    "marks": 2,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 2
    }
   ],
   "notes": "The scheme prints the tariff as '2 marks'; the paper prints this ask on page 15 of the question booklet. Paper/scheme wording agreement 1.00.",
@@ -41212,7 +41183,7 @@
   "topicId": "polish-3-1",
   "conceptId": "indicate-whether-following-statements-true-false",
   "questionRef": "2026 OL Section A Q3(e)(vi)",
-  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (sections: 4, 5, 6) Lucyna wants to study architecture.",
+  "questionText": "Indicate whether the following statements are true or false. Put a tick (✓) in the appropriate boxes. (sections: 4, 5, 6) (i) Maja goes to the philharmonic in her free time. True (vi) Lucyna wants to study architecture.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -41222,8 +41193,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "True",
-    "marks": 2,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language."
+    "marks": 2
    }
   ],
   "notes": "The scheme prints the tariff as '2 marks'; the paper prints this ask on page 15 of the question booklet. Paper/scheme wording agreement 1.00.",
@@ -44361,7 +44331,7 @@
     "kind": "point",
     "verbatim": "pełny wybór, asortyment",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 3 of the question booklet.",
@@ -44397,7 +44367,7 @@
     "kind": "point",
     "verbatim": "podkreślać wagę/ znaczenie czegoś",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 3 of the question booklet.",
@@ -44433,7 +44403,7 @@
     "kind": "point",
     "verbatim": "wzmacniający, podbudowujący",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 3 of the question booklet.",
@@ -44469,7 +44439,7 @@
     "kind": "point",
     "verbatim": "delikatny, nie wprost",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 3 of the question booklet.",
@@ -44505,7 +44475,7 @@
     "kind": "point",
     "verbatim": "z pojawieniem",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 3 of the question booklet.",
@@ -44541,7 +44511,7 @@
     "kind": "point",
     "verbatim": "ludzie mylą jakość z ilością",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    },
    {
     "id": "r-2",
@@ -44589,7 +44559,7 @@
     "kind": "point",
     "verbatim": "kolejki i niewygodne krzesła ograniczają klientów, każą im „tak tańczyć, jak zagra” kierownictwo, tzn. nie rozsiadać się, nie pozostawać zbyt długo w lokalu, żeby inni zaraz mogli zająć ich miejsca",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    },
    {
     "id": "r-2",
@@ -44631,7 +44601,7 @@
     "kind": "point",
     "verbatim": "supermarkety stały się nowymi świątyniami, niedzielne zakupy całej rodziny w supermarkecie zastępują niektórym tradycyjną wizytę w kościele",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    },
    {
     "id": "r-2",
@@ -44685,7 +44655,7 @@
     "kind": "point",
     "verbatim": "świadczy o tym chociażby popularność McDonald’sa, który na całym świecie oferuje dokładnie to samo, wzbudzając w swoich klientach poczucie stałości i bezpieczeństwa",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    },
    {
     "id": "r-2",
@@ -44727,7 +44697,7 @@
     "kind": "point",
     "verbatim": "chodzimy mniej do kina",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    },
    {
     "id": "r-2",
@@ -44896,7 +44866,7 @@
       ]
      }
     ],
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “popularność Mc Donald’sa”; “zastąpienie gotowania/ pieczenia kuchenką mikrofalową”; “domy towarowe zamiast małych sklepów rozsianych po mieście”; “sprzedaż wysyłkowa”."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “popularność Mc Donald’sa”; “zastąpienie gotowania/ pieczenia kuchenką mikrofalową”; “domy towarowe zamiast małych sklepów rozsianych po mieście”; “sprzedaż wysyłkowa”."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -45049,7 +45019,7 @@
       ]
      }
     ],
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “wspólnie spożywane posiłki służą komunikacji miedzy członkami rodziny”; “podczas tych spotkań można porozmawiać o tym, co się działo w ciągu dnia, podzielić się rodościami , czy problemami, starać się je wspólnie rozwiązać,”; “utrwalają więzi pomiędzy członkami rodziny”; “tak było od zawsze, leży to w naturze ludzkiej”; “fast food to wymysł ostatnich lat, nie ma dobrego wpływu ani na stosunki miedzyludzkie, ani na zdrowie ludzi”."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “wspólnie spożywane posiłki służą komunikacji miedzy członkami rodziny”; “podczas tych spotkań można porozmawiać o tym, co się działo w ciągu dnia, podzielić się rodościami , czy problemami, starać się je wspólnie rozwiązać,”; “utrwalają więzi pomiędzy członkami rodziny”; “tak było od zawsze, leży to w naturze ludzkiej”; “fast food to wymysł ostatnich lat, nie ma dobrego wpływu ani na stosunki miedzyludzkie, ani na zdrowie ludzi”."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -45202,7 +45172,7 @@
       ]
      }
     ],
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “przykłady: pandemia, czas wojny, kryzysy osobiste”; “jedni robią wszystko, by pomóc innym – altruizm, inni- wykorzystują sytuację, by się wzbogacić itp.”."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “przykłady: pandemia, czas wojny, kryzysy osobiste”; “jedni robią wszystko, by pomóc innym – altruizm, inni- wykorzystują sytuację, by się wzbogacić itp.”."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -45238,7 +45208,7 @@
     "kind": "point",
     "verbatim": "ochronić, uratować, przyjść na ratunek, przyjść z pomocą itp.",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 3 of the question booklet.",
@@ -45274,7 +45244,7 @@
     "kind": "point",
     "verbatim": "chudy, cienki, mizerny, szczupły, drobny, delikatny, niewielki itp.",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 3 of the question booklet.",
@@ -45310,7 +45280,7 @@
     "kind": "point",
     "verbatim": "przezwisko, pseudonim, alias, ksywa itp.",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 3 of the question booklet.",
@@ -45346,7 +45316,7 @@
     "kind": "point",
     "verbatim": "aktualnie, teraz, dzisiaj, chwilowo itp.",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 3 of the question booklet.",
@@ -45382,7 +45352,7 @@
     "kind": "point",
     "verbatim": "przerobić, dopasować, zmienić, przekształcić, adaptować itp.",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 3 of the question booklet.",
@@ -45418,7 +45388,7 @@
     "kind": "anyN",
     "verbatim": "The answers the scheme accepts in full",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme notes: “Nikt nie wie na pewno, dlaczego pszczoły masowo wymierają. (akapit 5)”. The scheme notes: “Ogólnie uważa się, że może to być związane z następującymi czynnikami:”.",
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme notes: “Nikt nie wie na pewno, dlaczego pszczoły masowo wymierają. (akapit 5)”. The scheme notes: “Ogólnie uważa się, że może to być związane z następującymi czynnikami:”.",
     "group": {
      "claimMax": 5,
      "perOption": 1,
@@ -45465,7 +45435,7 @@
     "kind": "point",
     "verbatim": "Jest to półmetrowy robot poruszający się po ziemi (akapit 1), który „wygląda jak mały samochodzik z wysokim zawieszeniem.” (akapit 7) Z przodu ma on wystającą kolorową miotełkę do zapylania roślin. (akapit 1)",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -45501,7 +45471,7 @@
     "kind": "point",
     "verbatim": "Jest to urządzenie automatyczne. Wystarczy, że człowiek ustawi odpowiednie parametry w komputerze, np. określi, jakie kwiaty mają być zapylane i na jakim obszarze. Robot sam decyduje, jaką trasę wybierze. „Akumulatory maszyny są na tyle wydajne, że pozwalają na kilka godzin pracy non stop na powierzchni kilkuset metrów kwadratowych.” (akapit 8)",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -45537,7 +45507,7 @@
     "kind": "point",
     "verbatim": "Naziemny robot jest w stanie częściowo zastąpić pszczoły w zapylaniu kwiatów na plantacjach i w sadach, gdzie odstępy między roślinami są wystarczająco duże, ale nie na naturalnych łąkach (akapit 2), gdyż „jadąc, zniszczyłby zbyt wiele roślin.” (akapit 7)",
     "marks": 3,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    },
    {
     "id": "r-2",
@@ -45579,7 +45549,7 @@
     "kind": "point",
     "verbatim": "Początkowo naukowiec planował, że sztuczna pszczoła będzie zbliżona wyglądem do prawdziwej pszczoły. Szybko okazało się to jednak dużym wyzwaniem. (akapit 3)",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    },
    {
     "id": "r-2",
@@ -45639,7 +45609,7 @@
     "kind": "point",
     "verbatim": "to jeszcze nic pewnego; prace są dopiero w powijakach i może będą zrealizowane kiedyś w przyszłości (akapit 10)",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -45675,7 +45645,7 @@
     "kind": "point",
     "verbatim": "Poprzez użycie robota do inteligentnego dawkowania środków ochrony roślin i nawozów na plantacjach można by w znacznym stopniu zredukować zastosowanie szkodliwych substancji chemicznych. (akapit 9)",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    },
    {
     "id": "r-2",
@@ -45723,7 +45693,7 @@
     "kind": "point",
     "verbatim": "Dbałość o naturalne środowisko, by nie dopuścić do dalszych zmian klimatycznych, może również przyczynić się do poprawy stanu zdrowia pszczół.",
     "marks": null,
-    "contextNote": "The examination prints this question in English and it is answered in English or in Irish, not in Polish. The scheme awards half marks for an answer given in the wrong language. Under the scheme's heading “Refleksje typu:”: an example, not a checklist."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. Under the scheme's heading “Refleksje typu:”: an example, not a checklist."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -45856,7 +45826,7 @@
       ]
      }
     ],
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “Czy czasem zastanawiamy się, skąd pochodzi nasze jedzenie? Może to się wydać komuś dziwne, ale okazuje się, że znaczną jego część zawdzięczamy w ten czy inny sposób właśnie pszczołom.”; “Gdyby tak spojrzeć na nasze jedzenie, które zjemy na obiad, pszczoły odegrały tu swoją rolę, albo zapylając większość owoców i warzyw bezpośrednio, albo zapylając pożywienie dla zwierząt, które my teraz spożywamy. Do tego należy jeszcze doliczyć miód i pszczeli wosk.”; “Znaczenie pszczoły dla środowiska przyrodniczego i dla gospodarki człowieka jest ogromne. Dobrze żeby o tym wiedzieli nie tylko pszczelarze, ale i całe społeczeństwo. By ludzie zrozumieli potrzebę troski o te bezcenne owady.”; “Jeśli te małe insekty, którym zawdzięczamy tak wiele naszego pożywienia, miałyby zniknąć, co byśmy bez nich zrobili?”."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “Czy czasem zastanawiamy się, skąd pochodzi nasze jedzenie? Może to się wydać komuś dziwne, ale okazuje się, że znaczną jego część zawdzięczamy w ten czy inny sposób właśnie pszczołom.”; “Gdyby tak spojrzeć na nasze jedzenie, które zjemy na obiad, pszczoły odegrały tu swoją rolę, albo zapylając większość owoców i warzyw bezpośrednio, albo zapylając pożywienie dla zwierząt, które my teraz spożywamy. Do tego należy jeszcze doliczyć miód i pszczeli wosk.”; “Znaczenie pszczoły dla środowiska przyrodniczego i dla gospodarki człowieka jest ogromne. Dobrze żeby o tym wiedzieli nie tylko pszczelarze, ale i całe społeczeństwo. By ludzie zrozumieli potrzebę troski o te bezcenne owady.”; “Jeśli te małe insekty, którym zawdzięczamy tak wiele naszego pożywienia, miałyby zniknąć, co byśmy bez nich zrobili?”."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -46009,7 +45979,7 @@
       ]
      }
     ],
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “Sztuczna inteligencja może nam na pozór pomagać, ale wiążą się z tym różne zagrożenia. Pytanie, czy jest to cena, która warto zapłacić?”; “Podobno istnieją już lodówki, które posiadają wbudowaną sztuczną inteligencję. Pozornie jest to dobre, bo lodówka taka informuje nas, czego w niej brakuje i co jest już przeterminowane. Taka lodówka jest nawet w stanie sama zamówić, np. na Amazonie, brakujące produkty, uwzględniając nasze wcześniejsze preferencje.”; “Posiadanie takiego urządzenia u siebie wiąże się jednak z pewnym niebezpieczeństwem, a mianowicie różne korporacje zyskują tą drogą wgląd w naszą najbardziej prywatną sferę, czyli nasz dom. Całkiem nieświadomie my sami udostępniamy im nasze preferencje, które później mogą być wykorzystane do wciskania nam niepotrzebnych produktów.”; “W najgorszym wypadku taka lodówka mogłaby „szpiegować” nasze rodzinne rozmowy przy śniadaniu, a potem sprzedawać te informacje autorytarnym rządom.”; “Podsumowując, sztuczna inteligencja wiąże się z wielkimi niewiadomymi i, moim zdaniem, nie warto ryzykować.”."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “Sztuczna inteligencja może nam na pozór pomagać, ale wiążą się z tym różne zagrożenia. Pytanie, czy jest to cena, która warto zapłacić?”; “Podobno istnieją już lodówki, które posiadają wbudowaną sztuczną inteligencję. Pozornie jest to dobre, bo lodówka taka informuje nas, czego w niej brakuje i co jest już przeterminowane. Taka lodówka jest nawet w stanie sama zamówić, np. na Amazonie, brakujące produkty, uwzględniając nasze wcześniejsze preferencje.”; “Posiadanie takiego urządzenia u siebie wiąże się jednak z pewnym niebezpieczeństwem, a mianowicie różne korporacje zyskują tą drogą wgląd w naszą najbardziej prywatną sferę, czyli nasz dom. Całkiem nieświadomie my sami udostępniamy im nasze preferencje, które później mogą być wykorzystane do wciskania nam niepotrzebnych produktów.”; “W najgorszym wypadku taka lodówka mogłaby „szpiegować” nasze rodzinne rozmowy przy śniadaniu, a potem sprzedawać te informacje autorytarnym rządom.”; “Podsumowując, sztuczna inteligencja wiąże się z wielkimi niewiadomymi i, moim zdaniem, nie warto ryzykować.”."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -46162,7 +46132,7 @@
       ]
      }
     ],
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “ZA: MOGŁABY TO BYĆ OKAZJA:”; “do zrelaksowania się po maturze przed uniwersytetem”; “do zobaczenia świata i poznania nowych ludzi z różnych środowisk”; “do zdobycia doświadczenia zawodowego”; “do zarobienia pieniędzy”; “do odkrycia nowych zainteresowań”; “by stać się bardziej niezależnym”; “PRZECIW: ISTNIEJE JEDNAK NIEBEZPIECZENSTWO:”; “utraty motywacji i wypadnięcia z rytmu”; “zapomnienia zdobytej wiedzy i sposobu uczenia się”; “utraty kontaktu ze znajomymi”; “przehulania dużych sum pieniędzy”."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “ZA: MOGŁABY TO BYĆ OKAZJA:”; “do zrelaksowania się po maturze przed uniwersytetem”; “do zobaczenia świata i poznania nowych ludzi z różnych środowisk”; “do zdobycia doświadczenia zawodowego”; “do zarobienia pieniędzy”; “do odkrycia nowych zainteresowań”; “by stać się bardziej niezależnym”; “PRZECIW: ISTNIEJE JEDNAK NIEBEZPIECZENSTWO:”; “utraty motywacji i wypadnięcia z rytmu”; “zapomnienia zdobytej wiedzy i sposobu uczenia się”; “utraty kontaktu ze znajomymi”; “przehulania dużych sum pieniędzy”."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -46198,7 +46168,7 @@
     "kind": "point",
     "verbatim": "ze wzruszeniem, z czułością, z tkliwością, z sentymentem, itp.",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -46234,7 +46204,7 @@
     "kind": "point",
     "verbatim": "kontaktować się z kimś, spotykać się, stykać się, utrzymywać z kimś znajomość, itp.",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -46270,7 +46240,7 @@
     "kind": "point",
     "verbatim": "dorośli są zdziwieni, zaskoczeni, zaszokowani, zszokowani, skonfundowani, itp.",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -46306,7 +46276,7 @@
     "kind": "point",
     "verbatim": "ludzie miejscowi, tutejsi, rdzenni mieszkańcy jakiegoś terenu, np. miasta lub wsi; autochtoni, itp.",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -46342,7 +46312,7 @@
     "kind": "point",
     "verbatim": "niedające się określić co do wielkości, niezmierzone, niepoliczalne, ogromne bogactwo, itp.",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -46378,7 +46348,7 @@
     "kind": "anyN",
     "verbatim": "The answers the scheme accepts in full",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language.",
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH.",
     "group": {
      "claimMax": 5,
      "perOption": 1,
@@ -46425,7 +46395,7 @@
     "kind": "point",
     "verbatim": "Autor nawiązuje do szkolnictwa w Polsce w XX wieku, kiedy to podstawę stanowiła nauka pamięciowa, a mniejszy nacisk kładziono na twórcze i logiczne myślenie. Chodziło o to, by do egzaminu nauczyć się na pamięć jak najwięcej faktów, po czym po egzaminie równie szybko je zapomnieć (tzw. zasada ZZZ – „zakuć, zdać, zapomnieć”). (akapit 6)",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme notes: “1 pkt za każdy element”, over the model points below."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme notes: “1 pkt za każdy element”, over the model points below."
    },
    {
     "id": "r-2",
@@ -46473,7 +46443,7 @@
     "kind": "point",
     "verbatim": "Choć na pozór mogłoby się wydawać, że tylko starsi mogą przekazywać mądrość młodszym, okazuje się, że może też być odwrotnie. Wystarczy spojrzeć na to z szerszej perspektywy, ukazując i obalając trzy ukryte w tym pytaniu założenia i przekonania. Bo przecież, ...",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    },
    {
     "id": "r-2",
@@ -46527,7 +46497,7 @@
     "kind": "point",
     "verbatim": "Często ludzie starsi w kontaktach z młodymi, widząc u nich takie cechy jak spontaniczność, wiara, odwaga, werwa, pasja, radość (akapit 2 i akapit 4), chcą się nimi „zarazić” i w ten sposób zbuntować się przeciwko skostniałym formom myślenia i zachowania, które przez lata stały się rzeczywistością ich dorosłego życia.",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. Under the scheme's heading “Refleksje typu:”: examples, not a checklist."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. Under the scheme's heading “Refleksje typu:”: examples, not a checklist."
    },
    {
     "id": "r-2",
@@ -46575,7 +46545,7 @@
     "kind": "point",
     "verbatim": "„Sztuka dawania i brania” odnosi się do komunikacji interpersonalnej i jest podstawą każdej relacji i związku.",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. Under the scheme's heading “Refleksje typu:”: examples, not a checklist."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. Under the scheme's heading “Refleksje typu:”: examples, not a checklist."
    },
    {
     "id": "r-2",
@@ -46726,7 +46696,7 @@
       ]
      }
     ],
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “TAK, ZGADZAM SIĘ”; “Ponieważ młodzi nadążają za szybko zmieniającą się rzeczywistością.”; “Posiadają świeży umysł, zdolny do abstrakcyjnego myślenia.”; “NIE, NIE ZGADZAM SIĘ”; “Owszem młodzi są spontaniczni, mają pewne techniczne umiejętności i znają współczesne modne słownictwo, ale to nie wystarczy, żeby mogli w pełni panować nad rzeczywistością, bo brakuje im doświadczenia życiowego i dojrzałości.”."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “TAK, ZGADZAM SIĘ”; “Ponieważ młodzi nadążają za szybko zmieniającą się rzeczywistością.”; “Posiadają świeży umysł, zdolny do abstrakcyjnego myślenia.”; “NIE, NIE ZGADZAM SIĘ”; “Owszem młodzi są spontaniczni, mają pewne techniczne umiejętności i znają współczesne modne słownictwo, ale to nie wystarczy, żeby mogli w pełni panować nad rzeczywistością, bo brakuje im doświadczenia życiowego i dojrzałości.”."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -46879,7 +46849,7 @@
       ]
      }
     ],
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “Słyszy się, że sukces jest czymś pożądanym i wartościowym, do czego należy dążyć za wszelką cenę, nawet idąc po trupach. Czy warto zapłacić za sukces każdą cenę? Czy rzeczywiście on przesądza o wartości człowieka?”; “Sukces dla każdego ma trochę inne znaczenie. Mogą to być bardzo różne rzeczy, przez jednych uznawane za drobiazg, dla innych mające „rozmiar góry”. Sukces może być związany z jakimś wydarzeniem lub postrzegany jako ogólna ocena działań danego człowieka.”; “Dla jednych będzie to świetne stanowisko w firmie; dla drugich – własna firma.”; “Dla jednych dokonanie odkrycia naukowego na miarę światową; dla drugich – pokonanie strachu przed wodą i nauka pływania.”; “Dla jednych przebiegnięcie maratonu; dla drugich – samodzielne zrobienie dwóch kroków po wypadku.”; “Bywa tak, że jesteśmy zajęci osiąganiem celów, które nie są nasze. Zostaliśmy zaprogramowani przez rodziców, nauczycieli i otoczenie do realizowania ich celów i wydaje nam się, że życie polega na spełnianiu czyichś oczekiwań. Christopher Morley powiedział: „Jeden jest tylko sukces – być w stanie spędzić życie na swój sposób” .”; “Warto się zastanowić, do jakiego sukcesu dążymy i jaką płacimy za niego cenę. Co on dla nas znaczy? Czy daje nam wolność, radość i poczucie spełnienia?”."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “Słyszy się, że sukces jest czymś pożądanym i wartościowym, do czego należy dążyć za wszelką cenę, nawet idąc po trupach. Czy warto zapłacić za sukces każdą cenę? Czy rzeczywiście on przesądza o wartości człowieka?”; “Sukces dla każdego ma trochę inne znaczenie. Mogą to być bardzo różne rzeczy, przez jednych uznawane za drobiazg, dla innych mające „rozmiar góry”. Sukces może być związany z jakimś wydarzeniem lub postrzegany jako ogólna ocena działań danego człowieka.”; “Dla jednych będzie to świetne stanowisko w firmie; dla drugich – własna firma.”; “Dla jednych dokonanie odkrycia naukowego na miarę światową; dla drugich – pokonanie strachu przed wodą i nauka pływania.”; “Dla jednych przebiegnięcie maratonu; dla drugich – samodzielne zrobienie dwóch kroków po wypadku.”; “Bywa tak, że jesteśmy zajęci osiąganiem celów, które nie są nasze. Zostaliśmy zaprogramowani przez rodziców, nauczycieli i otoczenie do realizowania ich celów i wydaje nam się, że życie polega na spełnianiu czyichś oczekiwań. Christopher Morley powiedział: „Jeden jest tylko sukces – być w stanie spędzić życie na swój sposób” .”; “Warto się zastanowić, do jakiego sukcesu dążymy i jaką płacimy za niego cenę. Co on dla nas znaczy? Czy daje nam wolność, radość i poczucie spełnienia?”."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -47032,7 +47002,7 @@
       ]
      }
     ],
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “TAK, MOŻEMY FORMUŁOWAĆ TRAFNE OSĄDY NA PODSTAWIE UBRAŃ”; “Czy to się nam podoba, czy nie, wszyscy jesteśmy osądzani i sami osądzamy innych na podstawie ubrań i wyglądu zewnętrznego.”; “Styl i schludność ubrania oraz higiena osobista i fryzura są naszą wizytówką.”; “Wygląd jest bardzo ważną sprawą nie tylko dla kobiet.”; “Swoim strojem ludzie często wyrażają przynależność do pewnej grupy, co daje im poczucie tożsamości i zwiększa pewność siebie.”; “Łatwiej ufamy ludziom w mundurach i ubraniach zawodowych (np. policjantom).”; “NIE, NIE MOŻEMY FORMUŁOWAĆ TRAFNYCH OSĄDÓW NA PODSTAWIE UBRAŃ”; “Ubrania nie są częścią osobowości.”; “Służą one jedynie jako okrycie przed zimnem.”; “Trafnie możemy ocenić osobę dopiero po bliższym jej poznaniu.”."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “TAK, MOŻEMY FORMUŁOWAĆ TRAFNE OSĄDY NA PODSTAWIE UBRAŃ”; “Czy to się nam podoba, czy nie, wszyscy jesteśmy osądzani i sami osądzamy innych na podstawie ubrań i wyglądu zewnętrznego.”; “Styl i schludność ubrania oraz higiena osobista i fryzura są naszą wizytówką.”; “Wygląd jest bardzo ważną sprawą nie tylko dla kobiet.”; “Swoim strojem ludzie często wyrażają przynależność do pewnej grupy, co daje im poczucie tożsamości i zwiększa pewność siebie.”; “Łatwiej ufamy ludziom w mundurach i ubraniach zawodowych (np. policjantom).”; “NIE, NIE MOŻEMY FORMUŁOWAĆ TRAFNYCH OSĄDÓW NA PODSTAWIE UBRAŃ”; “Ubrania nie są częścią osobowości.”; “Służą one jedynie jako okrycie przed zimnem.”; “Trafnie możemy ocenić osobę dopiero po bliższym jej poznaniu.”."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -47068,7 +47038,7 @@
     "kind": "point",
     "verbatim": "te neurobadania wywołują radość / ciekawość u handlowców, itp.",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -47104,7 +47074,7 @@
     "kind": "point",
     "verbatim": "współczesna psychologia marketingu dostarcza handlowcom wielu skutecznych możliwości działania / wielu prostych sposobów wpływania na klienta, itp.",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -47140,7 +47110,7 @@
     "kind": "point",
     "verbatim": "częstują klientów czymś małym do jedzenia, itp.",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -47176,7 +47146,7 @@
     "kind": "point",
     "verbatim": "w tradycyjnej nauce ekonomii długo uważano, że taki jest stan rzeczy, bez sprawdzania, czy jest tak rzeczywiście, itp.",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -47212,7 +47182,7 @@
     "kind": "point",
     "verbatim": "korzysta z całej wiedzy zebranej w internecie, itp.",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -47248,7 +47218,7 @@
     "kind": "point",
     "verbatim": "Nasz mózg reaguje na smak znanej marki poprzez znane nam już skojarzenia myślowe z tą marką. (akapit 2)",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    },
    {
     "id": "r-2",
@@ -47302,7 +47272,7 @@
     "kind": "anyN",
     "verbatim": "The answers the scheme accepts in full",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme pays a descending ladder here, in its own words: “3 pkt za jedną technikę i 1 pkt za każdą kolejną” — 3, 1, 1 marks, in that order, to a printed total of 5.",
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme pays a descending ladder here, in its own words: “3 pkt za jedną technikę i 1 pkt za każdą kolejną” — 3, 1, 1 marks, in that order, to a printed total of 5.",
     "group": {
      "claimMax": 3,
      "perOption": 3,
@@ -47353,7 +47323,7 @@
     "kind": "point",
     "verbatim": "Na pozór mogłoby się wydawać, że handlowcom trudno jest dotrzeć do konsumenta internauty, który potencjalnie ma bezpośredni dostęp do informacji i dużo czasu na zastanowienie przed podjęciem decyzji. Okazuje się jednak, że i na niego są różne sposoby. (akapit 11)",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    },
    {
     "id": "r-2",
@@ -47401,7 +47371,7 @@
     "kind": "point",
     "verbatim": "W świetle przeczytanego tekstu konsument jest osobą nieracjonalną, choć wcześniej uważano, że jest wręcz odwrotnie. (akapit 9)",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. Under the scheme's heading “Refleksje typu:”: examples, not a checklist."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. Under the scheme's heading “Refleksje typu:”: examples, not a checklist."
    },
    {
     "id": "r-2",
@@ -47449,7 +47419,7 @@
     "kind": "point",
     "verbatim": "Gdy ktoś idzie do galerii handlowej, często nie chodzi wcale o zakupy, ale o przeżycie czegoś niecodziennego, zjedzenie czegoś specjalnego, pójście do kina lub po prostu pobycie wśród ludzi. Tak jak kiedyś szło się do lokalnej knajpy, na nabożeństwo lub na rynek, tak teraz chodzi się do centrum handlowego, żeby się pokazać.",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. Under the scheme's heading “Refleksje typu:”: examples, not a checklist."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. Under the scheme's heading “Refleksje typu:”: examples, not a checklist."
    },
    {
     "id": "r-2",
@@ -47501,7 +47471,7 @@
    {
     "id": "r-1",
     "kind": "criterion",
-    "verbatim": "Płynna wypowiedź na temat, przy użyciu około 100 słów",
+    "verbatim": "Po przeczytaniu tego artykułu mogłoby się wydawać, że nie mamy już w zasadzie żadnego wyboru, ale moim zdaniem tak nie jest. Człowiek zawsze ma wybór.”; “Jeśli spróbujemy zdać sobie sprawę ze stosowanych przez handlowców chwytów marketingowych, możemy być bardziej świadomi pułapek, które na nas czyhają. Nasze decyzje przy dokonywaniu zakupów będą wtedy bardziej świadome i wyważone.”; “Każdy z nas na pewno słyszał kiedyś dobrą radę typu „Nie chodź po zakupy spożywcze, gdy jesteś głodny”. Ale tak naprawdę, czy zawsze o niej pamiętamy?”; “Aby nie pozwolić do końca rozszyfrować się psychologom marketingu, warto czasem pokrzyżować im plany i zrobić coś, co może ich zaskoczyć, np. nie kupić czegoś, mimo ze ma się na to wielką ochotę, lub zmienić plany i zamiast do centrum handlowego wybrać się np. na wycieczkę do lasu.",
     "marks": 30,
     "permittedMarks": [
      0,
@@ -47600,7 +47570,7 @@
       ]
      }
     ],
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “Po przeczytaniu tego artykułu mogłoby się wydawać, że nie mamy już w zasadzie żadnego wyboru, ale moim zdaniem tak nie jest. Człowiek zawsze ma wybór.”; “Jeśli spróbujemy zdać sobie sprawę ze stosowanych przez handlowców chwytów marketingowych, możemy być bardziej świadomi pułapek, które na nas czyhają. Nasze decyzje przy dokonywaniu zakupów będą wtedy bardziej świadome i wyważone.”; “Każdy z nas na pewno słyszał kiedyś dobrą radę typu „Nie chodź po zakupy spożywcze, gdy jesteś głodny”. Ale tak naprawdę, czy zawsze o niej pamiętamy?”; “Aby nie pozwolić do końca rozszyfrować się psychologom marketingu, warto czasem pokrzyżować im plany i zrobić coś, co może ich zaskoczyć, np. nie kupić czegoś, mimo ze ma się na to wielką ochotę, lub zmienić plany i zamiast do centrum handlowego wybrać się np. na wycieczkę do lasu.”."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:”.\nThe scheme gives examples.\nPłynna wypowiedź na temat, przy użyciu około 100 słów"
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -47753,7 +47723,7 @@
       ]
      }
     ],
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “Jak wynika z tytułu wypracowania, kandydat jest proszony w tym zadaniu o omówienie tematu poszukiwania szczęścia w dzisiejszym świecie. Nie wystarczy zatem ogólnie powiedzieć o zwykłych sposobach poszukiwania szczęścia, pomijając odniesienie do charakterystycznych cech współczesnego świata, tj. jego aspektów politycznych, gospodarczych, społecznych, religijnych czy technologicznych. One to bowiem mogą bezpośrednio zmniejszać albo zwiększać nasze perspektywy znalezienia szczęścia w środowisku, w którym żyjemy. Być może kandydat stwierdzi, że czasy nigdy nie były lepsze albo że nigdy nie były gorsze dla pogoni za szczęściem, ale jego refleksje, jak przykładowo te poniżej, muszą być ujęte w kontekście dzisiejszego świata.”; “Szczęście ma wiele definicji i każdy z nas inaczej je rozumie. Dla jednych szczęście to zdrowie, spokój wewnętrzny, bycie wolnym od stresu i pośpiechu. Dla innych szczęście to dzielenie życia z ukochanymi osobami. Jeszcze inni uważają, że być szczęśliwym znaczy nic nie musieć robić, tylko czytać książki albo oglądać telewizję i grać w gry komputerowe. Są też takie osoby, dla których największym szczęściem jest pomaganie innym.”; “Mówi się, że do szczęścia pieniądze nie są potrzebne i że tak naprawdę największe szczęście dają nam rzeczy, które nic nie kosztują, takie jak np. miłość, słońce czy uśmiech.”; “Według mnie szczęście to kombinacja wielu czynników, ale czasem zapominamy też o tym, że w życiu warto doceniać podstawowe rzeczy, chociażby takie, że mieszkamy w kraju, w którym panuje pokój, i że mamy gdzie mieszkać i co jeść. Wielu osób na świecie nie ma takiego luksusu. Wtedy nasze szczęście staje się pełniejsze i mniej zależy od codziennych wzlotów i upadków.”; “Każdy człowiek sam sobie musi odpowiedzieć na to pytanie, gdzie szukać szczęścia w dzisiejszym zapędzonym, złożonym i skomplikowanym świecie i konsekwentnie podążać wybraną drogą.”."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “Jak wynika z tytułu wypracowania, kandydat jest proszony w tym zadaniu o omówienie tematu poszukiwania szczęścia w dzisiejszym świecie. Nie wystarczy zatem ogólnie powiedzieć o zwykłych sposobach poszukiwania szczęścia, pomijając odniesienie do charakterystycznych cech współczesnego świata, tj. jego aspektów politycznych, gospodarczych, społecznych, religijnych czy technologicznych. One to bowiem mogą bezpośrednio zmniejszać albo zwiększać nasze perspektywy znalezienia szczęścia w środowisku, w którym żyjemy. Być może kandydat stwierdzi, że czasy nigdy nie były lepsze albo że nigdy nie były gorsze dla pogoni za szczęściem, ale jego refleksje, jak przykładowo te poniżej, muszą być ujęte w kontekście dzisiejszego świata.”; “Szczęście ma wiele definicji i każdy z nas inaczej je rozumie. Dla jednych szczęście to zdrowie, spokój wewnętrzny, bycie wolnym od stresu i pośpiechu. Dla innych szczęście to dzielenie życia z ukochanymi osobami. Jeszcze inni uważają, że być szczęśliwym znaczy nic nie musieć robić, tylko czytać książki albo oglądać telewizję i grać w gry komputerowe. Są też takie osoby, dla których największym szczęściem jest pomaganie innym.”; “Mówi się, że do szczęścia pieniądze nie są potrzebne i że tak naprawdę największe szczęście dają nam rzeczy, które nic nie kosztują, takie jak np. miłość, słońce czy uśmiech.”; “Według mnie szczęście to kombinacja wielu czynników, ale czasem zapominamy też o tym, że w życiu warto doceniać podstawowe rzeczy, chociażby takie, że mieszkamy w kraju, w którym panuje pokój, i że mamy gdzie mieszkać i co jeść. Wielu osób na świecie nie ma takiego luksusu. Wtedy nasze szczęście staje się pełniejsze i mniej zależy od codziennych wzlotów i upadków.”; “Każdy człowiek sam sobie musi odpowiedzieć na to pytanie, gdzie szukać szczęścia w dzisiejszym zapędzonym, złożonym i skomplikowanym świecie i konsekwentnie podążać wybraną drogą.”."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -47906,7 +47876,7 @@
       ]
      }
     ],
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “Żyjemy w ciekawych czasach. Na naszych oczach dokonuje się przełomowa przemiana technologiczna, w wyniku której ludzka praca coraz częściej zostaje zastąpiona maszynową. Powoduje to radykalny wzrost nierówności społecznej i wyzwala naturalne lęki, co z kolei kreuje świat, w którym bardziej liczą się emocje i osobiste przekonania niż fakty.”; “Wzrasta nieufność do ekspertów, analiz i statystyk, co pozwala pewnym grupom interesów mówic i pisać to co jest im wygodne by realizować własne cele.”; “Podczas gdy tradycyjne media przeżywają kryzys, rozkwitają media społecznościowe, z których coraz więcej ludzi czerpie informacje o świecie. Nikt tu jednak nie sprawdza prawdziwości podawanych informacji. W tym szumie informacyjnym zacierają się granice między faktem a opinią, prawdą a fałszem, informacją a dezinformacją.”; “Świat jawi się niczym wielka debata w barze, gdzie każdy krzycząc może wyrazić swoje zdanie, nierzadko odwołując się do najniższych instynktów i obrażając innych. Co gorsza, bywa to często źle pojmowane jako demokracja.”; “Jeśli demokracja polega na tym, że obywatele są w stanie rozliczać polityków z ich czynów, to konieczny jest do tego język zdolny opisywać rzeczywistość poprzez nazywanie i ocenianie faktów. Świat zbudowany na samych opiniach łatwo może przeistoczyć się w autorytarną dyktaturę.”."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “Żyjemy w ciekawych czasach. Na naszych oczach dokonuje się przełomowa przemiana technologiczna, w wyniku której ludzka praca coraz częściej zostaje zastąpiona maszynową. Powoduje to radykalny wzrost nierówności społecznej i wyzwala naturalne lęki, co z kolei kreuje świat, w którym bardziej liczą się emocje i osobiste przekonania niż fakty.”; “Wzrasta nieufność do ekspertów, analiz i statystyk, co pozwala pewnym grupom interesów mówic i pisać to co jest im wygodne by realizować własne cele.”; “Podczas gdy tradycyjne media przeżywają kryzys, rozkwitają media społecznościowe, z których coraz więcej ludzi czerpie informacje o świecie. Nikt tu jednak nie sprawdza prawdziwości podawanych informacji. W tym szumie informacyjnym zacierają się granice między faktem a opinią, prawdą a fałszem, informacją a dezinformacją.”; “Świat jawi się niczym wielka debata w barze, gdzie każdy krzycząc może wyrazić swoje zdanie, nierzadko odwołując się do najniższych instynktów i obrażając innych. Co gorsza, bywa to często źle pojmowane jako demokracja.”; “Jeśli demokracja polega na tym, że obywatele są w stanie rozliczać polityków z ich czynów, to konieczny jest do tego język zdolny opisywać rzeczywistość poprzez nazywanie i ocenianie faktów. Świat zbudowany na samych opiniach łatwo może przeistoczyć się w autorytarną dyktaturę.”."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -47942,7 +47912,7 @@
     "kind": "point",
     "verbatim": "ogólnie, powszechnie przyjęta, uznana, konwencjonalna opinia; stereotyp, itp.",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -47978,7 +47948,7 @@
     "kind": "point",
     "verbatim": "przesadnie, zbyt drobiazgowo coś analizować, czepiać się szczegółów, itp.",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -48014,7 +47984,7 @@
     "kind": "point",
     "verbatim": "coś porusza nas całkowicie, zupełnie, do głębi, coś nami wstrząsa, itp.",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -48050,7 +48020,7 @@
     "kind": "point",
     "verbatim": "śledzić rozwój czegoś, być w czymś zorientowanym na bieżąco, itp.",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -48086,7 +48056,7 @@
     "kind": "point",
     "verbatim": "człowiek dobrze się prowadzący, niebudzący zastrzeżeń, solidny, porządny, moralny, dobry, itp.",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -48122,7 +48092,7 @@
     "kind": "anyN",
     "verbatim": "The answers the scheme accepts in full",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme pays a descending ladder here, in its own words: “3 pkt za jeden aspekt i 1 pkt za każdy kolejny” — 3, 1, 1 marks, in that order, to a printed total of 5.",
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme pays a descending ladder here, in its own words: “3 pkt za jeden aspekt i 1 pkt za każdy kolejny” — 3, 1, 1 marks, in that order, to a printed total of 5.",
     "group": {
      "claimMax": 3,
      "perOption": 3,
@@ -48175,7 +48145,7 @@
     "kind": "point",
     "verbatim": "Język i mowa, które do tej pory slużyły jako najważniejsze narzędzia porządkujące naszą rzeczywistość, nie są już na pierwszym miejscu. Dzięki współczesnym mediom i technologiom, takim jak telewizja i internet, to obraz i zdjęcie zajęły ich miejsce. Ich siła przekazu – dodatkowo wzmocniona jeszcze przez wielkość obrazu i jego kolor – powoduje, że wizualne newsy lepiej do nas docierają i mocniej nas przekonują. Czasami dziennikarze i producenci telewizyjni nadają tym wiadomościom przesadny kształt, żeby jeszcze bardziej zainteresować ludzi lub zwiększyć oglądalność swoich stacji. (akapit 5)",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    },
    {
     "id": "r-2",
@@ -48223,7 +48193,7 @@
     "kind": "point",
     "verbatim": "Po przekroczeniu granicy strachu przed nieznanym, obcy, w tym przypadku mowa jest o uchodźcach, może być szansą na poznanie czegoś nowego i na poszerzenie naszych horyzontów.",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. Under the scheme's heading “Refleksje typu:”: examples, not a checklist."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. Under the scheme's heading “Refleksje typu:”: examples, not a checklist."
    },
    {
     "id": "r-2",
@@ -48271,7 +48241,7 @@
     "kind": "point",
     "verbatim": "według autora łatwo jest komuś współczuć z daleka, bo takie współczucie nic nas nie kosztuje, a sami czujemy się przez to lepsi (akapit 7 i 8)",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. Under the scheme's heading “Refleksje typu:”: examples, not a checklist."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. Under the scheme's heading “Refleksje typu:”: examples, not a checklist."
    },
    {
     "id": "r-2",
@@ -48343,7 +48313,7 @@
     "kind": "point",
     "verbatim": "autor tekstu przypisuje ludzkiemu cierpieniu ogromne znaczenie, podkreśla jego ogólnoludzki a nawet uniwersalny wymiar, ponad wszelkimi podziałami, tj. rasowymi, politycznymi i religijnymi, a następnie nadaje mu rangę „wszelkiej prawdy” i najwyższego „autorytetu”, któremu nawet rozum powinien się podporządkować (akapit 9)",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. Under the scheme's heading “Refleksje typu:”: examples, not a checklist."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. Under the scheme's heading “Refleksje typu:”: examples, not a checklist."
    },
    {
     "id": "r-2",
@@ -48494,7 +48464,7 @@
       ]
      }
     ],
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “zgadzam się z tym stwierdzeniem, bo każdy z nas jest czasem w sytuacji, w której właśnie to my jesteśmy tym „Innym” i musimy zmierzyć się z nieznanymi sobie ludźmi. I wtedy pozostaje nam tylko nadzieja, że nie zostaniemy przez nich odtrąceni, tylko zaakceptowani”; “warto pomagać „Innym”, bo to, jak my się dziś zachowamy, wróci do nas kiedyś, jak w przysłowiu: „jak ty komu, tak on tobie”, albo „jak Kuba Bogu, tak Bóg Kubie””; “twarz drugiego człowieka dużo może nam powiedzieć o jego dotychczasowym życiu, a o samych oczach mówi się, że są zwierciadłem duszy, czyli patrząc w nie, możemy zajrzeć do jej wnętrza”; “w każdym człowieku tkwi siła i niezłomnośc, ale też słabość i delikatność, i należy to uszanować”."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “zgadzam się z tym stwierdzeniem, bo każdy z nas jest czasem w sytuacji, w której właśnie to my jesteśmy tym „Innym” i musimy zmierzyć się z nieznanymi sobie ludźmi. I wtedy pozostaje nam tylko nadzieja, że nie zostaniemy przez nich odtrąceni, tylko zaakceptowani”; “warto pomagać „Innym”, bo to, jak my się dziś zachowamy, wróci do nas kiedyś, jak w przysłowiu: „jak ty komu, tak on tobie”, albo „jak Kuba Bogu, tak Bóg Kubie””; “twarz drugiego człowieka dużo może nam powiedzieć o jego dotychczasowym życiu, a o samych oczach mówi się, że są zwierciadłem duszy, czyli patrząc w nie, możemy zajrzeć do jej wnętrza”; “w każdym człowieku tkwi siła i niezłomnośc, ale też słabość i delikatność, i należy to uszanować”."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -48647,7 +48617,7 @@
       ]
      }
     ],
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “ciekawość odgrywa ogromną rolę w ludzkim życiu”; “ciekawość sprawia, że chcemy się czegoś dowiedzieć, kogoś poznać lub nad czymś się zastanowić”; “istotę ciekawości stanowi zadawanie pytań, eksperymentowanie oraz dążenie do odkrywania tajemnic”; “ciekawość to niezadowalanie się tym, co jest oczywiste, ale poszukiwanie nowych rozwiązań i przekraczanie granic”; “ciekawość popycha do szukania nowych rozwiązań, bo chcemy zobaczyć, jak coś będzie działało i jakie będę tego następstwa”; “bez ciekawości nie byłoby odkryć geograficznych i naukowych”; “zdziwienie jest nieodłącznym elementem ciekawości”; “ciekawość to pierwszy stopień do piekła”."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “ciekawość odgrywa ogromną rolę w ludzkim życiu”; “ciekawość sprawia, że chcemy się czegoś dowiedzieć, kogoś poznać lub nad czymś się zastanowić”; “istotę ciekawości stanowi zadawanie pytań, eksperymentowanie oraz dążenie do odkrywania tajemnic”; “ciekawość to niezadowalanie się tym, co jest oczywiste, ale poszukiwanie nowych rozwiązań i przekraczanie granic”; “ciekawość popycha do szukania nowych rozwiązań, bo chcemy zobaczyć, jak coś będzie działało i jakie będę tego następstwa”; “bez ciekawości nie byłoby odkryć geograficznych i naukowych”; “zdziwienie jest nieodłącznym elementem ciekawości”; “ciekawość to pierwszy stopień do piekła”."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -48800,7 +48770,7 @@
       ]
      }
     ],
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “jeszcze nie jest za późno, by coś wspólnie zrobić dla dobra wszystkich mieszkańców naszej planety, ale czasu jest coraz mniej”; “świat jest tak zglobalizowany, a poszczególne kraje tak od siebie uzależnione, że pojedynczo nikt nie ma już szans na wyeliminowanie bolączek współczesnego świata”; “dopiero razem jesteśmy naprawdę silni”; “należy zacząć od edukacji młodzieży, by ludzie stali się dla siebie bardziej tolerancyjni i przyjaźni”; “poprzez współpracę handlową i gospodarczą można zapobiegać wojnom i konfliktom, czego przykładem jest UE”; “różne formy pomocy ekonomicznej dla najbiedniejszych krajów świata (tj. pomoc finansowa i humanitarna)”; “co każdy z nas sam może na co dzień zrobić, by uczynić świat lepszym?”; “czy pojedynczy człowiek może w ogóle mieć jakiś wpływ na losy świata?”."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “jeszcze nie jest za późno, by coś wspólnie zrobić dla dobra wszystkich mieszkańców naszej planety, ale czasu jest coraz mniej”; “świat jest tak zglobalizowany, a poszczególne kraje tak od siebie uzależnione, że pojedynczo nikt nie ma już szans na wyeliminowanie bolączek współczesnego świata”; “dopiero razem jesteśmy naprawdę silni”; “należy zacząć od edukacji młodzieży, by ludzie stali się dla siebie bardziej tolerancyjni i przyjaźni”; “poprzez współpracę handlową i gospodarczą można zapobiegać wojnom i konfliktom, czego przykładem jest UE”; “różne formy pomocy ekonomicznej dla najbiedniejszych krajów świata (tj. pomoc finansowa i humanitarna)”; “co każdy z nas sam może na co dzień zrobić, by uczynić świat lepszym?”; “czy pojedynczy człowiek może w ogóle mieć jakiś wpływ na losy świata?”."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -48836,7 +48806,7 @@
     "kind": "anyN",
     "verbatim": "The answers the scheme accepts in full",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme ends its list “inne”.",
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme ends its list “inne”.",
     "group": {
      "claimMax": 5,
      "perOption": 1,
@@ -48883,7 +48853,7 @@
     "kind": "anyN",
     "verbatim": "The answers the scheme accepts in full",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme pays a descending ladder here, in its own words: “3 pkt za jeden aspekt i 1 pkt za każdy kolejny” — 3, 1, 1 marks, in that order, to a printed total of 5.",
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme pays a descending ladder here, in its own words: “3 pkt za jeden aspekt i 1 pkt za każdy kolejny” — 3, 1, 1 marks, in that order, to a printed total of 5.",
     "group": {
      "claimMax": 3,
      "perOption": 3,
@@ -48933,7 +48903,7 @@
     "kind": "point",
     "verbatim": "wewnętrzne predyspozycje jednostki czyli patologiczne cechy osobowościowe",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    },
    {
     "id": "r-2",
@@ -48975,7 +48945,7 @@
     "kind": "point",
     "verbatim": "Fanatyk ocenia swoją działalność pozytywnie. Uważa siebie za wybrańca, występującego w obronie słusznej sprawy.",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    },
    {
     "id": "r-2",
@@ -49017,7 +48987,7 @@
     "kind": "point",
     "verbatim": "mówi się czasami, że ludzie z marginesu społecznego to osoby, które nie zaznały miłości i akceptacji w rodzinie; tacy ludzie często tracą kontakt z samym sobą, są zagubieni, czują się niezrozumiani, nie widzą sensu życia",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. Under the scheme's heading “Refleksje typu:”: examples, not a checklist."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. Under the scheme's heading “Refleksje typu:”: examples, not a checklist."
    },
    {
     "id": "r-2",
@@ -49077,7 +49047,7 @@
     "kind": "point",
     "verbatim": "kampania ideologiczna",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. Under the scheme's heading “Przykłady typu:”: examples, not a checklist."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. Under the scheme's heading “Przykłady typu:”: examples, not a checklist."
    },
    {
     "id": "r-2",
@@ -49161,7 +49131,7 @@
     "kind": "point",
     "verbatim": "każda demokracja i wspólnota wolna od agresji i fanatyzmu opiera się na dialogu",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. Under the scheme's heading “Refleksje typu:”: examples, not a checklist."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. Under the scheme's heading “Refleksje typu:”: examples, not a checklist."
    },
    {
     "id": "r-2",
@@ -49324,7 +49294,7 @@
       ]
      }
     ],
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “Czy jest to rzeczywiście problem współczesny (zglobalizowanego świata), czy istnieje on już od dawna?”; “Fanatyzm jest złem, bo zaburza i dezorganizuje współpracę i współżycie jednostek i grup społecznych, uniemożliwia jednostce poznanie prawdy.”; “Skutkiem fanatyzmu jest eskalacja przemocy i agresji w postępowaniu jednostek i zachowaniu narodów i społeczeństw, np. znęcanie się, wszelkie formy nietolerancji, konflikty i terroryzm.”; “Co możemy zrobić, żeby rozwiązać ten problem?”."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “Czy jest to rzeczywiście problem współczesny (zglobalizowanego świata), czy istnieje on już od dawna?”; “Fanatyzm jest złem, bo zaburza i dezorganizuje współpracę i współżycie jednostek i grup społecznych, uniemożliwia jednostce poznanie prawdy.”; “Skutkiem fanatyzmu jest eskalacja przemocy i agresji w postępowaniu jednostek i zachowaniu narodów i społeczeństw, np. znęcanie się, wszelkie formy nietolerancji, konflikty i terroryzm.”; “Co możemy zrobić, żeby rozwiązać ten problem?”."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -49477,7 +49447,7 @@
       ]
      }
     ],
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “wiara daje nadzieję, ale nadzieja jest też matką głupich”; “wiara zbliża ludzi do siebie, ale też ich dzieli”; “wiara pomaga żyć, ale posunięta zbyt daleko może zaślepiać i prowadzić do fanatyzmu”; “wiara obiecuje zbawienie, ale relatywizuje winę i odpowiedzialność za popełnione czyny”; “religia oferuje gotowe autorytety, ale może też łatwo ludźmi manipulować”; “religia daje możliwość wiary w coś większego od nas samych, ale odbiera wiarę we własne siły”."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “wiara daje nadzieję, ale nadzieja jest też matką głupich”; “wiara zbliża ludzi do siebie, ale też ich dzieli”; “wiara pomaga żyć, ale posunięta zbyt daleko może zaślepiać i prowadzić do fanatyzmu”; “wiara obiecuje zbawienie, ale relatywizuje winę i odpowiedzialność za popełnione czyny”; “religia oferuje gotowe autorytety, ale może też łatwo ludźmi manipulować”; “religia daje możliwość wiary w coś większego od nas samych, ale odbiera wiarę we własne siły”."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -49630,7 +49600,7 @@
       ]
      }
     ],
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “Być bogatym, znaczy:”; “potrafić się cieszyć z tego, co się ma”; “znać swoją miarę i wiedzieć, kiedy trzeba powiedzieć „dosyć””; “dzielić się z innymi”; “doceniać drobiazgi w naszym życiu”; “być wrażliwym na wartości pozamaterialne”; “zauważać bogactwo przyrody wokół nas”."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “Być bogatym, znaczy:”; “potrafić się cieszyć z tego, co się ma”; “znać swoją miarę i wiedzieć, kiedy trzeba powiedzieć „dosyć””; “dzielić się z innymi”; “doceniać drobiazgi w naszym życiu”; “być wrażliwym na wartości pozamaterialne”; “zauważać bogactwo przyrody wokół nas”."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -49666,7 +49636,7 @@
     "kind": "anyN",
     "verbatim": "The answers the scheme accepts in full",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme pays a descending ladder here, in its own words: “(3 pkt za jedno wyjaśnienie i 2 pkt za drugie)” — 3, 2 marks, in that order, to a printed total of 5.",
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme pays a descending ladder here, in its own words: “(3 pkt za jedno wyjaśnienie i 2 pkt za drugie)” — 3, 2 marks, in that order, to a printed total of 5.",
     "group": {
      "claimMax": 2,
      "perOption": 3,
@@ -49714,7 +49684,7 @@
     "kind": "anyN",
     "verbatim": "The answers the scheme accepts in full",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme pays a descending ladder here, in its own words: “(3 pkt za jeden aspekt i 1 pkt za każdy kolejny)” — 3, 1, 1 marks, in that order, to a printed total of 5.",
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme pays a descending ladder here, in its own words: “(3 pkt za jeden aspekt i 1 pkt za każdy kolejny)” — 3, 1, 1 marks, in that order, to a printed total of 5.",
     "group": {
      "claimMax": 3,
      "perOption": 3,
@@ -49764,7 +49734,7 @@
     "kind": "anyN",
     "verbatim": "The answers the scheme accepts in full",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme pays a descending ladder here, in its own words: “(3 pkt za pierwszy przykład i 2 pkt za drugi)” — 3, 2 marks, in that order, to a printed total of 5.",
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme pays a descending ladder here, in its own words: “(3 pkt za pierwszy przykład i 2 pkt za drugi)” — 3, 2 marks, in that order, to a printed total of 5.",
     "group": {
      "claimMax": 2,
      "perOption": 3,
@@ -49843,7 +49813,7 @@
       ]
      }
     ],
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. Examples the scheme prints, not a checklist: “świat coraz bardziej skłania się ku ponownemu wykorzystaniu używanych – a nawet zużytych – przedmiotów”; “modnym jest dzisiaj być trochę Re”; “artyści szukają inspiracji i materiałów na złomowiskach”; “ludzie zamiast kupować coś bezmyślnie (np. prezenty), wymyślają inne, coraz popularniejsze, rozwiązania (takie jak np. zrobię to sam lub kupię coś używanego)”; “ubrania, które nie są nam już potrzebne, mogą się przydać innym (mogę je sprzedać lub wymienić)”; “ZGADZAM SIĘ: nasza czynna postawa ma ogromne znaczenie w skali globalnej, bo to przecież my sami tworzymy ten świat”; “NIE ZGADZAM SIĘ: nieważne, co robimy, bo i tak na wielką politykę, ekonomię i ekologię nie mamy żadnego wpływu, więc szkoda naszego wysiłku”."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. Examples the scheme prints, not a checklist: “świat coraz bardziej skłania się ku ponownemu wykorzystaniu używanych – a nawet zużytych – przedmiotów”; “modnym jest dzisiaj być trochę Re”; “artyści szukają inspiracji i materiałów na złomowiskach”; “ludzie zamiast kupować coś bezmyślnie (np. prezenty), wymyślają inne, coraz popularniejsze, rozwiązania (takie jak np. zrobię to sam lub kupię coś używanego)”; “ubrania, które nie są nam już potrzebne, mogą się przydać innym (mogę je sprzedać lub wymienić)”; “ZGADZAM SIĘ: nasza czynna postawa ma ogromne znaczenie w skali globalnej, bo to przecież my sami tworzymy ten świat”; “NIE ZGADZAM SIĘ: nieważne, co robimy, bo i tak na wielką politykę, ekonomię i ekologię nie mamy żadnego wpływu, więc szkoda naszego wysiłku”."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -49879,7 +49849,7 @@
     "kind": "point",
     "verbatim": "już czas zacząć sortować śmieci",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    },
    {
     "id": "r-2",
@@ -49933,7 +49903,7 @@
     "kind": "point",
     "verbatim": "już czas wziąć sprawy w swoje ręce, nawet gdy są one mało przyjemne",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    },
    {
     "id": "r-2",
@@ -49987,7 +49957,7 @@
     "kind": "point",
     "verbatim": "ZGADZAM SIĘ: natura ludzka jest nienasycona i zachłanna",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    },
    {
     "id": "r-2",
@@ -50150,7 +50120,7 @@
       ]
      }
     ],
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “kapłani to: wszyscy związani z wprowadzaniem nowych przepisów, a zatem urzędnicy europejscy i krajowi, także pracownicy zakładów utylizacji oraz sami śmiecący, itp.”; “obrzędy to: sortowanie śmieci, zmniejszanie liczby opakowań, świadome podejście do zakupów, nowe przyzwyczajenia Polaków, itp.”; “ofiary wynikają: z bycia zmuszonym do zmiany sposobu myślenia; z rezygnacji z dotychczasowych przyzwyczajeń i konieczności wyrobienia w sobie nowych nawyków; z narzuconych dodatkowych opłat za pozbywanie się śmieci i niechcianych przedmiotów; z całego zamieszania wokół nowych przepisów, itp.”; “Z JEDNEJ STRONY: wśród europejskich urzędników jest wielu ideowców, pełnych dobrych pomysłów, a ponieważ są oni u władzy i mają możliwość wprowadzania zmian, na pewno im się to uda”; “coraz więcej ludzi w Polsce jest przekonanych o pozytywnych stronach recyclingu i negatywnych stronach nadmiernej ilości opakowań”; “ALE Z DRUGIEJ STRONY: ludzie nie lubią zmian”; “są leniwi i wygodni, z łatwością znajdują logiczne wytłumaczenie swojego postępowania”; “nie chcą ponosić dodatkowych kosztów”; “wolą wierzyć, że nie jest to ich problem”; “nie lubią, gdy ktoś im coś odgórnie narzuca”."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “kapłani to: wszyscy związani z wprowadzaniem nowych przepisów, a zatem urzędnicy europejscy i krajowi, także pracownicy zakładów utylizacji oraz sami śmiecący, itp.”; “obrzędy to: sortowanie śmieci, zmniejszanie liczby opakowań, świadome podejście do zakupów, nowe przyzwyczajenia Polaków, itp.”; “ofiary wynikają: z bycia zmuszonym do zmiany sposobu myślenia; z rezygnacji z dotychczasowych przyzwyczajeń i konieczności wyrobienia w sobie nowych nawyków; z narzuconych dodatkowych opłat za pozbywanie się śmieci i niechcianych przedmiotów; z całego zamieszania wokół nowych przepisów, itp.”; “Z JEDNEJ STRONY: wśród europejskich urzędników jest wielu ideowców, pełnych dobrych pomysłów, a ponieważ są oni u władzy i mają możliwość wprowadzania zmian, na pewno im się to uda”; “coraz więcej ludzi w Polsce jest przekonanych o pozytywnych stronach recyclingu i negatywnych stronach nadmiernej ilości opakowań”; “ALE Z DRUGIEJ STRONY: ludzie nie lubią zmian”; “są leniwi i wygodni, z łatwością znajdują logiczne wytłumaczenie swojego postępowania”; “nie chcą ponosić dodatkowych kosztów”; “wolą wierzyć, że nie jest to ich problem”; “nie lubią, gdy ktoś im coś odgórnie narzuca”."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -50303,7 +50273,7 @@
       ]
      }
     ],
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “zmiany klimatyczne”; “rozwój gospodarczy i globalizacja”; “zaspokojenie rosnących potrzeb energetycznych”; “żywność i rolnictwo”; “ochrona środowiska (w tym zagrożonych zwierząt i roślin)”; “badania i rozwój nowych technologii”; “aktywne motywowanie władz w tej dziedzinie”; “co każdy z nas może zrobić sam (np. zużycie wody i elektryczności, sortowanie śmieci)”."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “zmiany klimatyczne”; “rozwój gospodarczy i globalizacja”; “zaspokojenie rosnących potrzeb energetycznych”; “żywność i rolnictwo”; “ochrona środowiska (w tym zagrożonych zwierząt i roślin)”; “badania i rozwój nowych technologii”; “aktywne motywowanie władz w tej dziedzinie”; “co każdy z nas może zrobić sam (np. zużycie wody i elektryczności, sortowanie śmieci)”."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -50456,7 +50426,7 @@
       ]
      }
     ],
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “definicja piękna od zawsze była sporna; dziś także dla każdego oznacza ono coś innego”; “to, że ktoś opisze jakąś budowlę jako piękną, nie znaczy wcale, że wzbudzi ona w nas te same odczucia”; “żeby dostrzec piękno, potrzebna jest nam pewna wrażliwość serca”; “kontakt z przyrodą i otwarcie na drugiego człowieka mogą nas wyczulić na piękno”."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “definicja piękna od zawsze była sporna; dziś także dla każdego oznacza ono coś innego”; “to, że ktoś opisze jakąś budowlę jako piękną, nie znaczy wcale, że wzbudzi ona w nas te same odczucia”; “żeby dostrzec piękno, potrzebna jest nam pewna wrażliwość serca”; “kontakt z przyrodą i otwarcie na drugiego człowieka mogą nas wyczulić na piękno”."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -50492,7 +50462,7 @@
     "kind": "point",
     "verbatim": "szczególne uprawnienie, pozwolenie na coś",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 3 of the question booklet.",
@@ -50528,7 +50498,7 @@
     "kind": "point",
     "verbatim": "chodzić, jeździć, przemieszczać się regularnie od punktu do punktu",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 3 of the question booklet.",
@@ -50564,7 +50534,7 @@
     "kind": "point",
     "verbatim": "brak strachu, męstwo, śmiałość",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 3 of the question booklet.",
@@ -50600,7 +50570,7 @@
     "kind": "point",
     "verbatim": "brak inicjatywy, obojętność, brak zaangażowania",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 3 of the question booklet.",
@@ -50636,7 +50606,7 @@
     "kind": "point",
     "verbatim": "silne pragnienie czegoś, uczucie cierpienia wywołane utratą kogoś lub czegoś",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 3 of the question booklet.",
@@ -50672,7 +50642,7 @@
     "kind": "point",
     "verbatim": "W dawnych czasach podróże były tylko dla odważnych zdobywców, gotowych na wszystko: „Poszukiwali przygody, okazji do wzbogacenia się i bez względu na motywację musieli brać pod uwagę trudy czy niebezpieczeństwa, szykować się nawet na śmierć” (akapit 4).",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    },
    {
     "id": "r-2",
@@ -50720,7 +50690,7 @@
     "kind": "point",
     "verbatim": "„Coraz rzadziej udaje się być samodzielnym, niezależnym podróżnikiem” (akapit 5).",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    },
    {
     "id": "r-2",
@@ -50768,7 +50738,7 @@
     "kind": "point",
     "verbatim": "chodzi o potrzebę budowania własnej, indywidualnej tożsamości, o naturalne pragnienie każdego człowieka, by być kimś wyjątkowym",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    },
    {
     "id": "r-2",
@@ -50810,7 +50780,7 @@
     "kind": "point",
     "verbatim": "W internecie już się nie bywa, w internecie jest się cały czas. Internet i gry komputerowe zastępują wielu ludziom realne doświadczenia. Pochłonięci technologią nie angażują się oni we własne otoczenie i mogą tracić poczucie tego, co jest realne, a co nierealne. Bardziej zachwycają ich wirtualne efekty specjalne, niż np. piękny kwiat albo zachód słońca.",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    },
    {
     "id": "r-2",
@@ -50852,7 +50822,7 @@
     "kind": "point",
     "verbatim": "Zarówno backpackerzy jak i Herodot marzą o dokonaniu przełomowego odkrycia. „W opozycji do miłośników all-inclusive znajdują się backpackerzy – zwykle młodzi, samodzielni, idący przez świat własną ścieżką” (akapit 5).",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    },
    {
     "id": "r-2",
@@ -50900,7 +50870,7 @@
     "kind": "point",
     "verbatim": "Backpackerzy myślą, że rezygnują z luksusów i uzależnień cywilizowanego świata, ale tak naprawdę zostają wmanipulowani w inne uzależnienia.",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    },
    {
     "id": "r-2",
@@ -50960,7 +50930,7 @@
     "kind": "point",
     "verbatim": "„Cyfrowe dzieci” (akapit 8), czyli współcześni ludzie uwikłani w nowoczesną technologię, można powiedzieć, że mają nadmiar dóbr materialnych, ale mimo to nie są zadowoleni.",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    },
    {
     "id": "r-2",
@@ -51117,7 +51087,7 @@
       ]
      }
     ],
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “Jeszcze niedawno byliśmy spragnieni świata, a dziś tej ciekawości jest mniej, za to większe jest nastawienie na wygodną konsumpcję. Dziś masowo używamy świata jak wybredni i nieciekawi nowych smaków użytkownicy podróżniczego hipermarketu.”; “„Masowo zbliżyliśmy się do [świata] przede wszystkim jako klienci, nie jako jego kosmopolityczni obywatele” (akapit 2)”; “„Podróżowanie, które miało oznaczać poznawanie i zmianę sposobu myślenia, okazało się biznesem umacniającym stereotypy i oddalającym od rozumienia złożonej rzeczywistości” (akapit 2).”; “Ośrodki wypoczynkowe traktujemy jak jedyne cywilizowane przyczółki na obcym (dzikim i niebezpiecznym) terytorium. Lubimy mało płacić za słońce i nie interesujemy się tym, co się dzieje za płotem kurortu. Chętnie kupujemy przecenione wycieczki, nie wnikając za bardzo w istotę kraju, który odwiedzamy.”; “„Jako klienci zorganizowanego sektora usług poruszamy się korytarzami – precyzyjnie wytyczonymi i zaaranżowanymi na nasze potrzeby. O 'dotykaniu odmiennych kultur' ani 'spotkaniu z Innym' nie może być mowy” (akapit 3).”; “„Uczestnicy turnusów all-inclusive bywają nie tyle w Grecji, Turcji, Maroku czy Tunezji, ile w enklawach stworzonych na terytorium tych państw” (akapit 3)”; “„Kupując wycieczkę, wkraczamy w baśń o nicnierobieniu, nicniewidzeniu, nicniechceniu, i taka konsumencka klatka w zupełności nam wystarcza” (akapit 4).”."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “Jeszcze niedawno byliśmy spragnieni świata, a dziś tej ciekawości jest mniej, za to większe jest nastawienie na wygodną konsumpcję. Dziś masowo używamy świata jak wybredni i nieciekawi nowych smaków użytkownicy podróżniczego hipermarketu.”; “„Masowo zbliżyliśmy się do [świata] przede wszystkim jako klienci, nie jako jego kosmopolityczni obywatele” (akapit 2)”; “„Podróżowanie, które miało oznaczać poznawanie i zmianę sposobu myślenia, okazało się biznesem umacniającym stereotypy i oddalającym od rozumienia złożonej rzeczywistości” (akapit 2).”; “Ośrodki wypoczynkowe traktujemy jak jedyne cywilizowane przyczółki na obcym (dzikim i niebezpiecznym) terytorium. Lubimy mało płacić za słońce i nie interesujemy się tym, co się dzieje za płotem kurortu. Chętnie kupujemy przecenione wycieczki, nie wnikając za bardzo w istotę kraju, który odwiedzamy.”; “„Jako klienci zorganizowanego sektora usług poruszamy się korytarzami – precyzyjnie wytyczonymi i zaaranżowanymi na nasze potrzeby. O 'dotykaniu odmiennych kultur' ani 'spotkaniu z Innym' nie może być mowy” (akapit 3).”; “„Uczestnicy turnusów all-inclusive bywają nie tyle w Grecji, Turcji, Maroku czy Tunezji, ile w enklawach stworzonych na terytorium tych państw” (akapit 3)”; “„Kupując wycieczkę, wkraczamy w baśń o nicnierobieniu, nicniewidzeniu, nicniechceniu, i taka konsumencka klatka w zupełności nam wystarcza” (akapit 4).”."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -51270,7 +51240,7 @@
       ]
      }
     ],
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “Wszędzie dobrze, ale w domu najlepiej.”; “Lubimy gdzieś wyjechać, ale lubimy także powracać.”; “Czasem trzeba objechać cały świat, żeby móc docenić własny dom.”; “Wszędzie dobrze, gdzie nas nie ma.”; “Lubimy szukać daleko (tzn. skomplikowanych rozwiązań), a nie dostrzegamy tego, co jest blisko (tzn. prostych rozwiązań).”; “Każda, nawet najdalsza podróż jest tak naprawdę tylko podróżą w głąb siebie.”."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “Wszędzie dobrze, ale w domu najlepiej.”; “Lubimy gdzieś wyjechać, ale lubimy także powracać.”; “Czasem trzeba objechać cały świat, żeby móc docenić własny dom.”; “Wszędzie dobrze, gdzie nas nie ma.”; “Lubimy szukać daleko (tzn. skomplikowanych rozwiązań), a nie dostrzegamy tego, co jest blisko (tzn. prostych rozwiązań).”; “Każda, nawet najdalsza podróż jest tak naprawdę tylko podróżą w głąb siebie.”."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -51423,7 +51393,7 @@
       ]
      }
     ],
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “„Gdy bogowie chcą cię ukarać, spełniają twoje marzenia””; “Dlaczego warto sięgać po swoje marzenia?”; “Jeśli nie wiesz, czego tak naprawdę pożądasz, niczego nigdy nie osiągniesz.”; “Dlaczego niektórzy ludzie realizują swoje marzenia, a inni nie?”; “Czy trzeba wierzyć, że zasługuje się na osiągnięcie sukcesu, żeby go osiągnąć?”; “Czy należy poprzestawać na marzeniach, które wydają się osiągalne?”; “Co z przekraczaniem własnych granic?”; “Jak radzić sobie z przeszkodami na drodze do własnych marzeń?”."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy:” Its points for this task, as examples, not a checklist: “„Gdy bogowie chcą cię ukarać, spełniają twoje marzenia””; “Dlaczego warto sięgać po swoje marzenia?”; “Jeśli nie wiesz, czego tak naprawdę pożądasz, niczego nigdy nie osiągniesz.”; “Dlaczego niektórzy ludzie realizują swoje marzenia, a inni nie?”; “Czy trzeba wierzyć, że zasługuje się na osiągnięcie sukcesu, żeby go osiągnąć?”; “Czy należy poprzestawać na marzeniach, które wydają się osiągalne?”; “Co z przekraczaniem własnych granic?”; “Jak radzić sobie z przeszkodami na drodze do własnych marzeń?”."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -51459,7 +51429,7 @@
     "kind": "anyN",
     "verbatim": "The answers the scheme accepts in full",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language.",
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH.",
     "group": {
      "claimMax": 1,
      "perOption": 1,
@@ -51503,7 +51473,7 @@
     "kind": "anyN",
     "verbatim": "The answers the scheme accepts in full",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language.",
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH.",
     "group": {
      "claimMax": 1,
      "perOption": 1,
@@ -51548,7 +51518,7 @@
     "kind": "anyN",
     "verbatim": "The answers the scheme accepts in full",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language.",
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH.",
     "group": {
      "claimMax": 1,
      "perOption": 1,
@@ -51592,7 +51562,7 @@
     "kind": "anyN",
     "verbatim": "The answers the scheme accepts in full",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language.",
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH.",
     "group": {
      "claimMax": 1,
      "perOption": 1,
@@ -51636,7 +51606,7 @@
     "kind": "anyN",
     "verbatim": "The answers the scheme accepts in full",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language.",
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH.",
     "group": {
      "claimMax": 1,
      "perOption": 1,
@@ -51680,7 +51650,7 @@
     "kind": "point",
     "verbatim": "1. Brak czasu nie jest głównym powodem nieczytania (np. emeryci i renciści). (akapit 5)",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    },
    {
     "id": "r-2",
@@ -51728,7 +51698,7 @@
     "kind": "point",
     "verbatim": "a) Choć obecnie liczbowo wydawanych jest wiele tytułów, ich nakłady nie są zbyt wysokie. (akapit 3)",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    },
    {
     "id": "r-2",
@@ -51770,7 +51740,7 @@
     "kind": "point",
     "verbatim": "ponowny rozwój bibliotek: „zaczęły odżywać biblioteki” i „ich popularność rośnie” (akapit 9)",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -51806,7 +51776,7 @@
     "kind": "point",
     "verbatim": "Ponieważ biblioteki to główne miejsce kontaktu z książką dla 30 procent czytelników, coraz głośniej mówi się, że ich rozwój jest nie tylko ważnym, ale wręcz niezbędnym warunkiem ożywienia czytelnictwa i kultury w ogóle. (akapit 9)",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -51842,7 +51812,7 @@
     "kind": "point",
     "verbatim": "1. bardzo duża popularność tej książki w Polsce: „Przygody Koziołka Matołka” Kornela Makuszyńskiego to jedna z najczęściej wydawanych pozycji w Polsce w okresie powojennym (akapit 3)",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    },
    {
     "id": "r-2",
@@ -51884,7 +51854,7 @@
     "kind": "point",
     "verbatim": "Wcześniej mogliśmy się uczyć prawie wyłącznie z książek, które były symbolem wiedzy i powszechności, tzn. każdy miał do nich dostęp. Miało to pozytywny wpływ na demokratyzację społeczeństw. (akapit 6)",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    },
    {
     "id": "r-2",
@@ -52047,7 +52017,7 @@
       ]
      }
     ],
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy :” Its points for this task, as examples, not a checklist: “Należałoby oddzielić czytanie beletrystyki od czytania literatury fachowej.”; “Wolny rynek w Polsce przyniósł ze sobą zalew nowych możliwości, ale też nowych wartości, celów i zainteresowań; zmieniła się telewizja oraz podejście do kul tury, dotychczas głównie finansowanej przez państwo; ludzie zaczęli więcej pracować, ale i bardziej się spieszyć; pojawił się internet; gdzie w tym wszystkim znaleźć miejsce na książkę i czytanie?”; “Czy i jak kultura obroni się, jesli ludzie przestaną z niej korzystać?”; “W jakim kierunku pójdzie rozwój społeczeństwa?”; “Czy rzeczywiście istnieje realne zagrożenie dla kultury i społeczeństwa? Przecież postęp cywilizacyjny idzie naprzód, przybywa specjalistów w różnych dziedzinach, ludzie nadal się kształcą, osiągają wyżyny intelektualne, jedynie może zmienił się sposób docierania do informacji.”; “Może tak naprawdę jest to fałszywy alarm, a proces, którego jesteśmy świadkami jest naturalnym krokiem w rozwoju naszej cywilizacji; zamiast obawiać się zmian, warto przeanalizować nasze indywidualne podejście do tej sprawy: w jaki sposób my sami moglibyśmy w naszym życiu zwiększyć kontakt z Kulturą przez duże K?”."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy :” Its points for this task, as examples, not a checklist: “Należałoby oddzielić czytanie beletrystyki od czytania literatury fachowej.”; “Wolny rynek w Polsce przyniósł ze sobą zalew nowych możliwości, ale też nowych wartości, celów i zainteresowań; zmieniła się telewizja oraz podejście do kul tury, dotychczas głównie finansowanej przez państwo; ludzie zaczęli więcej pracować, ale i bardziej się spieszyć; pojawił się internet; gdzie w tym wszystkim znaleźć miejsce na książkę i czytanie?”; “Czy i jak kultura obroni się, jesli ludzie przestaną z niej korzystać?”; “W jakim kierunku pójdzie rozwój społeczeństwa?”; “Czy rzeczywiście istnieje realne zagrożenie dla kultury i społeczeństwa? Przecież postęp cywilizacyjny idzie naprzód, przybywa specjalistów w różnych dziedzinach, ludzie nadal się kształcą, osiągają wyżyny intelektualne, jedynie może zmienił się sposób docierania do informacji.”; “Może tak naprawdę jest to fałszywy alarm, a proces, którego jesteśmy świadkami jest naturalnym krokiem w rozwoju naszej cywilizacji; zamiast obawiać się zmian, warto przeanalizować nasze indywidualne podejście do tej sprawy: w jaki sposób my sami moglibyśmy w naszym życiu zwiększyć kontakt z Kulturą przez duże K?”."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -52200,7 +52170,7 @@
       ]
      }
     ],
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy :” Its points for this task, as examples, not a checklist: “Czytanie jest ważne, potrzebne niektórym jak tlen do życia.”; “Książki mogą informować, inspirować, wychowywać i kształtować ludzkie postawy, być rozrywką i odpoczynkiem od codzienności, przenosić nas w inne wymiary.”; “Znacząca rola rodziców w pierwszych kontaktach dziecka z książką, kształtująca jego nawyk czytania na całe życie.”; “Czy ten, kto nie czyta beletrystyki, jest intelektualnym leniem?”; “Co dają nam książki, a czego brakuje nam w innych formach przekazu, takich jak telewizja, kino czy teatr?”; “Czy audiobook i książka elektroniczna wyprą swoją starszą drukowaną siostrę?”; “Czy życie bez czytania jest możliwe?”."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy :” Its points for this task, as examples, not a checklist: “Czytanie jest ważne, potrzebne niektórym jak tlen do życia.”; “Książki mogą informować, inspirować, wychowywać i kształtować ludzkie postawy, być rozrywką i odpoczynkiem od codzienności, przenosić nas w inne wymiary.”; “Znacząca rola rodziców w pierwszych kontaktach dziecka z książką, kształtująca jego nawyk czytania na całe życie.”; “Czy ten, kto nie czyta beletrystyki, jest intelektualnym leniem?”; “Co dają nam książki, a czego brakuje nam w innych formach przekazu, takich jak telewizja, kino czy teatr?”; “Czy audiobook i książka elektroniczna wyprą swoją starszą drukowaną siostrę?”; “Czy życie bez czytania jest możliwe?”."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -52353,7 +52323,7 @@
       ]
      }
     ],
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy :” Its points for this task, as examples, not a checklist: “maksymalne zużycie zasobów naturalnych na zaspokojenie potrzeb współczesnych pokoleń”; “zanieczyszczenie środowiska naturalnego, czego negatywne skutki odczują dopiero przyszłe pokolenia”; “brak należytego szacunku dla wieku i ludzi starszych”; “lekceważenie historii”; “społeczeństwo „instant”:”; “a) zachcianki dzieci zaspokajane są przez większość rodziców natychmiastowo”; “b) dorośli są pod społeczną presją szybkiego dorobienia się”; “c) tempo pracy i nakręcanie produktywności kosztem zdrowia”; “d) spożywczy przemysł „fast foodów””; “e) automatyzacja naszej rzeczywistości w celu zaoszczędzenia czasu i ułatwienia życia, która często przynosi odwrotne skutki”."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme prints, for Części II and III: “Przy przyznawaniu punktów w części II i III będą brane pod uwagę następujące elementy :” Its points for this task, as examples, not a checklist: “maksymalne zużycie zasobów naturalnych na zaspokojenie potrzeb współczesnych pokoleń”; “zanieczyszczenie środowiska naturalnego, czego negatywne skutki odczują dopiero przyszłe pokolenia”; “brak należytego szacunku dla wieku i ludzi starszych”; “lekceważenie historii”; “społeczeństwo „instant”:”; “a) zachcianki dzieci zaspokajane są przez większość rodziców natychmiastowo”; “b) dorośli są pod społeczną presją szybkiego dorobienia się”; “c) tempo pracy i nakręcanie produktywności kosztem zdrowia”; “d) spożywczy przemysł „fast foodów””; “e) automatyzacja naszej rzeczywistości w celu zaoszczędzenia czasu i ułatwienia życia, która często przynosi odwrotne skutki”."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -52389,7 +52359,7 @@
     "kind": "point",
     "verbatim": "synonimy: mniejsza o to, wszystko jedno, niech tam, do czorta, do diabła, do diaska, do jasnej ciasnej, psiakość, do licha, furda",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme notes: “przykład zdania: „Pal sześć! Najwyżej przemoczę nogi.””."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme notes: “przykład zdania: „Pal sześć! Najwyżej przemoczę nogi.””."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -52425,7 +52395,7 @@
     "kind": "point",
     "verbatim": "o postaci: pełna wyrazu, temperamentu",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme notes: “(o koniu: będący czystej rasy)”."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme notes: “(o koniu: będący czystej rasy)”."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -52461,7 +52431,7 @@
     "kind": "point",
     "verbatim": "synonimy: przyrzekać, przysięgać, ślubować, zarzekać się",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -52497,7 +52467,7 @@
     "kind": "point",
     "verbatim": "palacze, którzy zrezygnowali z palenia",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -52533,7 +52503,7 @@
     "kind": "point",
     "verbatim": "zamienić coś na coś, np. przerzucić się z kawy na herbatę",
     "marks": 1,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -52569,7 +52539,7 @@
     "kind": "point",
     "verbatim": "Złapać kogoś na gorącym uczynku znaczy przyłapać kogoś w momencie popełnianego wykroczenia lub przestępstwa (w tym przypadku, palenia w miejscu niedozwolonym). Ponieważ dodatkowo żarzący papieros jest już sam w sobie gorący, zatem uczynek ten jest podwójnie gorący. Humor tego zdania polega na grze słów.",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -52605,7 +52575,7 @@
     "kind": "point",
     "verbatim": "wiele osób nie lubi siedzieć w dymie, więc gdy dymu będzie mniej, przyjdzie więcej ludzi (akapit 7)",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    },
    {
     "id": "r-2",
@@ -52653,7 +52623,7 @@
     "kind": "point",
     "verbatim": "1. możliwość bycia ukaranym mandatem w wysokości 500 złotych (akapit 2)",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    },
    {
     "id": "r-2",
@@ -52713,7 +52683,7 @@
     "kind": "point",
     "verbatim": "a) W latach powojennych palenie było modne, a nawet dobrze widziane. Także na ekranie papieros był ważnym atrybutem, dodającym protagonistom szlifu i charakteru. Wręcz nie do pomyślenia było, żeby bohater filmu w którymś momencie nie zapalił papierosa, co miało uwypuklać jego postać i odzwierciedlać jego wewnętrzne zmagania. Z latami palenie stawało się coraz mniej modne, a nawet źle widziane. Kino z czasem również to podchwyciło i promuje teraz zdrowy tryb życia, znacznie ograniczając sceny z papierosem i dymem tytoniowym, a nawet ich unikając. (akapit 3)",
     "marks": 3,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    },
    {
     "id": "r-2",
@@ -52755,7 +52725,7 @@
     "kind": "point",
     "verbatim": "NIE ZGADZAM SIĘ: nie są to ludzie ekscentryczni, ale raczej ludzie bez wyobraźni i inteligencji",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    },
    {
     "id": "r-2",
@@ -52918,7 +52888,7 @@
       ]
      }
     ],
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme prints, for Części II and III: “Następujące elementy będą brane pod uwagę przy przyznawaniu punktów w części II i III:” Its points for this task, as examples, not a checklist: “atmosfera pubu sprzyja odreagowaniu stresu”; “sprzyja też oderwaniu się, a nawet ucieczce od codzienności”; “knajpa to miejsce, gdzie tradycyjnie można było pofolgować swoim nałogom”; “można tam było na chwilę stać się kimś innym”; “co się teraz stanie z nagromadzonymi frustracjami i napięciami, jeśli nie można ich rozładować w pubie przy papierosie?”; “może nadszedł czas, żeby zacząć szukać nowych sposobów na rozładowanie napięć i stresów, jak np. jogging czy pływanie?”."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme prints, for Części II and III: “Następujące elementy będą brane pod uwagę przy przyznawaniu punktów w części II i III:” Its points for this task, as examples, not a checklist: “atmosfera pubu sprzyja odreagowaniu stresu”; “sprzyja też oderwaniu się, a nawet ucieczce od codzienności”; “knajpa to miejsce, gdzie tradycyjnie można było pofolgować swoim nałogom”; “można tam było na chwilę stać się kimś innym”; “co się teraz stanie z nagromadzonymi frustracjami i napięciami, jeśli nie można ich rozładować w pubie przy papierosie?”; “może nadszedł czas, żeby zacząć szukać nowych sposobów na rozładowanie napięć i stresów, jak np. jogging czy pływanie?”."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -53071,7 +53041,7 @@
       ]
      }
     ],
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme prints, for Części II and III: “Następujące elementy będą brane pod uwagę przy przyznawaniu punktów w części II i III:” Its points for this task, as examples, not a checklist: “wzrosła świadomość oraz poziom życia i ludzie poprzez prowadzenie zdrowego trybu życia starają się w zdrowiu dożyć późnego wieku”; “zwiększenie zatrucia środowiska powoduje wzrost popytu na żywność ekologiczną”; “naturalne kuracje i wellness stały się nie tylko modnym spędzaniem czasu, ale i coraz bardziej popularnym sposobem zapobiegania chorobom”; “ponieważ przesada w niczym nie popłaca, warto i tu zachować zdrowy rozsądek”."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme prints, for Części II and III: “Następujące elementy będą brane pod uwagę przy przyznawaniu punktów w części II i III:” Its points for this task, as examples, not a checklist: “wzrosła świadomość oraz poziom życia i ludzie poprzez prowadzenie zdrowego trybu życia starają się w zdrowiu dożyć późnego wieku”; “zwiększenie zatrucia środowiska powoduje wzrost popytu na żywność ekologiczną”; “naturalne kuracje i wellness stały się nie tylko modnym spędzaniem czasu, ale i coraz bardziej popularnym sposobem zapobiegania chorobom”; “ponieważ przesada w niczym nie popłaca, warto i tu zachować zdrowy rozsądek”."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -53224,7 +53194,7 @@
       ]
      }
     ],
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme prints, for Części II and III: “Następujące elementy będą brane pod uwagę przy przyznawaniu punktów w części II i III:”"
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme prints, for Części II and III: “Następujące elementy będą brane pod uwagę przy przyznawaniu punktów w części II i III:”"
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -53260,7 +53230,7 @@
     "kind": "point",
     "verbatim": "(fraz.) kozioł ofiarny „ktoś, na kogo zrzuca się całą odpowiedzialność za coś”",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    },
    {
     "id": "r-2",
@@ -53302,7 +53272,7 @@
     "kind": "point",
     "verbatim": "Efekt przemieszczania się agresji polega na tym, że ofiara agresji (np. dziecko karane przez zbyt surowych rodziców) wyładowuje swoją złość na kimś słabszym od siebie (młodszym koledze, bracie albo zwierzęciu domowym), często niemającym związku z daną sprawą.",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 3 of the question booklet.",
@@ -53338,7 +53308,7 @@
     "kind": "point",
     "verbatim": "Agresja to zachowanie, którego podłożem jest zwykle gniew lub frustracja znajdujące w ten sposób swoje ujście. Psychologowie wyróżniają rożne formy agresji, np. z jednej strony, pojedynczą lub zbiorową, z drugiej, fizyczną, werbalną i niewerbalną. Jako przyczyny agresji wymienia się niezaspokojone potrzeby w domu rodzinnym, w szkole lub w grupie rówieśników. Dodaje się, że również środki masowego przekazu mogą wzmagać przemoc i agresję wśród młodzieży. Ogólnie mówiąc, zjawisko to nie jest do końca wyjaśnione, choć agresja wśród młodych ludzi ciągle się nasila, a wiele przypadków jest zatajanych ze strachu przed odwetem.",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 3 of the question booklet.",
@@ -53374,7 +53344,7 @@
     "kind": "point",
     "verbatim": "szczera rozmowa z dzieckiem o jego potrzebach w domu i w szkole (akapit 5)",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme notes: “(5 pkt za trzy przykłady, 4 pkt za dwa, itd.)”."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme notes: “(5 pkt za trzy przykłady, 4 pkt za dwa, itd.)”."
    },
    {
     "id": "r-2",
@@ -53440,7 +53410,7 @@
     "kind": "point",
     "verbatim": "Tak, całkowicie zgadzam się z tą opinią. Środki masowego przekazu mają duże znaczenie dla kształtowania zachowań społecznych. Do takich, które swoim agresywnym charakterem mogą negatywnie wpływać na zachowania młodzieży, można zaliczyć: telewizję, kino, prasę, blogi komputerowe, gry komputerowe.",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme prints two answers, either one, joined by “LUB”."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme prints two answers, either one, joined by “LUB”."
    },
    {
     "id": "r-2",
@@ -53482,7 +53452,7 @@
     "kind": "anyN",
     "verbatim": "The answers the scheme accepts in full",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme pays by how many reasons are given, in its own words: “(5 pkt za trzy powody, 4 pkt za dwa, 3 pkt za jeden )”. Its lead-in: “Inność zawsze wzbudza zainteresowanie, ale staje się to zjawiskiem niepokojącym, gdy zaczyna wzbudzać agresję. Można wymienić kilka przyczyn takiego zachowania:”",
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme pays by how many reasons are given, in its own words: “(5 pkt za trzy powody, 4 pkt za dwa, 3 pkt za jeden )”. Its lead-in: “Inność zawsze wzbudza zainteresowanie, ale staje się to zjawiskiem niepokojącym, gdy zaczyna wzbudzać agresję. Można wymienić kilka przyczyn takiego zachowania:”",
     "group": {
      "claimMax": 3,
      "perOption": 3,
@@ -53536,7 +53506,7 @@
     "kind": "point",
     "verbatim": "Dziecko, które boi się kary, nie rozumie, dlaczego ma się dobrze zachowywać. Strach przed karą może mu zaciemnić obraz sytuacji i utrudnić prawidłowe postępowanie, ponieważ strach nigdy nie jest dobrą motywacją.",
     "marks": null,
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH."
    },
    {
     "id": "r-2",
@@ -53687,7 +53657,7 @@
       ]
      }
     ],
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme prints, for Części II and III: “Uwaga: Następujące elementy będą brane pod uwagę przy przyznawaniu punktów w części II i III:” Its model for this task, as an example, not a checklist: “Jak najbardziej zgadzam się z tym stwierdzeniem, chodzi tu bowiem nie o ranę fizyczną, ale duchową. W przypadku agresji fizycznej z czasem rany mają szansę zagoić się bez śladu. W przypadku agresji werbalnej i niewerbalnej agresor rani godność i dumę swojej ofiary, które są niepodważalnymi cechami każdego człowieka i których rany najtrudniej wyleczyć.” “Agresja niewerbalna ma jeszcze jedną cechę, a mianowicie, często jej ani nie widać, ani nie słychać, a jednak ma miejsce. Jest ją trudno udowodnić. Przenośnie mówi się wtedy o takiej sytuacji, że ktoś „wypił krew, ale śladu nie zostawił”.”."
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme prints, for Części II and III: “Uwaga: Następujące elementy będą brane pod uwagę przy przyznawaniu punktów w części II i III:” Its model for this task, as an example, not a checklist: “Jak najbardziej zgadzam się z tym stwierdzeniem, chodzi tu bowiem nie o ranę fizyczną, ale duchową. W przypadku agresji fizycznej z czasem rany mają szansę zagoić się bez śladu. W przypadku agresji werbalnej i niewerbalnej agresor rani godność i dumę swojej ofiary, które są niepodważalnymi cechami każdego człowieka i których rany najtrudniej wyleczyć.” “Agresja niewerbalna ma jeszcze jedną cechę, a mianowicie, często jej ani nie widać, ani nie słychać, a jednak ma miejsce. Jest ją trudno udowodnić. Przenośnie mówi się wtedy o takiej sytuacji, że ktoś „wypił krew, ale śladu nie zostawił”.”."
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -53840,7 +53810,7 @@
       ]
      }
     ],
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme prints, for Części II and III: “Uwaga: Następujące elementy będą brane pod uwagę przy przyznawaniu punktów w części II i III:”"
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme prints, for Części II and III: “Uwaga: Następujące elementy będą brane pod uwagę przy przyznawaniu punktów w części II i III:”"
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
@@ -53993,7 +53963,7 @@
       ]
      }
     ],
-    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme awards half marks for an answer given in the wrong language. The scheme prints, for Części II and III: “Uwaga: Następujące elementy będą brane pod uwagę przy przyznawaniu punktów w części II i III:”"
+    "contextNote": "The examination prints this question in Polish and it is answered in POLISH. The scheme prints, for Części II and III: “Uwaga: Następujące elementy będą brane pod uwagę przy przyznawaniu punktów w części II i III:”"
    }
   ],
   "notes": "Read on the rendered scheme and paper (languages-q3 lane, 19 Nov 2026); the paper prints this ask on page 4 of the question booklet.",
