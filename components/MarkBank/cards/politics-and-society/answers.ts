@@ -76,6 +76,8 @@ const TARIFF_LINE = /^(.+?)\s*\((\d+)\s*M\)(.*)$/;
 const BULLET = /^[•∗]\s*(.*)$/;
 const LEAD = /^(?:Responses may make reference|Answers may make reference|Candidates may|Possible responses|e\.g\.?$|Examples?:?$|Responses must make reference|Answers must make reference)/i;
 const NOTE = /^(?:Note:|Alternative answers|Other valid|Each .*? must\b|.*\bmust be\b.*\bfor full marks|\d+m to the first\b|Award \d+ marks? to\b|Description must match)/i;
+/** The last bullet of 2022 Higher Q2(d) says what an explanation needs; it is not a possible response like those above it. */
+const BULLETED_NOTE = /^Explanation includes an actual example plus description\.?$/i;
 const ANSWER_PREFIX = /^Answer:\s*/i;
 const KEYED = /^([A-Z]{2,8}|\d{4}):\s+(\S.*)$/;
 const ORDINAL: Record<string, number> = { first: 0, second: 1, third: 2, fourth: 3, fifth: 4 };
@@ -165,7 +167,8 @@ function tokenise(lines: string[], labels: string[]): Token[] {
     const bullet = BULLET.exec(line);
     if (bullet) {
       const wrapped = wrappedLines(lines, index + 1, candidate => labelOf(candidate) !== undefined);
-      tokens.push({ kind: 'bullet', text: tidy([bullet[1], ...wrapped].join(' ')) });
+      const text = tidy([bullet[1], ...wrapped].join(' '));
+      tokens.push({ kind: BULLETED_NOTE.test(text) ? 'note' : 'bullet', text });
       index += wrapped.length;
       continue;
     }

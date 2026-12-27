@@ -6043,7 +6043,7 @@ export const CARDS: SecCard[] = [
           "kind": "source-illustration",
           "displayInline": true,
           "label": "Section B",
-          "title": "Question 13: the four pictures",
+          "title": "Question 13: the four pictures and the phrases",
           "pages": [
                 13
           ],
@@ -6054,7 +6054,7 @@ export const CARDS: SecCard[] = [
                             0.101,
                             0.145,
                             0.895,
-                            0.581
+                            0.757
                       ]
                 }
           ],
@@ -6628,7 +6628,7 @@ export const CARDS: SecCard[] = [
           "kind": "source-illustration",
           "displayInline": true,
           "label": "Section B",
-          "title": "Question 18: the six pictures",
+          "title": "Question 18: the six pictures and the sentences",
           "pages": [
                 20
           ],
@@ -6636,10 +6636,10 @@ export const CARDS: SecCard[] = [
                 {
                       "p": 20,
                       "r": [
-                            0.269,
+                            0.096,
                             0.133,
-                            0.786,
-                            0.632
+                            0.88,
+                            0.837
                       ]
                 }
           ],
@@ -10713,7 +10713,7 @@ export const CARDS: SecCard[] = [
           "kind": "source-illustration",
           "displayInline": true,
           "label": "Section B",
-          "title": "Question 15: the pictures",
+          "title": "Question 15: the pictures and the phrases",
           "pages": [
                 16
           ],
@@ -10724,7 +10724,7 @@ export const CARDS: SecCard[] = [
                             0.087,
                             0.14,
                             0.914,
-                            0.582
+                            0.771
                       ]
                 }
           ],

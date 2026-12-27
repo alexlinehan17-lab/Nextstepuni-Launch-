@@ -196,15 +196,10 @@
   "q15": {
    "kind": "source-illustration",
    "label": "Section B",
-   "title": "Question 15: the pictures",
+   "title": "Question 15: the pictures and the phrases",
    "ownTitle": true,
    "p": 16,
-   "box": [
-    52,
-    118,
-    544,
-    490
-   ],
+   "box": [52, 118, 544, 649],
    "ack": [
     "State Examinations Commission"
    ]

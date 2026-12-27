@@ -714,7 +714,6 @@
      "Complete every row. The published sequence is 2 + 2 + 2 + 2 + 2."
     ],
     "guidance": [
-     "Answer key (scheme page 11): 1 F; 2 A; 3 D; 4 C; 5 B. Explanation E is unused.",
      "For 0, 1, 2, 3, 4 or 5 correct matches, record 0, 2, 4, 6, 8 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -749,13 +748,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "1 2 3 4 5"
+       "text": "1 — F"
       },
       {
        "id": "e2",
-       "text": "F A D C B"
+       "text": "2 — A"
+      },
+      {
+       "id": "e3",
+       "text": "3 — D"
+      },
+      {
+       "id": "e4",
+       "text": "4 — C"
+      },
+      {
+       "id": "e5",
+       "text": "5 — B"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -2303,7 +2316,6 @@
      "Complete every row. The published sequence is 2 + 2 + 2 + 2 + 2."
     ],
     "guidance": [
-     "Answer key (ticks on scheme page 9): A factory making candles Secondary; A taxi company Tertiary/Services; Insurance Brokers Tertiary/Services; A dairy farmer Primary; A coal mining company Primary.",
      "For 0, 1, 2, 3, 4 or 5 correct ticks, record 0, 2, 4, 6, 8 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -2338,34 +2350,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "Sectors of industry:"
+       "text": "A — Secondary"
       },
       {
        "id": "e2",
-       "text": "Primary Secondary Tertiary/Services"
+       "text": "B — Tertiary/Services"
       },
       {
        "id": "e3",
-       "text": "A A factory making candles ✓"
+       "text": "C — Tertiary/Services"
       },
       {
        "id": "e4",
-       "text": "B A taxi company ✓"
+       "text": "D — Primary"
       },
       {
        "id": "e5",
-       "text": "C Insurance Brokers ✓"
-      },
-      {
-       "id": "e6",
-       "text": "D A dairy farmer ✓"
-      },
-      {
-       "id": "e7",
-       "text": "E A coal mining company ✓"
+       "text": "E — Primary"
       }
      ],
-     "lifted": "geometry"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -2504,7 +2509,6 @@
      "Complete every row. The published sequence is 2 + 2 + 2 + 2 + 2."
     ],
     "guidance": [
-     "Answer key (scheme page 9): 1 C; 2 F; 3 E; 4 A; 5 B. Explanation D is unused.",
      "For 0, 1, 2, 3, 4 or 5 correct matches, record 0, 2, 4, 6, 8 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -2539,13 +2543,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "Business Terms 1 2 3 4 5"
+       "text": "1 — C"
       },
       {
        "id": "e2",
-       "text": "C F E A B"
+       "text": "2 — F"
+      },
+      {
+       "id": "e3",
+       "text": "3 — E"
+      },
+      {
+       "id": "e4",
+       "text": "4 — A"
+      },
+      {
+       "id": "e5",
+       "text": "5 — B"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -2811,7 +2829,6 @@
      "Complete every row. The published sequence is 2 + 2 + 2 + 2 + 2."
     ],
     "guidance": [
-     "Answer key (scheme page 10): 1 True; 2 True; 3 True; 4 False; 5 True.",
      "For 0, 1, 2, 3, 4 or 5 correct answers, record 0, 2, 4, 6, 8 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -2846,18 +2863,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "Statement True or False",
-       "detail": [
-        "1 Job production is used to produce one-off unique products. True",
-        "2 Strategic Planning is long term planning. True",
-        "3 A poor relationship between the sender and the recipient of True",
-        "the message is a barrier to effective communication.",
-        "4 Mass produced goods are generally very expensive and of False",
-        "very high quality.",
-        "Credit Union is a type of Co-operative. True"
-       ]
+       "text": "1 — True"
+      },
+      {
+       "id": "e2",
+       "text": "2 — True"
+      },
+      {
+       "id": "e3",
+       "text": "3 — True"
+      },
+      {
+       "id": "e4",
+       "text": "4 — False"
+      },
+      {
+       "id": "e5",
+       "text": "5 — True"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "additionalTopicIds": [
@@ -15185,13 +15211,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "3. 4."
+       "text": "1. True"
       },
       {
        "id": "e2",
-       "text": "True False True True False"
+       "text": "2. False"
+      },
+      {
+       "id": "e3",
+       "text": "3. True"
+      },
+      {
+       "id": "e4",
+       "text": "4. True"
+      },
+      {
+       "id": "e5",
+       "text": "5. False"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "additionalTopicIds": [
@@ -15754,7 +15794,6 @@
      "Complete every row. The published sequence is 2 + 2 + 2 + 2 + 2."
     ],
     "guidance": [
-     "Answer key (scheme page 11): 1 D; 2 E; 3 A; 4 F; 5 C. Explanation B is unused.",
      "For 0, 1, 2, 3, 4 or 5 correct matches, record 0, 2, 4, 6, 8 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -15789,9 +15828,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "1 2 3 4 5 Business Terms D E A F C"
+       "text": "1 — D"
+      },
+      {
+       "id": "e2",
+       "text": "2 — E"
+      },
+      {
+       "id": "e3",
+       "text": "3 — A"
+      },
+      {
+       "id": "e4",
+       "text": "4 — F"
+      },
+      {
+       "id": "e5",
+       "text": "5 — C"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "additionalTopicIds": [
@@ -15935,7 +15992,6 @@
      "Complete every row. The published sequence is 5 + 5."
     ],
     "guidance": [
-     "Answer key (scheme page 11): (i) Increase; (ii) Increase.",
      "For 0, 1 or 2 correct answers, record 0, 5 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -15967,9 +16023,15 @@
      "items": [
       {
        "id": "e1",
-       "text": "Irish exports to the UK Increase"
+       "text": "(i) — Increase"
+      },
+      {
+       "id": "e2",
+       "text": "(ii) — Increase"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -16468,7 +16530,6 @@
      "Complete every row. The published sequence is 2 + 2 + 2 + 2 + 2."
     ],
     "guidance": [
-     "Answer key (scheme page 10): (i) True; (ii) False; (iii) True; (iv) False; (v) True.",
      "For 0, 1, 2, 3, 4 or 5 correct answers, record 0, 2, 4, 6, 8 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -16503,29 +16564,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "Statement True or Fals"
+       "text": "(i) — True"
       },
       {
        "id": "e2",
-       "text": "Utmost Good Faith means that the insured must tell True the truth and disclose all material facts."
+       "text": "(ii) — False"
       },
       {
        "id": "e3",
-       "text": "Batch Production involve producing identica False products continuously."
+       "text": "(iii) — True"
       },
       {
        "id": "e4",
-       "text": "The average clause rule applies in insurance when an True item is underinsured."
+       "text": "(iv) — False"
       },
       {
        "id": "e5",
-       "text": "An Autocratic leader likes to involve employees in False decision-making."
-      },
-      {
-       "id": "e6",
-       "text": "Job Production involves producing a one-off single True product to a customer’s specification."
+       "text": "(v) — True"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "additionalTopicIds": [
@@ -30046,7 +30105,6 @@
      "Complete every row. The published sequence is 2 + 2 + 2 + 2 + 2."
     ],
     "guidance": [
-     "Answer key (scheme page 10): TRUE; FALSE; FALSE; TRUE; TRUE.",
      "For 0, 1, 2, 3, 4 or 5 correct answers, record 0, 2, 4, 6, 8 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -30081,9 +30139,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "True or False: 1 TRUE 2 FALSE 3 FALSE 4 TRUE 5 TRUE"
+       "text": "1 — TRUE"
+      },
+      {
+       "id": "e2",
+       "text": "2 — FALSE"
+      },
+      {
+       "id": "e3",
+       "text": "3 — FALSE"
+      },
+      {
+       "id": "e4",
+       "text": "4 — TRUE"
+      },
+      {
+       "id": "e5",
+       "text": "5 — TRUE"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "additionalTopicIds": [
@@ -42215,7 +42291,6 @@
      "Complete every row. The published sequence is 2 + 2 + 2 + 2 + 2."
     ],
     "guidance": [
-     "Answer key (scheme page 11): 1 D; 2 F; 3 E; 4 B; 5 C. Explanation A is unused.",
      "For 0, 1, 2, 3, 4 or 5 correct matches, record 0, 2, 4, 6, 8 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -42250,13 +42325,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "1 2 3 4 5"
+       "text": "1 — D"
       },
       {
        "id": "e2",
-       "text": "D F E B C"
+       "text": "2 — F"
+      },
+      {
+       "id": "e3",
+       "text": "3 — E"
+      },
+      {
+       "id": "e4",
+       "text": "4 — B"
+      },
+      {
+       "id": "e5",
+       "text": "5 — C"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -42282,7 +42371,6 @@
      "Complete every row. The published sequence is 2 + 2 + 2 + 2 + 2."
     ],
     "guidance": [
-     "Answer key (scheme page 11): TRUE; FALSE; FALSE; TRUE; TRUE.",
      "For 0, 1, 2, 3, 4 or 5 correct answers, record 0, 2, 4, 6, 8 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -42317,29 +42405,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "STATEMENT TRUE or FALSE"
+       "text": "1 — TRUE"
       },
       {
        "id": "e2",
-       "text": "The balance sheet is a statement of assets and TRUE liabilities."
+       "text": "2 — FALSE"
       },
       {
        "id": "e3",
-       "text": "Quality Control involves monitoring how much FALSE money is owed to the business by its customers."
+       "text": "3 — FALSE"
       },
       {
        "id": "e4",
-       "text": "A Tactical Plan is a long term plan set out by the FALSE business."
+       "text": "4 — TRUE"
       },
       {
        "id": "e5",
-       "text": "A Mission Statement outlines what a business TRUE sets out to do."
-      },
-      {
-       "id": "e6",
-       "text": "A cash flow is an example of a financial plan. TRUE"
+       "text": "5 — TRUE"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "additionalTopicIds": [
@@ -44203,26 +44289,12 @@
         "Evaluation of any 2 of the 4 Ps separately or one evaluation of the overall global marketing",
         "mix."
        ]
-      },
-      {
-       "id": "e18",
-       "text": "NOTE"
-      },
-      {
-       "id": "e19",
-       "text": "In relation to the links given, they must be a direct relevant quote/statement or a phrase from the ABQ indicating that candidates clearly understand the point(s) of",
-       "detail": [
-        "theory presented."
-       ]
-      },
-      {
-       "id": "e20",
-       "text": "No marks for links given if business theory/relevant heading is not presented by the candidate."
-      },
-      {
-       "id": "e21",
-       "text": "No marks given for business theory unless theory is relevant to the ABQ."
       }
+     ],
+     "notes": [
+      "In relation to the links given, they must be a direct relevant quote/statement or a phrase from the ABQ indicating that candidates clearly understand the point(s) of theory presented.",
+      "No marks for links given if business theory/relevant heading is not presented by the candidate.",
+      "No marks given for business theory unless theory is relevant to the ABQ."
      ]
     }
    }
@@ -54120,7 +54192,7 @@
    "sourceLabel": "QUESTION PAPER",
    "sourceTitle": "2014 Business · Section 1 Question 2",
    "questionRef": "2014 HL Section 1 Q2",
-   "questionText": "Use the question-paper table to match each business term to its correct explanation: 1. Idea Generation; 2. Concept Development; 3. Product Launch; 4. Prototype Development; 5. Feasibility Study. One explanation does not refer to any of the terms.",
+   "questionText": "Column 1 is a list of business terms. Column 2 is a list of possible explanations for these business terms. (One explanation does not refer to any of the business terms.)\nColumn 1 – Business Terms\n1. Idea Generation\n2. Concept Development\n3. Product Launch\n4. Prototype Development\n5. Feasibility Study\nColumn 2 – Explanations\nA. It involves developing a sample or 'mock-up' of a product.\nB. Brainstorming is one of the methods used.\nC. Is carried out to assess if a product has profit potential.\nD. The product is made available to the market.\nE. Unworkable ideas are dropped.\nF. A unique selling point (USP) is identified.\nMatch the two lists by placing the letter of the correct explanation under the relevant number below.",
    "totalMarks": 10,
    "topicId": "business-4-15",
    "conceptId": "product-development-terms",
@@ -54218,17 +54290,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "Column 1 is a list of business terms. Column 2 is a list of possible explanations for these terms. (One explanation does not refer to any of the terms)"
+       "text": "1 — B"
       },
       {
        "id": "e2",
-       "text": "2. 3. 4. 5."
+       "text": "2 — F"
       },
       {
        "id": "e3",
-       "text": "B F D A C"
+       "text": "3 — D"
+      },
+      {
+       "id": "e4",
+       "text": "4 — A"
+      },
+      {
+       "id": "e5",
+       "text": "5 — C"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -55206,7 +55288,6 @@
      "Complete every row. The published sequence is 4 + 2 + 2 + 1 + 1."
     ],
     "guidance": [
-     "Answer key (scheme page 10): 1 F; 2 D; 3 E; 4 C; 5 B. Explanation A is unused.",
      "For 0, 1, 2, 3, 4 or 5 correct matches, record 0, 4, 6, 8, 9 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -55241,13 +55322,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "1 2 3 4 5"
+       "text": "1 — F"
       },
       {
        "id": "e2",
-       "text": "F D E C B"
+       "text": "2 — D"
+      },
+      {
+       "id": "e3",
+       "text": "3 — E"
+      },
+      {
+       "id": "e4",
+       "text": "4 — C"
+      },
+      {
+       "id": "e5",
+       "text": "5 — B"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -55959,7 +56054,7 @@
      "Complete every row. The published sequence is 4 + 3 + 3."
     ],
     "guidance": [
-     "Answer key (scheme page 9): Introduction Growth Maturity Saturation Decline (Growth, Maturity and Decline, in order).",
+     "[Note: Stages must be in correct order]",
      "For 0, 1, 2 or 3 correct stages, record 0, 4, 7 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -55992,12 +56087,19 @@
      "items": [
       {
        "id": "e1",
-       "text": "Introduction Growth Maturity Saturation Decline",
-       "detail": [
-        "[Note:  Stages must be in correct order]"
-       ]
+       "text": "Growth"
+      },
+      {
+       "id": "e2",
+       "text": "Maturity"
+      },
+      {
+       "id": "e3",
+       "text": "Decline"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -56260,7 +56362,6 @@
      "Complete every row. The published sequence is 4 + 2 + 2 + 1 + 1."
     ],
     "guidance": [
-     "Answer key (scheme page 10): FALSE; TRUE; TRUE; TRUE; FALSE.",
      "For 0, 1, 2, 3, 4 or 5 correct answers, record 0, 4, 6, 8, 9 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -56295,27 +56396,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "Utmost Good Faith: the insured must be truthful"
+       "text": "1 — FALSE"
       },
       {
        "id": "e2",
-       "text": "TRUE",
-       "detail": [
-        "about all material facts when applying for insurance."
-       ]
+       "text": "2 — TRUE"
       },
       {
        "id": "e3",
-       "text": "An Assessor calculates the premium the insured"
+       "text": "3 — TRUE"
       },
       {
        "id": "e4",
-       "text": "FALSE",
-       "detail": [
-        "must pay."
-       ]
+       "text": "4 — TRUE"
+      },
+      {
+       "id": "e5",
+       "text": "5 — FALSE"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -61927,10 +62028,6 @@
      "page": 27,
      "items": [
       {
-       "id": "e1",
-       "text": "[Note: Distinct advantage for each.  Advantages of each method may overlap.]"
-      },
-      {
        "id": "e2",
        "text": "Survey/ Questionnaire",
        "detail": [
@@ -61965,6 +62062,9 @@
         "their business.  Consumer reaction could also be observed."
        ]
       }
+     ],
+     "notes": [
+      "[Note: Distinct advantage for each.  Advantages of each method may overlap.]"
      ]
     }
    }
@@ -67648,7 +67748,6 @@
      "Complete all five rows. The published cumulative sequence is 3 + 3 + 2 + 1 + 1."
     ],
     "guidance": [
-     "Answer key: 1 E; 2 D; 3 F; 4 A; 5 C. Explanation B is unused.",
      "For 0, 1, 2, 3, 4 or 5 correct answers, record 0, 3, 6, 8, 9 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -67683,13 +67782,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "1 2 3 4 5"
+       "text": "1 — E"
       },
       {
        "id": "e2",
-       "text": "E D F A C"
+       "text": "2 — D"
+      },
+      {
+       "id": "e3",
+       "text": "3 — F"
+      },
+      {
+       "id": "e4",
+       "text": "4 — A"
+      },
+      {
+       "id": "e5",
+       "text": "5 — C"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -68057,28 +68170,19 @@
      "items": [
       {
        "id": "e1",
-       "text": "Costs/Revenue                                           TR (Total Revenue)",
-       "detail": [
-        "100,000"
-       ]
+       "text": "TR (Total Revenue)"
       },
       {
        "id": "e2",
-       "text": "TC Total Costs)"
+       "text": "FC (Fixed Costs)"
       },
       {
        "id": "e3",
-       "text": "BEP",
-       "detail": [
-        "25,000                                                               FC (Fixed Costs)",
-        "0 10,000 20,000"
-       ]
-      },
-      {
-       "id": "e4",
-       "text": "Output (in units)"
+       "text": "BEP"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -68104,7 +68208,6 @@
      "Complete every row. The published sequence is 4 + 3 + 3."
     ],
     "guidance": [
-     "Answer key (scheme page 11): PRODUCT PRICE PROMOTION (Place is printed).",
      "For 0, 1, 2 or 3 correct elements, record 0, 4, 7 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -68137,13 +68240,19 @@
      "items": [
       {
        "id": "e1",
-       "text": "Elements of Marketing Mix:"
+       "text": "(i) — PRODUCT"
       },
       {
        "id": "e2",
-       "text": "PRODUCT                   PRICE                   PROMOTION"
+       "text": "(ii) — PRICE"
+      },
+      {
+       "id": "e3",
+       "text": "(iii) — PROMOTION"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -68169,7 +68278,6 @@
      "Complete every row. The published sequence is 2 + 2 + 2 + 2 + 2."
     ],
     "guidance": [
-     "Answer key (scheme page 11): 1 F; 2 D; 3 E; 4 A; 5 C. Explanation B is unused.",
      "For 0, 1, 2, 3, 4 or 5 correct matches, record 0, 2, 4, 6, 8 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -68204,13 +68312,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "1 2 3 4 5"
+       "text": "1 — F"
       },
       {
        "id": "e2",
-       "text": "F D E A C"
+       "text": "2 — D"
+      },
+      {
+       "id": "e3",
+       "text": "3 — E"
+      },
+      {
+       "id": "e4",
+       "text": "4 — A"
+      },
+      {
+       "id": "e5",
+       "text": "5 — C"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -68298,7 +68420,6 @@
      "Complete every row. The published sequence is 3 + 3 + 2 + 2."
     ],
     "guidance": [
-     "Answer key (chart on scheme page 11): CEO / MD under the Board of Directors; departments HR / ICT, Production (printed), Marketing/Sales and PURCHASING.",
      "For 0, 1, 2, 3 or 4 correct boxes, record 0, 3, 6, 8 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -68336,13 +68457,19 @@
       },
       {
        "id": "e2",
-       "text": "PRODUCTION MARKETING/"
+       "text": "HR / ICT"
       },
       {
        "id": "e3",
-       "text": "HR / ICT SALES PURCHASING"
+       "text": "MARKETING/ SALES"
+      },
+      {
+       "id": "e4",
+       "text": "PURCHASING"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -68905,7 +69032,6 @@
      "Complete every row. The published sequence is 2 + 2 + 2 + 2 + 2."
     ],
     "guidance": [
-     "Answer key (scheme page 10): TRUE; FALSE; FALSE; FALSE; TRUE.",
      "For 0, 1, 2, 3, 4 or 5 correct answers, record 0, 2, 4, 6, 8 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -68940,25 +69066,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "STATEMENT TRUE or"
+       "text": "McGregor’s Theory on motivation is known as Theory X and Theory Y. — TRUE"
       },
       {
        "id": "e2",
-       "text": "FALSE",
-       "detail": [
-        "McGregor’s Theory on motivation is known as Theory X and TRUE",
-        "Theory Y.",
-        "Physiological/Physical needs relate to the need for a safe FALSE",
-        "secure job.",
-        "Highly motivated employees lead to low productivity in the FALSE",
-        "workplace.",
-        "Social/Acceptance needs relate to the need for food and FALSE",
-        "shelter.",
-        "Maslow believed that as one need is satisfied the next TRUE",
-        "becomes the motivator."
-       ]
+       "text": "Physiological/Physical needs relate to the need for a safe secure job. — FALSE"
+      },
+      {
+       "id": "e3",
+       "text": "Highly motivated employees lead to low productivity in the workplace. — FALSE"
+      },
+      {
+       "id": "e4",
+       "text": "Social/Acceptance needs relate to the need for food and shelter. — FALSE"
+      },
+      {
+       "id": "e5",
+       "text": "Maslow believed that as one need is satisfied the next becomes the motivator. — TRUE"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -77522,47 +77650,29 @@
      "items": [
       {
        "id": "e1",
-       "text": "Example required:",
-       "detail": [
-        "Introduction: There is heavy expenditure on promoting the product and",
-        "the company has to decide on a suitable pricing strategy e.g. Apple went",
-        "for a high pricing strategy while Samsung went for a lower pricing",
-        "strategy in order to capture market share.",
-        "Slow Sales Growth / High Expenditure (Advertising, Sales promotion,",
-        "Distribution) / Negative cash flow/ No profits.",
-        "Growth: Investment in production capacity is needed to keep up with",
-        "demand. The company must be ready to improve the design of the",
-        "product, tweaking a feature such as internet access or the size of the",
-        "screen on the iPhone 6, in order to compete.",
-        "Rapid Sales Growth / Costs falling / Positive Cash Flow / Growing",
-        "profits/Expanded production requiring further investment.",
-        "Maturity: Sales and profits reach a peak/start to level off and the",
-        "product has reached most customers in the market. The focus may",
-        "be on how to extend its life and maintain its competitiveness.",
-        "Advertising may be reinforcing or reminding customers of the",
-        "product. Other markets may be sought (e.g. mobile phones in",
-        "China). Rival products may enter market.",
-        "Sales increasing but at decreasing rate / Profits reach a peak & start to",
-        "level off / If no further product development it may go into decline.",
-        "Saturation: Sales begin to slow down and intensive advertising and",
-        "promotion take place to maintain market share. Brand loyalty is vital at",
-        "this stage. The big mobile phone companies spend millions of dollars",
-        "each year on advertising and promotion. According to Reuters, Samsung",
-        "spent an estimated $14 billion on marketing in 2013.",
-        "Sales slowing down as market saturated / Costs up (Advertising & Sales",
-        "promotion)/ Prices may fall to encourage consumption.",
-        "Decline: Sales and profits begin to fall and there may be an effort made",
-        "to extent the product life or to re-launch the product in a new market. For",
-        "example Smartphone technology lead to the demise of the Nokia",
-        "handheld mobile phone.",
-        "Sales & Profits falling / Withdrawal of product from the market /",
-        "Product could be re-launched in a different market/",
-        "Product harvesting (selling a product in decline without any",
-        "expenditure on promotion for short-term gain."
-       ]
+       "text": "Introduction: There is heavy expenditure on promoting the product and the company has to decide on a suitable pricing strategy e.g. Apple went for a high pricing strategy while Samsung went for a lower pricing strategy in order to capture market share. Slow Sales Growth / High Expenditure (Advertising, Sales promotion, Distribution) / Negative cash flow/ No profits."
+      },
+      {
+       "id": "e1-2",
+       "text": "Growth: Investment in production capacity is needed to keep up with demand. The company must be ready to improve the design of the product, tweaking a feature such as internet access or the size of the screen on the iPhone 6, in order to compete. Rapid Sales Growth / Costs falling / Positive Cash Flow / Growing profits/Expanded production requiring further investment."
+      },
+      {
+       "id": "e1-3",
+       "text": "Maturity: Sales and profits reach a peak/start to level off and the product has reached most customers in the market. The focus may be on how to extend its life and maintain its competitiveness. Advertising may be reinforcing or reminding customers of the product. Other markets may be sought (e.g. mobile phones in China). Rival products may enter market. Sales increasing but at decreasing rate / Profits reach a peak & start to level off / If no further product development it may go into decline."
+      },
+      {
+       "id": "e1-4",
+       "text": "Saturation: Sales begin to slow down and intensive advertising and promotion take place to maintain market share. Brand loyalty is vital at this stage. The big mobile phone companies spend millions of dollars each year on advertising and promotion. According to Reuters, Samsung spent an estimated $14 billion on marketing in 2013. Sales slowing down as market saturated / Costs up (Advertising & Sales promotion)/ Prices may fall to encourage consumption."
+      },
+      {
+       "id": "e1-5",
+       "text": "Decline: Sales and profits begin to fall and there may be an effort made to extent the product life or to re-launch the product in a new market. For example Smartphone technology lead to the demise of the Nokia handheld mobile phone. Sales & Profits falling / Withdrawal of product from the market / Product could be re-launched in a different market/ Product harvesting (selling a product in decline without any expenditure on promotion for short-term gain."
       }
      ],
-     "lifted": "geometry"
+     "lifted": "geometry",
+     "notes": [
+      "Example required:"
+     ]
     }
    }
   },
@@ -79805,7 +79915,6 @@
      "Complete all five answers. The published cumulative sequence is 3 + 3 + 2 + 1 + 1."
     ],
     "guidance": [
-     "Answer key: 1 False; 2 True; 3 True; 4 False; 5 False.",
      "For 0, 1, 2, 3, 4 or 5 correct answers, record 0, 3, 6, 8, 9 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -79840,13 +79949,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "1 2 3 4 5"
+       "text": "1 — FALSE"
       },
       {
        "id": "e2",
-       "text": "C D F A B"
+       "text": "2 — TRUE"
+      },
+      {
+       "id": "e3",
+       "text": "3 — TRUE"
+      },
+      {
+       "id": "e4",
+       "text": "4 — FALSE"
+      },
+      {
+       "id": "e5",
+       "text": "5 — FALSE"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -79872,7 +79995,6 @@
      "Complete all five answers. The published cumulative sequence is 3 + 3 + 2 + 1 + 1."
     ],
     "guidance": [
-     "Answer key: 1 C; 2 D; 3 F; 4 A; 5 B. Explanation E is unused.",
      "For 0, 1, 2, 3, 4 or 5 correct answers, record 0, 3, 6, 8, 9 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -79907,13 +80029,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "2 3 4 5"
+       "text": "1 — C"
       },
       {
        "id": "e2",
-       "text": "C D F A B"
+       "text": "2 — D"
+      },
+      {
+       "id": "e3",
+       "text": "3 — F"
+      },
+      {
+       "id": "e4",
+       "text": "4 — A"
+      },
+      {
+       "id": "e5",
+       "text": "5 — B"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -81030,7 +81166,6 @@
      "Complete every row. The published sequence is 3 + 3 + 2 + 2."
     ],
     "guidance": [
-     "Answer key (scheme page 13): Stage 1 Launch/Introduction Stage 2 Growth Stage 3 Maturity Stage 4 Saturation Stage 5 Decline.",
      "For 0, 1, 2, 3 or 4 correct stages, record 0, 3, 6, 8 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -81064,16 +81199,23 @@
      "items": [
       {
        "id": "e1",
-       "text": "Fill in the missing stages of given Product Life Cycle.",
-       "detail": [
-        "Stage 1 Launch/Introduction",
-        "Stage 2 Growth",
-        "Stage 3 Maturity",
-        "Stage 4 Saturation",
-        "Stage 5 Decline"
-       ]
+       "text": "Stage 1 — Launch/Introduction"
+      },
+      {
+       "id": "e2",
+       "text": "Stage 2 — Growth"
+      },
+      {
+       "id": "e3",
+       "text": "Stage 3 — Maturity"
+      },
+      {
+       "id": "e4",
+       "text": "Stage 5 — Decline"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -81099,7 +81241,6 @@
      "Complete every row. The published sequence is 2 + 2 + 2 + 2 + 2."
     ],
     "guidance": [
-     "Answer key (scheme page 13): 1 B; 2 D; 3 F; 4 C; 5 A. Explanation E is unused.",
      "For 0, 1, 2, 3, 4 or 5 correct matches, record 0, 2, 4, 6, 8 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -81134,13 +81275,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "1 2 3 4 5"
+       "text": "1 — B"
       },
       {
        "id": "e2",
-       "text": "B D F C A"
+       "text": "2 — D"
+      },
+      {
+       "id": "e3",
+       "text": "3 — F"
+      },
+      {
+       "id": "e4",
+       "text": "4 — C"
+      },
+      {
+       "id": "e5",
+       "text": "5 — A"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -82218,17 +82373,10 @@
         "business at this stage, so he held a meeting with Jane and Mark to",
         "find out their views on the offer.”"
        ]
-      },
-      {
-       "id": "e16",
-       "text": "Note:",
-       "detail": [
-        "You cannot repeat links within a section. Theory has to be relevant",
-        "to the ABQ. Links for leadership, motivation and communication",
-        "can overlap, but if a specific link is used to explain one management",
-        "skill it cannot be repeated for another management skill."
-       ]
       }
+     ],
+     "notes": [
+      "You cannot repeat links within a section. Theory has to be relevant to the ABQ. Links for leadership, motivation and communication can overlap, but if a specific link is used to explain one management skill it cannot be repeated for another management skill."
      ]
     }
    }
@@ -92380,7 +92528,6 @@
      "Complete all five answers. The published cumulative sequence is 3 + 2 + 2 + 2 + 1."
     ],
     "guidance": [
-     "Answer key: 1 E; 2 A; 3 B; 4 C; 5 F. Explanation D is unused.",
      "For 0, 1, 2, 3, 4 or 5 correct answers, record 0, 3, 5, 7, 9 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -92415,13 +92562,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "2 3 4 5"
+       "text": "1 — E"
       },
       {
        "id": "e2",
-       "text": "E A B C F"
+       "text": "2 — A"
+      },
+      {
+       "id": "e3",
+       "text": "3 — B"
+      },
+      {
+       "id": "e4",
+       "text": "4 — C"
+      },
+      {
+       "id": "e5",
+       "text": "5 — F"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -92551,7 +92712,7 @@
    "sourceLabel": "QUESTION PAPER",
    "sourceTitle": "2017 Business · Section 1 Question 2",
    "questionRef": "2017 HL Section 1 Q2",
-   "questionText": "Circle the correct option in each statement:\n(i) A Sole Trader business has continuity of existence / is affected by the death of the owner.\n(ii) The shares of a PLC can be quoted on the stock exchange / cannot be quoted on the stock exchange.\n(iii) In a Franchise agreement, a fee is paid to the franchisee / franchiser.\n(iv) In a Co-operative, the voting rights of members depend on their share ownership / are equal.\n(v) A Partnership is a separate legal entity / is not a separate legal entity.",
+   "questionText": "Circle the correct option in the case of each of the following statements.\n(i) A Sole Trader business has continuity of existence / is affected by the death of the owner.\n(ii) The shares of a PLC can be quoted on the stock exchange/cannot be quoted on the stock exchange.\n(iii) In a Franchise agreement, a fee is paid to the franchisee / franchiser.\n(iv) In a Co‐operative, the voting rights of members depend on their share ownership / are equal.\n(v) A Partnership is a separate legal entity/ is not a separate legal entity.",
    "totalMarks": 10,
    "topicId": "business-5-14",
    "conceptId": "business-ownership-statements",
@@ -92561,7 +92722,7 @@
      "Complete all five answers. The published cumulative sequence is 3 + 2 + 2 + 2 + 1."
     ],
     "guidance": [
-     "Correct options: (i) affected by the death of the owner; (ii) can be quoted; (iii) franchisor; (iv) are equal; (v) is not a separate legal entity.",
+     "(iii) Question paper “franchiser” · Marking scheme “franchisor”",
      "For 0, 1, 2, 3, 4 or 5 correct answers, record 0, 3, 5, 7, 9 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -92596,25 +92757,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "A Sole Trader business is affected by the death of the owner."
+       "text": "(i) — is affected by the death of the owner"
       },
       {
        "id": "e2",
-       "text": "The shares of PLC can be quoted on the stock exchange."
+       "text": "(ii) — can be quoted on the stock exchange"
       },
       {
        "id": "e3",
-       "text": "In a Franchise agreement, a fee is paid to the franchisor."
+       "text": "(iii) — franchisor"
       },
       {
        "id": "e4",
-       "text": "In a Co-operative, the voting rights of members are equal."
+       "text": "(iv) — equal"
       },
       {
        "id": "e5",
-       "text": "A Partnership is not a separate legal entity."
+       "text": "(v) — not a separate legal entity"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -92709,7 +92872,7 @@
    "sourceLabel": "QUESTION PAPER",
    "sourceTitle": "2017 Business · Section 1 Question 4",
    "questionRef": "2017 HL Section 1 Q4",
-   "questionText": "Write TRUE or FALSE after each statement, using the 2017 examination context:\n1. Customs Duty is a tax on goods imported from outside the European Union.\n2. Corporation Tax is applied to profits made by every business in Ireland.\n3. A P45 is given to employees when their employment is terminated.\n4. The existence of Tax Credits reduces the amount of Universal Social Charge to be paid.\n5. Capital Acquisitions Tax is a tax on the profits made on the sale of assets.",
+   "questionText": "Write TRUE or FALSE after each of the following statements.\n1. Customs Duty is a tax on goods imported from outside the European Union.\n2. Corporation Tax is applied to profits made by every business in Ireland.\n3. A P45 is given to employees when their employment is terminated.\n4. The existence of Tax Credits reduces the amount of Universal Social Charge to be paid.\n5. Capital Acquisitions Tax is a tax on the profits made on the sale of assets.",
    "totalMarks": 10,
    "topicId": "business-3-18",
    "conceptId": "tax-statements",
@@ -92719,7 +92882,6 @@
      "Complete all five answers. The published cumulative sequence is 3 + 2 + 2 + 2 + 1."
     ],
     "guidance": [
-     "Answer key for the 2017 paper: 1 True; 2 False; 3 True; 4 False; 5 False.",
      "For 0, 1, 2, 3, 4 or 5 correct answers, record 0, 3, 5, 7, 9 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -92754,17 +92916,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "FALSE"
+       "text": "1 — TRUE"
       },
       {
        "id": "e2",
-       "text": "TRUE"
+       "text": "2 — FALSE"
       },
       {
        "id": "e3",
-       "text": "FALSE"
+       "text": "3 — TRUE"
+      },
+      {
+       "id": "e4",
+       "text": "4 — FALSE"
+      },
+      {
+       "id": "e5",
+       "text": "5 — FALSE"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -93142,7 +93314,7 @@
    "sourceLabel": "QUESTION PAPER",
    "sourceTitle": "2017 Business · Section 1 Question 8",
    "questionRef": "2017 HL Section 1 Q8(a)",
-   "questionText": "Read the Echo Technologies Ltd break-even chart in the question paper and identify the full labels, not abbreviations, for A, B, C and D.",
+   "questionText": "Read the break‐even chart below and identify the full labels (not abbreviations) for A, B,C and D.",
    "totalMarks": 6,
    "topicId": "business-3-19",
    "conceptId": "breakeven-chart-labels",
@@ -93152,7 +93324,7 @@
      "Identify all four full labels. The published sequence is 2 + 2 + 1 + 1."
     ],
     "guidance": [
-     "A: Fixed Costs; B: Total Revenue; C: Total Costs; D: Break Even Point. For 0, 1, 2, 3 or 4 correct full labels, record 0, 2, 4, 5 or 6 marks."
+     "For 0, 1, 2, 3 or 4 correct full labels, record 0, 2, 4, 5 or 6 marks."
     ],
     "responses": [
      {
@@ -93185,9 +93357,23 @@
      "items": [
       {
        "id": "e1",
-       "text": "A FIXED COSTS"
+       "text": "A — FIXED COSTS"
+      },
+      {
+       "id": "e2",
+       "text": "B — TOTAL REVENUE"
+      },
+      {
+       "id": "e3",
+       "text": "C — TOTAL COSTS"
+      },
+      {
+       "id": "e4",
+       "text": "D — BREAK EVEN POINT"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -94247,7 +94433,6 @@
      "Complete every row. The published sequence is 4 + 3 + 3."
     ],
     "guidance": [
-     "Answer key (scheme page 8): Product, Promotion and Place (PRODUCT PRICE PROMOTION PLACE; Price is printed).",
      "For 0, 1, 2 or 3 correct elements, record 0, 4, 7 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -94280,9 +94465,19 @@
      "items": [
       {
        "id": "e1",
-       "text": "PRODUCT PRICE PROMOTION PLACE"
+       "text": "PRODUCT"
+      },
+      {
+       "id": "e2",
+       "text": "PROMOTION"
+      },
+      {
+       "id": "e3",
+       "text": "PLACE"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -94360,21 +94555,16 @@
      "page": 9,
      "items": [
       {
-       "id": "e1",
-       "text": "Explain one use of the following computer software programs for a business."
-      },
-      {
        "id": "e2",
        "text": "Microsoft Word – To prepare reports, the agenda/minutes of a meeting, letters, business documents, invoices."
       },
       {
        "id": "e3",
        "text": "Microsoft Excel – To prepare financial accounts, budgets, customer databases, bar charts, spreadsheets, cash flow, sales records."
-      },
-      {
-       "id": "e4",
-       "text": "Accept all relevant answers"
       }
+     ],
+     "notes": [
+      "Accept all relevant answers"
      ]
     }
    }
@@ -95024,17 +95214,12 @@
         "grant under the Government’s ‘Town and Village Renewal",
         "Scheme.’"
        ]
-      },
-      {
-       "id": "e16",
-       "text": "Note:"
-      },
-      {
-       "id": "e17",
-       "text": "Other pieces of legislation on the course may be acceptable if an appropriate/relevant link is identified from the ABQ."
       }
      ],
-     "lifted": "slice"
+     "lifted": "slice",
+     "notes": [
+      "Other pieces of legislation on the course may be acceptable if an appropriate/relevant link is identified from the ABQ."
+     ]
     }
    }
   },
@@ -95786,10 +95971,6 @@
      "page": 12,
      "items": [
       {
-       "id": "e1",
-       "text": "[Accept a relevant explanation or a relevant example.]"
-      },
-      {
        "id": "e2",
        "text": "False or Misleading Adverting is against the law. It gives consumers wrong information about goods or services they intend to buy. e.g."
       },
@@ -95850,6 +96031,9 @@
        "id": "e13",
        "text": "An incorrect weight of product given."
       }
+     ],
+     "notes": [
+      "[Accept a relevant explanation or a relevant example.]"
      ]
     }
    }
@@ -106977,7 +107161,7 @@
    "sourceLabel": "QUESTION PAPER",
    "sourceTitle": "2018 Business · Section 1 Question 3",
    "questionRef": "2018 HL Section 1 Q3",
-   "questionText": "Circle the correct option in each statement:\n(i) An acquisition (takeover) is a form of inorganic growth / organic growth.\n(ii) In a merger, businesses trade under their own names / a new legal entity is created.\n(iii) In a strategic alliance, businesses share expertise, and the agreement is permanent / temporary.\n(iv) Expansion can be financed by debt capital which includes / does not include ordinary share capital.\n(v) Economies of scale are defined as unit (average) cost / total costs decreasing as output increases.",
+   "questionText": "Circle the correct option in the case of each of the following statements.\n(i) An acquisition (takeover), is a form of inorganic growth/ organic growth.\n(ii) In a merger, businesses trade under their own names/ a new legal entity is created.\n(iii) In a strategic alliance, businesses share expertise, and the agreement is permanent/ temporary.\n(iv) Expansion can be financed by debt capital which includes / does not include ordinary share capital.\n(v) Economies of scale are defined as unit (average) cost / total costs decreasing as output increases.",
    "totalMarks": 10,
    "topicId": "business-4-18",
    "conceptId": "business-expansion-statements",
@@ -106987,7 +107171,7 @@
      "Complete all five answers. The published cumulative sequence is 3 + 2 + 2 + 2 + 1."
     ],
     "guidance": [
-     "Correct options: (i) inorganic growth; (ii) a new legal entity is created; (iii) temporary; (iv) does not include; (v) unit (average) cost.",
+     "Question paper (v) · Marking scheme (vi)",
      "For 0, 1, 2, 3, 4 or 5 correct answers, record 0, 3, 5, 7, 9 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -107022,21 +107206,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "In a merger, a new legal entity is created."
+       "text": "(i) — inorganic growth"
       },
       {
        "id": "e2",
-       "text": "In a strategic alliance, businesses share expertise, and the agreement is temporary."
+       "text": "(ii) — a new legal entity is created"
       },
       {
        "id": "e3",
-       "text": "Expansion can be financed by debt capital which does not include ordinary share capital."
+       "text": "(iii) — temporary"
       },
       {
        "id": "e4",
-       "text": "Economies of scale are defined as unit (average) cost decreasing as output increases."
+       "text": "(iv) — does not include"
+      },
+      {
+       "id": "e5",
+       "text": "(v) — unit (average) cost"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -107062,7 +107252,6 @@
      "Complete all five answers. The published cumulative sequence is 3 + 2 + 2 + 2 + 1."
     ],
     "guidance": [
-     "Answer key: 1 E; 2 D; 3 A; 4 B; 5 F. Explanation C is unused.",
      "For 0, 1, 2, 3, 4 or 5 correct answers, record 0, 3, 5, 7, 9 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -107097,13 +107286,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "2 3 4 5"
+       "text": "1 — E"
       },
       {
        "id": "e2",
-       "text": "E D A B F"
+       "text": "2 — D"
+      },
+      {
+       "id": "e3",
+       "text": "3 — A"
+      },
+      {
+       "id": "e4",
+       "text": "4 — B"
+      },
+      {
+       "id": "e5",
+       "text": "5 — F"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -107767,21 +107970,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "False"
+       "text": "1. False"
       },
       {
        "id": "e2",
-       "text": "False"
+       "text": "2. False"
       },
       {
        "id": "e3",
-       "text": "True"
+       "text": "3. False"
       },
       {
        "id": "e4",
-       "text": "True"
+       "text": "4. True"
+      },
+      {
+       "id": "e5",
+       "text": "5. True"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -108100,7 +108309,6 @@
      "Complete every row. The published sequence is 4 + 3 + 3."
     ],
     "guidance": [
-     "Answer key (scheme page 10): Land, Capital and Enterprise (LAND Labour CAPITAL ENTERPRISE; Labour is printed).",
      "For 0, 1, 2 or 3 correct factors, record 0, 4, 7 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -108133,9 +108341,19 @@
      "items": [
       {
        "id": "e1",
-       "text": "LAND Labour CAPITAL ENTERPRISE"
+       "text": "LAND"
+      },
+      {
+       "id": "e2",
+       "text": "CAPITAL"
+      },
+      {
+       "id": "e3",
+       "text": "ENTERPRISE"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -108161,7 +108379,6 @@
      "Complete every row. The published sequence is 4 + 3 + 3."
     ],
     "guidance": [
-     "Answer key (scheme page 10): Vodafone and Irish Rugby Team: Sponsorship David Beckham and H&M Store: Celebrity Endorsement Apple announcement: Press Release.",
      "For 0, 1, 2 or 3 correct methods, record 0, 4, 7 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -108194,16 +108411,19 @@
      "items": [
       {
        "id": "e1",
-       "text": "Vodafone and Irish Rugby Team: Sponsorship",
-       "detail": [
-        "David Beckham and H&M Store: Celebrity Endorsement"
-       ]
+       "text": "Vodafone and Irish Rugby Team — Sponsorship"
       },
       {
        "id": "e2",
-       "text": "Apple announcement: Press Release"
+       "text": "David Beckham and H&M Store — Celebrity Endorsement"
+      },
+      {
+       "id": "e3",
+       "text": "Apple announcement — Press Release"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -108304,7 +108524,6 @@
      "Complete every row. The published sequence is 3 + 3 + 2 + 1 + 1."
     ],
     "guidance": [
-     "Answer key (scheme page 10): 1 E; 2 A; 3 F; 4 B; 5 D. Explanation C is unused.",
      "For 0, 1, 2, 3, 4 or 5 correct matches, record 0, 3, 6, 8, 9 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -108339,20 +108558,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "Matching of terms with explanations:"
+       "text": "1 — E"
       },
       {
        "id": "e2",
-       "text": "2. 3. 4. 5."
+       "text": "2 — A"
       },
       {
        "id": "e3",
-       "text": "E A F B D",
-       "detail": [
-        "3 3 2 1 1"
-       ]
+       "text": "3 — F"
+      },
+      {
+       "id": "e4",
+       "text": "4 — B"
+      },
+      {
+       "id": "e5",
+       "text": "5 — D"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "additionalTopicIds": [
@@ -114385,10 +114611,6 @@
      "page": 23,
      "items": [
       {
-       "id": "e1",
-       "text": "Any relevant example"
-      },
-      {
        "id": "e2",
        "text": "Environmentally conscious motorists/ eco-friendly customers/ “green” consumers."
       },
@@ -114400,6 +114622,9 @@
        "id": "e4",
        "text": "Urban dwellers with limited usage."
       }
+     ],
+     "notes": [
+      "Any relevant example"
      ]
     }
    }
@@ -116471,13 +116696,12 @@
       {
        "id": "e19",
        "text": "In times where the increase in employment takes place in large cities, rural communities can fall into decline as residents leave the area to take employment in urban areas."
-      },
-      {
-       "id": "e20",
-       "text": "Other relevant points are marked on their merits."
       }
      ],
-     "lifted": "slice"
+     "lifted": "slice",
+     "notes": [
+      "Other relevant points are marked on their merits."
+     ]
     }
    }
   },
@@ -120379,7 +120603,6 @@
      "Complete all five answers. The published cumulative sequence is 3 + 2 + 2 + 2 + 1."
     ],
     "guidance": [
-     "Answer key: 1 F; 2 C; 3 E; 4 B; 5 D. Explanation A is unused.",
      "For 0, 1, 2, 3, 4 or 5 correct answers, record 0, 3, 5, 7, 9 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -120414,13 +120637,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "2 3 4 5"
+       "text": "1 — F"
       },
       {
        "id": "e2",
-       "text": "F C E B D"
+       "text": "2 — C"
+      },
+      {
+       "id": "e3",
+       "text": "3 — E"
+      },
+      {
+       "id": "e4",
+       "text": "4 — B"
+      },
+      {
+       "id": "e5",
+       "text": "5 — D"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "additionalTopicIds": [
@@ -120910,7 +121147,7 @@
    "sourceLabel": "QUESTION PAPER",
    "sourceTitle": "2019 Business · Section 1 Question 4",
    "questionRef": "2019 HL Section 1 Q4",
-   "questionText": "Circle the correct option in each statement:\n(i) Inflation is the increase / decrease in the cost of living over a period of time.\n(ii) Bank interest rates for Eurozone members are set by the Single European Market / European Central Bank.\n(iii) When the euro increases in value against the US dollar, the price of Irish exports in the US increases / decreases.\n(iv) A decrease in PAYE leads to more / less disposable income for an employee.\n(v) An increase in employment should lead to more / less revenue for the Irish Government.",
+   "questionText": "Circle the correct option in the case of each of the following statements.\n(i) Inflation is the increase / decrease in the cost of living over a period of time.\n(ii) Bank interest rates for Eurozone members are set by the Single European Market / European Central Bank.\n(iii) When the Euro (€) increases in value against the US dollar ($), the price of Irish exports in the US increases / decreases.\n(iv) A decrease in PAYE leads to more / less disposable income for an employee.\n(v) An increase in employment should lead to more / less revenue for the Irish Government.",
    "totalMarks": 10,
    "topicId": "business-5-15",
    "conceptId": "economic-variables-statements",
@@ -120920,7 +121157,6 @@
      "Complete all five answers. The published cumulative sequence is 3 + 2 + 2 + 2 + 1."
     ],
     "guidance": [
-     "Correct options: (i) increase; (ii) European Central Bank; (iii) increases; (iv) more; (v) more.",
      "For 0, 1, 2, 3, 4 or 5 correct answers, record 0, 3, 5, 7, 9 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -120956,29 +121192,28 @@
      "items": [
       {
        "id": "e1",
-       "text": "Circle the correct option in the case of each of the following statements."
+       "text": "(i) — increase"
       },
       {
        "id": "e2",
-       "text": "Inflation is the increase / decrease in the cost of living over a period of time."
+       "text": "(ii) — European Central Bank"
       },
       {
        "id": "e3",
-       "text": "Bank interest rates for Eurozone members are set by the Single European Market / European Central Bank."
+       "text": "(iii) — increases"
       },
       {
        "id": "e4",
-       "text": "When the Euro € increases in value against the US dollar $, the price of Irish exports in the US increases / decreases."
+       "text": "(iv) — more"
       },
       {
        "id": "e5",
-       "text": "A decrease in PAYE leads to more / less disposable income for an employee."
-      },
-      {
-       "id": "e6",
-       "text": "An increase in employment should lead to more / less revenue for the Irish government."
+       "text": "(v) — more"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference",
+     "lastPage": 15
     }
    },
    "additionalTopicIds": [
@@ -122024,7 +122259,6 @@
      "Complete every row. The published sequence is 3 + 3 + 2 + 2."
     ],
     "guidance": [
-     "Answer key (scheme page 7): A GM Self-Driving Car; B Electric Car (EV); C The VW Golf; E 1950’s Chevy.",
      "For 0, 1, 2, 3 or 4 correct stages, record 0, 3, 6, 8 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -122058,31 +122292,23 @@
      "items": [
       {
        "id": "e1",
-       "text": "Product Life Cycle stages:"
+       "text": "A — GM Self-Driving Car"
       },
       {
        "id": "e2",
-       "text": "Launch Growth Maturity Saturation Decline"
+       "text": "B — Electric Car (EV)"
       },
       {
        "id": "e3",
-       "text": "A B C D E",
-       "detail": [
-        "GM Self- Electric Car 2.0 Litre 1950’s"
-       ]
+       "text": "C — The VW Golf"
       },
       {
        "id": "e4",
-       "text": "The VW Golf"
-      },
-      {
-       "id": "e5",
-       "text": "Driving Car (EV) Diesel Jeep Chevy",
-       "detail": [
-        "3 3 2 2"
-       ]
+       "text": "E — 1950’s Chevy"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -122316,7 +122542,6 @@
      "Complete every row. The published sequence is 3 + 3 + 2 + 1 + 1."
     ],
     "guidance": [
-     "Answer key (scheme page 7): 1 D; 2 C; 3 A; 4 B; 5 F. Explanation E is unused.",
      "For 0, 1, 2, 3, 4 or 5 correct matches, record 0, 3, 6, 8, 9 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -122351,20 +122576,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "Matching of terms with explanations:"
+       "text": "1 — D"
       },
       {
        "id": "e2",
-       "text": "2. 3. 4. 5."
+       "text": "2 — C"
       },
       {
        "id": "e3",
-       "text": "D C A B F",
-       "detail": [
-        "3 3 2 1 1"
-       ]
+       "text": "3 — A"
+      },
+      {
+       "id": "e4",
+       "text": "4 — B"
+      },
+      {
+       "id": "e5",
+       "text": "5 — F"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "additionalTopicIds": [
@@ -122929,7 +123161,7 @@
      "Complete every row. The published sequence is 4 + 3 + 3."
     ],
     "guidance": [
-     "Answer key (ticks on scheme page 6): discusses and consults Democratic; does not consult Autocratic; gives freedom Laissez-faire.",
+     "Question paper “AUTOCRATIC” · Marking scheme “AUTORCRATIC”",
      "For 0, 1, 2 or 3 correct ticks, record 0, 4, 7 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -122970,10 +123202,11 @@
       },
       {
        "id": "e3",
-       "text": "The leader gives her/his staff freedom to make their own decisions. — LAISSEZ"
+       "text": "The leader gives her/his staff freedom to make their own decisions. — LAISSEZ - FAIRE"
       }
      ],
-     "lifted": "geometry"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -133097,11 +133330,10 @@
      "items": [
       {
        "id": "e1",
-       "text": "A feature of the product/service which sets it apart from similar products/services and from its competitors. What you have that the competitors don’t. The USP is valued by a customer and attracts them to the product."
-      },
-      {
-       "id": "e2",
-       "text": "Example required"
+       "text": "A feature of the product/service which sets it apart from similar products/services and from its competitors. What you have that the competitors don’t. The USP is valued by a customer and attracts them to the product.",
+       "detail": [
+        "Example required"
+       ]
       }
      ],
      "lifted": "slice"
@@ -134376,7 +134608,6 @@
      "Complete all five answers. The published cumulative sequence is 3 + 2 + 2 + 2 + 1."
     ],
     "guidance": [
-     "Answer key: 1 E; 2 F; 3 A; 4 C; 5 B. Explanation D is unused.",
      "For 0, 1, 2, 3, 4 or 5 correct answers, record 0, 3, 5, 7, 9 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -134411,13 +134642,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "2 3 4 5"
+       "text": "1 — E"
       },
       {
        "id": "e2",
-       "text": "E F A C B"
+       "text": "2 — F"
+      },
+      {
+       "id": "e3",
+       "text": "3 — A"
+      },
+      {
+       "id": "e4",
+       "text": "4 — C"
+      },
+      {
+       "id": "e5",
+       "text": "5 — B"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -134852,10 +135097,6 @@
      "page": 15,
      "items": [
       {
-       "id": "e1",
-       "text": "* Accept points that would have been relevant prior to March 2020"
-      },
-      {
        "id": "e2",
        "text": "Decrease in Sales/Impact of coronavirus/covid19:",
        "detail": [
@@ -134961,6 +135202,9 @@
         "banking sector). Accept other appropriate answers."
        ]
       }
+     ],
+     "notes": [
+      "* Accept points that would have been relevant prior to March 2020"
      ]
     }
    }
@@ -134977,7 +135221,7 @@
    "sourceLabel": "QUESTION PAPER",
    "sourceTitle": "2020 Business · Section 1 Question 4",
    "questionRef": "2020 HL Section 1 Q4",
-   "questionText": "Circle the correct option in each statement:\n(i) The profit from the sale of an asset is subject to capital gains tax / capital acquisitions tax.\n(ii) The Universal Social Charge (USC) is an example of a progressive tax / regressive tax.\n(iii) Tax credits increase / reduce the amount of PAYE paid by an employee.\n(iv) Value Added Tax (VAT) is an example of a direct tax / indirect tax.\n(v) A holiday voucher worth €3,000 given as a benefit in kind is treated as taxable income / non-taxable income.",
+   "questionText": "Circle the correct option in the case of each of the following statements.\n(i) The profit from the sale of an asset is subject to capital acquisitions tax / capital gains tax.\n(ii) The Universal Social Charge (USC) is an example of a progressive / regressive tax.\n(iii) Tax credits increase / reduce the amount of PAYE paid by an employee.\n(iv) Value Added Tax (VAT) is an example of a direct tax / an indirect tax.\n(v) A holiday voucher worth €3,000 given as a benefit‐in‐kind is / is not treated as taxable income.",
    "totalMarks": 10,
    "topicId": "business-3-18",
    "conceptId": "tax-statements",
@@ -134987,7 +135231,7 @@
      "Complete all five answers. The published cumulative sequence is 3 + 2 + 2 + 2 + 1."
     ],
     "guidance": [
-     "Correct options: (i) capital gains tax; (ii) progressive tax; (iii) reduce; (iv) indirect tax; (v) taxable income. Use the historical examination context.",
+     "Use the historical examination context.",
      "For 0, 1, 2, 3, 4 or 5 correct answers, record 0, 3, 5, 7, 9 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -135022,17 +135266,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "Tax credits reduce the amount of PAYE paid by an employee."
+       "text": "(i) — capital gains tax"
       },
       {
        "id": "e2",
-       "text": "Value Added Tax (VAT) is an example of an indirect tax."
+       "text": "(ii) — progressive tax"
       },
       {
        "id": "e3",
-       "text": "A holiday voucher worth €3,000 given as a benefit in kind is treated as taxable income."
+       "text": "(iii) — reduce"
+      },
+      {
+       "id": "e4",
+       "text": "(iv) — an indirect tax"
+      },
+      {
+       "id": "e5",
+       "text": "(v) — is"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -135770,12 +136024,9 @@
        "id": "e3",
        "text": "Promotion: Advertising campaigns/sales promotion techniques can",
        "detail": [
-        "be used as gimmicks that incentivise the consumer."
+        "be used as gimmicks that incentivise the consumer.",
+        "Accept as separate valid points"
        ]
-      },
-      {
-       "id": "e4",
-       "text": "Accept as separate valid points"
       },
       {
        "id": "e5",
@@ -135917,7 +136168,6 @@
      "Complete every row. The published sequence is 4 + 3 + 3."
     ],
     "guidance": [
-     "Answer key (scheme page 10): 1. FORMING 2. Storming 3. NORMING 4. PERFORMING.",
      "For 0, 1, 2 or 3 correct stages, record 0, 4, 7 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -135950,21 +136200,19 @@
      "items": [
       {
        "id": "e1",
-       "text": "FORMING"
+       "text": "1 — FORMING"
       },
       {
        "id": "e2",
-       "text": "Storming"
+       "text": "3 — NORMING"
       },
       {
        "id": "e3",
-       "text": "NORMING"
-      },
-      {
-       "id": "e4",
-       "text": "PERFORMING 2020"
+       "text": "4 — PERFORMING"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -136246,7 +136494,6 @@
      "Complete every row. The published sequence is 3 + 3 + 2 + 2."
     ],
     "guidance": [
-     "Answer key (scheme page 11): 1. Idea Generation 2. Product/service Screening 3. Concept Development 4. Feasibility Study 5. Prototype Development 6. Test Marketing 7. Launch.",
      "For 0, 1, 2, 3 or 4 correct stages, record 0, 3, 6, 8 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -136280,41 +136527,23 @@
      "items": [
       {
        "id": "e1",
-       "text": "Enter four stages."
+       "text": "1 — Idea Generation"
       },
       {
        "id": "e2",
-       "text": "Stages in new product/service development"
+       "text": "3 — Concept Development"
       },
       {
        "id": "e3",
-       "text": "Idea Generation"
+       "text": "5 — Prototype Development"
       },
       {
        "id": "e4",
-       "text": "Product/service Screening"
-      },
-      {
-       "id": "e5",
-       "text": "Concept Development"
-      },
-      {
-       "id": "e6",
-       "text": "Feasibility Study"
-      },
-      {
-       "id": "e7",
-       "text": "Prototype Development"
-      },
-      {
-       "id": "e8",
-       "text": "Test Marketing"
-      },
-      {
-       "id": "e9",
-       "text": "Launch 2020"
+       "text": "7 — Launch"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -136340,7 +136569,6 @@
      "Complete every row. The published sequence is 2 + 2 + 2 + 2 + 2."
     ],
     "guidance": [
-     "Answer key (scheme page 12): 1 F; 2 C; 3 A; 4 B; 5 D. Explanation E is unused.",
      "For 0, 1, 2, 3, 4 or 5 correct matches, record 0, 2, 4, 6, 8 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -136375,19 +136603,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "Matching of Business Terms with Explanations:",
-       "detail": [
-        "Business Term 1 2 3 4 5"
-       ]
+       "text": "1 — F"
       },
       {
        "id": "e2",
-       "text": "Explanation F C A B D",
-       "detail": [
-        "2020"
-       ]
+       "text": "2 — C"
+      },
+      {
+       "id": "e3",
+       "text": "3 — A"
+      },
+      {
+       "id": "e4",
+       "text": "4 — B"
+      },
+      {
+       "id": "e5",
+       "text": "5 — D"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -136413,7 +136649,6 @@
      "Complete every row. The published sequence is 4 + 3 + 3."
     ],
     "guidance": [
-     "Answer key (scheme page 8): (i) Batch (ii) Job (iii) Mass.",
      "For 0, 1, 2 or 3 correct products, record 0, 4, 7 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -136446,9 +136681,19 @@
      "items": [
       {
        "id": "e1",
-       "text": "Batch (ii) Job (iii) Mass"
+       "text": "(i) — Batch"
+      },
+      {
+       "id": "e2",
+       "text": "(ii) — Job"
+      },
+      {
+       "id": "e3",
+       "text": "(iii) — Mass"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -136581,7 +136826,6 @@
      "Complete every row. The published sequence is 4 + 3 + 3."
     ],
     "guidance": [
-     "Answer key (scheme page 9): drafts all laws European Commission; the budget European Court of Auditors; represents citizens European Parliament.",
      "For 0, 1, 2 or 3 correct institutions, record 0, 4, 7 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -136614,29 +136858,19 @@
      "items": [
       {
        "id": "e1",
-       "text": "Function Drafts all Ensures the EU Represents all EU European laws Budget is spent citizens and debates correctly all EU laws"
+       "text": "Drafts all European laws — European Commission"
       },
       {
        "id": "e2",
-       "text": "European"
+       "text": "Ensures the EU Budget is spent correctly — European Court of Auditors"
       },
       {
        "id": "e3",
-       "text": "European European"
-      },
-      {
-       "id": "e4",
-       "text": "Court of"
-      },
-      {
-       "id": "e5",
-       "text": "Institution Commission Parliament"
-      },
-      {
-       "id": "e6",
-       "text": "Auditors"
+       "text": "Represents all EU citizens and debates all EU laws — European Parliament"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -148691,7 +148925,6 @@
      "Complete all five answers. The published cumulative sequence is 3 + 2 + 2 + 2 + 1."
     ],
     "guidance": [
-     "Answer key: 1 D; 2 F; 3 A; 4 E; 5 B (scheme grid “1 2 3 4 5 D F A E B”). Explanation C is unused.",
      "For 0, 1, 2, 3, 4 or 5 correct answers, record 0, 3, 5, 7, 9 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -148726,13 +148959,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "2 3 4 5"
+       "text": "1 — D"
       },
       {
        "id": "e2",
-       "text": "D F A E B"
+       "text": "2 — F"
+      },
+      {
+       "id": "e3",
+       "text": "3 — A"
+      },
+      {
+       "id": "e4",
+       "text": "4 — E"
+      },
+      {
+       "id": "e5",
+       "text": "5 — B"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -149468,7 +149715,6 @@
      "Complete all five answers. The published cumulative sequence is 3 + 2 + 2 + 2 + 1."
     ],
     "guidance": [
-     "Answer key (bold options on scheme page 15): (i) lower; (ii) Assessor; (iii) Indemnity; (iv) increase; (v) subrogation.",
      "For 0, 1, 2, 3, 4 or 5 correct answers, record 0, 3, 5, 7, 9 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -149503,17 +149749,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "Indemnity means you cannot make a profit from an insurance claim."
+       "text": "(i) — lower"
       },
       {
        "id": "e2",
-       "text": "Loadings on an insurance policy result in an increase in the premium."
+       "text": "(ii) — Assessor"
       },
       {
        "id": "e3",
-       "text": "An insurance company who tries to reclaim any losses against a third party is using the principle of subrogation."
+       "text": "(iii) — Indemnity"
+      },
+      {
+       "id": "e4",
+       "text": "(iv) — increase"
+      },
+      {
+       "id": "e5",
+       "text": "(v) — subrogation"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -158905,12 +159161,9 @@
        "detail": [
         "of the",
         "offeror’s willingness to enter into an agreement under",
-        "specified terms."
+        "specified terms.",
+        "Example required for full marks"
        ]
-      },
-      {
-       "id": "e2",
-       "text": "Example required for full marks"
       },
       {
        "id": "e3",
@@ -158918,12 +159171,9 @@
        "detail": [
         "The second party must agree to the terms of the offer as it",
         "stands. The acceptance must be clear, complete and",
-        "unconditional."
+        "unconditional.",
+        "Example required for full marks"
        ]
-      },
-      {
-       "id": "e4",
-       "text": "Example required for full marks"
       },
       {
        "id": "e5",
@@ -158931,12 +159181,9 @@
        "detail": [
         "For agreement to exist there must be a clear, complete and",
         "unconditional offer and an acceptance of that offer by another",
-        "party"
+        "party",
+        "Example required for full marks"
        ]
-      },
-      {
-       "id": "e6",
-       "text": "Example required for full marks"
       },
       {
        "id": "e7",
@@ -158947,17 +159194,13 @@
        "text": "All-natural persons (human beings) and legal/corporate",
        "detail": [
         "persons, such as companies, have the legal right (able to)",
-        "(capable of) to enter freely into a contract."
+        "(capable of) to enter freely into a contract.",
+        "Example required for full marks"
        ]
       },
       {
        "id": "e9",
-       "text": "Example required for full marks",
-       "detail": [
-        "The following generally do not have the capacity to contract: -",
-        "Infants (those under 18 years of age) except in certain cases",
-        "e.g. necessities - Persons under the influence of drink or drugs"
-       ]
+       "text": "The following generally do not have the capacity to contract: - Infants (those under 18 years of age) except in certain cases e.g. necessities - Persons under the influence of drink or drugs"
       },
       {
        "id": "e10",
@@ -158972,12 +159215,9 @@
         "long as consideration exists, a court of law will not question its",
         "adequacy, provided it is of some value. Consideration is usually",
         "some monetary payment, but it could also be something",
-        "valuable exchanged as part of the contract."
+        "valuable exchanged as part of the contract.",
+        "Example required for full marks"
        ]
-      },
-      {
-       "id": "e12",
-       "text": "Example required for full marks"
       },
       {
        "id": "e13",
@@ -158985,12 +159225,9 @@
        "detail": [
         "Certain contracts, to be considered legal, must be drawn up in",
         "a particular manner. Some contracts must be in writing if they",
-        "are to be legally valid."
+        "are to be legally valid.",
+        "Example required for full marks"
        ]
-      },
-      {
-       "id": "e14",
-       "text": "Example required for full marks"
       },
       {
        "id": "e15",
@@ -158999,12 +159236,9 @@
         "Both parties must enter the contract on their own free will.",
         "They must agree to the contract without undue influence. If",
         "there is no choice, there is no consent. Consent must be honest",
-        "and voluntary."
+        "and voluntary.",
+        "Example required for full marks"
        ]
-      },
-      {
-       "id": "e16",
-       "text": "Example required for full marks"
       },
       {
        "id": "e17",
@@ -159014,24 +159248,18 @@
         "entering into a legally binding agreement that could see them",
         "in court if they fail to keep their side of the agreement. With",
         "domestic and social arrangements there is no intention to",
-        "create a legally binding contract."
+        "create a legally binding contract.",
+        "Example required for full marks"
        ]
-      },
-      {
-       "id": "e18",
-       "text": "Example required for full marks"
       },
       {
        "id": "e19",
        "text": "Legality of Purpose",
        "detail": [
         "The intention of the contract must be in full compliance with",
-        "all laws."
+        "all laws.",
+        "Example required for full marks"
        ]
-      },
-      {
-       "id": "e20",
-       "text": "Example required for full marks"
       }
      ]
     }
@@ -162905,16 +163133,7 @@
      11,
      50
     ],
-    "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
-    "expected": {
-     "page": 50,
-     "items": [
-      {
-       "id": "e1",
-       "text": "6 (C) (ii) Accept relevant reward"
-      }
-     ]
-    }
+    "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice."
    }
   },
   {
@@ -164692,7 +164911,6 @@
      "Complete all five answers. The published cumulative sequence is 3 + 2 + 2 + 2 + 1."
     ],
     "guidance": [
-     "Answer key: 1 E; 2 A; 3 D; 4 B; 5 F (scheme grid “1 2 3 4 5 E A D B F”). Explanation C is unused.",
      "For 0, 1, 2, 3, 4 or 5 correct answers, record 0, 3, 5, 7, 9 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -164727,13 +164945,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "1 2 3 4 5"
+       "text": "1 — E"
       },
       {
        "id": "e2",
-       "text": "E A D B F"
+       "text": "2 — A"
+      },
+      {
+       "id": "e3",
+       "text": "3 — D"
+      },
+      {
+       "id": "e4",
+       "text": "4 — B"
+      },
+      {
+       "id": "e5",
+       "text": "5 — F"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -166398,7 +166630,6 @@
      "Complete every row. The published sequence is 5 + 5 + 5."
     ],
     "guidance": [
-     "Answer key: import tax Tariff; complete ban Embargo; money from the Government Subsidy. Quota is not explained.",
      "For 0, 1, 2 or 3 correct answers, record 0, 5, 10 or 15 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -166431,18 +166662,19 @@
      "items": [
       {
        "id": "e1",
-       "text": "Explanation Barrier to Trade",
-       "detail": [
-        "An import tax imposed on goods coming in",
-        "from certain countries. Tariff",
-        "A complete ban on specific goods being",
-        "imported into a country. Embargo",
-        "Money provided by the Government to help",
-        "firms cover operating costs to keep prices Subsidy",
-        "competitive."
-       ]
+       "text": "An import tax imposed on goods coming in from certain countries. — Tariff"
+      },
+      {
+       "id": "e2",
+       "text": "A complete ban on specific goods being imported into a country. — Embargo"
+      },
+      {
+       "id": "e3",
+       "text": "Money provided by the Government to help firms cover operating costs to keep prices competitive. — Subsidy"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -166553,7 +166785,6 @@
      "Complete every row. The published sequence is 5 + 5 + 5."
     ],
     "guidance": [
-     "Answer key (scheme page 10): 1. Product; 2. Price; 4. Place.",
      "For 0, 1, 2 or 3 correct answers, record 0, 5, 10 or 15 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -166586,17 +166817,19 @@
      "items": [
       {
        "id": "e1",
-       "text": "Product 2. Price"
+       "text": "1 — Product"
       },
       {
        "id": "e2",
-       "text": "Marketing Mix"
+       "text": "2 — Price"
       },
       {
        "id": "e3",
-       "text": "Promotion 4. Place"
+       "text": "4 — Place"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -166627,7 +166860,6 @@
      "Complete every row. The published sequence is 5 + 5 + 5."
     ],
     "guidance": [
-     "Answer key (scheme page 11): bread BATCH PRODUCTION; beans MASS PRODUCTION; wedding cake JOB PRODUCTION.",
      "For 0, 1, 2 or 3 correct answers, record 0, 5, 10 or 15 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -166660,21 +166892,19 @@
      "items": [
       {
        "id": "e1",
-       "text": "Product Method of Production"
+       "text": "(i) — BATCH PRODUCTION"
       },
       {
        "id": "e2",
-       "text": "BATCH PRODUCTION"
+       "text": "(ii) — MASS PRODUCTION"
       },
       {
        "id": "e3",
-       "text": "MASS PRODUCTION"
-      },
-      {
-       "id": "e4",
-       "text": "JOB PRODUCTION"
+       "text": "(iii) — JOB PRODUCTION"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -166705,7 +166935,6 @@
      "Complete every row. The published sequence is 3 + 3 + 3 + 3 + 3."
     ],
     "guidance": [
-     "Answer key: 1 D; 2 F; 3 A; 4 E; 5 C. Explanation B is unused (scheme page 11).",
      "For 0, 1, 2, 3, 4 or 5 correct answers, record 0, 3, 6, 9, 12 or 15 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -166740,19 +166969,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "Matching of terms with explanations:",
-       "detail": [
-        "1 2 3 4 5"
-       ]
+       "text": "1 — D"
       },
       {
        "id": "e2",
-       "text": "D F A E C",
-       "detail": [
-        "3 3 3 3 3"
-       ]
+       "text": "2 — F"
+      },
+      {
+       "id": "e3",
+       "text": "3 — A"
+      },
+      {
+       "id": "e4",
+       "text": "4 — E"
+      },
+      {
+       "id": "e5",
+       "text": "5 — C"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -166884,7 +167121,6 @@
      "Complete every row. The published sequence is 4 + 4 + 4 + 3."
     ],
     "guidance": [
-     "Answer key: 1. Theory Y; 2. Theory X; 3. Theory X; 4. Theory Y (scheme page 8).",
      "For 0, 1, 2, 3 or 4 correct answers, record 0, 4, 8, 12 or 15 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -166918,17 +167154,23 @@
      "items": [
       {
        "id": "e1",
-       "text": "Theory Y"
+       "text": "1 — Theory Y"
       },
       {
        "id": "e2",
-       "text": "Theory X"
+       "text": "2 — Theory X"
       },
       {
        "id": "e3",
-       "text": "Theory X"
+       "text": "3 — Theory X"
+      },
+      {
+       "id": "e4",
+       "text": "4 — Theory Y"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -182174,9 +182416,7 @@
     "taskRequirements": [
      "Each missing factor earns 5 marks."
     ],
-    "guidance": [
-     "Answer key: 2. Labour; 3. Capital (scheme page 13)."
-    ],
+    "guidance": [],
     "responses": [
      {
       "id": "response-1",
@@ -182220,17 +182460,15 @@
      "items": [
       {
        "id": "e1",
-       "text": "Land 2. Labour"
+       "text": "2 — Labour"
       },
       {
        "id": "e2",
-       "text": "Factors of Production"
-      },
-      {
-       "id": "e3",
-       "text": "Capital 4. Enterprise"
+       "text": "3 — Capital"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "additionalTopicIds": [
@@ -182474,7 +182712,6 @@
      "Complete every row. The published sequence is 2 + 2 + 2 + 2 + 2."
     ],
     "guidance": [
-     "Answer key: 1 C; 2 D; 3 F; 4 A; 5 E. Explanation B is unused (scheme page 13).",
      "For 0, 1, 2, 3, 4 or 5 correct answers, record 0, 2, 4, 6, 8 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -182509,17 +182746,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "Matching of terms with explanations:"
+       "text": "1 — C"
       },
       {
        "id": "e2",
-       "text": "2. 3. 4. 5."
+       "text": "2 — D"
       },
       {
        "id": "e3",
-       "text": "C D F A E"
+       "text": "3 — F"
+      },
+      {
+       "id": "e4",
+       "text": "4 — A"
+      },
+      {
+       "id": "e5",
+       "text": "5 — E"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -182550,7 +182797,6 @@
      "Complete every row. The published sequence is 3 + 3 + 2 + 2."
     ],
     "guidance": [
-     "Answer key: (i) Controller; (ii) Facilitator; (iii) Facilitator; (iv) Controller (scheme page 9).",
      "For 0, 1, 2, 3 or 4 correct answers, record 0, 3, 6, 8 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -182584,27 +182830,23 @@
      "items": [
       {
        "id": "e1",
-       "text": "The manager gives orders and expects them to"
+       "text": "(i) — Controller"
       },
       {
        "id": "e2",
-       "text": "Controller",
-       "detail": [
-        "be followed without question."
-       ]
+       "text": "(ii) — Facilitator"
       },
       {
        "id": "e3",
-       "text": "The manager encourages employee"
+       "text": "(iii) — Facilitator"
       },
       {
        "id": "e4",
-       "text": "Facilitator",
-       "detail": [
-        "empowerment."
-       ]
+       "text": "(iv) — Controller"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -191099,12 +191341,9 @@
        "id": "e1",
        "text": "This refers to the exchange of value in a contract.",
        "detail": [
-        "Each party in a contract must give something of value to the other party. Consideration is usually some monetary payment, but it could also be something valuable exchanged as part of the contract."
+        "Each party in a contract must give something of value to the other party. Consideration is usually some monetary payment, but it could also be something valuable exchanged as part of the contract.",
+        "Example required for full marks"
        ]
-      },
-      {
-       "id": "e2",
-       "text": "Example required for full marks"
       },
       {
        "id": "e3",
@@ -196729,7 +196968,6 @@
      "Complete all five answers. The published cumulative sequence is 3 + 2 + 2 + 2 + 1."
     ],
     "guidance": [
-     "Answer key (printed as a grid on scheme page 14): 1 B; 2 D; 3 F; 4 A; 5 E. Explanation C is unused.",
      "For 0, 1, 2, 3, 4 or 5 correct answers, record 0, 3, 5, 7, 9 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -196764,13 +197002,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "2 3 4 5"
+       "text": "1 — B"
       },
       {
        "id": "e2",
-       "text": "B D F A E"
+       "text": "2 — D"
+      },
+      {
+       "id": "e3",
+       "text": "3 — F"
+      },
+      {
+       "id": "e4",
+       "text": "4 — A"
+      },
+      {
+       "id": "e5",
+       "text": "5 — E"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "additionalTopicIds": [
@@ -196921,13 +197173,6 @@
        ]
       },
       {
-       "id": "e7",
-       "text": "Other relevant methods with",
-       "detail": [
-        "appropriate examples –"
-       ]
-      },
-      {
        "id": "e8",
        "text": "Public Service"
       },
@@ -196946,6 +197191,9 @@
        "id": "e11",
        "text": "Day"
       }
+     ],
+     "notes": [
+      "Other relevant methods with appropriate examples –"
      ]
     }
    },
@@ -197853,9 +198101,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "2 False 3 False 4 False 5 True"
+       "text": "1 True"
+      },
+      {
+       "id": "e2",
+       "text": "2 False"
+      },
+      {
+       "id": "e3",
+       "text": "3 False"
+      },
+      {
+       "id": "e4",
+       "text": "4 False"
+      },
+      {
+       "id": "e5",
+       "text": "5 True"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "additionalTopicIds": [
@@ -198285,7 +198551,6 @@
      "Complete every row. The published sequence is 4 + 3 + 3."
     ],
     "guidance": [
-     "Answer key (scheme page 10): 1. Strengths; 3. Opportunities; 4. Threats.",
      "For 0, 1, 2 or 3 correct answers, record 0, 4, 7 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -198318,17 +198583,19 @@
      "items": [
       {
        "id": "e1",
-       "text": "Strengths 3. Opportunities"
+       "text": "1 — Strengths"
       },
       {
        "id": "e2",
-       "text": "SWOT/SCOT"
+       "text": "3 — Opportunities"
       },
       {
        "id": "e3",
-       "text": "Weakness/Challenge 4. Threats"
+       "text": "4 — Threats"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -198481,7 +198748,6 @@
      "Complete every row. The published sequence is 4 + 3 + 3."
     ],
     "guidance": [
-     "Answer key (scheme page 10): Judge orders completion Specific Performance; contract cancelled Rescind the Contract; sum of money Compensation.",
      "For 0, 1, 2 or 3 correct answers, record 0, 4, 7 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -198514,23 +198780,19 @@
      "items": [
       {
        "id": "e1",
-       "text": "Complete the table matching the correct remedy for breach of contract with the corresponding explanation.",
-       "detail": [
-        "Explanation The Judge The contract is A sum of",
-        "orders the cancelled money is paid",
-        "contract to be to the other",
-        "completed party"
-       ]
+       "text": "The Judge orders the contract to be completed — Specific Performance"
       },
       {
        "id": "e2",
-       "text": "Remedy Specific Rescind the Compensation"
+       "text": "The contract is cancelled — Rescind the Contract"
       },
       {
        "id": "e3",
-       "text": "Performance Contract"
+       "text": "A sum of money is paid to the other party — Compensation"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -198640,7 +198902,6 @@
      "Complete every row. The published sequence is 4 + 3 + 3."
     ],
     "guidance": [
-     "Answer key: (i) Public; (ii) Private; (iii) Public (scheme page 11).",
      "For 0, 1, 2 or 3 correct answers, record 0, 4, 7 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -198673,25 +198934,19 @@
      "items": [
       {
        "id": "e1",
-       "text": "Statement Public or"
+       "text": "(i) — Public"
       },
       {
        "id": "e2",
-       "text": "Private"
+       "text": "(ii) — Private"
       },
       {
        "id": "e3",
-       "text": "The company can raise capital by selling shares to the public on the stock market. Public"
-      },
-      {
-       "id": "e4",
-       "text": "This company can have a maximum of 149 shareholders. Private"
-      },
-      {
-       "id": "e5",
-       "text": "PLC must be written after the company name. Public"
+       "text": "(iii) — Public"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -198722,7 +198977,6 @@
      "Complete every row. The published sequence is 2 + 2 + 2 + 2 + 2."
     ],
     "guidance": [
-     "Answer key: 1 E; 2 A; 3 F; 4 B; 5 D. Explanation C is unused (scheme page 11).",
      "For 0, 1, 2, 3, 4 or 5 correct answers, record 0, 2, 4, 6, 8 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -198757,17 +199011,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "Matching of Business Terms with Explanations:"
+       "text": "1 — E"
       },
       {
        "id": "e2",
-       "text": "2. 3. 4. 5."
+       "text": "2 — A"
       },
       {
        "id": "e3",
-       "text": "E A F B D"
+       "text": "3 — F"
+      },
+      {
+       "id": "e4",
+       "text": "4 — B"
+      },
+      {
+       "id": "e5",
+       "text": "5 — D"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -198956,7 +199220,6 @@
      "Complete every row. The published sequence is 3 + 3 + 2 + 2."
     ],
     "guidance": [
-     "Answer key (ticks on scheme page 8): Subway Franchise; Apple and Mastercard Strategic Alliance; Disney and Pixar Merger; Coca Cola and Costa Takeover.",
      "For 0, 1, 2, 3 or 4 correct answers, record 0, 3, 6, 8 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -198994,7 +199257,7 @@
       },
       {
        "id": "e2",
-       "text": "Apple temporarily joined forces with Mastercard when they released Apple Pay. — Strategic"
+       "text": "Apple temporarily joined forces with Mastercard when they released Apple Pay. — Strategic Alliance"
       },
       {
        "id": "e3",
@@ -199005,7 +199268,8 @@
        "text": "Coca Cola purchased over 51% of the shares of Costa Coffee to become its new owner. — Takeover"
       }
      ],
-     "lifted": "geometry"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -199289,7 +199553,6 @@
      "Complete every row. The published sequence is 3 + 3 + 2 + 2."
     ],
     "guidance": [
-     "Answer key: False; True; True; True (scheme page 9).",
      "For 0, 1, 2, 3 or 4 correct answers, record 0, 3, 6, 8 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -199323,18 +199586,23 @@
      "items": [
       {
        "id": "e1",
-       "text": "Statement True or False",
-       "detail": [
-        "Variable costs remain the same regardless of how many False",
-        "units of a product are produced.",
-        "The Breakeven point is the point at which revenue and True",
-        "costs are equal.",
-        "Rent is an example of a fixed cost. True",
-        "The margin of safety is forecast sales minus the breakeven True",
-        "point."
-       ]
+       "text": "Variable costs remain the same regardless of how many units of a product are produced. — False"
+      },
+      {
+       "id": "e2",
+       "text": "The Breakeven point is the point at which revenue and costs are equal. — True"
+      },
+      {
+       "id": "e3",
+       "text": "Rent is an example of a fixed cost. — True"
+      },
+      {
+       "id": "e4",
+       "text": "The margin of safety is forecast sales minus the breakeven point. — True"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -199365,7 +199633,6 @@
      "A 3, B 3, D 2 and E 2; one mark per figure or method for workings if required."
     ],
     "guidance": [
-     "Answer key: A €4,050; B €1,520; D €6,710; E €31,290. C (1,140) is printed.",
      "Scheme: “If required, allow one mark per figure/method for workings.”"
     ],
     "responses": [
@@ -199429,9 +199696,23 @@
      "items": [
       {
        "id": "e1",
-       "text": "Net PAYE A €4,050 PRSI: (4% of €38,000) B €1,520 USC: (3% of €38,000) C 1,140 Total Deductions: D €6,710 Net Annual Take-home Pay E €31,290 If required, allow one mark per figure/method for workings."
+       "text": "A — €4,050"
+      },
+      {
+       "id": "e2",
+       "text": "B — €1,520"
+      },
+      {
+       "id": "e3",
+       "text": "D — €6,710"
+      },
+      {
+       "id": "e4",
+       "text": "E — €31,290"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -199462,7 +199743,6 @@
      "Complete every row. The published sequence is 4 + 3 + 3."
     ],
     "guidance": [
-     "Answer key: foreign markets Enterprise Ireland; training, mentoring and grant aid Local Enterprise Office; multinationals IDA Ireland (scheme page 9).",
      "For 0, 1, 2 or 3 correct answers, record 0, 4, 7 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -199495,17 +199775,19 @@
      "items": [
       {
        "id": "e1",
-       "text": "Explanation Agency/Organisation",
-       "detail": [
-        "Assists existing Irish business in expanding into Enterprise Ireland",
-        "foreign markets",
-        "Provides training, mentoring and grant aid to Local Enterprise Office",
-        "entrepreneurs setting up their business",
-        "Attracts Multinational companies and global IDA Ireland",
-        "firms to set up in Ireland."
-       ]
+       "text": "Assists existing Irish business in expanding into foreign markets — Enterprise Ireland"
+      },
+      {
+       "id": "e2",
+       "text": "Provides training, mentoring and grant aid to entrepreneurs setting up their business — Local Enterprise Office"
+      },
+      {
+       "id": "e3",
+       "text": "Attracts Multinational companies and global firms to set up in Ireland. — IDA Ireland"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -206651,36 +206933,27 @@
        "text": "Sue for Damages/Compensation:",
        "detail": [
         "The injured party can sue the party in breach of contract for any",
-        "loss suffered because of this breach."
+        "loss suffered because of this breach.",
+        "Example Required"
        ]
-      },
-      {
-       "id": "e2",
-       "text": "Example Required"
       },
       {
        "id": "e3",
        "text": "Specific Performance:",
        "detail": [
         "The court orders the party in breach of the contract to carry out the",
-        "original terms of the contract as agreed."
+        "original terms of the contract as agreed.",
+        "Example Required"
        ]
-      },
-      {
-       "id": "e4",
-       "text": "Example Required"
       },
       {
        "id": "e5",
        "text": "Rescind the Contract:",
        "detail": [
         "The contract is set aside/cancelled and both parties revert to the",
-        "position that had existed before the contract was signed."
+        "position that had existed before the contract was signed.",
+        "Example Required"
        ]
-      },
-      {
-       "id": "e6",
-       "text": "Example Required"
       }
      ]
     }
@@ -209969,24 +210242,18 @@
        "detail": [
         "Social/Esteem needs of employees at IKEA are satisfied working",
         "within a team. This can encourage the employees to contribute",
-        "their best efforts."
+        "their best efforts.",
+        "Example Required"
        ]
-      },
-      {
-       "id": "e2",
-       "text": "Example Required"
       },
       {
        "id": "e3",
        "text": "Better coordination",
        "detail": [
         "Mix of people from different departments at IKEA means people",
-        "will learn more about what goes on throughout the business."
+        "will learn more about what goes on throughout the business.",
+        "Example Required"
        ]
-      },
-      {
-       "id": "e4",
-       "text": "Example Required"
       },
       {
        "id": "e5",
@@ -209995,12 +210262,9 @@
         "More expertise when people of different departments at IKEA",
         "come together to discuss issues, problem solve and make",
         "decisions. Sharing opinions and the expertise of team members",
-        "from different disciplines can lead to better decisions."
+        "from different disciplines can lead to better decisions.",
+        "Example Required"
        ]
-      },
-      {
-       "id": "e6",
-       "text": "Example Required"
       },
       {
        "id": "e7",
@@ -210008,12 +210272,9 @@
        "detail": [
         "Greater productivity can be achieved when employees work",
         "together and therefor the output is greater than when",
-        "employees work separately."
+        "employees work separately.",
+        "Example Required"
        ]
-      },
-      {
-       "id": "e8",
-       "text": "Example Required"
       }
      ]
     }
@@ -210209,14 +210470,14 @@
       },
       {
        "id": "e3",
-       "text": "Improves the efficiency of automated tasks by using robotics, wider span of control."
+       "text": "Improves the efficiency of automated tasks by using robotics, wider span of control.",
+       "detail": [
+        "Example Required"
+       ]
       },
       {
        "id": "e4",
-       "text": "Example Required",
-       "detail": [
-        "(C) (ii) Manufacturing – CAM/CIM/AI/3D Printers"
-       ]
+       "text": "(C) (ii) Manufacturing – CAM/CIM/AI/3D Printers"
       },
       {
        "id": "e5",
@@ -210228,29 +210489,26 @@
       },
       {
        "id": "e7",
-       "text": "Large scale continuous production can take place in any location 365 days a year."
+       "text": "Large scale continuous production can take place in any location 365 days a year.",
+       "detail": [
+        "Example Required"
+       ]
       },
       {
        "id": "e8",
-       "text": "Example Required",
-       "detail": [
-        "(C) (iii) Impact on Marketing (Websites, social media, apps)"
-       ]
+       "text": "(C) (iii) Impact on Marketing (Websites, social media, apps)"
       },
       {
        "id": "e9",
        "text": "Use of internet for market research (desk research) and online questionnaires (field research).",
        "detail": [
-        "Use of social media for advertising and public relations."
+        "Use of social media for advertising and public relations.",
+        "Example Required"
        ]
       },
       {
        "id": "e10",
-       "text": "Example Required",
-       "detail": [
-        "(C) (iv) Impact on Human Resource Management (Spreadsheets, website,",
-        "zoom/video conferencing)"
-       ]
+       "text": "(C) (iv) Impact on Human Resource Management (Spreadsheets, website, zoom/video conferencing)"
       },
       {
        "id": "e11",
@@ -210266,11 +210524,10 @@
       },
       {
        "id": "e14",
-       "text": "Office 365/Microsoft Teams - Remote Working"
-      },
-      {
-       "id": "e15",
-       "text": "Example Required"
+       "text": "Office 365/Microsoft Teams - Remote Working",
+       "detail": [
+        "Example Required"
+       ]
       }
      ]
     }
@@ -210885,32 +211142,24 @@
      "items": [
       {
        "id": "e1",
-       "text": "A person must reveal all material facts when applying for insurance and be truthful in their application for insurance. Proposal forms must be completed accurately."
+       "text": "A person must reveal all material facts when applying for insurance and be truthful in their application for insurance. Proposal forms must be completed accurately.",
+       "detail": [
+        "Example required"
+       ]
       },
       {
        "id": "e2",
-       "text": "Example required",
+       "text": "Indemnity: An insured person cannot make a profit from an insurance claim i.e. insurance can at best put an insured person in the same financial position as they were prior to a loss occurring. If a car is written off in an accident the insured receives its replacement value and not the original sum paid for it.",
        "detail": [
-        "Indemnity: An insured person cannot make a profit from an insurance",
-        "claim i.e. insurance can at best put an insured person in the same",
-        "financial position as they were prior to a loss occurring. If a car is",
-        "written off in an accident the insured receives its replacement value",
-        "and not the original sum paid for it."
+        "Example required"
        ]
       },
       {
        "id": "e3",
-       "text": "Example required",
+       "text": "Insurable Interest: The insured must gain from the existence of the exposure unit and suffer from its loss. You can insure your own car but not your neighbours. In essence you can't insure something unless you have a vested interest in it.",
        "detail": [
-        "Insurable Interest: The insured must gain from the existence of the",
-        "exposure unit and suffer from its loss. You can insure your own car but",
-        "not your neighbours. In essence you can't insure something unless you",
-        "have a vested interest in it."
+        "Example required"
        ]
-      },
-      {
-       "id": "e4",
-       "text": "Example required"
       }
      ]
     }
@@ -210992,11 +211241,10 @@
       {
        "id": "e3",
        "text": "Motor insurance: if they have previous driving disqualifications the applicant might be deemed to great a risk."
-      },
-      {
-       "id": "e4",
-       "text": "Accept relevant explained example."
       }
+     ],
+     "notes": [
+      "Accept relevant explained example."
      ]
     }
    },
@@ -213118,7 +213366,6 @@
      "Complete all five answers. The published cumulative sequence is 3 + 2 + 2 + 2 + 1."
     ],
     "guidance": [
-     "Answer key: DAC = Designated Activity Company; MNC = Multinational Company; IBEC = Irish Business Employers Confederation; ICTU = Irish Congress of Trade Unions; CAP = Common Agricultural Policy.",
      "For 0, 1, 2, 3, 4 or 5 correct answers, record 0, 3, 5, 7, 9 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -213153,24 +213400,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "DAC = Designated Activity Company"
+       "text": "DAC — Designated Activity Company"
       },
       {
        "id": "e2",
-       "text": "MNC = Multinational Company"
+       "text": "MNC — Multinational Company"
       },
       {
        "id": "e3",
-       "text": "IBEC = Irish Business Employers Confederation",
-       "detail": [
-        "ICTU = Irish Congress of Trade Unions"
-       ]
+       "text": "IBEC — Irish Business Employers Confederation"
       },
       {
        "id": "e4",
-       "text": "CAP = Common Agricultural Policy"
+       "text": "ICTU — Irish Congress of Trade Unions"
+      },
+      {
+       "id": "e5",
+       "text": "CAP — Common Agricultural Policy"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "additionalTopicIds": [
@@ -214222,7 +214472,6 @@
      "Complete every row. The published sequence is 4 + 3 + 3."
     ],
     "guidance": [
-     "Answer key: (i) Contingency Plan; (ii) Strategic Plan; (iii) Operational Plan. Tactical Plan is not explained (scheme page 11).",
      "For 0, 1, 2 or 3 correct answers, record 0, 4, 7 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -214255,28 +214504,19 @@
      "items": [
       {
        "id": "e1",
-       "text": "Explanation Type of Plan"
+       "text": "(i) — Contingency Plan"
       },
       {
        "id": "e2",
-       "text": "A back-up plan to deal with unforeseen"
+       "text": "(ii) — Strategic Plan"
       },
       {
        "id": "e3",
-       "text": "Contingency Plan",
-       "detail": [
-        "circumstances or emergencies."
-       ]
-      },
-      {
-       "id": "e4",
-       "text": "A long-term plan devised by senior management to achieve the overall goal of Strategic Plan the business."
-      },
-      {
-       "id": "e5",
-       "text": "A short-term plan for the day-to-day Operational Plan running of the business."
+       "text": "(iii) — Operational Plan"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -214307,7 +214547,6 @@
      "Complete every row. The published sequence is 3 + 3 + 2 + 2."
     ],
     "guidance": [
-     "Answer key (circled on scheme page 11): (i) Visa Card; (ii) short term; (iii) last; (iv) bad debt.",
      "For 0, 1, 2, 3 or 4 correct answers, record 0, 3, 6, 8 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -214341,21 +214580,23 @@
      "items": [
       {
        "id": "e1",
-       "text": "A credit card is used for paying for goods and services. An example of a credit card would be a Public Services Card / Visa Card."
+       "text": "(i) — Visa Card"
       },
       {
        "id": "e2",
-       "text": "A Bank Overdraft is an example of a short term / long term source of finance."
+       "text": "(ii) — short term"
       },
       {
        "id": "e3",
-       "text": "With Hire Purchase, the buyer becomes the legal owner when the first / last instalment is paid."
+       "text": "(iii) — last"
       },
       {
        "id": "e4",
-       "text": "An unpaid debt owed to a business is written off as a bad debt / debenture."
+       "text": "(iv) — bad debt"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -214484,7 +214725,6 @@
      "Complete every row. The published sequence is 3 + 3 + 2 + 2."
     ],
     "guidance": [
-     "Answer key: (i) Visible; (ii) Invisible; (iii) Invisible; (iv) Visible (scheme page 12).",
      "For 0, 1, 2, 3 or 4 correct answers, record 0, 3, 6, 8 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -214518,29 +214758,23 @@
      "items": [
       {
        "id": "e1",
-       "text": "Exports"
+       "text": "(i) — Visible"
       },
       {
        "id": "e2",
-       "text": "Invisible"
+       "text": "(ii) — Invisible"
       },
       {
        "id": "e3",
-       "text": "Kerrygold butter sold in France. Visible The Irish band ‘The Script’ playing at a concert in"
+       "text": "(iii) — Invisible"
       },
       {
        "id": "e4",
-       "text": "Invisible Spain."
-      },
-      {
-       "id": "e5",
-       "text": "American fans coming to Croke Park to watch the All- Ireland Hurling Final. Invisible"
-      },
-      {
-       "id": "e6",
-       "text": "Irish beef exported to China. Visible"
+       "text": "(iv) — Visible"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -214571,7 +214805,6 @@
      "Complete every row. The published sequence is 2 + 2 + 2 + 2 + 2."
     ],
     "guidance": [
-     "Answer key: 1 C; 2 F; 3 A; 4 B; 5 D. Explanation E is unused (scheme page 12).",
      "For 0, 1, 2, 3, 4 or 5 correct answers, record 0, 2, 4, 6, 8 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -214606,16 +214839,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "Matching of business terms with explanations:",
-       "detail": [
-        "Business Term 1 2 3 4 5"
-       ]
+       "text": "1 — C"
       },
       {
        "id": "e2",
-       "text": "Explanation C F A B D"
+       "text": "2 — F"
+      },
+      {
+       "id": "e3",
+       "text": "3 — A"
+      },
+      {
+       "id": "e4",
+       "text": "4 — B"
+      },
+      {
+       "id": "e5",
+       "text": "5 — D"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -214636,7 +214880,7 @@
    "sourceLabel": "QUESTION PAPER",
    "sourceTitle": "2025 Business · Section 1 Question 2",
    "questionRef": "2025 OL Section 1 Q2",
-   "questionText": "Complete the missing factors of production.\n1. Land; Factors of Production; 2, 3 and 4 are blank.",
+   "questionText": "Complete the missing factors of production.\nFactors of Production\n1. Land 2. _____________\n3. ____________ 4. _______________",
    "totalMarks": 10,
    "topicId": "business-1-5",
    "conceptId": "factors-of-production-missing",
@@ -214646,7 +214890,6 @@
      "Complete every row. The published sequence is 4 + 3 + 3."
     ],
     "guidance": [
-     "Answer key: 2. Labour 3. Capital 4. Enterprise (scheme page 8).",
      "For 0, 1, 2 or 3 correct answers, record 0, 4, 7 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -214679,9 +214922,19 @@
      "items": [
       {
        "id": "e1",
-       "text": "Labour"
+       "text": "2 — Labour"
+      },
+      {
+       "id": "e2",
+       "text": "3 — Capital"
+      },
+      {
+       "id": "e3",
+       "text": "4 — Enterprise"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "additionalTopicIds": [
@@ -214715,7 +214968,6 @@
      "Complete every row. The published sequence is 3 + 3 + 2 + 2."
     ],
     "guidance": [
-     "Answer key: (i) False; (ii) True; (iii) True; (iv) False (scheme page 8).",
      "For 0, 1, 2, 3 or 4 correct answers, record 0, 3, 6, 8 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -214749,9 +215001,23 @@
      "items": [
       {
        "id": "e1",
-       "text": "Capital"
+       "text": "(i) — False"
+      },
+      {
+       "id": "e2",
+       "text": "(ii) — True"
+      },
+      {
+       "id": "e3",
+       "text": "(iii) — True"
+      },
+      {
+       "id": "e4",
+       "text": "(iv) — False"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -214782,7 +215048,6 @@
      "Complete every row. The published sequence is 3 + 3 + 2 + 2."
     ],
     "guidance": [
-     "Answer key: A Break-Even Point (BEP); B Total Revenue (TR); C Total Cost (TC); D Fixed Cost (FC).",
      "For 0, 1, 2, 3 or 4 correct labels, record 0, 3, 6, 8 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -214816,17 +215081,23 @@
      "items": [
       {
        "id": "e1",
-       "text": "B Total Revenue (TR)",
-       "detail": [
-        "A Break-Even Point (BEP) C Total Cost (TC)"
-       ]
+       "text": "A — Break-Even Point (BEP)"
       },
       {
        "id": "e2",
-       "text": "D Fixed Cost (FC)"
+       "text": "B — Total Revenue (TR)"
+      },
+      {
+       "id": "e3",
+       "text": "C — Total Cost (TC)"
+      },
+      {
+       "id": "e4",
+       "text": "D — Fixed Cost (FC)"
       }
      ],
-     "lifted": "geometry"
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -215062,7 +215333,6 @@
      "Complete every row. The published sequence is 4 + 3 + 3."
     ],
     "guidance": [
-     "Answer key: (i) Sponsorship (ii) Sales Promotion (iii) Personal Selling.",
      "For 0, 1, 2 or 3 correct answers, record 0, 4, 7 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -215095,9 +215365,19 @@
      "items": [
       {
        "id": "e1",
-       "text": "Sponsorship (ii) Sales Promotion (iii) Personal Selling"
+       "text": "(i) — Sponsorship"
+      },
+      {
+       "id": "e2",
+       "text": "(ii) — Sales Promotion"
+      },
+      {
+       "id": "e3",
+       "text": "(iii) — Personal Selling"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    },
    "correction": {
@@ -227968,11 +228248,10 @@
       },
       {
        "id": "e3",
-       "text": "For mass marketing demographic is one of the best ways as everyone has an age, gender and income."
-      },
-      {
-       "id": "e4",
-       "text": "Example Required."
+       "text": "For mass marketing demographic is one of the best ways as everyone has an age, gender and income.",
+       "detail": [
+        "Example Required."
+       ]
       },
       {
        "id": "e5",
@@ -227984,11 +228263,10 @@
       },
       {
        "id": "e7",
-       "text": "By using segments such as urban versus rural, north versus south, sea coasts versus interior, warm areas versus cold, the business can design a marketing strategy to satisfy the chosen target markets."
-      },
-      {
-       "id": "e8",
-       "text": "Example Required."
+       "text": "By using segments such as urban versus rural, north versus south, sea coasts versus interior, warm areas versus cold, the business can design a marketing strategy to satisfy the chosen target markets.",
+       "detail": [
+        "Example Required."
+       ]
       },
       {
        "id": "e9",
@@ -228004,11 +228282,10 @@
       },
       {
        "id": "e12",
-       "text": "Lifestyles – health conscious"
-      },
-      {
-       "id": "e13",
-       "text": "Example Required."
+       "text": "Lifestyles – health conscious",
+       "detail": [
+        "Example Required."
+       ]
       },
       {
        "id": "e14",
@@ -228016,11 +228293,10 @@
       },
       {
        "id": "e15",
-       "text": "Analyses consumer according to their knowledge of and attitude toward the use of the product, impulse buying/value for money (special prices), gift packs of him/her."
-      },
-      {
-       "id": "e16",
-       "text": "Example Required."
+       "text": "Analyses consumer according to their knowledge of and attitude toward the use of the product, impulse buying/value for money (special prices), gift packs of him/her.",
+       "detail": [
+        "Example Required."
+       ]
       }
      ],
      "lifted": "slice"
@@ -229244,19 +229520,17 @@
      "items": [
       {
        "id": "e1",
-       "text": "Organic growth happens when a business grows using its own internal resources, without joining with or buying other firms."
-      },
-      {
-       "id": "e2",
-       "text": "Example required",
+       "text": "Organic growth happens when a business grows using its own internal resources, without joining with or buying other firms.",
        "detail": [
-        "Inorganic growth occurs when a business expands by using",
-        "other businesses."
+        "Example required"
        ]
       },
       {
-       "id": "e3",
-       "text": "Example required"
+       "id": "e2",
+       "text": "Inorganic growth occurs when a business expands by using other businesses.",
+       "detail": [
+        "Example required"
+       ]
       }
      ]
     }
@@ -230542,7 +230816,6 @@
      "Complete every row. The published sequence is 3 + 3 + 2 + 2."
     ],
     "guidance": [
-     "Answer key: PAYE Direct; Local Property Tax Direct; VAT Indirect; Excise Duty Indirect.",
      "For 0, 1, 2, 3 or 4 correct answers, record 0, 3, 6, 8 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -230576,25 +230849,23 @@
      "items": [
       {
        "id": "e1",
-       "text": "Tax Direct or Indirect"
+       "text": "PAYE (Pay as you earn) — Direct"
       },
       {
        "id": "e2",
-       "text": "PAYE (Pay as you earn) Direct"
+       "text": "Local Property Tax — Direct"
       },
       {
        "id": "e3",
-       "text": "Local Property Tax Direct"
+       "text": "VAT (Value Added Tax) — Indirect"
       },
       {
        "id": "e4",
-       "text": "VAT (Value Added Tax) Indirect"
-      },
-      {
-       "id": "e5",
-       "text": "Excise Duty Indirect"
+       "text": "Excise Duty — Indirect"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -231007,7 +231278,6 @@
      "Complete every row. The published sequence is 2 + 2 + 2 + 2 + 2."
     ],
     "guidance": [
-     "Answer key: 1 E; 2 F; 3 D; 4 B; 5 C. Explanation A is unused (scheme page 12).",
      "For 0, 1, 2, 3, 4 or 5 correct answers, record 0, 2, 4, 6, 8 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -231042,16 +231312,27 @@
      "items": [
       {
        "id": "e1",
-       "text": "Matching of Stakeholders with Explanations:",
-       "detail": [
-        "Stakeholders 1 2 3 4 5"
-       ]
+       "text": "1 — E"
       },
       {
        "id": "e2",
-       "text": "Explanation E F D B C"
+       "text": "2 — F"
+      },
+      {
+       "id": "e3",
+       "text": "3 — D"
+      },
+      {
+       "id": "e4",
+       "text": "4 — B"
+      },
+      {
+       "id": "e5",
+       "text": "5 — C"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -231111,18 +231392,23 @@
      "items": [
       {
        "id": "e1",
-       "text": "STATEMENT TRUE or FALSE",
-       "detail": [
-        "A strategic plan is a long-term plan of the overall goal",
-        "of the business. True",
-        "A contingency plan is a plan put in place should",
-        "something expected happen. False",
-        "A tactical plan is plan for 5 to10 years. False",
-        "A mission statement is a summary of the vison,",
-        "aims and values of a business. True"
-       ]
+       "text": "A strategic plan is a long-term plan of the overall goal of the business. — True"
+      },
+      {
+       "id": "e2",
+       "text": "A contingency plan is a plan put in place should something expected happen. — False"
+      },
+      {
+       "id": "e3",
+       "text": "A tactical plan is plan for 5 to10 years. — False"
+      },
+      {
+       "id": "e4",
+       "text": "A mission statement is a summary of the vison, aims and values of a business. — True"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -231148,7 +231434,6 @@
      "Complete every row. The published sequence is 4 + 3 + 3."
     ],
     "guidance": [
-     "Answer key: Price; Place; Promotion (shaded on scheme page 9).",
      "For 0, 1, 2 or 3 correct answers, record 0, 4, 7 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -231181,21 +231466,19 @@
      "items": [
       {
        "id": "e1",
-       "text": "Product Price"
+       "text": "Price"
       },
       {
        "id": "e2",
-       "text": "Marketing"
+       "text": "Place"
       },
       {
        "id": "e3",
-       "text": "Mix"
-      },
-      {
-       "id": "e4",
-       "text": "Place Promotion"
+       "text": "Promotion"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -231291,7 +231574,6 @@
      "Complete every row. The published sequence is 3 + 3 + 2 + 2."
     ],
     "guidance": [
-     "Answer key: (i) Invisible Export; (ii) Visible Export; (iii) Visible Import; (iv) Invisible Import (scheme page 10).",
      "For 0, 1, 2, 3 or 4 correct answers, record 0, 3, 6, 8 or 10 marks. The larger allowances are not tied to particular printed rows."
     ],
     "responses": [
@@ -231325,21 +231607,23 @@
      "items": [
       {
        "id": "e1",
-       "text": "Spanish student Kerrygold butter Bananas sold Irish citizen studying in Ireland sold in France in Ireland travelling to"
+       "text": "(i) — Invisible Export"
       },
       {
        "id": "e2",
-       "text": "New York"
+       "text": "(ii) — Visible Export"
       },
       {
        "id": "e3",
-       "text": "Invisible (ii) Visible (iii) Visible (iv) Invisible"
+       "text": "(iii) — Visible Import"
       },
       {
        "id": "e4",
-       "text": "Export Export Import Import"
+       "text": "(iv) — Invisible Import"
       }
-     ]
+     ],
+     "lifted": "slice",
+     "presentation": "reference"
     }
    }
   },
@@ -238960,11 +239244,10 @@
       },
       {
        "id": "e2",
-       "text": "A warranty is a minor part/secondary part/non-essential element of a contract. If it is broken, the contract is not terminated."
-      },
-      {
-       "id": "e3",
-       "text": "Example Required."
+       "text": "A warranty is a minor part/secondary part/non-essential element of a contract. If it is broken, the contract is not terminated.",
+       "detail": [
+        "Example Required."
+       ]
       }
      ],
      "lifted": "slice"

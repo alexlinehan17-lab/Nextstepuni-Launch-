@@ -8,6 +8,7 @@ import { CARDS as HIGHER } from '../components/MarkBank/cards/business/higher';
 import { CARDS as ORDINARY } from '../components/MarkBank/cards/business/ordinary';
 import { cardsForTopic } from '../components/MarkBank/deck';
 import authored from '../scripts/markbank/authored/business.json';
+import printedKeys from '../scripts/markbank/authored/business-printed-keys.json';
 import supplement from '../components/MarkBank/cards/business/rubric-authored.json';
 import routePools from '../components/MarkBank/cards/business/route-pools.json';
 import selectionReviews from '../scripts/markbank/authored/business-selection-reviews.json';
@@ -24,6 +25,11 @@ vi.mock('../components/PaperTrail/vaultDocs', () => ({
 }));
 
 const cards = [...HIGHER, ...ORDINARY];
+// The printed answers replace the short key formerly repeated in the guidance.
+const publishedKey = ({ id, rubric }: SecRubricCard & { rubric: BusinessRubric }) =>
+  Object.hasOwn(printedKeys, id)
+    ? [...rubric.guidance, rubric.expected!.items.map(item => item.text).join(' | ')].join(' ')
+    : rubric.guidance.join(' ');
 // The rubric union also holds systems with no scheme file or guidance list, so
 // narrow to Business by type, not only by value.
 const isBusinessRubric = (card: SecCard): card is SecRubricCard & { rubric: BusinessRubric } =>
@@ -1190,10 +1196,10 @@ describe('Business 2025 Higher full paper', () => {
     for (const [q, marks] of Object.entries(expected)) {
       expect(cohort.filter(card => qOf(card) === q).map(card => card.totalMarks)).toEqual(marks);
     }
-    for (const [q, key] of [[1, '1 D; 2 E; 3 A; 4 C; 5 F'], [3, 'ICTU = Irish Congress of Trade Unions'], [4, '(v) Less']] as const) {
+    for (const [q, key] of [[1, '1 D; 2 E; 3 A; 4 C; 5 F'], [3, 'DAC — Designated Activity Company | MNC — Multinational Company | IBEC — Irish Business Employers Confederation | ICTU — Irish Congress of Trade Unions | CAP — Common Agricultural Policy'], [4, '(v) Less']] as const) {
       const card = find(`bus-2025-hl-s1-q${q}`);
       expect(card.rubric.responses[0].allocations[0].permittedMarks).toEqual([0, 3, 5, 7, 9, 10]);
-      expect(card.rubric.guidance.join(' ')).toContain(key);
+      expect(publishedKey(card)).toContain(key);
     }
     expect(find('bus-2025-hl-s1-q7b').rubric.responses[0].allocations.map(a => a.maxMarks)).toEqual([1, 1, 1, 1, 1]);
     expect(find('bus-2025-hl-s1-q7b').questionText).toContain('Authorised Share Capital €900,000');
@@ -1427,7 +1433,7 @@ describe('Business 2022 Higher full paper', () => {
   });
 
   it('keeps the 2022 data, answer keys and restricted mark steps', () => {
-    expect(find('bus-2022-hl-s1-q1').rubric.guidance.join(' ')).toContain('1 E; 2 A; 3 D; 4 B; 5 F');
+    expect(find('bus-2022-hl-s1-q1').rubric.expected!.items.map(item => item.text)).toEqual(['1 — E', '2 — A', '3 — D', '4 — B', '5 — F']);
     expect(find('bus-2022-hl-s1-q7').rubric.guidance.join(' ')).toContain('1 False; 2 False; 3 False; 4 False; 5 True');
     expect(find('bus-2022-hl-s1-q9').rubric.responses[0].allocations.map(a => a.maxMarks)).toEqual([3, 3, 2, 2]);
     expect(find('bus-2022-hl-s1-q12').rubric.responses[1].allocations[0].permittedMarks).toEqual([0, 2, 4]);
@@ -1489,7 +1495,7 @@ describe('Business 2021 Higher full paper', () => {
   });
 
   it('keeps the 2021 data, keys, new chart and reward cards', () => {
-    expect(find('bus-2021-hl-s1-q1').rubric.guidance.join(' ')).toContain('1 D; 2 F; 3 A; 4 E; 5 B');
+    expect(find('bus-2021-hl-s1-q1').rubric.expected!.items.map(item => item.text)).toEqual(['1 — D', '2 — F', '3 — A', '4 — E', '5 — B']);
     expect(find('bus-2021-hl-s1-q5').rubric.responses[0].allocations.map(a => a.permittedMarks)).toEqual([[0, 3], [0, 3], [0, 2], [0, 2]]);
     expect(find('bus-2021-hl-s1-q8i').rubric.responses[0].allocations.map(a => a.maxMarks)).toEqual([1, 1, 1, 1, 1, 1]);
     expect(find('bus-2021-hl-s1-q8ii').questionText).toContain('12.5%');
@@ -1540,7 +1546,7 @@ describe('Business 2010 Higher full paper outside the ABQ', () => {
   it('preserves every Section 1 question at 10 marks and every Section 3 question at 60', () => {
     for (let q = 1; q <= 10; q++) expect(y2010.filter(card => card.section === '1' && qOf(card) === String(q)).reduce((sum, card) => sum + card.totalMarks, 0), String(q)).toBe(10);
     for (let q = 1; q <= 7; q++) expect(y2010.filter(card => card.section === '3' && qOf(card) === String(q)).reduce((sum, card) => sum + card.totalMarks, 0), String(q)).toBe(60);
-    expect(find('bus-2010-hl-s1-q4').rubric.guidance.join(' ')).toContain('1 F; 2 A; 3 D; 4 C; 5 B');
+    expect(find('bus-2010-hl-s1-q4').rubric.expected!.items.map(item => item.text)).toEqual(['1 — F', '2 — A', '3 — D', '4 — C', '5 — B']);
     expect(['bus-2010-hl-s1-q6i', 'bus-2010-hl-s1-q6ii', 'bus-2010-hl-s1-q6iii'].map(id => find(id).totalMarks)).toEqual([4, 3, 3]);
     expect(maxes('bus-2010-hl-s1-q10a')).toEqual([[1, 1, 1, 1, 1, 1, 1]]);
   });
@@ -1714,14 +1720,14 @@ describe('Business 2026 Ordinary full paper', () => {
         .toEqual(q === 13 ? [5, 5] : [10]);
     }
     for (const [q, steps, key] of [
-      [2, [0, 3, 6, 8, 10], 'True; False; False; True'], [3, [0, 4, 7, 10], 'Price; Place; Promotion'],
-      [5, [0, 3, 6, 8, 10], '(i) Invisible Export; (ii) Visible Export; (iii) Visible Import; (iv) Invisible Import'],
-      [10, [0, 3, 6, 8, 10], 'PAYE Direct'], [12, [0, 3, 6, 8, 10], '(i) inflation; (ii) decrease'],
-      [15, [0, 2, 4, 6, 8, 10], '1 E; 2 F; 3 D; 4 B; 5 C'],
+      [2, [0, 3, 6, 8, 10], 'True; False; False; True'], [3, [0, 4, 7, 10], 'Price | Place | Promotion'],
+      [5, [0, 3, 6, 8, 10], '(i) — Invisible Export | (ii) — Visible Export | (iii) — Visible Import | (iv) — Invisible Import'],
+      [10, [0, 3, 6, 8, 10], 'PAYE (Pay as you earn) — Direct | Local Property Tax — Direct | VAT (Value Added Tax) — Indirect | Excise Duty — Indirect'], [12, [0, 3, 6, 8, 10], '(i) inflation; (ii) decrease'],
+      [15, [0, 2, 4, 6, 8, 10], '1 — E | 2 — F | 3 — D | 4 — B | 5 — C'],
     ] as const) {
       const card = find(`bus-2026-ol-s1-q${q}`);
       expect(card.rubric.responses[0].allocations[0].permittedMarks, String(q)).toEqual(steps);
-      expect(card.rubric.guidance.join(' '), String(q)).toContain(key);
+      expect(publishedKey(card), String(q)).toContain(key);
     }
     const acid = find('bus-2026-ol-s1-q14');
     for (const value of ['€110,000', '€42,000', '€136,000']) expect(acid.questionText).toContain(value);
@@ -1797,15 +1803,15 @@ describe('Business 2025 Ordinary full paper', () => {
     expect(cohort).toHaveLength(15);
     for (let q = 1; q <= 15; q++) expect(cohort.filter(card => qOf(card) === String(q)).map(card => card.totalMarks), String(q)).toEqual([10]);
     for (const [q, steps, key] of [
-      [2, [0, 4, 7, 10], '2. Labour 3. Capital 4. Enterprise'], [3, [0, 3, 6, 8, 10], '(i) False; (ii) True; (iii) True; (iv) False'],
-      [4, [0, 3, 6, 8, 10], 'A Break-Even Point (BEP)'], [6, [0, 4, 7, 10], '(i) Mass; (ii) Job; (iii) Batch'],
-      [7, [0, 4, 7, 10], '(i) Sponsorship (ii) Sales Promotion (iii) Personal Selling'], [11, [0, 4, 7, 10], '(i) Contingency Plan'],
-      [12, [0, 3, 6, 8, 10], '(i) Visa Card; (ii) short term; (iii) last; (iv) bad debt'], [14, [0, 3, 6, 8, 10], '(i) Visible; (ii) Invisible'],
-      [15, [0, 2, 4, 6, 8, 10], '1 C; 2 F; 3 A; 4 B; 5 D'],
+      [2, [0, 4, 7, 10], '2 — Labour | 3 — Capital | 4 — Enterprise'], [3, [0, 3, 6, 8, 10], '(i) — False | (ii) — True | (iii) — True | (iv) — False'],
+      [4, [0, 3, 6, 8, 10], 'A — Break-Even Point (BEP) | B — Total Revenue (TR) | C — Total Cost (TC) | D — Fixed Cost (FC)'], [6, [0, 4, 7, 10], '(i) Mass; (ii) Job; (iii) Batch'],
+      [7, [0, 4, 7, 10], '(i) — Sponsorship | (ii) — Sales Promotion | (iii) — Personal Selling'], [11, [0, 4, 7, 10], '(i) — Contingency Plan | (ii) — Strategic Plan | (iii) — Operational Plan'],
+      [12, [0, 3, 6, 8, 10], '(i) — Visa Card | (ii) — short term | (iii) — last | (iv) — bad debt'], [14, [0, 3, 6, 8, 10], '(i) — Visible | (ii) — Invisible | (iii) — Invisible | (iv) — Visible'],
+      [15, [0, 2, 4, 6, 8, 10], '1 — C | 2 — F | 3 — A | 4 — B | 5 — D'],
     ] as const) {
       const card = find(`bus-2025-ol-s1-q${q}`);
       expect(card.rubric.responses[0].allocations[0].permittedMarks, String(q)).toEqual(steps);
-      expect(card.rubric.guidance.join(' '), String(q)).toContain(key);
+      expect(publishedKey(card), String(q)).toContain(key);
     }
     const matrix = find('bus-2025-ol-s1-q9');
     expect(matrix.rubric.responses.map(r => r.allocations.map(a => a.maxMarks))).toEqual([[2, 2], [1, 1], [4]]);
@@ -1894,18 +1900,18 @@ describe('Business 2024 Ordinary full paper', () => {
       expect(cohort.filter(card => qOf(card) === String(q)).map(card => card.totalMarks), String(q)).toEqual(q === 6 ? [5, 5] : [10]);
     }
     for (const [q, steps, key] of [
-      [3, [0, 3, 6, 8, 10], '(i) departments; (ii) matrix; (iii) wide; (iv) removing'], [4, [0, 3, 6, 8, 10], 'Subway Franchise'],
-      [7, [0, 3, 6, 8, 10], 'False; True; True; True'], [9, [0, 4, 7, 10], 'IDA Ireland'], [10, [0, 4, 7, 10], '1. Strengths; 3. Opportunities; 4. Threats'],
-      [13, [0, 4, 7, 10], '1. Forming; 2. Storming; 4. Performing'], [15, [0, 2, 4, 6, 8, 10], '1 E; 2 A; 3 F; 4 B; 5 D'],
+      [3, [0, 3, 6, 8, 10], '(i) departments; (ii) matrix; (iii) wide; (iv) removing'], [4, [0, 3, 6, 8, 10], 'Subway allows other business owners to use their business model and logo in return for a fee and a percentage of profits. — Franchise | Apple temporarily joined forces with Mastercard when they released Apple Pay. — Strategic Alliance | Disney and Pixar joined their businesses together permanently to form a new company. — Merger | Coca Cola purchased over 51% of the shares of Costa Coffee to become its new owner. — Takeover'],
+      [7, [0, 3, 6, 8, 10], 'Variable costs remain the same regardless of how many units of a product are produced. — False | The Breakeven point is the point at which revenue and costs are equal. — True | Rent is an example of a fixed cost. — True | The margin of safety is forecast sales minus the breakeven point. — True'], [9, [0, 4, 7, 10], 'Assists existing Irish business in expanding into foreign markets — Enterprise Ireland | Provides training, mentoring and grant aid to entrepreneurs setting up their business — Local Enterprise Office | Attracts Multinational companies and global firms to set up in Ireland. — IDA Ireland'], [10, [0, 4, 7, 10], '1 — Strengths | 3 — Opportunities | 4 — Threats'],
+      [13, [0, 4, 7, 10], '1. Forming; 2. Storming; 4. Performing'], [15, [0, 2, 4, 6, 8, 10], '1 — E | 2 — A | 3 — F | 4 — B | 5 — D'],
     ] as const) {
       const card = find(`bus-2024-ol-s1-q${q}`);
       expect(card.rubric.responses[0].allocations[0].permittedMarks, String(q)).toEqual(steps);
-      expect(card.rubric.guidance.join(' '), String(q)).toContain(key);
+      expect(publishedKey(card), String(q)).toContain(key);
     }
     expect(find('bus-2024-ol-s1-q4').questionText).toContain('Coca Cola purchased over 51% of the shares of Costa Coffee');
     const pay = find('bus-2024-ol-s1-q8');
     expect(pay.rubric.responses[0].allocations.map(a => a.maxMarks)).toEqual([3, 3, 2, 2]);
-    expect(pay.rubric.guidance.join(' ')).toContain('€31,290');
+    expect(pay.rubric.expected!.items.map(item => item.text)).toEqual(['A — €4,050', 'B — €1,520', 'D — €6,710', 'E — €31,290']);
     expect(find('bus-2024-ol-s1-q1').rubric.responses.map(r => r.allocations[0].maxMarks)).toEqual([3, 4, 3]);
   });
 
@@ -1981,13 +1987,13 @@ describe('Business 2023 Ordinary full paper', () => {
     const split: Record<number, number[]> = { 6: [6, 4], 14: [4, 3, 3] };
     for (let q = 1; q <= 15; q++) expect(cohort.filter(card => qOf(card) === String(q)).map(card => card.totalMarks), String(q)).toEqual(split[q] ?? [10]);
     for (const [q, steps, key] of [
-      [2, [0, 3, 6, 8, 10], '(i) Controller; (ii) Facilitator; (iii) Facilitator; (iv) Controller'], [4, [0, 3, 6, 8, 10], '(i) True; (ii) False; (iii) False; (iv) True'],
+      [2, [0, 3, 6, 8, 10], '(i) — Controller | (ii) — Facilitator | (iii) — Facilitator | (iv) — Controller'], [4, [0, 3, 6, 8, 10], '(i) True; (ii) False; (iii) False; (iv) True'],
       [8, [0, 3, 6, 8, 10], '(i) seven; (ii) cost of living; (iii) businesses; (iv) interest group'], [11, [0, 3, 6, 8, 10], 'live and work Social Charter'],
-      [12, [0, 4, 7, 10], 'tourism Fáilte Ireland'], [15, [0, 2, 4, 6, 8, 10], '1 C; 2 D; 3 F; 4 A; 5 E'],
+      [12, [0, 4, 7, 10], 'tourism Fáilte Ireland'], [15, [0, 2, 4, 6, 8, 10], '1 — C | 2 — D | 3 — F | 4 — A | 5 — E'],
     ] as const) {
       const card = find(`bus-2023-ol-s1-q${q}`);
       expect(card.rubric.responses[0].allocations[0].permittedMarks, String(q)).toEqual(steps);
-      expect(card.rubric.guidance.join(' '), String(q)).toContain(key);
+      expect(publishedKey(card), String(q)).toContain(key);
     }
     const order = find('bus-2023-ol-s1-q7');
     expect(order.rubric.responses.map(r => r.allocations.map(a => a.maxMarks))).toEqual([[3], [5], [2]]);
@@ -2065,14 +2071,14 @@ describe('Business 2022 Ordinary full paper', () => {
     expect(cohort).toHaveLength(15);
     for (let q = 1; q <= 15; q++) expect(cohort.filter(card => qOf(card) === String(q)).map(card => card.totalMarks), String(q)).toEqual([15]);
     for (const [q, steps, key] of [
-      [3, [0, 4, 8, 12, 15], '1. Theory Y; 2. Theory X; 3. Theory X; 4. Theory Y'], [4, [0, 4, 8, 12, 15], 'cocoa beans Land'],
+      [3, [0, 4, 8, 12, 15], '1 — Theory Y | 2 — Theory X | 3 — Theory X | 4 — Theory Y'], [4, [0, 4, 8, 12, 15], 'cocoa beans Land'],
       [6, [0, 8, 15], 'European Parliament'], [7, [0, 4, 8, 12, 15], '(i) the government; (ii) two; (iii) equal; (iv) limited'],
-      [8, [0, 8, 15], 'Tactical'], [11, [0, 5, 10, 15], 'import tax Tariff'], [12, [0, 4, 8, 12, 15], 'False; True; True; True'],
-      [13, [0, 5, 10, 15], '1. Product; 2. Price; 4. Place'], [14, [0, 5, 10, 15], 'BATCH PRODUCTION'], [15, [0, 3, 6, 9, 12, 15], '1 D; 2 F; 3 A; 4 E; 5 C'],
+      [8, [0, 8, 15], 'Tactical'], [11, [0, 5, 10, 15], 'An import tax imposed on goods coming in from certain countries. — Tariff | A complete ban on specific goods being imported into a country. — Embargo | Money provided by the Government to help firms cover operating costs to keep prices competitive. — Subsidy'], [12, [0, 4, 8, 12, 15], 'False; True; True; True'],
+      [13, [0, 5, 10, 15], '1 — Product | 2 — Price | 4 — Place'], [14, [0, 5, 10, 15], '(i) — BATCH PRODUCTION | (ii) — MASS PRODUCTION | (iii) — JOB PRODUCTION'], [15, [0, 3, 6, 9, 12, 15], '1 — D | 2 — F | 3 — A | 4 — E | 5 — C'],
     ] as const) {
       const card = find(`bus-2022-ol-s1-q${q}`);
       expect(card.rubric.responses[0].allocations[0].permittedMarks, String(q)).toEqual(steps);
-      expect(card.rubric.guidance.join(' '), String(q)).toContain(key);
+      expect(publishedKey(card), String(q)).toContain(key);
     }
     const chart = find('bus-2022-ol-s1-q5');
     expect(chart.rubric.responses.map(r => r.allocations.map(a => a.maxMarks))).toEqual([[4], [11]]);
@@ -2237,12 +2243,12 @@ describe('Business 2010 Ordinary full paper', () => {
     expect(cohort).toHaveLength(15);
     for (let q = 1; q <= 15; q++) expect(cohort.filter(card => qOf(card) === String(q)).map(card => card.totalMarks), String(q)).toEqual([10]);
     for (const [q, stepList, key] of [
-      [3, [0, 2, 4, 6, 8, 10], 'A coal mining company Primary'], [5, [0, 2, 4, 6, 8, 10], '1 C; 2 F; 3 E; 4 A; 5 B'],
-      [8, [0, 2, 4, 6, 8, 10], '1 True; 2 True; 3 True; 4 False; 5 True'], [9, [0, 4, 7, 10], 'Membership of traveller community'],
+      [3, [0, 2, 4, 6, 8, 10], 'A — Secondary | B — Tertiary/Services | C — Tertiary/Services | D — Primary | E — Primary'], [5, [0, 2, 4, 6, 8, 10], '1 — C | 2 — F | 3 — E | 4 — A | 5 — B'],
+      [8, [0, 2, 4, 6, 8, 10], '1 — True | 2 — True | 3 — True | 4 — False | 5 — True'], [9, [0, 4, 7, 10], 'Membership of traveller community'],
     ] as const) {
       const card = find(`bus-2010-ol-s1-q${q}`);
       expect(card.rubric.responses[0].allocations[0].permittedMarks, String(q)).toEqual(stepList);
-      expect(card.rubric.guidance.join(' '), String(q)).toContain(key);
+      expect(publishedKey(card), String(q)).toContain(key);
     }
     expect(maxes('bus-2010-ol-s1-q1')).toEqual([[3], [3], [1, 1, 1, 1]]);
     expect(maxes('bus-2010-ol-s1-q7')).toEqual([[1, 1, 1, 1, 1, 1], [4]]);
@@ -2311,12 +2317,12 @@ describe('Business 2011 Ordinary full paper', () => {
     expect(cohort).toHaveLength(15);
     for (let q = 1; q <= 15; q++) expect(cohort.filter(card => qOf(card) === String(q)).map(card => card.totalMarks), String(q)).toEqual([10]);
     for (const [q, stepList, key] of [
-      [3, [0, 3, 6, 8, 10], 'Payment of electricity bill Short term'], [7, [0, 2, 4, 6, 8, 10], '(i) True; (ii) False; (iii) True; (iv) False; (v) True'],
-      [13, [0, 2, 4, 6, 8, 10], '1 D; 2 E; 3 A; 4 F; 5 C'], [15, [0, 5, 10], '(i) Increase; (ii) Increase'],
+      [3, [0, 3, 6, 8, 10], 'Payment of electricity bill Short term'], [7, [0, 2, 4, 6, 8, 10], '(i) — True | (ii) — False | (iii) — True | (iv) — False | (v) — True'],
+      [13, [0, 2, 4, 6, 8, 10], '1 — D | 2 — E | 3 — A | 4 — F | 5 — C'], [15, [0, 5, 10], '(i) — Increase | (ii) — Increase'],
     ] as const) {
       const card = find(`bus-2011-ol-s1-q${q}`);
       expect(card.rubric.responses[0].allocations[0].permittedMarks, String(q)).toEqual(stepList);
-      expect(card.rubric.guidance.join(' '), String(q)).toContain(key);
+      expect(publishedKey(card), String(q)).toContain(key);
     }
     expect(maxes('bus-2011-ol-s1-q2')).toEqual([[3, 3], [2], [2]]);
     expect(maxes('bus-2011-ol-s1-q6')).toEqual([[2, 4, 4]]);
@@ -2396,12 +2402,12 @@ describe('Business 2012 Ordinary full paper', () => {
     expect(cohort).toHaveLength(15);
     for (let q = 1; q <= 15; q++) expect(cohort.filter(card => qOf(card) === String(q)).map(card => card.totalMarks), String(q)).toEqual([10]);
     for (const [q, stepList, key] of [
-      [6, [0, 5, 10], 'Land and Capital'], [8, [0, 2, 4, 6, 8, 10], 'TRUE; FALSE; FALSE; TRUE; TRUE'],
+      [6, [0, 5, 10], 'Land and Capital'], [8, [0, 2, 4, 6, 8, 10], '1 — TRUE | 2 — FALSE | 3 — FALSE | 4 — TRUE | 5 — TRUE'],
       [10, [0, 2, 4, 6, 8, 10], '1 F; 2 E; 3 A; 4 B; 5 C'], [15, [0, 4, 7, 10], 'Verbal Telephone'],
     ] as const) {
       const card = find(`bus-2012-ol-s1-q${q}`);
       expect(card.rubric.responses[0].allocations[0].permittedMarks, String(q)).toEqual(stepList);
-      expect(card.rubric.guidance.join(' '), String(q)).toContain(key);
+      expect(publishedKey(card), String(q)).toContain(key);
     }
     expect(maxes('bus-2012-ol-s1-q1')).toEqual([[4], [3], [3]]);
     expect(maxes('bus-2012-ol-s1-q3')).toEqual([[3], [3], [2], [2]]);
@@ -2486,11 +2492,11 @@ describe('Business 2013 Ordinary full paper', () => {
     for (const [q, stepList, key] of [
       [2, [0, 4, 7, 10], '5. Self-Actualisation Needs 4. Esteem Needs 3. Social Needs'], [4, [0, 4, 7, 10], 'PRODUCT PRICE PLACE PROMOTION'],
       [7, [0, 3, 6, 8, 10], 'Justin Timberlake in Dublin Invisible Import'], [9, [0, 2, 4, 6, 8, 10], 'FIELD; DESK; DESK; FIELD; FIELD'],
-      [12, [0, 4, 7, 10], 'QUALITY CONTROL'], [13, [0, 2, 4, 6, 8, 10], '1 D; 2 F; 3 E; 4 B; 5 C'], [14, [0, 2, 4, 6, 8, 10], 'TRUE; FALSE; FALSE; TRUE; TRUE'],
+      [12, [0, 4, 7, 10], 'QUALITY CONTROL'], [13, [0, 2, 4, 6, 8, 10], '1 — D | 2 — F | 3 — E | 4 — B | 5 — C'], [14, [0, 2, 4, 6, 8, 10], '1 — TRUE | 2 — FALSE | 3 — FALSE | 4 — TRUE | 5 — TRUE'],
     ] as const) {
       const card = find(`bus-2013-ol-s1-q${q}`);
       expect(card.rubric.responses[0].allocations[0].permittedMarks, String(q)).toEqual(stepList);
-      expect(card.rubric.guidance.join(' '), String(q)).toContain(key);
+      expect(publishedKey(card), String(q)).toContain(key);
     }
     expect(maxes('bus-2013-ol-s1-q1')).toEqual([[3], [4], [3]]);
     expect(maxes('bus-2013-ol-s1-q6')).toEqual([[4], [6]]);
@@ -2559,13 +2565,13 @@ describe('Business 2014 Ordinary full paper', () => {
     expect(cohort).toHaveLength(15);
     for (let q = 1; q <= 15; q++) expect(cohort.filter(card => qOf(card) === String(q)).map(card => card.totalMarks), String(q)).toEqual([10]);
     for (const [q, stepList, key] of [
-      [4, [0, 4, 7, 10], 'Growth, Maturity and Decline'], [5, [0, 4, 6, 8, 9, 10], '1 Chairperson; 2 Secretary'], [8, [0, 4, 6, 8, 9, 10], 'FALSE; TRUE; TRUE; TRUE; FALSE'],
-      [10, [0, 4, 6, 8, 9, 10], '1 F; 2 D; 3 E; 4 C; 5 B'], [12, [0, 5, 10], 'European Central Bank'], [13, [0, 3, 6, 8, 10], 'fridge Not of merchantable quality'],
+      [4, [0, 4, 7, 10], 'Growth | Maturity | Decline'], [5, [0, 4, 6, 8, 9, 10], '1 Chairperson; 2 Secretary'], [8, [0, 4, 6, 8, 9, 10], '1 — FALSE | 2 — TRUE | 3 — TRUE | 4 — TRUE | 5 — FALSE'],
+      [10, [0, 4, 6, 8, 9, 10], '1 — F | 2 — D | 3 — E | 4 — C | 5 — B'], [12, [0, 5, 10], 'European Central Bank'], [13, [0, 3, 6, 8, 10], 'fridge Not of merchantable quality'],
       [14, [0, 4, 7, 10], 'Membership of a trade union'],
     ] as const) {
       const card = find(`bus-2014-ol-s1-q${q}`);
       expect(card.rubric.responses[0].allocations[0].permittedMarks, String(q)).toEqual(stepList);
-      expect(card.rubric.guidance.join(' '), String(q)).toContain(key);
+      expect(publishedKey(card), String(q)).toContain(key);
     }
     expect(maxes('bus-2014-ol-s1-q1')).toEqual([[4], [3], [3]]);
     expect(maxes('bus-2014-ol-s1-q3')).toEqual([[2, 2], [3], [3]]);
@@ -2631,12 +2637,12 @@ describe('Business 2015 Ordinary full paper', () => {
     for (let q = 1; q <= 15; q++) expect(cohort.filter(card => qOf(card) === String(q)).map(card => card.totalMarks), String(q)).toEqual([10]);
     for (const [q, stepList, key] of [
       [3, [0, 3, 6, 8, 10], 'Press Conference Public Relations'], [5, [0, 5, 10], 'European Court of Auditors'], [7, [0, 5, 10], 'of sound mind'],
-      [9, [0, 2, 4, 6, 8, 10], 'TRUE; FALSE; FALSE; FALSE; TRUE'], [11, [0, 4, 7, 10], 'BEP where TR crosses TC'], [12, [0, 4, 7, 10], 'PRODUCT PRICE PROMOTION'],
-      [13, [0, 2, 4, 6, 8, 10], '1 F; 2 D; 3 E; 4 A; 5 C'], [15, [0, 3, 6, 8, 10], 'CEO / MD'],
+      [9, [0, 2, 4, 6, 8, 10], 'McGregor’s Theory on motivation is known as Theory X and Theory Y. — TRUE | Physiological/Physical needs relate to the need for a safe secure job. — FALSE | Highly motivated employees lead to low productivity in the workplace. — FALSE | Social/Acceptance needs relate to the need for food and shelter. — FALSE | Maslow believed that as one need is satisfied the next becomes the motivator. — TRUE'], [11, [0, 4, 7, 10], 'BEP where TR crosses TC'], [12, [0, 4, 7, 10], '(i) — PRODUCT | (ii) — PRICE | (iii) — PROMOTION'],
+      [13, [0, 2, 4, 6, 8, 10], '1 — F | 2 — D | 3 — E | 4 — A | 5 — C'], [15, [0, 3, 6, 8, 10], 'CEO / MD | HR / ICT | MARKETING/ SALES | PURCHASING'],
     ] as const) {
       const card = find(`bus-2015-ol-s1-q${q}`);
       expect(card.rubric.responses[0].allocations[0].permittedMarks, String(q)).toEqual(stepList);
-      expect(card.rubric.guidance.join(' '), String(q)).toContain(key);
+      expect(publishedKey(card), String(q)).toContain(key);
     }
     expect(maxes('bus-2015-ol-s1-q1')).toEqual([[3], [3], [4]]);
     expect(maxes('bus-2015-ol-s1-q6')).toEqual([[4, 2, 2, 2]]);
@@ -2710,11 +2716,11 @@ describe('Business 2016 Ordinary full paper', () => {
     for (const [q, stepList, key] of [
       [2, [0, 4, 7, 10], 'email, letter, memo'], [4, [0, 5, 10], 'Labour and Enterprise'], [6, [0, 4, 7, 10], '(i) Planning (ii) Organising (iii) Controlling'],
       [8, [0, 5, 10], 'Race or colour'], [10, [0, 2, 4, 6, 8, 10], 'TRUE; FALSE; TRUE; TRUE; TRUE'], [12, [0, 5, 10], 'Common Fisheries Policy'],
-      [14, [0, 3, 6, 8, 10], 'Stage 5 Decline'], [15, [0, 2, 4, 6, 8, 10], '1 B; 2 D; 3 F; 4 C; 5 A'],
+      [14, [0, 3, 6, 8, 10], 'Stage 1 — Launch/Introduction | Stage 2 — Growth | Stage 3 — Maturity | Stage 5 — Decline'], [15, [0, 2, 4, 6, 8, 10], '1 — B | 2 — D | 3 — F | 4 — C | 5 — A'],
     ] as const) {
       const card = find(`bus-2016-ol-s1-q${q}`);
       expect(card.rubric.responses[0].allocations[0].permittedMarks, String(q)).toEqual(stepList);
-      expect(card.rubric.guidance.join(' '), String(q)).toContain(key);
+      expect(publishedKey(card), String(q)).toContain(key);
     }
     expect(maxes('bus-2016-ol-s1-q1')).toEqual([[4], [3], [3]]);
     expect(maxes('bus-2016-ol-s1-q3')).toEqual([[3, 3, 2, 2]]);
@@ -2782,13 +2788,13 @@ describe('Business 2017 Ordinary full paper', () => {
     expect(cohort).toHaveLength(15);
     for (let q = 1; q <= 15; q++) expect(cohort.filter(card => qOf(card) === String(q)).map(card => card.totalMarks), String(q)).toEqual([10]);
     for (const [q, steps, key] of [
-      [2, [0, 4, 7, 10], 'Consent to contract'], [4, [0, 4, 7, 10], 'Product, Promotion and Place'], [8, [0, 4, 7, 10], 'Membership of Travelling Community'],
+      [2, [0, 4, 7, 10], 'Consent to contract'], [4, [0, 4, 7, 10], 'PRODUCT | PROMOTION | PLACE'], [8, [0, 4, 7, 10], 'Membership of Travelling Community'],
       [10, [0, 4, 7, 9, 10], 'The Zip Yard Franchise'], [12, [0, 5, 10], 'European Court of Auditors'],
       [14, [0, 2, 4, 6, 8, 10], 'FALSE; TRUE; TRUE; FALSE; FALSE'], [15, [0, 2, 4, 6, 8, 10], '1 E; 2 F; 3 D; 4 B; 5 C'],
     ] as const) {
       const card = find(`bus-2017-ol-s1-q${q}`);
       expect(card.rubric.responses[0].allocations[0].permittedMarks, String(q)).toEqual(steps);
-      expect(card.rubric.guidance.join(' '), String(q)).toContain(key);
+      expect(publishedKey(card), String(q)).toContain(key);
     }
     expect(maxes('bus-2017-ol-s1-q1')).toEqual([[3], [3], [4]]);
     expect(maxes('bus-2017-ol-s1-q3')).toEqual([[3, 2], [3, 1, 1]]);
@@ -2868,13 +2874,13 @@ describe('Business 2018 Ordinary full paper', () => {
     for (let q = 1; q <= 15; q++) expect(cohort.filter(card => qOf(card) === String(q)).map(card => card.totalMarks), String(q)).toEqual([10]);
     for (const [q, steps, key] of [
       [2, [0, 2, 4, 6, 8, 10], 'Sony Intrapreneur'], [5, [0, 4, 7, 10], '2. Weaknesses 3. Opportunities 4. Threats'],
-      [7, [0, 3, 6, 8, 10], 'FALSE; TRUE; TRUE; FALSE'], [12, [0, 4, 7, 10], 'Land, Capital and Enterprise'],
-      [13, [0, 4, 7, 10], 'Celebrity Endorsement'], [14, [0, 3, 6, 8, 10], 'vegan range in the next 6 months Tactical Plan'],
-      [15, [0, 3, 6, 8, 9, 10], '1 E; 2 A; 3 F; 4 B; 5 D'],
+      [7, [0, 3, 6, 8, 10], 'FALSE; TRUE; TRUE; FALSE'], [12, [0, 4, 7, 10], 'LAND | CAPITAL | ENTERPRISE'],
+      [13, [0, 4, 7, 10], 'Vodafone and Irish Rugby Team — Sponsorship | David Beckham and H&M Store — Celebrity Endorsement | Apple announcement — Press Release'], [14, [0, 3, 6, 8, 10], 'vegan range in the next 6 months Tactical Plan'],
+      [15, [0, 3, 6, 8, 9, 10], '1 — E | 2 — A | 3 — F | 4 — B | 5 — D'],
     ] as const) {
       const card = find(`bus-2018-ol-s1-q${q}`);
       expect(card.rubric.responses[0].allocations[0].permittedMarks, String(q)).toEqual(steps);
-      expect(card.rubric.guidance.join(' '), String(q)).toContain(key);
+      expect(publishedKey(card), String(q)).toContain(key);
     }
     expect(maxes('bus-2018-ol-s1-q1')).toEqual([[4], [3], [3]]);
     expect(maxes('bus-2018-ol-s1-q4')).toEqual([[5, 5]]);
@@ -2959,13 +2965,13 @@ describe('Business 2019 Ordinary full paper', () => {
     expect(cohort).toHaveLength(15);
     for (let q = 1; q <= 15; q++) expect(cohort.filter(card => qOf(card) === String(q)).map(card => card.totalMarks), String(q)).toEqual([10]);
     for (const [q, steps, key] of [
-      [2, [0, 5, 10], 'Premium Pricing: Product B'], [6, [0, 4, 7, 9, 10], '(iv) do not'], [8, [0, 4, 7, 10], 'does not consult Autocratic'],
-      [9, [0, 5, 10], 'Retailer Consumer'], [12, [0, 3, 6, 8, 10], 'A GM Self-Driving Car'], [13, [0, 3, 6, 8, 10], 'TRUE; FALSE; FALSE; TRUE'],
-      [15, [0, 3, 6, 8, 9, 10], '1 D; 2 C; 3 A; 4 B; 5 F'],
+      [2, [0, 5, 10], 'Premium Pricing: Product B'], [6, [0, 4, 7, 9, 10], '(iv) do not'], [8, [0, 4, 7, 10], 'This leader discusses and consults with staff when making decisions. — DEMOCRATIC | This leader does not discuss and consult with staff when making decisions. — AUTORCRATIC | The leader gives her/his staff freedom to make their own decisions. — LAISSEZ - FAIRE'],
+      [9, [0, 5, 10], 'Retailer Consumer'], [12, [0, 3, 6, 8, 10], 'A — GM Self-Driving Car | B — Electric Car (EV) | C — The VW Golf | E — 1950’s Chevy'], [13, [0, 3, 6, 8, 10], 'TRUE; FALSE; FALSE; TRUE'],
+      [15, [0, 3, 6, 8, 9, 10], '1 — D | 2 — C | 3 — A | 4 — B | 5 — F'],
     ] as const) {
       const card = find(`bus-2019-ol-s1-q${q}`);
       expect(card.rubric.responses[0].allocations[0].permittedMarks, String(q)).toEqual(steps);
-      expect(card.rubric.guidance.join(' '), String(q)).toContain(key);
+      expect(publishedKey(card), String(q)).toContain(key);
     }
     expect(find('bus-2019-ol-s1-q4').rubric.responses.map(r => r.allocations[0].maxMarks)).toEqual([6, 4]);
     expect(find('bus-2019-ol-s1-q4').rubric.guidance.join(' ')).toContain('The card follows the summary');
@@ -3033,15 +3039,15 @@ describe('Business 2020 Ordinary full paper', () => {
     expect(cohort).toHaveLength(15);
     for (let q = 1; q <= 15; q++) expect(cohort.filter(card => qOf(card) === String(q)).map(card => card.totalMarks), String(q)).toEqual([10]);
     for (const [q, steps, key] of [
-      [2, [0, 4, 7, 10], '(i) Batch (ii) Job (iii) Mass'], [4, [0, 4, 7, 10], 'drafts all laws European Commission'],
+      [2, [0, 4, 7, 10], '(i) — Batch | (ii) — Job | (iii) — Mass'], [4, [0, 4, 7, 10], 'Drafts all European laws — European Commission | Ensures the EU Budget is spent correctly — European Court of Auditors | Represents all EU citizens and debates all EU laws — European Parliament'],
       [5, [0, 2, 4, 6, 8, 10], 'Field; Field; Desk; Field; Desk'], [6, [0, 3, 6, 8, 10], '(iv) more expensive'],
-      [7, [0, 3, 6, 8, 10], 'Lidl Loss Leader'], [8, [0, 5, 10], 'A takeover ... a merger'], [10, [0, 4, 7, 10], 'NORMING'],
+      [7, [0, 3, 6, 8, 10], 'Lidl Loss Leader'], [8, [0, 5, 10], 'A takeover ... a merger'], [10, [0, 4, 7, 10], '1 — FORMING | 3 — NORMING | 4 — PERFORMING'],
       [12, [0, 3, 6, 8, 10], 'True; True; False; True'], [13, [0, 4, 7, 10], 'Workplace Relations Commission (WRC)'],
-      [14, [0, 3, 6, 8, 10], '3. Concept Development'], [15, [0, 2, 4, 6, 8, 10], '1 F; 2 C; 3 A; 4 B; 5 D'],
+      [14, [0, 3, 6, 8, 10], '1 — Idea Generation | 3 — Concept Development | 5 — Prototype Development | 7 — Launch'], [15, [0, 2, 4, 6, 8, 10], '1 — F | 2 — C | 3 — A | 4 — B | 5 — D'],
     ] as const) {
       const card = find(`bus-2020-ol-s1-q${q}`);
       expect(card.rubric.responses[0].allocations[0].permittedMarks, String(q)).toEqual(steps);
-      expect(card.rubric.guidance.join(' '), String(q)).toContain(key);
+      expect(publishedKey(card), String(q)).toContain(key);
     }
     expect(find('bus-2020-ol-s1-q1').rubric.responses.map(r => r.allocations[0].maxMarks)).toEqual([4, 3, 3]);
     expect(find('bus-2020-ol-s1-q11').rubric.responses[0].allocations.map(a => a.maxMarks)).toEqual([3, 3, 2, 2]);

@@ -1,7 +1,7 @@
 {
   "accounting": {
     "cards": 1442,
-    "contentHash": "a0201cf328f2b495",
+    "contentHash": "2e9d3d77d2346258",
     "coveragePct": 100.0,
     "covered": 1442,
     "excluded": 0,
@@ -31,7 +31,7 @@
   },
   "ancient-greek": {
     "cards": 753,
-    "contentHash": "da151586523b1d44",
+    "contentHash": "2925e8c900a4e1c2",
     "coveragePct": 100.0,
     "covered": 758,
     "excluded": 0,
@@ -124,7 +124,7 @@
   },
   "business": {
     "cards": 2163,
-    "contentHash": "e0e68c71277f726e",
+    "contentHash": "ac42f7233657fbee",
     "coveragePct": 100.0,
     "covered": 2366,
     "excluded": 0,
@@ -139,7 +139,7 @@
   },
   "chemistry": {
     "cards": 3655,
-    "contentHash": "9b8825f3e296a233",
+    "contentHash": "8327efbc9c0aafc6",
     "coveragePct": 100.0,
     "covered": 3800,
     "excluded": 0,
@@ -349,7 +349,7 @@
   },
   "french": {
     "cards": 2286,
-    "contentHash": "b97f0df69723b1e5",
+    "contentHash": "d5826527b9f09328",
     "coveragePct": 95.9,
     "covered": 2012,
     "excluded": 0,
@@ -454,7 +454,7 @@
   },
   "irish": {
     "cards": 3231,
-    "contentHash": "5d0dafd07c3d0c91",
+    "contentHash": "09762c7a72f8d251",
     "coveragePct": 100.0,
     "covered": 3252,
     "excluded": 0,
@@ -469,7 +469,7 @@
   },
   "italian": {
     "cards": 2181,
-    "contentHash": "c913833caa8ec13f",
+    "contentHash": "c755b6ddf1683784",
     "coveragePct": 100.0,
     "covered": 2270,
     "excluded": 0,
@@ -604,7 +604,7 @@
   },
   "jc-german": {
     "cards": 340,
-    "contentHash": "047058502c618d38",
+    "contentHash": "05874973aa0af75c",
     "coveragePct": 100.0,
     "covered": 379,
     "excluded": 0,
@@ -904,7 +904,7 @@
   },
   "maths": {
     "cards": 5188,
-    "contentHash": "d030bf74ff4c1884",
+    "contentHash": "00659de4f68fa880",
     "coveragePct": 100.0,
     "covered": 5702,
     "excluded": 0,
@@ -949,7 +949,7 @@
   },
   "physical-education": {
     "cards": 886,
-    "contentHash": "c61c0316e4d0ab86",
+    "contentHash": "0da83960a072dd5e",
     "coveragePct": 100.0,
     "covered": 855,
     "excluded": 0,
@@ -1009,7 +1009,7 @@
   },
   "politics-and-society": {
     "cards": 623,
-    "contentHash": "95542b33012b9ab2",
+    "contentHash": "7dc73ac5e601b674",
     "coveragePct": 100.0,
     "covered": 623,
     "excluded": 0,
@@ -1069,7 +1069,7 @@
   },
   "russian": {
     "cards": 1495,
-    "contentHash": "cacbd07bd3c43cf6",
+    "contentHash": "46c9d7b9104b45bc",
     "coveragePct": 100.0,
     "covered": 1496,
     "excluded": 0,

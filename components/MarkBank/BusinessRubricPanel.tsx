@@ -27,6 +27,9 @@ export default function BusinessRubricPanel({ card, scores, onScore }: Props) {
   const { rubric } = card;
   const effective = effectiveBusinessScores(rubric, scores);
   const layout = businessExpectedLayout(rubric);
+  const sourcePages = rubric.expected?.lastPage
+    ? `pages ${rubric.expected.page}–${rubric.expected.lastPage}`
+    : `page ${rubric.expected?.page}`;
   const worth = businessResponseMarks(rubric);
   const claimed = (itemId: string) => (scores[businessExpectedId(itemId)] ?? 0) > 0;
   const toggle = (itemId: string, responseId?: string) => {
@@ -61,8 +64,8 @@ export default function BusinessRubricPanel({ card, scores, onScore }: Props) {
         <p key={note} className="mb-scheme-sub">{note}</p>
       ))}
       {layout?.kind === 'reference' && (
-        <section aria-label={`Scheme responses, page ${rubric.expected!.page}`} style={{ marginBlock: 'var(--space-4)' }}>
-          <p style={HEAD}>What the scheme printed · page {rubric.expected!.page}</p>
+        <section aria-label={`Scheme responses, ${sourcePages}`} style={{ marginBlock: 'var(--space-4)' }}>
+          <p style={HEAD}>What the scheme printed · {sourcePages}</p>
           <ul style={{ display: 'grid', gap: 'var(--space-3)', paddingInlineStart: 'var(--space-6)' }}>
             {layout.items.map(item => (
               <li key={item.id}>
@@ -75,15 +78,17 @@ export default function BusinessRubricPanel({ card, scores, onScore }: Props) {
         </section>
       )}
       {layout?.kind === 'pool' && (
-        <section aria-label={`Scheme responses, page ${rubric.expected!.page}`} style={{ margin: '14px 0' }}>
-          <p style={HEAD}>What the scheme printed · page {rubric.expected!.page}</p>
+        <section aria-label={`Scheme responses, ${sourcePages}`} style={{ margin: '14px 0' }}>
+          <p style={HEAD}>What the scheme printed · {sourcePages}</p>
           {layout.items.map(item => row(item))}
           <ClaimRow text="Another valid response" tag={worth.marks === undefined ? worth.tag : undefined} marks={worth.marks}
             note="The scheme prints a sample of possible responses, never the only answers that score."
             claimed={claimed(BUSINESS_OTHER_RESPONSE)} onToggle={() => toggle(BUSINESS_OTHER_RESPONSE)} />
+          {rubric.expected!.notes?.map(note => <p key={note} className="mb-scheme-sub">{note}</p>)}
           <p style={MUTED}>A claimed response takes the full marks of the next response below; use its buttons for part marks.</p>
         </section>
       )}
+      {layout?.kind === 'per-response' && rubric.expected!.notes?.map(note => <p key={note} className="mb-scheme-sub">{note}</p>)}
       {rubric.responses.map(response => (
         <fieldset key={response.id} style={{
           margin: '14px 0', padding: '11px 0', border: 0,

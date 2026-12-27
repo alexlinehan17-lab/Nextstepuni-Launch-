@@ -8,7 +8,8 @@ import { businessMarks, businessScoreId, type BusinessScores } from '../componen
 
 describe('reviewed Business image answers', () => {
   it('opens all twenty-four image answers first, preserving every support page and published scoring allocation', () => {
-    expect(Object.keys(reviewed.cards).sort()).toEqual(exceptions.map(item => item.id).sort());
+    expect(Object.keys(reviewed.cards).sort()).toEqual(exceptions.map(item => item.id)
+      .filter(id => id !== 'bus-2021-hl-s3-q6cii').sort()); // no picture either: its scheme prints only "Accept relevant reward".
     for (const [id, image] of Object.entries(reviewed.cards)) {
       const card = [...higher, ...ordinary].find(card => card.id === id)!;
       const original = source.cards.find(card => card.id === id)!;

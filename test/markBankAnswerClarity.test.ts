@@ -60,6 +60,7 @@ import { CARDS as TECHNOLOGY_ORDINARY } from '../components/MarkBank/cards/techn
 import technologyExclusions from '../scripts/markbank/authoring/exclusions/technology.json';
 import { CARDS as BUSINESS_ORDINARY } from '../components/MarkBank/cards/business/ordinary';
 import { businessExpectedLayout } from '../components/MarkBank/businessRubric';
+import businessPrintedKeys from '../scripts/markbank/authored/business-printed-keys.json';
 import businessReleaseReview from '../scripts/markbank/audit-20261130/business-release-review-cases-20261203.json';
 import businessCalculationProvenance from '../scripts/markbank/audit-20261130/business-reviewed-calculation-provenance-20261203.json';
 import { isPointCard, isRubricCard, rowPartsReconcile, type ArtRubric, type BusinessRubric, type GeographyAllocation, type IrishAllocation, type SecRubricCard } from '../types/markBank';
@@ -209,8 +210,10 @@ describe('answer clarity: priced answers are rows, not prose', () => {
           if (row.part) expect(corpus.some(line => line.includes(normalise(row.part!))), `${card.id}: part "${row.part}" is not lifted`).toBe(true);
           for (const step of row.steps ?? []) expect(step, card.id).toBeLessThanOrEqual(row.marks);
         }
+        // "Award 2 marks if answer is partially correct." is printed among the marking rules of the 2011 to 2019 Ordinary Q8 cards.
+        const rules = [...corpus, ...card.rubric.taskRequirements.map(normalise)];
         for (const note of allocation.directions) {
-          expect(corpus.some(line => line.includes(normalise(note))), `${card.id}: direction "${note.slice(0, 40)}" is not lifted`).toBe(true);
+          expect(rules.some(line => line.includes(normalise(note))), `${card.id}: direction "${note.slice(0, 40)}" is not lifted`).toBe(true);
         }
         const max = Math.max(0, ...allocation.rows.filter(row => row.marks > 0).map(row => row.marks));
         if (allocation.ladder) expect(allocation.ladder.at(-1), card.id).toBe(card.totalMarks);
@@ -935,15 +938,31 @@ describe('answer clarity: priced answers are rows, not prose', () => {
       return schemes.get(key)!;
     };
     const lifted = cards.filter(card => card.rubric.expected);
+    // Fixed keys read at the printed positions. Flattened text can be from the
+    // right page yet give the key to the next question or lose the first cell.
+    const keyIds = Object.keys(businessPrintedKeys);
+    expect(keyIds).toHaveLength(79);
+    for (const [id, key] of Object.entries(businessPrintedKeys)) {
+      const card = lifted.find(c => c.id === id)!;
+      const expected = card.rubric.expected!;
+      expect(expected.items.map(row => row.text), id).toEqual(key.answers);
+      expect(expected.page, id).toBe(key.pages[0]);
+      expect(expected.lastPage ?? expected.page, id).toBe(key.pages[key.pages.length - 1]);
+      expect(card.rubric.schemePages, id).toEqual(expect.arrayContaining(key.pages));
+      expect(expected.lifted, id).toBe('slice');
+      expect(businessExpectedLayout(card.rubric)?.kind, id).toBe('reference');
+    }
     // 1,553 from the text layer, 218 hand-checked slices (201 of them, 24 and 25 Dec 2026, one column of the ruled table read down, and including the reviewed
     // 2013 Higher Q4 True/False repair and five last questions that had run on into
     // the scheme's instructions to examiners), 190 from page geometry.
     // The twenty-four cards without rows are the recorded exclusions in business-expected-slices.json: ten more drawings, tables and typeset fractions (25 Dec 2026), two image answers, a drawn organisation chart, three drawn charts, the two parts of the 2025 Higher break-even chart, the 2024 Higher typeset fraction, and five Ordinary drawings (a product life cycle, two channels of distribution, two charts).
     // A deferred sitting's rows are cut from its scheme page at the printed headings (deferred_lib.py), so read as
     // slices: 2022 Higher 55, 2022 Ordinary 68, 2023 Higher 49 (its Question 3 prints no answer: three cards without rows).
-    expect(lifted).toHaveLength(1961 + 55 + 68 + 49);
-    expect(lifted.filter(card => card.rubric.expected!.lifted === 'geometry')).toHaveLength(190);
-    expect(lifted.filter(card => card.rubric.expected!.lifted === 'slice')).toHaveLength(218 + 55 + 68 + 49);
+    // 26 Dec 2026: four true or false tables read down their own columns (text to slice), and 2021 Higher Q6(C)(ii), whose
+    // scheme prints only "Accept relevant reward", no longer lists that as a response.
+    expect(lifted).toHaveLength(1960 + 55 + 68 + 49);
+    expect(lifted.filter(card => card.rubric.expected!.lifted === 'geometry')).toHaveLength(190 - 4);
+    expect(lifted.filter(card => card.rubric.expected!.lifted === 'slice')).toHaveLength(222 + 55 + 68 + 49 + keyIds.length);
     expect(lifted.find(card => card.id === 'bus-2013-hl-s1-q4')!.rubric.expected!.lifted).toBe('slice');
     // Five reviewed calculation summaries join original table cells or replace
     // the printed x with ×. Bind each exact string to its own page and reviewed crop,
@@ -974,6 +993,7 @@ describe('answer clarity: priced answers are rows, not prose', () => {
       const expected = card.rubric.expected!;
       expect(expected.page, card.id).toBeGreaterThan(0);
       expect(expected.items.length, card.id).toBeGreaterThan(0);
+      for (const note of expected.notes ?? []) for (const word of note.split(/\s+/)) expect(corpus.includes(normalise(word)), `${card.id}: note "${word}"`).toBe(true);
       for (const item of expected.items) {
         expect(item.text.trim().length, `${card.id}/${item.id}`).toBeGreaterThan(0);
         for (const piece of [item.text, ...(item.detail ?? [])]) {
@@ -992,18 +1012,22 @@ describe('answer clarity: priced answers are rows, not prose', () => {
         }
       }
     }
-    // Only the 18 individually source-reviewed cards use reference-only examples.
+    // The source-reviewed examples and fixed keys use the published controls.
     // The wider cumulative-example heuristic is outside this release.
     expect(lifted.filter(card => businessExpectedLayout(card.rubric)?.kind === 'reference').map(card => card.id).sort())
-      .toEqual([...businessReleaseReview.explicitReferenceIds].sort());
+      .toEqual([...keyIds, ...businessReleaseReview.explicitReferenceIds,
+        // The numbered true or false answers, listed in order; the marks are placed on the scheme's own scale beside them.
+        'bus-2011-hl-s1-q8', 'bus-2018-hl-s1-q9', 'bus-2024-hl-s1-q7', 'bus-2026-ol-s1-q2'].sort());
     // Four per-response and fourteen pool layouts become references; two other
     // reviewed cards move from per-response to a pool. Every other layout is preserved.
+    // Each fixed key previously drew marks from the pool, including four from geometry.
     const layouts = lifted.map(card => businessExpectedLayout(card.rubric)!.kind);
     // 24 Dec 2026: eleven answers whose headings now read cleanly name their responses (pool to per response), and the
     // two break-even chart parts and one typeset fraction and five drawings show the printed answer instead of rows.
     // 25 Dec 2026: ten more drawings, tables and fractions show the printed answer (one per response, nine pooled).
+    // 26 Dec 2026: the four numbered true or false tables become references, and 2021 Higher Q6(C)(ii) prints no response.
     // Deferred: per response 8 + 4 + 3, pooled 47 + 64 + 46 (2022 Higher, 2022 Ordinary, 2023 Higher).
-    expect([layouts.filter(kind => kind === 'per-response').length, layouts.filter(kind => kind === 'pool').length]).toEqual([258 + 15 - 4 - 2 + 11 - 1, 1721 + 157 - 14 + 2 - 11 - 3 - 5 - 9]);
+    expect([layouts.filter(kind => kind === 'per-response').length, layouts.filter(kind => kind === 'pool').length]).toEqual([258 + 15 - 4 - 2 + 11 - 1 - 1, 1721 + 157 - 14 + 2 - 11 - 3 - 5 - 9 - 4 - keyIds.length]);
     // What bus_expected.py could not lift — the text-layer reason, then the slice's — each with the pages it looked at.
     // Every entry is a recorded exclusion whose slice reason carries the page evidence; a new shape here needs its own evidence.
     const review = JSON.parse(readFileSync(resolve(__dirname, '..', 'scripts', 'markbank', 'authored', 'business-expected-review.json'), 'utf8')) as Array<{ id: string; reason: string; schemePages: number[] }>;
@@ -1021,6 +1045,7 @@ describe('answer clarity: priced answers are rows, not prose', () => {
       "a drawing whose labels the text layer holds; slice: excluded: the answer is a drawn product life cycle; the text layer holds only its labels, read across each other": 1,
       "a drawing whose labels the text layer holds; slice: excluded: the answer is a drawn channel of distribution; the text layer holds only its labels, read across each other": 2,
       "a drawing whose labels the text layer holds; slice: excluded: the answer is a drawn chart, as bars or as a line; the text layer holds only its labels, read across each other": 2,
+      "a drawing whose labels the text layer holds; slice: excluded: The scheme prints no response here, only \"Accept relevant reward\".": 1,
       "table layout lost in the text layer; slice: excluded: the answer is a typeset fraction whose digits the PDF's text layer holds wrongly (250,000 reads 222222, 000000)": 1,
       "workings table flattened by the text layer; slice: excluded: the answer is a drawn break-even chart; the workings printed under it answer other parts": 2,
     });

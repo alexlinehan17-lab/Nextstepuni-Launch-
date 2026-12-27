@@ -45,7 +45,9 @@ describe('Politics own questions, original context and published assessment', ()
       const live = evidence.liveBefore.cards.find(item => item.id === card.id)!;
       const repair = repaired.get(card.id);
       if (repair) expect(repair.before, `${card.id}: before the repair`).toBe(live.sha256);
-      expect(hash(old), `${card.id}: original deployed object`).toBe(repair?.after ?? live.sha256);
+      // 2022 Higher Q2(d): its last printed bullet is a rule for the examiner, read as a direction since 26 Dec 2026.
+      const mended = card.id === 'politics-2022-hl-q2-d' ? 'fe0c2d647223154801d2e5f6d7efd574e566230012fc4f7bdd8a8f91c6d5b76f' : undefined;
+      expect(hash(old), `${card.id}: original deployed object`).toBe(mended ?? repair?.after ?? live.sha256);
       if (!OWN_QUESTION_REPAIRS[card.id]) { expect(card).toEqual(old); unchanged += 1; }
     }
     expect(unchanged).toBe(618);

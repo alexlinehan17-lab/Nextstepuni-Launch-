@@ -41,6 +41,7 @@ holds nothing to lift (an image, a drawn chart). Nothing is typed in its place.
 
 Re-running changes nothing: `expected` is a function of the scheme pages.
 """
+import hashlib
 import json
 import collections
 import os
@@ -50,6 +51,7 @@ import unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 AUTHORED = os.path.join(ROOT, 'components/MarkBank/cards/business/rubric-authored.json')
+DEFERRED = os.path.join(ROOT, 'components/MarkBank/cards/business/deferred-authored.json')
 REVIEW = os.path.join(ROOT, 'scripts/markbank/authored/business-expected-review.json')
 SCHEMES = os.path.join(ROOT, 'examiner-reports/business/schemes')
 MAX_BLOCK = 3000
@@ -351,8 +353,43 @@ def under_parent(card, roman):
     return block, page
 
 
+# Reviewed keys are indexed by question. On many of these pages the "Possible
+# Responses" column contains a drawing, tick, circled alternative, shaded cell
+# or series of labels. Reading until the next marker can yield a neighbouring key.
+with open(os.path.join(ROOT, 'scripts/markbank/authored/business-printed-keys.json'), encoding='utf-8') as fh:
+    PRINTED_KEYS = json.load(fh)
+
+_source_digests = {}
+
+
+def printed_key(card, spec):
+    pages = spec['pages']
+    if not pages or pages != list(range(pages[0], pages[-1] + 1)) or not set(pages) <= set(card['rubric']['schemePages']):
+        raise ValueError(f"{card['id']}: key outside the cited pages")
+    for folder, fid, field in [('markingschemes', card['rubric']['schemeFileid'], 'schemeSha256'),
+                               ('exampapers', card['paperFileid'], 'paperSha256')]:
+        if field == 'paperSha256' and field not in spec:
+            continue
+        path = os.path.join(ROOT, 'paper-trail-corpus', folder, str(card['year']), fid + '.pdf')
+        if path not in _source_digests:
+            with open(path, 'rb') as fh:
+                _source_digests[path] = hashlib.sha256(fh.read()).hexdigest()
+        if spec[field] != _source_digests[path]:
+            raise ValueError(f"{card['id']}: check the printed key against {fid} again")
+    items = [{'id': f'e{i}', 'text': text} for i, text in enumerate(spec['answers'], 1)]
+    if not items or any(not item['text'].strip() for item in items):
+        raise ValueError(f"{card['id']}: missing answer")
+    # Marks belong to the published allocation. No single key cell is a claim for the full award.
+    result = {'page': pages[0], 'items': items, 'lifted': 'slice', 'presentation': 'reference'}
+    if len(pages) > 1:
+        result['lastPage'] = pages[-1]
+    return result
+
+
 def expected_for(card):
     """(expected, None) or (None, reason) for one authored card."""
+    if card['id'] in PRINTED_KEYS:
+        return printed_key(card, PRINTED_KEYS[card['id']]), None
     block, why, page, bounded = locate(card)
     if not block:
         return None, why
@@ -1108,6 +1145,45 @@ def close_brackets(card):
     expected['items'] = out
 
 
+# What the scheme tells the examiner, printed as a line of its own among the responses: never a response to claim.
+UNDER_ITS_HEADING = re.compile(r'(?:Example required(?: for full marks)?|Accept as separate valid points)\s*[.:]?', re.I)
+OF_THE_LIST = re.compile(r'\*?\s*(?:\[?Note:.*|Accept (?:all relevant answers|relevant explained example\.?|two types from:|points that would have been relevant prior to March 2020)'
+                         r'|\[Accept a relevant explanation or a relevant example\.\]|Any relevant example|Other relevant points are marked on their merits\.|Other relevant methods with)', re.I)
+NOTE_OPENER = re.compile(r'Note\s*:?', re.I)
+
+
+def examiner_notes(card):
+    """An instruction to the examiner is not a response. "Example required for full marks" goes under the heading it is
+    printed beneath, and what the page prints after it starts the next response; "Accept all relevant answers", and
+    everything from a closing "NOTE" on, goes to `expected.notes`, shown under the rows. No word is dropped or changed."""
+    expected = card['rubric'].get('expected')
+    if not expected or expected.get('presentation'): return
+    labels = [r['label'] + ':' for r in card['rubric']['responses']]
+    out, notes, closing = [], list(expected.get('notes', [])), False
+    for item in expected['items']:
+        text, detail = item['text'].strip(), item.get('detail', [])
+        if closing or NOTE_OPENER.fullmatch(text):
+            if closing: detail = [text, *detail]
+            closing = True
+            if detail: notes.append(' '.join(detail))
+        elif UNDER_ITS_HEADING.fullmatch(text):
+            if out: out[-1] = {**out[-1], 'detail': [*out[-1].get('detail', []), text]}
+            else: notes.append(text)
+            runs = []
+            for line in detail:
+                if not runs or any(line.startswith(label) for label in labels): runs.append([line])
+                else: runs[-1].append(line)
+            for n, run in enumerate(runs):
+                out.append({'id': item['id'] + ('' if n == 0 else f'-{n + 1}'), 'text': ' '.join(run)})
+        elif OF_THE_LIST.fullmatch(text):
+            notes.append(' '.join([text, *detail]))
+        else:
+            out.append(item)
+    assert out, f"{card['id']}: nothing but notes to the examiner"
+    expected['items'] = out
+    if notes: expected['notes'] = notes
+
+
 def slice_excluded(cid):
     return json.load(open(SLICES, encoding='utf-8')).get(cid, {}).get('excluded') if os.path.exists(SLICES) else None
 
@@ -1132,6 +1208,18 @@ def expected_slice(card):
     if spec.get('mode')=='chosen':   # circle the correct option: the scheme's bold words are the answer
         import bus_column
         return bus_column.chosen(doc(card['year'], fid), spec)
+    if spec.get('mode')=='cells':   # a True/False table: each region is one numbered answer, its words in the page's order
+        items=[]
+        for region in spec['regions']:
+            page=doc(card['year'], fid)[region['page']-1]; W,H=page.rect.width,page.rect.height
+            said=[]
+            for x0,x1 in region.get('columns', [region.get('x')]):   # a statement, then the answer beside it
+                ws=[w for w in page_words(page) if x0<=(w[0]+w[2])/2/W<=x1 and region['y'][0]<=(w[1]+w[3])/2/H<=region['y'][1]]
+                ws.sort(key=lambda w: (round((w[1]+w[3])/2/H/0.008), w[0]))
+                if not ws: return None,'a cell with no words'
+                said.append(' '.join(repaired(w[4]) for w in ws))
+            items.append({'id':f'e{len(items)+1}','text':' — '.join(said)})
+        return {'page':spec['regions'][0]['page'],'items':items,'lifted':'slice','presentation':'reference'}, None
     for region in spec['regions']:
         p=region['page']; y0,y1=region['y']; x0,x1=region.get('x',[0,1])
         for l in lines_of(card['year'],fid,p):
@@ -1168,7 +1256,9 @@ def main():
     sliced = 0
     for card in data['cards']:
         expected, why = expected_for(card)
-        if slice_mode(card['id']) in ('column','chosen'): expected, why = None, 'read from its column'
+        if card['id'] in PRINTED_KEYS:
+            sliced += 1
+        if slice_mode(card['id']) in ('column','chosen','cells'): expected, why = None, 'read from its column'
         if expected and slice_excluded(card['id']): expected, why = None, 'a drawing whose labels the text layer holds'
         card['rubric'].pop('expected', None)
         if not expected:
@@ -1211,8 +1301,14 @@ def main():
                     card['rubric']['expected'] = fresh[card['id']]['rubric']['expected']
         with open(REVIEW, encoding='utf-8') as fh:
             review = [r for r in json.load(fh) if r['id'] not in only] + [why[i] for i in only if i in why]
-    for card in data['cards']: within_its_question(card); without_furniture(card); close_brackets(card)
+    for card in data['cards']: within_its_question(card); without_furniture(card); close_brackets(card); examiner_notes(card)
     if '--write' in sys.argv:
+        # The deferred sittings' own file (business/deferred_lib.py): its lifted responses take the same pass.
+        with open(DEFERRED, encoding='utf-8') as fh: deferred = json.load(fh)
+        for card in deferred['cards']: examiner_notes(card)
+        with open(DEFERRED, 'w', encoding='utf-8') as fh:
+            json.dump(deferred, fh, ensure_ascii=False, indent=2)
+            fh.write('\n')
         with open(AUTHORED, 'w', encoding='utf-8') as fh:
             json.dump(data, fh, ensure_ascii=False, indent=1)
             fh.write('\n')

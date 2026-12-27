@@ -100,9 +100,10 @@ describe('French scheme lines become claimable rows', () => {
     const mcq = allocationOf('fr-2026-ol-reading-a4-q6');
     expect(rowMarks(mcq)).toEqual([
       ['Son père (troisième réponse)', 4],
-      ['If candidate clearly identifies / highlights correct answer, without using a tick', 4],
       ['If more than one answer offered', 0],
     ]);
+    // How the tick was made is a rule for the examiner, not a second answer.
+    expect(mcq.directions.some(note => note.includes('clearly identifies / highlights correct answer'))).toBe(true);
     expect(rowMarks(allocationOf('fr-2024-hl-listening-la-q2'))).toEqual([
       ['Monday and Friday', 3], ['Monday', 2], ['Friday', 2], ['One correct day plus one incorrect day', 1],
     ]);
