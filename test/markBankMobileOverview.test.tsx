@@ -27,8 +27,8 @@ test('the subject index keeps topic practice available without a dismissible ove
   expect(screen.queryByRole('button', { name: 'Dismiss practice overview' })).not.toBeInTheDocument();
   // Geography is in the single model: the index lists the Atlas heading the rock cycle is filed under.
   fireEvent.keyDown(window, { key: 'k', metaKey: true });
-  fireEvent.change(await screen.findByRole('searchbox', { name: 'Search topics' }), { target: { value: 'Rocks' } });
-  fireEvent.click(await screen.findByRole('button', { name: /Rocks, Weathering & Mass Movement.*questions/ }));
+  fireEvent.change(await screen.findByRole('searchbox', { name: 'Search topics' }), { target: { value: 'rock cycle' } });
+  fireEvent.click(await screen.findByRole('button', { name: /The rock cycle.*questions/ }));
   fireEvent.click(screen.getByRole('button', { name: /^Practise 6 questions$/ }));
   expect(await screen.findByRole('button', { name: 'Expand to full screen' })).toBeInTheDocument();
   expect(screen.getByRole('textbox', { name: 'Your answer' })).toBeInTheDocument();
