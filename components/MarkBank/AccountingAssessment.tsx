@@ -1,5 +1,6 @@
 /** @license SPDX-License-Identifier: Apache-2.0 */
 import React from 'react';
+import { Button } from '../approved-ui-runtime';
 import { UNPRINTED_ANSWER, type AccountingRubric, type SecRubricCard } from '../../types/markBank';
 import SourceMaterialReader from './SourceMaterialReader';
 import { ClaimRow } from './ClaimRows';
@@ -64,10 +65,10 @@ const AccountingAssessment: React.FC<{
         {card.rubric.alternativeRows && (
           <div role="group" aria-label="Calculation method"
             style={{ display: 'flex', flexWrap: 'wrap', gap: 'var(--space-3)', marginBlock: 'var(--space-4)' }}>
-            <button type="button" className="mb-mark-btn" aria-pressed={!alternative}
-              onClick={() => onClaim(accountingAlternativeId, 0)}>First method</button>
-            <button type="button" className="mb-mark-btn" aria-pressed={alternative}
-              onClick={() => onClaim(accountingAlternativeId, 1)}>Alternative</button>
+            <Button type="button" variant="outline" className="mb-mark-btn" aria-pressed={!alternative}
+              onClick={() => onClaim(accountingAlternativeId, 0)}>First method</Button>
+            <Button type="button" variant="outline" className="mb-mark-btn" aria-pressed={alternative}
+              onClick={() => onClaim(accountingAlternativeId, 1)}>Alternative</Button>
           </div>
         )}
         <div role="list" aria-label="Scheme rows" className="mb-anyn-options mb-accounting-rows">
