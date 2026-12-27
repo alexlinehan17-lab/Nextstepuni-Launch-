@@ -1,0 +1,215 @@
+{
+  "subjectId": "politics-and-society",
+  "specificationId": "politics-and-society:current",
+  "document": "Politics and Society Curriculum Specification, Updated 2019",
+  "source": "https://curriculumonline.ie/getmedia/ee597f5d-180a-4531-ba50-2f4c966f2df3/Politics-and-Society-new.pdf",
+  "date": "2019-10-10",
+  "fileSha256": "7141fb6257c751d5f1f7974e1ac3514f324b70a5f7785a7a0ae504f85dfae5b9",
+  "firstExamYear": 2018,
+  "levels": [
+    "higher",
+    "ordinary"
+  ],
+  "groups": [
+    {
+      "id": "pas-higher-1",
+      "title": "Strand 1: Power and decision-making",
+      "page": 20,
+      "pdfPage": 20,
+      "topics": [
+        {
+          "id": "politics-and-society-higher-1-power-and-decision-making-in-the-school",
+          "code": "Topic 1",
+          "title": "Power and decision-making in school",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "Topic 1 Power and decision-making in school"
+        },
+        {
+          "id": "politics-and-society-higher-1-power-and-decision-making-at-national-and-european-level",
+          "code": "Topic 2",
+          "title": "Power and decision-making at national and European level",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "Topic 2 Power and decision-making at national and European level"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "pas-higher-2",
+      "title": "Strand 2: Active citizenship",
+      "page": 20,
+      "pdfPage": 20,
+      "topics": [
+        {
+          "id": "politics-and-society-higher-2-effectively-contributing-to-communities",
+          "code": "Topic 3",
+          "title": "Effectively contributing to communities",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "Topic 3 Effectively contributing to communities"
+        },
+        {
+          "id": "politics-and-society-higher-2-rights-and-responsibilities-in-communication-with-others",
+          "code": "Topic 4",
+          "title": "Rights and responsibilities in communication with others",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "Topic 4 Rights and responsibilities in communication with others"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "pas-higher-3",
+      "title": "Strand 3: Human rights and responsibilities",
+      "page": 20,
+      "pdfPage": 20,
+      "topics": [
+        {
+          "id": "politics-and-society-higher-3-human-rights-and-responsibilities-in-ireland",
+          "code": "Topic 5",
+          "title": "Human rights and responsibilities in Ireland",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "Topic 5 Human rights and responsibilities in Ireland"
+        },
+        {
+          "id": "politics-and-society-higher-3-human-rights-and-responsibilities-in-europe-and-the-wider-world",
+          "code": "Topic 6",
+          "title": "Human rights and responsibilities in Europe and the wider world",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "Topic 6 Human rights and responsibilities in Europe and the wider world"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "pas-higher-4",
+      "title": "Strand 4: Globalisation and localisation",
+      "page": 20,
+      "pdfPage": 20,
+      "topics": [
+        {
+          "id": "politics-and-society-higher-4-globalisation-and-identity",
+          "code": "Topic 7",
+          "title": "Globalisation and identity",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "Topic 7 Globalisation and identity"
+        },
+        {
+          "id": "politics-and-society-higher-4-sustainable-development",
+          "code": "Topic 8",
+          "title": "Sustainable development",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "Topic 8 Sustainable development"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "pas-ordinary-1",
+      "title": "Strand 1: Power and decision-making",
+      "page": 20,
+      "pdfPage": 20,
+      "topics": [
+        {
+          "id": "politics-and-society-ordinary-1-power-and-decision-making-in-the-school",
+          "code": "Topic 1",
+          "title": "Power and decision-making in school",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "Topic 1 Power and decision-making in school"
+        },
+        {
+          "id": "politics-and-society-ordinary-1-power-and-decision-making-at-national-and-european-level",
+          "code": "Topic 2",
+          "title": "Power and decision-making at national and European level",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "Topic 2 Power and decision-making at national and European level"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "pas-ordinary-2",
+      "title": "Strand 2: Active citizenship",
+      "page": 20,
+      "pdfPage": 20,
+      "topics": [
+        {
+          "id": "politics-and-society-ordinary-2-effectively-contributing-to-communities",
+          "code": "Topic 3",
+          "title": "Effectively contributing to communities",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "Topic 3 Effectively contributing to communities"
+        },
+        {
+          "id": "politics-and-society-ordinary-2-rights-and-responsibilities-in-communication-with-others",
+          "code": "Topic 4",
+          "title": "Rights and responsibilities in communication with others",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "Topic 4 Rights and responsibilities in communication with others"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "pas-ordinary-3",
+      "title": "Strand 3: Human rights and responsibilities",
+      "page": 20,
+      "pdfPage": 20,
+      "topics": [
+        {
+          "id": "politics-and-society-ordinary-3-human-rights-and-responsibilities-in-ireland",
+          "code": "Topic 5",
+          "title": "Human rights and responsibilities in Ireland",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "Topic 5 Human rights and responsibilities in Ireland"
+        },
+        {
+          "id": "politics-and-society-ordinary-3-human-rights-and-responsibilities-in-europe-and-the-wider-world",
+          "code": "Topic 6",
+          "title": "Human rights and responsibilities in Europe and the wider world",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "Topic 6 Human rights and responsibilities in Europe and the wider world"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "pas-ordinary-4",
+      "title": "Strand 4: Globalisation and localisation",
+      "page": 20,
+      "pdfPage": 20,
+      "topics": [
+        {
+          "id": "politics-and-society-ordinary-4-globalisation-and-identity",
+          "code": "Topic 7",
+          "title": "Globalisation and identity",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "Topic 7 Globalisation and identity"
+        },
+        {
+          "id": "politics-and-society-ordinary-4-sustainable-development",
+          "code": "Topic 8",
+          "title": "Sustainable development",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "Topic 8 Sustainable development"
+        }
+      ],
+      "level": "ordinary"
+    }
+  ]
+}

@@ -122,8 +122,9 @@ export function archiveSubjectId(subjectId: string, document: { questionRef?: st
 }
 
 /** The Storage cycle folder (papers/<cycle>/…) of a Mark Bank card's documents: a Junior Cycle deck's papers are
- *  filed under papers/jc/<jc-subject>/, every other deck's under papers/lc/. */
-export const archiveCycle = (subjectId: string): 'lc' | 'jc' => (subjectId.startsWith('jc-') ? 'jc' : 'lc');
+ *  filed under papers/jc/<jc-subject>/, Applied under papers/lca/ and established under papers/lc/. */
+export const archiveCycle = (subjectId: string): 'lc' | 'jc' | 'lca' =>
+  subjectId.startsWith('jc-') ? 'jc' : subjectId.startsWith('lca-') ? 'lca' : 'lc';
 
 /** The model subject (Mark Bank id) behind a Mark Bank or Atlas subject id. */
 const modelSubjectOf = (id: string): string | undefined => (bySubject.has(id) ? id : subjectOfAtlas.get(id));
@@ -288,6 +289,9 @@ export const loadAllAtlasModels = (): Promise<void> => Promise.all(SUBJECTS.map(
 export const isListeningHeading = (subject: string, id: string): boolean =>
   Boolean(bySubject.get(modelSubjectOf(subject) ?? subject)?.entry.listeningOnly?.includes(id));
 
+export const isListeningSection = (subject: string, part: PrintedSection): boolean =>
+  part.topics.some(t => isListeningHeading(subject, t.id));
+
 export const paperSections = (parts: readonly { paperSection?: string }[]): string[] =>
   [...new Set(parts.flatMap(p => p.paperSection ? [p.paperSection] : []))]
     .sort((a, b) => a.localeCompare(b, 'en-IE', { numeric: true }));
@@ -354,12 +358,25 @@ export function modelHeadingGroups(subjectId: string, level: string): ModelHeadi
     .filter(g => g.topics.length);
 }
 
-/** The headings one Atlas subject shows (History's Later Modern list under history, Early Modern under
- *  history-early-modern), every level; null outside the model. */
+/** History has two physical paper archives. Its student-facing topic map follows
+ * the complete course in syllabus order. Keep the original archive on every
+ * booklet and saved question, including links into Early Modern History. */
+export function atlasCourseId(archiveId: string): string {
+  const subject = subjectOfAtlas.get(archiveId);
+  return subject ? bySubject.get(subject)!.entry.atlasIds[0] : archiveId;
+}
+
+export function atlasArchives(atlasId: string): readonly string[] {
+  const subject = subjectOfAtlas.get(atlasId);
+  const archives = subject && bySubject.get(subject)!.entry.atlasIds;
+  return archives && archives[0] === atlasId ? archives : [atlasId];
+}
+
 export function atlasHeadingGroups(atlasId: string): ModelHeadingGroup[] | null {
   const id = subjectOfAtlas.get(atlasId);
   if (!id) return null;
-  return bySubject.get(id)!.groups.filter(g => g.atlasId === atlasId);
+  const archives = atlasArchives(atlasId);
+  return bySubject.get(id)!.groups.filter(g => archives.includes(g.atlasId));
 }
 export const atlasHeadings = (atlasId: string): ModelHeading[] | null => {
   const groups = atlasHeadingGroups(atlasId);

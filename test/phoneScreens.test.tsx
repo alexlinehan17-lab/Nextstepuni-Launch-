@@ -25,8 +25,7 @@ import MyDirection from '@/components/MyDirection';
 import PhoneMyDirection from '@/components/PhoneMyDirection';
 import { loadAllAtlasModels } from '@/components/PaperTrail/atlasModel';
 import ReviseByTopic from '@/components/PaperTrail/ReviseByTopic';
-import { topicsForSubject } from '@/components/PaperTrail/topics';
-import { topicMap } from '@/components/PaperTrail/topicMap';
+import { questionsForTopics } from '@/components/PaperTrail/topics';
 import { ProgressMilestones } from '@/components/dashboard/progress/ProgressMilestones';
 import type { MilestonePage } from '@/components/dashboard/progress/PhoneMilestones';
 import { ATHLETE_RANKS, type GamificationState } from '@/gamificationConfig';
@@ -144,7 +143,8 @@ describe('Topic Atlas on a phone', () => {
   const subjects = [{ id: 'accounting', label: 'Accounting' }, { id: 'geography', label: 'Geography' }, { id: 'japanese', label: 'Japanese' }];
   const named = (id: string) => subjects.find(subject => subject.id === id)?.label ?? id;
   const draw = () => render(<ReviseByTopic subjects={subjects} mineIds={['accounting', 'geography']} subjectLabel={named} initialSubjectId="accounting" onOpenQuestion={vi.fn()} onBack={vi.fn()} />);
-  const asked = (id: string, level: string | null) => topicMap(id, topicsForSubject(id), level, 'reference').orderedByStrand.flatMap(entry => entry.ordered).reduce((sum, topic) => sum + topic.count, 0);
+  // A question filed under two headings must still count only once.
+  const asked = (id: string, level: string) => questionsForTopics(id, null).filter(q => q.level === level).length;
 
   test('one button holds the subject and the level, and the total is that level’s alone', () => {
     draw();
@@ -184,11 +184,11 @@ describe('Topic Atlas on a phone', () => {
   test('search keeps the level on the button, narrows the topics and says when nothing matches', () => {
     draw();
     fireEvent.click(screen.getByRole('button', { name: 'Search topics' }));
-    fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'cost' } });
+    fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'framework' } });
     expect(screen.getAllByRole('listitem')).toHaveLength(2);
     fireEvent.touchMove(screen.getAllByRole('listitem')[0]);
     expect(screen.getByRole('searchbox')).not.toHaveFocus();
-    expect(screen.getByRole('searchbox')).toHaveValue('cost');
+    expect(screen.getByRole('searchbox')).toHaveValue('framework');
     fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'zzz' } });
     expect(screen.getByText(/No Higher topics match “zzz”/)).toBeInTheDocument();
     expect(screen.getByRole('button', { name: 'Choose topics: Accounting, Higher' })).toBeInTheDocument();

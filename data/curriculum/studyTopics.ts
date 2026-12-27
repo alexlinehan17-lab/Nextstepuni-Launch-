@@ -25,7 +25,8 @@ export interface StudyTopicSource extends HeadingCitation {
   firstExamYear: number;
   former?: HeadingCitation & { topics: StudyHeading[] };
   levels: string[];
-  groups: Array<{
+  /** A prescribed reading list or separate level syllabus can override the default citation. */
+  groups: Array<Partial<HeadingCitation> & {
     id: string;
     title: string;
     page: number;

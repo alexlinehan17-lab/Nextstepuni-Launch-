@@ -16,7 +16,8 @@ import { useSubjectAccess } from '../launchpad/SubjectAccess';
 import { usePulse } from '../../hooks/usePulse';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowLeft, ChevronRight, Ellipsis } from 'lucide-react';
-import { categoryOf, logicalQuestionIdentity, siblingsFor, subjectAtlasStats, taggedYearsForSubject, topicLabel, topicsForSubject, topicYearSets, type SubjectTopic, type TopicSibling } from './topics';
+import { atlasArchives, atlasCourseId } from './atlasModel';
+import { categoryOf, countTopicQuestions, logicalQuestionIdentity, siblingsFor, subjectAtlasStats, taggedYearsForSubject, topicLabel, topicsForSubject, topicYearSets, type SubjectTopic, type TopicSibling } from './topics';
 import { addCard, hasCard, removeCard } from './reviewStore';
 import { masteryForSubject, type TopicMastery } from './topicMastery';
 import { downloadPack } from './revisionPack';
@@ -33,9 +34,10 @@ import { queueTopicPractice } from '../../utils/topicLaunch';
 import { PaperSubjectArtwork } from './PaperSubjects';
 import './atlas.css';
 import { releaseVaultPdfs } from './vaultDocs';
-import { buildVaultLink, consumeInitialVaultLocation, initialVaultFocus, prioritiseVaultFocus } from './vaultDeepLink';
+import { getLinkParam } from '../../utils/inPlaceLink';
+import { buildVaultLink, consumeInitialVaultLocation, initialVaultFocus, prioritiseVaultFocus, topicForVaultFocus } from './vaultDeepLink';
 import { examTopicTaxonomyFor } from '../../data/examTopics/registry';
-import { sectionsInTopic, paperSections, hasPreviousTopic, isModelLoaded, isModelSubject, loadAtlasModel } from './atlasModel';
+import { isListeningSection, sectionsInTopic, paperSections, hasPreviousTopic, isModelLoaded, isModelSubject, loadAtlasModel } from './atlasModel';
 import { defaultOrder, LEVEL_WORD, ORDER_WORD, topicMap, type TopicOrder } from './topicMap';
 import { PhoneAtlas } from './PhoneAtlas';
 import { isTopicToCome } from '../MarkBank/juniorRelease';
@@ -133,17 +135,21 @@ interface Props {
   onBack: () => void;
 }
 
-const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, initialSubjectId, restore, openedByLink = false, onOpenQuestion, onBack }) => {
+const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, initialSubjectId, restore: fromPaper, openedByLink = false, onOpenQuestion, onBack }) => {
   // A shared "?subject=…&topic=…" link opens the vault straight at that topic
   // (consumed once per load — see vaultDeepLink; safe, never touches history).
-  const [boot] = useState(() => consumeInitialVaultLocation());
+  const restore = fromPaper && { ...fromPaper, subjectId: atlasCourseId(fromPaper.subjectId) };
+  const [boot] = useState(() => {
+    const link = consumeInitialVaultLocation();
+    return link && { ...link, subjectId: atlasCourseId(link.subjectId) };
+  });
   const canSelectSubject = useSubjectAccess();
   const [scope, setScope] = useState<'mine' | 'all'>(mineIds.length ? 'mine' : 'all');
   const [subjectId, setSubjectState] = useState<string | null>(() => {
     let saved = '';
     try { saved = localStorage.getItem(`atlas.subject:${uid ?? 'guest'}`) ?? ''; } catch { /* private mode */ }
     const candidates = [restore?.subjectId, initialSubjectId, boot?.subjectId, saved, ...mineIds, ...subjects.map(s => s.id)];
-    return candidates.find(id => id && subjects.some(s => s.id === id && canSelectSubject(s.label))) ?? null;
+    return candidates.map(id => id && atlasCourseId(id)).find(id => id && subjects.some(s => s.id === id && canSelectSubject(s.label))) ?? null;
   });
   const setSubjectId = (id: string) => {
     const selected = subjects.find(s => s.id === id);
@@ -151,14 +157,25 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
   };
   const [previewId, setPreviewId] = useState<string | null>(null);
   useEffect(() => { if (subjectId) {try {localStorage.setItem(`atlas.subject:${uid ?? 'guest'}`,subjectId);} catch { /* private mode */ }} setPreviewId(null); },[subjectId,uid]);
-  const [subtopicId, setSubtopicId] = useState<string | null>(restore?.subjectId === subjectId ? restore.subtopicId : boot?.subjectId === subjectId ? boot.subtopicId ?? null : null);
+  const [requestedTopic, setRequestedTopic] = useState<string | null>(restore?.subjectId === subjectId ? restore.subtopicId : boot?.subjectId === subjectId ? boot.subtopicId ?? null : null);
   const [copied, pulseCopied, clearCopied] = usePulse(2000);
   const [sort, setSort] = useState<TopicOrder>('busiest');
   // A card's "Topic Atlas" link (atlasModel.atlasLinkForCard) also names its question: open the topic on that
   // question's year and level.
   const [focus] = useState(() => (boot ? initialVaultFocus() : null));
+  const [modelReady, setModelReady] = useState(0);
+  const [followingLink, setFollowingLink] = useState(true);
+  const setSubtopicId = (id: string | null) => {
+    setFollowingLink(false);
+    setRequestedTopic(id);
+  };
+  const linkedFocus = followingLink && boot?.subjectId === subjectId && boot?.subtopicId === requestedTopic ? focus : null;
+  const subtopicId = useMemo(() => {
+    void modelReady;
+    return subjectId && requestedTopic && linkedFocus ? topicForVaultFocus(subjectId, requestedTopic, linkedFocus) : requestedTopic;
+  }, [subjectId, requestedTopic, linkedFocus, modelReady]);
   const [levelFilter, setLevelFilter] = useState<'all' | string>(restore?.subjectId === subjectId ? restore.level ?? 'all' : focus?.level ?? 'all');
-  const [sectionFilter, setSectionFilter] = useState('all');
+  const [sectionFilter, setSectionFilter] = useState(() => boot ? getLinkParam('section') ?? 'all' : 'all');
   const [yearFilter, setYearFilter] = useState<'all' | number>(focus?.year ?? 'all');
   const [topicQuery, setTopicQuery] = useState('');
   const [politicsView, setPoliticsView] = useState<'tasks' | 'papers'>('tasks');
@@ -170,7 +187,7 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
   // A topic is a step of the map: the bar's one Back returns to the map first. The topic a link from another
   // tool opened on is the first page of this visit, so Back from it returns to where the link was pressed.
   const landedByLink = openedByLink && Boolean(subjectId && subtopicId)
-    && ((boot?.subjectId === subjectId && boot?.subtopicId === subtopicId) || (restore?.subjectId === subjectId && restore?.subtopicId === subtopicId));
+    && ((boot?.subjectId === subjectId && boot?.subtopicId === requestedTopic) || (restore?.subjectId === subjectId && restore?.subtopicId === subtopicId));
   useBackStep(Boolean(subjectId && subtopicId) && !landedByLink, () => setSubtopicId(null));
   // "Practise these parts in the Mark Bank" opens in place; Back from the practice reopens this topic.
   const openInPlace = useOpenInPlace();
@@ -208,19 +225,19 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
   useEffect(() => {
     // Replayed setup for the same topic must keep its link focus or the
     // student's selected filters. A different topic still starts afresh.
-    const scope = JSON.stringify([subtopicId, subjectId, restore?.subjectId, restore?.subtopicId, restore?.level]);
+    const scope = JSON.stringify([requestedTopic, subjectId, restore?.subjectId, restore?.subtopicId, restore?.level]);
     if (filterScope.current === scope) return;
+    if (filterScope.current !== null || boot?.subjectId !== subjectId || boot?.subtopicId !== requestedTopic) setSectionFilter('all');
     filterScope.current = scope;
-    setSectionFilter('all');
-    if (!focusUsed.current && focus && boot?.subjectId === subjectId && boot?.subtopicId === subtopicId) {
+    if (!focusUsed.current && focus && boot?.subjectId === subjectId && boot?.subtopicId === requestedTopic) {
       focusUsed.current = true;
       setLevelFilter(focus.level ?? 'all');
       setYearFilter(focus.year ?? 'all');
       return;
     }
-    setLevelFilter(restore?.subjectId === subjectId && restore?.subtopicId === subtopicId ? restore.level ?? 'all' : 'all');
+    setLevelFilter(restore?.subjectId === subjectId && restore?.subtopicId === requestedTopic ? restore.level ?? 'all' : 'all');
     setYearFilter('all');
-  }, [subtopicId, subjectId, restore?.subjectId, restore?.subtopicId, restore?.level]);
+  }, [requestedTopic, subjectId, restore?.subjectId, restore?.subtopicId, restore?.level]);
   // Reset the topic search when switching subjects.
   useEffect(() => { setTopicQuery(''); }, [subjectId]);
   // Audited exam taxonomies have a deliberate reference order. Canonical
@@ -263,7 +280,6 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
   };
 
   // The single model: a subject's filing (which part sits under which heading) loads when the subject opens.
-  const [modelReady, setModelReady] = useState(0);
   const modelPending = Boolean(subjectId && isModelSubject(subjectId) && !isModelLoaded(subjectId));
   useEffect(() => {
     if (!subjectId || !isModelSubject(subjectId) || isModelLoaded(subjectId)) return;
@@ -277,7 +293,7 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
     void revVer; // recompute after adding cards changes retention signals
     void modelReady;
     const m = new Map<string, TopicMastery>();
-    if (subjectId) for (const t of masteryForSubject(uid, subjectId)) m.set(t.subtopicId, t);
+    if (subjectId) for (const id of atlasArchives(subjectId)) for (const t of masteryForSubject(uid, id)) m.set(t.subtopicId, t);
     return m;
   }, [subjectId, uid, revVer, modelReady]);
 
@@ -340,12 +356,19 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
     const yearList = [...years].sort((a, b) => b - a);
     const sectionsByQuestion = new Map(questions.map(q => [q,
       sectionsInTopic(subtopicId, q.subjectId, q.year, q.level, q.fileid, q.n)]));
-    const names = paperSections([...sectionsByQuestion.values()].flat());
-    const section = names.includes(sectionFilter) ? sectionFilter : 'all';
-    const inSection = section === 'all' ? questions : questions.filter(q => sectionsByQuestion.get(q)?.some(a => a.paperSection === section));
+    const parts = [...sectionsByQuestion.values()].flat();
+    const names = paperSections(parts);
+    // Mark Bank links to the written questions of a mixed Applied language
+    // theme. Here students can also switch back to the full paper.
+    const written = subjectId.startsWith('lca-') && parts.some(p => isListeningSection(subjectId, p))
+      ? paperSections(parts.filter(p => !isListeningSection(subjectId, p))) : [];
+    const section = sectionFilter === 'written' && written.length ? (written.length === 1 ? written[0] : 'written')
+      : names.includes(sectionFilter) ? sectionFilter : 'all';
+    const inSection = section === 'all' ? questions : questions.filter(q => sectionsByQuestion.get(q)?.some(a =>
+      section === 'written' ? !isListeningSection(subjectId, a) : a.paperSection === section));
     const inYear = yearFilter === 'all' ? inSection : inSection.filter(q => q.year === yearFilter);
     const filtered = levelFilter === 'all' ? inYear : inYear.filter(q => q.level === levelFilter);
-    const shown = prioritiseVaultFocus(filtered, boot?.subjectId === subjectId && boot?.subtopicId === subtopicId ? focus : null);
+    const shown = prioritiseVaultFocus(filtered, linkedFocus);
     const levelCount = (l: string) => (l === 'all' ? inYear.length : inYear.filter(q => q.level === l).length);
     const stats = subjectAtlasStats(subjectId);
     const shownYears = [...new Set(shown.map(q => q.year))].sort((a, b) => b - a);
@@ -388,7 +411,9 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
           )}
           {names.length > 0 && (
             <Menu label="Paper section" value={section} onChange={setSectionFilter}
-              options={[{ value: 'all', label: 'All sections' }, ...names.map(name => ({ value: name, label: name }))]} />
+              options={[{ value: 'all', label: 'All sections' },
+                ...(written.length > 1 ? [{ value: 'written', label: 'Written sections' }] : []),
+                ...names.map(name => ({ value: name, label: name }))]} />
           )}
           {yearList.length > 3 && (
             <Menu label="Year" value={yearFilter === 'all' ? 'all' : String(yearFilter)} onChange={v => setYearFilter(v === 'all' ? 'all' : Number(v))}
@@ -438,7 +463,7 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
                         saved={saved}
                         onToggleReview={() => toggleReview(q)}
                         onOpenInPaper={() => onOpenQuestion(q, { subjectId, subtopicId, ...(levelFilter !== 'all' ? { level: levelFilter } : {}) })}
-                        paperSection={section === 'all' ? undefined : section}
+                        paperSection={section === 'all' || section === 'written' ? undefined : section}
                         topicId={subtopicId}
                         onOpenTopic={id => setSubtopicId(id)}
                         showLevel={levels.length > 1}
@@ -517,7 +542,7 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
           <section key={strand.id} className="ta-strand" aria-label={strand.name}>
             <div className="ta-listhead">
               <h3 className="t-label">{strand.name}</h3>
-              <span className="ui-readout ta-muted">{questionCountLabel(ordered.reduce((a, t) => a + t.count, 0))}<span className="ta-wide-only"> · a mark per year</span></span>
+              <span className="ui-readout ta-muted">{questionCountLabel(countTopicQuestions(ordered))}<span className="ta-wide-only"> · a mark per year</span></span>
             </div>
             {strand.id === 'former' && <p className="t-sub">These questions cover material no longer examined. They are excluded from current course totals.</p>}
             <ul className="ta-topics">

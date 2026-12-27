@@ -1,11 +1,12 @@
 import { readFileSync } from 'node:fs';
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { expectFiledAndGetArchiveIds } from './atlasFilingAssertions';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
 import { CARDS } from '../components/MarkBank/cards/lcvp/common';
 import { tariffReconciles } from '../types/markBank';
 import review from '../scripts/markbank/authoring/lcvp/2015-cl-main-review.json';
 import anchors from '../scripts/paper-trail/answers/2015/LC462CLP000EV.pdf.json';
 import { PAPER_TOPIC_TAGS } from '../data/paperTrail/topicTags';
-import { browseTopicIdsForQuestion } from '../components/PaperTrail/topics';
 import { curriculumNodeIdsForExamTopic } from '../data/examTopics/registry';
 // Large review JSON is read at run time, not imported, so the test typecheck stays within its heap.
 const authored = JSON.parse(readFileSync(`${__dirname}/../scripts/markbank/authored/lcvp.json`, 'utf8'));
@@ -21,6 +22,8 @@ const pool = (suffix: string, index = 0) => {
   const row = get(suffix).rows[index];
   return row.group?.options ?? row.contextNote!.split('Complete original guidance: ')[1].split(' | ');
 };
+
+beforeAll(() => loadAtlasModel('lcvp'));
 
 describe('LCVP 2015: all original tasks, choices and Atlas identities', () => {
   it('retains the original review and emits all 47 source-counted asks after the approved splits', () => {
@@ -179,10 +182,10 @@ describe('LCVP 2015: all original tasks, choices and Atlas identities', () => {
     expect(Object.keys(crosswalk.originalAtlasTopicIds)).toHaveLength(10);
     const paper = PAPER_TOPIC_TAGS.find(p => p.subjectId === 'link-modules' && p.year === 2015 && p.lang === 'ev' && p.fileid === 'LC462CLP000EV.pdf')!;
     expect(paper.q).toHaveLength(17);
-    for (const [n, topics] of Object.entries(crosswalk.originalAtlasTopicIds as Record<string, string[]>)) expect(browseTopicIdsForQuestion(paper, paper.q.find(q => q.n === n)!)).toEqual(expect.arrayContaining(topics));
+    for (const [n, topics] of Object.entries(crosswalk.originalAtlasTopicIds as Record<string, string[]>)) expect(expectFiledAndGetArchiveIds(paper, paper.q.find(q => q.n === n)!)).toEqual(expect.arrayContaining(topics));
     for (const [n, nodes] of Object.entries(review.originalAtlasMemberships.canonicalWaveTopics)) expect(crosswalk.canonicalTopicIdsByQuestion[n as keyof typeof crosswalk.canonicalTopicIdsByQuestion]).toEqual(expect.arrayContaining(nodes));
     for (const mapping of crosswalk.markBankMappings) {
-      const topics = browseTopicIdsForQuestion(paper, paper.q.find(q => q.n === mapping.n)!);
+      const topics = expectFiledAndGetArchiveIds(paper, paper.q.find(q => q.n === mapping.n)!, mapping.id);
       expect(topics, mapping.id).toEqual(expect.arrayContaining(mapping.atlasTopicIds));
       expect(topics.some(t => curriculumNodeIdsForExamTopic(t).includes(mapping.topicId)), mapping.id).toBe(true);
     }

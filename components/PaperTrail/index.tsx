@@ -36,7 +36,9 @@ import { baseName, displayName } from '../shared/subjectNames';
 import Viewer from './Viewer';
 import ImageViewer from './ImageViewer';
 import { grammarFor, timingFor } from './subjectMeta';
+import { atlasCourseId } from './atlasModel';
 import { taggedSubjects, topicsForPaper, type TopicSibling } from './topics';
+import { lcaTask } from './lcaTasks';
 import { fullPaperQuestionFor } from './physicalEducationTasks';
 import { attemptNs } from './attemptStore';
 import { examinerInsightsFor } from '../../data/paperTrail/examinerInsights';
@@ -484,6 +486,7 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
   //     so the whole round-trip still ends where it began.
   const openCrossYear = useCallback((t: TopicSibling, from?: VaultOrigin) => {
     if (!subjectById.has(t.subjectId)) return;
+    const task = lcaTask(t);
     const item = findIndexedItem(t.subjectId, t.year, t.level, t.lang, t.fileid)?.item;
     if (!item) return;
     setView(prev => {
@@ -500,7 +503,7 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
         lang: t.lang,
         item,
         side: 'paper',
-        focusQuestion: fullPaperQuestionFor(t),
+        ...(task?.openPage ? { paperPage: task.page } : { focusQuestion: fullPaperQuestionFor(t) }),
         returnTo,
       };
     });
@@ -701,10 +704,10 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
 
   // ═══════════════════════ REVISE BY TOPIC ═══════════════════════
   if (view.v === 'revise') {
-    const inCycleTagged = taggedSubjects()
+    const inCycleTagged = [...new Set(taggedSubjects().map(atlasCourseId))]
       .map(id => subjectById.get(id))
       .filter((s): s is PaperTrailSubject => (
-        !!s && paperTrailSubjectVisibleForProfile(s, junior, isLca) && (!atlasSubjectIds || atlasSubjectIds.includes(s.id))
+        !!s && paperTrailSubjectVisibleForProfile(s, junior, isLca) && (!atlasSubjectIds || atlasSubjectIds.some(id => atlasCourseId(id) === s.id))
       ))
       .sort((a, b) => paperTrailSubjectLabel(a).localeCompare(paperTrailSubjectLabel(b)));
     const mineNames = new Set(studentSubjects ?? []);
@@ -728,7 +731,7 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
 
   // ═══════════════════════ MOCK-SET BUILDER ═══════════════════════
   if (view.v === 'mock') {
-    const inCycleTagged = taggedSubjects()
+    const inCycleTagged = [...new Set(taggedSubjects().map(atlasCourseId))]
       .map(id => subjectById.get(id))
       .filter((s): s is PaperTrailSubject => (
         !!s && paperTrailSubjectVisibleForProfile(s, junior, isLca)

@@ -1,11 +1,12 @@
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { expectFiledAndGetArchiveIds } from './atlasFilingAssertions';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
 import { CARDS } from '../components/MarkBank/cards/home-economics/ordinary';
 import { tariffReconciles } from '../types/markBank';
 import runtime from '../data/examTopics/home-economics-s-and-s-question-runtime.json';
 import crosswalk from '../data/examTopics/home-economics-s-and-s-curriculum-crosswalk.json';
 import anchors from '../scripts/paper-trail/answers/2013/LC098GLP000EV.pdf.json';
 import review from '../scripts/markbank/authoring/home-economics/2013-ol-main-review.json';
-import { browseTopicIdsForQuestion } from '../components/PaperTrail/topics';
 import { PAPER_TOPIC_TAGS } from '../data/paperTrail/topicTags';
 const all = CARDS.filter(c => c.id.startsWith('he-2013-ol-'));
 const get = (id: string) => {
@@ -13,6 +14,8 @@ const get = (id: string) => {
   if (!c || c.kind !== 'question') throw new Error(id);
   return c;
 };
+beforeAll(() => loadAtlasModel('home-economics'));
+
 describe('2013 Ordinary Home Economics: independent original-source review', () => {
   it('retains 52 priced tasks and 627 offered marks', () => {
     expect(all).toHaveLength(52);
@@ -109,7 +112,7 @@ describe('2013 Ordinary Home Economics: independent original-source review', () 
       const row = runtime.questionMappings.find(q => q[0] === 'o' && q[1] === 'e' && q[2] === 2013 && q[4] === file && q[5] === n)!;
       expect(row, c.id).toBeDefined();
       expect((row[6] as number[]).map(i => runtime.topicIds[i]).some(t => (crosswalk as Record<string, string[]>)[t]?.includes(c.topicId)), c.id).toBe(true);
-      expect(browseTopicIdsForQuestion(paper, paper.q.find(q => q.n === n)!).some(t => (crosswalk as Record<string, string[]>)[t]?.includes(c.topicId)), c.id).toBe(true);
+      expect(expectFiledAndGetArchiveIds(paper, paper.q.find(q => q.n === n)!, c.id).some(t => (crosswalk as Record<string, string[]>)[t]?.includes(c.topicId)), c.id).toBe(true);
     }
   });
 });

@@ -1,0 +1,399 @@
+{
+  "subjectId": "applied-maths",
+  "specificationId": "applied-mathematics:current",
+  "document": "Leaving Certificate Applied Mathematics Specification",
+  "source": "https://curriculumonline.ie/getmedia/1d61d7b6-573d-4e2a-83ea-037ef17b083b/Leaving-Certificate-Specification-Applied-Mathematics_EN.pdf",
+  "date": "2019-01-16",
+  "fileSha256": "0e83c24b6fe8623788a60adde578568523a03349fd195f1bc274a27ef7d776f6",
+  "firstExamYear": 2023,
+  "levels": [
+    "higher",
+    "ordinary"
+  ],
+  "groups": [
+    {
+      "id": "applied-maths-h-1",
+      "title": "Strand 1: Mathematical modelling",
+      "page": 16,
+      "pdfPage": 16,
+      "topics": [
+        {
+          "id": "applied-mathematics-higher-problem-solving-cycle",
+          "code": "",
+          "title": "The problem-solving cycle",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "The problem-solving cycle"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "applied-maths-h-2",
+      "title": "Strand 2: Mathematical modelling with networks and graphs",
+      "page": 17,
+      "pdfPage": 17,
+      "topics": [
+        {
+          "id": "applied-mathematics-higher-network-terminology",
+          "code": "",
+          "title": "Networks and their associated terminology",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "Networks and their associated terminology"
+        },
+        {
+          "id": "applied-mathematics-higher-matrices",
+          "code": "",
+          "title": "Matrices, matrix algebra and adjacency",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "Matrices, matrix algebra and adjacency"
+        },
+        {
+          "id": "applied-mathematics-higher-trees",
+          "code": "",
+          "title": "Minimum spanning trees",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "Minimum spanning trees"
+        },
+        {
+          "id": "applied-mathematics-higher-shortest-paths",
+          "code": "",
+          "title": "Dynamic Programming and shortest paths",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "Dynamic Programming and shortest paths"
+        },
+        {
+          "id": "applied-mathematics-higher-algorithms",
+          "code": "",
+          "title": "Algorithms",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "Algorithms:"
+        },
+        {
+          "id": "applied-mathematics-higher-scheduling",
+          "code": "",
+          "title": "Analysis of project scheduling networks",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "Analysis of project scheduling networks"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "applied-maths-h-3",
+      "title": "Strand 3: Mathematically modelling the physical world; kinematics and dynamics",
+      "page": 18,
+      "pdfPage": 18,
+      "topics": [
+        {
+          "id": "applied-mathematics-higher-one-direction",
+          "code": "",
+          "title": "Kinematics: Particle motion in one direction.",
+          "page": 18,
+          "pdfPage": 18,
+          "printed": "Kinematics: Particle motion in one direction."
+        },
+        {
+          "id": "applied-mathematics-higher-two-dimensions",
+          "code": "",
+          "title": "Particle motion in 2D",
+          "page": 19,
+          "pdfPage": 19,
+          "printed": "Particle motion in 2D"
+        },
+        {
+          "id": "applied-mathematics-higher-projectiles",
+          "code": "",
+          "title": "Projectile Motion",
+          "page": 19,
+          "pdfPage": 19,
+          "printed": "Projectile Motion"
+        },
+        {
+          "id": "applied-mathematics-higher-forces",
+          "code": "",
+          "title": "Forces acting on a particle",
+          "page": 19,
+          "pdfPage": 19,
+          "printed": "Forces acting on a particle"
+        },
+        {
+          "id": "applied-mathematics-higher-impacts-collisions",
+          "code": "",
+          "title": "Newton’s experimental laws for collisions",
+          "page": 19,
+          "pdfPage": 19,
+          "printed": "Newton’s experimental laws for collisions"
+        },
+        {
+          "id": "applied-mathematics-higher-work-power-energy-momentum",
+          "code": "",
+          "title": "Work, energy, conservative forces, conservation of energy and momentum",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "Work, energy, conservative forces, conservation of energy and momentum"
+        },
+        {
+          "id": "applied-mathematics-higher-circular-motion",
+          "code": "",
+          "title": "Circular Motion of a particle",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "Circular Motion of a particle"
+        },
+        {
+          "id": "applied-mathematics-higher-dimensional-analysis",
+          "code": "",
+          "title": "Dimensional analysis",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "Dimensional analysis"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "applied-maths-h-4",
+      "title": "Strand 4: Mathematically modelling a changing world",
+      "page": 21,
+      "pdfPage": 21,
+      "topics": [
+        {
+          "id": "applied-mathematics-higher-difference-equations",
+          "code": "",
+          "title": "Recurrence relations",
+          "page": 21,
+          "pdfPage": 21,
+          "printed": "Recurrence relations"
+        },
+        {
+          "id": "applied-mathematics-higher-differential-equations",
+          "code": "",
+          "title": "Techniques for solving differential equations",
+          "page": 21,
+          "pdfPage": 21,
+          "printed": "Techniques for solving differential equations"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "applied-maths-o-1",
+      "title": "Strand 1: Mathematical modelling",
+      "page": 16,
+      "pdfPage": 16,
+      "topics": [
+        {
+          "id": "applied-mathematics-ordinary-problem-solving-cycle",
+          "code": "",
+          "title": "The problem-solving cycle",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "The problem-solving cycle"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "applied-maths-o-2",
+      "title": "Strand 2: Mathematical modelling with networks and graphs",
+      "page": 17,
+      "pdfPage": 17,
+      "topics": [
+        {
+          "id": "applied-mathematics-ordinary-network-terminology",
+          "code": "",
+          "title": "Networks and their associated terminology",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "Networks and their associated terminology"
+        },
+        {
+          "id": "applied-mathematics-ordinary-matrices",
+          "code": "",
+          "title": "Matrices, matrix algebra and adjacency",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "Matrices, matrix algebra and adjacency"
+        },
+        {
+          "id": "applied-mathematics-ordinary-trees",
+          "code": "",
+          "title": "Minimum spanning trees",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "Minimum spanning trees"
+        },
+        {
+          "id": "applied-mathematics-ordinary-shortest-paths",
+          "code": "",
+          "title": "Dynamic Programming and shortest paths",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "Dynamic Programming and shortest paths"
+        },
+        {
+          "id": "applied-mathematics-ordinary-scheduling",
+          "code": "",
+          "title": "Analysis of project scheduling networks",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "Analysis of project scheduling networks"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "applied-maths-o-3",
+      "title": "Strand 3: Mathematically modelling the physical world; kinematics and dynamics",
+      "page": 18,
+      "pdfPage": 18,
+      "topics": [
+        {
+          "id": "applied-mathematics-ordinary-one-direction",
+          "code": "",
+          "title": "Kinematics: Particle motion in one direction.",
+          "page": 18,
+          "pdfPage": 18,
+          "printed": "Kinematics: Particle motion in one direction."
+        },
+        {
+          "id": "applied-mathematics-ordinary-two-dimensions",
+          "code": "",
+          "title": "Particle motion in 2D",
+          "page": 19,
+          "pdfPage": 19,
+          "printed": "Particle motion in 2D"
+        },
+        {
+          "id": "applied-mathematics-ordinary-projectiles",
+          "code": "",
+          "title": "Projectile Motion",
+          "page": 19,
+          "pdfPage": 19,
+          "printed": "Projectile Motion"
+        },
+        {
+          "id": "applied-mathematics-ordinary-forces",
+          "code": "",
+          "title": "Forces acting on a particle",
+          "page": 19,
+          "pdfPage": 19,
+          "printed": "Forces acting on a particle"
+        },
+        {
+          "id": "applied-mathematics-ordinary-impacts-collisions",
+          "code": "",
+          "title": "Newton’s experimental laws for collisions",
+          "page": 19,
+          "pdfPage": 19,
+          "printed": "Newton’s experimental laws for collisions"
+        },
+        {
+          "id": "applied-mathematics-ordinary-work-energy-power-momentum",
+          "code": "",
+          "title": "Work, energy, conservative forces, conservation of energy and momentum",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "Work, energy, conservative forces, conservation of energy and momentum"
+        },
+        {
+          "id": "applied-mathematics-ordinary-circular-motion",
+          "code": "",
+          "title": "Circular Motion of a particle",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "Circular Motion of a particle"
+        },
+        {
+          "id": "applied-mathematics-ordinary-dimensional-analysis",
+          "code": "",
+          "title": "Dimensional analysis",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "Dimensional analysis"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "applied-maths-o-4",
+      "title": "Strand 4: Mathematically modelling a changing world",
+      "page": 21,
+      "pdfPage": 21,
+      "topics": [
+        {
+          "id": "applied-mathematics-ordinary-difference-equations",
+          "code": "",
+          "title": "Recurrence relations",
+          "page": 21,
+          "pdfPage": 21,
+          "printed": "Recurrence relations"
+        }
+      ],
+      "level": "ordinary"
+    }
+  ],
+  "former": {
+    "document": "Leaving Certificate Applied Mathematics Syllabus",
+    "source": "https://curriculumonline.ie/getmedia/92d51a0d-35e9-404c-9a95-b201f2c96550/SCSEC04_Applied_Maths_syllabus_English.pdf",
+    "date": "2006-12-13",
+    "fileSha256": "e08e8231c73a5a71c48f1ae341b07b72217986844a67d992665de346196b1d1f",
+    "topics": [
+      {
+        "id": "former-applied-maths-a",
+        "code": "1",
+        "title": "Elementary treatment of relative motion.",
+        "page": 1,
+        "pdfPage": 1,
+        "printed": "Elementary treatment of relative motion."
+      },
+      {
+        "id": "former-applied-maths-b",
+        "code": "5",
+        "title": "Centre of gravity of simple bodies and systems of particles Moments and couples. Equilibrium of a rigid body or bodies.",
+        "page": 1,
+        "pdfPage": 1,
+        "printed": "Centre of gravity of simple bodies and systems of particles Moments and couples. Equilibrium of a rigid body or bodies."
+      },
+      {
+        "id": "former-applied-maths-c",
+        "code": "6",
+        "title": "Liquid pressure. Thrust on a horizontal surface. Archimede’s Principle.",
+        "page": 1,
+        "pdfPage": 1,
+        "printed": "Liquid pressure. Thrust on a horizontal surface. Archimede’s Principle."
+      },
+      {
+        "id": "former-applied-maths-d",
+        "code": "7",
+        "title": "Projectiles on inclined plane.",
+        "page": 1,
+        "pdfPage": 1,
+        "printed": "Projectiles on inclined plane."
+      },
+      {
+        "id": "former-applied-maths-e",
+        "code": "10",
+        "title": "Simple harmonic motion of a particle in a straight line.",
+        "page": 1,
+        "pdfPage": 1,
+        "printed": "Simple harmonic motion of a particle in a straight line."
+      },
+      {
+        "id": "former-applied-maths-f",
+        "code": "11",
+        "title": "Motion of a rigid body about a fixed axis:",
+        "page": 1,
+        "pdfPage": 1,
+        "printed": "Motion of a rigid body about a fixed axis:"
+      }
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "subjectId": "lca-active-leisure-studies",
+  "specificationId": "lca-active-leisure-studies:legacy-current",
+  "document": "Leaving Certificate Applied Active Leisure Studies",
+  "source": "https://curriculumonline.ie/getmedia/3312f43e-29f0-4436-b00a-0f2cb7c44bbc/Leisure.pdf",
+  "date": "2000-09-27",
+  "fileSha256": "1123337f0d0f9b9c3ee65af6c4f58619b2a66f7aef18488255ccb413e82d9f92",
+  "firstExamYear": 2027,
+  "levels": [
+    "common"
+  ],
+  "groups": [
+    {
+      "id": "lca-active-leisure-studies-group-1",
+      "title": "NUMBER AND SEQUENCE OF MODULES",
+      "pdfPage": 9,
+      "page": 5,
+      "topics": [
+        {
+          "id": "lca-active-leisure-studies-0-0",
+          "code": "1",
+          "title": "Active Leisure Studies",
+          "pdfPage": 9,
+          "page": 5,
+          "printed": "Module 1: Active Leisure Studies"
+        },
+        {
+          "id": "lca-active-leisure-studies-1-0",
+          "code": "2",
+          "title": "Health Related Fitness",
+          "pdfPage": 9,
+          "page": 5,
+          "printed": "Module 2: Health Related Fitness"
+        },
+        {
+          "id": "lca-active-leisure-studies-2-0",
+          "code": "3",
+          "title": "Aquatics",
+          "pdfPage": 9,
+          "page": 5,
+          "printed": "Module 3: Aquatics"
+        },
+        {
+          "id": "lca-active-leisure-studies-3-0",
+          "code": "4",
+          "title": "Outdoor Education",
+          "pdfPage": 9,
+          "page": 5,
+          "printed": "Module 4: Outdoor Education"
+        },
+        {
+          "id": "lca-active-leisure-studies-4-0",
+          "code": "5",
+          "title": "Invasion Games",
+          "pdfPage": 9,
+          "page": 5,
+          "printed": "Module 5: Invasion Games"
+        },
+        {
+          "id": "lca-active-leisure-studies-5-0",
+          "code": "6",
+          "title": "Net/Fielding Games",
+          "pdfPage": 9,
+          "page": 5,
+          "printed": "Module 6: Net/Fielding Games"
+        }
+      ]
+    }
+  ]
+}

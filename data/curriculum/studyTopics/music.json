@@ -1,0 +1,425 @@
+{
+  "subjectId": "music",
+  "specificationId": "music:current",
+  "document": "Leaving Certificate Music Syllabus",
+  "source": "https://curriculumonline.ie/getmedia/85bfed8e-207e-4fbc-b8ed-3120cd979a4b/SCSEC26_Music_syllabus_eng.pdf",
+  "date": "2000-06-15",
+  "fileSha256": "d0a75f911c7a3a81480459ec0ab1b9d220935490bb9741749455326155df9e08",
+  "firstExamYear": 1999,
+  "levels": [
+    "higher",
+    "ordinary"
+  ],
+  "groups": [
+    {
+      "id": "music-higher-melody",
+      "title": "Melody writing",
+      "page": 8,
+      "pdfPage": 11,
+      "topics": [
+        {
+          "id": "music-higher-composing-continuation-of-a-given-opening",
+          "code": "2.2.2(a)",
+          "title": "as a continuation of a given opening",
+          "page": 8,
+          "pdfPage": 11,
+          "printed": "as a continuation of a given opening"
+        },
+        {
+          "id": "music-higher-composing-setting-music-to-a-given-text",
+          "code": "2.2.2(a)",
+          "title": "as a setting of a given text",
+          "page": 8,
+          "pdfPage": 11,
+          "printed": "as a setting of a given text"
+        },
+        {
+          "id": "music-higher-composing-to-a-given-dance-rhythm-or-meter",
+          "code": "2.2.2(a)",
+          "title": "using a given dance rhythm or metre and/or form",
+          "page": 8,
+          "pdfPage": 11,
+          "printed": "using a given dance rhythm or metre and/or form"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "music-higher-harmony",
+      "title": "Harmony exercises",
+      "page": 8,
+      "pdfPage": 11,
+      "topics": [
+        {
+          "id": "music-higher-composing-melody-and-bass-from-chords",
+          "code": "2.2.2(b)",
+          "title": "Composing melody and bass notes from a given set of chords",
+          "page": 8,
+          "pdfPage": 11,
+          "printed": "Composing melody and bass notes from a given set of chords"
+        },
+        {
+          "id": "music-higher-composing-adding-bass-and-chords-to-a-tune",
+          "code": "2.2.2(b)",
+          "title": "composing supportive bass and backing chords to a given tune",
+          "page": 8,
+          "pdfPage": 11,
+          "printed": "composing supportive bass and backing chords to a given tune"
+        },
+        {
+          "id": "music-higher-composing-adding-a-countermelodydescant-and-chords",
+          "code": "2.2.2(b)",
+          "title": "adding a countermelody or descant and chordal support to a given tune",
+          "page": 8,
+          "pdfPage": 11,
+          "printed": "adding a countermelody or descant and chordal support to a given tune"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "music-higher-group-a",
+      "title": "Group A",
+      "page": 24,
+      "pdfPage": 27,
+      "topics": [
+        {
+          "id": "music-higher-listening-bach-archive",
+          "code": "Appendix F",
+          "title": "J. S. Bach, Cantata Jesu, der du meine Seele / Jesus, by Thy Cross and Passion, BWV 78",
+          "page": 24,
+          "pdfPage": 27,
+          "printed": "J. S. Bach, Cantata Jesu, der du meine Seele / Jesus, by Thy Cross and Passion, BWV 78"
+        },
+        {
+          "id": "music-higher-listening-tchaikovsky-archive",
+          "code": "Appendix F",
+          "title": "Tchaikovsky, Fantasy Overture Romeo and Juliet",
+          "page": 24,
+          "pdfPage": 27,
+          "printed": "Tchaikovsky, Fantasy Overture Romeo and Juliet"
+        },
+        {
+          "id": "music-higher-listening-gerald-barry-archive",
+          "code": "Appendix F",
+          "title": "Gerald Barry, Piano Quartet",
+          "page": 24,
+          "pdfPage": 27,
+          "printed": "Gerald Barry, Piano Quartet"
+        },
+        {
+          "id": "music-higher-listening-freddie-mercury-archive",
+          "code": "Appendix F",
+          "title": "Freddie Mercury/Queen, Bohemian Rhapsody",
+          "page": 24,
+          "pdfPage": 27,
+          "printed": "Freddie Mercury/Queen, Bohemian Rhapsody"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "music-higher-group-b",
+      "title": "Group B",
+      "page": 24,
+      "pdfPage": 27,
+      "topics": [
+        {
+          "id": "music-higher-listening-mozart",
+          "code": "Appendix F",
+          "title": "Mozart, Piano Concerto No. 23 in A Major, K.488",
+          "page": 24,
+          "pdfPage": 27,
+          "printed": "Mozart, Piano Concerto No. 23 in A Major, K.488"
+        },
+        {
+          "id": "music-higher-listening-berlioz",
+          "code": "Appendix F",
+          "title": "Berlioz, The Ball (second movement) and March to the Scaffold (fourth movement) from Symphonie Fantastique",
+          "page": 24,
+          "pdfPage": 27,
+          "printed": "Berlioz, The Ball (second movement) and March to the Scaffold (fourth movement) from Symphonie Fantastique"
+        },
+        {
+          "id": "music-higher-listening-deane",
+          "code": "Appendix F",
+          "title": "Raymond Deane, Seachanges (with Danse Macabre)",
+          "page": 24,
+          "pdfPage": 27,
+          "printed": "Raymond Deane, Seachanges (with Danse Macabre)"
+        },
+        {
+          "id": "music-higher-listening-the-beatles",
+          "code": "Appendix F",
+          "title": "Lennon and McCartney/The Beatles, Sergeant Pepper's Lonely Hearts Club Band, She's Leaving Home and When I'm Sixty Four",
+          "page": 24,
+          "pdfPage": 27,
+          "printed": "Lennon and McCartney/The Beatles, Sergeant Pepper's Lonely Hearts Club Band, She's Leaving Home and When I'm Sixty Four"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "music-higher-listening",
+      "title": "LISTENING",
+      "page": 10,
+      "pdfPage": 13,
+      "topics": [
+        {
+          "id": "music-higher-irish-music",
+          "code": "2.3.3",
+          "title": "Irish music",
+          "page": 11,
+          "pdfPage": 14,
+          "printed": "Irish music"
+        },
+        {
+          "id": "music-higher-listening-aural-skills-unheard",
+          "code": "2.3.4",
+          "title": "Aural Skills",
+          "page": 11,
+          "pdfPage": 14,
+          "printed": "Aural Skills"
+        },
+        {
+          "id": "music-higher-listening-elective-archive",
+          "code": "2.3.5",
+          "title": "Higher level elective in listening - special study topic",
+          "page": 12,
+          "pdfPage": 15,
+          "printed": "Higher level elective in listening - special study topic"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "music-ordinary-melody",
+      "title": "Melody writing",
+      "page": 8,
+      "pdfPage": 11,
+      "topics": [
+        {
+          "id": "music-ordinary-continuation-of-a-given-opening",
+          "code": "2.2.2(a)",
+          "title": "as a continuation of a given opening",
+          "page": 8,
+          "pdfPage": 11,
+          "printed": "as a continuation of a given opening"
+        },
+        {
+          "id": "music-ordinary-setting-music-to-a-given-text",
+          "code": "2.2.2(a)",
+          "title": "as a setting of a given text",
+          "page": 8,
+          "pdfPage": 11,
+          "printed": "as a setting of a given text"
+        },
+        {
+          "id": "music-ordinary-composing-to-a-given-rhythm-or-meter",
+          "code": "2.2.2(a)",
+          "title": "using a given dance rhythm or metre and/or form",
+          "page": 8,
+          "pdfPage": 11,
+          "printed": "using a given dance rhythm or metre and/or form"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "music-ordinary-harmony",
+      "title": "Harmony exercises",
+      "page": 8,
+      "pdfPage": 11,
+      "topics": [
+        {
+          "id": "music-ordinary-composing-bass-and-melody-from-chords",
+          "code": "2.2.2(b)",
+          "title": "Providing cadential melody and bass notes",
+          "page": 8,
+          "pdfPage": 11,
+          "printed": "Providing cadential melody and bass notes"
+        },
+        {
+          "id": "music-ordinary-adding-bass-and-chords-at-cadence-points",
+          "code": "2.2.2(b)",
+          "title": "adding suitable bass notes and chord indications at cadence points",
+          "page": 8,
+          "pdfPage": 11,
+          "printed": "adding suitable bass notes and chord indications at cadence points"
+        },
+        {
+          "id": "music-ordinary-adding-descant-notes-and-chords",
+          "code": "2.2.2(b)",
+          "title": "adding descant notes and chord indications at cadence points",
+          "page": 8,
+          "pdfPage": 11,
+          "printed": "adding descant notes and chord indications at cadence points"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "music-ordinary-group-a",
+      "title": "Group A",
+      "page": 24,
+      "pdfPage": 27,
+      "topics": [
+        {
+          "id": "music-ordinary-listening-bach-archive",
+          "code": "Appendix F",
+          "title": "J. S. Bach, Cantata Jesu, der du meine Seele / Jesus, by Thy Cross and Passion, BWV 78",
+          "page": 24,
+          "pdfPage": 27,
+          "printed": "J. S. Bach, Cantata Jesu, der du meine Seele / Jesus, by Thy Cross and Passion, BWV 78"
+        },
+        {
+          "id": "music-ordinary-listening-tchaikovsky-archive",
+          "code": "Appendix F",
+          "title": "Tchaikovsky, Fantasy Overture Romeo and Juliet",
+          "page": 24,
+          "pdfPage": 27,
+          "printed": "Tchaikovsky, Fantasy Overture Romeo and Juliet"
+        },
+        {
+          "id": "music-ordinary-listening-gerald-barry-archive",
+          "code": "Appendix F",
+          "title": "Gerald Barry, Piano Quartet",
+          "page": 24,
+          "pdfPage": 27,
+          "printed": "Gerald Barry, Piano Quartet"
+        },
+        {
+          "id": "music-ordinary-listening-freddie-mercury-archive",
+          "code": "Appendix F",
+          "title": "Freddie Mercury/Queen, Bohemian Rhapsody",
+          "page": 24,
+          "pdfPage": 27,
+          "printed": "Freddie Mercury/Queen, Bohemian Rhapsody"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "music-ordinary-group-b",
+      "title": "Group B",
+      "page": 24,
+      "pdfPage": 27,
+      "topics": [
+        {
+          "id": "music-ordinary-listening-mozart",
+          "code": "Appendix F",
+          "title": "Mozart, Piano Concerto No. 23 in A Major, K.488",
+          "page": 24,
+          "pdfPage": 27,
+          "printed": "Mozart, Piano Concerto No. 23 in A Major, K.488"
+        },
+        {
+          "id": "music-ordinary-listening-berlioz",
+          "code": "Appendix F",
+          "title": "Berlioz, The Ball (second movement) and March to the Scaffold (fourth movement) from Symphonie Fantastique",
+          "page": 24,
+          "pdfPage": 27,
+          "printed": "Berlioz, The Ball (second movement) and March to the Scaffold (fourth movement) from Symphonie Fantastique"
+        },
+        {
+          "id": "music-ordinary-listening-deane",
+          "code": "Appendix F",
+          "title": "Raymond Deane, Seachanges (with Danse Macabre)",
+          "page": 24,
+          "pdfPage": 27,
+          "printed": "Raymond Deane, Seachanges (with Danse Macabre)"
+        },
+        {
+          "id": "music-ordinary-listening-the-beatles",
+          "code": "Appendix F",
+          "title": "Lennon and McCartney/The Beatles, Sergeant Pepper's Lonely Hearts Club Band, She's Leaving Home and When I'm Sixty Four",
+          "page": 24,
+          "pdfPage": 27,
+          "printed": "Lennon and McCartney/The Beatles, Sergeant Pepper's Lonely Hearts Club Band, She's Leaving Home and When I'm Sixty Four"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "music-ordinary-listening",
+      "title": "LISTENING",
+      "page": 10,
+      "pdfPage": 13,
+      "topics": [
+        {
+          "id": "music-ordinary-listening-irish-music",
+          "code": "2.3.3",
+          "title": "Irish music",
+          "page": 11,
+          "pdfPage": 14,
+          "printed": "Irish music"
+        },
+        {
+          "id": "music-ordinary-listening-aural-skills-unheard",
+          "code": "2.3.4",
+          "title": "Aural Skills",
+          "page": 11,
+          "pdfPage": 14,
+          "printed": "Aural Skills"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "music-performing",
+      "title": "PERFORMING",
+      "page": 5,
+      "pdfPage": 8,
+      "topics": [
+        {
+          "id": "music-performing-individual",
+          "code": "2.1.1(a)",
+          "title": "Singing and/or playing individually",
+          "page": 5,
+          "pdfPage": 8,
+          "printed": "Singing and/or playing individually"
+        },
+        {
+          "id": "music-performing-group",
+          "code": "2.1.1(a)",
+          "title": "Singing or playing as a member of a musical group",
+          "page": 5,
+          "pdfPage": 8,
+          "printed": "Singing or playing as a member of a musical group"
+        },
+        {
+          "id": "music-performing-conducting",
+          "code": "2.1.1(a)",
+          "title": "Rehearsing and conducting a musical group",
+          "page": 5,
+          "pdfPage": 8,
+          "printed": "Rehearsing and conducting a musical group"
+        },
+        {
+          "id": "music-performing-sight-reading",
+          "code": "2.1.1(b)",
+          "title": "Singing or playing a sight reading test",
+          "page": 5,
+          "pdfPage": 8,
+          "printed": "Singing or playing a sight reading test"
+        },
+        {
+          "id": "music-performing-aural-memory",
+          "code": "2.1.1(b)",
+          "title": "Singing or playing an aural memory test",
+          "page": 5,
+          "pdfPage": 8,
+          "printed": "Singing or playing an aural memory test"
+        },
+        {
+          "id": "music-performing-improvisation",
+          "code": "2.1.1(b)",
+          "title": "Singing or playing an unprepared improvisation",
+          "page": 5,
+          "pdfPage": 8,
+          "printed": "Singing or playing an unprepared improvisation"
+        }
+      ]
+    }
+  ]
+}

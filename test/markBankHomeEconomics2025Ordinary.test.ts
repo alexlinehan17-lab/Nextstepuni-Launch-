@@ -1,5 +1,7 @@
 import { readFileSync } from 'node:fs';
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { expectFiledAndGetArchiveIds } from './atlasFilingAssertions';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
 import { CARDS } from '../components/MarkBank/cards/home-economics/ordinary';
 import { tariffReconciles } from '../types/markBank';
 import review from '../scripts/markbank/authoring/home-economics/2025-ol-main-review.json';
@@ -7,7 +9,6 @@ import runtime from '../data/examTopics/home-economics-s-and-s-question-runtime.
 import crosswalk from '../data/examTopics/home-economics-s-and-s-curriculum-crosswalk.json';
 import anchors from '../scripts/paper-trail/answers/2025/LC098GLP014EV.pdf.json';
 import bcAnchors from '../scripts/paper-trail/answers/2025/LC098GLP039EV.pdf.json';
-import { browseTopicIdsForQuestion } from '../components/PaperTrail/topics';
 import { PAPER_TOPIC_TAGS } from '../data/paperTrail/topicTags';
 // Large review JSON is read at run time, not imported, so the test typecheck stays within its heap.
 const local = JSON.parse(readFileSync(`${__dirname}/../data/examTopics/home-economics-s-and-s-local-crosswalk.json`, 'utf8'));
@@ -17,6 +18,8 @@ const get = (suffix: string) => {
   if (!c || c.kind !== 'question') throw new Error(suffix);
   return c;
 };
+beforeAll(() => loadAtlasModel('home-economics'));
+
 describe('2025 Ordinary Home Economics independent source review', () => {
   it('covers all reviewed tasks and reconciles every chosen answer route', () => {
     expect(all.map(c => c.id).sort()).toEqual(review.tasks.map(t => t.id).sort());
@@ -99,7 +102,7 @@ describe('2025 Ordinary Home Economics independent source review', () => {
       const topicIds = (route![6] as number[]).map(i => runtime.topicIds[i]);
       for (const id of m.atlasTopicIds) expect(topicIds, m.id).toContain(id);
       const paper = PAPER_TOPIC_TAGS.find(p => p.subjectId === 'home-economics-s-and-s' && p.year === 2025 && p.level === 'ordinary' && p.lang === 'ev' && p.fileid === m.fileid)!;
-      expect(browseTopicIdsForQuestion(paper, paper.q.find(q => q.n === m.n)!).some(t => (crosswalk as Record<string, string[]>)[t]?.includes(m.topicId)), m.id).toBe(true);
+      expect(expectFiledAndGetArchiveIds(paper, paper.q.find(q => q.n === m.n)!, m.id).some(t => (crosswalk as Record<string, string[]>)[t]?.includes(m.topicId)), m.id).toBe(true);
     }
   });
 });

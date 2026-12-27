@@ -65,9 +65,9 @@ describe('LCA profile round trips', () => {
     expect(buildProfile(value).subjects[1]).toEqual({ subjectName: maths, level: 'foundation' });
   });
   it.each([
-    ['wood technology', 'Graphics And Construction Studies'],
-    ['woodwork', 'Graphics And Construction Studies'],
-    ['woodcraft', 'Graphics And Construction Studies'],
+    ['wood technology', 'Graphics & Construction Studies'],
+    ['woodwork', 'Graphics & Construction Studies'],
+    ['woodcraft', 'Graphics & Construction Studies'],
     ['vocational studies', 'Vocational Preparation & Guidance'],
     ['ordinary maths', maths],
   ])('finds the existing official course for %s', (query, name) => {

@@ -1,0 +1,62 @@
+{
+  "subjectId": "lca-childcare-community-care",
+  "specificationId": "lca-childcare-community-care:legacy-current",
+  "document": "Leaving Certificate Applied Childcare/Community Care",
+  "source": "https://curriculumonline.ie/getmedia/2b664fe9-aa0b-46b3-a08a-f966581a938a/Childcare_0.pdf",
+  "date": "2000-09-27",
+  "fileSha256": "51a449441f7f8dfc837604fa32850fd88512e60bac776f90bdce729ea89f0ab7",
+  "firstExamYear": 2027,
+  "levels": [
+    "common"
+  ],
+  "groups": [
+    {
+      "id": "lca-childcare-community-care-group-1",
+      "title": "NUMBER AND SEQUENCE OF MODULES",
+      "pdfPage": 9,
+      "page": 5,
+      "topics": [
+        {
+          "id": "lca-childcare-community-care-0-0",
+          "code": "1",
+          "title": "The Care of Babies and Young Children",
+          "pdfPage": 9,
+          "page": 5,
+          "printed": "Module 1 The Care of Babies and Young Children"
+        },
+        {
+          "id": "lca-childcare-community-care-1-0",
+          "code": "2",
+          "title": "Child Development and Play",
+          "pdfPage": 9,
+          "page": 5,
+          "printed": "Module 2 Child Development and Play"
+        },
+        {
+          "id": "lca-childcare-community-care-2-0",
+          "code": "3",
+          "title": "Parenting and Care Provision",
+          "pdfPage": 9,
+          "page": 5,
+          "printed": "Module 3 Parenting and Care Provision"
+        },
+        {
+          "id": "lca-childcare-community-care-3-0",
+          "code": "4",
+          "title": "People with Special Needs",
+          "pdfPage": 9,
+          "page": 5,
+          "printed": "Module 4 People with Special Needs"
+        },
+        {
+          "id": "lca-childcare-community-care-4-0",
+          "code": "5",
+          "title": "Older People",
+          "pdfPage": 9,
+          "page": 5,
+          "printed": "Module 5 Older People"
+        }
+      ]
+    }
+  ]
+}

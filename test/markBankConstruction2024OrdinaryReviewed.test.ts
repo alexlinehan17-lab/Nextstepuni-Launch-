@@ -1,11 +1,13 @@
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { expectFiledAndGetArchiveIds } from './atlasFilingAssertions';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
 import { hasConstructionSources } from './fixtures/constructionSources';
 import { loadCards } from '../components/MarkBank/deck';
 import { libraryTopicIds } from '../components/MarkBank/libraryGroups';
 import { resolveCurriculumSpecification, findCanonicalTopic } from '../curriculumRegistry';
-import { topicsForPaper, browseTopicIdsForQuestion } from '../components/PaperTrail/topics';
+import { topicsForPaper } from '../components/PaperTrail/topics';
 import type { SecCard, SecQuestionCard } from '../types/markBank';
 import { CONSTRUCTION_2024_ORDINARY_ADDED_IDS, CONSTRUCTION_2024_ORDINARY_CORRECTED_IDS } from './fixtures/construction2024Reviewed';
 import { CARD_ID_ALIASES } from '../components/MarkBank/cardAliases';
@@ -15,6 +17,8 @@ const review = JSON.parse(fs.readFileSync('scripts/markbank/authored/constructio
   bindings: Array<{cardId: string; canonicalTopicIds: string[]; atlasTopicIds: string[]; questionNumber: string}>;
   corrections: Array<{cardId: string; priorSha256: string; correctedSha256: string}>;
 };
+
+beforeAll(() => loadAtlasModel('construction-studies'));
 
 describe('Construction Studies 2024 Ordinary source-reviewed Q1–Q9', () => {
   it.skipIf(!hasConstructionSources(2024, 'ordinary'))('reconciles original wording, tariffs, every finite route, figures, selection directives and corrections', () => {
@@ -80,7 +84,7 @@ describe('Construction Studies 2024 Ordinary source-reviewed Q1–Q9', () => {
       expect(libraryTopicIds(card).sort()).toEqual([...binding.canonicalTopicIds].sort());
       for (const topic of binding.canonicalTopicIds) expect(findCanonicalTopic(spec, topic)?.id).toBe(topic);
       const question = paper!.q.find(q => q.n === binding.questionNumber)!;
-      expect(browseTopicIdsForQuestion(paper!, question)).toEqual(expect.arrayContaining(binding.atlasTopicIds));
+      expect(expectFiledAndGetArchiveIds(paper!, question, card.id)).toEqual(expect.arrayContaining(binding.atlasTopicIds));
     }
     for (const n of ['1', '2', '3', '4', '5', '6', '7', '8', '9']) expect(paper!.q.filter(q => q.n === n)).toHaveLength(1);
   });

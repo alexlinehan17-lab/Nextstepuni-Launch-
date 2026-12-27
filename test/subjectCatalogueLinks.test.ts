@@ -8,7 +8,7 @@
  * nowhere silently gives the student an empty subject.
  */
 import { describe, expect, it } from 'vitest';
-import { LC_SUBJECTS, LCA_SUBJECTS, LCVP_GRADES, defaultSubjectConfig, fixedLevelNote, getGradeIndex, getGradesForLevel, getPointsForGrade, gradeLadder, isValidTarget, lcSubjectLevels, subjectMatchesQuery, gradeRank, gradeSteps, targetGradesFor } from '../components/subjectData';
+import { catalogueSubject, LC_SUBJECTS, LCA_SUBJECTS, LCVP_GRADES, defaultSubjectConfig, fixedLevelNote, getGradeIndex, getGradesForLevel, getPointsForGrade, gradeLadder, isValidTarget, lcSubjectLevels, subjectMatchesQuery, gradeRank, gradeSteps, targetGradesFor } from '../components/subjectData';
 import { resolveSubjectId } from '../curriculumRegistry';
 import { PAPER_TRAIL_INDEX, PAPER_TRAIL_SUBJECTS } from '../paperTrailData';
 import { baseName } from '../components/shared/subjectNames';
@@ -109,6 +109,34 @@ describe('levels and the LCVP grade scale', () => {
 });
 
 describe('Leaving Cert Applied catalogue', () => {
+  it.each([
+    ['Agriculture / Horticulture', 'Agriculture, Horticulture', 'lca-agriculture-horticulture'],
+    ['Childcare / Community Care', 'Childcare/Community Care', 'lca-childcare-community-care'],
+    ['Crafts & Design', 'Craft and Design', 'lca-crafts-and-design'],
+    ['Graphics And Construction Studies', 'Graphics & Construction Studies', 'lca-graphics-and-construction-studies'],
+    ['Hair And Beauty', 'Hair and Beauty', 'lca-hair-and-beauty'],
+    ['Hotel / Catering & Tourism', 'Hotel Catering & Tourism', 'lca-hotel-catering-and-tourism'],
+    ['Information & Communication Tech.', 'Information and Communication Technology - Specialism', 'lca-information-and-communication-tech'],
+    ['Office Admin And Customer', 'Office Administration and Customer Care', 'lca-office-admin-and-customer'],
+  ])('keeps the previous LCA choice %s linked to its papers and artwork', (saved, name, id) => {
+    expect(paperTrailMatch(saved, 'lca')?.id).toBe(id);
+    expect(paperTrailMatch(name, 'lca')?.id).toBe(id);
+    expect(catalogueSubject('lca', saved)?.name).toBe(name);
+    expect(getSubjectStarCrew(name)).toBeDefined();
+    expect(getSubjectStarCrew(saved)).toBe(getSubjectStarCrew(name));
+  });
+
+  it.each([
+    ['Agriculture / Horticulture (LCA)', 'lca-agriculture-horticulture'],
+    ['Childcare / Community Care (LCA)', 'lca-childcare-community-care'],
+    ['Crafts & Design (LCA)', 'lca-crafts-and-design'],
+    ['Graphics and Construction Studies (LCA)', 'lca-graphics-and-construction-studies'],
+    ['Hotel, Catering & Tourism (LCA)', 'lca-hotel-catering-and-tourism'],
+    ['Information & Communication Technology (LCA)', 'lca-information-and-communication-tech'],
+  ])('still resolves planner label %s', (old, id) => {
+    expect(resolveSubjectId(old)).toBe(id);
+  });
+
   // Courses with an SEC exam link to their LCA papers. Courses assessed only by
   // key assignments have none, and LCA students may sit Leaving Cert Maths.
   it.each(LCA_SUBJECTS.filter(subject => !subject.noWrittenExam && !subject.establishedSubject).map(subject => subject.name))('%s links to its Paper Trail papers', name => {

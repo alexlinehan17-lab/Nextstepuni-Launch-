@@ -1,0 +1,54 @@
+{
+  "subjectId": "lca-hotel-catering-and-tourism",
+  "specificationId": "lca-hotel-catering-and-tourism:legacy-current",
+  "document": "Leaving Certificate Applied Hotel Catering & Tourism",
+  "source": "https://curriculumonline.ie/getmedia/34917c2d-d8aa-4842-97d2-03ffc27449ee/Hotel_Catering.pdf",
+  "date": "2000-09-27",
+  "fileSha256": "9167ad4affccf53ee31fdea8cf5d22cbe1ee4ad05a9d82413435818621caf8ec",
+  "firstExamYear": 2027,
+  "levels": [
+    "common"
+  ],
+  "groups": [
+    {
+      "id": "lca-hotel-catering-and-tourism-group-1",
+      "title": "NUMBER AND SEQUENCE OF MODULES",
+      "pdfPage": 8,
+      "page": 4,
+      "topics": [
+        {
+          "id": "lca-hotel-catering-and-tourism-0-0",
+          "code": "1",
+          "title": "Eating Out – The Fast Food Way",
+          "pdfPage": 8,
+          "page": 4,
+          "printed": "Module 1: Eating Out – The Fast Food Way"
+        },
+        {
+          "id": "lca-hotel-catering-and-tourism-1-0",
+          "code": "2",
+          "title": "Eating Out – Hotels, Restaurants and Institutions",
+          "pdfPage": 8,
+          "page": 4,
+          "printed": "Module 2: Eating Out – Hotels, Restaurants and Institutions"
+        },
+        {
+          "id": "lca-hotel-catering-and-tourism-2-0",
+          "code": "3",
+          "title": "Irish Hospitality",
+          "pdfPage": 8,
+          "page": 4,
+          "printed": "Module 3: Irish Hospitality"
+        },
+        {
+          "id": "lca-hotel-catering-and-tourism-3-0",
+          "code": "4",
+          "title": "Catering for Diversity",
+          "pdfPage": 8,
+          "page": 4,
+          "printed": "Module 4: Catering for Diversity"
+        }
+      ]
+    }
+  ]
+}

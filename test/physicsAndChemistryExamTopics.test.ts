@@ -6,13 +6,14 @@
  * preservation gates.
  */
 
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { expectFiledAndGetArchiveIds } from './atlasFilingAssertions';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
 import { CURRICULUM } from '../curriculum';
 import physicsAndChemistryReference from '../data/examTopics/physics-and-chemistry.json';
 import physicsAndChemistryCrosswalk from '../data/examTopics/physics-and-chemistry-local-crosswalk.json';
 import { PAPER_TOPIC_TAGS } from '../data/paperTrail/topicTags';
 import {
-  browseTopicIdsForQuestion,
   subjectAtlasStats,
   topicsForPaper,
   topicsForSubject,
@@ -68,6 +69,8 @@ type Baseline = Array<{
 const baseline = preservationBaseline as Baseline;
 const crosswalk = physicsAndChemistryCrosswalk;
 
+beforeAll(() => loadAtlasModel('physics-and-chemistry'));
+
 describe('Physics & Chemistry exam-topic registry', () => {
   const taxonomy = examTopicTaxonomyFor('physics-and-chemistry')!;
 
@@ -77,7 +80,7 @@ describe('Physics & Chemistry exam-topic registry', () => {
     expect(taxonomy.groups[0].level).toBe('common');
     expect(taxonomy.topics.map(topic => topic.label)).toEqual(topicLabels);
     expect(taxonomy.topics.every(topic => topic.level === 'common')).toBe(true);
-    expect(topicsForSubject('physics-and-chemistry')).toHaveLength(28);
+    expect(topicsForSubject('physics-and-chemistry')).toHaveLength(36);
   });
 
   it('crosswalks every browse topic to real official curriculum nodes', () => {
@@ -181,7 +184,7 @@ describe('Physics & Chemistry exam-topic registry', () => {
     const papers = PAPER_TOPIC_TAGS.filter(paper => paper.subjectId === 'physics-and-chemistry');
     for (const paper of papers) {
       for (const question of paper.q) {
-        const topicIds = browseTopicIdsForQuestion(paper, question);
+        const topicIds = expectFiledAndGetArchiveIds(paper, question);
         expect(topicIds.length, `${paper.level}|${paper.lang}|${paper.year}|${question.n}`).toBeGreaterThan(0);
         expect(topicIds.filter(topicId => !validTopicIds.has(topicId))).toEqual([]);
       }
@@ -217,7 +220,7 @@ describe('Physics & Chemistry exam-topic registry', () => {
   it('surfaces all 384 distinct printed questions through the 28-topic menu', () => {
     expect(subjectAtlasStats('physics-and-chemistry')).toMatchObject({
       questions: 384,
-      topics: 28,
+      topics: 36,
       yearMin: 2010,
       yearMax: 2026,
     });

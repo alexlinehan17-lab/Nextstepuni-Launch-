@@ -1,0 +1,239 @@
+{
+  "subjectId": "classical-studies",
+  "specificationId": "classical-studies:current",
+  "document": "Classical Studies Curriculum Specification, Leaving Certificate, Ordinary and Higher Level",
+  "source": "https://curriculumonline.ie/getmedia/4f756b6f-29c2-4651-bf1e-06739dee2106/Leaving_Certificate_Specification-Classical_Studies_EN.pdf",
+  "date": "2020-04-21",
+  "fileSha256": "5a7f5f0905388f0fdab28027b45783c89bc558d6d8225eb45a16136b3916702c",
+  "firstExamYear": 2023,
+  "levels": [
+    "higher",
+    "ordinary"
+  ],
+  "groups": [
+    {
+      "id": "classical-studies-s1",
+      "title": "Strand 1: The world of heroes",
+      "page": 15,
+      "pdfPage": 15,
+      "topics": [
+        {
+          "id": "classical-studies-hero-types",
+          "code": "",
+          "title": "Characteristics and types of heroes and leaders",
+          "page": 15,
+          "pdfPage": 15,
+          "printed": "Characteristics and types of heroes and leaders"
+        },
+        {
+          "id": "classical-studies-heroic-society",
+          "code": "",
+          "title": "Heroic society",
+          "page": 15,
+          "pdfPage": 15,
+          "printed": "Heroic society"
+        },
+        {
+          "id": "classical-studies-heroic-narratives",
+          "code": "",
+          "title": "Heroic narratives",
+          "page": 15,
+          "pdfPage": 15,
+          "printed": "Heroic narratives"
+        }
+      ]
+    },
+    {
+      "id": "classical-studies-s2",
+      "title": "Strand 2: Drama and spectacle",
+      "page": 16,
+      "pdfPage": 16,
+      "topics": [
+        {
+          "id": "classical-studies-tragedy",
+          "code": "",
+          "title": "Greek tragedy",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "Greek tragedy"
+        },
+        {
+          "id": "classical-studies-tragedy-context",
+          "code": "",
+          "title": "The context of Greek tragedy",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "The context of Greek tragedy"
+        },
+        {
+          "id": "classical-studies-roman-spectacle",
+          "code": "",
+          "title": "The Colosseum, the Circus Maximus and Roman spectacle",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "The Colosseum, the Circus Maximus and Roman spectacle"
+        }
+      ]
+    },
+    {
+      "id": "classical-studies-s3",
+      "title": "Strand 3: Power and identity",
+      "page": 17,
+      "pdfPage": 17,
+      "topics": [
+        {
+          "id": "classical-studies-historical-context",
+          "code": "",
+          "title": "The time of Alexander or Caesar",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "The time of Alexander or Caesar"
+        },
+        {
+          "id": "classical-studies-exploits",
+          "code": "",
+          "title": "The political and military exploits of Alexander or Caesar",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "The political and military exploits of Alexander or Caesar"
+        },
+        {
+          "id": "classical-studies-characterisation",
+          "code": "",
+          "title": "The characterisation of Alexander or Caesar",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "The characterisation of Alexander or Caesar"
+        },
+        {
+          "id": "classical-studies-foreign-peoples",
+          "code": "",
+          "title": "The attitudes of Alexander and Caesar towards foreign peoples",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "The attitudes of Alexander and Caesar towards foreign peoples"
+        }
+      ]
+    },
+    {
+      "id": "classical-studies-s4",
+      "title": "Strand 4: Gods and humans",
+      "page": 18,
+      "pdfPage": 18,
+      "topics": [
+        {
+          "id": "classical-studies-gods",
+          "code": "",
+          "title": "The Greek and Roman gods",
+          "page": 18,
+          "pdfPage": 18,
+          "printed": "The Greek and Roman gods"
+        },
+        {
+          "id": "classical-studies-temples",
+          "code": "",
+          "title": "The Athenian Parthenon and Erechtheion and the Roman Pantheon and Temple of Vesta",
+          "page": 18,
+          "pdfPage": 18,
+          "printed": "The Athenian Parthenon and Erechtheion and the Roman Pantheon and Temple of Vesta"
+        },
+        {
+          "id": "classical-studies-funerary-practices",
+          "code": "",
+          "title": "Greek and Roman funerary practices and the afterlife",
+          "page": 18,
+          "pdfPage": 18,
+          "printed": "Greek and Roman funerary practices and the afterlife"
+        },
+        {
+          "id": "classical-studies-living-well",
+          "code": "",
+          "title": "Philosophical ideas about mortality and living well",
+          "page": 18,
+          "pdfPage": 18,
+          "printed": "Philosophical ideas about mortality and living well"
+        }
+      ]
+    }
+  ],
+  "former": {
+    "document": "Leaving Certificate Classical Studies Syllabus (Ordinary and Higher Levels)",
+    "source": "https://curriculumonline.ie/getmedia/6499c82d-9680-436c-8611-6881bd586b96/SCSEC10_ClassicalStudies_syllabus_eng.pdf",
+    "date": "2006-04-03",
+    "fileSha256": "fd84094d91e4668614b83e9f90bf5a05783130e0b7915099287e6325f9d24e38",
+    "topics": [
+      {
+        "id": "former-classical-studies-a",
+        "code": "Topic 1",
+        "title": "Athens at War",
+        "page": 2,
+        "pdfPage": 2,
+        "printed": "Topic 1. Athens at War."
+      },
+      {
+        "id": "former-classical-studies-c",
+        "code": "Topic 3",
+        "title": "Life and Thought in the Late Roman Republic",
+        "page": 3,
+        "pdfPage": 3,
+        "printed": "Topic 3: Life and Thought in the Late Roman Republic."
+      },
+      {
+        "id": "former-classical-studies-d",
+        "code": "Topic 4",
+        "title": "Roman Historians",
+        "page": 3,
+        "pdfPage": 3,
+        "printed": "Topic 4: Roman Historians"
+      },
+      {
+        "id": "former-classical-studies-e",
+        "code": "Topic 5",
+        "title": "Greek Drama",
+        "page": 4,
+        "pdfPage": 4,
+        "printed": "Topic 5. Greek Drama"
+      },
+      {
+        "id": "former-classical-studies-f",
+        "code": "Topic 6",
+        "title": "Ancient Epic",
+        "page": 4,
+        "pdfPage": 4,
+        "printed": "Topic 6. Ancient Epic"
+      },
+      {
+        "id": "former-classical-studies-g",
+        "code": "Topic 7",
+        "title": "Writers of the Augustan Period",
+        "page": 5,
+        "pdfPage": 5,
+        "printed": "Topic 7. Writers of the Augustan Period"
+      },
+      {
+        "id": "former-classical-studies-h",
+        "code": "Topic 8",
+        "title": "Art and Architecture in Greek Society",
+        "page": 5,
+        "pdfPage": 5,
+        "printed": "Topic 8. Art and Architecture in Greek Society."
+      },
+      {
+        "id": "former-classical-studies-i",
+        "code": "Topic 9",
+        "title": "The Philosopher in Society: a Study of Socrates and Plato",
+        "page": 6,
+        "pdfPage": 6,
+        "printed": "Topic 9. The Philosopher in Society: a Study of Socrates and Plato."
+      },
+      {
+        "id": "former-classical-studies-j",
+        "code": "Topic 10",
+        "title": "Roman Art and Architecture",
+        "page": 6,
+        "pdfPage": 6,
+        "printed": "Topic 10. Roman Art and Architecture."
+      }
+    ]
+  }
+}

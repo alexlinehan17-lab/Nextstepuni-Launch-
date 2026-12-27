@@ -1,0 +1,86 @@
+{
+  "subjectId": "lca-english-and-communications",
+  "specificationId": "lca-english-and-communications:legacy-current",
+  "document": "Leaving Certificate Applied English and Communications",
+  "source": "https://curriculumonline.ie/getmedia/a5c09aee-6a17-4251-80e0-6c21a3ef6244/LCA-English-and-Communications.pdf",
+  "date": "2020-09-10",
+  "fileSha256": "ded01945a30ba835195b3047111003ba193fc35efcd82f884ad1990977a478c2",
+  "firstExamYear": 2027,
+  "levels": [
+    "common"
+  ],
+  "groups": [
+    {
+      "id": "lca-english-and-communications-group-1",
+      "title": "NUMBER AND SEQUENCE OF MODULES",
+      "pdfPage": 12,
+      "page": 12,
+      "topics": [
+        {
+          "id": "lca-english-and-communications-1-0",
+          "code": "1",
+          "title": "Personal and social communication",
+          "pdfPage": 12,
+          "page": 12,
+          "printed": "Module 1 Personal and social communication"
+        },
+        {
+          "id": "lca-english-and-communications-2-0",
+          "code": "2",
+          "title": "Communication and the digital world",
+          "pdfPage": 12,
+          "page": 12,
+          "printed": "Module 2 Communication and the digital world"
+        },
+        {
+          "id": "lca-english-and-communications-3-0",
+          "code": "3",
+          "title": "Communication in media",
+          "pdfPage": 12,
+          "page": 12,
+          "printed": "Module 3 Communication in media"
+        },
+        {
+          "id": "lca-english-and-communications-4-0",
+          "code": "4",
+          "title": "Express yourself",
+          "pdfPage": 12,
+          "page": 12,
+          "printed": "Module 4 Express yourself"
+        }
+      ]
+    },
+    {
+      "id": "lca-english-and-communications-group-2",
+      "title": "Communication in media",
+      "pdfPage": 12,
+      "page": 12,
+      "topics": [
+        {
+          "id": "lca-english-and-communications-0-0",
+          "code": "2",
+          "title": "Audio, visual and print media",
+          "pdfPage": 22,
+          "page": 22,
+          "printed": "Unit 2: Audio, visual and print media"
+        }
+      ]
+    }
+  ],
+  "former": {
+    "document": "Leaving Certificate Applied English and Communications",
+    "source": "https://curriculumonline.ie/getmedia/f65dd230-610b-4786-9e37-09219fb9d426/English.pdf",
+    "date": "2000-09-28",
+    "fileSha256": "f0b555c044af4efedbd6b6f94fe3a4df5c1d9bfaec620d84e1fce3a4f7b99e69",
+    "topics": [
+      {
+        "id": "former-lca-english-and-communications-enterprise",
+        "code": "2",
+        "title": "Communications and Enterprise",
+        "pdfPage": 8,
+        "page": 4,
+        "printed": "Module 2: Communications and Enterprise"
+      }
+    ]
+  }
+}

@@ -5,7 +5,7 @@ import { CARDS } from '../components/MarkBank/cards/classical-studies/higher';
 import SessionScreen, { marksClaimed, numericPlacementComplete, reportableTotal, type SessionResponse } from '../components/MarkBank/SessionScreen';
 import { emptyWaysInWork } from '../components/MarkBank/WaysInPanel';
 import { tariffReconciles } from '../types/markBank';
-import { askRecord, asksForQuestion, atlasLinkForCard, loadAtlasModel, markBankLinkForCards } from '../components/PaperTrail/atlasModel';
+import { askRecord, askInTopic, asksForQuestion, atlasLinkForCard, loadAtlasModel, markBankLinkForCards } from '../components/PaperTrail/atlasModel';
 import proposals from '../scripts/markbank/authoring/reviews/classical-2011-higher-athens-20261203/cards.json';
 import filings from '../scripts/markbank/authoring/reviews/classical-2011-higher-athens-20261203/filings.json';
 
@@ -50,12 +50,14 @@ describe('2011 Higher Athens named account and whole-response guidance', () => {
   it.each(filings)('$id reaches its own Atlas and Practice links in both directions', async filing => {
     await loadAtlasModel('classical-studies');
     const c = find(filing.id), ask = askRecord(c.id)!;
-    expect(ask.topics.map(topic => topic.id)).toEqual(filing.headings);
+    for (const previous of filing.headings) expect(askInTopic(ask, previous)).toBe(true);
+    const headings = ['former-classical-studies-a'];
+    expect(ask.topics.map(topic => topic.id)).toEqual(headings);
     expect(ask.year).toBe(2011); expect(ask.level).toBe('higher'); expect(ask.n).toBe('1');
     const link = atlasLinkForCard(c.id, c.questionRef)!;
-    expect(link.heading.id).toBe(filing.headings[0]);
+    expect(link.heading.id).toBe(headings[0]);
     const sameQuestion = asksForQuestion(ask.atlasSubjectId, ask.year, ask.level, ask.fileid, ask.n)
-      .filter(record => record.topics.some(topic => filing.headings.includes(topic.id)));
+      .filter(record => record.topics.some(topic => headings.includes(topic.id)));
     expect(sameQuestion.map(record => record.cardId)).toContain(c.id);
     expect(new URL(markBankLinkForCards(sameQuestion.map(record => record.cardId)), 'https://example.test')
       .searchParams.get('cards')!.split(',')).toContain(c.id);

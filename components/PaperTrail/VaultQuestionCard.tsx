@@ -31,6 +31,7 @@ import {
 import { questionLabel, type TopicSibling } from './topics';
 import { sittingLabel } from './sitting';
 import { lensFor } from '../../data/markingLens';
+import { lcaQuestionLabel, lcaTask } from './lcaTasks';
 import { physicalEducationTask } from './physicalEducationTasks';
 const PhysicalEducationTaskCard = lazy(() => import('./PhysicalEducationTaskCard'));
 import { audioForPaper } from './paperRecording';
@@ -288,6 +289,7 @@ const LegacyVaultQuestionCard: React.FC<Props> = ({ sibling, saved, onToggleRevi
   const [schemeFailed, setSchemeFailed] = useState(false);
   const rootRef = useRef<HTMLDivElement | null>(null);
 
+  const task = lcaTask(sibling);
   const resolved = useMemo(() => resolveSibling(sibling), [sibling]);
   const audioSource = useMemo(() => audioForPaper(sibling), [sibling]);
   // Marking Lens — the scheme-grounded marks breakdown, where one is authored.
@@ -318,7 +320,7 @@ const LegacyVaultQuestionCard: React.FC<Props> = ({ sibling, saved, onToggleRevi
 
   useEffect(() => {
     if (!visible || state.s !== 'idle') return;
-    if (!resolved) { setState({ s: 'fallback' }); return; }
+    if (!resolved || task?.openPage) { setState({ s: 'fallback' }); return; }
     // NB: no intermediate "loading" setState here — state.s is in the deps, so
     // a self-triggered transition re-runs this effect and its cleanup would
     // cancel the in-flight load. The skeleton renders for 'idle' anyway.
@@ -342,7 +344,7 @@ const LegacyVaultQuestionCard: React.FC<Props> = ({ sibling, saved, onToggleRevi
       }
     })();
     return () => { cancelled = true; };
-  }, [visible, state.s, resolved, sibling.n]);
+  }, [visible, state.s, resolved, sibling.n, task]);
 
   // Scheme reveal — loads the scheme PDF on first open.
   useEffect(() => {
@@ -362,15 +364,15 @@ const LegacyVaultQuestionCard: React.FC<Props> = ({ sibling, saved, onToggleRevi
   ].filter(Boolean) as string[];
 
   const canReveal = state.s === 'ready' && state.schemeUrl !== null && state.q.mode === 'crop';
+  const name = lcaQuestionLabel(sibling, topicId) || (state.s === 'ready' && state.q.label) || questionLabel(sibling);
   const onKindRef = useRef(onKind);
   onKindRef.current = onKind;
   useEffect(() => {
-    if (state.s === 'ready') onKindRef.current?.('printed', state.q.label || questionLabel(sibling));
+    if (state.s === 'ready') onKindRef.current?.('printed', name);
     else if (state.s === 'fallback') onKindRef.current?.('row');
-  }, [state, sibling]);
+  }, [state, name]);
   const isAccountingTask = sibling.subjectId === 'accounting' && state.s === 'ready' && Boolean(state.q.practiceTask);
 
-  const name = (state.s === 'ready' && state.q.label) || questionLabel(sibling);
   // The laptop panel's picture: the same crop of the printed question, nothing else.
   if (pictureOnly) {
     return (

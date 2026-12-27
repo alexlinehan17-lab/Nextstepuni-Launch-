@@ -226,6 +226,31 @@ LEVEL_LABEL_RE = re.compile(r"^(Higher|Ordinary|Foundation|Common)\s+Level$", re
 LANG_LABEL_RE = re.compile(r"\s*\((EV|IV|BV)\)\s*$", re.I)
 MODIFIED_RE = re.compile(r"\s*[-–—:(]?\s*\bModified\b\s*[)]?", re.I)
 
+# Course names as printed in the LCA module descriptors. Keep archive ids stable.
+LCA_TITLES = {
+    "lca-active-leisure-studies": "Active Leisure Studies",
+    "lca-agriculture-horticulture": "Agriculture, Horticulture",
+    "lca-an-cursa-gaeilge-agus-chumarsaideach": "An Ghaeilge agus An Chumarsáid",
+    "lca-childcare-community-care": "Childcare/Community Care",
+    "lca-crafts-and-design": "Craft and Design",
+    "lca-engineering": "Engineering",
+    "lca-english-and-communications": "English and Communications",
+    "lca-french": "French",
+    "lca-gaeilge-chumarsaideach": "Gaeilge Chumarsáideach",
+    "lca-german": "German",
+    "lca-graphics-and-construction-studies": "Graphics & Construction Studies",
+    "lca-hair-and-beauty": "Hair and Beauty",
+    "lca-hotel-catering-and-tourism": "Hotel Catering & Tourism",
+    "lca-information-and-communication-tech": "Information and Communication Technology - Specialism",
+    "lca-italian": "Italian",
+    "lca-mathematical-applications": "Mathematical Applications",
+    "lca-office-admin-and-customer": "Office Administration and Customer Care",
+    "lca-sign-language": "Sign Language",
+    "lca-social-education": "Social Education",
+    "lca-spanish": "Spanish",
+    "lca-technology": "Technology"
+}
+
 LEVEL_RANK = {"higher": 0, "ordinary": 1, "foundation": 2, "common": 3}
 LANG_RANK = {"ev": 0, "iv": 1}
 
@@ -1497,12 +1522,16 @@ def main():
         ]
     lines.append("export const PAPER_TRAIL_SUBJECTS: PaperTrailSubject[] = [")
     for s in subjects:
-        obj = {"id": s["id"], "name": s["name"], "cycle": s["cycle"],
+        obj = {"id": s["id"], "name": LCA_TITLES.get(s["id"], s["name"]), "cycle": s["cycle"],
                "levels": sorted(s["levels"], key=LEVEL_RANK.get)}
         if s["curriculumId"]:
             obj["curriculumId"] = s["curriculumId"]
-        if s["aliases"]:
-            obj["aliases"] = s["aliases"]
+        # A saved LCA profile can still carry the archive's former display name.
+        aliases = list(s["aliases"] or [])
+        if obj["name"] != s["name"] and s["name"] not in aliases:
+            aliases.append(s["name"])
+        if aliases:
+            obj["aliases"] = aliases
         lines.append(f"  {ts(obj)},")
     lines += ["];", "", "export const PAPER_TRAIL_INDEX: Record<string, PaperEntry[]> = {"]
     for s in subjects:

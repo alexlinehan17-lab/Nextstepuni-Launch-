@@ -9,7 +9,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import * as pdfjs from 'pdfjs-dist/legacy/build/pdf.mjs';
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
 import { CURRICULUM } from '../curriculum';
 import reference from '../data/examTopics/music.json';
 import crosswalk from '../data/examTopics/music-local-crosswalk.json';
@@ -82,6 +83,8 @@ const hasPyMuPDF = hasPython && (() => {
   }
 })();
 
+beforeAll(() => loadAtlasModel('music'));
+
 describe('Music exam-topic registry', () => {
   const taxonomy = examTopicTaxonomyFor('music')!;
 
@@ -111,7 +114,7 @@ describe('Music exam-topic registry', () => {
     ]);
     expect(taxonomy.topics.slice(34).every(topic => topic.sourcePath.startsWith('/nextstepuni-preservation/')))
       .toBe(true);
-    expect(topicsForSubject('music')).toHaveLength(43);
+    expect(topicsForSubject('music')).toHaveLength(39);
   });
 
   it('reconciles every factual heading and excluded mock to the visible counts', () => {
@@ -258,7 +261,7 @@ describe('Music exam-topic registry', () => {
     // 500 June printed questions plus 24 deferred ones (the 2023 Irish editions collapse into their English twins).
     expect(subjectAtlasStats('music')).toMatchObject({
       questions: 524,
-      topics: 43,
+      topics: 39,
       yearMin: 2010,
       yearMax: 2026,
     });

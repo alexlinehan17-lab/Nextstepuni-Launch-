@@ -8,11 +8,14 @@
  */
 import { describe, it, expect, beforeEach, vi } from 'vitest';
 
+import { askRecord, loadAtlasModel } from '../components/PaperTrail/atlasModel';
+
 let bootParams: Record<string, string> = {};
 vi.mock('@/utils/bootParams', () => ({ getBootParam: (k: string) => bootParams[k] ?? null }));
 
 import {
   buildVaultLink,
+  topicForVaultFocus,
   hasInitialVaultTopic,
   consumeInitialVaultLocation,
   __resetVaultDeepLinkForTest,
@@ -82,4 +85,17 @@ describe('vault deep link', () => {
     expect(hasInitialVaultTopic()).toBe(false);
     expect(consumeInitialVaultLocation()).toBeNull();
   });
+});
+
+it('follows a corrected filing without rewriting a topic-only link or guessing the booklet', async () => {
+  await loadAtlasModel('link-modules');
+  const focus = askRecord('lcvp-2025-cl-a6i')!;
+  const old = 'link-modules-common-2-local-voluntarycommunity-enterprises';
+  const current = 'link-modules-common-2-enterprise-skills';
+  expect(topicForVaultFocus('link-modules', old, focus)).toBe(current);
+  expect(topicForVaultFocus('link-modules', current, focus)).toBe(current);
+  // A different part of this question remains under the requested heading.
+  expect(topicForVaultFocus('link-modules', current, askRecord('lcvp-2016-cl-c1c'))).toBe(current);
+  expect(topicForVaultFocus('link-modules', old, null)).toBe(old);
+  expect(topicForVaultFocus('link-modules', old, { ...focus, n: 'missing' })).toBe(old);
 });

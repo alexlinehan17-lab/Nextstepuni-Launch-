@@ -5,7 +5,7 @@
  * Source side of the shared study index. The app reads its generated manifest.
  * No lookup by similar-sounding title and no fallback to another exam year.
  */
-import type { StudyTopicSource } from '../../data/curriculum/studyTopics';
+import type { HeadingCitation, StudyTopicSource } from '../../data/curriculum/studyTopics';
 import { studyTopicsForCohort } from '../../curriculumRegistry';
 
 export const sources = import.meta.glob('../../data/curriculum/studyTopics/*.json', {
@@ -26,17 +26,38 @@ export function publishedStudyTopics(subject: string, examYear: number) {
     }
     ids.add(row.id);
   };
-  for (const citation of record.former ? [record, record.former] : [record]) {
+  const validateCitation = (citation: Partial<HeadingCitation>) => {
+    const { document, source, date, fileSha256 } = citation;
+    if (!document?.trim() || !source || !date || !fileSha256) {
+      throw new Error(`${subject}: incomplete course citation`);
+    }
     const official = citation === record && record.basis === 'paper-sections'
-      ? citation.source.startsWith(`papers/lc/${subject}/${record.firstExamYear}/paper/`) &&
-        /^LC\w+\.pdf$/.test(citation.source.split('/').pop() ?? '')
-      : /^https:\/\/(?:[\w-]+\.)*(?:curriculumonline|ncca)\.ie\//i.test(citation.source) ||
+      ? source.startsWith(`papers/lc/${subject}/${record.firstExamYear}/paper/`) &&
+        /^LC\w+\.pdf$/.test(source.split('/').pop() ?? '')
+      : /^https:\/\/(?:[\w-]+\.)*(?:curriculumonline|ncca)\.ie\//i.test(source) ||
+        // Department of Education prescribed Irish texts, Circular 0071/2025.
+        (subject === 'irish' && record.groups.some(group => group === citation) &&
+          source === 'https://assets.gov.ie/static/documents/5b8e6718/Circular_0071.2025.pdf') ||
+        // The LCA language skills appear in the front-page directions of each local paper.
+        (['lca-french', 'lca-spanish', 'lca-italian', 'lca-german'].includes(subject) &&
+          record.groups.some(group => group === citation) && source.startsWith(`papers/lca/${subject}/2026/paper/`) &&
+          /^LB\w+\.pdf$/.test(source.split('/').pop() ?? '')) ||
+        // The school hosts the former Department module descriptor.
+        (subject === 'lca-mathematical-applications' && citation === record.former &&
+          source === 'https://mayfieldcommunityschool.ie/wp-content/uploads/2016/06/LCA-Maths.pdf') ||
         // Maynooth's archive of the Department's pre-Project Maths syllabus.
         (subject === 'maths' && citation === record.former &&
-          citation.source === 'https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/MathsSyllabus1993.pdf');
-    if (!citation.document.trim() || !official ||
-      !/^\d{4}-\d{2}-\d{2}$/.test(citation.date) || !/^[a-f0-9]{64}$/.test(citation.fileSha256)) {
+          source === 'https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/MathsSyllabus1993.pdf');
+    if (!official ||
+      !/^\d{4}-\d{2}-\d{2}$/.test(date) || !/^[a-f0-9]{64}$/.test(fileSha256)) {
       throw new Error(`${subject}: incomplete course citation`);
+    }
+  };
+  validateCitation(record);
+  if (record.former) validateCitation(record.former);
+  for (const group of record.groups) {
+    if ('document' in group || 'source' in group || 'date' in group || 'fileSha256' in group) {
+      validateCitation(group);
     }
   }
   const sections = record.groups.slice();

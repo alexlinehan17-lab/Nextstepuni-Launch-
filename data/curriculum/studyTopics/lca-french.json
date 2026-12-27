@@ -1,0 +1,130 @@
+{
+  "subjectId": "lca-french",
+  "specificationId": "lca-french:legacy-current",
+  "document": "Leaving Certificate Applied Modern Languages",
+  "source": "https://curriculumonline.ie/getmedia/485de9d5-440c-4e54-a98d-c71f4ab4d7fc/modern-languages.pdf",
+  "date": "2000-09-27",
+  "fileSha256": "1765c555f0fdb1d9bb9b7586288d18e3a39db2fff200a854d5af4b1b34c91f19",
+  "firstExamYear": 2027,
+  "levels": [
+    "common"
+  ],
+  "groups": [
+    {
+      "id": "lca-french-group-3",
+      "title": "French",
+      "pdfPage": 1,
+      "page": 1,
+      "topics": [
+        {
+          "id": "lca-french-0-0",
+          "code": "",
+          "title": "Listening Comprehension",
+          "pdfPage": 1,
+          "page": 1,
+          "printed": "Listening Comprehension"
+        },
+        {
+          "id": "lca-french-1-0",
+          "code": "",
+          "title": "Reading Comprehension",
+          "pdfPage": 1,
+          "page": 1,
+          "printed": "Reading Comprehension"
+        },
+        {
+          "id": "lca-french-1-1",
+          "code": "",
+          "title": "Written Exercise",
+          "pdfPage": 1,
+          "page": 1,
+          "printed": "Written Exercise"
+        }
+      ],
+      "document": "Leaving Certificate Applied French 2026",
+      "source": "papers/lca/lca-french/2026/paper/LB010CLP000EV.pdf",
+      "date": "2026-06-04",
+      "fileSha256": "585507bfdbf401f15eda1d245b46d36c5445ab96b09a57021ab8d07ab1c8c0e1"
+    },
+    {
+      "id": "lca-french-group-1",
+      "title": "Module 1: Social Relationships",
+      "pdfPage": 8,
+      "page": 4,
+      "topics": [
+        {
+          "id": "lca-french-m1u1",
+          "code": "1",
+          "title": "Introduction and Greetings",
+          "pdfPage": 13,
+          "page": 9,
+          "printed": "Unit 1: Introduction and Greetings"
+        },
+        {
+          "id": "lca-french-m1u2",
+          "code": "2",
+          "title": "Numbers",
+          "pdfPage": 13,
+          "page": 9,
+          "printed": "Unit 2: Numbers"
+        },
+        {
+          "id": "lca-french-m1u3",
+          "code": "3",
+          "title": "Likes/Dislikes",
+          "pdfPage": 13,
+          "page": 9,
+          "printed": "Unit 3: Likes/Dislikes"
+        },
+        {
+          "id": "lca-french-m1u4",
+          "code": "4",
+          "title": "Food and Drink",
+          "pdfPage": 13,
+          "page": 9,
+          "printed": "Unit 4: Food and Drink"
+        }
+      ]
+    },
+    {
+      "id": "lca-french-group-2",
+      "title": "Module 2: Travelling and Finding the Way",
+      "pdfPage": 8,
+      "page": 4,
+      "topics": [
+        {
+          "id": "lca-french-m2u1",
+          "code": "1",
+          "title": "Travel and Transport",
+          "pdfPage": 21,
+          "page": 17,
+          "printed": "Unit 1: Travel and Transport"
+        },
+        {
+          "id": "lca-french-m2u2",
+          "code": "2",
+          "title": "Shopping and Services",
+          "pdfPage": 21,
+          "page": 17,
+          "printed": "Unit 2: Shopping and Services"
+        },
+        {
+          "id": "lca-french-m2u3",
+          "code": "3",
+          "title": "Accommodation",
+          "pdfPage": 21,
+          "page": 17,
+          "printed": "Unit 3: Accommodation"
+        },
+        {
+          "id": "lca-french-m2u4",
+          "code": "4",
+          "title": "Money",
+          "pdfPage": 21,
+          "page": 17,
+          "printed": "Unit 4: Money"
+        }
+      ]
+    }
+  ]
+}

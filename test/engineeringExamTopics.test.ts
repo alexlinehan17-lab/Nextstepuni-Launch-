@@ -9,6 +9,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { beforeAll, describe, expect, it } from 'vitest';
+import { expectFiledQuestion, archiveTopicIds } from './atlasFilingAssertions';
 import { atlasHeadings, loadAllAtlasModels, modelTopicsForQuestion } from '../components/PaperTrail/atlasModel';
 import engineeringReference from '../data/examTopics/engineering.json';
 import engineeringEvidence from '../data/examTopics/engineering-local-crosswalk.json';
@@ -100,7 +101,7 @@ describe('Engineering exam-topic registry', () => {
     // One list: the course examined in June 2027.
     expect(topicsForSubject('engineering').map(topic => topic.subtopicId).sort())
       .toEqual(atlasHeadings('engineering')!.map(topic => topic.id).sort());
-    expect(topicsForSubject('engineering')).toHaveLength(36);
+    expect(topicsForSubject('engineering')).toHaveLength(44);
   });
 
   it('bridges each practice bucket only to its applicable curriculum', () => {
@@ -253,7 +254,8 @@ describe('Engineering exam-topic registry', () => {
     const papers = PAPER_TOPIC_TAGS.filter(paper => paper.subjectId === 'engineering');
     for (const paper of papers) {
       for (const question of paper.q) {
-        const ids = browseTopicIdsForQuestion(paper, question);
+        const filed = expectFiledQuestion(paper, question);
+        const ids = archiveTopicIds(paper, question);
         expect(ids.length, `${paperIdentity(paper)} Q${question.n}`).toBeGreaterThan(0);
         expect(ids.every(id => topics.get(id)?.level === paper.level), (
           `${paperIdentity(paper)} Q${question.n}: ${ids.join(', ')}`
@@ -261,7 +263,7 @@ describe('Engineering exam-topic registry', () => {
         // A deferred paper's questions join on their own file id (single model: the parts' own record), never
         // June's question of the same number.
         expect(modelTopicsForQuestion('engineering', paper.year, paper.level, paper.fileid, question.n)?.sort())
-          .toEqual([...ids].sort());
+          .toEqual([...filed].sort());
       }
     }
   });
@@ -277,10 +279,14 @@ describe('Engineering exam-topic registry', () => {
       modelTopicsForQuestion('engineering', 2022, 'higher', 'LC027ALP000EV-deferred.pdf', '7'));
     expect(topicsOf('LC027ALP000EV-deferred.pdf', 2022, '7')).toContain('engineering-higher-polymers');
     expect(topicsOf('LC027ALP000EV.pdf', 2022, '7')).not.toEqual(topicsOf('LC027ALP000EV-deferred.pdf', 2022, '7'));
-    // Deferred 2023 Q2 (Extended Reality) keeps its Health and Safety part.
+    // Deferred Q2(e)(i) asks about risks of XR immersion, the prescribed Technology topic
+    // (syllabus p. 6). Health and Safety on p. 3 covers workshop hazards.
     expect(topicsOf('LC027ALP000EV-deferred.pdf', 2023, '2')).toEqual(
       modelTopicsForQuestion('engineering', 2023, 'higher', 'LC027ALP000EV-deferred.pdf', '2'));
-    expect(topicsOf('LC027ALP000EV-deferred.pdf', 2023, '2')).toContain('engineering-higher-health-and-safety');
+    const xr = topicsForPaper('engineering', 2023, 'higher', 'ev', 'LC027ALP000EV-deferred.pdf')!;
+    const q2 = xr.q.find(question => question.n === '2')!;
+    expect(archiveTopicIds(xr, q2)).toContain('engineering-higher-health-and-safety');
+    expect(expectFiledQuestion(xr, q2, 'eng-2023-hl-deferred-q2-e-i')).toEqual(['engineering-higher-technology']);
   });
 
   it('ships finite paper crops and honest scheme boundaries for all 526 cards', () => {
@@ -320,7 +326,7 @@ describe('Engineering exam-topic registry', () => {
     // 254 June questions and the two deferred papers' 18.
     expect(subjectAtlasStats('engineering')).toMatchObject({
       questions: 272,
-      topics: 36,
+      topics: 44,
       yearMin: 2010,
       yearMax: 2026,
     });

@@ -3,8 +3,9 @@ import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { describe, expect, it } from 'vitest';
 import { loadCards } from '../components/MarkBank/deck';
-import { browseTopicIdsForQuestion, questionsForTopics, topicsForPaper } from '../components/PaperTrail/topics';
-import { examTopicDefinition } from '../data/examTopics/registry';
+import { browseTopicIdsForQuestion, indexedSitting, questionsForTopics, topicsForPaper } from '../components/PaperTrail/topics';
+import { asksForQuestion, hasPreviousTopic, loadAtlasModel, previousTopicParts } from '../components/PaperTrail/atlasModel';
+import { examTopicDefinition, examTopicIdsForQuestion } from '../data/examTopics/registry';
 import type { SecCard } from '../types/markBank';
 import type { PaperLang } from '../types/paperTrail';
 
@@ -66,14 +67,34 @@ function verifyCard(card: SecCard, binding: AtlasReview['cards'][number], review
   expect(printed, `${card.id}: missing printed question in Atlas`).toBeDefined();
   expect(binding.atlasTopicIds.length).toBeGreaterThan(0);
   const actualTopics = browseTopicIdsForQuestion(paper!, printed!);
-  for (const topicId of binding.atlasTopicIds) {
-    expect(examTopicDefinition(topicId)?.level).toBe(card.level);
-    expect(question!.topicIds).toContain(topicId);
-    expect(actualTopics, `${card.id}: missing Atlas topic ${topicId}`).toContain(topicId);
+  // These ledgers record whole-question associations in the original exam taxonomy.
+  // Keep the source checks independent of the current, part-by-part course filing.
+  const archived = examTopicIdsForQuestion(card.subjectId, card.level, card.year, indexedSitting(card.subjectId, card.year, card.level, review.lang, fileid),
+    binding.questionNumber, review.paperKey, review.lang, fileid);
+  const asks = asksForQuestion(card.subjectId, card.year, card.level, fileid, binding.questionNumber);
+  const part = asks.find(a => a.cardId === card.id);
+  expect(part?.topics.length, card.id).toBeGreaterThan(0);
+  const expectSource = (topicId: string) => {
     expect(reviewedTopicQuestions(card.subjectId, topicId)).toContainEqual({
       subjectId: card.subjectId, year: card.year, level: card.level,
       lang: review.lang, paperKey: review.paperKey, fileid, n: binding.questionNumber,
     });
+  };
+  for (const topicId of binding.atlasTopicIds) {
+    expect(examTopicDefinition(topicId)?.level).toBe(card.level);
+    expect(question!.topicIds).toContain(topicId);
+    expect(archived, card.id).toContain(topicId);
+    if (hasPreviousTopic(card.subjectId, topicId)) {
+      const previous = previousTopicParts(card.subjectId, topicId);
+      // A printed-question tag need not have been filed on any part in the
+      // previous practice deck. A saved practice selection follows its parts.
+      expect(previous, topicId).toBeDefined();
+      if (asks.some(a => previous!.has(a.cardId))) expectSource(topicId);
+    }
+  }
+  for (const { id } of part!.topics) {
+    expect(actualTopics, card.id).toContain(id);
+    expectSource(id);
   }
 }
 
@@ -108,7 +129,8 @@ describe('paired Mark Bank / Topic Atlas source reviews', () => {
           expect(anchor.q.some((item: { n: string }) => item.n === q.n)).toBe(true);
         }
       });
-      it('keeps every reviewed card reachable under each required Atlas topic', async () => {
+      it('preserves the reviewed source bindings and opens each part in every current topic', async () => {
+        await loadAtlasModel(review.subjectId);
         const deck = await loadCards(review.subjectId, review.level);
         const byId = new Map(deck.map(card => [card.id, card]));
         const bindings = [...review.cards, ...(review.unchangedCards ?? [])];
@@ -136,6 +158,7 @@ describe('paired Mark Bank / Topic Atlas source reviews', () => {
         }
       });
       it('rejects a wrong booklet, question number or unrelated topic', async () => {
+        await loadAtlasModel(review.subjectId);
         const deck = await loadCards(review.subjectId, review.level);
         const binding = review.cards[0];
         const card = deck.find(c => c.id === binding.cardId)!;

@@ -5,7 +5,8 @@
  * LCVP Link Modules reference-parity and preservation gates.
  */
 
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
 import { CURRICULUM } from '../curriculum';
 import linkModulesBaselineJson from './fixtures/linkModulesTopicQuestionBaseline.json';
 import { subjectAtlasStats, topicsForPaper, topicsForSubject } from '../components/PaperTrail/topics';
@@ -39,6 +40,8 @@ type Baseline = Array<{
   questions: string[];
 }>;
 
+beforeAll(() => loadAtlasModel('link-modules'));
+
 describe('LCVP Link Modules exam-topic registry', () => {
   const taxonomy = examTopicTaxonomyFor('link-modules')!;
   const baseline = linkModulesBaselineJson as Baseline;
@@ -48,7 +51,7 @@ describe('LCVP Link Modules exam-topic registry', () => {
     expect(taxonomy.groups.map(group => group.label)).toEqual(['Common Level']);
     expect(taxonomy.topics.map(topic => topic.label)).toEqual(topicLabels);
     expect(taxonomy.topics.every(topic => topic.level === 'common')).toBe(true);
-    expect(topicsForSubject('link-modules')).toHaveLength(10);
+    expect(topicsForSubject('link-modules')).toHaveLength(8);
   });
 
   it('crosswalks all content and assessment-format buckets to real curriculum nodes', () => {
@@ -117,7 +120,7 @@ describe('LCVP Link Modules exam-topic registry', () => {
   it('adds the anchored 2026 paper and keeps printed-question counts distinct', () => {
     expect(subjectAtlasStats('link-modules')).toMatchObject({
       questions: 331,
-      topics: 10,
+      topics: 8,
       yearMin: 2010,
       yearMax: 2026,
     });

@@ -1,0 +1,135 @@
+{
+  "subjectId": "computer-science",
+  "specificationId": "computer-science:2025",
+  "document": "Computer Science Curriculum Specification, Leaving Certificate, Ordinary and Higher Level (updated 2023)",
+  "source": "https://curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf",
+  "date": "2023-09-13",
+  "fileSha256": "53d7cac7bb650bae819ecbf928e97a47f9e7ac66f085b00ccc48fdcd3cda5df8",
+  "firstExamYear": 2025,
+  "levels": [
+    "higher",
+    "ordinary"
+  ],
+  "groups": [
+    {
+      "id": "cs-s1",
+      "title": "Strand 1: Practices and principles",
+      "page": 18,
+      "pdfPage": 20,
+      "topics": [
+        {
+          "id": "computer-science-higher-computational-thinking",
+          "code": "S1",
+          "title": "Computational thinking",
+          "page": 18,
+          "pdfPage": 20,
+          "printed": "S1: Computational thinking"
+        },
+        {
+          "id": "computer-science-higher-computers-and-society",
+          "code": "S1",
+          "title": "Computers and society",
+          "page": 19,
+          "pdfPage": 21,
+          "printed": "S1: Computers and society"
+        },
+        {
+          "id": "cs-designing-and-developing",
+          "code": "S1",
+          "title": "Designing and developing",
+          "page": 19,
+          "pdfPage": 21,
+          "printed": "S1: Designing and developing"
+        }
+      ]
+    },
+    {
+      "id": "cs-s2",
+      "title": "Strand 2: Core concepts",
+      "page": 20,
+      "pdfPage": 22,
+      "topics": [
+        {
+          "id": "cs-abstraction",
+          "code": "S2",
+          "title": "Abstraction",
+          "page": 20,
+          "pdfPage": 22,
+          "printed": "S2: Abstraction"
+        },
+        {
+          "id": "computer-science-higher-algorithms",
+          "code": "S2",
+          "title": "Algorithms",
+          "page": 20,
+          "pdfPage": 22,
+          "printed": "S2: Algorithms"
+        },
+        {
+          "id": "computer-science-higher-computer-systems",
+          "code": "S2",
+          "title": "Computer systems",
+          "page": 20,
+          "pdfPage": 22,
+          "printed": "S2: Computer systems"
+        },
+        {
+          "id": "cs-data",
+          "code": "S2",
+          "title": "Data",
+          "page": 21,
+          "pdfPage": 23,
+          "printed": "S2: Data"
+        },
+        {
+          "id": "cs-evaluation-and-testing",
+          "code": "S2",
+          "title": "Evaluation and testing",
+          "page": 21,
+          "pdfPage": 23,
+          "printed": "S2: Evaluation and testing"
+        }
+      ]
+    },
+    {
+      "id": "cs-s3",
+      "title": "Strand 3: Computer science in practice",
+      "page": 22,
+      "pdfPage": 24,
+      "topics": [
+        {
+          "id": "cs-interactive-information-systems",
+          "code": "APPLIED LEARNING TASK 1",
+          "title": "INTERACTIVE INFORMATION SYSTEMS",
+          "page": 22,
+          "pdfPage": 24,
+          "printed": "APPLIED LEARNING TASK 1: INTERACTIVE INFORMATION SYSTEMS"
+        },
+        {
+          "id": "cs-analytics",
+          "code": "APPLIED LEARNING TASK 2",
+          "title": "ANALYTICS",
+          "page": 22,
+          "pdfPage": 24,
+          "printed": "APPLIED LEARNING TASK 2: ANALYTICS"
+        },
+        {
+          "id": "computer-science-higher-modelling-and-simulation",
+          "code": "APPLIED LEARNING TASK 3",
+          "title": "MODELLING AND SIMULATION",
+          "page": 23,
+          "pdfPage": 25,
+          "printed": "APPLIED LEARNING TASK 3: MODELLING AND SIMULATION"
+        },
+        {
+          "id": "computer-science-higher-embedded-systems",
+          "code": "APPLIED LEARNING TASK 4",
+          "title": "EMBEDDED SYSTEMS",
+          "page": 23,
+          "pdfPage": 25,
+          "printed": "APPLIED LEARNING TASK 4: EMBEDDED SYSTEMS"
+        }
+      ]
+    }
+  ]
+}

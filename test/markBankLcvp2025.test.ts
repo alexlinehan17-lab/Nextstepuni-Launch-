@@ -1,11 +1,12 @@
 import { readFileSync } from 'node:fs';
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { expectFiledAndGetArchiveIds } from './atlasFilingAssertions';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
 import { CARDS } from '../components/MarkBank/cards/lcvp/common';
 import { tariffReconciles } from '../types/markBank';
 import review from '../scripts/markbank/authoring/lcvp/2025-cl-main-review.json';
 import anchors from '../scripts/paper-trail/answers/2025/LC462CLP000EV.pdf.json';
 import { PAPER_TOPIC_TAGS } from '../data/paperTrail/topicTags';
-import { browseTopicIdsForQuestion } from '../components/PaperTrail/topics';
 import { curriculumNodeIdsForExamTopic } from '../data/examTopics/registry';
 // Large review JSON is read at run time, not imported, so the test typecheck stays within its heap.
 const local = JSON.parse(readFileSync(`${__dirname}/../data/examTopics/link-modules-local-crosswalk.json`, 'utf8'));
@@ -16,6 +17,8 @@ const get = (suffix: string) => {
   if (!card || card.kind !== 'question') throw new Error(suffix);
   return card;
 };
+
+beforeAll(() => loadAtlasModel('lcvp'));
 
 describe('LCVP 2025: original task boundaries and allocations', () => {
   it('preserves the original review and covers all 52 independently counted asks', () => {
@@ -162,7 +165,7 @@ describe('LCVP 2025: original task boundaries and allocations', () => {
     const paper = PAPER_TOPIC_TAGS.find(p => p.subjectId === 'link-modules' && p.year === 2025 && p.lang === 'ev')!;
     expect(paper.q).toHaveLength(18);
     for (const mapping of local.reviewedEnglish2025.markBankMappings) {
-      const topics = browseTopicIdsForQuestion(paper, paper.q.find(q => q.n === mapping.n)!);
+      const topics = expectFiledAndGetArchiveIds(paper, paper.q.find(q => q.n === mapping.n)!, mapping.id);
       expect(topics, mapping.id).toEqual(expect.arrayContaining(mapping.atlasTopicIds));
       expect(topics.some(t => curriculumNodeIdsForExamTopic(t).includes(mapping.topicId)), mapping.id).toBe(true);
     }

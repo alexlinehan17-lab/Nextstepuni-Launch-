@@ -1,0 +1,609 @@
+{
+  "subjectId": "agricultural-science",
+  "specificationId": "agricultural-science:2021",
+  "document": "Leaving Certificate Agricultural Science Specification",
+  "source": "https://curriculumonline.ie/getmedia/9ad3071d-b58d-4988-9afc-f4e229ceb864/NCCA-Specification-for-Leaving-Cert-Agricultural-Science.pdf",
+  "date": "2019-02-18",
+  "fileSha256": "c5ad7fb73e04d345d2ab8457e75be370ef841ae129499384c00fae3d90329881",
+  "firstExamYear": 2021,
+  "levels": [
+    "higher",
+    "ordinary"
+  ],
+  "groups": [
+    {
+      "id": "agricultural-science-h-1",
+      "title": "Strand 1: Scientific practices",
+      "page": 16,
+      "pdfPage": 16,
+      "topics": [
+        {
+          "id": "agricultural-science-higher-1-1",
+          "code": "1.1",
+          "title": "Hypothesising",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "1. 1 Hypothesising"
+        },
+        {
+          "id": "agricultural-science-higher-1-2",
+          "code": "1.2",
+          "title": "Experimenting",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "1. 2 Experimenting"
+        },
+        {
+          "id": "agricultural-science-higher-1-3",
+          "code": "1.3",
+          "title": "Evaluating evidence",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "1. 3 Evaluating evidence"
+        },
+        {
+          "id": "agricultural-science-higher-1-4",
+          "code": "1.4",
+          "title": "Communicating",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "1. 4 Communicating"
+        },
+        {
+          "id": "agricultural-science-higher-1-5",
+          "code": "1.5",
+          "title": "Working safely",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "1. 5 Working safely"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "agricultural-science-h-2",
+      "title": "Strand 2: Soils",
+      "page": 18,
+      "pdfPage": 18,
+      "topics": [
+        {
+          "id": "agricultural-science-higher-2-1",
+          "code": "2.1",
+          "title": "Formation and classification",
+          "page": 18,
+          "pdfPage": 18,
+          "printed": "2. 1 Formation and classification"
+        },
+        {
+          "id": "agricultural-science-higher-2-2-1",
+          "code": "2.2.1",
+          "title": "Chemical",
+          "page": 18,
+          "pdfPage": 18,
+          "printed": "2. 2. 1 Chemical"
+        },
+        {
+          "id": "agricultural-science-higher-2-2-2",
+          "code": "2.2.2",
+          "title": "Physical",
+          "page": 18,
+          "pdfPage": 18,
+          "printed": "2. 2. 2 Physical"
+        },
+        {
+          "id": "agricultural-science-higher-2-2-3",
+          "code": "2.2.3",
+          "title": "Biological",
+          "page": 19,
+          "pdfPage": 19,
+          "printed": "2. 2. 3 Biological"
+        },
+        {
+          "id": "agricultural-science-higher-2-3",
+          "code": "2.3",
+          "title": "Management",
+          "page": 19,
+          "pdfPage": 19,
+          "printed": "2. 3 Management"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "agricultural-science-h-3",
+      "title": "Strand 3: Crops",
+      "page": 20,
+      "pdfPage": 20,
+      "topics": [
+        {
+          "id": "agricultural-science-higher-plant-physiology",
+          "code": "3.1",
+          "title": "Plant physiology",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "3. 1 Plant physiology"
+        },
+        {
+          "id": "agricultural-science-higher-3-2",
+          "code": "3.2",
+          "title": "Classification/identification",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "3. 2 Classification/identification"
+        },
+        {
+          "id": "agricultural-science-higher-3-3",
+          "code": "3.3",
+          "title": "Production",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "3. 3 Production"
+        },
+        {
+          "id": "agricultural-science-higher-3-3-1",
+          "code": "3.3.1",
+          "title": "Establishment",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "3. 3. 1 Establishment"
+        },
+        {
+          "id": "agricultural-science-higher-3-3-2",
+          "code": "3.3.2",
+          "title": "Management",
+          "page": 21,
+          "pdfPage": 21,
+          "printed": "3. 3. 2 Management"
+        },
+        {
+          "id": "agricultural-science-higher-3-3-3",
+          "code": "3.3.3",
+          "title": "Harvesting",
+          "page": 21,
+          "pdfPage": 21,
+          "printed": "3. 3. 3 Harvesting"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "agricultural-science-h-4",
+      "title": "Strand 4: Animals",
+      "page": 22,
+      "pdfPage": 22,
+      "topics": [
+        {
+          "id": "agricultural-science-higher-4-1",
+          "code": "4.1",
+          "title": "Animal physiology",
+          "page": 22,
+          "pdfPage": 22,
+          "printed": "4. 1 Animal physiology"
+        },
+        {
+          "id": "agricultural-science-higher-4-2",
+          "code": "4.2",
+          "title": "Classification/identification",
+          "page": 22,
+          "pdfPage": 22,
+          "printed": "4. 2 Classification/identification"
+        },
+        {
+          "id": "agricultural-science-higher-4-3",
+          "code": "4.3",
+          "title": "Production",
+          "page": 23,
+          "pdfPage": 23,
+          "printed": "4. 3 Production"
+        },
+        {
+          "id": "agricultural-science-higher-4-3-1",
+          "code": "4.3.1",
+          "title": "System/enterprise",
+          "page": 23,
+          "pdfPage": 23,
+          "printed": "4. 3. 1 System/enterprise"
+        },
+        {
+          "id": "agricultural-science-higher-4-3-2",
+          "code": "4.3.2",
+          "title": "Management",
+          "page": 24,
+          "pdfPage": 24,
+          "printed": "4. 3. 2 Management"
+        },
+        {
+          "id": "agricultural-science-higher-4-3-3",
+          "code": "4.3.3",
+          "title": "Animal husbandry and health",
+          "page": 24,
+          "pdfPage": 24,
+          "printed": "4. 3. 3 Animal husbandry and health"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "agricultural-science-h-themes",
+      "title": "cross-cutting themes",
+      "page": 11,
+      "pdfPage": 11,
+      "topics": [
+        {
+          "id": "agricultural-science-higher-innovation-and-biotechnology-in-agriculture",
+          "code": "",
+          "title": "Technology",
+          "page": 11,
+          "pdfPage": 11,
+          "printed": "Technology"
+        },
+        {
+          "id": "agricultural-science-higher-genetics",
+          "code": "",
+          "title": "Breeding and Genetics",
+          "page": 11,
+          "pdfPage": 11,
+          "printed": "Breeding and Genetics"
+        },
+        {
+          "id": "agricultural-science-higher-nutrition",
+          "code": "",
+          "title": "Nutrition",
+          "page": 11,
+          "pdfPage": 11,
+          "printed": "Nutrition"
+        },
+        {
+          "id": "agricultural-science-higher-environment",
+          "code": "",
+          "title": "Environment",
+          "page": 11,
+          "pdfPage": 11,
+          "printed": "Environment"
+        },
+        {
+          "id": "agricultural-science-higher-policy-and-economics",
+          "code": "",
+          "title": "Policy and Economics",
+          "page": 11,
+          "pdfPage": 11,
+          "printed": "Policy and Economics"
+        },
+        {
+          "id": "agricultural-science-higher-sustainability",
+          "code": "",
+          "title": "Sustainability",
+          "page": 11,
+          "pdfPage": 11,
+          "printed": "Sustainability"
+        },
+        {
+          "id": "agricultural-science-higher-food-production",
+          "code": "",
+          "title": "Food production",
+          "page": 11,
+          "pdfPage": 11,
+          "printed": "Food production"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "agricultural-science-o-1",
+      "title": "Strand 1: Scientific practices",
+      "page": 16,
+      "pdfPage": 16,
+      "topics": [
+        {
+          "id": "agricultural-science-ordinary-1-1",
+          "code": "1.1",
+          "title": "Hypothesising",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "1. 1 Hypothesising"
+        },
+        {
+          "id": "agricultural-science-ordinary-1-2",
+          "code": "1.2",
+          "title": "Experimenting",
+          "page": 16,
+          "pdfPage": 16,
+          "printed": "1. 2 Experimenting"
+        },
+        {
+          "id": "agricultural-science-ordinary-1-3",
+          "code": "1.3",
+          "title": "Evaluating evidence",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "1. 3 Evaluating evidence"
+        },
+        {
+          "id": "agricultural-science-ordinary-1-4",
+          "code": "1.4",
+          "title": "Communicating",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "1. 4 Communicating"
+        },
+        {
+          "id": "agricultural-science-ordinary-health-safety",
+          "code": "1.5",
+          "title": "Working safely",
+          "page": 17,
+          "pdfPage": 17,
+          "printed": "1. 5 Working safely"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "agricultural-science-o-2",
+      "title": "Strand 2: Soils",
+      "page": 18,
+      "pdfPage": 18,
+      "topics": [
+        {
+          "id": "agricultural-science-ordinary-2-1",
+          "code": "2.1",
+          "title": "Formation and classification",
+          "page": 18,
+          "pdfPage": 18,
+          "printed": "2. 1 Formation and classification"
+        },
+        {
+          "id": "agricultural-science-ordinary-2-2-1",
+          "code": "2.2.1",
+          "title": "Chemical",
+          "page": 18,
+          "pdfPage": 18,
+          "printed": "2. 2. 1 Chemical"
+        },
+        {
+          "id": "agricultural-science-ordinary-2-2-2",
+          "code": "2.2.2",
+          "title": "Physical",
+          "page": 18,
+          "pdfPage": 18,
+          "printed": "2. 2. 2 Physical"
+        },
+        {
+          "id": "agricultural-science-ordinary-2-2-3",
+          "code": "2.2.3",
+          "title": "Biological",
+          "page": 19,
+          "pdfPage": 19,
+          "printed": "2. 2. 3 Biological"
+        },
+        {
+          "id": "agricultural-science-ordinary-2-3",
+          "code": "2.3",
+          "title": "Management",
+          "page": 19,
+          "pdfPage": 19,
+          "printed": "2. 3 Management"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "agricultural-science-o-3",
+      "title": "Strand 3: Crops",
+      "page": 20,
+      "pdfPage": 20,
+      "topics": [
+        {
+          "id": "agricultural-science-ordinary-plant-physiology",
+          "code": "3.1",
+          "title": "Plant physiology",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "3. 1 Plant physiology"
+        },
+        {
+          "id": "agricultural-science-ordinary-3-2",
+          "code": "3.2",
+          "title": "Classification/identification",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "3. 2 Classification/identification"
+        },
+        {
+          "id": "agricultural-science-ordinary-3-3",
+          "code": "3.3",
+          "title": "Production",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "3. 3 Production"
+        },
+        {
+          "id": "agricultural-science-ordinary-3-3-1",
+          "code": "3.3.1",
+          "title": "Establishment",
+          "page": 20,
+          "pdfPage": 20,
+          "printed": "3. 3. 1 Establishment"
+        },
+        {
+          "id": "agricultural-science-ordinary-3-3-2",
+          "code": "3.3.2",
+          "title": "Management",
+          "page": 21,
+          "pdfPage": 21,
+          "printed": "3. 3. 2 Management"
+        },
+        {
+          "id": "agricultural-science-ordinary-3-3-3",
+          "code": "3.3.3",
+          "title": "Harvesting",
+          "page": 21,
+          "pdfPage": 21,
+          "printed": "3. 3. 3 Harvesting"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "agricultural-science-o-4",
+      "title": "Strand 4: Animals",
+      "page": 22,
+      "pdfPage": 22,
+      "topics": [
+        {
+          "id": "agricultural-science-ordinary-animal-physiology",
+          "code": "4.1",
+          "title": "Animal physiology",
+          "page": 22,
+          "pdfPage": 22,
+          "printed": "4. 1 Animal physiology"
+        },
+        {
+          "id": "agricultural-science-ordinary-4-2",
+          "code": "4.2",
+          "title": "Classification/identification",
+          "page": 22,
+          "pdfPage": 22,
+          "printed": "4. 2 Classification/identification"
+        },
+        {
+          "id": "agricultural-science-ordinary-4-3",
+          "code": "4.3",
+          "title": "Production",
+          "page": 23,
+          "pdfPage": 23,
+          "printed": "4. 3 Production"
+        },
+        {
+          "id": "agricultural-science-ordinary-4-3-1",
+          "code": "4.3.1",
+          "title": "System/enterprise",
+          "page": 23,
+          "pdfPage": 23,
+          "printed": "4. 3. 1 System/enterprise"
+        },
+        {
+          "id": "agricultural-science-ordinary-4-3-2",
+          "code": "4.3.2",
+          "title": "Management",
+          "page": 24,
+          "pdfPage": 24,
+          "printed": "4. 3. 2 Management"
+        },
+        {
+          "id": "agricultural-science-ordinary-4-3-3",
+          "code": "4.3.3",
+          "title": "Animal husbandry and health",
+          "page": 24,
+          "pdfPage": 24,
+          "printed": "4. 3. 3 Animal husbandry and health"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "agricultural-science-o-themes",
+      "title": "cross-cutting themes",
+      "page": 11,
+      "pdfPage": 11,
+      "topics": [
+        {
+          "id": "agricultural-science-ordinary-innovation-and-biotechnology-in-agriculture",
+          "code": "",
+          "title": "Technology",
+          "page": 11,
+          "pdfPage": 11,
+          "printed": "Technology"
+        },
+        {
+          "id": "agricultural-science-ordinary-genetics",
+          "code": "",
+          "title": "Breeding and Genetics",
+          "page": 11,
+          "pdfPage": 11,
+          "printed": "Breeding and Genetics"
+        },
+        {
+          "id": "agricultural-science-ordinary-nutrition",
+          "code": "",
+          "title": "Nutrition",
+          "page": 11,
+          "pdfPage": 11,
+          "printed": "Nutrition"
+        },
+        {
+          "id": "agricultural-science-ordinary-environment",
+          "code": "",
+          "title": "Environment",
+          "page": 11,
+          "pdfPage": 11,
+          "printed": "Environment"
+        },
+        {
+          "id": "agricultural-science-ordinary-policy-and-economics",
+          "code": "",
+          "title": "Policy and Economics",
+          "page": 11,
+          "pdfPage": 11,
+          "printed": "Policy and Economics"
+        },
+        {
+          "id": "agricultural-science-ordinary-sustainability",
+          "code": "",
+          "title": "Sustainability",
+          "page": 11,
+          "pdfPage": 11,
+          "printed": "Sustainability"
+        },
+        {
+          "id": "agricultural-science-ordinary-food-production",
+          "code": "",
+          "title": "Food production",
+          "page": 11,
+          "pdfPage": 11,
+          "printed": "Food production"
+        }
+      ],
+      "level": "ordinary"
+    }
+  ],
+  "former": {
+    "document": "AGRICULTURAL SCIENCE Ordinary and Higher Level courses",
+    "source": "https://curriculumonline.ie/getmedia/9c52498c-8d89-47fc-a1be-96023ed0b6ad/SCSEC02_Agricultural_Science_syllabus_English.pdf",
+    "date": "2009-09-03",
+    "fileSha256": "17625034a61659d185e43e6346a261c1c36d5640623b3981e8167619f2271e8c",
+    "topics": [
+      {
+        "id": "former-agricultural-science-a",
+        "code": "",
+        "title": "The General Structure and Function of Plants",
+        "page": 1,
+        "pdfPage": 1,
+        "printed": "The General Structure and Function of Plants"
+      },
+      {
+        "id": "former-agricultural-science-b",
+        "code": "",
+        "title": "Structure and Function of the Animal Body",
+        "page": 3,
+        "pdfPage": 3,
+        "printed": "Structure and Function of the Animal Body"
+      },
+      {
+        "id": "former-agricultural-science-c",
+        "code": "",
+        "title": "Tree and Shelter",
+        "page": 3,
+        "pdfPage": 3,
+        "printed": "Tree and Shelter"
+      },
+      {
+        "id": "former-agricultural-science-d",
+        "code": "",
+        "title": "Principles of Genetics",
+        "page": 3,
+        "pdfPage": 3,
+        "printed": "Principles of Genetics"
+      }
+    ]
+  }
+}

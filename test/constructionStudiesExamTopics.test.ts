@@ -15,6 +15,7 @@ import { CONSTRUCTION_REVIEWED_HIGHER_ADDED_IDS, CONSTRUCTION_REVIEWED_ORDINARY_
 import fs from 'node:fs';
 import path from 'node:path';
 import { beforeAll, describe, expect, it } from 'vitest';
+import { expectFiledAndGetArchiveIds } from './atlasFilingAssertions';
 import { atlasHeadings, loadAllAtlasModels } from '../components/PaperTrail/atlasModel';
 import constructionReference from '../data/examTopics/construction-studies.json';
 import constructionEvidence from '../data/examTopics/construction-studies-local-crosswalk.json';
@@ -25,7 +26,6 @@ import { CARDS as CONSTRUCTION_HIGHER } from '../components/MarkBank/cards/const
 import { CARDS as CONSTRUCTION_ORDINARY } from '../components/MarkBank/cards/construction-studies/ordinary';
 import { SUBJECTS as MARK_BANK_SUBJECTS } from '../components/MarkBank/deck';
 import {
-  browseTopicIdsForQuestion,
   subjectAtlasStats,
   topicsForPaper,
   topicsForSubject,
@@ -106,7 +106,7 @@ describe('Construction Studies exam-topic registry', () => {
     // One list: the course examined in June 2027.
     expect(topicsForSubject('construction-studies').map(topic => topic.subtopicId).sort())
       .toEqual(atlasHeadings('construction-studies')!.map(topic => topic.id).sort());
-    expect(topicsForSubject('construction-studies')).toHaveLength(39);
+    expect(topicsForSubject('construction-studies')).toHaveLength(30);
   });
 
   it('bridges each bucket only to the canonical specification for its course', () => {
@@ -240,7 +240,7 @@ describe('Construction Studies exam-topic registry', () => {
     );
     for (const paper of papers) {
       for (const question of paper.q) {
-        const ids = browseTopicIdsForQuestion(paper, question);
+        const ids = expectFiledAndGetArchiveIds(paper, question);
         expect(ids.length, `${paperIdentity(paper)} Q${question.n}`).toBeGreaterThan(0);
         expect(ids.every((id) => {
           const topic = topics.get(id);
@@ -314,7 +314,7 @@ describe('Construction Studies exam-topic registry', () => {
     expect(subjectAtlasStats('construction-studies')).toMatchObject({
       // June's 323 and the 2022 Higher deferred paper's ten.
       questions: 323 + 10,
-      topics: 39,
+      topics: 30,
       yearMin: 2010,
       yearMax: 2026,
     });

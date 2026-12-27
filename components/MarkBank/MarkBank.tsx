@@ -44,14 +44,14 @@ import {
   resolveSessionQueue,
   sessionExerciseCount,
 } from './sessionPlanning';
-import { SUBJECTS, deckSize, levelsFor, loadCards, markBankSubjectsForCycle, type Level, type MarkBankCycle, type MarkBankSubject } from './deck';
+import { SUBJECTS, deckSize, hasPapersOnly, levelsFor, loadCards, markBankSubjectsForCycle, type Level, type MarkBankCycle, type MarkBankSubject } from './deck';
 import { catalogueSubject } from '../subjectData';
 import { isJuniorDeck } from '../../utils/markBankSubjectFamily.mjs';
 import {
   commitReview, ensureDeck, fetchDeck, mergeDecks, readChoice, readLocal,
   writeChoice, writeLocal, type DeckState,
 } from './store';
-import { MARK_BANK_LEVEL_LABELS, isUnscoredReviewCard, type SecCard } from '../../types/markBank';
+import { MARK_BANK_LEVEL_LABELS, isUnscoredReviewCard, isWrittenPracticeCard, type SecCard } from '../../types/markBank';
 
 import { Button } from '../ui/Button';
 import { AnswerTick } from '../ui/Choice';
@@ -126,6 +126,10 @@ function offeredSubjectForName(name: string, subjects: readonly MarkBankSubject[
     const juniorId = catalogueSubject('jc', name)?.paperSubjectId;
     return juniorId ? subjects.find(subject => subject.id === juniorId) : undefined;
   }
+  if (subjects.some(subject => subject.id.startsWith('lca-'))) {
+    const course = catalogueSubject('lca', name);
+    return subjects.find(subject => subject.title === course?.name);
+  }
   const raw = normaliseSubjectName(name);
   const canonical = resolveSubjectId(name);
   const wanted = MARK_BANK_SUBJECT_ALIASES[raw] ?? raw;
@@ -147,7 +151,7 @@ export function profileDeckChoice(
     const level: Level = levels.length === 1 ? levels[0]
       : stated.startsWith('foundation') ? (levels.includes('foundation') ? 'foundation' : 'ordinary')
       : stated.startsWith('ordinary') ? 'ordinary' : 'higher';
-    if (deckSize(subject.id, level) > 0) return { subjectId: subject.id, level };
+    if (deckSize(subject.id, level) > 0 || hasPapersOnly(subject.id, level)) return { subjectId: subject.id, level };
   }
   return null;
 }
@@ -173,7 +177,8 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
   const savedIsValid = Boolean(
     saved
     && subjects.some(subject => subject.id === saved.subjectId && canSelectSubject(subject.title))
-    && deckSize(saved.subjectId, saved.level) > 0
+    && (deckSize(saved.subjectId, saved.level) > 0 || hasPapersOnly(saved.subjectId, saved.level))
+    && (cycle !== 'lca' || !profileDefault || studentSubjects?.some(s => offeredSubjectForName(s.subjectName, subjects)?.id === saved.subjectId))
     && (!studio || isListeningSubject(saved.subjectId)),
   );
   // A Topic Atlas question's "Practise these parts" link opens its own deck (markBankDeepLink).
@@ -211,9 +216,10 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
     return ids;
   }, [studentSubjects, canSelectSubject, subjects]);
   const firstStudioSubject = studioSubjects[0];
+  const fallbackSubject = subjects.find(s => canSelectSubject(s.title)) ?? subjects[0];
   const fallbackChoice = studio && firstStudioSubject
     ? { subjectId: firstStudioSubject.id, level: levelsFor(firstStudioSubject.id).find(l => deckSize(firstStudioSubject.id, l) > 0) ?? ('higher' as Level) }
-    : { subjectId: (subjects.find(s => canSelectSubject(s.title)) ?? subjects[0]).id, level: 'higher' as Level };
+    : { subjectId: fallbackSubject.id, level: levelsFor(fallbackSubject.id)[0] };
   const initialChoice = (studio ? null : linkedChoice) ?? (savedIsValid && saved ? saved : profileDefault) ?? fallbackChoice;
   const [subjectId, setSubjectId] = useState<string>(initialChoice.subjectId);
   const [level, setLevel] = useState<Level>(initialChoice.level);
@@ -235,6 +241,7 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
   const subject = subjects.find(s => s.id === subjectId) ?? subjects[0];
   // One deck per subject AND level, so a student's Biology work is untouched by
   // anything they do in Chemistry, and dropping a level never disturbs either.
+  const papersOnly = hasPapersOnly(subjectId, level);
   const deckId = `${subjectId}-${level}`;
   const [deck, setDeck] = useState<DeckState>(() => readLocal(uid, deckId));
   const [screen, setScreen] = useState<Screen>({ name: 'board' });
@@ -244,9 +251,10 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
   useEffect(() => {
     let current = true;
     setSavedIds(listSavedQuestions(uid, deckId).map(entry => entry.id));
+    if (papersOnly) return;
     void syncSavedQuestions(uid, deckId).then(list => { if (current && list) setSavedIds(list.map(entry => entry.id)); });
     return () => { current = false; };
-  }, [uid, deckId]);
+  }, [uid, deckId, papersOnly]);
   const toggleSaved = useCallback((cardId: string) => {
     toggleSavedQuestion(uid, deckId, cardId, now());
     setSavedIds(listSavedQuestions(uid, deckId).map(entry => entry.id));
@@ -284,7 +292,8 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
     let cancelled = false;
     const local = readLocal(uid, deckId);
     setDeck(local);
-    setDeckReady(heldOnDevice(local));
+    setDeckReady(papersOnly || heldOnDevice(local));
+    if (papersOnly) return;
     // The deck document must exist before any per-card updateDoc: updateDoc
     // fails on a missing document, and those writes are fired and never awaited,
     // so without this every single review was silently lost.
@@ -299,7 +308,7 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
       setDeckReady(true);
     });
     return () => { cancelled = true; };
-  }, [uid, deckId]);
+  }, [uid, deckId, papersOnly]);
 
   // Cards for the current level only, fetched on demand so a student never
   // downloads the level they are not sitting.
@@ -348,8 +357,9 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
   /* Cards with a recording are sat in Listening Studio, so they are not in
      the board's counts or in any review queue. They are still this deck's
      cards: the Studio records them through handleGrade below. */
-  const writtenCards = useMemo(() => cards.filter(card => !card.audioMaterial), [cards]);
-  const listeningCount = cards.length - writtenCards.length;
+  const writtenCards = useMemo(() => cards.filter(isWrittenPracticeCard), [cards]);
+  // Only advertise recordings the student can actually play.
+  const listeningCount = useMemo(() => cards.filter(card => card.audioMaterial).length, [cards]);
   // A former syllabus part can still open from the archive, a saved set or a shared link.
   const reviewCards = useMemo(() => writtenCards.filter(isCurrentCard), [writtenCards]);
 

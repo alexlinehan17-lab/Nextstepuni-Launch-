@@ -1,10 +1,11 @@
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { expectFiledAndGetArchiveIds } from './atlasFilingAssertions';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
 import { CARDS } from '../components/MarkBank/cards/home-economics/higher';
 import { tariffReconciles } from '../types/markBank';
 import runtime from '../data/examTopics/home-economics-s-and-s-question-runtime.json';
 import crosswalk from '../data/examTopics/home-economics-s-and-s-curriculum-crosswalk.json';
 import anchors from '../scripts/paper-trail/answers/2023/LC098ALP039EV.pdf.json';
-import { browseTopicIdsForQuestion } from '../components/PaperTrail/topics';
 import { PAPER_TOPIC_TAGS } from '../data/paperTrail/topicTags';
 import { preferredAnswersUrl } from '../components/PaperTrail/vaultResolve';
 import { paperRegionFor, schemeRegionFor } from '../components/PaperTrail/paperRegion';
@@ -16,6 +17,8 @@ const get = (id: string) => {
   if (!card || card.kind !== 'question') throw new Error(`Missing point card: ${id}`);
   return card;
 };
+
+beforeAll(() => loadAtlasModel('home-economics'));
 
 describe('2023 Higher Home Economics recovered tasks', () => {
   it('preserves the Social Studies minimum headings and paired scheme marks', () => {
@@ -327,7 +330,7 @@ describe('2023 Higher Home Economics recovered tasks', () => {
       const match = card.questionRef.match(/Section ([BC]) (?:E\d )?Q(\d+)/)!;
       const n = String(Number(match[2]) + (match[1] === 'C' ? 5 : 0));
       const question = paper.q.find(q => q.n === n)!;
-      const topics = browseTopicIdsForQuestion(paper, question);
+      const topics = expectFiledAndGetArchiveIds(paper, question, card.id);
       expect(topics.some(t => (crosswalk as Record<string, string[]>)[t]?.includes(card.topicId)), card.id).toBe(true);
     }
     const b2 = runtime.questionMappings.find(q => q[0] === 'h' && q[1] === 'e' && q[2] === 2023

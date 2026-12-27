@@ -3,7 +3,9 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { expectFiledAndGetArchiveIds } from './atlasFilingAssertions';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
 import { CURRICULUM } from '../curriculum';
 import reference from '../data/examTopics/english.json';
 import crosswalk from '../data/examTopics/english-curriculum-crosswalk.json';
@@ -12,7 +14,6 @@ import baseQuestionRuntime from '../data/examTopics/english-question-runtime.jso
 import reviewedQuestionRuntime from '../data/examTopics/english-reviewed-question-runtime.json';
 import { PAPER_TOPIC_TAGS } from '../data/paperTrail/topicTags';
 import {
-  browseTopicIdsForQuestion,
   topicsForSubject,
 } from '../components/PaperTrail/topics';
 import {
@@ -29,6 +30,8 @@ const mappingKey = (row: readonly unknown[]) => JSON.stringify(row.slice(0, 6));
 const baseKeys = new Set((baseQuestionRuntime.questionMappings as unknown[][]).map(mappingKey));
 const ADDED_LINKS = new Set((reviewedQuestionRuntime.questionMappings as unknown[][]).map(mappingKey)
   .filter(key => !baseKeys.has(key))).size;
+
+beforeAll(() => loadAtlasModel('english'));
 
 describe('English exam-topic registry', () => {
   const taxonomy = examTopicTaxonomyFor('english')!;
@@ -74,7 +77,7 @@ describe('English exam-topic registry', () => {
       label: 'Ordinary Level · Historical local archive',
       level: 'ordinary',
     });
-    expect(topicsForSubject('english')).toHaveLength(86 + ARCHIVE);
+    expect(topicsForSubject('english')).toHaveLength(66);
   });
 
   it('reconciles all 1,064 displayed associations without importing provider content', () => {
@@ -124,7 +127,7 @@ describe('English exam-topic registry', () => {
     const taxonomyIds = new Set(taxonomy.topics.map(topic => topic.id));
     for (const paper of papers) {
       for (const question of paper.q) {
-        const ids = browseTopicIdsForQuestion(paper, question);
+        const ids = expectFiledAndGetArchiveIds(paper, question);
         expect(ids.length, `${paper.year} ${paper.level} ${paper.paperKey} Q${question.n}`)
           .toBeGreaterThan(0);
         expect(ids.filter(id => !taxonomyIds.has(id))).toEqual([]);

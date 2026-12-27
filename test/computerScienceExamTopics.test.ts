@@ -8,14 +8,15 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { expectFiledAndGetArchiveIds } from './atlasFilingAssertions';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
 import { CURRICULUM } from '../curriculum';
 import computerScienceReference from '../data/examTopics/computer-science.json';
 import computerScienceEvidence from '../data/examTopics/computer-science-local-crosswalk.json';
 import curriculumCrosswalk from '../data/examTopics/computer-science-curriculum-crosswalk.json';
 import { PAPER_TOPIC_TAGS } from '../data/paperTrail/topicTags';
 import {
-  browseTopicIdsForQuestion,
   subjectAtlasStats,
   topicsForPaper,
   topicsForSubject,
@@ -95,6 +96,8 @@ type Baseline = Array<{
 const baseline = preservationBaseline as Baseline;
 const evidence = computerScienceEvidence;
 
+beforeAll(() => loadAtlasModel('computer-science'));
+
 describe('Computer Science exam-topic registry', () => {
   const taxonomy = examTopicTaxonomyFor('computer-science')!;
 
@@ -108,7 +111,7 @@ describe('Computer Science exam-topic registry', () => {
       .toEqual(higherLabels);
     expect(taxonomy.topics.filter(topic => topic.level === 'ordinary').map(topic => topic.label))
       .toEqual(ordinaryLabels);
-    expect(topicsForSubject('computer-science')).toHaveLength(45);
+    expect(topicsForSubject('computer-science')).toHaveLength(12);
   });
 
   it('bridges every practice bucket only to canonical NCCA Computer Science nodes', () => {
@@ -208,7 +211,7 @@ describe('Computer Science exam-topic registry', () => {
     const papers = PAPER_TOPIC_TAGS.filter(paper => paper.subjectId === 'computer-science');
     for (const paper of papers) {
       for (const question of paper.q) {
-        const topicIds = browseTopicIdsForQuestion(paper, question);
+        const topicIds = expectFiledAndGetArchiveIds(paper, question);
         expect(
           topicIds.length,
           `${paper.level}|${paper.lang}|${paper.year}|${paper.fileid}|${question.n}`,
@@ -291,7 +294,7 @@ describe('Computer Science exam-topic registry', () => {
   it('surfaces all 208 entitled questions through the 45-topic menu', () => {
     expect(subjectAtlasStats('computer-science')).toMatchObject({
       questions: 208,
-      topics: 45,
+      topics: 12,
       yearMin: 2020,
       yearMax: 2026,
     });

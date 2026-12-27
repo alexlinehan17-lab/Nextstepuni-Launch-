@@ -1,3 +1,4 @@
+import { asksForQuestion, loadAtlasModel } from '../components/PaperTrail/atlasModel';
 import { describe, expect, it } from 'vitest';
 import { CARDS as higher } from '../components/MarkBank/cards/agricultural-science/higher';
 import { CARDS as ordinary } from '../components/MarkBank/cards/agricultural-science/ordinary';
@@ -1489,7 +1490,8 @@ describe('Agricultural Science reviewed additions (full audit still in progress)
     }
   });
 
-  it('makes each reviewed Mark Bank task directly browsable in Atlas under its reviewed topic', () => {
+  it('makes each reviewed Mark Bank task directly browsable in Atlas under its reviewed topic', async () => {
+    await loadAtlasModel('agricultural-science');
     // June's 2,464 and the 2023 Higher deferred sitting's 85.
     expect(atlas.markBankCards).toHaveLength(2464 + 85);
     // Indexed once: the join list grows by a paper's worth of cards at a time, and a
@@ -1503,7 +1505,10 @@ describe('Agricultural Science reviewed additions (full audit still in progress)
       const task = taskFor.get(join.cardId)!;
       const ids = examTopicIdsForQuestion('agricultural-science', card.level, card.year, 'main', join.n, 'single', 'ev', join.fileid);
       expect(ids).toEqual(task.examTopicIds);
-      for (const topic of ids) {
+      const ask = asksForQuestion('agricultural-science', join.year, card.level, join.fileid, join.n)
+        .find(a => a.cardId === join.cardId)!;
+      expect(ask.topics.length).toBeGreaterThan(0);
+      for (const { id: topic } of ask.topics) {
         if (!siblingKeys.has(topic)) {
           siblingKeys.set(topic, new Set(siblingsFor('agricultural-science', topic).map(sibling => `${sibling.year}|${sibling.fileid}|${sibling.n}`)));
         }
@@ -1523,7 +1528,8 @@ describe('Agricultural Science reviewed additions (full audit still in progress)
     }
   });
 
-  it('finds all 288 translated tasks under the same topics and practice identities', () => {
+  it('finds all 288 translated tasks under the same topics and practice identities', async () => {
+    await loadAtlasModel('agricultural-science');
     expect(atlas.translatedMarkBankCards).toHaveLength(288);
     for (const join of atlas.translatedMarkBankCards) {
       const card = get(join.cardId);
@@ -1532,7 +1538,10 @@ describe('Agricultural Science reviewed additions (full audit still in progress)
       expect(join.n).toBe(english.n);
       const ids = examTopicIdsForQuestion('agricultural-science', card.level, join.year, 'main', join.n, 'single', 'iv', join.fileid);
       expect(ids).toEqual(task.examTopicIds);
-      for (const topic of ids) {
+      const ask = asksForQuestion('agricultural-science', join.year, card.level, join.fileid, join.n)
+        .find(a => a.cardId === join.cardId)!;
+      expect(ask.topics.length).toBeGreaterThan(0);
+      for (const { id: topic } of ask.topics) {
         expect(siblingsFor('agricultural-science', topic).some(sibling =>
           sibling.lang === 'iv' && sibling.year === join.year && sibling.fileid === join.fileid && sibling.n === join.n)).toBe(true);
       }

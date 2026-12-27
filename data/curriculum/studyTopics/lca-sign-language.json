@@ -1,0 +1,78 @@
+{
+  "subjectId": "lca-sign-language",
+  "specificationId": "lca-sign-language:legacy-current",
+  "document": "Leaving Certificate Applied Sign Language",
+  "source": "https://curriculumonline.ie/getmedia/b1051092-5efb-43f6-8911-b87c53928d24/Sign-Language.pdf",
+  "date": "2000-09-26",
+  "fileSha256": "d814461defd44bfd6d1051d1f8ef435d2c2f758183c1c2f526512e21c00e7fce",
+  "firstExamYear": 2027,
+  "levels": [
+    "common"
+  ],
+  "groups": [
+    {
+      "id": "lca-sign-language-group-1",
+      "title": "NUMBER AND SEQUENCE OF MODULES",
+      "pdfPage": 8,
+      "page": 4,
+      "topics": [
+        {
+          "id": "lca-sign-language-m1",
+          "code": "1",
+          "title": "Making Contact",
+          "pdfPage": 8,
+          "page": 4,
+          "printed": "Module 1: Making Contact"
+        },
+        {
+          "id": "lca-sign-language-m2",
+          "code": "2",
+          "title": "Social Interaction",
+          "pdfPage": 8,
+          "page": 4,
+          "printed": "Module 2: Social Interaction"
+        },
+        {
+          "id": "lca-sign-language-m3",
+          "code": "3",
+          "title": "Deaf People in the World of Work",
+          "pdfPage": 8,
+          "page": 4,
+          "printed": "Module 3: Deaf People in the World of Work"
+        },
+        {
+          "id": "lca-sign-language-m4",
+          "code": "4",
+          "title": "Deaf People in the Wider World",
+          "pdfPage": 8,
+          "page": 4,
+          "printed": "Module 4: Deaf People in the Wider World"
+        }
+      ]
+    },
+    {
+      "id": "lca-sign-language-group-2",
+      "title": "SIGN LANGUAGE",
+      "pdfPage": 7,
+      "page": 3,
+      "topics": [
+        {
+          "id": "lca-sign-language-communication",
+          "code": "",
+          "title": "expressive and receptive communication skills",
+          "pdfPage": 7,
+          "page": 3,
+          "printed": "expressive and receptive communication skills"
+        },
+        {
+          "id": "lca-sign-language-1-0",
+          "code": "",
+          "title": "signing skills",
+          "pdfPage": 23,
+          "page": 19,
+          "printed": "develop signing skills"
+        }
+      ]
+    }
+  ]
+}

@@ -5,7 +5,8 @@
  * Agricultural Science reference-parity and non-destructive migration gates.
  */
 
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
 import { CURRICULUM } from '../curriculum';
 import agriculturalScienceBaselineJson from './fixtures/agriculturalScienceTopicQuestionBaseline.json';
 import agriculturalSciencePractice from '../data/examTopics/agricultural-science-question-runtime.json';
@@ -70,6 +71,8 @@ type Baseline = Array<{
   questions: string[];
 }>;
 
+beforeAll(() => loadAtlasModel('agricultural-science'));
+
 describe('Agricultural Science exam-topic registry', () => {
   const taxonomy = examTopicTaxonomyFor('agricultural-science')!;
   const baseline = agriculturalScienceBaselineJson as Baseline;
@@ -79,7 +82,7 @@ describe('Agricultural Science exam-topic registry', () => {
     expect(taxonomy.groups.map(group => group.label)).toEqual(['Higher Level', 'Ordinary Level']);
     expect(taxonomy.topics.filter(topic => topic.level === 'higher').map(topic => topic.label)).toEqual(higherLabels);
     expect(taxonomy.topics.filter(topic => topic.level === 'ordinary').map(topic => topic.label)).toEqual(ordinaryLabels);
-    expect(topicsForSubject('agricultural-science')).toHaveLength(37);
+    expect(topicsForSubject('agricultural-science')).toHaveLength(62);
   });
 
   it('crosswalks every browse topic to existing official-curriculum nodes', () => {
@@ -159,8 +162,9 @@ describe('Agricultural Science exam-topic registry', () => {
 
   it('adds the previously untagged anchored papers without inflating translations', () => {
     expect(subjectAtlasStats('agricultural-science')).toMatchObject({
-      questions: 458 + 2464 + 85 + 18,
-      topics: 37,
+      // Only questions wholly filed under the former syllabus leave current totals.
+      questions: 458 + 2464 + 85 + 18 - 160,
+      topics: 58,
       yearMin: 2010,
       yearMax: 2026,
     });

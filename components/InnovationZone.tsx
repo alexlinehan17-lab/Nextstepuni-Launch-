@@ -722,7 +722,7 @@ const InnovationZone: React.FC<InnovationZoneProps> = ({ onBack: _onBack, user, 
             iconBg: 'bg-emerald-100 dark:bg-emerald-900/30', iconColor: 'text-emerald-900 dark:text-emerald-300',
             accentBarColor: 'bg-emerald-800', tagBg: 'bg-emerald-100 dark:bg-emerald-900/30', tagText: 'text-emerald-900 dark:text-emerald-400',
             hoverBorder: 'hover:border-emerald-400/50 dark:hover:border-emerald-500/40',
-            component: <MarkBank cycle={markBankCycle} examDate={subjectProfile?.examStartDate} uid={user?.uid} studentSubjects={subjectProfile?.subjects} onOpenListeningStudio={() => setActiveTool('listening-studio')} />,
+            component: <MarkBank cycle={isLcaYear(user?.yearGroup) ? 'lca' : markBankCycle} examDate={subjectProfile?.examStartDate} uid={user?.uid} studentSubjects={subjectProfile?.subjects} onOpenListeningStudio={() => setActiveTool('listening-studio')} />,
         },
         {
             // Mark Bank's cards that carry a recording, sat as listenings (components/ListeningStudio).

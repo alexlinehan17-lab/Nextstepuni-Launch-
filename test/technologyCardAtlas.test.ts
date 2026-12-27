@@ -10,13 +10,17 @@
  * student can practise but never reach by topic.
  */
 
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { expectFiledAndGetArchiveIds } from './atlasFilingAssertions';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
 import { CARDS as TECHNOLOGY_HIGHER } from '../components/MarkBank/cards/technology/higher';
 import { CARDS as TECHNOLOGY_ORDINARY } from '../components/MarkBank/cards/technology/ordinary';
-import { browseTopicIdsForQuestion, topicsForPaper } from '../components/PaperTrail/topics';
+import { topicsForPaper } from '../components/PaperTrail/topics';
 import { examTopicDefinition } from '../data/examTopics/registry';
 
 const cards = [...TECHNOLOGY_HIGHER, ...TECHNOLOGY_ORDINARY];
+
+beforeAll(() => loadAtlasModel('technology'));
 
 describe('Technology cards in the Topic Atlas', () => {
   it('reads a printed section and question off every card', () => {
@@ -37,7 +41,7 @@ describe('Technology cards in the Topic Atlas', () => {
         missing.push(`${card.id}: ${fileid} has no question ${n}`);
         continue;
       }
-      const topics = browseTopicIdsForQuestion(paper, question);
+      const topics = expectFiledAndGetArchiveIds(paper, question, card.id);
       if (!topics.some(id => examTopicDefinition(id)?.level === card.level)) {
         missing.push(`${card.id}: question ${n} has no ${card.level} topic`);
       }

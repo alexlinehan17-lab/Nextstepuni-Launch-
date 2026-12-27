@@ -22,6 +22,7 @@
 
 import { MARK_BANK_LEVEL_LABELS, type MarkBankLevel, type SecCard, type SecDiagramCard } from '../../types/markBank';
 import { loadPictureCuts, withPictureCuts } from './pictureCuts';
+import { LCA_SUBJECTS } from '../subjectData';
 import { CURRICULUM } from '../../curriculum';
 import biologySource from '../../data/curriculum/studyTopics/biology.json';
 import { strandHeading } from '../../data/curriculum/studyTopics';
@@ -1812,7 +1813,7 @@ export const JUNIOR_SUBJECTS = [
 /** The one released list lives in ./juniorRelease (the landing page reads it without this module). */
 export { JUNIOR_RELEASED_SUBJECT_IDS, isShownDeck } from './juniorRelease';
 
-export type MarkBankCycle = 'junior' | 'senior';
+export type MarkBankCycle = 'junior' | 'senior' | 'lca';
 
 /** One Mark Bank subject, Leaving Certificate or Junior Cycle. */
 export interface MarkBankSubject {
@@ -1821,6 +1822,19 @@ export interface MarkBankSubject {
   readonly strands: readonly StrandRef[];
   readonly spec: string;
 }
+
+// The common-level LCA papers and the separately enrolled established
+// courses have different questions, even when both are called French.
+const appliedSubjects: readonly MarkBankSubject[] = [
+  ...CURRICULUM.filter(s => s.id.startsWith('lca-')).map(s => ({
+    id: s.id, title: s.name.replace(/ \(LCA\)$/, ''), spec: 'Leaving Certificate Applied',
+    strands: legacyCatalogueStrands(s.id),
+  })),
+  ...LCA_SUBJECTS.flatMap(course => {
+    const established = SUBJECTS.find(s => s.title === course.establishedSubject);
+    return established ? [{ ...established, title: course.name }] : [];
+  }),
+];
 
 /** The Junior Cycle subjects on the released list, in JUNIOR_SUBJECTS order. */
 export const releasedJuniorSubjects = (released: readonly string[] = JUNIOR_RELEASED_SUBJECT_IDS): readonly MarkBankSubject[] =>
@@ -1836,13 +1850,15 @@ export const releasedJuniorSubjects = (released: readonly string[] = JUNIOR_RELE
 export const markBankSubjectsForCycle = (
   cycle: MarkBankCycle, released: readonly string[] = JUNIOR_RELEASED_SUBJECT_IDS,
 ): readonly MarkBankSubject[] => {
+  if (cycle === 'lca') return appliedSubjects;
   const junior = cycle === 'junior' ? releasedJuniorSubjects(released) : [];
   return junior.length ? junior : SUBJECTS;
 };
 
 export const strandsFor = (subjectId: string) =>
   SUBJECTS.find(s => s.id === subjectId)?.strands
-  ?? JUNIOR_SUBJECTS.find(s => s.id === subjectId)?.strands ?? STRANDS;
+  ?? JUNIOR_SUBJECTS.find(s => s.id === subjectId)?.strands
+  ?? appliedSubjects.find(s => s.id === subjectId)?.strands ?? STRANDS;
 
 export const ALL_TOPICS: TopicRef[] = [...SUBJECTS, ...JUNIOR_SUBJECTS].flatMap(s => s.strands).flatMap(s => s.topics);
 export const topicById = (id: string) => ALL_TOPICS.find(t => t.id === id);
@@ -2305,7 +2321,7 @@ export const deckSize = (subjectId: string, level: Level): number =>
  */
 export const levelsFor = (subjectId: string): Level[] => {
   const built = LEVELS.filter(l => deckSize(subjectId, l) > 0);
-  return built.length ? built : ['higher', 'ordinary'];
+  return built.length ? built : subjectId.startsWith('lca-') ? ['common'] : ['higher', 'ordinary'];
 };
 
 /** Decks with cards in them, as "Biology Higher"-style labels; a Junior Cycle
@@ -2315,6 +2331,10 @@ export const builtDecks = (): { subjectId: string; level: Level; label: string }
     ...JUNIOR_SUBJECTS.map(s => ({ id: s.id, title: `Junior Cycle ${s.title}` }))].flatMap(s => LEVELS
     .filter(l => deckSize(s.id, l) > 0)
     .map(l => ({ subjectId: s.id, level: l, label: `${s.title} ${LEVEL_LABEL[l]}` })));
+
+/** A printed course is browsable before it has a practice deck. */
+export const hasPapersOnly = (subjectId: string, level: Level) =>
+  subjectId.startsWith('lca-') && level === 'common' && !deckSize(subjectId, level);
 
 /** The deck with each card's measured picture cut applied (pictureCuts.ts): what the app shows. */
 export async function loadCards(subjectId: string, level: Level): Promise<SecCard[]> {

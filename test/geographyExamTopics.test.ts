@@ -4,13 +4,13 @@
  */
 
 import { beforeAll, describe, expect, it } from 'vitest';
+import { expectFiledAndGetArchiveIds } from './atlasFilingAssertions';
 import { atlasHeadings, loadAllAtlasModels } from '../components/PaperTrail/atlasModel';
 import { CURRICULUM } from '../curriculum';
 import reference from '../data/examTopics/geography.json';
 import crosswalk from '../data/examTopics/geography-curriculum-crosswalk.json';
 import { PAPER_TOPIC_TAGS } from '../data/paperTrail/topicTags';
 import {
-  browseTopicIdsForQuestion,
   topicsForSubject,
 } from '../components/PaperTrail/topics';
 import {
@@ -58,7 +58,7 @@ describe('Geography exam-topic registry', () => {
     // One list: the course examined in June 2027.
     expect(topicsForSubject('geography').map(topic => topic.subtopicId).sort())
       .toEqual(atlasHeadings('geography')!.map(topic => topic.id).sort());
-    expect(topicsForSubject('geography')).toHaveLength(52);
+    expect(topicsForSubject('geography')).toHaveLength(53);
   });
 
   it('reconciles all 9,907 displayed associations without importing provider content', () => {
@@ -131,7 +131,7 @@ describe('Geography exam-topic registry', () => {
     const taxonomyById = new Map(taxonomy.topics.map(topic => [topic.id, topic]));
     for (const paper of papers) {
       for (const question of paper.q) {
-        const ids = browseTopicIdsForQuestion(paper, question);
+        const ids = expectFiledAndGetArchiveIds(paper, question);
         expect(ids.length, `${paper.year} ${paper.level} ${paper.lang} Q${question.n}`)
           .toBeGreaterThan(0);
         expect(ids.every(id => taxonomyById.get(id)?.course === 'old')).toBe(true);

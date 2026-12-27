@@ -1,0 +1,211 @@
+{
+  "subjectId": "physical-education",
+  "specificationId": "physical-education:outgoing",
+  "document": "Physical Education Curriculum Specification, Leaving Certificate",
+  "source": "https://curriculumonline.ie/getmedia/41817053-8f40-4365-8893-dba1a68508f3/LCPE_Specification_en.pdf",
+  "date": "2018-03-12",
+  "fileSha256": "e4ac486a28655c7fb49c97d6ecf55f817b8f044c9e9e38d3df369ecc5a68d387",
+  "firstExamYear": 2020,
+  "levels": [
+    "higher",
+    "ordinary"
+  ],
+  "groups": [
+    {
+      "id": "pe-higher-1",
+      "title": "Strand 1: Towards optimum performance",
+      "page": 18,
+      "pdfPage": 18,
+      "topics": [
+        {
+          "id": "pe-hl-topic-1",
+          "code": "1",
+          "title": "Learning and improving skill and technique",
+          "page": 18,
+          "pdfPage": 18,
+          "printed": "Learning and improving skill and technique"
+        },
+        {
+          "id": "pe-hl-topic-2",
+          "code": "2",
+          "title": "Physical and psychological demands of performance",
+          "page": 18,
+          "pdfPage": 18,
+          "printed": "Physical and psychological demands of performance"
+        },
+        {
+          "id": "physical-education-higher-3-structures-strategies-roles-conventions",
+          "code": "3",
+          "title": "Structures, strategies, roles and conventions",
+          "page": 18,
+          "pdfPage": 18,
+          "printed": "Structures, strategies, roles and conventions"
+        },
+        {
+          "id": "physical-education-higher-4-planning-for-optimum-performance",
+          "code": "4",
+          "title": "Planning for optimum performance",
+          "page": 18,
+          "pdfPage": 18,
+          "printed": "Planning for optimum performance"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "pe-higher-2",
+      "title": "Strand 2: Contemporary issues in physical activity",
+      "page": 25,
+      "pdfPage": 25,
+      "topics": [
+        {
+          "id": "physical-education-higher-5-promoting-physical-activity",
+          "code": "5",
+          "title": "Promoting physical activity",
+          "page": 25,
+          "pdfPage": 25,
+          "printed": "Promoting physical activity"
+        },
+        {
+          "id": "physical-education-higher-6-ethics-fair-play",
+          "code": "6",
+          "title": "Ethics and fair play",
+          "page": 25,
+          "pdfPage": 25,
+          "printed": "Ethics and fair play"
+        },
+        {
+          "id": "physical-education-higher-7-physical-activity-inclusion",
+          "code": "7",
+          "title": "Physical activity and inclusion",
+          "page": 25,
+          "pdfPage": 25,
+          "printed": "Physical activity and inclusion"
+        },
+        {
+          "id": "physical-education-higher-8-technology-media-sport",
+          "code": "8",
+          "title": "Technology, media and sport",
+          "page": 25,
+          "pdfPage": 25,
+          "printed": "Technology, media and sport"
+        },
+        {
+          "id": "physical-education-higher-9-gender-physical-activity",
+          "code": "9",
+          "title": "Gender and physical activity",
+          "page": 25,
+          "pdfPage": 25,
+          "printed": "Gender and physical activity"
+        },
+        {
+          "id": "physical-education-higher-business-enterprise-in-physical-activity-sport",
+          "code": "10",
+          "title": "Business and enterprise in physical activity and sport",
+          "page": 25,
+          "pdfPage": 25,
+          "printed": "Business and enterprise in physical activity and sport"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "pe-ordinary-1",
+      "title": "Strand 1: Towards optimum performance",
+      "page": 18,
+      "pdfPage": 18,
+      "topics": [
+        {
+          "id": "physical-education-ordinary-1-learning-and-improving-skill-technique",
+          "code": "1",
+          "title": "Learning and improving skill and technique",
+          "page": 18,
+          "pdfPage": 18,
+          "printed": "Learning and improving skill and technique"
+        },
+        {
+          "id": "physical-education-ordinary-2-physical-psychological-demands-of-performance",
+          "code": "2",
+          "title": "Physical and psychological demands of performance",
+          "page": 18,
+          "pdfPage": 18,
+          "printed": "Physical and psychological demands of performance"
+        },
+        {
+          "id": "physical-education-ordinary-3-structures-strategies-roles-conventions",
+          "code": "3",
+          "title": "Structures, strategies, roles and conventions",
+          "page": 18,
+          "pdfPage": 18,
+          "printed": "Structures, strategies, roles and conventions"
+        },
+        {
+          "id": "physical-education-ordinary-4-planning-for-optimum-performance",
+          "code": "4",
+          "title": "Planning for optimum performance",
+          "page": 18,
+          "pdfPage": 18,
+          "printed": "Planning for optimum performance"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "pe-ordinary-2",
+      "title": "Strand 2: Contemporary issues in physical activity",
+      "page": 25,
+      "pdfPage": 25,
+      "topics": [
+        {
+          "id": "physical-education-ordinary-5-promoting-physical-activity",
+          "code": "5",
+          "title": "Promoting physical activity",
+          "page": 25,
+          "pdfPage": 25,
+          "printed": "Promoting physical activity"
+        },
+        {
+          "id": "physical-education-ordinary-6-ethics-fair-play",
+          "code": "6",
+          "title": "Ethics and fair play",
+          "page": 25,
+          "pdfPage": 25,
+          "printed": "Ethics and fair play"
+        },
+        {
+          "id": "physical-education-ordinary-7-physical-activity-inclusion",
+          "code": "7",
+          "title": "Physical activity and inclusion",
+          "page": 25,
+          "pdfPage": 25,
+          "printed": "Physical activity and inclusion"
+        },
+        {
+          "id": "physical-education-ordinary-8-technology-media-sport",
+          "code": "8",
+          "title": "Technology, media and sport",
+          "page": 25,
+          "pdfPage": 25,
+          "printed": "Technology, media and sport"
+        },
+        {
+          "id": "physical-education-ordinary-9-gender-physical-activity",
+          "code": "9",
+          "title": "Gender and physical activity",
+          "page": 25,
+          "pdfPage": 25,
+          "printed": "Gender and physical activity"
+        },
+        {
+          "id": "physical-education-ordinary-business-enterprise-in-physical-activity-sport",
+          "code": "10",
+          "title": "Business and enterprise in physical activity and sport",
+          "page": 25,
+          "pdfPage": 25,
+          "printed": "Business and enterprise in physical activity and sport"
+        }
+      ],
+      "level": "ordinary"
+    }
+  ]
+}

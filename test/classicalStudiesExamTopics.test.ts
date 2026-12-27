@@ -5,7 +5,8 @@
  * Classical Studies reference-parity and non-destructive migration gates.
  */
 
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
 import { CURRICULUM } from '../curriculum';
 import { resolveCurriculumSpecification, specificationContainsId } from '../curriculumRegistry';
 import classicalStudiesBaselineJson from './fixtures/classicalStudiesTopicQuestionBaseline.json';
@@ -39,6 +40,8 @@ type Baseline = Array<{
   questions: string[];
 }>;
 
+beforeAll(() => loadAtlasModel('classical-studies'));
+
 describe('Classical Studies exam-topic registry', () => {
   const taxonomy = examTopicTaxonomyFor('classical-studies')!;
   const baseline = classicalStudiesBaselineJson as Baseline;
@@ -48,7 +51,7 @@ describe('Classical Studies exam-topic registry', () => {
     expect(taxonomy.groups.map(group => group.label)).toEqual(['Higher Level', 'Ordinary Level']);
     expect(taxonomy.topics.filter(topic => topic.level === 'higher').map(topic => topic.label)).toEqual(topicLabels);
     expect(taxonomy.topics.filter(topic => topic.level === 'ordinary').map(topic => topic.label)).toEqual(topicLabels);
-    expect(topicsForSubject('classical-studies')).toHaveLength(18);
+    expect(topicsForSubject('classical-studies')).toHaveLength(23);
   });
 
   it('crosswalks every exam bucket to existing official-curriculum nodes', () => {
@@ -147,8 +150,9 @@ describe('Classical Studies exam-topic registry', () => {
 
   it('surfaces all 378 distinct local questions without inflating translations', () => {
     expect(subjectAtlasStats('classical-studies')).toMatchObject({
-      questions: 378,
-      topics: 18,
+      // Only questions wholly filed under the former syllabus leave current totals.
+      questions: 378 - 83,
+      topics: 14,
       yearMin: 2010,
       yearMax: 2026,
     });

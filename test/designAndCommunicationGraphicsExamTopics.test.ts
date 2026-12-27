@@ -8,14 +8,15 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { expectFiledAndGetArchiveIds } from './atlasFilingAssertions';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
 import { CURRICULUM } from '../curriculum';
 import dcgReference from '../data/examTopics/design-and-communication-graphics.json';
 import dcgCrosswalk from '../data/examTopics/design-and-communication-graphics-local-crosswalk.json';
 import curriculumCrosswalk from '../data/examTopics/design-and-communication-graphics-curriculum-crosswalk.json';
 import { PAPER_TOPIC_TAGS } from '../data/paperTrail/topicTags';
 import {
-  browseTopicIdsForQuestion,
   subjectAtlasStats,
   topicsForPaper,
   topicsForSubject,
@@ -79,6 +80,8 @@ type Baseline = Array<{
 const baseline = preservationBaseline as Baseline;
 const evidence = dcgCrosswalk;
 
+beforeAll(() => loadAtlasModel('design-and-communication-graphics'));
+
 describe('Design & Communication Graphics exam-topic registry', () => {
   const taxonomy = examTopicTaxonomyFor('design-and-communication-graphics')!;
 
@@ -92,7 +95,7 @@ describe('Design & Communication Graphics exam-topic registry', () => {
       .toEqual(higherLabels);
     expect(taxonomy.topics.filter(topic => topic.level === 'ordinary').map(topic => topic.label))
       .toEqual(ordinaryLabels);
-    expect(topicsForSubject('design-and-communication-graphics')).toHaveLength(29);
+    expect(topicsForSubject('design-and-communication-graphics')).toHaveLength(28);
   });
 
   it('bridges every practice bucket only to canonical NCCA DCG nodes', () => {
@@ -206,7 +209,7 @@ describe('Design & Communication Graphics exam-topic registry', () => {
     );
     for (const paper of papers) {
       for (const question of paper.q) {
-        const topicIds = browseTopicIdsForQuestion(paper, question);
+        const topicIds = expectFiledAndGetArchiveIds(paper, question);
         expect(
           topicIds.length,
           `${paper.level}|${paper.lang}|${paper.year}|${paper.paperKey}|${question.n}`,
@@ -323,7 +326,7 @@ describe('Design & Communication Graphics exam-topic registry', () => {
   it('surfaces all 420 entitled tasks through the 29-topic menu', () => {
     expect(subjectAtlasStats('design-and-communication-graphics')).toMatchObject({
       questions: 420,
-      topics: 29,
+      topics: 28,
       yearMin: 2010,
       yearMax: 2026,
     });

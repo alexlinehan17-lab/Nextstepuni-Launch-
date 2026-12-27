@@ -7,7 +7,7 @@ import sourceReview from '../scripts/markbank/authored/irish-foundation-2010-sou
 import inventory from '../scripts/markbank/authored/irish-archive-inventory.json';
 import {CARDS} from '../components/MarkBank/cards/irish/foundation';
 import {irishMarks} from '../components/MarkBank/SessionScreen';
-import {tariffReconciles} from '../types/markBank';
+import {isWrittenPracticeCard,tariffReconciles} from '../types/markBank';
 import {examTopicIdsForQuestion,curriculumNodeIdsForExamTopic} from '../data/examTopics/registry';
 import { PAPERS_PENDING_FULL_REVIEW } from './fixtures/irishArchiveProgress';
 const get=(n:string)=>written.cards.find(c=>c.atlasQuestionId===n)!;
@@ -21,6 +21,8 @@ const q=(n:string)=>map.q.find((q:{n:string})=>q.n===n);
 describe('2010 Foundation written paper and listening paper (no official recording: carded without audio)',()=>{
   it('retains every published boundary and carries the printed choices on their options',()=>{
     expect(cards).toHaveLength(68);
+    expect(cards.filter(isWrittenPracticeCard).map(c => c.id).sort()).toEqual(written.cards.map(c => c.id).sort());
+    expect(cards.filter(c => !isWrittenPracticeCard(c)).map(c => c.id).sort()).toEqual(aural.cards.map(c => c.id).sort());
     expect(new Set(cards.map(c=>c.id)).size).toBe(68);
     cards.forEach(c=>expect(tariffReconciles(c),c.id).toBe(true));
     for(const c of cards){expect(c.schemeRegion?.schemeFileid).toBe('LC001BLP000IV.pdf');expect(c.audioMaterial).toBeUndefined();}

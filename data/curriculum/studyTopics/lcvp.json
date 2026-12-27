@@ -1,0 +1,94 @@
+{
+  "subjectId": "lcvp",
+  "specificationId": "lcvp-link-modules:outgoing",
+  "document": "Leaving Certificate Vocational Programme, Revised 2022",
+  "source": "https://curriculumonline.ie/getmedia/997056e3-2792-4ef6-8b6c-ef80c0dfccd8/Revised-LCVP-Programme-Statement_June-22_EN.pdf",
+  "date": "2022-07-01",
+  "fileSha256": "4a83daebcd78f098bded3ab428eb2964d3e6211efa05a8eb9b7881403a50d8f8",
+  "firstExamYear": 2022,
+  "levels": [
+    "common"
+  ],
+  "groups": [
+    {
+      "id": "link-module-1",
+      "title": "Preparation for the World of Work",
+      "page": 7,
+      "pdfPage": 9,
+      "topics": [
+        {
+          "id": "link-modules-common-1-introduction-to-working-life",
+          "code": "Unit 1",
+          "title": "Introduction to Working Life",
+          "page": 9,
+          "pdfPage": 11,
+          "printed": "Unit 1 – Introduction to Working Life"
+        },
+        {
+          "id": "link-modules-common-1-job-seeking-skills",
+          "code": "Unit 2",
+          "title": "Job-seeking Skills",
+          "page": 10,
+          "pdfPage": 12,
+          "printed": "Unit 2 – Job-seeking Skills"
+        },
+        {
+          "id": "link-modules-common-1-career-investigation",
+          "code": "Unit 3",
+          "title": "Career Investigation",
+          "page": 10,
+          "pdfPage": 12,
+          "printed": "Unit 3 – Career Investigation"
+        },
+        {
+          "id": "link-modules-common-1-work-placement",
+          "code": "Unit 4",
+          "title": "Work Placement",
+          "page": 11,
+          "pdfPage": 13,
+          "printed": "Unit 4 – Work Placement"
+        }
+      ]
+    },
+    {
+      "id": "link-module-2",
+      "title": "Enterprise Education",
+      "page": 12,
+      "pdfPage": 14,
+      "topics": [
+        {
+          "id": "link-modules-common-2-enterprise-skills",
+          "code": "Unit 1",
+          "title": "Enterprise Skills",
+          "page": 13,
+          "pdfPage": 15,
+          "printed": "Unit 1 – Enterprise Skills"
+        },
+        {
+          "id": "link-modules-common-2-local-business-enterprises",
+          "code": "Unit 2",
+          "title": "Local Business Enterprises",
+          "page": 14,
+          "pdfPage": 16,
+          "printed": "Unit 2 – Local Business Enterprises"
+        },
+        {
+          "id": "link-modules-common-2-local-voluntarycommunity-enterprises",
+          "code": "Unit 3",
+          "title": "Local Voluntary Organisations/ Community Enterprises",
+          "page": 15,
+          "pdfPage": 17,
+          "printed": "Unit 3 – Local Voluntary Organisations/ Community Enterprises"
+        },
+        {
+          "id": "link-modules-common-2-an-enterprise-activity",
+          "code": "Unit 4",
+          "title": "An Enterprise Activity",
+          "page": 16,
+          "pdfPage": 18,
+          "printed": "Unit 4 – An Enterprise Activity"
+        }
+      ]
+    }
+  ]
+}

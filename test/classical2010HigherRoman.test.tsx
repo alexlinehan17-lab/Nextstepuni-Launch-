@@ -5,7 +5,7 @@ import { CARDS } from '../components/MarkBank/cards/classical-studies/higher';
 import SessionScreen, { marksClaimed, reportableTotal, type SessionResponse } from '../components/MarkBank/SessionScreen';
 import { emptyWaysInWork } from '../components/MarkBank/WaysInPanel';
 import { isPointCard, tariffReconciles } from '../types/markBank';
-import { askRecord, asksForQuestion, atlasLinkForCard, loadAtlasModel, markBankLinkForCards, modelHeadingGroups } from '../components/PaperTrail/atlasModel';
+import { askRecord, askInTopic, asksForQuestion, atlasLinkForCard, loadAtlasModel, markBankLinkForCards, modelHeadingGroups } from '../components/PaperTrail/atlasModel';
 import inputs from '../scripts/markbank/authoring/reviews/classical-2010-higher-roman-20261202/inputs.json';
 
 vi.mock('../components/PaperTrail/vaultDocs', () => ({ vaultPdf: vi.fn().mockResolvedValue({ getPage: async () => ({ getTextContent: async () => ({ items: [] }) }) }) }));
@@ -41,19 +41,21 @@ describe('2010 Higher Roman own tasks keep their source contracts and explicit h
   it.each(inputs.filings)('$id uses the same explicit heading in both directions', async filing => {
     await loadAtlasModel('classical-studies');
     const c = card(filing.id), ask = askRecord(c.id)!;
-    expect(ask.topics.map(t => t.id)).toEqual([filing.topicId]);
+    expect(askInTopic(ask, filing.topicId)).toBe(true);
+    const heading = /-t10ii[abc]$/.test(c.id) ? 'classical-studies-temples' : 'former-classical-studies-j';
+    expect(ask.topics.map(t => t.id)).toEqual([heading]);
     expect(ask.year).toBe(2010); expect(ask.level).toBe('higher'); expect(ask.n).toBe('10');
     const outward = atlasLinkForCard(c.id, c.questionRef)!;
-    expect(outward.heading.id).toBe(filing.topicId);
+    expect(outward.heading.id).toBe(heading);
     const query = new URL(outward.href, 'https://example.test').searchParams;
-    expect(query.get('topic')).toBe(filing.topicId); expect(query.get('q')).toBe('10');
+    expect(query.get('topic')).toBe(heading); expect(query.get('q')).toBe('10');
     const scoped = asksForQuestion(ask.atlasSubjectId, ask.year, ask.level, ask.fileid, ask.n)
-      .filter(record => record.topics.some(t => t.id === filing.topicId));
+      .filter(record => record.topics.some(t => t.id === heading));
     expect(scoped.map(record => record.cardId)).toContain(c.id);
     const back = new URL(markBankLinkForCards(scoped.map(record => record.cardId)), 'https://example.test').searchParams;
     expect(back.get('cards')!.split(',')).toContain(c.id);
     expect(back.get('mbsubject')).toBe('classical-studies'); expect(back.get('mblevel')).toBe('higher');
-    expect(modelHeadingGroups('classical-studies', 'higher').flatMap(g => g.topics).map(t => t.id)).toContain(filing.topicId);
+    expect(modelHeadingGroups('classical-studies', 'higher').flatMap(g => g.topics).map(t => t.id)).toContain(heading);
   });
 
   it('keeps the five required identifications in one matching task at three marks each', () => {

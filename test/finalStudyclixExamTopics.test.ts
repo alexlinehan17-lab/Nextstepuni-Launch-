@@ -1,4 +1,3 @@
-import { archiveTopicIds, expectFiledQuestion } from './atlasFilingAssertions';
 /**
  * @license
  * SPDX-License-Identifier: Apache-2.0
@@ -6,6 +5,8 @@ import { archiveTopicIds, expectFiledQuestion } from './atlasFilingAssertions';
  * Final three whole-subject StudyClix hierarchy migrations.
  */
 
+import { archiveTopicIds, expectFiledQuestion } from './atlasFilingAssertions';
+import { physicalEducationTask, withPhysicalEducationAtlasTasks } from '../components/PaperTrail/physicalEducationTasks';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { atlasHeadings, loadAllAtlasModels } from '../components/PaperTrail/atlasModel';
 import { CURRICULUM } from '../curriculum';
@@ -16,7 +17,7 @@ import mathsCrosswalk from '../data/examTopics/mathematics-curriculum-crosswalk.
 import peReference from '../data/examTopics/physical-education.json';
 import peCrosswalk from '../data/examTopics/physical-education-curriculum-crosswalk.json';
 import { PAPER_TOPIC_TAGS } from '../data/paperTrail/topicTags';
-import { browseTopicIdsForQuestion, topicsForSubject } from '../components/PaperTrail/topics';
+import { topicsForSubject } from '../components/PaperTrail/topics';
 import {
   curriculumNodeIdsForExamTopic,
   examQuestionTopicMappingsForSubject,
@@ -37,10 +38,18 @@ const expectEveryExistingCardMapped = (
   expect(papers.reduce((sum, paper) => sum + paper.q.length, 0)).toBe(expectedPhysicalCards);
   expect(examQuestionTopicMappingsForSubject(subjectId)).toHaveLength(expectedLogicalMappings);
   const taxonomyIds = new Set(taxonomy.topics.map(topic => topic.id));
+  // A numbered PE anchor can represent several independently filed tasks.
+  // Check those exact card IDs in Atlas, and preserve the original anchor audit below.
+  const current = subjectId === 'physical-education' ? withPhysicalEducationAtlasTasks(papers) : papers;
+  for (const paper of current) {
+    for (const question of paper.q) {
+      const task = physicalEducationTask({ ...paper, n: question.n });
+      expectFiledQuestion(paper, question, task?.cardId);
+    }
+  }
   for (const paper of papers) {
     for (const question of paper.q) {
-      if (subjectId === 'mathematics') expectFiledQuestion(paper, question);
-      const ids = subjectId === 'mathematics' ? archiveTopicIds(paper, question) : browseTopicIdsForQuestion(paper, question);
+      const ids = archiveTopicIds(paper, question);
       expect(ids.length, `${paper.year} ${paper.level} ${paper.lang} ${paper.paperKey} Q${question.n}`)
         .toBeGreaterThan(0);
       expect(ids.filter(id => !taxonomyIds.has(id))).toEqual([]);
@@ -83,7 +92,7 @@ describe('Home Economics exam-topic registry', () => {
       sourceLabelConflicts: 0,
     });
     expect(referenceTopics.reduce((sum, topic) => sum + topic.reportedQuestionCount, 0)).toBe(2901);
-    expect(topicsForSubject('home-economics-s-and-s')).toHaveLength(54);
+    expect(topicsForSubject('home-economics-s-and-s')).toHaveLength(60);
   });
 
   it('bridges every shelf to Home Economics curriculum and preserves every card', () => {
@@ -188,7 +197,7 @@ describe('Physical Education exam-topic registry', () => {
     // One list: the course examined in June 2027.
     expect(topicsForSubject('physical-education').map(topic => topic.subtopicId).sort())
       .toEqual(atlasHeadings('physical-education')!.map(topic => topic.id).sort());
-    expect(topicsForSubject('physical-education')).toHaveLength(24);
+    expect(topicsForSubject('physical-education')).toHaveLength(20);
   });
 
   it('reconciles every reachable page and records both broken reference pages honestly', () => {

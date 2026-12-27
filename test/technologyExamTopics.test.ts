@@ -8,14 +8,15 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { expectFiledAndGetArchiveIds } from './atlasFilingAssertions';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
 import technologyReference from '../data/examTopics/technology.json';
 import technologyEvidence from '../data/examTopics/technology-local-crosswalk.json';
 import curriculumCrosswalk from '../data/examTopics/technology-curriculum-crosswalk.json';
 import { PAPER_TOPIC_TAGS } from '../data/paperTrail/topicTags';
 import { SUBJECTS as MARK_BANK_SUBJECTS } from '../components/MarkBank/deck';
 import {
-  browseTopicIdsForQuestion,
   subjectAtlasStats,
   topicsForPaper,
   topicsForSubject,
@@ -52,6 +53,8 @@ const paperIdentity = (paper: {
   fileid: string;
 }) => `${paper.level}|${paper.lang}|${paper.year}|${paper.fileid}`;
 
+beforeAll(() => loadAtlasModel('technology'));
+
 describe('Technology exam-topic registry', () => {
   const taxonomy = examTopicTaxonomyFor('technology')!;
 
@@ -69,7 +72,7 @@ describe('Technology exam-topic registry', () => {
       .toEqual(referenceTopics.map(topic => topic.label));
     expect(taxonomy.topics.map(topic => topic.sourcePath))
       .toEqual(referenceTopics.map(topic => topic.sourcePath));
-    expect(topicsForSubject('technology')).toHaveLength(37);
+    expect(topicsForSubject('technology')).toHaveLength(24);
   });
 
   it('bridges every practice bucket to real canonical Technology nodes', () => {
@@ -179,7 +182,7 @@ describe('Technology exam-topic registry', () => {
     const papers = PAPER_TOPIC_TAGS.filter(paper => paper.subjectId === 'technology');
     for (const paper of papers) {
       for (const question of paper.q) {
-        const ids = browseTopicIdsForQuestion(paper, question);
+        const ids = expectFiledAndGetArchiveIds(paper, question);
         expect(ids.length, `${paperIdentity(paper)} Q${question.n}`).toBeGreaterThan(0);
         expect(ids.every(id => topics.get(id)?.level === paper.level), (
           `${paperIdentity(paper)} Q${question.n}: ${ids.join(', ')}`
@@ -255,7 +258,7 @@ describe('Technology exam-topic registry', () => {
         if (!option) continue;
         const level = paper.level as 'higher' | 'ordinary';
         const topicId = `technology-${level}-${optionSlugs[level][Number(option[1]) - 1]}`;
-        expect(browseTopicIdsForQuestion(paper, question), `${paperIdentity(paper)} ${question.n}`)
+        expect(expectFiledAndGetArchiveIds(paper, question), `${paperIdentity(paper)} ${question.n}`)
           .toContain(topicId);
         checked += 1;
       }
@@ -313,7 +316,7 @@ describe('Technology exam-topic registry', () => {
   it('surfaces 678 questions in Atlas, alongside the Mark Bank deck', () => {
     expect(subjectAtlasStats('technology')).toMatchObject({
       questions: 678,
-      topics: 37,
+      topics: 24,
       yearMin: 2010,
       yearMax: 2026,
     });

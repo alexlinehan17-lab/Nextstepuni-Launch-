@@ -2364,6 +2364,13 @@ export const CURRICULUM_SPECIFICATIONS: CanonicalCurriculumSpecification[] = [
 const normalise = (value: string) => value.trim().toLowerCase().replace(/\s+/g, ' ');
 
 const SUBJECT_ALIASES: Record<string, string> = {
+  // Planner selections saved before the LCA module names were corrected.
+  'agriculture / horticulture (lca)': 'lca-agriculture-horticulture',
+  'childcare / community care (lca)': 'lca-childcare-community-care',
+  'crafts & design (lca)': 'lca-crafts-and-design',
+  'graphics and construction studies (lca)': 'lca-graphics-and-construction-studies',
+  'hotel, catering & tourism (lca)': 'lca-hotel-catering-and-tourism',
+  'information & communication technology (lca)': 'lca-information-and-communication-tech',
   'politics & society': 'politics-and-society',
   'design & communication graphics': 'design-and-communication-graphics',
   'design and communication graphics': 'design-and-communication-graphics',

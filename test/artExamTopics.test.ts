@@ -8,7 +8,9 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { expectFiledAndGetArchiveIds } from './atlasFilingAssertions';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
 import { CURRICULUM } from '../curriculum';
 import artReference from '../data/examTopics/art.json';
 import artEvidence from '../data/examTopics/art-local-crosswalk.json';
@@ -18,7 +20,6 @@ import authoredArt from '../components/MarkBank/cards/art/authored.json';
 import { CARDS as ART_HIGHER } from '../components/MarkBank/cards/art/higher';
 import { CARDS as ART_ORDINARY } from '../components/MarkBank/cards/art/ordinary';
 import {
-  browseTopicIdsForQuestion,
   subjectAtlasStats,
   topicsForPaper,
   topicsForSubject,
@@ -49,6 +50,8 @@ type Baseline = Array<{
 const baseline = preservationBaseline as Baseline;
 const paperIdentity = (paper: Pick<(typeof PAPER_TOPIC_TAGS)[number], 'level' | 'lang' | 'year' | 'fileid'>) =>
   `${paper.level}|${paper.lang}|${paper.year}|${paper.fileid}`;
+
+beforeAll(() => loadAtlasModel('art'));
 
 describe('Art exam-topic registry', () => {
   const taxonomy = examTopicTaxonomyFor('art')!;
@@ -81,7 +84,7 @@ describe('Art exam-topic registry', () => {
       .toEqual(allReferenceTopics.map(topic => topic.id));
     expect(taxonomy.topics.map(topic => topic.label))
       .toEqual(allReferenceTopics.map(topic => topic.label));
-    expect(topicsForSubject('art')).toHaveLength(32);
+    expect(topicsForSubject('art')).toHaveLength(23);
   });
 
   it('bridges every practice bucket only to canonical NCCA Art nodes', () => {
@@ -211,7 +214,7 @@ describe('Art exam-topic registry', () => {
     const papers = PAPER_TOPIC_TAGS.filter(paper => paper.subjectId === 'art');
     for (const paper of papers) {
       for (const question of paper.q) {
-        const topicIds = browseTopicIdsForQuestion(paper, question);
+        const topicIds = expectFiledAndGetArchiveIds(paper, question);
         expect(topicIds.length, `${paperIdentity(paper)} Q${question.n}`).toBeGreaterThan(0);
         expect(topicIds.every(topicId => valid.get(topicId) === paper.level)).toBe(true);
       }
@@ -293,11 +296,12 @@ describe('Art exam-topic registry', () => {
     expect(failures).toEqual([]);
   });
 
-  it('surfaces all 1,077 entitled questions and every authored Mark Bank card', () => {
+  it('counts current Art questions and preserves the source and card records', () => {
     expect(subjectAtlasStats('art')).toMatchObject({
+      // Only questions wholly filed under the former syllabus leave current totals.
       // June's 1,077 and each carded deferred sitting's own questions (2022 Higher 20, 2023 Higher 19, Ordinary 19).
-      questions: 1077 + 20 + 19 + 19,
-      topics: 32,
+      questions: 1077 + 20 + 19 + 19 - 6,
+      topics: 21,
       yearMin: 2010,
       yearMax: 2026,
     });

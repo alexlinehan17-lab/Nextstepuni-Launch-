@@ -1,0 +1,355 @@
+{
+  "subjectId": "history",
+  "specificationId": "history:current",
+  "document": "Leaving Certificate History Syllabus (Ordinary and Higher Levels)",
+  "source": "https://curriculumonline.ie/getmedia/da556505-f5fb-4921-869f-e0983fd80e50/SCSEC20_History_syllabus_eng.pdf",
+  "date": "2005-04-08",
+  "fileSha256": "db4eb96ced985e3f1a2cd553c22ad94124b57de35f3b63ca8e87e203a6af1de1",
+  "firstExamYear": 2006,
+  "levels": [
+    "higher",
+    "ordinary"
+  ],
+  "groups": [
+    {
+      "id": "history-em-ireland",
+      "title": "Irish history, 1494-1815",
+      "page": 12,
+      "pdfPage": 14,
+      "topics": [
+        {
+          "id": "history-0-0",
+          "code": "1",
+          "title": "Reform and Reformation in Tudor Ireland, 1494-1558",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "1. Reform and Reformation in Tudor Ireland, 1494-1558"
+        },
+        {
+          "id": "history-0-4",
+          "code": "2",
+          "title": "Rebellion and conquest in Elizabethan Ireland, 1558-1603",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "2. Rebellion and conquest in Elizabethan Ireland, 1558-1603"
+        },
+        {
+          "id": "history-0-8",
+          "code": "3",
+          "title": "Kingdom versus colony — the struggle for mastery in Ireland, 1603-1660",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "3. Kingdom versus colony — the struggle for mastery in Ireland, 1603-1660"
+        },
+        {
+          "id": "history-0-12",
+          "code": "4",
+          "title": "Establishing a colonial ascendancy, 1660-1715",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "4. Establishing a colonial ascendancy, 1660-1715"
+        },
+        {
+          "id": "history-0-16",
+          "code": "5",
+          "title": "Colony versus kingdom – tensions in mid-18th century Ireland, 1715-1770",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "5. Colony versus kingdom – tensions in mid-18th century Ireland, 1715-1770"
+        },
+        {
+          "id": "history-0-20",
+          "code": "6",
+          "title": "The end of the Irish kingdom and the establishment of the Union, 1770-1815",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "6. The end of the Irish kingdom and the establishment of the Union, 1770-1815"
+        }
+      ]
+    },
+    {
+      "id": "history-em-europe",
+      "title": "History of Europe and the wider world, 1492-1815",
+      "page": 12,
+      "pdfPage": 14,
+      "topics": [
+        {
+          "id": "history-1-0",
+          "code": "1",
+          "title": "Europe from Renaissance to Reformation, 1492-1567",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "1. Europe from Renaissance to Reformation, 1492-1567"
+        },
+        {
+          "id": "history-1-4",
+          "code": "2",
+          "title": "Religion and power – politics in the later sixteenth century, 1567-1609",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "2. Religion and power – politics in the later sixteenth century, 1567-1609"
+        },
+        {
+          "id": "history-1-8",
+          "code": "3",
+          "title": "The eclipse of Old Europe, 1609-1660",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "3. The eclipse of Old Europe, 1609-1660"
+        },
+        {
+          "id": "history-1-12",
+          "code": "4",
+          "title": "Europe in the age of Louis XIV, 1660-1715",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "4. Europe in the age of Louis XIV, 1660-1715"
+        },
+        {
+          "id": "history-1-16",
+          "code": "5",
+          "title": "Establishing empires, 1715-1775",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "5. Establishing empires, 1715-1775"
+        },
+        {
+          "id": "history-1-20",
+          "code": "6",
+          "title": "Empires in revolution, 1775-1815",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "6. Empires in revolution, 1775-1815"
+        }
+      ]
+    },
+    {
+      "id": "history-lm-higher-ireland",
+      "title": "Irish history, 1815-1993",
+      "page": 12,
+      "pdfPage": 14,
+      "topics": [
+        {
+          "id": "history-higher-1irl-ireland-and-the-union",
+          "code": "1",
+          "title": "Ireland and the Union, 1815-1870",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "1. Ireland and the Union, 1815-1870"
+        },
+        {
+          "id": "history-higher-2irl-movements-for-politicalsocial-reform",
+          "code": "2",
+          "title": "Movements for political and social reform, 1870-1914",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "2. Movements for political and social reform, 1870-1914"
+        },
+        {
+          "id": "history-higher-3irl-sovereignty-and-the-impact-of-partition",
+          "code": "3",
+          "title": "The pursuit of sovereignty and the impact of partition, 1912-1949",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "3. The pursuit of sovereignty and the impact of partition, 1912-1949"
+        },
+        {
+          "id": "history-higher-4irl-the-irish-diaspora",
+          "code": "4",
+          "title": "The Irish diaspora, 1840-1966",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "4. The Irish diaspora, 1840-1966"
+        },
+        {
+          "id": "history-higher-5irl-politics-and-society-in-northern-ireland",
+          "code": "5",
+          "title": "Politics and society in Northern Ireland, 1949-1993",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "5. Politics and society in Northern Ireland, 1949-1993"
+        },
+        {
+          "id": "history-higher-6irl-republic-government-society-economy",
+          "code": "6",
+          "title": "Government, economy and society in the Republic of Ireland, 1949-1989",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "6. Government, economy and society in the Republic of Ireland, 1949-1989"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "history-lm-higher-europe",
+      "title": "History of Europe and the wider world, 1815-1992",
+      "page": 12,
+      "pdfPage": 14,
+      "topics": [
+        {
+          "id": "history-higher-eur1-nationalism-and-state-formation",
+          "code": "1",
+          "title": "Nationalism and state formation in Europe, 1815-1871",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "1. Nationalism and state formation in Europe, 1815-1871"
+        },
+        {
+          "id": "history-higher-eur2-nation-states-and-international-tensions",
+          "code": "2",
+          "title": "Nation states and international tensions, 1871-1920",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "2. Nation states and international tensions, 1871-1920"
+        },
+        {
+          "id": "history-higher-eur3-dictatorship-and-democracy",
+          "code": "3",
+          "title": "Dictatorship and democracy, 1920-1945",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "3. Dictatorship and democracy, 1920-1945"
+        },
+        {
+          "id": "history-higher-eur4-division-and-realignment",
+          "code": "4",
+          "title": "Division and realignment in Europe, 1945-1992",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "4. Division and realignment in Europe, 1945-1992"
+        },
+        {
+          "id": "history-higher-eur5-retreat-from-empire-and-the-aftermath",
+          "code": "5",
+          "title": "European retreat from empire and the aftermath, 1945-1990",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "5. European retreat from empire and the aftermath, 1945-1990"
+        },
+        {
+          "id": "history-higher-eur6-the-united-states-and-the-world",
+          "code": "6",
+          "title": "The United States and the world, 1945-1989",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "6. The United States and the world, 1945-1989"
+        }
+      ],
+      "level": "higher"
+    },
+    {
+      "id": "history-lm-ordinary-ireland",
+      "title": "Irish history, 1815-1993",
+      "page": 12,
+      "pdfPage": 14,
+      "topics": [
+        {
+          "id": "history-ordinary-1-irl-ireland-and-the-union",
+          "code": "1",
+          "title": "Ireland and the Union, 1815-1870",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "1. Ireland and the Union, 1815-1870"
+        },
+        {
+          "id": "history-ordinary-2-irl-movements-for-politicalsocial-reform",
+          "code": "2",
+          "title": "Movements for political and social reform, 1870-1914",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "2. Movements for political and social reform, 1870-1914"
+        },
+        {
+          "id": "history-ordinary-3-irl-sovereignty-and-the-impact-of-partition",
+          "code": "3",
+          "title": "The pursuit of sovereignty and the impact of partition, 1912-1949",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "3. The pursuit of sovereignty and the impact of partition, 1912-1949"
+        },
+        {
+          "id": "history-ordinary-4irl-the-irish-diaspora",
+          "code": "4",
+          "title": "The Irish diaspora, 1840-1966",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "4. The Irish diaspora, 1840-1966"
+        },
+        {
+          "id": "history-ordinary-5irl-politics-and-society-in-northern-ireland",
+          "code": "5",
+          "title": "Politics and society in Northern Ireland, 1949-1993",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "5. Politics and society in Northern Ireland, 1949-1993"
+        },
+        {
+          "id": "history-ordinary-6irl-republic-government-society-economy",
+          "code": "6",
+          "title": "Government, economy and society in the Republic of Ireland, 1949-1989",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "6. Government, economy and society in the Republic of Ireland, 1949-1989"
+        }
+      ],
+      "level": "ordinary"
+    },
+    {
+      "id": "history-lm-ordinary-europe",
+      "title": "History of Europe and the wider world, 1815-1992",
+      "page": 12,
+      "pdfPage": 14,
+      "topics": [
+        {
+          "id": "history-ordinary-eur1-nationalism-and-state-formation",
+          "code": "1",
+          "title": "Nationalism and state formation in Europe, 1815-1871",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "1. Nationalism and state formation in Europe, 1815-1871"
+        },
+        {
+          "id": "history-ordinary-eur2-nation-states-and-international-tensions",
+          "code": "2",
+          "title": "Nation states and international tensions, 1871-1920",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "2. Nation states and international tensions, 1871-1920"
+        },
+        {
+          "id": "history-ordinary-eur3-dictatorship-and-democracy",
+          "code": "3",
+          "title": "Dictatorship and democracy, 1920-1945",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "3. Dictatorship and democracy, 1920-1945"
+        },
+        {
+          "id": "history-ordinary-eur4-division-and-realignment",
+          "code": "4",
+          "title": "Division and realignment in Europe, 1945-1992",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "4. Division and realignment in Europe, 1945-1992"
+        },
+        {
+          "id": "history-ordinary-eur5-retreat-from-empire-and-the-aftermath",
+          "code": "5",
+          "title": "European retreat from empire and the aftermath, 1945-1990",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "5. European retreat from empire and the aftermath, 1945-1990"
+        },
+        {
+          "id": "history-ordinary-eur6-the-united-states-and-the-world",
+          "code": "6",
+          "title": "The United States and the world, 1945-1989",
+          "page": 12,
+          "pdfPage": 14,
+          "printed": "6. The United States and the world, 1945-1989"
+        }
+      ],
+      "level": "ordinary"
+    }
+  ]
+}

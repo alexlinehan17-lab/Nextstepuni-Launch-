@@ -18,6 +18,7 @@ import {
   subjectAtlasStats,
   topicsForPaper,
   topicsForSubject,
+  questionsForTopics,
 } from '../components/PaperTrail/topics';
 import {
   curriculumNodeIdsForExamTopic,
@@ -85,7 +86,11 @@ describe('History exam-topic registry', () => {
       .toEqual(higherLabels);
     expect(taxonomy.topics.filter(topic => topic.level === 'ordinary').map(topic => topic.label))
       .toEqual(ordinaryLabels);
-    expect(topicsForSubject('history')).toHaveLength(24);
+    const combined = topicsForSubject('history');
+    const early = new Set(topicsForSubject('history-early-modern').map(t => t.subtopicId));
+    expect(early.size).toBe(12);
+    expect(combined.filter(t => !early.has(t.subtopicId))).toHaveLength(24);
+    expect(combined).toHaveLength(36);
   });
 
   it('bridges each browse topic to its full official topic and three case studies', () => {
@@ -260,13 +265,15 @@ describe('History exam-topic registry', () => {
   // 514 June tasks plus the four deferred Later Modern papers' 61, which
   // surface as their own questions once deferred sittings stop folding into
   // June's (logicalQuestionIdentity, Economics #328).
-  it('surfaces all 575 distinct tasks through the 24-topic menu', () => {
+  it('keeps both periods in one course and all 575 Later Modern tasks in their archive', () => {
     expect(subjectAtlasStats('history')).toMatchObject({
-      questions: 575,
-      topics: 24,
+      questions: 1059,
+      topics: 36,
       yearMin: 2010,
       yearMax: 2026,
     });
+    expect(subjectAtlasStats('history-early-modern')).toMatchObject({ questions: 484, topics: 12 });
+    expect(questionsForTopics('history', null).filter(q => q.subjectId === 'history')).toHaveLength(575);
     expect(taxonomy.topics.reduce((count, topic) => count + topic.mockQuestionCount, 0))
       .toBe(455);
     expect(Object.values(historyReference.levels)

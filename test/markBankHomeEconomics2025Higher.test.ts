@@ -1,4 +1,6 @@
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { expectFiledAndGetArchiveIds } from './atlasFilingAssertions';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
 import { CARDS } from '../components/MarkBank/cards/home-economics/higher';
 import { tariffReconciles } from '../types/markBank';
 import runtime from '../data/examTopics/home-economics-s-and-s-question-runtime.json';
@@ -6,7 +8,6 @@ import crosswalk from '../data/examTopics/home-economics-s-and-s-curriculum-cros
 import anchors from '../scripts/paper-trail/answers/2025/LC098ALP014EV.pdf.json';
 import bcAnchors from '../scripts/paper-trail/answers/2025/LC098ALP039EV.pdf.json';
 import review from '../scripts/markbank/authoring/home-economics/2025-hl-main-review.json';
-import { browseTopicIdsForQuestion } from '../components/PaperTrail/topics';
 import { PAPER_TOPIC_TAGS } from '../data/paperTrail/topicTags';
 import { CARD_ID_ALIASES } from '../components/MarkBank/cardAliases';
 const get = (id: string) => {
@@ -17,6 +18,8 @@ const get = (id: string) => {
 const sitting = CARDS.filter(c => c.id.startsWith('he-2025-hl-sa-'));
 const b2 = CARDS.filter(c => c.id.startsWith('he-2025-hl-sb-q2'));
 const all = CARDS.filter(c => c.id.startsWith('he-2025-hl-'));
+beforeAll(() => loadAtlasModel('home-economics'));
+
 describe('2025 Higher Home Economics main-sitting source review', () => {
   it('covers the independently reviewed whole sitting and every alternative at its printed tariff', () => {
     expect(all.map(c => c.id).sort()).toEqual(review.tasks.map(t => t.id).sort());
@@ -145,7 +148,7 @@ describe('2025 Higher Home Economics main-sitting source review', () => {
       expect(row, c.id).toBeDefined();
       expect((row[6] as number[]).map(i => runtime.topicIds[i]).some(t => (crosswalk as Record<string, string[]>)[t]?.includes(c.topicId)), c.id).toBe(true);
       const paper = PAPER_TOPIC_TAGS.find(p => p.subjectId === 'home-economics-s-and-s' && p.year === 2025 && p.level === 'higher' && p.lang === 'ev' && p.fileid === file)!;
-      expect(browseTopicIdsForQuestion(paper, paper.q.find(q => q.n === n)!).some(t => (crosswalk as Record<string, string[]>)[t]?.includes(c.topicId)), c.id).toBe(true);
+      expect(expectFiledAndGetArchiveIds(paper, paper.q.find(q => q.n === n)!, c.id).some(t => (crosswalk as Record<string, string[]>)[t]?.includes(c.topicId)), c.id).toBe(true);
     }
   });
 });

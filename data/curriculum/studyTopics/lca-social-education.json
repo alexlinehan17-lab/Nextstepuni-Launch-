@@ -1,0 +1,78 @@
+{
+  "subjectId": "lca-social-education",
+  "specificationId": "lca-social-education:legacy-current",
+  "document": "Leaving Certificate Applied Social Education",
+  "source": "https://curriculumonline.ie/getmedia/44a44cd4-9902-43e0-a6a7-09d2e8c8a8d8/Social-Education-NCCA_Updated-2024.pdf",
+  "date": "2025-01-20",
+  "fileSha256": "59527ea6a1ebda70d48a8295909053ab274a4518d5b3b9488162951614b6d944",
+  "firstExamYear": 2027,
+  "levels": [
+    "common"
+  ],
+  "groups": [
+    {
+      "id": "lca-social-education-group-1",
+      "title": "NUMBER AND SEQUENCE OF MODULES",
+      "pdfPage": 10,
+      "page": 5,
+      "topics": [
+        {
+          "id": "lca-social-education-module-2",
+          "code": "2",
+          "title": "My Community",
+          "pdfPage": 10,
+          "page": 5,
+          "printed": "Module 2: My Community"
+        },
+        {
+          "id": "lca-social-education-module-3",
+          "code": "3",
+          "title": "Contemporary Issues 1",
+          "pdfPage": 10,
+          "page": 5,
+          "printed": "Module 3: Contemporary Issues 1"
+        },
+        {
+          "id": "lca-social-education-module-5",
+          "code": "5",
+          "title": "Contemporary Issues 2",
+          "pdfPage": 10,
+          "page": 5,
+          "printed": "Module 5: Contemporary Issues 2"
+        },
+        {
+          "id": "lca-social-education-module-6",
+          "code": "6",
+          "title": "Taking Charge",
+          "pdfPage": 10,
+          "page": 5,
+          "printed": "Module 6: Taking Charge"
+        }
+      ]
+    }
+  ],
+  "former": {
+    "document": "Leaving Certificate Applied Social Education",
+    "source": "https://curriculumonline.ie/getmedia/3f6c37c0-4f5e-4acf-b377-5f50c743803b/Social-Education.pdf",
+    "date": "2000-09-26",
+    "fileSha256": "375388d6447ad0f69a0dc91216545b0edd708f61bb030e6e2e6cc6ef7928e04c",
+    "topics": [
+      {
+        "id": "former-lca-social-education-module-1",
+        "code": "1",
+        "title": "Social and Health Education 1",
+        "pdfPage": 9,
+        "page": 5,
+        "printed": "Module 1: Social and Health Education 1"
+      },
+      {
+        "id": "former-lca-social-education-module-4",
+        "code": "4",
+        "title": "Social and Health Education 2",
+        "pdfPage": 9,
+        "page": 5,
+        "printed": "Module 4: Social and Health Education 2"
+      }
+    ]
+  }
+}

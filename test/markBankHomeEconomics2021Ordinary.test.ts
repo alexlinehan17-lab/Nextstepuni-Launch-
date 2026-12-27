@@ -1,11 +1,12 @@
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { expectFiledAndGetArchiveIds } from './atlasFilingAssertions';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
 import { CARDS } from '../components/MarkBank/cards/home-economics/ordinary';
 import { tariffReconciles } from '../types/markBank';
 import runtime from '../data/examTopics/home-economics-s-and-s-question-runtime.json';
 import crosswalk from '../data/examTopics/home-economics-s-and-s-curriculum-crosswalk.json';
 import anchors from '../scripts/paper-trail/answers/2021/LC098GLP039EV.pdf.json';
 import review from '../scripts/markbank/authoring/home-economics/2021-ol-main-review.json';
-import { browseTopicIdsForQuestion } from '../components/PaperTrail/topics';
 import { PAPER_TOPIC_TAGS } from '../data/paperTrail/topicTags';
 const get = (id: string) => {
   const c = CARDS.find(c => c.id === `he-2021-ol-${id}`);
@@ -13,6 +14,8 @@ const get = (id: string) => {
   return c;
 };
 const sitting = CARDS.filter(c => c.year === 2021 && !c.id.includes('deferred'));
+beforeAll(() => loadAtlasModel('home-economics'));
+
 describe('2021 Ordinary Home Economics full source review', () => {
   it('covers the independent paper review with every tariff and open route intact', () => {
     expect(sitting).toHaveLength(61);
@@ -101,7 +104,7 @@ describe('2021 Ordinary Home Economics full source review', () => {
       expect(row, c.id).toBeDefined();
       expect((row[6] as number[]).map(i => runtime.topicIds[i]).some(t => (crosswalk as Record<string, string[]>)[t]?.includes(c.topicId)), c.id).toBe(true);
       const paper = PAPER_TOPIC_TAGS.find(p => p.subjectId === 'home-economics-s-and-s' && p.year === 2021 && p.level === 'ordinary' && p.lang === 'ev' && p.fileid === file)!;
-      expect(browseTopicIdsForQuestion(paper, paper.q.find(q => q.n === n)!).some(t => (crosswalk as Record<string, string[]>)[t]?.includes(c.topicId)), c.id).toBe(true);
+      expect(expectFiledAndGetArchiveIds(paper, paper.q.find(q => q.n === n)!, c.id).some(t => (crosswalk as Record<string, string[]>)[t]?.includes(c.topicId)), c.id).toBe(true);
     }
   });
 });

@@ -12,6 +12,8 @@
 import { describe, test, expect, beforeAll, beforeEach, vi } from 'vitest';
 import { loadAllAtlasModels } from '@/components/PaperTrail/atlasModel';
 import { render, screen, fireEvent } from '@testing-library/react';
+import { holdLinkInPlace, __resetInPlaceLinkForTest } from '@/utils/inPlaceLink';
+import { buildVaultLink, __resetVaultDeepLinkForTest } from '@/components/PaperTrail/vaultDeepLink';
 import ReviseByTopic from '@/components/PaperTrail/ReviseByTopic';
 import { taggedSubjects, topicsForSubject } from '@/components/PaperTrail/topics';
 
@@ -41,6 +43,38 @@ describe('Topic Vault — ReviseByTopic', () => {
     expect(screen.getByRole('button', { name: 'Choose a subject' })).toHaveTextContent('Japanese');
     expect(screen.getByRole('heading', { name: 'Basic Communicative Proficiency' })).toBeInTheDocument();
     expect(screen.queryByRole('heading', { name: 'Common Level' })).not.toBeInTheDocument();
+  });
+
+  test('opens a saved Early Modern topic in the combined History course', () => {
+    try {
+      holdLinkInPlace(buildVaultLink('history-early-modern', 'history-0-0'));
+      const { container } = render(<ReviseByTopic subjects={[{ id: 'history', label: 'History' }]}
+        mineIds={[]} subjectLabel={label} onOpenQuestion={noop} onBack={noop} />);
+      expect(container.querySelector('.ta-topic-head')).toHaveTextContent('Reform and Reformation in Tudor Ireland');
+    } finally {
+      __resetInPlaceLinkForTest();
+      __resetVaultDeepLinkForTest();
+    }
+  });
+
+  test.each([
+    ['lca-french', 'lca-french-m2u1', 'Section B', '39 of 68'],
+    ['lca-gaeilge-chumarsaideach', 'lca-gaeilge-chumarsaideach-module-2', 'Written sections', '40 of 68'],
+  ])('opens %s from Mark Bank on the written parts and lets the student see the full topic', async (subjectId, topic, section, count) => {
+    try {
+      const url = new URL(buildVaultLink(subjectId, topic));
+      url.searchParams.set('section', 'written');
+      holdLinkInPlace(url.href);
+      const { container } = render(<ReviseByTopic subjects={[{ id: subjectId, label: label(subjectId) }]}
+        mineIds={[]} subjectLabel={label} onOpenQuestion={noop} onBack={noop} />);
+      expect(container.querySelector('.ta-topic-head')).toHaveTextContent(count);
+      fireEvent.click(screen.getByRole('button', { name: new RegExp('Paper section.*' + section) }));
+      fireEvent.click(await screen.findByRole('menuitemradio', { name: 'All sections' }));
+      expect(container.querySelector('.ta-topic-head')).toHaveTextContent(/68 questions/);
+    } finally {
+      __resetInPlaceLinkForTest();
+      __resetVaultDeepLinkForTest();
+    }
   });
 
   test.each(['latin-0-0', 'latin-3-4'])('keeps printed questions without practice cards available from %s', async subtopicId => {
