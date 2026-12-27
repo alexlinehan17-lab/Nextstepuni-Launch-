@@ -45,16 +45,19 @@ it('opens a populated topic when questions arrive, while preserving later studen
   expect(screen.getByText(EMPTY)).toBeVisible();
 });
 
-it('keeps Junior Cycle French practice inside the selected written section', async () => {
+it.each([
+  ['jc-french', 'common', false],
+  ['jc-english', 'higher', true],
+] as const)('keeps %s practice inside the selected written section', async (subjectId, level, hasWrittenA) => {
   window.matchMedia = ((query: string) => ({ matches: true, media: query, addEventListener: vi.fn(), removeEventListener: vi.fn() })) as unknown as typeof window.matchMedia;
-  await loadAtlasModel('jc-french');
-  const written = (await loadCards('jc-french', 'common')).filter(card => !card.audioMaterial);
+  await loadAtlasModel(subjectId);
+  const written = (await loadCards(subjectId, level)).filter(card => !card.audioMaterial);
   const start = vi.fn();
-  render(<MarkBankLibrary subjectId="jc-french" subjects={JUNIOR_SUBJECTS} level="common" cards={written}
+  render(<MarkBankLibrary subjectId={subjectId} subjects={JUNIOR_SUBJECTS} level={level} cards={written}
     state={{ v: 1, cards: {}, updatedAt: 0 }} now={() => Date.UTC(2026, 11, 26)} chooseSubject={vi.fn()} chooseLevel={vi.fn()}
     canSelectSubject={() => true} onStart={start} busy={false} error={false} onRetry={vi.fn()} online ready loading={false} />);
   fireEvent.click(screen.getByRole('button', { name: /Paper section.*All sections/ }));
-  expect(screen.queryByRole('menuitemradio', { name: 'Section A' })).not.toBeInTheDocument();
+  expect(!!screen.queryByRole('menuitemradio', { name: 'Section A' })).toBe(hasWrittenA);
   fireEvent.click(await screen.findByRole('menuitemradio', { name: 'Section C' }));
   fireEvent.click(screen.getByRole('button', { name: /^Practise \d/ }));
   const queue: SecCard[] = start.mock.calls[0][1];

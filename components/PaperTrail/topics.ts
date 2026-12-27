@@ -43,7 +43,8 @@ export const paperKeyOf = (label: string): string =>
  * Spanish uses one paper slot for both written and aural cards. Their
  * normalised booklet id must therefore remain in the logical key to prevent
  * false deduplication. Mathematics likewise retains standard and Project Maths
- * booklets. The SEC's deferred sitting ("...-deferred.pdf") is a paper of its
+ * booklets. Home Economics restarts at Q1 in the separate B/C booklet.
+ * The SEC's deferred sitting ("...-deferred.pdf") is a paper of its
  * own numbered like June's, so its questions are never collapsed into June's;
  * no other booklet's key changes. */
 export const logicalQuestionIdentity = (question: Pick<
@@ -54,7 +55,7 @@ export const logicalQuestionIdentity = (question: Pick<
   question.level,
   question.year,
   question.paperKey,
-  question.subjectId === 'mathematics'
+  question.subjectId === 'mathematics' || question.subjectId === 'home-economics-s-and-s'
     ? question.fileid.replace(/(?:EV|IV)(?=(?:-deferred)?\.pdf$)/i, 'BV')
     : question.subjectId === 'art' || question.subjectId === 'music' || question.subjectId === 'spanish'
       // A Music deferred booklet's Irish edition collapses into its English one, as June's do, and stays apart from June's.
@@ -327,6 +328,17 @@ export function questionLabel(
 ): string {
   const lca = lcaQuestionLabel(q, undefined, short);
   if (lca) return lca;
+  // These archive row numbers run on across sections within each booklet.
+  const home = q.subjectId === 'home-economics-s-and-s' && /^LC098[AG]LP(000|014|039)(?:EV|IV)(?:-deferred)?[.]pdf$/i.exec(q.fileid);
+  if (home && /^[1-9]\d*$/.test(q.n)) {
+    const n = Number(q.n);
+    const aRows = home[1] === '000' ? 12 : home[1] === '014' ? 14 : 0;
+    const section = n <= aRows ? 'A' : n <= aRows + 5 ? 'B' : 'C';
+    const printed = section === 'A' ? n : n - aRows - (section === 'C' ? 5 : 0);
+    if (short) return `Section ${section} Q${printed}`;
+    return /IV(?:-deferred)?[.]pdf$/i.test(q.fileid)
+      ? `Roinn ${section} · Ceist ${printed}` : `Section ${section} · Question ${printed}`;
+  }
   if (q.subjectId === 'mandarin-chinese' && /^LC566[AG]LPA00EV\.pdf$/.test(q.fileid) && /^[1-6]$/.test(q.n)) {
     return `Section ${'ABCDEF'[Number(q.n) - 1]}`;
   }

@@ -20,6 +20,7 @@ import {
   consumeInitialVaultLocation,
   __resetVaultDeepLinkForTest,
   initialVaultFocus,
+  oneEditionNewestFirst,
   prioritiseVaultFocus,
 } from '@/components/PaperTrail/vaultDeepLink';
 import { taggedSubjects, topicsForSubject } from '@/components/PaperTrail/topics';
@@ -38,6 +39,19 @@ describe('vault deep link', () => {
     bootParams = { subject: 'biology', topic };
     expect(hasInitialVaultTopic()).toBe(true);
     expect(consumeInitialVaultLocation()).toEqual({ subjectId: 'biology', subtopicId: topic });
+  });
+
+  it('reopens a linked bilingual Paper X without adding a second copy of the question', () => {
+    const paper = { subjectId: 'classical-studies', year: 2024, level: 'higher', lang: 'ev',
+      fileid: 'LC008ALP000EV.pdf', paperKey: 'single', n: '1' } as const;
+    const source = { ...paper, fileid: 'LC008ALP004BV.pdf' };
+    const irish = { ...paper, lang: 'iv', fileid: 'LC008ALP000IV.pdf' } as const;
+    const editions = [paper, source, irish];
+    expect(oneEditionNewestFirst(editions, 'ev')).toEqual([paper]);
+    expect(oneEditionNewestFirst(editions, 'ev', source)).toEqual([source]);
+    expect(oneEditionNewestFirst([source, paper, irish], 'ev', paper)).toEqual([paper]);
+    expect(oneEditionNewestFirst(editions, 'iv', source)).toEqual([irish]);
+    expect(oneEditionNewestFirst(editions, 'ev', { ...source, year: 2023 })).toEqual([paper]);
   });
 
   it('distinguishes June and deferred questions with the same year, level and number', () => {

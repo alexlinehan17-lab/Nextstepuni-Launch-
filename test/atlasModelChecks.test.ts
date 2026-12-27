@@ -185,6 +185,18 @@ describe('course headings and part assignments', () => {
       const entry = headings.subjects.find(row => row.subjectId === subject)!;
       const errors: string[] = [];
       const file: AskTopicFile = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'atlasModel', subject + '.json'), 'utf8'));
+      // A section can be correct in the reviewed file but lost while loading the
+      // deck or printed-only questions. Check both paths used by the filters.
+      if (file.sections) {
+        for (const [section, ids] of Object.entries(file.sections)) {
+          const wrong = ids.filter(card => askRecord(card)?.paperSection !== section);
+          expect(wrong, subject + ' · ' + section).toEqual([]);
+        }
+        for (const [id, year, level, booklet, n, sections] of file.atlasOnly ?? []) {
+          const printed = atlasOnlyQuestion(id, year, level, booklet, n);
+          expect(printed?.sections.map(s => s.paperSection), booklet + ' Q' + n).toEqual(sections.map(([name]) => name));
+        }
+      }
       const unmatched = new Set([...(file.atlasOnly ?? []), ...(file.translations ?? [])].map(row => row.slice(0, 5).join('|')));
       for (const id of entry.atlasIds) {
         const editions = taggedEditions(id);
