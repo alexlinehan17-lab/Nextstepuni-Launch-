@@ -61,6 +61,7 @@ const gradeStyle = (g: ReviewGrade): React.CSSProperties => {
 };
 
 const asSibling = (c: ReviewCard): TopicSibling => ({
+  focusTopicId: c.topicId,
   subjectId: c.subjectId,
   level: c.level,
   lang: c.lang,

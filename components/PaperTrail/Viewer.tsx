@@ -154,6 +154,8 @@ interface ViewerProps {
   /** On open, scroll to this question number once anchors are ready (the
    *  landing target of a cross-year jump). */
   focusQuestion?: string;
+  /** The topic that led to this question, scoped to the focused row only. */
+  focusTopicId?: string;
   /** Per-paper localStorage namespace for the triage + self-mark tools
    *  (`uid|subjectId|year|level|lang|fileid`). Absent → those tools stay hidden. */
   storageNs?: string;
@@ -217,6 +219,7 @@ const Viewer: React.FC<ViewerProps> = ({
   topics,
   onCrossYear,
   focusQuestion,
+  focusTopicId,
   storageNs,
   examinerInsights,
   onClose,
@@ -373,8 +376,9 @@ const Viewer: React.FC<ViewerProps> = ({
     if (!topics || !topicsReady) return null;
     const m = new Map<string, { subtopicId: string; label: string; yearsWith: number; totalYears: number }>();
     const frequencies = new Map<string, ReturnType<typeof frequencyFor>>();
+    const focused = answerMap?.q.find(q => q.n === focusQuestion)?.topicN ?? focusQuestion;
     for (const t of topics.q) {
-      const id = primaryBrowseTopicId(topics, t);
+      const id = primaryBrowseTopicId(topics, t, t.n === focused ? focusTopicId : undefined);
       if (!id) continue;
       const freq = frequencies.get(id) ?? frequencyFor(topics.subjectId, topics.level, topics.paperKey, id);
       frequencies.set(id, freq);
@@ -394,7 +398,7 @@ const Viewer: React.FC<ViewerProps> = ({
       }));
     }
     return m;
-  }, [topics, topicsReady, answerMap]);
+  }, [topics, topicsReady, answerMap, focusQuestion, focusTopicId]);
 
   const onTopic = useCallback(
     (n: string) => {
