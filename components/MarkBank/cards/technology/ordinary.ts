@@ -149,7 +149,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed","notation":"(4+4 marks)"}, totalMarks: 8,
     rows: [
     { id: "r-1", kind: "point", verbatim: "Function: Indicates the tolerance band of the resistor (+/- 5%) etc.", marks: 4, openList: true },
-    { id: "r-2", kind: "point", verbatim: "(R): 107.5 Ω (7.5 + 100) (Formula- 2 marks)", marks: 4, openList: true },
+    { id: "r-2", kind: "criterion", verbatim: "(R): 107.5 Ω (7.5 + 100)", marks: 4, contextNote: "(Formula- 2 marks)", permittedMarks: [0,2,4] },
     ],
     questionFigure: {
           "candId": "technology-2010-OL-paper-secA-q6-art",
@@ -1168,8 +1168,8 @@ export const CARDS: SecCard[] = [
     questionText: "Electricity used for domestic purposes is measured in kWh. Explain the abbreviation kWh. On a monthly bill, a customer used 777 units of electricity at 14.10 cent/kWh. If there is a standing charge of €21.50, calculate the total amount due for payment excluding VAT.",
     tariffModel: {"kind":"questionTotal","notation":"(4+2+2 marks)"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "kWh: kilo Watt hour", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "Total: €109.56 + €21.50 = €131.06", marks: null, openList: true },
+    { id: "r-1", kind: "point", verbatim: "kWh: kilo Watt hour", marks: null },
+    { id: "r-2", kind: "point", verbatim: "Total: €109.56 + €21.50 = €131.06", marks: null },
     ],
     questionFigure: {
           "candId": "technology-2011-OL-paper-secA-q7-art",
@@ -2505,7 +2505,7 @@ export const CARDS: SecCard[] = [
     questionText: "(i) Using the formulae and tables booklet or otherwise, name component A. (ii) Redraw transistor B in your answerbook and label the collector, base and emitter. (iii) Describe why potentiometer C is used in conjunction with capacitor D in this circuit.",
     tariffModel: {"kind":"questionTotal","notation":"(b) - 8 marks"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Light Emitting Diode (LED)", marks: null, openList: true },
+    { id: "r-1", kind: "point", verbatim: "Light Emitting Diode (LED)", marks: null },
     { id: "r-2", kind: "point", verbatim: "To increase/decrease the time delay before the LED comes on. Generally, the larger the values of potentiometer C and capacitor D, the greater the time delay.", marks: null, openList: true },
     ],
     questionFigure: {
@@ -5252,7 +5252,7 @@ export const CARDS: SecCard[] = [
     questionText: "(i) The image shows red LEDs. Explain what is meant by the abbreviation LED. (ii) Outline two methods of determining the cathode of an LED.",
     tariffModel: {"kind":"fixed","notation":"(4+2+2 marks)"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "LED: Light Emitting Diode.", marks: 4, openList: true },
+    { id: "r-1", kind: "point", verbatim: "LED: Light Emitting Diode.", marks: 4 },
     { id: "r-2", kind: "point", verbatim: "1. Shorter Leg.", marks: 2, openList: true },
     { id: "r-3", kind: "point", verbatim: "2. Flat edge on the side of the LED.", marks: 2, openList: true },
     ],
@@ -5359,8 +5359,8 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"questionTotal","notation":"(4+4 marks)"}, totalMarks: 4,
     rows: [
     { id: "r-1", kind: "point", verbatim: "Force (F): Force x Distance ( left side ) = Force x Distance ( right side ) 30N x 2m = F x 5m", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "F = 60Nm/5m", marks: null, openList: true },
-    { id: "r-3", kind: "point", verbatim: "F = 12N", marks: null, openList: true },
+    { id: "r-2", kind: "point", verbatim: "F = 60Nm/5m", marks: null },
+    { id: "r-3", kind: "point", verbatim: "F = 12N", marks: null },
     ],
     questionFigure: {
           "candId": "technology-2015-OL-paper-secA-q6-art",
@@ -6179,7 +6179,7 @@ export const CARDS: SecCard[] = [
     questionText: "A circuit incorporating an electromagnet has a voltage of 12V and a current of 0.25 amps. Calculate the power used in the electromagnet. Note: Power = Current (I) × Voltage (V)",
     tariffModel: {"kind":"fixed","notation":"(10 Marks, 4+6)"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "P= 0.25 x 12 = 3W", marks: 6, openList: true },
+    { id: "r-1", kind: "point", verbatim: "P= 0.25 x 12 = 3W", marks: 6 },
     ],
     questionFigure: {
           "candId": "technology-2015-OL-paper-secC-q2a-ii-art",
@@ -6917,7 +6917,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"questionTotal","notation":"(2+2+4 marks)"}, totalMarks: 8,
     rows: [
     { id: "r-1", kind: "point", verbatim: "Improve fitness, monitor heart rate, monitor loss in calories, track performance on an ongoing basis, etc.", marks: null, contextNote: "The scheme prints (2+2+4 marks) for these parts together and does not say which part each mark is for, so they are assessed as a whole.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "Global Positioning System.", marks: null, openList: true },
+    { id: "r-2", kind: "point", verbatim: "Global Positioning System.", marks: null },
     ],
     questionFigure: {
           "candId": "technology-2016-OL-paper-secA-q1-art",
@@ -7116,7 +7116,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the abbreviation PCB.",
     tariffModel: {"kind":"fixed","notation":"(4+4 marks)"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Printed Circuit Board", marks: 4, openList: true },
+    { id: "r-1", kind: "point", verbatim: "Printed Circuit Board", marks: 4 },
     ],
     questionFigure: {
           "candId": "technology-2016-OL-paper-secA-q8-art",
@@ -7139,8 +7139,8 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the value of the voltage across the LED if the current is 0.012 amps and the resistance of the LED is 200 ohms. Note: V= I × R",
     tariffModel: {"kind":"questionTotal","notation":"(4+4 marks)"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Voltage = 0.012A x 200Ω", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "Voltage = 2.4V", marks: null, openList: true },
+    { id: "r-1", kind: "point", verbatim: "Voltage = 0.012A x 200Ω", marks: null },
+    { id: "r-2", kind: "point", verbatim: "Voltage = 2.4V", marks: null },
     ],
     questionFigure: {
           "candId": "technology-2016-OL-paper-secA-q8-art",
@@ -8004,7 +8004,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"questionTotal","notation":"(10 Marks, 4+6)"}, totalMarks: 4,
     rows: [
     { id: "r-1", kind: "point", verbatim: "1/R total = 1/R1 + 1/R2 = 1/200 + 1/100 = 3/200", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "R total = 200/3 = 66.7Ω", marks: null, openList: true },
+    { id: "r-2", kind: "point", verbatim: "R total = 200/3 = 66.7Ω", marks: null },
     ],
     questionFigure: {
           "candId": "technology-2016-OL-paper-secC-q2c-art",
@@ -9180,7 +9180,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by the abbreviation USB.",
     tariffModel: {"kind":"fixed","notation":"(6 Marks, 2+4)"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Universal Serial Bus.", marks: 2, openList: true },
+    { id: "r-1", kind: "point", verbatim: "Universal Serial Bus.", marks: 2 },
     ],
     questionFigure: {
           "candId": "technology-2017-OL-paper-secB-q2c-art",
@@ -10702,7 +10702,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by the abbreviation WBS.",
     tariffModel: {"kind":"fixed","notation":"(4+4 marks)"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Work Breakdown Structure.", marks: 4, openList: true },
+    { id: "r-1", kind: "point", verbatim: "Work Breakdown Structure.", marks: 4 },
     ],
   } as SecCard,
   {
@@ -10752,7 +10752,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by the abbreviation kWh.",
     tariffModel: {"kind":"fixed","notation":"(4+4 marks)"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "kiloWatt Hour", marks: 4, openList: true },
+    { id: "r-1", kind: "point", verbatim: "kiloWatt Hour", marks: 4 },
     ],
   } as SecCard,
   {
@@ -11524,7 +11524,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"questionTotal","notation":"(10 Marks, 4+6)"}, totalMarks: 6,
     rows: [
     { id: "r-1", kind: "point", verbatim: "100Ω = 100%, 5Ω = 5% (Gold Tolerance)", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "100Ω + 5Ω = 105Ω.", marks: null, openList: true },
+    { id: "r-2", kind: "point", verbatim: "100Ω + 5Ω = 105Ω.", marks: null },
     ],
     questionFigure: {
           "candId": "technology-2018-OL-paper-secC-q2a-art",
@@ -11617,7 +11617,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by the abbreviation IC when referring to electronic components.",
     tariffModel: {"kind":"fixed","notation":"(10 Marks, 4+6)"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Integrated Circuit.", marks: 4, openList: true },
+    { id: "r-1", kind: "point", verbatim: "Integrated Circuit.", marks: 4 },
     ],
     questionFigure: {
           "candId": "technology-2018-OL-paper-secC-q2c-art",
@@ -12140,7 +12140,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by the abbreviation CNC.",
     tariffModel: {"kind":"questionTotal","notation":"(10 Marks, 4+6)"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Computer Numerically Controlled.", marks: null, openList: true },
+    { id: "r-1", kind: "point", verbatim: "Computer Numerically Controlled.", marks: null },
     { id: "r-2", kind: "point", verbatim: "A CAD file of a part to be manufactured is sent to the CNC machine for production, etc.", marks: null, openList: true },
     ],
   } as SecCard,
@@ -12344,7 +12344,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Technology 2019 Ordinary Level — © State Examinations Commission.",
     id: "tech-2019-ol-a5-i", topicId: "tech-core-energy", conceptId: "core-energy",
     section: "A", questionRef: "2019 OL Section A Q5(i)",
-    stem: "On September 6th 2018, the Walney Extension became the world’s largest offshore wind farm, covering 145 km2 with 87 turbines.",
+    stem: "On September 6th 2018, the Walney Extension became the world’s largest offshore wind farm, covering 145 km² with 87 turbines.",
     questionText: "Give one advantage of offshore wind farms.",
     tariffModel: {"kind":"fixed","notation":"(4+4 marks)"}, totalMarks: 4,
     rows: [
@@ -12358,7 +12358,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Technology 2019 Ordinary Level — © State Examinations Commission.",
     id: "tech-2019-ol-a5-ii", topicId: "tech-core-energy", conceptId: "core-energy",
     section: "A", questionRef: "2019 OL Section A Q5(ii)",
-    stem: "On September 6th 2018, the Walney Extension became the world’s largest offshore wind farm, covering 145 km2 with 87 turbines.",
+    stem: "On September 6th 2018, the Walney Extension became the world’s largest offshore wind farm, covering 145 km² with 87 turbines.",
     questionText: "State two energy conversions that take place in a wind turbine.",
     tariffModel: {"kind":"questionTotal","notation":"(4+4 marks)"}, totalMarks: 4,
     rows: [
@@ -13311,7 +13311,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by the abbreviation DC when referring to a motor.",
     tariffModel: {"kind":"fixed","notation":"(10 Marks, 6+4)"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "DC: Direct Current", marks: 6, openList: true },
+    { id: "r-1", kind: "point", verbatim: "DC: Direct Current", marks: 6 },
     ],
     questionFigure: {
           "candId": "technology-2019-OL-paper-secC-q2c-art",
@@ -14213,7 +14213,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"questionTotal","notation":"(4+4 marks)"}, totalMarks: 4,
     rows: [
     { id: "r-1", kind: "point", verbatim: "Note: R= V/I", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "R= 9/0.06 = 150 Ω", marks: null, openList: true },
+    { id: "r-2", kind: "point", verbatim: "R= 9/0.06 = 150 Ω", marks: null },
     ],
     questionFigure: {
           "candId": "technology-2021-OL-paper-secA-q8-art",
@@ -14265,7 +14265,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do the letters USB stand for?",
     tariffModel: {"kind":"fixed","notation":"(4+4 marks)"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "USB: Universal Serial Bus.", marks: 4, openList: true },
+    { id: "r-1", kind: "point", verbatim: "USB: Universal Serial Bus.", marks: 4 },
     ],
     questionFigure: {
           "candId": "technology-2021-OL-paper-secA-q10-art",
@@ -14345,9 +14345,9 @@ export const CARDS: SecCard[] = [
     questionText: "A lever diagram is shown below. If a force of 50 N is applied as shown in the diagram, calculate the force F required to balance the lever.",
     tariffModel: {"kind":"questionTotal","notation":"(4+4 marks)"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "F x 0.5 M = 50 N x 0.8 M", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "F = 40 NM/0.5 M", marks: null, openList: true },
-    { id: "r-3", kind: "point", verbatim: "F = 80 N", marks: null, openList: true },
+    { id: "r-1", kind: "point", verbatim: "F x 0.5 M = 50 N x 0.8 M", marks: null },
+    { id: "r-2", kind: "point", verbatim: "F = 40 NM/0.5 M", marks: null },
+    { id: "r-3", kind: "point", verbatim: "F = 80 N", marks: null },
     ],
     questionFigure: {
           "candId": "technology-2021-OL-paper-secA-q11-ii-art",
@@ -15130,7 +15130,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"questionTotal","notation":"(10 Marks, 6 + 4)"}, totalMarks: 4,
     rows: [
     { id: "r-1", kind: "point", verbatim: "Note: P = V × I 2000 W = 230 V x I", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "I = 2000/230 = 8.69 Amps (A)", marks: null, openList: true },
+    { id: "r-2", kind: "point", verbatim: "I = 2000/230 = 8.69 Amps (A)", marks: null },
     ],
     questionFigure: {
           "candId": "technology-2021-OL-paper-secC-q2c-art",
@@ -16017,7 +16017,7 @@ export const CARDS: SecCard[] = [
     questionText: "A current of 0.013 A passes through a resistor of 300 Ω. Calculate the voltage drop across the resistor. Note: V = I × R",
     tariffModel: {"kind":"fixed","notation":"(4+4 marks)"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "V = 0.013 × 300 = 3.9V", marks: 4, openList: true },
+    { id: "r-1", kind: "point", verbatim: "V = 0.013 × 300 = 3.9V", marks: 4 },
     ],
     questionFigure: {
           "candId": "technology-2022-OL-paper-secA-q11-art",
@@ -16339,7 +16339,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by the abbreviation DC.",
     tariffModel: {"kind":"fixed","notation":"(6 Marks, 2+4)"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Direct current.", marks: 2, openList: true },
+    { id: "r-1", kind: "point", verbatim: "Direct current.", marks: 2 },
     ],
     questionFigure: {
           "candId": "technology-2022-OL-paper-secB-q3c-art",
@@ -17699,8 +17699,8 @@ export const CARDS: SecCard[] = [
     questionText: "A load of 300 N is to be lifted in a wheelbarrow. Calculate the effort required if the mechanical advantage is 2:1. Note: MA = Load/Effort",
     tariffModel: {"kind":"questionTotal","notation":"(4+4 marks)"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "300N/Effort = 2:1", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "Effort = 300/2 = 150N", marks: null, openList: true },
+    { id: "r-1", kind: "point", verbatim: "300N/Effort = 2:1", marks: null },
+    { id: "r-2", kind: "point", verbatim: "Effort = 300/2 = 150N", marks: null },
     ],
     questionFigure: {
           "candId": "technology-2023-OL-paper-secA-q11-art",
@@ -18288,7 +18288,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by the abbreviation PCB.",
     tariffModel: {"kind":"fixed","notation":"(10 marks, 6+4)"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Printed Circuit Board.", marks: 6, openList: true },
+    { id: "r-1", kind: "point", verbatim: "Printed Circuit Board.", marks: 6 },
     ],
     questionFigure: {
           "candId": "technology-2023-OL-paper-secC-q2a-art",
@@ -18335,7 +18335,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by the abbreviation DPDT.",
     tariffModel: {"kind":"fixed","notation":"(20 Marks, 6+8+6)"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Double Pole Double Throw.", marks: 6, openList: true },
+    { id: "r-1", kind: "point", verbatim: "Double Pole Double Throw.", marks: 6 },
     ],
     questionFigure: {
           "candId": "technology-2023-OL-paper-secC-q2b-art",
@@ -20019,7 +20019,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by the abbreviation IC.",
     tariffModel: {"kind":"fixed","notation":"(20 Marks, 6+8+6)"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Integrated circuit.", marks: 6, openList: true },
+    { id: "r-1", kind: "point", verbatim: "Integrated circuit.", marks: 6 },
     ],
     questionFigure: {
           "candId": "technology-2024-OL-paper-secC-q2b-art",
@@ -20097,7 +20097,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by the abbreviation PCB.",
     tariffModel: {"kind":"fixed","notation":"(10 Marks, 4+6)"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Printed circuit board.", marks: 4, openList: true },
+    { id: "r-1", kind: "point", verbatim: "Printed circuit board.", marks: 4 },
     ],
   } as SecCard,
   {
@@ -20813,8 +20813,8 @@ export const CARDS: SecCard[] = [
     questionText: "A voltage of 9 V is applied across a resistor of 100 Ω. Calculate the current flowing through the resistor.",
     tariffModel: {"kind":"questionTotal","notation":"(4+4 marks)"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "V = I x R, 9 = I x 100", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "I = 9/100 = 0.09A (90mA)", marks: null, openList: true },
+    { id: "r-1", kind: "point", verbatim: "V = I x R, 9 = I x 100", marks: null },
+    { id: "r-2", kind: "point", verbatim: "I = 9/100 = 0.09A (90mA)", marks: null },
     ],
     questionFigure: {
           "candId": "technology-2025-OL-paper-secA-q5-art",
@@ -21175,7 +21175,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the power delivered when the motor draws 10 A from the 48 V battery. Note: P = V × I",
     tariffModel: {"kind":"fixed","notation":"(6 Marks, 4+2)"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "P = 48 x 10 = 480 W", marks: 2, openList: true },
+    { id: "r-1", kind: "point", verbatim: "P = 48 x 10 = 480 W", marks: 2 },
     ],
   } as SecCard,
   {
@@ -21606,7 +21606,7 @@ export const CARDS: SecCard[] = [
     questionText: "Outline what is meant by the abbreviation DC when referring to a motor.",
     tariffModel: {"kind":"fixed","notation":"(20 Marks, 6+8+6)"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Direct current.", marks: 6, openList: true },
+    { id: "r-1", kind: "point", verbatim: "Direct current.", marks: 6 },
     ],
     questionFigure: {
           "candId": "technology-2025-OL-paper-secC-q2b-art",
@@ -22474,9 +22474,9 @@ export const CARDS: SecCard[] = [
     questionText: "A lever diagram is shown below. If a force of 40 N is applied as shown in the diagram, calculate the force F required to balance the lever.",
     tariffModel: {"kind":"questionTotal","notation":"(4+4 marks)"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "40 x 1 = F x 4", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "F = 40/4", marks: null, openList: true },
-    { id: "r-3", kind: "point", verbatim: "F = 10N", marks: null, openList: true },
+    { id: "r-1", kind: "point", verbatim: "40 x 1 = F x 4", marks: null },
+    { id: "r-2", kind: "point", verbatim: "F = 40/4", marks: null },
+    { id: "r-3", kind: "point", verbatim: "F = 10N", marks: null },
     ],
     questionFigure: {
           "candId": "technology-2026-OL-paper-secA-q6-ii-art",
@@ -22816,7 +22816,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by the abbreviation USB.",
     tariffModel: {"kind":"fixed","notation":"(6 Marks, 2+4)"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Universal Serial Bus.", marks: 2, openList: true },
+    { id: "r-1", kind: "point", verbatim: "Universal Serial Bus.", marks: 2 },
     ],
   } as SecCard,
   {
@@ -22844,7 +22844,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by the abbreviation MP when referring to a camera.",
     tariffModel: {"kind":"fixed","notation":"(6 Marks, 2+4)"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Megapixel.", marks: 2, openList: true },
+    { id: "r-1", kind: "point", verbatim: "Megapixel.", marks: 2 },
     ],
   } as SecCard,
   {
@@ -22900,7 +22900,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by the abbreviation MW when referring to electricity generation.",
     tariffModel: {"kind":"fixed","notation":"(8 Marks, 2+4+2)"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Megawatt.", marks: 2, openList: true },
+    { id: "r-1", kind: "point", verbatim: "Megawatt.", marks: 2 },
     ],
   } as SecCard,
   {
@@ -22928,7 +22928,7 @@ export const CARDS: SecCard[] = [
     questionText: "The average Irish household uses approximately 12 kWh of electricity per day. Typically, the cost per kWh is €0.40. Calculate the cost of electricity usage for one year.",
     tariffModel: {"kind":"fixed","notation":"(8 Marks, 2+4+2)"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "12 x 365 = 4380 x 0.4 = €1752", marks: 2, openList: true },
+    { id: "r-1", kind: "point", verbatim: "12 x 365 = 4380 x 0.4 = €1752", marks: 2 },
     ],
   } as SecCard,
   {
@@ -23336,8 +23336,8 @@ export const CARDS: SecCard[] = [
     questionText: "An LED light bulb in a circuit has a power rating of 3 Watts. Calculate the current that the light bulb will draw from a 9 V power supply.",
     tariffModel: {"kind":"questionTotal","notation":"(10 marks, 4+6)"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "(Note: P = V×I) 3 = 9 × I", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "I = 3/9 = 0.3333A", marks: null, openList: true },
+    { id: "r-1", kind: "point", verbatim: "(Note: P = V×I) 3 = 9 × I", marks: null },
+    { id: "r-2", kind: "point", verbatim: "I = 3/9 = 0.3333A", marks: null },
     ],
   } as SecCard,
   {

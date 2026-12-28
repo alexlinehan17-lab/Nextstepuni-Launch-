@@ -306,9 +306,9 @@ describe('Home Economics deferred source boundaries', () => {
     expect(get('q2').rows.map(r => r.permittedMarks)).toEqual(Array(3).fill([0, 1, 2]));
     expect(get('q3').rows.map(r => r.permittedMarks)).toEqual(Array(3).fill([0, 2]));
     expect(get('q6').rows).toHaveLength(3);
-    expect(get('q6').rows[0].contextNote?.split('\n\n')).toHaveLength(7);
-    expect(get('q6').rows[0].contextNote).toContain('Horticulture: Mushrooms; potatoes; vegetables; fruit.');
-    expect(get('q6').rows[0].contextNote).toContain('Prepared consumer foods: Cooked meat; pizza; sauces; bakery; confectionary.');
+    expect(get('q6').rows[0].printedAnswer?.split('\n\n')).toHaveLength(6);
+    expect(get('q6').rows[0].printedAnswer).toContain('Horticulture: Mushrooms; potatoes; vegetables; fruit.');
+    expect(get('q6').rows[0].printedAnswer).toContain('Prepared consumer foods: Cooked meat; pizza; sauces; bakery; confectionary.');
     expect(get('q8').rows.map(r => r.permittedMarks)).toEqual([[0, 2, 4], [0, 2]]);
     expect(get('q8').rows[0].contextNote).toContain('market value and/or a longer shelf life');
     expect(get('q10').rows[0].contextNote).toContain('access to funds');

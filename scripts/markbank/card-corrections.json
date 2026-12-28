@@ -26054,7 +26054,8 @@
        0,
        1
       ],
-      "contextNote": "Facility 1 you choose: name graded 1:0. All headings refer to that same facility. Complete examples: sports clubs e.g. GAA; rugby; swimming; tennis; golf; hill-walking; sailing; etc. Exercise classes e.g. gym; yoga; Pilates; dance; etc. Evening classes e.g. painting; cookery; music; etc. Cultural – cinema; book clubs; etc."
+      "contextNote": "Facility 1 you choose: name graded 1:0. All headings refer to that same facility.",
+      "printedAnswer": "sports clubs e.g. GAA; rugby; swimming; tennis; golf; hill-walking; sailing; etc. Exercise classes e.g. gym; yoga; Pilates; dance; etc. Evening classes e.g. painting; cookery; music; etc. Cultural – cinema; book clubs; etc."
      },
      {
       "id": "cost-1",
@@ -26066,7 +26067,8 @@
        1,
        2
       ],
-      "contextNote": "Facility 1 you choose: Each point graded 2:1:0. All headings refer to that same facility. Complete examples: initial costs – membership fees; ongoing costs – special equipment, clothes; etc."
+      "contextNote": "Facility 1 you choose: Each point graded 2:1:0. All headings refer to that same facility.",
+      "printedAnswer": "initial costs – membership fees; ongoing costs – special equipment, clothes; etc."
      },
      {
       "id": "value-1",
@@ -26078,7 +26080,8 @@
        1,
        2
       ],
-      "contextNote": "Facility 1 you choose: Each point graded 2:1:0. All headings refer to that same facility. Complete examples: amount of use/access; family rates; special discounts; extra benefits e.g. free entry to tournaments; friend/colleague can participate at a reduce fee; etc."
+      "contextNote": "Facility 1 you choose: Each point graded 2:1:0. All headings refer to that same facility.",
+      "printedAnswer": "amount of use/access; family rates; special discounts; extra benefits e.g. free entry to tournaments; friend/colleague can participate at a reduce fee; etc."
      },
      {
       "id": "facilities-1",
@@ -26092,7 +26095,7 @@
        3,
        4
       ],
-      "contextNote": "Facility 1 you choose: Each point graded 2:1:0. All headings refer to that same facility. Complete examples: classes/tuition professional advice; equipment provided; pitches for games /floodlighting/all weather; changing facilities, canteen/bar; etc.",
+      "contextNote": "Facility 1 you choose: Each point graded 2:1:0. All headings refer to that same facility.",
       "parts": [
        {
         "id": "point-1",
@@ -26114,7 +26117,8 @@
          2
         ]
        }
-      ]
+      ],
+      "printedAnswer": "classes/tuition professional advice; equipment provided; pitches for games /floodlighting/all weather; changing facilities, canteen/bar; etc."
      },
      {
       "id": "name-2",
@@ -26125,7 +26129,7 @@
        0,
        1
       ],
-      "contextNote": "Facility 2 you choose: name graded 1:0. All headings refer to that same facility. Complete examples: sports clubs e.g. GAA; rugby; swimming; tennis; golf; hill-walking; sailing; etc. Exercise classes e.g. gym; yoga; Pilates; dance; etc. Evening classes e.g. painting; cookery; music; etc. Cultural – cinema; book clubs; etc."
+      "contextNote": "Facility 2 you choose: name graded 1:0. All headings refer to that same facility."
      },
      {
       "id": "cost-2",
@@ -26137,7 +26141,7 @@
        1,
        2
       ],
-      "contextNote": "Facility 2 you choose: Each point graded 2:1:0. All headings refer to that same facility. Complete examples: initial costs – membership fees; ongoing costs – special equipment, clothes; etc."
+      "contextNote": "Facility 2 you choose: Each point graded 2:1:0. All headings refer to that same facility."
      },
      {
       "id": "value-2",
@@ -26149,7 +26153,7 @@
        1,
        2
       ],
-      "contextNote": "Facility 2 you choose: Each point graded 2:1:0. All headings refer to that same facility. Complete examples: amount of use/access; family rates; special discounts; extra benefits e.g. free entry to tournaments; friend/colleague can participate at a reduce fee; etc."
+      "contextNote": "Facility 2 you choose: Each point graded 2:1:0. All headings refer to that same facility."
      },
      {
       "id": "facilities-2",
@@ -26163,7 +26167,7 @@
        3,
        4
       ],
-      "contextNote": "Facility 2 you choose: Each point graded 2:1:0. All headings refer to that same facility. Complete examples: classes/tuition professional advice; equipment provided; pitches for games /floodlighting/all weather; changing facilities, canteen/bar; etc.",
+      "contextNote": "Facility 2 you choose: Each point graded 2:1:0. All headings refer to that same facility.",
       "parts": [
        {
         "id": "point-1",
@@ -62991,6 +62995,4513 @@
       "attribution": "SEC LCVP Link Modules 2026 Common Level marking scheme — © State Examinations Commission.",
       "presentationNote": "The original marking guidance for this question.",
       "documentKind": "scheme"
+     }
+    ]
+   }
+  },
+  "lcvp-2010-cl-a5": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 4. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "What are Michael’s weaknesses as a job seeker?",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 1 of 2. 2 @ 2m (1 + 1)",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ],
+      "printedAnswer": "1. His CV is not as good as it could be/it is not a good show case.\n2. His CV is not updated e.g. further education\n3. He has worked as an Architectural technician/ it is hard to get employment in the construction sector.\n4. Not flexible/not willing to emigrate\n5. No personal contact with potential employers/he is sending out, uploading CV to employers\n6. Lacks employment experience"
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "What are Michael’s weaknesses as a job seeker?",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 2 of 2.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "lcvp-2010-cl-a7": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 5. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "Outline three reasons why preparation for interviews pays off?",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 1 of 3. 3 @ 2m (1 + 1)",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ],
+      "printedAnswer": "1. Your answers allow an employer to get to know more about you and more about your personality than what is on your CV/give detailed responses/research the company/anticipate questions in advance/prepare answers.\n2. You only get one chance to make a first impression so dress appropriately/ use of body language/shaking hands/asking inappropriate questions\n3. Ensure employers won’t find out anything inappropriate about you from social networking sites.\n4. Interviews become easier when you have practiced public speaking."
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "Outline three reasons why preparation for interviews pays off?",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 2 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "id": "response-3",
+      "kind": "criterion",
+      "verbatim": "Outline three reasons why preparation for interviews pays off?",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 3 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "lcvp-2010-cl-a8": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 5. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "In Jane’s opinion how are some people responding positively to the downturn in the economy?",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ],
+      "contextNote": "Response 1 of 2. Two distinct statements. The scheme gives one statement four marks (2+2), and the other two or zero. It does not assign a particular printed statement to the higher award. Two statements 1@ 4m (2 + 2) 1@ 2m (0, 2)",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       }
+      ],
+      "printedAnswer": "1. Some people are opting to start their own businesses/Entrepreneurial activity is strong in Ireland which is good for the economy/will bring on even more business/ some past candidates who used her services are now employing people themselves.\n2. Many are using the fact that they are out of a job as a chance to review their own career paths."
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "In Jane’s opinion how are some people responding positively to the downturn in the economy?",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       2
+      ],
+      "contextNote": "Response 2 of 2."
+     }
+    ]
+   }
+  },
+  "lcvp-2010-cl-c1b": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 9. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "strengths",
+      "kind": "criterion",
+      "verbatim": "Strengths",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Two points under this heading. No repetition of points/examples. 4 @ 2m (1 + 1)",
+      "parts": [
+       {
+        "id": "response-1",
+        "verbatim": "Response 1",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "response-2",
+        "verbatim": "Response 2",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ],
+      "printedAnswer": "Strengths - location/product/service/staff/reputation/awards/loyal customers\nWeaknesses - poor management/need of capital/out of date premises/equipment\nOpportunities - new markets/expansion/new products/experience skilled employees\nThreats - competition/cost of finance/bad employees/economic downturn\n2 points under each heading No repetition of points/examples"
+     },
+     {
+      "id": "weaknesses",
+      "kind": "criterion",
+      "verbatim": "Weaknesses",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "parts": [
+       {
+        "id": "response-1",
+        "verbatim": "Response 1",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "response-2",
+        "verbatim": "Response 2",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "id": "opportunities",
+      "kind": "criterion",
+      "verbatim": "Opportunities",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "parts": [
+       {
+        "id": "response-1",
+        "verbatim": "Response 1",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "response-2",
+        "verbatim": "Response 2",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "id": "threats",
+      "kind": "criterion",
+      "verbatim": "Threats",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "parts": [
+       {
+        "id": "response-1",
+        "verbatim": "Response 1",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "response-2",
+        "verbatim": "Response 2",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "lcvp-2010-cl-c1d": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 9. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "How does the role of the entrepreneur differ from that of a manager in a business?",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 1 of 3. 3 @ 3m (1 + 2)",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       }
+      ],
+      "printedAnswer": "1. An entrepreneur comes up with an idea/ a manager is responsible for implementing it/a particular function/running the business.\n2. An entrepreneur takes risks whereas a manager does not necessarily take a risk.\n3. An entrepreneur works for themselves whereas a manager is often employed by others.\n4. An entrepreneur may not have specific training whereas a manager has specific training in one or more areas.\n5. An entrepreneur has the potential to make high profits whereas a manager is paid a set salary.\n6. An entrepreneur sets up the business and the manager runs it. Contrasts must be evident. No repetition of points."
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "How does the role of the entrepreneur differ from that of a manager in a business?",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 2 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       }
+      ]
+     },
+     {
+      "id": "response-3",
+      "kind": "criterion",
+      "verbatim": "How does the role of the entrepreneur differ from that of a manager in a business?",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 3 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "lcvp-2010-cl-c2b": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 10. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "Outline three benefits of teamwork to this activity.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 1 of 3. 3 @ 2m (1 + 1)",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ],
+      "printedAnswer": "Benefits of teamwork\n1. You get more work done/quicker/work shared.\n2. Everyone takes ownership of the part they are responsible for/responsibility shared/no one under too much pressure\n3. Experience & skills are shared/ variety of strengths/weaknesses/more ideas.\n4. Disputes are avoided as communication with each other is essential in teamwork/everyone has a say.\n5. Workers are more contented as relationships with colleagues improve/better motivation.\n6. Workers can work closely with those who have a common interest.\n7. Easier to solve problems, more than one approach reviewed.\n8. Communication/interpersonal skills improved."
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "Outline three benefits of teamwork to this activity.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 2 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "id": "response-3",
+      "kind": "criterion",
+      "verbatim": "Outline three benefits of teamwork to this activity.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 3 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "lcvp-2010-cl-c2d": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 11. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "Describe three ways a team can evaluate its group performance.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 1 of 3. 3 @ 3m (1 + 1 + 1)",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-3",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ],
+      "printedAnswer": "1. Compare what was achieved to the plans/targets drawn up/aims/goals/ how successful was the activity?\n2. Class discussion.\n3. Ask teachers/other adults.\n4. Teams can review how each member has developed/ new skills learnt/quality of what was learned?/do a SWOT/SCOT/SPOT analysis\n5. Were there many disagreements?\n6. How were disputes settled?\n7. Questionnaires."
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "Describe three ways a team can evaluate its group performance.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 2 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-3",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "id": "response-3",
+      "kind": "criterion",
+      "verbatim": "Describe three ways a team can evaluate its group performance.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 3 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-3",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "id": "unprinted-answer",
+      "kind": "criterion",
+      "verbatim": "The scheme prints no answer for this part.",
+      "marks": 0,
+      "unprinted": true,
+      "contextNote": "The missing content is the developed descriptions beyond the brief method names in options2,3,7 and the evaluation questions in options5,6. Keep those exact printed names and questions, plus both fuller options1 and4."
+     }
+    ]
+   }
+  },
+  "lcvp-2010-cl-c3b": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 11. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "Why do you think Gourmet Cafe want a customer-focused person for this job?",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       2
+      ],
+      "contextNote": "Response 1 of 3. Three distinct points: two receive two or zero marks and one receives one mark. Do not assign particular printed points to the higher awards. 3 points 2 @ 2m (0, 2) 1 @ 1m",
+      "printedAnswer": "1. The work involves dealing with the public.\n2. The worker must be willing to satisfy the demands of the customer in a pleasant way/good public image/good reputation.\n3. It is important that the customers feel happy with the service so that they return.\n4. Gives the business a competitive edge/boosts sales."
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "Why do you think Gourmet Cafe want a customer-focused person for this job?",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       2
+      ],
+      "contextNote": "Response 2 of 3."
+     },
+     {
+      "id": "response-3",
+      "kind": "criterion",
+      "verbatim": "Why do you think Gourmet Cafe want a customer-focused person for this job?",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ],
+      "contextNote": "Response 3 of 3."
+     }
+    ]
+   }
+  },
+  "lcvp-2010-cl-c3c": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 12. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "What advice would you give when completing an application form?",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 1 of 4. 4 @ 2m (1+1)",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ],
+      "printedAnswer": "1. Follow all instructions/use black biro/block caps/include photos if requested.\n2. Print details so that your handwriting can be read/complete on computer if you can/legibility/correct spelling.\n3. Answer all parts/be honest/include an extra sheet if necessary/ensure you sign the form\n4. Take a copy of the blank form and practise filling it in.\n5. Keep a copy of the completed form/for interview preparation. Submit in good time so you are not disqualified for being late.\n6. Do not leave to the last minute/rush filling in the form."
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "What advice would you give when completing an application form?",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 2 of 4.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "id": "response-3",
+      "kind": "criterion",
+      "verbatim": "What advice would you give when completing an application form?",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 3 of 4.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "id": "response-4",
+      "kind": "criterion",
+      "verbatim": "What advice would you give when completing an application form?",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 4 of 4.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "lcvp-2010-cl-c3d": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 12. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "Outline four pieces of information that should be included in a Contract of Employment.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 1 of 4. Four distinct pieces of information: two receive two one-mark components each, and two receive one mark each. 2 @ 2m (1+1) 2 @ 1m",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ],
+      "printedAnswer": "1. Details on wages/salary, how much you are paid/when you are paid/ how you are paid/overtime bonus.\n2. Holiday entitlements such as when work year begins/ when you can take holidays/ how many days holidays.\n3. Sick leave entitlements, how many days before a cert is needed/ details on payment while you are ill.\n4. Details of the job you are appointed to do/ job title\n5. Code of conduct/grievance procedure, who you can complain to and how you should complain.\n6. Details on statutory leave such as parental leave/maternity leave.\n7. Employers’ name/address, Employees’ name/address.\n8. Employees’ start date/duration of contract.\n9. Signature of employee."
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "Outline four pieces of information that should be included in a Contract of Employment.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 2 of 4.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "id": "response-3",
+      "kind": "criterion",
+      "verbatim": "Outline four pieces of information that should be included in a Contract of Employment.",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ],
+      "contextNote": "Response 3 of 4."
+     },
+     {
+      "id": "response-4",
+      "kind": "criterion",
+      "verbatim": "Outline four pieces of information that should be included in a Contract of Employment.",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ],
+      "contextNote": "Response 4 of 4."
+     }
+    ]
+   }
+  },
+  "lcvp-2010-cl-c4b": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 13. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "What makes for a successful/effective leader in any organisation?",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 1 of 3. 3 @ 2m (1+1)",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ],
+      "printedAnswer": "1. A good planner will ensure goals are achieved and carried out.\n2. They have a knowledge of all aspects of the work of the organisation.\n3. Charismatic personality so that people will work with them.\n4. Good decision maker so that progress can be made.\n5. Having good communication and listening skills.\n6. Being innovative, not afraid to try out new things.\n7. Being a good motivator so that he/she can encourage others in the organisation.\n8. Able to delegate."
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "What makes for a successful/effective leader in any organisation?",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 2 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "id": "response-3",
+      "kind": "criterion",
+      "verbatim": "What makes for a successful/effective leader in any organisation?",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 3 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "lcvp-2010-cl-c4c": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 13. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "How can an organisation benefit from effective leadership?",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 1 of 3. 3 @ 2m (1 + 1)",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ],
+      "printedAnswer": "1. They are more profitable/sucessful.\n2. They have a good reputation as an employer and generally.\n3. Workers are happy/less stressed/ less staff turnover/less industrial relations problems.\n4. Staff know their role/more productivity/motivated"
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "How can an organisation benefit from effective leadership?",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 2 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "id": "response-3",
+      "kind": "criterion",
+      "verbatim": "How can an organisation benefit from effective leadership?",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 3 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "lcvp-2010-cl-c4dii": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 14. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "Outline three ways of improving your communication skills.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 1 of 3. 3 @ 2m (1 + 1)",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ],
+      "printedAnswer": "1 Attend training course to get outside help.\n2 Practise speaking in public/join a drama group\n3 Improve your ICT skills/report writing skills\n4 Be well prepared so that you are not worrying about being caught out/you can answer questions asked/Mock Interviews\n5 Research/read self help books/web sites."
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "Outline three ways of improving your communication skills.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 2 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "id": "response-3",
+      "kind": "criterion",
+      "verbatim": "Outline three ways of improving your communication skills.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 3 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "lcvp-2010-cl-c5b": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 14. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "Outline three benefits to the student of participating in this activity.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 1 of 3. 3 @ 2m (1+1)",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ],
+      "printedAnswer": "1. The classes teamwork skills are practised/importance of listening to others.\n2. Awareness of helping others/the charity, is created which is good.\n3. Personal skills can be developed as the students can pick different roles to carry out.\n4. The self esteem of the students will improve as they will have a high profile around the school during this activity/work with people you have never worked with before.\n5. Taught the importance of planning which will help drawing up plans/study plans.\n6. Helped to complete an item for the Link Modules portfolio."
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "Outline three benefits to the student of participating in this activity.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 2 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "id": "response-3",
+      "kind": "criterion",
+      "verbatim": "Outline three benefits to the student of participating in this activity.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 3 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "lcvp-2010-cl-c5c": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 15. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "Explain the importance of financial planning for this activity.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 1 of 2. Two distinct responses: one receives three marks (2+1), the other two or zero. Do not fix a particular printed model to the higher award. 1 @ 3m (2 + 1) 1 @ 2m (0, 2)",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ],
+      "printedAnswer": "1. Targets can be set so that a realistic amount for the charity can be raised/is it worth doing/going ahead with?\n2. Monitor the amount of money collected for the charity by keeping lists.\n3. Financial planning to decide on what to charge.\n4. It will allow students interact with business if they decided to get sponsorship."
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "Explain the importance of financial planning for this activity.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       2
+      ],
+      "contextNote": "Response 2 of 2."
+     }
+    ]
+   }
+  },
+  "lcvp-2010-cl-c6a": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 16. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "Outline two advantages of doing work placement/shadowing.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 1 of 2. 2 @ 2m (1 + 1)",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ],
+      "printedAnswer": "1. You get to know what is involved in a particular job.\n2. You experience the reality of having to be somewhere on time/ each day etc./taste of the world of work.\n3. You have a referee for your CV/a contact.\n4. You may get offered summer/ part time work.\n5. You can make more informed decisions about your career choices.\n6. You learn new skills/improve skills.\n7. You can improve your self esteem/confidence from interaction with other adults.\n8. Helped complete your Link Modules portfolio.\n9. Motivates you to work harder in school."
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "Outline two advantages of doing work placement/shadowing.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 2 of 2.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "lcvp-2010-cl-c6b": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 16. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "Explain two obligations an employer has regarding health and safety at work.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 1 of 2. 2 @ 3m (1 + 2) Explanation and example The source prints (1 + 2), then Explanation and example, without assigning either word to a particular number.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       }
+      ],
+      "printedAnswer": "1. To provide safe working condition/proper facilities/breaks/holidays/proper working machines etc.\n2. To provide proper training/instruction/adequate signs displayed/fire drills\n3. To provide safety clothing & equipment.\n4. Prepare a safety statement/ensure risks are assessed.\n5. Take steps to avoid bullying.\n6. Appoint a Safety Officer/report accidents to Health and Safety Officer."
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "Explain two obligations an employer has regarding health and safety at work.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 2 of 2.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       }
+      ]
+     },
+     {
+      "id": "unprinted-answer",
+      "kind": "criterion",
+      "verbatim": "The scheme prints no answer for this part.",
+      "marks": 0,
+      "unprinted": true,
+      "contextNote": "The scheme requires Explanation and example. In particular, option5 Take steps to avoid bullying supplies no example. The scheme does not supply that required example."
+     }
+    ]
+   }
+  },
+  "lcvp-2010-cl-c6d": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 17. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "Describe four difficulties that a student may experience during his/her work shadowing or work experience.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 1 of 4. 4 @ 2m (1+1)",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ],
+      "printedAnswer": "1. Not having work to do/boredom.\n2. Finding it hard to talk to other people/overcoming personal worries/shyness.\n3. Lack of training for tasks/no instructions given/finding the work difficult.\n4. Not being treated well by the organisation/workers/over worked/exploited/long hours..\n5. Practical issues/transport/timekeeping/dress code.\n6. Being excluded/employees not interested in helping the student."
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "Describe four difficulties that a student may experience during his/her work shadowing or work experience.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 2 of 4.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "id": "response-3",
+      "kind": "criterion",
+      "verbatim": "Describe four difficulties that a student may experience during his/her work shadowing or work experience.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 3 of 4.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "id": "response-4",
+      "kind": "criterion",
+      "verbatim": "Describe four difficulties that a student may experience during his/her work shadowing or work experience.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 4 of 4.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "lcvp-2011-cl-a8": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 6. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "Personal growth and development can be achieved through involvement in voluntary work. Explain the meaning of this statement.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Use four distinct responses: the scheme gives two developed responses two marks each and the other two one mark each. Response 1 of 4 receives up to 2 marks. 2 @ 2m (1m+1m) 2 @ 1m",
+      "printedAnswer": "1. Personal characteristics are developed such as determination, patience and understanding. You learn to take initiative, show committment and be energetic.\n2. Improve skills/CV/will enhance employment prospects/can help with future working life.\n3. Make a difference to improve community/make a difference to the quality of peoples’ lives/making your community a safer and more pleasant place to live.\n4. Learned empathy; organised own fundraising event."
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "Personal growth and development can be achieved through involvement in voluntary work. Explain the meaning of this statement.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Use four distinct responses: the scheme gives two developed responses two marks each and the other two one mark each. Response 2 of 4 receives up to 2 marks."
+     },
+     {
+      "id": "response-3",
+      "kind": "criterion",
+      "verbatim": "Personal growth and development can be achieved through involvement in voluntary work. Explain the meaning of this statement.",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ],
+      "contextNote": "Use four distinct responses: the scheme gives two developed responses two marks each and the other two one mark each. Response 3 of 4 receives up to 1 marks."
+     },
+     {
+      "id": "response-4",
+      "kind": "criterion",
+      "verbatim": "Personal growth and development can be achieved through involvement in voluntary work. Explain the meaning of this statement.",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ],
+      "contextNote": "Use four distinct responses: the scheme gives two developed responses two marks each and the other two one mark each. Response 4 of 4 receives up to 1 marks."
+     }
+    ]
+   }
+  },
+  "lcvp-2011-cl-c1d": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 12. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "What advice would you give to a recently qualified person who is finding it difficult to get a job in their chosen career area?",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 1 of 3. 3 @ 3m (1 + 2)",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       }
+      ],
+      "printedAnswer": "1. Seek unpaid work experience in a relevant business to show that you are really interested in this area of work.\n2. Do voluntary work to show you are interested in adding to your CV/ not being idle/personal satisfaction.\n3. Investigate what further courses you could take so that you can keep up your skills/retrain/FAS/upskill.\n4. Be flexible in what work you would do as this will make you more attractive as an employee.\n5. Develop personal skills, such as teamwork which will make you more efficient as a worker.\n6. Make personal contact with potential employers/recruitment agencies.\n7. Set up your own business: grants/mentoring/fulfill personal ambition.\n8. Emigrate: move to a country where your skills /qualifications are needed. You are upskilled/trained which enhances your CV."
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "What advice would you give to a recently qualified person who is finding it difficult to get a job in their chosen career area?",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 2 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       }
+      ]
+     },
+     {
+      "id": "response-3",
+      "kind": "criterion",
+      "verbatim": "What advice would you give to a recently qualified person who is finding it difficult to get a job in their chosen career area?",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 3 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "lcvp-2011-cl-c2c": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 13. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "Outline the main factors which contributed to the success or failure of the visit-out.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 1 of 3. 3 @ 3m (1 + 2)",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       }
+      ],
+      "printedAnswer": "1. How well the visit was planned?\n2. Did arrangements work according to plan?\n3. Participation of all the class members.\n4. How welcoming/prepared the organisation we visited was for us?\n5. The quality of the research on the organisation.\n6. Quality of the questions asked/information received."
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "Outline the main factors which contributed to the success or failure of the visit-out.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 2 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       }
+      ]
+     },
+     {
+      "id": "response-3",
+      "kind": "criterion",
+      "verbatim": "Outline the main factors which contributed to the success or failure of the visit-out.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 3 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "lcvp-2011-cl-c3c-2": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 16. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "first-remedies",
+      "kind": "criterion",
+      "verbatim": "Identify two challenges faced by enterprises/organisations in the area. Explain two ways each challenge can be overcome.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Two one-mark remedies for the first chosen challenge. [2 x 2m challenges (0, 2)] [2 x 2m - ways to overcome (1 + 1)]",
+      "parts": [
+       {
+        "id": "response-1",
+        "verbatim": "Response 1",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "response-2",
+        "verbatim": "Response 2",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ],
+      "printedAnswer": "1. People have less money to spend/Recession/Lack of donations Change their product/service/diversify. Lower prices. Give value for money.\n2. High cost Negotiate new prices with suppliers. Find new suppliers. Move premises/re-negotiate rent. Reduce wage bill.\n3. Competition from others Have a unique good/service. Make sure quality is better thus keeping customers. Lower prices.\n4. Some organisations may be faced with higher demand for service but with less staff/money e.g. hospitals Reorganise how they do their work. Provide information so that customers understand why you are operating how you are. Voluntary workers.\n5. Location/rural/urban Remote area lack of services/online business. Urban – No Parking.\n6. Depopulation/Emigration Festivals. Source grant incentives to set up a new business. Provide education and training courses\n7. Environmental issue/Vandalism Set up task a force within the enterprise/organisation to address/monitor issues/look at data. Recycling CCTV"
+     },
+     {
+      "id": "second-remedies",
+      "kind": "criterion",
+      "verbatim": "Identify two challenges faced by enterprises/organisations in the area. Explain two ways each challenge can be overcome.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Two one-mark remedies for the second chosen challenge.",
+      "parts": [
+       {
+        "id": "response-1",
+        "verbatim": "Response 1",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "response-2",
+        "verbatim": "Response 2",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "lcvp-2011-cl-c4d": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 19. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "Discuss three benefits for workers who engage in further education and training throughout their working life.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 1 of 3. 3 @ 3m (1 + 2)",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       }
+      ],
+      "printedAnswer": "1. Improve skills: Better chance of promotion in their job/retention of work.\n2. Helps to find work in the future/Enhances your CV/Gives the employee choice for their future.\n3. New challenges: Keeps the employee motivated and interested.\n4. Certain careers (such as IT) need constant updating because of new developments..\n5. Employees now change careers more often so new qualifications are needed.\n6. Renumeration/greater responsibility."
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "Discuss three benefits for workers who engage in further education and training throughout their working life.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 2 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       }
+      ]
+     },
+     {
+      "id": "response-3",
+      "kind": "criterion",
+      "verbatim": "Discuss three benefits for workers who engage in further education and training throughout their working life.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 3 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "lcvp-2012-cl-c2d": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 12. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "Describe how the community/charity organisation can evaluate the success of its use of volunteers.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 1 of 3. 3 @ 3m (1 + 2)",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       }
+      ],
+      "printedAnswer": "1. Review if the aims of organisation are being met e.g. are the needs of the organisation being met by the volunteers/is the organisation run effectively. They can check the level of volunteer involvement.\n2. Check the retention level of volunteers. Do volunteers stay for a long-term and do they remain loyal to the organisation?\n3. Survey the volunteers and see if they are satisified with the work and feel valued by the management of the organisation. Ascertain whether or not they feel supported and whether they are benefiting from volunteering for the organisation.\n4. Have a group discussion of volunteers so that everyone can contribute. Ensure their opinions and feedback are spontaneous and honest.\n5. Survey the clients/local community; are their clients satisfied with the services provided? What would they change?"
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "Describe how the community/charity organisation can evaluate the success of its use of volunteers.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 2 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       }
+      ]
+     },
+     {
+      "id": "response-3",
+      "kind": "criterion",
+      "verbatim": "Describe how the community/charity organisation can evaluate the success of its use of volunteers.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 3 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "lcvp-2012-cl-c5b-2": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 16. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "agency-1-support",
+      "kind": "criterion",
+      "verbatim": "Type of support",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "First selected agency: two one-mark support details. Keep each support attached to its agency; do not transfer a printed example between agencies. 6 Marks Name agency 1m Type of support 2 @ 1m",
+      "parts": [
+       {
+        "id": "response-1",
+        "verbatim": "Response 1",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "response-2",
+        "verbatim": "Response 2",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ],
+      "printedAnswer": "1. County Enterprise Boards Mentoring services Gives advice Start your own business courses Grants for feasibility studies Capital grants for capital equipment/costs\n2. Enterprise Ireland Offers grants Gives advice\n3. Local Area Partnerships\n4. Leader Plus Grants Advice for new business in certain urban or rural areas or for certain types of business Provide premises Workshops/training\n5. FAS/Solas They provide training in certain areas They work with local colleges providing courses Employers can advertise jobs in their offices.\n6. Udaras na Gaeltachta\n7. IDA Ireland\n8. Teagasc\n9. Failte Ireland"
+     },
+     {
+      "id": "agency-2-support",
+      "kind": "criterion",
+      "verbatim": "Type of support",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Second selected agency: two one-mark support details. Use a different agency from the first response.",
+      "parts": [
+       {
+        "id": "response-1",
+        "verbatim": "Response 1",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "response-2",
+        "verbatim": "Response 2",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "id": "unprinted-answer",
+      "kind": "criterion",
+      "verbatim": "The scheme prints no answer for this part.",
+      "marks": 0,
+      "contextNote": "No support examples are printed for Local Area Partnerships, Udaras na Gaeltachta, IDA Ireland, Teagasc or Failte Ireland. All nine names and the full four printed support pools remain.",
+      "unprinted": true
+     }
+    ]
+   }
+  },
+  "lcvp-2012-cl-c6b": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 18. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "Explain the benefits that diversity in the workplace might bring.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 1 of 2. 2 @ 3m (2 + 1)",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ],
+      "printedAnswer": "1. Younger employees can learn from older employees, vice versa.\n2. Employees come from different backgrounds so will have a different outlook/viewpoint, which may help in decision making.\n3. You learn tolerance /no one person is better than another.\n4. Different work attitudes will have a positive affect on others.\n5. Improve a variety of skills eg languages."
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "Explain the benefits that diversity in the workplace might bring.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 2 of 2.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "lcvp-2013-cl-b2ii": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, pages 6, 7. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "Outline the types of support these agencies can give to help the town deal with the closure of Axel Computers.",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ],
+      "contextNote": "Response 1 of 2. Use the same two agencies selected in part (i). The scheme gives 2 @ 4m (2 + 2).",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       }
+      ],
+      "printedAnswer": "IDA Ireland: Provides advice for attracting other overseas investment into Ireland.\nThey can assist businesses who wish to set up in Ireland/grants\nThey will be able to market Claragh as a location for new companies who can export.\nThey work on building links between international businesses, third level education, academic and research centres to ensure the necessary skills and research and development capabilities are in place.\nThey can influence the competitive needs of Ireland's economy by actively engaging in the development of infrastructure, business support services, telecoms, education and regulatory issues e.g. EU policy.\nThe can provide essential information and statistics on key business sectors and locations within Ireland.\nThey can offer advice on property solutions for international investors/infrastructure\nEnterprise Ireland: Funding supports for start-ups, expansion and research and development.\nExport assistance with marketing support and access to an international network.\nSupports to develop competitiveness in Irish companies operating in international markets.\nAssistance with research and development for new products and services.\nConnections to customers overseas.\nCounty Enterprise Board: They provide grants for start-ups, feasibility grants and business expansion grants.\nProvide support/advice for small businesses with 10 employees or less, at local level.\nThey promote entrepreneurship/provide training/capacity building and women-in-business at local level.\nThe CEBs support both new and established businesses by offering mentoring.\nFAS (SOLAS): FÁS provides help and advice for those seeking employment to find suitable job opportunities.\nIt provides a range of training courses suited to the needs of jobseekers/relevant training/upskilling.\nDepartment of Social Protection: The Community Employment programme benefits the local community and voluntary organisations as those who are unemployed can work for these organisations and receive social welfare payments.\nThe JobBridge scheme provides work experience placements for those who are unable to get work without experience.\nLeader: To stimulate new and innovative ideas. Support the development and creation of rural business.\nFunding/grants available to develope new and existing local businesses, facilities and services.\nProvide mentoring services to businesses, farm families and community groups in getting their ideas off the ground.\nProvide training/upskilling courses."
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "Outline the types of support these agencies can give to help the town deal with the closure of Axel Computers.",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ],
+      "contextNote": "Response 2 of 2.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "lcvp-2013-cl-c2c": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 11. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "Explain how an employer can ensure that students have a meaningful and useful work experience.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 1 of 4. The scheme gives 3 @ 2m (1 + 1), plus 1 @ 1m. Four distinct responses;",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ],
+      "printedAnswer": "Employers should make sure that students receive proper training e.g. Health and Safety information/good induction at the start of the job.\nA clearly defined job description should be provided,including start and finish times, dress code, lunch arrangements etc.\nThey should provide a variety of tasks to broaden the experience. Not given boring non meaningful work. Kept busy/not over worked.\nThere should be a mentor assigned to the student who will look after them and answer any questions/provide feedback.\nTreat the student as a full time employee as far as possible. Not ignored, discriminated against.\nProvide information on a career path."
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "Explain how an employer can ensure that students have a meaningful and useful work experience.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 2 of 4.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "id": "response-3",
+      "kind": "criterion",
+      "verbatim": "Explain how an employer can ensure that students have a meaningful and useful work experience.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 3 of 4.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "id": "response-4",
+      "kind": "criterion",
+      "verbatim": "Explain how an employer can ensure that students have a meaningful and useful work experience.",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ],
+      "contextNote": "Response 4 of 4."
+     }
+    ]
+   }
+  },
+  "lcvp-2013-cl-c6d": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, pages 17, 18. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "Describe how your class would evaluate the success of the visit-in from the guest speaker.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 1 of 3. The scheme gives 3 @ 3m (1 + 1 + 1): Heading / Explanation / Reason. One requested description, with three complete evaluation responses.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-3",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ],
+      "printedAnswer": "Questionnaire: Can be given to the organization visited as well as to the class Reason: Easy to administer/collate results. Can be completed anonymously. Generally inexpensive. Good response rate. They are objective.\nAsk Teachers/Member of organisation visited for their opinion. Reason: Allows the class to practice their interview/communication skills. Questions can be explained if necessary. Easy to do. No cost involved. You will get honest feedback/review of teamwork.\nQuality of report -has enough information/correct type of information been learned. Reason: Easy method to use as all class members must produce a report. Reports can be compared easily.\nReview of Teamwork to see if the class put into practice what they have learned. Reason Objective was to work well as a team. All class members are aware of what is involved.\nClass Discussion: Varying opinions and discussions can be taken on board. Reason Easy to organize Everyone can participate. Allows one to see how much was learned. Good to show improvement or practice in communication skills."
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "Describe how your class would evaluate the success of the visit-in from the guest speaker.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 2 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-3",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "id": "response-3",
+      "kind": "criterion",
+      "verbatim": "Describe how your class would evaluate the success of the visit-in from the guest speaker.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 3 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-3",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "lcvp-2014-cl-c1d": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 8. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "Evaluate the different methods of research used in your Career Investigation.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 1 of 3. Original 3@3m (1 + 2 (0/2)). The two-mark component is indivisible: 0 or 2, no 1-mark partial.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       }
+      ],
+      "printedAnswer": "Use the Internet and websites/to review/assess information about different colleges, points requirements and career options. This is a useful method as it is convienient/fast way to access information you need.\nInterviewing a person involved in the career. This is useful to determine the skills and qualities required and to get information on the daily duties involved in the career.\nAttend open days in colleges. This is useful to determine the difference between the colleges. Speak to lecturers to get information about the courses.\nCareer Fairs e.g. Higher Options Conference. This allows you to get first hand/different information in the one place.\nMeeting with the Guidance Counsellor, given personal advice/options available to them.\nUse the local library/college propectus + valid expansion.\nWork experience/shadowing. To get a first hand insight into the career."
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "Evaluate the different methods of research used in your Career Investigation.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 2 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       }
+      ]
+     },
+     {
+      "id": "response-3",
+      "kind": "criterion",
+      "verbatim": "Evaluate the different methods of research used in your Career Investigation.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 3 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       }
+      ]
+     },
+     {
+      "id": "missing-library-expansion",
+      "kind": "criterion",
+      "verbatim": "The scheme prints no answer for this part.",
+      "marks": 0,
+      "unprinted": true,
+      "contextNote": "The scheme requires an expansion for option 6, “Use the local library/college propectus”, but does not supply it. The printed option and all other model responses remain above. The scheme gives three responses 3 marks each, 1 + 2 (0/2); use those existing response controls."
+     }
+    ]
+   }
+  },
+  "lcvp-2014-cl-c3d": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 10. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "Describe the ways in which an employer can ensure effective teamwork in his/her organisation.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 1 of 3. Original 3@3m (1 + 2 (0/2)). The two-mark component is indivisible: 0 or 2, no 1-mark partial.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       }
+      ],
+      "printedAnswer": "Ensure that the each member of the team understands the tasks/goals/targets. Make sure that all roles and responsibilities in the team are clearly defined.\nRotate the roles regularly so that that the workers become multiskilled/challenged/not bored/flexible.\nSet realistic deadlines for the assigned tasks so work is done on time/on target.\nEnsure that the team have adequate resources/training for the task to enable the task to be completed.\nReview the work regularly. Have regular meetings to monitor progress.\nHave a range of talents or strengths on the team/variety of skills/making the best use of aptitudes or abilities/workers learn from each other.\nMake sure that all ideas and opinions are heard and valued so every one feels part of the team.\nAppoint a strong team leader to motivate and encourage team members. Good communication with the team.\nHave conflict/disagreement resolution procedures in place so that conflicts can be resolved quickly/have team building excercises/resolve conflict quickly.\nRewards/incentives/bonus offered to the most successful/effective team to motivate them to work hard and win."
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "Describe the ways in which an employer can ensure effective teamwork in his/her organisation.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 2 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       }
+      ]
+     },
+     {
+      "id": "response-3",
+      "kind": "criterion",
+      "verbatim": "Describe the ways in which an employer can ensure effective teamwork in his/her organisation.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 3 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "lcvp-2014-cl-c6c": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 14. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "profile-1",
+      "kind": "criterion",
+      "verbatim": "Describe three possible problems that an entrepreneur may face when starting a business for the first time.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "Heading",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "Expansion",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         1,
+         2
+        ]
+       }
+      ],
+      "contextNote": "Complete profile 1 of 3. Original 3@1m (Heading) + 3@(1+1) expansion. Keep three complete problem/expansion profiles and all eight source models. Keep each response distinct and credit it only once.",
+      "printedAnswer": "Finance: Availability of start up capital and cash flow until the business shows a profit.\nLocation: Finding the best location from which to operate/good infrastructure/proximity to markets.\nStaffing: Finding the correct staff i.e. those who have the correct skills and work ethic.\nMarketing: Competitors are a challenge as customers need to be convinced about a new product.\nLegal issues: Around the start up of a company/planning/health and safety/ownership.\nProduct/Service: Getting it right/good quality sevice or product/to encourage sales/customer satisfaction.\nSkill set: May not have all the required business management skills/need to develop skills.\nInsufficient time: Due to existing job or commitment"
+     },
+     {
+      "id": "profile-2",
+      "kind": "criterion",
+      "verbatim": "Describe three possible problems that an entrepreneur may face when starting a business for the first time.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "Heading",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "Expansion",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         1,
+         2
+        ]
+       }
+      ],
+      "contextNote": "Complete profile 2 of 3."
+     },
+     {
+      "id": "profile-3",
+      "kind": "criterion",
+      "verbatim": "Describe three possible problems that an entrepreneur may face when starting a business for the first time.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "Heading",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "Expansion",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         1,
+         2
+        ]
+       }
+      ],
+      "contextNote": "Complete profile 3 of 3."
+     }
+    ]
+   }
+  },
+  "lcvp-2015-cl-c1d": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, pages 8, 9. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "Discuss three methods used to evaluate this activity.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 1 of 3. Original explicit components: Method 1m, Explanation 1m, Why 1m. All six original methods and every nested bullet remain, including the continuation onto scheme physical9.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "Method",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "Explanation",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-3",
+        "verbatim": "Why",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ],
+      "printedAnswer": "Questionnaire – can be given to the whole class/persons involved. • It is easy to administer/collate results. • It can be completed anonymously. • It is generally inexpensive. • Response rates tend to be good. • If correctly designed it can be objective.\nAsk the teacher/person involved for their opinion. • This allows the class to practise communication skills. • If questions are unclear they can be explained. • It is very easy to organise and carry out. • There is no cost involved. • Honest feedback/review of the activity can be received.\nA written report can be produced. • The information provided in the report allows the reader to get a good insight into the activity. • This is an easy method to use as class members must produce a report for the Portfolio of Coursework. • Reports can be discussed/compared for quality and content.\nReview teamwork – what teamwork elements worked well/didn’t work well? • Did all team members work well as a team? • Were all class members aware of their role and function? • How were any conflicts handled?\nClass discussion – opinions and discussions on the activity. • It is easy to organise. • A variety of opinions/views can be given. • Everyone has a chance to speak.\nReview of the aims/objectives • Have we achieved what we set out to do e.g. profit? • To measure the results against the aims/objectives."
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "Discuss three methods used to evaluate this activity.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 2 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "Method",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "Explanation",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-3",
+        "verbatim": "Why",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "id": "response-3",
+      "kind": "criterion",
+      "verbatim": "Discuss three methods used to evaluate this activity.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 3 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "Method",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "Explanation",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-3",
+        "verbatim": "Why",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "lcvp-2015-cl-c6c": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 16. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "Explain four disadvantages of using a questionnaire as a market research tool.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 1 of 4. Original explicit components: Statement 1m, Disadvantage 1m.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "Statement",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "Disadvantage",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ],
+      "printedAnswer": "If a question is omitted it may not be possible to ask the respondent again especially if there is anonymity.\nRespondents may not answer the questions honestly/biased questions/answers/leading questions/closed questions.\nIt can be difficult to get an adequate response to a postal questionnaire or one that requires the respondent to return it.\nRespondents can ignore certain questions; they may not be willing to answer a question as they do not want to reveal information about themselves.\nRespondents may misinterpret questions due to poor design and ambiguous language therefore skewing the results.\nIf a questionnaire is too long complex, questionnaire fatigue may set in/time consuming.\nQuestionnaires are not suitable for the visually impaired.\nCan be difficult to get an appropriate sample to complete/to reflect your target market/sample may not be representative of the target market.\nQuestionnaires are expensive to administer/print/distribute."
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "Explain four disadvantages of using a questionnaire as a market research tool.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 2 of 4.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "Statement",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "Disadvantage",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "id": "response-3",
+      "kind": "criterion",
+      "verbatim": "Explain four disadvantages of using a questionnaire as a market research tool.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 3 of 4.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "Statement",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "Disadvantage",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "id": "response-4",
+      "kind": "criterion",
+      "verbatim": "Explain four disadvantages of using a questionnaire as a market research tool.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 4 of 4.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "Statement",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "Disadvantage",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "lcvp-2015-cl-c6d": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 16. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "Describe how Information and Communications Technology (ICT) could be used effectively in this enterprise.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 1 of 4. Original explicit components: Method 1m, Use 1m.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "Method",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "Use",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ],
+      "printedAnswer": "Desk-top publishing could be used to make posters for promoting and advertising the enterprise/printing labels/posters.\nA social media presence could be created such as Facebook, Twitter to provide information and updates about the loom bands. It could also be used to take orders.\nThe internet/website/online - could be used to source and order raw materials at the lowest possible cost/advertisement etc.\nE-mail/mobile phone/instant messaging could be used to contact individuals involved/used by class to keep in contact.\nWordprocessing could be used to create invoices and other necessary documents. The mail merge facility could be used for sending correspondence.\nA database programme could be used to set up the details for all customers.\nSpeadsheets could be used for budgeting purposes as well as presenting fianancial statements.\nCAD/CAM - product design.\nPowerpoint - can be used to make a slide presentation about their enterprise/to show presentations at enterprise competitions."
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "Describe how Information and Communications Technology (ICT) could be used effectively in this enterprise.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 2 of 4.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "Method",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "Use",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "id": "response-3",
+      "kind": "criterion",
+      "verbatim": "Describe how Information and Communications Technology (ICT) could be used effectively in this enterprise.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 3 of 4.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "Method",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "Use",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "id": "response-4",
+      "kind": "criterion",
+      "verbatim": "Describe how Information and Communications Technology (ICT) could be used effectively in this enterprise.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 4 of 4.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "Method",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "Use",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "lcvp-2016-cl-c4b": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 12. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "Explain two of the underlined words in the advertisement.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 1 of 2. Explain TWO distinct underlined terms from all FOUR shown. Original 2@3m (2+1), with no 1-of-2 component award. CV and equal opportunities employer are bold, not underlined.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ],
+      "printedAnswer": "Interpersonal skills: skills we use to communicate and interact with each other.\nCovering letter: a letter that accompanies a CV/explains why you should be given an interview.\nReferences: a letter/email/phonecall that sets out your suitability/skills/qualities/employment history/from previous employer/personal contact/educational establishment/can be added to a CV\nPersonnel Manager: the person who is in charge of the department that deals with employment/training/support etc."
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "Explain two of the underlined words in the advertisement.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 2 of 2.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "lcvp-2016-cl-c6d": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 16. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "Discuss three reasons why education and training are important to business enterprises.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 1 of 3. THREE distinct responses. 3@3m (2+1): each response has a component worth two or zero marks, plus a one-mark component; no 1-of-2 award. All seven original models remain.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ],
+      "printedAnswer": "Better quality of goods/service- less mistakes/saves business money/makes business money/greater staff productivity/Q mark/industrial awards.\nStaff has more confidence/are more competent/capable- use initiative/work without supervision/managers can delegate.\nDeveloping skills- refresh old skills/develop new skills/upskill/keeps employees up-to-date with new work practices/technology.\nHealth & Safety standards-training will reduce potential risks to the health of employees/improve safety standards/creates a safe environment.\nBetter morale- investment in training and education creates a supportive workplace. Employees feel valued/more satisfaction towards their jobs/better employee retention rates/possibility of promotion.\nLegalities- certain types of training are compulsory by law- Safe Pass\nAdaptable workplace- adaptable to change/train to deal with change/can adapt to competition/laws."
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "Discuss three reasons why education and training are important to business enterprises.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 2 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "id": "response-3",
+      "kind": "criterion",
+      "verbatim": "Discuss three reasons why education and training are important to business enterprises.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 3 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "lcvp-2017-cl-c1d": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 9. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "Describe three methods of evaluating your career investigation.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 1 of 3. THREE distinct responses. 3@3m (1+2): each response has a one-mark component and a component worth either two or zero marks; no 1-of-2 award.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       }
+      ],
+      "printedAnswer": "Review information received. Has this information helped you to make an informed decision about your future career.\nReview the quantity of information. Did you get enough information to complete the portfolio item/get answers to a range of questions.\nAsk for feedback from teachers/interviewee on the information/details you got/ how well did you work.\nOutcome of the career investigation. Has this motivated you to work harder to attain this career/ be more realistic in your goals.\nReview of skills improved or new skills learned from doing the career investigation."
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "Describe three methods of evaluating your career investigation.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 2 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       }
+      ]
+     },
+     {
+      "id": "response-3",
+      "kind": "criterion",
+      "verbatim": "Describe three methods of evaluating your career investigation.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 3 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       }
+      ]
+     },
+     {
+      "id": "unprinted-answer",
+      "kind": "criterion",
+      "verbatim": "The scheme prints no answer for this part.",
+      "marks": 0,
+      "unprinted": true,
+      "contextNote": "Marking guidance: model 5 names a review of skills improved or learned but prints no developed evaluation. Keep that model, all other printed guidance and the original nine marks."
+     }
+    ]
+   }
+  },
+  "lcvp-2017-cl-c2c": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 10. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "Explain three issues which may occur in a business as a result of poor communication skills?",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 1 of 3. THREE distinct responses. 3@3m (1+2): each response has a one-mark component and a component worth either two or zero marks; no 1-of-2 award.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       }
+      ],
+      "printedAnswer": "Bad customer relations when queries or complaints are not handled well/decrease in returning business.\nLowers efficiency/poor quality- slow and inefficient work/missed orders if records are not well kept/employee errors/task not completed.\nEmployee Morale- employees lack enthusiasm /industrial relations suffer if employees are not consulted or informed of changes/plans, absenteeism.\nDecreased innovation- business ideas/improvements are not conveyed properly or acted on correctly.\nLoss of sales/reduction in profits due to the job not being done correctly/on time due to poor communication to the employees.\nHealth and safety - Accidents may occur/insurance implications/training not understood."
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "Explain three issues which may occur in a business as a result of poor communication skills?",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 2 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       }
+      ]
+     },
+     {
+      "id": "response-3",
+      "kind": "criterion",
+      "verbatim": "Explain three issues which may occur in a business as a result of poor communication skills?",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 3 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "lcvp-2017-cl-c5d": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, pages 13, 14. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "Describe in detail three important recruitment factors that employers look for in a potential employee.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 1 of 3. THREE distinct factors, original 3@3m(1+2). Keep the separate 1-mark and 2-mark components; no unprinted subdivision of the latter.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       }
+      ],
+      "printedAnswer": "Education/Qualifications, do they have the basic requirements for the job.\nRelevent work experience\nPersonal traits such as confidence, committment,willing to learn on the job, hard- working/productive, shows initiative, honest/trustworthy, reliable.\nGood communicator/ good personality, customer orientated employee, people person/ individuals need to be able to communicate with managers, other workers and customers.\nSkill set, do they have the necessary skills/variety of skills to do the job\nTeam-player – teamwork is a major feature of any work place. Workers need to get on with other team members and also perform their assigned tasks."
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "Describe in detail three important recruitment factors that employers look for in a potential employee.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 2 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       }
+      ]
+     },
+     {
+      "id": "response-3",
+      "kind": "criterion",
+      "verbatim": "Describe in detail three important recruitment factors that employers look for in a potential employee.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 3 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "1m",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       }
+      ]
+     },
+     {
+      "id": "unprinted-answer",
+      "kind": "criterion",
+      "verbatim": "The scheme prints no answer for this part.",
+      "marks": 0,
+      "unprinted": true,
+      "contextNote": "Marking guidance: model 2 prints “Relevent work experience” without the requested detailed description. Keep that exact source wording, every other model and the original nine marks."
+     }
+    ]
+   }
+  },
+  "lcvp-2017-cl-c6b": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 14. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "heading-1",
+      "kind": "criterion",
+      "verbatim": "Set out, under three headings, a plan to organise a careers exhibition.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Heading 1 of THREE open headings: any two valid points under this heading, no marks for headings. Original 3@2m(1+1). All seven model headings remain examples; Keep each response distinct and credit it only once.",
+      "parts": [
+       {
+        "id": "response-1",
+        "verbatim": "Response 1",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "response-2",
+        "verbatim": "Response 2",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ],
+      "printedAnswer": "Aims/Objectives\nResearch Methods\nAnalysis of Research\nAction Steps\nSchedule of Time\nSchedule of Costs\nEvaluation Methods"
+     },
+     {
+      "id": "heading-2",
+      "kind": "criterion",
+      "verbatim": "Set out, under three headings, a plan to organise a careers exhibition.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Heading 2 of THREE open headings: any two valid points under this heading, no marks for headings. Original 3@2m(1+1). All seven model headings remain examples; Keep each response distinct and credit it only once.",
+      "parts": [
+       {
+        "id": "response-1",
+        "verbatim": "Response 1",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "response-2",
+        "verbatim": "Response 2",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "id": "heading-3",
+      "kind": "criterion",
+      "verbatim": "Set out, under three headings, a plan to organise a careers exhibition.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Heading 3 of THREE open headings: any two valid points under this heading, no marks for headings. Original 3@2m(1+1). All seven model headings remain examples; Keep each response distinct and credit it only once.",
+      "parts": [
+       {
+        "id": "response-1",
+        "verbatim": "Response 1",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "response-2",
+        "verbatim": "Response 2",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "lcvp-2017-cl-c6d": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 14. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "Describe three ways the success of the careers exhibition night could be measured.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 1 of 3. Original 3@3m(1+1+1), Method +2 statements. Three distinct complete responses, each method 1 and two statements 1 each; the method alone never earns all 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "Method",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "Statement 1",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-3",
+        "verbatim": "Statement 2",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ],
+      "printedAnswer": "Class discussion: Review how the class worked together to organise the exhibition. Were there any issues prior to the event and on the night.\nQuestionnaire to students: did they meet a large number of exhibitors and were arrangements satisfactory for them.\nFeedback from Exhibitors/Principal/Teachers.\nWere the aims objectives for the exhibition met: did the activity come in on budget/were problems overcome easily.\nLarge turnout to the exhibition."
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "Describe three ways the success of the careers exhibition night could be measured.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 2 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "Method",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "Statement 1",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-3",
+        "verbatim": "Statement 2",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "id": "response-3",
+      "kind": "criterion",
+      "verbatim": "Describe three ways the success of the careers exhibition night could be measured.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 3 of 3.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "Method",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "Statement 1",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "component-3",
+        "verbatim": "Statement 2",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "lcvp-2018-cl-b3i": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 8. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "compare",
+      "kind": "criterion",
+      "verbatim": "COMPARE:",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Original rule: 6@1m; A minimum of 2 in each area. Credit TWO compare points here, TWO contrast points below, then TWO further DISTINCT points from either category. A point can be credited only once across all six slots.",
+      "parts": [
+       {
+        "id": "response-1",
+        "verbatim": "Response 1",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "response-2",
+        "verbatim": "Response 2",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ],
+      "printedAnswer": "Both need skilled reliable workers.\nBoth should provide appropriate training and have a duty of care to their workers.\nBoth must budget and operate within financial limits.\nBoth provide a product/service to benefit others."
+     },
+     {
+      "id": "contrast",
+      "kind": "criterion",
+      "verbatim": "CONTRAST:",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "TWO distinct contrast points. Do not reuse points credited in any other row. Keep each response distinct and credit it only once.",
+      "parts": [
+       {
+        "id": "response-1",
+        "verbatim": "Response 1",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "response-2",
+        "verbatim": "Response 2",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ],
+      "printedAnswer": "A voluntary body relies on people to work for free whereas a commercial business pays wages.\nVoluntary bodies rely on donations and grants for funds while a commercial business raises capital by personal investment/shares.\nVoluntary bodies are non-profit making and are concerned with social issues whereas a Commercial business is motivated to make a profit.\nClients often have no choice but to engage with the voluntary organisations whereas commercial business must always seek new customers/must keep existing customers.\nA Voluntary body is accountable to those who avail of their services-their clients, whereas a Commercial business is accountable to the shareholders/owners.\nA Voluntary body benefits the community whereas a Commercial Business benefits the owners/investors.\nA Voluntary body overall aim is to help others whereas the overall aim of a Commercial business is to produce a product/supply a service."
+     },
+     {
+      "id": "further",
+      "kind": "criterion",
+      "verbatim": "Compare and contrast a voluntary body with a commercial business.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "TWO further distinct points from either category, not already credited. Valid combinations are 2+4, 3+3 or 4+2; no fixed 3+3 split. Keep each response distinct and credit it only once.",
+      "parts": [
+       {
+        "id": "response-1",
+        "verbatim": "Response 1",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "response-2",
+        "verbatim": "Response 2",
+        "marks": 1,
+        "permittedMarks": [
+         0,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "lcvp-2022-cl-deferred-c3c": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 13. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "Identify and describe two skills that could be developed during this activity.",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ],
+      "contextNote": "Response 1 of 2. Two responses, each with two indivisible two-mark components. The scheme does not name separate identification/description awards. 2 x 4 marks (2 + 2)",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       }
+      ],
+      "printedAnswer": "1. Communication skills\n2. ICT skills\n3. Teamwork skills\n4. Presentation skills\n5. Research skills\n6. Leadership skills\n7. Report writing skills\n8. Planning skills\n9. Organisation skills\n10. Problem solving skills\n11. Time management skills\n12. Etc."
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "Identify and describe two skills that could be developed during this activity.",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ],
+      "contextNote": "Response 2 of 2.",
+      "parts": [
+       {
+        "id": "component-1",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       },
+       {
+        "id": "component-2",
+        "verbatim": "2m",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         2
+        ]
+       }
+      ]
+     },
+     {
+      "id": "unprinted-answer",
+      "kind": "criterion",
+      "verbatim": "The scheme prints no answer for this part.",
+      "marks": 0,
+      "unprinted": true,
+      "contextNote": "The scheme names eleven skills plus Etc. but prints no descriptions."
+     }
+    ]
+   }
+  },
+  "lcvp-2023-cl-deferred-c3d": {
+   "reason": "Link Modules, LC462CLP000EV.pdf, page 14. Show the shared examples once and retain each response and allocation.",
+   "set": {
+    "rows": [
+     {
+      "id": "response-1",
+      "kind": "criterion",
+      "verbatim": "What advice would you give to an entrepreneur who is considering setting up a business in your local area? Give four points.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "contextNote": "Response 1 of four. One response receives up to three marks and the other three up to two each. No named model is assigned the larger award. Complete original wording, models and allocation: What advice would you give to an entrepreneur who is considering setting up a business in your local area? Give four points. 9 marks 1 x 3m (1+1+1) 3 x 2m (1+1)",
+      "printedAnswer": "1. Conduct a feasibility study/Getting the product/service right- Do market research to determine if a market exists/look at competition\n2. Contact the local enterprise board for advice/mentoring/training\n3. Do a business plan/sets down short term and long-term objectives/ used to get a bank loan/show investors.\n4. Getting finance – ascertain the funding required to start a business/apply for grants that are available.\n5. Find the right business location/proximity to markets/good infrastructure/reduced transport costs/lease a premises.\n6. How to market the business/creating awareness/sufficient use of marketing strategies\n7. Research the availability of suitable employees/so you can select hardworking/flexible staff/talk to local colleges about training/courses available\n8. Check with the local council re planning requirements/permits/licenses secured/planning permission\n9. Investigate the future development plans for the area/are there any environmental issues that have to be considered\n10. Employee local people/Use local distributers and suppliers/better image"
+     },
+     {
+      "id": "response-2",
+      "kind": "criterion",
+      "verbatim": "What advice would you give to an entrepreneur who is considering setting up a business in your local area? Give four points.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 2 of four."
+     },
+     {
+      "id": "response-3",
+      "kind": "criterion",
+      "verbatim": "What advice would you give to an entrepreneur who is considering setting up a business in your local area? Give four points.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 3 of four."
+     },
+     {
+      "id": "response-4",
+      "kind": "criterion",
+      "verbatim": "What advice would you give to an entrepreneur who is considering setting up a business in your local area? Give four points.",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ],
+      "contextNote": "Response 4 of four."
      }
     ]
    }

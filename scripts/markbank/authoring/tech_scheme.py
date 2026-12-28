@@ -255,6 +255,9 @@ class TechScheme:
     def _parse(self):
         with open(self.path, encoding='utf-8') as fh:
             raw = fh.read()
+        # Source-only transcriptions of the worked diagrams are checked against
+        # the scheme above. They are not another question after Section C.
+        raw = raw.partition('<!-- markbank:worked-solutions -->')[0]
         # Section A first, named or not. Two sittings print no "Section A"
         # heading at all -- 2025 Higher opens straight into "Answer any twelve
         # questions" -- and requiring the heading lost all fifteen of that

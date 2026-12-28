@@ -16,7 +16,7 @@
   },
   "agricultural-science": {
     "cards": 2549,
-    "contentHash": "564bb7cf82927bbd",
+    "contentHash": "93aa153d895534ba",
     "coveragePct": 100.0,
     "covered": 2927,
     "excluded": 0,
@@ -94,7 +94,7 @@
   },
   "biology": {
     "cards": 6597,
-    "contentHash": "31d6edc863583571",
+    "contentHash": "c2ef7e0110c8da09",
     "coveragePct": 100.0,
     "covered": 5876,
     "excluded": 0,
@@ -169,7 +169,7 @@
   },
   "computer-science": {
     "cards": 582,
-    "contentHash": "023d1dc407016e6e",
+    "contentHash": "e2cb07793da33c46",
     "coveragePct": 100.0,
     "covered": 620,
     "excluded": 0,
@@ -184,7 +184,7 @@
   },
   "construction-studies": {
     "cards": 1310,
-    "contentHash": "d05bf5fe3bd76a68",
+    "contentHash": "be4fae6400bcec97",
     "coveragePct": 100.0,
     "covered": 874,
     "excluded": 0,
@@ -274,7 +274,7 @@
   },
   "economics": {
     "cards": 2297,
-    "contentHash": "8920e59884031a86",
+    "contentHash": "a5af1eaa08ac8153",
     "coveragePct": 100.0,
     "covered": 2268,
     "excluded": 0,
@@ -364,7 +364,7 @@
   },
   "geography": {
     "cards": 4641,
-    "contentHash": "eac69e24a1fa1b8c",
+    "contentHash": "0cd013bd0a4f8d03",
     "coveragePct": 100.0,
     "covered": 4316,
     "excluded": 0,
@@ -424,7 +424,7 @@
   },
   "home-economics": {
     "cards": 1953,
-    "contentHash": "5568efefaf99e3e7",
+    "contentHash": "3d89e4550322fde6",
     "coveragePct": 100.0,
     "covered": 1908,
     "excluded": 0,
@@ -454,7 +454,7 @@
   },
   "irish": {
     "cards": 3231,
-    "contentHash": "369612d79ceb4525",
+    "contentHash": "9fc3b8f42e430712",
     "coveragePct": 100.0,
     "covered": 3252,
     "excluded": 0,
@@ -529,7 +529,7 @@
   },
   "jc-classics": {
     "cards": 352,
-    "contentHash": "8494777fab7ba9c4",
+    "contentHash": "ebae4a8f5d1ccc2a",
     "coveragePct": 100.0,
     "covered": 514,
     "excluded": 0,
@@ -604,7 +604,7 @@
   },
   "jc-german": {
     "cards": 340,
-    "contentHash": "05874973aa0af75c",
+    "contentHash": "259fe2f298140ef7",
     "coveragePct": 100.0,
     "covered": 379,
     "excluded": 0,
@@ -724,7 +724,7 @@
   },
   "jc-mathematics": {
     "cards": 308,
-    "contentHash": "697e944c399558b4",
+    "contentHash": "4ca2efea673e3db0",
     "coveragePct": 100.0,
     "covered": 497,
     "excluded": 0,
@@ -859,7 +859,7 @@
   },
   "lcvp": {
     "cards": 905,
-    "contentHash": "bf19e092f4a1a487",
+    "contentHash": "0729f461b3bae7e2",
     "coveragePct": 100.0,
     "covered": 819,
     "excluded": 0,
@@ -1159,7 +1159,7 @@
   },
   "technology": {
     "cards": 2340,
-    "contentHash": "1cfb0f4ade9ddf6c",
+    "contentHash": "4b2ab5ac3b0ab808",
     "coveragePct": 100.0,
     "covered": 2747,
     "excluded": 0,

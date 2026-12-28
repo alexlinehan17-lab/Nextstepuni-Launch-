@@ -15,6 +15,7 @@ import type {
   IrishCriterion,
   SecRubricCard,
 } from '../../../../types/markBank';
+import { withPrintedAwards } from './printedAwards';
 import { withPrintedSupport } from './printedSupport';
 import authored from './authored.json';
 import higher2026P1 from './higher-2026-p1-authored.json';
@@ -362,12 +363,12 @@ const cloneCriteria = (card: AuthoredIrishCard): IrishCriterion[] =>
       criterion.maxMarks)));
     const allocation = placed && withPrintedSupport(card.id, criterion,
       withHeadedAnswers(withPrintedAnswers(placed, criterion)));
-    return {
+    return withPrintedAwards(card.id, {
       ...criterion,
       permittedMarks: [...criterion.permittedMarks],
       guidance: [...criterion.guidance],
       ...(allocation ? { allocation } : {}),
-    };
+    });
   });
 
 const makeCard = (card: AuthoredIrishCard): SecRubricCard => ({

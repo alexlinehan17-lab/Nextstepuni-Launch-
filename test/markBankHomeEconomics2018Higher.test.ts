@@ -57,6 +57,8 @@ describe('2018 Higher Home Economics: independently swept original sources', () 
   it('preserves complete lipid/vegetarian choices and BOTH required additive accounts', () => {
     expect(get('sb-q1b').rows.map(r => r.marks)).toEqual([3, 6]);
     expect(get('sb-q1b').rows[0].group?.options).toEqual(['Carbon(C)', 'Hydrogen(H)', 'Oxygen(O)']);
+    expect(get('sb-q1b').rows[0].group?.claimMax).toBe(3);
+    expect(get('sb-q1b').rows[0].openList).toBeUndefined();
     expect(get('sb-q1c').rows.map(r => r.marks)).toEqual([6, 6, 6]);
     expect(get('sb-q1c').rows[2].contextNote).toContain('arachidonic acid');
     expect(get('sb-q2a').rows.map(r => r.marks)).toEqual([9, 12, 9]);
@@ -67,10 +69,10 @@ describe('2018 Higher Home Economics: independently swept original sources', () 
     expect(get('sb-q3a').rows.map(r => r.marks)).toEqual([4, 16]);
     expect(get('sb-q3b').taskGroups?.map(g => g.marks)).toEqual([10, 10]);
     expect(get('sb-q3b').rows.map(r => r.marks)).toEqual([2, 2, 2, 4, 2, 2, 2, 4]);
-    expect(get('sb-q3b').rows[0].contextNote).toContain('Flavour Enhancers E600-699');
-    expect(get('sb-q3b').rows[0].contextNote).toContain('Monosodium Glutamate E621');
-    expect(get('sb-q3b').rows[4].contextNote).toContain('BHT (E321)');
-    expect(get('sb-q3b').rows[7].contextNote).toContain('reduces food waste');
+    expect(get('sb-q3b').rows[0].printedAnswer).toContain('Flavour Enhancers E600-699');
+    expect(get('sb-q3b').rows[0].printedAnswer).toContain('Monosodium Glutamate E621');
+    expect(get('sb-q3b').rows[4].printedAnswer).toContain('BHT (E321)');
+    expect(get('sb-q3b').rows[4].printedAnswer).toContain('reduces food waste');
   });
   it('keeps exact refrigeration, conflict and paired flooring tariffs', () => {
     expect(get('sb-q4b').rows.map(r => r.marks)).toEqual([12, 6, 4]);
@@ -81,7 +83,7 @@ describe('2018 Higher Home Economics: independently swept original sources', () 
     expect(get('sc-q1aiii').rows[0].contextNote).toContain('No separate importance/regulation quota');
     expect(get('sc-q1bii').rows.map(r => r.marks)).toEqual([4, 2, 4, 2, 4, 2]);
     expect(get('sc-q1bii').taskGroups?.map(g => g.marks)).toEqual([6, 6, 6]);
-    for (const text of ['Stone carpeting', 'Marble/travertine', 'Block Parquet', 'Tufted', 'linoleum']) expect(get('sc-q1bii').rows[0].contextNote).toContain(text);
+    for (const text of ['Stone carpeting', 'Marble/travertine', 'Block Parquet', 'Tufted', 'linoleum']) expect(get('sc-q1bii').rows[0].printedAnswer).toContain(text);
     expect(get('sc-q1ci').rows[0].contextNote).toContain('sustainability of EACH');
     expect(get('sc-q1ci').rows[0].contextNote).toContain('ANY THREE sources');
     expect(get('sc-q1ci').rows[0].contextNote).toContain('no required mix of energy-source types or internal mark split');
@@ -95,8 +97,8 @@ describe('2018 Higher Home Economics: independently swept original sources', () 
     expect(get('sc-q2cii').answerVariants?.find(v => v.label === 'shortening')?.rows[1].contextNote).toContain('pin fold in position');
     expect(get('sc-q3ai').rows.map(r => r.marks)).toEqual([4, 4, 4, 4, 4]);
     expect(get('sc-q3ai').rows[0].group?.options).toHaveLength(7);
-    expect(get('sc-q3ai').rows[2].contextNote).toContain('work (60%)');
-    expect(get('sc-q3ai').rows[2].contextNote).toContain('PLC courses are accepted by name only');
+    expect(get('sc-q3ai').rows[1].printedAnswer).toContain('work (60%)');
+    expect(get('sc-q3ai').rows[1].contextNote).toContain('PLC courses are accepted by name only');
     expect(get('sc-q3ai').rows[4].contextNote).toContain('SAME programme 2');
     expect(get('sc-q3ai').rows[4].parts).toBeUndefined();
     expect(get('sc-q3ai').rows[4].permittedMarks).toEqual([0, 4]);

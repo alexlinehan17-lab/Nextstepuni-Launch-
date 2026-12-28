@@ -75,8 +75,8 @@ describe('2020 Higher Home Economics: independently swept split booklets', () =>
     expect(c.taskGroups?.map(g => g.marks)).toEqual([13, 13]);
     expect(c.rows.map(r => r.marks)).toEqual([4, 6, 3, 4, 6, 3]);
     expect(c.rows[1].parts?.[0].permittedMarks).toEqual([0, 1, 2, 3]);
-    for (const label of ['Freezing:', 'Heat treatments:', 'Chemical preservation:', 'Dehydration:', 'Salting:', 'Brining']) expect(c.rows[0].contextNote).toContain(label);
-    expect(c.rows[0].contextNote).toContain('Incorrect concentration of vinegar');
+    for (const label of ['Freezing:', 'Heat treatments:', 'Chemical preservation:', 'Dehydration:', 'Salting:', 'Brining']) expect(c.rows[0].printedAnswer).toContain(label);
+    expect(c.rows[0].printedAnswer).toContain('Incorrect concentration of vinegar');
     expect(c.rows[5].contextNote).toContain('SAME selected method 2');
     expect(c.answerVariants).toBeUndefined();
   });
@@ -104,7 +104,12 @@ describe('2020 Higher Home Economics: independently swept split booklets', () =>
     expect(get('sc-q3ci').rows.map(r => r.marks)).toEqual([6, 6]);
     expect(get('sc-q3cii').taskGroups?.map(g => g.marks)).toEqual([9, 9]);
     expect(get('sc-q3cii').rows.map(r => r.marks)).toEqual([3, 3, 3, 3, 3, 3]);
-    expect(get('sc-q3cii').rows[0].contextNote).toContain('horse riding');
+    expect(get('sc-q3cii').rows[0].printedAnswer).toContain('horse riding');
+    const guidance = get('sc-q3cii').rows.flatMap(row => row.printedAnswer ? [row.printedAnswer] : []);
+    expect(guidance.filter(text => text.includes('horse riding'))).toHaveLength(1);
+    expect(guidance).toHaveLength(3);
+    expect(guidance[1]).toContain('Value for money:');
+    expect(guidance[2]).toContain('Benefit to the community:');
     expect(get('sc-q3biii').stem).toContain('126,900');
   });
   it('preserves seventeen original Atlas identities and restores all three missing electives', () => {

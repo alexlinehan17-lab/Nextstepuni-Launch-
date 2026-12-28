@@ -407,7 +407,7 @@ def build(year):
             card.update(kind='rubric', totalMarks=total,
                         rubric={'system': 'french', 'taskRequirements': [], 'criteria': criteria,
                                 'markingGuideNote': note, 'practiceNotes': c['practice']},
-                        schemePages=[c['schemePage']])
+                        schemePages=sorted({c['schemePage'], c.get('expressionPage', c['schemePage'])}))
         if len(parts) > 1:
             joins.append((cid, c['joinReason']))
         if total != c['marks']:

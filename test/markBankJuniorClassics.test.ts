@@ -14,6 +14,7 @@ import { expectSavedTopics } from './helpers/authoredTopics';
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
+import { stemKeepsPrintedBreaks } from '../components/MarkBank/stemText';
 import { JUNIOR_DECKS } from '../components/MarkBank/cards/juniorDecks';
 import { JUNIOR_SUBJECTS, loadCards } from '../components/MarkBank/deck';
 import { CURRICULUM } from '../curriculum';
@@ -212,6 +213,40 @@ describe('Junior Cycle Classics deck', () => {
       .filter(row => /(?:^|\n)[A-Z][A-Za-z /]{1,25}:\s*$/.test((row as { contextNote?: string }).contextNote ?? ''))
       .map(row => `${card.id} ${row.verbatim.slice(0, 30)}`));
     expect(dangling).toEqual([]);
+  });
+
+  it('keeps the distinct one- and two-mark lists for Echo and both names together for Image A', () => {
+    const echo = authored.find(c => c.id === 'jc-classics-2024-cl-q2-b')!.rows[0];
+    expect(echo).toMatchObject({ kind: 'criterion', marks: 2, permittedMarks: [0, 1, 2] });
+    const [two, one] = (echo as AuthoredRow & { contextNote: string }).contextNote.split('1 mark:');
+    expect(two).toContain('Opinion about why Hera’s actions were bad');
+    expect(one).toContain('Hera cursed Echo');
+    expect(one).not.toContain('Opinion');
+    expect(authored.find(c => c.id === 'jc-classics-2024-cl-q7-a')!.rows[0]).toMatchObject({
+      kind: 'criterion', permittedMarks: [0, 2, 4], contextNote: expect.stringContaining('Athena, Paris Hermes)'),
+    });
+  });
+
+  it('allows one mark per partial transliteration alongside the 4 + 3 + 3 full-credit steps', () => {
+    expect(authored.find(c => c.id === 'jc-classics-2026-cl-q21-b-i-iii')!.rows[0]).toMatchObject({
+      kind: 'criterion', permittedMarks: [0, 1, 2, 3, 4, 5, 6, 7, 8, 10],
+      contextNote: expect.stringContaining('1 mark: partial transliteration'),
+    });
+  });
+
+  it('keeps the paper response lines, the Sentence A condition and the scheme’s zero band', () => {
+    const card = (id: string) => authored.find(c => c.id === 'jc-classics-' + id)!;
+    expect(card('2025-cl-q7-c').questionText).toContain('Name of building, structure or public space 2:');
+    expect(card('2024-cl-q14-b').stem).toContain('Location:');
+    expect(stemKeepsPrintedBreaks('jc-classics', card('2024-cl-q14-b').stem)).toBe(true);
+    expect(stemKeepsPrintedBreaks('jc-classics', card('2026-cl-q19-a').stem)).toBe(false);
+    expect(card('2025-cl-q8-a').questionText).toMatch(/layout of the building[\s\S]*Name of event \/ activity:[\s\S]*Description:$/);
+    expect(card('2022-cl-q1').questionText?.match(/God \/ goddess of:/g)).toHaveLength(4);
+    expect(card('2025-cl-q22-a').rows[0]).toMatchObject({ contextNote: expect.stringContaining('not from Sentence A') });
+    expect(card('2023-cl-q1-b-c').rows).toHaveLength(2);
+    for (const row of card('2023-cl-q1-b-c').rows) {
+      expect(row).toMatchObject({ contextNote: expect.stringContaining('0 marks: Not attempted') });
+    }
   });
 
   // The paper letters its true-or-false lines itself (2026 Q24), and the scheme pays 2 for the first right and 1 for

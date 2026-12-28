@@ -90,7 +90,7 @@ describe('2012 Higher Home Economics: independently swept original sources', () 
       expect(c.rows[0].contextNote).toContain('supplies no model descriptions');
     }
     expect(get('sc-q3aii').rows.map(r => r.marks)).toEqual([5, 5, 5, 5]);
-    expect(get('sc-q3aii').rows[2].contextNote).toContain('cheaper imported goods');
+    expect(get('sc-q3aii').rows[2].printedAnswer).toContain('cheaper imported goods');
     expect([get('sc-q3bi-definition').totalMarks, get('sc-q3bi-value').totalMarks]).toEqual([6, 12]);
     expect(get('sc-q3cii').taskGroups?.map(g => g.marks)).toEqual([9, 9]);
     expect(get('sc-q3cii').rows[1].contextNote).toContain('provides no model evaluations');

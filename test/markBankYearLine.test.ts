@@ -44,4 +44,22 @@ describe('Foundation workings with a number on its own line', () => {
     expect(claimMatches(read(2026), '(ii) (7·35 + 2·53) ÷ 4·6 = OR (7·35 + 2·53)/4·6 (or similar)')).toBe(true);
     expect(claimMatches(comparableScheme('900 + 400 + 600 =\n5\nScale'), '900 + 400 + 600 = 5')).toBe(false);
   });
+
+  test('the Technology break-even quotient uses its printed denominator before the result', () => {
+    const formula = 'BEQ (break-even quantity) = Fixed costs\nManual cost per unit – automated cost per unit';
+    const claim = '= 500 ÷ (8.5 – 0.15) = 60';
+    const lines = '= 500 = 60\n8.5 – 0.15';
+    expect(claimMatches(comparableScheme(formula + '\n' + lines), claim)).toBe(true);
+    expect(claimMatches(comparableScheme(lines), claim)).toBe(false);
+    expect(claimMatches(comparableScheme(formula + '\n' + lines.replace('0.15', '0.25')), claim)).toBe(false);
+  });
+
+  test('matches the wrapped 2023 HL sustainability actions only across their own descriptions', () => {
+    const source = readFileSync('examiner-reports/agricultural-science/schemes/2023-hl.md', 'utf8');
+    for (const action of ['ASSAP (water) assessment', 'Increasing EBI of the herd', 'Improving soil health']) {
+      expect(claimMatches(comparableScheme(source), action)).toBe(true);
+    }
+    const changed = source.replace('\nUse of LESS / sow multispecies swards\nhealth\n', '\nAnother row\nhealth\n');
+    expect(claimMatches(comparableScheme(changed), 'Improving soil health')).toBe(false);
+  });
 });

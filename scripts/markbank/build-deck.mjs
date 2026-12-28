@@ -52,6 +52,8 @@ import { withLiveConceptId } from './liveConceptIds.mjs';
 import { isUnlistedOnlyGroup, isResponseSlotsOnlyGroup, groupSourceClaims } from './unlistedAnswerGroup.mjs';
 import { isPublishedAllocationRow } from '../../utils/markBankPublishedAllocations.mjs';
 import { conditionalMarksFault } from '../../utils/markBankConditionalMarks.mjs';
+import { sharedAllocationFault } from '../../utils/markBankSharedAllocation.mjs';
+import { biologyAllocations } from './biology-allocations.mjs';
 import { noAwardFault } from '../../utils/markBankNoAward.mjs';
 import { markingFamily, isJuniorDeck } from '../../utils/markBankSubjectFamily.mjs';
 import { writeJuniorDeckRegistry } from './juniorDecks.mjs';
@@ -852,6 +854,7 @@ const UNPRICED_SECTION_LINE = 'The paper gives {total} marks for {label} as a wh
 function unpricedSectionFault(c) {
   const s = c.unpricedSection;
   if (s === undefined) return 'a card with no total of its own must name the section its paper prices (unpricedSection)';
+  if (s?.notation !== undefined) return sharedAllocationFault(c, NO_SCHEME_PUBLISHED, UNPRINTED_ANSWER);
   if (c.noScheme) return 'an unpriced-section card has a scheme to lift its answers from';
   if (typeof s !== 'object' || s === null || typeof s.label !== 'string' || !s.label.length || s.label !== s.label.trim()
     || !Number.isInteger(s.totalMarks) || s.totalMarks <= 0
@@ -1704,6 +1707,7 @@ const SOURCE_BINDINGS = existsSync(SOURCE_BINDINGS_PATH)
 const subjectCorrections = CORRECTIONS[SUBJECT_ID] ?? {};
 const subjectSourceBindings = SOURCE_BINDINGS[SUBJECT_ID] ?? {};
 const rawIds = new Set(rawCards.map(card => card.id));
+const applyBiologyAllocation = SUBJECT_ID === 'biology' ? biologyAllocations(rawIds, subjectCorrections) : null;
 // Independently reviewed French reading corrections keep their original IDs.
 // The source ledger must explicitly authorize each replacement; every other
 // authored card continues through the existing validation and rendering path.
@@ -1770,6 +1774,7 @@ for (const raw of rawCards) {
     }
   }
   const card = structuredClone(raw);
+  applyBiologyAllocation?.(card);
   for (const [key, value] of Object.entries(correction?.set ?? {})) {
     if (value === null) delete card[key];
     else card[key] = value;
@@ -2482,7 +2487,8 @@ for (const c of cards) {
       .replace(/_{3,}/g, '')
       .replace(/\bThis question continues(?: on the next page)?\.?/gi, '')
       .replace(/\bSection B\s+Contexts and Applications\s+150 marks\b/gi, '')
-      .replace(/\s+/g, ' ')
+      // Authored equation lines and part boundaries must survive crop cleanup.
+      .replace(c.preserveQuestionLines === true ? /[^\S\r\n]+/g : /\s+/g, ' ')
       .trim();
     if (c.questionText !== originalQuestionText) {
       repaired.push(`${c.id}: removed duplicated answer-line/page furniture from its question-crop prompt`);
@@ -2774,6 +2780,7 @@ for (const c of cards) {
       `marks: ${r.marks === null || r.marks === undefined ? 'null' : r.marks}`];
     if (r.accepts?.length) parts.push(`accepts: ${JSON.stringify(r.accepts)}`);
     if (r.contextNote) parts.push(`contextNote: ${q(r.contextNote)}`);
+    if (r.printedAnswer) parts.push(`printedAnswer: ${q(r.printedAnswer)}`);
     if (r.permittedMarks) parts.push(`permittedMarks: ${JSON.stringify(r.permittedMarks)}`);
     if (r.parts) parts.push(`parts: ${JSON.stringify(r.parts)}`);
     if (r.publishedAllocations) parts.push('publishedAllocations: true');

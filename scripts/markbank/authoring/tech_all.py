@@ -752,6 +752,121 @@ BREAKS_OFF_NOTE = 'The printed scheme breaks off here, mid-sentence.'
 FALLBACK_TOPIC = 'tech-core-design'
 
 
+
+# The paper and the scheme both use superscripts. Keep the raised digits in
+# stems, questions and answers, including the minus sign in ten to the minus nine.
+PRINTED_POWERS = {
+    'tech-2011-hl-c4b': {'prompt': ['(Z/E)2', '(Z/E)²'], 'answer': [2, '(1.96/0.1)2', '(1.96/0.1)²'], 'closed': [3]},
+    'tech-2014-hl-b3b': {'prompt': ['m/s2', 'm/s²']},
+    'tech-2015-hl-c1d-ii': {'prompt': ['N/mm2', 'N/mm²']},
+    'tech-2018-hl-a12': {'prompt': ['m/s2', 'm/s²'], 'answer': [0, 'm/s2', 'm/s²'], 'closed': []},
+    'tech-2019-hl-a11-i': {'prompt': ['m/s2', 'm/s²']},
+    'tech-2019-hl-a11-ii': {'prompt': ['m/s2', 'm/s²']},
+    'tech-2019-ol-a5-i': {'prompt': ['km2', 'km²']},
+    'tech-2019-ol-a5-ii': {'prompt': ['km2', 'km²']},
+    'tech-2020-hl-c1a-i': {'prompt': ['10-9', '10⁻⁹'], 'answer': [0, '10-9', '10⁻⁹'], 'closed': [0]},
+    'tech-2020-hl-c1a-ii': {'prompt': ['10-9', '10⁻⁹']},
+    'tech-2023-hl-a5-i': {'prompt': ['m/s2', 'm/s²']},
+    'tech-2024-hl-a11-i': {'prompt': ['m/s2', 'm/s²']},
+    'tech-2025-hl-b2b-i': {'answer': [0, 'I2 x R or P=V2/R', 'I² x R or P=V²/R'], 'closed': [0, 1, 2, 3, 4]},
+}
+
+
+def restore_powers(card, spec):
+    if 'prompt' in spec:
+        old, new = spec['prompt']
+        if not any(old in card.get(key, '') for key in ('questionText', 'stem')):
+            raise ValueError(f"{card['id']} check paper power")
+        for key in ('questionText', 'stem'):
+            if card.get(key):
+                card[key] = card[key].replace(old, new)
+    if 'answer' in spec:
+        index, old, new = spec['answer']
+        row = card['rows'][index]
+        if old not in row['verbatim']:
+            raise ValueError(f"{card['id']} check scheme power")
+        row['verbatim'] = row['verbatim'].replace(old, new)
+        for i in spec['closed']:
+            card['rows'][i].pop('openList', None)
+
+
+# Each formula below has its own price printed beside it, in addition to
+# the whole calculation. Leave undivided calculations on their printed total.
+FORMULA_CREDIT = {
+    # (row, printed note, allowed marks)
+    'tech-2010-ol-a6': (1, '(Formula- 2 marks)', [0, 2, 4]),  # p5
+    'tech-2011-hl-a9-ii': (0, '(1 mark for formula, 1 mark for answer)', [0, 1, 2]),  # p6
+    'tech-2018-hl-a4': (0, '(Correct formula– 3 marks)', [0, 3, 6]),  # p5
+    'tech-2018-hl-a6': (0, '(Correct formula– 3 marks)', [0, 3, 6]),  # p5
+    'tech-2018-hl-a12': (0, '(Correct formula= 3 marks)', [0, 3, 6]),  # p8
+}
+# The two worked answers are in the figures, held back until reveal.
+# Keep the original figures and use their calculation as the marking row.
+WORKED = {
+    'tech-2018-hl-a6': 'Resistors in parallel: 1/Rt = 1/2000 + 1/3000\nTotal: 500 + 1200 = 1700 Ω',
+    'tech-2018-hl-a12': 'PE = mgh\nh = PE/mg = 7014.15/(65 x 9.81) = 11m\n(Alt Formula: Work = Force x Distance)',
+}
+
+
+def formula_credit(card):
+    uid = card['id']
+    if uid == 'tech-2011-hl-a12-ii':
+        # p8 prices the formula and answer individually. The substitution
+        # between them is working, with no price of its own.
+        a, b, c = card['rows']
+        note = '(2 marks for formula, 1 mark for answer)'
+        if not a['verbatim'].endswith(note) or card['totalMarks'] != 3:
+            raise ValueError(f'{uid} check formula and answer prices')
+        card['tariffModel']['kind'] = 'fixed'
+        card['rows'] = [
+            dict(id=a['id'], kind='point', verbatim=a['verbatim'].removesuffix(note).strip(), marks=2, contextNote=note),
+            dict(id=b['id'], kind='point', verbatim=b['verbatim'] + '\n' + c['verbatim'], marks=1),
+        ]
+    elif uid in FORMULA_CREDIT:
+        i, note, steps = FORMULA_CREDIT[uid]
+        row = card['rows'][i]
+        if uid in WORKED:
+            if not row.get('ask') or not card.get('figureKey'):
+                raise ValueError(f'{uid} missing the scheme working')
+            text = WORKED[uid]
+        else:
+            if not row['verbatim'].endswith(note):
+                raise ValueError(f'{uid} price moved away from its calculation')
+            text = row['verbatim'].removesuffix(note).strip()
+        if steps[-1] != row['marks']:
+            raise ValueError(f'{uid} different calculation total')
+        card['rows'][i] = dict(id=row['id'], kind='criterion', verbatim=text, marks=row['marks'],
+                               permittedMarks=steps, contextNote=note)
+
+
+def reviewed_answers(cards):
+    """Fixed keys are exhaustive, even where an adjacent row allows examples."""
+    with open(os.path.join(DIR, 'tech_fixed_keys.json'), encoding='utf-8') as f:
+        keys = json.load(f)
+    for card in cards:
+        uid = card['id']
+        spec = keys.get(uid)
+        if spec:
+            for index, value in spec['answers'].items():
+                row = card['rows'][int(index)]
+                if row['verbatim'] != value:
+                    raise ValueError(f"{uid} fixed answer changed on scheme pages {spec['pages']}")
+                row.pop('openList', None)
+        if uid in PRINTED_POWERS:
+            restore_powers(card, PRINTED_POWERS[uid])
+        formula_credit(card)
+        if uid == 'tech-2024-hl-c4b-iii':
+            # Scheme p22. Read each numerator over its denominator, before the next equals sign.
+            a, b, recommendation = card['rows']
+            if a['verbatim'] != 'BEQ (break-even quantity) = Fixed costs' or b['verbatim'] != (
+                    'Manual cost per unit – automated cost per unit = 500 = 60 8.5 – 0.15'):
+                raise ValueError(f'{uid} check break-even fractions')
+            a['verbatim'] = 'BEQ (break-even quantity) = Fixed costs ÷ (Manual cost per unit – automated cost per unit)'
+            b['verbatim'] = '= 500 ÷ (8.5 – 0.15) = 60'
+            for row in (a, b, recommendation):
+                row.pop('openList', None)
+
+
 def author(bind_figures=True):
     census = PC.census_subject(SUBJECT)
     # tech_figures.py calls this with the binding OFF, so that its worklist is
@@ -1421,6 +1536,7 @@ def author(bind_figures=True):
         card['topicId'] = topic
         card['conceptId'] = topic.replace('tech-', '')
 
+    reviewed_answers(cards)
     return cards, refused, examples, verdicts, stats
 
 

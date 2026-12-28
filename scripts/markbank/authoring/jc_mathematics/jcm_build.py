@@ -174,6 +174,11 @@ def build(year, lv, out_dir=FIG_DIR):
             qtext = bodies[0][1]
         else:
             qtext = ' '.join(f'{lab[lab.rfind("("):] if len({p[1] for p in parts}) == 1 else lab} {t}' for lab, t in bodies)
+        separate_lines = cid == 'jc-mathematics-2026-hl-q7-a-ii-b-i'
+        if separate_lines:
+            # Keep the second part outside the list and the two equations on separate lines.
+            qtext = qtext.replace(' (b)(i) #', '\n(b)(i) #').replace(
+                ' 3x + y = 18 x + 2y = 11', '\n3x + y = 18\nx + 2y = 11')
         if not qtext:
             qtext, stem = stem, ''
         # pages the question occupies; each must hold this question only
@@ -251,6 +256,8 @@ def build(year, lv, out_dir=FIG_DIR):
                 presentationNote='Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts '
                                  'needed for this task. Zoom in, then close the pages to return to your answer.'),
         )
+        if separate_lines:
+            card['preserveQuestionLines'] = True
         cards.append(card)
         codes = [gu.code for gu, _ in group]
         units_out.append(dict(id=cid, printedParts=printed(parts), schemeLabel=' + '.join(gu.label for gu, _ in group),

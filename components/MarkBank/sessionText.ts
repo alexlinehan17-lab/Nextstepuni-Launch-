@@ -34,7 +34,7 @@ export function anyNHeading(group: NonNullable<MarkRow['group']>): string {
     const step = group.perOptionSteps?.[0] ?? group.perOption;
     const only = group.optionMarks?.[0] !== undefined && Number.isFinite(step)
       ? Math.min(group.optionMarks[0], step) : group.optionMarks?.[0] ?? step;
-    if (Number.isFinite(only)) return price(only);
+    if (Number.isFinite(only) && only > 0) return price(only);
   }
   const one = group.claimMax === 1;
   const choice = group.responseSlotsOnly ? `${group.claimMax} valid ${one ? 'point' : 'points'}` : one ? 'One of these'
@@ -53,7 +53,7 @@ export function anyNHeading(group: NonNullable<MarkRow['group']>): string {
     }
     return `${choice} — ${steps.length === 1 ? price(steps[0]) : `${steps.join(' then ')} marks`}`;
   }
-  if (!Number.isFinite(group.perOption)) return choice;
+  if (!Number.isFinite(group.perOption) || group.perOption === 0) return choice;
   return one ? `${choice} — ${price(group.perOption)}` : `${choice} — ${price(group.perOption)} each`;
 }
 

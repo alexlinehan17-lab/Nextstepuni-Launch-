@@ -96,9 +96,27 @@ describe('answer clarity: priced answers are rows, not prose', () => {
       if (card.rubric.system !== 'geography') throw new Error(`${card.id}: wrong rubric`);
       // Every reviewed criterion's lines and the paper's own question: a row,
       // label, heading, option or direction must be a slice of one of them.
-      const corpus = normalise([...card.rubric.criteria.flatMap(criterion => criterion.guidance), card.questionText].join(' '));
+      const lines = card.rubric.criteria.flatMap(criterion => criterion.guidance);
+      const corpus = normalise([...lines, card.questionText].join(' '));
+      // The text layer interleaves cells. Check the exact words down each
+      // column, including the first answer that wraps in Q4's second row.
+      const columns: string[] = [];
+      if (card.id === 'geography-2025-hl-p1-q4') {
+        for (const { guidance } of card.rubric.criteria) {
+          const [, upper, lower, row, wrap] = guidance;
+          const heads = upper.split(' · ');
+          const ends = lower.split(' · ');
+          expect([heads.length, ends.length]).toEqual([3, 3]);
+          columns.push(...heads.map((head, i) => head + ' ' + ends[i]));
+          if (wrap) columns.push(row.split(' · ')[0] + ' ' + wrap);
+        }
+      }
+      if (card.id === 'geography-2018-ol-p1-q2-ii') {
+        expect(lines[1]).toBe('Q.2(ii) · 2m · Total 10m');
+        columns.push(lines[0] + ' ' + lines[2]);
+      }
       const lifted = (text: string, what: string) =>
-        expect(corpus.includes(normalise(text)), `${card.id}: ${what} "${text.slice(0, 50)}" is not lifted`).toBe(true);
+        expect(corpus.includes(normalise(text)) || columns.includes(text), `${card.id}: ${what} "${text.slice(0, 50)}" is not lifted`).toBe(true);
       const walk = (allocation: GeographyAllocation) => {
         for (const group of allocation.groups) {
           // Headings join the printed lines they come from like cells.
@@ -153,9 +171,20 @@ describe('answer clarity: priced answers are rows, not prose', () => {
     // criteria) and 2016 Ordinary Q12C (one line pricing three patterns).
     // + the carded deferred sittings' criteria (2022 Higher 235, 2023 Higher 236, 2024 Higher 222,
     // 2025 Higher 233).
-    expect([criteria, structuredCriteria]).toEqual([7689 + 235 + 236 + 222 + 233, 7689 + 235 + 236 + 222 + 233]);
-    expect(structured).toHaveLength(4153 + 120 + 124 + 124 + 120);
-    expect(fallback.map(card => card.id)).toEqual([]);
+    // Twenty-one deferred parts have a total but no published answer. The
+    // introduction is a statement of scope, never a set of one-mark SRPs.
+    const allCriteria = 7689 + 235 + 236 + 222 + 233;
+    expect([criteria, structuredCriteria]).toEqual([allCriteria, allCriteria - 21]);
+    expect(structured).toHaveLength(4153 + 120 + 124 + 124 + 120 - 21);
+    expect(fallback).toHaveLength(21);
+    for (const card of fallback) {
+      if (card.rubric.system !== 'geography') throw new Error(card.id);
+      expect(card.id).toContain('-deferred-');
+      expect(card.rubric.criteria).toHaveLength(1);
+      expect(card.rubric.criteria[0].allocation).toBeUndefined();
+      expect(card.rubric.unprintedAnswer?.citation).toContain('will only have been finalised');
+      expect(card.rubric.srpMarks).toBeUndefined();
+    }
 
     // 2010–2013 Higher options print one table for 80 marks: "Number of
     // aspects: 3 (27 + 27 + 26) · (4 @ 20 marks each)" over identifying,
@@ -837,7 +866,14 @@ describe('answer clarity: priced answers are rows, not prose', () => {
     const priced = /\b(\d+)\s*(?:marks?\s*)?for\s+[a-z]+\s*,\s*(\d+)\s*(?:marks?\s*)?for\s+[a-z]+|\(\s*[a-z]+\s+\d+\s*marks?\s*,\s*[a-z]+\s+\d+\s*marks?\s*\)|^Scale\s*[-–:]?\s*\d+\s*marks?.*Drafting/i;
     const unsplit = rows.filter(({ row }) => row.kind === 'criterion' && priced.test(row.verbatim) && !row.parts);
     // 2010 HL Q3(a) prices three details at note 4 + sketch 4 each, 24 in all: no two-part split adds up to the row.
-    expect(unsplit.map(({ card, row }) => `${card.id}/${row.id}: ${row.verbatim}`)).toEqual([
+    const joint = unsplit.filter(({ row }) => /^Scale/i.test(row.verbatim));
+    expect(joint).toHaveLength(26);
+    for (const { row } of joint) {
+      expect(row.contextNote).toContain('assessed together');
+      expect(row.permittedMarks).toEqual([0, 4, 6, 8]);
+      expect(row.marks).toBe(8);
+    }
+    expect(unsplit.filter(item => !joint.includes(item)).map(({ card, row }) => `${card.id}/${row.id}: ${row.verbatim}`)).toEqual([
       'cons-2010-hl-q3-a/internal: Internal Insulation System (note 4 marks, sketch 4 marks)',
       'cons-2010-hl-q3-a/external: External Insulation System (note 4 marks, sketch 4 marks)',
       'cons-2010-hl-q3-complete/a-internal: Internal Insulation System (note 4 marks, sketch 4 marks)',
@@ -849,7 +885,7 @@ describe('answer clarity: priced answers are rows, not prose', () => {
     // Every part is the scheme's own words (construction_paper.validate); a note that paraphrases the scheme's table
     // keeps only the words it prints, and a row whose head word the scheme does not print stays unsplit.
     // June's 1,284 and the 2022 Higher deferred sitting's 81 (construction_rows.py over its review).
-    expect(withParts).toHaveLength(1284 + 81);
+    expect(withParts).toHaveLength(1284 + 81 - 26);
     for (const { card, row } of withParts) {
       expect(rowPartsReconcile(row), `${card.id}/${row.id}`).toBe(true);
       // Every part is a word the row or its note prints, and the row's own text, marks and steps are untouched.

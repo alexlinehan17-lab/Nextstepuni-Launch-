@@ -1743,6 +1743,13 @@
       "* no marks awarded if character name not given"
      ]
     }
+   ],
+   "text": [
+    "Write down the epithets of any two characters in the Iliad.",
+    "Name of character 1:",
+    "Epithet:",
+    "Name of character 2:",
+    "Epithet:"
    ]
   },
   {
@@ -1895,6 +1902,8 @@
    "topic": "jc-classics-6-11",
    "text": [
     "(c) (i) Identify another ancient Greek or Roman source which deals with anger.",
+    "Author:",
+    "Title:",
     "(ii) What does this source say about views or values related to anger in the ancient world?"
    ],
    "rows": [
@@ -3234,26 +3243,27 @@
    ],
    "rows": [
     {
-     "kind": "anyN",
-     "verbatim": "Thales / Diogenes / Pythagoras",
-     "group": {
-      "claimMax": 3,
-      "perOption": 4,
-      "perOptionSteps": [
-       4,
-       3,
-       3
-      ],
-      "options": [
-       "Thales",
-       "Diogenes",
-       "Pythagoras"
-      ]
-     },
+     "kind": "criterion",
+     "verbatim": "10 marks: 4+3+3 (in any order)",
      "contextNote": [
-      "10 marks: 4+3+3 (in any order)",
+      "Thales",
+      "Diogenes",
+      "Pythagoras",
       "4 or 3 marks: fully correct transliteration",
       "1 mark: partial transliteration"
+     ],
+     "marks": 10,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10
      ]
     }
    ]

@@ -114,7 +114,7 @@ describe('2023 Higher Home Economics recovered tasks', () => {
     expect(rooms.rows[0].contextNote).toContain('17°C to 21°C');
     const light = get('he-2023-hl-sc-q1bi');
     expect(light.figure?.solution).toBe(true);
-    expect(light.figure?.alt).toContain('Refracted:');
+    expect(light.figure?.alt).toContain('Refracted — Rays of light bend');
     expect(light.rows).toHaveLength(4);
     for (const row of light.rows) {
       expect(row.parts?.map(p => p.permittedMarks)).toEqual([[0, 2], [0, 1, 2], [0, 1]]);
@@ -248,7 +248,7 @@ describe('2023 Higher Home Economics recovered tasks', () => {
     const bacteria = get('he-2023-hl-sa-q3');
     expect(bacteria.figure?.solution).toBe(true);
     expect(bacteria.rows[0].parts?.map(p => p.marks)).toEqual([2, 1, 2, 1]);
-    expect(bacteria.figure?.alt).toContain('Clostridium perfringens/welchii: vegetables');
+    expect(bacteria.figure?.alt).toContain('Clostridium perfringens/welchii — vegetables');
   });
 
   it('maps both new short tasks into their existing Atlas question and curriculum topic', () => {

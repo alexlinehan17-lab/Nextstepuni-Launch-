@@ -19221,32 +19221,6 @@
           4,
           6,
           8
-        ],
-        "parts": [
-          {
-            "id": "scale",
-            "verbatim": "Scale",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          },
-          {
-            "id": "drafting",
-            "verbatim": "Drafting",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          }
         ]
       }
     ],
@@ -20972,32 +20946,6 @@
           4,
           6,
           8
-        ],
-        "parts": [
-          {
-            "id": "scale",
-            "verbatim": "Scale",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          },
-          {
-            "id": "drafting",
-            "verbatim": "Drafting",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          }
         ]
       }
     ],
@@ -23890,32 +23838,6 @@
           4,
           6,
           8
-        ],
-        "parts": [
-          {
-            "id": "scale",
-            "verbatim": "Scale",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          },
-          {
-            "id": "drafting",
-            "verbatim": "Drafting",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          }
         ]
       }
     ],
@@ -25669,32 +25591,6 @@
           4,
           6,
           8
-        ],
-        "parts": [
-          {
-            "id": "scale",
-            "verbatim": "Scale",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          },
-          {
-            "id": "drafting",
-            "verbatim": "Drafting",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          }
         ]
       }
     ],
@@ -33231,32 +33127,6 @@
           4,
           6,
           8
-        ],
-        "parts": [
-          {
-            "id": "scale",
-            "verbatim": "Scale",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          },
-          {
-            "id": "drafting",
-            "verbatim": "Drafting",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          }
         ]
       }
     ],
@@ -34560,32 +34430,6 @@
           4,
           6,
           8
-        ],
-        "parts": [
-          {
-            "id": "scale",
-            "verbatim": "Scale",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          },
-          {
-            "id": "drafting",
-            "verbatim": "Drafting",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          }
         ]
       }
     ],
@@ -37011,32 +36855,6 @@
           4,
           6,
           8
-        ],
-        "parts": [
-          {
-            "id": "scale",
-            "verbatim": "Scale",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          },
-          {
-            "id": "drafting",
-            "verbatim": "Drafting",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          }
         ]
       }
     ],
@@ -42272,10 +42090,6 @@
             "marks": 5,
             "permittedMarks": [
               0,
-              1,
-              2,
-              3,
-              4,
               5
             ]
           },
@@ -42285,10 +42099,6 @@
             "marks": 5,
             "permittedMarks": [
               0,
-              1,
-              2,
-              3,
-              4,
               5
             ]
           }
@@ -42312,10 +42122,6 @@
             "marks": 5,
             "permittedMarks": [
               0,
-              1,
-              2,
-              3,
-              4,
               5
             ]
           },
@@ -42325,10 +42131,6 @@
             "marks": 5,
             "permittedMarks": [
               0,
-              1,
-              2,
-              3,
-              4,
               5
             ]
           }
@@ -42352,10 +42154,6 @@
             "marks": 5,
             "permittedMarks": [
               0,
-              1,
-              2,
-              3,
-              4,
               5
             ]
           },
@@ -42365,10 +42163,6 @@
             "marks": 5,
             "permittedMarks": [
               0,
-              1,
-              2,
-              3,
-              4,
               5
             ]
           }
@@ -42425,9 +42219,6 @@
             "marks": 4,
             "permittedMarks": [
               0,
-              1,
-              2,
-              3,
               4
             ]
           },
@@ -42437,11 +42228,6 @@
             "marks": 6,
             "permittedMarks": [
               0,
-              1,
-              2,
-              3,
-              4,
-              5,
               6
             ]
           }
@@ -43451,7 +43237,6 @@
             "marks": 2,
             "permittedMarks": [
               0,
-              1,
               2
             ]
           },
@@ -43461,9 +43246,6 @@
             "marks": 4,
             "permittedMarks": [
               0,
-              1,
-              2,
-              3,
               4
             ]
           }
@@ -43488,7 +43270,6 @@
             "marks": 2,
             "permittedMarks": [
               0,
-              1,
               2
             ]
           },
@@ -43498,9 +43279,6 @@
             "marks": 4,
             "permittedMarks": [
               0,
-              1,
-              2,
-              3,
               4
             ]
           }
@@ -43665,8 +43443,6 @@
             "marks": 3,
             "permittedMarks": [
               0,
-              1,
-              2,
               3
             ]
           },
@@ -43676,10 +43452,6 @@
             "marks": 5,
             "permittedMarks": [
               0,
-              1,
-              2,
-              3,
-              4,
               5
             ]
           }
@@ -43704,8 +43476,6 @@
             "marks": 3,
             "permittedMarks": [
               0,
-              1,
-              2,
               3
             ]
           },
@@ -43715,10 +43485,6 @@
             "marks": 5,
             "permittedMarks": [
               0,
-              1,
-              2,
-              3,
-              4,
               5
             ]
           }
@@ -43743,8 +43509,6 @@
             "marks": 3,
             "permittedMarks": [
               0,
-              1,
-              2,
               3
             ]
           },
@@ -43754,10 +43518,6 @@
             "marks": 5,
             "permittedMarks": [
               0,
-              1,
-              2,
-              3,
-              4,
               5
             ]
           }
@@ -43855,9 +43615,6 @@
             "marks": 4,
             "permittedMarks": [
               0,
-              1,
-              2,
-              3,
               4
             ]
           },
@@ -43867,11 +43624,6 @@
             "marks": 6,
             "permittedMarks": [
               0,
-              1,
-              2,
-              3,
-              4,
-              5,
               6
             ]
           }
@@ -43896,9 +43648,6 @@
             "marks": 4,
             "permittedMarks": [
               0,
-              1,
-              2,
-              3,
               4
             ]
           },
@@ -43908,11 +43657,6 @@
             "marks": 6,
             "permittedMarks": [
               0,
-              1,
-              2,
-              3,
-              4,
-              5,
               6
             ]
           }
@@ -43937,9 +43681,6 @@
             "marks": 4,
             "permittedMarks": [
               0,
-              1,
-              2,
-              3,
               4
             ]
           },
@@ -43949,11 +43690,6 @@
             "marks": 6,
             "permittedMarks": [
               0,
-              1,
-              2,
-              3,
-              4,
-              5,
               6
             ]
           }
@@ -44009,8 +43745,6 @@
             "marks": 3,
             "permittedMarks": [
               0,
-              1,
-              2,
               3
             ]
           },
@@ -44020,10 +43754,6 @@
             "marks": 5,
             "permittedMarks": [
               0,
-              1,
-              2,
-              3,
-              4,
               5
             ]
           }
@@ -44048,8 +43778,6 @@
             "marks": 3,
             "permittedMarks": [
               0,
-              1,
-              2,
               3
             ]
           },
@@ -44059,10 +43787,6 @@
             "marks": 5,
             "permittedMarks": [
               0,
-              1,
-              2,
-              3,
-              4,
               5
             ]
           }
@@ -44087,8 +43811,6 @@
             "marks": 3,
             "permittedMarks": [
               0,
-              1,
-              2,
               3
             ]
           },
@@ -44098,10 +43820,6 @@
             "marks": 5,
             "permittedMarks": [
               0,
-              1,
-              2,
-              3,
-              4,
               5
             ]
           }
@@ -44137,9 +43855,6 @@
             "marks": 4,
             "permittedMarks": [
               0,
-              1,
-              2,
-              3,
               4
             ]
           },
@@ -44149,11 +43864,6 @@
             "marks": 6,
             "permittedMarks": [
               0,
-              1,
-              2,
-              3,
-              4,
-              5,
               6
             ]
           }
@@ -44178,9 +43888,6 @@
             "marks": 4,
             "permittedMarks": [
               0,
-              1,
-              2,
-              3,
               4
             ]
           },
@@ -44190,11 +43897,6 @@
             "marks": 6,
             "permittedMarks": [
               0,
-              1,
-              2,
-              3,
-              4,
-              5,
               6
             ]
           }
@@ -44219,9 +43921,6 @@
             "marks": 4,
             "permittedMarks": [
               0,
-              1,
-              2,
-              3,
               4
             ]
           },
@@ -44231,11 +43930,6 @@
             "marks": 6,
             "permittedMarks": [
               0,
-              1,
-              2,
-              3,
-              4,
-              5,
               6
             ]
           }
@@ -47390,32 +47084,6 @@
           4,
           6,
           8
-        ],
-        "parts": [
-          {
-            "id": "scale",
-            "verbatim": "Scale",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          },
-          {
-            "id": "drafting",
-            "verbatim": "Drafting",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          }
         ]
       }
     ],
@@ -47595,32 +47263,6 @@
           4,
           6,
           8
-        ],
-        "parts": [
-          {
-            "id": "scale",
-            "verbatim": "Scale",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          },
-          {
-            "id": "drafting",
-            "verbatim": "Drafting",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          }
         ]
       },
       {
@@ -50965,32 +50607,6 @@
           4,
           6,
           8
-        ],
-        "parts": [
-          {
-            "id": "scale",
-            "verbatim": "Scale",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          },
-          {
-            "id": "drafting",
-            "verbatim": "Drafting",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          }
         ]
       }
     ],
@@ -51160,32 +50776,6 @@
           4,
           6,
           8
-        ],
-        "parts": [
-          {
-            "id": "scale",
-            "verbatim": "Scale",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          },
-          {
-            "id": "drafting",
-            "verbatim": "Drafting",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          }
         ]
       },
       {
@@ -56778,32 +56368,6 @@
           4,
           6,
           8
-        ],
-        "parts": [
-          {
-            "id": "scale",
-            "verbatim": "Scale",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          },
-          {
-            "id": "drafting",
-            "verbatim": "Drafting",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          }
         ]
       },
       {
@@ -59574,32 +59138,6 @@
           4,
           6,
           8
-        ],
-        "parts": [
-          {
-            "id": "scale",
-            "verbatim": "Scale",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          },
-          {
-            "id": "drafting",
-            "verbatim": "Drafting",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          }
         ]
       }
     ],
@@ -59711,32 +59249,6 @@
           4,
           6,
           8
-        ],
-        "parts": [
-          {
-            "id": "scale",
-            "verbatim": "Scale",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          },
-          {
-            "id": "drafting",
-            "verbatim": "Drafting",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          }
         ]
       },
       {
@@ -65076,10 +64588,6 @@
             "marks": 5,
             "permittedMarks": [
               0,
-              1,
-              2,
-              3,
-              4,
               5
             ]
           },
@@ -65089,10 +64597,6 @@
             "marks": 5,
             "permittedMarks": [
               0,
-              1,
-              2,
-              3,
-              4,
               5
             ]
           }
@@ -65116,10 +64620,6 @@
             "marks": 5,
             "permittedMarks": [
               0,
-              1,
-              2,
-              3,
-              4,
               5
             ]
           },
@@ -65129,10 +64629,6 @@
             "marks": 5,
             "permittedMarks": [
               0,
-              1,
-              2,
-              3,
-              4,
               5
             ]
           }
@@ -65156,10 +64652,6 @@
             "marks": 5,
             "permittedMarks": [
               0,
-              1,
-              2,
-              3,
-              4,
               5
             ]
           },
@@ -65169,10 +64661,6 @@
             "marks": 5,
             "permittedMarks": [
               0,
-              1,
-              2,
-              3,
-              4,
               5
             ]
           }
@@ -65213,9 +64701,6 @@
             "marks": 4,
             "permittedMarks": [
               0,
-              1,
-              2,
-              3,
               4
             ]
           },
@@ -65225,11 +64710,6 @@
             "marks": 6,
             "permittedMarks": [
               0,
-              1,
-              2,
-              3,
-              4,
-              5,
               6
             ]
           }
@@ -65380,7 +64860,6 @@
             "marks": 2,
             "permittedMarks": [
               0,
-              1,
               2
             ]
           },
@@ -65390,9 +64869,6 @@
             "marks": 4,
             "permittedMarks": [
               0,
-              1,
-              2,
-              3,
               4
             ]
           }
@@ -65417,7 +64893,6 @@
             "marks": 2,
             "permittedMarks": [
               0,
-              1,
               2
             ]
           },
@@ -65427,9 +64902,6 @@
             "marks": 4,
             "permittedMarks": [
               0,
-              1,
-              2,
-              3,
               4
             ]
           }
@@ -65743,32 +65215,6 @@
           4,
           6,
           8
-        ],
-        "parts": [
-          {
-            "id": "scale",
-            "verbatim": "Scale",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          },
-          {
-            "id": "drafting",
-            "verbatim": "Drafting",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          }
         ]
       },
       {
@@ -68583,32 +68029,6 @@
           4,
           6,
           8
-        ],
-        "parts": [
-          {
-            "id": "scale",
-            "verbatim": "Scale",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          },
-          {
-            "id": "drafting",
-            "verbatim": "Drafting",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          }
         ]
       },
       {
@@ -79279,32 +78699,6 @@
           4,
           6,
           8
-        ],
-        "parts": [
-          {
-            "id": "scale",
-            "verbatim": "Scale",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          },
-          {
-            "id": "drafting",
-            "verbatim": "Drafting",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          }
         ]
       },
       {
@@ -81483,32 +80877,6 @@
           4,
           6,
           8
-        ],
-        "parts": [
-          {
-            "id": "scale",
-            "verbatim": "Scale",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          },
-          {
-            "id": "drafting",
-            "verbatim": "Drafting",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          }
         ]
       },
       {
@@ -85432,32 +84800,6 @@
           4,
           6,
           8
-        ],
-        "parts": [
-          {
-            "id": "scale",
-            "verbatim": "Scale",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          },
-          {
-            "id": "drafting",
-            "verbatim": "Drafting",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          }
         ]
       },
       {
@@ -87868,32 +87210,6 @@
           4,
           6,
           8
-        ],
-        "parts": [
-          {
-            "id": "scale",
-            "verbatim": "Scale",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          },
-          {
-            "id": "drafting",
-            "verbatim": "Drafting",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          }
         ]
       },
       {
@@ -91645,32 +90961,6 @@
           4,
           6,
           8
-        ],
-        "parts": [
-          {
-            "id": "scale",
-            "verbatim": "Scale",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          },
-          {
-            "id": "drafting",
-            "verbatim": "Drafting",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          }
         ]
       }
     ],
@@ -91784,32 +91074,6 @@
           4,
           6,
           8
-        ],
-        "parts": [
-          {
-            "id": "scale",
-            "verbatim": "Scale",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          },
-          {
-            "id": "drafting",
-            "verbatim": "Drafting",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          }
         ]
       },
       {
@@ -97736,32 +97000,6 @@
           4,
           6,
           8
-        ],
-        "parts": [
-          {
-            "id": "scale",
-            "verbatim": "Scale",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          },
-          {
-            "id": "drafting",
-            "verbatim": "Drafting",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          }
         ]
       }
     ],
@@ -97845,32 +97083,6 @@
           4,
           6,
           8
-        ],
-        "parts": [
-          {
-            "id": "scale",
-            "verbatim": "Scale",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          },
-          {
-            "id": "drafting",
-            "verbatim": "Drafting",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          }
         ]
       },
       {
@@ -159882,32 +159094,6 @@
           4,
           6,
           8
-        ],
-        "parts": [
-          {
-            "id": "scale",
-            "verbatim": "Scale",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          },
-          {
-            "id": "drafting",
-            "verbatim": "Drafting",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          }
         ]
       }
     ],
@@ -160087,32 +159273,6 @@
           4,
           6,
           8
-        ],
-        "parts": [
-          {
-            "id": "scale",
-            "verbatim": "Scale",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          },
-          {
-            "id": "drafting",
-            "verbatim": "Drafting",
-            "marks": 4,
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3,
-              4
-            ]
-          }
         ]
       },
       {

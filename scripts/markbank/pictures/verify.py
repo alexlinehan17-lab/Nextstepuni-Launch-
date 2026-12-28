@@ -201,7 +201,7 @@ def main():
         subprocess.run(['node', os.path.join('scripts', 'markbank', 'pictures', 'dump-runtime.mjs'), runtime, 'authored'], cwd=ROOT, check=True, stdout=subprocess.DEVNULL)
     import sheets
     from layout import corpus_path, page_count
-    from choices import PAGE_CHOICES
+    from choices import choice_for
     from own_regions import own_figure_cuts, same_cuts
     cards = {}
     for deck in json.load(open(runtime)):
@@ -278,7 +278,7 @@ def main():
                     # it stands. A numbered note in the figures ("(i) Stock on 31/12/2013 is €90,000.") is not a part.
                     author_cut += 1
                     continue
-                if cid not in PAGE_CHOICES:                # a cut read off the paper by hand is taken as written
+                if not choice_for(card):                   # a cut read off the paper by hand is taken as written
                     wrong = lead_in_wrong(card, path, sorted(set(source.get('pages') or []) | {c[0] for c in cuts}), cuts)
                     if wrong:
                         lead_ins[cid] = wrong

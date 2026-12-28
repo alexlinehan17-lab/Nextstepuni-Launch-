@@ -1,3 +1,4 @@
+import { reviewedLcvpRows } from './helpers/lcvpRows';
 import { readFileSync } from 'node:fs';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { expectFiledAndGetArchiveIds } from './atlasFilingAssertions';
@@ -39,7 +40,7 @@ describe('LCVP 2017: complete original tasks, component tariffs and unchanged At
       expect(emitted.questionText, source.id).toBe(source.questionText);
       expect(emitted.stem ?? '', source.id).toBe(source.stem ?? '');
       expect(`${emitted.questionText} ${emitted.stem ?? ''}`, source.id).not.toMatch(/Office|Only|Page \d+ of 32|\b1 2\b/);
-      expect(emitted.rows, source.id).toEqual(source.rows);
+      expect(emitted.rows, source.id).toEqual(reviewedLcvpRows(source));
       expect(emitted.tariffModel, source.id).toEqual(source.tariffModel);
       expect(emitted.totalMarks, source.id).toBe(source.totalMarks);
       expect(emitted.conceptId, source.id).toBe(source.conceptId);
@@ -142,23 +143,25 @@ describe('LCVP 2017: complete original tasks, component tariffs and unchanged At
     expect(letter.contextNote).toContain('together receive ONE mark');
     expect(get('c3d').rows[0].contextNote).toContain('Word of mouth');
     expect(get('c4d').rows[0].contextNote).toContain('Communication/interpersonal skills are improved.');
-    expect(get('c5d').rows[0].contextNote).toContain('Team-player');
+    expect(get('c5d').rows[0].printedAnswer).toContain('Team-player');
     expect(get('c5c').rows[0].group?.options).toHaveLength(9);
   });
 
   it('keeps three open planning headings and method-plus-two-statements evaluation controls', () => {
     expect(get('c6b').rows.map(r => r.marks)).toEqual([2, 2, 2]);
+    expect(get('c6b').rows.filter(r => r.printedAnswer)).toHaveLength(1);
+    for (const heading of ['Aims/Objectives', 'Research Methods', 'Analysis of Research', 'Action Steps', 'Schedule of Time', 'Schedule of Costs', 'Evaluation Methods']) expect(get('c6b').rows[0].printedAnswer).toContain(heading);
     for (const row of get('c6b').rows) {
       expect(row.parts?.map(p => p.permittedMarks)).toEqual([[0, 1], [0, 1]]);
       expect(row.group).toBeUndefined();
-      for (const heading of ['Aims/Objectives', 'Research Methods', 'Analysis of Research', 'Action Steps', 'Schedule of Time', 'Schedule of Costs', 'Evaluation Methods']) expect(row.contextNote).toContain(heading);
       expect(row.contextNote).toContain('no marks for headings');
     }
     expect(get('c6d').rows.map(r => r.marks)).toEqual([3, 3, 3]);
+    expect(get('c6d').rows.filter(r => r.printedAnswer)).toHaveLength(1);
+    expect(get('c6d').rows[0].contextNote).toContain('Method +2 statements');
     for (const row of get('c6d').rows) {
       expect(row.parts?.map(p => p.marks)).toEqual([1, 1, 1]);
       expect(row.parts?.map(p => p.verbatim)).toEqual(['Method', 'Statement 1', 'Statement 2']);
-      expect(row.contextNote).toContain('Method +2 statements');
     }
   });
 

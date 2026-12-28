@@ -16,6 +16,7 @@ import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { inflateSync } from 'node:zlib';
+import { CARDS as HIGHER } from '../components/MarkBank/cards/jc-mathematics/higher';
 import figures from '../components/MarkBank/figures-jc-mathematics.json';
 
 const ROOT = resolve(__dirname, '..', 'public');
@@ -94,6 +95,12 @@ const questions = entries.filter(([id]) => id.includes('-ask-'));
 const schemes = entries.filter(([id]) => id.includes('-scheme-'));
 
 describe('Junior Cycle Maths pictures are not cut through their own print', () => {
+  it('separates the Venn diagram instructions from the two equations under part (b)', () => {
+    const lines = HIGHER.find(c => c.id === 'jc-mathematics-2026-hl-q7-a-ii-b-i')!.questionText.split('\n');
+    expect(lines[1]).toMatch(/^\(b\)\(i\) #/);
+    expect(lines.slice(-2)).toEqual(['3x + y = 18', 'x + 2y = 11']);
+  });
+
   it('has every question and scheme picture of 2022 to 2026, both levels', () => {
     expect(questions.length).toBe(308);
     expect(schemes.length).toBe(308);

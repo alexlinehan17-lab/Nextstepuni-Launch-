@@ -1,0 +1,643 @@
+{
+  "tech-2010-hl-a11": {
+    "pages": [
+      7
+    ],
+    "answers": {
+      "0": "8 weeks"
+    }
+  },
+  "tech-2010-hl-a8": {
+    "pages": [
+      6
+    ],
+    "answers": {
+      "0": "Value = 2200 ohm"
+    }
+  },
+  "tech-2010-hl-b3b": {
+    "pages": [
+      14
+    ],
+    "answers": {
+      "1": "90KG x 10 = 900N",
+      "2": "700mm = 0.7M",
+      "3": "900mm = 0.9M F x BX = F x AX",
+      "4": "F x 0.9m = 900N x 0.7m",
+      "5": "F = 700N"
+    }
+  },
+  "tech-2011-hl-a12-ii": {
+    "pages": [
+      8
+    ],
+    "answers": {
+      "1": "F1 x 0.2 = 100 x 0.5",
+      "2": "F1 = 250N"
+    }
+  },
+  "tech-2011-hl-a3": {
+    "pages": [
+      4
+    ],
+    "answers": {
+      "0": "Laser"
+    }
+  },
+  "tech-2011-hl-a9-iii": {
+    "pages": [
+      6
+    ],
+    "answers": {
+      "0": "R2 = 63Ω"
+    }
+  },
+  "tech-2011-hl-c2b": {
+    "pages": [
+      17
+    ],
+    "answers": {
+      "4": "f = 0.07Hz"
+    }
+  },
+  "tech-2011-hl-c4b": {
+    "pages": [
+      21
+    ],
+    "answers": {
+      "2": "S = (1.96/0.1)2"
+    }
+  },
+  "tech-2011-ol-a7": {
+    "pages": [
+      6
+    ],
+    "answers": {
+      "0": "kWh: kilo Watt hour",
+      "1": "Total: €109.56 + €21.50 = €131.06"
+    }
+  },
+  "tech-2012-hl-a10": {
+    "pages": [
+      7
+    ],
+    "answers": {
+      "0": "A x 3m = 285N x 2m",
+      "1": "A = 190N"
+    }
+  },
+  "tech-2012-hl-c2b": {
+    "pages": [
+      16
+    ],
+    "answers": {
+      "2": "R = V / I = 2 / 0.02 = 100Ω"
+    }
+  },
+  "tech-2012-ol-b3b": {
+    "pages": [
+      12
+    ],
+    "answers": {
+      "0": "Light Emitting Diode (LED)"
+    }
+  },
+  "tech-2014-hl-a9": {
+    "pages": [
+      6
+    ],
+    "answers": {
+      "0": "Capacity = 8 × 80kg = 640kg",
+      "1": "Design load = 640 × 4 = 2560kg"
+    }
+  },
+  "tech-2015-hl-b3b-i": {
+    "pages": [
+      13
+    ],
+    "answers": {
+      "0": "Mechanical Advantage = 2:1"
+    }
+  },
+  "tech-2015-hl-b3b-iii": {
+    "pages": [
+      13
+    ],
+    "answers": {
+      "0": "150mm x 2 (M.A.) = 300mm"
+    }
+  },
+  "tech-2015-hl-c4a-ii": {
+    "pages": [
+      18
+    ],
+    "answers": {
+      "1": "1050/365 = 2.87 years."
+    }
+  },
+  "tech-2015-ol-a2": {
+    "pages": [
+      4
+    ],
+    "answers": {
+      "0": "LED: Light Emitting Diode."
+    }
+  },
+  "tech-2015-ol-a6-ii": {
+    "pages": [
+      5
+    ],
+    "answers": {
+      "1": "F = 60Nm/5m",
+      "2": "F = 12N"
+    }
+  },
+  "tech-2015-ol-c2a-ii": {
+    "pages": [
+      14
+    ],
+    "answers": {
+      "0": "P= 0.25 x 12 = 3W"
+    }
+  },
+  "tech-2016-hl-a10-ii": {
+    "pages": [
+      7
+    ],
+    "answers": {
+      "0": "Effort x 0.12m = 300N x 0.02m",
+      "1": "Effort = 50 N"
+    }
+  },
+  "tech-2016-hl-b3b-i": {
+    "pages": [
+      13
+    ],
+    "answers": {
+      "1": "Cost = 160 x 0.185 = €29.60"
+    }
+  },
+  "tech-2016-ol-a1": {
+    "pages": [
+      4
+    ],
+    "answers": {
+      "1": "Global Positioning System."
+    }
+  },
+  "tech-2016-ol-a8-i": {
+    "pages": [
+      6
+    ],
+    "answers": {
+      "0": "Printed Circuit Board"
+    }
+  },
+  "tech-2016-ol-a8-ii": {
+    "pages": [
+      6
+    ],
+    "answers": {
+      "0": "Voltage = 0.012A x 200Ω",
+      "1": "Voltage = 2.4V"
+    }
+  },
+  "tech-2016-ol-c2c-i": {
+    "pages": [
+      13
+    ],
+    "answers": {
+      "1": "R total = 200/3 = 66.7Ω"
+    }
+  },
+  "tech-2017-hl-a1-ii": {
+    "pages": [
+      4
+    ],
+    "answers": {
+      "0": "Megawatt– the measure of power."
+    }
+  },
+  "tech-2017-ol-b2c-i": {
+    "pages": [
+      10
+    ],
+    "answers": {
+      "0": "Universal Serial Bus."
+    }
+  },
+  "tech-2018-hl-c2b-iii": {
+    "pages": [
+      15
+    ],
+    "answers": {
+      "0": "6V - 3.6V = 2.4V",
+      "1": "(15kΩ/3.6V) x 2.4V = 10 kΩ"
+    }
+  },
+  "tech-2018-ol-a6-i": {
+    "pages": [
+      5
+    ],
+    "answers": {
+      "0": "Work Breakdown Structure."
+    }
+  },
+  "tech-2018-ol-a8-i": {
+    "pages": [
+      6
+    ],
+    "answers": {
+      "0": "kiloWatt Hour"
+    }
+  },
+  "tech-2018-ol-c2a-ii": {
+    "pages": [
+      14
+    ],
+    "answers": {
+      "1": "100Ω + 5Ω = 105Ω."
+    }
+  },
+  "tech-2018-ol-c2c-i": {
+    "pages": [
+      14
+    ],
+    "answers": {
+      "0": "Integrated Circuit."
+    }
+  },
+  "tech-2018-ol-c5c-i": {
+    "pages": [
+      18
+    ],
+    "answers": {
+      "0": "Computer Numerically Controlled."
+    }
+  },
+  "tech-2019-hl-b2a-ii": {
+    "pages": [
+      12
+    ],
+    "answers": {
+      "0": "2600/6500 x100 = 40%"
+    }
+  },
+  "tech-2019-ol-c2c-i": {
+    "pages": [
+      14
+    ],
+    "answers": {
+      "0": "DC: Direct Current"
+    }
+  },
+  "tech-2020-hl-a14-i": {
+    "pages": [
+      9
+    ],
+    "answers": {
+      "0": "I = P / V = 252 / 24 = 10.5 A"
+    }
+  },
+  "tech-2020-hl-a3-i": {
+    "pages": [
+      4
+    ],
+    "answers": {
+      "0": "Polyethylene terephthalate."
+    }
+  },
+  "tech-2020-hl-a5-i": {
+    "pages": [
+      5
+    ],
+    "answers": {
+      "0": "Vout = (R2/R1+R2) x Vin",
+      "1": "Vout = (R2/120+R2)x6 = 5",
+      "2": "Therefore R2 = 600 Ω"
+    }
+  },
+  "tech-2020-hl-a5-ii": {
+    "pages": [
+      5
+    ],
+    "answers": {
+      "0": "Max value = 122.4 Ω",
+      "1": "Min. value = 117.6 Ω"
+    }
+  },
+  "tech-2021-ol-a10-i": {
+    "pages": [
+      7
+    ],
+    "answers": {
+      "0": "USB: Universal Serial Bus."
+    }
+  },
+  "tech-2021-ol-a11-ii": {
+    "pages": [
+      7
+    ],
+    "answers": {
+      "0": "F x 0.5 M = 50 N x 0.8 M",
+      "1": "F = 40 NM/0.5 M",
+      "2": "F = 80 N"
+    }
+  },
+  "tech-2021-ol-a8-ii": {
+    "pages": [
+      6
+    ],
+    "answers": {
+      "1": "R= 9/0.06 = 150 Ω"
+    }
+  },
+  "tech-2021-ol-c2c-ii": {
+    "pages": [
+      13
+    ],
+    "answers": {
+      "1": "I = 2000/230 = 8.69 Amps (A)"
+    }
+  },
+  "tech-2022-hl-a12-i": {
+    "pages": [
+      8
+    ],
+    "answers": {
+      "0": "Load × 7.6 = 9850 × 4.1",
+      "1": "Load × 7.6 = 40,385",
+      "2": "Load = 40,385/7.6",
+      "3": "Load = 5313.82 kg"
+    }
+  },
+  "tech-2022-hl-a5-ii": {
+    "pages": [
+      5
+    ],
+    "answers": {
+      "1": "RTotal = 5 + 4 + 6 = 15Ω"
+    }
+  },
+  "tech-2022-hl-b3c-ii": {
+    "pages": [
+      13
+    ],
+    "answers": {
+      "1": "10V/20mA = 10/0.02 = 500Ω"
+    }
+  },
+  "tech-2022-ol-a11-ii": {
+    "pages": [
+      7
+    ],
+    "answers": {
+      "0": "V = 0.013 × 300 = 3.9V"
+    }
+  },
+  "tech-2022-ol-b3c-i": {
+    "pages": [
+      9
+    ],
+    "answers": {
+      "0": "Direct current."
+    }
+  },
+  "tech-2023-hl-a3": {
+    "pages": [
+      4
+    ],
+    "answers": {
+      "3": "Efficiency = 0.909 x 100%"
+    }
+  },
+  "tech-2023-ol-a11-ii": {
+    "pages": [
+      8
+    ],
+    "answers": {
+      "0": "300N/Effort = 2:1",
+      "1": "Effort = 300/2 = 150N"
+    }
+  },
+  "tech-2023-ol-c2a-i": {
+    "pages": [
+      14
+    ],
+    "answers": {
+      "0": "Printed Circuit Board."
+    }
+  },
+  "tech-2023-ol-c2b-i": {
+    "pages": [
+      14
+    ],
+    "answers": {
+      "0": "Double Pole Double Throw."
+    }
+  },
+  "tech-2024-hl-a11-i": {
+    "pages": [
+      8
+    ],
+    "answers": {
+      "1": "17,658/200 = 88.29"
+    }
+  },
+  "tech-2024-hl-a7-ii": {
+    "pages": [
+      6
+    ],
+    "answers": {
+      "2": "25 x 17 = 425 RPM.",
+      "3": "Gear speed Gear A = 425 RPM."
+    }
+  },
+  "tech-2024-hl-b3b-iii": {
+    "pages": [
+      12
+    ],
+    "answers": {
+      "0": "15% efficiency = 0.15"
+    }
+  },
+  "tech-2024-ol-c2b-i": {
+    "pages": [
+      12
+    ],
+    "answers": {
+      "0": "Integrated circuit."
+    }
+  },
+  "tech-2024-ol-c2c-i": {
+    "pages": [
+      12
+    ],
+    "answers": {
+      "0": "Printed circuit board."
+    }
+  },
+  "tech-2025-hl-a12": {
+    "pages": [
+      7
+    ],
+    "answers": {
+      "3": "Rtotal = 6 kΩ"
+    }
+  },
+  "tech-2025-hl-a5": {
+    "pages": [
+      5
+    ],
+    "answers": {
+      "1": "Work done = 1200 x 5 = 6000"
+    }
+  },
+  "tech-2025-hl-b2b-ii": {
+    "pages": [
+      9
+    ],
+    "answers": {
+      "0": "V = 12 - 1.95 = 10.05 V",
+      "1": "I = 15 mA = 0.015 A"
+    }
+  },
+  "tech-2025-hl-b3b-ii": {
+    "pages": [
+      11
+    ],
+    "answers": {
+      "1": "1/6 x 630 = 105 RPM"
+    }
+  },
+  "tech-2025-hl-c2d-ii": {
+    "pages": [
+      16
+    ],
+    "answers": {
+      "1": "I=12/(4000 + 2000) = .002A",
+      "2": "Meter V: V = I x R1",
+      "3": "V= .002 x 4000 = 8V"
+    }
+  },
+  "tech-2025-ol-a5-ii": {
+    "pages": [
+      5
+    ],
+    "answers": {
+      "0": "V = I x R, 9 = I x 100",
+      "1": "I = 9/100 = 0.09A (90mA)"
+    }
+  },
+  "tech-2025-ol-b2c-ii": {
+    "pages": [
+      8
+    ],
+    "answers": {
+      "0": "P = 48 x 10 = 480 W"
+    }
+  },
+  "tech-2025-ol-c2b-i": {
+    "pages": [
+      12
+    ],
+    "answers": {
+      "0": "Direct current."
+    }
+  },
+  "tech-2026-hl-a3": {
+    "pages": [
+      4
+    ],
+    "answers": {
+      "1": "R total = 10 + 40 + 10 = 60 Ω",
+      "2": "I = V/R = 12/60 = 0.2 amp"
+    }
+  },
+  "tech-2026-hl-a9-i": {
+    "pages": [
+      6
+    ],
+    "answers": {
+      "1": "250 x 50 = Effort x 250",
+      "2": "12500 = Effort x 250",
+      "3": "Effort = 12500/250",
+      "4": "Effort = 50 N"
+    }
+  },
+  "tech-2026-hl-b3b-ii": {
+    "pages": [
+      12
+    ],
+    "answers": {
+      "0": "700MW = 700,000 kWh"
+    }
+  },
+  "tech-2026-hl-c2b-iii": {
+    "pages": [
+      17
+    ],
+    "answers": {
+      "0": "3000/150 = 20 hours."
+    }
+  },
+  "tech-2026-hl-c4c-i": {
+    "pages": [
+      21
+    ],
+    "answers": {
+      "0": "Defective units: = 10"
+    }
+  },
+  "tech-2026-ol-a6-ii": {
+    "pages": [
+      5
+    ],
+    "answers": {
+      "0": "40 x 1 = F x 4",
+      "1": "F = 40/4",
+      "2": "F = 10N"
+    }
+  },
+  "tech-2026-ol-b2c-i": {
+    "pages": [
+      8
+    ],
+    "answers": {
+      "0": "Universal Serial Bus."
+    }
+  },
+  "tech-2026-ol-b2d-i": {
+    "pages": [
+      8
+    ],
+    "answers": {
+      "0": "Megapixel."
+    }
+  },
+  "tech-2026-ol-b3b-i": {
+    "pages": [
+      9
+    ],
+    "answers": {
+      "0": "Megawatt."
+    }
+  },
+  "tech-2026-ol-b3b-iii": {
+    "pages": [
+      9
+    ],
+    "answers": {
+      "0": "12 x 365 = 4380 x 0.4 = €1752"
+    }
+  },
+  "tech-2026-ol-c2c-ii": {
+    "pages": [
+      12
+    ],
+    "answers": {
+      "0": "(Note: P = V×I) 3 = 9 × I",
+      "1": "I = 3/9 = 0.3333A"
+    }
+  }
+}
