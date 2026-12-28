@@ -113,6 +113,14 @@ def build():
     cards, records = [], []
     filings = json.loads(old(FILINGS))
     def add(key, address, question, marks, topic, headings, rows, readerkeys, stem=None, figure=None, section='A', source_note=''):
+        # A bare "banded" descriptor belongs to the allocation column.
+        # Show the band descriptions as the answer and the zero rule once.
+        if key in {'q2c', 'q7c', 'q11a-explanation'}:
+            row, = rows
+            assert row['verbatim'].endswith('banded')
+            guidance, rule = row['contextNote'].rsplit('\n\n', 1)
+            assert rule == zero and guidance
+            row.update(verbatim=guidance.replace('\n\n', '\n'), contextNote=rule)
         rs = [regions[k] for k in readerkeys]
         card = {'id': 'clas-2025-ol-' + key, 'subjectId': 'classical-studies', 'level': 'ordinary', 'year': 2025,
                 'section': section, 'topicId': 'classical-studies-' + topic, 'conceptId': concept_for(question),

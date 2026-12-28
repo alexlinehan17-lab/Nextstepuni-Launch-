@@ -41,3 +41,42 @@ describe('2012 Ordinary Brownian-motion published awards', () => {
     expect(marksClaimed(card, claims, picks)).toBe(12);
   });
 });
+
+describe('Physics and Chemistry alternatives and partial awards', () => {
+  const ordinary = (id: string) => {
+    const result = CARDS.find(c => c.id === id);
+    if (!result || !isPointCard(result)) throw new Error(id);
+    return result;
+  };
+
+  it('keeps one correct blank worth five alongside the three-mark Coulomb formula', () => {
+    const item = ordinary('pc-2022-ol-q1-l');
+    expect(item.rows[0].permittedMarks).toEqual([0, 3, 5, 6]);
+    for (const n of [0, 3, 5, 6]) expect(marksClaimed(item, { r1: n })).toBe(n);
+    expect(marksClaimed(item, { r1: 4 })).toBe(0);
+  });
+
+  it('pairs each electrolysis answer with its printed letter and scores six once', () => {
+    const item = ordinary('pc-2023-ol-q12-b');
+    expect(item.rows[0].group?.options).toEqual([
+      'B — cathode', 'C — anode', 'G — Na⁺', 'E — ions',
+      'A — oxidation', 'F — reduction', 'D — Cl⁻',
+    ]);
+    expect(marksClaimed(item, {}, { r1: [0, 1, 2, 3, 4, 5] })).toBe(24);
+  });
+
+  it('shows the corresponding denominators on the two titration fractions', () => {
+    const item = ordinary('pc-2015-ol-q10-e');
+    expect(item.rows[0].verbatim).toBe('(V₁M₁)/n₁ = (V₂M₂)/n₂');
+    expect(item.rows[1].verbatim).toBe('(18.6 × 0.15)/1 = (20 × M₂)/1');
+  });
+
+  it('keeps the separate deductions on the nine- and three-mark laws of reflection', () => {
+    const item = ordinary('pc-2015-ol-q3');
+    expect(item.rows.map(row => row.marks)).toEqual([9, 3]);
+    expect(item.rows[0].contextNote).toContain('refraction instead of reflection (–3)');
+    expect(item.rows[0].contextNote).not.toContain('refraction instead of reflection (–1)');
+    expect(item.rows[1].contextNote).toContain('refraction instead of reflection (–1)');
+    expect(marksClaimed(item, { r1: 6, r2: 2 })).toBe(8);
+  });
+});

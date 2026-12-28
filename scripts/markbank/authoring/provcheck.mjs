@@ -20,6 +20,7 @@
  * Run from the repo root.
  */
 import { readFileSync } from 'node:fs';
+import { economicsCellClaims } from '../economicsEditions.mjs';
 import { comparableScheme, claimTraces, normalise } from '../schemeText.mjs';
 
 /** Mirrors UNPRINTED_ANSWER in types/markBank.ts and build-deck.mjs. */
@@ -75,9 +76,9 @@ for (const c of cards) {
     // build and reported 114 Agricultural Science claims as untraceable that the
     // build accepts and ships. A pre-check stricter than the gate it stands in
     // for is worse than no pre-check: it sends you to fix cards that are fine.
-    const claims = r.kind === 'anyN' && r.group
+    const claims = economicsCellClaims(c.id, r) ?? (r.kind === 'anyN' && r.group
       ? [...r.group.options]
-      : [String(r.verbatim).split(/\s[—-]\s/).pop()];
+      : [String(r.verbatim).split(/\s[—-]\s/).pop()]);
     for (const claim of claims) {
       checked++;
       // claimTraces, not a private copy of the build's rule: the build compares

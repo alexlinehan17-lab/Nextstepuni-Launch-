@@ -41,6 +41,7 @@ holds nothing to lift (an image, a drawn chart). Nothing is typed in its place.
 
 Re-running changes nothing: `expected` is a function of the scheme pages.
 """
+from copy import deepcopy
 import hashlib
 import json
 import collections
@@ -362,6 +363,9 @@ with open(os.path.join(ROOT, 'scripts/markbank/authored/business-printed-keys.js
 with open(os.path.join(ROOT, 'scripts/markbank/authored/business-printed-responses.json'), encoding='utf-8') as fh:
     PRINTED_RESPONSES = json.load(fh)
 
+with open(os.path.join(ROOT, 'scripts/markbank/authored/business-print-review.json'), encoding='utf-8') as fh:
+    PRINT_REVIEW = json.load(fh)
+
 _source_digests = {}
 
 
@@ -383,7 +387,7 @@ def printed_source(card, spec, pages):
             raise ValueError(f"{card['id']}: check the printed key against {fid} again")
 
 
-def reviewed_response(card):
+def _restore_response(card):
     """Restore the reviewed column or passage after text cleanup and keep the published allocation."""
     spec = PRINTED_RESPONSES.get(card['id'])
     if not spec:
@@ -397,6 +401,40 @@ def reviewed_response(card):
         card['rubric']['expected'] = expected
     if 'questionText' in spec:
         card['questionText'] = spec['questionText']
+
+
+def reviewed_response(card):
+    """Apply the paper context, response boundaries and printed page range after all extraction passes."""
+    _restore_response(card)
+    spec = PRINT_REVIEW.get(card['id'])
+    if not spec:
+        return
+    rubric = card['rubric']
+    for key in ('questionText', 'practiceFocus', 'stem'):
+        if key in spec:
+            card[key] = spec[key]
+    for key in ('schemePages', 'guidance', 'markingGuideNote', 'expected'):
+        if key in spec:
+            rubric[key] = deepcopy(spec[key])
+    expected = rubric.get('expected')
+    if 'span' in spec or spec.get('reference'):
+        if not expected or not expected.get('items'):
+            raise ValueError(f"{card['id']}: missing printed response")
+        # A previous pass may have supplied a shared source object.
+        expected = rubric['expected'] = deepcopy(expected)
+        if 'span' in spec:
+            first, last = spec['span']
+            expected['page'] = first
+            expected.pop('lastPage', None)
+            if first != last:
+                expected['lastPage'] = last
+        if spec.get('reference'):
+            expected['presentation'] = 'reference'
+    # Some closed keys appear only in the scheme image.
+    pages = [rubric['schemePages'][0]]
+    if expected:
+        pages = list(range(expected['page'], expected.get('lastPage', expected['page']) + 1))
+    printed_source(card, spec, pages)
 
 
 def printed_key(card, spec):

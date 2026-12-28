@@ -55,6 +55,7 @@ import { AnimatePresence, MotionDiv, useReducedMotion } from '../Motion';
 import {
   optionGroupMarks,
   ladderGroupMarks,
+  menuSubsets,
   withinSubsets,
   MARK_BANK_LEVEL_LABELS,
   MARK_BANK_LEVEL_SHORT_LABELS,
@@ -483,7 +484,9 @@ export const showsRowMarks = (card: SecCard) =>
 // own reviewed award; openList alone cannot invent a price for those.
 const otherAnswerSlots = (row?: MarkRow): number => row?.kind === 'anyN' && row.openList
   && !row.exactTermRequired && row.group && !row.group.optionMarks && !row.group.optionOf
-  ? row.group.claimMax : 0;
+  ? (row.group.otherBySubset
+    ? row.group.subsets!.reduce((sum, set) => sum + set.claimMax, 0)
+    : row.group.claimMax) : 0;
 // Past a set's own limit inside the menu ("(e) Any three", group.subsets) a
 // further option of that set counts for nothing (withinSubsets).
 const validOptionIndices = (group: NonNullable<MarkRow['group']>, picks: number[] = [], row?: MarkRow) =>
@@ -1067,11 +1070,17 @@ const MarkRowView: React.FC<{
   if (row.kind === 'anyN' && row.group) {
     const g = row.group;
     const others = otherAnswerSlots(row);
-    const options = [
+    const sets = menuSubsets(g);
+    const options = g.otherBySubset && sets ? sets.flatMap(set => set.options.map((optionIndex, position) => ({
+      text: optionIndex >= 0 ? g.options[optionIndex]
+        : `Other valid answer · ${set.label}${set.claimMax > 1 ? ` (${position - set.options.length + set.claimMax + 1})` : ''}`,
+      optionIndex,
+    }))) : [
       ...g.options.map((text, optionIndex) => ({ text, optionIndex })),
       ...Array.from({ length: others }, (_, index) => ({ text: `${g.responseSlotsOnly ? 'Valid point' : 'Other valid answer'} ${index + 1}`, optionIndex: -index - 1 })),
     ];
-    const chosen = selectedOptionIndices(g, picks, row).length;
+    const selected = selectedOptionIndices(g, picks, row);
+    const chosen = selected.length;
     const atCap = chosen >= g.claimMax;
     const requiresAll = !others && g.claimMax === g.options.length;
     const label = menuLabel(row);
@@ -1120,8 +1129,8 @@ const MarkRowView: React.FC<{
             const usedAlready = oi >= 0 && !on && takenElsewhere?.has(option);
             // A set limited inside the menu ("(e) Any three") locks the rest of
             // itself once that many are claimed: a further one scores nothing.
-            const set = g.subsets?.find(subset => subset.options.includes(oi));
-            const setFull = Boolean(set && picks.filter(pick => set.options.includes(pick)).length >= set.claimMax);
+            const set = sets?.find(subset => subset.options.includes(oi));
+            const setFull = Boolean(set && !on && !withinSubsets(g, [...selected, oi]).includes(oi));
             // A menu on a route the student did not take is locked like a
             // row is: its picks would score nothing (routes.ts).
             const disabled = blocked || (!on && (atCap || setFull || Boolean(usedAlready)));
@@ -1130,7 +1139,10 @@ const MarkRowView: React.FC<{
               {set && set.options[0] === oi && <p dir="auto" className="t-meta mb-anyn-subset" style={{ margin: '8px 0 4px' }}>
                 {set.label}
               </p>}
-              {oi === -1 && <p className="t-meta" style={{ margin: '8px 0 4px' }}>
+              {set?.examples && set.options[0] === oi && <ul>
+                {set.examples.map((example, i) => <li key={i}>{example}</li>)}
+              </ul>}
+              {oi === -1 && !g.otherBySubset && <p className="t-meta" style={{ margin: '8px 0 4px' }}>
                 {g.responseSlotsOnly
                   ? 'Compare each point in your answer with the guidance above. Count each different point once.'
                   : 'The scheme also accepts other valid answers. Count each different answer once.'}

@@ -972,13 +972,15 @@ else: raise AssertionError('accepted omitted Irish choose-two directive')
       expect(c.figure?.solution, s).toBeFalsy();
       expect(c.figure?.src, s).toContain(`economics-2022-OL-paper-${crop}.png`);
     }
-    // The asks and stems the earlier extractors wrote now read as the paper prints them,
-    // keeping the Irish label notes the earlier review placed on four asks.
-    expect(card('sa-q2-i').questionText).toBe('What do the initials CSO stand for? (POS in the Irish paper)');
+    // The English ask stands alone. The bilingual label notes belong in the answer.
+    expect(card('sa-q2-i').questionText).toBe('What do the initials CSO stand for?');
+    expect(card('sa-q2-i').rows[0].contextNote).toContain('POS stands for Príomhoifig Staidrimh');
     expect(card('q11-a-ii').stem).toBe('The graph below shows the breakdown of streaming services in the US.');
     expect(card('q15-a-i-trend').stem).toContain('The graph below shows the corporation tax received');
-    expect(card('q11-b-ii').questionText).toContain('On the Irish paper use C₁ for output');
-    expect(card('q12-b-iii').questionText).toContain('On the Irish paper use C₂ for the new quantity');
+    expect(card('q11-b-ii').questionText).not.toContain('Irish paper');
+    expect(card('q11-b-ii').rows[0].contextNote).toContain('output is C₁');
+    expect(card('q12-b-iii').questionText).not.toContain('Irish paper');
+    expect(card('q12-b-iii').rows[0].contextNote).toContain('label the new quantity C₂');
     expect(card('seca-q4-ticks').rows.map(r => r.verbatim)).toEqual([
       'Substitute — Samsung S21', 'Complementary — iPhone 13 case', 'Complementary — iPhone charging plug',
       'Substitute — Google Pixel 4A smartphone']);
@@ -1107,10 +1109,14 @@ else: raise AssertionError('accepted omitted Irish choose-two directive')
     const measures = ['Increase in social welfare payments of €5 per week',
       'Increase of 50c in the price of a packet of 20 cigarettes',
       'Introduction of 2 extra weeks paid parental leave to every parent of a child under one year of age.'];
-    for (const row of card('sb-q6-c').rows) {
-      for (const option of row.group!.options) expect(measures, option).toContain(option.split(' — ')[0]);
-    }
-    expect(card('sb-q6-c').rows.map(r => r.group!.options.length)).toEqual([10, 12]);
+    const views = card('sb-q6-c').rows[0].group!;
+    expect(views).toMatchObject({ perOption: 6, claimMax: 4, subsetLimit: 2 });
+    expect(views.subsets).toEqual(measures.map((label, i) => ({ label, options: [2 * i, 2 * i + 1], claimMax: 2 })));
+    expect(views.options.map(option => option.split('\n')[0])).toEqual(['For', 'Against', 'For', 'Against', 'For', 'Against']);
+    expect(views.options.map(option => option.split('\n').length - 1)).toEqual([2, 4, 5, 5, 3, 3]);
+    views.options.forEach((option, i) => {
+      for (const line of option.split('\n').slice(1)) expect(line.split(' — ')[0]).toBe(measures[Math.floor(i / 2)]);
+    });
     // Q2(a): the scheme's summary (p5) prints the four label marks as (i) + 1, (ii) + 1, (iii) + 1 + 1, so
     // each label is its own 1-mark row; the labels line's "= 4 marks" never sits on a row worth less.
     expect(card('sb-q2-a-i').rows.map(r => [r.verbatim, r.marks])).toEqual([['D/C: 5 points at 2 marks each = 10 marks', 10], ['D/C', 1]]);
@@ -1163,10 +1169,15 @@ else: raise AssertionError('accepted omitted Irish choose-two directive')
     // Any two of three pairs: six definitions, four claimed at 7, 6, 6, 6.
     expect(card('sb-q1-a').rows[0].group!.options).toHaveLength(6);
     expect(card('sb-q1-a').rows[0].group!.perOptionSteps).toEqual([7, 6, 6, 6]);
-    // Any three of five economists, two contributions each: 9 (5 + 4) for the first economist, then 8.
-    expect(card('sb-q7-c').rows[0].group!.options.map(o => o.split(' ').slice(0, 2).join(' ')))
-      .toEqual(['Adam Smith', 'Milton Friedman', 'Karl Marx', 'Thomas Robert', 'John Maynard']);
-    expect(card('sb-q7-c').rows[0].group!.perOptionSteps).toEqual([9, 8, 8]);
+    expect(card('sb-q1-a').rows[0].group!.subsetLimit).toBe(2);
+    // Each contribution earns its own award, including a single response.
+    const contributions = card('sb-q7-c').rows[0].group!;
+    expect(contributions.subsets!.map(s => s.label)).toEqual([
+      'Adam Smith', 'Milton Friedman', 'Karl Marx', 'Thomas Robert Malthus', 'John Maynard Keynes',
+    ]);
+    expect(contributions.subsets!.flatMap(s => s.examples ?? [])).toHaveLength(28);
+    expect(contributions.perOptionSteps).toEqual([5, 4, 4, 4, 4, 4]);
+    expect(contributions.subsetLimit).toBe(3);
     expect(card('sa-q2').rows[0].group!.perOptionSteps).toEqual([6, 4, 3, 3]);
     expect(card('sa-q4').rows[0].group!.perOptionSteps).toEqual([6, 5, 5]);
     expect(card('sa-q8').rows[0].group!.perOptionSteps).toEqual([12, 5]);
@@ -1419,8 +1430,11 @@ else: raise AssertionError('accepted omitted Irish choose-two directive')
     expect(card('sb-q5-c').questionText).toContain('(iii) Employment in Ireland.');
     // The national minimum wage at 6: the scheme sets it as 4 + 2, and only 6 fits the paper's (24).
     expect(card('sb-q3-b-i').rows.map(r => r.marks)).toEqual([6, 6]);
-    // The Statement and Explanation columns are priced apart, 2 at 3 marks each.
-    expect(card('sb-q6-b-iii').rows.map(r => [r.marks, r.group!.claimMax, r.group!.perOption])).toEqual([[6, 2, 3], [6, 2, 3]]);
+    // A statement and an explanation at 3 each, for the same two topics.
+    const pair = card('sb-q6-b-iii').rows[0];
+    expect(pair).toMatchObject({ marks: 12, group: { claimMax: 4, perOption: 3, subsetLimit: 2 } });
+    expect(pair.group!.subsets?.map(s => s.options)).toEqual([[0, 1], [2, 3], [4, 5]]);
+    expect(pair.group!.options.map(o => o.split('\n')[0])).toEqual(['State', 'Explain', 'State', 'Explain', 'State', 'Explain']);
     // The raised marks beside the budget working, each its own claim.
     expect(card('sb-q6-a-i').rows.map(r => r.marks)).toEqual([1, 2, 2]);
     // The scheme's alternative answer for the design fault is accepted beside its own.
@@ -1745,9 +1759,13 @@ else: raise AssertionError('accepted omitted Irish choose-two directive')
       expect(card(id).questionText, id).toContain(row.verbatim);
       expect(card(id).figure?.solution, id).toBe(true);
     }
-    // A price chosen where the scheme leaves the split open says so in its note.
-    expect(card('sb-q4-a-i').rows[0].contextNote).toContain('read here in that order');
-    expect(card('sb-q7-a-iii').rows[0].contextNote).toContain('does not say which four');
+    // Retain the notation without assigning a price to a particular diagram or calculation.
+    expect(card('sb-q4-a-i')).toMatchObject({
+      answerPresentation: 'reference', totalMarks: 13, tariffModel: { kind: 'questionTotal', notation: '6 + 3 + 4' },
+    });
+    expect(card('sb-q4-a-i').rows.map(r => r.marks)).toEqual([null, null, null]);
+    expect(card('sb-q7-a-iii').rows).toHaveLength(1);
+    expect(card('sb-q7-a-iii').rows[0]).toMatchObject({ marks: 12, contextNote: '4 × 3' });
     for (const c of CARDS.filter(item => item.year === 2012 && item.level === 'higher' && item.questionFigure)) {
       expect(c.figure?.solution, c.id).toBe(true);
       expect(c.questionFigure?.includesPrompt, c.id).toBe(false);
@@ -1857,9 +1875,11 @@ else: raise AssertionError('accepted omitted Irish choose-two directive')
     }
     // Over printed parts of different kinds it is read in printed order, and the note says so.
     expect(card('sa-q2').rows.map(r => r.marks)).toEqual([12, 4]);
-    expect(card('sa-q2').rows[0].contextNote).toContain('16 marks (12+4)');
-    expect(card('sa-q8').rows.map(r => r.marks)).toEqual([8, 5, 2, 2]);
-    expect(card('sa-q8').rows[0].contextNote).toContain('read here in that order');
+    expect(card('sa-q2').rows[0].contextNote).toBe('12 + 4');
+    expect(card('sa-q8')).toMatchObject({
+      answerPresentation: 'reference', totalMarks: 17, tariffModel: { kind: 'questionTotal', notation: '8 + 5 + 2 + 2' },
+    });
+    expect(card('sa-q8').rows.map(r => r.marks)).toEqual([null, null, null, null]);
     // Asks the scheme prices together are one card each, cited as a range.
     for (const [id, cite] of [['sa-q3', '(i)–(iv)'], ['sb-q2-b', '(b)(i)–(ii)'], ['sb-q2-c', '(c)(i)–(ii)']] as const) {
       expect(card(id).questionRef, id).toContain(cite);
@@ -2112,7 +2132,10 @@ else: raise AssertionError('accepted omitted Irish choose-two directive')
     // Two prices read in the order the paper asks and the scheme answers.
     expect(card('q12-b-ii').rows.map(r => r.marks)).toEqual([6, 4]);
     expect(card('q16-a-ii').rows.map(r => r.marks)).toEqual([8, 4]);
-    expect(card('sa-q3-b').rows.map(r => r.marks)).toEqual([3, 2]);
+    expect(card('sa-q3-b')).toMatchObject({
+      answerPresentation: 'reference', totalMarks: 5, tariffModel: { kind: 'questionTotal', notation: '1 × 3 and 1 × 2' },
+    });
+    expect(card('sa-q3-b').rows.map(r => r.marks)).toEqual([null, null]);
     // "6 (2 x 3)" beside three effects: any two at 3.
     expect(card('q16-b-i').rows[1].group).toMatchObject({ claimMax: 2, perOption: 3 });
     // The scheme's misprints are named, never silently corrected in its words.
@@ -2554,11 +2577,15 @@ else: raise AssertionError('accepted omitted Irish choose-two directive')
     }
     // The asks and stems the earlier extractors wrote now read as the paper prints them.
     expect(card('q13-c-iii-types').questionText).toBe('Explain one possible cause of inflation in Ireland during this time.');
-    expect(card('q11-a-ii').stem).toBe('The data below is extracted from the Human Development Index (HDI) in 2019 and 2020.');
+    expect(card('q11-a-ii').stem).toBe('The data below is extracted from the Human Development Index (HDI) in 2019 and 2020.\n' +
+      '(i) Using the data provided in the tables above calculate the difference between Ireland’s ranking on the HDI index from 2019 to 2020. Indicate if Ireland’s position has improved.');
     expect(card('q15-b-i').questionText).toContain('had on the demand for Nike products');
     expect(card('sa-q2').rows.map(r => r.verbatim.split(' — ')[0])).toEqual(['Positive', 'Normative']);
+    // The attribution belongs to the printed passage in Q11(c)(i), including its original spelling.
+    const credit = 'Adapted from www.enterprise/gov.ie';
+    expect(card('q11-c-i').stem).toMatch(/\nAdapted from www\.enterprise\/gov\.ie$/);
     const text = ORDINARY.filter(c => c.year === 2021)
-      .map(c => JSON.stringify([c.stem, c.questionText, c.rows])).join('\n');
+      .map(c => JSON.stringify([c.id === 'econ-2021-ol-q11-c-i' ? c.stem?.replace(credit, '') : c.stem, c.questionText, c.rows])).join('\n');
     for (const junk of ['Possible Responses', 'Suggested responses', 'P a g e', '⟨', '____', 'Adapted from',
       'Leaving Certificate', 'Set on']) {
       expect(text, junk).not.toContain(junk);
@@ -2845,7 +2872,7 @@ throw new Error('Accepted incomplete generated deck');
     expect(card('q16-b-ii').rows.map(r => r.marks)).toEqual([3, 3, 1, 1]);
     for (const s of ['q16-b-i-diseconomies', 'q16-c-ii', 'q12-a-i-gdp']) expect(card(s), s).toBeDefined();
     // Objective ticks stay one card: the scheme credits one answer only.
-    for (const [s, answer] of [['sa-q4-c', 'Cost-push'], ['q12-a-iii', 'GNI*'], ['q12-b-ii', 'REGRESSIVE']] as const) {
+    for (const [s, answer] of [['sa-q4-c', 'Cost-push'], ['q12-a-iii', 'GNI*'], ['q12-b-ii', 'Regressive tax']] as const) {
       expect(JSON.stringify(card(s).rows), s).toContain(answer);
     }
     for (const [prefix, sides, marks] of [
@@ -2941,8 +2968,8 @@ throw new Error('Accepted incomplete generated deck');
     expect(card('q13-c').questionRef).toBe('2025 OL Q13(c)(ii)');
     expect(card('q14-c').questionRef).toBe('2025 OL Q14(b)(ii)');
     // One-answer ticks stay one card.
-    for (const [s, answer] of [['sa-q4-b', 'YES'], ['q12-a-ii', 'CAPITAL'], ['q14-c-i', 'IMPROVED'],
-      ['q15-a-ii', 'AGREE'], ['q16-a-i', 'INDIRECT']] as const) {
+    for (const [s, answer] of [['sa-q4-b', 'Yes'], ['q12-a-ii', 'CAPITAL'], ['q14-c-i', 'has Improved'],
+      ['q15-a-ii', 'Agree'], ['q16-a-i', 'INDIRECT']] as const) {
       expect(JSON.stringify(card(s).rows), s).toContain(answer);
     }
   });

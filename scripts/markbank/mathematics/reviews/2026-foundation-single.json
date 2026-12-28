@@ -189,7 +189,8 @@
       "stem": "Patrick had to do the following calculation: (7·35 + 2·53)/4·6.",
       "questionText": "(i) First, he made an estimate of what the answer should be. To do this, he wrote each number correct to the nearest whole number. Fill in the boxes below to find Patrick’s estimate. (ii) Patrick then used his calculator and got 7·9 as his answer. He knows from his estimate that this is incorrect. Patrick keyed the following buttons into his calculator: 7·35 + 2·53 ÷ 4·6 =. What should Patrick key into his calculator to get the correct answer?",
       "solutionQuotes": [
-        "(7·35 + 2·53) ÷ 4·6 ="
+        "(i) (7 + 3)/5 = 10/5 = 2",
+        "(ii) (7·35 + 2·53) ÷ 4·6 =\nOR\n(7·35 + 2·53)/4·6\n(or similar)"
       ]
     },
     {
