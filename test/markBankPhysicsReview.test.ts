@@ -184,7 +184,12 @@ describe('Physics — reviewed sittings', () => {
     expect(card('q4-v').rows[0].contextNote).toContain('5.5 V');
     expect(cards.filter(c => c.id.startsWith('phys-2011-ol-q5-'))).toHaveLength(10);
     for (const option of ['half-life', 'interference', 'induction', 'doping']) expect(card('q5-d').questionText).toContain(option);
-    expect(card('q5-f').rows[0]).toMatchObject({group: {claimMax: 2, perOptionSteps: [6, 1]}});
+    // Ordinary Level marking scheme, p. 7. Pin partial credit as well as the full answer.
+    expect(card('q5-f').rows).toMatchObject([{
+      kind: 'criterion', marks: 7, permittedMarks: [0, 4, 6, 7],
+      verbatim: 'headlights / makeup / shaving mirrors',
+      contextNote: expect.stringContaining('two uses for a lens'),
+    }]);
     expect(card('q6-ii').stem).toContain('15 m s⁻¹');
     expect(card('q6-ii').rows[0].verbatim).toContain('(0−15)/0.4');
     expect(card('q6-vi-injury').totalMarks).toBe(4);
@@ -269,7 +274,12 @@ describe('Physics — reviewed sittings', () => {
       expect(card(id).stem).toContain('90 minutes');
     }
     expect(card('q8-viii').questionText).toContain('22 cent');
-    expect(card('q10-ii').rows[0]).toMatchObject({ group: { claimMax: 2, perOptionSteps: [6, 3] } });
+    // Ordinary Level marking scheme, p. 13. Pin partial credit as well as the full answer.
+    expect(card('q10-ii').rows).toMatchObject([{
+      kind: 'criterion', marks: 9, permittedMarks: [0, 3, 6, 9],
+      verbatim: 'cathode emits (electrons) / anode attracts/focuses /accelerates (electrons) / screen (lights up to) show presence (of electrons)',
+      contextNote: expect.stringContaining('First correct function: 6; second: 3. Partial answer: 3.'),
+    }]);
     const passage = cards.filter(c => c.id.startsWith('phys-2012-ol-q11-'));
     expect(passage).toHaveLength(8);
     for (const c of passage) {
@@ -342,7 +352,12 @@ describe('Physics — reviewed sittings', () => {
     expect(card('q6-v').rows[0].contextNote).toContain('28.3 kN');
     expect(card('q7-a-ii').stem).toContain('What will the student notice');
     expect(card('q7-b-i').questionFigure?.candId).toBe('physics-2013-ol-q7-terms-question');
-    expect(card('q8-a-iv').rows[0]).toMatchObject({ group: { claimMax: 2, perOptionSteps: [6, 2], options: ['electrons', 'holes'] } });
+    // Ordinary Level marking scheme, p. 11. Pin partial credit as well as the full answer.
+    expect(card('q8-a-iv').rows).toMatchObject([{
+      kind: 'criterion', marks: 8, permittedMarks: [0, 4, 6, 8],
+      verbatim: 'electrons\nholes',
+      contextNote: expect.stringContaining('partial answer e.g. refers to doping'),
+    }]);
     expect(card('q8-b-ii').totalMarks).toBe(15);
     expect(card('q8-b-ii').rows).toHaveLength(5);
     for (const suffix of ['q9-vii', 'q9-viii']) {
@@ -350,7 +365,13 @@ describe('Physics — reviewed sittings', () => {
       expect(card(suffix).stem).toContain('4200 J kg⁻¹ K⁻¹');
       expect(card(suffix).stem).toContain('three-minute period');
     }
-    expect(card('q10-iv').rows[0]).toMatchObject({ group: { claimMax: 3, options: ['heater', 'cathode', 'anode', 'target', 'high voltage'] } });
+    // Ordinary Level marking scheme, p. 13. Pin partial credit as well as the full answer.
+    expect(card('q10-iv').rows).toMatchObject([{
+      kind: 'criterion', marks: 12, permittedMarks: [0, 2, 3, 5, 6, 8, 9, 11, 12],
+      verbatim: 'heater / cathode / anode / target / high voltage',
+      contextNote: expect.stringContaining('No labels: deduct 1; partial answer: 3.'),
+    }]);
+    expect(card('q10-iv').rows[0].contextNote).toContain('extra item from previous line (3)');
     expect(card('q10-v').rows).toHaveLength(4);
     const passage = cards.filter(c => c.id.startsWith('phys-2013-ol-q11-'));
     expect(passage).toHaveLength(8);
@@ -423,13 +444,12 @@ describe('Physics — reviewed sittings', () => {
     expect(card('q1-iii-c').stem).toContain('Find the total downward force');
     expect(card('q1-iv-c').stem).toContain('clockwise moments');
     expect(card('q1-ii').questionFigure?.candId).toBe('physics-2014-ol-q1-forces-question');
-    expect(card('q2-ii').rows[0]).toMatchObject({ group: {
-      claimMax: 3, perOptionSteps: [6, 3, 3], options: [
-        'mass of empty calorimeter', 'mass of calorimeter and water // mass of water',
-        'mass of calorimeter with water and ice // mass of (dried) ice', 'initial temperature of water',
-        'final temperature of water (and melted ice) // temperature difference',
-      ],
-    } });
+    // Ordinary Level marking scheme, p. 5. Pin partial credit as well as the full answer.
+    expect(card('q2-ii').rows).toMatchObject([{
+      kind: 'criterion', marks: 12, permittedMarks: [0, 3, 6, 9, 12],
+      verbatim: 'mass of empty calorimeter / mass of calorimeter and water // mass of water / mass of calorimeter with water and ice // mass of (dried) ice / initial temperature of water / final temperature of water (and melted ice) // temperature difference',
+      contextNote: expect.stringContaining('Any three measurement lines; 6+3+3.'),
+    }]);
     expect(card('q3-i').rows).toHaveLength(5);
     expect(card('q3-i').totalMarks).toBe(9);
     expect(card('q3-v').questionFigure?.candId).toBe('physics-2014-ol-q3-graph-question');
@@ -442,7 +462,12 @@ describe('Physics — reviewed sittings', () => {
     expect(card('q6-unit').totalMarks).toBe(3);
     expect(card('q6-mars-g').rows[0].verbatim).toContain('(3.4 ×10⁶)²');
     expect(card('q6-iii').stem).toContain('899 kg');
-    expect(card('q8-ii').rows[0]).toMatchObject({ group: { claimMax: 2, perOptionSteps: [6, 3] } });
+    // Ordinary Level marking scheme, p. 11. Pin partial credit as well as the full answer.
+    expect(card('q8-ii').rows).toMatchObject([{
+      kind: 'criterion', marks: 9, permittedMarks: [0, 3, 6, 9],
+      verbatim: 'the incident ray, (the normal) and the reflected ray are all in the same plane\nthe angle of incidence is equal to the angle of reflection // i = r',
+      contextNote: expect.stringContaining('they are all in the same plane (3)'),
+    }]);
     expect(card('q8-iv').rows).toHaveLength(6);
     expect(card('q8-iv').totalMarks).toBe(12);
     expect(card('q9-v').rows).toHaveLength(4);
@@ -602,12 +627,12 @@ describe('Physics — reviewed sittings', () => {
       .toEqual([['1', 1], ['4', 1], ['6.25', 1], ['9', 1], ['12.25', 1], ['16', 1]]);
     expect(card('q4-iv').questionFigure?.candId).toBe('physics-2016-ol-q4-graph-question');
     expect(card('q5-d').rows[0].contextNote).not.toContain('Conduction');
-    expect(card('q10-iii').rows[0]).toMatchObject({ group: {
-      claimMax: 2, perOptionSteps: [6, 3], options: [
-        'cathode emits electrons / particles', 'anode attracts / focuses /accelerates (electrons)',
-        'screen lights up / shows presence (of electrons)',
-      ],
-    } });
+    // Ordinary Level marking scheme, p. 13. Pin partial credit as well as the full answer.
+    expect(card('q10-iii').rows).toMatchObject([{
+      kind: 'criterion', marks: 9, permittedMarks: [0, 3, 6, 9],
+      verbatim: 'cathode emits electrons / particles / anode attracts / focuses /accelerates (electrons) / screen lights up / shows presence (of electrons)',
+      contextNote: expect.stringContaining('Two correct functions: 9; one: 6; partial: 3.'),
+    }]);
     expect(card('q10-ii').rows.map(r => r.verbatim)).toEqual(['A — cathode', 'B — anode', 'C — screen']);
     expect(card('q12-c-iv').rows.map(r => r.marks)).toEqual([3, 3, 3]);
     expect(card('q12-c-iv').rows[2].verbatim).toBe('neutral is blue and the earth is green-yellow');
@@ -690,7 +715,12 @@ describe('Physics — reviewed sittings', () => {
       { letter: 'C', meaning: 'earth', askedInThisQuestion: true },
     ]);
     expect(card('q11-f').rows[0]).toMatchObject({ group: { claimMax: 3, perOptionSteps: [3, 2, 2] } });
-    expect(card('q12-a-definitions').rows[0]).toMatchObject({ group: { claimMax: 2, perOptionSteps: [6, 3] } });
+    // Ordinary Level marking scheme, p. 15. Pin partial credit as well as the full answer.
+    expect(card('q12-a-definitions').rows).toMatchObject([{
+      kind: 'criterion', marks: 9, permittedMarks: [0, 3, 6, 9],
+      verbatim: 'rate of change of displacement // distance over time (in a given direction)\nforce (between 2 bodies in contact) which opposes motion',
+      contextNote: expect.stringContaining('Both required definitions: 9; either one: 6; partial: 3.'),
+    }]);
     for (const part of 'abcd') expect(deck.filter(c => c.id.startsWith(`phys-2017-ol-q12-${part}-`))
       .reduce((sum, c) => sum + c.totalMarks, 0)).toBe(28);
     expect(card('q12-b-iii').stem).toContain('4200 J kg⁻¹ K⁻¹');
@@ -733,14 +763,24 @@ describe('Physics — reviewed sittings', () => {
     const card = (id: string) => deck.find(c => c.id === `phys-2018-ol-${id}`)!;
     for (const id of ['q1-ii', 'q2-ii', 'q6-i', 'q6-iv']) {
       expect(card(id).totalMarks).toBe(9);
-      expect(card(id).rows[0]).toMatchObject({ kind: 'anyN', group: { claimMax: 2, perOptionSteps: [6, 3] } });
+      // Scheme pp. 3, 4 and 8. The 3-mark partial answer is available before either complete answer.
+      expect(card(id).rows).toMatchObject([{
+        kind: 'criterion', marks: 9, permittedMarks: [0, 3, 6, 9],
+        contextNote: expect.stringMatching(/partial answer/),
+      }]);
     }
-    expect(card('q4-ii').rows[0]).toMatchObject({ group: { claimMax: 3, perOptionSteps: [6, 3, 3] } });
+    // Ordinary Level marking scheme, p. 6. Pin partial credit as well as the full answer.
+    expect(card('q4-ii').rows).toMatchObject([{
+      kind: 'criterion', marks: 12, permittedMarks: [0, 3, 6, 9, 12],
+      verbatim: 'length\nresistance\ndiameter /cross‐sectional area',
+      contextNote: expect.stringContaining('Three correct: 12; two: 9; one: 6; partial: 3.'),
+    }]);
     expect(card('q5-c').questionText).toContain('barometer joulemeter lens ohmmeter');
     expect(card('q5-c').rows[0]).toMatchObject({ group: { claimMax: 2, perOptionSteps: [4, 3], options: ['(i) joulemeter', '(ii) ohmmeter'] } });
     expect(card('q6-kinetic-energy-definition').questionText).toBe('Define (ii) kinetic energy.');
     expect(card('q12-a-ii').questionText).toBe('Define (ii) acceleration.');
-    expect(card('q6-iv').rows[0]).toMatchObject({ group: { options: ['9000 J', '0 J'] } });
+    expect(card('q6-iv').rows[0].verbatim).toBe('9000 J');
+    expect(card('q6-iv').rows[0].contextNote).toMatch(/^0 J\n/);
     expect(card('q6-iv').stem).toContain('500 kg');
     expect(card('q6-iv').stem).toContain('300 kg');
     expect(card('q6-iv').figure?.candId).toBe('physics-2018-ol-q6iv-solutions');
