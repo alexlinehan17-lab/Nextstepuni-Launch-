@@ -28,6 +28,20 @@ afterAll(() => {
 afterEach(() => { cleanup(); vi.unstubAllGlobals(); vi.restoreAllMocks(); localStorage.clear(); });
 
 describe('full-paper reading parts retain their containing Atlas question', () => {
+  it('opens the current topic for a moved question and keeps the printed row selected', async () => {
+    vi.spyOn(HTMLCanvasElement.prototype, 'getContext').mockReturnValue(null);
+    vi.stubGlobal('fetch', vi.fn(() => Promise.resolve({ ok: true, json: () => Promise.resolve({ v: 1, q: [
+      { n: '1', label: 'Selected task', pP: 1, pY: [0.2, 0.6], sP: 1, sY: [0.2, 0.6], mode: 'crop' },
+    ] }) })));
+    const topics = PAPER_TOPIC_TAGS.find(t => t.subjectId === 'arabic' && t.year === 2026 && t.fileid === 'LC059ALP000EV.pdf')!;
+    expect(topics.q.find(t => t.n === '1')?.primary).toBe('arabic-7-0');
+    render(<Viewer title="Arabic" paper={{ url: '/paper.pdf', label: 'Paper', bytes: 8 }}
+      topics={topics} answersUrl="/answers.json" focusQuestion="1" onClose={() => {}} />);
+    fireEvent.click(await screen.findByRole('button', { name: 'Explore Reception across years' }));
+    const list = await screen.findByRole('list', { name: 'Reception across the years' });
+    expect(within(list).getByText('you’re here').closest('li')).toHaveTextContent(/2026\s*HL .*Question 1\s*you’re here/);
+  });
+
   it.each([
     { n: '3', topicN: '1', expected: '1' },
     { n: '22', topicN: '3', expected: '3' },

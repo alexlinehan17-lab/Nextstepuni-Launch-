@@ -25,13 +25,14 @@ import {
   type ReviewCard,
   type ReviewGrade,
 } from './reviewStore';
-import { questionLabel, siblingsFor, topicLabel, topicsForPaper, type TopicSibling } from './topics';
+import { primaryBrowseTopicId, questionLabel, siblingsFor, topicLabel, topicsForPaper, type TopicSibling } from './topics';
 import { sittingLabel } from './sitting';
 import { allMarks } from './attemptStore';
 import { computeProgress } from './progressStats';
 import { recordActivity } from './streakStore';
 import { topUpDaily } from './dailySet';
-import { isModelLoaded, isModelSubject, loadAtlasModel } from './atlasModel';
+import { usePendingSubjectModels } from './useSubjectModel';
+import { reviewTopicLabel } from './topicMastery';
 import { LoadingState } from '../ui/SystemState';
 import { ArrowRight, Check } from 'lucide-react';
 import { AnimatePresence, MotionDiv, useReducedMotion } from '../Motion';
@@ -78,24 +79,13 @@ interface Props {
 }
 
 // Direct entry can precede both the Atlas and Mark Bank. Resolve only the
-// student's marked subjects before the queue takes its one daily snapshot.
+// marked and saved topics before the queue takes its one daily snapshot.
 const ReviewSession: React.FC<Props> = props => <PrepareReview key={props.uid} {...props} />;
 
 const PrepareReview: React.FC<Props> = props => {
-  const [missing, setMissing] = useState(() => {
-    const subjects = new Set(allMarks(props.uid).map(mark => mark.subjectId));
-    return [...subjects].filter(id => isModelSubject(id) && !isModelLoaded(id));
-  });
-  useEffect(() => {
-    if (!missing.length) return;
-    let active = true;
-    // A failed subject download must not lock students out of their saved deck.
-    void Promise.allSettled(missing.map(id => loadAtlasModel(id))).then(() => {
-      if (active) setMissing([]);
-    });
-    return () => { active = false; };
-  }, [missing]);
-  return missing.length ? <LoadingState label="Preparing your daily review" /> : <ReviewQueue {...props} />;
+  const [saved] = useState(() => [...allMarks(props.uid), ...loadDeck(props.uid).filter(card => card.topicId)]);
+  const pending = usePendingSubjectModels(saved);
+  return pending ? <LoadingState label="Preparing your daily review" /> : <ReviewQueue {...props} />;
 };
 
 const ReviewQueue: React.FC<Props> = ({ uid, now, subjectLabel, onOpenQuestion, onBack }) => {
@@ -188,7 +178,8 @@ const ReviewQueue: React.FC<Props> = ({ uid, now, subjectLabel, onOpenQuestion, 
     const weak = allMarks(uid).filter(m => m.max > 0 && m.score < m.max);
     for (const m of weak) {
       const tags = topicsForPaper(m.subjectId, m.year, m.level as PaperLevel, m.lang as PaperLang, m.fileid);
-      const topicId = tags?.q.find(q => q.n === m.n)?.primary;
+      const question = tags?.q.find(q => q.n === m.n);
+      const topicId = tags && question ? primaryBrowseTopicId(tags, question) : undefined;
       addCard(uid, { subjectId: m.subjectId, year: m.year, level: m.level as PaperLevel, lang: m.lang as PaperLang, fileid: m.fileid, n: m.n }, topicId, now);
     }
     setQueue(dueCards(uid, now));
@@ -257,7 +248,7 @@ const ReviewQueue: React.FC<Props> = ({ uid, now, subjectLabel, onOpenQuestion, 
               <div key={`${c.subjectId}-${c.year}-${c.level}-${c.lang}-${c.fileid}-${c.n}`} className="flex items-center gap-2 rounded-xl border-2 border-[#d0cdc8] dark:border-zinc-700 bg-white dark:bg-surface-paper pr-2">
                 <button onClick={() => onOpenQuestion(asSibling(c))} className="flex-1 px-3.5 py-2.5 text-left transition-transform active:translate-y-0.5">
                   <span className="block text-[13px] font-semibold" style={{ color: INK }}>
-                    {subjectLabel(c.subjectId)}{c.topicId ? ` · ${topicLabel(c.topicId)}` : ''}
+                    {subjectLabel(c.subjectId)}{c.topicId ? ` · ${reviewTopicLabel(c)}` : ''}
                   </span>
                   <span className="block text-[11.5px]" style={{ color: '#7a7068' }}>
                     {c.year} · {LVL[c.level] ?? c.level}{sittingLabel(c.fileid) ? ` · ${sittingLabel(c.fileid)}` : ''} · {questionLabel(c, { short: true })} · {c.lastTs === 0 ? 'new' : dueText(c.dueTs)}
@@ -409,7 +400,7 @@ const ReviewQueue: React.FC<Props> = ({ uid, now, subjectLabel, onOpenQuestion, 
   }
 
   const total = queue.length;
-  const topic = card.topicId ? topicLabel(card.topicId) : null;
+  const topic = card.topicId ? reviewTopicLabel(card) : null;
 
   return (
     <div className="w-full max-w-xl mx-auto pb-12">

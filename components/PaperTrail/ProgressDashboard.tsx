@@ -9,7 +9,7 @@
  * inflation, and it reads empty honestly until they've done something.
  */
 
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useMemo } from 'react';
 import { ArrowLeft, ArrowRight, Award, Download, Flame, Repeat, Target, TrendingDown } from 'lucide-react';
 import { computeProgress } from './progressStats';
 import { markerLicence } from './trust';
@@ -17,7 +17,7 @@ import { masteredCount } from './topicMastery';
 import { downloadReport } from './progressReport';
 import GuardianConsent from './GuardianConsent';
 import { siblingsFor, topicLabel, type TopicSibling } from './topics';
-import { isModelLoaded, isModelSubject, loadAtlasModel } from './atlasModel';
+import { usePendingSubjectModels } from './useSubjectModel';
 import { loadDeck } from './reviewStore';
 import { allMarks, type GapKind } from './attemptStore';
 import { COLORS } from '../../design/tokens';
@@ -76,19 +76,10 @@ const Stat: React.FC<{ icon: React.ReactNode; value: string; label: string }> = 
 
 const ProgressDashboard: React.FC<Props> = ({ uid, now, subjectLabel, onDrill, onBack, onRoute, chairClosed = false, onStart }) => {
   // A shared link can open Progress before either practice tool has loaded.
-  const [revision, refresh] = useState(0);
-  useEffect(() => {
-    const subjects = new Set([...allMarks(uid), ...loadDeck(uid)].map(x => x.subjectId));
-    const missing = [...subjects].filter(id => isModelSubject(id) && !isModelLoaded(id));
-    if (!missing.length) return;
-    let live = true;
-    Promise.allSettled(missing.map(id => loadAtlasModel(id))).then(() => {
-      if (live) refresh(n => n + 1);
-    });
-    return () => { live = false; };
-  }, [uid, now]);
-  const p = useMemo(() => computeProgress(uid, now), [uid, now, revision]);
-  const mastered = useMemo(() => masteredCount(uid), [uid, now, revision]);
+  const saved = useMemo(() => [...allMarks(uid), ...loadDeck(uid)], [uid, now]);
+  const pending = usePendingSubjectModels(saved);
+  const p = useMemo(() => computeProgress(uid, now), [uid, now, pending]);
+  const mastered = useMemo(() => masteredCount(uid), [uid, now, pending]);
   const licence = useMemo(() => markerLicence(uid), [uid, now]);
 
   const topGap = (Object.entries(p.gaps) as [GapKind, number][])

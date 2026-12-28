@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  *
  * Paper Trail — "Your practice" weakness map (Tier 3). Aggregates the student's
- * self-marks (attemptStore) by curriculum topic, surfaces the weakest topics,
+ * self-marks (attemptStore) by Atlas topic, surfaces the weakest topics,
  * and offers a one-tap drill into that topic across years. Closes the loop:
  * sit → self-mark → see your weak spots → drill them.
  *
@@ -13,8 +13,9 @@
 import React, { useMemo } from 'react';
 import { TrendingDown, ArrowRight, ChevronRight } from 'lucide-react';
 import { allMarks, type GapKind } from './attemptStore';
-import { siblingsFor, topicLabel, topicsForPaper, type TopicSibling } from './topics';
-import { type PaperLang, type PaperLevel } from '../../types/paperTrail';
+import { siblingsFor, topicLabel, type TopicSibling } from './topics';
+import { summariseMarks, type WeakTopic } from './progressStats';
+import { usePendingSubjectModels } from './useSubjectModel';
 import { COLORS } from '../../design/tokens';
 
 const GAP_LABEL: Record<GapKind, string> = {
@@ -24,14 +25,6 @@ const GAP_LABEL: Record<GapKind, string> = {
   timing: 'Ran out of time',
 };
 
-interface TopicAgg {
-  subjectId: string;
-  subtopicId: string;
-  label: string;
-  count: number;
-  avg: number; // 0-100
-}
-
 const WeaknessMap: React.FC<{
   uid?: string;
   subjectName: (id: string) => string;
@@ -39,47 +32,18 @@ const WeaknessMap: React.FC<{
   /** When set, a "See full progress" link opens the dashboard. */
   onOpenDashboard?: () => void;
 }> = ({ uid, subjectName, onDrill, onOpenDashboard }) => {
-  const { topics, overall, gaps } = useMemo(() => {
-    const marks = allMarks(uid);
-    const byTopic = new Map<string, { subjectId: string; subtopicId: string; sum: number; n: number }>();
-    const gapCount: Record<GapKind, number> = { content: 0, process: 0, careless: 0, timing: 0 };
-    let sum = 0;
-    for (const m of marks) {
-      if (m.gap) gapCount[m.gap]++;
-      const pct = m.max ? (m.score / m.max) * 100 : m.score;
-      sum += pct;
-      const tags = topicsForPaper(m.subjectId, m.year, m.level as PaperLevel, m.lang as PaperLang, m.fileid);
-      const tag = tags?.q.find(q => q.n === m.n);
-      if (!tag) continue;
-      const key = `${m.subjectId}|${tag.primary}`;
-      const cur = byTopic.get(key) ?? { subjectId: m.subjectId, subtopicId: tag.primary, sum: 0, n: 0 };
-      cur.sum += pct;
-      cur.n += 1;
-      byTopic.set(key, cur);
-    }
-    const aggs: TopicAgg[] = [...byTopic.values()].map(v => ({
-      subjectId: v.subjectId,
-      subtopicId: v.subtopicId,
-      label: topicLabel(v.subtopicId),
-      count: v.n,
-      avg: Math.round(v.sum / v.n),
-    }));
-    // weakest first; only topics with a real attempt
-    aggs.sort((a, b) => a.avg - b.avg || b.count - a.count);
-    return {
-      topics: aggs.slice(0, 6),
-      overall: { n: marks.length, avg: marks.length ? Math.round(sum / marks.length) : 0 },
-      gaps: gapCount,
-    };
-  }, [uid]);
+  const marks = useMemo(() => allMarks(uid), [uid]);
+  const pending = usePendingSubjectModels(marks);
+  const { weakestTopics, totalMarks, overallAvg, gaps } = useMemo(() => summariseMarks(marks), [marks, pending]);
+  const topics = weakestTopics.slice(0, 6);
 
-  if (overall.n === 0) return null;
+  if (!totalMarks || pending) return null;
 
   const topGap = (Object.entries(gaps) as [GapKind, number][])
     .filter(([, c]) => c > 0)
     .sort((a, b) => b[1] - a[1])[0];
 
-  const drill = (t: TopicAgg) => {
+  const drill = (t: WeakTopic) => {
     const sib = siblingsFor(t.subjectId, t.subtopicId)[0];
     if (sib) onDrill(sib);
   };
@@ -91,7 +55,7 @@ const WeaknessMap: React.FC<{
           <TrendingDown size={16} style={{ color: COLORS.accent }} /> Your practice
         </h3>
         <span className="text-[11px]" style={{ color: '#7a7068' }}>
-          {overall.n} self-marked · avg {overall.avg}%
+          {totalMarks} self-marked · avg {overallAvg}%
         </span>
       </div>
 
@@ -111,7 +75,7 @@ const WeaknessMap: React.FC<{
                   {t.avg}%
                 </span>
                 <span className="flex-1 min-w-0">
-                  <span className="block text-[13px] font-semibold truncate" style={{ color: '#1a1a1a' }}>{t.label}</span>
+                  <span className="block text-[13px] font-semibold truncate" style={{ color: '#1a1a1a' }}>{topicLabel(t.subtopicId)}</span>
                   <span className="block text-[11px] truncate" style={{ color: '#7a7068' }}>
                     {subjectName(t.subjectId)} · {t.count} attempt{t.count === 1 ? '' : 's'}
                   </span>

@@ -12,14 +12,29 @@ import { describe, test, expect, beforeEach, vi } from 'vitest';
 import { render, screen, fireEvent } from '@testing-library/react';
 import MockExamBuilder from '@/components/PaperTrail/MockExamBuilder';
 import ProgressDashboard from '@/components/PaperTrail/ProgressDashboard';
+import WeaknessMap from '@/components/PaperTrail/WeaknessMap';
 import { setMark } from '@/components/PaperTrail/attemptStore';
 import { loadDeck } from '@/components/PaperTrail/reviewStore';
-import { taggedSubjects } from '@/components/PaperTrail/topics';
+import { questionHasTopic, taggedSubjects, topicsForPaper } from '@/components/PaperTrail/topics';
 
 const NOW = 1_700_000_000_000;
 const noop = vi.fn();
 const label = (id: string) => id.charAt(0).toUpperCase() + id.slice(1);
 const aTaggedSubject = () => taggedSubjects()[0];
+
+test('Your practice drills the current heading for a moved question on a direct visit', async () => {
+  localStorage.clear();
+  const onDrill = vi.fn();
+  setMark('u1|arabic|2026|higher|ev|LC059ALP000EV.pdf', '1', { score: 2, max: 10, ts: NOW });
+  render(<WeaknessMap uid="u1" subjectName={label} onDrill={onDrill} />);
+  const button = await screen.findByRole('button', { name: /Reception/ });
+  expect(button).toHaveTextContent('20%');
+  fireEvent.click(button);
+  expect(onDrill).toHaveBeenCalledOnce();
+  const [sibling] = onDrill.mock.calls[0];
+  const paper = topicsForPaper(sibling.subjectId, sibling.year, sibling.level, sibling.lang, sibling.fileid)!;
+  expect(questionHasTopic(paper, paper.q.find(q => q.n === sibling.n)!, 'arabic-0-0')).toBe(true);
+});
 
 describe('Paper Trail — mock-set builder', () => {
   beforeEach(() => localStorage.clear());

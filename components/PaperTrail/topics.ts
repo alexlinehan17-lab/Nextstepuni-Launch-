@@ -102,6 +102,14 @@ export function browseTopicIdsForQuestion(
   ));
 }
 
+/** A chip or a new review card has room for one of the printed question's
+ * headings. Keep an existing primary only if the question still belongs there. */
+export function primaryBrowseTopicId(paper: PaperTopicTags, question: QuestionTopicTag): string | undefined {
+  const ids = browseTopicIdsForQuestion(paper, question);
+  if (ids.includes(question.primary) && !isFormerTopic(question.primary)) return question.primary;
+  return ids.find(id => !isFormerTopic(id)) ?? ids[0];
+}
+
 export const questionHasTopic = (paper: PaperTopicTags, question: QuestionTopicTag, topicId: string): boolean => {
   const previous = previousTopicParts(paper.subjectId, topicId);
   if (previous) return !!atlasOnlyQuestion(paper.subjectId, paper.year, paper.level, paper.fileid, question.n)?.previous.includes(topicId)
