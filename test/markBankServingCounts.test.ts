@@ -23,7 +23,16 @@ describe('Mark Bank advertised card totals', () => {
     const id = 'lca-hair-and-beauty';
     expect(isShownDeck(id)).toBe(true);
     const cards = await loadCards(id, 'common');
-    for (const year of [2023, 2024, 2025, 2026]) {
+    const years = [2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026];
+    expect([...new Set(cards.map(card => card.year))].sort()).toEqual(years);
+    for (const year of years) {
+      const review = JSON.parse(readFileSync(`scripts/markbank/lca/${id}/${year}.json`, 'utf8')) as {
+        pagesByQuestion: number[][];
+        marksByQuestion?: number[][];
+      };
+      const marks = year >= 2023 ? Array.from({ length: 8 }, () => [12, 12, 12, 12, 12]) : review.marksByQuestion!;
+      expect(marks).toHaveLength(8);
+      expect(review.pagesByQuestion).toHaveLength(8);
       const sitting = cards.filter(card => card.year === year);
       expect(sitting.reduce((sum, card) => sum + card.totalMarks, 0)).toBe(480); // answer one of each pair for 240
       for (const card of sitting) {
@@ -32,12 +41,21 @@ describe('Mark Bank advertised card totals', () => {
           expect(card.sourceMaterial.regions?.length, card.id).toBeGreaterThan(0);
         }
       }
-      for (let q = 1; q <= 8; q++) for (const letter of 'abcde') {
-        const part = sitting.filter(card => card.questionRef.startsWith(`${year} CL Q${q}(${letter})`));
-        expect(part.reduce((sum, card) => sum + card.totalMarks, 0), `${year} ${q}(${letter})`).toBe(12);
-        expect(part.every(card => card.subjectId === id && card.level === 'common'
-          && card.topicId === `${id}-${Math.floor((q - 1) / 2)}-0`)).toBe(true);
-      }
+      let counted = 0;
+      marks.forEach((tariffs, index) => {
+        expect(tariffs).toHaveLength(review.pagesByQuestion[index].length);
+        expect(tariffs.reduce((sum, tariff) => sum + tariff, 0)).toBe(60);
+        tariffs.forEach((tariff, offset) => {
+          const ref = `${year} CL Q${index + 1}(${String.fromCharCode(97 + offset)})`;
+          const part = sitting.filter(card => card.questionRef.startsWith(ref));
+          expect(part.length, ref).toBeGreaterThan(0);
+          expect(part.reduce((sum, card) => sum + card.totalMarks, 0), ref).toBe(tariff);
+          expect(part.every(card => card.subjectId === id && card.level === 'common'
+            && card.topicId === `${id}-${Math.floor(index / 2)}-0`), ref).toBe(true);
+          counted += part.length;
+        });
+      });
+      expect(counted).toBe(sitting.length);
     }
   });
 

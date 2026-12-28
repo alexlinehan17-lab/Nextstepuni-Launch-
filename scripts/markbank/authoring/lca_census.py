@@ -30,11 +30,20 @@ def census_hair_and_beauty(subject):
         # Four sections. Both choices are available in the bank. The paper
         # asks for ONE question per section, so the sitting is worth 240.
         pages = review['pagesByQuestion']
-        if len(pages) != 8 or any(len(row) != 5 for row in pages):
-            raise ValueError(f"{review['year']} expected Q1-Q8, each with (a)-(e)")
-        leaves = [{'key': [q, letter, None], 'page': page, 'marks': 12}
-                  for q, row in enumerate(pages, 1)
-                  for letter, page in zip('abcde', row)]
+        if review['year'] >= 2023:
+            marks = [[12] * 5 for _ in range(8)]
+        else:
+            marks = review['marksByQuestion']
+        if len(pages) != 8 or len(marks) != 8:
+            raise ValueError(f"{review['year']} expected Q1-Q8")
+        leaves = []
+        for q, (page_row, mark_row) in enumerate(zip(pages, marks), 1):
+            if (not 1 <= len(page_row) <= 26 or len(page_row) != len(mark_row)
+                    or any(type(m) is not int or m <= 0 for m in mark_row) or sum(mark_row) != 60
+                    or any(type(page) is not int or page < 1 for page in page_row)):
+                raise ValueError(f"{review['year']} Q{q} needs a page and tariff per part, totalling 60 marks")
+            for index, (page, tariff) in enumerate(zip(page_row, mark_row)):
+                leaves.append({'key': [q, chr(97 + index), None], 'page': page, 'marks': tariff})
         papers.append({'year': review['year'], 'level': 'cl', 'paper': None,
                        'fileid': review['fileid'], 'leaves': leaves, 'leafCount': len(leaves),
                        'marksSum': 240, 'marksQuestions': 4, 'availableMarks': 480, 'flags': []})

@@ -1,0 +1,140 @@
+{
+  "year": 2022,
+  "fileid": "LB850CLP000EV.pdf",
+  "paperSha256": "2e14a901fd176ef5a3e8123ca2406cd11d00b938e6b88162445b8a3ef6a75205",
+  "schemeSha256": "c0ff1fa70faf402f86f3a19d3747df40da6a8ff49fd7a11a4cb3f7b8cf46a910",
+  "directionsPage": 1,
+  "attempt": "One of each pair (Q1 or Q2, Q3 or Q4, Q5 or Q6, Q7 or Q8). Each question carries 60 marks.",
+  "choiceReview": {
+    "1b": "The two advantages and two disadvantages have separate six-mark allowances.",
+    "1d": "Other excludes the vouchers and gift cards expressly named. Three remaining payment forms.",
+    "4d": "Two named items. The name and function of each earn separate marks.",
+    "5d": "Tools or products count towards the same four slots.",
+    "6b": "The scheme gives eight marks to each photograph. Advise on both problems.",
+    "6c": "Choose one pictured design. Only the three reasons for that choice are priced.",
+    "6d": "The occasions relate to the selected design in 6(c). Carry all three images forward.",
+    "6e": "The four items relate to the design in 6(c). Keep the original selection.",
+    "7c": "Both products are required. The name and purpose of each are separately priced.",
+    "7d": "Equipment or products fill the same four slots.",
+    "8c": "Shaving rash and razor burn describe the same condition. Three signs or symptoms in all.",
+    "8e": "Following means after hair removal. Three steps in one routine."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      3,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      5,
+      5,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      7,
+      7,
+      7
+    ],
+    [
+      8,
+      8,
+      8,
+      9,
+      9
+    ],
+    [
+      10,
+      10,
+      10,
+      11,
+      11
+    ],
+    [
+      12,
+      12,
+      13,
+      13,
+      13
+    ],
+    [
+      14,
+      14,
+      15,
+      15,
+      15
+    ],
+    [
+      16,
+      16,
+      17,
+      17,
+      17
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      8,
+      12,
+      8,
+      8
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      16,
+      12,
+      8,
+      12
+    ],
+    [
+      12,
+      12,
+      16,
+      12,
+      8
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ]
+  ]
+}
