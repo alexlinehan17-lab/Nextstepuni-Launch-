@@ -1,0 +1,140 @@
+{
+  "year": 2019,
+  "fileid": "LB850CLP000EV.pdf",
+  "paperSha256": "837d0220549fc3176531182f13540faa638f8ceccfc3e13d8744e731aa6d6523",
+  "schemeSha256": "e6df1a04a35ac844015e52aba7825f54366ed1d29368675296824e18bf60dd31",
+  "directionsPage": 1,
+  "attempt": "One of each pair (Q1 or Q2, Q3 or Q4, Q5 or Q6, Q7 or Q8). Each question carries 60 marks.",
+  "choiceReview": {
+    "1a": "Both ways of communicating are compulsory with four ways each. Pair the appropriate photograph with each heading.",
+    "1c": "The two modes have separate six-mark allowances, each for two points.",
+    "2a": "Tools and equipment share four slots. Disinfection or sterilisation describes the task.",
+    "2b": "Cleaning, disinfecting and sterilising are possible ways to fill the same four slots.",
+    "2d": "Two points each for clean and used towels. Neither heading is optional.",
+    "2e": "One blank checklist with four lines. Four items in the same list.",
+    "3b": "Two pros and two cons. Two six-mark allowances.",
+    "4b": "Other examples exclude the scarves and head bands from part (a). Preserve that context.",
+    "4c": "Special occasions and events use the same four slots.",
+    "4e": "One shared three-point allowance covers comfort and safety.",
+    "6d": "The candidate selects one of three labelled photographs. Only the three reasons attract marks.",
+    "7a": "Signs and symptoms are alternatives for the same three slots.",
+    "7c": "Tools and products share a four-item allowance.",
+    "7d": "Two products or materials for four marks and three steps for twelve. Both headings required.",
+    "8c": "Information or advice counts towards the same list of four sources.",
+    "8d": "One shared four-item allowance for activities, practices or routines."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      3,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      4,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      6,
+      7,
+      7
+    ],
+    [
+      8,
+      8,
+      9,
+      9,
+      9
+    ],
+    [
+      10,
+      10,
+      11,
+      11,
+      11
+    ],
+    [
+      12,
+      12,
+      12,
+      13,
+      13
+    ],
+    [
+      14,
+      14,
+      15,
+      15,
+      15
+    ],
+    [
+      16,
+      16,
+      16,
+      17,
+      17
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      24,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      16,
+      8
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ]
+  ]
+}
