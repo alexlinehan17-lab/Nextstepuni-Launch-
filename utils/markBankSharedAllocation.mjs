@@ -10,9 +10,9 @@ export function sharedMarks(notation) {
   if (typeof notation !== 'string' || notation.trim() !== notation) return null;
   let text = notation.replace(/\s+/g, '');
   // The brackets group additions. The one parenthesised final term is (2).
-  if (/[\[\]]/.test(text)) {
+  if (/[[\]]/.test(text)) {
     if (!/^\d+\(\d+\)\+\[\d+\+\d+\(\d+\)\]\+\d+$/.test(text)) return null;
-    text = text.replace(/[\[\]]/g, '');
+    text = text.replace(/[[\]]/g, '');
   }
   let sum = 0;
   for (const term of text.replace(/\+\(2\)$/, '+2').split('+')) {
