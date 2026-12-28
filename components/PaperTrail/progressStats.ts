@@ -51,8 +51,7 @@ export interface ProgressStats {
 
 const ZERO_GAPS = (): Record<GapKind, number> => ({ content: 0, process: 0, careless: 0, timing: 0 });
 
-export function computeProgress(uid: string | undefined, now: number): ProgressStats {
-  const marks = allMarks(uid);
+export function summariseMarks(marks: ReturnType<typeof allMarks>): Omit<ProgressStats, 'deck' | 'streak'> {
   const gaps = ZERO_GAPS();
   const gapLoss = ZERO_GAPS();
   const papers = new Set<string>();
@@ -103,6 +102,12 @@ export function computeProgress(uid: string | undefined, now: number): ProgressS
     weakestTopics,
     gaps,
     gapLoss,
+  };
+}
+
+export function computeProgress(uid: string | undefined, now: number): ProgressStats {
+  return {
+    ...summariseMarks(allMarks(uid)),
     deck: deckStats(uid, now),
     streak: getStreak(uid, now),
   };

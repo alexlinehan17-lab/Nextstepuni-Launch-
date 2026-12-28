@@ -50,25 +50,32 @@ try {
   // leave a page unresponsive (2 Dec 2026: the 74th deck stalled on a commit where it opened normally elsewhere).
   let frame, tour, library, practise;
   let viewport = { width: 1440, height: 1000 };
-  // A student is offered only their own cycle's decks, so a Junior Cycle deck is opened by the sample student as a
-  // third year. Only what this browser receives is changed; the app and data/devStudent.ts are not.
+  // The local demo student needs the cycle and subject choices for this deck.
+  // Change this browser's fixture response only. No account data is written.
   let cycle = 'senior';
-  const cycleOf = deck => deck.subjectId.startsWith('jc-') ? 'junior' : 'senior';
-  async function asThirdYear(route) {
+  const cycleOf = deck => deck.subjectId.startsWith('jc-') ? 'junior' : deck.subjectId.startsWith('lca-') ? 'lca' : 'senior';
+  async function inStudentCycle(route) {
     const headers = { ...route.request().headers() };
     delete headers['if-none-match']; // a 304 has no text to change
     const response = await route.fetch({ headers });
     const text = await response.text();
-    const changed = text.replaceAll("yearGroup: '6th'", "yearGroup: '3rd'").replaceAll('yearGroup: "6th"', 'yearGroup: "3rd"')
-      .replaceAll("curriculumLevel: 'senior'", "curriculumLevel: 'junior'").replaceAll('curriculumLevel: "senior"', 'curriculumLevel: "junior"');
-    if (changed === text) errors.push('the sample student could not be made a third year (data/devStudent.ts has changed)');
+    // LCA is a senior cycle year group in the student profile.
+    let changed = text.replace(/yearGroup: ['"]6th['"]/g, `yearGroup: '${cycle === 'junior' ? '3rd' : 'LCA2'}'`);
+    if (changed === text) errors.push('the demo student year could not be changed');
+    if (cycle === 'junior') {
+      changed = changed.replace(/curriculumLevel: ['"]senior['"]/g, "curriculumLevel: 'junior'");
+    } else {
+      const courses = inventory.decks.filter(d => cycleOf(d) === 'lca').map(d =>
+        ({ subjectName: d.title, level: d.level }));
+      changed = changed.replace(/subjects: \[[^\]]*\]/, 'subjects: ' + JSON.stringify(courses));
+    }
     await route.fulfill({ response, body: changed });
   }
   async function openPage() {
     if (page) await page.close().catch(() => {});
     page = await browser.newPage({ viewport, reducedMotion: 'reduce' });
     page.setDefaultTimeout(60000);
-    if (cycle === 'junior') await page.route(/\/data\/devStudent\.ts/, asThirdYear);
+    if (cycle !== 'senior') await page.route(/\/data\/devStudent\.ts/, inStudentCycle);
     page.on('pageerror', error => errors.push(error.message));
     page.on('request', request => {
       if (/firestore\.googleapis\.com.*(?:Commit|Write|batchWrite)/i.test(request.url())) writes.push(request.url());

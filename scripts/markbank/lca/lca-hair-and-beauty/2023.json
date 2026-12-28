@@ -1,0 +1,74 @@
+{
+  "year": 2023,
+  "fileid": "LB850CLP000EV.pdf",
+  "paperSha256": "213c96c3d98bb1b9e91d1de9027b53c7f65de2a8ad44a692ff96817fab3e8972",
+  "schemeSha256": "e34daf50c32d80d64d89421b1fbabb17a9de653b2896031466ffda680f451e01",
+  "directionsPage": 1,
+  "attempt": "One of each pair (Q1 or Q2, Q3 or Q4, Q5 or Q6, Q7 or Q8). Each question carries 60 marks.",
+  "choiceReview": {
+    "1d": "Salon or barber shop gives the setting. The two advantages and two disadvantages have separate allowances.",
+    "2a": "Both retail displays appear together. Recommend either A or B and give three reasons.",
+    "4b": "Other refers to the previous styling factor. Supply the reference and mark four additional factors.",
+    "4c": "The four letters are match labels. Keep the four images and four matching rows together.",
+    "4d": "One free choice among the face shapes. The scheme prices the selection and description separately. Each card gives the same four shapes.",
+    "5d": "Both named conditions are compulsory and separately priced. One card per condition."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      5,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      7,
+      7,
+      7
+    ],
+    [
+      8,
+      8,
+      9,
+      9,
+      9
+    ],
+    [
+      10,
+      10,
+      10,
+      11,
+      11
+    ],
+    [
+      12,
+      12,
+      13,
+      13,
+      13
+    ],
+    [
+      14,
+      14,
+      15,
+      15,
+      15
+    ],
+    [
+      16,
+      16,
+      17,
+      17,
+      17
+    ]
+  ]
+}

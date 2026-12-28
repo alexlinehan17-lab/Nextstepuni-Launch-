@@ -1,0 +1,72 @@
+{
+  "year": 2026,
+  "fileid": "LB850CLP000EV.pdf",
+  "paperSha256": "968c01e11a932a2e5c7071a1e6b29b217d2862493bfe1255591c8172723290e5",
+  "schemeSha256": "bd961d2fe9d4d8d4190222d75bc1ee9bc82c0f09bf5f2850ced53c9cd9289ac9",
+  "directionsPage": 3,
+  "attempt": "One of each pair (Q1 or Q2, Q3 or Q4, Q5 or Q6, Q7 or Q8). Each question carries 60 marks.",
+  "choiceReview": {
+    "2b": "A or B is one design decision. Show both labelled designs together and mark three reasons for the chosen option.",
+    "4b": "One event from 4(a). Supply that earlier prompt as context and mark three points for one hairstyle.",
+    "5c": "Following means after the application. This asks for three aftercare tips.",
+    "8e": "Advantages and disadvantages share one three-point allowance. Keep them together."
+  },
+  "pagesByQuestion": [
+    [
+      4,
+      4,
+      4,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      7,
+      7,
+      7
+    ],
+    [
+      8,
+      8,
+      9,
+      9,
+      9
+    ],
+    [
+      10,
+      10,
+      10,
+      11,
+      11
+    ],
+    [
+      12,
+      12,
+      13,
+      13,
+      13
+    ],
+    [
+      14,
+      14,
+      14,
+      15,
+      15
+    ],
+    [
+      16,
+      16,
+      17,
+      17,
+      17
+    ],
+    [
+      18,
+      18,
+      19,
+      19,
+      19
+    ]
+  ]
+}

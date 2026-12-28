@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { builtDecks, deckSize, HAND_BUILT, loadAuthoredCards, loadCards } from '../components/MarkBank/deck';
+import { builtDecks, deckSize, HAND_BUILT, isShownDeck, loadAuthoredCards, loadCards } from '../components/MarkBank/deck';
 import { CARDS as biologyHigher } from '../components/MarkBank/cards/biology/higher';
 import { isJuniorDeck } from '../utils/markBankSubjectFamily.mjs';
 
@@ -10,12 +10,36 @@ describe('Mark Bank advertised card totals', () => {
     // 97 since Physics and Chemistry's two decks (higher, ordinary) joined, 8 Dec 2026;
     // 99 since Hebrew Studies' Higher and Ordinary decks. Leaving Certificate decks only: a
     // Junior Cycle deck joins the loop below when its build registers it (cards/juniorDecks.ts).
-    expect(decks.filter(deck => !isJuniorDeck(deck.subjectId))).toHaveLength(99);
+    expect(decks.filter(deck => !isJuniorDeck(deck.subjectId) && !deck.subjectId.startsWith('lca-'))).toHaveLength(99);
+    expect(decks.filter(d => d.subjectId.startsWith('lca-')).map(d => [d.subjectId, d.level]))
+      .toContainEqual(['lca-hair-and-beauty', 'common']);
     for (const { subjectId, level } of decks) {
       const cards = await loadCards(subjectId, level);
       expect(deckSize(subjectId, level), `${subjectId}/${level}`).toBe(cards.length);
     }
   }, 180_000); // A cold run imports all 124 decks and their picture maps.
+
+  it('covers both choices in every Hair and Beauty section while retaining the printed part totals', async () => {
+    const id = 'lca-hair-and-beauty';
+    expect(isShownDeck(id)).toBe(true);
+    const cards = await loadCards(id, 'common');
+    for (const year of [2023, 2024, 2025, 2026]) {
+      const sitting = cards.filter(card => card.year === year);
+      expect(sitting.reduce((sum, card) => sum + card.totalMarks, 0)).toBe(480); // answer one of each pair for 240
+      for (const card of sitting) {
+        if (card.sourceMaterial) {
+          expect(card.sourceMaterial.displayInline, card.id).toBe(true);
+          expect(card.sourceMaterial.regions?.length, card.id).toBeGreaterThan(0);
+        }
+      }
+      for (let q = 1; q <= 8; q++) for (const letter of 'abcde') {
+        const part = sitting.filter(card => card.questionRef.startsWith(`${year} CL Q${q}(${letter})`));
+        expect(part.reduce((sum, card) => sum + card.totalMarks, 0), `${year} ${q}(${letter})`).toBe(12);
+        expect(part.every(card => card.subjectId === id && card.level === 'common'
+          && card.topicId === `${id}-${Math.floor((q - 1) / 2)}-0`)).toBe(true);
+      }
+    }
+  });
 
   it('uses the exact legacy identities and excludes the superseded Biology question', async () => {
     const identities = JSON.parse(readFileSync('scripts/markbank/biology-legacy-identities.json', 'utf8')) as Array<{ id: string; level: string; questionRef: string }>;

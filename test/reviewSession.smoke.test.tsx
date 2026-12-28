@@ -21,6 +21,19 @@ const label = (id: string) => id.toUpperCase();
 describe('Paper Trail — daily review session', () => {
   beforeEach(() => localStorage.clear());
 
+  test('a saved review without marks shows its current heading without changing the saved card', async () => {
+    const address = { subjectId: 'ancient-greek', year: 2013, level: 'higher' as const, lang: 'ev' as const, fileid: 'LC007ALP000EV.pdf', n: '3' };
+    addCard('u1', address, 'ancient-greek-0-5', NOW);
+    const original = loadDeck('u1');
+    render(<ReviewSession uid="u1" now={NOW} subjectLabel={label} onOpenQuestion={noop} onBack={noop} />);
+    const heading = /Developing language awareness and analytical skills/;
+    expect(await screen.findByText(heading)).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: /Manage deck/i }));
+    expect(screen.getByText(heading)).toBeInTheDocument();
+    expect(screen.queryByText(/ancient-greek-0-5/i)).toBeNull();
+    expect(loadDeck('u1')).toEqual(original);
+  });
+
   test('empty deck invites the student to build one', () => {
     render(<ReviewSession uid="u1" now={NOW} subjectLabel={label} onOpenQuestion={noop} onBack={noop} />);
     expect(screen.getByText(/Daily review/i)).toBeInTheDocument();

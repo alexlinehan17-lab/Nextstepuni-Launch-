@@ -14,7 +14,7 @@
 
 import { askInTopic, asksForQuestion, currentTopicIds, hasPreviousTopic, isFormerTopic } from './atlasModel';
 import { allMarks } from './attemptStore';
-import { loadDeck } from './reviewStore';
+import { loadDeck, type ReviewCard } from './reviewStore';
 import { browseTopicIdsForQuestion, topicLabel, topicsForPaper } from './topics';
 import { type PaperLang, type PaperLevel } from '../../types/paperTrail';
 
@@ -56,6 +56,28 @@ interface Agg {
   stabN: number;
 }
 
+/** Keep the same printed parts for a saved review, even when its old topic
+ * has since been split. Never rewrite a saved card or its scheduling data. */
+function reviewTopicIds(c: ReviewCard): string[] {
+  const tags = topicsForPaper(c.subjectId, c.year, c.level, c.lang, c.fileid);
+  const question = tags?.q.find(q => q.n === c.n);
+  // A legacy review without a question cannot establish mastery of every child of a split.
+  const selected = c.topicId ? asksForQuestion(c.subjectId, c.year, c.level, c.fileid, c.n)
+    .filter(ask => askInTopic(ask, c.topicId))
+    .flatMap(ask => ask.topics.map(topic => topic.id)) : [];
+  const fallback = c.topicId ? currentTopicIds(c.subjectId, c.topicId) : [];
+  return selected.length ? selected : tags && question ? browseTopicIdsForQuestion(tags, question)
+    : fallback.length === 1 ? fallback : (c.topicId ? [c.topicId] : []);
+}
+
+/** The review queue and deck manager show the same topic that receives credit. */
+export function reviewTopicLabel(c: ReviewCard): string {
+  const ids = reviewTopicIds(c);
+  const id = c.topicId && ids.includes(c.topicId) ? c.topicId : ids.find(t => !isFormerTopic(t)) ?? ids[0];
+  const label = id && topicLabel(id);
+  return label && label !== id ? label : 'Saved selection';
+}
+
 /** Mastery for every topic the student has touched in a subject, strongest last-
  *  built first. Only topics with at least one signal appear. */
 export function masteryForSubject(uid: string | undefined, subjectId: string): TopicMastery[] {
@@ -85,16 +107,7 @@ export function masteryForSubject(uid: string | undefined, subjectId: string): T
   // Review-card stability → topic (only cards actually reviewed).
   for (const c of loadDeck(uid)) {
     if (c.subjectId !== subjectId || c.stability == null) continue;
-    const tags = topicsForPaper(c.subjectId, c.year, c.level, c.lang, c.fileid);
-    const question = tags?.q.find(q => q.n === c.n);
-    // A legacy review without a question cannot establish mastery of every child of a split.
-    const selected = c.topicId ? asksForQuestion(c.subjectId, c.year, c.level, c.fileid, c.n)
-      .filter(ask => askInTopic(ask, c.topicId))
-      .flatMap(ask => ask.topics.map(topic => topic.id)) : [];
-    const fallback = c.topicId ? currentTopicIds(subjectId, c.topicId) : [];
-    const ids = selected.length ? selected : tags && question ? browseTopicIdsForQuestion(tags, question)
-      : fallback.length === 1 ? fallback : (c.topicId ? [c.topicId] : []);
-    for (const id of new Set(ids)) bump(id, { stabSum: c.stability, stabN: 1 });
+    for (const id of new Set(reviewTopicIds(c))) bump(id, { stabSum: c.stability, stabN: 1 });
   }
 
   const out: TopicMastery[] = [];

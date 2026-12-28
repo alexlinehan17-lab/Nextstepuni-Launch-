@@ -64,6 +64,7 @@ export type LibraryPage =
   | { at: 'strand'; strandId: string; topicId?: string; y?: number }
   | { at: 'topic'; topicId: string; y?: number }
   | { at: 'browse'; topicId: string; y?: number }
+  | { at: 'papers'; y?: number }
   | { at: 'saved'; y?: number }
   | { at: 'search'; y?: number };
 const HOME: LibraryPage[] = [{ at: 'home' }];
@@ -213,7 +214,7 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards:availabl
     : { over: 'Mark Bank', title: base.title });
 
   useEffect(() => {
-    if (papersOnly) return;
+    if (papersOnly || page.at === 'papers') return;
     const handler = (event: KeyboardEvent) => { if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') { event.preventDefault(); openSearch(); } };
     window.addEventListener('keydown', handler);
     return () => window.removeEventListener('keydown', handler);
@@ -336,7 +337,10 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards:availabl
   // A Junior Cycle deck has one specification and no archived topics: it names its own, not a Leaving Cert cohort's.
   const junior = JUNIOR_SUBJECTS.some(item => item.id === subjectId);
   const syllabus = junior ? `Your syllabus: ${base.spec}.` : menu.current ? `Your syllabus: ${menu.spec?.title}.` : 'Your cohort map is being verified.';
-  const syllabusNote = <p className="t-meta mb-note">{syllabus}{menu.model ? ' Topics are the Topic Atlas headings, so a question sits under the same topic in both.' : ''} Questions retain their original paper year.{junior ? '' : ' Archived topics are labelled in the index.'}</p>;
+  const applied = subjectId.startsWith('lca-');
+  const syllabusNote = applied
+    ? <p className="t-meta mb-note">{base.spec} · {base.title}.{bankYears && <> Practise questions from {bankYears.from}{bankYears.to !== bankYears.from && ` to ${bankYears.to}`}. Browse past papers for more years.</>}</p>
+    : <p className="t-meta mb-note">{syllabus}{menu.model ? ' Topics are the Topic Atlas headings, so a question sits under the same topic in both.' : ''} Questions retain their original paper year.{junior ? '' : ' Archived topics are labelled in the index.'}</p>;
   const copyrightNote = <p className="t-meta mb-note">Question counts include distinct answer routes. Examination material © State Examinations Commission.</p>;
   const offlineNote = !online ? <p className="t-meta mb-note">You’re offline. Reviews save on this device and sync when your connection returns.</p> : null;
 
@@ -417,11 +421,14 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards:availabl
   let body: ReactNode;
   if (failed) {
     body = <div className="mb-page">{subjectButton}<div className="mb-sec"><ErrorState sentence="The questions could not be loaded." onRetry={onRetry} /></div></div>;
-  } else if (papersOnly) {
+  } else if (papersOnly || page.at === 'papers') {
     const pending = <div className="mb-page">{subjectRow}{subjectButton}<LoadingShape label="Loading paper questions" rows={4} immediate /></div>;
     body = !settled ? pending :
       <Suspense fallback={pending}>
-        <AppliedTopics subjectId={subjectId} wide={wide} strands={strands} subjectPicker={<>{subjectRow}{subjectButton}</>} />
+        <AppliedTopics subjectId={subjectId} wide={wide} strands={strands} subjectPicker={<>
+          {subjectRow}{subjectButton}
+          {!papersOnly && <TextButton tone="quiet" onClick={pop}>Back to practice</TextButton>}
+        </>} />
       </Suspense>;
   } else if (page.at === 'home' || !settled) {
     const now_ = now();
@@ -436,6 +443,7 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards:availabl
           {settled ? <>
             <p className="t-sub">{homeLine}</p>
             <Button kind="main" size="lg" block arrow="forward" onClick={() => { if (ready && !busy && home.queue.length) onStart(undefined, home.queue); }} aria-busy={busy || undefined}>{homeAction}</Button>
+            {applied && <TextButton tone="quiet" className="mb-start-here" arrow="forward" onClick={() => push({ at: 'papers' })}>Browse past papers</TextButton>}
           </> : <LoadingShape label="Loading this question bank" rows={2} immediate />}
           {/* Today's "Where should I start?" check (not on the board): no door since area 15 (2 Dec 2026), to match the
               boards he approved ("Not sure we need the where should I start button tho", 24 Nov). Its code stays. */}
@@ -534,7 +542,7 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards:availabl
     }
   }
 
-  return <main className="mb-library" data-applied={subjectId.startsWith('lca-') || undefined} aria-busy={busy || loading} data-page={page.at}>
+  return <main className="mb-library" data-applied={applied || undefined} aria-busy={busy || loading} data-page={page.at}>
     {loading && <p className="sr-only" role="status">Loading this question bank…</p>}
     {body}
   </main>;

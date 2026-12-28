@@ -1,0 +1,72 @@
+{
+  "year": 2025,
+  "fileid": "LB850CLP000EV.pdf",
+  "paperSha256": "d8b4cbba46962cb303a3cd4865f5fd0b0184b8beabdbb908e9df8b037ffb629d",
+  "schemeSha256": "fe1a5aad78802748c1adf50ddd311bd5b9dd090de6cd043f0f9f71795ed6a59a",
+  "directionsPage": 1,
+  "attempt": "One of each pair (Q1 or Q2, Q3 or Q4, Q5 or Q6, Q7 or Q8). Each question carries 60 marks.",
+  "choiceReview": {
+    "2c": "Online or app are alternatives in a single three-step booking process.",
+    "2d": "Other excludes the methods in 2(c). Carry its wording forward and mark three more methods.",
+    "3d": "Type or condition refers to one consultation. Give three reasons in total.",
+    "4d": "Comfort or safety are acceptable factors within the same three responses."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      3,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      5,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      7,
+      7,
+      7
+    ],
+    [
+      8,
+      8,
+      9,
+      9,
+      9
+    ],
+    [
+      10,
+      10,
+      11,
+      11,
+      11
+    ],
+    [
+      12,
+      12,
+      13,
+      13,
+      13
+    ],
+    [
+      14,
+      14,
+      15,
+      15,
+      15
+    ],
+    [
+      16,
+      16,
+      16,
+      17,
+      17
+    ]
+  ]
+}

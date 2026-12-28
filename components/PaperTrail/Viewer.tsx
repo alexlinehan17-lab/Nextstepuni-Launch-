@@ -55,7 +55,8 @@ import { fetchPdfCached } from './pdfCache';
 import { clearLoopPlace, loadLoopPlace, saveLoopPlace } from './loopResume';
 import { composeReceipt, downloadReceipt, type LoopReceiptStats } from './receipt';
 import { scanDocument, type CommandToken, type DocTokens, type MarkToken } from './textOverlay';
-import { frequencyFor, questionLabel, siblingsFor, topicLabel, type TopicSibling } from './topics';
+import { useSubjectModel } from './useSubjectModel';
+import { frequencyFor, primaryBrowseTopicId, questionLabel, siblingsFor, topicLabel, type TopicSibling } from './topics';
 import { loadAttempt, setMark, setTriage, type GapKind, type SelfMark, type TriageRating } from './attemptStore';
 import { useOptionalProgress } from '../../contexts/ProgressContext';
 import { markerLicence, type MarkerLicence } from './trust';
@@ -153,6 +154,8 @@ interface ViewerProps {
   /** On open, scroll to this question number once anchors are ready (the
    *  landing target of a cross-year jump). */
   focusQuestion?: string;
+  /** The topic that led to this question, scoped to the focused row only. */
+  focusTopicId?: string;
   /** Per-paper localStorage namespace for the triage + self-mark tools
    *  (`uid|subjectId|year|level|lang|fileid`). Absent → those tools stay hidden. */
   storageNs?: string;
@@ -216,6 +219,7 @@ const Viewer: React.FC<ViewerProps> = ({
   topics,
   onCrossYear,
   focusQuestion,
+  focusTopicId,
   storageNs,
   examinerInsights,
   onClose,
@@ -367,14 +371,20 @@ const Viewer: React.FC<ViewerProps> = ({
 
   // question n → its topic tag + cross-year frequency (for the chip). Stable
   // across renders so Page's React.memo holds.
+  const { ready: topicsReady } = useSubjectModel(topics?.subjectId);
   const topicInfoByN = useMemo(() => {
-    if (!topics) return null;
+    if (!topics || !topicsReady) return null;
     const m = new Map<string, { subtopicId: string; label: string; yearsWith: number; totalYears: number }>();
+    const frequencies = new Map<string, ReturnType<typeof frequencyFor>>();
+    const focused = answerMap?.q.find(q => q.n === focusQuestion)?.topicN ?? focusQuestion;
     for (const t of topics.q) {
-      const freq = frequencyFor(topics.subjectId, topics.level, topics.paperKey, t.primary);
+      const id = primaryBrowseTopicId(topics, t, t.n === focused ? focusTopicId : undefined);
+      if (!id) continue;
+      const freq = frequencies.get(id) ?? frequencyFor(topics.subjectId, topics.level, topics.paperKey, id);
+      frequencies.set(id, freq);
       m.set(t.n, {
-        subtopicId: t.primary,
-        label: topicLabel(t.primary),
+        subtopicId: id,
+        label: topicLabel(id),
         yearsWith: freq.yearsWith.length,
         totalYears: freq.totalYears,
       });
@@ -388,7 +398,7 @@ const Viewer: React.FC<ViewerProps> = ({
       }));
     }
     return m;
-  }, [topics, answerMap]);
+  }, [topics, topicsReady, answerMap, focusQuestion, focusTopicId]);
 
   const onTopic = useCallback(
     (n: string) => {
@@ -1317,10 +1327,9 @@ const Viewer: React.FC<ViewerProps> = ({
                 existingMark={attempt.marks?.[q.n]}
                 licence={storageNs ? markerLicence(storageNs.split('|')[0]) : null}
                 siblings={(() => {
-                  if (!topics) return undefined;
-                  const tag = topics.q.find(t => t.n === q.n);
-                  if (!tag) return undefined;
-                  return siblingsFor(topics.subjectId, tag.primary)
+                  const id = topicInfoByN?.get(q.n)?.subtopicId;
+                  if (!topics || !id) return undefined;
+                  return siblingsFor(topics.subjectId, id)
                     .filter(s => !(s.year === topics.year && s.level === topics.level && s.lang === topics.lang && s.fileid === topics.fileid))
                     .slice(0, 3);
                 })()}

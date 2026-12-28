@@ -221,6 +221,7 @@ type View =
       schemePage?: number;
       /** Cross-year jump landing target — scroll here once anchors load. */
       focusQuestion?: string;
+      focusTopicId?: string;
       /** The screen to return to when the viewer is closed. Set for every
        *  cross-year jump (Revise feed, Mock builder, Progress, Weakness Map,
        *  Review) so Close lands back where the student launched from rather than
@@ -504,6 +505,7 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
         item,
         side: 'paper',
         ...(task?.openPage ? { paperPage: task.page } : { focusQuestion: fullPaperQuestionFor(t) }),
+        focusTopicId: from?.subtopicId ?? t.focusTopicId,
         returnTo,
       };
     });
@@ -677,6 +679,7 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
         topics={topics}
         onCrossYear={openCrossYear}
         focusQuestion={view.focusQuestion}
+        focusTopicId={view.focusTopicId}
         storageNs={attemptNs(uid, subj.id, view.year, view.level, view.lang, view.item.doc.f)}
         examinerInsights={examinerInsightsFor(subj.id) ?? undefined}
         initialSide={view.side}

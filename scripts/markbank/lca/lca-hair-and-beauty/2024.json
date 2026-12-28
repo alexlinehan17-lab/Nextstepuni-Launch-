@@ -1,0 +1,72 @@
+{
+  "year": 2024,
+  "fileid": "LB850CLP000EV.pdf",
+  "paperSha256": "df0f89101d06c188ea14920f1e5d49020f7ef264a56e46590c5e06d096b3936f",
+  "schemeSha256": "3ae70a67048a5d4f656bf6ba9c43637f08b3b822cc86094f467b21f1801fb3a7",
+  "directionsPage": 1,
+  "attempt": "One of each pair (Q1 or Q2, Q3 or Q4, Q5 or Q6, Q7 or Q8). Each question carries 60 marks.",
+  "choiceReview": {
+    "2a": "Both shampoo areas appear together. The student recommends one design, A or B, and gives three reasons.",
+    "5c": "Choose refers to finding a qualified piercer. Three reasons are due.",
+    "5e": "Beliefs or attitudes form a single set of three discussion points.",
+    "6c": "Other excludes the preceding material. Keep the reference and mark four products or tools in total."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      3,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      5,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      7,
+      7,
+      7
+    ],
+    [
+      8,
+      8,
+      9,
+      9,
+      9
+    ],
+    [
+      10,
+      10,
+      11,
+      11,
+      11
+    ],
+    [
+      12,
+      12,
+      13,
+      13,
+      13
+    ],
+    [
+      14,
+      14,
+      15,
+      15,
+      15
+    ],
+    [
+      16,
+      16,
+      17,
+      17,
+      17
+    ]
+  ]
+}

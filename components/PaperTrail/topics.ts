@@ -23,7 +23,7 @@ import { PAPER_TRAIL_INDEX } from '../../paperTrailData';
 import { lcaQuestionLabel, withLcaTasks } from './lcaTasks';
 import { physicalEducationTask, withPhysicalEducationAtlasTasks } from './physicalEducationTasks';
 import { isDeferredFileid } from './sitting';
-import { atlasArchives, atlasOnlyQuestion, isPageCounter, isFormerQuestion, isFormerTopic, asksForQuestion, modelHeadingTitle, previousTopicParts, atlasHeadingGroups, atlasHeadings, atlasModelVersion, isModelSubject, modelHeadingGroupLabel, modelHeadingLabel, modelTopicsForQuestion } from './atlasModel';
+import { atlasArchives, atlasOnlyQuestion, isPageCounter, isFormerQuestion, isFormerTopic, asksForQuestion, modelHeadingTitle, previousTopicParts, atlasHeadingGroups, atlasHeadings, atlasModelVersion, isModelSubject, modelHeadingGroupLabel, modelHeadingLabel, modelTopicsForQuestion, sectionsInTopic } from './atlasModel';
 
 /** Normalise a paper label to a stable slot so P1 and P2 topic pools stay
  *  separate in the frequency counts. */
@@ -100,6 +100,22 @@ export function browseTopicIdsForQuestion(
     paper.lang,
     paper.fileid,
   ));
+}
+
+/** A chip or a new review card has room for one of the printed question's
+ * headings. Keep an existing primary only if the question still belongs there. */
+export function primaryBrowseTopicId(paper: PaperTopicTags, question: QuestionTopicTag, selected?: string): string | undefined {
+  const ids = browseTopicIdsForQuestion(paper, question);
+  // A single exam question may cover several topics. Respect the part the
+  // student opened, even when their link predates a topic split.
+  if (selected) {
+    if (ids.includes(selected)) return selected;
+    const parts = sectionsInTopic(selected, paper.subjectId, paper.year, paper.level, paper.fileid, question.n);
+    const matches = parts.flatMap(part => part.topics.map(t => t.id)).filter(id => ids.includes(id));
+    if (matches.length) return matches.find(id => !isFormerTopic(id)) ?? matches[0];
+  }
+  if (ids.includes(question.primary) && !isFormerTopic(question.primary)) return question.primary;
+  return ids.find(id => !isFormerTopic(id)) ?? ids[0];
 }
 
 export const questionHasTopic = (paper: PaperTopicTags, question: QuestionTopicTag, topicId: string): boolean => {
@@ -297,6 +313,8 @@ export function frequencyFor(
 // ─── siblings (cross-year jump) ─────────────────────────────
 
 export interface TopicSibling {
+  /** Heading the student chose when opening a multi-topic question. */
+  focusTopicId?: string;
   subjectId: string;
   level: PaperLevel;
   lang: PaperLang;
@@ -373,6 +391,7 @@ export function siblingsFor(subjectId: string, subtopicId: string): TopicSibling
     for (const q of p.q) {
       if (questionHasTopic(p, q, subtopicId)) {
         out.push({
+          focusTopicId: subtopicId,
           subjectId: p.subjectId,
           level: p.level,
           lang: p.lang,

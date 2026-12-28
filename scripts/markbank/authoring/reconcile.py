@@ -1008,6 +1008,11 @@ def papers_inventory(subject):
     only (gitignored), so a deleted or swapped paper would silently shrink
     the census — this pins their names and sizes."""
     import hashlib
+    if subject == 'lca-hair-and-beauty':
+        from lca_census import reviewed_sittings
+        rows = [f"{p['year']}:{p['fileid']}:{p['paperSha256']}:{p['schemeSha256']}"
+                for p in reviewed_sittings(subject)]
+        return {'count': len(rows), 'hash': hashlib.sha256('\n'.join(rows).encode()).hexdigest()[:16]}
     if subject == 'english':
         path = os.path.join(ROOT, 'scripts', 'markbank', 'authored', 'english-paper-inventory.json')
         papers = json.load(open(path, encoding='utf-8'))['papers']
