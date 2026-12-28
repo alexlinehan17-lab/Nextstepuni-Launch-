@@ -15,10 +15,11 @@ export interface ShowcaseSubject {
 
 export function buildSubjectShowcase(): ShowcaseSubject[] {
   const sizes = shownDeckSizes(sizesJson as Record<string, Record<string, number>>);
+  const cardsFor = (id: string) => Object.values(sizes[id] ?? {}).reduce((sum, n) => sum + n, 0);
   // A released Junior Cycle subject counts under its own Junior Cycle archive subject (same id).
   const bankSubjects = [...SUBJECTS, ...releasedJuniorSubjects()].map(subject => ({
     id: subject.id, canonical: resolveSubjectId(subject.id) ?? subject.id, name: subject.title,
-    cards: Object.values(sizes[subject.id] ?? {}).reduce((sum, n) => sum + n, 0),
+    cards: cardsFor(subject.id),
   }));
   const represented = new Set<string>();
   const result: ShowcaseSubject[] = PAPER_TRAIL_SUBJECTS.map(subject => {
@@ -37,7 +38,8 @@ export function buildSubjectShowcase(): ShowcaseSubject[] {
     }
     return { id: subject.id, name: bank?.name ?? subject.name,
       artworkSubject: canonical.replace(/^(?:jc|lca)-/, ''), cycle: subject.cycle,
-      markBankCards: bank?.cards ?? 0, atlasQuestions: atlas.questions, atlasTopics: atlas.topics,
+      // Applied archive IDs identify their own decks, even where an established course has the same name.
+      markBankCards: subject.cycle === 'lca' ? cardsFor(subject.id) : bank?.cards ?? 0, atlasQuestions: atlas.questions, atlasTopics: atlas.topics,
       paperCount: paperIds.size, firstYear: years.size ? Math.min(...years) : null, lastYear: years.size ? Math.max(...years) : null };
   });
   for (const bank of bankSubjects) if (!represented.has(bank.id) && bank.cards > 0) {
