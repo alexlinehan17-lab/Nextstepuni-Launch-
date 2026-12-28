@@ -2810,25 +2810,23 @@
   },
   "rows": [
    {
-    "id": "thales-diogenes-pythagoras",
-    "kind": "anyN",
-    "verbatim": "Thales / Diogenes / Pythagoras",
+    "id": "10-4-3-3",
+    "kind": "criterion",
+    "verbatim": "10 marks: 4+3+3 (in any order)",
     "marks": 10,
-    "group": {
-     "claimMax": 3,
-     "perOption": 4,
-     "perOptionSteps": [
-      4,
-      3,
-      3
-     ],
-     "options": [
-      "Thales",
-      "Diogenes",
-      "Pythagoras"
-     ]
-    },
-    "contextNote": "10 marks: 4+3+3 (in any order)\n4 or 3 marks: fully correct transliteration\n1 mark: partial transliteration"
+    "contextNote": "Thales\nDiogenes\nPythagoras\n4 or 3 marks: fully correct transliteration\n1 mark: partial transliteration",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     10
+    ]
    }
   ],
   "schemePages": [
@@ -5359,7 +5357,7 @@
   "questionRef": "2026 CL Q7(b)",
   "topicId": "jc-classics-6-2",
   "conceptId": "jc-classics-epithets-characters-iliad",
-  "questionText": "Write down the epithets of any two characters in the Iliad.",
+  "questionText": "Write down the epithets of any two characters in the Iliad.\nName of character 1:\nEpithet:\nName of character 2:\nEpithet:",
   "kind": "question",
   "totalMarks": 4,
   "tariffModel": {
@@ -5651,7 +5649,7 @@
   "questionRef": "2026 CL Q8(c)(i)–(ii)",
   "topicId": "jc-classics-6-11",
   "conceptId": "jc-classics-does-source-say-about-views-values",
-  "questionText": "(c) (i) Identify another ancient Greek or Roman source which deals with anger.\n(ii) What does this source say about views or values related to anger in the ancient world?",
+  "questionText": "(c) (i) Identify another ancient Greek or Roman source which deals with anger.\nAuthor:\nTitle:\n(ii) What does this source say about views or values related to anger in the ancient world?",
   "stem": "(b) How does the Iliad explore the theme of anger?",
   "kind": "question",
   "totalMarks": 12,
@@ -8835,7 +8833,7 @@
     "kind": "point",
     "verbatim": "Correct Ancient Greek word",
     "marks": 4,
-    "contextNote": "(a) Correct Ancient Greek word (4 marks)"
+    "contextNote": "(a) Correct Ancient Greek word (4 marks)\n* No marks awarded if the words are not from Sentence A"
    }
   ],
   "schemePages": [
@@ -11160,7 +11158,7 @@
   "questionRef": "2025 CL Q7(c)",
   "topicId": "jc-classics-7-2",
   "conceptId": "jc-classics-function-ancient-roman-buildings-structures-public",
-  "questionText": "(c) Explain the function of any two ancient Roman buildings, structures or public spaces which you have studied.",
+  "questionText": "(c) Explain the function of any two ancient Roman buildings, structures or public spaces which you have studied.\nName of building, structure or public space 1:\nFunction:\nName of building, structure or public space 2:\nFunction:",
   "kind": "question",
   "totalMarks": 10,
   "tariffModel": {
@@ -11238,7 +11236,7 @@
   "questionRef": "2025 CL Q8(a)",
   "topicId": "jc-classics-7-3",
   "conceptId": "jc-classics-event-activity-including-details-about-points",
-  "questionText": "(a) Describe the event / activity, including details about the points below.\nYou may support your answer with a diagram in the space on the next page.\n• who is present\n• what is happening\n• your personal experience of attending or participating\n• layout of the building, structure or public space where it takes place.",
+  "questionText": "(a) Describe the event / activity, including details about the points below.\nYou may support your answer with a diagram in the space on the next page.\n• who is present\n• what is happening\n• your personal experience of attending or participating\n• layout of the building, structure or public space where it takes place.\nName of event / activity:\nName of building, structure or public space:\nDescription:",
   "stem": "Imagine that you are attending an event or participating in an activity at a public location in ancient Rome, and answer the questions below.",
   "kind": "question",
   "totalMarks": 22,
@@ -11300,7 +11298,7 @@
   "topicId": "jc-classics-7-2",
   "conceptId": "jc-classics-event-activity-part-takes-place-specific",
   "questionText": "Explain why the event / activity in part (a) takes place in this specific building, structure or public space.",
-  "stem": "Imagine that you are attending an event or participating in an activity at a public location in ancient Rome, and answer the questions below.",
+  "stem": "Imagine that you are attending an event or participating in an activity at a public location in ancient Rome, and answer the questions below.\nName of event / activity:\nName of building, structure or public space:",
   "kind": "question",
   "totalMarks": 8,
   "tariffModel": {
@@ -12044,7 +12042,7 @@
   "questionRef": "2024 CL Q13(a)",
   "topicId": "jc-classics-7-7",
   "conceptId": "jc-classics-person-who-responsible-funding-public-building",
-  "questionText": "(a) Give the name of the person who was responsible for funding one public building, structure or space in ancient Rome.",
+  "questionText": "(a) Give the name of the person who was responsible for funding one public building, structure or space in ancient Rome.\nName of person:\nName of public building, structure or space:",
   "kind": "question",
   "totalMarks": 6,
   "tariffModel": {
@@ -12096,7 +12094,7 @@
   "topicId": "jc-classics-7-7",
   "conceptId": "jc-classics-person-decided-fund-building-project-named",
   "questionText": "Explain why this person decided to fund this building project named in part (a).",
-  "stem": "(a) Give the name of the person who was responsible for funding one public building, structure or space in ancient Rome.",
+  "stem": "(a) Give the name of the person who was responsible for funding one public building, structure or space in ancient Rome.\nName of person:\nName of public building, structure or space:",
   "kind": "question",
   "totalMarks": 14,
   "tariffModel": {
@@ -12141,7 +12139,7 @@
   "topicId": "jc-classics-7-3",
   "conceptId": "jc-classics-took-place-public-building-structure-space",
   "questionText": "Describe what took place in the public building, structure or space named in part (a).",
-  "stem": "(a) Give the name of the person who was responsible for funding one public building, structure or space in ancient Rome.",
+  "stem": "(a) Give the name of the person who was responsible for funding one public building, structure or space in ancient Rome.\nName of person:\nName of public building, structure or space:",
   "kind": "question",
   "totalMarks": 14,
   "tariffModel": {
@@ -12188,7 +12186,7 @@
   "questionRef": "2024 CL Q14(a)",
   "topicId": "jc-classics-7-8",
   "conceptId": "jc-classics-public-building-local-area-has-features",
-  "questionText": "Name a public building in your local area that has features of Roman architecture.",
+  "questionText": "Name a public building in your local area that has features of Roman architecture.\nName of public building:\nLocation:",
   "kind": "question",
   "totalMarks": 2,
   "tariffModel": {
@@ -12228,8 +12226,8 @@
   "questionRef": "2024 CL Q14(b)",
   "topicId": "jc-classics-7-8",
   "conceptId": "jc-classics-architectural-features-building-named-part",
-  "questionText": "(b) Describe two architectural features of the building named in part (a).",
-  "stem": "(a) Name a public building in your local area that has features of Roman architecture.",
+  "questionText": "(b) Describe two architectural features of the building named in part (a).\nName of architectural feature 1:\nDescription:\nName of architectural feature 2:\nDescription:",
+  "stem": "(a) Name a public building in your local area that has features of Roman architecture.\nName of public building:\nLocation:",
   "kind": "question",
   "totalMarks": 10,
   "tariffModel": {
@@ -12331,7 +12329,7 @@
   "topicId": "jc-classics-7-8",
   "conceptId": "jc-classics-building-ireland-made-features-roman-architecture",
   "questionText": "(c) Why do you think that this building in Ireland was made with features of Roman architecture? Give reasons for your answer.",
-  "stem": "(a) Name a public building in your local area that has features of Roman architecture.",
+  "stem": "(a) Name a public building in your local area that has features of Roman architecture.\nName of public building:\nLocation:",
   "kind": "question",
   "totalMarks": 12,
   "tariffModel": {
@@ -13027,20 +13025,15 @@
   "rows": [
    {
     "id": "2-2",
-    "kind": "anyN",
+    "kind": "criterion",
     "verbatim": "2 marks: any 2 of the following:",
     "marks": 2,
-    "group": {
-     "claimMax": 2,
-     "perOption": 1,
-     "options": [
-      "Hera cursed Echo",
-      "Hera took away Echo’s talents/voice",
-      "Echo was only able to repeat the words of others",
-      "Opinion about why Hera’s actions were bad"
-     ]
-    },
-    "contextNote": "• 2 marks: any 2 of the following:\n• 1 mark: any 1 of the following:\n• Hera cursed Echo\n• Hera took away Echo’s talents/voice\n• Echo was only able to repeat the words of others"
+    "contextNote": "• Hera cursed Echo\n• Hera took away Echo’s talents/voice\n• Echo was only able to repeat the words of others\n• Opinion about why Hera’s actions were bad\n• 1 mark: any 1 of the following:\n• Hera cursed Echo\n• Hera took away Echo’s talents/voice\n• Echo was only able to repeat the words of others",
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
    }
   ],
   "schemePages": [
@@ -15899,7 +15892,7 @@
   "questionRef": "2024 CL Q3(a)",
   "topicId": "jc-classics-4-6",
   "conceptId": "jc-classics-myths-feature-monster",
-  "questionText": "Name two myths which feature a monster.",
+  "questionText": "Name two myths which feature a monster.\nName of myth 1:\nName of monster 1:\nName of myth 2:\nName of monster 2:",
   "stem": "Answer the following questions.",
   "kind": "question",
   "totalMarks": 4,
@@ -16943,22 +16936,16 @@
   },
   "rows": [
    {
-    "id": "correct-aphrodite-hera-athena",
-    "kind": "anyN",
-    "verbatim": "correct name (Aphrodite, Hera, Athena, Paris Hermes)",
+    "id": "characters-4",
+    "kind": "criterion",
+    "verbatim": "Characters: 4 marks",
     "marks": 4,
-    "group": {
-     "claimMax": 2,
-     "perOption": 2,
-     "options": [
-      "Aphrodite",
-      "Hera",
-      "Athena",
-      "Paris",
-      "Hermes"
-     ]
-    },
-    "contextNote": "Characters: 4 marks\n• 2 marks each correct name (Aphrodite, Hera, Athena, Paris Hermes)"
+    "contextNote": "• 2 marks each correct name (Aphrodite, Hera, Athena, Paris Hermes)",
+    "permittedMarks": [
+     0,
+     2,
+     4
+    ]
    },
    {
     "id": "2-valid-point-character",
@@ -17674,7 +17661,7 @@
   "questionRef": "2023 CL Q1(b)–(c)",
   "topicId": "jc-classics-4-4",
   "conceptId": "jc-classics-brief-summary-myth-features-favourite-god",
-  "questionText": "(b) Write a brief summary of a myth that features your favourite god / goddess. In your answer, describe the role that this god / goddess plays in this myth.\n(c) Explain why the god / goddess from part (b) is your favourite. Give reasons for your answer.",
+  "questionText": "(b) Write a brief summary of a myth that features your favourite god / goddess. In your answer, describe the role that this god / goddess plays in this myth.\nName of favourite god / goddess:\n(c) Explain why the god / goddess from part (b) is your favourite. Give reasons for your answer.",
   "kind": "question",
   "totalMarks": 15,
   "tariffModel": {
@@ -17686,7 +17673,7 @@
     "kind": "criterion",
     "verbatim": "Full summary of myth, including accurate information (e.g. proper names)",
     "marks": 10,
-    "contextNote": "8-10 marks: Full summary of myth, including accurate information (e.g. proper names)\nFully describes role/involvement of favourite god/ goddess in myth\n5-7 marks: Somehow lacking in its completeness, such as:\n- summary lacks key detail(s)\n- role of favourite god / goddess is not fully stated\n- some inaccurate/overly generic information, showing incomplete understanding\n1-4 marks: Answer is overly basic or generic, such as:\n- very brief summary\n- short statement of role of favourite god / goddess\n- includes several inaccuracies\nOr only writes the name of the god/goddess",
+    "contextNote": "8-10 marks: Full summary of myth, including accurate information (e.g. proper names)\nFully describes role/involvement of favourite god/ goddess in myth\n5-7 marks: Somehow lacking in its completeness, such as:\n- summary lacks key detail(s)\n- role of favourite god / goddess is not fully stated\n- some inaccurate/overly generic information, showing incomplete understanding\n1-4 marks: Answer is overly basic or generic, such as:\n- very brief summary\n- short statement of role of favourite god / goddess\n- includes several inaccuracies\nOr only writes the name of the god/goddess\n0 marks: Not attempted",
     "permittedMarks": [
      0,
      1,
@@ -17706,7 +17693,7 @@
     "kind": "criterion",
     "verbatim": "Full and clear explanation, including at least two developed reasons",
     "marks": 5,
-    "contextNote": "5 marks: Full and clear explanation, including at least two developed reasons, such as:\n- specific actions god / goddess takes\n- importance of domain in ancient Greek / Roman society\n- importance to candidate\n- appearance or symbols\n- personality traits\n- affinity for hero /heroine they support or other myths\n1-3 marks: Explanation lacks clarity, is very brief, or reasons lack development\n- 1-2 reasons given, with some explanation\n- Not very developed, points are more generic or inaccurate",
+    "contextNote": "5 marks: Full and clear explanation, including at least two developed reasons, such as:\n- specific actions god / goddess takes\n- importance of domain in ancient Greek / Roman society\n- importance to candidate\n- appearance or symbols\n- personality traits\n- affinity for hero /heroine they support or other myths\n1-3 marks: Explanation lacks clarity, is very brief, or reasons lack development\n- 1-2 reasons given, with some explanation\n- Not very developed, points are more generic or inaccurate\n0 marks: Not attempted",
     "permittedMarks": [
      0,
      1,
@@ -17909,7 +17896,7 @@
     "kind": "criterion",
     "verbatim": "Very good explanation, using two developed points supported by evidence from Text B",
     "marks": 12,
-    "contextNote": "10-12 marks: Very good explanation, using two developed points supported by evidence from Text B\nIncludes analysis of text\n6-8 marks: Good explanation, using two points supported by evidence from Text B\n4 marks: Very brief explanation or gives some commentary about Andromache loving Hector, reliant on quotations from Text B",
+    "contextNote": "10-12 marks: Very good explanation, using two developed points supported by evidence from Text B\nIncludes analysis of text\n6-8 marks: Good explanation, using two points supported by evidence from Text B\n4 marks: Very brief explanation or gives some commentary about Andromache loving Hector, reliant on quotations from Text B\n0 marks: Not attempted",
     "permittedMarks": [
      0,
      4,
@@ -18004,7 +17991,7 @@
     "kind": "criterion",
     "verbatim": "Clear opinion on typical portrayal of female characters",
     "marks": 20,
-    "contextNote": "Indicative points\n- Text A: women not involved in the action or decision making; observers rather than participants; weaving as a woman’s role\n- Text B: worry about men at war and their own fate, which depend on the outcome of war\n- treated like objects and subjected to violence: Briseis, Chryseis\n- powerless even though queens/princesses: Hecuba, Cassandra, Andromache\n- powerful female goddesses in contrast to mortal women\n20 marks: Clear opinion on typical portrayal of female characters\nExcellent explanation, with at least two well-developed points\nDiscusses relevant evidence from Text A, Text B and another section of Iliad\nEvidence/analysis is contextualised, showing high level of understanding of Iliad\n16 marks: Clear opinion on typical portrayal of female characters\nVery good explanation, with at least two developed points\nDiscusses relevant evidence from Text A, Text B and another section of Iliad\n12 marks: Opinion on (typical) portrayal of female characters\nGood explanation, with at least one point\nIncludes evidence from at least two: Text A, Text B and another section of Iliad\nMight include inaccuracies or opinion is less clear / lacking evidence\n1-8 marks: Brief or basic explanation / attempt to give opinion on portrayal of female characters\nRefers to any one: Text A, Text B and another section of Iliad\nOr\nMakes any general point about female portrayal in myth / classical literature",
+    "contextNote": "Indicative points\n- Text A: women not involved in the action or decision making; observers rather than participants; weaving as a woman’s role\n- Text B: worry about men at war and their own fate, which depend on the outcome of war\n- treated like objects and subjected to violence: Briseis, Chryseis\n- powerless even though queens/princesses: Hecuba, Cassandra, Andromache\n- powerful female goddesses in contrast to mortal women\n20 marks: Clear opinion on typical portrayal of female characters\nExcellent explanation, with at least two well-developed points\nDiscusses relevant evidence from Text A, Text B and another section of Iliad\nEvidence/analysis is contextualised, showing high level of understanding of Iliad\n16 marks: Clear opinion on typical portrayal of female characters\nVery good explanation, with at least two developed points\nDiscusses relevant evidence from Text A, Text B and another section of Iliad\n12 marks: Opinion on (typical) portrayal of female characters\nGood explanation, with at least one point\nIncludes evidence from at least two: Text A, Text B and another section of Iliad\nMight include inaccuracies or opinion is less clear / lacking evidence\n1-8 marks: Brief or basic explanation / attempt to give opinion on portrayal of female characters\nRefers to any one: Text A, Text B and another section of Iliad\nOr\nMakes any general point about female portrayal in myth / classical literature\n0 marks: Not attempted",
     "permittedMarks": [
      0,
      1,
@@ -18058,7 +18045,7 @@
     "kind": "criterion",
     "verbatim": "Clear opinion given about one hero in the Iliad",
     "marks": 25,
-    "contextNote": "Indicative points\n- definition of timé, kleos, aidós, areté, or pathos\n- connection between Homeric code and life in Homeric society\n- decisions and actions made by the hero\n- candidate’s own values / personal code of honour\n- analysis of Iliad, heroism, specific heroes\n25 marks: Clear opinion given about one hero in the Iliad\nGood explanation, using 2-3 developed points\nDiscusses evidence from study of the Iliad\nDemonstrates an understanding of the Homeric code of behaviour\n15 – 20 marks: Opinion given about one hero in the Iliad\nExplains opinion, using at least 2 points\nIncludes evidence from study of Iliad\nDemonstrates and understanding of heroics/ implicit reference to Homeric code\nMight include inaccuracies or opinion is less clear / lacking evidence\n1 – 10 marks: Very brief/basic/generic explanation\nRefers to evidence from study of Iliad / Homeric society but is mostly description of events rather than referring to heroic behaviour\nOR\nMakes any general point(s) about decisions/actions/personality of one hero in the Iliad",
+    "contextNote": "Indicative points\n- definition of timé, kleos, aidós, areté, or pathos\n- connection between Homeric code and life in Homeric society\n- decisions and actions made by the hero\n- candidate’s own values / personal code of honour\n- analysis of Iliad, heroism, specific heroes\n25 marks: Clear opinion given about one hero in the Iliad\nGood explanation, using 2-3 developed points\nDiscusses evidence from study of the Iliad\nDemonstrates an understanding of the Homeric code of behaviour\n15 – 20 marks: Opinion given about one hero in the Iliad\nExplains opinion, using at least 2 points\nIncludes evidence from study of Iliad\nDemonstrates and understanding of heroics/ implicit reference to Homeric code\nMight include inaccuracies or opinion is less clear / lacking evidence\n1 – 10 marks: Very brief/basic/generic explanation\nRefers to evidence from study of Iliad / Homeric society but is mostly description of events rather than referring to heroic behaviour\nOR\nMakes any general point(s) about decisions/actions/personality of one hero in the Iliad\n0: Not attempted",
     "permittedMarks": [
      0,
      1,
@@ -18179,7 +18166,7 @@
   "questionRef": "2023 CL Q13(a)–(c)",
   "topicId": "jc-classics-7-7",
   "conceptId": "jc-classics-ancient-roman-building-structure-person-who",
-  "questionText": "(a) Name one ancient Roman building / structure and the person who commissioned it.\n(b) Describe in detail the appearance of the building / structure you named in part (a).\nIn your answer, include details related to key points, such as:\n• architectural features; decoration; interior; exterior; design / layout.\n(c) Write about the life of the person who commissioned the building / structure in part (a).",
+  "questionText": "(a) Name one ancient Roman building / structure and the person who commissioned it.\nBuilding / Structure:\nPerson:\n(b) Describe in detail the appearance of the building / structure you named in part (a).\nIn your answer, include details related to key points, such as:\n• architectural features; decoration; interior; exterior; design / layout.\n(c) Write about the life of the person who commissioned the building / structure in part (a).",
   "stem": "Answer the following questions.",
   "kind": "question",
   "totalMarks": 30,
@@ -18192,7 +18179,7 @@
     "kind": "point",
     "verbatim": "correct building",
     "marks": 2,
-    "contextNote": "3 marks: 2 marks for correct building, 1 mark for correct person\n(Do not penalise for spelling errors)"
+    "contextNote": "3 marks: 2 marks for correct building, 1 mark for correct person\n(Do not penalise for spelling errors)\n0 marks: Not attempted / or incorrect"
    },
    {
     "id": "correct-person",
@@ -18205,7 +18192,7 @@
     "kind": "criterion",
     "verbatim": "Comprehensive description of the building / structure",
     "marks": 15,
-    "contextNote": "In your answer, include details related to key points, such as:\n• architectural features; decoration; interior; exterior; design / layout.\n15 marks: Comprehensive description of the building / structure\nIncludes excellent details related to at least four key architectural features\n12 marks: Very good description of the building / structure\nIncludes specific details related at least three key architectural features\n9 marks: Good description of the building / structure\nIncludes details related to least two architectural features\n1-5 marks: Very brief / basic description of the building / structure\nOr\nA description including mostly generic or inaccurate architectural information",
+    "contextNote": "In your answer, include details related to key points, such as:\n• architectural features; decoration; interior; exterior; design / layout.\n15 marks: Comprehensive description of the building / structure\nIncludes excellent details related to at least four key architectural features\n12 marks: Very good description of the building / structure\nIncludes specific details related at least three key architectural features\n9 marks: Good description of the building / structure\nIncludes details related to least two architectural features\n1-5 marks: Very brief / basic description of the building / structure\nOr\nA description including mostly generic or inaccurate architectural information\n0 marks: Not attempted",
     "permittedMarks": [
      0,
      1,
@@ -18223,7 +18210,7 @@
     "kind": "criterion",
     "verbatim": "Very good account, including a range of accurate, specific information about the person",
     "marks": 12,
-    "contextNote": "Indicative points\n- personal life: family, personality, death\n- public life: political or military career, successes and failures\n10-12 marks: Very good account, including a range of accurate, specific information about the person\nTwo (well) developed points or five factual statements, which are detailed and specific\n6-9 marks: Good account, including mostly accurate and specific information about the person\nOne developed point or at least three factual statements.\n1-5 marks: Very brief/ basic account or makes some accurate statements\nAt least one valid point",
+    "contextNote": "Indicative points\n- personal life: family, personality, death\n- public life: political or military career, successes and failures\n10-12 marks: Very good account, including a range of accurate, specific information about the person\nTwo (well) developed points or five factual statements, which are detailed and specific\n6-9 marks: Good account, including mostly accurate and specific information about the person\nOne developed point or at least three factual statements.\n1-5 marks: Very brief/ basic account or makes some accurate statements\nAt least one valid point\n0 marks: Not attempted",
     "permittedMarks": [
      0,
      1,
@@ -18281,7 +18268,7 @@
     "kind": "criterion",
     "verbatim": "Clear opinion given about commemorative use of Roman architecture",
     "marks": 20,
-    "contextNote": "Indicative points\n- material and methods meant they were built to last\n- public architecture, seen by citizens and foreigners alike\n- impressive structures convey a sense of power\n- public benefited from the use of these spaces\n- many people were illiterate, so architecture as a means of communicating messages widely\n- part of propaganda, leaders concerned with legacy and self-image, competitive\n- historical importance\n20 marks: Clear opinion given about commemorative use of Roman architecture\nExcellent explanation, with at least two well-developed points\nDiscusses relevant and specific evidence from study of Roman architecture\nIncludes analysis\n16 marks: Clear opinion given about commemorative use of Roman architecture\nVery good explanation, with two developed points or one well-developed points\nDiscusses relevant and specific evidence from study of Roman architecture\n12 marks: Opinion given about (commemorative use of) Roman architecture\nGood explanation, with at least one point\nIncludes evidence from study of Roman architecture\nMight include inaccuracies or opinion is less clear / lacking evidence\n1-8 marks: Very brief explanation / attempt to give opinion about Roman architecture\nRefers to evidence from study of Roman architecture\nOr\nMakes any general point about function/purpose/legacy of Roman architecture",
+    "contextNote": "Indicative points\n- material and methods meant they were built to last\n- public architecture, seen by citizens and foreigners alike\n- impressive structures convey a sense of power\n- public benefited from the use of these spaces\n- many people were illiterate, so architecture as a means of communicating messages widely\n- part of propaganda, leaders concerned with legacy and self-image, competitive\n- historical importance\n20 marks: Clear opinion given about commemorative use of Roman architecture\nExcellent explanation, with at least two well-developed points\nDiscusses relevant and specific evidence from study of Roman architecture\nIncludes analysis\n16 marks: Clear opinion given about commemorative use of Roman architecture\nVery good explanation, with two developed points or one well-developed points\nDiscusses relevant and specific evidence from study of Roman architecture\n12 marks: Opinion given about (commemorative use of) Roman architecture\nGood explanation, with at least one point\nIncludes evidence from study of Roman architecture\nMight include inaccuracies or opinion is less clear / lacking evidence\n1-8 marks: Very brief explanation / attempt to give opinion about Roman architecture\nRefers to evidence from study of Roman architecture\nOr\nMakes any general point about function/purpose/legacy of Roman architecture\n0 marks: Not attempted",
     "permittedMarks": [
      0,
      1,
@@ -19062,7 +19049,7 @@
     "kind": "criterion",
     "verbatim": "Full description of chosen image, drawing attention to specific details (4-6)",
     "marks": 10,
-    "contextNote": "8-10 marks: Full description of chosen image, drawing attention to specific details (4-6) such as:\nImage A: priestess, in centre, elaborate clothing, pouring libation / vase with liquid, onto altar with flames, incense holder on other side, sense of symmetry / peacefulness / sacred / serious.\nImage B: group of men, each doing different things, one priest with robes over his head, one boy holding vessels, one holding bull and axe, altar in middle, sense of space / movement /focus on middle.\n5-7 marks: Partial description of chosen image (3 points/details), lacking important details or overall sense of image, but describes some observations well.\n1-4 marks: Very basic description, brief statement of what is happening\nOverreliance on information about sacrifice or religion, rather than describing what is in the image.",
+    "contextNote": "8-10 marks: Full description of chosen image, drawing attention to specific details (4-6) such as:\nImage A: priestess, in centre, elaborate clothing, pouring libation / vase with liquid, onto altar with flames, incense holder on other side, sense of symmetry / peacefulness / sacred / serious.\nImage B: group of men, each doing different things, one priest with robes over his head, one boy holding vessels, one holding bull and axe, altar in middle, sense of space / movement /focus on middle.\n5-7 marks: Partial description of chosen image (3 points/details), lacking important details or overall sense of image, but describes some observations well.\n1-4 marks: Very basic description, brief statement of what is happening\nOverreliance on information about sacrifice or religion, rather than describing what is in the image.\n0 marks: Not attempted",
     "permittedMarks": [
      0,
      1,
@@ -19137,7 +19124,7 @@
     "kind": "criterion",
     "verbatim": "Discusses role/importance of religious rituals, including at least two developed points",
     "marks": 10,
-    "contextNote": "8-10 marks: Discusses role/importance of religious rituals, including at least two developed points, such as:\n- performing rituals for the gods\n- rituals in times of trouble or celebration\n- religious beliefs about divine wrath or benevolence\n- communal experience /social aspects\n- meat and sacrifice\n- names or description of specific rituals to support point on importance\n5-7 marks: Discusses role/importance of religious rituals, including two points or one developed point\n1-4 marks: Very basic statement(s) about role/importance of religious rituals, including one point",
+    "contextNote": "8-10 marks: Discusses role/importance of religious rituals, including at least two developed points, such as:\n- performing rituals for the gods\n- rituals in times of trouble or celebration\n- religious beliefs about divine wrath or benevolence\n- communal experience /social aspects\n- meat and sacrifice\n- names or description of specific rituals to support point on importance\n5-7 marks: Discusses role/importance of religious rituals, including two points or one developed point\n1-4 marks: Very basic statement(s) about role/importance of religious rituals, including one point\n0 marks: Not attempted",
     "permittedMarks": [
      0,
      1,
@@ -19209,7 +19196,7 @@
     "kind": "criterion",
     "verbatim": "Gives a full account of a named religious event",
     "marks": 10,
-    "contextNote": "8-10 marks: Gives a full account of a named religious event, including specific details or description of accurate information related to at least three different areas of knowledge, such as:\n- location\n- roles of participants\n- name of god / goddess worshipped\n- wider purpose or cultural significance.\n5-7 marks: Gives a clear account of a named religious event, including specific details or description (may include minor inaccuracies) related to two different areas of knowledge\n2-4 marks: Attempts to give an account of a religious event, including generic details or description (may include several inaccuracies) related to one point.\n1 mark: Names an appropriate religious event and does not include an account",
+    "contextNote": "8-10 marks: Gives a full account of a named religious event, including specific details or description of accurate information related to at least three different areas of knowledge, such as:\n- location\n- roles of participants\n- name of god / goddess worshipped\n- wider purpose or cultural significance.\n5-7 marks: Gives a clear account of a named religious event, including specific details or description (may include minor inaccuracies) related to two different areas of knowledge\n2-4 marks: Attempts to give an account of a religious event, including generic details or description (may include several inaccuracies) related to one point.\n1 mark: Names an appropriate religious event and does not include an account\n0 marks: Not attempted",
     "permittedMarks": [
      0,
      1,
@@ -21861,7 +21848,7 @@
     "kind": "criterion",
     "verbatim": "Correct identification (image is Odysseus sailing past Sirens / from the last paragraph)",
     "marks": 15,
-    "contextNote": "13-15 marks: Correct identification (image is Odysseus sailing past Sirens / from the last paragraph)\nRefers to at least two details from passage and describes how they are shown in the image, such as:\n- Odysseus tied to mast at centre, so he wouldn’t jump overboard\n- Odysseus looking up at sirens, listening because ears aren’t blocked with wax\n- Sirens perched and flying, creatures with wings (and women’s faces)\n- Siren flying at Odysseus and his men, tempting them with song\n- Men rowing undistracted, because of wax in ears\n10-12 marks: Correct identification\nRefers to at least one detail from passage and says how they are shown in the image\n6-9 marks: Correct identification and includes 1-2 details from passage or image\n1-5 marks: Basic statement about passage or image, without clear identification of moment\nMay include inaccuracies",
+    "contextNote": "13-15 marks: Correct identification (image is Odysseus sailing past Sirens / from the last paragraph)\nRefers to at least two details from passage and describes how they are shown in the image, such as:\n- Odysseus tied to mast at centre, so he wouldn’t jump overboard\n- Odysseus looking up at sirens, listening because ears aren’t blocked with wax\n- Sirens perched and flying, creatures with wings (and women’s faces)\n- Siren flying at Odysseus and his men, tempting them with song\n- Men rowing undistracted, because of wax in ears\n10-12 marks: Correct identification\nRefers to at least one detail from passage and says how they are shown in the image\n6-9 marks: Correct identification and includes 1-2 details from passage or image\n1-5 marks: Basic statement about passage or image, without clear identification of moment\nMay include inaccuracies\n0 marks: Not attempted",
     "permittedMarks": [
      0,
      1,
@@ -21964,7 +21951,7 @@
     "kind": "criterion",
     "verbatim": "Similarity clearly explained, including link with Odysseus passage",
     "marks": 15,
-    "contextNote": "15 marks (3 x 5marks)\n5 marks: Similarity clearly explained, including link with Odysseus passage\nDetailed example from other myth, including name of hero/heroine or relevant character\n(e.g. Odysseus is leader of crew on voyage, like Jason & the Argonauts sail to Colchis.)\n3 marks: Similarity not clearly explained or link with Odysseus passage is not clear\nExample given from myth, including name of hero/heroine or relevant character\nOr very brief statement of similarity / link, no elaborated\nOr good analysis of Odysseus passage as fitting with hero themes, but no specific example\n1 mark: Hero/heroine named, but example is fully inaccurate or not linked to Odysseus\nOr repetition of same similarity with a different hero\nOr myth doesn’t involve hero/heroine",
+    "contextNote": "15 marks (3 x 5marks)\n5 marks: Similarity clearly explained, including link with Odysseus passage\nDetailed example from other myth, including name of hero/heroine or relevant character\n(e.g. Odysseus is leader of crew on voyage, like Jason & the Argonauts sail to Colchis.)\n3 marks: Similarity not clearly explained or link with Odysseus passage is not clear\nExample given from myth, including name of hero/heroine or relevant character\nOr very brief statement of similarity / link, no elaborated\nOr good analysis of Odysseus passage as fitting with hero themes, but no specific example\n1 mark: Hero/heroine named, but example is fully inaccurate or not linked to Odysseus\nOr repetition of same similarity with a different hero\nOr myth doesn’t involve hero/heroine\n0 marks: Not attempted",
     "permittedMarks": [
      0,
      1,
@@ -22299,7 +22286,7 @@
     "kind": "criterion",
     "verbatim": "Awareness that it was unusual for women to be warriors",
     "marks": 6,
-    "contextNote": "5-6 marks: Awareness that it was unusual for women to be warriors\nIncludes very good analysis of text\n3-4 marks: Awareness that it was unusual for women to be warriors\nIncludes good analysis of text\nOr\nVery good analysis of text related to Camilla being impressive, but doesn’t mention that it is unusual for women to be warriors\n1-2 marks: Awareness that it was unusual for women to be warriors, very basic analysis\nOr\nAny attempt (even if very brief or unsuccessful) to engage with analysis of text",
+    "contextNote": "5-6 marks: Awareness that it was unusual for women to be warriors\nIncludes very good analysis of text\n3-4 marks: Awareness that it was unusual for women to be warriors\nIncludes good analysis of text\nOr\nVery good analysis of text related to Camilla being impressive, but doesn’t mention that it is unusual for women to be warriors\n1-2 marks: Awareness that it was unusual for women to be warriors, very basic analysis\nOr\nAny attempt (even if very brief or unsuccessful) to engage with analysis of text\n0 marks: Not attempted",
     "permittedMarks": [
      0,
      1,
@@ -22367,7 +22354,7 @@
     "kind": "criterion",
     "verbatim": "Discusses life experience of women in ancient Greece or Rome with specific details",
     "marks": 12,
-    "contextNote": "NB: May include comment on how gender portrayal in myth differs from historical sources\n10-12 marks: Discusses life experience of women in ancient Greece or Rome with specific details\nDemonstrates a very good understanding of difference with at least two developed points\n6-9 marks: Gives an account life experience of women in ancient Greece or Rome, relying more on generic details\nDemonstrates a good understanding of difference with two points or one developed point\n- more scope for development or further explanation that candidate has missed\n1-5 marks: Gives basic information about experience of women in ancient Greece or Rome\nDemonstrates some understanding of difference with one point, generic statement or reference to the text",
+    "contextNote": "NB: May include comment on how gender portrayal in myth differs from historical sources\n10-12 marks: Discusses life experience of women in ancient Greece or Rome with specific details\nDemonstrates a very good understanding of difference with at least two developed points\n6-9 marks: Gives an account life experience of women in ancient Greece or Rome, relying more on generic details\nDemonstrates a good understanding of difference with two points or one developed point\n- more scope for development or further explanation that candidate has missed\n1-5 marks: Gives basic information about experience of women in ancient Greece or Rome\nDemonstrates some understanding of difference with one point, generic statement or reference to the text\n0 marks: Not attempted",
     "permittedMarks": [
      0,
      1,
@@ -22422,7 +22409,7 @@
     "kind": "criterion",
     "verbatim": "Discusses an opinion about female experience in daily life of Greece or Rome",
     "marks": 12,
-    "contextNote": "10-12 marks: Discusses an opinion about female experience in daily life of Greece or Rome\nSupports opinion with developed points about specific aspects of life for a girl / young woman\nMay include comparison between Greece and Rome\n6-9 marks: States an opinion about female experience in daily life of Greece or Rome\nSupports opinion with points about more generic aspects of life for a girl / young woman\nArgues against, rather than explaining preference (7 marks max)\n1-5 marks: Gives some relevant information about daily life in Greece or Rome\nMakes at least one basic point about female experience",
+    "contextNote": "10-12 marks: Discusses an opinion about female experience in daily life of Greece or Rome\nSupports opinion with developed points about specific aspects of life for a girl / young woman\nMay include comparison between Greece and Rome\n6-9 marks: States an opinion about female experience in daily life of Greece or Rome\nSupports opinion with points about more generic aspects of life for a girl / young woman\nArgues against, rather than explaining preference (7 marks max)\n1-5 marks: Gives some relevant information about daily life in Greece or Rome\nMakes at least one basic point about female experience\n0 marks: Not attempted",
     "permittedMarks": [
      0,
      1,
@@ -22588,7 +22575,7 @@
     "kind": "criterion",
     "verbatim": "meaning of the ancient Greek/Latin word",
     "marks": 2,
-    "contextNote": "10 marks - meaning of the ancient Greek/Latin word (2 marks)\n- meaning of the modern word (3 marks)\n- explanation of the link between the two words (3 or 5 marks based on quality)",
+    "contextNote": "10 marks - meaning of the ancient Greek/Latin word (2 marks)\n- meaning of the modern word (3 marks)\n- explanation of the link between the two words (3 or 5 marks based on quality)\n0 marks: Not attempted / fully incorrect",
     "permittedMarks": [
      0,
      2
@@ -22698,7 +22685,7 @@
     "kind": "point",
     "verbatim": "Games",
     "marks": 3,
-    "contextNote": "3 marks Games"
+    "contextNote": "3 marks Games\n0 marks: Not attempted or incorrect"
    }
   ],
   "schemePages": [
@@ -22760,7 +22747,7 @@
     "kind": "criterion",
     "verbatim": "Discusses what we can learn from these artefacts in at least two developed points",
     "marks": 12,
-    "contextNote": "10-12 marks: Discusses what we can learn from these artefacts in at least two developed points\nDemonstrates very good critical/creative thinking to make link(s) between artefacts and daily life for young people\nUses specific details from at least two images to support discussion\n6-9 marks: States what we can learn from these artefacts in at least two points\nDemonstrates good critical/creative thinking to make link(s) between artefacts and daily life for young people\nUses some details from two images to support discussion\n1-5 marks: Briefly states what we can learn from artefacts generally in at least one point\nAttempts to make link between these artefacts and daily life for young people\nOr\nRefers to at least one image",
+    "contextNote": "10-12 marks: Discusses what we can learn from these artefacts in at least two developed points\nDemonstrates very good critical/creative thinking to make link(s) between artefacts and daily life for young people\nUses specific details from at least two images to support discussion\n6-9 marks: States what we can learn from these artefacts in at least two points\nDemonstrates good critical/creative thinking to make link(s) between artefacts and daily life for young people\nUses some details from two images to support discussion\n1-5 marks: Briefly states what we can learn from artefacts generally in at least one point\nAttempts to make link between these artefacts and daily life for young people\nOr\nRefers to at least one image\n0 marks: Not attempted",
     "permittedMarks": [
      0,
      1,
@@ -22816,7 +22803,7 @@
     "kind": "criterion",
     "verbatim": "Comprehensive account of the chosen topic, showing breadth and depth of knowledge",
     "marks": 15,
-    "contextNote": "13-15 marks: Comprehensive account of the chosen topic, showing breadth and depth of knowledge\nMakes at least five factual points\nIncludes and explains relevant key terms (eg. paedagogos, rhetor, toga, stola, prandium, cena.)\nMust refer to teenage experience for the full 15 marks\n10-12 marks: Very good account of the chosen topic, showing breadth or depth of knowledge\nMakes at least three factual points\nIncludes relevant key terms\n6-9 marks: Good account of the chosen topic, using mostly generic information\nMakes 1-2 points, which may not be fully accurate\nOr in-depth account of one key point within the topic\n1-5 marks: Brief/ basic account of the chosen topic in general or related to teenager experience\nOr\nAn account including mostly inaccurate information",
+    "contextNote": "13-15 marks: Comprehensive account of the chosen topic, showing breadth and depth of knowledge\nMakes at least five factual points\nIncludes and explains relevant key terms (eg. paedagogos, rhetor, toga, stola, prandium, cena.)\nMust refer to teenage experience for the full 15 marks\n10-12 marks: Very good account of the chosen topic, showing breadth or depth of knowledge\nMakes at least three factual points\nIncludes relevant key terms\n6-9 marks: Good account of the chosen topic, using mostly generic information\nMakes 1-2 points, which may not be fully accurate\nOr in-depth account of one key point within the topic\n1-5 marks: Brief/ basic account of the chosen topic in general or related to teenager experience\nOr\nAn account including mostly inaccurate information\n0 marks: Not attempted",
     "permittedMarks": [
      0,
      1,
@@ -23014,7 +23001,7 @@
   "questionRef": "2023 CL Q9(a)–(b)",
   "topicId": "jc-classics-6-1",
   "conceptId": "jc-classics-choose-events-part",
-  "questionText": "(a) Put these events into chronological order by numbering the boxes, 1-5.\nParis and Helen sail to Troy\none thousand ships sail from Greece\nthe Judgement of Paris\nthe wedding of Peleus and Thetis\nParis visits Menelaus\n(b) Choose one of the events in part (a).\nGive a brief summary of what took place and explain why this event was significant.",
+  "questionText": "(a) Put these events into chronological order by numbering the boxes, 1-5.\nParis and Helen sail to Troy\none thousand ships sail from Greece\nthe Judgement of Paris\nthe wedding of Peleus and Thetis\nParis visits Menelaus\n(b) Choose one of the events in part (a).\nGive a brief summary of what took place and explain why this event was significant.\nName of chosen event:",
   "stem": "Answer these questions about the events which led to the Trojan War.",
   "kind": "question",
   "totalMarks": 20,
@@ -23103,7 +23090,7 @@
   "questionRef": "2022 CL Q1",
   "topicId": "jc-classics-4-2",
   "conceptId": "jc-classics-short-note-gods-goddesses-named-both",
-  "questionText": "Write a short note on each of the gods / goddesses named below. Both the Greek and Roman names have been given.\nName of god / goddess: Zeus (Greek), Jupiter (Roman)\nName of god / goddess: Poseidon (Greek), Neptune (Roman)\nName of god / goddess: Aphrodite (Greek), Venus (Roman)\nName of god / goddess: Hephaestus (Greek), Vulcan (Roman)",
+  "questionText": "Write a short note on each of the gods / goddesses named below. Both the Greek and Roman names have been given.\nName of god / goddess: Zeus (Greek), Jupiter (Roman)\nGod / goddess of:\nShort note:\nName of god / goddess: Poseidon (Greek), Neptune (Roman)\nGod / goddess of:\nShort note:\nName of god / goddess: Aphrodite (Greek), Venus (Roman)\nGod / goddess of:\nShort note:\nName of god / goddess: Hephaestus (Greek), Vulcan (Roman)\nGod / goddess of:\nShort note:",
   "kind": "question",
   "totalMarks": 20,
   "tariffModel": {

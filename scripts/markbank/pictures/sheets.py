@@ -9,7 +9,7 @@ import json, os, re
 from layout import corpus_path, page_layout, page_count
 from blocks import content_lines, figures, figure_facts, page_floor
 
-from choices import PAGE_CHOICES
+from choices import choice_for
 
 IMAGE_FILE = re.compile(r'\.(jpe?g|png)$', re.I)
 NAMED = re.compile(r'\b(Photograph|Image|Picture|Figure|Illustration|Plate|Map|Diagram|Source|Document)\s+([A-Z]|\d{1,2})\b')
@@ -193,7 +193,7 @@ def pictures_of_pages(card, source, most=4):
         return None
     if LEGEND.search('%s %s' % (source.get('label') or '', source.get('title') or '')):
         return None
-    chosen = PAGE_CHOICES.get(card['id'])
+    chosen = choice_for(card)
     if chosen:
         pages = [p for p in pages if p in chosen['pages']]
     regions, count = [], 0

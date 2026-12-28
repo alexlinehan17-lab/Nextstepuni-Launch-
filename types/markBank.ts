@@ -58,6 +58,7 @@
  * PARSED from the notation printed in the scheme. Never inferred, never defaulted.
  */
 import { isPublishedAllocationRow } from '../utils/markBankPublishedAllocations.mjs';
+import { sharedAllocationFault } from '../utils/markBankSharedAllocation.mjs';
 import { noAwardFault } from '../utils/markBankNoAward.mjs';
 import { conditionalMarksFault } from '../utils/markBankConditionalMarks.mjs';
 
@@ -129,6 +130,9 @@ export interface MarkRow {
    * requirement is spelled out on the row.
    */
   contextNote?: string;
+  /** A printed answer or list of examples shown before its credit controls. When several
+   * responses use the same list, only the first carries it. It adds no mark or choice. */
+  printedAnswer?: string;
   /** Marks for this row, exactly as the scheme awards them. `null` only when the
    *  tariff model leaves per-row values undefined — render no chip rather than a
    *  wrong one. */
@@ -218,6 +222,7 @@ export interface MarkRow {
   /** `anyN` only: how many of the listed options may be claimed, and for how much. */
   group?: {
     claimMax: number;
+    /** Zero for a menu with no separate price under a shared question or ordered split. */
     perOption: number;
     options: string[];
     /** Reviewed scheme prints a response count and its prices, but no example
@@ -821,7 +826,7 @@ export interface SecPointCardBase extends SecCardBase {
    * studied as a self-check and never scored, as a no-scheme card is not: its
    * result carries no marks, and no grade is suggested.
    */
-  unpricedSection?: { label: string; totalMarks: number; allocationSource?: 'scheme' };
+  unpricedSection?: { label: string; totalMarks: number; allocationSource?: 'scheme'; notation?: string };
 }
 
 export type PclmCriterionId = 'purpose' | 'coherence' | 'language' | 'mechanics';
@@ -979,7 +984,10 @@ export type IrishGuidanceKind =
 export interface IrishAnswerRow {
   id: string;
   text: string;
-  /** Marks the row earns; 0 when the part's ladder prices the rows instead. */
+  /** A ladder usually prices the row by position. The scheme can instead
+   * give one row the whole part, a fixed partial award, or explicit zero
+   * (an example for comparison that cannot be claimed). */
+  award?: 'whole' | 'fixed' | 'none';
   marks: number;
   /** A row the scheme prices in steps rather than whole: "Dhá phointe eolais
    * = 4 mharc + 4 mharc" places at 0, 4 or 8; "Tréith 1 = 13 mharc" with a
@@ -1261,6 +1269,8 @@ export interface GeographyRubric {
   /** Finite route or other instruction selected on this card. */
   taskRequirements: string[];
   criteria: GeographyCriterion[];
+  /** A deferred scheme prints the task total and a general note, without an answer or breakdown. */
+  unprintedAnswer?: { citation: string };
   /** The mark value of one SRP on this paper, where SRPs govern the answer. */
   srpMarks?: number;
   /** Printed marks the published scheme allocates to no line (2020 OL 9C
@@ -1879,8 +1889,10 @@ export const NO_SCHEME_PUBLISHED = 'The SEC published no marking scheme for this
 export const UNPRICED_SECTION_LINE = 'The paper gives {total} marks for {label} as a whole, not for each question.';
 
 /** UNPRICED_SECTION_LINE for one section: "The paper gives 30 marks for Parte I as a whole, ...". */
-export const unpricedSectionLine = (section: { label: string; totalMarks: number; allocationSource?: 'scheme' }): string =>
-  (section.allocationSource === 'scheme'
+export const unpricedSectionLine = (section: NonNullable<SecPointCard['unpricedSection']>): string =>
+  section.notation
+    ? `The scheme allocates ${section.totalMarks} marks across ${section.label} using ${section.notation}.`
+    : (section.allocationSource === 'scheme'
     ? 'The marking scheme allocates {total} marks across {label}. It does not give this part a fixed mark allocation.'
     : UNPRICED_SECTION_LINE).replace('{total}', String(section.totalMarks)).replace('{label}', section.label);
 
@@ -2876,6 +2888,7 @@ export function tariffReconciles(card: SecCard): boolean {
   // reviewed explicit no-award above, no other card has a total of 0 or less.
   if (card.unpricedSection !== undefined || totalMarks <= 0) {
     const section = card.unpricedSection;
+    if (section?.notation !== undefined) return sharedAllocationFault(card, NO_SCHEME_PUBLISHED, UNPRINTED_ANSWER) === null;
     return section !== undefined && t.kind === 'questionTotal' && totalMarks === 0 && !card.noScheme
       && typeof section.label === 'string' && section.label.length > 0 && section.label === section.label.trim()
       && Number.isInteger(section.totalMarks) && section.totalMarks > 0

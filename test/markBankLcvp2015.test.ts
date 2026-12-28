@@ -1,3 +1,4 @@
+import { reviewedLcvpRows } from './helpers/lcvpRows';
 import { readFileSync } from 'node:fs';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { expectFiledAndGetArchiveIds } from './atlasFilingAssertions';
@@ -20,7 +21,7 @@ const get = (suffix: string) => {
 };
 const pool = (suffix: string, index = 0) => {
   const row = get(suffix).rows[index];
-  return row.group?.options ?? row.contextNote!.split('Complete original guidance: ')[1].split(' | ');
+  return row.group?.options ?? row.printedAnswer?.split('\n') ?? row.contextNote!.split('Complete original guidance: ')[1].split(' | ');
 };
 
 beforeAll(() => loadAtlasModel('lcvp'));
@@ -44,7 +45,7 @@ describe('LCVP 2015: all original tasks, choices and Atlas identities', () => {
       expect(emitted.questionText, source.id).toBe(source.questionText);
       expect(emitted.stem ?? '', source.id).toBe(source.stem ?? '');
       expect(`${emitted.questionText} ${emitted.stem ?? ''}`, source.id).not.toMatch(/Office use|For Examiner|Page \d+ of 32|\uf0b7|\. \. 4/);
-      expect(emitted.rows, source.id).toEqual(source.rows);
+      expect(emitted.rows, source.id).toEqual(reviewedLcvpRows(source));
       expect(emitted.tariffModel, source.id).toEqual(source.tariffModel);
       expect(emitted.totalMarks, source.id).toBe(source.totalMarks);
       expect(emitted.conceptId, source.id).toBe(source.conceptId);

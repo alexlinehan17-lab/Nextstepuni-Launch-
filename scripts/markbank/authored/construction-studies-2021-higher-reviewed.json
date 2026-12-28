@@ -123,32 +123,6 @@
               4,
               6,
               8
-            ],
-            "parts": [
-              {
-                "id": "scale",
-                "verbatim": "Scale",
-                "marks": 4,
-                "permittedMarks": [
-                  0,
-                  1,
-                  2,
-                  3,
-                  4
-                ]
-              },
-              {
-                "id": "drafting",
-                "verbatim": "Drafting",
-                "marks": 4,
-                "permittedMarks": [
-                  0,
-                  1,
-                  2,
-                  3,
-                  4
-                ]
-              }
             ]
           }
         ],
@@ -418,32 +392,6 @@
               4,
               6,
               8
-            ],
-            "parts": [
-              {
-                "id": "scale",
-                "verbatim": "Scale",
-                "marks": 4,
-                "permittedMarks": [
-                  0,
-                  1,
-                  2,
-                  3,
-                  4
-                ]
-              },
-              {
-                "id": "drafting",
-                "verbatim": "Drafting",
-                "marks": 4,
-                "permittedMarks": [
-                  0,
-                  1,
-                  2,
-                  3,
-                  4
-                ]
-              }
             ]
           },
           {
@@ -6264,32 +6212,6 @@
               4,
               6,
               8
-            ],
-            "parts": [
-              {
-                "id": "scale",
-                "verbatim": "Scale",
-                "marks": 4,
-                "permittedMarks": [
-                  0,
-                  1,
-                  2,
-                  3,
-                  4
-                ]
-              },
-              {
-                "id": "drafting",
-                "verbatim": "Drafting",
-                "marks": 4,
-                "permittedMarks": [
-                  0,
-                  1,
-                  2,
-                  3,
-                  4
-                ]
-              }
             ]
           }
         ],
@@ -6559,32 +6481,6 @@
               4,
               6,
               8
-            ],
-            "parts": [
-              {
-                "id": "scale",
-                "verbatim": "Scale",
-                "marks": 4,
-                "permittedMarks": [
-                  0,
-                  1,
-                  2,
-                  3,
-                  4
-                ]
-              },
-              {
-                "id": "drafting",
-                "verbatim": "Drafting",
-                "marks": 4,
-                "permittedMarks": [
-                  0,
-                  1,
-                  2,
-                  3,
-                  4
-                ]
-              }
             ]
           },
           {
@@ -11541,14 +11437,15 @@
     {
       "cardId": "cons-2021-hl-q1-a",
       "priorSha256": "8955e417cf77cf378d626dcc8eef377ae8c246df0ce132ac9ff5ae800608b015",
-      "correctedSha256": "91c436b609aada3f06d6364787d9fb6700d05f54693388daddecf998f27c3bb9",
+      "correctedSha256": "ab775c5f18a5e8db2fc4758561eeffd10869ab9c7757eb4b413725e49400d7f2",
       "priorTotalMarks": 48,
       "correctedTotalMarks": 56,
       "priorTopicId": "cons-3-2",
       "correctedTopicId": "cons-1-5",
       "reason": "Question wording lifted from the paper. Rows rebuilt to the printed table, with the scale and drafting allowance (8, banded 8/6/4) it prints: 48 → 56.",
       "supersededSha256": [
-        "ab775c5f18a5e8db2fc4758561eeffd10869ab9c7757eb4b413725e49400d7f2"
+        "ab775c5f18a5e8db2fc4758561eeffd10869ab9c7757eb4b413725e49400d7f2",
+        "91c436b609aada3f06d6364787d9fb6700d05f54693388daddecf998f27c3bb9"
       ]
     },
     {
@@ -11812,14 +11709,15 @@
     {
       "cardId": "cons-2021-hl-q7-a",
       "priorSha256": "01f60a54ec4de73a9ad2fb058aeaa40942d4d76ac343245713c31d7f77414875",
-      "correctedSha256": "55f796877305d52f7e2fb1361101aa1175fe310d51d4667e5de064c908ff8bfd",
+      "correctedSha256": "0e279180dccc583bf095521e41bfa157cadd4f093a06b5fbdfe3db1353ab1fcb",
       "priorTotalMarks": 40,
       "correctedTotalMarks": 54,
       "priorTopicId": "cons-3-10",
       "correctedTopicId": "cons-1-5",
       "reason": "Question wording lifted from the paper. Adds the printed three courses of slates (6) and scale and drafting allowance (8, banded 8/6/4) to the chimney and roofing details: 40 → 54.",
       "supersededSha256": [
-        "0e279180dccc583bf095521e41bfa157cadd4f093a06b5fbdfe3db1353ab1fcb"
+        "0e279180dccc583bf095521e41bfa157cadd4f093a06b5fbdfe3db1353ab1fcb",
+        "55f796877305d52f7e2fb1361101aa1175fe310d51d4667e5de064c908ff8bfd"
       ]
     },
     {
@@ -12189,8 +12087,11 @@
     {
       "cardId": "cons-2021-hl-q1-complete",
       "priorSha256": "77634fb77143cdfca76701fe40fa977e1fa2a83024ddb95140a12ba9060e11cf",
-      "correctedSha256": "bdbc53c9e1654107f18624fcea25273236459853aeff1142a860ae377e0c6465",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "77634fb77143cdfca76701fe40fa977e1fa2a83024ddb95140a12ba9060e11cf",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged.",
+      "supersededSha256": [
+        "bdbc53c9e1654107f18624fcea25273236459853aeff1142a860ae377e0c6465"
+      ]
     },
     {
       "cardId": "cons-2021-hl-q2-a",
@@ -12231,10 +12132,11 @@
     {
       "cardId": "cons-2021-hl-q7-complete",
       "priorSha256": "5b574778ed0c25e17a16047d24b3b8d4fd971335fe919d8cfd080bcfede44241",
-      "correctedSha256": "62904b5fbfe97ee81d04ca65dca3f7ce66b7650f0f1ddef01e2b951d0a77e941",
+      "correctedSha256": "40276e7426f3ea59fcba1549fd67239bfcafbccb1f3d8c346312fc27b96caeb9",
       "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
       "supersededSha256": [
-        "5da2bed3b8ddcee48980aad433183497fb8dbb664a780151212e1fb3ac00c32b"
+        "5da2bed3b8ddcee48980aad433183497fb8dbb664a780151212e1fb3ac00c32b",
+        "62904b5fbfe97ee81d04ca65dca3f7ce66b7650f0f1ddef01e2b951d0a77e941"
       ]
     },
     {

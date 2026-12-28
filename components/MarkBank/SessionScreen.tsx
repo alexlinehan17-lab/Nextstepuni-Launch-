@@ -1788,6 +1788,16 @@ const GeographyRubricPanel: React.FC<{
   onRequirement: (index: number) => void;
 }> = ({ card, scores, requirementChecks, onScore, onRequirement }) => {
   const { rubric } = card;
+  if (rubric.unprintedAnswer) {
+    return (
+      <section className="mb-scheme-aside" aria-label="SEC Geography marking scheme">
+        <span className="mb-scheme-label">SEC Geography marking scheme · {card.totalMarks} marks</span>
+        {rubric.taskRequirements.map(route => <p key={route}>{route}</p>)}
+        <p>{UNPRINTED_ANSWER}</p>
+        <p className="mb-scheme-sub">{rubric.unprintedAnswer.citation}</p>
+      </section>
+    );
+  }
   const total = geographyMarks(card, scores);
   const structured = rubric.criteria.some(criterion => criterion.allocation);
 
@@ -3502,7 +3512,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
               /* A printed bullet list keeps one item to a line; a History or
                  Music stem keeps the paper's own line breaks. See stemText. */
               <p style={{ margin: '10px 0 0', font: `400 14.5px/1.6 ${SANS}`, color: INK_2, whiteSpace: 'pre-line' }}>
-                {stemKeepsPrintedBreaks(assessmentCard.subjectId)
+                {stemKeepsPrintedBreaks(assessmentCard.subjectId, assessmentCard.stem)
                   ? stemWithPrintedBreaks(assessmentCard.stem)
                   : stemWithListBreaks(assessmentCard.stem)}
               </p>
@@ -3828,7 +3838,9 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                             : hasMarkChoices ? 'Mark your answer.' : 'Select the points you actually got.'}
                         </p>
                         <p style={{ margin: '5px 0 0', font: `400 12px/1.5 ${SANS}`, color: MUTED }}>
-                          {wholeResponseAssessment
+                          {unpricedSection?.notation
+                            ? 'Compare your answer with the scheme below. The examiner marks these parts together.'
+                            : wholeResponseAssessment
                             ? referenceAnswer
                               ? 'Use the published guidance to review your complete response.'
                               : 'Compare your answer with the guidance and examples below. Tick each part you completed, then choose your grade for the full response.'
@@ -3847,6 +3859,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                         <section aria-label="Published answer guidance">
                           {assessmentCard.rows.map(row => (
                             <p key={row.id} dir="auto" style={{ margin: '0 0 14px', font: `400 13.5px/1.5 ${SANS}`, color: INK_2, whiteSpace: 'pre-line', overflowWrap: 'anywhere' }}>
+                              {row.printedAnswer && <span className="mb-printed-answer" style={{ display: 'block', marginBottom: 6 }}>{row.printedAnswer}</span>}
                               {row.contextNote && <span style={{ display: 'block', marginBottom: 6, color: MUTED }}>{row.contextNote}</span>}
                               {row.verbatim}{row.accepts?.length ? ` or ${row.accepts.join(' or ')}` : ''}
                             </p>
@@ -3866,6 +3879,11 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                             </h3>
                           )}
                           {routeHead && <RouteHeading head={routeHead} taken={routeTaken} onSelectAll={claimRoute} />}
+                          {row.printedAnswer && (
+                            <p className="mb-criterion-name mb-printed-answer" dir="auto" style={{ whiteSpace: 'pre-line', margin: '14px 0 6px' }}>
+                              {row.printedAnswer}
+                            </p>
+                          )}
                           {unitLimit && <p className="mb-scheme-sub mb-condition-limit">
                             Only {unitLimit.maximumPositiveWithoutAll} units may receive marks until all question requirements are addressed. Set another credited unit to 0 before awarding marks here.
                           </p>}

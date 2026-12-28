@@ -15,6 +15,9 @@ import { CARDS as BIO_HIGHER } from '../components/MarkBank/cards/biology/higher
 import { CARDS as BIO_ORDINARY } from '../components/MarkBank/cards/biology/ordinary';
 import audit from '../scripts/markbank/authored/biology-review-audit.json';
 import exclusions from '../scripts/markbank/authoring/exclusions/biology.json';
+import allocations from '../scripts/markbank/biology-allocations.json';
+import { sharedMarks } from '../utils/markBankSharedAllocation.mjs';
+import type { SecPointCard } from '../types/markBank';
 import auditNovember from '../scripts/markbank/audit-20261130/confirmed-changes.json';
 import { createHash } from 'node:crypto';
 import { tariffReconciles, UNPRINTED_ANSWER } from '../types/markBank';
@@ -44,7 +47,29 @@ const sitting = sittings['2026-hl'];
 // these exact standalone shares unsupported by the shared published pools.
 const auditedPools = new Map(auditNovember.filter(change => change.pool)
   .map(change => [change.cardId, change.pool!]));
+const byAllocation = new Map(allocations.groups.flatMap(group =>
+  group.ids.map((id, i) => [id, { group, previous: group.previous[i] }] as const)));
+const sharedPool = (id: string) => byAllocation.get(id)?.group.mode === 'shared';
+const publishedCards = new Map([...BIO_HIGHER, ...BIO_ORDINARY].map(c => [c.id, c as SecPointCard]));
+const schemeNotation = (id: string) => publishedCards.get(id)!.unpricedSection?.notation;
+
 function expectReviewedTariff(card: { id: string; totalMarks: number; unpricedSection?: unknown }, task: Task) {
+  const revision = byAllocation.get(card.id);
+  if (revision) {
+    const { group, previous } = revision;
+    expect(task.total, card.id).toBe(previous);
+    if (group.mode === 'shared') {
+      expect(card.totalMarks, card.id).toBe(0);
+      expect(card.unpricedSection, card.id).toEqual({ label: group.scope, totalMarks: group.total,
+        allocationSource: 'scheme', notation: group.notation });
+      return;
+    }
+    if (group.mode === 'part') {
+      expect(card.totalMarks, card.id).toBe(group.total);
+      expect(card.unpricedSection, card.id).toBeUndefined();
+      return;
+    }
+  }
   const pool = auditedPools.get(card.id);
   if (pool) {
     expect(card.totalMarks, task.id).toBe(0);
@@ -395,11 +420,10 @@ describe('Biology 2025 Ordinary — reviewed sitting, corrected in place', () =>
     }
   });
 
-  it('leaves the cards the review verified exactly as they shipped', () => {
+  it('pins the verified cards including the later allocation review', () => {
     const verified = review.verified.map(id => ol25ById.get(id)!)
       .sort((a, b) => a.id.localeCompare(b.id));
-    // The five cards' shipped text is byte-identical to the deck before the review.
-    expect(contentHash(verified)).toBe('9f7d90b2f5ac46b76bdc6f13ae6cd9cfa9023fa7b042c921048b3c60943bbbf4');
+    expect(contentHash(verified)).toBe('ef7a16cbb236440312d2f8424c663768f5f73a0a762a7d3790ee41fa9cf5c07f');
   });
 
   it('pins the reviewed source PDFs', () => {
@@ -721,10 +745,10 @@ describe('Biology 2023 Higher — reviewed sitting, corrected in place', () => {
     }
   });
 
-  it('leaves the cards the review verified exactly as they shipped', () => {
+  it('pins the verified cards including the later allocation review', () => {
     const verified = review.verified.map(id => hl23ById.get(id)!)
       .sort((a, b) => a.id.localeCompare(b.id));
-    expect(contentHash(verified)).toBe('7e218a6c8e726737a53d4545c4f5405477541832c7a1a31bbcd5e38f7660e056');
+    expect(contentHash(verified)).toBe('306c200c5ed0ae7696486975f1984d9158149ee1480f907f15b9696102611e8d');
   });
 
   it('pins the reviewed source PDFs', () => {
@@ -746,13 +770,11 @@ describe('Biology 2023 Higher — reviewed sitting, corrected in place', () => {
     }
   });
 
-  it('prices Section A on its ordered splits', () => {
-    const notation = (id: string) =>
-      (hl23ById.get(id) as unknown as { tariffModel: { kind: string; notation?: string } }).tariffModel;
-    expect(notation('bio-2023-hl-q1-a')).toEqual({ kind: 'orderedSplit', notation: '3(6) + 2(1)' });
-    expect(notation('bio-2023-hl-q2-a')).toEqual({ kind: 'orderedSplit', notation: '2(5) + 5(2)' });
-    expect(notation('bio-2023-hl-q7-a-ii')).toEqual({ kind: 'orderedSplit', notation: '4 + 2(1)' });
-    expect(notation('bio-2023-hl-q7-b')).toEqual({ kind: 'orderedSplit', notation: '3(4) + 2(1)' });
+  it('shows the ordered splits across their printed groups', () => {
+    expect(schemeNotation('bio-2023-hl-q1-a')).toBe('3(6) + 2(1)');
+    expect(schemeNotation('bio-2023-hl-q2-a')).toBe('2(5) + 5(2)');
+    expect(schemeNotation('bio-2023-hl-q7-a-ii')).toBe('4 + 2(1)');
+    expect(schemeNotation('bio-2023-hl-q7-b')).toBe('3(4) + 2(1)');
   });
 
   it('adds up to the printed question totals', () => {
@@ -843,10 +865,10 @@ describe('Biology 2023 Ordinary — reviewed sitting, corrected in place', () =>
     }
   });
 
-  it('leaves the card the review verified exactly as it shipped', () => {
+  it('pins the verified cards including the later allocation review', () => {
     const verified = review.verified.map(id => ol23ById.get(id)!)
       .sort((a, b) => a.id.localeCompare(b.id));
-    expect(contentHash(verified)).toBe('50ef6097f54aa139701902af956c98fcea41a08afa4242ed8425b7cfa75832e2');
+    expect(contentHash(verified)).toBe('4c15f0fadf9e9db55e58efd30d20bdbd23fdd7053d43c42e9a92224e5ac2263f');
   });
 
   it('pins the reviewed source PDFs', () => {
@@ -868,19 +890,20 @@ describe('Biology 2023 Ordinary — reviewed sitting, corrected in place', () =>
     }
   });
 
-  it('prices every part on the ordered split its scheme prints', () => {
+  it('keeps only the two standalone splits in this sitting', () => {
     const notation = (id: string) =>
       (ol23ById.get(id) as unknown as { tariffModel: { kind: string; notation?: string } }).tariffModel;
-    expect(ordinary2023.every(card =>
-      (card as unknown as { tariffModel: { kind: string } }).tariffModel.kind === 'orderedSplit')).toBe(true);
-    expect(notation('bio-2023-ol-q1-a')).toEqual({ kind: 'orderedSplit', notation: '2(7) + 3(2)' });
-    expect(notation('bio-2023-ol-q2-a')).toEqual({ kind: 'orderedSplit', notation: '8 + 7 + 5(1)' });
+    expect(ordinary2023.filter(card => !sharedPool(card.id)).map(c => c.id).sort())
+      .toEqual(['bio-2023-ol-q8-a', 'bio-2023-ol-q9-a']);
+    expect(ordinary2023.filter(card => sharedPool(card.id))).toHaveLength(180);
+    expect(schemeNotation('bio-2023-ol-q1-a')).toBe('2(7) + 3(2)');
+    expect(schemeNotation('bio-2023-ol-q2-a')).toBe('8 + 7 + 5(1)');
     expect(notation('bio-2023-ol-q8-a')).toEqual({ kind: 'orderedSplit', notation: '5 + 1' });
-    expect(notation('bio-2023-ol-q8-b-i')).toEqual({ kind: 'orderedSplit', notation: '2(9) + 6(1)' });
-    expect(notation('bio-2023-ol-q11-a-i')).toEqual({ kind: 'orderedSplit', notation: '5 + 2(2)' });
-    expect(notation('bio-2023-ol-q11-b-iv')).toEqual({ kind: 'orderedSplit', notation: '3(5) + 6(2)' });
-    expect(notation('bio-2023-ol-q11-c-iv')).toEqual({ kind: 'orderedSplit', notation: '2(6) + 6(2)' });
-    expect(notation('bio-2023-ol-q17-c-iii')).toEqual({ kind: 'orderedSplit', notation: '2(7) + 8(2)' });
+    expect(schemeNotation('bio-2023-ol-q8-b-i')).toBe('2(9) + 6(1)');
+    expect(schemeNotation('bio-2023-ol-q11-a-i')).toBe('5 + 2(2)');
+    expect(schemeNotation('bio-2023-ol-q11-b-iv')).toBe('3(5) + 6(2)');
+    expect(schemeNotation('bio-2023-ol-q11-c-iv')).toBe('2(6) + 6(2)');
+    expect(schemeNotation('bio-2023-ol-q17-c-iii')).toBe('2(7) + 8(2)');
   });
 
   it('adds up to the printed question totals at each ladder\'s first rate', () => {
@@ -1117,10 +1140,10 @@ describe('Biology 2022 Ordinary — reviewed sitting, corrected in place', () =>
     }
   });
 
-  it('leaves the cards the review verified exactly as they shipped', () => {
+  it('pins the verified cards including the later allocation review', () => {
     const verified = review.verified.map(id => ol22ById.get(id)!)
       .sort((a, b) => a.id.localeCompare(b.id));
-    expect(contentHash(verified)).toBe('ecdadde7aee858ac7eb928abe983d36f1d2e5cd28b2d07f57ed28c87baa2c2a2');
+    expect(contentHash(verified)).toBe('3c3fb4a2159f20ff756b7609767188bb1564295d7effe9bc45b7e98f99610fff');
   });
 
   it('pins the reviewed source PDFs', () => {
@@ -1147,12 +1170,12 @@ describe('Biology 2022 Ordinary — reviewed sitting, corrected in place', () =>
       (ol22ById.get(id) as unknown as { tariffModel: { kind: string; notation?: string } }).tariffModel;
     expect(tariff('bio-2022-ol-q1-a').kind).toBe('fixed');      // "5(4)"
     expect(tariff('bio-2022-ol-q7-d').kind).toBe('fixed');      // "5(4)"
-    expect(tariff('bio-2022-ol-q2-a')).toEqual({ kind: 'orderedSplit', notation: '6(3) + 2' });
+    expect(schemeNotation('bio-2022-ol-q2-a')).toBe('6(3) + 2');
     expect(tariff('bio-2022-ol-q8-b-i').kind).toBe('fixed');    // a mark per row
-    expect(tariff('bio-2022-ol-q11-a-ii')).toEqual({ kind: 'orderedSplit', notation: '5 + 2(2)' });
-    expect(tariff('bio-2022-ol-q11-b-iv')).toEqual({ kind: 'orderedSplit', notation: '3(5) + 6(2)' });
-    expect(tariff('bio-2022-ol-q12-c-ii')).toEqual({ kind: 'orderedSplit', notation: '2(6) + 6(2)' });
-    expect(tariff('bio-2022-ol-q17-b-iv')).toEqual({ kind: 'orderedSplit', notation: '2(7) + 8(2)' });
+    expect(schemeNotation('bio-2022-ol-q11-a-ii')).toBe('5 + 2(2)');
+    expect(schemeNotation('bio-2022-ol-q11-b-iv')).toBe('3(5) + 6(2)');
+    expect(schemeNotation('bio-2022-ol-q12-c-ii')).toBe('2(6) + 6(2)');
+    expect(schemeNotation('bio-2022-ol-q17-b-iv')).toBe('2(7) + 8(2)');
   });
 
   it('adds up to the printed question totals at each ladder\'s first rate', () => {
@@ -1395,10 +1418,10 @@ describe('Biology 2021 Ordinary — reviewed sitting, corrected in place', () =>
   it('prices each part as its scheme prints it', () => {
     const tariff = (id: string) =>
       (ol21ById.get(id) as unknown as { tariffModel: { kind: string; notation?: string } }).tariffModel;
-    expect(tariff('bio-2021-ol-q1-a')).toEqual({ kind: 'orderedSplit', notation: '2(8) + 2 + 2(1)' });
-    expect(tariff('bio-2021-ol-q2-a')).toEqual({ kind: 'orderedSplit', notation: '2(6) + 3(2) + 2(1)' });
-    expect(tariff('bio-2021-ol-q8-a-i')).toEqual({ kind: 'orderedSplit', notation: '5 + 1' });
-    expect(tariff('bio-2021-ol-q8-b-ii')).toEqual({ kind: 'orderedSplit', notation: '2(9) + 6(1)' });
+    expect(schemeNotation('bio-2021-ol-q1-a')).toBe('2(8) + 2 + 2(1)');
+    expect(schemeNotation('bio-2021-ol-q2-a')).toBe('2(6) + 3(2) + 2(1)');
+    expect(schemeNotation('bio-2021-ol-q8-a-i')).toBe('5 + 1');
+    expect(schemeNotation('bio-2021-ol-q8-b-ii')).toBe('2(9) + 6(1)');
     expect(tariff('bio-2021-ol-q11-b-ii').kind).toBe('fixed');   // Section C: a mark per row
   });
 
@@ -1593,12 +1616,10 @@ describe('Biology 2020 Ordinary — carded from a paper-by-paper review', () => 
   });
 
   it('prices Sections A and B on the scheme\'s ordered splits', () => {
-    const notation = (id: string) =>
-      (ol20ById.get(id) as unknown as { tariffModel: { notation?: string } }).tariffModel.notation;
-    expect(notation('bio-2020-ol-q1-a')).toBe('8+8+2+2(1)');
-    expect(notation('bio-2020-ol-q2-a')).toBe('7+7+2+4(1)');
-    expect(notation('bio-2020-ol-q7-a-i')).toBe('5 + 1');
-    expect(notation('bio-2020-ol-q9-b-viii')).toBe('2(9)+6(1)');
+    expect(schemeNotation('bio-2020-ol-q1-a')).toBe('8+8+2+2(1)');
+    expect(schemeNotation('bio-2020-ol-q2-a')).toBe('7+7+2+4(1)');
+    expect(schemeNotation('bio-2020-ol-q7-a-i')).toBe('5 + 1');
+    expect(schemeNotation('bio-2020-ol-q9-b-viii')).toBe('2(9)+6(1)');
     const totals = new Map<number, number>();
     for (const task of ol20.tasks) {
       const q = Number(/ Q(\d+)/.exec(task.questionRef)![1]);
@@ -1809,10 +1830,9 @@ describe('Biology 2018 Higher — carded from a paper-by-paper review', () => {
     }
   });
 
-  it('cards every response of an ordered split at its first rate', () => {
-    // Every tariff in the 2018 scheme is an ordered split ("2(5) + 5(2)"):
-    // each response is carded at the ladder's first rate, so a question's
-    // cards add to more than its printed total, and the ladder makes the total.
+  it('keeps the original 2018 audit but removes the repeated top rate from the live parts', () => {
+    // The historical audit counted the first rate for each answer. It is
+    // preserved as evidence of which original amounts have been superseded.
     const first = new Map(Object.entries(hl18.routes).map(([part, options]) => [part, options[0]]));
     const totals = new Map<number, number>();
     for (const task of hl18.tasks) {
@@ -1826,8 +1846,9 @@ describe('Biology 2018 Higher — carded from a paper-by-paper review', () => {
     for (const q of [7, 8, 9]) expect(totals.get(q), `Q${q}`).toBe(40);   // (a) two at 4, (b) eight at 4
     expect([10, 11, 12, 13, 14, 15].map(q => totals.get(q))).toEqual([97, 88, 98, 97, 138, 150]);
     expect(hl18.questionTotals).toMatchObject({ 1: 20, 2: 20, 7: 30, 10: 60, 14: 90, 15: 90 });
-    expect(higher2018.filter(card => (card as unknown as { tariffModel: { kind: string } }).tariffModel.kind
-      === 'orderedSplit').length).toBeGreaterThan(100);
+    const shared = higher2018.filter(card => sharedPool(card.id));
+    expect(shared).toHaveLength(134);
+    expect(shared.every(card => card.totalMarks === 0)).toBe(true);
   });
 
   it('links each card to the one booklet of the sitting', () => {
@@ -2043,7 +2064,7 @@ describe.each(Object.entries(FIRST_CARDED))('Biology %s — carded from a paper-
   });
 
   it('cards a part with no fitting per-response tariff whole, at its printed total, every row unpriced', () => {
-    const whole = deck.filter(card => card.tariffModel.kind === 'questionTotal' && !auditedPools.has(card.id));
+    const whole = deck.filter(card => card.tariffModel.kind === 'questionTotal' && !auditedPools.has(card.id) && !sharedPool(card.id));
     expect(Object.fromEntries(whole.map(card => [card.questionRef, card.totalMarks]))).toEqual(pin.wholeParts);
     for (const card of whole) {
       expect(card.rows.every(row => (row as { marks?: number | null }).marks === null), card.id).toBe(true);
@@ -2090,6 +2111,77 @@ describe.each(Object.entries(FIRST_CARDED))('Biology %s — carded from a paper-
         expect(Boolean(card.figure || card.questionFigure || card.sourceMaterial), card.id).toBe(true);
       }
     }
+  });
+});
+
+describe('Biology — scheme allocations across printed asks', () => {
+  it('ties all 529 allocations to their reviewed schemes and original members', () => {
+    const ledger = new Map(Object.values(sittings).flatMap(s => s.tasks.map(task => [task.id, task] as const)));
+    expect(allocations.groups).toHaveLength(529);
+    expect(byAllocation.size).toBe(2689);
+    expect(allocations.groups.flatMap(g => g.ids)).toHaveLength(byAllocation.size);
+    let joint = 0, formerMarks = 0, publishedMarks = 0, menus = 0, routes = 0;
+    for (const g of allocations.groups) {
+      const file = allocations.schemes[g.sitting as keyof typeof allocations.schemes];
+      const scheme = sittings[g.sitting.replace(/-d$/, '-deferred')].sources.scheme;
+      expect(file.sha256, file.path).toBe(scheme.sha256);
+      expect(g.pages.length && g.pages.every(p => p > 0 && p <= scheme.pages)).toBe(true);
+      if (g.mode === 'shared' || g.mode === 'part') expect(sharedMarks(g.notation), g.scope).toBe(g.total);
+      if (g.mode === 'shared') {
+        joint++;
+        publishedMarks += g.total;
+        formerMarks += g.previous.reduce((a, b) => a + b, 0);
+      }
+      for (const id of g.ids) {
+        const c = publishedCards.get(id)!;
+        expectReviewedTariff(c, ledger.get(id)!);
+        expect(tariffReconciles(c), id).toBe(true);
+        if (g.mode === 'shared') {
+          expect(c.tariffModel, id).toEqual({ kind: 'questionTotal' });
+          for (const rows of [c.rows, ...(c.answerVariants ?? []).map(v => v.rows)]) {
+            expect(rows.every(r => r.marks === null && !r.permittedMarks && (!r.group || r.group.perOption === 0)), id).toBe(true);
+          }
+          menus += c.rows.filter(r => r.group).length;
+          if (c.answerVariants) routes++;
+        } else if (g.mode === 'part') {
+          expect(c.tariffModel, id).toEqual({ kind: 'orderedSplit', notation: g.notation });
+          expect(c.rows.every(r => r.marks === null && (!r.group || r.group.perOption === 0)), id).toBe(true);
+        } else if (g.mode === 'partial') {
+          expect(c.rows.slice(0, 2).map(row => row.contextNote), id).toEqual(g.notation.split(' / '));
+        } else {
+          expect(c.practiceNotes?.[0], id).toContain(g.notation);
+          expect(c.practiceNotes?.[0], id).toContain(String(g.total));
+          if (g.mode === 'best') expect([g.total, g.ids.length, c.totalMarks], id).toEqual([20, 6, 4]);
+        }
+      }
+    }
+    expect([joint, formerMarks, publishedMarks, menus, routes]).toEqual([485, 18307, 9652, 311, 3]);
+    expect([...publishedCards.values()].filter(c => c.unpricedSection?.notation)).toHaveLength(2570);
+  });
+
+  it('rejects invented shares on individual answers, menus or alternative routes', () => {
+    const c = publishedCards.get('bio-2016-hl-q5-d')!;
+    const group = c.unpricedSection!;
+    const priced = { ...c.rows[0], marks: 3 };
+    expect(tariffReconciles({ ...c, unpricedSection: { ...group, totalMarks: group.totalMarks + 1 } })).toBe(false);
+    expect(tariffReconciles({ ...c, unpricedSection: { ...group, notation: '6 + ?' } })).toBe(false);
+    expect(tariffReconciles({ ...c, unpricedSection: { ...group, allocationSource: undefined } })).toBe(false);
+    expect(tariffReconciles({ ...c, rows: [priced] })).toBe(false);
+    expect(tariffReconciles({ ...c, answerVariants: c.answerVariants!.map((v, i) =>
+      i === 1 ? { ...v, rows: [priced] } : v) })).toBe(false);
+    const menu = publishedCards.get('bio-2010-ol-q1-d')!;
+    const row = menu.rows.find(r => r.group)!;
+    expect(tariffReconciles({ ...menu, rows: [{ ...row, group: { ...row.group!, perOption: 3 } }] })).toBe(false);
+  });
+
+  it('retains the RNA partial mark and puts the actual drawing and equation above the controls', () => {
+    expect(publishedCards.get('bio-2025-hl-deferred-q12-c-i')!.rows[0]).toMatchObject({
+      kind: 'criterion', marks: 6, permittedMarks: [0, 3, 6], verbatim: 'AUGUCCUGU',
+      contextNote: 'One error = 3; two errors = 0',
+    });
+    expect(publishedCards.get('bio-2015-ol-q15-c-i')!.rows[0].printedAnswer)
+      .toBe('Diagram to include hypha(e) or stolon(s); minimum of 2 rhizoids; sporangium; sporangiophore');
+    expect(publishedCards.get('bio-2020-hl-q11-a-ii')!.rows[0].printedAnswer).toBe('6CO2 + 6H2O → C6H12O6 + 6O2');
   });
 });
 

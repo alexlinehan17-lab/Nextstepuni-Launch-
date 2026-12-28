@@ -22,6 +22,7 @@ import { JUNIOR_SUBJECTS, loadCards } from '../components/MarkBank/deck';
 const ROOT = resolve(__dirname, '..');
 type Region = { p: number; r: number[] };
 type Authored = {
+  schemePages?: number[];
   id: string; year: number; section: string; questionRef: string; totalMarks: number; topicId: string;
   additionalTopicIds?: string[]; stem?: string; questionText: string; questionChoices?: string[];
   partChoices?: { part: string; options: string[] }[];
@@ -126,6 +127,16 @@ describe('Junior Cycle German listening', () => {
 });
 
 describe('Junior Cycle German deck', () => {
+  it('cites both content and expression pages for each writing task', () => {
+    for (const [id, page] of [
+      ['2022-cl-q20-abcdefghi', 13], ['2023-cl-q18-abcdefghij', 14],
+      ['2024-cl-q22-abcdefghij', 15], ['2025-cl-q21-abcdefghij', 15],
+      ['2026-cl-q20-abcdefghij', 16],
+    ] as const) {
+      expect(card(id).schemePages, id).toEqual([page, page + 1]);
+    }
+  });
+
   it('is a Junior Cycle subject with one Common Level deck', () => {
     expect(JUNIOR_SUBJECTS.some(subject => subject.id === 'jc-german')).toBe(true);
     expect(Object.keys(JUNIOR_DECKS['jc-german'] ?? {})).toEqual(['common']);

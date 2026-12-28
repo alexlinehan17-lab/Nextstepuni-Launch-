@@ -7260,38 +7260,26 @@
   "rows": [
    {
     "id": "r-1",
-    "kind": "point",
-    "verbatim": "N",
-    "marks": 2,
-    "accepts": [
-     "P",
-     "K",
-     "Ca",
-     "Mg",
-     "S",
-     "other valid answer"
-    ],
+    "kind": "anyN",
+    "verbatim": "N / P / K / Ca / Mg / S",
+    "marks": 4,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [
+      "N",
+      "P",
+      "K",
+      "Ca",
+      "Mg",
+      "S"
+     ]
+    },
     "openList": true,
-    "contextNote": "Nutrient 1 — any nutrient from the pool scores 2."
-   },
-   {
-    "id": "r-2",
-    "kind": "point",
-    "verbatim": "P",
-    "marks": 2,
-    "accepts": [
-     "N",
-     "K",
-     "Ca",
-     "Mg",
-     "S",
-     "other valid answer"
-    ],
-    "openList": true,
-    "contextNote": "Nutrient 2 — any different nutrient from the pool scores 2."
+    "contextNote": "List two nutrients absorbed by plants."
    }
   ],
-  "notes": "Tariff '2(2)' = two nutrients at 2 marks each = 4. The scheme prints the pool 'N / P / K / Ca / Mg / S / other valid answer'; rows are set to the two REQUIRED, each carrying the rest of the pool in accepts. openList is set because the pool ends 'other valid answer' — any other genuine plant nutrient scores.",
+  "notes": "The scheme prints 'N / P / K / Ca / Mg / S / other valid answer' and 2(2). Count two different nutrients at most, 2 marks each.",
   "figureKey": "agricultural-science-2024-OL-paper-p12-i0"
  },
  {
@@ -42352,7 +42340,42 @@
       "adding water to soil/in times of moisture stress/soil moisture deficit/drought/to stop plants drying up or wilting",
       "nematodes/no legs/non-segmented/roundworms",
       "larvae/of clickbeetle/arthropod/legs/segmented or any insect characteristic"
-     ]
+     ],
+     "subsets": [
+      {
+       "label": "(i) Essential and non-essential amino acids",
+       "options": [
+        0,
+        1
+       ],
+       "claimMax": 2
+      },
+      {
+       "label": "(ii) Annual and biennial plants",
+       "options": [
+        2,
+        3
+       ],
+       "claimMax": 2
+      },
+      {
+       "label": "(iii) Drainage and irrigation",
+       "options": [
+        4,
+        5
+       ],
+       "claimMax": 2
+      },
+      {
+       "label": "(iv) Eelworms and wireworms",
+       "options": [
+        6,
+        7
+       ],
+       "claimMax": 2
+      }
+     ],
+     "subsetLimit": 3
     },
     "id": "r-1"
    }
@@ -52330,7 +52353,58 @@
       3,
       1,
       1
-     ]
+     ],
+     "subsets": [
+      {
+       "label": "Plant structure 1 · Role",
+       "options": [
+        0,
+        1
+       ],
+       "claimMax": 2
+      },
+      {
+       "label": "Plant structure 2 · Role",
+       "options": [
+        2,
+        3
+       ],
+       "claimMax": 2
+      },
+      {
+       "label": "Plant structure 3 · Role",
+       "options": [
+        4,
+        5
+       ],
+       "claimMax": 2
+      },
+      {
+       "label": "Plant structure 4 · Role",
+       "options": [
+        6,
+        7
+       ],
+       "claimMax": 2
+      },
+      {
+       "label": "Plant structure 5 · Role",
+       "options": [
+        8,
+        9
+       ],
+       "claimMax": 2
+      },
+      {
+       "label": "Plant structure 6 · Role",
+       "options": [
+        10,
+        11
+       ],
+       "claimMax": 2
+      }
+     ],
+     "subsetLimit": 2
     },
     "id": "r-1"
    }
@@ -54682,6 +54756,19 @@
      "perOptionSteps": [
       3,
       1
+     ],
+     "subsets": [
+      {
+       "label": "Importance for Soil Structure",
+       "options": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "claimMax": 1
+      }
      ]
     },
     "id": "r-1"
@@ -55232,6 +55319,17 @@
      "perOptionSteps": [
       4,
       1
+     ],
+     "subsets": [
+      {
+       "label": "Reason",
+       "options": [
+        1,
+        2,
+        3
+       ],
+       "claimMax": 1
+      }
      ]
     },
     "id": "r-1"
@@ -56126,6 +56224,18 @@
       4,
       1,
       1
+     ],
+     "subsets": [
+      {
+       "label": "Stages of grass growth",
+       "options": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "claimMax": 3
+      }
      ]
     },
     "id": "r-1"
@@ -61921,6 +62031,27 @@
      "perOptionSteps": [
       2,
       6
+     ],
+     "subsets": [
+      {
+       "label": "Straw bedding",
+       "options": [
+        0,
+        1,
+        2
+       ],
+       "claimMax": 1
+      },
+      {
+       "label": "Slats",
+       "options": [
+        3,
+        4,
+        5,
+        6
+       ],
+       "claimMax": 1
+      }
      ]
     },
     "id": "r-1"
@@ -64657,6 +64788,25 @@
      "perOptionSteps": [
       3,
       2
+     ],
+     "subsets": [
+      {
+       "label": "Temperature",
+       "options": [
+        0,
+        1
+       ],
+       "claimMax": 1
+      },
+      {
+       "label": "Precipitation",
+       "options": [
+        2,
+        3,
+        4
+       ],
+       "claimMax": 1
+      }
      ]
     },
     "id": "r-2"
@@ -64718,6 +64868,25 @@
        "perOptionSteps": [
         3,
         2
+       ],
+       "subsets": [
+        {
+         "label": "Temperature",
+         "options": [
+          0,
+          1
+         ],
+         "claimMax": 1
+        },
+        {
+         "label": "Precipitation",
+         "options": [
+          2,
+          3,
+          4
+         ],
+         "claimMax": 1
+        }
        ]
       },
       "id": "r-2"
@@ -64761,6 +64930,25 @@
        "perOptionSteps": [
         3,
         2
+       ],
+       "subsets": [
+        {
+         "label": "Temperature",
+         "options": [
+          0,
+          1
+         ],
+         "claimMax": 1
+        },
+        {
+         "label": "Precipitation",
+         "options": [
+          2,
+          3,
+          4
+         ],
+         "claimMax": 1
+        }
        ]
       },
       "id": "r-2"
@@ -64804,6 +64992,25 @@
        "perOptionSteps": [
         3,
         2
+       ],
+       "subsets": [
+        {
+         "label": "Temperature",
+         "options": [
+          0,
+          1,
+          2
+         ],
+         "claimMax": 1
+        },
+        {
+         "label": "Precipitation",
+         "options": [
+          3,
+          4
+         ],
+         "claimMax": 1
+        }
        ]
       },
       "id": "r-2"
@@ -65143,7 +65350,7 @@
     "kind": "point",
     "verbatim": "Friesian or Friesian X Hereford / Aberdeen Angus or Hereford",
     "marks": 3,
-    "contextNote": "1: Calf to beef: breed of dam. Named breed must be linked to the choice; or other valid example.",
+    "contextNote": "1: Calf to beef: breed of dam; or other valid example.",
     "id": "r-1"
    },
    {
@@ -65157,7 +65364,7 @@
     "kind": "point",
     "verbatim": "Limousin or Charolais or Simmental",
     "marks": 3,
-    "contextNote": "2: Suckler beef: breed of dam. Named breed must be linked to the choice; or other valid example.",
+    "contextNote": "2: Suckler beef: breed of dam; or other valid example.",
     "id": "r-3"
    },
    {
@@ -65194,7 +65401,7 @@
       "kind": "point",
       "verbatim": "Friesian or Friesian X Hereford / Aberdeen Angus or Hereford",
       "marks": 3,
-      "contextNote": "1: Calf to beef: breed of dam. Named breed must be linked to the choice; or other valid example.",
+      "contextNote": "1: Calf to beef: breed of dam; or other valid example.",
       "id": "r-1"
      },
      {
@@ -65208,7 +65415,7 @@
       "kind": "point",
       "verbatim": "Limousin or Charolais or Simmental",
       "marks": 3,
-      "contextNote": "2: Suckler beef: breed of dam. Named breed must be linked to the choice; or other valid example.",
+      "contextNote": "2: Suckler beef: breed of dam; or other valid example.",
       "id": "r-3"
      },
      {
@@ -65228,7 +65435,7 @@
       "kind": "point",
       "verbatim": "Holstein Friesian",
       "marks": 3,
-      "contextNote": "1: Liquid milk: breed of dam. Named breed must be linked to the choice; or other valid example.",
+      "contextNote": "1: Liquid milk: breed of dam; or other valid example.",
       "id": "r-1"
      },
      {
@@ -65242,7 +65449,7 @@
       "kind": "point",
       "verbatim": "Jersey",
       "marks": 3,
-      "contextNote": "2: Creamery milk: breed of dam. Named breed must be linked to the choice; or other valid example.",
+      "contextNote": "2: Creamery milk: breed of dam; or other valid example.",
       "id": "r-3"
      },
      {
@@ -65262,7 +65469,7 @@
       "kind": "point",
       "verbatim": "Blackface mountain or Wicklow cheviot",
       "marks": 3,
-      "contextNote": "1: Mountain sheep: breed of dam. Named breed must be linked to the choice; or other valid example.",
+      "contextNote": "1: Mountain sheep: breed of dam; or other valid example.",
       "id": "r-1"
      },
      {
@@ -65276,7 +65483,7 @@
       "kind": "point",
       "verbatim": "Suffolk or Texel",
       "marks": 3,
-      "contextNote": "2: Lowland sheep: breed of dam. Named breed must be linked to the choice; or other valid example.",
+      "contextNote": "2: Lowland sheep: breed of dam; or other valid example.",
       "id": "r-3"
      },
      {
@@ -67468,28 +67675,28 @@
   "rows": [
    {
     "kind": "anyN",
-    "verbatim": "Milk recording at least four times a year / ASSAP (water) / Increasing EBI / Improving soil / Land management / Farmer training / Record keeping or Traceability / Animal welfare / Identify high yielding cows with good milk solids for breeding or identifying and breeding more profitable and efficient cows which are better for the environment / identify and cull poorer producing cows or cows with high SCC / Undertake a water quality assessment to measure and improve the quality of water on the farm / EBI will help farmers breed a more profitable dairy cow and lower GHG emissions. / Use of LESS / sow multispecies swards / Increase grazing season / sow multispecies swards / grassland management to reduce risk of parasites / incorporate clover for N fixation and reduced fertiliser user / soil testing for pH, N, P or K every five years / Experience in milk production / qualification from Ag College or Teagasc course / Keep records of animal remedies / records of animal movements or births and deaths / use of AIM system / tagging / animal passports / compliance with disposal of animals / Sufficient access to clean water and forage / livestock in individual pens to be in sight of other livestock / calving pens hygienic and safe / castration with burdizzo to be before 6 months / manage AI to minimise calving difficulty / appropriate animal handling facilities to minimise stress or injury / lactating cows to be milked daily / quarantine bought in stock to monitor disease",
+    "verbatim": "Milk recording at least four times a year / Identify high yielding cows with good milk solids for breeding or identifying and breeding more profitable and efficient cows which are better for the environment / identify and cull poorer producing cows or cows with high SCC / ASSAP (water) assessment / Undertake a water quality assessment to measure and improve the quality of water on the farm / Increasing EBI of the herd / EBI will help farmers breed a more profitable dairy cow and lower GHG emissions. / Improving soil health / Use of LESS / sow multispecies swards / Land management / Increase grazing season / sow multispecies swards / grassland management to reduce risk of parasites / incorporate clover for N fixation and reduced fertiliser user / soil testing for pH, N, P or K every five years / Farmer training / Experience in milk production / qualification from Ag College or Teagasc course / Record keeping or Traceability / Keep records of animal remedies / records of animal movements or births and deaths / use of AIM system / tagging / animal passports / compliance with disposal of animals / Animal welfare / Sufficient access to clean water and forage / livestock in individual pens to be in sight of other livestock / calving pens hygienic and safe / castration with burdizzo to be before 6 months / manage AI to minimise calving difficulty / appropriate animal handling facilities to minimise stress or injury / lactating cows to be milked daily / quarantine bought in stock to monitor disease",
     "marks": 10,
-    "contextNote": "Two actions, each with its description: four answers in all. The scheme prints 3+3+2+2. The scheme's own rule (PDF page 4): \"the first correct answer encountered is awarded\" the first mark, and each later correct answer the next. The first eight options are the scheme's actions and the last eight their descriptions, in the same order; a description counts only for an action you gave. The scheme prints three of the actions in full as ASSAP (water) assessment, Increasing EBI of the herd and Improving soil health. The worked example (protected urea) does not score.",
+    "contextNote": "Two actions, each with its description: four answers in all. The scheme prints 3+3+2+2. The scheme's own rule (PDF page 4): \"the first correct answer encountered is awarded\" the first mark, and each later correct answer the next. Count a description only for an action you gave. The worked example (protected urea) does not score.",
     "group": {
      "claimMax": 4,
      "perOption": 3,
      "options": [
       "Milk recording at least four times a year",
-      "ASSAP (water)",
-      "Increasing EBI",
-      "Improving soil",
-      "Land management",
-      "Farmer training",
-      "Record keeping or Traceability",
-      "Animal welfare",
       "Identify high yielding cows with good milk solids for breeding or identifying and breeding more profitable and efficient cows which are better for the environment / identify and cull poorer producing cows or cows with high SCC",
+      "ASSAP (water) assessment",
       "Undertake a water quality assessment to measure and improve the quality of water on the farm",
+      "Increasing EBI of the herd",
       "EBI will help farmers breed a more profitable dairy cow and lower GHG emissions.",
+      "Improving soil health",
       "Use of LESS / sow multispecies swards",
+      "Land management",
       "Increase grazing season / sow multispecies swards / grassland management to reduce risk of parasites / incorporate clover for N fixation and reduced fertiliser user / soil testing for pH, N, P or K every five years",
+      "Farmer training",
       "Experience in milk production / qualification from Ag College or Teagasc course",
+      "Record keeping or Traceability",
       "Keep records of animal remedies / records of animal movements or births and deaths / use of AIM system / tagging / animal passports / compliance with disposal of animals",
+      "Animal welfare",
       "Sufficient access to clean water and forage / livestock in individual pens to be in sight of other livestock / calving pens hygienic and safe / castration with burdizzo to be before 6 months / manage AI to minimise calving difficulty / appropriate animal handling facilities to minimise stress or injury / lactating cows to be milked daily / quarantine bought in stock to monitor disease"
      ],
      "perOptionSteps": [
@@ -67497,7 +67704,74 @@
       3,
       2,
       2
-     ]
+     ],
+     "subsets": [
+      {
+       "label": "Action 1 · Description",
+       "options": [
+        0,
+        1
+       ],
+       "claimMax": 2
+      },
+      {
+       "label": "Action 2 · Description",
+       "options": [
+        2,
+        3
+       ],
+       "claimMax": 2
+      },
+      {
+       "label": "Action 3 · Description",
+       "options": [
+        4,
+        5
+       ],
+       "claimMax": 2
+      },
+      {
+       "label": "Action 4 · Description",
+       "options": [
+        6,
+        7
+       ],
+       "claimMax": 2
+      },
+      {
+       "label": "Action 5 · Description",
+       "options": [
+        8,
+        9
+       ],
+       "claimMax": 2
+      },
+      {
+       "label": "Action 6 · Description",
+       "options": [
+        10,
+        11
+       ],
+       "claimMax": 2
+      },
+      {
+       "label": "Action 7 · Description",
+       "options": [
+        12,
+        13
+       ],
+       "claimMax": 2
+      },
+      {
+       "label": "Action 8 · Description",
+       "options": [
+        14,
+        15
+       ],
+       "claimMax": 2
+      }
+     ],
+     "subsetLimit": 2
     },
     "id": "r-1"
    }
@@ -67851,22 +68125,22 @@
   "rows": [
    {
     "kind": "anyN",
-    "verbatim": "Parent material / Climate / Topography / Organisms / Time / Parent rock is weathered into smaller particles / granite contains quartz which is weathered into sand particles and acidic in nature / limestone rock is alkaline in nature and increases the pH of soil formed from it / determines physical or chemical characteristics of soil / Temperature – heating and cooling of rock Water – physical or chemical weathering (or any named form) – freeze-thaw or hydrolysis or solution or hydration or determines biological reactions / Slope of landscape / steep slopes the soil is eroded down to valley or thin layer of soil on slopes or deep fertile soil in valley / Contribute humus when die / (microorganisms) help to decompose organic matter / organic matter increases soil fertility / soils that develop / increase soil fertility or improve soil structure (burrowing, binding, eroding)/ organisms break up rock / Young soils (Ireland) have high levels of rock available for weathering / young soils not as deep",
+    "verbatim": "Parent material / Parent rock is weathered into smaller particles / granite contains quartz which is weathered into sand particles and acidic in nature / limestone rock is alkaline in nature and increases the pH of soil formed from it / determines physical or chemical characteristics of soil / Climate / Temperature – heating and cooling of rock Water – physical or chemical weathering (or any named form) – freeze-thaw or hydrolysis or solution or hydration or determines biological reactions / Topography / Slope of landscape / steep slopes the soil is eroded down to valley or thin layer of soil on slopes or deep fertile soil in valley / Organisms / Contribute humus when die / (microorganisms) help to decompose organic matter / organic matter increases soil fertility / soils that develop / increase soil fertility or improve soil structure (burrowing, binding, eroding)/ organisms break up rock / Time / Young soils (Ireland) have high levels of rock available for weathering / young soils not as deep",
     "marks": 14,
-    "contextNote": "Two factors, each named with its description: four answers in all. The scheme prints 5+5+2+2. The scheme's own rule (PDF page 4): \"the first correct answer encountered is awarded\" the first mark, and each later correct answer the next. The first five options are the scheme's factors and the last five their descriptions, in the same order; a description counts only for a factor you named.",
+    "contextNote": "Two factors, each named with its description: four answers in all. The scheme prints 5+5+2+2. The scheme's own rule (PDF page 4): \"the first correct answer encountered is awarded\" the first mark, and each later correct answer the next. Count a description only for a factor you named.",
     "group": {
      "claimMax": 4,
      "perOption": 5,
      "options": [
       "Parent material",
-      "Climate",
-      "Topography",
-      "Organisms",
-      "Time",
       "Parent rock is weathered into smaller particles / granite contains quartz which is weathered into sand particles and acidic in nature / limestone rock is alkaline in nature and increases the pH of soil formed from it / determines physical or chemical characteristics of soil",
+      "Climate",
       "Temperature – heating and cooling of rock Water – physical or chemical weathering (or any named form) – freeze-thaw or hydrolysis or solution or hydration or determines biological reactions",
+      "Topography",
       "Slope of landscape / steep slopes the soil is eroded down to valley or thin layer of soil on slopes or deep fertile soil in valley",
+      "Organisms",
       "Contribute humus when die / (microorganisms) help to decompose organic matter / organic matter increases soil fertility / soils that develop / increase soil fertility or improve soil structure (burrowing, binding, eroding)/ organisms break up rock",
+      "Time",
       "Young soils (Ireland) have high levels of rock available for weathering / young soils not as deep"
      ],
      "perOptionSteps": [
@@ -67874,7 +68148,50 @@
       5,
       2,
       2
-     ]
+     ],
+     "subsets": [
+      {
+       "label": "Factor 1 · Description",
+       "options": [
+        0,
+        1
+       ],
+       "claimMax": 2
+      },
+      {
+       "label": "Factor 2 · Description",
+       "options": [
+        2,
+        3
+       ],
+       "claimMax": 2
+      },
+      {
+       "label": "Factor 3 · Description",
+       "options": [
+        4,
+        5
+       ],
+       "claimMax": 2
+      },
+      {
+       "label": "Factor 4 · Description",
+       "options": [
+        6,
+        7
+       ],
+       "claimMax": 2
+      },
+      {
+       "label": "Factor 5 · Description",
+       "options": [
+        8,
+        9
+       ],
+       "claimMax": 2
+      }
+     ],
+     "subsetLimit": 2
     },
     "id": "r-1"
    }
@@ -125854,9 +126171,9 @@
   "rows": [
    {
     "kind": "criterion",
-    "verbatim": "Diagram",
+    "verbatim": "[Award 4 marks if diagram has the correct shape, a nucleus and two boundaries]",
     "marks": null,
-    "contextNote": "Diagram: 4m, 2m, 0m. [Award 4 marks if diagram has the correct shape, a nucleus and two boundaries] [Award 2 marks if diagram has incorrect shape or has one boundary only or has no nucleus]",
+    "contextNote": "Diagram: 4m, 2m, 0m. [Award 2 marks if diagram has incorrect shape or has one boundary only or has no nucleus]",
     "id": "r-1"
    },
    {
@@ -128331,22 +128648,16 @@
   "questionText": "Explain one way in which parent material influences the type of soil that eventually develops.",
   "rows": [
    {
-    "kind": "anyN",
+    "kind": "criterion",
     "verbatim": "(pH) acidic or alkaline / coarse or fine (texture) / minerals the same as rock / soil structure / temperature",
     "marks": 4,
     "contextNote": "2m + 2m: one way, explained.",
-    "group": {
-     "claimMax": 2,
-     "perOption": 2,
-     "options": [
-      "(pH) acidic or alkaline",
-      "coarse or fine (texture)",
-      "minerals the same as rock",
-      "soil structure",
-      "temperature"
-     ]
-    },
-    "id": "r-1"
+    "id": "r-1",
+    "permittedMarks": [
+     0,
+     2,
+     4
+    ]
    }
   ],
   "totalMarks": 4,
@@ -142711,9 +143022,9 @@
   "rows": [
    {
     "kind": "criterion",
-    "verbatim": "Diagram",
+    "verbatim": "[Award full marks if diagram shows trachea, bronchus, lung and bronchiole.]",
     "marks": null,
-    "contextNote": "Diagram 6m, 3m, 0m. [Award full marks if diagram shows trachea, bronchus, lung and bronchiole.] [Award three marks for diagram if any one of the above structures is not shown]",
+    "contextNote": "Diagram 6m, 3m, 0m. [Award three marks for diagram if any one of the above structures is not shown]",
     "id": "r-1"
    },
    {

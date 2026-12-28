@@ -1,3 +1,4 @@
+import { reviewedLcvpRows } from './helpers/lcvpRows';
 import { readFileSync } from 'node:fs';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { expectFiledAndGetArchiveIds } from './atlasFilingAssertions';
@@ -39,7 +40,7 @@ describe('LCVP 2016: complete source tasks and original Atlas identities', () =>
       expect(emitted.questionText, source.id).toBe(source.questionText);
       expect(emitted.stem ?? '', source.id).toBe(source.stem ?? '');
       expect(`${emitted.questionText} ${emitted.stem ?? ''}`, source.id).not.toMatch(/Office|Only|Page \d+ of 32|\b1 2\b/);
-      expect(emitted.rows, source.id).toEqual(source.rows.map(row => Object.fromEntries(
+      expect(emitted.rows, source.id).toEqual(reviewedLcvpRows(source).map(row => Object.fromEntries(
         Object.entries(row).filter(([key, value]) => key !== 'contextNote' || value !== ''),
       )));
       expect(emitted.tariffModel, source.id).toEqual(source.tariffModel);
@@ -126,10 +127,11 @@ describe('LCVP 2016: complete source tasks and original Atlas identities', () =>
     }
     expect(get('c4b').additionalSourceMaterials?.[0].pages).toEqual([23, 24]);
     expect(get('c4b').rows).toHaveLength(2);
+    expect(get('c4b').rows.filter(r => r.printedAnswer)).toHaveLength(1);
+    for (const term of ['Interpersonal skills', 'Covering letter', 'References', 'Personnel Manager']) expect(get('c4b').rows[0].printedAnswer).toContain(`${term}:`);
+    expect(get('c4b').rows[0].contextNote).toContain('CV and equal opportunities employer are bold, not underlined');
     for (const row of get('c4b').rows) {
       expect(row.parts?.map(p => p.permittedMarks)).toEqual([[0, 2], [0, 1]]);
-      for (const term of ['Interpersonal skills', 'Covering letter', 'References', 'Personnel Manager']) expect(row.contextNote).toContain(`${term}:`);
-      expect(row.contextNote).toContain('CV and equal opportunities employer are bold, not underlined');
     }
     const interviewRows = ['c4d', 'c4d-2', 'c4d-3'].map(suffix => get(suffix).rows[0]);
     expect(interviewRows.map(r => r.verbatim)).toEqual(['Before', 'On the day', 'During the interview']);
@@ -149,7 +151,7 @@ describe('LCVP 2016: complete source tasks and original Atlas identities', () =>
     expect([get('c6a').totalMarks, get('c6a-2').totalMarks]).toEqual([1, 3]);
     expect(get('c6a-2').rows[0].parts?.map(p => p.permittedMarks)).toEqual([[0, 2], [0, 1]]);
     expect(get('c6b').rows[0].contextNote).toContain('Business owner has links');
-    expect(get('c6d').rows[0].contextNote).toContain('Safe Pass');
+    expect(get('c6d').rows[0].printedAnswer).toContain('Safe Pass');
     for (const row of get('c6d').rows) expect(row.parts?.map(p => p.permittedMarks)).toEqual([[0, 2], [0, 1]]);
     for (const letter of ['b', 'c', 'd']) expect(get(`c6${letter}`).stem).toContain(get('c6a').questionText);
   });

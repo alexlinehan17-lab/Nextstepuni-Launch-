@@ -3,7 +3,7 @@
     "src": "/exam-figures/home-economics/home-economics-2023-hl-sa-q3-scheme.png",
     "md5": "98e266b2e2505b24561299d83d6f9b2c",
     "solution": true,
-    "alt": "Official table of food-poisoning bacteria and associated high-risk foods. Salmonella: eggs, meat, fish, poultry, milk, cheese. E-coli: milk, cheese, meat, polluted water. Listeria: cheese, pâté, cook chill foods, coleslaw, milk, meat, ice cream, seafood. Clostridium botulinum: canned fish/food, vacuum packed meat, milk, cheese, yoghurt. Clostridium perfringens/welchii: vegetables. Staphylococcus aureus: meat, milk, cheese. Bacillus cereus: cooked rice, cereals, herbs. Campylobacter: milk, poultry, shellfish. Each published list is non-exhaustive.",
+    "alt": "Name of Food poisoning bacteria — High-risk food. Salmonella — eggs; meat; fish; poultry; milk; cheese; etc. E-coli — milk; cheese; meat; polluted water; etc. Listeria — cheese; pâté; cook chill foods; coleslaw; milk; meat; ice cream; seafood; etc. Clostridium botulinum — canned fish / food; vacuum packed meat; milk; cheese; yoghurt; etc. Clostridium perfringens/welchii — vegetables; etc. Staphylococcus aureus — meat; milk; cheese; etc. Bacillus cereus — cooked rice; cereals; herbs; etc. Campylobacter — milk; poultry; shellfish; etc.",
     "attribution": "SEC Home Economics 2023 Higher Level marking scheme, page 6 — © State Examinations Commission.",
     "sourceNote": "Inspected crop from the hash-pinned official scheme; bounds [55, 472, 548, 712], rendered at 2×."
   },
@@ -17,7 +17,7 @@
   "home-economics-2023-hl-sc-q1bi-scheme": {
     "src": "/exam-figures/home-economics/home-economics-2023-hl-sc-q1bi-scheme.png",
     "md5": "d3972b124395e12f3fa7ee5becdf19f5",
-    "alt": "SEC scheme: Property; Explanation; Example. Reflected: rays bounce off a shiny surface; mirrors, polished porcelain, light colours on walls, gloss paint, glazed wall tiles. Diffused: rays scatter through translucent substances or on a non-reflecting surface; net curtains, frosted glass, translucent lampshades. Absorbed: dark and matt surfaces absorb light; dark painted walls, brick walls, stone. Dispersed: a prism or crystal splits rays into component colours; chandeliers. Refracted: thick or ridged glass bends rays; glass bricks, double glazing.",
+    "alt": "Property — Explanation — Example. Reflected — Rays of light bounce off a shiny surface; etc. — mirrors; polished porcelain; light colours on walls; gloss paint; glazed wall tiles; etc. Diffused — Rays of light are scattered when they pass through translucent substances or hit a non-reflecting surface; etc. — net curtains; frosted glass; translucent lampshades; etc. Absorbed — Dark and matt surfaces absorb light rays; etc. — dark painted walls; brick walls; stone; etc. Dispersed — Rays of light that pass through a prism or crystal break down into their component colours; etc. — chandeliers; etc. Refracted — Rays of light bend when they pass through thick or ridged glass; etc. — glass bricks; double glazing; etc.",
     "solution": true,
     "attribution": "SEC Home Economics 2023 Higher Level marking scheme, page 19 — © State Examinations Commission.",
     "sourceNote": "Original three-column table; all five rows, headers and borders visually verified. Bounds [53,153,547,376], 2×."
@@ -1136,7 +1136,7 @@
   "home-economics-2017-hl-sb-q1b-carbohydrates": {
     "src": "/exam-figures/home-economics/home-economics-2017-hl-sb-q1b-carbohydrates.png",
     "md5": "088b7fb07c87dae45236b4f9731266da",
-    "alt": "Complete original carbohydrate classification, chemical formula, examples and food-source table, preserving subscripts and all printed alternatives.",
+    "alt": "Classification, 3 classes @ 1 marks each. Chemical Formula, 3 @ 1 marks each. Examples, 2 examples of each class @ 1 marks each. Food Source, 3 sources @ 1 marks each. Monosaccharides (simple sugars), C₆H₁₂O₆. Glucose — Fruit. Fructose — Honey/fruit. Galactose — Digested milk. Disaccharides (double sugars), C₁₂H₂₂O₁₁. Sucrose — Table sugar. Lactose — Milk. Maltose — Barley. Polysaccharides Complex non-sugars), (C₆H₁₀O₅)ₙ. Starch — Potatoes, cereals. Pectin — Fruit. Cellulose — Fruit.",
     "attribution": "SEC Home Economics 2017 Higher Level marking scheme, page 9 — © State Examinations Commission.",
     "sourceNote": "Original PDF crop, bounds [39.49199905395508, 142.6919921875, 541.7279907226563, 333.8879821777344], rendered at 2.5×. SHA256 cc11150b1d6e973b439cd7b83d59b508b44109fd28291d27de82568dda36a86f.",
     "solution": true
@@ -1144,7 +1144,7 @@
   "home-economics-2017-hl-sa-q7-equation": {
     "src": "/exam-figures/home-economics/home-economics-2017-hl-sa-q7-equation.png",
     "md5": "5896ad04a7117460fe41716fe18694b7",
-    "alt": "Complete original fermentation equation with yeast, glucose, moisture, warmth, reaction arrow, carbon dioxide, alcohol and energy; original subscripts preserved.",
+    "alt": "yeast + C₆ H₁₂ O₆ + moisture + warmth → 2CO₂ (carbon dioxide)+ 2C₂H₅OH (alcohol) + energy",
     "attribution": "SEC Home Economics 2017 Higher Level marking scheme, page 6 — © State Examinations Commission.",
     "sourceNote": "Original PDF crop, bounds [67.92005157470703, 277.7319641113281, 545.0640258789062, 295.2120361328125], rendered at 2.5×. SHA256 ea8062ed96dddc516c1e96349eda4dbc6fda4ecc843e92775527f5b27db90726.",
     "solution": true

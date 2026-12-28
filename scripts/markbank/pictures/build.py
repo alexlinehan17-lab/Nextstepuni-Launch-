@@ -75,11 +75,11 @@ def cut_card(card, fault):
     Never for a source that comes from the marking scheme: nothing of the scheme is drawn before the reveal.
     """
     import geography_blocks, question_blocks, sheets
-    from choices import PAGE_CHOICES
+    from choices import choice_for
     from layout import is_scheme
     made, done = [], set()
     # A cut read off the paper by hand (page-choices.json) is taken as written: the Geography reader does not stand in for it.
-    if card['subjectId'] == 'geography' and not (PAGE_CHOICES.get(card['id']) or {}).get('regions'):
+    if card['subjectId'] == 'geography' and not (choice_for(card) or {}).get('regions'):
         for index, regions, info in geography_blocks.cuts_for_card(card, fault):
             regions, beside = question_blocks.side_figures(info['path'], regions, several=question_blocks.names_several(card))      # a photograph set beside the parts follows whole
             info = question_blocks.measure(card, regions, info)
@@ -168,8 +168,8 @@ def find_printed_question(card, fault):
     path = corpus_path(card['year'], card['paperFileid'], 'Deferred' in (card.get('questionRef') or ''), False)
     if not path or not os.path.exists(path) or not path.lower().endswith('.pdf'):
         return None, 'the paper is not in the corpus'
-    from choices import PAGE_CHOICES
-    choice = PAGE_CHOICES.get(card['id']) or {}
+    from choices import choice_for
+    choice = choice_for(card) or {}
     if choice.get('regions'):                              # read off the paper by hand
         regions = [(r[0], list(r[1:])) for r in choice['regions']]
         info = question_blocks.measure(card, regions, dict(path=path, mode='printed question added: read off the paper', own=choice['why'][:60]))
@@ -242,8 +242,8 @@ def printed_words(card, pieces, typed=('questionText', 'stem')):
     # A hand-measured, complete question can also contain words inside a picture
     # or a broken PDF text layer. Accept only the exact difference checked against
     # this card's print. A different set of missing words keeps the typed question.
-    from choices import PAGE_CHOICES
-    choice = PAGE_CHOICES.get(card.get('id')) or {}
+    from choices import choice_for
+    choice = choice_for(card) or {}
     return (len(pieces) == 1 and pieces[0][1] == choice.get('regions')
             and not choice.get('contextOnly') and sorted(missing) == choice.get('retellings'))
 
@@ -305,7 +305,7 @@ def inside(r, s):
 
 def build_subject(job):
     import sheets, verify
-    from choices import PAGE_CHOICES
+    from choices import choice_for
     from layout import is_scheme
     subject, cards, faults, shown, dry = job
     cuts, index, out, modes, detail = [], {}, {}, collections.Counter(), {}
@@ -318,7 +318,7 @@ def build_subject(job):
         flagged = bool(fault and fault['fault'] == 'button')
         # A reviewed cut can name a figure that the wording detector missed.
         # With no question source to attach it to, use the card's own paper.
-        choice = PAGE_CHOICES.get(c['id']) or {}
+        choice = choice_for(c) or {}
         hand = choice.get('regions')
         nothing = bool(fault and fault['fault'] == 'nothing') or (
             bool(hand) and not any(s and not is_scheme(s) for s in sources_of(c)))
@@ -378,13 +378,13 @@ def build_subject(job):
                 rows.append(row)
                 continue
             # Read off the paper by hand, or cut by the source's author: always made, as written.
-            chosen = bool((PAGE_CHOICES.get(c['id']) or {}).get('regions')) or bool(own)
+            chosen = bool(choice.get('regions')) or bool(own)
             if pdf and not chosen:
                 regions = drop_marks_strips(sheet_file, clear_turn_over(sheet_file, regions))
             if not flagged and not chosen and not (c['id'] not in shown and info.get('height', 0) <= NET_HEIGHT and (
                     info.get('names_picture') or (info.get('novel', 0) >= NET_NOVEL and info['novel'] >= 0.4 * info.get('figure_words', 0)))):
                 continue
-            if not flagged and not own and info.get('path') and c['id'] not in PAGE_CHOICES and verify.neighbours_in(c, info['path'], [[p] + list(r) for p, r in regions]):
+            if not flagged and not own and info.get('path') and not choice and verify.neighbours_in(c, info['path'], [[p] + list(r) for p, r in regions]):
                 # The card's words do not point at a picture, so this cut is an extra. It is made only when it is
                 # clean: one that would show a neighbouring part (a row of a table of statements, a part printed
                 # inside the frame of the picture above it) is left out, and the card stays as it was.

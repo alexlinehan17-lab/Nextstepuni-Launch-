@@ -52,9 +52,9 @@ describe('2017 Higher Home Economics: independently swept original sources', () 
     expect(new Set(all.flatMap(c => c.kind === 'question' && c.questionFigure ? [c.questionFigure.src] : [])).size).toBe(7);
     expect(new Set(all.flatMap(c => c.kind === 'question' && c.figure ? [c.figure.src] : [])).size).toBe(2);
     expect(get('sa-q6').questionFigure?.alt).toContain('both blank rows');
-    expect(get('sa-q7').figure?.alt).toContain('reaction arrow');
+    expect(get('sa-q7').figure?.alt).toBe('yeast + C₆ H₁₂ O₆ + moisture + warmth → 2CO₂ (carbon dioxide)+ 2C₂H₅OH (alcohol) + energy');
     expect(get('sb-q1a').questionFigure?.alt).toContain('full legend');
-    expect(get('sb-q1b').figure?.alt).toContain('subscripts');
+    for (const formula of ['C₆H₁₂O₆', 'C₁₂H₂₂O₁₁', '(C₆H₁₀O₅)ₙ']) expect(get('sb-q1b').figure?.alt).toContain(formula);
     expect(get('sc-q1ai').questionFigure?.alt).toContain('Bedroom 2');
     expect(get('sc-q1ai').stem).toContain('John (11 years) and Emily (4 years)');
     expect(get('sc-q3ai').questionFigure?.alt).toContain('all six percentages');
@@ -104,7 +104,7 @@ describe('2017 Higher Home Economics: independently swept original sources', () 
     expect(get('sc-q2cii').rows[0].group?.options).toHaveLength(9);
     expect(get('sc-q2cii').rows[1].contextNote).toContain('names only');
     expect(get('sc-q3aii').rows.map(r => r.marks)).toEqual([4, 4, 4, 8]);
-    expect(get('sc-q3aii').rows[2].contextNote).toContain('increase in taxes');
+    expect(get('sc-q3aii').rows[2].printedAnswer).toContain('increase in taxes');
     expect(get('sc-q3aiii').rows[0].group?.options).toHaveLength(12);
     expect(get('sc-q3aiii').rows[1].contextNote).toContain('not complete two-point worked accounts');
     const childcare = get('sc-q3bii');

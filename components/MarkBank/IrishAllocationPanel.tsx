@@ -32,8 +32,9 @@ export default function IrishAllocationPanel({ criterionId, allocation, scores, 
     <div className="mb-irish-alloc">
       {allocation.parts.map(part => {
         // A point is claimed once any of its rows is: a group of one point's printed alternatives counts once.
-        const claimedPoints = new Set(part.rows.filter(row => irishRowClaimed(criterionId, part, row.id, scores)).map(irishRowPoint));
-        const full = claimedPoints.size >= irishPartCount(part);
+        const claimed = part.rows.filter(row => irishRowClaimed(criterionId, part, row.id, scores));
+        const claimedPoints = new Set(claimed.map(irishRowPoint));
+        const full = claimed.some(row => row.award === 'whole') || claimedPoints.size >= irishPartCount(part);
         const members = (group: string) => part.rows.filter(row => row.group === group);
         return (
           <section className="mb-irish-part" key={part.id} aria-label={part.prompt ?? `Cuid ${part.id}`}>
@@ -44,17 +45,26 @@ export default function IrishAllocationPanel({ criterionId, allocation, scores, 
             {part.rows.map(row => {
               const claimRow = (member: typeof row) => {
                 const id = irishRowScoreId(criterionId, part.id, member.id);
+                if (member.award === 'none') {
+                  return (
+                    <div className="mb-irish-no-credit" key={id}>
+                      <span dir="auto">{member.text}</span>
+                      <span className="mb-claim-chip">{marksChip(0)}</span>
+                    </div>
+                  );
+                }
                 const isClaimed = irishRowClaimed(criterionId, part, member.id, scores);
                 return (
                   <ClaimRow
                     key={id}
                     text={member.text}
-                    marks={part.ladder ? undefined : member.marks}
+                    marks={part.ladder && !member.award ? undefined : member.marks}
                     steps={member.steps}
                     value={member.steps ? scores[id] ?? 0 : undefined}
                     claimed={isClaimed}
-                    tone={!part.ladder && member.marks < part.tariff && !member.steps ? 'partial' : 'full'}
-                    disabled={!isClaimed && (full || claimedPoints.has(irishRowPoint(member)))}
+                    tone={member.award === 'fixed' || (!part.ladder && member.marks < part.tariff && !member.steps) ? 'partial' : 'full'}
+                    disabled={!isClaimed && (full || claimedPoints.has(irishRowPoint(member))
+                      || (member.award === 'whole' && claimedPoints.size > 0))}
                     onToggle={() => onScore(id, isClaimed ? 0 : 1)}
                     onStep={member.steps ? step => onScore(id, step) : undefined}
                   />
@@ -64,11 +74,12 @@ export default function IrishAllocationPanel({ criterionId, allocation, scores, 
               // The printed alternatives for one point, together: any one of them earns it.
               const group = members(row.group);
               if (group[0] !== row) return null;
+              // When versions carry different prices, show them on the answers.
+              const sharedPrice = !part.ladder && group.every(r => r.marks === group[0].marks);
               return (
-                // In a ladder the group is one point the ladder prices, so it shows no marks of its own, as its rows do not.
                 <div className="mb-irish-group" key={`${part.id}-${row.group}`} role="group"
-                  aria-label={part.ladder ? 'Any one of these: one point' : `Any one of these: ${group[0].marks} marks`}>
-                  <span className="mb-irish-group-head">{part.ladder ? '1 freagra' : `1 freagra · ${group[0].marks}m`}</span>
+                  aria-label={sharedPrice ? `Any one of these: ${group[0].marks} marks` : 'Any one of these: one point'}>
+                  <span className="mb-irish-group-head">{sharedPrice ? `1 freagra · ${group[0].marks}m` : '1 freagra'}</span>
                   {group.map(claimRow)}
                 </div>
               );

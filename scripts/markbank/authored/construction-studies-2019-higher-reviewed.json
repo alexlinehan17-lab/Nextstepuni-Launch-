@@ -83,32 +83,6 @@
               4,
               6,
               8
-            ],
-            "parts": [
-              {
-                "id": "scale",
-                "verbatim": "Scale",
-                "marks": 4,
-                "permittedMarks": [
-                  0,
-                  1,
-                  2,
-                  3,
-                  4
-                ]
-              },
-              {
-                "id": "drafting",
-                "verbatim": "Drafting",
-                "marks": 4,
-                "permittedMarks": [
-                  0,
-                  1,
-                  2,
-                  3,
-                  4
-                ]
-              }
             ]
           }
         ],
@@ -338,32 +312,6 @@
               4,
               6,
               8
-            ],
-            "parts": [
-              {
-                "id": "scale",
-                "verbatim": "Scale",
-                "marks": 4,
-                "permittedMarks": [
-                  0,
-                  1,
-                  2,
-                  3,
-                  4
-                ]
-              },
-              {
-                "id": "drafting",
-                "verbatim": "Drafting",
-                "marks": 4,
-                "permittedMarks": [
-                  0,
-                  1,
-                  2,
-                  3,
-                  4
-                ]
-              }
             ]
           },
           {
@@ -10287,19 +10235,21 @@
     {
       "cardId": "cons-2019-hl-q1-a",
       "priorSha256": "d47591cc383257db9579e1cc61c1a15f737da9d96421e91137990a524458b594",
-      "correctedSha256": "7b8ad65a29990c7b74a03db617a7f227a50502b90111e0acded05cb9e76eec68",
+      "correctedSha256": "87819a031f7880dc96c1c9d6fcf026f8f649cb3478ab8576c7172a10739c6bb1",
       "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged.",
       "supersededSha256": [
-        "a090e412ec1ea2d1c0d3aa65e91ec41056d6df031e1cc478f51a3db39975a4c0"
+        "a090e412ec1ea2d1c0d3aa65e91ec41056d6df031e1cc478f51a3db39975a4c0",
+        "7b8ad65a29990c7b74a03db617a7f227a50502b90111e0acded05cb9e76eec68"
       ]
     },
     {
       "cardId": "cons-2019-hl-q1-complete",
       "priorSha256": "99a6d5fd5f3b14d530456954ea39a9c4b1fdb717227d8b44983ecdf7c5fc390f",
-      "correctedSha256": "18d31e05d58c4706ed214c78135ea04708b5327bbea4e8c637e856f5a368c527",
+      "correctedSha256": "682ec0c23bf552f116d3f88b685a89990fdedff1f65a582fa2b0f35e1c419526",
       "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged.",
       "supersededSha256": [
-        "8d6ac10707051fa38a67c374468d941fac9d2b8c097731d8e822ac1903398237"
+        "8d6ac10707051fa38a67c374468d941fac9d2b8c097731d8e822ac1903398237",
+        "18d31e05d58c4706ed214c78135ea04708b5327bbea4e8c637e856f5a368c527"
       ]
     },
     {

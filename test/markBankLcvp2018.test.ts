@@ -1,3 +1,4 @@
+import { reviewedLcvpRows } from './helpers/lcvpRows';
 import { readFileSync } from 'node:fs';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { expectFiledAndGetArchiveIds } from './atlasFilingAssertions';
@@ -42,7 +43,7 @@ describe('LCVP 2018: source asks, preserved identities and approved marketing gu
       expect(emitted.questionText, source.id).toBe(source.questionText);
       expect(`${emitted.questionText} ${emitted.stem ?? ''}`, source.id).not.toMatch(/\bExaminer\b|\bpage running\b|\bonly\b/);
       expect(emitted.stem ?? '', source.id).toBe(source.stem ?? '');
-      expect(emitted.rows, source.id).toEqual(source.rows);
+      expect(emitted.rows, source.id).toEqual(reviewedLcvpRows(source));
       expect(emitted.tariffModel, source.id).toEqual(source.tariffModel);
       expect(emitted.totalMarks, source.id).toBe(source.totalMarks);
       expect(emitted.conceptId, source.id).toBe(source.conceptId);

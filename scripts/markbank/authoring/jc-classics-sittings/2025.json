@@ -263,14 +263,15 @@
      "contextNote": ["15 marks: 5 marks (2+3) for each feature", "Name: 2 marks", "Description:", "3 marks: good description of feature", "1 marks: very basic description of feature"]}
    ]},
   {"q": 7, "parts": ["c"], "sources": [], "intro": [], "schemePages": [6], "topic": "jc-classics-7-2",
-   "text": ["(c) Explain the function of any two ancient Roman buildings, structures or public spaces which you have studied."],
+   "text": ["(c) Explain the function of any two ancient Roman buildings, structures or public spaces which you have studied.", "Name of building, structure or public space 1:", "Function:", "Name of building, structure or public space 2:", "Function:"],
    "rows": [
     {"kind": "criterion", "verbatim": "good explanation of function", "marks": 10, "slide": [5, 5], "steps": [0, 1, 2, 3, 4, 5], "partLabel": "Building",
      "contextNote": ["10 marks: 5 marks (1+4) for each building function", "Name: 1 mark", "Function:", "4 marks: good explanation of function", "2 marks: very basic explanation of function"]}
    ]},
   {"q": 8, "parts": ["a"], "sources": [], "schemePages": [7], "topic": "jc-classics-7-3", "also": ["jc-classics-7-4"],
    "text": ["(a) Describe the event / activity, including details about the points below.", "You may support your answer with a diagram in the space on the next page.",
-    "• who is present", "• what is happening", "• your personal experience of attending or participating", "• layout of the building, structure or public space where it takes place."],
+    "• who is present", "• what is happening", "• your personal experience of attending or participating", "• layout of the building, structure or public space where it takes place.",
+    "Name of event / activity:", "Name of building, structure or public space:", "Description:"],
    "rows": [
     {"kind": "point", "verbatim": "Event name", "marks": 1, "contextNote": ["22 marks: 1+1+20"]},
     {"kind": "point", "verbatim": "Building name", "marks": 1},
@@ -278,7 +279,8 @@
      "contextNote": ["Description: 20 marks banded", "20 marks: very detailed description, all four points addressed", "15 marks: detailed description, at least three points addressed well",
       "10 marks: mostly general description or two detailed points", "5 marks: very basic description"]}
    ]},
-  {"q": 8, "parts": ["b"], "sources": [], "schemePages": [7], "topic": "jc-classics-7-2", "also": ["jc-classics-7-3"],
+  {"q": 8, "parts": ["b"], "sources": [],
+   "intro": ["Imagine that you are attending an event or participating in an activity at a public location in ancient Rome, and answer the questions below.", "Name of event / activity:", "Name of building, structure or public space:"], "schemePages": [7], "topic": "jc-classics-7-2", "also": ["jc-classics-7-3"],
    "rows": [
     {"kind": "criterion", "verbatim": "very good explanation", "marks": 8, "steps": [0, 2, 5, 8],
      "contextNote": ["8 marks: banded", "8 marks: very good explanation", "5 marks: good explanation", "2 marks: very basic statement or explanation"]}
@@ -480,7 +482,7 @@
    ]},
   {"q": 22, "parts": ["a"], "sources": ["boxA"], "schemePages": [14], "topic": "jc-classics-8-16", "also": ["jc-classics-8-15"], "text": ["(a) Choose one English word from Sentence A, and write down one Ancient Greek word in Box A that it derives from."],
    "rows": [
-    {"kind": "point", "verbatim": "Correct Ancient Greek word", "marks": 4, "contextNote": ["(a) Correct Ancient Greek word (4 marks)"]}
+    {"kind": "point", "verbatim": "Correct Ancient Greek word", "marks": 4, "contextNote": ["(a) Correct Ancient Greek word (4 marks)", "* No marks awarded if the words are not from Sentence A"]}
    ]},
   {"q": 22, "parts": ["b"], "sources": ["boxA"], "schemePages": [14], "topic": "jc-classics-8-16", "also": ["jc-classics-8-15"], "text": ["(b) Choose a different English word from Sentence A, and write down two Ancient Greek words in Box A that it derives from."],
    "rows": [

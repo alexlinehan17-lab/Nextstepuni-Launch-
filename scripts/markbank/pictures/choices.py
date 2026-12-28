@@ -9,6 +9,8 @@ page-choices.json maps a card id to
       left blank because the print there belongs to another part (a line's last characters printed under a
       diagram's label). A hole is blank paper on the card; nothing is drawn in its place;
   {"add": [[page, x0, y0, x1, y1]]}       a picture on another page, shown with the cut the rules make;
+"fallbackFor": "source-table" applies the cut only to an uncut table on the question paper. If a
+source author supplies regions later, the author's own figures and printed words take precedence.
 "contextOnly": true keeps the typed question when a region holds its stimulus alone, even if the same
 words occur there. For hand-measured regions showing the complete printed question, "retellings" may
 list the exact sorted words absent from the PDF text layer after checking them against the paper. These
@@ -21,3 +23,16 @@ import json, os
 
 with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'page-choices.json')) as _f:
     PAGE_CHOICES = {k: v for k, v in json.load(_f).items() if not k.startswith('_')}
+
+
+def choice_for(card):
+    """Apply a fallback only while the matching source on this paper still needs a cut."""
+    choice = PAGE_CHOICES.get(card.get('id'))
+    if choice and choice.get('fallbackFor'):
+        sources = [card.get('sourceMaterial')] + list(card.get('additionalSourceMaterials') or [])
+        index = choice.get('source', 0)
+        source = sources[index] if 0 <= index < len(sources) else None
+        if (not source or source.get('kind') != choice['fallbackFor'] or not source.get('pages')
+                or source.get('regions') or source.get('sourceFileid')):
+            return None
+    return choice

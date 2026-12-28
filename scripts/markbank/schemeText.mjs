@@ -568,8 +568,28 @@ export const comparableScheme = (raw) => {
     const fractions = raw.match(/^\(i\)\s+7\+3\s+5 =\s+10\s+5 = 2\s+\(ii\)\s+\(7∙35\+2 ∙53\) ÷ 4 ∙6 =\s+OR\s+7∙35 \+ 2∙53\s+4∙6\s+\(or similar\)$/m);
     if (fractions) arithmetic.push(normalise(fractions[0]));
   }
+  // Technology 2024 HL, page 22. The PDF stores the denominator after the result.
+  // Read the two lines together only beside the exact printed break-even formula.
+  if (/^BEQ \(break-even quantity\) = Fixed costs\s+Manual cost per unit – automated cost per unit\s+= 500 = 60\s+8\.5 – 0\.15[ \t]*$/m.test(raw)) {
+    arithmetic.push(normalise('= 500 ÷ (8.5 – 0.15) = 60'));
+  }
   const yearLines = sourceLines.map((l) => l.trim()).filter((l) => YEAR_LINE.test(l));
   const content = (values) => values.filter((l) => !MARKS_ONLY.test(l) && !LABEL_ONLY.test(l));
+  // Agricultural Science 2023 Higher p.16. Three left-column action names
+  // wrap around the intervening right-column description in the PDF text.
+  // Read only those exact cells. Never join arbitrary lines across answers.
+  const actions = [];
+  if (raw.includes('Action Description')) {
+    const cells = [
+      /^(ASSAP \(water\))\nUndertake a water quality assessment to measure and improve the quality of water on the farm\n(assessment)$/m,
+      /^(Increasing EBI)\nEBI will help farmers breed a more profitable dairy cow and lower GHG emissions\.\n(of the herd)$/m,
+      /^(Improving soil)\nUse of LESS \/ sow multispecies swards\n(health)$/m,
+    ];
+    for (const cell of cells) {
+      const match = raw.match(cell);
+      if (match) actions.push(normalise(match[1] + ' ' + match[2]));
+    }
+  }
   const lines = content(sourceLines);
   const joined = lines.join(' ');
   const whole = normalise(joined);
@@ -595,6 +615,7 @@ export const comparableScheme = (raw) => {
     normalise(sourceLines.map((l) => l.replace(MARKS_COLUMN, ''))
       .filter((l) => !MARKS_ONLY.test(l) && !LABEL_ONLY.test(l)).join(' ')),
     ...arithmetic,
+    ...actions,
     ...numericRuns,
     ...yearLines,
   ].join('|');

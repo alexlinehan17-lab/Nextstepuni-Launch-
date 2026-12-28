@@ -13,7 +13,7 @@ draw. When a marker is missing or the cut does not hold the card's own words, it
 import collections, functools, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from layout import page_layout, corpus_path, page_count, IMAGE, is_scheme
-from choices import PAGE_CHOICES
+from choices import choice_for
 from blocks import MARKS_TOTAL, content_lines, ANSWER_LINE, band_region, pictures_in, text_in, recall, without_blank_grids, page_floor, figures, figure_facts, blank_grids, writing_boxes
 
 ROMANS = ['i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii', 'ix', 'x', 'xi', 'xii']
@@ -909,7 +909,7 @@ def cuts_for_card(card, fault=None, min_ask=0.6):
     """For build.py: [(source index, [(page, r)], info)] for each attached PDF page-set of this card with no cut yet."""
     out = []
     sources = [card.get('sourceMaterial')] + list(card.get('additionalSourceMaterials') or [])
-    choice = PAGE_CHOICES.get(card['id'])
+    choice = choice_for(card)
     for index, source in enumerate(sources):
         if not source or source.get('displayInline') or not source.get('pages'):
             continue

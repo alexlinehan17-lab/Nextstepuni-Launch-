@@ -36,6 +36,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2025 HL Q1(a)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Write the general formula for carbohydrates.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “Best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "Cx(H2O)y", marks: 4 },
@@ -50,6 +51,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2025 HL Q1(b)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Give the four chemical elements found in all proteins.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “Best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "allOf", verbatim: "Carbon (or C) and hydrogen (or H) and oxygen (or O) and nitrogen (or N)", marks: 4 },
@@ -64,6 +66,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2025 HL Q1(c)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "State one structural role of proteins in the body.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “Best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "(To form) muscles or tendons or ligament or hair or skin or nails……….", marks: 4 },
@@ -78,6 +81,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2025 HL Q1(d)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Name the small subunits that make protein.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “Best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "Amino acids", marks: 4 },
@@ -92,6 +96,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2025 HL Q1(e)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Name one water-soluble vitamin.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “Best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "B (or named B vitamin) or C (or named)", marks: 4 },
@@ -106,6 +111,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2025 HL Q1(f)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Give one example of a trace element found in food.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “Best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "Copper (or Cu) or iron (or Fe) or zinc (or Zn)……….", marks: 4 },
@@ -2585,6 +2591,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q1(a)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Which three chemical elements are present in all lipids?",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “Best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "allOf", verbatim: "Carbon, hydrogen, oxygen (or C, H, O)", marks: 4 },
@@ -2599,6 +2606,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q1(b)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "How do fats and oils differ at room temperature?",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “Best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "Fats are solid and oils are liquid", marks: 4 },
@@ -2613,6 +2621,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q1(c)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Give one way phospholipids differ from triglycerides.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “Best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "Phospholipids have phosphate and triglyceride do not or Phospholipids have two fatty acids and triglycerides have three fatty acids", marks: 4 },
@@ -2627,6 +2636,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q1(d)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Give one metabolic role of lipids in cells.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “Best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "Energy (storage) or hormone production or other correct", marks: 4, openList: true },
@@ -2641,6 +2651,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q1(e)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Give one structural role of lipids in cells.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “Best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "(Cell) membrane", marks: 4 },
@@ -2655,6 +2666,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q1(f)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Name one fat-soluble vitamin.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “Best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "A or D or E or K", marks: 4 },
@@ -2669,9 +2681,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q2(a)",
     stem: "Answer the following questions based on your knowledge of the scientific method.",
     questionText: "After making an observation, a biologist often develops a hypothesis. What is a hypothesis?",
-    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
-    { id: "r1", kind: "alt", verbatim: "Proposed (or possible) explanation for an observation or other correct description.", marks: 3, openList: true },
+    { id: "r1", kind: "alt", verbatim: "Proposed (or possible) explanation for an observation or other correct description.", marks: null, openList: true },
     ],
   } as SecCard,
   {
@@ -2683,9 +2696,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q2(b)",
     stem: "Answer the following questions based on your knowledge of the scientific method.",
     questionText: "A biologist tests their hypothesis by designing an experiment. State two principles of good experimentation.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Safety / random selection or no bias or fair test / large sample size / double-blind testing / control / replicates / repeatable", marks: null, openList: true, group: {"claimMax":2,"perOption":3,"options":["Safety","random selection or no bias or fair test","large sample size","double-blind testing","control","replicates","repeatable"]} },
+    { id: "r1", kind: "anyN", verbatim: "Safety / random selection or no bias or fair test / large sample size / double-blind testing / control / replicates / repeatable", marks: null, openList: true, group: {"claimMax":2,"perOption":0,"options":["Safety","random selection or no bias or fair test","large sample size","double-blind testing","control","replicates","repeatable"]} },
     ],
   } as SecCard,
   {
@@ -2697,9 +2711,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q2(c)",
     stem: "Answer the following questions based on your knowledge of the scientific method.",
     questionText: "Outline the steps of the scientific method that follow the design of an experiment.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Carry out the procedure / gathering results (or data) / repeat / analyse (interpret) data / making conclusions / placement of conclusions in the context of existing knowledge / publish in a scientific journal / peer review / developing a theory / develop a law or principle", marks: null, contextNote: "Any three in a valid sequence", group: {"claimMax":3,"perOption":3,"options":["Carry out the procedure","gathering results (or data)","repeat","analyse (interpret) data","making conclusions","placement of conclusions in the context of existing knowledge","publish in a scientific journal","peer review","developing a theory","develop a law or principle"]} },
+    { id: "r1", kind: "anyN", verbatim: "Carry out the procedure / gathering results (or data) / repeat / analyse (interpret) data / making conclusions / placement of conclusions in the context of existing knowledge / publish in a scientific journal / peer review / developing a theory / develop a law or principle", marks: null, contextNote: "Any three in a valid sequence", group: {"claimMax":3,"perOption":0,"options":["Carry out the procedure","gathering results (or data)","repeat","analyse (interpret) data","making conclusions","placement of conclusions in the context of existing knowledge","publish in a scientific journal","peer review","developing a theory","develop a law or principle"]} },
     ],
   } as SecCard,
   {
@@ -2711,9 +2726,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q2(d)",
     stem: "Answer the following questions based on your knowledge of the scientific method.",
     questionText: "The scientific method also has limitations. State any one limitation of the scientific method.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
-    { id: "r1", kind: "alt", verbatim: "Extent of knowledge or basis of investigation or human error or experimental design or ability to interpret results or application to nature or accidental discovery or bias", marks: 3 },
+    { id: "r1", kind: "alt", verbatim: "Extent of knowledge or basis of investigation or human error or experimental design or ability to interpret results or application to nature or accidental discovery or bias", marks: null },
     ],
   } as SecCard,
   {
@@ -2724,9 +2740,10 @@ export const CARDS: SecCard[] = [
     id: "bio-2024-hl-q3-e", topicId: "bio-2-6", conceptId: "small-intestine-structural-feature",
     section: "A", questionRef: "2024 HL Q3(e)",
     questionText: "State one structural feature of the small intestine that enables it to carry out its function.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3(b)–(f)","totalMarks":17,"allocationSource":"scheme","notation":"5(3) + 2"},
     rows: [
-    { id: "r1", kind: "alt", verbatim: "Long or has villi or has a large network of capillaries or thin walls or other correct", marks: 3, openList: true },
+    { id: "r1", kind: "alt", verbatim: "Long or has villi or has a large network of capillaries or thin walls or other correct", marks: null, openList: true },
     ],
   } as SecCard,
   {
@@ -2737,9 +2754,10 @@ export const CARDS: SecCard[] = [
     id: "bio-2024-hl-q3-f", topicId: "bio-2-6", conceptId: "symbiotic-bacteria-alimentary-canal",
     section: "A", questionRef: "2024 HL Q3(f)",
     questionText: "Symbiotic bacteria are present in the alimentary canal. Give two functions of these symbiotic bacteria.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3(b)–(f)","totalMarks":17,"allocationSource":"scheme","notation":"5(3) + 2"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Vitamin (B and K) production / compete with pathogens / reference to digestion", marks: null, openList: true, group: {"claimMax":2,"perOption":3,"options":["Vitamin (B and K) production","compete with pathogens","reference to digestion"]} },
+    { id: "r1", kind: "anyN", verbatim: "Vitamin (B and K) production / compete with pathogens / reference to digestion", marks: null, openList: true, group: {"claimMax":2,"perOption":0,"options":["Vitamin (B and K) production","compete with pathogens","reference to digestion"]} },
     ],
   } as SecCard,
   {
@@ -2751,9 +2769,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q4(a)",
     stem: "The diagram shows a longitudinal view of xylem vessels and phloem in plants.",
     questionText: "Label any one structure on the diagram below by writing in the box provided and draw an arrow from the box to the named structure.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "Correct label and correct arrow indicating structure", marks: 3 },
+    { id: "r1", kind: "criterion", verbatim: "Correct label and correct arrow indicating structure", marks: null },
     ],
     figure: {
           "candId": "biology-2024-hl-q4-vessels",
@@ -2772,9 +2791,10 @@ export const CARDS: SecCard[] = [
     id: "bio-2024-hl-q4-b", topicId: "bio-2-6", conceptId: "xylem-phloem-tissue-type",
     section: "A", questionRef: "2024 HL Q4(b)",
     questionText: "To which type of plant tissue do xylem and phloem belong?",
-    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
-    { id: "r1", kind: "point", verbatim: "Vascular", marks: 3 },
+    { id: "r1", kind: "point", verbatim: "Vascular", marks: null },
     ],
   } as SecCard,
   {
@@ -2785,9 +2805,10 @@ export const CARDS: SecCard[] = [
     id: "bio-2024-hl-q4-c", topicId: "bio-2-6", conceptId: "xylem-function",
     section: "A", questionRef: "2024 HL Q4(c)",
     questionText: "Give one function of xylem.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
-    { id: "r1", kind: "alt", verbatim: "Transport water (or minerals or other correct) or support", marks: 3, openList: true },
+    { id: "r1", kind: "alt", verbatim: "Transport water (or minerals or other correct) or support", marks: null, openList: true },
     ],
   } as SecCard,
   {
@@ -2798,9 +2819,10 @@ export const CARDS: SecCard[] = [
     id: "bio-2024-hl-q4-d", topicId: "bio-2-6", conceptId: "phloem-function",
     section: "A", questionRef: "2024 HL Q4(d)",
     questionText: "Give one function of phloem.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
-    { id: "r1", kind: "point", verbatim: "Transport food", marks: 3 },
+    { id: "r1", kind: "point", verbatim: "Transport food", marks: null },
     ],
   } as SecCard,
   {
@@ -2811,9 +2833,10 @@ export const CARDS: SecCard[] = [
     id: "bio-2024-hl-q4-f", topicId: "bio-2-6", conceptId: "root-vascular-tissue-location",
     section: "A", questionRef: "2024 HL Q4(f)",
     questionText: "State the location of the tissue containing xylem and phloem in a transverse section of a root.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
-    { id: "r1", kind: "alt", verbatim: "Centre or described", marks: 3 },
+    { id: "r1", kind: "alt", verbatim: "Centre or described", marks: null },
     ],
   } as SecCard,
   {
@@ -2899,9 +2922,10 @@ export const CARDS: SecCard[] = [
     id: "bio-2024-hl-q7-a", topicId: "bio-3-3", conceptId: "genetic-engineering-definition",
     section: "A", questionRef: "2024 HL Q7(a)",
     questionText: "Explain the term genetic engineering.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
-    { id: "r1", kind: "point", verbatim: "(Artificial) manipulation (or alteration) of a gene (or of DNA)", marks: 3 },
+    { id: "r1", kind: "point", verbatim: "(Artificial) manipulation (or alteration) of a gene (or of DNA)", marks: null },
     ],
   } as SecCard,
   {
@@ -4240,7 +4264,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q1(a)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Name the three chemical elements that are present in all carbohydrates.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(6) + 2(1)"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q1","totalMarks":20,"allocationSource":"scheme","notation":"3(6) + 2(1)"},
     rows: [
     { id: "r1", kind: "allOf", verbatim: "Carbon, hydrogen and oxygen", marks: null, contextNote: "(accept C, H and O)" },
     ],
@@ -4254,7 +4279,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q1(b)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Give the general formula for carbohydrates.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(6) + 2(1)"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q1","totalMarks":20,"allocationSource":"scheme","notation":"3(6) + 2(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Cx(H2O)y", marks: null },
     ],
@@ -4268,7 +4294,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q1(c)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Name the smallest unit of a carbohydrate.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(6) + 2(1)"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q1","totalMarks":20,"allocationSource":"scheme","notation":"3(6) + 2(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Monosaccharide", marks: null },
     ],
@@ -4282,7 +4309,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q1(d)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Name the type of carbohydrate formed when many of the smallest units of a carbohydrate bond together.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(6) + 2(1)"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q1","totalMarks":20,"allocationSource":"scheme","notation":"3(6) + 2(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Polysaccharide", marks: null },
     ],
@@ -4296,7 +4324,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q1(e)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Give one structural role of carbohydrates in living organisms.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(6) + 2(1)"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q1","totalMarks":20,"allocationSource":"scheme","notation":"3(6) + 2(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Cell wall or other correct", marks: null, openList: true },
     ],
@@ -4310,7 +4339,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q1(f)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Carbohydrates are an important component of the diet. State one dietary source of carbohydrates.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(6) + 2(1)"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q1","totalMarks":20,"allocationSource":"scheme","notation":"3(6) + 2(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Bread or pasta or other correct dietary source", marks: null, openList: true },
     ],
@@ -4324,7 +4354,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q2(a)",
     stem: "A horticulturist was carrying out scientific research into germination. They proposed the following hypothesis: “If soil pH is changed, then germination of grass seeds is affected.” They tested this hypothesis and the results of the investigation are shown in the graph below.",
     questionText: "Draw a vertical line on the graph above that indicates a pH that would be most suitable for the germination of grass seeds.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Correct vertical line drawn through peak", marks: null },
     ],
@@ -4346,7 +4377,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q2(b)",
     stem: "A horticulturist was carrying out scientific research into germination. They proposed the following hypothesis: “If soil pH is changed, then germination of grass seeds is affected.” They tested this hypothesis and the results of the investigation are shown in the graph below.",
     questionText: "Explain the term hypothesis.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Proposed (or possible) explanation for an observation", marks: null },
     ],
@@ -4368,7 +4400,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q2(d)",
     stem: "A horticulturist was carrying out scientific research into germination. They proposed the following hypothesis: “If soil pH is changed, then germination of grass seeds is affected.” They tested this hypothesis and the results of the investigation are shown in the graph below.",
     questionText: "Controls are often used in investigations. What is the function of a control?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "To act as a comparison to the test (or results or experiment)", marks: null },
     ],
@@ -4390,7 +4423,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q2(e)",
     stem: "A horticulturist was carrying out scientific research into germination. They proposed the following hypothesis: “If soil pH is changed, then germination of grass seeds is affected.” They tested this hypothesis and the results of the investigation are shown in the graph below.",
     questionText: "Where might the horticulturist first publish the results of their research?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Scientific journal (or named)", marks: null },
     ],
@@ -4411,9 +4445,10 @@ export const CARDS: SecCard[] = [
     id: "bio-2023-hl-q2-f", topicId: "bio-u1", conceptId: "limitations-scientific-method",
     section: "A", questionRef: "2023 HL Q2(f)",
     questionText: "Give two limitations of the scientific method.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Extent of knowledge / basis of investigation / human error / experimental design / ability to interpret results / application to nature / accidental discovery / bias", marks: null, group: {"claimMax":2,"perOption":5,"options":["Extent of knowledge","basis of investigation","human error","experimental design","ability to interpret results","application to nature","accidental discovery","bias"]} },
+    { id: "r1", kind: "anyN", verbatim: "Extent of knowledge / basis of investigation / human error / experimental design / ability to interpret results / application to nature / accidental discovery / bias", marks: null, group: {"claimMax":2,"perOption":0,"options":["Extent of knowledge","basis of investigation","human error","experimental design","ability to interpret results","application to nature","accidental discovery","bias"]} },
     ],
   } as SecCard,
   {
@@ -4425,9 +4460,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q3(a)",
     stem: "The diagram shows the human skeleton. It is structurally divided into two parts – the axial skeleton and the appendicular skeleton.",
     questionText: "Give two functions of the skeleton.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Protection / movement / support / blood cell production", marks: null, group: {"claimMax":2,"perOption":5,"options":["Protection","movement","support","blood cell production"]} },
+    { id: "r1", kind: "anyN", verbatim: "Protection / movement / support / blood cell production", marks: null, group: {"claimMax":2,"perOption":0,"options":["Protection","movement","support","blood cell production"]} },
     ],
     figure: {
           "candId": "biology-2023-hl-q3-skeleton",
@@ -4447,9 +4483,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q3(b)",
     stem: "The diagram shows the human skeleton. It is structurally divided into two parts – the axial skeleton and the appendicular skeleton.",
     questionText: "Name any two bones of the axial skeleton.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Skull / vertebra / rib / sternum / mandible", marks: null, group: {"claimMax":2,"perOption":5,"options":["Skull","vertebra","rib","sternum","mandible"]} },
+    { id: "r1", kind: "anyN", verbatim: "Skull / vertebra / rib / sternum / mandible", marks: null, group: {"claimMax":2,"perOption":0,"options":["Skull","vertebra","rib","sternum","mandible"]} },
     ],
     figure: {
           "candId": "biology-2023-hl-q3-skeleton",
@@ -4469,7 +4506,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q3(c)",
     stem: "The diagram shows the human skeleton. It is structurally divided into two parts – the axial skeleton and the appendicular skeleton.",
     questionText: "Cartilage is an important part of the skeleton. Name the biomolecule that is the main component of cartilage.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Protein", marks: null },
     ],
@@ -4491,7 +4529,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q3(d)",
     stem: "The diagram shows the human skeleton. It is structurally divided into two parts – the axial skeleton and the appendicular skeleton.",
     questionText: "The innominate bones are part of the appendicular skeleton. What are these bones more commonly known as?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Pelvis or hip (bones)", marks: null, contextNote: "† Award the assigned marks for part (d) where a candidate has attempted Q3." },
     ],
@@ -4513,7 +4552,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q3(e)",
     stem: "The diagram shows the human skeleton. It is structurally divided into two parts – the axial skeleton and the appendicular skeleton.",
     questionText: "On the diagram, draw an arrow from the letter X to show the location of a slightly movable joint.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Correct arrow to a slightly movable joint", marks: null },
     ],
@@ -4535,7 +4575,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q4(a)",
     stem: "DNA is a complex biological molecule. The diagram shows part of a DNA molecule.",
     questionText: "Complete the diagram of the DNA molecule by drawing on the diagram above and labelling the parts you draw.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "A and C correctly drawn and labelled", marks: null },
     ],
@@ -4557,7 +4598,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q4(c)",
     stem: "DNA is a complex biological molecule. The diagram shows part of a DNA molecule.",
     questionText: "What does DNA stand for?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Deoxyribonucleic acid", marks: null },
     ],
@@ -4579,7 +4621,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q4(d)",
     stem: "DNA is a complex biological molecule. The diagram shows part of a DNA molecule.",
     questionText: "What type of bonding is represented by the letter X on the diagram?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Hydrogen or H (bonding)", marks: null },
     ],
@@ -4601,7 +4644,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q4(e)",
     stem: "DNA is a complex biological molecule. The diagram shows part of a DNA molecule.",
     questionText: "T is a pyrimidine base. What type of base is G?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Purine", marks: null },
     ],
@@ -4622,7 +4666,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2023-hl-q4-f", topicId: "bio-1-3", conceptId: "organelles-containing-dna",
     section: "A", questionRef: "2023 HL Q4(f)",
     questionText: "Name one organelle in eukaryotic cells, other than the nucleus, which contains DNA.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r-1", kind: "alt", verbatim: "Mitochondrion or chloroplast", marks: null },
     ],
@@ -4635,7 +4680,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2023-hl-q4-g", topicId: "bio-1-2", conceptId: "rna-base-uracil",
     section: "A", questionRef: "2023 HL Q4(g)",
     questionText: "Name the base present in RNA that is not present in DNA.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Uracil or U", marks: null },
     ],
@@ -4649,7 +4695,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q5(c)",
     stem: "The picture shows a transmission electron microscope image of a bacterial cell.",
     questionText: "The bacterium in the picture is reproducing asexually. What term describes how bacteria reproduce asexually?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Binary fission", marks: null },
     ],
@@ -4670,7 +4717,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2023-hl-q5-d", topicId: "bio-3-2", conceptId: "factors-affecting-bacterial-growth",
     section: "A", questionRef: "2023 HL Q5(d)",
     questionText: "Give any one factor that affects the growth of bacteria.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Temperature or pH or oxygen or food or any correctly named factor", marks: null },
     ],
@@ -4683,7 +4731,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2023-hl-q5-e", topicId: "bio-3-2", conceptId: "harmful-bacteria",
     section: "A", questionRef: "2023 HL Q5(e)",
     questionText: "Name any one harmful bacterium.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Any named harmful bacterium", marks: null },
     ],
@@ -4697,7 +4746,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q6(a)",
     stem: "Give a brief biological explanation for each of the following:",
     questionText: "Food chains are limited in length.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r-1", kind: "alt", verbatim: "Low amount of energy passed on (at each trophic level) or large amount of energy lost (at each trophic level)", marks: null },
     ],
@@ -4711,7 +4761,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q6(b)",
     stem: "Give a brief biological explanation for each of the following:",
     questionText: "There is always competition between members of a species.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r-1", kind: "alt", verbatim: "Resources are limited or need the same resources or overbreeding or high reproduction rates", marks: null },
     ],
@@ -4725,7 +4776,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q6(c)",
     stem: "Give a brief biological explanation for each of the following:",
     questionText: "Fruit formation by plants.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r-1", kind: "alt", verbatim: "To protect seeds or to aid seed dispersal", marks: null },
     ],
@@ -4739,7 +4791,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q6(d)",
     stem: "Give a brief biological explanation for each of the following:",
     questionText: "Urine volume will be low if a person does not regularly drink fluids.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r-1", kind: "alt", verbatim: "More water is reabsorbed or ADH increases permeability of collecting duct (or distal convoluted tubule).", marks: null },
     ],
@@ -4753,7 +4806,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q6(e)",
     stem: "Give a brief biological explanation for each of the following:",
     questionText: "Doctors do not prescribe antibiotics for viral infections.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "(Antibiotics) do not affect viruses or (antibiotics) only kill bacteria (or fungi)", marks: null },
     ],
@@ -4767,7 +4821,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q6(f)",
     stem: "Give a brief biological explanation for each of the following:",
     questionText: "Meiosis halves the number of chromosomes in cells.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r-1", kind: "alt", verbatim: "To produce gametes (for sexual reproduction) or to allow for the diploid number following fertilisation or to restore chromosome number", marks: null },
     ],
@@ -4781,7 +4836,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q6(g)",
     stem: "Give a brief biological explanation for each of the following:",
     questionText: "The septum separates the two sides of the human heart.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r-1", kind: "point", verbatim: "To prevent oxygenated and deoxygenated blood from mixing", marks: null },
     ],
@@ -4795,7 +4851,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q7(a)(iii)",
     stem: "The graph shows how the absorption of light varies with the colour of light being shone on chlorophyll a and b. Answer the following questions based on the graph and the process of photosynthesis.",
     questionText: "What happens to green and yellow light when they strike chlorophyll?",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2(1)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(a)","totalMarks":6,"allocationSource":"scheme","notation":"4 + 2(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "It is reflected or not absorbed", marks: null },
     ],
@@ -4816,7 +4873,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2023-hl-q7-b", topicId: "bio-2-2", conceptId: "fates-of-energised-electrons",
     section: "A", questionRef: "2023 HL Q7(b)",
     questionText: "The function of chlorophyll is to absorb sunlight energy and transfer this energy to electrons which then leave chlorophyll. From your knowledge of photosynthesis, give two possible fates of these energised electrons.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(4) + 2(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b)–(e)","totalMarks":14,"allocationSource":"scheme","notation":"3(4) + 2(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Returns to chlorophyll or enters a cyclic pathway (or pathway 1) or pass to electron carriers (acceptors)", marks: null },
     { id: "r2", kind: "alt", verbatim: "Transferred to NADP+ (accept NADP) or to make NADP– (or NADPH) or enters a non-cyclic pathway (or pathway 2) or added to CO2 to make carbohydrate (glucose)", marks: null },
@@ -4830,7 +4888,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2023-hl-q7-c", topicId: "bio-2-2", conceptId: "water-as-electron-donor-photosynthesis",
     section: "A", questionRef: "2023 HL Q7(c)",
     questionText: "Name another molecule which can provide electrons during photosynthesis.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(4) + 2(1)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b)–(e)","totalMarks":14,"allocationSource":"scheme","notation":"3(4) + 2(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Water", marks: null },
     ],
@@ -4844,7 +4903,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q7(d)",
     stem: "(c) Name another molecule which can provide electrons during photosynthesis.",
     questionText: "Identify a source of the molecule you named in part (c) above for photosynthesis in the plant.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(4) + 2(1)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b)–(e)","totalMarks":14,"allocationSource":"scheme","notation":"3(4) + 2(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Soil (or other correct)", marks: null, openList: true },
     ],
@@ -4857,7 +4917,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2023-hl-q7-e", topicId: "bio-2-2", conceptId: "co2-enrichment-greenhouse",
     section: "A", questionRef: "2023 HL Q7(e)",
     questionText: "Suggest one reason why horticulturists might use carbon dioxide enrichment in a greenhouse.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(4) + 2(1)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b)–(e)","totalMarks":14,"allocationSource":"scheme","notation":"3(4) + 2(1)"},
     rows: [
     { id: "r-1", kind: "alt", verbatim: "Improve (crop) yield or increased photosynthesis", marks: null },
     ],
@@ -6586,6 +6647,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q1(a)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Name the four elements found in all proteins.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "allOf", verbatim: "Carbon (C), Hydrogen (H), Oxygen (O), Nitrogen (N)", marks: 4 },
@@ -6600,6 +6662,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q1(b)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Name an element that is only sometimes found in proteins.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "Phosphorous (P) or Sulfur (S)", marks: 4 },
@@ -6614,6 +6677,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q1(c)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "How many common amino acids are found in proteins?",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "Twenty (20)", marks: 4 },
@@ -6628,6 +6692,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q1(d)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Fibrous proteins have structural roles in living organisms. Name any one fibrous protein.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "Keratin or myosin or collagen or any other valid example", marks: 4 },
@@ -6642,6 +6707,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q1(e)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Give one metabolic role of proteins in living organisms.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "Enzymes or hormones or antibodies or any other valid example or any role described", marks: 4 },
@@ -6656,6 +6722,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q1(f)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Give one good source of protein in the diet.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "Meat or fish or chicken or nuts or lentils or eggs or dairy or any other valid example", marks: 4 },
@@ -6669,7 +6736,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2022-hl-q2-a", topicId: "bio-3-1", conceptId: "ecology-definition",
     section: "A", questionRef: "2022 HL Q2(a)",
     questionText: "Write a brief sentence explaining each of the following terms.\nEcology",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "The study of the (interactions between) organisms and their environment (or habitat)", marks: null },
     ],
@@ -6682,7 +6750,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2022-hl-q2-b", topicId: "bio-3-1", conceptId: "food-chain-definition",
     section: "A", questionRef: "2022 HL Q2(b)",
     questionText: "Write a brief sentence explaining each of the following terms.\nFood chain",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Sequence of organisms showing transfer of energy from one to the next", marks: null },
     ],
@@ -6695,7 +6764,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2022-hl-q2-c", topicId: "bio-3-1", conceptId: "edaphic-factor",
     section: "A", questionRef: "2022 HL Q2(c)",
     questionText: "Write a brief sentence explaining each of the following terms.\nEdaphic factor",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "(Factor relating to) soil", marks: null },
     ],
@@ -6708,7 +6778,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2022-hl-q2-d", topicId: "bio-3-1", conceptId: "quantitative-study",
     section: "A", questionRef: "2022 HL Q2(d)",
     questionText: "Write a brief sentence explaining each of the following terms.\nQuantitative study",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Measuring the amount (or number) of organisms.", marks: null },
     ],
@@ -6721,7 +6792,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2022-hl-q2-e", topicId: "bio-3-1", conceptId: "omnivore",
     section: "A", questionRef: "2022 HL Q2(e)",
     questionText: "Write a brief sentence explaining each of the following terms.\nOmnivore",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "(Organism that) eats plants and animals", marks: null },
     ],
@@ -6734,7 +6806,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2022-hl-q2-f", topicId: "bio-3-1", conceptId: "contest-competition",
     section: "A", questionRef: "2022 HL Q2(f)",
     questionText: "Write a brief sentence explaining each of the following terms.\nContest competition",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Struggle for a resource (in short supply) with one winner or described", marks: null },
     ],
@@ -6747,7 +6820,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2022-hl-q2-g", topicId: "bio-3-2", conceptId: "nitrogen-fixation",
     section: "A", questionRef: "2022 HL Q2(g)",
     questionText: "Write a brief sentence explaining each of the following terms.\nNitrogen fixation",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "(Conversion of atmospheric) nitrogen (N2) to usable form (or example)", marks: null },
     ],
@@ -6761,7 +6835,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q3(a)",
     stem: "Study the image below which shows a set of human chromosomes (karyotype). The chromosomes are arranged in homologous sets for analysis (i.e. there are two of chromosome number ‘1’, two of chromosome number ‘2’, and so on). The karyotype shown is from an individual with a genetic condition called Down’s syndrome.",
     questionText: "Name the two chemical components that make up chromosomes.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "DNA", marks: null },
     { id: "r2", kind: "point", verbatim: "Protein", marks: null },
@@ -6784,7 +6859,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q3(e)",
     stem: "Study the image below which shows a set of human chromosomes (karyotype). The chromosomes are arranged in homologous sets for analysis (i.e. there are two of chromosome number ‘1’, two of chromosome number ‘2’, and so on). The karyotype shown is from an individual with a genetic condition called Down’s syndrome.",
     questionText: "Sickle-cell anaemia is a condition caused by a different type of mutation than the one responsible for Down’s syndrome. Name this other type of mutation.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Gene or point (mutation)", marks: null },
     ],
@@ -6806,7 +6882,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q3(f)",
     stem: "Study the image below which shows a set of human chromosomes (karyotype). The chromosomes are arranged in homologous sets for analysis (i.e. there are two of chromosome number ‘1’, two of chromosome number ‘2’, and so on). The karyotype shown is from an individual with a genetic condition called Down’s syndrome.",
     questionText: "Scientific analysis of chromosome karyotypes is an application of tissue culture. Give one other application (or use) of tissue culture.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Cancer research or plant breeding or stem cell research or skin grafts or any valid example.", marks: null },
     ],
@@ -6828,7 +6905,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q4(b)",
     stem: "The image shows a transverse section through a mitochondrion, produced using a transmission electron microscope.",
     questionText: "Name one type of animal cell that does not have mitochondria.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Red blood cell (or erythrocyte)", marks: null },
     ],
@@ -6850,7 +6928,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q4(c)(i)",
     stem: "The image shows a transverse section through a mitochondrion, produced using a transmission electron microscope. Aerobic respiration involves two stages.",
     questionText: "Name and give the location of the stage of aerobic respiration that does not occur in the mitochondrion.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Name — Glycolysis", marks: null },
     { id: "r2", kind: "point", verbatim: "Location — Cytosol (accept cytoplasm)", marks: null },
@@ -6873,7 +6952,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q4(c)(ii)",
     stem: "The image shows a transverse section through a mitochondrion, produced using a transmission electron microscope. Aerobic respiration involves two stages.",
     questionText: "Name the series of chemical reactions, involving acetyl Co. A, which does occur in the mitochondrion.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Krebs’ cycle", marks: null },
     ],
@@ -6895,7 +6975,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q4(c)(iii)",
     stem: "The image shows a transverse section through a mitochondrion, produced using a transmission electron microscope. Aerobic respiration involves two stages.",
     questionText: "State the number of carbon atoms in a molecule of acetyl Co. A.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Two (2)", marks: null },
     ],
@@ -6917,7 +6998,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q4(d)",
     stem: "The image shows a transverse section through a mitochondrion, produced using a transmission electron microscope.",
     questionText: "Sometimes lactic acid is produced during respiration. Describe a condition during which this may occur.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Anaerobic (conditions) or oxygen deficiency or described", marks: null },
     ],
@@ -6939,7 +7021,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q6(b)",
     stem: "A student carried out an experiment comparing the action of lipase on its own with the action of both lipase and bile salts on lipid digestion over time. The graph below illustrates the student’s experimental results.",
     questionText: "Name the two products of complete lipid digestion by lipase.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Fatty acids", marks: null },
     { id: "r2", kind: "point", verbatim: "Glycerol", marks: null },
@@ -6962,7 +7045,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q6(c)",
     stem: "A student carried out an experiment comparing the action of lipase on its own with the action of both lipase and bile salts on lipid digestion over time. The graph below illustrates the student’s experimental results.",
     questionText: "Name a location in the digestive system where lipase digests lipids.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Duodenum (accept jejunum or ileum or small intestine or stomach)", marks: null },
     ],
@@ -6984,7 +7068,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q6(d)",
     stem: "A student carried out an experiment comparing the action of lipase on its own with the action of both lipase and bile salts on lipid digestion over time. The graph below illustrates the student’s experimental results. (c) Name a location in the digestive system where lipase digests lipids.",
     questionText: "Suggest an optimum pH for digestion of lipids in the location you named at part (c) above.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "7-9 (matched to small intestine)", marks: null, contextNote: "(accept in range of 1-5 matched to stomach)" },
     ],
@@ -7006,7 +7091,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q6(e)",
     stem: "A student carried out an experiment comparing the action of lipase on its own with the action of both lipase and bile salts on lipid digestion over time. The graph below illustrates the student’s experimental results.",
     questionText: "Describe the action of bile salts on lipids.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Emulsifies (or described) or increases surface area", marks: null },
     ],
@@ -7027,7 +7113,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2022-hl-q6-f", topicId: "bio-2-6", conceptId: "lacteal-lipid-absorption",
     section: "A", questionRef: "2022 HL Q6(f)",
     questionText: "Villi are microscopic structures in the digestive system that aid the absorption of nutrients. Name the structure inside each villus that absorbs the products of lipid digestion.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Lacteal", marks: null },
     ],
@@ -7041,7 +7128,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q7(c)",
     stem: "The diagram below shows the structure of a typical virus, such as SARS-CoV-2 (a type of coronavirus). It is one example of a harmful virus and it causes COVID-19 in humans.",
     questionText: "Explain why viruses are described as obligate parasites.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Need a host to replicate (or reproduce) or cannot replicate by themselves", marks: null },
     ],
@@ -7063,7 +7151,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q7(d)",
     stem: "The diagram below shows the structure of a typical virus, such as SARS-CoV-2 (a type of coronavirus). It is one example of a harmful virus and it causes COVID-19 in humans.",
     questionText: "Vaccination has proved to be very effective in combatting COVID-19. Explain in detail the term vaccination.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "What it is — Administration of a non-disease-causing (non-living) dose of a pathogen (or antigen or part of a pathogen) or described", marks: null },
     { id: "r2", kind: "alt", verbatim: "What it does — Stimulates production of antibodies or stimulates active immunity or stimulates memory cells", marks: null },
@@ -7086,7 +7175,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q7(e)",
     stem: "The diagram below shows the structure of a typical virus, such as SARS-CoV-2 (a type of coronavirus). It is one example of a harmful virus and it causes COVID-19 in humans.",
     questionText: "Name one harmful virus, other than SARS-CoV-2 (coronavirus).",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Any valid harmful virus.", marks: null },
     ],
@@ -7108,7 +7198,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q7(f)",
     stem: "The diagram below shows the structure of a typical virus, such as SARS-CoV-2 (a type of coronavirus). It is one example of a harmful virus and it causes COVID-19 in humans.",
     questionText: "Give one example of a beneficial application of a virus.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Genetic engineering (vector) or treat bacterial infection or vaccine production or any other valid answer", marks: null },
     ],
@@ -9273,6 +9364,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2021 HL Q1(a)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Identify one difference between fats and oils at room temperature.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “Best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "Fats are solid and oils are liquid (Allow Fats are saturated and oils are unsaturated)", marks: 4 },
@@ -9287,6 +9379,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2021 HL Q1(b)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Triglycerides and phospholipids are two types of lipid. Identify one difference between a triglyceride and a phospholipid.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “Best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "Triglyceride has three fatty acids and phospholipid has two fatty acids or Triglyceride has no phosphate and phospholipid has a phosphate", marks: 4 },
@@ -9301,6 +9394,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2021 HL Q1(c)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Identify one metabolic role for lipids in cells.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “Best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "Energy (source or store)", marks: 4 },
@@ -9315,6 +9409,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2021 HL Q1(d)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Name one fat‐soluble vitamin present in food.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “Best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "A or D or E or K", marks: 4 },
@@ -9329,6 +9424,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2021 HL Q1(e)",
     stem: "Answer any five of the following parts (a) to (f): (d) Name one fat‐soluble vitamin present in food.",
     questionText: "Name one disorder associated with a deficiency of the vitamin named at part (d) above.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “Best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "A: Night blindness or D: Rickets (or osteomalacia) or E: Poor nerve impulse conduction or K: Inability to clot blood or other valid fat-soluble vitamin disorder", marks: 4 },
@@ -9343,6 +9439,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2021 HL Q1(f)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Name one element present in dissolved salts in food.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “Best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "Sodium (Na) or Calcium (Ca) or Magnesium (Mg) or Chlorine (Cl) or Potassium (K)", marks: 4 },
@@ -9357,7 +9454,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2021 HL Q2(a)",
     stem: "The diagram below outlines some stages in the nitrogen cycle.",
     questionText: "Why do organisms need nitrogen?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "To make protein (or named type of protein) or to make DNA (or RNA or nucleic acid) or to make ATP (or ADP or NAD(P))", marks: null },
     ],
@@ -9379,7 +9477,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2021 HL Q2(b)",
     stem: "The diagram below outlines some stages in the nitrogen cycle.",
     questionText: "Name the processes indicated at A and B in the diagram above.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "A — Nitrogen fixation", marks: null },
     { id: "r2", kind: "point", verbatim: "B — Denitrification", marks: null },
@@ -9402,7 +9501,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2021 HL Q2(c)",
     stem: "The diagram below outlines some stages in the nitrogen cycle.",
     questionText: "Name the type of bacteria involved in the process indicated by C in the diagram above.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Nitrifying (bacteria) (or correctly named bacteria)", marks: null },
     ],
@@ -9424,9 +9524,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2021 HL Q2(d)",
     stem: "The diagram below outlines some stages in the nitrogen cycle.",
     questionText: "The application of fertilisers in agriculture can increase the amount of soil nitrates. Briefly describe two possible outcomes of this practice.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "More nitrification / more nitrogen absorbed by plants / more plant growth / more food for animals / more denitrification / more atmospheric nitrogen / water pollution (or eutrophication or algal blooms or described) / any other valid outcomes", marks: null, group: {"claimMax":2,"perOption":3,"options":["More nitrification","more nitrogen absorbed by plants","more plant growth","more food for animals","more denitrification","more atmospheric nitrogen","water pollution (or eutrophication or algal blooms or described)","any other valid outcomes"]} },
+    { id: "r1", kind: "anyN", verbatim: "More nitrification / more nitrogen absorbed by plants / more plant growth / more food for animals / more denitrification / more atmospheric nitrogen / water pollution (or eutrophication or algal blooms or described) / any other valid outcomes", marks: null, group: {"claimMax":2,"perOption":0,"options":["More nitrification","more nitrogen absorbed by plants","more plant growth","more food for animals","more denitrification","more atmospheric nitrogen","water pollution (or eutrophication or algal blooms or described)","any other valid outcomes"]} },
     ],
     figure: {
           "candId": "biology-2021-hl-q2-nitrogen-cycle",
@@ -9518,7 +9619,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2021 HL Q4(e)",
     stem: "A current theory of enzyme action is illustrated in the diagram below.",
     questionText: "What is meant by specificity in relation to enzymes?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Only acts on one substrate (type)", marks: null },
     ],
@@ -9540,7 +9642,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2021 HL Q4(f)",
     stem: "A current theory of enzyme action is illustrated in the diagram below.",
     questionText: "Identify the cell organelle where enzymes are produced.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Ribosome", marks: null },
     ],
@@ -9562,7 +9665,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2021 HL Q5(a)",
     stem: "The diagram shows some of the early stages in the development of a human embryo.",
     questionText: "Name the event that occurs at A in the diagram.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Ovulation", marks: null },
     ],
@@ -9584,7 +9688,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2021 HL Q5(b)",
     stem: "The diagram shows some of the early stages in the development of a human embryo. (a) Name the event that occurs at A in the diagram.",
     questionText: "Identify the hormone responsible for the event named at part (a) above.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Luteinising (hormone) or LH", marks: null },
     ],
@@ -9606,7 +9711,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2021 HL Q5(c)",
     stem: "The diagram shows some of the early stages in the development of a human embryo.",
     questionText: "Identify the stages labelled B and C in the development of the embryo.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "B — Morula", marks: null },
     { id: "r2", kind: "point", verbatim: "C — Blastocyst", marks: null },
@@ -9633,7 +9739,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2021 HL Q5(d)",
     stem: "The diagram shows some of the early stages in the development of a human embryo.",
     questionText: "What event is illustrated by D in the diagram?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Implantation (or described)", marks: null },
     ],
@@ -9655,7 +9762,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2021 HL Q5(e)",
     stem: "The diagram shows some of the early stages in the development of a human embryo.",
     questionText: "Name the two tissues involved in the formation of the placenta.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Tissue 1 — Endometrium or uterine or uterus lining", marks: null },
     { id: "r2", kind: "alt", verbatim: "Tissue 2 — Embryonic or embryo (tissue)", marks: null, contextNote: "(Accept chorionic or trophoblastic)" },
@@ -12080,7 +12188,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q3(b)",
     stem: "Study the image below which shows a set of human chromosomes (karyotype). The chromosomes are arranged in homologous sets for analysis (i.e. there are two of chromosome number ‘1’, two of chromosome number ‘2’, and so on). The karyotype shown is from an individual with a genetic condition called Down’s syndrome.",
     questionText: "Is the karyotype shown above from a female or a male?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Female", marks: null },
     ],
@@ -12102,7 +12211,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q3(c)",
     stem: "Study the image below which shows a set of human chromosomes (karyotype). The chromosomes are arranged in homologous sets for analysis (i.e. there are two of chromosome number ‘1’, two of chromosome number ‘2’, and so on). The karyotype shown is from an individual with a genetic condition called Down’s syndrome. (b) Is the karyotype shown above from a female or a male?",
     questionText: "Justify the answer you have given at part (b) above.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Has two X chromosomes or no Y chromosome", marks: null },
     ],
@@ -12124,7 +12234,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q3(d)",
     stem: "Study the image below which shows a set of human chromosomes (karyotype). The chromosomes are arranged in homologous sets for analysis (i.e. there are two of chromosome number ‘1’, two of chromosome number ‘2’, and so on). The karyotype shown is from an individual with a genetic condition called Down’s syndrome.",
     questionText: "What evidence is shown in the karyotype that this person has the genetic condition Down’s syndrome?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "There is an extra chromosome present or three (copies) of a chromosome 21 or three copies of one of the chromosomes.", marks: null },
     ],
@@ -12146,7 +12257,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q7(a)",
     stem: "The diagram below shows the structure of a typical virus, such as SARS-CoV-2 (a type of coronavirus). It is one example of a harmful virus and it causes COVID-19 in humans.",
     questionText: "Name molecule A.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Nucleic acid or RNA or DNA", marks: null },
     ],
@@ -12168,7 +12280,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q7(b)",
     stem: "The diagram below shows the structure of a typical virus, such as SARS-CoV-2 (a type of coronavirus). It is one example of a harmful virus and it causes COVID-19 in humans.",
     questionText: "Antigens are present in viruses. On the diagram above, draw an arrow from ‘X’ to accurately show the location of an antigen.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Correct arrow", marks: null },
     ],
@@ -12242,7 +12355,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q5(a)",
     stem: "The picture shows a transmission electron microscope image of a bacterial cell.",
     questionText: "There are three types of bacterial shapes. Which type represents the bacterial cell in the picture?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Rod", marks: null },
     ],
@@ -12264,7 +12378,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q5(b)",
     stem: "The picture shows a transmission electron microscope image of a bacterial cell.",
     questionText: "On the picture, draw an arrow from the letter X to the location of the bacterial cell wall.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Arrow drawn correctly to cell wall", marks: null },
     ],
@@ -12286,7 +12401,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q7(a)(i)",
     stem: "The graph shows how the absorption of light varies with the colour of light being shone on chlorophyll a and b. Answer the following questions based on the graph and the process of photosynthesis.",
     questionText: "Which colour of light is absorbed most by chlorophyll a?",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2(1)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(a)","totalMarks":6,"allocationSource":"scheme","notation":"4 + 2(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Violet", marks: null },
     ],
@@ -12308,7 +12424,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q7(a)(ii)",
     stem: "The graph shows how the absorption of light varies with the colour of light being shone on chlorophyll a and b. Answer the following questions based on the graph and the process of photosynthesis.",
     questionText: "Which colour of light is absorbed most by chlorophyll b?",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2(1)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(a)","totalMarks":6,"allocationSource":"scheme","notation":"4 + 2(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Blue", marks: null },
     ],
@@ -12766,9 +12883,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q4(e)(i)",
     stem: "The image shows how the tissue containing xylem and phloem is arranged in a transverse section (TS) of a stem.",
     questionText: "Is this stem a monocotyledonous (monocot) stem or a dicotyledonous (dicot) stem?",
-    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
-    { id: "r1", kind: "point", verbatim: "Monocot", marks: 3 },
+    { id: "r1", kind: "point", verbatim: "Monocot", marks: null },
     ],
     figure: {
           "candId": "biology-2024-hl-q4-stem",
@@ -12788,9 +12906,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q4(e)(ii)",
     stem: "The image shows how the tissue containing xylem and phloem is arranged in a transverse section (TS) of a stem. (i) Is this stem a monocotyledonous (monocot) stem or a dicotyledonous (dicot) stem?",
     questionText: "Justify your answer above.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
-    { id: "r1", kind: "point", verbatim: "(Vascular) bundles are scattered", marks: 3 },
+    { id: "r1", kind: "point", verbatim: "(Vascular) bundles are scattered", marks: null },
     ],
     figure: {
           "candId": "biology-2024-hl-q4-stem",
@@ -13000,7 +13119,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2021 HL Q4(a)",
     stem: "A current theory of enzyme action is illustrated in the diagram below.",
     questionText: "Identify what is represented by each of the labels A and B.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "A — Substrate", marks: null },
     { id: "r2", kind: "point", verbatim: "B — Enzyme-substrate complex", marks: null },
@@ -13023,7 +13143,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2021 HL Q4(b)",
     stem: "A current theory of enzyme action is illustrated in the diagram below.",
     questionText: "Which theory of enzyme action is illustrated by the diagram?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Induced fit or active site (theory)", marks: null, contextNote: "(Accept ‘lock and key’)" },
     ],
@@ -13045,7 +13166,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2021 HL Q4(c)",
     stem: "A current theory of enzyme action is illustrated in the diagram below.",
     questionText: "What type of metabolic reaction is illustrated by the diagram?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Catabolic", marks: null },
     ],
@@ -13067,7 +13189,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2021 HL Q4(d)",
     stem: "A current theory of enzyme action is illustrated in the diagram below. (c) What type of metabolic reaction is illustrated by the diagram?",
     questionText: "Justify your answer at part (c) above.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Substrate (or molecule or A) broken down", marks: null },
     ],
@@ -13237,7 +13360,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q4(a)",
     stem: "The image shows a transverse section through a mitochondrion, produced using a transmission electron microscope.",
     questionText: "Explain why the image above cannot be produced using a light microscope.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "(Mitochondria) are too small (to be seen using a light microscope).", marks: null },
     ],
@@ -13272,7 +13396,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2021 HL Q6(a)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "Adrenaline is secreted into the blood when experiencing a threat.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "True", marks: null },
     ],
@@ -13286,7 +13411,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2021 HL Q6(b)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "Plants are producers; however, they still need mitochondria.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "True", marks: null },
     ],
@@ -13300,7 +13426,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2021 HL Q6(c)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "Neurotransmitters are transported in the blood.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "False", marks: null },
     ],
@@ -13314,7 +13441,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2021 HL Q6(d)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "A potato is a root modified to store food.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "False", marks: null },
     ],
@@ -13328,7 +13456,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2021 HL Q6(e)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "Tissue culture involves growing cells on an artificial medium.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "True", marks: null },
     ],
@@ -13342,7 +13471,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2021 HL Q6(f)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "There are four bones in the middle ear.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "False", marks: null },
     ],
@@ -13356,7 +13486,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2021 HL Q6(g)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "Monocotyledonous plants are almost always herbaceous.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "True", marks: null },
     ],
@@ -13569,7 +13700,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2021 HL Q2(e)",
     stem: "The diagram below outlines some stages in the nitrogen cycle.",
     questionText: "On the diagram, place the letter D on one location where decomposers act.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "On one arrow to soil ammonia (from animals or from pea plants)", marks: null },
     ],
@@ -13923,7 +14055,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q5(a)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "Copper (Cu) is one of the common elements present in food.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "False", marks: null },
     ],
@@ -13937,7 +14070,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q5(b)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "Response is a characteristic of life.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "True", marks: null },
     ],
@@ -13951,7 +14085,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q5(c)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "An animal cell will burst if placed in a concentrated sugar solution.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "False", marks: null },
     ],
@@ -13965,7 +14100,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q5(d)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "Macrophages are white blood cells that secrete perforin.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "False", marks: null },
     ],
@@ -13979,7 +14115,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q5(e)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "Organs are groups of tissues with a shared function.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "True", marks: null },
     ],
@@ -13993,7 +14130,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q5(f)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "Ethene is used to ripen fruit.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "True", marks: null },
     ],
@@ -14007,7 +14145,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q5(g)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "All members of Kingdom Fungi are heterotrophic.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "True", marks: null },
     ],
@@ -14021,7 +14160,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q6(a)",
     stem: "A student carried out an experiment comparing the action of lipase on its own with the action of both lipase and bile salts on lipid digestion over time. The graph below illustrates the student’s experimental results.",
     questionText: "What conclusion could the student make about lipid digestion based on the graph of results shown above?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "(Lipid digestion) is faster (higher rate) with both lipase and bile salts (than with lipase alone) or (Lipid digestion) is slower (lower rate) with lipase alone.", marks: null },
     ],
@@ -14387,7 +14527,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q2(c)",
     stem: "A horticulturist was carrying out scientific research into germination. They proposed the following hypothesis: “If soil pH is changed, then germination of grass seeds is affected.” They tested this hypothesis and the results of the investigation are shown in the graph below.",
     questionText: "State one variable from the investigation described above.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "(Soil) pH or percentage germination", marks: null },
     ],
@@ -14409,7 +14550,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q4(b)",
     stem: "DNA is a complex biological molecule. The diagram shows part of a DNA molecule.",
     questionText: "On the diagram above, draw a rectangle around any one DNA nucleotide.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Rectangle correctly indicating one DNA nucleotide showing one phosphate, one deoxyribose and one base", marks: null },
     ],
@@ -14431,7 +14573,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q5(f)(i)",
     stem: "The partially drawn graph below represents the microorganism growth curve.",
     questionText: "By drawing on the graph, complete the first part of the curve.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Curve showing both lag and log phases", marks: null },
     ],
@@ -14453,7 +14596,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q5(f)(ii)",
     stem: "The partially drawn graph below represents the microorganism growth curve.",
     questionText: "Name the stage indicated by the letter Z.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Decline or death", marks: null },
     ],
@@ -14769,9 +14913,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q5(a)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "Cell walls are only found in plant cells.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
-    { id: "r1", kind: "point", verbatim: "False", marks: 3 },
+    { id: "r1", kind: "point", verbatim: "False", marks: null },
     ],
   } as SecCard,
   {
@@ -14783,9 +14928,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q5(b)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "A turgid cell has lost a lot of water.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
-    { id: "r1", kind: "point", verbatim: "False", marks: 3 },
+    { id: "r1", kind: "point", verbatim: "False", marks: null },
     ],
   } as SecCard,
   {
@@ -14797,9 +14943,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q5(c)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "Fermentation does not use oxygen.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
-    { id: "r1", kind: "point", verbatim: "True", marks: 3 },
+    { id: "r1", kind: "point", verbatim: "True", marks: null },
     ],
   } as SecCard,
   {
@@ -14811,9 +14958,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q5(d)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "DNA is only found in the nucleus.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
-    { id: "r1", kind: "point", verbatim: "False", marks: 3 },
+    { id: "r1", kind: "point", verbatim: "False", marks: null },
     ],
   } as SecCard,
   {
@@ -14825,9 +14973,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q5(e)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "There are no hydrogen bonds in a molecule of DNA.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
-    { id: "r1", kind: "point", verbatim: "False", marks: 3 },
+    { id: "r1", kind: "point", verbatim: "False", marks: null },
     ],
   } as SecCard,
   {
@@ -14839,9 +14988,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q5(f)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "Adenine and guanine are purine bases.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
-    { id: "r1", kind: "point", verbatim: "True", marks: 3 },
+    { id: "r1", kind: "point", verbatim: "True", marks: null },
     ],
   } as SecCard,
   {
@@ -14853,9 +15003,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q5(g)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "Chromosomes are composed of DNA and protein.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
-    { id: "r1", kind: "point", verbatim: "True", marks: 3 },
+    { id: "r1", kind: "point", verbatim: "True", marks: null },
     ],
   } as SecCard,
   {
@@ -15076,9 +15227,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q3(b)",
     stem: "The diagram shows the human alimentary canal.",
     questionText: "Give one function of tube A.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3(b)–(f)","totalMarks":17,"allocationSource":"scheme","notation":"5(3) + 2"},
     rows: [
-    { id: "r1", kind: "point", verbatim: "Transport food to the stomach", marks: 3 },
+    { id: "r1", kind: "point", verbatim: "Transport food to the stomach", marks: null },
     ],
     figure: {
           "candId": "biology-2024-hl-q3-canal",
@@ -15098,9 +15250,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q3(c)",
     stem: "The diagram shows the human alimentary canal.",
     questionText: "Give one function of organ B.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3(b)–(f)","totalMarks":17,"allocationSource":"scheme","notation":"5(3) + 2"},
     rows: [
-    { id: "r1", kind: "alt", verbatim: "Produce bile or stores vitamins or store minerals or stores glycogen or produces plasma proteins or detoxifies or other correct", marks: 3, openList: true },
+    { id: "r1", kind: "alt", verbatim: "Produce bile or stores vitamins or store minerals or stores glycogen or produces plasma proteins or detoxifies or other correct", marks: null, openList: true },
     ],
     figure: {
           "candId": "biology-2024-hl-q3-canal",
@@ -15120,9 +15273,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q3(d)",
     stem: "The diagram shows the human alimentary canal.",
     questionText: "Give one function of gland C in relation to the digestive system.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3(b)–(f)","totalMarks":17,"allocationSource":"scheme","notation":"5(3) + 2"},
     rows: [
-    { id: "r1", kind: "alt", verbatim: "Produces pancreatic juice or correctly named substance or named enzyme", marks: 3 },
+    { id: "r1", kind: "alt", verbatim: "Produces pancreatic juice or correctly named substance or named enzyme", marks: null },
     ],
     figure: {
           "candId": "biology-2024-hl-q3-canal",
@@ -15142,11 +15296,12 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q7(b)",
     stem: "Isolation of DNA is the first stage of genetic engineering. Three of the other stages are labelled Stage X, Stage Y and Stage Z in the diagram.",
     questionText: "Name each stage X, Y and Z.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
-    { id: "r1", kind: "point", verbatim: "Stage X — Cutting (accept restriction)", marks: 3 },
-    { id: "r2", kind: "alt", verbatim: "Stage Y — Transformation or introduction of base sequence changes", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "Stage Z — Expression", marks: 3 },
+    { id: "r1", kind: "point", verbatim: "Stage X — Cutting (accept restriction)", marks: null },
+    { id: "r2", kind: "alt", verbatim: "Stage Y — Transformation or introduction of base sequence changes", marks: null },
+    { id: "r3", kind: "point", verbatim: "Stage Z — Expression", marks: null },
     ],
     figure: {
           "candId": "biology-2024-hl-q7-stages",
@@ -15170,9 +15325,10 @@ export const CARDS: SecCard[] = [
     id: "bio-2024-hl-q7-c-i", topicId: "bio-3-3", conceptId: "genetic-engineering-application-plant",
     section: "A", questionRef: "2024 HL Q7(c)(i)",
     questionText: "Give one application of genetic engineering for each of the following:\nPlant",
-    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "Any correct application given", marks: 3 },
+    { id: "r1", kind: "criterion", verbatim: "Any correct application given", marks: null },
     ],
   } as SecCard,
   {
@@ -15183,9 +15339,10 @@ export const CARDS: SecCard[] = [
     id: "bio-2024-hl-q7-c-ii", topicId: "bio-3-3", conceptId: "genetic-engineering-application-animal",
     section: "A", questionRef: "2024 HL Q7(c)(ii)",
     questionText: "Give one application of genetic engineering for each of the following:\nAnimal",
-    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "Any correct application given", marks: 3 },
+    { id: "r1", kind: "criterion", verbatim: "Any correct application given", marks: null },
     ],
   } as SecCard,
   {
@@ -15196,9 +15353,10 @@ export const CARDS: SecCard[] = [
     id: "bio-2024-hl-q7-c-iii", topicId: "bio-3-3", conceptId: "genetic-engineering-application-micro-organism",
     section: "A", questionRef: "2024 HL Q7(c)(iii)",
     questionText: "Give one application of genetic engineering for each of the following:\nMicro-organism",
-    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "Any correct application given", marks: 3 },
+    { id: "r1", kind: "criterion", verbatim: "Any correct application given", marks: null },
     ],
   } as SecCard,
   {
@@ -15695,6 +15853,7 @@ export const CARDS: SecCard[] = [
     id: "bio-2026-hl-q1-a", topicId: "bio-1-2", conceptId: "why-organisms-need-food",
     section: "A", questionRef: "2026 HL Q1(a)",
     questionText: "State two reasons why organisms require food.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “Best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "anyN", verbatim: "For energy / (Provide raw materials) for growth / (Provide raw materials) for repair", marks: null, group: {"claimMax":2,"perOption":2,"options":["For energy","(Provide raw materials) for growth","(Provide raw materials) for repair"]} },
@@ -15708,6 +15867,7 @@ export const CARDS: SecCard[] = [
     id: "bio-2026-hl-q1-b", topicId: "bio-1-2", conceptId: "elements-in-lipids",
     section: "A", questionRef: "2026 HL Q1(b)",
     questionText: "Name the chemical elements that are present in all lipids.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “Best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "allOf", verbatim: "Carbon (C) and Hydrogen (H) and Oxygen (O)", marks: 4 },
@@ -15721,6 +15881,7 @@ export const CARDS: SecCard[] = [
     id: "bio-2026-hl-q1-c", topicId: "bio-1-2", conceptId: "basic-unit-of-a-lipid",
     section: "A", questionRef: "2026 HL Q1(c)",
     questionText: "Name the basic unit of a lipid.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “Best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "Triglyceride (glycerol and three fatty acids)", marks: 4 },
@@ -15734,6 +15895,7 @@ export const CARDS: SecCard[] = [
     id: "bio-2026-hl-q1-d", topicId: "bio-1-2", conceptId: "metabolic-role-of-lipids",
     section: "A", questionRef: "2026 HL Q1(d)",
     questionText: "State one metabolic role of lipids in cells.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “Best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "Provide energy or hormone production or other correct", marks: 4, openList: true },
@@ -15747,6 +15909,7 @@ export const CARDS: SecCard[] = [
     id: "bio-2026-hl-q1-e", topicId: "bio-1-2", conceptId: "fat-soluble-vitamins",
     section: "A", questionRef: "2026 HL Q1(e)",
     questionText: "Identify one vitamin that is soluble in lipids.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “Best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "A or D or E or K", marks: 4 },
@@ -15761,6 +15924,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2026 HL Q1(f)",
     stem: "(e) Identify one vitamin that is soluble in lipids.",
     questionText: "State one deficiency disorder of the vitamin identified in part (e) or of any other named vitamin.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “Best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Any correct vitamin deficiency to match named vitamin", marks: 4 },
@@ -18954,6 +19118,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 HL Q1(a)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Give one example of a trace element in the human diet.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4) i.e. best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "Iron or zinc or copper or any correct example", marks: 4 },
@@ -18968,6 +19133,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 HL Q1(b)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Name the three chemical elements found in all lipids.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4) i.e. best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "Carbon (C), Hydrogen (H) and Oxygen (O)", marks: 4, contextNote: "All three" },
@@ -18982,6 +19148,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 HL Q1(c)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Name the basic unit that makes up lipids.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4) i.e. best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "3 Fatty Acids (joined to) glycerol or Triglyceride", marks: 4 },
@@ -18996,6 +19163,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 HL Q1(d)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Respiration is an example of a metabolic pathway in organisms. What type of metabolic pathway is in question?",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4) i.e. best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "Catabolic (Catabolism)", marks: 4 },
@@ -19010,6 +19178,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 HL Q1(e)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "What is meant by the term polysaccharide?",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4) i.e. best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "Many (greater than two) sugar (or named monosaccharide) units (or molecules)", marks: 4 },
@@ -19024,6 +19193,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 HL Q1(f)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Name a storage polysaccharide found in animals.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4) i.e. best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "Glycogen", marks: 4 },
@@ -19038,7 +19208,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 HL Q2(a)",
     stem: "Answer this question in relation to the principles of experimentation. A scientist carried out a trial, to investigate the effect of herbal (plant) extract on the rate of recovery from the common cold. Ten friends suffering from the common cold were chosen to participate in the trial. These were divided into two groups of five. Everyone in group A was given a glass of herbal extract to drink and everyone in group B given a glass of water to drink. Their rate of recovery was monitored over a 24 hour period.",
     questionText: "What is the purpose of carrying out an experiment?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "To test the hypothesis (or explanation or conclusion or prediction or idea)", marks: null },
     ],
@@ -19052,7 +19223,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 HL Q2(b)",
     stem: "Answer this question in relation to the principles of experimentation. A scientist carried out a trial, to investigate the effect of herbal (plant) extract on the rate of recovery from the common cold. Ten friends suffering from the common cold were chosen to participate in the trial. These were divided into two groups of five. Everyone in group A was given a glass of herbal extract to drink and everyone in group B given a glass of water to drink. Their rate of recovery was monitored over a 24 hour period.",
     questionText: "Why is a control normally used when carrying out an experiment?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "To compare (the results of the experiment)", marks: null },
     ],
@@ -19066,7 +19238,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 HL Q2(c)",
     stem: "Answer this question in relation to the principles of experimentation. A scientist carried out a trial, to investigate the effect of herbal (plant) extract on the rate of recovery from the common cold. Ten friends suffering from the common cold were chosen to participate in the trial. These were divided into two groups of five. Everyone in group A was given a glass of herbal extract to drink and everyone in group B given a glass of water to drink. Their rate of recovery was monitored over a 24 hour period.",
     questionText: "Which group was the control group?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "B or (group drinking glass of water)", marks: null },
     ],
@@ -19080,9 +19253,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 HL Q2(d)",
     stem: "Answer this question in relation to the principles of experimentation. A scientist carried out a trial, to investigate the effect of herbal (plant) extract on the rate of recovery from the common cold. Ten friends suffering from the common cold were chosen to participate in the trial. These were divided into two groups of five. Everyone in group A was given a glass of herbal extract to drink and everyone in group B given a glass of water to drink. Their rate of recovery was monitored over a 24 hour period.",
     questionText: "Give two reasons why the method of selecting the participants reduces the reliability of the results.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Not random or biased (or unfair) / only friends (or implied) / (sample) size too small", marks: null, group: {"claimMax":2,"perOption":3,"options":["Not random or biased (or unfair)","only friends (or implied)","(sample) size too small"]} },
+    { id: "r1", kind: "anyN", verbatim: "Not random or biased (or unfair) / only friends (or implied) / (sample) size too small", marks: null, group: {"claimMax":2,"perOption":0,"options":["Not random or biased (or unfair)","only friends (or implied)","(sample) size too small"]} },
     ],
   } as SecCard,
   {
@@ -19094,9 +19268,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 HL Q2(e)",
     stem: "Answer this question in relation to the principles of experimentation. A scientist carried out a trial, to investigate the effect of herbal (plant) extract on the rate of recovery from the common cold. Ten friends suffering from the common cold were chosen to participate in the trial. These were divided into two groups of five. Everyone in group A was given a glass of herbal extract to drink and everyone in group B given a glass of water to drink. Their rate of recovery was monitored over a 24 hour period.",
     questionText: "Using examples from the text, other than the selection of participants, give two ways to show how the experimental design could be improved.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Longer period of time / same volume in each glass / repeat / double blind testing (or no labels on glass)", marks: null, contextNote: "NOT SAMPLE SELECTION", group: {"claimMax":2,"perOption":3,"options":["Longer period of time","same volume in each glass","repeat","double blind testing (or no labels on glass)"]} },
+    { id: "r1", kind: "anyN", verbatim: "Longer period of time / same volume in each glass / repeat / double blind testing (or no labels on glass)", marks: null, contextNote: "NOT SAMPLE SELECTION", group: {"claimMax":2,"perOption":0,"options":["Longer period of time","same volume in each glass","repeat","double blind testing (or no labels on glass)"]} },
     ],
   } as SecCard,
   {
@@ -19108,7 +19283,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 HL Q3(a)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "Spindle fibres contract during metaphase of mitosis.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "F", marks: null },
     ],
@@ -19122,7 +19298,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 HL Q3(b)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "Glucose is produced by yeast cells during fermentation.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "F", marks: null },
     ],
@@ -19136,7 +19313,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 HL Q3(c)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "The process of translation results in a protein being made.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "T", marks: null },
     ],
@@ -19150,7 +19328,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 HL Q3(d)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "Prokaryotic cells contain a nucleus.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "F", marks: null },
     ],
@@ -19164,7 +19343,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 HL Q3(e)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "Darwin and Wallace proposed the Theory of Natural Selection.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "T", marks: null },
     ],
@@ -19178,7 +19358,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 HL Q3(f)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "A mutation to a cell’s DNA always has a negative impact for the cell.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "F", marks: null },
     ],
@@ -19192,7 +19373,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 HL Q3(g)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "The ribosome of the cell contains the chromosomes.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "F", marks: null },
     ],
@@ -19206,7 +19388,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 HL Q4(a)",
     stem: "The diagram shows part of the structure of DNA.",
     questionText: "What do the letters DNA stand for?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Deoxyribonucleic Acid", marks: null },
     ],
@@ -19228,7 +19411,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 HL Q4(b)",
     stem: "The diagram shows part of the structure of DNA.",
     questionText: "Identify molecule G.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Guanine", marks: null },
     ],
@@ -19256,7 +19440,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 HL Q4(c)",
     stem: "The diagram shows part of the structure of DNA.",
     questionText: "The structure labelled J is a sub‐unit of DNA. Identify the structure labelled J.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Nucleotide", marks: null },
     ],
@@ -19284,7 +19469,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 HL Q4(d)",
     stem: "The diagram shows part of the structure of DNA.",
     questionText: "Name the part labelled K.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Base pair or complementary bases", marks: null },
     ],
@@ -19312,7 +19498,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 HL Q4(e)",
     stem: "The diagram shows part of the structure of DNA.",
     questionText: "What type of bonding occurs at L?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Hydrogen (bonding)", marks: null },
     ],
@@ -19340,7 +19527,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 HL Q4(f)",
     stem: "The diagram shows part of the structure of DNA.",
     questionText: "State one structural difference between DNA and RNA, other than the number of strands.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "DNA has (the sugar) deoxyribose and RNA has (the sugar) ribose or DNA has deoxyribose and RNA does not or RNA has ribose and DNA does not or DNA has (the base) Thymine and RNA has (the base) Uracil or DNA has the base Thymine and RNA does not or RNA has the base Uracil and DNA does not or RNA has shorter (strand)", marks: null, contextNote: "Any one difference" },
     ],
@@ -19362,7 +19550,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 HL Q4(g)",
     stem: "The diagram shows part of the structure of DNA.",
     questionText: "Give one non‐nuclear location of DNA in cells.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Chloroplast or Mitochondrion", marks: null },
     ],
@@ -19384,7 +19573,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 HL Q5(a)",
     stem: "Give one function of each of the following structures in the human body:",
     questionText: "Cones in the eye.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "To detect colour", marks: null },
     ],
@@ -19398,7 +19588,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 HL Q5(b)",
     stem: "Give one function of each of the following structures in the human body:",
     questionText: "The optic nerve.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "To send impulse (or message) from eye to brain", marks: null },
     ],
@@ -19412,7 +19603,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 HL Q5(c)",
     stem: "Give one function of each of the following structures in the human body:",
     questionText: "Iris in the eye.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "To control the amount of light entering (the eye).", marks: null, contextNote: "Accept controls pupil size" },
     ],
@@ -19426,7 +19618,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 HL Q5(d)",
     stem: "Give one function of each of the following structures in the human body:",
     questionText: "The Eustachian tube in the ear.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "To equalise (or balance) pressure or to relieve pressure or to prevent pressure build up", marks: null },
     ],
@@ -19440,7 +19633,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 HL Q5(e)",
     stem: "Give one function of each of the following structures in the human body:",
     questionText: "The semi‐circular canals in the ear.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "(To control) balance", marks: null },
     ],
@@ -19454,7 +19648,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 HL Q5(f)",
     stem: "Give one function of each of the following structures in the human body:",
     questionText: "Ligaments in joints.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "To join bone to bone", marks: null },
     ],
@@ -19468,7 +19663,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 HL Q5(g)",
     stem: "Give one function of each of the following structures in the human body:",
     questionText: "Cartilage around the ends of bones.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Shock absorber or to reduce friction (or described)", marks: null },
     ],
@@ -19482,7 +19678,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 HL Q6(a)",
     stem: "The diagram shows the structure of a sensory neuron in the human body.",
     questionText: "Identify the part of the neuron labelled B.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Axon", marks: null },
     ],
@@ -19507,7 +19704,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 HL Q6(b)",
     stem: "The diagram shows the structure of a sensory neuron in the human body.",
     questionText: "Name the substance (or group of substances) released by A during a nerve impulse.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Neurotransmitter (or named example)", marks: null },
     ],
@@ -19529,7 +19727,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 HL Q6(c)",
     stem: "The diagram shows the structure of a sensory neuron in the human body.",
     questionText: "Name the substance produced by the Schwann cell.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Myelin", marks: null },
     ],
@@ -19551,7 +19750,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 HL Q6(d)",
     stem: "The diagram shows the structure of a sensory neuron in the human body. (c) Name the substance produced by the Schwann cell.",
     questionText: "What is the function of this substance named at (c) during a nerve impulse?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "To speed up the impulse or to insulate (the axon)", marks: null },
     ],
@@ -19573,7 +19773,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 HL Q6(e)",
     stem: "The diagram shows the structure of a sensory neuron in the human body.",
     questionText: "Draw an arrow, in the box provided near the diagram, to show the direction of the impulse.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Arrow drawn on diagram From Right to Left", marks: null },
     ],
@@ -19594,7 +19795,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2020-hl-q6-f-paralysis", topicId: "bio-2-4", conceptId: "paralysis-cause-and-treatment",
     section: "A", questionRef: "2020 HL Q6(f) — paralysis",
     questionText: "Parkinson’s disease and paralysis are two disorders of the human nervous system. Choose either Parkinson’s disease or paralysis and suggest how it may be caused and treated.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Cause — Damage (injury) to Spinal Cord or Stroke or Cerebral palsy or Multiple sclerosis or other valid cause", marks: null },
     { id: "r2", kind: "alt", verbatim: "Treatment — Physical Therapy or Occupational Therapy or Electrical stimulation of Spinal Cord or surgery other valid treatment", marks: null },
@@ -19608,7 +19810,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2020-hl-q6-f-parkinsons-disease", topicId: "bio-2-4", conceptId: "parkinsons-disease-cause-and-treatment",
     section: "A", questionRef: "2020 HL Q6(f) — parkinsons-disease",
     questionText: "Parkinson’s disease and paralysis are two disorders of the human nervous system. Choose either Parkinson’s disease or paralysis and suggest how it may be caused and treated.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Cause — Decrease in dopamine levels or decrease in serotonin levels or Unknown or Genetic (mutations) factors or Environmental factors or mild stroke or drug induced or aging or other valid cause", marks: null },
     { id: "r2", kind: "alt", verbatim: "Treatment — Levo (L)-Dopa (with carbidopa) or serotonin (or dopamine) mimicking drug or exercise or Physiotherapy or Deep Brain stimulation or other valid treatment", marks: null },
@@ -20093,7 +20296,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write a balanced chemical equation to summarise photosynthesis.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "All formulae correct", marks: 3, contextNote: "6CO2 + 6H2O → C6H12O6 + 6O2" },
+    { id: "r1", kind: "criterion", verbatim: "All formulae correct", marks: 3, printedAnswer: "6CO2 + 6H2O → C6H12O6 + 6O2" },
     { id: "r2", kind: "criterion", verbatim: "Correctly balanced", marks: 3 },
     ],
   } as SecCard,
@@ -21518,6 +21721,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2019 HL Q1(a)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "State the two main reasons why food is required by all living organisms.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4) i.e. best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "Energy (source) or (cellular) respiration", marks: 2 },
@@ -21533,6 +21737,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2019 HL Q1(b)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "What is the ratio of hydrogen atoms to oxygen atoms in a carbohydrate?",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4) i.e. best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "2:1", marks: 4 },
@@ -21547,6 +21752,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2019 HL Q1(c)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Give a structural role of lipids in cells.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4) i.e. best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "(Component of) membrane(s)", marks: 4 },
@@ -21561,6 +21767,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2019 HL Q1(d)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Give a metabolic role of lipids in cells.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4) i.e. best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "Energy (source or store)", marks: 4 },
@@ -21575,6 +21782,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2019 HL Q1(e)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Give an example of a fat‐soluble vitamin.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4) i.e. best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "A, D, E, K", marks: 4, contextNote: "[allow letters or names]" },
@@ -21589,6 +21797,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2019 HL Q1(f)",
     stem: "Answer any five of the following parts (a) to (f): (e) Give an example of a fat‐soluble vitamin.",
     questionText: "Name a disorder due to a dietary deficiency of the vitamin referred to in (e).",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4) i.e. best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "A = e.g. Night blindness D = e.g. Osteomalacia or osteoporosis (adults)/ or rickets (children) E = e.g. Anaemia K = e.g. Bleeding (or easy bruising)", marks: 4 },
@@ -21603,7 +21812,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2019 HL Q2(a)",
     stem: "In relation to the principles of experimentation:",
     questionText: "What is meant by the term hypothesis?",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Proposed (or possible) explanation or an explanation of an observation or an educated guess or untested (or unproven) idea or prediction", marks: null },
     ],
@@ -21617,7 +21827,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2019 HL Q2(b)",
     stem: "In relation to the principles of experimentation:",
     questionText: "Explain what is meant by double‐blind testing.",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Neither the tester nor the subject knows who gets the drug (or who gets the placebo)", marks: null },
     ],
@@ -21631,7 +21842,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2019 HL Q2(c)",
     stem: "In relation to the principles of experimentation:",
     questionText: "Explain the necessity for random selection.",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Reduces bias or greater reliability or greater validity (or accuracy) (of results or of data) or fair (test)", marks: null },
     ],
@@ -21645,9 +21857,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2019 HL Q2(d)",
     stem: "In relation to the principles of experimentation:",
     questionText: "Give two other features of good experimental design.",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "A control / only one variable / safe (procedure) / large sample size / repeatable / replicates", marks: null, contextNote: "[do not allow random selection or double-blind testing]", group: {"claimMax":2,"perOption":4,"options":["A control","only one variable","safe (procedure)","large sample size","repeatable","replicates"]} },
+    { id: "r1", kind: "anyN", verbatim: "A control / only one variable / safe (procedure) / large sample size / repeatable / replicates", marks: null, contextNote: "[do not allow random selection or double-blind testing]", group: {"claimMax":2,"perOption":0,"options":["A control","only one variable","safe (procedure)","large sample size","repeatable","replicates"]} },
     ],
   } as SecCard,
   {
@@ -21659,7 +21872,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2019 HL Q2(e)",
     stem: "In relation to the principles of experimentation:",
     questionText: "Where are the results of scientific research usually first published?",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "A scientific journal (or publication or website) or named scientific journal", marks: null },
     ],
@@ -21673,7 +21887,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2019 HL Q2(f)",
     stem: "In relation to the principles of experimentation:",
     questionText: "Why is it important that scientists publish the results of their research?",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "For peer review or so that others can learn (from their work) or so others can repeat it or information made widely available", marks: null },
     ],
@@ -21687,7 +21902,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2019 HL Q3(a)",
     stem: "Organisation is one of the characteristics of life. This includes organisation of cells.",
     questionText: "What is meant by the term tissue?",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "(A group of) cells with the same function or (a group of) cells working together", marks: null },
     ],
@@ -21701,9 +21917,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2019 HL Q3(b)",
     stem: "Organisation is one of the characteristics of life. This includes organisation of cells.",
     questionText: "Name two types of animal tissue.",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Epithelial (or epidermis) / muscle / connective / nervous / adipose / blood / bone / cartilage / tendon / ligament", marks: null, group: {"claimMax":2,"perOption":4,"options":["Epithelial (or epidermis)","muscle","connective","nervous","adipose","blood","bone","cartilage","tendon","ligament"]} },
+    { id: "r1", kind: "anyN", verbatim: "Epithelial (or epidermis) / muscle / connective / nervous / adipose / blood / bone / cartilage / tendon / ligament", marks: null, group: {"claimMax":2,"perOption":0,"options":["Epithelial (or epidermis)","muscle","connective","nervous","adipose","blood","bone","cartilage","tendon","ligament"]} },
     ],
   } as SecCard,
   {
@@ -21715,7 +21932,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2019 HL Q3(c)",
     stem: "Organisation is one of the characteristics of life. This includes organisation of cells. (b) Name two types of animal tissue.",
     questionText: "State how each of these tissue types is adapted to carry out its function.",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Correct adaptation matching named tissues", marks: null },
     ],
@@ -21729,7 +21947,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2019 HL Q3(d)",
     stem: "Organisation is one of the characteristics of life. This includes organisation of cells.",
     questionText: "Stem cell research is an application of tissue culture. What is meant by the term tissue culture?",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Growth of cells on (or in) a medium or growth of cells in vitro", marks: null, contextNote: "[Allow growth of cells outside an organism or growth of cells outside the body]" },
     ],
@@ -21743,9 +21962,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2019 HL Q3(e)",
     stem: "Organisation is one of the characteristics of life. This includes organisation of cells.",
     questionText: "Give one other application of tissue culture.",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Plant breeding / micro-propagation or example / plant propagation / vegetative propagation / skin grafts / cancer research or example of cancer research / IVF or described / vaccine production / antibody production / replacement organs", marks: null, contextNote: "[Do not allow any reference to stem cells]", group: {"claimMax":1,"perOption":4,"options":["Plant breeding","micro-propagation or example","plant propagation","vegetative propagation","skin grafts","cancer research or example of cancer research","IVF or described","vaccine production","antibody production","replacement organs"]} },
+    { id: "r1", kind: "anyN", verbatim: "Plant breeding / micro-propagation or example / plant propagation / vegetative propagation / skin grafts / cancer research or example of cancer research / IVF or described / vaccine production / antibody production / replacement organs", marks: null, contextNote: "[Do not allow any reference to stem cells]", group: {"claimMax":1,"perOption":0,"options":["Plant breeding","micro-propagation or example","plant propagation","vegetative propagation","skin grafts","cancer research or example of cancer research","IVF or described","vaccine production","antibody production","replacement organs"]} },
     ],
   } as SecCard,
   {
@@ -21757,7 +21977,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2019 HL Q4(a)",
     stem: "The photograph below is of plant cells undergoing different stages of mitosis. The cells are not shown in any particular order.",
     questionText: "Which type of microscope is used in the school laboratory to observe cells like these?",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Light (microscope)", marks: null },
     ],
@@ -21779,9 +22000,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2019 HL Q4(b)",
     stem: "The photograph below is of plant cells undergoing different stages of mitosis. The cells are not shown in any particular order.",
     questionText: "The first cell is in prophase. Give two observable events that happen during prophase.",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Nuclear membrane disappears (or breaks down) / spindle forms / chromosomes are visible or chromosomes become shorter (or thicker) / chromosomes are double stranded", marks: null, group: {"claimMax":2,"perOption":4,"options":["Nuclear membrane disappears (or breaks down)","spindle forms","chromosomes are visible or chromosomes become shorter (or thicker)","chromosomes are double stranded"]} },
+    { id: "r1", kind: "anyN", verbatim: "Nuclear membrane disappears (or breaks down) / spindle forms / chromosomes are visible or chromosomes become shorter (or thicker) / chromosomes are double stranded", marks: null, group: {"claimMax":2,"perOption":0,"options":["Nuclear membrane disappears (or breaks down)","spindle forms","chromosomes are visible or chromosomes become shorter (or thicker)","chromosomes are double stranded"]} },
     ],
     figure: {
           "candId": "biology-2019-hl-q4-mitosis",
@@ -21801,7 +22023,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2019 HL Q4(c)",
     stem: "The photograph below is of plant cells undergoing different stages of mitosis. The cells are not shown in any particular order.",
     questionText: "On the photograph, use the letter M to label a cell that is undergoing metaphase.",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Sixth cell from LH end", marks: null },
     ],
@@ -21823,7 +22046,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2019 HL Q4(d)",
     stem: "The photograph below is of plant cells undergoing different stages of mitosis. The cells are not shown in any particular order.",
     questionText: "On the photograph, use the letter A to label a cell that is undergoing anaphase.",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Second cell from LH end", marks: null },
     ],
@@ -21844,7 +22068,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2019-hl-q4-e", topicId: "bio-2-3", conceptId: "cytokinesis",
     section: "A", questionRef: "2019 HL Q4(e)",
     questionText: "After mitosis, the cell divides in two. This happens differently in animal cells and in plant cells. Describe what happens in animal cells and in plant cells during this stage.",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "In animal cells — Cleavage (or furrow) or described", marks: null },
     { id: "r2", kind: "alt", verbatim: "In plant cells — (Cell) plate or described", marks: null },
@@ -21859,7 +22084,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2019 HL Q5(a)",
     stem: "Some typical human red blood cells are shown below. They are disc shaped.",
     questionText: "What word is used to describe the shape of the two faces of these cells?",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Concave or biconcave", marks: null },
     ],
@@ -21881,7 +22107,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2019 HL Q5(b)",
     stem: "Some typical human red blood cells are shown below. They are disc shaped.",
     questionText: "Red blood cells are wider than some capillaries. What feature of red blood cells allows them to pass through the narrow capillaries?",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Flexible or described", marks: null },
     ],
@@ -21903,7 +22130,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2019 HL Q5(c)",
     stem: "Some typical human red blood cells are shown below. They are disc shaped.",
     questionText: "Name the molecule in red blood cells that carries oxygen.",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Haemoglobin", marks: null },
     ],
@@ -21925,7 +22153,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2019 HL Q5(d)",
     stem: "Some typical human red blood cells are shown below. They are disc shaped.",
     questionText: "Human red blood cells live for about 120 days. Give a reason for this, based on the composition of these cells.",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "No nucleus or no mitochondria or no organelles or cannot reproduce", marks: null },
     ],
@@ -21947,7 +22176,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2019 HL Q5(e)1",
     stem: "Some typical human red blood cells are shown below. They are disc shaped. Give a location in the body where red blood cells are:",
     questionText: "1. Produced.",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"},
     rows: [
     { id: "r1", kind: "point", verbatim: "(Bone) marrow", marks: null },
     ],
@@ -21969,7 +22199,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2019 HL Q5(e)2",
     stem: "Some typical human red blood cells are shown below. They are disc shaped. Give a location in the body where red blood cells are:",
     questionText: "2. Usually broken down.",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Liver or spleen", marks: null },
     ],
@@ -21991,7 +22222,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2019 HL Q5(f)",
     stem: "Some typical human red blood cells are shown below. They are disc shaped.",
     questionText: "Red blood cells are transported in the blood plasma. Name the transport fluid in humans that does not contain red blood cells.",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Lymph", marks: null },
     ],
@@ -22013,7 +22245,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2019 HL Q6(a)",
     stem: "The diagram shows microscopic detail of an alveolus and a capillary from the human lung.",
     questionText: "Name the blood vessel from which the capillary arises.",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Pulmonary artery (arteriole)", marks: null },
     ],
@@ -22035,9 +22268,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2019 HL Q6(b)",
     stem: "The diagram shows microscopic detail of an alveolus and a capillary from the human lung.",
     questionText: "Give any three features of alveoli or their capillaries that allow for efficient gas exchange.",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"}, totalMarks: 12,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Membrane (or wall) is thin (or is 1 cell thick) / Large surface area / Large numbers / Moist surface / Wall is thin (or is 1 cell thick) / Close contact with alveoli / Large number or (capillary) network or highly branched / large surface area", marks: null, group: {"claimMax":3,"perOption":4,"options":["Membrane (or wall) is thin (or is 1 cell thick)","Large surface area","Large numbers","Moist surface","Wall is thin (or is 1 cell thick)","Close contact with alveoli","Large number or (capillary) network or highly branched","large surface area"]} },
+    { id: "r1", kind: "anyN", verbatim: "Membrane (or wall) is thin (or is 1 cell thick) / Large surface area / Large numbers / Moist surface / Wall is thin (or is 1 cell thick) / Close contact with alveoli / Large number or (capillary) network or highly branched / large surface area", marks: null, group: {"claimMax":3,"perOption":0,"options":["Membrane (or wall) is thin (or is 1 cell thick)","Large surface area","Large numbers","Moist surface","Wall is thin (or is 1 cell thick)","Close contact with alveoli","Large number or (capillary) network or highly branched","large surface area"]} },
     ],
     figure: {
           "candId": "biology-2019-hl-q6-alveolus",
@@ -22056,7 +22290,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2019-hl-q6-c-asthma", topicId: "bio-2-6", conceptId: "asthma-cause-and-treatment",
     section: "A", questionRef: "2019 HL Q6(c) — asthma",
     questionText: "Name a disorder of the human breathing system and suggest how it is caused and treated.",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"}, totalMarks: 12,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Disorder — Asthma", marks: null },
     { id: "r2", kind: "alt", verbatim: "Cause — Pet dander or allergens or smoke or dust", marks: null },
@@ -22071,7 +22306,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2019-hl-q6-c-bronchitis", topicId: "bio-2-6", conceptId: "bronchitis-cause-and-treatment",
     section: "A", questionRef: "2019 HL Q6(c) — bronchitis",
     questionText: "Name a disorder of the human breathing system and suggest how it is caused and treated.",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"}, totalMarks: 12,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 2 + 6"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Disorder — Bronchitis", marks: null },
     { id: "r2", kind: "alt", verbatim: "Cause — Viruses or bacteria or smoke or airborne particles", marks: null },
@@ -22087,7 +22323,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2019 HL Q7(a)(i)",
     stem: "State a use of each of the following in the biology laboratory.",
     questionText: "Biuret reagent (a solution containing copper sulfate and sodium hydroxide).",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(a)","totalMarks":6,"allocationSource":"scheme","notation":"4 + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "(To test for) protein", marks: null },
     ],
@@ -22101,7 +22338,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2019 HL Q7(a)(ii)",
     stem: "State a use of each of the following in the biology laboratory.",
     questionText: "Benedict’s (or Fehling’s) solution.",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(a)","totalMarks":6,"allocationSource":"scheme","notation":"4 + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "(To test for) reducing sugar", marks: null },
     ],
@@ -22115,7 +22353,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2019 HL Q7(b)(i)1",
     stem: "When preparing a sample of cheek cells on a microscope slide, why did you:",
     questionText: "1. Place a coverslip over the cells?",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 2 + 2 + 8"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b)","totalMarks":24,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 2 + 2 + 8"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "To prevent (the cells) from drying out or to protect the (objective) lens (from water or from stain) or to hold sample in place or easier to see", marks: null },
     ],
@@ -22129,7 +22368,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2019 HL Q7(b)(i)2",
     stem: "When preparing a sample of cheek cells on a microscope slide, why did you:",
     questionText: "2. Apply methylene blue to the cells?",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 2 + 2 + 8"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b)","totalMarks":24,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 2 + 2 + 8"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "To stain (the cells) or to make (the cells) easier to see", marks: null },
     ],
@@ -22143,7 +22383,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2019 HL Q7(b)(ii)1",
     stem: "When extracting DNA from plant tissue, why did you use:",
     questionText: "1. Washing‐up liquid?",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 2 + 2 + 8"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b)","totalMarks":24,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 2 + 2 + 8"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Breakdown membrane", marks: null },
     ],
@@ -22157,7 +22398,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2019 HL Q7(b)(ii)2",
     stem: "When extracting DNA from plant tissue, why did you use:",
     questionText: "2. Freezer‐cold ethanol?",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 2 + 2 + 8"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b)","totalMarks":24,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 2 + 2 + 8"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "To precipitate (the DNA) or to make (the DNA) insoluble or take (the DNA) out of solution or to make (the DNA) visible", marks: null },
     ],
@@ -22171,7 +22413,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2019 HL Q7(b)(iii)1",
     stem: "When using seeds to investigate the effect of IAA on plant tissue, why did you:",
     questionText: "1. Carry out a serial dilution of an IAA solution?",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 2 + 2 + 8"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b)","totalMarks":24,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 2 + 2 + 8"},
     rows: [
     { id: "r1", kind: "point", verbatim: "(To make solutions of) different concentrations (of IAA)", marks: null, contextNote: "The SEC deemed this part outside the range of the Biology syllabus and not examinable: every candidate who attempted any part of Q7(b) was credited with its marks. The scheme prints this as a possible answer." },
     ],
@@ -22185,7 +22428,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2019 HL Q7(b)(iii)2",
     stem: "When using seeds to investigate the effect of IAA on plant tissue, why did you:",
     questionText: "2. Place the seeds on a grid in Petri dishes?",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 2 + 2 + 8"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b)","totalMarks":24,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 2 + 2 + 8"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "To measure the growth (of root or shoot accurately)", marks: null, contextNote: "The SEC deemed this part outside the range of the Biology syllabus and not examinable: every candidate who attempted any part of Q7(b) was credited with its marks. The scheme prints this as a possible answer." },
     ],
@@ -22199,7 +22443,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2019 HL Q7(b)(iv)1",
     stem: "When carrying out an activity to investigate osmosis:",
     questionText: "1. Why did you use Visking™tubing?",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 2 + 2 + 8"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b)","totalMarks":24,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 2 + 2 + 8"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "To act as a selectively permeable membrane or to mimic the plasma membrane", marks: null, contextNote: "The SEC deemed this part outside the range of the Biology syllabus and not examinable: every candidate who attempted any part of Q7(b) was credited with its marks. The scheme prints this as a possible answer." },
     ],
@@ -22213,7 +22458,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2019 HL Q7(b)(iv)2",
     stem: "When carrying out an activity to investigate osmosis:",
     questionText: "2. How did you know osmosis had taken place?",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 2 + 2 + 8"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b)","totalMarks":24,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 2 + 2 + 8"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Mass of tubing increased (or decreased) or tubing got fuller (or less full) or increased turgidity", marks: null, contextNote: "The SEC deemed this part outside the range of the Biology syllabus and not examinable: every candidate who attempted any part of Q7(b) was credited with its marks. The scheme prints this as a possible answer." },
     ],
@@ -22227,7 +22473,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2019 HL Q8(a)(i)",
     stem: "Yeast cells produce alcohol (ethanol) in a process called fermentation.",
     questionText: "Is oxygen necessary for this process?",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q8(a)","totalMarks":6,"allocationSource":"scheme","notation":"4 + 2"},
     rows: [
     { id: "r1", kind: "gate", verbatim: "No", marks: null, exactTermRequired: true },
     ],
@@ -22241,7 +22488,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2019 HL Q8(a)(ii)",
     stem: "Yeast cells produce alcohol (ethanol) in a process called fermentation.",
     questionText: "Where in the cell does this process take place?",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q8(a)","totalMarks":6,"allocationSource":"scheme","notation":"4 + 2"},
     rows: [
     { id: "r1", kind: "gate", verbatim: "Cytosol or cytoplasm", marks: null, exactTermRequired: true },
     ],
@@ -22270,7 +22518,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2019 HL Q8(b)(ii)",
     stem: "Answer the following in relation to a laboratory activity you carried out to prepare alcohol using yeast, and to show its presence.",
     questionText: "From which substance did the yeast make the alcohol?",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 6"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q8(b)(ii)–(vii)","totalMarks":18,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 6"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Glucose or sugar or other named sugar [allow starch]", marks: null },
     ],
@@ -22284,7 +22533,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2019 HL Q8(b)(iii)",
     stem: "Answer the following in relation to a laboratory activity you carried out to prepare alcohol using yeast, and to show its presence.",
     questionText: "What is the optimum temperature for this fermentation process?",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 6"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q8(b)(ii)–(vii)","totalMarks":18,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 6"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Any temperature or range within 20 °C – 35 °C", marks: null },
     ],
@@ -22298,7 +22548,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2019 HL Q8(b)(iv)",
     stem: "Answer the following in relation to a laboratory activity you carried out to prepare alcohol using yeast, and to show its presence.",
     questionText: "How did you maintain this temperature at a constant level for the duration of the fermentation?",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 6"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q8(b)(ii)–(vii)","totalMarks":18,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 6"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Water bath or incubator", marks: null },
     ],
@@ -22312,7 +22563,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2019 HL Q8(b)(v)",
     stem: "Answer the following in relation to a laboratory activity you carried out to prepare alcohol using yeast, and to show its presence.",
     questionText: "How did you know when the fermentation was finished?",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 6"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q8(b)(ii)–(vii)","totalMarks":18,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 6"},
     rows: [
     { id: "r1", kind: "point", verbatim: "No more gas (carbon dioxide) produced / no more bubbles", marks: null },
     ],
@@ -22326,7 +22578,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2019 HL Q8(b)(vi)",
     stem: "Answer the following in relation to a laboratory activity you carried out to prepare alcohol using yeast, and to show its presence.",
     questionText: "How did you test for the presence of alcohol?",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 6"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q8(b)(ii)–(vii)","totalMarks":18,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 6"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Iodoform test or (potassium) iodide (or I-) and (sodium) hypochlorite (or ClO-)", marks: null },
     ],
@@ -22340,7 +22593,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2019 HL Q8(b)(vii)",
     stem: "Answer the following in relation to a laboratory activity you carried out to prepare alcohol using yeast, and to show its presence.",
     questionText: "Give the colour of the positive result of the test.",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 6"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q8(b)(ii)–(vii)","totalMarks":18,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 6"},
     rows: [
     { id: "r1", kind: "gate", verbatim: "Yellow", marks: null, exactTermRequired: true },
     ],
@@ -22354,7 +22608,7 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2019 HL Q9(a)",
     stem: "In the course of your practical studies you prepared and examined with a microscope a transverse section (T.S.) of a dicotyledonous (dicot) plant stem.",
     questionText: "What is meant by the term dicotyledonous?",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2"}, totalMarks: 8,
+    tariffModel: {"kind":"orderedSplit","notation":"4 + 2"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "Two", marks: null },
     { id: "r2", kind: "point", verbatim: "Seed leaves", marks: null },
@@ -22369,7 +22623,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2019 HL Q9(b)(i)",
     stem: "Answer the following questions in relation to your preparation and microscopic examination of a transverse section of a dicotyledonous stem.",
     questionText: "Name the plant you used.",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 6"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q9(b)(i)–(v)","totalMarks":18,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 6"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Buttercup or sunflower or rose or ivy or busy lizzy or geranium or other named dicot", marks: null },
     ],
@@ -22383,7 +22638,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2019 HL Q9(b)(ii)",
     stem: "Answer the following questions in relation to your preparation and microscopic examination of a transverse section of a dicotyledonous stem.",
     questionText: "Why is it important to use a very thin section when examining the tissues in the stem?",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 6"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q9(b)(i)–(v)","totalMarks":18,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 6"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "To allow light to pass through (effectively or well) or to see (the cells) clearly", marks: null },
     ],
@@ -22397,9 +22653,10 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2019 HL Q9(b)(iii)",
     stem: "Answer the following questions in relation to your preparation and microscopic examination of a transverse section of a dicotyledonous stem.",
     questionText: "Describe two steps you took to cut the stem safely.",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 6"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q9(b)(i)–(v)","totalMarks":18,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 6"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Microtome or (backed or safety) blade or scalpel or sharp knife / stem held in pith (or named support) / cut away from body", marks: null, group: {"claimMax":2,"perOption":4,"options":["Microtome or (backed or safety) blade or scalpel or sharp knife","stem held in pith (or named support)","cut away from body"]} },
+    { id: "r1", kind: "anyN", verbatim: "Microtome or (backed or safety) blade or scalpel or sharp knife / stem held in pith (or named support) / cut away from body", marks: null, group: {"claimMax":2,"perOption":0,"options":["Microtome or (backed or safety) blade or scalpel or sharp knife","stem held in pith (or named support)","cut away from body"]} },
     ],
   } as SecCard,
   {
@@ -22411,7 +22668,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2019 HL Q9(b)(iv)",
     stem: "Answer the following questions in relation to your preparation and microscopic examination of a transverse section of a dicotyledonous stem.",
     questionText: "How did you transfer the section to the microscope slide?",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 6"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q9(b)(i)–(v)","totalMarks":18,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 6"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Paintbrush or forceps or tweezers or blade or finger", marks: null },
     ],
@@ -22425,7 +22683,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2019 HL Q9(b)(v)",
     stem: "Answer the following questions in relation to your preparation and microscopic examination of a transverse section of a dicotyledonous stem.",
     questionText: "Name the part of the microscope you used to bring the section into a sharp focus.",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2 + 2 + 2 + 2 + 6"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q9(b)(i)–(v)","totalMarks":18,"allocationSource":"scheme","notation":"4 + 2 + 2 + 2 + 2 + 6"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Fine (or coarse) wheel (or knob or adjuster)", marks: null },
     ],
@@ -23823,6 +24082,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2018 HL Q1(a)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Give the two main reasons why living organisms require food.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4) i.e. best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "Energy (source) or (cellular) respiration", marks: 2 },
@@ -23838,6 +24098,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2018 HL Q1(b)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "What is a polysaccharide?",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4) i.e. best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "(A carbohydrate or molecule composed of) many sugar (or named monosaccharide) units (or molecules)", marks: 4 },
@@ -23852,6 +24113,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2018 HL Q1(c)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Name the main structural polysaccharide in plants.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4) i.e. best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "Cellulose [allow pectin]", marks: 4 },
@@ -23866,6 +24128,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2018 HL Q1(d)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Describe the composition of a triglyceride molecule.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4) i.e. best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "Glycerol and three fatty acids", marks: 4 },
@@ -23880,6 +24143,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2018 HL Q1(e)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Give a structural role of lipids in the human body.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4) i.e. best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "(Found in) membranes [allow insulation]", marks: 4 },
@@ -23894,6 +24158,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2018 HL Q1(f)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Name a test or give the chemicals used to demonstrate the presence of protein in a food sample.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4) i.e. best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "Biuret or copper sulfate and sodium hydroxide", marks: 4 },
@@ -23908,7 +24173,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2018 HL Q2(a)",
     stem: "From your knowledge of ecology, explain the following terms:",
     questionText: "Biotic factor.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Living (factor)", marks: null },
     ],
@@ -23922,7 +24188,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2018 HL Q2(b)",
     stem: "From your knowledge of ecology, explain the following terms:",
     questionText: "Habitat.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Where an organism (or a plant or an animal) lives [allow plurals]", marks: null },
     ],
@@ -23936,7 +24203,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2018 HL Q2(c)",
     stem: "From your knowledge of ecology, explain the following terms:",
     questionText: "Community.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "All the organisms in an area (or habitat or ecosystem)", marks: null },
     ],
@@ -23950,7 +24218,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2018 HL Q2(d)",
     stem: "From your knowledge of ecology, explain the following terms:",
     questionText: "Population.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "All the organisms of a (particular) species (living in an area) or all the organisms of the same species (living in an area)", marks: null },
     ],
@@ -23963,7 +24232,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q2-e", topicId: "bio-3-1", conceptId: "niche",
     section: "A", questionRef: "2018 HL Q2(e)",
     questionText: "From your knowledge of ecology, explain the following terms:\nNiche.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "The role of an organism (or plant or animal or population) (in its ecosystem)", marks: null },
     ],
@@ -23977,7 +24247,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2018 HL Q2(f)",
     stem: "From your knowledge of ecology, explain the following terms:",
     questionText: "Biosphere.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "The part of the earth (planet) where life can exist or the part of the earth (planet) inhabited by (living) organisms", marks: null },
     ],
@@ -23991,7 +24262,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2018 HL Q2(g)",
     stem: "From your knowledge of ecology, explain the following terms:",
     questionText: "Qualitative survey.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "(To establish) the presence (or absence) of species (or organism)", marks: null },
     ],
@@ -24005,7 +24277,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2018 HL Q3(a)",
     stem: "The diagram represents the cell cycle.",
     questionText: "What stage of the cell cycle is represented by X?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "X = Interphase", marks: null },
     ],
@@ -24030,7 +24303,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2018 HL Q3(b)",
     stem: "The diagram represents the cell cycle.",
     questionText: "There are two types of cell division, mitosis and meiosis. Define mitosis.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "(Cell or nuclear division) forming two", marks: null },
     { id: "r2", kind: "alt", verbatim: "Identical (daughter) cells (or nuclei) or same chromosome number as parent", marks: null },
@@ -24053,9 +24327,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2018 HL Q3(c)",
     stem: "The diagram represents the cell cycle.",
     questionText: "State two ways in which meiosis differs from mitosis.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Four (new cells or nuclei) produced / variation (or not identical) / chromosome number halved", marks: null, group: {"claimMax":2,"perOption":5,"options":["Four (new cells or nuclei) produced","variation (or not identical)","chromosome number halved"]} },
+    { id: "r1", kind: "anyN", verbatim: "Four (new cells or nuclei) produced / variation (or not identical) / chromosome number halved", marks: null, group: {"claimMax":2,"perOption":0,"options":["Four (new cells or nuclei) produced","variation (or not identical)","chromosome number halved"]} },
     ],
     figure: {
           "candId": "biology-2018-hl-q3-cell-cycle",
@@ -24075,7 +24350,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2018 HL Q3(d)",
     stem: "The diagram represents the cell cycle.",
     questionText: "Explain the term cancer.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "(A group of disorders due to) uncontrolled", marks: null },
     { id: "r2", kind: "point", verbatim: "(Rate of) mitosis (or cell division)", marks: null },
@@ -24097,7 +24373,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q4-a", topicId: "bio-3-3", conceptId: "genetic-engineering",
     section: "A", questionRef: "2018 HL Q4(a)",
     questionText: "What is meant by the term genetic engineering?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Manipulation of genes or alteration of genes or alteration of genotypes or alteration of DNA", marks: null },
     ],
@@ -24110,7 +24387,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q4-b", topicId: "bio-3-3", conceptId: "steps-of-genetic-engineering",
     section: "A", questionRef: "2018 HL Q4(b)",
     questionText: "Genetic engineering involves the following steps but not necessarily in the order given. Rewrite these steps, placing them in the correct order.\nTransformation; Cutting; Isolation; Expression.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "1. Isolation / 2. Cutting / 3. Transformation / 4. Expression", marks: null },
     ],
@@ -24123,7 +24401,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q4-c-isolation", topicId: "bio-3-3", conceptId: "isolation-in-genetic-engineering",
     section: "A", questionRef: "2018 HL Q4(c) — Isolation",
     questionText: "Briefly explain what is meant by isolation and expression in relation to genetic engineering.\nIsolation.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Identifying (or locating) gene or removal of a gene (or of a piece of DNA or of a plasmid)", marks: null },
     ],
@@ -24136,7 +24415,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q4-c-expression", topicId: "bio-3-3", conceptId: "expression-in-genetic-engineering",
     section: "A", questionRef: "2018 HL Q4(c) — Expression",
     questionText: "Briefly explain what is meant by isolation and expression in relation to genetic engineering.\nExpression.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "(The gene causes the) production of protein (or product)", marks: null },
     ],
@@ -24149,7 +24429,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q4-d", topicId: "bio-3-3", conceptId: "plasmids",
     section: "A", questionRef: "2018 HL Q4(d)",
     questionText: "In genetic engineering, DNA molecules called cloning vectors are used during transformation. Name the rings of DNA contained in bacteria that may be used as cloning vectors.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Plasmids", marks: null },
     ],
@@ -24162,9 +24443,10 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q4-e", topicId: "bio-3-3", conceptId: "applications-of-genetic-engineering",
     section: "A", questionRef: "2018 HL Q4(e)",
     questionText: "Give one application of genetic engineering in any two of: an animal, a plant, a micro‐organism.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "in animals: Clotting factors or lactose-free milk or growth hormone or other valid answer / in plants: Resistance to herbicides (or to pests) or slow ripening or longer shelf life or fruit colour or rice producing Vitamin A or improved yield or other valid answer / in micro-organisms: Production of interferon (or of insulin or of hormones or of vaccines or of antibodies or of antibiotics) or oil breakdown or other valid answer", marks: null, group: {"claimMax":2,"perOption":5,"options":["in animals: Clotting factors or lactose-free milk or growth hormone or other valid answer","in plants: Resistance to herbicides (or to pests) or slow ripening or longer shelf life or fruit colour or rice producing Vitamin A or improved yield or other valid answer","in micro-organisms: Production of interferon (or of insulin or of hormones or of vaccines or of antibodies or of antibiotics) or oil breakdown or other valid answer"]} },
+    { id: "r1", kind: "anyN", verbatim: "in animals: Clotting factors or lactose-free milk or growth hormone or other valid answer / in plants: Resistance to herbicides (or to pests) or slow ripening or longer shelf life or fruit colour or rice producing Vitamin A or improved yield or other valid answer / in micro-organisms: Production of interferon (or of insulin or of hormones or of vaccines or of antibodies or of antibiotics) or oil breakdown or other valid answer", marks: null, group: {"claimMax":2,"perOption":0,"options":["in animals: Clotting factors or lactose-free milk or growth hormone or other valid answer","in plants: Resistance to herbicides (or to pests) or slow ripening or longer shelf life or fruit colour or rice producing Vitamin A or improved yield or other valid answer","in micro-organisms: Production of interferon (or of insulin or of hormones or of vaccines or of antibodies or of antibiotics) or oil breakdown or other valid answer"]} },
     ],
   } as SecCard,
   {
@@ -24175,7 +24457,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q5-a", topicId: "bio-2-4", conceptId: "auxin",
     section: "A", questionRef: "2018 HL Q5(a)",
     questionText: "What is an auxin?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "A plant growth regulator (or promoter or inhibitor)", marks: null },
     ],
@@ -24189,7 +24472,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2018 HL Q5(b)(i)",
     stem: "With regard to auxins, state:",
     questionText: "A precise location in plants where they are produced.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Shoot tips or root tips or meristematic (tissue) or seeds or buds or young leaves", marks: null },
     ],
@@ -24203,7 +24487,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2018 HL Q5(b)(ii)",
     stem: "With regard to auxins, state:",
     questionText: "One example of an inhibitory function.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Apical dominance or slows (prevents) the growth in side branches or slows mitosis (or slows cell division)", marks: null },
     ],
@@ -24216,7 +24501,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q5-c-i-shoot", topicId: "bio-2-4", conceptId: "unequal-auxin-in-shoot",
     section: "A", questionRef: "2018 HL Q5(c)(i) — shoot",
     questionText: "Exactly how does an unequal concentration of auxin in the elongation zone affect the growth of either a shoot or a root?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Shoot — higher auxin concentration results in higher rate of cell division (or more growth) (or vice-versa)", marks: null },
     ],
@@ -24229,7 +24515,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q5-c-i-root", topicId: "bio-2-4", conceptId: "unequal-auxin-in-root",
     section: "A", questionRef: "2018 HL Q5(c)(i) — root",
     questionText: "Exactly how does an unequal concentration of auxin in the elongation zone affect the growth of either a shoot or a root?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Root — higher auxin concentration results in lower rate of cell division (or less growth) (or vice-versa)", marks: null },
     ],
@@ -24242,7 +24529,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q5-c-ii-shoot", topicId: "bio-2-4", conceptId: "cause-of-unequal-auxin-in-shoot",
     section: "A", questionRef: "2018 HL Q5(c)(ii) — shoot",
     questionText: "Suggest what could cause an unequal concentration of auxin in a shoot or in a root?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Shoot — Difference in light direction (or explained) or gravity", marks: null },
     ],
@@ -24255,7 +24543,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q5-c-ii-root", topicId: "bio-2-4", conceptId: "cause-of-unequal-auxin-in-root",
     section: "A", questionRef: "2018 HL Q5(c)(ii) — root",
     questionText: "Suggest what could cause an unequal concentration of auxin in a shoot or in a root?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Root — Gravity or difference in water concentration", marks: null },
     ],
@@ -24268,9 +24557,10 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q5-d", topicId: "bio-2-4", conceptId: "uses-of-auxins",
     section: "A", questionRef: "2018 HL Q5(d)",
     questionText: "State two uses in horticulture of auxins or related compounds.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "(Promote) ripening in fruit / tissue culture / rooting powder / weed killers / seedless fruit", marks: null, group: {"claimMax":2,"perOption":5,"options":["(Promote) ripening in fruit","tissue culture","rooting powder","weed killers","seedless fruit"]} },
+    { id: "r1", kind: "anyN", verbatim: "(Promote) ripening in fruit / tissue culture / rooting powder / weed killers / seedless fruit", marks: null, group: {"claimMax":2,"perOption":0,"options":["(Promote) ripening in fruit","tissue culture","rooting powder","weed killers","seedless fruit"]} },
     ],
   } as SecCard,
   {
@@ -24282,7 +24572,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2018 HL Q6(a) — X",
     stem: "The diagram shows the structure of a nephron and part of its associated blood supply.",
     questionText: "Name the structures labelled X and Y.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Bowman’s capsule", marks: null },
     ],
@@ -24308,7 +24599,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2018 HL Q6(a) — Y",
     stem: "The diagram shows the structure of a nephron and part of its associated blood supply.",
     questionText: "Name the structures labelled X and Y.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Distal (convoluted) tubule (or DCT)", marks: null },
     ],
@@ -24334,7 +24626,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2018 HL Q6(b)",
     stem: "The diagram shows the structure of a nephron and part of its associated blood supply.",
     questionText: "Draw a line from the ‘Target area’ box above, to a precise location on the diagram to indicate where the hormone ADH has its effect.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Line drawn to distal convoluted tubule or to collecting duct", marks: null },
     ],
@@ -24356,7 +24649,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2018 HL Q6(c)",
     stem: "The diagram shows the structure of a nephron and part of its associated blood supply.",
     questionText: "Briefly describe the effect of ADH on its target area.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "It becomes more permeable to water or more water is reabsorbed", marks: null },
     ],
@@ -24378,7 +24672,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2018 HL Q6(d)",
     stem: "The diagram shows the structure of a nephron and part of its associated blood supply.",
     questionText: "What change in blood composition triggers the secretion of ADH?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Increasing (salt) concentration or decreasing water concentration", marks: null },
     ],
@@ -24400,7 +24695,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2018 HL Q6(e)",
     stem: "The diagram shows the structure of a nephron and part of its associated blood supply.",
     questionText: "Name the endocrine gland in which ADH is produced.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Hypothalamus [allow (posterior) pituitary]", marks: null },
     ],
@@ -24422,7 +24718,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2018 HL Q6(f)",
     stem: "The diagram shows the structure of a nephron and part of its associated blood supply.",
     questionText: "Suggest one possible treatment for kidney failure.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Dialysis or transplant", marks: null },
     ],
@@ -24443,7 +24740,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q7-a-i", topicId: "bio-u2", conceptId: "why-publish",
     section: "B", questionRef: "2018 HL Q7(a)(i)",
     questionText: "Why is it important that scientists publish the results of their research?",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(a)","totalMarks":6,"allocationSource":"scheme","notation":"4 + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Information made widely available or to spread knowledge or peer review", marks: null },
     ],
@@ -24456,7 +24754,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q7-a-ii", topicId: "bio-u2", conceptId: "avoiding-bias",
     section: "B", questionRef: "2018 HL Q7(a)(ii)",
     questionText: "How can scientists avoid bias in scientific experiments?",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(a)","totalMarks":6,"allocationSource":"scheme","notation":"4 + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Large sample size or replicates or double blind testing or random sampling or use of placebo", marks: null },
     ],
@@ -24470,7 +24769,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2018 HL Q7(b)(i)1",
     stem: "When carrying out certain experiments at the laboratory bench:",
     questionText: "1. How would you ensure that reactants or organisms are maintained at a constant pH over a period of a few hours?",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "(Use) a (pH) buffer", marks: null },
     ],
@@ -24484,7 +24784,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2018 HL Q7(b)(i)2",
     stem: "When carrying out certain experiments at the laboratory bench:",
     questionText: "2. How would you ensure that reactants or organisms are maintained at a constant temperature over a period of a few hours?",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Water bath or incubator", marks: null },
     ],
@@ -24498,7 +24799,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2018 HL Q7(b)(ii)1",
     stem: "When you used yeast to prepare alcohol:",
     questionText: "1. What other product was produced during the fermentation?",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Carbon dioxide (or CO2)", marks: null },
     ],
@@ -24512,7 +24814,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2018 HL Q7(b)(ii)2",
     stem: "When you used yeast to prepare alcohol:",
     questionText: "2. What test did you use to confirm the presence of alcohol?",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Iodoform (test) or sodium hypochlorite + potassium iodide or other valid test", marks: null },
     ],
@@ -24526,7 +24829,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2018 HL Q7(b)(iii)1",
     stem: "When using a microscope to examine biological specimens, describe how you:",
     questionText: "1. Calculated the magnifying power of the microscope.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Multiply (the power of the) eyepiece (lens) by (the power of the) objective (lens)", marks: null },
     ],
@@ -24540,7 +24844,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2018 HL Q7(b)(iii)2",
     stem: "When using a microscope to examine biological specimens, describe how you:",
     questionText: "2. Altered the amount of light shining on your specimens.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Adjust the diaphragm (or condenser) or adjust the lamp or adjust the mirror", marks: null },
     ],
@@ -24554,7 +24859,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2018 HL Q7(b)(iv)1",
     stem: "In relation to investigations you carried out on food, state:",
     questionText: "1. Why the brown paper used to test for the presence of fat should be allowed to dry out.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "To ensure (translucent) stain is not just water (or explained)", marks: null },
     ],
@@ -24568,7 +24874,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2018 HL Q7(b)(iv)2",
     stem: "In relation to investigations you carried out on food, state:",
     questionText: "2. Which other food test required the application of heat.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Reducing sugar or Benedict’s or Fehling’s (test)", marks: null },
     ],
@@ -24582,7 +24889,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2018 HL Q8(a)(i)",
     stem: "The process of photosynthesis in plants is divided into two stages, the light stage and the dark stage.",
     questionText: "Where in the cell does the dark stage take place?",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q8(a)","totalMarks":6,"allocationSource":"scheme","notation":"4 + 2"},
     rows: [
     { id: "r1", kind: "gate", verbatim: "Chloroplast", marks: null, exactTermRequired: true },
     ],
@@ -24596,7 +24904,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2018 HL Q8(a)(ii)",
     stem: "The process of photosynthesis in plants is divided into two stages, the light stage and the dark stage.",
     questionText: "Why is the dark stage called the dark stage?",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q8(a)","totalMarks":6,"allocationSource":"scheme","notation":"4 + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Light is not required or light independent or can occur in the dark", marks: null },
     ],
@@ -24610,7 +24919,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2018 HL Q8(b)(i)",
     stem: "Answer the following questions in relation to an activity that you carried out to investigate the influence of light intensity or carbon dioxide concentration on the rate of photosynthesis.",
     questionText: "Name the plant you used for this investigation.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q8(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Elodea (or pondweed) or named aquatic plant", marks: null },
     ],
@@ -24624,7 +24934,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2018 HL Q8(b)(ii)",
     stem: "Answer the following questions in relation to an activity that you carried out to investigate the influence of light intensity or carbon dioxide concentration on the rate of photosynthesis.",
     questionText: "Give a reason for using this plant.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q8(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "(Aquatic plant) produces bubbles or gas easily seen", marks: null },
     ],
@@ -24638,7 +24949,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2018 HL Q8(b)(iii)",
     stem: "Answer the following questions in relation to an activity that you carried out to investigate the influence of light intensity or carbon dioxide concentration on the rate of photosynthesis.",
     questionText: "How did you measure the rate of photosynthesis?",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q8(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "(Counted) the number of bubbles per unit time or (measured) the volume of gas per unit time (or per stated time)", marks: null },
     ],
@@ -24652,7 +24964,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2018 HL Q8(b)(iv)",
     stem: "Answer the following questions in relation to an activity that you carried out to investigate the influence of light intensity or carbon dioxide concentration on the rate of photosynthesis.",
     questionText: "Label the axes below, and sketch a graph to show how the rate of photosynthesis would change as your chosen factor varied over a wide range.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 12,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q8(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "X-axis = Light (intensity) or carbon dioxide (concentration) and Y-axis = rate or number of bubbles (or volume) per unit time (or per stated time)", marks: null },
     { id: "r2", kind: "criterion", verbatim: "Plot — Graph increasing", marks: null },
@@ -24676,7 +24989,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2018 HL Q8(b)(v)",
     stem: "Answer the following questions in relation to an activity that you carried out to investigate the influence of light intensity or carbon dioxide concentration on the rate of photosynthesis.",
     questionText: "Explain the shape of your graph.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q8(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "As light (intensity) increases or as carbon dioxide (concentration) increases, rate (or photosynthesis) increases", marks: null },
     { id: "r2", kind: "point", verbatim: "Rate levels off as saturation point reached (or due to limiting factor) (or explained)", marks: null },
@@ -24690,7 +25004,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q9-a-i", topicId: "bio-3-2", conceptId: "rhizopus",
     section: "B", questionRef: "2018 HL Q9(a)(i)",
     questionText: "Name the fungus, other than yeast, that you have studied as part of your course.",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q9(a)","totalMarks":6,"allocationSource":"scheme","notation":"4 + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Rhizopus", marks: null },
     ],
@@ -24703,7 +25018,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q9-a-ii", topicId: "bio-3-2", conceptId: "rhizopus-and-yeast",
     section: "B", questionRef: "2018 HL Q9(a)(ii)",
     questionText: "Give one way the fungus you have named in part (i) differs from yeast.",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q9(a)","totalMarks":6,"allocationSource":"scheme","notation":"4 + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Multicellular or has hyphae (or mycelium or rhizoids) or produces (zygo)spores", marks: null },
     ],
@@ -24717,9 +25033,10 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2018 HL Q9(b)(i)",
     stem: "Answer the following questions in relation to your investigation into the growth of leaf yeast using agar plates.",
     questionText: "Mention two aseptic techniques you carried out to ensure a pathogen‐free environment.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q9(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Minimal opening of containers / wash bench with disinfectant / flaming (or sterilising) instruments / wash hands or (wear gloves) / soak equipment in disinfectant", marks: null, group: {"claimMax":2,"perOption":4,"options":["Minimal opening of containers","wash bench with disinfectant","flaming (or sterilising) instruments","wash hands or (wear gloves)","soak equipment in disinfectant"]} },
+    { id: "r1", kind: "anyN", verbatim: "Minimal opening of containers / wash bench with disinfectant / flaming (or sterilising) instruments / wash hands or (wear gloves) / soak equipment in disinfectant", marks: null, group: {"claimMax":2,"perOption":0,"options":["Minimal opening of containers","wash bench with disinfectant","flaming (or sterilising) instruments","wash hands or (wear gloves)","soak equipment in disinfectant"]} },
     ],
   } as SecCard,
   {
@@ -24731,7 +25048,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2018 HL Q9(b)(ii)",
     stem: "Answer the following questions in relation to your investigation into the growth of leaf yeast using agar plates.",
     questionText: "What type of agar is recommended for optimal growth of yeast and other fungi?",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q9(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Malt (agar) [allow nutrient (agar)]", marks: null },
     ],
@@ -24745,9 +25063,10 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2018 HL Q9(b)(iii)",
     stem: "Answer the following questions in relation to your investigation into the growth of leaf yeast using agar plates.",
     questionText: "Describe how the plates were stored, from introduction of the yeast source until yeast growth was visible on the agar.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 12,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q9(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Right side up / (right-side up) for (first) 24 – 48 hours / upside down / in incubator (or at 15 - 30 ◦C) / for 2-7 days", marks: null, group: {"claimMax":3,"perOption":4,"options":["Right side up","(right-side up) for (first) 24 – 48 hours","upside down","in incubator (or at 15 - 30 ◦C)","for 2-7 days"]} },
+    { id: "r1", kind: "anyN", verbatim: "Right side up / (right-side up) for (first) 24 – 48 hours / upside down / in incubator (or at 15 - 30 ◦C) / for 2-7 days", marks: null, group: {"claimMax":3,"perOption":0,"options":["Right side up","(right-side up) for (first) 24 – 48 hours","upside down","in incubator (or at 15 - 30 ◦C)","for 2-7 days"]} },
     ],
   } as SecCard,
   {
@@ -24759,7 +25078,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2018 HL Q9(b)(iv)",
     stem: "Answer the following questions in relation to your investigation into the growth of leaf yeast using agar plates.",
     questionText: "How did you identify the leaf yeast growing on the agar?",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q9(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Pink (colonies)", marks: null },
     ],
@@ -24773,7 +25093,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2018 HL Q9(b)(v)",
     stem: "Answer the following questions in relation to your investigation into the growth of leaf yeast using agar plates.",
     questionText: "Suggest a reason why few or no leaf yeasts may have grown on the agar.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q9(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "(Air) pollution or time of year or recent rainfall or unsuitable temperature or wind or damage during handling or no yeast on leaf", marks: null },
     ],
@@ -24786,7 +25107,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q10-a-i", topicId: "bio-3-1", conceptId: "pyramid-of-numbers",
     section: "C", questionRef: "2018 HL Q10(a)(i)",
     questionText: "Draw a pyramid of numbers to represent the information in the food chain below. Rose bush Caterpillars Blackbirds Hawk",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 3 + 2"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q10(a)","totalMarks":9,"allocationSource":"scheme","notation":"4 + 3 + 2"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Correct pyramid", marks: null },
     ],
@@ -24807,7 +25129,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q10-a-ii", topicId: "bio-3-1", conceptId: "top-consumer",
     section: "C", questionRef: "2018 HL Q10(a)(ii)",
     questionText: "What term is used to describe the organisms at the top of food chains?",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 3 + 2"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q10(a)","totalMarks":9,"allocationSource":"scheme","notation":"4 + 3 + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Top (or tertiary) consumer(or carnivore or predator)", marks: null },
     ],
@@ -24820,7 +25143,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q10-a-iii", topicId: "bio-3-1", conceptId: "levels-in-a-pyramid",
     section: "C", questionRef: "2018 HL Q10(a)(iii)",
     questionText: "Explain why pyramids of numbers are usually restricted to three or four levels.",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 3 + 2"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q10(a)","totalMarks":9,"allocationSource":"scheme","notation":"4 + 3 + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Due to large energy loss (at each level) or to small energy transfer (at each level)", marks: null },
     ],
@@ -24834,9 +25158,10 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q10(b)(i)",
     stem: "Write notes on the following.",
     questionText: "Factors which influence the size of the human population.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 3(4) + 2 + 3(1)"}, totalMarks: 15,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q10(b)","totalMarks":27,"allocationSource":"scheme","notation":"2(5) + 3(4) + 2 + 3(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "War: high death rate or decrease (in population) / Famine: high death rate or decrease (in population) / Disease: high death rate or decrease (in population) / Contraception: low birth rate or decrease (in population)", marks: null, contextNote: "Named factor and matching note", group: {"claimMax":3,"perOption":5,"options":["War: high death rate or decrease (in population)","Famine: high death rate or decrease (in population)","Disease: high death rate or decrease (in population)","Contraception: low birth rate or decrease (in population)"]} },
+    { id: "r1", kind: "anyN", verbatim: "War: high death rate or decrease (in population) / Famine: high death rate or decrease (in population) / Disease: high death rate or decrease (in population) / Contraception: low birth rate or decrease (in population)", marks: null, contextNote: "Named factor and matching note", group: {"claimMax":3,"perOption":0,"options":["War: high death rate or decrease (in population)","Famine: high death rate or decrease (in population)","Disease: high death rate or decrease (in population)","Contraception: low birth rate or decrease (in population)"]} },
     ],
   } as SecCard,
   {
@@ -24848,9 +25173,10 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q10(b)(ii)",
     stem: "Write notes on the following.",
     questionText: "Organism adaptations.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 3(4) + 2 + 3(1)"}, totalMarks: 15,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q10(b)","totalMarks":27,"allocationSource":"scheme","notation":"2(5) + 3(4) + 2 + 3(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "A structural feature (or change) / a behavioural feature (or change) / example / matching benefit / natural selection or explained", marks: null, group: {"claimMax":3,"perOption":5,"options":["A structural feature (or change)","a behavioural feature (or change)","example","matching benefit","natural selection or explained"]} },
+    { id: "r1", kind: "anyN", verbatim: "A structural feature (or change) / a behavioural feature (or change) / example / matching benefit / natural selection or explained", marks: null, group: {"claimMax":3,"perOption":0,"options":["A structural feature (or change)","a behavioural feature (or change)","example","matching benefit","natural selection or explained"]} },
     ],
   } as SecCard,
   {
@@ -24862,9 +25188,10 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q10(b)(iii)",
     stem: "Write notes on the following.",
     questionText: "Conservation.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 3(4) + 2 + 3(1)"}, totalMarks: 15,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q10(b)","totalMarks":27,"allocationSource":"scheme","notation":"2(5) + 3(4) + 2 + 3(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Management of the environment / to maintain biodiversity / to prevent extinction / named practice / benefit of named practice", marks: null, group: {"claimMax":3,"perOption":5,"options":["Management of the environment","to maintain biodiversity","to prevent extinction","named practice","benefit of named practice"]} },
+    { id: "r1", kind: "anyN", verbatim: "Management of the environment / to maintain biodiversity / to prevent extinction / named practice / benefit of named practice", marks: null, group: {"claimMax":3,"perOption":0,"options":["Management of the environment","to maintain biodiversity","to prevent extinction","named practice","benefit of named practice"]} },
     ],
   } as SecCard,
   {
@@ -24875,9 +25202,10 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q10-c-i-moving-animals", topicId: "bio-3-1", conceptId: "estimating-moving-animals",
     section: "C", questionRef: "2018 HL Q10(c)(i) — moving-animals",
     questionText: "Describe the steps you would take to estimate the size of the population of a particular animal species in the ecosystem you have studied.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 2(4) + 3 + 3(1)"}, totalMarks: 25,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q10(c)","totalMarks":24,"allocationSource":"scheme","notation":"2(5) + 2(4) + 3 + 3(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Capture / how captured / mark / release in same place / recapture / count / formula or calculation described", marks: null, contextNote: "For moving animals:", group: {"claimMax":5,"perOption":5,"options":["Capture","how captured","mark","release in same place","recapture","count","formula or calculation described"]} },
+    { id: "r1", kind: "anyN", verbatim: "Capture / how captured / mark / release in same place / recapture / count / formula or calculation described", marks: null, contextNote: "For moving animals:", group: {"claimMax":5,"perOption":0,"options":["Capture","how captured","mark","release in same place","recapture","count","formula or calculation described"]} },
     ],
   } as SecCard,
   {
@@ -24888,9 +25216,10 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q10-c-i-sessile-animals", topicId: "bio-3-1", conceptId: "estimating-sessile-animals",
     section: "C", questionRef: "2018 HL Q10(c)(i) — sessile-animals",
     questionText: "Describe the steps you would take to estimate the size of the population of a particular animal species in the ecosystem you have studied.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 2(4) + 3 + 3(1)"}, totalMarks: 25,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q10(c)","totalMarks":24,"allocationSource":"scheme","notation":"2(5) + 2(4) + 3 + 3(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Quadrat / random / how random / count / repeat (several times) / record numbers (or area) / calculate population", marks: null, contextNote: "For sessile or slow-moving animals:", group: {"claimMax":5,"perOption":5,"options":["Quadrat","random","how random","count","repeat (several times)","record numbers (or area)","calculate population"]} },
+    { id: "r1", kind: "anyN", verbatim: "Quadrat / random / how random / count / repeat (several times) / record numbers (or area) / calculate population", marks: null, contextNote: "For sessile or slow-moving animals:", group: {"claimMax":5,"perOption":0,"options":["Quadrat","random","how random","count","repeat (several times)","record numbers (or area)","calculate population"]} },
     ],
   } as SecCard,
   {
@@ -24901,9 +25230,10 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q10-c-ii", topicId: "bio-3-1", conceptId: "abiotic-conditions",
     section: "C", questionRef: "2018 HL Q10(c)(ii)",
     questionText: "Name a plant from the ecosystem you have studied and indicate two abiotic conditions which favour its presence.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 2(4) + 3 + 3(1)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q10(c)","totalMarks":24,"allocationSource":"scheme","notation":"2(5) + 2(4) + 3 + 3(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "e.g. light (intensity) / (soil) pH / temperature / water (or rain) / other valid condition", marks: null, contextNote: "(Plant name) with two matching abiotic conditions", group: {"claimMax":2,"perOption":5,"options":["e.g. light (intensity)","(soil) pH","temperature","water (or rain)","other valid condition"]} },
+    { id: "r1", kind: "anyN", verbatim: "e.g. light (intensity) / (soil) pH / temperature / water (or rain) / other valid condition", marks: null, contextNote: "(Plant name) with two matching abiotic conditions", group: {"claimMax":2,"perOption":0,"options":["e.g. light (intensity)","(soil) pH","temperature","water (or rain)","other valid condition"]} },
     ],
   } as SecCard,
   {
@@ -24915,7 +25245,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q10(c)(iii)",
     stem: "(ii) Name a plant from the ecosystem you have studied and indicate two abiotic conditions which favour its presence.",
     questionText: "How did you measure any one of the abiotic conditions mentioned in (ii)?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 2(4) + 3 + 3(1)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q10(c)","totalMarks":24,"allocationSource":"scheme","notation":"2(5) + 2(4) + 3 + 3(1)"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Matching method to measure any one condition named in (ii)", marks: null },
     ],
@@ -24928,9 +25259,10 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q11-a-i", topicId: "bio-2-6", conceptId: "what-blood-carries",
     section: "C", questionRef: "2018 HL Q11(a)(i)",
     questionText: "Blood acts as a transport medium in the human body. Name two substances, other than food molecules and water, that are transported in the blood.",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2(2) + 1"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q11(a)","totalMarks":9,"allocationSource":"scheme","notation":"4 + 2(2) + 1"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Urea / hormones (or a named hormone) / antibodies / oxygen / carbon dioxide / (plasma) proteins / enzymes / clotting factors (or a named clotting factor)", marks: null, contextNote: "Any two", group: {"claimMax":2,"perOption":4,"options":["Urea","hormones (or a named hormone)","antibodies","oxygen","carbon dioxide","(plasma) proteins","enzymes","clotting factors (or a named clotting factor)"]} },
+    { id: "r1", kind: "anyN", verbatim: "Urea / hormones (or a named hormone) / antibodies / oxygen / carbon dioxide / (plasma) proteins / enzymes / clotting factors (or a named clotting factor)", marks: null, contextNote: "Any two", group: {"claimMax":2,"perOption":0,"options":["Urea","hormones (or a named hormone)","antibodies","oxygen","carbon dioxide","(plasma) proteins","enzymes","clotting factors (or a named clotting factor)"]} },
     ],
   } as SecCard,
   {
@@ -24942,9 +25274,10 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q11(a)(ii)",
     stem: "(i) Blood acts as a transport medium in the human body. Name two substances, other than food molecules and water, that are transported in the blood.",
     questionText: "Give the location in the body where each of the substances you named in (i) enters the blood.",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2(2) + 1"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q11(a)","totalMarks":9,"allocationSource":"scheme","notation":"4 + 2(2) + 1"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Urea enters at liver / hormones enter at endocrine gland / antibodies enter from (B) lymphocytes / oxygen enters at lungs (or alveoli) / carbon dioxide enters at cells / enzymes (or clotting factors or proteins) enter from liver", marks: null, contextNote: "Any two", group: {"claimMax":2,"perOption":4,"options":["Urea enters at liver","hormones enter at endocrine gland","antibodies enter from (B) lymphocytes","oxygen enters at lungs (or alveoli)","carbon dioxide enters at cells","enzymes (or clotting factors or proteins) enter from liver"]} },
+    { id: "r1", kind: "anyN", verbatim: "Urea enters at liver / hormones enter at endocrine gland / antibodies enter from (B) lymphocytes / oxygen enters at lungs (or alveoli) / carbon dioxide enters at cells / enzymes (or clotting factors or proteins) enter from liver", marks: null, contextNote: "Any two", group: {"claimMax":2,"perOption":0,"options":["Urea enters at liver","hormones enter at endocrine gland","antibodies enter from (B) lymphocytes","oxygen enters at lungs (or alveoli)","carbon dioxide enters at cells","enzymes (or clotting factors or proteins) enter from liver"]} },
     ],
   } as SecCard,
   {
@@ -24969,7 +25302,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q11-b-ii-1", topicId: "bio-2-6", conceptId: "sa-node",
     section: "C", questionRef: "2018 HL Q11(b)(ii)1",
     questionText: "1. State the precise location and describe the role of the sinoatrial (SA) node.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(3) + 2 + 2(1)"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q11(b)(ii)–(iii)","totalMarks":10,"allocationSource":"scheme","notation":"2(3) + 2 + 2(1)"},
     rows: [
     { id: "r1", kind: "gate", verbatim: "Right atrium", marks: null, exactTermRequired: true },
     { id: "r2", kind: "alt", verbatim: "Role of SA node — Generates (or sends) (electrical) impulses or causes contraction in the atria (or causes atrial systole) or controls the heart rate", marks: null, contextNote: "Accept ‘controls heart rate’ once only i.e. for role of either SA node or AV node" },
@@ -24983,7 +25317,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q11-b-ii-2", topicId: "bio-2-6", conceptId: "av-node",
     section: "C", questionRef: "2018 HL Q11(b)(ii)2",
     questionText: "2. State the precise location and describe the role of the atrioventricular (AV) node.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(3) + 2 + 2(1)"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q11(b)(ii)–(iii)","totalMarks":10,"allocationSource":"scheme","notation":"2(3) + 2 + 2(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "In septum between right atrium and right ventricle or in septum near tricuspid valve", marks: null },
     { id: "r2", kind: "alt", verbatim: "Role of AV node — Generates (or sends) (electrical) impulses or causes contraction in the ventricles (or causes ventricular systole) or controls the heart rate", marks: null, contextNote: "Accept ‘controls heart rate’ once only i.e. for role of either SA node or AV node" },
@@ -24997,7 +25332,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q11-b-iii", topicId: "bio-2-6", conceptId: "blood-pressure",
     section: "C", questionRef: "2018 HL Q11(b)(iii)",
     questionText: "What exactly is being measured when a person’s blood pressure is taken?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(3) + 2 + 2(1)"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q11(b)(ii)–(iii)","totalMarks":10,"allocationSource":"scheme","notation":"2(3) + 2 + 2(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Force of the blood against the wall of the artery or force required to stop flow of blood in the artery or systolic and diastolic pressures", marks: null },
     ],
@@ -25011,7 +25347,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q11(c)(i)1",
     stem: "Answer the following questions from your knowledge of the human nervous system. Outline the role of each of the following in the transmission of a nerve impulse:",
     questionText: "1. Dendrites",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 2(4) + 3 + 3(1)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q11(c)","totalMarks":24,"allocationSource":"scheme","notation":"2(5) + 2(4) + 3 + 3(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Receive impulses or carry impulses towards cell body", marks: null },
     ],
@@ -25025,7 +25362,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q11(c)(i)2",
     stem: "Answer the following questions from your knowledge of the human nervous system.",
     questionText: "Outline the role of each of the following in the transmission of a nerve impulse:\n2. Axon",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 2(4) + 3 + 3(1)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q11(c)","totalMarks":24,"allocationSource":"scheme","notation":"2(5) + 2(4) + 3 + 3(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Carries impulses away from cell body or carries impulses to effector (or named example)", marks: null },
     ],
@@ -25039,7 +25377,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q11(c)(i)3",
     stem: "Answer the following questions from your knowledge of the human nervous system. Outline the role of each of the following in the transmission of a nerve impulse:",
     questionText: "3. Cell body.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 2(4) + 3 + 3(1)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q11(c)","totalMarks":24,"allocationSource":"scheme","notation":"2(5) + 2(4) + 3 + 3(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Receives impulses or produces neurotransmitters or controls passage of impulses or passes impulse to axon", marks: null },
     ],
@@ -25053,9 +25392,10 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q11(c)(ii)",
     stem: "Answer the following questions from your knowledge of the human nervous system.",
     questionText: "Describe how a nerve impulse is transmitted across a synaptic cleft, from one neuron to the next.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 2(4) + 3 + 3(1)"}, totalMarks: 20,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q11(c)","totalMarks":24,"allocationSource":"scheme","notation":"2(5) + 2(4) + 3 + 3(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Impulse arrives (at synaptic knob) / neurotransmitter(or named) / released into synapse / diffuses across gap / binds to receptors / impulse starts in next neuron (post synaptic) / enzymes break down neurotransmitter or neurotransmitter recycled (or reabsorbed)", marks: null, group: {"claimMax":4,"perOption":5,"options":["Impulse arrives (at synaptic knob)","neurotransmitter(or named)","released into synapse","diffuses across gap","binds to receptors","impulse starts in next neuron (post synaptic)","enzymes break down neurotransmitter or neurotransmitter recycled (or reabsorbed)"]} },
+    { id: "r1", kind: "anyN", verbatim: "Impulse arrives (at synaptic knob) / neurotransmitter(or named) / released into synapse / diffuses across gap / binds to receptors / impulse starts in next neuron (post synaptic) / enzymes break down neurotransmitter or neurotransmitter recycled (or reabsorbed)", marks: null, group: {"claimMax":4,"perOption":0,"options":["Impulse arrives (at synaptic knob)","neurotransmitter(or named)","released into synapse","diffuses across gap","binds to receptors","impulse starts in next neuron (post synaptic)","enzymes break down neurotransmitter or neurotransmitter recycled (or reabsorbed)"]} },
     ],
   } as SecCard,
   {
@@ -25067,7 +25407,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q11(c)(iii)",
     stem: "Answer the following questions from your knowledge of the human nervous system.",
     questionText: "Explain the importance of the myelin sheath in the transmission of a nerve impulse.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 2(4) + 3 + 3(1)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q11(c)","totalMarks":24,"allocationSource":"scheme","notation":"2(5) + 2(4) + 3 + 3(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Speeds up (transmission of nerve impulse)", marks: null },
     ],
@@ -25080,7 +25421,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q12-a-i", topicId: "bio-1-2", conceptId: "why-atp",
     section: "C", questionRef: "2018 HL Q12(a)(i)",
     questionText: "Suggest an advantage to the cell of using ATP as an energy source, instead of breaking down a sugar molecule every time energy is needed.",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 3 + 2"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q12(a)","totalMarks":9,"allocationSource":"scheme","notation":"4 + 3 + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "ATP releases energy in suitable (or fixed or manageable) quantities or (energy) is available for immediate use or (energy) easily released or easily recycled", marks: null },
     ],
@@ -25093,7 +25435,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q12-a-ii", topicId: "bio-1-2", conceptId: "adenine-and-ribose",
     section: "C", questionRef: "2018 HL Q12(a)(ii)",
     questionText: "Name the nitrogenous base and the sugar present in ATP.",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 3 + 2"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q12(a)","totalMarks":9,"allocationSource":"scheme","notation":"4 + 3 + 2"},
     rows: [
     { id: "r1", kind: "gate", verbatim: "Adenine", marks: null, exactTermRequired: true },
     { id: "r2", kind: "gate", verbatim: "Ribose", marks: null, exactTermRequired: true },
@@ -25122,7 +25465,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q12(b)(ii)1",
     stem: "Answer the following questions from your knowledge of respiration.",
     questionText: "1. Name the storage polysaccharide in humans from which glucose is produced.",
-    tariffModel: {"kind":"orderedSplit","notation":"5 + 3(4) + 4(1)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q12(b)(ii)–(vi)","totalMarks":21,"allocationSource":"scheme","notation":"5 + 3(4) + 4(1)"},
     rows: [
     { id: "r1", kind: "gate", verbatim: "Glycogen", marks: null, exactTermRequired: true },
     ],
@@ -25136,7 +25480,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q12(b)(ii)2",
     stem: "Answer the following questions from your knowledge of respiration. 1. Name the storage polysaccharide in humans from which glucose is produced.",
     questionText: "2. Give one major storage location of this polysaccharide in the body.",
-    tariffModel: {"kind":"orderedSplit","notation":"5 + 3(4) + 4(1)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q12(b)(ii)–(vi)","totalMarks":21,"allocationSource":"scheme","notation":"5 + 3(4) + 4(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Liver or muscle", marks: null },
     ],
@@ -25150,7 +25495,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q12(b)(iii)",
     stem: "Answer the following questions from your knowledge of respiration.",
     questionText: "What happens to pyruvate molecules that prepares them for the Krebs cycle?",
-    tariffModel: {"kind":"orderedSplit","notation":"5 + 3(4) + 4(1)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q12(b)(ii)–(vi)","totalMarks":21,"allocationSource":"scheme","notation":"5 + 3(4) + 4(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Lose a carbon (atom) or lose CO2 or change from 3C to 2C or change to acetyl (Co-A)", marks: null },
     ],
@@ -25164,9 +25510,10 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q12(b)(iv)",
     stem: "Answer the following questions from your knowledge of respiration.",
     questionText: "Name three products of the Krebs cycle.",
-    tariffModel: {"kind":"orderedSplit","notation":"5 + 3(4) + 4(1)"}, totalMarks: 15,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q12(b)(ii)–(vi)","totalMarks":21,"allocationSource":"scheme","notation":"5 + 3(4) + 4(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "ATP / CO2 / NADH or hydrogen ions or electrons", marks: null, group: {"claimMax":3,"perOption":5,"options":["ATP","CO2","NADH or hydrogen ions or electrons"]} },
+    { id: "r1", kind: "anyN", verbatim: "ATP / CO2 / NADH or hydrogen ions or electrons", marks: null, group: {"claimMax":3,"perOption":0,"options":["ATP","CO2","NADH or hydrogen ions or electrons"]} },
     ],
   } as SecCard,
   {
@@ -25178,9 +25525,10 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q12(b)(v)",
     stem: "Answer the following questions from your knowledge of respiration. (iv) Name three products of the Krebs cycle.",
     questionText: "Briefly describe the fate of any one of the products mentioned in part (iv) above.",
-    tariffModel: {"kind":"orderedSplit","notation":"5 + 3(4) + 4(1)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q12(b)(ii)–(vi)","totalMarks":21,"allocationSource":"scheme","notation":"5 + 3(4) + 4(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "ATP: (Breaks down and) releases energy or used in active transport or used in anabolic reaction (or example) / CO2: Released into atmosphere or used in photosynthesis / NADH: (Breaks down and) releases electrons or links to the electron transport system / H (ions): Forms water", marks: null, group: {"claimMax":1,"perOption":5,"options":["ATP: (Breaks down and) releases energy or used in active transport or used in anabolic reaction (or example)","CO2: Released into atmosphere or used in photosynthesis","NADH: (Breaks down and) releases electrons or links to the electron transport system","H (ions): Forms water"]} },
+    { id: "r1", kind: "anyN", verbatim: "ATP: (Breaks down and) releases energy or used in active transport or used in anabolic reaction (or example) / CO2: Released into atmosphere or used in photosynthesis / NADH: (Breaks down and) releases electrons or links to the electron transport system / H (ions): Forms water", marks: null, group: {"claimMax":1,"perOption":0,"options":["ATP: (Breaks down and) releases energy or used in active transport or used in anabolic reaction (or example)","CO2: Released into atmosphere or used in photosynthesis","NADH: (Breaks down and) releases electrons or links to the electron transport system","H (ions): Forms water"]} },
     ],
   } as SecCard,
   {
@@ -25192,7 +25540,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q12(b)(vi)",
     stem: "Answer the following questions from your knowledge of respiration.",
     questionText: "What is the final electron acceptor in aerobic respiration?",
-    tariffModel: {"kind":"orderedSplit","notation":"5 + 3(4) + 4(1)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q12(b)(ii)–(vi)","totalMarks":21,"allocationSource":"scheme","notation":"5 + 3(4) + 4(1)"},
     rows: [
     { id: "r1", kind: "gate", verbatim: "Oxygen", marks: null, exactTermRequired: true },
     ],
@@ -25206,7 +25555,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q12(c)(i)",
     stem: "Answer the following questions from your knowledge of enzymes.",
     questionText: "Explain enzyme specificity with reference to the active site.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 2(4) + 3 + 3(1)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q12(c)","totalMarks":24,"allocationSource":"scheme","notation":"2(5) + 2(4) + 3 + 3(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Only one substrate", marks: null },
     { id: "r2", kind: "point", verbatim: "Fits (or matches) the (shape of) active site", marks: null },
@@ -25221,7 +25571,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q12(c)(ii)",
     stem: "Answer the following questions from your knowledge of enzymes.",
     questionText: "What happens to the activity of enzymes when they are placed in a medium outside of their optimum pH? Explain your answer.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 2(4) + 3 + 3(1)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q12(c)","totalMarks":24,"allocationSource":"scheme","notation":"2(5) + 2(4) + 3 + 3(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "What happens — (Activity is) reduced", marks: null },
     { id: "r2", kind: "alt", verbatim: "Why — Shape of active site (or enzyme) changed or (enzyme) denatured", marks: null },
@@ -25236,7 +25587,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q12(c)(iii)",
     stem: "Answer the following questions from your knowledge of enzymes.",
     questionText: "Name two substances used in the school laboratory to immobilise enzymes or yeast cells.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 2(4) + 3 + 3(1)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q12(c)","totalMarks":24,"allocationSource":"scheme","notation":"2(5) + 2(4) + 3 + 3(1)"},
     rows: [
     { id: "r1", kind: "gate", verbatim: "(Sodium) alginate", marks: null, exactTermRequired: true },
     { id: "r2", kind: "gate", verbatim: "Calcium chloride", marks: null, exactTermRequired: true },
@@ -25251,9 +25603,10 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q12(c)(iv)",
     stem: "Answer the following questions from your knowledge of enzymes.",
     questionText: "Give two advantages of using immobilised enzymes.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 2(4) + 3 + 3(1)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q12(c)","totalMarks":24,"allocationSource":"scheme","notation":"2(5) + 2(4) + 3 + 3(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Reusable (or longer-lasting) / recovered easily / pure product / (allows for) continuous flow process", marks: null, group: {"claimMax":2,"perOption":5,"options":["Reusable (or longer-lasting)","recovered easily","pure product","(allows for) continuous flow process"]} },
+    { id: "r1", kind: "anyN", verbatim: "Reusable (or longer-lasting) / recovered easily / pure product / (allows for) continuous flow process", marks: null, group: {"claimMax":2,"perOption":0,"options":["Reusable (or longer-lasting)","recovered easily","pure product","(allows for) continuous flow process"]} },
     ],
   } as SecCard,
   {
@@ -25265,7 +25618,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q13(a)(i)",
     stem: "Most organisms contain both nucleic acids, RNA and DNA.",
     questionText: "Name the biologically active entities, each of which contains only one type of nucleic acid.",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 3 + 2"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q13(a)","totalMarks":9,"allocationSource":"scheme","notation":"4 + 3 + 2"},
     rows: [
     { id: "r1", kind: "gate", verbatim: "Viruses", marks: null, exactTermRequired: true },
     ],
@@ -25279,7 +25633,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q13(a)(ii)",
     stem: "Most organisms contain both nucleic acids, RNA and DNA.",
     questionText: "Name two locations in eukaryotic cells where RNA but no DNA is found.",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 3 + 2"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q13(a)","totalMarks":9,"allocationSource":"scheme","notation":"4 + 3 + 2"},
     rows: [
     { id: "r1", kind: "gate", verbatim: "Cytosol or cytoplasm", marks: null, exactTermRequired: true },
     { id: "r2", kind: "gate", verbatim: "Ribosome", marks: null, exactTermRequired: true },
@@ -25294,7 +25649,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q13(b)(i) — Law of Segregation",
     stem: "Gregor Mendel studied the inheritance of various traits in pea plants. The results of some of his investigations are presented in the table.",
     questionText: "As a result of his work, he put forward two laws, the Law of Segregation and the Law of Independent Assortment. State each of these laws.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 3(4) + 2 + 3(1)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q13(b)","totalMarks":27,"allocationSource":"scheme","notation":"2(5) + 3(4) + 2 + 3(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Traits (or characteristics) are controlled by pairs of factors (or by pairs of genes) (or by a pair of alleles) which separate at gamete formation", marks: null },
     ],
@@ -25316,7 +25672,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q13(b)(i) — Law of Independent Assortment",
     stem: "Gregor Mendel studied the inheritance of various traits in pea plants. The results of some of his investigations are presented in the table.",
     questionText: "As a result of his work, he put forward two laws, the Law of Segregation and the Law of Independent Assortment. State each of these laws.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 3(4) + 2 + 3(1)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q13(b)","totalMarks":27,"allocationSource":"scheme","notation":"2(5) + 3(4) + 2 + 3(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Members of a pair of factors (or genes or alleles) separate independently of members of another pair or Each member of a pair of factors (or genes or alleles) can combine (randomly) with either member of another pair", marks: null },
     ],
@@ -25338,7 +25695,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q13(b)(ii)",
     stem: "Gregor Mendel studied the inheritance of various traits in pea plants. The results of some of his investigations are presented in the table.",
     questionText: "A dwarf pea plant with green seeds was crossed with a plant heterozygous for both height and seed colour. Indicate by means of a genetic cross, the possible genotypes and phenotypes of the progeny of this cross, if there is no linkage of genes.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 3(4) + 2 + 3(1)"}, totalMarks: 30,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q13(b)","totalMarks":27,"allocationSource":"scheme","notation":"2(5) + 3(4) + 2 + 3(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Parents — ttyy × TtYy", marks: null },
     { id: "r2", kind: "point", verbatim: "Gametes — ty TY, Ty, tY, ty", marks: null },
@@ -25365,7 +25723,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q13(b)(iii)",
     stem: "Gregor Mendel studied the inheritance of various traits in pea plants. The results of some of his investigations are presented in the table.",
     questionText: "Explain how the results of the cross in (ii) above would differ if the genes for height and seed colour were linked.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 3(4) + 2 + 3(1)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q13(b)","totalMarks":27,"allocationSource":"scheme","notation":"2(5) + 3(4) + 2 + 3(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "They would be mostly (or all) parental phenotypes or mostly (or all) tall, yellow and dwarf, green or no (or few) recombinants or no (or few) tall, green and dwarf, yellow or would not get same (1:1:1:1) ratio or less variation", marks: null },
     ],
@@ -25386,7 +25745,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q13-c-i", topicId: "bio-1-5", conceptId: "evolution",
     section: "C", questionRef: "2018 HL Q13(c)(i)",
     questionText: "What is meant by the term evolution?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 2(4) + 3 + 3(1)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q13(c)","totalMarks":24,"allocationSource":"scheme","notation":"2(5) + 2(4) + 3 + 3(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Inheritable (or genetic) change within a population (or species)", marks: null },
     { id: "r2", kind: "alt", verbatim: "In response to change in the environment or over time", marks: null },
@@ -25400,9 +25760,10 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q13-c-ii", topicId: "bio-1-5", conceptId: "natural-selection",
     section: "C", questionRef: "2018 HL Q13(c)(ii)",
     questionText: "Outline the theory of evolution by natural selection.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 2(4) + 3 + 3(1)"}, totalMarks: 15,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q13(c)","totalMarks":24,"allocationSource":"scheme","notation":"2(5) + 2(4) + 3 + 3(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Variation / competition / survival of better adapted / better adapted leave more offspring / traits passed on / new species", marks: null, group: {"claimMax":3,"perOption":5,"options":["Variation","competition","survival of better adapted","better adapted leave more offspring","traits passed on","new species"]} },
+    { id: "r1", kind: "anyN", verbatim: "Variation / competition / survival of better adapted / better adapted leave more offspring / traits passed on / new species", marks: null, group: {"claimMax":3,"perOption":0,"options":["Variation","competition","survival of better adapted","better adapted leave more offspring","traits passed on","new species"]} },
     ],
   } as SecCard,
   {
@@ -25413,7 +25774,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q13-c-iii-fossils", topicId: "bio-1-5", conceptId: "evidence-from-fossils",
     section: "C", questionRef: "2018 HL Q13(c)(iii) — fossils",
     questionText: "Describe evidence in support of evolution from any one named source.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 2(4) + 3 + 3(1)"}, totalMarks: 15,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q13(c)","totalMarks":24,"allocationSource":"scheme","notation":"2(5) + 2(4) + 3 + 3(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Source — Fossils", marks: null },
     { id: "r2", kind: "point", verbatim: "Fossils — Structure changing", marks: null },
@@ -25428,7 +25790,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q13-c-iii-embryology", topicId: "bio-1-5", conceptId: "evidence-from-embryology",
     section: "C", questionRef: "2018 HL Q13(c)(iii) — embryology",
     questionText: "Describe evidence in support of evolution from any one named source.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 2(4) + 3 + 3(1)"}, totalMarks: 15,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q13(c)","totalMarks":24,"allocationSource":"scheme","notation":"2(5) + 2(4) + 3 + 3(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Source — embryology", marks: null },
     { id: "r2", kind: "point", verbatim: "Embryology — Different organisms have similar embryo stages", marks: null },
@@ -25443,7 +25806,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q13-c-iii-anatomy", topicId: "bio-1-5", conceptId: "evidence-from-anatomy",
     section: "C", questionRef: "2018 HL Q13(c)(iii) — anatomy",
     questionText: "Describe evidence in support of evolution from any one named source.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 2(4) + 3 + 3(1)"}, totalMarks: 15,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q13(c)","totalMarks":24,"allocationSource":"scheme","notation":"2(5) + 2(4) + 3 + 3(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Source — anatomy", marks: null },
     { id: "r2", kind: "point", verbatim: "Anatomy — Named structure", marks: null },
@@ -25458,7 +25822,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q13-c-iii-biochemistry", topicId: "bio-1-5", conceptId: "evidence-from-biochemistry",
     section: "C", questionRef: "2018 HL Q13(c)(iii) — biochemistry",
     questionText: "Describe evidence in support of evolution from any one named source.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 2(4) + 3 + 3(1)"}, totalMarks: 15,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q13(c)","totalMarks":24,"allocationSource":"scheme","notation":"2(5) + 2(4) + 3 + 3(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Source — biochemistry", marks: null },
     { id: "r2", kind: "point", verbatim: "Biochemistry — Molecular structures common in related species", marks: null },
@@ -25473,10 +25838,11 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q14-a-i", topicId: "bio-2-5", conceptId: "dispersal",
     section: "C", questionRef: "2018 HL Q14(a)(i)",
     questionText: "Define dispersal in relation to seeds. Suggest two reasons why dispersal is important to plants.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 4(4) + 4(1)"}, totalMarks: 15,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q14(a)","totalMarks":30,"allocationSource":"scheme","notation":"2(5) + 4(4) + 4(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Carrying the seeds (away from the parent plant)", marks: null },
-    { id: "r2", kind: "anyN", verbatim: "Reduces competition / avoids overcrowding / ensures better survival rate / colonises new areas or increases numbers", marks: null, group: {"claimMax":2,"perOption":5,"options":["Reduces competition","avoids overcrowding","ensures better survival rate","colonises new areas or increases numbers"]} },
+    { id: "r2", kind: "anyN", verbatim: "Reduces competition / avoids overcrowding / ensures better survival rate / colonises new areas or increases numbers", marks: null, group: {"claimMax":2,"perOption":0,"options":["Reduces competition","avoids overcrowding","ensures better survival rate","colonises new areas or increases numbers"]} },
     ],
   } as SecCard,
   {
@@ -25487,7 +25853,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q14-a-ii", topicId: "bio-2-5", conceptId: "dormancy",
     section: "C", questionRef: "2018 HL Q14(a)(ii)",
     questionText: "Give one way in which a knowledge of seed dormancy is useful to humans.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 4(4) + 4(1)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q14(a)","totalMarks":30,"allocationSource":"scheme","notation":"2(5) + 4(4) + 4(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Correct environment for storage or optimum sowing time or maximise growing season or seed treatment before growth", marks: null },
     ],
@@ -25500,7 +25867,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q14-a-iii", topicId: "bio-2-5", conceptId: "conditions-for-germination",
     section: "C", questionRef: "2018 HL Q14(a)(iii)",
     questionText: "Other than water, name two essential environmental requirements for successful germination of seeds.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 4(4) + 4(1)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q14(a)","totalMarks":30,"allocationSource":"scheme","notation":"2(5) + 4(4) + 4(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Oxygen and (suitable) temperature", marks: null },
     ],
@@ -25513,7 +25881,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q14-a-iv", topicId: "bio-2-5", conceptId: "digestion-and-respiration-in-germination",
     section: "C", questionRef: "2018 HL Q14(a)(iv)",
     questionText: "What is the role of digestion and the role of respiration in seed germination?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 4(4) + 4(1)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q14(a)","totalMarks":30,"allocationSource":"scheme","notation":"2(5) + 4(4) + 4(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "(Provides) soluble nutrients (or food)", marks: null },
     { id: "r2", kind: "alt", verbatim: "Role of respiration in germination — Provides (or releases) energy for growth or provides energy for embryo", marks: null },
@@ -25528,7 +25897,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q14(a)(v)1",
     stem: "The graph below shows variations in the dry mass of peas over a period of time after germination. Give a reason for:",
     questionText: "1. The initial decrease in mass",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 4(4) + 4(1)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q14(a)","totalMarks":30,"allocationSource":"scheme","notation":"2(5) + 4(4) + 4(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Respiration or food being used up", marks: null },
     ],
@@ -25550,7 +25920,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q14(a)(v)2",
     stem: "The graph below shows variations in the dry mass of peas over a period of time after germination. Give a reason for:",
     questionText: "2. The subsequent increase in mass.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 4(4) + 4(1)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q14(a)","totalMarks":30,"allocationSource":"scheme","notation":"2(5) + 4(4) + 4(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Photosynthesis or food being made", marks: null },
     ],
@@ -25571,7 +25942,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q14-a-vi", topicId: "bio-2-5", conceptId: "food-store-in-seeds",
     section: "C", questionRef: "2018 HL Q14(a)(vi)",
     questionText: "Name a substance which, because of its changing quantities in the seed, could be responsible for the changes shown in the graph.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 4(4) + 4(1)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q14(a)","totalMarks":30,"allocationSource":"scheme","notation":"2(5) + 4(4) + 4(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Glucose (or other named sugar) or starch or lipids", marks: null },
     ],
@@ -25606,7 +25978,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q14-b-ii", topicId: "bio-2-2", conceptId: "where-photosynthesis-happens",
     section: "C", questionRef: "2018 HL Q14(b)(ii)",
     questionText: "Place the letter X on your diagram, to show the part of the leaf in which most photosynthesis occurs and explain why it occurs mostly there.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(3) + 4(1)"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q14(b)(ii)–(v)","totalMarks":16,"allocationSource":"scheme","notation":"4(3) + 4(1)"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "X in correct position (on palisade layer)", marks: null },
     { id: "r2", kind: "alt", verbatim: "Why there — Closer to sunlight or more chloroplasts", marks: null },
@@ -25620,9 +25993,10 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q14-b-iii", topicId: "bio-2-2", conceptId: "leaf-adaptations",
     section: "C", questionRef: "2018 HL Q14(b)(iii)",
     questionText: "State two other ways in which the leaf is well adapted for photosynthesis.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(3) + 4(1)"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q14(b)(ii)–(v)","totalMarks":16,"allocationSource":"scheme","notation":"4(3) + 4(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Flat (or broad) (or large surface area) / thin / air spaces / vascular system / large number of chloroplasts / stomata", marks: null, group: {"claimMax":2,"perOption":3,"options":["Flat (or broad) (or large surface area)","thin","air spaces","vascular system","large number of chloroplasts","stomata"]} },
+    { id: "r1", kind: "anyN", verbatim: "Flat (or broad) (or large surface area) / thin / air spaces / vascular system / large number of chloroplasts / stomata", marks: null, group: {"claimMax":2,"perOption":0,"options":["Flat (or broad) (or large surface area)","thin","air spaces","vascular system","large number of chloroplasts","stomata"]} },
     ],
   } as SecCard,
   {
@@ -25633,9 +26007,10 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q14-b-iv", topicId: "bio-2-6", conceptId: "gases-through-stomata",
     section: "C", questionRef: "2018 HL Q14(b)(iv)",
     questionText: "Name three substances which are involved in leaf metabolism and which pass through the stomata.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(3) + 4(1)"}, totalMarks: 9,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q14(b)(ii)–(v)","totalMarks":16,"allocationSource":"scheme","notation":"4(3) + 4(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Carbon dioxide / oxygen / water", marks: null, group: {"claimMax":3,"perOption":3,"options":["Carbon dioxide","oxygen","water"]} },
+    { id: "r1", kind: "anyN", verbatim: "Carbon dioxide / oxygen / water", marks: null, group: {"claimMax":3,"perOption":0,"options":["Carbon dioxide","oxygen","water"]} },
     ],
   } as SecCard,
   {
@@ -25646,7 +26021,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q14-b-v", topicId: "bio-2-6", conceptId: "stomata-and-carbon-dioxide",
     section: "C", questionRef: "2018 HL Q14(b)(v)",
     questionText: "The concentration of which gas influences the diameter of the stomata?",
-    tariffModel: {"kind":"orderedSplit","notation":"4(3) + 4(1)"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q14(b)(ii)–(v)","totalMarks":16,"allocationSource":"scheme","notation":"4(3) + 4(1)"},
     rows: [
     { id: "r1", kind: "gate", verbatim: "Carbon dioxide", marks: null, exactTermRequired: true },
     ],
@@ -25659,7 +26035,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q14-c-i", topicId: "bio-2-4", conceptId: "endocrine",
     section: "C", questionRef: "2018 HL Q14(c)(i)",
     questionText: "The pancreas is both an exocrine and endocrine organ. Define the term endocrine.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 4(4) + 4(1)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q14(c)","totalMarks":30,"allocationSource":"scheme","notation":"2(5) + 4(4) + 4(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Ductless or secretes (products) into bloodstream", marks: null },
     ],
@@ -25673,7 +26050,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q14(c)(ii)1",
     stem: "Using your knowledge of the endocrine role of the pancreas, state:",
     questionText: "1. A substance produced.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 4(4) + 4(1)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q14(c)","totalMarks":30,"allocationSource":"scheme","notation":"2(5) + 4(4) + 4(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Insulin", marks: null },
     ],
@@ -25687,7 +26065,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q14(c)(ii)2",
     stem: "Using your knowledge of the endocrine role of the pancreas, state:",
     questionText: "2. The name of the endocrine tissue in the pancreas that produces it.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 4(4) + 4(1)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q14(c)","totalMarks":30,"allocationSource":"scheme","notation":"2(5) + 4(4) + 4(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Islets of Langerhans", marks: null },
     ],
@@ -25701,7 +26080,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q14(c)(ii)3",
     stem: "Using your knowledge of the endocrine role of the pancreas, state: 1. A substance produced.",
     questionText: "3. A site of action of the substance mentioned in 1.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 4(4) + 4(1)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q14(c)","totalMarks":30,"allocationSource":"scheme","notation":"2(5) + 4(4) + 4(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "(Body) cells or liver", marks: null },
     ],
@@ -25715,7 +26095,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q14(c)(ii)4",
     stem: "Using your knowledge of the endocrine role of the pancreas, state: 1. A substance produced.",
     questionText: "4. The role of the substance mentioned in 1.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 4(4) + 4(1)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q14(c)","totalMarks":30,"allocationSource":"scheme","notation":"2(5) + 4(4) + 4(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Absorption of glucose from blood or lowers (or regulates) (blood) sugar levels", marks: null },
     ],
@@ -25728,9 +26109,10 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q14-c-iii", topicId: "bio-2-4", conceptId: "feedback",
     section: "C", questionRef: "2018 HL Q14(c)(iii)",
     questionText: "Describe how a feedback mechanism works in the human endocrine system.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 4(4) + 4(1)"}, totalMarks: 15,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q14(c)","totalMarks":30,"allocationSource":"scheme","notation":"2(5) + 4(4) + 4(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Production (or inhibition) of one hormone / inhibits (or stimulates) the production of / itself (or another hormone) / can be positive or negative", marks: null, contextNote: "[allow named hormones or other example]", group: {"claimMax":3,"perOption":5,"options":["Production (or inhibition) of one hormone","inhibits (or stimulates) the production of","itself (or another hormone)","can be positive or negative"]} },
+    { id: "r1", kind: "anyN", verbatim: "Production (or inhibition) of one hormone / inhibits (or stimulates) the production of / itself (or another hormone) / can be positive or negative", marks: null, contextNote: "[allow named hormones or other example]", group: {"claimMax":3,"perOption":0,"options":["Production (or inhibition) of one hormone","inhibits (or stimulates) the production of","itself (or another hormone)","can be positive or negative"]} },
     ],
   } as SecCard,
   {
@@ -25741,9 +26123,10 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q14-c-iv", topicId: "bio-2-4", conceptId: "hormone-supplements",
     section: "C", questionRef: "2018 HL Q14(c)(iv)",
     questionText: "Give two examples of the use of hormone supplements.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 4(4) + 4(1)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q14(c)","totalMarks":30,"allocationSource":"scheme","notation":"2(5) + 4(4) + 4(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Treatment of deficiency of named hormone (or of a named condition) / contraception / fertility treatments / HRT (for menopause) / any valid answer", marks: null, group: {"claimMax":2,"perOption":5,"options":["Treatment of deficiency of named hormone (or of a named condition)","contraception","fertility treatments","HRT (for menopause)","any valid answer"]} },
+    { id: "r1", kind: "anyN", verbatim: "Treatment of deficiency of named hormone (or of a named condition) / contraception / fertility treatments / HRT (for menopause) / any valid answer", marks: null, group: {"claimMax":2,"perOption":0,"options":["Treatment of deficiency of named hormone (or of a named condition)","contraception","fertility treatments","HRT (for menopause)","any valid answer"]} },
     ],
   } as SecCard,
   {
@@ -25754,7 +26137,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q15-a-i", topicId: "bio-3-2", conceptId: "bacteria-good-and-bad",
     section: "C", questionRef: "2018 HL Q15(a)(i)",
     questionText: "Give one example of a beneficial effect of bacteria, other than the production of antibiotics, and one example of a harmful effect of bacteria.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 4(4) + 4(1)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q15(a)","totalMarks":30,"allocationSource":"scheme","notation":"2(5) + 4(4) + 4(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Decomposition or nutrient recycling or food production or vaccine (or hormone) production or aid digestion or produce vitamins in digestive system", marks: null },
     { id: "r2", kind: "alt", verbatim: "Harmful effect of bacteria — Food decay or (cause) disease or pathogenic", marks: null },
@@ -25769,7 +26153,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q15(a)(ii)1",
     stem: "Bacteria reproduce asexually.",
     questionText: "1. Name the specific method of asexual reproduction used by bacteria.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 4(4) + 4(1)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q15(a)","totalMarks":30,"allocationSource":"scheme","notation":"2(5) + 4(4) + 4(1)"},
     rows: [
     { id: "r1", kind: "gate", verbatim: "Binary fission", marks: null, exactTermRequired: true },
     ],
@@ -25783,9 +26168,10 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q15(a)(ii)2",
     stem: "Bacteria reproduce asexually.",
     questionText: "2. Describe this process of asexual reproduction.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 4(4) + 4(1)"}, totalMarks: 15,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q15(a)","totalMarks":30,"allocationSource":"scheme","notation":"2(5) + 4(4) + 4(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "DNA replicates / cell elongates / DNA (copies) move to opposite sides / ingrowth of membrane (or walls) / cell splits in two", marks: null, group: {"claimMax":3,"perOption":5,"options":["DNA replicates","cell elongates","DNA (copies) move to opposite sides","ingrowth of membrane (or walls)","cell splits in two"]} },
+    { id: "r1", kind: "anyN", verbatim: "DNA replicates / cell elongates / DNA (copies) move to opposite sides / ingrowth of membrane (or walls) / cell splits in two", marks: null, group: {"claimMax":3,"perOption":0,"options":["DNA replicates","cell elongates","DNA (copies) move to opposite sides","ingrowth of membrane (or walls)","cell splits in two"]} },
     ],
   } as SecCard,
   {
@@ -25797,9 +26183,10 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q15(a)(iii)1",
     stem: "Penicillin is an example of an antibiotic produced in large quantities using the batch processing method.",
     questionText: "1. Describe batch processing.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 4(4) + 4(1)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q15(a)","totalMarks":30,"allocationSource":"scheme","notation":"2(5) + 4(4) + 4(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Fixed amount of nutrient added (at start) / product removed at the end / bacteria go through all (4/5) stages of the growth curve", marks: null, group: {"claimMax":2,"perOption":5,"options":["Fixed amount of nutrient added (at start)","product removed at the end","bacteria go through all (4/5) stages of the growth curve"]} },
+    { id: "r1", kind: "anyN", verbatim: "Fixed amount of nutrient added (at start) / product removed at the end / bacteria go through all (4/5) stages of the growth curve", marks: null, group: {"claimMax":2,"perOption":0,"options":["Fixed amount of nutrient added (at start)","product removed at the end","bacteria go through all (4/5) stages of the growth curve"]} },
     ],
   } as SecCard,
   {
@@ -25811,7 +26198,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q15(a)(iii)2",
     stem: "Penicillin is an example of an antibiotic produced in large quantities using the batch processing method.",
     questionText: "2. Explain why overuse of antibiotics is potentially dangerous.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 4(4) + 4(1)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q15(a)","totalMarks":30,"allocationSource":"scheme","notation":"2(5) + 4(4) + 4(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Development of resistant bacteria or described", marks: null },
     ],
@@ -25824,7 +26212,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q15-a-iv", topicId: "bio-3-2", conceptId: "endospores",
     section: "C", questionRef: "2018 HL Q15(a)(iv)",
     questionText: "How do certain bacteria survive when environmental conditions become unfavourable?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 4(4) + 4(1)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q15(a)","totalMarks":30,"allocationSource":"scheme","notation":"2(5) + 4(4) + 4(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "(Form an) endospore", marks: null },
     ],
@@ -25838,9 +26227,10 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q15(b)(i)",
     stem: "Give a detailed biological explanation for each of the following.",
     questionText: "Bile contains bile salts e.g. sodium hydrogencarbonate (NaHCO3).",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 4(4) + 4(1)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q15(b)","totalMarks":30,"allocationSource":"scheme","notation":"2(5) + 4(4) + 4(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "(They) emulsify fats / neutralise acid from stomach or neutralise chyme / provide optimum (or suitable) pH for enzymes (in the duodenum)", marks: null, group: {"claimMax":2,"perOption":5,"options":["(They) emulsify fats","neutralise acid from stomach or neutralise chyme","provide optimum (or suitable) pH for enzymes (in the duodenum)"]} },
+    { id: "r1", kind: "anyN", verbatim: "(They) emulsify fats / neutralise acid from stomach or neutralise chyme / provide optimum (or suitable) pH for enzymes (in the duodenum)", marks: null, group: {"claimMax":2,"perOption":0,"options":["(They) emulsify fats","neutralise acid from stomach or neutralise chyme","provide optimum (or suitable) pH for enzymes (in the duodenum)"]} },
     ],
   } as SecCard,
   {
@@ -25852,9 +26242,10 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q15(b)(ii)",
     stem: "Give a detailed biological explanation for each of the following.",
     questionText: "Active immunity results in long‐lasting immunity.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 4(4) + 4(1)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q15(b)","totalMarks":30,"allocationSource":"scheme","notation":"2(5) + 4(4) + 4(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Antibodies produced / by (body’s own) lymphocytes / (production of) memory cells", marks: null, group: {"claimMax":2,"perOption":5,"options":["Antibodies produced","by (body’s own) lymphocytes","(production of) memory cells"]} },
+    { id: "r1", kind: "anyN", verbatim: "Antibodies produced / by (body’s own) lymphocytes / (production of) memory cells", marks: null, group: {"claimMax":2,"perOption":0,"options":["Antibodies produced","by (body’s own) lymphocytes","(production of) memory cells"]} },
     ],
   } as SecCard,
   {
@@ -25866,9 +26257,10 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q15(b)(iii)",
     stem: "Give a detailed biological explanation for each of the following.",
     questionText: "Humans sweat during exercise.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 4(4) + 4(1)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q15(b)","totalMarks":30,"allocationSource":"scheme","notation":"2(5) + 4(4) + 4(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "(Body) temperature increases / sweat (or water) evaporates using heat from body / lowers (body) temperature", marks: null, group: {"claimMax":2,"perOption":5,"options":["(Body) temperature increases","sweat (or water) evaporates using heat from body","lowers (body) temperature"]} },
+    { id: "r1", kind: "anyN", verbatim: "(Body) temperature increases / sweat (or water) evaporates using heat from body / lowers (body) temperature", marks: null, group: {"claimMax":2,"perOption":0,"options":["(Body) temperature increases","sweat (or water) evaporates using heat from body","lowers (body) temperature"]} },
     ],
   } as SecCard,
   {
@@ -25880,9 +26272,10 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q15(b)(iv)",
     stem: "Give a detailed biological explanation for each of the following.",
     questionText: "Antibiotics should not be prescribed to directly treat influenza.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 4(4) + 4(1)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q15(b)","totalMarks":30,"allocationSource":"scheme","notation":"2(5) + 4(4) + 4(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Antibiotics are not effective against viruses (or influenza) / influenza is (caused by) a virus / antibiotics could kill useful bacteria or do not kill resistant bacteria", marks: null, group: {"claimMax":2,"perOption":5,"options":["Antibiotics are not effective against viruses (or influenza)","influenza is (caused by) a virus","antibiotics could kill useful bacteria or do not kill resistant bacteria"]} },
+    { id: "r1", kind: "anyN", verbatim: "Antibiotics are not effective against viruses (or influenza) / influenza is (caused by) a virus / antibiotics could kill useful bacteria or do not kill resistant bacteria", marks: null, group: {"claimMax":2,"perOption":0,"options":["Antibiotics are not effective against viruses (or influenza)","influenza is (caused by) a virus","antibiotics could kill useful bacteria or do not kill resistant bacteria"]} },
     ],
   } as SecCard,
   {
@@ -25894,9 +26287,10 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q15(b)(v)",
     stem: "Give a detailed biological explanation for each of the following.",
     questionText: "High sugar or high salt concentrations are used in the preservation of food.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 4(4) + 4(1)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q15(b)","totalMarks":30,"allocationSource":"scheme","notation":"2(5) + 4(4) + 4(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "(The high sugar or salt concentration) causes bacteria (or fungi) to lose water by osmosis / food decay caused by bacteria (or fungi) / death of bacteria (or fungi)", marks: null, group: {"claimMax":2,"perOption":5,"options":["(The high sugar or salt concentration) causes bacteria (or fungi) to lose water by osmosis","food decay caused by bacteria (or fungi)","death of bacteria (or fungi)"]} },
+    { id: "r1", kind: "anyN", verbatim: "(The high sugar or salt concentration) causes bacteria (or fungi) to lose water by osmosis / food decay caused by bacteria (or fungi) / death of bacteria (or fungi)", marks: null, group: {"claimMax":2,"perOption":0,"options":["(The high sugar or salt concentration) causes bacteria (or fungi) to lose water by osmosis","food decay caused by bacteria (or fungi)","death of bacteria (or fungi)"]} },
     ],
   } as SecCard,
   {
@@ -25908,7 +26302,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q15(c)(i)1",
     stem: "In relation to the human eye, name and explain the role of each of the following:",
     questionText: "1. The fluid that fills the rear chamber.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 4(4) + 4(1)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q15(c)","totalMarks":30,"allocationSource":"scheme","notation":"2(5) + 4(4) + 4(1)"},
     rows: [
     { id: "r1", kind: "gate", verbatim: "Name — Vitreous humour", marks: null, exactTermRequired: true },
     { id: "r2", kind: "alt", verbatim: "Function — Gives shape or transmits light or supports lens", marks: null },
@@ -25923,7 +26318,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q15(c)(i)2",
     stem: "In relation to the human eye, name and explain the role of each of the following:",
     questionText: "2. The two types of light receptor cells.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 4(4) + 4(1)"}, totalMarks: 15,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q15(c)","totalMarks":30,"allocationSource":"scheme","notation":"2(5) + 4(4) + 4(1)"},
     rows: [
     { id: "r1", kind: "gate", verbatim: "Name — Rods and cones", marks: null, exactTermRequired: true },
     { id: "r2", kind: "alt", verbatim: "Function — Rods active (work in) dim light or BW vision", marks: null },
@@ -25939,7 +26335,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2018 HL Q15(c)(i)3",
     stem: "In relation to the human eye, name and explain the role of each of the following:",
     questionText: "3. The transparent covering in front of the cornea.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 4(4) + 4(1)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q15(c)","totalMarks":30,"allocationSource":"scheme","notation":"2(5) + 4(4) + 4(1)"},
     rows: [
     { id: "r1", kind: "gate", verbatim: "Name — Conjunctiva", marks: null, exactTermRequired: true },
     { id: "r2", kind: "alt", verbatim: "Function — Protection against infection (or irritants) or moistens (or lubricates)", marks: null },
@@ -25953,7 +26350,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q15-c-ii", topicId: "bio-2-4", conceptId: "two-eyes",
     section: "C", questionRef: "2018 HL Q15(c)(ii)",
     questionText: "Suggest an advantage to humans of having two eyes.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 4(4) + 4(1)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q15(c)","totalMarks":30,"allocationSource":"scheme","notation":"2(5) + 4(4) + 4(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Depth perception (judge distance) or increased visual field or 3D vision or binocular vision", marks: null },
     ],
@@ -25966,7 +26364,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2018-hl-q15-c-iii", topicId: "bio-2-4", conceptId: "eye-or-ear-disorder",
     section: "C", questionRef: "2018 HL Q15(c)(iii)",
     questionText: "Name a disorder of the eye or of the ear and give a corrective measure for the disorder referred to.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 4(4) + 4(1)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q15(c)","totalMarks":30,"allocationSource":"scheme","notation":"2(5) + 4(4) + 4(1)"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Appropriate disorder", marks: null },
     { id: "r2", kind: "criterion", verbatim: "Matching corrective measure", marks: null },
@@ -25981,6 +26380,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2017 HL Q1(a)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Name a protein that has a fibrous structure.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4) i.e. best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "Keratin or collagen or other fibrous protein", marks: 4 },
@@ -25995,6 +26395,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2017 HL Q1(b)",
     stem: "Answer any five of the following parts (a) to (f): (a) Name a protein that has a fibrous structure.",
     questionText: "Where in the human body would you expect to find the fibrous protein referred to above?",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4) i.e. best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Must match named fibrous protein", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks." },
@@ -26009,6 +26410,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2017 HL Q1(c)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Give a role of a named mineral, other than calcium, which is required by plants.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4) i.e. best five answers from (a) – (f)”."],
     tariffModel: {"kind":"questionTotal"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "Plant mineral — e.g. Magnesium (or Mg)", marks: null },
@@ -26024,6 +26426,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2017 HL Q1(d)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "State two reasons why water is required by living organisms.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4) i.e. best five answers from (a) – (f)”."],
     tariffModel: {"kind":"questionTotal"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "Solvent (or example of solvent)", marks: null, contextNote: "Any two" },
@@ -26043,6 +26446,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2017 HL Q1(e)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Name the metallic element present in haemoglobin.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4) i.e. best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "Iron (or Fe)", marks: 4 },
@@ -26057,6 +26461,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2017 HL Q1(f)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Which type of food biomolecule may be identified by the use of Benedict’s or Fehling’s solution?",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4) i.e. best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "Reducing sugar", marks: 4 },
@@ -26070,7 +26475,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2017-hl-q2-a", topicId: "bio-3-2", conceptId: "why-recycle-nutrients",
     section: "A", questionRef: "2017 HL Q2(a)",
     questionText: "Why is it important that nutrients are recycled in nature?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "So can be reused or used by other organisms", marks: null },
     ],
@@ -26083,7 +26489,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2017-hl-q2-b", topicId: "bio-3-2", conceptId: "benefit-of-nitrates",
     section: "A", questionRef: "2017 HL Q2(b)",
     questionText: "During the nitrogen cycle, nitrogen from the air is converted to nitrates. Of what benefit is this?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Plants can absorb (or use or avail of) nitrate", marks: null },
     ],
@@ -26096,7 +26503,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2017-hl-q2-c", topicId: "bio-3-2", conceptId: "nitrite",
     section: "A", questionRef: "2017 HL Q2(c)",
     questionText: "Nitrates are formed directly from other molecules in the soil. Name one of these molecules.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Nitrite (NO2-) [allow ammonia]", marks: null },
     ],
@@ -26109,7 +26517,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2017-hl-q2-d", topicId: "bio-3-2", conceptId: "animals-in-the-nitrogen-cycle",
     section: "A", questionRef: "2017 HL Q2(d)",
     questionText: "Mention one role of animals, other than as consumers, in the nitrogen cycle.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Excrete (or egest) nitrogen (compounds) or die (or decay or decompose) and release nitrogen (compounds) or assimilate nitrogen (compounds) or waste contains nitrogen (compounds)", marks: null },
     ],
@@ -26122,7 +26531,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2017-hl-q2-e", topicId: "bio-3-2", conceptId: "legumes",
     section: "A", questionRef: "2017 HL Q2(e)",
     questionText: "Name the family of plants which have a symbiotic relationship with nitrogen‐fixing bacteria.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Legumes", marks: null },
     ],
@@ -26135,7 +26545,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2017-hl-q2-f", topicId: "bio-3-2", conceptId: "denitrification",
     section: "A", questionRef: "2017 HL Q2(f)",
     questionText: "The nitrogen in the air is converted to nitrates but the percentage of nitrogen in the air does not change. What process is responsible for this?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Denitrification or described", marks: null },
     ],
@@ -26148,7 +26559,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2017-hl-q2-g", topicId: "bio-3-2", conceptId: "fertilisers-in-the-nitrogen-cycle",
     section: "A", questionRef: "2017 HL Q2(g)",
     questionText: "What is the role of modern fertilisers in the nitrogen cycle?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Supply nitrate (or other valid example) (to the soil) or supply fixed (or soluble or usable) nitrogen (to the soil)", marks: null },
     ],
@@ -26162,7 +26574,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2017 HL Q3(a) — A",
     stem: "The diagram below shows part of the ultrastructure of a cell membrane.",
     questionText: "Name the molecules labelled A and B.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(4) + 6(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"2(4) + 6(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Protein", marks: null },
     ],
@@ -26188,7 +26601,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2017 HL Q3(a) — B",
     stem: "The diagram below shows part of the ultrastructure of a cell membrane.",
     questionText: "Name the molecules labelled A and B.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(4) + 6(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"2(4) + 6(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Lipid or phospholipid or fatty acid", marks: null },
     ],
@@ -26214,9 +26628,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2017 HL Q3(b)",
     stem: "The diagram below shows part of the ultrastructure of a cell membrane.",
     questionText: "Molecules can move through cell membranes by various processes. Name two such processes.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(4) + 6(2)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"2(4) + 6(2)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Osmosis / diffusion / active transport", marks: null, contextNote: "Any two", group: {"claimMax":2,"perOption":4,"options":["Osmosis","diffusion","active transport"]} },
+    { id: "r1", kind: "anyN", verbatim: "Osmosis / diffusion / active transport", marks: null, contextNote: "Any two", group: {"claimMax":2,"perOption":0,"options":["Osmosis","diffusion","active transport"]} },
     ],
     figure: {
           "candId": "biology-2017-hl-q3-membrane",
@@ -26235,7 +26650,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2017-hl-q3-c", topicId: "bio-1-3", conceptId: "numbers-of-mitochondria",
     section: "A", questionRef: "2017 HL Q3(c)",
     questionText: "Suggest a reason why the organelle involved in aerobic respiration is found in different amounts in different cells.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(4) + 6(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"2(4) + 6(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "(Cells) need different amounts of energy", marks: null },
     ],
@@ -26248,7 +26664,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2017-hl-q3-d", topicId: "bio-1-3", conceptId: "eukaryotes",
     section: "A", questionRef: "2017 HL Q3(d)",
     questionText: "What term is used to describe organisms whose cells contain a nucleus?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(4) + 6(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"2(4) + 6(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Eukaryotes (eukaryotic)", marks: null },
     ],
@@ -26261,7 +26678,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2017-hl-q3-e", topicId: "bio-1-3", conceptId: "prokaryotes",
     section: "A", questionRef: "2017 HL Q3(e)",
     questionText: "What term is used to describe organisms that do not have nuclei?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(4) + 6(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"2(4) + 6(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Prokaryotes (prokaryotic) or bacteria (or Monera)", marks: null },
     ],
@@ -26274,7 +26692,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2017-hl-q3-f", topicId: "bio-1-3", conceptId: "organelles-with-dna",
     section: "A", questionRef: "2017 HL Q3(f)",
     questionText: "Name an organelle other than the nucleus which contains genetic material.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(4) + 6(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"2(4) + 6(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Mitochondrion or chloroplast", marks: null },
     ],
@@ -26288,7 +26707,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2017 HL Q4(a)",
     stem: "From your knowledge of microorganisms, explain what is meant by each of the following terms.",
     questionText: "Pathogen.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Disease-causing (organism or agent)", marks: null },
     ],
@@ -26302,7 +26722,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2017 HL Q4(b)",
     stem: "From your knowledge of microorganisms, explain what is meant by each of the following terms.",
     questionText: "Saprophyte.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "(An organism that) feeds on dead (or decaying) matter", marks: null },
     ],
@@ -26316,7 +26737,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2017 HL Q4(c)",
     stem: "From your knowledge of microorganisms, explain what is meant by each of the following terms.",
     questionText: "Heterotroph.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "(An organism that) obtains its food from other organisms or feeds on organic material or cannot make its own food", marks: null },
     ],
@@ -26330,7 +26752,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2017 HL Q4(d)",
     stem: "From your knowledge of microorganisms, explain what is meant by each of the following terms.",
     questionText: "Antibiotic.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "(Chemical) produced by microorganisms (or bacteria and fungi) to kill (or stop growth of) other microorganisms (or bacteria or fungi)", marks: null },
     ],
@@ -26344,7 +26767,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2017 HL Q4(e)",
     stem: "From your knowledge of microorganisms, explain what is meant by each of the following terms.",
     questionText: "Asepsis.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Free of pathogens", marks: null },
     ],
@@ -26358,7 +26782,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2017 HL Q4(f)",
     stem: "From your knowledge of microorganisms, explain what is meant by each of the following terms.",
     questionText: "Bioprocessing.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Using microorganisms (or enzymes or cells) to form products", marks: null },
     ],
@@ -26372,7 +26797,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2017 HL Q4(g)",
     stem: "From your knowledge of microorganisms, explain what is meant by each of the following terms.",
     questionText: "Bioreactor.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Vessel (or described) in which products are made by microorganisms (or enzymes or cells) or vessel in which bioprocessing occurs", marks: null },
     ],
@@ -26386,7 +26812,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2017 HL Q5(a)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "Aerobic respiration occurs entirely in the cytosol.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "F", marks: null },
     ],
@@ -26400,7 +26827,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2017 HL Q5(b)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "Glycolysis is an anaerobic process.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "T", marks: null },
     ],
@@ -26414,7 +26842,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2017 HL Q5(c)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "None of the energy released in respiration is lost as heat.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "F", marks: null },
     ],
@@ -26428,7 +26857,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2017 HL Q5(d)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "In respiration, all of the ATP molecules are produced in the Krebs cycle.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "F", marks: null },
     ],
@@ -26442,7 +26872,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2017 HL Q5(e)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "ADP requires an input of energy to produce ATP.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "T", marks: null },
     ],
@@ -26456,7 +26887,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2017 HL Q5(f)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "When glucose is fermented by yeast, ethanol and water are formed.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "F", marks: null },
     ],
@@ -26470,7 +26902,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2017 HL Q5(g)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "Fermentation releases more energy than aerobic respiration.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "F", marks: null },
     ],
@@ -26484,7 +26917,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2017 HL Q6(a)",
     stem: "The following questions refer to sexual reproduction in both flowering plants and humans.",
     questionText: "Which types of cell division occur during production of the female gametes in flowering plants and in humans? If more than one type occurs in either case, write them in the order in which they occur.",
-    tariffModel: {"kind":"orderedSplit","notation":"5(3) + 5(1)"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"5(3) + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "flowering plants — Meiosis (followed by) mitosis", marks: null },
     { id: "r2", kind: "point", verbatim: "humans — Meiosis", marks: null },
@@ -26499,7 +26933,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2017 HL Q6(b)",
     stem: "The following questions refer to sexual reproduction in both flowering plants and humans.",
     questionText: "Give the precise location of the production of the female gametes.",
-    tariffModel: {"kind":"orderedSplit","notation":"5(3) + 5(1)"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"5(3) + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "flowering plants — Embryo sac", marks: null, contextNote: "[allow ovule]" },
     { id: "r2", kind: "point", verbatim: "humans — (Graafian) follicle [allow ovary]", marks: null },
@@ -26514,7 +26949,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2017 HL Q6(c)",
     stem: "The following questions refer to sexual reproduction in both flowering plants and humans.",
     questionText: "Give the precise location of fertilisation under normal circumstances.",
-    tariffModel: {"kind":"orderedSplit","notation":"5(3) + 5(1)"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"5(3) + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "flowering plants — Embryo sac", marks: null, contextNote: "[allow ovule]" },
     { id: "r2", kind: "point", verbatim: "humans — Oviduct (Fallopian tube)", marks: null },
@@ -26529,7 +26965,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2017 HL Q6(d)",
     stem: "The following questions refer to sexual reproduction in both flowering plants and humans.",
     questionText: "Name the next stage of development following formation of the zygote.",
-    tariffModel: {"kind":"orderedSplit","notation":"5(3) + 5(1)"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"5(3) + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "flowering plants — Embryo", marks: null },
     { id: "r2", kind: "point", verbatim: "humans — Morula", marks: null },
@@ -26544,7 +26981,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2017 HL Q6(e)",
     stem: "The following questions refer to sexual reproduction in both flowering plants and humans.",
     questionText: "Give an advantage and a disadvantage of sexual reproduction in organisms.",
-    tariffModel: {"kind":"orderedSplit","notation":"5(3) + 5(1)"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"5(3) + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Advantage of sexual reproduction — (Increased) variation (or described)", marks: null },
     { id: "r2", kind: "alt", verbatim: "Disadvantage of sexual reproduction — Requires two parents (or difficulty in finding a mate) or longer (or more complex) life cycle (or to maturity)", marks: null, contextNote: "[allow (increased) variation if potential disadvantage is explained]" },
@@ -26587,7 +27025,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2017 HL Q7(b)(i)",
     stem: "Answer the following questions by reference to a named ecosystem which you have investigated.",
     questionText: "As part of your study you constructed a food web. In the space below or in your answer book, draw a food web from the ecosystem you named above, containing:\n1. At least three food chains, and\n2. At least four trophic levels.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 8(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 8(1)"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Three interlinked valid food chains", marks: null, contextNote: "The scheme prints no answer here, only what earns the marks." },
     { id: "r2", kind: "criterion", verbatim: "Four valid trophic levels in at least one of the food chains", marks: null, contextNote: "The scheme prints no answer here, only what earns the marks." },
@@ -26601,7 +27040,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2017-hl-q7-b-ii", topicId: "bio-3-1", conceptId: "escape-adaptation",
     section: "B", questionRef: "2017 HL Q7(b)(ii)",
     questionText: "Many animals must be captured for identification and counting in ecological surveying. Some of these animals have adaptive features that may help them escape capture. Give an example of one such adaptive feature.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 8(1)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 8(1)"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Appropriate adaptive feature named", marks: null, contextNote: "The scheme prints no answer here, only what earns the marks." },
     ],
@@ -26615,7 +27055,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2017 HL Q7(b)(iii)",
     stem: "(ii) Many animals must be captured for identification and counting in ecological surveying. Some of these animals have adaptive features that may help them escape capture. Give an example of one such adaptive feature.",
     questionText: "Explain how this adaptation helps the animal escape capture.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 8(1)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 8(1)"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Matching benefit", marks: null, contextNote: "The scheme prints no answer here, only what earns the marks." },
     ],
@@ -26628,7 +27069,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2017-hl-q7-b-iv", topicId: "bio-3-1", conceptId: "why-survey",
     section: "B", questionRef: "2017 HL Q7(b)(iv)",
     questionText: "Suggest why ecological surveying is important.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 8(1)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 8(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Monitors biodiversity or detects changes or pollution monitoring or to provide baseline (for comparison) or example described", marks: null },
     ],
@@ -26641,9 +27083,10 @@ export const CARDS: SecCard[] = [
     id: "bio-2017-hl-q7-b-v", topicId: "bio-3-1", conceptId: "quantitative-plant-survey",
     section: "B", questionRef: "2017 HL Q7(b)(v)",
     questionText: "Describe how you carried out a quantitative survey of a plant species named in your food web above.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 8(1)"}, totalMarks: 28,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 8(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Quadrat / random / how random / count (or estimate cover) / repeat / several times / record or tabulate / scale up (or described) / how results expressed (or calculate % frequency (or % cover))", marks: null, group: {"claimMax":7,"perOption":4,"options":["Quadrat","random","how random","count (or estimate cover)","repeat","several times","record or tabulate","scale up (or described)","how results expressed (or calculate % frequency (or % cover))"]} },
+    { id: "r1", kind: "anyN", verbatim: "Quadrat / random / how random / count (or estimate cover) / repeat / several times / record or tabulate / scale up (or described) / how results expressed (or calculate % frequency (or % cover))", marks: null, group: {"claimMax":7,"perOption":0,"options":["Quadrat","random","how random","count (or estimate cover)","repeat","several times","record or tabulate","scale up (or described)","how results expressed (or calculate % frequency (or % cover))"]} },
     ],
   } as SecCard,
   {
@@ -26683,9 +27126,10 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2017 HL Q8(b)(i)",
     stem: "Answer the following in relation to an investigation you carried out into the effect of pH on the rate of enzyme activity.",
     questionText: "Name the enzyme that you used in this investigation.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q8(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Catalase / Amylase", marks: null, group: {"claimMax":1,"perOption":4,"options":["Catalase","Amylase"]} },
+    { id: "r1", kind: "anyN", verbatim: "Catalase / Amylase", marks: null, group: {"claimMax":1,"perOption":0,"options":["Catalase","Amylase"]} },
     ],
   } as SecCard,
   {
@@ -26697,7 +27141,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2017 HL Q8(b)(ii)1 — catalase",
     stem: "Answer the following in relation to an investigation you carried out into the effect of pH on the rate of enzyme activity. (i) Name the enzyme that you used in this investigation.",
     questionText: "State:\n1. The source of this enzyme.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q8(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "e.g. Celery", marks: null, contextNote: "Source must match named enzyme" },
     ],
@@ -26711,7 +27156,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2017 HL Q8(b)(ii)1 — amylase",
     stem: "Answer the following in relation to an investigation you carried out into the effect of pH on the rate of enzyme activity. (i) Name the enzyme that you used in this investigation.",
     questionText: "State:\n1. The source of this enzyme.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q8(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "e.g. Saliva", marks: null, contextNote: "Source must match named enzyme" },
     ],
@@ -26725,7 +27171,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2017 HL Q8(b)(ii)2 — catalase",
     stem: "Answer the following in relation to an investigation you carried out into the effect of pH on the rate of enzyme activity. (i) Name the enzyme that you used in this investigation.",
     questionText: "State:\n2. The substrate of this enzyme.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q8(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Hydrogen peroxide (or H2O2)", marks: null, contextNote: "Substrate must match either named enzyme or source" },
     ],
@@ -26739,7 +27186,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2017 HL Q8(b)(ii)2 — amylase",
     stem: "Answer the following in relation to an investigation you carried out into the effect of pH on the rate of enzyme activity. (i) Name the enzyme that you used in this investigation.",
     questionText: "State:\n2. The substrate of this enzyme.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q8(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Starch (or amylose)", marks: null, contextNote: "Substrate must match either named enzyme or source" },
     ],
@@ -26753,7 +27201,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2017 HL Q8(b)(iii)",
     stem: "Answer the following in relation to an investigation you carried out into the effect of pH on the rate of enzyme activity.",
     questionText: "Explain why changing the pH would have an effect on enzyme activity.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q8(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Active site shape is altered or (enzyme is) denatured", marks: null },
     ],
@@ -26767,7 +27216,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2017 HL Q8(b)(iv) — catalase",
     stem: "Answer the following in relation to an investigation you carried out into the effect of pH on the rate of enzyme activity.",
     questionText: "How did you measure the rate of enzyme activity?",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q8(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Catalase — Measure (volume or height of) foam", marks: null, contextNote: "Must match named enzyme" },
     { id: "r2", kind: "point", verbatim: "Catalase — Per minute", marks: null },
@@ -26782,7 +27232,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2017 HL Q8(b)(iv) — amylase",
     stem: "Answer the following in relation to an investigation you carried out into the effect of pH on the rate of enzyme activity.",
     questionText: "How did you measure the rate of enzyme activity?",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q8(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Amylase — Measure time", marks: null, contextNote: "Must match named enzyme" },
     { id: "r2", kind: "point", verbatim: "Amylase — For blue-black to disappear", marks: null },
@@ -26797,7 +27248,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2017 HL Q8(b)(v)",
     stem: "Answer the following in relation to an investigation you carried out into the effect of pH on the rate of enzyme activity.",
     questionText: "Label the axes and sketch a graph to show the effect of pH on enzyme activity.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q8(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Y-axis = activity (or rate) and X-axis = pH", marks: null },
     { id: "r2", kind: "criterion", verbatim: "Plot — (Sharply) up and down", marks: null },
@@ -26846,7 +27298,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2017 HL Q9(b)(i)1",
     stem: "When investigating the conditions necessary for seed germination, describe how you:",
     questionText: "1. Provided an oxygen‐free environment.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q9(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Anaerobic jar or boiled water which has been cooled (or oil-covered)", marks: null },
     ],
@@ -26860,7 +27313,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2017 HL Q9(b)(i)2",
     stem: "When investigating the conditions necessary for seed germination, describe how you:",
     questionText: "2. Determined that germination had taken place.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q9(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Radicles (roots) observed or plumules (shoots) observed", marks: null },
     ],
@@ -26874,7 +27328,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2017 HL Q9(b)(ii)1",
     stem: "In relation to an investigation you carried out to prepare and examine with a microscope a transverse section of a dicotyledonous stem, answer the following.",
     questionText: "1. How did you prepare the section?",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q9(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Cut a thin (section) or add water or add stain", marks: null },
     ],
@@ -26888,7 +27343,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2017 HL Q9(b)(ii)2",
     stem: "In relation to an investigation you carried out to prepare and examine with a microscope a transverse section of a dicotyledonous stem, answer the following.",
     questionText: "2. Why is a coverslip used?",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q9(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "To prevent (cells) from drying out or to protect the lens or to make it easier to see or to keep sample in place", marks: null },
     ],
@@ -26902,7 +27358,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2017 HL Q9(b)(iii)1",
     stem: "When demonstrating osmosis:",
     questionText: "1. What did you use as a selectively‐permeable membrane?",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q9(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Visking tubing or cellophane or plant cell membrane", marks: null },
     ],
@@ -26916,7 +27373,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2017 HL Q9(b)(iii)2",
     stem: "When demonstrating osmosis:",
     questionText: "2. What led you to conclude that osmosis had occurred?",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q9(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Increase in mass (or volume) of the more concentrated solution (or solution in tubing)", marks: null },
     ],
@@ -26930,7 +27388,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2017 HL Q9(b)(iv)1",
     stem: "When isolating DNA from plant tissue:",
     questionText: "1. Give a reason for adding salt (NaCl) to the chopped plant tissue.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q9(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "To clump DNA or to separate protein from DNA or to precipitate proteins (or carbohydrates)", marks: null },
     ],
@@ -26944,7 +27403,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2017 HL Q9(b)(iv)2",
     stem: "When isolating DNA from plant tissue:",
     questionText: "2. Why was the mixture containing the chopped plant tissue, salt and washing‐up liquid kept at 60 °C for a period of time?",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q9(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "To denature DNases or to denature enzymes that would destroy DNA", marks: null },
     ],
@@ -27000,9 +27460,10 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q10(b)(i)",
     stem: "A new waste‐to‐energy incinerator is currently being built in Poolbeg, Dublin. The facility will generate energy from domestic waste that cannot be reused or recycled.",
     questionText: "Suggest two reasons why this new incinerator is located in Dublin.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(4) + 3(3) + 3(2)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q10(b)","totalMarks":27,"allocationSource":"scheme","notation":"3(4) + 3(3) + 3(2)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Large population so a lot of waste / large population so high energy demand / no space for landfill / energy produced can power nearby buildings / extensive transport links for waste", marks: null, group: {"claimMax":2,"perOption":4,"options":["Large population so a lot of waste","large population so high energy demand","no space for landfill","energy produced can power nearby buildings","extensive transport links for waste"]} },
+    { id: "r1", kind: "anyN", verbatim: "Large population so a lot of waste / large population so high energy demand / no space for landfill / energy produced can power nearby buildings / extensive transport links for waste", marks: null, group: {"claimMax":2,"perOption":0,"options":["Large population so a lot of waste","large population so high energy demand","no space for landfill","energy produced can power nearby buildings","extensive transport links for waste"]} },
     ],
   } as SecCard,
   {
@@ -27014,7 +27475,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q10(b)(ii)",
     stem: "A new waste‐to‐energy incinerator is currently being built in Poolbeg, Dublin. The facility will generate energy from domestic waste that cannot be reused or recycled.",
     questionText: "Give one advantage and one disadvantage of incineration in waste disposal.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(4) + 3(3) + 3(2)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q10(b)","totalMarks":27,"allocationSource":"scheme","notation":"3(4) + 3(3) + 3(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Advantage of incineration — Amount of waste reduced or useable heat (or energy) or reduced landfill or quick waste disposal", marks: null },
     { id: "r2", kind: "alt", verbatim: "Disadvantage of incineration — Harmful products or named example", marks: null },
@@ -27029,7 +27491,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q10(b)(iii)",
     stem: "A new waste‐to‐energy incinerator is currently being built in Poolbeg, Dublin. The facility will generate energy from domestic waste that cannot be reused or recycled.",
     questionText: "What is the main role of microorganisms in waste disposal?",
-    tariffModel: {"kind":"orderedSplit","notation":"3(4) + 3(3) + 3(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q10(b)","totalMarks":27,"allocationSource":"scheme","notation":"3(4) + 3(3) + 3(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Decomposers (or described)", marks: null },
     ],
@@ -27043,7 +27506,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q10(b)(iv)",
     stem: "A new waste‐to‐energy incinerator is currently being built in Poolbeg, Dublin. The facility will generate energy from domestic waste that cannot be reused or recycled.",
     questionText: "What is meant by the term pollutant?",
-    tariffModel: {"kind":"orderedSplit","notation":"3(4) + 3(3) + 3(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q10(b)","totalMarks":27,"allocationSource":"scheme","notation":"3(4) + 3(3) + 3(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Any harmful addition to the environment", marks: null },
     ],
@@ -27057,7 +27521,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q10(b)(v)",
     stem: "A new waste‐to‐energy incinerator is currently being built in Poolbeg, Dublin. The facility will generate energy from domestic waste that cannot be reused or recycled.",
     questionText: "Give an account of the effect of a named pollutant from one of the following areas: domestic, agriculture, industry.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(4) + 3(3) + 3(2)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q10(b)","totalMarks":27,"allocationSource":"scheme","notation":"3(4) + 3(3) + 3(2)"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Any relevant pollutant", marks: null, contextNote: "The scheme prints no answer here, only what earns the marks." },
     { id: "r2", kind: "criterion", verbatim: "Effect (must match)", marks: null, contextNote: "The scheme prints no answer here, only what earns the marks." },
@@ -27072,7 +27537,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q10(b)(vi)",
     stem: "A new waste‐to‐energy incinerator is currently being built in Poolbeg, Dublin. The facility will generate energy from domestic waste that cannot be reused or recycled. (v) Give an account of the effect of a named pollutant from one of the following areas: domestic, agriculture, industry.",
     questionText: "Describe how the pollutant referred to in (v) is controlled.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(4) + 3(3) + 3(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q10(b)","totalMarks":27,"allocationSource":"scheme","notation":"3(4) + 3(3) + 3(2)"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Matching control measure for pollutant named in (v)", marks: null, contextNote: "The scheme prints no answer here, only what earns the marks." },
     ],
@@ -27085,7 +27551,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2017-hl-q10-c-i", topicId: "bio-3-1", conceptId: "predator-and-prey",
     section: "C", questionRef: "2017 HL Q10(c)(i)",
     questionText: "List two species from an ecosystem you have studied, which are involved in a predator‐prey relationship.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(4) + 2(3) + 3(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q10(c)","totalMarks":24,"allocationSource":"scheme","notation":"3(4) + 2(3) + 3(2)"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Any named predator and matching prey", marks: null, contextNote: "The scheme prints no answer here, only what earns the marks." },
     ],
@@ -27098,7 +27565,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2017-hl-q10-c-ii", topicId: "bio-3-1", conceptId: "predator-prey-graph",
     section: "C", questionRef: "2017 HL Q10(c)(ii)",
     questionText: "Draw a graph, appropriately labelling axes and curves, to show how population numbers fluctuate in a predator‐prey relationship.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(4) + 2(3) + 3(2)"}, totalMarks: 12,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q10(c)","totalMarks":24,"allocationSource":"scheme","notation":"3(4) + 2(3) + 3(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "X-axis = Time and Y-axis = Number or population", marks: null },
     { id: "r2", kind: "criterion", verbatim: "Predator-prey graph — Most prey peaks higher than predator peaks (at least one labelled and at least 2 peaks for each curve)", marks: null },
@@ -27114,7 +27582,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q10(c)(iii)",
     stem: "(ii) Draw a graph, appropriately labelling axes and curves, to show how population numbers fluctuate in a predator‐prey relationship.",
     questionText: "Explain the fluctuations shown in the graph.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(4) + 2(3) + 3(2)"}, totalMarks: 12,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q10(c)","totalMarks":24,"allocationSource":"scheme","notation":"3(4) + 2(3) + 3(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Increased prey (population) allows increased predator (population)", marks: null },
     { id: "r2", kind: "point", verbatim: "As prey (numbers) decline, predator (numbers) decline", marks: null },
@@ -27129,7 +27598,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2017-hl-q10-c-iv", topicId: "bio-3-1", conceptId: "role-of-predation",
     section: "C", questionRef: "2017 HL Q10(c)(iv)",
     questionText: "Outline a role in nature of such a predator‐prey relationship.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(4) + 2(3) + 3(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q10(c)","totalMarks":24,"allocationSource":"scheme","notation":"3(4) + 2(3) + 3(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Population control (or described) or natural selection in action", marks: null },
     ],
@@ -27170,7 +27640,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q11(b)(i)",
     stem: "The graph shows the relationship between the rate of transpiration and the rate of water uptake for a particular plant on a fine summer day.",
     questionText: "Describe the relationship between the rate of transpiration and the rate of water uptake during the day. Suggest a reason for this relationship.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(4) + 3(3) + 3(2)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q11(b)","totalMarks":27,"allocationSource":"scheme","notation":"3(4) + 3(3) + 3(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Relationship between rates of transpiration and water uptake — As water uptake increases (or decreases) transpiration also increases (or decreases) or both increase (or decrease) at the same time (or together)", marks: null },
     { id: "r2", kind: "alt", verbatim: "Reason for relationship — High water uptake makes more water available for transpiration or high transpiration allows more water to be taken in (to replace water lost)", marks: null },
@@ -27193,7 +27664,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q11(b)(ii)",
     stem: "The graph shows the relationship between the rate of transpiration and the rate of water uptake for a particular plant on a fine summer day.",
     questionText: "Under what two conditions does the highest rate of transpiration occur on that day?",
-    tariffModel: {"kind":"orderedSplit","notation":"3(4) + 3(3) + 3(2)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q11(b)","totalMarks":27,"allocationSource":"scheme","notation":"3(4) + 3(3) + 3(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Hottest (or warmest or highest temperature)", marks: null },
     { id: "r2", kind: "alt", verbatim: "Brightest or sunniest", marks: null },
@@ -27216,7 +27688,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q11(b)(iii)",
     stem: "The graph shows the relationship between the rate of transpiration and the rate of water uptake for a particular plant on a fine summer day.",
     questionText: "Name the cells which control the opening and closing of stomata.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(4) + 3(3) + 3(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q11(b)","totalMarks":27,"allocationSource":"scheme","notation":"3(4) + 3(3) + 3(2)"},
     rows: [
     { id: "r1", kind: "gate", verbatim: "Guard cells", marks: null, exactTermRequired: true },
     ],
@@ -27238,7 +27711,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q11(b)(iv)",
     stem: "The graph shows the relationship between the rate of transpiration and the rate of water uptake for a particular plant on a fine summer day.",
     questionText: "What is the advantage to plants of having most of their stomata on the underside of the leaves?",
-    tariffModel: {"kind":"orderedSplit","notation":"3(4) + 3(3) + 3(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q11(b)","totalMarks":27,"allocationSource":"scheme","notation":"3(4) + 3(3) + 3(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Reduces water loss by transpiration or reduces water loss by evaporation", marks: null },
     ],
@@ -27260,7 +27734,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q11(b)(v)",
     stem: "The graph shows the relationship between the rate of transpiration and the rate of water uptake for a particular plant on a fine summer day.",
     questionText: "Give a disadvantage to plants of a high rate of transpiration.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(4) + 3(3) + 3(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q11(b)","totalMarks":27,"allocationSource":"scheme","notation":"3(4) + 3(3) + 3(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Wilting (or described)", marks: null },
     ],
@@ -27282,7 +27757,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q11(b)(vi)",
     stem: "The graph shows the relationship between the rate of transpiration and the rate of water uptake for a particular plant on a fine summer day. (v) Give a disadvantage to plants of a high rate of transpiration.",
     questionText: "What do plants do in response to the disadvantage referred to in (v)?",
-    tariffModel: {"kind":"orderedSplit","notation":"3(4) + 3(3) + 3(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q11(b)","totalMarks":27,"allocationSource":"scheme","notation":"3(4) + 3(3) + 3(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Close stomata or stomata reduce in size", marks: null },
     ],
@@ -27304,7 +27780,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q11(b)(vii)",
     stem: "The graph shows the relationship between the rate of transpiration and the rate of water uptake for a particular plant on a fine summer day.",
     questionText: "Name both Irish scientists who proposed the theory of water movement in plants.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(4) + 3(3) + 3(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q11(b)","totalMarks":27,"allocationSource":"scheme","notation":"3(4) + 3(3) + 3(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Dixon and Joly", marks: null },
     ],
@@ -27325,7 +27802,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2017-hl-q11-c-i", topicId: "bio-2-5", conceptId: "vegetative-propagation",
     section: "C", questionRef: "2017 HL Q11(c)(i)",
     questionText: "Some plants can reproduce by means of vegetative propagation. Explain the term vegetative propagation.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(4) + 2(3) + 3(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q11(c)","totalMarks":24,"allocationSource":"scheme","notation":"3(4) + 2(3) + 3(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "(Plant) asexual reproduction or explained", marks: null },
     ],
@@ -27338,9 +27816,10 @@ export const CARDS: SecCard[] = [
     id: "bio-2017-hl-q11-c-ii", topicId: "bio-2-5", conceptId: "features-of-vegetative-propagation",
     section: "C", questionRef: "2017 HL Q11(c)(ii)",
     questionText: "Give two features of vegetative propagation.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(4) + 2(3) + 3(2)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q11(c)","totalMarks":24,"allocationSource":"scheme","notation":"3(4) + 2(3) + 3(2)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "No gametes (or no seeds) / one parent / no variation (or identical offspring)", marks: null, group: {"claimMax":2,"perOption":4,"options":["No gametes (or no seeds)","one parent","no variation (or identical offspring)"]} },
+    { id: "r1", kind: "anyN", verbatim: "No gametes (or no seeds) / one parent / no variation (or identical offspring)", marks: null, group: {"claimMax":2,"perOption":0,"options":["No gametes (or no seeds)","one parent","no variation (or identical offspring)"]} },
     ],
   } as SecCard,
   {
@@ -27351,7 +27830,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2017-hl-q11-c-iii", topicId: "bio-2-5", conceptId: "natural-vegetative-propagation",
     section: "C", questionRef: "2017 HL Q11(c)(iii)",
     questionText: "Give one example of natural vegetative propagation from a leaf and one example from a bud.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(4) + 2(3) + 3(2)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q11(c)","totalMarks":24,"allocationSource":"scheme","notation":"3(4) + 2(3) + 3(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "leaf — e.g. Begonia or other valid", marks: null },
     { id: "r2", kind: "point", verbatim: "bud — Bulb (or named example)", marks: null },
@@ -27365,9 +27845,10 @@ export const CARDS: SecCard[] = [
     id: "bio-2017-hl-q11-c-iv", topicId: "bio-2-5", conceptId: "artificial-vegetative-propagation",
     section: "C", questionRef: "2017 HL Q11(c)(iv)",
     questionText: "Artificial vegetative propagation is widely used in horticulture. Give two examples of artificial vegetative propagation.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(4) + 2(3) + 3(2)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q11(c)","totalMarks":24,"allocationSource":"scheme","notation":"3(4) + 2(3) + 3(2)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Tissue culture / cuttings / grafting / layering / budding", marks: null, group: {"claimMax":2,"perOption":4,"options":["Tissue culture","cuttings","grafting","layering","budding"]} },
+    { id: "r1", kind: "anyN", verbatim: "Tissue culture / cuttings / grafting / layering / budding", marks: null, group: {"claimMax":2,"perOption":0,"options":["Tissue culture","cuttings","grafting","layering","budding"]} },
     ],
   } as SecCard,
   {
@@ -27378,7 +27859,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2017-hl-q11-c-v", topicId: "bio-2-5", conceptId: "benefit-of-artificial-propagation",
     section: "C", questionRef: "2017 HL Q11(c)(v)",
     questionText: "Suggest a benefit of artificial vegetative propagation.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(4) + 2(3) + 3(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q11(c)","totalMarks":24,"allocationSource":"scheme","notation":"3(4) + 2(3) + 3(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Rapid or more reliable or desirable characteristics maintained", marks: null },
     ],
@@ -27491,7 +27973,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q12(c)(i)",
     stem: "DNA contains the genetic code for the formation of all proteins.",
     questionText: "Name the two purine bases in DNA.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(4) + 2(3) + 3(2)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q12(c)","totalMarks":24,"allocationSource":"scheme","notation":"3(4) + 2(3) + 3(2)"},
     rows: [
     { id: "r1", kind: "gate", verbatim: "Adenine", marks: null, exactTermRequired: true },
     { id: "r2", kind: "gate", verbatim: "Guanine", marks: null, exactTermRequired: true },
@@ -27506,12 +27989,13 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q12(c)(ii)",
     stem: "DNA contains the genetic code for the formation of all proteins.",
     questionText: "Describe fully the roles played in protein synthesis by the three different types of RNA.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(4) + 2(3) + 3(2)"}, totalMarks: 20,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q12(c)","totalMarks":24,"allocationSource":"scheme","notation":"3(4) + 2(3) + 3(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Messenger RNA (mRNA) gets code from DNA", marks: null },
     { id: "r2", kind: "point", verbatim: "Messenger RNA (mRNA) carries code to ribosome", marks: null },
     { id: "r3", kind: "alt", verbatim: "Ribosomal RNA (rRNA) forms the ribosome (ribosomal subunits) or binds (or holds) mRNA in place", marks: null },
-    { id: "r4", kind: "anyN", verbatim: "Transfer RNA (tRNA) transfers amino acids to mRNA (or to ribosome) / binds to (complementary) mRNA codon / places amino acids in sequence or translates mRNA code to amino acid sequence", marks: null, contextNote: "Any two", group: {"claimMax":2,"perOption":4,"options":["Transfer RNA (tRNA) transfers amino acids to mRNA (or to ribosome)","binds to (complementary) mRNA codon","places amino acids in sequence or translates mRNA code to amino acid sequence"]} },
+    { id: "r4", kind: "anyN", verbatim: "Transfer RNA (tRNA) transfers amino acids to mRNA (or to ribosome) / binds to (complementary) mRNA codon / places amino acids in sequence or translates mRNA code to amino acid sequence", marks: null, contextNote: "Any two", group: {"claimMax":2,"perOption":0,"options":["Transfer RNA (tRNA) transfers amino acids to mRNA (or to ribosome)","binds to (complementary) mRNA codon","places amino acids in sequence or translates mRNA code to amino acid sequence"]} },
     ],
   } as SecCard,
   {
@@ -27523,7 +28007,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q12(c)(iii)",
     stem: "DNA contains the genetic code for the formation of all proteins.",
     questionText: "Once a protein has been synthesised, a final step is required for it to become fully functional. What is this step?",
-    tariffModel: {"kind":"orderedSplit","notation":"3(4) + 2(3) + 3(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q12(c)","totalMarks":24,"allocationSource":"scheme","notation":"3(4) + 2(3) + 3(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Folding (or described)", marks: null },
     ],
@@ -27582,12 +28067,13 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q13(b)(i)",
     stem: "Answer the following questions about photosynthesis.",
     questionText: "In relation to electrons, describe the main events of each pathway in the light stage.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(4) + 3(3) + 3(2)"}, totalMarks: 20,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q13(b)","totalMarks":27,"allocationSource":"scheme","notation":"3(4) + 3(3) + 3(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Energised (electrons) leave the chlorophyll (molecule)", marks: null },
     { id: "r2", kind: "point", verbatim: "Pathway 1 — (The electrons) lose energy", marks: null },
     { id: "r3", kind: "point", verbatim: "Pathway 1 — (Same electrons) return to chlorophyll", marks: null },
-    { id: "r4", kind: "anyN", verbatim: "(The electrons) lose energy / (the electrons) combine with NADP+ / different electrons go to chlorophyll", marks: null, contextNote: "Pathway 2", group: {"claimMax":2,"perOption":4,"options":["(The electrons) lose energy","(the electrons) combine with NADP+","different electrons go to chlorophyll"]} },
+    { id: "r4", kind: "anyN", verbatim: "(The electrons) lose energy / (the electrons) combine with NADP+ / different electrons go to chlorophyll", marks: null, contextNote: "Pathway 2", group: {"claimMax":2,"perOption":0,"options":["(The electrons) lose energy","(the electrons) combine with NADP+","different electrons go to chlorophyll"]} },
     ],
   } as SecCard,
   {
@@ -27599,7 +28085,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q13(b)(ii)",
     stem: "Answer the following questions about photosynthesis.",
     questionText: "Is the dark stage of photosynthesis anabolic or catabolic? Explain your answer.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(4) + 3(3) + 3(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q13(b)","totalMarks":27,"allocationSource":"scheme","notation":"3(4) + 3(3) + 3(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Anabolic; because small molecules (CO2 and H2O) form larger molecules (glucose)", marks: null },
     ],
@@ -27613,7 +28100,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q13(b)(iii)",
     stem: "Answer the following questions about photosynthesis.",
     questionText: "What happens to both ADP and NADP+ at the end of the dark stage?",
-    tariffModel: {"kind":"orderedSplit","notation":"3(4) + 3(3) + 3(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q13(b)","totalMarks":27,"allocationSource":"scheme","notation":"3(4) + 3(3) + 3(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "(Both) return to the light stage", marks: null },
     ],
@@ -27627,7 +28115,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q13(b)(iv)",
     stem: "Answer the following questions about photosynthesis.",
     questionText: "Name the two types of particle transferred from NADPH to CO2 in the dark stage.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(4) + 3(3) + 3(2)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q13(b)","totalMarks":27,"allocationSource":"scheme","notation":"3(4) + 3(3) + 3(2)"},
     rows: [
     { id: "r1", kind: "gate", verbatim: "Electrons or e-", marks: null, exactTermRequired: true },
     { id: "r2", kind: "gate", verbatim: "Protons or hydrogen ions or H+ (ions)", marks: null, exactTermRequired: true },
@@ -27671,7 +28160,7 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q13(c)(iii)",
     stem: "Answer the following questions in relation to the cell cycle.",
     questionText: "After telophase of mitosis, how do 1. animal cells; 2. plant cells, split in two?",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2"}, totalMarks: 8,
+    tariffModel: {"kind":"orderedSplit","notation":"4 + 2"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "alt", verbatim: "Animal cells — Cleavage (or furrow) formation or described", marks: null },
     { id: "r2", kind: "alt", verbatim: "Plant cells — Cell plate formation or described", marks: null },
@@ -27686,7 +28175,7 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q13(c)(iv)",
     stem: "Answer the following questions in relation to the cell cycle.",
     questionText: "What is the function of mitosis in 1. single‐celled organisms; 2. multi‐celled organisms?",
-    tariffModel: {"kind":"orderedSplit","notation":"4 + 2"}, totalMarks: 8,
+    tariffModel: {"kind":"orderedSplit","notation":"4 + 2"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "Single-celled organisms — (Asexual) reproduction", marks: null },
     { id: "r2", kind: "alt", verbatim: "Multi-celled organisms — Repair (or renewal) of tissue or growth", marks: null },
@@ -27701,7 +28190,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q14(a)(i)",
     stem: "Read the passage below and answer the questions that follow. Zika virus is a mosquito‐borne virus. Mosquitoes usually bite during the day, peaking during early morning and late afternoon or evening. Researchers are studying a potential link between Zika virus infection and a surge in microcephaly cases. Microcephaly is a condition in which a baby is born with a small head or the head stops growing after birth. Rio de Janeiro, was an area with ongoing Zika virus transmission during the 2016 summer Olympic Games.",
     questionText: "Suggest a reason why the World Health Organisation (WHO) advised women of childbearing age or those who were pregnant not to travel to areas where a Zika virus outbreak was occurring.",
-    tariffModel: {"kind":"orderedSplit","notation":"5(4) + 5(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q14(a)","totalMarks":30,"allocationSource":"scheme","notation":"5(4)+5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "To prevent microcephaly or described or from passage", marks: null, contextNote: "[allow to minimise Zika transmission]" },
     ],
@@ -27715,9 +28205,10 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q14(a)(ii)",
     stem: "Read the passage below and answer the questions that follow. Zika virus is a mosquito‐borne virus. Mosquitoes usually bite during the day, peaking during early morning and late afternoon or evening. Researchers are studying a potential link between Zika virus infection and a surge in microcephaly cases. Microcephaly is a condition in which a baby is born with a small head or the head stops growing after birth. Rio de Janeiro, was an area with ongoing Zika virus transmission during the 2016 summer Olympic Games.",
     questionText: "Give two precautions people could take to prevent Zika virus transmission if they did travel to affected areas.",
-    tariffModel: {"kind":"orderedSplit","notation":"5(4) + 5(2)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q14(a)","totalMarks":30,"allocationSource":"scheme","notation":"5(4)+5(2)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Protect against mosquito bites (nets or repellents or clothing) / reference to time of day / delay conception for the following six months or use condoms for sex (or don’t have sex)", marks: null, group: {"claimMax":2,"perOption":4,"options":["Protect against mosquito bites (nets or repellents or clothing)","reference to time of day","delay conception for the following six months or use condoms for sex (or don’t have sex)"]} },
+    { id: "r1", kind: "anyN", verbatim: "Protect against mosquito bites (nets or repellents or clothing) / reference to time of day / delay conception for the following six months or use condoms for sex (or don’t have sex)", marks: null, group: {"claimMax":2,"perOption":0,"options":["Protect against mosquito bites (nets or repellents or clothing)","reference to time of day","delay conception for the following six months or use condoms for sex (or don’t have sex)"]} },
     ],
   } as SecCard,
   {
@@ -27729,7 +28220,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q14(a)(iii)",
     stem: "Read the passage below and answer the questions that follow. Zika virus is a mosquito‐borne virus. Mosquitoes usually bite during the day, peaking during early morning and late afternoon or evening. Researchers are studying a potential link between Zika virus infection and a surge in microcephaly cases. Microcephaly is a condition in which a baby is born with a small head or the head stops growing after birth. Rio de Janeiro, was an area with ongoing Zika virus transmission during the 2016 summer Olympic Games.",
     questionText: "Although the Zika virus can cause harm, other viruses can be beneficial. Give one example of a beneficial virus.",
-    tariffModel: {"kind":"orderedSplit","notation":"5(4) + 5(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q14(a)","totalMarks":30,"allocationSource":"scheme","notation":"5(4)+5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "e.g. Bacteriophages (which kill bacteria) or used to treat certain tumours or (vectors) in gene therapy or (vectors) in genetic engineering or plant example described or biological control (or described)", marks: null },
     ],
@@ -27743,9 +28235,10 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q14(a)(iv)",
     stem: "Read the passage below and answer the questions that follow. Zika virus is a mosquito‐borne virus. Mosquitoes usually bite during the day, peaking during early morning and late afternoon or evening. Researchers are studying a potential link between Zika virus infection and a surge in microcephaly cases. Microcephaly is a condition in which a baby is born with a small head or the head stops growing after birth. Rio de Janeiro, was an area with ongoing Zika virus transmission during the 2016 summer Olympic Games.",
     questionText: "Describe how a virus replicates.",
-    tariffModel: {"kind":"orderedSplit","notation":"5(4) + 5(2)"}, totalMarks: 16,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q14(a)","totalMarks":30,"allocationSource":"scheme","notation":"5(4)+5(2)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Virus attaches to cell (or to host) / (viral) nucleic acid into cell (or into host) / host structures used (or described) or virus (parts) replicated / virus assembly / release (or lysis or cell bursts)", marks: null, contextNote: "If ‘cell’ not mentioned at least once award a maximum of three unit marks", group: {"claimMax":4,"perOption":4,"options":["Virus attaches to cell (or to host)","(viral) nucleic acid into cell (or into host)","host structures used (or described) or virus (parts) replicated","virus assembly","release (or lysis or cell bursts)"]} },
+    { id: "r1", kind: "anyN", verbatim: "Virus attaches to cell (or to host) / (viral) nucleic acid into cell (or into host) / host structures used (or described) or virus (parts) replicated / virus assembly / release (or lysis or cell bursts)", marks: null, contextNote: "If ‘cell’ not mentioned at least once award a maximum of three unit marks", group: {"claimMax":4,"perOption":0,"options":["Virus attaches to cell (or to host)","(viral) nucleic acid into cell (or into host)","host structures used (or described) or virus (parts) replicated","virus assembly","release (or lysis or cell bursts)"]} },
     ],
   } as SecCard,
   {
@@ -27757,7 +28250,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q14(a)(v)",
     stem: "Read the passage below and answer the questions that follow. Zika virus is a mosquito‐borne virus. Mosquitoes usually bite during the day, peaking during early morning and late afternoon or evening. Researchers are studying a potential link between Zika virus infection and a surge in microcephaly cases. Microcephaly is a condition in which a baby is born with a small head or the head stops growing after birth. Rio de Janeiro, was an area with ongoing Zika virus transmission during the 2016 summer Olympic Games.",
     questionText: "Discuss the statement “Viruses are not considered to be living organisms”.",
-    tariffModel: {"kind":"orderedSplit","notation":"5(4) + 5(2)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q14(a)","totalMarks":30,"allocationSource":"scheme","notation":"5(4)+5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Cannot reproduce independently (or explained) or obligate parasites", marks: null },
     { id: "r2", kind: "alt", verbatim: "Non-cellular or no organelles or no metabolism (or no metabolism described) or only one type of nucleic acid", marks: null },
@@ -27771,7 +28265,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2017-hl-q14-b-i", topicId: "bio-2-4", conceptId: "at-risk-from-measles",
     section: "C", questionRef: "2017 HL Q14(b)(i)",
     questionText: "An outbreak of measles occurred in Ireland during the summer of 2016. Name a group of people who would be most at risk if exposed to such an outbreak.",
-    tariffModel: {"kind":"orderedSplit","notation":"5(4) + 5(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q14(b)","totalMarks":30,"allocationSource":"scheme","notation":"5(4)+5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Non-vaccinated (or example) or those with weakened immune systems (or example) or babies", marks: null },
     ],
@@ -27784,7 +28279,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2017-hl-q14-b-ii", topicId: "bio-2-4", conceptId: "vaccination",
     section: "C", questionRef: "2017 HL Q14(b)(ii)",
     questionText: "What is a vaccine and how does it result in immunity?",
-    tariffModel: {"kind":"orderedSplit","notation":"5(4) + 5(2)"}, totalMarks: 12,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q14(b)","totalMarks":30,"allocationSource":"scheme","notation":"5(4)+5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Vaccine — Non-disease-causing dose of pathogen (or antigen)", marks: null },
     { id: "r2", kind: "point", verbatim: "How vaccine gives immunity — (Introduces) antigen", marks: null },
@@ -27799,9 +28295,10 @@ export const CARDS: SecCard[] = [
     id: "bio-2017-hl-q14-b-iii", topicId: "bio-2-4", conceptId: "t-lymphocyte-types",
     section: "C", questionRef: "2017 HL Q14(b)(iii)",
     questionText: "List any three types of T lymphocyte active in the human immune response.",
-    tariffModel: {"kind":"orderedSplit","notation":"5(4) + 5(2)"}, totalMarks: 12,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q14(b)","totalMarks":30,"allocationSource":"scheme","notation":"5(4)+5(2)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Helper / killer / suppressor / memory", marks: null, group: {"claimMax":3,"perOption":4,"options":["Helper","killer","suppressor","memory"]} },
+    { id: "r1", kind: "anyN", verbatim: "Helper / killer / suppressor / memory", marks: null, group: {"claimMax":3,"perOption":0,"options":["Helper","killer","suppressor","memory"]} },
     ],
   } as SecCard,
   {
@@ -27813,9 +28310,10 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q14(b)(iv)",
     stem: "(iii) List any three types of T lymphocyte active in the human immune response.",
     questionText: "Describe the role of each of the T cells referred to in part (iii) above.",
-    tariffModel: {"kind":"orderedSplit","notation":"5(4) + 5(2)"}, totalMarks: 12,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q14(b)","totalMarks":30,"allocationSource":"scheme","notation":"5(4)+5(2)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Helper T cells: Recognise antigens or activate killer cells or secrete interferon or stimulate B- cells or stimulate antibody production / Killer T cells Recognise (or attack or burst) infected cells (or cancer or antigen) or secrete perforin / Suppressor T cells Stop immune response or inhibit B (or T) cell (production) / Memory T cells Remember antigens or long-term protection", marks: null, contextNote: "Any one role from each of three types", group: {"claimMax":3,"perOption":4,"options":["Helper T cells: Recognise antigens or activate killer cells or secrete interferon or stimulate B- cells or stimulate antibody production","Killer T cells Recognise (or attack or burst) infected cells (or cancer or antigen) or secrete perforin","Suppressor T cells Stop immune response or inhibit B (or T) cell (production)","Memory T cells Remember antigens or long-term protection"]} },
+    { id: "r1", kind: "anyN", verbatim: "Helper T cells: Recognise antigens or activate killer cells or secrete interferon or stimulate B- cells or stimulate antibody production / Killer T cells Recognise (or attack or burst) infected cells (or cancer or antigen) or secrete perforin / Suppressor T cells Stop immune response or inhibit B (or T) cell (production) / Memory T cells Remember antigens or long-term protection", marks: null, contextNote: "Any one role from each of three types", group: {"claimMax":3,"perOption":0,"options":["Helper T cells: Recognise antigens or activate killer cells or secrete interferon or stimulate B- cells or stimulate antibody production","Killer T cells Recognise (or attack or burst) infected cells (or cancer or antigen) or secrete perforin","Suppressor T cells Stop immune response or inhibit B (or T) cell (production)","Memory T cells Remember antigens or long-term protection"]} },
     ],
   } as SecCard,
   {
@@ -27827,9 +28325,10 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q14(c)(i)",
     stem: "In each of the following, state two features that show how the named structure is adapted to carry out the named function.",
     questionText: "The lens of the eye for focusing light.",
-    tariffModel: {"kind":"orderedSplit","notation":"5(4) + 5(2)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q14(c)","totalMarks":30,"allocationSource":"scheme","notation":"5(4)+5(2)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Transparent / curved / can change curvature (or shape)", marks: null, group: {"claimMax":2,"perOption":4,"options":["Transparent","curved","can change curvature (or shape)"]} },
+    { id: "r1", kind: "anyN", verbatim: "Transparent / curved / can change curvature (or shape)", marks: null, group: {"claimMax":2,"perOption":0,"options":["Transparent","curved","can change curvature (or shape)"]} },
     ],
   } as SecCard,
   {
@@ -27841,9 +28340,10 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q14(c)(ii)",
     stem: "In each of the following, state two features that show how the named structure is adapted to carry out the named function.",
     questionText: "A neuron for transmitting impulses.",
-    tariffModel: {"kind":"orderedSplit","notation":"5(4) + 5(2)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q14(c)","totalMarks":30,"allocationSource":"scheme","notation":"5(4)+5(2)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Receptors / insulated (or myelin) / axon / dendrites / neurotransmitters (or named neurotransmitter)", marks: null, group: {"claimMax":2,"perOption":4,"options":["Receptors","insulated (or myelin)","axon","dendrites","neurotransmitters (or named neurotransmitter)"]} },
+    { id: "r1", kind: "anyN", verbatim: "Receptors / insulated (or myelin) / axon / dendrites / neurotransmitters (or named neurotransmitter)", marks: null, group: {"claimMax":2,"perOption":0,"options":["Receptors","insulated (or myelin)","axon","dendrites","neurotransmitters (or named neurotransmitter)"]} },
     ],
   } as SecCard,
   {
@@ -27855,9 +28355,10 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q14(c)(iii)",
     stem: "In each of the following, state two features that show how the named structure is adapted to carry out the named function.",
     questionText: "An intestinal villus for absorbing soluble food.",
-    tariffModel: {"kind":"orderedSplit","notation":"5(4) + 5(2)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q14(c)","totalMarks":30,"allocationSource":"scheme","notation":"5(4)+5(2)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Wall one cell thick / large surface area (or microvilli) / lacteal / rich blood supply", marks: null, group: {"claimMax":2,"perOption":4,"options":["Wall one cell thick","large surface area (or microvilli)","lacteal","rich blood supply"]} },
+    { id: "r1", kind: "anyN", verbatim: "Wall one cell thick / large surface area (or microvilli) / lacteal / rich blood supply", marks: null, group: {"claimMax":2,"perOption":0,"options":["Wall one cell thick","large surface area (or microvilli)","lacteal","rich blood supply"]} },
     ],
   } as SecCard,
   {
@@ -27869,9 +28370,10 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q14(c)(iv)",
     stem: "In each of the following, state two features that show how the named structure is adapted to carry out the named function.",
     questionText: "A glomerulus for filtering blood.",
-    tariffModel: {"kind":"orderedSplit","notation":"5(4) + 5(2)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q14(c)","totalMarks":30,"allocationSource":"scheme","notation":"5(4)+5(2)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Consists of capillaries / high (blood) pressure / wall one cell thick / large surface area", marks: null, group: {"claimMax":2,"perOption":4,"options":["Consists of capillaries","high (blood) pressure","wall one cell thick","large surface area"]} },
+    { id: "r1", kind: "anyN", verbatim: "Consists of capillaries / high (blood) pressure / wall one cell thick / large surface area", marks: null, group: {"claimMax":2,"perOption":0,"options":["Consists of capillaries","high (blood) pressure","wall one cell thick","large surface area"]} },
     ],
   } as SecCard,
   {
@@ -27883,9 +28385,10 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q14(c)(v)",
     stem: "In each of the following, state two features that show how the named structure is adapted to carry out the named function.",
     questionText: "A wind‐pollinated flower for pollination.",
-    tariffModel: {"kind":"orderedSplit","notation":"5(4) + 5(2)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q14(c)","totalMarks":30,"allocationSource":"scheme","notation":"5(4)+5(2)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Small (or absent) petals or not colourful (or no colour) / exposed stamens / long styles / feathery stigmas / light pollen / smooth pollen / vast amount of pollen / no nectar", marks: null, group: {"claimMax":2,"perOption":4,"options":["Small (or absent) petals or not colourful (or no colour)","exposed stamens","long styles","feathery stigmas","light pollen","smooth pollen","vast amount of pollen","no nectar"]} },
+    { id: "r1", kind: "anyN", verbatim: "Small (or absent) petals or not colourful (or no colour) / exposed stamens / long styles / feathery stigmas / light pollen / smooth pollen / vast amount of pollen / no nectar", marks: null, group: {"claimMax":2,"perOption":0,"options":["Small (or absent) petals or not colourful (or no colour)","exposed stamens","long styles","feathery stigmas","light pollen","smooth pollen","vast amount of pollen","no nectar"]} },
     ],
   } as SecCard,
   {
@@ -27896,7 +28399,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2017-hl-q15-a-i", topicId: "bio-2-4", conceptId: "homeostasis",
     section: "C", questionRef: "2017 HL Q15(a)(i)",
     questionText: "Explain the term homeostasis.",
-    tariffModel: {"kind":"orderedSplit","notation":"5(4) + 5(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q15(a)","totalMarks":30,"allocationSource":"scheme","notation":"5(4)+5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Maintenance of constant internal environment", marks: null },
     ],
@@ -27909,7 +28413,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2017-hl-q15-a-ii", topicId: "bio-2-4", conceptId: "why-homeostasis",
     section: "C", questionRef: "2017 HL Q15(a)(ii)",
     questionText: "Why is homeostasis important in the human body?",
-    tariffModel: {"kind":"orderedSplit","notation":"5(4) + 5(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q15(a)","totalMarks":30,"allocationSource":"scheme","notation":"5(4)+5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Allows normal (efficient) metabolic activity or keeps temperature (or pH) suitable for enzyme reactions", marks: null },
     ],
@@ -27922,9 +28427,10 @@ export const CARDS: SecCard[] = [
     id: "bio-2017-hl-q15-a-iii", topicId: "bio-2-6", conceptId: "inhalation",
     section: "C", questionRef: "2017 HL Q15(a)(iii)",
     questionText: "Describe in detail the process of inhalation.",
-    tariffModel: {"kind":"orderedSplit","notation":"5(4) + 5(2)"}, totalMarks: 20,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q15(a)","totalMarks":30,"allocationSource":"scheme","notation":"5(4)+5(2)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Increased CO2 / message from brain / diaphragm contracts and flattens / intercostal muscles contract and rib cage moves up (or out) / volume of thoracic cavity (or lungs) increases / pressure in thorax (or lungs) decreases / air in", marks: null, group: {"claimMax":5,"perOption":4,"options":["Increased CO2","message from brain","diaphragm contracts and flattens","intercostal muscles contract and rib cage moves up (or out)","volume of thoracic cavity (or lungs) increases","pressure in thorax (or lungs) decreases","air in"]} },
+    { id: "r1", kind: "anyN", verbatim: "Increased CO2 / message from brain / diaphragm contracts and flattens / intercostal muscles contract and rib cage moves up (or out) / volume of thoracic cavity (or lungs) increases / pressure in thorax (or lungs) decreases / air in", marks: null, group: {"claimMax":5,"perOption":0,"options":["Increased CO2","message from brain","diaphragm contracts and flattens","intercostal muscles contract and rib cage moves up (or out)","volume of thoracic cavity (or lungs) increases","pressure in thorax (or lungs) decreases","air in"]} },
     ],
   } as SecCard,
   {
@@ -27935,7 +28441,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2017-hl-q15-a-iv", topicId: "bio-2-6", conceptId: "breathing-disorder",
     section: "C", questionRef: "2017 HL Q15(a)(iv)",
     questionText: "Name a human breathing disorder.",
-    tariffModel: {"kind":"orderedSplit","notation":"5(4) + 5(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q15(a)","totalMarks":30,"allocationSource":"scheme","notation":"5(4)+5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Asthma or bronchitis or any valid disorder", marks: null },
     ],
@@ -27949,7 +28456,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q15(a)(v) — asthma",
     stem: "(iv) Name a human breathing disorder.",
     questionText: "State a cause and a treatment for the breathing disorder referred to in part (iv).",
-    tariffModel: {"kind":"orderedSplit","notation":"5(4) + 5(2)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q15(a)","totalMarks":30,"allocationSource":"scheme","notation":"5(4)+5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Cause of asthma — Constriction of (lower) bronchioles or by allergens e.g. dust", marks: null },
     { id: "r2", kind: "alt", verbatim: "Treatment for asthma — Avoid (or minimise exposure) to allergens or use an inhaler or other valid", marks: null },
@@ -27964,7 +28472,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q15(a)(v) — bronchitis",
     stem: "(iv) Name a human breathing disorder.",
     questionText: "State a cause and a treatment for the breathing disorder referred to in part (iv).",
-    tariffModel: {"kind":"orderedSplit","notation":"5(4) + 5(2)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q15(a)","totalMarks":30,"allocationSource":"scheme","notation":"5(4)+5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Cause of bronchitis — Infection or caused by irritants e.g. smoke", marks: null },
     { id: "r2", kind: "alt", verbatim: "Treatment for bronchitis — Antibiotics or other valid", marks: null },
@@ -27979,10 +28488,11 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q15(b)(i)",
     stem: "The vertebral column is part of the human axial skeleton and is composed of bones called vertebrae, with intervertebral discs.",
     questionText: "There are five regions in the vertebral column. Name any two of these regions and state how many bones are found in each named region.",
-    tariffModel: {"kind":"orderedSplit","notation":"5(4) + 5(2)"}, totalMarks: 16,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q15(b)","totalMarks":30,"allocationSource":"scheme","notation":"5(4)+5(2)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "cervical / thoracic / lumbar / sacral / coccygeal", marks: null, group: {"claimMax":2,"perOption":4,"options":["cervical","thoracic","lumbar","sacral","coccygeal"]} },
-    { id: "r2", kind: "anyN", verbatim: "cervical — 7 / thoracic — 12 / lumbar — 5 / sacral — 5 / coccygeal — 4", marks: null, contextNote: "Any two names, with their numbers i.e. 4 points", group: {"claimMax":2,"perOption":4,"options":["cervical — 7","thoracic — 12","lumbar — 5","sacral — 5","coccygeal — 4"]} },
+    { id: "r1", kind: "anyN", verbatim: "cervical / thoracic / lumbar / sacral / coccygeal", marks: null, group: {"claimMax":2,"perOption":0,"options":["cervical","thoracic","lumbar","sacral","coccygeal"]} },
+    { id: "r2", kind: "anyN", verbatim: "cervical — 7 / thoracic — 12 / lumbar — 5 / sacral — 5 / coccygeal — 4", marks: null, contextNote: "Any two names, with their numbers i.e. 4 points", group: {"claimMax":2,"perOption":0,"options":["cervical — 7","thoracic — 12","lumbar — 5","sacral — 5","coccygeal — 4"]} },
     ],
   } as SecCard,
   {
@@ -27994,7 +28504,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q15(b)(ii)",
     stem: "The vertebral column is part of the human axial skeleton and is composed of bones called vertebrae, with intervertebral discs.",
     questionText: "What are the intervertebral discs made of and what is their function?",
-    tariffModel: {"kind":"orderedSplit","notation":"5(4) + 5(2)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q15(b)","totalMarks":30,"allocationSource":"scheme","notation":"5(4)+5(2)"},
     rows: [
     { id: "r1", kind: "gate", verbatim: "What discs made of — Cartilage", marks: null, exactTermRequired: true },
     { id: "r2", kind: "alt", verbatim: "Function of cartilage — Shock absorber or to reduce friction (or described)", marks: null },
@@ -28009,7 +28520,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q15(b)(iii)1",
     stem: "The vertebral column is part of the human axial skeleton and is composed of bones called vertebrae, with intervertebral discs. Bone tissue is continually broken down and reformed during life.",
     questionText: "1. Name the cells that break down bone.",
-    tariffModel: {"kind":"orderedSplit","notation":"5(4) + 5(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q15(b)","totalMarks":30,"allocationSource":"scheme","notation":"5(4)+5(2)"},
     rows: [
     { id: "r1", kind: "gate", verbatim: "Osteoclasts", marks: null, exactTermRequired: true },
     ],
@@ -28023,7 +28535,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q15(b)(iii)2",
     stem: "The vertebral column is part of the human axial skeleton and is composed of bones called vertebrae, with intervertebral discs. Bone tissue is continually broken down and reformed during life.",
     questionText: "2. Name the cells that build bone.",
-    tariffModel: {"kind":"orderedSplit","notation":"5(4) + 5(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q15(b)","totalMarks":30,"allocationSource":"scheme","notation":"5(4)+5(2)"},
     rows: [
     { id: "r1", kind: "gate", verbatim: "Osteoblasts", marks: null, exactTermRequired: true },
     ],
@@ -28037,9 +28550,10 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q15(b)(iv)",
     stem: "The vertebral column is part of the human axial skeleton and is composed of bones called vertebrae, with intervertebral discs.",
     questionText: "Give two factors on which the continued renewal of bone depends.",
-    tariffModel: {"kind":"orderedSplit","notation":"5(4) + 5(2)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q15(b)","totalMarks":30,"allocationSource":"scheme","notation":"5(4)+5(2)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Diet (or specific reference to supply of calcium (or phosphate) or supply of vitamin D) / exercise / age / reference to hormones or gender", marks: null, group: {"claimMax":2,"perOption":4,"options":["Diet (or specific reference to supply of calcium (or phosphate) or supply of vitamin D)","exercise","age","reference to hormones or gender"]} },
+    { id: "r1", kind: "anyN", verbatim: "Diet (or specific reference to supply of calcium (or phosphate) or supply of vitamin D) / exercise / age / reference to hormones or gender", marks: null, group: {"claimMax":2,"perOption":0,"options":["Diet (or specific reference to supply of calcium (or phosphate) or supply of vitamin D)","exercise","age","reference to hormones or gender"]} },
     ],
   } as SecCard,
   {
@@ -28051,7 +28565,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q15(c)(i)1",
     stem: "Answer the following questions in relation to human sexual reproduction. During in vitro fertilisation treatment (IVF) several eggs are removed from the woman.",
     questionText: "1. Explain the term in vitro fertilisation.",
-    tariffModel: {"kind":"orderedSplit","notation":"5(4) + 5(2)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q15(c)","totalMarks":30,"allocationSource":"scheme","notation":"5(4)+5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Gametes (sperm and egg) fuse", marks: null },
     { id: "r2", kind: "point", verbatim: "Outside the body", marks: null },
@@ -28066,7 +28581,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q15(c)(i)2",
     stem: "Answer the following questions in relation to human sexual reproduction. During in vitro fertilisation treatment (IVF) several eggs are removed from the woman.",
     questionText: "2. Suggest a reason for the removal of several eggs.",
-    tariffModel: {"kind":"orderedSplit","notation":"5(4) + 5(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q15(c)","totalMarks":30,"allocationSource":"scheme","notation":"5(4)+5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "To increase chance of successful implantation (or pregnancy) or in case some of them die or in case some of them are not fertilised or can be stored (for future use)", marks: null },
     ],
@@ -28080,7 +28596,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q15(c)(ii)",
     stem: "Answer the following questions in relation to human sexual reproduction.",
     questionText: "Identify the germ layer from which the skin of the developing embryo arises.",
-    tariffModel: {"kind":"orderedSplit","notation":"5(4) + 5(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q15(c)","totalMarks":30,"allocationSource":"scheme","notation":"5(4)+5(2)"},
     rows: [
     { id: "r1", kind: "gate", verbatim: "Ectoderm", marks: null, exactTermRequired: true },
     ],
@@ -28094,7 +28611,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q15(c)(iii)",
     stem: "Answer the following questions in relation to human sexual reproduction.",
     questionText: "From which tissues does the placenta form?",
-    tariffModel: {"kind":"orderedSplit","notation":"5(4) + 5(2)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q15(c)","totalMarks":30,"allocationSource":"scheme","notation":"5(4)+5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Endometrium or uterine lining", marks: null },
     { id: "r2", kind: "point", verbatim: "Chorionic (tissue) [allow trophoblastic (or embryonic) tissue]", marks: null },
@@ -28109,9 +28627,10 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q15(c)(iv)",
     stem: "Answer the following questions in relation to human sexual reproduction.",
     questionText: "One function of the placenta is to stop the blood of the mother and foetus mixing. Give two reasons why such mixing must not occur.",
-    tariffModel: {"kind":"orderedSplit","notation":"5(4) + 5(2)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q15(c)","totalMarks":30,"allocationSource":"scheme","notation":"5(4)+5(2)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Blood pressure difference / blood group difference / to prevent transfer of certain infections", marks: null, group: {"claimMax":2,"perOption":4,"options":["Blood pressure difference","blood group difference","to prevent transfer of certain infections"]} },
+    { id: "r1", kind: "anyN", verbatim: "Blood pressure difference / blood group difference / to prevent transfer of certain infections", marks: null, group: {"claimMax":2,"perOption":0,"options":["Blood pressure difference","blood group difference","to prevent transfer of certain infections"]} },
     ],
   } as SecCard,
   {
@@ -28123,7 +28642,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Q15(c)(v)",
     stem: "Answer the following questions in relation to human sexual reproduction.",
     questionText: "State two other functions of the placenta.",
-    tariffModel: {"kind":"orderedSplit","notation":"5(4) + 5(2)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q15(c)","totalMarks":30,"allocationSource":"scheme","notation":"5(4)+5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Produces hormones", marks: null },
     { id: "r2", kind: "alt", verbatim: "Food (or oxygen or antibodies) to baby (or from mother) or waste to mother (or from baby)", marks: null },
@@ -28138,7 +28658,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2016 HL Q1(a)",
     stem: "Explain five of the following terms.",
     questionText: "Ecology.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(7) + 3(2)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q1","totalMarks":20,"allocationSource":"scheme","notation":"2(7) + 3(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "The study of (the various interactions between) organisms and their environment", marks: null },
     ],
@@ -28152,7 +28673,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2016 HL Q1(b)",
     stem: "Explain five of the following terms.",
     questionText: "Symbiosis.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(7) + 3(2)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q1","totalMarks":20,"allocationSource":"scheme","notation":"2(7) + 3(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "(A relationship) between species in which at least one benefits", marks: null },
     ],
@@ -28166,7 +28688,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2016 HL Q1(c)",
     stem: "Explain five of the following terms.",
     questionText: "Nutrient recycling.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(7) + 3(2)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q1","totalMarks":20,"allocationSource":"scheme","notation":"2(7) + 3(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Reuse (of nutrients)", marks: null },
     ],
@@ -28180,7 +28703,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2016 HL Q1(d)",
     stem: "Explain five of the following terms.",
     questionText: "Contest competition.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(7) + 3(2)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q1","totalMarks":20,"allocationSource":"scheme","notation":"2(7) + 3(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "A struggle for a resource in which only one wins", marks: null },
     ],
@@ -28194,7 +28718,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2016 HL Q1(e)",
     stem: "Explain five of the following terms.",
     questionText: "Edaphic.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(7) + 3(2)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q1","totalMarks":20,"allocationSource":"scheme","notation":"2(7) + 3(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "(Relating to) soil", marks: null },
     ],
@@ -28207,7 +28732,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2016-hl-q1-f", topicId: "bio-3-1", conceptId: "biotic",
     section: "A", questionRef: "2016 HL Q1(f)",
     questionText: "Explain five of the following terms.\nBiotic.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(7) + 3(2)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q1","totalMarks":20,"allocationSource":"scheme","notation":"2(7) + 3(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "(Relating to) living (organisms)", marks: null },
     ],
@@ -28220,7 +28746,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2016-hl-q2-a", topicId: "bio-1-2", conceptId: "sulphur-in-proteins",
     section: "A", questionRef: "2016 HL Q2(a)",
     questionText: "Identify a non-metallic element, other than C, H, O and N, commonly found in proteins.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(3) + 7(2)"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"2(3) + 7(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Sulphur (or S)", marks: null },
     ],
@@ -28233,7 +28760,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2016-hl-q2-b", topicId: "bio-1-2", conceptId: "metabolic-role-of-protein",
     section: "A", questionRef: "2016 HL Q2(b)",
     questionText: "Give a metabolic role of proteins in the human body.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(3) + 7(2)"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"2(3) + 7(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Enzymes or hormones or antibodies or contractile (protein) or named protein + role", marks: null },
     ],
@@ -28246,7 +28774,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2016-hl-q2-c", topicId: "bio-1-2", conceptId: "structural-role-of-protein",
     section: "A", questionRef: "2016 HL Q2(c)",
     questionText: "Give a structural role of proteins in the human body.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(3) + 7(2)"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"2(3) + 7(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "(Component of) hair or nails or muscle or membranes or chromosomes", marks: null },
     ],
@@ -28259,7 +28788,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2016-hl-q2-d", topicId: "bio-1-2", conceptId: "components-of-a-lipid",
     section: "A", questionRef: "2016 HL Q2(d)",
     questionText: "Name the two different biomolecular components of a lipid.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(3) + 7(2)"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"2(3) + 7(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Glycerol", marks: null },
     { id: "r2", kind: "point", verbatim: "Fatty acid", marks: null },
@@ -28273,7 +28803,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2016-hl-q2-e", topicId: "bio-1-2", conceptId: "phospholipids",
     section: "A", questionRef: "2016 HL Q2(e)",
     questionText: "Where would you expect to find phospholipids in human cells?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(3) + 7(2)"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"2(3) + 7(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Membrane(s)", marks: null },
     ],
@@ -28286,7 +28817,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2016-hl-q2-f", topicId: "bio-1-2", conceptId: "mineral-for-humans",
     section: "A", questionRef: "2016 HL Q2(f)",
     questionText: "Give a role of a named mineral, other than iron, which is required in the human body.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(3) + 7(2)"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"2(3) + 7(2)"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Named mineral", marks: null, contextNote: "The scheme prints no answer here, only what earns the marks." },
     { id: "r2", kind: "criterion", verbatim: "Matching role", marks: null, contextNote: "The scheme prints no answer here, only what earns the marks." },
@@ -28300,7 +28832,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2016-hl-q2-g", topicId: "bio-1-2", conceptId: "water-in-cells",
     section: "A", questionRef: "2016 HL Q2(g)",
     questionText: "What is the approximate percentage of water, by mass, in a human cell?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(3) + 7(2)"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"2(3) + 7(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "70 - 95% i.e. percentage or percentage range within this range", marks: null },
     ],
@@ -28314,7 +28847,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2016 HL Q3(a)",
     stem: "The diagram shows asexual reproduction in yeast.",
     questionText: "How do you know from the diagram that the reproduction is asexual?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Only one parent (cell)", marks: null },
     ],
@@ -28336,7 +28870,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2016 HL Q3(b)",
     stem: "The diagram shows asexual reproduction in yeast.",
     questionText: "What name is given to this type of asexual reproduction?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Budding", marks: null },
     ],
@@ -28358,7 +28893,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2016 HL Q3(c)(i)",
     stem: "The diagram shows asexual reproduction in yeast.",
     questionText: "How does the genetic make-up of the new yeast cell relate to that of the parent cell?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Identical", marks: null },
     ],
@@ -28380,7 +28916,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2016 HL Q3(c)(ii)",
     stem: "The diagram shows asexual reproduction in yeast. (i) How does the genetic make-up of the new yeast cell relate to that of the parent cell?",
     questionText: "Explain your answer.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "(Reproduced by) mitosis", marks: null },
     ],
@@ -28401,7 +28938,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2016-hl-q3-d", topicId: "bio-3-2", conceptId: "asexual-reproduction",
     section: "A", questionRef: "2016 HL Q3(d)",
     questionText: "Give an advantage and a disadvantage of asexual reproduction in organisms such as yeast.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Advantage — Rapid or characteristics maintained (or example) or no variation", marks: null },
     { id: "r2", kind: "alt", verbatim: "Disadvantage — Increased risk of disease or overcrowding or increased competition or no variation", marks: null },
@@ -28415,7 +28953,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2016-hl-q3-e", topicId: "bio-3-2", conceptId: "fungi",
     section: "A", questionRef: "2016 HL Q3(e)",
     questionText: "Name another organism which belongs to the same kingdom as yeast.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Rhizopus or (field) mushroom or named fungus or named fungal group", marks: null },
     ],
@@ -28429,7 +28968,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2016 HL Q4(a)(i)",
     stem: "In a certain breed of cattle there is incomplete dominance between the allele for red coat and the allele for white coat. Heterozygous individuals are roan. In each of the following three crosses state, in the space provided, the percentage chance that a calf of the cross will have a red coat.",
     questionText: "roan × white",
-    tariffModel: {"kind":"orderedSplit","notation":"5(3) + 5(1)"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"5(3) + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "0%", marks: null },
     ],
@@ -28443,7 +28983,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2016 HL Q4(a)(ii)",
     stem: "In a certain breed of cattle there is incomplete dominance between the allele for red coat and the allele for white coat. Heterozygous individuals are roan. In each of the following three crosses state, in the space provided, the percentage chance that a calf of the cross will have a red coat.",
     questionText: "roan × red",
-    tariffModel: {"kind":"orderedSplit","notation":"5(3) + 5(1)"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"5(3) + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "50%", marks: null },
     ],
@@ -28457,7 +28998,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2016 HL Q4(a)(iii)",
     stem: "In a certain breed of cattle there is incomplete dominance between the allele for red coat and the allele for white coat. Heterozygous individuals are roan. In each of the following three crosses state, in the space provided, the percentage chance that a calf of the cross will have a red coat.",
     questionText: "roan × roan",
-    tariffModel: {"kind":"orderedSplit","notation":"5(3) + 5(1)"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"5(3) + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "25%", marks: null },
     ],
@@ -28470,7 +29012,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2016-hl-q4-b-i", topicId: "bio-1-4", conceptId: "sex-linkage",
     section: "A", questionRef: "2016 HL Q4(b)(i)",
     questionText: "In genetics, what is meant by the term sex-linkage?",
-    tariffModel: {"kind":"orderedSplit","notation":"5(3) + 5(1)"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"5(3) + 5(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "When genes are carried on the sex (or X or Y) chromosome(s)", marks: null },
     ],
@@ -28483,7 +29026,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2016-hl-q4-b-ii", topicId: "bio-1-4", conceptId: "sex-linked-sufferers",
     section: "A", questionRef: "2016 HL Q4(b)(ii)",
     questionText: "Would human females or human males be more likely to suffer from sex-linked diseases such as haemophilia?",
-    tariffModel: {"kind":"orderedSplit","notation":"5(3) + 5(1)"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"5(3) + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Males", marks: null },
     ],
@@ -28497,7 +29041,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2016 HL Q4(b)(iii)",
     stem: "(ii) Would human females or human males be more likely to suffer from sex-linked diseases such as haemophilia?",
     questionText: "Explain your answer to part (ii) by referring below to possible genotypes and their corresponding phenotypes.",
-    tariffModel: {"kind":"orderedSplit","notation":"5(3) + 5(1)"}, totalMarks: 15,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"5(3) + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Genotype — XnY–", marks: null, contextNote: "Male genotypes and phenotypes:" },
     { id: "r2", kind: "point", verbatim: "Phenotype — Sufferer", marks: null },
@@ -28594,7 +29139,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2016 HL Q5(a) — A",
     stem: "The diagram shows some details of sexual reproduction in a flowering plant.",
     questionText: "Name the parts labelled A, B and C.",
-    tariffModel: {"kind":"orderedSplit","notation":"5(3) + 5(1)"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"5(3) + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Stigma", marks: null },
     ],
@@ -28621,7 +29167,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2016 HL Q5(a) — B",
     stem: "The diagram shows some details of sexual reproduction in a flowering plant.",
     questionText: "Name the parts labelled A, B and C.",
-    tariffModel: {"kind":"orderedSplit","notation":"5(3) + 5(1)"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"5(3) + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Pollen tube", marks: null },
     ],
@@ -28648,7 +29195,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2016 HL Q5(a) — C",
     stem: "The diagram shows some details of sexual reproduction in a flowering plant.",
     questionText: "Name the parts labelled A, B and C.",
-    tariffModel: {"kind":"orderedSplit","notation":"5(3) + 5(1)"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"5(3) + 5(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Egg (or female gamete or ovum)", marks: null },
     ],
@@ -28675,7 +29223,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2016 HL Q5(b)",
     stem: "The diagram shows some details of sexual reproduction in a flowering plant.",
     questionText: "Suggest two ways by which the structure labelled D could have arrived at its position on the structure labelled A.",
-    tariffModel: {"kind":"orderedSplit","notation":"5(3) + 5(1)"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"5(3) + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Wind", marks: null },
     { id: "r2", kind: "point", verbatim: "Insect (or animal)", marks: null },
@@ -28704,7 +29253,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2016 HL Q5(c)",
     stem: "The diagram shows some details of sexual reproduction in a flowering plant.",
     questionText: "By what process does the structure labelled D give rise to the two structures labelled E?",
-    tariffModel: {"kind":"orderedSplit","notation":"5(3) + 5(1)"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"5(3) + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Mitosis", marks: null },
     ],
@@ -28732,7 +29282,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2016 HL Q5(d)",
     stem: "The diagram shows some details of sexual reproduction in a flowering plant.",
     questionText: "What is the fate of each of the two structures labelled E?",
-    tariffModel: {"kind":"orderedSplit","notation":"5(3) + 5(1)"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"5(3) + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "(One) fuses with the egg (nucleus)", marks: null },
     { id: "r2", kind: "point", verbatim: "(The other) fuses with the (2) polar nuclei", marks: null },
@@ -28799,7 +29350,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2016 HL Q5(e)",
     stem: "The diagram shows some details of sexual reproduction in a flowering plant.",
     questionText: "Name the structure labelled F and say what it develops into after fertilisation.",
-    tariffModel: {"kind":"orderedSplit","notation":"5(3) + 5(1)"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"5(3) + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Name F — Ovule", marks: null },
     { id: "r2", kind: "point", verbatim: "Develops into — Seed", marks: null },
@@ -28824,7 +29376,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2016-hl-q6-a", topicId: "bio-2-3", conceptId: "interphase",
     section: "A", questionRef: "2016 HL Q6(a)",
     questionText: "What term is used to describe the long stage of the cell cycle when cell division is not occurring?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Interphase", marks: null },
     ],
@@ -28838,9 +29391,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2016 HL Q6(b)",
     stem: "(a) What term is used to describe the long stage of the cell cycle when cell division is not occurring?",
     questionText: "Name two types of biomolecule that are produced in the cell during this stage of the cell cycle.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Nucleic acid (or DNA or RNA) / protein / fat / carbohydrate", marks: null, contextNote: "Any two", group: {"claimMax":2,"perOption":5,"options":["Nucleic acid (or DNA or RNA)","protein","fat","carbohydrate"]} },
+    { id: "r1", kind: "anyN", verbatim: "Nucleic acid (or DNA or RNA) / protein / fat / carbohydrate", marks: null, contextNote: "Any two", group: {"claimMax":2,"perOption":0,"options":["Nucleic acid (or DNA or RNA)","protein","fat","carbohydrate"]} },
     ],
   } as SecCard,
   {
@@ -28852,7 +29406,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2016 HL Q6(c)",
     stem: "(a) What term is used to describe the long stage of the cell cycle when cell division is not occurring?",
     questionText: "Name one organelle that is replicated at this stage of the cell cycle.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Mitochondrion or chloroplast or ribosomes or centriole", marks: null },
     ],
@@ -28866,9 +29421,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2016 HL Q6(d)",
     stem: "(a) What term is used to describe the long stage of the cell cycle when cell division is not occurring?",
     questionText: "Give any two other changes which will have occurred in the cell by the end of this stage of the cell cycle.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Condensed (short or thick or coiled) chromosomes or chromosomes visible (under microscope) / disappearance of nuclear membrane / formation of spindle / chromosomes duplicated or DNA replicated", marks: null, contextNote: "Any two", group: {"claimMax":2,"perOption":5,"options":["Condensed (short or thick or coiled) chromosomes or chromosomes visible (under microscope)","disappearance of nuclear membrane","formation of spindle","chromosomes duplicated or DNA replicated"]} },
+    { id: "r1", kind: "anyN", verbatim: "Condensed (short or thick or coiled) chromosomes or chromosomes visible (under microscope) / disappearance of nuclear membrane / formation of spindle / chromosomes duplicated or DNA replicated", marks: null, contextNote: "Any two", group: {"claimMax":2,"perOption":0,"options":["Condensed (short or thick or coiled) chromosomes or chromosomes visible (under microscope)","disappearance of nuclear membrane","formation of spindle","chromosomes duplicated or DNA replicated"]} },
     ],
   } as SecCard,
   {
@@ -28879,7 +29435,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2016-hl-q6-e", topicId: "bio-2-3", conceptId: "red-cells-do-not-divide",
     section: "A", questionRef: "2016 HL Q6(e)",
     questionText: "Suggest why mature human red blood cells do not undergo cell division.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "No nucleus", marks: null },
     ],
@@ -28906,7 +29463,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2016 HL Q7(b)(i)1",
     stem: "When testing a solution for the presence of a reducing sugar, you used either Benedict’s or Fehling’s test. A control was included.",
     questionText: "1. Name the substance which you used as a control.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Water or a non-reducing sugar (or example)", marks: null },
     ],
@@ -28920,7 +29478,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2016 HL Q7(b)(i)2",
     stem: "When testing a solution for the presence of a reducing sugar, you used either Benedict’s or Fehling’s test. A control was included.",
     questionText: "2. What colour were the contents of the control tube at the end of the test?",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Blue", marks: null },
     ],
@@ -28934,7 +29493,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2016 HL Q7(b)(ii)1",
     stem: "During your practical studies you carried out certain routine procedures. In each of the following instances describe how you:",
     questionText: "1. Added a very small volume of a solution.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Dropper or pipette or syringe", marks: null },
     ],
@@ -28948,7 +29508,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2016 HL Q7(b)(ii)2",
     stem: "During your practical studies you carried out certain routine procedures. In each of the following instances describe how you:",
     questionText: "2. Ensured that the pH of a solution remained constant.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Use a (pH) buffer", marks: null },
     ],
@@ -28962,7 +29523,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2016 HL Q7(b)(iii)1",
     stem: "When preparing a microscope slide of human cheek cells or other animal cells, describe how you:",
     questionText: "1. Transferred the cells to the slide.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Transfer described (e.g. swab)", marks: null },
     ],
@@ -28976,7 +29538,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2016 HL Q7(b)(iii)2",
     stem: "When preparing a microscope slide of human cheek cells or other animal cells, describe how you:",
     questionText: "2. Improved the visibility of the cells on the slide.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Add a stain (or named stain) or add a coverslip", marks: null },
     ],
@@ -28990,7 +29553,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2016 HL Q7(b)(iv)1",
     stem: "When immobilising an enzyme you used a gel substance to trap the enzyme. You also used a second substance to make the gel insoluble.",
     questionText: "1. Name the gel substance you used to trap the enzyme.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "(Sodium) alginate", marks: null },
     ],
@@ -29004,7 +29568,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2016 HL Q7(b)(iv)2",
     stem: "When immobilising an enzyme you used a gel substance to trap the enzyme. You also used a second substance to make the gel insoluble.",
     questionText: "2. Name the second substance you used to make the gel insoluble.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Calcium chloride", marks: null },
     ],
@@ -29046,7 +29611,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2016 HL Q8(b)(i)",
     stem: "Answer the following questions in relation to the investigation you carried out on the effect of exercise on the breathing rate or pulse rate.",
     questionText: "What was the control in this investigation?",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q8(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Rate (measured) at rest", marks: null },
     ],
@@ -29060,7 +29626,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2016 HL Q8(b)(ii)",
     stem: "Answer the following questions in relation to the investigation you carried out on the effect of exercise on the breathing rate or pulse rate.",
     questionText: "What is the purpose of this control?",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q8(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "To compare with the results (of the experiment)", marks: null },
     ],
@@ -29074,7 +29641,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2016 HL Q8(b)(iii)",
     stem: "Answer the following questions in relation to the investigation you carried out on the effect of exercise on the breathing rate or pulse rate.",
     questionText: "You carried out this investigation on two women of the same age. One of the women (A) was a very fit athlete. The other (B) was overweight and rarely took exercise.\n1. Appropriately label each of the axes below.\n2. Draw two curves or plots to summarise the most likely results of your investigation, clearly labelling which curve relates to which individual.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 12,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q8(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "x-axis ‘duration (of exercise)’ or ‘time’ or level of exercise", marks: null },
     { id: "r2", kind: "point", verbatim: "y-axis ‘rate’", marks: null },
@@ -29098,9 +29666,10 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2016 HL Q8(b)(iv)",
     stem: "Answer the following questions in relation to the investigation you carried out on the effect of exercise on the breathing rate or pulse rate.",
     questionText: "Recovery time is the duration of the period following exercise during which the breathing rate or pulse rate returns to normal. Suggest how you might measure recovery time.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 12,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q8(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Immediately (after exercise) / count pulse or breathing / rate or per minute / measure length of time until resting rate reached", marks: null, contextNote: "Any three", group: {"claimMax":3,"perOption":4,"options":["Immediately (after exercise)","count pulse or breathing","rate or per minute","measure length of time until resting rate reached"]} },
+    { id: "r1", kind: "anyN", verbatim: "Immediately (after exercise) / count pulse or breathing / rate or per minute / measure length of time until resting rate reached", marks: null, contextNote: "Any three", group: {"claimMax":3,"perOption":0,"options":["Immediately (after exercise)","count pulse or breathing","rate or per minute","measure length of time until resting rate reached"]} },
     ],
   } as SecCard,
   {
@@ -29138,7 +29707,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2016 HL Q9(b)(i)",
     stem: "Answer the following questions in relation to the investigation you carried out to show digestive activity during seed germination. State whether you carried out this investigation using starch agar or skimmed milk (protein) agar.",
     questionText: "Name a type of enzyme in the seed that carries out this digestion.",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q9(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Amylase or protease (or named protease)", marks: null, contextNote: "Enzyme in (i) must match named substrate i.e. starch or protein" },
     ],
@@ -29152,7 +29722,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2016 HL Q9(b)(ii)",
     stem: "Answer the following questions in relation to the investigation you carried out to show digestive activity during seed germination. State whether you carried out this investigation using starch agar or skimmed milk (protein) agar.",
     questionText: "Why were the seeds soaked in water at the start of the investigation?",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q9(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "To enable metabolic activity (or digestion) or to start up the germination process or to allow nutrients dissolve (or to move) or to activate enzymes or to soften the testa or to break dormancy", marks: null },
     ],
@@ -29166,7 +29737,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2016 HL Q9(b)(iii)1",
     stem: "Answer the following questions in relation to the investigation you carried out to show digestive activity during seed germination. State whether you carried out this investigation using starch agar or skimmed milk (protein) agar. When preparing the seeds, they were also split and sterilised.",
     questionText: "1. Why is it recommended that you sterilise the seeds?",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q9(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "To kill (or remove) all microorganisms", marks: null },
     ],
@@ -29180,7 +29752,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2016 HL Q9(b)(iii)2",
     stem: "Answer the following questions in relation to the investigation you carried out to show digestive activity during seed germination. State whether you carried out this investigation using starch agar or skimmed milk (protein) agar. When preparing the seeds, they were also split and sterilised.",
     questionText: "2. Why were the split seeds placed open-side down on the agar?",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q9(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Enzyme exposed to (or in contact with) the substrate", marks: null },
     ],
@@ -29194,7 +29767,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2016 HL Q9(b)(iv)",
     stem: "Answer the following questions in relation to the investigation you carried out to show digestive activity during seed germination. State whether you carried out this investigation using starch agar or skimmed milk (protein) agar.",
     questionText: "How did you know that digestive activity had occurred on one of your investigation plates?",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q9(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "(Flooded plates with) iodine or biuret (solution)", marks: null, contextNote: "Named reagent colour changes must match named substrate in parts (iv) and (v)" },
     { id: "r2", kind: "point", verbatim: "Clear areas around (under) seeds (or described)", marks: null },
@@ -29209,7 +29783,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2016 HL Q9(b)(v)",
     stem: "Answer the following questions in relation to the investigation you carried out to show digestive activity during seed germination. State whether you carried out this investigation using starch agar or skimmed milk (protein) agar.",
     questionText: "How did you know that digestive activity had not occurred on one of your investigation plates?",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q9(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "No clear areas or all areas stain positive colour", marks: null, contextNote: "Named reagent colour changes must match named substrate in parts (iv) and (v)" },
     ],
@@ -29223,7 +29798,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2016 HL Q9(b)(vi)",
     stem: "Answer the following questions in relation to the investigation you carried out to show digestive activity during seed germination. State whether you carried out this investigation using starch agar or skimmed milk (protein) agar. (v) How did you know that digestive activity had not occurred on one of your investigation plates?",
     questionText: "Give one reason for what you observed in part (v).",
-    tariffModel: {"kind":"orderedSplit","notation":"4(4) + 4(2)"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q9(b)","totalMarks":24,"allocationSource":"scheme","notation":"4(4) + 4(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Seeds were dead or enzyme had been denatured", marks: null },
     ],
@@ -30962,7 +31538,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2015 HL Q1(a)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "What name is given to the simplest units of carbohydrates?",
-    tariffModel: {"kind":"orderedSplit","notation":"10 + 7 + 3(1)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q1","totalMarks":20,"allocationSource":"scheme","notation":"10 + 7 + 3(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Monosaccharides", marks: null },
     ],
@@ -30976,7 +31553,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2015 HL Q1(b)",
     stem: "Answer any five of the following parts (a) to (f): (a) What name is given to the simplest units of carbohydrates?",
     questionText: "Name a catabolic process that produces these simplest units.",
-    tariffModel: {"kind":"orderedSplit","notation":"10 + 7 + 3(1)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q1","totalMarks":20,"allocationSource":"scheme","notation":"10 + 7 + 3(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Digestion", marks: null },
     ],
@@ -30990,7 +31568,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2015 HL Q1(c)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "The general formula of carbohydrates is Cx(H2O)y. What is the most common value of y in the carbohydrates used for energy by human cells?",
-    tariffModel: {"kind":"orderedSplit","notation":"10 + 7 + 3(1)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q1","totalMarks":20,"allocationSource":"scheme","notation":"10 + 7 + 3(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "6", marks: null },
     ],
@@ -31004,7 +31583,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2015 HL Q1(d)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Name a structural polysaccharide found in plants.",
-    tariffModel: {"kind":"orderedSplit","notation":"10 + 7 + 3(1)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q1","totalMarks":20,"allocationSource":"scheme","notation":"10 + 7 + 3(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Cellulose", marks: null },
     ],
@@ -31018,7 +31598,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2015 HL Q1(e)",
     stem: "Answer any five of the following parts (a) to (f): (d) Name a structural polysaccharide found in plants.",
     questionText: "Name a polysaccharide, other than the one referred to in part (d), commonly found in plants.",
-    tariffModel: {"kind":"orderedSplit","notation":"10 + 7 + 3(1)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q1","totalMarks":20,"allocationSource":"scheme","notation":"10 + 7 + 3(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Starch", marks: null },
     ],
@@ -31032,7 +31613,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2015 HL Q1(f)",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Which carbohydrate is always found in DNA?",
-    tariffModel: {"kind":"orderedSplit","notation":"10 + 7 + 3(1)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q1","totalMarks":20,"allocationSource":"scheme","notation":"10 + 7 + 3(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Deoxyribose", marks: null },
     ],
@@ -31045,7 +31627,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2015-hl-q2-a", topicId: "bio-3-1", conceptId: "scramble-competition",
     section: "A", questionRef: "2015 HL Q2(a)",
     questionText: "What do ecologists mean by the term scramble competition?",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "All (individuals) get some of a (scarce) resource", marks: null },
     ],
@@ -31058,7 +31641,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2015-hl-q2-c", topicId: "bio-3-1", conceptId: "competition-among-animals",
     section: "A", questionRef: "2015 HL Q2(c)",
     questionText: "Give one example of a factor, other than food, which may be a source of competition among animals.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Water or mate(s) or shelter or territory (or space)", marks: null },
     ],
@@ -31071,7 +31655,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2015-hl-q2-d", topicId: "bio-3-1", conceptId: "reducing-competition",
     section: "A", questionRef: "2015 HL Q2(d)",
     questionText: "Caterpillars have mouth parts that are suitable for chewing on leaves, whereas the adult form, the butterfly, has long sucking mouth parts. Suggest how having different types of mouth parts reduces competition between the adults and the young of such species.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Different food or feed on different parts of the plant", marks: null },
     ],
@@ -31085,7 +31670,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2015 HL Q2(e)(i)",
     stem: "Answer the following questions in relation to a quantitative survey of a species of small herbaceous plant.",
     questionText: "Name the method that you would employ.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Frequency or cover or transect or quadrat", marks: null },
     ],
@@ -31099,7 +31685,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2015 HL Q2(e)(ii)",
     stem: "Answer the following questions in relation to a quantitative survey of a species of small herbaceous plant.",
     questionText: "How would you ensure that your sampling was random?",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Throw (object) over shoulder (and place quadrat) or random numbers matched to a Grid", marks: null },
     ],
@@ -31113,7 +31700,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2015 HL Q2(e)(iii)",
     stem: "Answer the following questions in relation to a quantitative survey of a species of small herbaceous plant.",
     questionText: "Name one edaphic factor that could affect the distribution of this plant in the ecosystem.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "pH or temperature or air content or water content or mineral content or humus content or soil type or particle size or soil texture or soil microorganisms", marks: null },
     ],
@@ -31126,7 +31714,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2015-hl-q3-d", topicId: "bio-1-1", conceptId: "plant-virus",
     section: "A", questionRef: "2015 HL Q3(d)",
     questionText: "Name one virus that causes disease in plants.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 8 + 4(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"8 + 8 + 4(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "mosaic (virus)", marks: null },
     ],
@@ -31140,7 +31729,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2015 HL Q4(a)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "Meiosis is an important source of variation.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "T", marks: null },
     ],
@@ -31154,7 +31744,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2015 HL Q4(b)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "Mitosis occurs in mature red blood cells in humans.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "F", marks: null },
     ],
@@ -31168,7 +31759,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2015 HL Q4(c)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "During mitosis the nuclear membrane temporarily disappears.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "T", marks: null },
     ],
@@ -31182,7 +31774,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2015 HL Q4(d)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "Meiosis gives rise to the haploid condition.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "T", marks: null },
     ],
@@ -31196,7 +31789,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2015 HL Q4(e)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "In multicellular organisms mitosis functions primarily in growth.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "T", marks: null },
     ],
@@ -31210,7 +31804,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2015 HL Q4(f)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "In plants, a cell plate forms during telophase of mitosis.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "T", marks: null },
     ],
@@ -31224,7 +31819,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2015 HL Q4(g)",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "The human zygote divides by meiosis.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "F", marks: null },
     ],
@@ -31238,7 +31834,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2015 HL Q5(a)",
     stem: "In an experiment, a student cut some potatoes into small, evenly-shaped pieces. She divided them into groups of 10, weighed each group and placed them in sucrose solutions of different concentration, labelled A to F. Two hours later, she removed the potato pieces from the sucrose solutions, dried them and reweighed them. She plotted her results on a graph (change in mass versus % sucrose solution). The graph is shown below.",
     questionText: "From the graph, determine the concentration of the contents of the potato cells.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 8 + 4(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"8 + 8 + 4(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "(Equivalent to ) 0.3 – 0.35 (% sucrose solution)", marks: null },
     ],
@@ -31260,7 +31857,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2015 HL Q6(a)",
     stem: "The diagram shows a vertical section through human skin.",
     questionText: "Place an X on the adipose tissue.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "X correctly placed on adipose tissue", marks: null, contextNote: "The scheme prints no answer here, only what earns the marks." },
     ],
@@ -31282,7 +31880,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2015 HL Q6(b) — A",
     stem: "The diagram shows a vertical section through human skin.",
     questionText: "Name A and B.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "erector muscle", marks: null },
     ],
@@ -31308,7 +31907,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2015 HL Q6(b) — B",
     stem: "The diagram shows a vertical section through human skin.",
     questionText: "Name A and B.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "sweat gland", marks: null },
     ],
@@ -31334,7 +31934,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2015 HL Q6(c)(i)",
     stem: "Define each of the following words and explain how each process keeps the human body warm.",
     questionText: "Piloerection.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 16,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Hair stands up", marks: null },
     { id: "r2", kind: "alt", verbatim: "Air is trapped or (air) insulates or reduces (or prevents) heat loss", marks: null },
@@ -31349,7 +31950,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2015 HL Q6(c)(ii)",
     stem: "Define each of the following words and explain how each process keeps the human body warm.",
     questionText: "Vasoconstriction.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 16,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Blood vessels (or arteries or arterioles) narrow", marks: null },
     { id: "r2", kind: "alt", verbatim: "Reducing (or preventing) heat loss or less blood to skin", marks: null },
@@ -31363,7 +31965,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2015-hl-q7-a-i", topicId: "bio-1-2", conceptId: "chromosome-composition",
     section: "B", questionRef: "2015 HL Q7(a)(i)",
     questionText: "What is the chemical composition of a chromosome?",
-    tariffModel: {"kind":"orderedSplit","notation":"5 + 1"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(a)","totalMarks":6,"allocationSource":"scheme","notation":"5 + 1"},
     rows: [
     { id: "r1", kind: "point", verbatim: "DNA and protein", marks: null },
     ],
@@ -31376,7 +31979,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2015-hl-q7-a-ii", topicId: "bio-1-2", conceptId: "junk-dna",
     section: "B", questionRef: "2015 HL Q7(a)(ii)",
     questionText: "What is meant by the term junk DNA?",
-    tariffModel: {"kind":"orderedSplit","notation":"5 + 1"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(a)","totalMarks":6,"allocationSource":"scheme","notation":"5 + 1"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Non-coding (DNA)", marks: null },
     ],
@@ -31390,7 +31994,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2015 HL Q7(b)(i)1",
     stem: "In relation to the isolation of DNA from a plant tissue, explain why you used each of the following:",
     questionText: "1. Washing-up or similar liquid.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 8 + 8(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b) and (c)","totalMarks":24,"allocationSource":"scheme","notation":"8 + 8 + 8(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "To breakdown the (cell) membrane(s)", marks: null },
     ],
@@ -31404,7 +32009,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2015 HL Q7(b)(i)2",
     stem: "In relation to the isolation of DNA from a plant tissue, explain why you used each of the following:",
     questionText: "2. Sodium chloride.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 8 + 8(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b) and (c)","totalMarks":24,"allocationSource":"scheme","notation":"8 + 8 + 8(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "To cause the DNA to clump", marks: null },
     ],
@@ -31418,7 +32024,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2015 HL Q7(b)(i)3",
     stem: "In relation to the isolation of DNA from a plant tissue, explain why you used each of the following:",
     questionText: "3. Protease.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 8 + 8(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b) and (c)","totalMarks":24,"allocationSource":"scheme","notation":"8 + 8 + 8(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "To breakdown (or remove or digest) the protein in the chromosomes", marks: null },
     ],
@@ -31432,7 +32039,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2015 HL Q7(b)(i)4",
     stem: "In relation to the isolation of DNA from a plant tissue, explain why you used each of the following:",
     questionText: "4. Freezer-cold ethanol.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 8 + 8(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b) and (c)","totalMarks":24,"allocationSource":"scheme","notation":"8 + 8 + 8(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "To bring the DNA out of solution or to make the DNA visible or to separate the DNA", marks: null },
     ],
@@ -31446,9 +32054,10 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2015 HL Q7(c)(i)1",
     stem: "In relation to an investigation you carried out into heat denaturation of an enzyme, answer the following:",
     questionText: "1. Name the enzyme you used.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 8 + 8(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b) and (c)","totalMarks":24,"allocationSource":"scheme","notation":"8 + 8 + 8(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Catalase / Pepsin (or protease) / Amylase (or diastase)", marks: null, group: {"claimMax":1,"perOption":8,"options":["Catalase","Pepsin (or protease)","Amylase (or diastase)"]} },
+    { id: "r1", kind: "anyN", verbatim: "Catalase / Pepsin (or protease) / Amylase (or diastase)", marks: null, group: {"claimMax":1,"perOption":0,"options":["Catalase","Pepsin (or protease)","Amylase (or diastase)"]} },
     ],
   } as SecCard,
   {
@@ -31460,7 +32069,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2015 HL Q7(c)(i)2 — catalase",
     stem: "In relation to an investigation you carried out into heat denaturation of an enzyme, answer the following: 1. Name the enzyme you used.",
     questionText: "2. Name the enzyme’s substrate.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 8 + 8(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b) and (c)","totalMarks":24,"allocationSource":"scheme","notation":"8 + 8 + 8(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Hydrogen peroxide", marks: null },
     ],
@@ -31474,7 +32084,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2015 HL Q7(c)(i)2 — pepsin",
     stem: "In relation to an investigation you carried out into heat denaturation of an enzyme, answer the following: 1. Name the enzyme you used.",
     questionText: "2. Name the enzyme’s substrate.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 8 + 8(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b) and (c)","totalMarks":24,"allocationSource":"scheme","notation":"8 + 8 + 8(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Protein", marks: null },
     ],
@@ -31488,7 +32099,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2015 HL Q7(c)(i)2 — amylase",
     stem: "In relation to an investigation you carried out into heat denaturation of an enzyme, answer the following: 1. Name the enzyme you used.",
     questionText: "2. Name the enzyme’s substrate.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 8 + 8(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b) and (c)","totalMarks":24,"allocationSource":"scheme","notation":"8 + 8 + 8(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Starch", marks: null },
     ],
@@ -31502,7 +32114,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2015 HL Q7(c)(i)3 — catalase",
     stem: "In relation to an investigation you carried out into heat denaturation of an enzyme, answer the following: 1. Name the enzyme you used.",
     questionText: "3. Name the product(s) formed.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 8 + 8(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b) and (c)","totalMarks":24,"allocationSource":"scheme","notation":"8 + 8 + 8(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Oxygen (and water)", marks: null },
     ],
@@ -31516,7 +32129,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2015 HL Q7(c)(i)3 — pepsin",
     stem: "In relation to an investigation you carried out into heat denaturation of an enzyme, answer the following: 1. Name the enzyme you used.",
     questionText: "3. Name the product(s) formed.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 8 + 8(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b) and (c)","totalMarks":24,"allocationSource":"scheme","notation":"8 + 8 + 8(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Peptides (or amino acids)", marks: null },
     ],
@@ -31530,7 +32144,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2015 HL Q7(c)(i)3 — amylase",
     stem: "In relation to an investigation you carried out into heat denaturation of an enzyme, answer the following: 1. Name the enzyme you used.",
     questionText: "3. Name the product(s) formed.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 8 + 8(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b) and (c)","totalMarks":24,"allocationSource":"scheme","notation":"8 + 8 + 8(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Maltose", marks: null },
     ],
@@ -31544,7 +32159,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2015 HL Q7(c)(ii)",
     stem: "In relation to an investigation you carried out into heat denaturation of an enzyme, answer the following:",
     questionText: "How did you denature the enzyme?",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 8 + 8(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b) and (c)","totalMarks":24,"allocationSource":"scheme","notation":"8 + 8 + 8(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Boil or heat to high temperature (≥ 60 °C)", marks: null },
     ],
@@ -31558,7 +32174,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2015 HL Q7(c)(iii)",
     stem: "In relation to an investigation you carried out into heat denaturation of an enzyme, answer the following:",
     questionText: "How did you know that the enzyme had been denatured?",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 8 + 8(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b) and (c)","totalMarks":24,"allocationSource":"scheme","notation":"8 + 8 + 8(1)"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "negative result for named test for product or positive result for named test for substrate", marks: null, contextNote: "[must match enzyme or product in c (i) above] The scheme prints no answer here, only what earns the marks." },
     ],
@@ -31571,7 +32188,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2015-hl-q7-c-iv", topicId: "bio-2-1", conceptId: "buffers",
     section: "B", questionRef: "2015 HL Q7(c)(iv)",
     questionText: "Why are buffers needed when carrying out experiments with enzymes in school?",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 8 + 8(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7(b) and (c)","totalMarks":24,"allocationSource":"scheme","notation":"8 + 8 + 8(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "To maintain (a constant) pH or to vary pH", marks: null },
     ],
@@ -31584,7 +32202,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2015-hl-q8-a-i", topicId: "bio-3-2", conceptId: "saprophytic-fungi",
     section: "B", questionRef: "2015 HL Q8(a)(i)",
     questionText: "Fungi may be classified into two groups on the basis of their nutrition. One of these groups is the parasitic fungi. What is the other group?",
-    tariffModel: {"kind":"orderedSplit","notation":"5 + 1"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q8(a)","totalMarks":6,"allocationSource":"scheme","notation":"5 + 1"},
     rows: [
     { id: "r1", kind: "gate", verbatim: "Saprophytic", marks: null, contextNote: "[accept saprobic]", exactTermRequired: true },
     ],
@@ -31597,7 +32216,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2015-hl-q8-a-ii", topicId: "bio-3-2", conceptId: "drawing-budding-yeast",
     section: "B", questionRef: "2015 HL Q8(a)(ii)",
     questionText: "Draw a labelled diagram of a reproducing yeast cell.",
-    tariffModel: {"kind":"orderedSplit","notation":"5 + 1"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q8(a)","totalMarks":6,"allocationSource":"scheme","notation":"5 + 1"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Diagram — cell + nucleus + attached bud with bud (or a nucleus) labelled", marks: null },
     ],
@@ -31611,7 +32231,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2015 HL Q8(b)(i)",
     stem: "Answer the questions below in relation to the growth of leaf yeast in the laboratory.",
     questionText: "What principal nutrient was added to the agar for the yeast?",
-    tariffModel: {"kind":"orderedSplit","notation":"9 + 9 + 6(1)"}, totalMarks: 9,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q8(b) and (c)","totalMarks":24,"allocationSource":"scheme","notation":"9 + 9 + 6(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Malt (extract)", marks: null },
     ],
@@ -31625,7 +32246,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2015 HL Q8(b)(ii)",
     stem: "Answer the questions below in relation to the growth of leaf yeast in the laboratory.",
     questionText: "How did you introduce the yeast into the Petri dishes?",
-    tariffModel: {"kind":"orderedSplit","notation":"9 + 9 + 6(1)"}, totalMarks: 18,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q8(b) and (c)","totalMarks":24,"allocationSource":"scheme","notation":"9 + 9 + 6(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Attach leaves (or leaf pieces) to (inside of) lid", marks: null },
     { id: "r2", kind: "alt", verbatim: "Replace lid (on dish) or (dish) upright for 24 hours or one aseptic technique described", marks: null },
@@ -31640,7 +32262,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2015 HL Q8(b)(iii)",
     stem: "Answer the questions below in relation to the growth of leaf yeast in the laboratory.",
     questionText: "What did the yeast look like when it had grown on the agar?",
-    tariffModel: {"kind":"orderedSplit","notation":"9 + 9 + 6(1)"}, totalMarks: 9,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q8(b) and (c)","totalMarks":24,"allocationSource":"scheme","notation":"9 + 9 + 6(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Pink colonies or pink with ‘colonies’ described", marks: null },
     ],
@@ -31653,7 +32276,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2015-hl-q8-c-i", topicId: "bio-2-4", conceptId: "iaa-investigation",
     section: "B", questionRef: "2015 HL Q8(c)(i)",
     questionText: "Describe how you carried out the investigation into the effect of IAA on plant tissue.",
-    tariffModel: {"kind":"orderedSplit","notation":"9 + 9 + 6(1)"}, totalMarks: 27,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q8(b) and (c)","totalMarks":24,"allocationSource":"scheme","notation":"9 + 9 + 6(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Some exposed to IAA and some not exposed to IAA or tissue exposed to different concentrations of IAA", marks: null },
     { id: "r2", kind: "point", verbatim: "Leave for at least 2 days", marks: null },
@@ -31669,7 +32293,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2015 HL Q8(c)(ii)",
     stem: "(i) Describe how you carried out the investigation into the effect of IAA on plant tissue.",
     questionText: "What were the results of your investigation?",
-    tariffModel: {"kind":"orderedSplit","notation":"9 + 9 + 6(1)"}, totalMarks: 9,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q8(b) and (c)","totalMarks":24,"allocationSource":"scheme","notation":"9 + 9 + 6(1)"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Description of how concentration (or IAA) changed growth (of tissue)", marks: null, contextNote: "The scheme prints no answer here, only what earns the marks." },
     ],
@@ -31682,7 +32307,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2015-hl-q9-a-i", topicId: "bio-u2", conceptId: "purpose-of-a-hypothesis",
     section: "B", questionRef: "2015 HL Q9(a)(i)",
     questionText: "What is the purpose of a hypothesis in the scientific method?",
-    tariffModel: {"kind":"orderedSplit","notation":"5 + 1"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q9(a)","totalMarks":6,"allocationSource":"scheme","notation":"5 + 1"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "To form the basis of a prediction or to give a starting point for an experiment or (to attempt) to explain an observation", marks: null },
     ],
@@ -31695,7 +32321,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2015-hl-q9-a-ii", topicId: "bio-u2", conceptId: "double-blind-testing",
     section: "B", questionRef: "2015 HL Q9(a)(ii)",
     questionText: "Explain what is meant by double-blind testing in scientific experimentation.",
-    tariffModel: {"kind":"orderedSplit","notation":"5 + 1"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q9(a)","totalMarks":6,"allocationSource":"scheme","notation":"5 + 1"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Neither the experimenter nor the test group knows who gets what (or described)", marks: null },
     ],
@@ -31709,7 +32336,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2015 HL Q9(b)(i)",
     stem: "A scientist wished to investigate the effect of the concentration of iodine on the rate of growth of tadpoles (young frogs). He acquired 100 tadpoles of the same age, all of which had hatched from the fertilised eggs of one female. He used water from the pond in which the tadpoles had hatched, and a stock solution of iodine.",
     questionText: "Why do you think that it was important that all the tadpoles came from the same mother?",
-    tariffModel: {"kind":"orderedSplit","notation":"9 + 9 + 6(1)"}, totalMarks: 9,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q9(b)","totalMarks":24,"allocationSource":"scheme","notation":"9 + 9 + 6(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "So they are genetically similar or they are likely to respond in the same way (to iodine)", marks: null },
     ],
@@ -31723,7 +32351,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2015 HL Q9(b)(ii)1",
     stem: "A scientist wished to investigate the effect of the concentration of iodine on the rate of growth of tadpoles (young frogs). He acquired 100 tadpoles of the same age, all of which had hatched from the fertilised eggs of one female. He used water from the pond in which the tadpoles had hatched, and a stock solution of iodine. At the start of the investigation the scientist divided the tadpoles into four groups of 25, one of which was to be the control.",
     questionText: "1. Why is a control essential in scientific experiments?",
-    tariffModel: {"kind":"orderedSplit","notation":"9 + 9 + 6(1)"}, totalMarks: 9,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q9(b)","totalMarks":24,"allocationSource":"scheme","notation":"9 + 9 + 6(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "To (provide a standard or baseline to) compare with the experiment", marks: null },
     ],
@@ -31737,7 +32366,8 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2015 HL Q9(b)(ii)2",
     stem: "A scientist wished to investigate the effect of the concentration of iodine on the rate of growth of tadpoles (young frogs). He acquired 100 tadpoles of the same age, all of which had hatched from the fertilised eggs of one female. He used water from the pond in which the tadpoles had hatched, and a stock solution of iodine. At the start of the investigation the scientist divided the tadpoles into four groups of 25, one of which was to be the control.",
     questionText: "2. Suggest why he used 25 tadpoles in each group.",
-    tariffModel: {"kind":"orderedSplit","notation":"9 + 9 + 6(1)"}, totalMarks: 9,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q9(b)","totalMarks":24,"allocationSource":"scheme","notation":"9 + 9 + 6(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "A larger sample makes allowance for illness (or death) or to make the results more statistically significant", marks: null },
     ],
@@ -31751,9 +32381,10 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2015 HL Q9(b)(ii)3",
     stem: "A scientist wished to investigate the effect of the concentration of iodine on the rate of growth of tadpoles (young frogs). He acquired 100 tadpoles of the same age, all of which had hatched from the fertilised eggs of one female. He used water from the pond in which the tadpoles had hatched, and a stock solution of iodine. At the start of the investigation the scientist divided the tadpoles into four groups of 25, one of which was to be the control.",
     questionText: "3. Suggest how this investigation would have been carried out.",
-    tariffModel: {"kind":"orderedSplit","notation":"9 + 9 + 6(1)"}, totalMarks: 27,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q9(b)","totalMarks":24,"allocationSource":"scheme","notation":"9 + 9 + 6(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Different concentrations of iodine (solution) / made up using pond water / 25 tadpoles in each (solution) / leave for a time / record changes in tadpoles / (control) no iodine", marks: null, contextNote: "Any Three", group: {"claimMax":3,"perOption":9,"options":["Different concentrations of iodine (solution)","made up using pond water","25 tadpoles in each (solution)","leave for a time","record changes in tadpoles","(control) no iodine"]} },
+    { id: "r1", kind: "anyN", verbatim: "Different concentrations of iodine (solution) / made up using pond water / 25 tadpoles in each (solution) / leave for a time / record changes in tadpoles / (control) no iodine", marks: null, contextNote: "Any Three", group: {"claimMax":3,"perOption":0,"options":["Different concentrations of iodine (solution)","made up using pond water","25 tadpoles in each (solution)","leave for a time","record changes in tadpoles","(control) no iodine"]} },
     ],
   } as SecCard,
   {
@@ -31765,9 +32396,10 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2015 HL Q9(b)(iii)",
     stem: "A scientist wished to investigate the effect of the concentration of iodine on the rate of growth of tadpoles (young frogs). He acquired 100 tadpoles of the same age, all of which had hatched from the fertilised eggs of one female. He used water from the pond in which the tadpoles had hatched, and a stock solution of iodine.",
     questionText: "Suggest two factors that the scientist would have kept constant during the investigation.",
-    tariffModel: {"kind":"orderedSplit","notation":"9 + 9 + 6(1)"}, totalMarks: 18,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q9(b)","totalMarks":24,"allocationSource":"scheme","notation":"9 + 9 + 6(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Temperature / amount of food / oxygen concentration / light (exposure) / volume of water / duration of exposure", marks: null, contextNote: "Any Two", group: {"claimMax":2,"perOption":9,"options":["Temperature","amount of food","oxygen concentration","light (exposure)","volume of water","duration of exposure"]} },
+    { id: "r1", kind: "anyN", verbatim: "Temperature / amount of food / oxygen concentration / light (exposure) / volume of water / duration of exposure", marks: null, contextNote: "Any Two", group: {"claimMax":2,"perOption":0,"options":["Temperature","amount of food","oxygen concentration","light (exposure)","volume of water","duration of exposure"]} },
     ],
   } as SecCard,
   {
@@ -32217,6 +32849,7 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2015 HL Q12(b)",
     stem: "Researchers have taken an important step towards enhancing photosynthesis by creating genetically modified plants. These plants now contain genes from blue-green algae that code for a more efficient form of Rubisco, an enzyme used in the dark stage of photosynthesis. Rubisco can account for up to half of all the soluble protein found in a leaf.",
     questionText: "(i) What is the energy source for the dark stage?\n(ii) Give the details of the dark stage of photosynthesis. Marks will not be given for a word diagram alone.\n(iii) Give two uses of the main product of the dark stage.\n(iv) Name two environmental factors on which the rate of photosynthesis depends.\n(v) Suggest one advantage of using genetically modified crops.",
+    practiceNotes: ["The scheme divides the 27 marks for Q12(b) as (i) 3 · (ii) 3 + 6 · (iii) 3 and 3 · (iv) 2(3) · (v) 3."],
     tariffModel: {"kind":"questionTotal"}, totalMarks: 27,
     rows: [
     { id: "r1", kind: "gate", verbatim: "ATP", marks: null, exactTermRequired: true },
@@ -33299,7 +33932,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2015-hl-q2-b", topicId: "bio-3-1", conceptId: "competition-among-plants",
     section: "A", questionRef: "2015 HL Q2(b)",
     questionText: "Give one example of a factor, other than light, which may be a source of competition among plants.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Water or minerals or space", marks: null },
     ],
@@ -33313,7 +33947,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2015 HL Q3(a)",
     stem: "The diagram shows the structure of a type of virus.",
     questionText: "What is the main chemical constituent of part A?",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 8 + 4(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"8 + 8 + 4(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Protein", marks: null },
     ],
@@ -33334,7 +33969,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2015-hl-q3-b", topicId: "bio-1-1", conceptId: "obligate-parasites",
     section: "A", questionRef: "2015 HL Q3(b)",
     questionText: "Viruses are obligate parasites. What does this mean in relation to viruses?",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 8 + 4(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"8 + 8 + 4(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Can only replicate (or reproduce) in a cell or can only replicate using a cell", marks: null },
     ],
@@ -33348,7 +33984,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2015 HL Q3(c)",
     stem: "The diagram shows the structure of a type of virus.",
     questionText: "B is one of two possible biomolecules. Name one of these.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 8 + 4(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"8 + 8 + 4(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "RNA or DNA", marks: null },
     ],
@@ -33369,7 +34006,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2015-hl-q3-e", topicId: "bio-1-1", conceptId: "distinguishing-viruses",
     section: "A", questionRef: "2015 HL Q3(e)",
     questionText: "How do scientists distinguish between different viruses?",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 8 + 4(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"8 + 8 + 4(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Shape (of protein coat) or type of nucleic acid or antibody (antigen) reaction or size or host species or structure", marks: null },
     ],
@@ -33382,7 +34020,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2015-hl-q3-f", topicId: "bio-1-1", conceptId: "classifying-viruses",
     section: "A", questionRef: "2015 HL Q3(f)",
     questionText: "Viruses are difficult to classify into a kingdom. Why is this so?",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 8 + 4(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"8 + 8 + 4(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Non cellular or no (cell) organelles", marks: null },
     ],
@@ -33395,7 +34034,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2015-hl-q3-g", topicId: "bio-1-1", conceptId: "economic-importance-of-viruses",
     section: "A", questionRef: "2015 HL Q3(g)",
     questionText: "Give one way in which viruses are economically important to humans.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 8 + 4(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"8 + 8 + 4(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Manufacture of vaccines or enhancement of plant phenotype (or example) or used in medical research or control of bacteria or genetic engineering (or described) or pathogenic or biological control or harms plants (or harms animals)", marks: null },
     ],
@@ -33409,9 +34049,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2015 HL Q5(b)",
     stem: "In an experiment, a student cut some potatoes into small, evenly-shaped pieces. She divided them into groups of 10, weighed each group and placed them in sucrose solutions of different concentration, labelled A to F. Two hours later, she removed the potato pieces from the sucrose solutions, dried them and reweighed them. She plotted her results on a graph (change in mass versus % sucrose solution). The graph is shown below.",
     questionText: "Explain in detail why the pieces in solutions D to F lost mass.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 8 + 4(1)"}, totalMarks: 16,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"8 + 8 + 4(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "They lost water / by osmosis / because sucrose was more concentrated", marks: null, contextNote: "Any Two", group: {"claimMax":2,"perOption":8,"options":["They lost water","by osmosis","because sucrose was more concentrated"]} },
+    { id: "r1", kind: "anyN", verbatim: "They lost water / by osmosis / because sucrose was more concentrated", marks: null, contextNote: "Any Two", group: {"claimMax":2,"perOption":0,"options":["They lost water","by osmosis","because sucrose was more concentrated"]} },
     ],
     figure: {
           "candId": "biology-2015-hl-q5-graph",
@@ -33431,7 +34072,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2015 HL Q5(c)",
     stem: "In an experiment, a student cut some potatoes into small, evenly-shaped pieces. She divided them into groups of 10, weighed each group and placed them in sucrose solutions of different concentration, labelled A to F. Two hours later, she removed the potato pieces from the sucrose solutions, dried them and reweighed them. She plotted her results on a graph (change in mass versus % sucrose solution). The graph is shown below. (b) Explain in detail why the pieces in solutions D to F lost mass.",
     questionText: "Give one example of the use of the mechanism(s) described in (b) in food preservation.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 8 + 4(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"8 + 8 + 4(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Salting (or curing) meat (or fish) or making fruit products such as jam or use of sugar for (preserving) fruit", marks: null },
     ],
@@ -33452,9 +34094,10 @@ export const CARDS: SecCard[] = [
     id: "bio-2015-hl-q5-d", topicId: "bio-2-6", conceptId: "turgor",
     section: "A", questionRef: "2015 HL Q5(d)",
     questionText: "Explain how plant cells remain turgid.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 8 + 4(1)"}, totalMarks: 16,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"8 + 8 + 4(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Water taken in / (water) into vacuole (or into cytoplasm) / protoplast (or membrane) presses against cell wall / wall prevents bursting", marks: null, contextNote: "Any Two", group: {"claimMax":2,"perOption":8,"options":["Water taken in","(water) into vacuole (or into cytoplasm)","protoplast (or membrane) presses against cell wall","wall prevents bursting"]} },
+    { id: "r1", kind: "anyN", verbatim: "Water taken in / (water) into vacuole (or into cytoplasm) / protoplast (or membrane) presses against cell wall / wall prevents bursting", marks: null, contextNote: "Any Two", group: {"claimMax":2,"perOption":0,"options":["Water taken in","(water) into vacuole (or into cytoplasm)","protoplast (or membrane) presses against cell wall","wall prevents bursting"]} },
     ],
   } as SecCard,
   {
@@ -33466,7 +34109,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2014 HL Q1(a)",
     stem: "From your knowledge of ecology explain any five of the following terms:",
     questionText: "Biosphere.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(7) + 3(2)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q1","totalMarks":20,"allocationSource":"scheme","notation":"2(7) + 3(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Parts of the earth where life (or organisms) exists", marks: null },
     ],
@@ -33479,7 +34123,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2014-hl-q1-b", topicId: "bio-3-1", conceptId: "niche",
     section: "A", questionRef: "2014 HL Q1(b)",
     questionText: "From your knowledge of ecology explain any five of the following terms:\nNiche.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(7) + 3(2)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q1","totalMarks":20,"allocationSource":"scheme","notation":"2(7) + 3(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "The (functional) role of an organism or a role explained", marks: null },
     ],
@@ -33493,7 +34138,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2014 HL Q1(c)",
     stem: "From your knowledge of ecology explain any five of the following terms:",
     questionText: "Biotic factor.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(7) + 3(2)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q1","totalMarks":20,"allocationSource":"scheme","notation":"2(7) + 3(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "A living factor (in an ecosystem)", marks: null },
     ],
@@ -33507,7 +34153,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2014 HL Q1(d)",
     stem: "From your knowledge of ecology explain any five of the following terms:",
     questionText: "Trophic level.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(7) + 3(2)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q1","totalMarks":20,"allocationSource":"scheme","notation":"2(7) + 3(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Feeding level or energy level or position in food chain", marks: null },
     ],
@@ -33521,7 +34168,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2014 HL Q1(e)",
     stem: "From your knowledge of ecology explain any five of the following terms:",
     questionText: "Competition.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(7) + 3(2)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q1","totalMarks":20,"allocationSource":"scheme","notation":"2(7) + 3(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "The struggle for a resource (or named resource)", marks: null },
     ],
@@ -33535,7 +34183,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2014 HL Q1(f)",
     stem: "From your knowledge of ecology explain any five of the following terms:",
     questionText: "Symbiosis.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(7) + 3(2)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q1","totalMarks":20,"allocationSource":"scheme","notation":"2(7) + 3(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Relationship between two species involving benefit.", marks: null },
     ],
@@ -33549,7 +34198,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2014 HL Q2(a)(i)",
     stem: "The following biochemical reactions took place in some living cells:",
     questionText: "Is this an example of anabolism or catabolism?",
-    tariffModel: {"kind":"orderedSplit","notation":"7 + 6 + 7(1)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"7 + 6 + 7(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Catabolism", marks: null },
     ],
@@ -33571,7 +34221,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2014 HL Q2(a)(ii)",
     stem: "The following biochemical reactions took place in some living cells:",
     questionText: "Identify X and Y.",
-    tariffModel: {"kind":"orderedSplit","notation":"7 + 6 + 7(1)"}, totalMarks: 14,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"7 + 6 + 7(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "X = lipase", marks: null },
     { id: "r2", kind: "point", verbatim: "Y = glycerol", marks: null },
@@ -33593,7 +34244,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2014-hl-q2-b-i", topicId: "bio-1-2", conceptId: "phospholipids",
     section: "A", questionRef: "2014 HL Q2(b)(i)",
     questionText: "How does a phospholipid differ from a fat?",
-    tariffModel: {"kind":"orderedSplit","notation":"7 + 6 + 7(1)"}, totalMarks: 14,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"7 + 6 + 7(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "(A phospholipid) has a phosphate or (a phospholipid) has two fatty acids", marks: null },
     { id: "r2", kind: "point", verbatim: "(A fat) has three fatty acids", marks: null },
@@ -33607,7 +34259,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2014-hl-q2-b-ii", topicId: "bio-1-2", conceptId: "fat-soluble-vitamins",
     section: "A", questionRef: "2014 HL Q2(b)(ii)",
     questionText: "Name a fat-soluble vitamin.",
-    tariffModel: {"kind":"orderedSplit","notation":"7 + 6 + 7(1)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"7 + 6 + 7(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "A, D, E, or K", marks: null },
     ],
@@ -33621,7 +34274,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2014 HL Q2(b)(iii)",
     stem: "(ii) Name a fat-soluble vitamin.",
     questionText: "State a disorder due to a dietary deficiency of the vitamin referred to in (b) (ii).",
-    tariffModel: {"kind":"orderedSplit","notation":"7 + 6 + 7(1)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"7 + 6 + 7(1)"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Matching disorder", marks: null, contextNote: "The scheme prints no answer here, only what earns the marks." },
     ],
@@ -33634,9 +34288,10 @@ export const CARDS: SecCard[] = [
     id: "bio-2014-hl-q2-b-iv", topicId: "bio-1-2", conceptId: "functions-of-minerals",
     section: "A", questionRef: "2014 HL Q2(b)(iv)",
     questionText: "Give any two functions of minerals in organisms.",
-    tariffModel: {"kind":"orderedSplit","notation":"7 + 6 + 7(1)"}, totalMarks: 14,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"7 + 6 + 7(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Formation of rigid structure (or named) / formation of soft tissue (or named) / formation of fluid (or named) / formation of pigment (or named) / biochemical function of a named mineral / any other specific function(s) of named mineral(s)", marks: null, openList: true, group: {"claimMax":2,"perOption":7,"options":["Formation of rigid structure (or named)","formation of soft tissue (or named)","formation of fluid (or named)","formation of pigment (or named)","biochemical function of a named mineral","any other specific function(s) of named mineral(s)"]} },
+    { id: "r1", kind: "anyN", verbatim: "Formation of rigid structure (or named) / formation of soft tissue (or named) / formation of fluid (or named) / formation of pigment (or named) / biochemical function of a named mineral / any other specific function(s) of named mineral(s)", marks: null, openList: true, group: {"claimMax":2,"perOption":0,"options":["Formation of rigid structure (or named)","formation of soft tissue (or named)","formation of fluid (or named)","formation of pigment (or named)","biochemical function of a named mineral","any other specific function(s) of named mineral(s)"]} },
     ],
   } as SecCard,
   {
@@ -33648,7 +34303,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2014 HL Q3(a)",
     stem: "The diagram shows a region of tissue that includes body cells and parts of the circulatory and lymphatic systems.",
     questionText: "Name part C.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "C = Lymph vessel", marks: null },
     ],
@@ -33673,7 +34329,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2014 HL Q3(b)",
     stem: "The diagram shows a region of tissue that includes body cells and parts of the circulatory and lymphatic systems.",
     questionText: "What type of blood vessel is A?",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Arteriole [accept artery]", marks: null },
     ],
@@ -33698,7 +34355,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2014 HL Q3(c)",
     stem: "The diagram shows a region of tissue that includes body cells and parts of the circulatory and lymphatic systems.",
     questionText: "If a transverse section of A were viewed under the microscope state one way in which it would differ from a transverse section through B.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Narrow(er) lumen or thick(er) wall or no valves", marks: null },
     ],
@@ -33720,9 +34378,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2014 HL Q3(d)",
     stem: "The diagram shows a region of tissue that includes body cells and parts of the circulatory and lymphatic systems.",
     questionText: "Give two functions of the lymphatic system.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 16,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Maintains a constant level of ECF or drains fluid or returns fluid to blood / manufacture of lymphocytes or maturation of lymphocytes / filtering bacteria / fighting infection / transport of named material", marks: null, group: {"claimMax":2,"perOption":8,"options":["Maintains a constant level of ECF or drains fluid or returns fluid to blood","manufacture of lymphocytes or maturation of lymphocytes","filtering bacteria","fighting infection","transport of named material"]} },
+    { id: "r1", kind: "anyN", verbatim: "Maintains a constant level of ECF or drains fluid or returns fluid to blood / manufacture of lymphocytes or maturation of lymphocytes / filtering bacteria / fighting infection / transport of named material", marks: null, group: {"claimMax":2,"perOption":0,"options":["Maintains a constant level of ECF or drains fluid or returns fluid to blood","manufacture of lymphocytes or maturation of lymphocytes","filtering bacteria","fighting infection","transport of named material"]} },
     ],
     figure: {
           "candId": "biology-2014-hl-q3-tissue",
@@ -33742,9 +34401,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2014 HL Q3(e)",
     stem: "The diagram shows a region of tissue that includes body cells and parts of the circulatory and lymphatic systems.",
     questionText: "Give one way in which lymph differs from blood.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "No red blood cells or no haemoglobin / no platelets / no clotting (proteins) / higher fat level [accept correct colour difference]", marks: null, group: {"claimMax":1,"perOption":8,"options":["No red blood cells or no haemoglobin","no platelets","no clotting (proteins)","higher fat level [accept correct colour difference]"]} },
+    { id: "r1", kind: "anyN", verbatim: "No red blood cells or no haemoglobin / no platelets / no clotting (proteins) / higher fat level [accept correct colour difference]", marks: null, group: {"claimMax":1,"perOption":0,"options":["No red blood cells or no haemoglobin","no platelets","no clotting (proteins)","higher fat level [accept correct colour difference]"]} },
     ],
     figure: {
           "candId": "biology-2014-hl-q3-tissue",
@@ -33764,7 +34424,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2014 HL Q3(f)",
     stem: "The diagram shows a region of tissue that includes body cells and parts of the circulatory and lymphatic systems.",
     questionText: "Name a major blood vessel that returns the blood in B to the heart.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Vena cava", marks: null },
     ],
@@ -33786,7 +34447,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2014 HL Q4(a)(i)",
     stem: "The living world may be divided into five kingdoms: Monera; Protista; Fungi; Plantae; Animalia. In the case of each of the following pairs of kingdoms give any structural feature of members of the first-named kingdom not found in members of the second kingdom.",
     questionText: "Fungi and Animalia.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Cell wall or hypha (or named hypha) or mycelium or named reproductive structure", marks: null },
     ],
@@ -33800,7 +34462,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2014 HL Q4(a)(ii)",
     stem: "The living world may be divided into five kingdoms: Monera; Protista; Fungi; Plantae; Animalia. In the case of each of the following pairs of kingdoms give any structural feature of members of the first-named kingdom not found in members of the second kingdom.",
     questionText: "Plantae and Fungi.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Chloroplast or cellulose cell wall or named anatomical feature", marks: null },
     ],
@@ -33814,7 +34477,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2014 HL Q4(a)(iii)",
     stem: "The living world may be divided into five kingdoms: Monera; Protista; Fungi; Plantae; Animalia. In the case of each of the following pairs of kingdoms give any structural feature of members of the first-named kingdom not found in members of the second kingdom.",
     questionText: "Animalia and Monera.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Nucleus or mitochondrion or multicellular or eukaryotic or nervous system or digestive system or reproductive system or muscular system", marks: null },
     ],
@@ -33828,7 +34492,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2014 HL Q4(a)(iv)",
     stem: "The living world may be divided into five kingdoms: Monera; Protista; Fungi; Plantae; Animalia. In the case of each of the following pairs of kingdoms give any structural feature of members of the first-named kingdom not found in members of the second kingdom.",
     questionText: "Protista and Animalia.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "(Can be) unicellular or (can have) chloroplast or pseudopodia or contractile vacuole or food vacuole", marks: null },
     ],
@@ -33842,7 +34507,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2014 HL Q4(b)(i)",
     stem: "In each of the following cases, name an organism that fits the description.",
     questionText: "A multicellular fungus.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Rhizopus (or bread mould) or other named fungus", marks: null },
     ],
@@ -33856,7 +34522,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2014 HL Q4(b)(ii)",
     stem: "In each of the following cases, name an organism that fits the description.",
     questionText: "A member of the Protista that catches and consumes smaller organisms.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Amoeba", marks: null },
     ],
@@ -33870,7 +34537,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2014 HL Q4(b)(iii)",
     stem: "In each of the following cases, name an organism that fits the description.",
     questionText: "A harmful member of the Monera.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Any named (harmful) bacterium or named (harmful) effect of a bacterium", marks: null, contextNote: "[NB The word ‘bacterium’ is essential if effect given] The scheme prints no answer here, only what earns the marks." },
     ],
@@ -33884,7 +34552,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2014 HL Q5(a)",
     stem: "Indicate whether the following statements are true (T) or false (F) by placing a tick (✓) in the appropriate box in each case.",
     questionText: "Single-celled organisms use meiosis for asexual reproduction.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "F", marks: null },
     ],
@@ -33898,7 +34567,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2014 HL Q5(b)",
     stem: "Indicate whether the following statements are true (T) or false (F) by placing a tick (✓) in the appropriate box in each case.",
     questionText: "In telophase of mitosis, a cleavage furrow forms in plant cells.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "F", marks: null },
     ],
@@ -33912,7 +34582,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2014 HL Q5(c)",
     stem: "Indicate whether the following statements are true (T) or false (F) by placing a tick (✓) in the appropriate box in each case.",
     questionText: "When a cell is not dividing it is said to be in prophase.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "F", marks: null },
     ],
@@ -33926,7 +34597,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2014 HL Q5(d)",
     stem: "Indicate whether the following statements are true (T) or false (F) by placing a tick (✓) in the appropriate box in each case.",
     questionText: "The nuclear membrane disappears in the early part of mitosis.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "T", marks: null },
     ],
@@ -33940,7 +34612,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2014 HL Q5(e)",
     stem: "Indicate whether the following statements are true (T) or false (F) by placing a tick (✓) in the appropriate box in each case.",
     questionText: "Centromeres give rise to the nuclear spindle.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "F", marks: null },
     ],
@@ -33954,7 +34627,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2014 HL Q5(f)",
     stem: "Indicate whether the following statements are true (T) or false (F) by placing a tick (✓) in the appropriate box in each case.",
     questionText: "Mitosis is a source of variation.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "F", marks: null },
     ],
@@ -33968,7 +34642,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2014 HL Q5(g)",
     stem: "Indicate whether the following statements are true (T) or false (F) by placing a tick (✓) in the appropriate box in each case.",
     questionText: "In multicellular organisms mitosis is primarily used for growth.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "T", marks: null },
     ],
@@ -33981,7 +34656,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2014-hl-q6-a", topicId: "bio-2-2", conceptId: "atp-as-energy-store",
     section: "A", questionRef: "2014 HL Q6(a)",
     questionText: "Suggest an advantage of using ATP as an energy store in cells.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "High-energy molecule (or bond) or easily broken down or easily re-formed or reusable or energy easily released", marks: null },
     ],
@@ -33994,9 +34670,10 @@ export const CARDS: SecCard[] = [
     id: "bio-2014-hl-q6-b", topicId: "bio-2-2", conceptId: "processes-needing-atp",
     section: "A", questionRef: "2014 HL Q6(b)",
     questionText: "Name two processes requiring ATP that occur in cells.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 16,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "(photo)synthesis / respiration / (active) transport / mitosis (or named phase of mitosis)", marks: null, contextNote: "Any two named cell processes", openList: true, group: {"claimMax":2,"perOption":8,"options":["(photo)synthesis","respiration","(active) transport","mitosis (or named phase of mitosis)"]} },
+    { id: "r1", kind: "anyN", verbatim: "(photo)synthesis / respiration / (active) transport / mitosis (or named phase of mitosis)", marks: null, contextNote: "Any two named cell processes", openList: true, group: {"claimMax":2,"perOption":0,"options":["(photo)synthesis","respiration","(active) transport","mitosis (or named phase of mitosis)"]} },
     ],
   } as SecCard,
   {
@@ -34007,7 +34684,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2014-hl-q6-c", topicId: "bio-2-2", conceptId: "anaerobic-products",
     section: "A", questionRef: "2014 HL Q6(c)",
     questionText: "Name two substances, other than carbon dioxide, into which pyruvate may be broken down under anaerobic conditions in cells.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 16,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Lactic Acid", marks: null },
     { id: "r2", kind: "point", verbatim: "Ethanol [accept alcohol]", marks: null },
@@ -34021,7 +34699,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2014-hl-q6-d", topicId: "bio-2-2", conceptId: "acetyl-coenzyme-a",
     section: "A", questionRef: "2014 HL Q6(d)",
     questionText: "What is the name of the two-carbon compound into which pyruvate is broken down under aerobic conditions?",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Acetyl (Co-enzyme A)", marks: null },
     ],
@@ -34035,7 +34714,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2014 HL Q6(e)",
     stem: "(d) What is the name of the two-carbon compound into which pyruvate is broken down under aerobic conditions?",
     questionText: "Briefly describe the fate, under aerobic conditions, of the two-carbon compound referred to in part (d).",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Enters Krebs Cycle (or explained) or (broken down) to CO2 and H2O", marks: null },
     ],
@@ -35771,6 +36451,7 @@ export const CARDS: SecCard[] = [
     id: "bio-2013-hl-q1-a", topicId: "bio-1-2", conceptId: "starch-and-glucose",
     section: "A", questionRef: "2013 HL Q1(a)",
     questionText: "In the case of any five of the following pairs of terms, clearly distinguish between the first term and second term by writing a brief sentence about each.\nStarch.\nGlucose.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4, 2, 0)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "Starch — polysaccharide (or explained) or polymer or correct test", marks: 2 },
@@ -35785,6 +36466,7 @@ export const CARDS: SecCard[] = [
     id: "bio-2013-hl-q1-b", topicId: "bio-1-2", conceptId: "amino-acids-and-proteins",
     section: "A", questionRef: "2013 HL Q1(b)",
     questionText: "In the case of any five of the following pairs of terms, clearly distinguish between the first term and second term by writing a brief sentence about each.\nAmino acids.\nProteins.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4, 2, 0)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "Amino Acid — building block of protein or monomer or unit of protein", marks: 2 },
@@ -35799,6 +36481,7 @@ export const CARDS: SecCard[] = [
     id: "bio-2013-hl-q1-c", topicId: "bio-1-2", conceptId: "cellulose-and-keratin",
     section: "A", questionRef: "2013 HL Q1(c)",
     questionText: "In the case of any five of the following pairs of terms, clearly distinguish between the first term and second term by writing a brief sentence about each.\nCellulose.\nKeratin.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4, 2, 0)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "Cellulose — carbohydrate or polysaccharide or (found in plant) cell wall", marks: 2 },
@@ -35813,6 +36496,7 @@ export const CARDS: SecCard[] = [
     id: "bio-2013-hl-q1-d", topicId: "bio-1-2", conceptId: "enzymes-and-hormones",
     section: "A", questionRef: "2013 HL Q1(d)",
     questionText: "In the case of any five of the following pairs of terms, clearly distinguish between the first term and second term by writing a brief sentence about each.\nEnzymes.\nHormones.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4, 2, 0)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "Enzyme — a catalyst (or explained)", marks: 2 },
@@ -35827,6 +36511,7 @@ export const CARDS: SecCard[] = [
     id: "bio-2013-hl-q1-e", topicId: "bio-1-2", conceptId: "biuret-and-benedicts",
     section: "A", questionRef: "2013 HL Q1(e)",
     questionText: "In the case of any five of the following pairs of terms, clearly distinguish between the first term and second term by writing a brief sentence about each.\nBiuret test.\nBenedict’s (Fehling’s) test.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4, 2, 0)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "Biuret — (test for) protein", marks: 2 },
@@ -35841,6 +36526,7 @@ export const CARDS: SecCard[] = [
     id: "bio-2013-hl-q1-f", topicId: "bio-1-2", conceptId: "fats-and-oils",
     section: "A", questionRef: "2013 HL Q1(f)",
     questionText: "In the case of any five of the following pairs of terms, clearly distinguish between the first term and second term by writing a brief sentence about each.\nFats.\nOils.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4, 2, 0)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "Fats — (lipids) solid at room temp", marks: 2 },
@@ -35856,7 +36542,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2013 HL Q2(a)",
     stem: "Answer the following questions in relation to food chains.",
     questionText: "Where in a food chain are primary producers found?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "First (level)", marks: null },
     ],
@@ -35870,7 +36557,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2013 HL Q2(b)",
     stem: "Answer the following questions in relation to food chains.",
     questionText: "What term is used to describe organisms that feed on primary producers?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Primary consumer(s) or herbivore(s)", marks: null },
     ],
@@ -35884,7 +36572,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2013 HL Q2(c)",
     stem: "Answer the following questions in relation to food chains.",
     questionText: "Why are most food chains short (i.e. only consist of a few trophic levels)?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "(Large) energy loss (from one level to next) or small energy transfer", marks: null },
     ],
@@ -35898,7 +36587,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2013 HL Q2(d)",
     stem: "Answer the following questions in relation to food chains.",
     questionText: "What deduction may be made if the organisms at the start of the chain are less numerous than those that feed upon them?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Producers are large or primary consumers are parasites", marks: null },
     ],
@@ -35912,7 +36602,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2013 HL Q2(e)(i)",
     stem: "Answer the following questions in relation to food chains.",
     questionText: "Can a parasite be the first member of a food chain?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "No", marks: null },
     ],
@@ -35926,7 +36617,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2013 HL Q2(e)(ii)",
     stem: "Answer the following questions in relation to food chains. (i) Can a parasite be the first member of a food chain?",
     questionText: "Explain your answer.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "(Parasites) are not producers or (parasites) are consumers (or explained)", marks: null },
     ],
@@ -35940,7 +36632,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2013 HL Q2(f)",
     stem: "Answer the following questions in relation to food chains.",
     questionText: "Energy enters food chains in the form of light. In which form do you think most energy is lost from food chains?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Heat", marks: null },
     ],
@@ -35954,7 +36647,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2013 HL Q3(a)",
     stem: "The relationship between body temperature and environmental temperature for two animals is plotted below. One of these animals is a dog and the other is a lizard.",
     questionText: "Which of the plots, X or Y, relates to the dog?\nExplain your answer.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + (2)"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + (2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "X", marks: null },
     { id: "r2", kind: "alt", verbatim: "Dog’s body temperature is (relatively) stable or correct reference to graph", marks: null },
@@ -35977,7 +36671,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2013 HL Q3(b)",
     stem: "The relationship between body temperature and environmental temperature for two animals is plotted below. One of these animals is a dog and the other is a lizard.",
     questionText: "In relation to body temperature, what term is used to describe animals such as the dog?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + (2)"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + (2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Endothermic", marks: null },
     ],
@@ -35999,7 +36694,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2013 HL Q3(c)",
     stem: "The relationship between body temperature and environmental temperature for two animals is plotted below. One of these animals is a dog and the other is a lizard.",
     questionText: "What is the main source of the dog’s body heat?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + (2)"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + (2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Respiration or metabolism or carbohydrate (or named carbohydrate) or fat (or named fat)", marks: null },
     ],
@@ -36021,7 +36717,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2013 HL Q3(d)",
     stem: "The relationship between body temperature and environmental temperature for two animals is plotted below. One of these animals is a dog and the other is a lizard.",
     questionText: "Suggest a value to dogs of the relationship between their body temperature and environmental temperature.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + (2)"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + (2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "(Temperature always suitable) for good enzyme activity or for metabolism or activity independent of environment", marks: null },
     ],
@@ -36043,7 +36740,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2013 HL Q3(e)",
     stem: "The relationship between body temperature and environmental temperature for two animals is plotted below. One of these animals is a dog and the other is a lizard.",
     questionText: "In relation to body temperature, what term is used to describe animals such as the lizard?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + (2)"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + (2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Ectothermic", marks: null },
     ],
@@ -36065,7 +36763,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2013 HL Q3(f)",
     stem: "The relationship between body temperature and environmental temperature for two animals is plotted below. One of these animals is a dog and the other is a lizard.",
     questionText: "What is the main source of the lizard’s body heat?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + (2)"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + (2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Environment or the sun or metabolism", marks: null },
     ],
@@ -36087,7 +36786,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2013 HL Q4(a)1",
     stem: "The diagram shows a strawberry plant from which a runner has given rise to a daughter plant. The runner is a modified stem. How could you tell this from",
     questionText: "1. external observation?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + (2)"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + (2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Bud(s) or node(s) or leaf", marks: null },
     ],
@@ -36109,7 +36809,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2013 HL Q4(a)2",
     stem: "The diagram shows a strawberry plant from which a runner has given rise to a daughter plant. The runner is a modified stem. How could you tell this from",
     questionText: "2. viewing a thin section of it under the microscope?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + (2)"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + (2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Vascular bundles [plural only]", marks: null },
     ],
@@ -36131,7 +36832,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2013 HL Q4(b)",
     stem: "The diagram shows a strawberry plant from which a runner has given rise to a daughter plant.",
     questionText: "What term is used for the type of asexual reproduction that produced the daughter plant?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + (2)"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + (2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Vegetative propagation", marks: null },
     ],
@@ -36153,7 +36855,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2013 HL Q4(c)",
     stem: "The diagram shows a strawberry plant from which a runner has given rise to a daughter plant.",
     questionText: "Would you expect the daughter plant to be haploid or diploid?\nExplain your answer.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + (2)"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + (2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Diploid", marks: null },
     { id: "r2", kind: "alt", verbatim: "Product of mitosis or genetically identical (to parent) or clone", marks: null },
@@ -36176,7 +36879,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2013 HL Q4(d)",
     stem: "The diagram shows a strawberry plant from which a runner has given rise to a daughter plant.",
     questionText: "What evidence is there in the diagram that sexual reproduction has also taken place?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + (2)"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + (2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Fruit or (straw)berries or seeds", marks: null },
     ],
@@ -36198,7 +36902,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2013 HL Q4(e)",
     stem: "The diagram shows a strawberry plant from which a runner has given rise to a daughter plant.",
     questionText: "Give one method, other than runners, and not involving seeds, that is used by horticulturists to produce new plants.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + (2)"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + (2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Cuttings or layering or grafting or micro-propagation or tissue culture", marks: null },
     ],
@@ -36219,6 +36924,7 @@ export const CARDS: SecCard[] = [
     id: "bio-2013-hl-q5", topicId: "bio-2-6", conceptId: "membranes-and-turgor",
     section: "A", questionRef: "2013 HL Q5",
     questionText: "(a) (i) In relation to structures such as the cell membrane, explain the term selective permeability.\n(ii) Suggest an advantage to the cell of having a selectively permeable membrane.\n(iii) Name two substances that enter a human muscle cell by diffusion.\n(b) (i) Explain the term turgor.\n(ii) Give a feature of a plant cell that allows it to remain turgid for long periods.\n(iii) Suggest a way in which turgor is of value to plants.",
+    practiceNotes: ["The scheme divides the 20 marks for Q5 as 1 + 1 + 8 + 6 + 4(1)."],
     tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
     rows: [
     { id: "r1", kind: "point", verbatim: "Only certain substances (or named substances) allowed through", marks: null },
@@ -36244,6 +36950,7 @@ export const CARDS: SecCard[] = [
     id: "bio-2013-hl-q6", topicId: "bio-2-3", conceptId: "nucleic-acids",
     section: "A", questionRef: "2013 HL Q6",
     questionText: "(a) (i) In DNA, nitrogenous bases occur in complementary pairs. Explain the term complementary as used here.\n(ii) In each case, name the complementary base in RNA for:\n1. Adenine\n2. Cytosine\n(iii) Name a carbohydrate that is a component of nucleotides.\n(iv) Name a component of a nucleotide that is neither a carbohydrate nor a nitrogenous base.\n(b) (i) What does the ‘m’ stand for in mRNA?\n(ii) Give one difference between RNA and DNA, other than the nitrogenous bases.\n(iii) Give the role of the enzyme RNA polymerase.",
+    practiceNotes: ["The scheme divides the 20 marks for Q6 as 1 + 1 + 8 + 6 + 4(1)."],
     tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
     rows: [
     { id: "r1", kind: "point", verbatim: "Each base has a (different) corresponding (or matching) (base)", marks: null },
@@ -38070,7 +38777,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2012 HL Q1(a)",
     stem: "Answer five of the following:",
     questionText: "Name a monosaccharide.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(7) + 3(2)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q1","totalMarks":20,"allocationSource":"scheme","notation":"2(7) + 3(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Name of monosaccharide e.g. Glucose", marks: null },
     ],
@@ -38084,7 +38792,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2012 HL Q1(b)",
     stem: "Answer five of the following: (a) Name a monosaccharide.",
     questionText: "Give the formula of the monosaccharide referred to in (a).",
-    tariffModel: {"kind":"orderedSplit","notation":"2(7) + 3(2)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q1","totalMarks":20,"allocationSource":"scheme","notation":"2(7) + 3(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Formula of monosaccharide from (a) e.g. C6H12O6 for glucose", marks: null },
     ],
@@ -38098,7 +38807,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2012 HL Q1(c)",
     stem: "Answer five of the following: (a) Name a monosaccharide.",
     questionText: "Name a polysaccharide that can be formed from the monosaccharide referred to in (a).",
-    tariffModel: {"kind":"orderedSplit","notation":"2(7) + 3(2)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q1","totalMarks":20,"allocationSource":"scheme","notation":"2(7) + 3(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Polysaccharide from (a) e.g. starch (from glucose)", marks: null },
     ],
@@ -38112,7 +38822,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2012 HL Q1(d)",
     stem: "Answer five of the following:",
     questionText: "Give one way in which an amino acid differs from a monosaccharide, in terms of chemical composition.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(7) + 3(2)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q1","totalMarks":20,"allocationSource":"scheme","notation":"2(7) + 3(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Contains N or contains –NH2 or contains –COOH (group)", marks: null },
     ],
@@ -38126,7 +38837,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2012 HL Q1(e)",
     stem: "Answer five of the following:",
     questionText: "What do carbohydrates and fats have in common, in terms of chemical composition?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(7) + 3(2)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q1","totalMarks":20,"allocationSource":"scheme","notation":"2(7) + 3(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "(mostly) composed of C, H and O", marks: null },
     ],
@@ -38140,7 +38852,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2012 HL Q1(f)",
     stem: "Answer five of the following:",
     questionText: "How may one fat differ from another, in terms of chemical composition?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(7) + 3(2)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q1","totalMarks":20,"allocationSource":"scheme","notation":"2(7) + 3(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Different (fatty) acids or some are phosphorylated (or have phosphate)", marks: null },
     ],
@@ -38153,7 +38866,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2012-hl-q2-a-i", topicId: "bio-1-3", conceptId: "tissue",
     section: "A", questionRef: "2012 HL Q2(a)(i)",
     questionText: "What is a tissue?",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "A group of cells with the same function", marks: null },
     ],
@@ -38166,9 +38880,10 @@ export const CARDS: SecCard[] = [
     id: "bio-2012-hl-q2-a-ii", topicId: "bio-1-3", conceptId: "animal-tissues",
     section: "A", questionRef: "2012 HL Q2(a)(ii)",
     questionText: "Give an example of an animal tissue.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "muscle / connective / epithelial / nervous", marks: null, contextNote: "Example of animal tissue", openList: true, group: {"claimMax":1,"perOption":8,"options":["muscle","connective","epithelial","nervous"]} },
+    { id: "r1", kind: "anyN", verbatim: "muscle / connective / epithelial / nervous", marks: null, contextNote: "Example of animal tissue", openList: true, group: {"claimMax":1,"perOption":0,"options":["muscle","connective","epithelial","nervous"]} },
     ],
   } as SecCard,
   {
@@ -38180,7 +38895,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2012 HL Q2(a)(iii)",
     stem: "(ii) Give an example of an animal tissue.",
     questionText: "State a role of the animal tissue referred to in (ii).",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Matching structural or physiological role of given animal tissue", marks: null, contextNote: "The scheme prints no answer here, only what earns the marks." },
     ],
@@ -38194,7 +38910,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2012 HL Q2(a)(iv)",
     stem: "(ii) Give an example of an animal tissue.",
     questionText: "Give one way in which the tissue referred to in (ii) is adapted to carry out its function(s).",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Matching structural or matching physiological adaptation of given animal tissue", marks: null, contextNote: "The scheme prints no answer here, only what earns the marks." },
     ],
@@ -38207,7 +38924,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2012-hl-q2-b-i", topicId: "bio-1-3", conceptId: "tissue-culture",
     section: "A", questionRef: "2012 HL Q2(b)(i)",
     questionText: "Explain the term tissue culture.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Cells grown on (or in) medium or cells grown outside organism", marks: null },
     ],
@@ -38220,7 +38938,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2012-hl-q2-b-ii", topicId: "bio-1-3", conceptId: "uses-of-tissue-culture",
     section: "A", questionRef: "2012 HL Q2(b)(ii)",
     questionText: "Give two examples of the use of tissue culture.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 16,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "First example", marks: null, contextNote: "The scheme prints no answer here, only what earns the marks." },
     { id: "r2", kind: "criterion", verbatim: "Second example", marks: null, contextNote: "The scheme prints no answer here, only what earns the marks." },
@@ -38235,9 +38954,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2012 HL Q3(a)(i)",
     stem: "The diagram shows the macroscopic structure of part of a long bone.",
     questionText: "Name a long bone in the human body.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(7) + 6(1)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"2(7) + 6(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "femur / tibia / fibula / humerus / radius / ulna", marks: null, contextNote: "Name of long bone", openList: true, group: {"claimMax":1,"perOption":7,"options":["femur","tibia","fibula","humerus","radius","ulna"]} },
+    { id: "r1", kind: "anyN", verbatim: "femur / tibia / fibula / humerus / radius / ulna", marks: null, contextNote: "Name of long bone", openList: true, group: {"claimMax":1,"perOption":0,"options":["femur","tibia","fibula","humerus","radius","ulna"]} },
     ],
     figure: {
           "candId": "biology-2012-hl-q3-bone",
@@ -38257,7 +38977,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2012 HL Q3(a)(ii)",
     stem: "The diagram shows the macroscopic structure of part of a long bone.",
     questionText: "Name parts X, Y and Z in the diagram.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(7) + 6(1)"}, totalMarks: 21,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"2(7) + 6(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "X = spongy bone or marrow", marks: null },
     { id: "r2", kind: "alt", verbatim: "Y = medullary cavity or marrow", marks: null },
@@ -38286,7 +39007,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2012 HL Q3(a)(iii)",
     stem: "The diagram shows the macroscopic structure of part of a long bone.",
     questionText: "State a function of X.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(7) + 6(1)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"2(7) + 6(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "X — Strength (or rigidity) or lowers density or makes blood cells (or named) or makes marrow", marks: null },
     ],
@@ -38308,7 +39030,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2012 HL Q3(a)(iv)",
     stem: "The diagram shows the macroscopic structure of part of a long bone.",
     questionText: "State a function of Y.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(7) + 6(1)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"2(7) + 6(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Y — Makes (yellow) marrow or stores fat or makes blood cells (or named)", marks: null },
     ],
@@ -38330,7 +39053,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2012 HL Q3(b)(i)",
     stem: "The diagram shows the macroscopic structure of part of a long bone.",
     questionText: "Show clearly on the diagram where you would expect to find cartilage.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(7) + 6(1)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"2(7) + 6(1)"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Indication of cartilage on diagram", marks: null, contextNote: "The scheme prints no answer here, only what earns the marks." },
     ],
@@ -38352,7 +39076,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2012 HL Q3(b)(ii)",
     stem: "The diagram shows the macroscopic structure of part of a long bone. (i) Show clearly on the diagram where you would expect to find cartilage.",
     questionText: "State one role of this cartilage.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(7) + 6(1)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"2(7) + 6(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Prevents bone damage or friction free movement or shock absorption", marks: null },
     ],
@@ -38373,7 +39098,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2012-hl-q4-a-i", topicId: "bio-3-1", conceptId: "conservation",
     section: "A", questionRef: "2012 HL Q4(a)(i)",
     questionText: "What does an ecologist mean by the term conservation?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(7) + 6(1)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"2(7) + 6(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Management of environment or management of species (or organism(s))", marks: null },
     ],
@@ -38386,7 +39112,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2012-hl-q4-a-ii", topicId: "bio-3-1", conceptId: "nature-reserves",
     section: "A", questionRef: "2012 HL Q4(a)(ii)",
     questionText: "Suggest a reason why nature reserves are important for conservation.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(7) + 6(1)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"2(7) + 6(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "To allow species to develop or (maintaining) biodiversity or prevent extinction or protection", marks: null },
     ],
@@ -38399,7 +39126,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2012-hl-q4-b-i", topicId: "bio-3-1", conceptId: "pollution",
     section: "A", questionRef: "2012 HL Q4(b)(i)",
     questionText: "Explain the term pollution.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(7) + 6(1)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"2(7) + 6(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Harmful addition to the environment (or named part of environment)", marks: null },
     ],
@@ -38412,7 +39140,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2012-hl-q4-b-ii", topicId: "bio-3-1", conceptId: "pollutant-and-effect",
     section: "A", questionRef: "2012 HL Q4(b)(ii)",
     questionText: "Pollution may result from domestic, agricultural or industrial sources. Select one of these areas and state an effect that may be produced by a named pollutant.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(7) + 6(1)"}, totalMarks: 14,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"2(7) + 6(1)"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Pollutant — Any relevant pollutant", marks: null, contextNote: "The scheme prints no answer here, only what earns the marks." },
     { id: "r2", kind: "criterion", verbatim: "Effect — Must match pollutant", marks: null, contextNote: "The scheme prints no answer here, only what earns the marks." },
@@ -38427,7 +39156,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2012 HL Q4(b)(iii)",
     stem: "(ii) Pollution may result from domestic, agricultural or industrial sources. Select one of these areas and state an effect that may be produced by a named pollutant.",
     questionText: "How may the pollution referred to in (ii) be controlled?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(7) + 6(1)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"2(7) + 6(1)"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Matching control measure for pollutant from (ii)", marks: null, contextNote: "The scheme prints no answer here, only what earns the marks." },
     ],
@@ -38440,7 +39170,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2012-hl-q4-c-i", topicId: "bio-3-1", conceptId: "incineration-advantage",
     section: "A", questionRef: "2012 HL Q4(c)(i)",
     questionText: "In relation to the incineration of domestic waste, suggest:\n(i) an advantage of the process.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(7) + 6(1)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"2(7) + 6(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Amount of waste greatly reduced or useable heat or reduced landfill", marks: null },
     ],
@@ -38453,7 +39184,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2012-hl-q4-c-ii", topicId: "bio-3-1", conceptId: "incineration-disadvantage",
     section: "A", questionRef: "2012 HL Q4(c)(ii)",
     questionText: "In relation to the incineration of domestic waste, suggest:\n(ii) a disadvantage of the process.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(7) + 6(1)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"2(7) + 6(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Harmful products", marks: null },
     ],
@@ -38466,7 +39198,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2012-hl-q5-a", topicId: "bio-2-6", conceptId: "monocotyledon",
     section: "A", questionRef: "2012 HL Q5(a)",
     questionText: "What is meant by the term monocotyledonous?",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "One seed leaf or one embryonic leaf", marks: null },
     ],
@@ -38479,7 +39212,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2012-hl-q5-b", topicId: "bio-2-6", conceptId: "monocot-example",
     section: "A", questionRef: "2012 HL Q5(b)",
     questionText: "Give an example of a monocotyledonous plant.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Example of monocot", marks: null, contextNote: "The scheme prints no answer here, only what earns the marks." },
     ],
@@ -38493,7 +39227,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2012 HL Q5(c)",
     stem: "The diagram shows a transverse section through the stem of a monocotyledonous (monocot) plant.",
     questionText: "Name the structures labelled A.",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Vascular bundles", marks: null },
     ],
@@ -38518,7 +39253,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2012 HL Q5(d)(i)",
     stem: "The diagram shows a transverse section through the stem of a monocotyledonous (monocot) plant.",
     questionText: "How do you know from the diagram that the section is taken from:\n(i) a stem?",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "More than one (vascular) bundle", marks: null },
     ],
@@ -38540,7 +39276,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2012 HL Q5(d)(ii)",
     stem: "The diagram shows a transverse section through the stem of a monocotyledonous (monocot) plant.",
     questionText: "How do you know from the diagram that the section is taken from:\n(ii) a monocot?",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Bundles scattered or described", marks: null },
     ],
@@ -38561,7 +39298,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2012-hl-q5-e", topicId: "bio-2-6", conceptId: "parallel-venation",
     section: "A", questionRef: "2012 HL Q5(e)",
     questionText: "How are the veins arranged in the leaves of monocots?",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Parallel or described", marks: null },
     ],
@@ -38574,7 +39312,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2012-hl-q5-f", topicId: "bio-2-6", conceptId: "net-venation",
     section: "A", questionRef: "2012 HL Q5(f)",
     questionText: "How does the vein arrangement in the leaves of dicot plants differ from that in monocots?",
-    tariffModel: {"kind":"orderedSplit","notation":"8 + 7 + 5(1)"}, totalMarks: 8,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"8 + 7 + 5(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Reticulate or net or branched or described", marks: null },
     ],
@@ -38587,7 +39326,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2012-hl-q6-a", topicId: "bio-1-5", conceptId: "variation",
     section: "A", questionRef: "2012 HL Q6(a)",
     questionText: "In genetics, what is meant by the term variation?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(7) + 6(1)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"2(7) + 6(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Differences (within a population or within a species or between individuals)", marks: null },
     ],
@@ -38600,7 +39340,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2012-hl-q6-b", topicId: "bio-1-5", conceptId: "causes-of-variation",
     section: "A", questionRef: "2012 HL Q6(b)",
     questionText: "Variation can result from mutation. Name one other cause of variation.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(7) + 6(1)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"2(7) + 6(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Sexual reproduction or meiosis or independent assortment or environmental", marks: null },
     ],
@@ -38613,7 +39354,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2012-hl-q6-c", topicId: "bio-2-3", conceptId: "types-of-mutation",
     section: "A", questionRef: "2012 HL Q6(c)",
     questionText: "Name two types of mutation.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(7) + 6(1)"}, totalMarks: 14,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"2(7) + 6(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Gene (mutation)", marks: null },
     { id: "r2", kind: "point", verbatim: "Chromosome (mutation)", marks: null },
@@ -38627,7 +39369,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2012-hl-q6-d", topicId: "bio-2-3", conceptId: "mutagens",
     section: "A", questionRef: "2012 HL Q6(d)",
     questionText: "Name two agents responsible for increased rates of mutation.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(7) + 6(1)"}, totalMarks: 14,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"2(7) + 6(1)"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Example 1", marks: null, contextNote: "The scheme prints no answer here, only what earns the marks." },
     { id: "r2", kind: "criterion", verbatim: "Example 2", marks: null, contextNote: "The scheme prints no answer here, only what earns the marks." },
@@ -38641,7 +39384,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2012-hl-q6-e", topicId: "bio-1-5", conceptId: "mutation-and-natural-selection",
     section: "A", questionRef: "2012 HL Q6(e)",
     questionText: "Briefly explain the significance of mutation in relation to natural selection.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(7) + 6(1)"}, totalMarks: 14,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"2(7) + 6(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "New phenotypes or new types or new features", marks: null },
     { id: "r2", kind: "alt", verbatim: "Better adapted or survival of the fittest (or advantageous) or less well adapted (or disadvantageous)", marks: null },
@@ -40399,6 +41143,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2011 HL Q1(a)",
     stem: "Answer five of the following:",
     questionText: "Which food type may be identified in the laboratory by the use of Sudan III or brown paper?",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4) i.e. best FIVE answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "Fat (or oil or lipid)", marks: 4 },
@@ -40413,6 +41158,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2011 HL Q1(b)",
     stem: "Answer five of the following:",
     questionText: "Give one role for a named mineral in plants.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4) i.e. best FIVE answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Role matching named mineral", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks." },
@@ -40427,6 +41173,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2011 HL Q1(c)",
     stem: "Answer five of the following:",
     questionText: "What colour indicates a strong positive result of the Fehling’s or Benedict’s test for reducing sugar?",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4) i.e. best FIVE answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "Orange or red", marks: 4 },
@@ -40441,6 +41188,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2011 HL Q1(d)",
     stem: "Answer five of the following:",
     questionText: "Give a role of lipids in cells.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4) i.e. best FIVE answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "Component of membranes (or of named membrane) or storage or energy or solvent or reference to steroid or (formation of ) phospholipid (or lipoprotein)", marks: 4 },
@@ -40455,6 +41203,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2011 HL Q1(e)",
     stem: "Answer five of the following:",
     questionText: "Give a role of water in the human body other than as a component of cytoplasm and body fluids.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4) i.e. best FIVE answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "Solvent (or example of solvent) or reaction medium or transport or reactant (or example of reaction) or reference to temperature maintenance or reference to temperature regulation or lubrication qualified or protection qualified", marks: 4 },
@@ -40469,6 +41218,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2011 HL Q1(f)",
     stem: "Answer five of the following:",
     questionText: "How many common amino acids are found in proteins?",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4) i.e. best FIVE answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "20 (common amino acids)", marks: 4 },
@@ -40483,7 +41233,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2011 HL Q2(a)",
     stem: "Use your knowledge of mitosis to answer the following questions:",
     questionText: "What is the role of mitosis in single-celled organisms?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Reproduction", marks: null },
     ],
@@ -40497,7 +41248,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2011 HL Q2(b)",
     stem: "Use your knowledge of mitosis to answer the following questions:",
     questionText: "What medical term is used for the group of disorders in which certain cells lose normal control of mitosis?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Cancer", marks: null },
     ],
@@ -40511,7 +41263,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2011 HL Q2(c)",
     stem: "Use your knowledge of mitosis to answer the following questions: (b) What medical term is used for the group of disorders in which certain cells lose normal control of mitosis?",
     questionText: "Suggest a possible cause of one of the group of disorders referred to in (b).",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Named carcinogen", marks: null, contextNote: "The scheme prints no answer here, only what earns the marks." },
     ],
@@ -40525,7 +41278,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2011 HL Q2(d)",
     stem: "Use your knowledge of mitosis to answer the following questions:",
     questionText: "Name the stage of mitosis in which the chromosomes are located at the equator of the cell and before they begin to separate.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Metaphase", marks: null },
     ],
@@ -40539,7 +41293,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2011 HL Q2(e)",
     stem: "Use your knowledge of mitosis to answer the following questions: (d) Name the stage of mitosis in which the chromosomes are located at the equator of the cell and before they begin to separate.",
     questionText: "To what are the chromosomes attached in the stage of mitosis referred to in (d)?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Spindle", marks: null },
     ],
@@ -40553,7 +41308,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2011 HL Q2(f)",
     stem: "Use your knowledge of mitosis to answer the following questions:",
     questionText: "Towards the end of mitosis, in what type of cell does a cell plate form?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Plant (cell) or named example", marks: null },
     ],
@@ -40567,7 +41323,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2011 HL Q2(g)",
     stem: "Use your knowledge of mitosis to answer the following questions:",
     questionText: "Give one way in which mitosis differs from meiosis.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Two (daughter) cells or identical (daughter) cells or (daughter cells) same chromosome number (as mother cell) or can occur in haploid cells", marks: null },
     ],
@@ -40581,7 +41338,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2011 HL Q3(a)",
     stem: "Choose suitable terms from the list below that most closely match each of the following descriptions: population; producers; competition; predation; community; symbiosis; decomposers; parasitism",
     questionText: "A situation in which one organism lives on or in a second species, feeding on it and causing it harm.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Parasitism", marks: null },
     ],
@@ -40595,7 +41353,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2011 HL Q3(b)",
     stem: "Choose suitable terms from the list below that most closely match each of the following descriptions: population; producers; competition; predation; community; symbiosis; decomposers; parasitism",
     questionText: "Organisms capable of making their own food.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Producers", marks: null },
     ],
@@ -40609,7 +41368,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2011 HL Q3(c)",
     stem: "Choose suitable terms from the list below that most closely match each of the following descriptions: population; producers; competition; predation; community; symbiosis; decomposers; parasitism",
     questionText: "All the members of a species living in an area.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Population", marks: null },
     ],
@@ -40623,7 +41383,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2011 HL Q3(d)",
     stem: "Choose suitable terms from the list below that most closely match each of the following descriptions: population; producers; competition; predation; community; symbiosis; decomposers; parasitism",
     questionText: "Micro-organisms and other organisms that return nutrients to the environment by decay.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Decomposers", marks: null },
     ],
@@ -40637,7 +41398,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2011 HL Q3(e)",
     stem: "Choose suitable terms from the list below that most closely match each of the following descriptions: population; producers; competition; predation; community; symbiosis; decomposers; parasitism",
     questionText: "A situation in which two organisms of different species live together and at least one benefits.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Symbiosis", marks: null },
     ],
@@ -40651,7 +41413,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2011 HL Q3(f)",
     stem: "Choose suitable terms from the list below that most closely match each of the following descriptions: population; producers; competition; predation; community; symbiosis; decomposers; parasitism",
     questionText: "A struggle between organisms for a scarce resource.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Competition", marks: null },
     ],
@@ -40665,7 +41428,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2011 HL Q3(g)",
     stem: "Choose suitable terms from the list below that most closely match each of the following descriptions: population; producers; competition; predation; community; symbiosis; decomposers; parasitism",
     questionText: "One organism killing and eating another organism.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Predation", marks: null },
     ],
@@ -40678,7 +41442,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2011-hl-q4-a-i", topicId: "bio-2-4", conceptId: "endotherm",
     section: "A", questionRef: "2011 HL Q4(a)(i)",
     questionText: "What is an endotherm?",
-    tariffModel: {"kind":"orderedSplit","notation":"6 (3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6 (3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "(An animal that) produces its (or own or body) heat or (body) temperature independent of (temperature of) environment", marks: null },
     ],
@@ -40691,7 +41456,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2011-hl-q4-a-ii", topicId: "bio-2-4", conceptId: "ectotherms",
     section: "A", questionRef: "2011 HL Q4(a)(ii)",
     questionText: "What word is used to describe animals which are not endotherms?",
-    tariffModel: {"kind":"orderedSplit","notation":"6 (3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6 (3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Ectotherms", marks: null },
     ],
@@ -40704,7 +41470,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2011-hl-q4-a-iii", topicId: "bio-2-4", conceptId: "advantage-of-endothermy",
     section: "A", questionRef: "2011 HL Q4(a)(iii)",
     questionText: "Suggest an advantage of being an endotherm.",
-    tariffModel: {"kind":"orderedSplit","notation":"6 (3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6 (3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "(Temperature always suitable) for good enzyme activity or maintains constant body temperature or activity independent of environmental temperature", marks: null },
     ],
@@ -40718,7 +41485,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2011 HL Q4(b)(i)",
     stem: "The graph shows daily variations of human body temperature over three days.",
     questionText: "What is the maximum range of body temperature under normal conditions as shown in the graph?",
-    tariffModel: {"kind":"orderedSplit","notation":"6 (3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6 (3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "35.7°C to 37.6°C or 1.9°C or 36°C to 37.6° or 1.6°C", marks: null },
     ],
@@ -40740,7 +41508,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2011 HL Q4(b)(ii)",
     stem: "The graph shows daily variations of human body temperature over three days.",
     questionText: "At what time each day does body temperature drop to its lowest level?",
-    tariffModel: {"kind":"orderedSplit","notation":"6 (3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6 (3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "(Any quoted time from) 3 a.m. to 6 a.m. inclusive", marks: null },
     ],
@@ -40762,7 +41531,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2011 HL Q4(b)(iii)",
     stem: "The graph shows daily variations of human body temperature over three days. (ii) At what time each day does body temperature drop to its lowest level?",
     questionText: "Suggest a reason for the drop in temperature at the time referred to in (ii).",
-    tariffModel: {"kind":"orderedSplit","notation":"6 (3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6 (3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Low metabolism (or explained) or sleep (or inactivity)", marks: null },
     ],
@@ -40784,7 +41554,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2011 HL Q4(b)(iv)",
     stem: "The graph shows daily variations of human body temperature over three days.",
     questionText: "Children typically have higher body temperatures than adults. Suggest a reason for this.",
-    tariffModel: {"kind":"orderedSplit","notation":"6 (3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6 (3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "High metabolism or growing (or more cell division) or more active or more infections or teething", marks: null },
     ],
@@ -40805,7 +41576,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2011-hl-q5-a-i", topicId: "bio-2-6", conceptId: "digestion",
     section: "A", questionRef: "2011 HL Q5(a)(i)",
     questionText: "What is meant by the term digestion?",
-    tariffModel: {"kind":"orderedSplit","notation":"6 (3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6 (3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "The breakdown of food", marks: null },
     ],
@@ -40818,7 +41590,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2011-hl-q5-a-ii", topicId: "bio-2-6", conceptId: "why-digestion",
     section: "A", questionRef: "2011 HL Q5(a)(ii)",
     questionText: "Why is digestion necessary?",
-    tariffModel: {"kind":"orderedSplit","notation":"6 (3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6 (3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "For solubility or for absorption or for transport", marks: null },
     ],
@@ -40831,7 +41604,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2011-hl-q5-a-iii", topicId: "bio-2-6", conceptId: "mechanical-and-chemical-digestion",
     section: "A", questionRef: "2011 HL Q5(a)(iii)",
     questionText: "Distinguish between mechanical and chemical digestion by writing a sentence about each.",
-    tariffModel: {"kind":"orderedSplit","notation":"6 (3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6 (3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Mechanical — physical or grinding or cutting or churning or chewing or emulsifying / Chemical — (action of) enzyme or named enzyme or (action of) acid or named acid", marks: null },
     ],
@@ -40845,7 +41619,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2011 HL Q5(b)(i)",
     stem: "The diagram shows part of the human alimentary canal and associated structures.",
     questionText: "What part of the alimentary canal is labelled W?",
-    tariffModel: {"kind":"orderedSplit","notation":"6 (3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6 (3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Duodenum or small intestine", marks: null },
     ],
@@ -40870,7 +41645,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2011 HL Q5(b)(ii)",
     stem: "The diagram shows part of the human alimentary canal and associated structures.",
     questionText: "The bile duct is connected to X. Name X.",
-    tariffModel: {"kind":"orderedSplit","notation":"6 (3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6 (3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Gall bladder or liver", marks: null },
     ],
@@ -40895,7 +41671,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2011 HL Q5(b)(iii)",
     stem: "The diagram shows part of the human alimentary canal and associated structures.",
     questionText: "From which part of the alimentary canal does food arrive into W?",
-    tariffModel: {"kind":"orderedSplit","notation":"6 (3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6 (3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Stomach", marks: null },
     ],
@@ -40917,7 +41694,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2011 HL Q5(b)(iv)",
     stem: "The diagram shows part of the human alimentary canal and associated structures.",
     questionText: "State one digestive function of the pancreas.",
-    tariffModel: {"kind":"orderedSplit","notation":"6 (3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6 (3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "(Produces) enzymes or named enzyme or neutralises (chyme)", marks: null },
     ],
@@ -40939,7 +41717,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2011 HL Q6(a)",
     stem: "Cellular respiration may occur in one stage or two stages.",
     questionText: "Give two differences, other than location, between Stage 1 and Stage 2.",
-    tariffModel: {"kind":"orderedSplit","notation":"6 (3) + 2"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"6 (3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Stage 1 does not require O2 or is anaerobic", marks: null },
     { id: "r2", kind: "point", verbatim: "produces a small amount of energy (or produces a small amount of ATP)", marks: null },
@@ -40954,7 +41733,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2011 HL Q6(b)",
     stem: "Cellular respiration may occur in one stage or two stages.",
     questionText: "Where in a cell does Stage 1 occur?",
-    tariffModel: {"kind":"orderedSplit","notation":"6 (3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"6 (3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Cytoplasm or cytosol", marks: null },
     ],
@@ -40968,7 +41748,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2011 HL Q6(c)",
     stem: "Cellular respiration may occur in one stage or two stages.",
     questionText: "What term is used to describe respiration in which only Stage 1 occurs?",
-    tariffModel: {"kind":"orderedSplit","notation":"6 (3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"6 (3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Anaerobic or fermentation", marks: null },
     ],
@@ -40982,7 +41763,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2011 HL Q6(d)",
     stem: "Cellular respiration may occur in one stage or two stages. (c) What term is used to describe respiration in which only Stage 1 occurs?",
     questionText: "Name a chemical end product of the type of respiration referred to in (c).",
-    tariffModel: {"kind":"orderedSplit","notation":"6 (3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"6 (3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Ethanol or lactic acid or CO2", marks: null },
     ],
@@ -40996,7 +41778,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2011 HL Q6(e)",
     stem: "Cellular respiration may occur in one stage or two stages.",
     questionText: "In Stage 2 of respiration electrons pass along an electron transport chain, releasing energy. In what molecule is this energy stored in the cell?",
-    tariffModel: {"kind":"orderedSplit","notation":"6 (3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"6 (3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "ATP", marks: null },
     ],
@@ -41010,7 +41793,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2011 HL Q6(f)",
     stem: "Cellular respiration may occur in one stage or two stages. (e) In Stage 2 of respiration electrons pass along an electron transport chain, releasing energy. In what molecule is this energy stored in the cell?",
     questionText: "To what are these electrons transferred at the end of the electron transport chain?",
-    tariffModel: {"kind":"orderedSplit","notation":"6 (3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"6 (3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Oxygen or H+ (or protons)", marks: null },
     ],
@@ -41396,7 +42180,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2011 HL Q10(b)(i)",
     stem: "What deduction is it possible to make from each of the following observations?",
     questionText: "In a particular area the population of a predator did not decline following a big reduction in the population of its main prey.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(7) + 2(3)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q10(b)","totalMarks":27,"allocationSource":"scheme","notation":"3(7) + 2(3)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Different prey", marks: null },
     ],
@@ -41410,7 +42195,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2011 HL Q10(b)(ii)",
     stem: "What deduction is it possible to make from each of the following observations?",
     questionText: "Mortality levels resulting from infection by a particular virus tend to decline over the years.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(7) + 2(3)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q10(b)","totalMarks":27,"allocationSource":"scheme","notation":"3(7) + 2(3)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "(Host) immunity develops or comment on natural selection (or described) or most virulent strains die off or vaccination", marks: null },
     ],
@@ -41424,7 +42210,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2011 HL Q10(b)(iii)",
     stem: "What deduction is it possible to make from each of the following observations?",
     questionText: "Where some members of a species remain in the same general area throughout life and some members are migratory, mortality levels tend to be higher in the migratory part of the population.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(7) + 2(3)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q10(b)","totalMarks":27,"allocationSource":"scheme","notation":"3(7) + 2(3)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Hazards encountered on migration (or particular example of a hazard)", marks: null },
     ],
@@ -41438,7 +42225,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2011 HL Q10(b)(iv)",
     stem: "What deduction is it possible to make from each of the following observations?",
     questionText: "There is a greater variety of herbaceous (non woody) plants in areas where grazing species, such as rabbits, are more plentiful than in areas where grazing species are less plentiful.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(7) + 2(3)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q10(b)","totalMarks":27,"allocationSource":"scheme","notation":"3(7) + 2(3)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "(Grazing results in) reduced competition (or described)", marks: null },
     ],
@@ -41452,7 +42240,8 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2011 HL Q10(b)(v)",
     stem: "What deduction is it possible to make from each of the following observations?",
     questionText: "In some species of migratory ducks in the northern hemisphere it is found that the wintering grounds of the males lie further south than those of the females.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(7) + 2(3)"}, totalMarks: 7,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q10(b)","totalMarks":27,"allocationSource":"scheme","notation":"3(7) + 2(3)"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Accept any biological knowledge-based statement that would provide a plausible rationale for a differential migratory pattern", marks: null, contextNote: "The scheme prints no answer here, only what earns the marks." },
     ],
@@ -42923,6 +43712,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2010 HL Q1(a)",
     stem: "Answer five of the following by filling in the blank spaces.",
     questionText: "In relation to the human diet, what is meant by a trace element?",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4) any FIVE points out of SIX”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "Small amount (needed) or indication of e.g. < 0.01%", marks: 4 },
@@ -42937,6 +43727,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2010 HL Q1(b)",
     stem: "Answer five of the following by filling in the blank spaces.",
     questionText: "Give an example of a trace element",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4) any FIVE points out of SIX”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "anyN", verbatim: "Fe / Cu / Zn", marks: null, openList: true, group: {"claimMax":1,"perOption":4,"options":["Fe","Cu","Zn"]} },
@@ -42951,6 +43742,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2010 HL Q1(c)",
     stem: "Answer five of the following by filling in the blank spaces.",
     questionText: "State one way in which an oil differs from a fat",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4) any FIVE points out of SIX”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "Oil is liquid (at room temperature) or fat is solid or oils are unsaturated or explained", marks: 4 },
@@ -42965,6 +43757,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2010 HL Q1(d)",
     stem: "Answer five of the following by filling in the blank spaces.",
     questionText: "Vitamins may be divided into two groups depending upon their solubility. Name these two groups.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4) any FIVE points out of SIX”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "Fat-soluble", marks: 2, contextNote: "The scheme marks the two groups (4, 2, 0)" },
@@ -42980,6 +43773,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2010 HL Q1(e)",
     stem: "Answer five of the following by filling in the blank spaces.",
     questionText: "What is a triglyceride?",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4) any FIVE points out of SIX”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "Fat (or lipid or oil) unit (or molecule) or glycerol and three fatty acids or ester", marks: 4 },
@@ -42994,6 +43788,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2010 HL Q1(f)",
     stem: "Answer five of the following by filling in the blank spaces.",
     questionText: "Give an example of a catabolic reaction in a cell",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4) any FIVE points out of SIX”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "Respiration or fermentation or glycolysis", marks: 4, contextNote: "allow digestion" },
@@ -43207,7 +44002,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2010-hl-q4-a", topicId: "bio-1-3", conceptId: "tissue",
     section: "A", questionRef: "2010 HL Q4(a)",
     questionText: "What is a tissue?",
-    tariffModel: {"kind":"orderedSplit","notation":"6 (3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6 (3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Cells with common function (or with common structure)", marks: null },
     ],
@@ -43220,7 +44016,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2010-hl-q4-b", topicId: "bio-1-3", conceptId: "plant-tissues",
     section: "A", questionRef: "2010 HL Q4(b)",
     questionText: "Name a tissue found in plants",
-    tariffModel: {"kind":"orderedSplit","notation":"6 (3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6 (3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Dermal or ground or vascular (or xylem or phloem) or meristematic", marks: null },
     ],
@@ -43234,7 +44031,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2010 HL Q4(c)",
     stem: "(b) Name a tissue found in plants",
     questionText: "Give a function of the tissue referred to in part (b)",
-    tariffModel: {"kind":"orderedSplit","notation":"6 (3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6 (3) + 2"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Function relevant to tissue named in (b)", marks: null, contextNote: "The scheme prints no answer here, only what earns the marks." },
     ],
@@ -43247,7 +44045,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2010-hl-q4-d", topicId: "bio-1-3", conceptId: "animal-tissues",
     section: "A", questionRef: "2010 HL Q4(d)",
     questionText: "Name a tissue found in animals",
-    tariffModel: {"kind":"orderedSplit","notation":"6 (3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6 (3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Epithelial or Muscular or Connective or Nervous or named example", marks: null },
     ],
@@ -43261,7 +44060,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2010 HL Q4(e)",
     stem: "(d) Name a tissue found in animals",
     questionText: "Give a function of the tissue referred to in part (d)",
-    tariffModel: {"kind":"orderedSplit","notation":"6 (3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6 (3) + 2"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Function relevant to tissue named in (d)", marks: null, contextNote: "The scheme prints no answer here, only what earns the marks." },
     ],
@@ -43274,7 +44074,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2010-hl-q4-f", topicId: "bio-1-3", conceptId: "tissue-culture",
     section: "A", questionRef: "2010 HL Q4(f)",
     questionText: "Explain what is meant by the term tissue culture",
-    tariffModel: {"kind":"orderedSplit","notation":"6 (3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6 (3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Cells grown on (or in) medium or cells grown outside organism", marks: null },
     ],
@@ -43288,7 +44089,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2010 HL Q4(g)",
     stem: "(f) Explain what is meant by the term tissue culture",
     questionText: "Give one application of tissue culture",
-    tariffModel: {"kind":"orderedSplit","notation":"6 (3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6 (3) + 2"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Appropriate application", marks: null, contextNote: "The scheme prints no answer here, only what earns the marks." },
     ],
@@ -43302,7 +44104,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2010 HL Q5(a)",
     stem: "Explain each of the following terms from your study of ecology.",
     questionText: "Biosphere",
-    tariffModel: {"kind":"orderedSplit","notation":"6 (3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6 (3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Part(s) of earth that supports life", marks: null },
     ],
@@ -43316,7 +44119,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2010 HL Q5(b)",
     stem: "Explain each of the following terms from your study of ecology.",
     questionText: "Ecosystem",
-    tariffModel: {"kind":"orderedSplit","notation":"6 (3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6 (3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Organisms and their (interactions with) environment", marks: null },
     ],
@@ -43329,7 +44133,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2010-hl-q5-c", topicId: "bio-3-1", conceptId: "habitat",
     section: "A", questionRef: "2010 HL Q5(c)",
     questionText: "Explain each of the following terms from your study of ecology.\nHabitat",
-    tariffModel: {"kind":"orderedSplit","notation":"6 (3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6 (3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "(Place) where a species (or an organism) lives", marks: null },
     ],
@@ -43343,7 +44148,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2010 HL Q5(d)",
     stem: "Explain each of the following terms from your study of ecology.",
     questionText: "Symbiosis",
-    tariffModel: {"kind":"orderedSplit","notation":"6 (3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6 (3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Relationship between (different) species in which at least one benefits", marks: null },
     ],
@@ -43357,7 +44163,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2010 HL Q5(e)",
     stem: "Explain each of the following terms from your study of ecology.",
     questionText: "Biotic factor",
-    tariffModel: {"kind":"orderedSplit","notation":"6 (3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6 (3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Living (organism’s influence on another organism)", marks: null },
     ],
@@ -43371,7 +44178,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2010 HL Q5(f)",
     stem: "Explain each of the following terms from your study of ecology.",
     questionText: "Food Web",
-    tariffModel: {"kind":"orderedSplit","notation":"6 (3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6 (3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Interconnected food chains or more than one species at each trophic level", marks: null },
     ],
@@ -43384,7 +44192,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2010-hl-q5-g", topicId: "bio-3-1", conceptId: "fauna",
     section: "A", questionRef: "2010 HL Q5(g)",
     questionText: "Explain each of the following terms from your study of ecology.\nFauna",
-    tariffModel: {"kind":"orderedSplit","notation":"6 (3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6 (3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Animals", marks: null },
     ],
@@ -45019,6 +45828,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q1(a) — Deferred sitting",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Name the elements present in carbohydrates.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "allOf", verbatim: "Carbon (C), Hydrogen (H), Oxygen (O)", marks: 4 },
@@ -45033,6 +45843,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q1(b) — Deferred sitting",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Give one example of a structural polysaccharide.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "Cellulose (or other correct)", marks: 4, openList: true },
@@ -45047,6 +45858,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q1(c) — Deferred sitting",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Identify a non-metallic element, other than C, H, O and N, sometimes found in proteins.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "Phosphorous (P) or Sulfur (S)", marks: 4 },
@@ -45061,6 +45873,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q1(d) — Deferred sitting",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Name the molecular sub-units that combine together to form protein.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "Amino acids", marks: 4 },
@@ -45075,6 +45888,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q1(e) — Deferred sitting",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Name one water-soluble vitamin present in food.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "B (or named B vitamin) or C", marks: 4 },
@@ -45089,6 +45903,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q1(f) — Deferred sitting",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Name one disorder associated with a deficiency of the vitamin named at part (e) above or of any other named vitamin.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “5(4)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "Correctly named disorder of vitamin B or C or named B vitamin or correctly named disorder of another named vitamin", marks: 4 },
@@ -45103,7 +45918,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q2(a) — Deferred sitting",
     stem: "The sequence of diagrams shows the stages of sexual reproduction in Rhizopus.",
     questionText: "Name the structures A and B.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "A — Progametangia (accept swellings)", marks: null },
     { id: "r2", kind: "point", verbatim: "B — Gametangia", marks: null },
@@ -45129,7 +45945,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2022-hl-deferred-q2-b", topicId: "bio-3-2", conceptId: "kingdom-rhizopus-belong",
     section: "A", questionRef: "2022 HL Q2(b) — Deferred sitting",
     questionText: "To which kingdom does Rhizopus belong?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Fungi", marks: null },
     ],
@@ -45142,7 +45959,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2022-hl-deferred-q2-c", topicId: "bio-3-2", conceptId: "term-nutrition-rhizopus",
     section: "A", questionRef: "2022 HL Q2(c) — Deferred sitting",
     questionText: "What term is used to describe the nutrition of Rhizopus?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Saprophytic or heterotrophic", marks: null },
     ],
@@ -45155,7 +45973,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2022-hl-deferred-q2-d", topicId: "bio-3-2", conceptId: "term-given-collection-hyphae",
     section: "A", questionRef: "2022 HL Q2(d) — Deferred sitting",
     questionText: "What is the term given to a collection of hyphae?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Mycelium", marks: null },
     ],
@@ -45169,7 +45988,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q2(e) — Deferred sitting",
     stem: "The sequence of diagrams shows the stages of sexual reproduction in Rhizopus.",
     questionText: "The zygospore can survive a long time in unsuitable conditions. What feature does it have that aids this survival?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Thick wall", marks: null },
     ],
@@ -45190,7 +46010,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2022-hl-deferred-q2-f", topicId: "bio-3-2", conceptId: "example-organism-belonging-same-kingdom-rhizopus",
     section: "A", questionRef: "2022 HL Q2(f) — Deferred sitting",
     questionText: "Give an example of an organism belonging to the same kingdom as Rhizopus that is of benefit to humans.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Yeast (or other correct fungus)", marks: null, openList: true },
     ],
@@ -45204,7 +46025,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q3(a) — Deferred sitting",
     stem: "The diagram shows the male reproductive system.",
     questionText: "Name the structures D and E.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "D — Vas deferens (or sperm duct)", marks: null },
     { id: "r2", kind: "point", verbatim: "E — Testis", marks: null },
@@ -45231,7 +46053,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q3(b) — Deferred sitting",
     stem: "The diagram shows the male reproductive system.",
     questionText: "On the diagram, mark with the letter X an organ that produces seminal fluid.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "X located on one of the following glands: prostate or seminal or bulbourethral", marks: null },
     ],
@@ -45252,7 +46075,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2022-hl-deferred-q3-c", topicId: "bio-2-5", conceptId: "hormone-involved-sperm-production",
     section: "A", questionRef: "2022 HL Q3(c) — Deferred sitting",
     questionText: "Name a hormone involved in sperm production.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Testosterone or FSH", marks: null },
     ],
@@ -45265,7 +46089,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2022-hl-deferred-q3-d", topicId: "bio-2-5", conceptId: "importance-meiosis-production-sperm",
     section: "A", questionRef: "2022 HL Q3(d) — Deferred sitting",
     questionText: "Explain the importance of meiosis in the production of sperm.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "To produce haploid cells or to maintain parental chromosome number (or described) or introduce variation", marks: null },
     ],
@@ -45278,7 +46103,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2022-hl-deferred-q3-e", topicId: "bio-2-5", conceptId: "cause-male-infertility",
     section: "A", questionRef: "2022 HL Q3(e) — Deferred sitting",
     questionText: "Give one cause of male infertility.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Low sperm count or low sperm mobility or endocrine gland failure", marks: null },
     ],
@@ -45291,7 +46117,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2022-hl-deferred-q3-f", topicId: "bio-2-5", conceptId: "corrective-measure-cause-male-infertility-stated",
     section: "A", questionRef: "2022 HL Q3(f) — Deferred sitting",
     questionText: "Give one corrective measure for the cause of male infertility stated at part (e) above.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "In vitro fertilisation or hormonal treatment or surgery", marks: null },
     ],
@@ -45304,7 +46131,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2022-hl-deferred-q4-a", topicId: "bio-2-2", conceptId: "given-stage-1-respiration",
     section: "A", questionRef: "2022 HL Q4(a) — Deferred sitting",
     questionText: "What name is given to stage 1 of respiration?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Glycolysis", marks: null },
     ],
@@ -45317,7 +46145,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2022-hl-deferred-q4-b", topicId: "bio-2-2", conceptId: "where-cell-stage-1-occur",
     section: "A", questionRef: "2022 HL Q4(b) — Deferred sitting",
     questionText: "Where in the cell does stage 1 occur?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Cytosol (accept cytoplasm)", marks: null },
     ],
@@ -45331,7 +46160,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q4(c) — Deferred sitting",
     stem: "Aerobic respiration is described as a two-stage process. The diagram represents a muscle cell in which aerobic respiration is taking place.",
     questionText: "Name the cell organelles, labelled A in the diagram above, in which stage 2 occurs.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Mitochondria", marks: null },
     ],
@@ -45356,7 +46186,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q4(d) — Deferred sitting",
     stem: "Aerobic respiration is described as a two-stage process. The diagram represents a muscle cell in which aerobic respiration is taking place. (c) Name the cell organelles, labelled A in the diagram above, in which stage 2 occurs.",
     questionText: "Explain why muscle cells contain large numbers of the cell organelle named at part (c) above.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Muscle cells require a lot of energy", marks: null },
     ],
@@ -45377,7 +46208,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2022-hl-deferred-q4-e", topicId: "bio-2-2", conceptId: "atp-stand",
     section: "A", questionRef: "2022 HL Q4(e) — Deferred sitting",
     questionText: "ATP is an energy carrier involved in respiration. What does ATP stand for?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Adenosine triphosphate", marks: null },
     ],
@@ -45390,7 +46222,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2022-hl-deferred-q4-f", topicId: "bio-2-2", conceptId: "nad-another-energy-carrier-involved-respiration",
     section: "A", questionRef: "2022 HL Q4(f) — Deferred sitting",
     questionText: "NAD is another energy carrier involved in respiration. What is its function?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Carries (high energy) electrons or carries protons", marks: null },
     ],
@@ -45403,7 +46236,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2022-hl-deferred-q4-g", topicId: "bio-2-2", conceptId: "product-anaerobic-respiration-muscle-cell",
     section: "A", questionRef: "2022 HL Q4(g) — Deferred sitting",
     questionText: "Sometimes muscle cells respire anaerobically. Name the by-product of anaerobic respiration in a muscle cell.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Lactic acid", marks: null },
     ],
@@ -45417,7 +46251,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q5(a) — Deferred sitting",
     stem: "The diagram represents a single nucleotide of a DNA molecule.",
     questionText: "Name the parts of the molecule labelled X and Y.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "X — Phosphate", marks: null },
     { id: "r2", kind: "point", verbatim: "Y — Deoxyribose (accept 5-C sugar)", marks: null },
@@ -45444,7 +46279,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q5(b) — Deferred sitting",
     stem: "The diagram represents a single nucleotide of a DNA molecule.",
     questionText: "State the type of bonding (shown by Z) that holds complementary bases together in a DNA molecule.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Hydrogen", marks: null },
     ],
@@ -45465,7 +46301,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2022-hl-deferred-q5-c", topicId: "bio-1-2", conceptId: "complete-table-show-complementary-mrna-base",
     section: "A", questionRef: "2022 HL Q5(c) — Deferred sitting",
     questionText: "A short part of one strand of a DNA molecule has the sequence shown in the table below. During transcription, mRNA is made using the code in DNA. Complete the table to show the complementary mRNA base code.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "U A C G C U", marks: null },
     ],
@@ -45486,7 +46323,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2022-hl-deferred-q5-d", topicId: "bio-1-2", conceptId: "percentage-dna-molecule-would-guanine-g",
     section: "A", questionRef: "2022 HL Q5(d) — Deferred sitting",
     questionText: "An analysis of a different DNA molecule showed it contained 20% thymine (T). What percentage of the DNA molecule would be guanine (G)?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "30%", marks: null },
     ],
@@ -45499,7 +46337,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2022-hl-deferred-q5-e", topicId: "bio-1-2", conceptId: "bases-in-a-codon",
     section: "A", questionRef: "2022 HL Q5(e) — Deferred sitting",
     questionText: "How many nitrogenous bases are in a codon?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "3", marks: null },
     ],
@@ -45512,7 +46351,8 @@ export const CARDS: SecCard[] = [
     id: "bio-2022-hl-deferred-q5-f", topicId: "bio-1-2", conceptId: "base-purine",
     section: "A", questionRef: "2022 HL Q5(f) — Deferred sitting",
     questionText: "Name a base that is a purine.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Adenine or guanine", marks: null },
     ],
@@ -45601,7 +46441,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q7(a) — Deferred sitting",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "A virus particle contains both DNA and RNA.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "False", marks: null },
     ],
@@ -45615,7 +46456,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q7(b) — Deferred sitting",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "The cochlea is an organ in the ear involved in balance.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "False", marks: null },
     ],
@@ -45629,7 +46471,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q7(c) — Deferred sitting",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "Fertilisation in human reproduction usually occurs in the vagina.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "False", marks: null },
     ],
@@ -45643,7 +46486,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q7(d) — Deferred sitting",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "A theory is a supported hypothesis.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "True", marks: null },
     ],
@@ -45657,7 +46501,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q7(e) — Deferred sitting",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "A tarsal is a bone found in the wrist.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "False", marks: null },
     ],
@@ -45671,7 +46516,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q7(f) — Deferred sitting",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "Amoeba reproduces asexually.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "True", marks: null },
     ],
@@ -45685,7 +46531,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2022 HL Q7(g) — Deferred sitting",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "Male birds have two X chromosomes in their diploid cells.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "True", marks: null },
     ],
@@ -47846,7 +48693,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q1(a) — Deferred sitting",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Name the three elements that are present in all fats (lipids).",
-    tariffModel: {"kind":"orderedSplit","notation":"3(6) + 2(1)"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q1","totalMarks":20,"allocationSource":"scheme","notation":"3(6) + 2(1)"},
     rows: [
     { id: "r1", kind: "allOf", verbatim: "Carbon (or C) and hydrogen (or H) and oxygen (or O)", marks: null },
     ],
@@ -47860,7 +48708,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q1(b) — Deferred sitting",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Give one difference between fats and oils at room temperature.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(6) + 2(1)"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q1","totalMarks":20,"allocationSource":"scheme","notation":"3(6) + 2(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Fats are solid and oils are liquids", marks: null },
     ],
@@ -47874,7 +48723,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q1(c) — Deferred sitting",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "A triglyceride is composed of three molecules of fatty acids attached to another molecule. Name this other molecule.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(6) + 2(1)"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q1","totalMarks":20,"allocationSource":"scheme","notation":"3(6) + 2(1)"},
     rows: [
     { id: "r1", kind: "gate", verbatim: "Glycerol", marks: null, exactTermRequired: true },
     ],
@@ -47888,7 +48738,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q1(d) — Deferred sitting",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Name a test that can be used to demonstrate the presence of fat (lipid) in a food sample.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(6) + 2(1)"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q1","totalMarks":20,"allocationSource":"scheme","notation":"3(6) + 2(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Brown paper (test) or Sudan III (test)", marks: null },
     ],
@@ -47902,7 +48753,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q1(e) — Deferred sitting",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Give one metabolic function of fats (lipids) in living organisms.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(6) + 2(1)"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q1","totalMarks":20,"allocationSource":"scheme","notation":"3(6) + 2(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Energy store", marks: null },
     ],
@@ -47916,7 +48768,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q1(f) — Deferred sitting",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Give one structural function of fats (lipids) in living organisms.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(6) + 2(1)"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q1","totalMarks":20,"allocationSource":"scheme","notation":"3(6) + 2(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Forms cell membrane or protective layer around kidney or forms adipose tissue or other correct", marks: null, openList: true },
     ],
@@ -47930,9 +48783,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q2(a) — Deferred sitting",
     stem: "In each of the following cases, state two features that show how the named structure is adapted for its function.",
     questionText: "The small intestine for the absorption of food.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 1(3) + 7(1)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 1(3) + 7(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Highly folded / has villi or has microvilli / has a rich network of blood capillaries / walls are one cell thick", marks: null, openList: true, group: {"claimMax":2,"perOption":5,"options":["Highly folded","has villi or has microvilli","has a rich network of blood capillaries","walls are one cell thick"]} },
+    { id: "r1", kind: "anyN", verbatim: "Highly folded / has villi or has microvilli / has a rich network of blood capillaries / walls are one cell thick", marks: null, openList: true, group: {"claimMax":2,"perOption":0,"options":["Highly folded","has villi or has microvilli","has a rich network of blood capillaries","walls are one cell thick"]} },
     ],
   } as SecCard,
   {
@@ -47944,9 +48798,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q2(b) — Deferred sitting",
     stem: "In each of the following cases, state two features that show how the named structure is adapted for its function.",
     questionText: "Alveoli for the exchange of gases.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 1(3) + 7(1)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 1(3) + 7(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Moist / has a rich network of blood capillaries / walls are one cell thick / elastic", marks: null, openList: true, group: {"claimMax":2,"perOption":5,"options":["Moist","has a rich network of blood capillaries","walls are one cell thick","elastic"]} },
+    { id: "r1", kind: "anyN", verbatim: "Moist / has a rich network of blood capillaries / walls are one cell thick / elastic", marks: null, openList: true, group: {"claimMax":2,"perOption":0,"options":["Moist","has a rich network of blood capillaries","walls are one cell thick","elastic"]} },
     ],
   } as SecCard,
   {
@@ -47958,9 +48813,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q2(c) — Deferred sitting",
     stem: "In each of the following cases, state two features that show how the named structure is adapted for its function.",
     questionText: "An insect-pollinated flower for attracting insects.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 1(3) + 7(1)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 1(3) + 7(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Scented / colourful petals / has nectar", marks: null, openList: true, group: {"claimMax":2,"perOption":5,"options":["Scented","colourful petals","has nectar"]} },
+    { id: "r1", kind: "anyN", verbatim: "Scented / colourful petals / has nectar", marks: null, openList: true, group: {"claimMax":2,"perOption":0,"options":["Scented","colourful petals","has nectar"]} },
     ],
   } as SecCard,
   {
@@ -47972,9 +48828,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q2(d) — Deferred sitting",
     stem: "In each of the following cases, state two features that show how the named structure is adapted for its function.",
     questionText: "A root for the uptake of water.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 1(3) + 7(1)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 1(3) + 7(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Has root hairs / walls are one cell thick / hydrotropism / xylem", marks: null, openList: true, group: {"claimMax":2,"perOption":5,"options":["Has root hairs","walls are one cell thick","hydrotropism","xylem"]} },
+    { id: "r1", kind: "anyN", verbatim: "Has root hairs / walls are one cell thick / hydrotropism / xylem", marks: null, openList: true, group: {"claimMax":2,"perOption":0,"options":["Has root hairs","walls are one cell thick","hydrotropism","xylem"]} },
     ],
   } as SecCard,
   {
@@ -47986,9 +48843,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q2(e) — Deferred sitting",
     stem: "In each of the following cases, state two features that show how the named structure is adapted for its function.",
     questionText: "The lens for focusing light onto the retina.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 1(3) + 7(1)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 1(3) + 7(1)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Curved / transparent / surrounded by muscle / fluid on both sides / flexible", marks: null, openList: true, group: {"claimMax":2,"perOption":5,"options":["Curved","transparent","surrounded by muscle","fluid on both sides","flexible"]} },
+    { id: "r1", kind: "anyN", verbatim: "Curved / transparent / surrounded by muscle / fluid on both sides / flexible", marks: null, openList: true, group: {"claimMax":2,"perOption":0,"options":["Curved","transparent","surrounded by muscle","fluid on both sides","flexible"]} },
     ],
   } as SecCard,
   {
@@ -48000,7 +48858,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q3(a) — Deferred sitting",
     stem: "Ireland has agreed to reduce carbon dioxide emissions by 50% by 2030. Carbon dioxide emissions are part of the carbon cycle. The diagram shows some of the main events of the carbon cycle. Answer the questions that follow.",
     questionText: "Why is it important that carbon is recycled in nature?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "So other organisms can use it or so it doesn’t run out", marks: null },
     ],
@@ -48022,7 +48881,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q3(b) — Deferred sitting",
     stem: "Ireland has agreed to reduce carbon dioxide emissions by 50% by 2030. Carbon dioxide emissions are part of the carbon cycle. The diagram shows some of the main events of the carbon cycle. Answer the questions that follow.",
     questionText: "Name processes A and B in the diagram.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "A — Combustion", marks: null },
     { id: "r2", kind: "point", verbatim: "B — Respiration", marks: null },
@@ -48049,7 +48909,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q3(c) — Deferred sitting",
     stem: "Ireland has agreed to reduce carbon dioxide emissions by 50% by 2030. Carbon dioxide emissions are part of the carbon cycle. The diagram shows some of the main events of the carbon cycle. Answer the questions that follow.",
     questionText: "State one way micro-organisms contribute to the carbon cycle.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "They decay (or decompose) the dead matter or other correct", marks: null, openList: true },
     ],
@@ -48071,9 +48932,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q3(d) — Deferred sitting",
     stem: "Ireland has agreed to reduce carbon dioxide emissions by 50% by 2030. Carbon dioxide emissions are part of the carbon cycle. The diagram shows some of the main events of the carbon cycle. Answer the questions that follow.",
     questionText: "Suggest two possible ways Ireland can directly reduce carbon dioxide emissions.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Plant more trees / reduce the herd size / plant more clover / introduce laws / stop using fossil fuels", marks: null, openList: true, group: {"claimMax":2,"perOption":5,"options":["Plant more trees","reduce the herd size","plant more clover","introduce laws","stop using fossil fuels"]} },
+    { id: "r1", kind: "anyN", verbatim: "Plant more trees / reduce the herd size / plant more clover / introduce laws / stop using fossil fuels", marks: null, openList: true, group: {"claimMax":2,"perOption":0,"options":["Plant more trees","reduce the herd size","plant more clover","introduce laws","stop using fossil fuels"]} },
     ],
     figure: {
           "candId": "biology-2023-hl-deferred-q3-carbon",
@@ -48093,7 +48955,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q3(e) — Deferred sitting",
     stem: "Ireland has agreed to reduce carbon dioxide emissions by 50% by 2030. Carbon dioxide emissions are part of the carbon cycle. The diagram shows some of the main events of the carbon cycle. Answer the questions that follow.",
     questionText: "The carbon cycle is one pathway for nutrient recycling. Name one other nutrient recycling pathway you have studied.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Nitrogen", marks: null },
     ],
@@ -48115,7 +48978,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q4(a) — Deferred sitting",
     stem: "The image shows a plant cell organelle in which photosynthesis occurs.",
     questionText: "Name the cell organelle shown in the image.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Chloroplast", marks: null },
     ],
@@ -48137,7 +49001,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q4(b) — Deferred sitting",
     stem: "The image shows a plant cell organelle in which photosynthesis occurs.",
     questionText: "Name the green pigment required for photosynthesis.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Chlorophyll", marks: null },
     ],
@@ -48151,7 +49016,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q4(c) — Deferred sitting",
     stem: "The image shows a plant cell organelle in which photosynthesis occurs.",
     questionText: "In which group of organisms would you find the organelle you named in part (a)? Put a tick (✓) in the correct box.\nProkaryotic\nEukaryotic\nGive a reason for your answer.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Eukaryotic", marks: null },
     { id: "r2", kind: "point", verbatim: "Give a reason for your answer. — It is membrane bound", marks: null },
@@ -48166,7 +49032,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q4(d) — Deferred sitting",
     stem: "The image shows a plant cell organelle in which photosynthesis occurs.",
     questionText: "Write a balanced chemical equation for photosynthesis.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "6CO2 + 6H2O → C6H12O6 + 6O2", marks: null, contextNote: "(one point for correct formulas + one point for correct balancing)" },
     ],
@@ -48180,7 +49047,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q4(e) — Deferred sitting",
     stem: "The image shows a plant cell organelle in which photosynthesis occurs.",
     questionText: "Name one factor that affects the rate of photosynthesis.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Carbon dioxide concentration or light intensity or other correct", marks: null, openList: true },
     ],
@@ -48194,7 +49062,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q5(a) — Deferred sitting",
     stem: "The diagram shows an animal cell undergoing a stage of mitosis. Answer the following questions in relation to mitosis.",
     questionText: "Which stage of mitosis is shown in the diagram?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Metaphase", marks: null },
     ],
@@ -48216,7 +49085,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q5(b) — Deferred sitting",
     stem: "The diagram shows an animal cell undergoing a stage of mitosis. Answer the following questions in relation to mitosis.",
     questionText: "Describe one event that occurs during this stage.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "(Pairs of) chromosomes line up along equator or (each pair of) chromosomes is attached to spindle fibres", marks: null },
     ],
@@ -48238,7 +49108,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q5(c) — Deferred sitting",
     stem: "The diagram shows an animal cell undergoing a stage of mitosis. Answer the following questions in relation to mitosis.",
     questionText: "How many daughter cells will result from mitosis of this cell?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "2", marks: null },
     ],
@@ -48260,7 +49131,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q5(d) — Deferred sitting",
     stem: "The diagram shows an animal cell undergoing a stage of mitosis. Answer the following questions in relation to mitosis.",
     questionText: "What is the diploid number of the cell in the diagram?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "4", marks: null },
     ],
@@ -48282,7 +49154,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q5(e) — Deferred sitting",
     stem: "The diagram shows an animal cell undergoing a stage of mitosis. Answer the following questions in relation to mitosis.",
     questionText: "In the box provided above, sketch a diagram to show the next stage of mitosis.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Sketch showing chromosomes being pulled to the poles", marks: null },
     ],
@@ -48304,7 +49177,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q5(f) — Deferred sitting",
     stem: "The diagram shows an animal cell undergoing a stage of mitosis. Answer the following questions in relation to mitosis.",
     questionText: "Give one function of mitosis in multi-cellular organisms.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Growth or repair or other correct", marks: null, openList: true },
     ],
@@ -48326,7 +49200,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q5(g) — Deferred sitting",
     stem: "The diagram shows an animal cell undergoing a stage of mitosis. Answer the following questions in relation to mitosis.",
     questionText: "What term describes uncontrolled mitosis and cell division?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Cancer", marks: null },
     ],
@@ -48348,7 +49223,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q6(a) — Deferred sitting",
     stem: "The photograph shows a transverse section of a dicotyledonous stem as seen under a light microscope.",
     questionText: "Give one structural feature of the stem in the photograph that identifies it as dicotyledonous.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Vascular bundles are arranged in a ring", marks: null },
     ],
@@ -48370,7 +49246,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q6(b) — Deferred sitting",
     stem: "The photograph shows a transverse section of a dicotyledonous stem as seen under a light microscope.",
     questionText: "On the diagram above, draw an arrow from the letter A to the ground tissue of the stem.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Correct arrow drawn to ground tissue", marks: null },
     ],
@@ -48392,7 +49269,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q6(c) — Deferred sitting",
     stem: "The photograph shows a transverse section of a dicotyledonous stem as seen under a light microscope.",
     questionText: "A vascular bundle is indicated on the photograph and consists of two vascular tissues. Name these two vascular tissues and give one function of each.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 20,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Names — Xylem", marks: null },
     { id: "r2", kind: "point", verbatim: "Phloem", marks: null },
@@ -48417,7 +49295,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q6(d) — Deferred sitting",
     stem: "The photograph shows a transverse section of a dicotyledonous stem as seen under a light microscope.",
     questionText: "Stomata are small pores that allow gas exchange in the leaf. Name the corresponding structures on stems.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 5(2)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 5(2)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Lenticels", marks: null },
     ],
@@ -48439,7 +49318,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q7(a) — Deferred sitting",
     stem: "The vertebral column is shown in the diagram below. It is part of the axial skeleton and is composed of five regions as indicated by the dotted lines.",
     questionText: "Name any one region of the vertebral column.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 4(2) + 2(1)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 4(2) + 2(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Cervical or thoracic or lumbar or sacral or coccyx", marks: null },
     ],
@@ -48461,7 +49341,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q7(b) — Deferred sitting",
     stem: "The vertebral column is shown in the diagram below. It is part of the axial skeleton and is composed of five regions as indicated by the dotted lines.",
     questionText: "On the diagram, mark the region of the vertebral column you named in part (a) above with the letter X.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 4(2) + 2(1)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 4(2) + 2(1)"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "‘X’ indicating correct region", marks: null, contextNote: "[must match part (a)]" },
     ],
@@ -48483,7 +49364,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q7(c) — Deferred sitting",
     stem: "The vertebral column is shown in the diagram below. It is part of the axial skeleton and is composed of five regions as indicated by the dotted lines.",
     questionText: "How many vertebrae are in the region you named at part (a) above?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 4(2) + 2(1)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 4(2) + 2(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Cervical: 7 or thoracic: 12 or lumbar: 5 or sacral: 5 or coccyx: 4", marks: null, contextNote: "[must match part (a)]" },
     ],
@@ -48505,7 +49387,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q7(d) — Deferred sitting",
     stem: "The vertebral column is shown in the diagram below. It is part of the axial skeleton and is composed of five regions as indicated by the dotted lines.",
     questionText: "Discs of cartilage are found between the vertebrae. Give one function of these discs.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 4(2) + 2(1)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 4(2) + 2(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Shock absorption or friction-free movement or articulation", marks: null },
     ],
@@ -48527,7 +49410,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q7(e) — Deferred sitting",
     stem: "The vertebral column is shown in the diagram below. It is part of the axial skeleton and is composed of five regions as indicated by the dotted lines.",
     questionText: "On the diagram of the vertebral column, draw an arrow from the letter D to the location of one of the discs of cartilage.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 4(2) + 2(1)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 4(2) + 2(1)"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "D indicating a vertebral disc", marks: null },
     ],
@@ -48549,7 +49433,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q7(f) — Deferred sitting",
     stem: "The vertebral column is shown in the diagram below. It is part of the axial skeleton and is composed of five regions as indicated by the dotted lines.",
     questionText: "What type of joint is found between vertebrae?",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 4(2) + 2(1)"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 4(2) + 2(1)"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Slightly movable", marks: null },
     ],
@@ -48571,7 +49456,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q7(g) — arthritis — Deferred sitting",
     stem: "The vertebral column is shown in the diagram below. It is part of the axial skeleton and is composed of five regions as indicated by the dotted lines.",
     questionText: "Two disorders of the musculoskeletal system include arthritis and osteoporosis. Write one of these disorders down and give one cause and one treatment for the named disorder.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 4(2) + 2(1)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 4(2) + 2(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Cause — Genetic or wear and tear or other correct", marks: null, openList: true },
     { id: "r2", kind: "alt", verbatim: "Treatment — Physiotherapy or other correct", marks: null, openList: true },
@@ -48594,7 +49480,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q7(g) — osteoporosis — Deferred sitting",
     stem: "The vertebral column is shown in the diagram below. It is part of the axial skeleton and is composed of five regions as indicated by the dotted lines.",
     questionText: "Two disorders of the musculoskeletal system include arthritis and osteoporosis. Write one of these disorders down and give one cause and one treatment for the named disorder.",
-    tariffModel: {"kind":"orderedSplit","notation":"2(5) + 4(2) + 2(1)"}, totalMarks: 10,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7","totalMarks":20,"allocationSource":"scheme","notation":"2(5) + 4(2) + 2(1)"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Cause — Genetic or hormonal or other correct", marks: null, openList: true },
     { id: "r2", kind: "alt", verbatim: "Treatment — Physiotherapy or other correct", marks: null, openList: true },
@@ -51141,6 +52028,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q1(a) — Deferred sitting",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Name the three chemical elements found in carbohydrates.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “Best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "allOf", verbatim: "Carbon, hydrogen, oxygen (or C, H, O)", marks: 4 },
@@ -51155,6 +52043,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q1(b) — Deferred sitting",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Write down the general formula for carbohydrates.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “Best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "Cx(H2O)y", marks: 4 },
@@ -51169,6 +52058,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q1(c) — Deferred sitting",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Write down any three elements present in foods as dissolved salts.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “Best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "Sodium (or Na) / Potassium (or K) / Chlorine (or Cl) / Magnesium (or Mg) / Calcium (or Ca) / other correct", marks: 4, contextNote: "Any three", openList: true },
@@ -51183,6 +52073,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q1(d) — Deferred sitting",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Write down any three elements present in foods in trace amounts.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “Best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "Iron (or Fe) / Copper (or Cu) / Zinc (or Zn) / other correct", marks: 4, contextNote: "Any three", openList: true },
@@ -51197,6 +52088,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q1(e) — Deferred sitting",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Name one water-soluble vitamin.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “Best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "B (or named B vitamin) or C", marks: 4 },
@@ -51211,6 +52103,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q1(f) — Deferred sitting",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Name one fat-soluble vitamin.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “Best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "A or D or E or K", marks: 4 },
@@ -51225,7 +52118,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q2(a) — Deferred sitting",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "Interphase is the shortest stage of the cell cycle.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "False", marks: null },
     ],
@@ -51239,7 +52133,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q2(b) — Deferred sitting",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "The yellow marrow in bone stores fats.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "True", marks: null },
     ],
@@ -51253,7 +52148,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q2(c) — Deferred sitting",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "Contest competition ensures all get some of the resource.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "False", marks: null },
     ],
@@ -51267,7 +52163,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q2(d) — Deferred sitting",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "Amoeba belongs to the Kingdom Protista.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "True", marks: null },
     ],
@@ -51281,7 +52178,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q2(e) — Deferred sitting",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "Variation can result from mutation.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "True", marks: null },
     ],
@@ -51295,7 +52193,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q2(f) — Deferred sitting",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "The morula forms before the blastocyst in human reproduction.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "True", marks: null },
     ],
@@ -51309,7 +52208,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q2(g) — Deferred sitting",
     stem: "Indicate whether the following statements are true or false by placing a tick (✓) in the appropriate box in each case.",
     questionText: "Response is a characteristic of life.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q2","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "True", marks: null },
     ],
@@ -51323,7 +52223,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q3(a) — Deferred sitting",
     stem: "Enzymes are biological catalysts involved in metabolism. Enzyme structure is often represented using ribbon diagrams. The picture shows a ribbon diagram representing a common human enzyme.",
     questionText: "To which group of biomolecules do enzymes belong?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Protein", marks: null },
     ],
@@ -51345,7 +52246,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q3(b) — Deferred sitting",
     stem: "Enzymes are biological catalysts involved in metabolism. Enzyme structure is often represented using ribbon diagrams. The picture shows a ribbon diagram representing a common human enzyme.",
     questionText: "Give one example of an enzyme.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Amylase or catalase or pepsin or other correct", marks: null, openList: true },
     ],
@@ -51367,7 +52269,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q3(c) — Deferred sitting",
     stem: "Enzymes are biological catalysts involved in metabolism. Enzyme structure is often represented using ribbon diagrams. The picture shows a ribbon diagram representing a common human enzyme.",
     questionText: "Enzymes such as the one shown in the picture have a folded shape and an active site. What is the function of the active site of an enzyme?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "To combine with the substrate or convert substrate to product", marks: null },
     ],
@@ -51389,7 +52292,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q3(d) — Deferred sitting",
     stem: "Enzymes are biological catalysts involved in metabolism. Enzyme structure is often represented using ribbon diagrams. The picture shows a ribbon diagram representing a common human enzyme.",
     questionText: "Enzymes show specificity. Explain the underlined term.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Enzyme can only act on one substrate.", marks: null },
     ],
@@ -51411,9 +52315,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q3(e) — Deferred sitting",
     stem: "Enzymes are biological catalysts involved in metabolism. Enzyme structure is often represented using ribbon diagrams. The picture shows a ribbon diagram representing a common human enzyme.",
     questionText: "Give two factors that affect the function of an enzyme.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "pH / temperature", marks: null, openList: true, group: {"claimMax":2,"perOption":3,"options":["pH","temperature"]} },
+    { id: "r1", kind: "anyN", verbatim: "pH / temperature", marks: null, openList: true, group: {"claimMax":2,"perOption":0,"options":["pH","temperature"]} },
     ],
     figure: {
           "candId": "biology-2024-hl-deferred-q3-enzyme",
@@ -51433,7 +52338,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q3(f) — Deferred sitting",
     stem: "Enzymes are biological catalysts involved in metabolism. Enzyme structure is often represented using ribbon diagrams. The picture shows a ribbon diagram representing a common human enzyme.",
     questionText: "What is a denatured enzyme?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "An enzyme that has lost its function or other correct", marks: null, openList: true },
     ],
@@ -51455,7 +52361,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q4(a) — Deferred sitting",
     stem: "The diagram shows a piece of DNA undergoing replication.",
     questionText: "What name is given to the shape of a DNA molecule?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Double helix", marks: null },
     ],
@@ -51477,7 +52384,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q4(b) — Deferred sitting",
     stem: "The diagram shows a piece of DNA undergoing replication.",
     questionText: "Most DNA in a eukaryotic cell is found in the nucleus. Name another cell organelle in which DNA is found.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Mitochondrion or chloroplast", marks: null },
     ],
@@ -51499,7 +52407,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q4(c) — Deferred sitting",
     stem: "The diagram shows a piece of DNA undergoing replication.",
     questionText: "DNA is composed of nucleotides with purine and pyrimidine nitrogenous bases. Name the two purine nitrogenous bases present in DNA.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Adenine", marks: null },
     { id: "r2", kind: "point", verbatim: "Guanine", marks: null },
@@ -51522,7 +52431,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q4(d) — Deferred sitting",
     stem: "The diagram shows a piece of DNA undergoing replication.",
     questionText: "The nitrogenous bases are paired together as complementary base pairs. Explain how complementary base pairs are held together.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "By hydrogen bonds", marks: null },
     ],
@@ -51544,7 +52454,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q4(e) — Deferred sitting",
     stem: "The diagram shows a piece of DNA undergoing replication.",
     questionText: "DNA replication is an important biological process. Briefly describe two events shown in the diagram above that show this piece of DNA is undergoing replication.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q4","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "DNA (strands) are separating (or unzipping)", marks: null },
     { id: "r2", kind: "alt", verbatim: "New (complementary) bases are attaching (onto the separated strands) or new strands forming", marks: null },
@@ -51645,7 +52556,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q6(a) — Deferred sitting",
     stem: "Two ecological pyramids are shown – one from a terrestrial ecosystem and one from an aquatic ecosystem.",
     questionText: "What do you understand by the term ecosystem?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Organisms and their environment", marks: null },
     ],
@@ -51667,7 +52579,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q6(b) — Deferred sitting",
     stem: "Two ecological pyramids are shown – one from a terrestrial ecosystem and one from an aquatic ecosystem.",
     questionText: "Explain the difference in the shape of the ecological pyramids.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Any reference to the width of the bars being representative of the number of organisms at a trophic level", marks: null },
     ],
@@ -51689,7 +52602,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q6(c) — Deferred sitting",
     stem: "Two ecological pyramids are shown – one from a terrestrial ecosystem and one from an aquatic ecosystem.",
     questionText: "What type of organism occupies the bottom of an ecological pyramid of numbers?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Producer", marks: null },
     ],
@@ -51711,7 +52625,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q6(d) — Deferred sitting",
     stem: "Two ecological pyramids are shown – one from a terrestrial ecosystem and one from an aquatic ecosystem.",
     questionText: "What type of ecological relationship exists between the spider and the ladybird?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Predator-prey", marks: null },
     ],
@@ -51733,7 +52648,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q6(e) — Deferred sitting",
     stem: "Two ecological pyramids are shown – one from a terrestrial ecosystem and one from an aquatic ecosystem.",
     questionText: "Give one limitation of the use of ecological pyramids.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Do not take the size of the organisms into account or they cannot be drawn to scale or difficult to incorporate detritus feeders or other correct", marks: null, openList: true },
     ],
@@ -51755,7 +52671,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q6(f)(i) — Deferred sitting",
     stem: "Two ecological pyramids are shown – one from a terrestrial ecosystem and one from an aquatic ecosystem. Abiotic factors affect organisms in their habitats.",
     questionText: "Name any one abiotic factor present in an aquatic ecosystem.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Correctly named aquatic abiotic factor", marks: null },
     ],
@@ -51777,7 +52694,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q6(f)(ii) — Deferred sitting",
     stem: "Two ecological pyramids are shown – one from a terrestrial ecosystem and one from an aquatic ecosystem. Abiotic factors affect organisms in their habitats.",
     questionText: "Name any one abiotic factor present in a terrestrial ecosystem.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q6","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Correctly named terrestrial abiotic factor", marks: null },
     ],
@@ -51799,7 +52717,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q7(a) — Deferred sitting",
     stem: "The image shows bacterial cells being infected with viruses.",
     questionText: "To which kingdom of living organisms do bacteria belong?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Monera", marks: null },
     ],
@@ -51821,7 +52740,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q7(b) — Deferred sitting",
     stem: "The image shows bacterial cells being infected with viruses.",
     questionText: "Name the method by which bacteria reproduce.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Binary fission", marks: null },
     ],
@@ -51843,7 +52763,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q7(c) — Deferred sitting",
     stem: "The image shows bacterial cells being infected with viruses.",
     questionText: "Explain why it is difficult to classify viruses into a kingdom of living organisms.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "alt", verbatim: "Non-cellular or no metabolism or other correct", marks: null, openList: true },
     ],
@@ -51865,7 +52786,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q7(d) — Deferred sitting",
     stem: "The image shows bacterial cells being infected with viruses.",
     questionText: "Some species of bacteria are pathogenic. What is meant by the term pathogenic?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Disease causing", marks: null },
     ],
@@ -51887,9 +52809,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q7(e) — Deferred sitting",
     stem: "The image shows bacterial cells being infected with viruses.",
     questionText: "Give two examples of the economic importance of bacteria.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 6,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Food production or bioprocessing (or named food production method or example) / used in genetic engineering / used in antibiotic production", marks: null, openList: true, group: {"claimMax":2,"perOption":3,"options":["Food production or bioprocessing (or named food production method or example)","used in genetic engineering","used in antibiotic production"]} },
+    { id: "r1", kind: "anyN", verbatim: "Food production or bioprocessing (or named food production method or example) / used in genetic engineering / used in antibiotic production", marks: null, openList: true, group: {"claimMax":2,"perOption":0,"options":["Food production or bioprocessing (or named food production method or example)","used in genetic engineering","used in antibiotic production"]} },
     ],
     figure: {
           "candId": "biology-2024-hl-deferred-q7-bacteria",
@@ -51909,7 +52832,8 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 HL Q7(f) — Deferred sitting",
     stem: "The image shows bacterial cells being infected with viruses.",
     questionText: "Many species of bacteria can survive in unfavourable environmental conditions. Name the structure that bacteria can form that helps them to survive these conditions.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q7","totalMarks":20,"allocationSource":"scheme","notation":"6(3) + 2"},
     rows: [
     { id: "r1", kind: "point", verbatim: "Endospore", marks: null },
     ],
@@ -54153,6 +55077,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2025 HL Q1(a) — Deferred sitting",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Name the three chemical elements always found in lipids.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “Best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "allOf", verbatim: "Carbon and hydrogen and oxygen", marks: 4 },
@@ -54167,6 +55092,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2025 HL Q1(b) — Deferred sitting",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Name the basic unit that makes up lipids.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “Best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "Triglyceride or three fatty acids and glycerol", marks: 4 },
@@ -54181,6 +55107,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2025 HL Q1(c) — Deferred sitting",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Give one structural role of lipids in living organisms.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “Best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "Make up cell membrane", marks: 4 },
@@ -54195,6 +55122,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2025 HL Q1(d) — Deferred sitting",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Give one metabolic role of lipids in living organisms.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “Best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "Supply energy or enzymes or hormones", marks: 4 },
@@ -54209,6 +55137,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2025 HL Q1(e) — Deferred sitting",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Name any one mineral required by animals and give its function.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “Best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "Calcium: For (strong) bones and teeth or Iron: makes haemoglobin…………", marks: 4 },
@@ -54223,6 +55152,7 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2025 HL Q1(f) — Deferred sitting",
     stem: "Answer any five of the following parts (a) to (f):",
     questionText: "Name any one mineral required by plants and give its function.",
+    practiceNotes: ["Only five of the six answers count towards the 20 marks for Q1. The scheme says “Best five answers from (a) – (f)”."],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "alt", verbatim: "Calcium: Cell wall development or Magnesium: component of chlorophyll molecule……..", marks: 4 },
@@ -55449,7 +56379,7 @@ export const CARDS: SecCard[] = [
     questionText: "Copy out the section of DNA into your answerbook and on your diagram, write down the complementary sequence of RNA from the DNA template.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "AUGUCCUGU", marks: 6, contextNote: "One error = 3; two errors = 0" },
+    { id: "r1", kind: "criterion", verbatim: "AUGUCCUGU", marks: 6, contextNote: "One error = 3; two errors = 0", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "biology-2025-hl-deferred-q12-figure2",

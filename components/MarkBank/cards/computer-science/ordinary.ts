@@ -3700,7 +3700,7 @@ export const CARDS: SecCard[] = [
     questionText: "Complete the truth table for the OR logic gate, shown below in Figure 3.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "A B out (A OR B)", marks: null, contextNote: "Do not accept either A or B as a valid response 1 correct answer 2 mark 2 correct answers 3 marks 3 correct answers 4 marks All correct answers 6 marks Accept False (for 0) and True (for 1);", openList: true, group: {"claimMax":4,"perOption":2,"options":["0 0 0","0 1 1","1 0 1","1 1 1"],"perOptionSteps":[2,1,1,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "A B out (A OR B)", marks: null, contextNote: "Do not accept either A or B as a valid response 1 correct answer 2 mark 2 correct answers 3 marks 3 correct answers 4 marks All correct answers 6 marks Accept False (for 0) and True (for 1);", group: {"claimMax":4,"perOption":2,"options":["0 0 0","0 1 1","1 0 1","1 1 1"],"perOptionSteps":[2,1,1,2]} },
     ],
     questionFigure: {
           "candId": "computer-science-2023-OL-paper-q10-fig3",

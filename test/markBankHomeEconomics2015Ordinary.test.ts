@@ -89,7 +89,7 @@ describe('2015 Ordinary Home Economics: independently swept original sources', (
     expect(get('sc-q2aii').stem).toContain('Sketch and describe');
     expect(get('sc-q2b').answerVariants).toHaveLength(3);
     expect(get('sc-q2b').rows.map(r => r.marks)).toEqual([3, 3, 3, 3, 3]);
-    expect(get('sc-q2b').answerVariants?.find(v => v.label === 'Polyester')?.rows[2].contextNote).toContain('drip dries quickly');
+    expect(get('sc-q2b').answerVariants?.find(v => v.label === 'Polyester')?.rows[2].printedAnswer).toContain('drip dries quickly');
     expect(get('sc-q3aiii').rows[0].group?.options).toHaveLength(8);
     expect(get('sc-q3aiii').rows[1].contextNote).toContain('anger management programmes');
     expect(get('sc-q3bi').rows.map(r => r.marks)).toEqual([5, 5, 5, 5]);

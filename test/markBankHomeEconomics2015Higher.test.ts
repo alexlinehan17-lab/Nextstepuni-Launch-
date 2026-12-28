@@ -57,7 +57,7 @@ describe('2015 Higher Home Economics: independently swept original sources', () 
   it('keeps shared tariffs coherent, independent romans priced and complete egg choices', () => {
     expect(get('sb-q1a').rows.map(r => r.marks)).toEqual([8, 8, 8]);
     expect(get('sb-q1a').rows[2].contextNote).toContain('no fixed three-per-heading quota');
-    expect(get('sb-q1a').rows[1].contextNote).toContain('Biscuits, cakes and pastries');
+    expect(get('sb-q1a').rows[1].printedAnswer).toContain('Biscuits, cakes and pastries');
     expect([get('sb-q1ci').totalMarks, get('sb-q1cii').totalMarks]).toEqual([6, 12]);
     expect(get('sb-q2a').totalMarks).toBe(40);
     expect(get('sb-q2a').taskGroups?.map(g => g.marks)).toEqual([24, 8, 8]);

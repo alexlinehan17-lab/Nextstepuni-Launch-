@@ -53,9 +53,9 @@ describe('2010 Higher Home Economics: independently reviewed combined booklet', 
     expect(get('sb-q2b').rows.map(r => r.marks)).toEqual([2, 6, 2, 2, 6, 2]);
     expect(get('sb-q3a').rows.map(r => r.marks)).toEqual([2, 6, 6, 6, 6]);
     expect(get('sb-q3a').rows[1].group?.options).toHaveLength(9);
-    expect(get('sb-q3a').rows[2].contextNote).toContain('Freeze-drying');
-    expect(get('sb-q3a').rows[2].contextNote).toContain('Irradiation');
-    expect(get('sb-q3a').rows[2].contextNote).toContain('Pasteurisation');
+    expect(get('sb-q3a').rows[2].printedAnswer).toContain('Freeze-drying');
+    expect(get('sb-q3a').rows[2].printedAnswer).toContain('Irradiation');
+    expect(get('sb-q3a').rows[2].printedAnswer).toContain('Pasteurisation');
     expect(get('sb-q3b').rows.map(r => r.marks)).toEqual([4, 6, 6]);
   });
   it('keeps paired family points and the separately priced will tasks', () => {

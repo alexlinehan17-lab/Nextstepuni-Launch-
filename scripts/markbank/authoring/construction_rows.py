@@ -214,15 +214,36 @@ def steps_for(marks, note):
     return list(range(marks + 1))
 
 
+def respect_awards(row):
+    """Use only the combinations on the reviewed row, even on an earlier import."""
+    parts, steps = row.get('parts', []), row.get('permittedMarks')
+    if len(parts) != 2 or not steps:
+        return
+    a, b = [part['marks'] for part in parts]
+    # The scale and drafting ladder awards one quality grade for the pair.
+    # Retain separate selectors where the paper grades each one individually.
+    if (steps == [0, 4, 6, 8] and a == b == 4 and
+            'assessed together' in row.get('contextNote', '') and
+            [p['id'] for p in parts] == ['scale', 'drafting']):
+        del row['parts']
+    elif steps != list(range(a + b + 1)) and steps == sorted({0, a, b, a + b}):
+        for part in parts:
+            part['permittedMarks'] = [0, part['marks']]
+
+
 def with_parts(row, scheme=None):
     """The row with its parts, or the row itself when it prices no components."""
-    if row.get('kind') != 'criterion' or row.get('parts') or not row.get('permittedMarks'):
+    if row.get('parts'):
+        respect_awards(row)
+        return row
+    if row.get('kind') != 'criterion' or not row.get('permittedMarks'):
         return row
     found = components(row, scheme)
     if not found:
         return row
     row['parts'] = [{'id': slug(word), 'verbatim': word, 'marks': marks, 'permittedMarks': steps_for(marks, row.get('contextNote'))}
                     for word, marks in found]
+    respect_awards(row)
     return row
 
 
@@ -264,6 +285,8 @@ def main():
                     assert row['id'] == prefix + kid_row['id'], (card['id'], row['id'])
                     if kid_row.get('parts'):
                         row['parts'] = json.loads(json.dumps(kid_row['parts']))
+                    elif 'parts' in row:
+                        respect_awards(row)
         for cid, card in cards.items():
             after = card_hash(card)
             if after != before[cid]:

@@ -977,24 +977,23 @@
    "topic": "jc-classics-4-8",
    "rows": [
     {
-     "kind": "anyN",
+     "kind": "criterion",
      "verbatim": "2 marks: any 2 of the following:",
-     "group": {
-      "claimMax": 2,
-      "perOption": 1,
-      "options": [
-       "Hera cursed Echo",
-       "Hera took away Echo’s talents/voice",
-       "Echo was only able to repeat the words of others",
-       "Opinion about why Hera’s actions were bad"
-      ]
-     },
      "contextNote": [
-      "• 2 marks: any 2 of the following:",
+      "• Hera cursed Echo",
+      "• Hera took away Echo’s talents/voice",
+      "• Echo was only able to repeat the words of others",
+      "• Opinion about why Hera’s actions were bad",
       "• 1 mark: any 1 of the following:",
       "• Hera cursed Echo",
       "• Hera took away Echo’s talents/voice",
       "• Echo was only able to repeat the words of others"
+     ],
+     "marks": 2,
+     "steps": [
+      0,
+      1,
+      2
      ]
     }
    ]
@@ -1178,6 +1177,13 @@
      ],
      "partLabel": "Myth"
     }
+   ],
+   "text": [
+    "Name two myths which feature a monster.",
+    "Name of myth 1:",
+    "Name of monster 1:",
+    "Name of myth 2:",
+    "Name of monster 2:"
    ]
   },
   {
@@ -1747,22 +1753,16 @@
    ],
    "rows": [
     {
-     "kind": "anyN",
-     "verbatim": "correct name (Aphrodite, Hera, Athena, Paris Hermes)",
-     "group": {
-      "claimMax": 2,
-      "perOption": 2,
-      "options": [
-       "Aphrodite",
-       "Hera",
-       "Athena",
-       "Paris",
-       "Hermes"
-      ]
-     },
+     "kind": "criterion",
+     "verbatim": "Characters: 4 marks",
      "contextNote": [
-      "Characters: 4 marks",
       "• 2 marks each correct name (Aphrodite, Hera, Athena, Paris Hermes)"
+     ],
+     "marks": 4,
+     "steps": [
+      0,
+      2,
+      4
      ]
     },
     {
@@ -2214,7 +2214,9 @@
    ],
    "topic": "jc-classics-7-7",
    "text": [
-    "(a) Give the name of the person who was responsible for funding one public building, structure or space in ancient Rome."
+    "(a) Give the name of the person who was responsible for funding one public building, structure or space in ancient Rome.",
+    "Name of person:",
+    "Name of public building, structure or space:"
    ],
    "rows": [
     {
@@ -2271,7 +2273,9 @@
     }
    ],
    "intro": [
-    "(a) Give the name of the person who was responsible for funding one public building, structure or space in ancient Rome."
+    "(a) Give the name of the person who was responsible for funding one public building, structure or space in ancient Rome.",
+    "Name of person:",
+    "Name of public building, structure or space:"
    ]
   },
   {
@@ -2308,7 +2312,9 @@
     }
    ],
    "intro": [
-    "(a) Give the name of the person who was responsible for funding one public building, structure or space in ancient Rome."
+    "(a) Give the name of the person who was responsible for funding one public building, structure or space in ancient Rome.",
+    "Name of person:",
+    "Name of public building, structure or space:"
    ]
   },
   {
@@ -2331,6 +2337,11 @@
       2
      ]
     }
+   ],
+   "text": [
+    "Name a public building in your local area that has features of Roman architecture.",
+    "Name of public building:",
+    "Location:"
    ]
   },
   {
@@ -2347,7 +2358,11 @@
     "jc-classics-7-5"
    ],
    "text": [
-    "(b) Describe two architectural features of the building named in part (a)."
+    "(b) Describe two architectural features of the building named in part (a).",
+    "Name of architectural feature 1:",
+    "Description:",
+    "Name of architectural feature 2:",
+    "Description:"
    ],
    "rows": [
     {
@@ -2386,7 +2401,9 @@
     }
    ],
    "intro": [
-    "(a) Name a public building in your local area that has features of Roman architecture."
+    "(a) Name a public building in your local area that has features of Roman architecture.",
+    "Name of public building:",
+    "Location:"
    ]
   },
   {
@@ -2426,7 +2443,9 @@
     }
    ],
    "intro": [
-    "(a) Name a public building in your local area that has features of Roman architecture."
+    "(a) Name a public building in your local area that has features of Roman architecture.",
+    "Name of public building:",
+    "Location:"
    ]
   },
   {

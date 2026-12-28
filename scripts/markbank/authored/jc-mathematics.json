@@ -1582,7 +1582,7 @@
    "jc-mathematics-3-1"
   ],
   "stem": "A group of students (U) were given three maths problems to solve: an algebra problem (A), a geometry problem (G), and a probability problem (P). The Venn diagram below shows the number of students who solved some of the different types of problem. For example, 4 students solved the algebra problem (A) only. Some of the values are given in terms of x and y, where x, y ∈ℕ. Three values are missing.",
-  "questionText": "(a)(ii) Use the following information to fill in the three missing values in the Venn diagram: • 2 students solved all three problems • 2x students solved the geometry problem only • 7 students solved both the algebra problem and the geometry problem. (b)(i) #(A∪G) = 29 and #P = 13. Use this information to show that the following two equations are true: 3x + y = 18 x + 2y = 11",
+  "questionText": "(a)(ii) Use the following information to fill in the three missing values in the Venn diagram: • 2 students solved all three problems • 2x students solved the geometry problem only • 7 students solved both the algebra problem and the geometry problem.\n(b)(i) #(A∪G) = 29 and #P = 13. Use this information to show that the following two equations are true:\n3x + y = 18\nx + 2y = 11",
   "tariffModel": {
    "kind": "questionTotal"
   },
@@ -1718,7 +1718,8 @@
    "sourceFileid": "JC003ALP000EV.pdf",
    "attribution": "SEC Junior Cycle Mathematics 2026 Higher Level examination paper — © State Examinations Commission.",
    "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
-  }
+  },
+  "preserveQuestionLines": true
  },
  {
   "id": "jc-mathematics-2026-hl-q7-b-ii",

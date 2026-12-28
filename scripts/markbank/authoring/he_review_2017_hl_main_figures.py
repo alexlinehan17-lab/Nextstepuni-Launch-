@@ -22,10 +22,10 @@ def write():
  first_line=min(w[1] for w in caption);caption=[w for w in caption if abs(w[1]-first_line)<2]
  for w in caption:rect|=fitz.Rect(w[:4])
  add('sc-q3-unemployment','paper',11,rect+(-3,-3,3,1),'Complete original unemployment table for 2011–2016, all six percentages, row heading and The Irish Times attribution.')
- p=d['scheme'][8];tables=p.find_tables().tables;assert len(tables)==1;add('sb-q1b-carbohydrates','scheme',9,fitz.Rect(tables[0].bbox)+(-3,-3,3,3),'Complete original carbohydrate classification, chemical formula, examples and food-source table, preserving subscripts and all printed alternatives.',True)
+ p=d['scheme'][8];tables=p.find_tables().tables;assert len(tables)==1;add('sb-q1b-carbohydrates','scheme',9,fitz.Rect(tables[0].bbox)+(-3,-3,3,3),'Classification, 3 classes @ 1 marks each. Chemical Formula, 3 @ 1 marks each. Examples, 2 examples of each class @ 1 marks each. Food Source, 3 sources @ 1 marks each. Monosaccharides (simple sugars), C₆H₁₂O₆. Glucose — Fruit. Fructose — Honey/fruit. Galactose — Digested milk. Disaccharides (double sugars), C₁₂H₂₂O₁₁. Sucrose — Table sugar. Lactose — Milk. Maltose — Barley. Polysaccharides Complex non-sugars), (C₆H₁₀O₅)ₙ. Starch — Potatoes, cereals. Pectin — Fruit. Cellulose — Fruit.',True)
  p=d['scheme'][5];words=[w for w in p.get_text('words') if 275<w[1]<295];assert words[0][4]=='yeast' and words[-1][4]=='energy';rect=fitz.Rect(words[0][:4])
  for w in words[1:]:rect|=fitz.Rect(w[:4])
- add('sa-q7-equation','scheme',6,rect+(-3,1,3,3),'Complete original fermentation equation with yeast, glucose, moisture, warmth, reaction arrow, carbon dioxide, alcohol and energy; original subscripts preserved.',True)
+ add('sa-q7-equation','scheme',6,rect+(-3,1,3,3),'yeast + C₆ H₁₂ O₆ + moisture + warmth → 2CO₂ (carbon dioxide)+ 2C₂H₅OH (alcohol) + energy',True)
  p=ROOT/'components/MarkBank/figures-home-economics.json';manifest=json.loads(p.read_text())
  for key,spec in specs.items():
   path=ROOT/f'public/exam-figures/home-economics/{key}.png';d[spec['kind']][spec['page']-1].get_pixmap(matrix=fitz.Matrix(2.5,2.5),clip=fitz.Rect(spec['bounds'])).save(path);sha=hashlib.sha256(path.read_bytes()).hexdigest();spec['sha256']=sha

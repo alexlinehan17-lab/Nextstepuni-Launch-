@@ -2008,8 +2008,7 @@ export const CARDS: SecCard[] = [
     questionText: "List two nutrients absorbed by plants.",
     tariffModel: {"kind":"fixed","notation":"2(2)"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "N", marks: 2, accepts: ["P","K","Ca","Mg","S","other valid answer"], contextNote: "Nutrient 1 — any nutrient from the pool scores 2.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "P", marks: 2, accepts: ["N","K","Ca","Mg","S","other valid answer"], contextNote: "Nutrient 2 — any different nutrient from the pool scores 2.", openList: true },
+    { id: "r-1", kind: "anyN", verbatim: "N / P / K / Ca / Mg / S", marks: 4, contextNote: "List two nutrients absorbed by plants.", openList: true, group: {"claimMax":2,"perOption":2,"options":["N","P","K","Ca","Mg","S"]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -16761,7 +16760,7 @@ export const CARDS: SecCard[] = [
     questionText: "Aoife was researching straw bedding and slats as different types of housing for the calves. Outline one advantage of each type of bedding for the calves.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Straw bedding – increased welfare or more comfortable or less injury / warm / reduced draft or respiratory disease / Slats – good hygiene / reduced workload / lower humidity or better air quality / space efficiency", marks: 8, contextNote: "One advantage of straw bedding (first three options) and one of slats (last four). Two advantages of the same bedding earn one award. The scheme prints 2+6.", group: {"claimMax":2,"perOption":2,"options":["Straw bedding – increased welfare or more comfortable or less injury","warm","reduced draft or respiratory disease","Slats – good hygiene","reduced workload","lower humidity or better air quality","space efficiency"],"perOptionSteps":[2,6]} },
+    { id: "r-1", kind: "anyN", verbatim: "Straw bedding – increased welfare or more comfortable or less injury / warm / reduced draft or respiratory disease / Slats – good hygiene / reduced workload / lower humidity or better air quality / space efficiency", marks: 8, contextNote: "One advantage of straw bedding (first three options) and one of slats (last four). Two advantages of the same bedding earn one award. The scheme prints 2+6.", group: {"claimMax":2,"perOption":2,"options":["Straw bedding – increased welfare or more comfortable or less injury","warm","reduced draft or respiratory disease","Slats – good hygiene","reduced workload","lower humidity or better air quality","space efficiency"],"perOptionSteps":[2,6],"subsets":[{"label":"Straw bedding","options":[0,1,2],"claimMax":1},{"label":"Slats","options":[3,4,5,6],"claimMax":1}]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -17625,7 +17624,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
     { id: "r-1", kind: "anyN", verbatim: "Temperature / Precipitation", marks: 4, contextNote: "Named tillage crop: Potatoes. Two named weather conditions, 2(2).", group: {"claimMax":2,"perOption":2,"options":["Temperature","Precipitation"]} },
-    { id: "r-2", kind: "anyN", verbatim: "Frost free warm soil temperatures needed for development of tubers / Warm temperatures improve germination and establishment / Heavy rainfall may delay the planting of the potato crop / heavy rainfall may reduce tuber size or increase disease susceptibility or cause crop failure / precipitation is crucial for tuber development and yield", marks: 5, contextNote: "One matching impact for each named condition, 3+2: the first options are temperature impacts, the rest precipitation impacts. (accept valid weather condition with matching valid impact)", group: {"claimMax":2,"perOption":3,"options":["Frost free warm soil temperatures needed for development of tubers","Warm temperatures improve germination and establishment","Heavy rainfall may delay the planting of the potato crop","heavy rainfall may reduce tuber size or increase disease susceptibility or cause crop failure","precipitation is crucial for tuber development and yield"],"perOptionSteps":[3,2]} },
+    { id: "r-2", kind: "anyN", verbatim: "Frost free warm soil temperatures needed for development of tubers / Warm temperatures improve germination and establishment / Heavy rainfall may delay the planting of the potato crop / heavy rainfall may reduce tuber size or increase disease susceptibility or cause crop failure / precipitation is crucial for tuber development and yield", marks: 5, contextNote: "One matching impact for each named condition, 3+2: the first options are temperature impacts, the rest precipitation impacts. (accept valid weather condition with matching valid impact)", group: {"claimMax":2,"perOption":3,"options":["Frost free warm soil temperatures needed for development of tubers","Warm temperatures improve germination and establishment","Heavy rainfall may delay the planting of the potato crop","heavy rainfall may reduce tuber size or increase disease susceptibility or cause crop failure","precipitation is crucial for tuber development and yield"],"perOptionSteps":[3,2],"subsets":[{"label":"Temperature","options":[0,1],"claimMax":1},{"label":"Precipitation","options":[2,3,4],"claimMax":1}]} },
     ],
     answerVariants: [
           {
@@ -17665,6 +17664,25 @@ export const CARDS: SecCard[] = [
                                   "perOptionSteps": [
                                         3,
                                         2
+                                  ],
+                                  "subsets": [
+                                        {
+                                              "label": "Temperature",
+                                              "options": [
+                                                    0,
+                                                    1
+                                              ],
+                                              "claimMax": 1
+                                        },
+                                        {
+                                              "label": "Precipitation",
+                                              "options": [
+                                                    2,
+                                                    3,
+                                                    4
+                                              ],
+                                              "claimMax": 1
+                                        }
                                   ]
                             },
                             "id": "r-2"
@@ -17708,6 +17726,25 @@ export const CARDS: SecCard[] = [
                                   "perOptionSteps": [
                                         3,
                                         2
+                                  ],
+                                  "subsets": [
+                                        {
+                                              "label": "Temperature",
+                                              "options": [
+                                                    0,
+                                                    1
+                                              ],
+                                              "claimMax": 1
+                                        },
+                                        {
+                                              "label": "Precipitation",
+                                              "options": [
+                                                    2,
+                                                    3,
+                                                    4
+                                              ],
+                                              "claimMax": 1
+                                        }
                                   ]
                             },
                             "id": "r-2"
@@ -17751,6 +17788,25 @@ export const CARDS: SecCard[] = [
                                   "perOptionSteps": [
                                         3,
                                         2
+                                  ],
+                                  "subsets": [
+                                        {
+                                              "label": "Temperature",
+                                              "options": [
+                                                    0,
+                                                    1,
+                                                    2
+                                              ],
+                                              "claimMax": 1
+                                        },
+                                        {
+                                              "label": "Precipitation",
+                                              "options": [
+                                                    3,
+                                                    4
+                                              ],
+                                              "claimMax": 1
+                                        }
                                   ]
                             },
                             "id": "r-2"
@@ -17906,9 +17962,9 @@ export const CARDS: SecCard[] = [
     questionText: "For a livestock enterprise you have studied state two different named systems of production. For each system identify a suitable breed of dam (female) and explain a reason for your choice.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Friesian or Friesian X Hereford / Aberdeen Angus or Hereford", marks: 3, contextNote: "1: Calf to beef: breed of dam. Named breed must be linked to the choice; or other valid example." },
+    { id: "r-1", kind: "point", verbatim: "Friesian or Friesian X Hereford / Aberdeen Angus or Hereford", marks: 3, contextNote: "1: Calf to beef: breed of dam; or other valid example." },
     { id: "r-2", kind: "point", verbatim: "Easy calving", marks: 3, contextNote: "1: Calf to beef: reason for choice." },
-    { id: "r-3", kind: "point", verbatim: "Limousin or Charolais or Simmental", marks: 3, contextNote: "2: Suckler beef: breed of dam. Named breed must be linked to the choice; or other valid example." },
+    { id: "r-3", kind: "point", verbatim: "Limousin or Charolais or Simmental", marks: 3, contextNote: "2: Suckler beef: breed of dam; or other valid example." },
     { id: "r-4", kind: "point", verbatim: "Good conformation / good LWG", marks: 3, contextNote: "2: Suckler beef: reason for choice." },
     ],
     answerVariants: [
@@ -17920,7 +17976,7 @@ export const CARDS: SecCard[] = [
                             "kind": "point",
                             "verbatim": "Friesian or Friesian X Hereford / Aberdeen Angus or Hereford",
                             "marks": 3,
-                            "contextNote": "1: Calf to beef: breed of dam. Named breed must be linked to the choice; or other valid example.",
+                            "contextNote": "1: Calf to beef: breed of dam; or other valid example.",
                             "id": "r-1"
                       },
                       {
@@ -17934,7 +17990,7 @@ export const CARDS: SecCard[] = [
                             "kind": "point",
                             "verbatim": "Limousin or Charolais or Simmental",
                             "marks": 3,
-                            "contextNote": "2: Suckler beef: breed of dam. Named breed must be linked to the choice; or other valid example.",
+                            "contextNote": "2: Suckler beef: breed of dam; or other valid example.",
                             "id": "r-3"
                       },
                       {
@@ -17954,7 +18010,7 @@ export const CARDS: SecCard[] = [
                             "kind": "point",
                             "verbatim": "Holstein Friesian",
                             "marks": 3,
-                            "contextNote": "1: Liquid milk: breed of dam. Named breed must be linked to the choice; or other valid example.",
+                            "contextNote": "1: Liquid milk: breed of dam; or other valid example.",
                             "id": "r-1"
                       },
                       {
@@ -17968,7 +18024,7 @@ export const CARDS: SecCard[] = [
                             "kind": "point",
                             "verbatim": "Jersey",
                             "marks": 3,
-                            "contextNote": "2: Creamery milk: breed of dam. Named breed must be linked to the choice; or other valid example.",
+                            "contextNote": "2: Creamery milk: breed of dam; or other valid example.",
                             "id": "r-3"
                       },
                       {
@@ -17988,7 +18044,7 @@ export const CARDS: SecCard[] = [
                             "kind": "point",
                             "verbatim": "Blackface mountain or Wicklow cheviot",
                             "marks": 3,
-                            "contextNote": "1: Mountain sheep: breed of dam. Named breed must be linked to the choice; or other valid example.",
+                            "contextNote": "1: Mountain sheep: breed of dam; or other valid example.",
                             "id": "r-1"
                       },
                       {
@@ -18002,7 +18058,7 @@ export const CARDS: SecCard[] = [
                             "kind": "point",
                             "verbatim": "Suffolk or Texel",
                             "marks": 3,
-                            "contextNote": "2: Lowland sheep: breed of dam. Named breed must be linked to the choice; or other valid example.",
+                            "contextNote": "2: Lowland sheep: breed of dam; or other valid example.",
                             "id": "r-3"
                       },
                       {
@@ -32140,7 +32196,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a simple diagram of a plant cell as seen under a light microscope. Label any three parts, other than chromosomes.",
     tariffModel: {"kind":"questionTotal","notation":"(4m, 2m, 0m) + 3 × 4m"}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "criterion", verbatim: "Diagram", marks: null, contextNote: "Diagram: 4m, 2m, 0m. [Award 4 marks if diagram has the correct shape, a nucleus and two boundaries] [Award 2 marks if diagram has incorrect shape or has one boundary only or has no nucleus]" },
+    { id: "r-1", kind: "criterion", verbatim: "[Award 4 marks if diagram has the correct shape, a nucleus and two boundaries]", marks: null, contextNote: "Diagram: 4m, 2m, 0m. [Award 2 marks if diagram has incorrect shape or has one boundary only or has no nucleus]" },
     { id: "r-2", kind: "point", verbatim: "Cell wall/ cell membrane/ nucleus/ cytoplasm/ (large) vacuole/ chloroplasts", marks: null, contextNote: "Labels: any three, 4 marks each (3 × 4m)." },
     ],
     sourceMaterial: {
@@ -36013,7 +36069,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a diagram of the breathing system of a mammal. Label any three parts.",
     tariffModel: {"kind":"questionTotal","notation":"6m, 3m, 0m + 3 x 3m"}, totalMarks: 15,
     rows: [
-    { id: "r-1", kind: "criterion", verbatim: "Diagram", marks: null, contextNote: "Diagram 6m, 3m, 0m. [Award full marks if diagram shows trachea, bronchus, lung and bronchiole.] [Award three marks for diagram if any one of the above structures is not shown]" },
+    { id: "r-1", kind: "criterion", verbatim: "[Award full marks if diagram shows trachea, bronchus, lung and bronchiole.]", marks: null, contextNote: "Diagram 6m, 3m, 0m. [Award three marks for diagram if any one of the above structures is not shown]" },
     { id: "r-2", kind: "criterion", verbatim: "Any three labels", marks: null, contextNote: "Labels: any three, 3 x 3m. The scheme does not list the labels." },
     ],
     sourceMaterial: {

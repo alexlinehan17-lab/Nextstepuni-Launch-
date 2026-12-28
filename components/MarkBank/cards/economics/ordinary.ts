@@ -29113,7 +29113,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Economics 2025 Ordinary Level — © State Examinations Commission.",
     id: "econ-2025-ol-q12-b-ii", topicId: "economics-3-0", conceptId: "open-economy-multiplier",
     section: "B", questionRef: "2025 OL Q12(b)(ii)",
-    stem: "National Income is calculated using the following formula: National Income = C + Investment + G + X - Imports",
     questionText: "The Multiplier for an open economy is: 1 / (MPS + MPM). Assume that MPS is 0.2 and MPM is 0.3. Calculate, using the above formula, the size of the multiplier. Show all your workings.",
     tariffModel: {"kind":"fixed","notation":"4 @ 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
