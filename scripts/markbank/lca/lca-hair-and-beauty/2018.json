@@ -1,0 +1,139 @@
+{
+  "year": 2018,
+  "fileid": "LB850CLP000EV.pdf",
+  "paperSha256": "17a14fd1c62fed0924b7588e9c5e06773e4987023d62bc318c7585206155be97",
+  "schemeSha256": "44be6a90f06b5a0d66cedd300ea0355e77f3bd26d5ca367ae6cdee635e318bae",
+  "directionsPage": 1,
+  "attempt": "One of each pair (Q1 or Q2, Q3 or Q4, Q5 or Q6, Q7 or Q8). Each question carries 60 marks.",
+  "choiceReview": {
+    "1a": "Treatments and services share six slots.",
+    "1c": "The two advantages and two disadvantages have separate six-mark allowances.",
+    "2d": "Both wall and floor coverings are compulsory, two factors under each heading.",
+    "3a": "Equipment and tools share four slots.",
+    "3c": "Products that give hold or enhance a blow-dry share four slots.",
+    "4a": "Two examples each under environment, chemicals, heat and health. All four headings earn six marks each.",
+    "4d": "Answer for each of the three named conditions, one response per photograph.",
+    "5e": "One four-point routine covering hands and nails.",
+    "6c": "Three required packaging terms. Each explanation earns four marks.",
+    "6d": "Further excludes the three labels in 6(c). Supply those terms as context.",
+    "7b": "Two indoor and two outdoor examples, with separate allowances of six marks.",
+    "7d": "Clothing and footwear share one four-factor allowance.",
+    "8f": "Any three points. The scheme prints four examples but awards only three points at four marks each."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      3,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      5,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      6,
+      7,
+      7
+    ],
+    [
+      8,
+      8,
+      9,
+      9
+    ],
+    [
+      10,
+      10,
+      11,
+      11,
+      11
+    ],
+    [
+      12,
+      12,
+      13,
+      13,
+      13
+    ],
+    [
+      14,
+      14,
+      15,
+      15,
+      15
+    ],
+    [
+      16,
+      16,
+      17,
+      17,
+      17,
+      17
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      24,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      6,
+      6,
+      12
+    ]
+  ]
+}
